@@ -18,7 +18,7 @@ class TestDatos(unittest.TestCase):
 
     def test_roles_completos(self):
         roles = json.loads((RAIZ / "data" / "roles.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(roles), 21)
+        self.assertGreaterEqual(len(roles), 21)
         for r in roles:
             for campo in ("competencias", "limites", "documentos", "fuentes"):
                 self.assertTrue(r[campo], f"{r['rol']} sin {campo}")

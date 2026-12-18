@@ -3,9 +3,9 @@
 
 # Módulo 18 · Acto jurídico
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 18](../../assets/modulos/modulo-18.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 17 clases (14 de contenido y 3 de cierre) · Clases 0262–0278 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 17 clases (14 de contenido y 3 de cierre) · Clases 0276–0292 · Jurisdicción principal: Chile
 
 [← Módulo 17](modulo-17.md) · [Módulo 19 →](modulo-19.md)
 
@@ -34,28 +34,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0262 | Hecho jurídico y acto jurídico: concepto y clasificación | contenido | planificada |
-| 0263 | Clasificación de los actos jurídicos | contenido | planificada |
-| 0264 | Requisitos de existencia y de validez | contenido | planificada |
-| 0265 | La voluntad y la manifestación de voluntad | contenido | planificada |
-| 0266 | El error como vicio del consentimiento | contenido | planificada |
-| 0267 | La fuerza como vicio del consentimiento | contenido | planificada |
-| 0268 | El dolo como vicio del consentimiento | contenido | planificada |
-| 0269 | Objeto lícito y causa lícita | contenido | planificada |
-| 0270 | Solemnidades y formalidades | contenido | planificada |
-| 0271 | Modalidades: condición, plazo y modo | contenido | planificada |
-| 0272 | Representación en los actos jurídicos | contenido | planificada |
-| 0273 | Ineficacia: nulidad absoluta y relativa | contenido | planificada |
-| 0274 | Inoponibilidad y otras sanciones de ineficacia | contenido | planificada |
-| 0275 | Interpretación del acto jurídico | contenido | planificada |
-| 0276 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0277 | Evaluación aplicada | cierre | planificada |
-| 0278 | Integración y control de vigencia | cierre | planificada |
+| 0276 | Hecho jurídico y acto jurídico: concepto y clasificación | contenido | planificada |
+| 0277 | Clasificación de los actos jurídicos | contenido | planificada |
+| 0278 | Requisitos de existencia y de validez | contenido | planificada |
+| 0279 | La voluntad y la manifestación de voluntad | contenido | planificada |
+| 0280 | El error como vicio del consentimiento | contenido | planificada |
+| 0281 | La fuerza como vicio del consentimiento | contenido | planificada |
+| 0282 | El dolo como vicio del consentimiento | contenido | planificada |
+| 0283 | Objeto lícito y causa lícita | contenido | planificada |
+| 0284 | Solemnidades y formalidades | contenido | planificada |
+| 0285 | Modalidades: condición, plazo y modo | contenido | planificada |
+| 0286 | Representación en los actos jurídicos | contenido | planificada |
+| 0287 | Ineficacia: nulidad absoluta y relativa | contenido | planificada |
+| 0288 | Inoponibilidad y otras sanciones de ineficacia | contenido | planificada |
+| 0289 | Interpretación del acto jurídico | contenido | planificada |
+| 0290 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0291 | Evaluación aplicada | cierre | planificada |
+| 0292 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0276. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0277, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0290. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0291, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

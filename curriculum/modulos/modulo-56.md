@@ -3,9 +3,9 @@
 
 # Módulo 56 · Libre competencia y protección del consumidor
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 56](../../assets/modulos/modulo-56.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 0931–0947 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 18 clases (15 de contenido y 3 de cierre) · Clases 1007–1024 · Jurisdicción principal: Chile
 
 [← Módulo 55](modulo-55.md) · [Módulo 57 →](modulo-57.md)
 
@@ -35,34 +35,38 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0931 | Libre competencia: bien jurídico y principios | contenido | planificada |
-| 0932 | Mercado relevante y poder de mercado | contenido | planificada |
-| 0933 | Colusión y carteles | contenido | planificada |
-| 0934 | Abuso de posición dominante | contenido | planificada |
-| 0935 | Prácticas verticales y restricciones | contenido | planificada |
-| 0936 | Control de operaciones de concentración | contenido | planificada |
-| 0937 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
-| 0938 | Delitos y sanciones por colusión | contenido | planificada |
-| 0939 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
-| 0940 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
-| 0941 | Publicidad engañosa y deberes de información | contenido | planificada |
-| 0942 | Garantía legal y derecho de retracto | contenido | planificada |
-| 0943 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
-| 0944 | Acciones colectivas y comercio electrónico | contenido | planificada |
-| 0945 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0946 | Evaluación aplicada | cierre | planificada |
-| 0947 | Integración y control de vigencia | cierre | planificada |
+| 1007 | Libre competencia: bien jurídico y principios | contenido | planificada |
+| 1008 | Mercado relevante y poder de mercado | contenido | planificada |
+| 1009 | Colusión y carteles | contenido | planificada |
+| 1010 | Abuso de posición dominante | contenido | planificada |
+| 1011 | Prácticas verticales y restricciones | contenido | planificada |
+| 1012 | Control de operaciones de concentración | contenido | planificada |
+| 1013 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 1014 | Delitos y sanciones por colusión | contenido | planificada |
+| 1015 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
+| 1016 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
+| 1017 | Publicidad engañosa y deberes de información | contenido | planificada |
+| 1018 | Garantía legal y derecho de retracto | contenido | planificada |
+| 1019 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
+| 1020 | Acciones colectivas y comercio electrónico | contenido | planificada |
+| 1021 | Protección de datos del consumidor y tratamiento comercial | contenido | planificada |
+| 1022 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1023 | Evaluación aplicada | cierre | planificada |
+| 1024 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0945. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0946, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1022. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1023, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Corporativo y M&A](../../rutas/corporativo.md)
 - [Financiero y fintech](../../rutas/financiero.md)
+- [Políticas públicas y análisis económico](../../rutas/politicas-publicas.md)
+- [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

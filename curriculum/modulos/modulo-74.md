@@ -3,9 +3,9 @@
 
 # Módulo 74 · Oratoria, alegatos e interrogatorios
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 74](../../assets/modulos/modulo-74.svg)
 
-**Bloque H · Práctica profesional** · 15 clases (12 de contenido y 3 de cierre) · Clases 1213–1227 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 16 clases (13 de contenido y 3 de cierre) · Clases 1315–1330 · Jurisdicción principal: Chile
 
 [← Módulo 73](modulo-73.md) · [Módulo 75 →](modulo-75.md)
 
@@ -34,26 +34,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1213 | Fundamentos de la oratoria forense | contenido | planificada |
-| 1214 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
-| 1215 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
-| 1216 | Técnica del alegato de apertura | contenido | planificada |
-| 1217 | Examen directo del testigo | contenido | planificada |
-| 1218 | Contraexamen y técnicas de confrontación | contenido | planificada |
-| 1219 | Objeciones durante el interrogatorio | contenido | planificada |
-| 1220 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
-| 1221 | Técnica del alegato de clausura | contenido | planificada |
-| 1222 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
-| 1223 | Negociación y conversación con la contraparte | contenido | planificada |
-| 1224 | Intervención en audiencias telemáticas | contenido | planificada |
-| 1225 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1226 | Evaluación aplicada | cierre | planificada |
-| 1227 | Integración y control de vigencia | cierre | planificada |
+| 1315 | Fundamentos de la oratoria forense | contenido | planificada |
+| 1316 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
+| 1317 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
+| 1318 | Técnica del alegato de apertura | contenido | planificada |
+| 1319 | Examen directo del testigo | contenido | planificada |
+| 1320 | Contraexamen y técnicas de confrontación | contenido | planificada |
+| 1321 | Objeciones durante el interrogatorio | contenido | planificada |
+| 1322 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
+| 1323 | Técnica del alegato de clausura | contenido | planificada |
+| 1324 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
+| 1325 | Negociación y conversación con la contraparte | contenido | planificada |
+| 1326 | Mediación comunitaria y facilitación de conflictos vecinales | contenido | planificada |
+| 1327 | Intervención en audiencias telemáticas | contenido | planificada |
+| 1328 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1329 | Evaluación aplicada | cierre | planificada |
+| 1330 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1225. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1226, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1328. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1329, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -61,6 +62,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Litigación](../../rutas/litigacion.md)
 - [Defensa penal](../../rutas/defensa-penal.md)
 - [Árbitro y mediador](../../rutas/arbitro-mediador.md)
+- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
+- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

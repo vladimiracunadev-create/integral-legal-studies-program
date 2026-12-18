@@ -3,9 +3,9 @@
 
 # Bloque B · Derecho público
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -25,16 +25,19 @@ Prerrequisitos: 01, 02
 - Proceso constituyente reciente y sus lecciones
 - Interpretación constitucional y sus métodos
 - Bases de la institucionalidad
+- Principio de subsidiariedad y Estado social: modelos y debates
 - Dignidad de la persona y servicio del Estado
 - Estado de Derecho y principio de juridicidad
 - Forma de Estado unitario y descentralización
 - Soberanía, nacionalidad y ciudadanía
+- Adquisición y pérdida de la nacionalidad: acción de reclamación
 - Reforma constitucional y sus límites
 
 ## 10 · Derechos fundamentales y garantías constitucionales
 Objetivo: dominar la teoría de los derechos fundamentales, sus grupos principales y sus mecanismos de protección.
 Prerrequisitos: 09
 - Teoría general de los derechos fundamentales
+- Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad
 - Titularidad y eficacia horizontal de los derechos
 - Limitaciones, regulación y afectación de derechos
 - Igualdad ante la ley y no discriminación
@@ -52,8 +55,10 @@ Prerrequisitos: 09
 - Derecho a vivir en un medio ambiente libre de contaminación
 - Derechos de los pueblos indígenas
 - Recurso de protección
+- Procedimiento del recurso de protección: admisibilidad, prueba y sentencia
 - Amparo constitucional y acción de amparo económico
 - Estados de excepción constitucional
+- Tutela judicial efectiva y acceso a la justicia como derecho
 
 ## 11 · Justicia constitucional y Tribunal Constitucional
 Objetivo: conocer la composición, atribuciones y procedimientos del control de constitucionalidad.
@@ -82,6 +87,7 @@ Prerrequisitos: 09
 - Fiscalización parlamentaria y comisiones investigadoras
 - Materias de ley y jerarquía de las leyes
 - Iniciativa, tramitación y urgencias legislativas
+- Ley de Presupuestos y administración financiera del Estado
 - Veto y promulgación de la ley
 - Acusación constitucional
 - Poder Judicial y órganos autónomos del Estado
@@ -94,6 +100,7 @@ Prerrequisitos: 09, 12
 - Principios de la Administración del Estado
 - Organización administrativa: centralización y descentralización
 - Servicios públicos y órganos autónomos
+- Empresas públicas y actividad empresarial del Estado
 - Potestades administrativas y discrecionalidad
 - Acto administrativo: concepto y elementos
 - Clasificación de los actos administrativos
@@ -102,9 +109,11 @@ Prerrequisitos: 09, 12
 - Invalidación y revocación de actos
 - Recursos administrativos
 - Contencioso administrativo y control judicial
+- Nulidad de derecho público y acción de plena jurisdicción
 - Función pública y estatuto administrativo
 - Bienes nacionales y dominio público
 - Servicios públicos y concesiones
+- Servicios públicos regulados: tarifas, concesionarias y derechos del usuario
 - Expropiación y limitaciones por utilidad pública
 
 ## 14 · Derecho administrativo sancionador y responsabilidad del Estado
@@ -118,6 +127,7 @@ Prerrequisitos: 13
 - Control judicial de las sanciones
 - Responsabilidad extracontractual del Estado
 - Falta de servicio
+- Responsabilidad del Estado por actividad lícita y sacrificio especial
 - Responsabilidad del Estado legislador y juez
 - Responsabilidad administrativa de funcionarios
 
@@ -127,11 +137,14 @@ Prerrequisitos: 13
 - Principios de la contratación pública
 - Sistema de compras públicas y su portal
 - Licitación pública y trato directo
+- Tribunal de Contratación Pública e impugnación de licitaciones
 - Ejecución y término de contratos administrativos
 - Contrato de obra pública y concesiones
 - Municipalidades: organización y atribuciones
 - Alcalde y concejo municipal
+- Reclamo de ilegalidad municipal y control de los actos del municipio
 - Finanzas y patrimonio municipal
+- Patentes, derechos y permisos municipales
 - Principio de probidad administrativa
 - Inhabilidades e incompatibilidades
 - Conflictos de intereses y declaraciones de patrimonio

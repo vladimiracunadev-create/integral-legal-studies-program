@@ -3,9 +3,9 @@
 
 # Módulo 80 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 80](../../assets/modulos/modulo-80.svg)
 
-**Bloque H · Práctica profesional** · 21 clases (18 de contenido y 3 de cierre) · Clases 1301–1321 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 22 clases (19 de contenido y 3 de cierre) · Clases 1407–1428 · Jurisdicción principal: Chile
 
 [← Módulo 79](modulo-79.md) · [Módulo 81 →](modulo-81.md)
 
@@ -35,32 +35,33 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1301 | Panorama del LegalTech y su ecosistema | contenido | planificada |
-| 1302 | Automatización de documentos y flujos de trabajo | contenido | planificada |
-| 1303 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
-| 1304 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
-| 1305 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
-| 1306 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
-| 1307 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
-| 1308 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
-| 1309 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
-| 1310 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
-| 1311 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
-| 1312 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
-| 1313 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
-| 1314 | Evidencia digital y su preservación | contenido | planificada |
-| 1315 | Deepfakes y pruebas manipuladas | contenido | planificada |
-| 1316 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
-| 1317 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
-| 1318 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
-| 1319 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1320 | Evaluación aplicada | cierre | planificada |
-| 1321 | Integración y control de vigencia | cierre | planificada |
+| 1407 | Panorama del LegalTech y su ecosistema | contenido | planificada |
+| 1408 | Automatización de documentos y flujos de trabajo | contenido | planificada |
+| 1409 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
+| 1410 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
+| 1411 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
+| 1412 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
+| 1413 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
+| 1414 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
+| 1415 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
+| 1416 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
+| 1417 | Flujos transfronterizos de datos y estándares globales de privacidad | contenido | planificada |
+| 1418 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
+| 1419 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
+| 1420 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
+| 1421 | Evidencia digital y su preservación | contenido | planificada |
+| 1422 | Deepfakes y pruebas manipuladas | contenido | planificada |
+| 1423 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
+| 1424 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
+| 1425 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
+| 1426 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1427 | Evaluación aplicada | cierre | planificada |
+| 1428 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1319. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1320, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1426. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1427, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -70,6 +71,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Financiero y fintech](../../rutas/financiero.md)
 - [LegalTech e IA](../../rutas/legaltech.md)
 - [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -3,9 +3,9 @@
 
 # 🏛️ Fuentes oficiales
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -54,6 +54,26 @@ Directorio de dónde verificar. Se cita la fuente oficial, no una copia. **Regis
 | Servicio de Evaluación Ambiental | <https://www.sea.gob.cl> |
 | INAPI (propiedad industrial) | <https://www.inapi.cl> |
 | Consejo para la Transparencia | <https://www.consejotransparencia.cl> |
+| Consejo de Defensa del Estado | <https://www.cde.cl> |
+| Defensoría de la Niñez | <https://www.defensorianinez.cl> |
+| Instituto Nacional de Derechos Humanos | <https://www.indh.cl> |
+| Ministerio de Justicia y Derechos Humanos | <https://www.minjusticia.gob.cl> |
+| Servicio Nacional de Migraciones | <https://serviciomigraciones.cl> |
+| Gendarmería de Chile | <https://www.gendarmeria.gob.cl> |
+| Superintendencia de Pensiones | <https://www.spensiones.cl> |
+| Superintendencia de Seguridad Social | <https://www.suseso.cl> |
+| Servicio Electoral de Chile | <https://www.servel.cl> |
+| Ministerio de Relaciones Exteriores | <https://www.minrel.gob.cl> |
+| Unidad de Análisis Financiero | <https://www.uaf.cl> |
+| Superintendencia de Educación | <https://www.supereduc.cl> |
+| Superintendencia de Salud | <https://www.supersalud.gob.cl> |
+| Servicio Nacional de Pesca y Acuicultura | <https://www.sernapesca.cl> |
+| Tribunal Calificador de Elecciones | <https://www.tricel.cl> |
+| Ministerio de Defensa Nacional | <https://www.defensa.cl> |
+| Subsecretaría de Pesca y Acuicultura | <https://www.subpesca.cl> |
+| Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) | <https://www.senapred.cl> |
+| Instituto Nacional de Estadísticas (INE) | <https://www.ine.gob.cl> |
+| Corporación Nacional de Desarrollo Indígena (Conadi) | <https://www.conadi.gob.cl> |
 
 ## Internacional
 

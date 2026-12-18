@@ -3,9 +3,9 @@
 
 # Módulo 77 · Ética y deontología profesional
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 77](../../assets/modulos/modulo-77.svg)
 
-**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 1260–1272 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 14 clases (11 de contenido y 3 de cierre) · Clases 1365–1378 · Jurisdicción principal: Chile
 
 [← Módulo 76](modulo-76.md) · [Módulo 78 →](modulo-78.md)
 
@@ -34,30 +34,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1260 | Fundamentos filosóficos de la ética profesional | contenido | planificada |
-| 1261 | Código de Ética profesional del Colegio de Abogados | contenido | planificada |
-| 1262 | Probidad, lealtad y veracidad ante el tribunal | contenido | planificada |
-| 1263 | Secreto profesional y confidencialidad | contenido | planificada |
-| 1264 | Conflictos de interés | contenido | planificada |
-| 1265 | Honorarios, transparencia y relación con el cliente | contenido | planificada |
-| 1266 | Publicidad y captación de clientela | contenido | planificada |
-| 1267 | Responsabilidad disciplinaria y control ético | contenido | planificada |
-| 1268 | Responsabilidad civil y penal del abogado | contenido | planificada |
-| 1269 | Dilemas éticos de la práctica y toma de decisiones | contenido | planificada |
-| 1270 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1271 | Evaluación aplicada | cierre | planificada |
-| 1272 | Integración y control de vigencia | cierre | planificada |
+| 1365 | Fundamentos filosóficos de la ética profesional | contenido | planificada |
+| 1366 | Código de Ética profesional del Colegio de Abogados | contenido | planificada |
+| 1367 | Probidad, lealtad y veracidad ante el tribunal | contenido | planificada |
+| 1368 | Secreto profesional y confidencialidad | contenido | planificada |
+| 1369 | Conflictos de interés | contenido | planificada |
+| 1370 | Honorarios, transparencia y relación con el cliente | contenido | planificada |
+| 1371 | Publicidad y captación de clientela | contenido | planificada |
+| 1372 | Responsabilidad disciplinaria y control ético | contenido | planificada |
+| 1373 | Responsabilidad civil y penal del abogado | contenido | planificada |
+| 1374 | Dilemas éticos de la práctica y toma de decisiones | contenido | planificada |
+| 1375 | Ética del uso de inteligencia artificial en la práctica jurídica | contenido | planificada |
+| 1376 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1377 | Evaluación aplicada | cierre | planificada |
+| 1378 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1270. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1271, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1376. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1377, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Gestión judicial y de estudios](../../rutas/gestion-judicial.md)
 - [Árbitro y mediador](../../rutas/arbitro-mediador.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

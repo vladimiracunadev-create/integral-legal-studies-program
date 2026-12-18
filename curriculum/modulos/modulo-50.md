@@ -3,9 +3,9 @@
 
 # Módulo 50 · Insolvencia, reorganización y cobranza
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 50](../../assets/modulos/modulo-50.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 0835–0851 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 0906–0922 · Jurisdicción principal: Chile
 
 [← Módulo 49](modulo-49.md) · [Módulo 51 →](modulo-51.md)
 
@@ -36,33 +36,34 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0835 | Derecho de prenda general y preferencias de créditos | contenido | planificada |
-| 0836 | Cobranza extrajudicial y prescripción de deudas | contenido | planificada |
-| 0837 | Juicio ejecutivo y cumplimiento de títulos | contenido | planificada |
-| 0838 | Embargo, remate y tercerías | contenido | planificada |
-| 0839 | Ley de reorganización y liquidación de empresas y personas | contenido | planificada |
-| 0840 | Procedimiento concursal de reorganización de la empresa deudora | contenido | planificada |
-| 0841 | Acuerdo de reorganización judicial y extrajudicial | contenido | planificada |
-| 0842 | Procedimiento concursal de liquidación de la empresa deudora | contenido | planificada |
-| 0843 | Verificación de créditos y junta de acreedores | contenido | planificada |
-| 0844 | Realización de bienes y pago a los acreedores | contenido | planificada |
-| 0845 | Acciones revocatorias y responsabilidad concursal | contenido | planificada |
-| 0846 | Procedimientos para personas deudoras | contenido | planificada |
-| 0847 | Delitos concursales | contenido | planificada |
-| 0848 | Insolvencia transfronteriza y derecho comparado | contenido | planificada |
-| 0849 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0850 | Evaluación aplicada | cierre | planificada |
-| 0851 | Integración y control de vigencia | cierre | planificada |
+| 0906 | Derecho de prenda general y preferencias de créditos | contenido | planificada |
+| 0907 | Cobranza extrajudicial y prescripción de deudas | contenido | planificada |
+| 0908 | Juicio ejecutivo y cumplimiento de títulos | contenido | planificada |
+| 0909 | Embargo, remate y tercerías | contenido | planificada |
+| 0910 | Ley de reorganización y liquidación de empresas y personas | contenido | planificada |
+| 0911 | Procedimiento concursal de reorganización de la empresa deudora | contenido | planificada |
+| 0912 | Acuerdo de reorganización judicial y extrajudicial | contenido | planificada |
+| 0913 | Procedimiento concursal de liquidación de la empresa deudora | contenido | planificada |
+| 0914 | Verificación de créditos y junta de acreedores | contenido | planificada |
+| 0915 | Realización de bienes y pago a los acreedores | contenido | planificada |
+| 0916 | Acciones revocatorias y responsabilidad concursal | contenido | planificada |
+| 0917 | Procedimientos para personas deudoras | contenido | planificada |
+| 0918 | Delitos concursales | contenido | planificada |
+| 0919 | Insolvencia transfronteriza y derecho comparado | contenido | planificada |
+| 0920 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0921 | Evaluación aplicada | cierre | planificada |
+| 0922 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0849. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0850, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0920. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0921, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Corporativo y M&A](../../rutas/corporativo.md)
+- [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

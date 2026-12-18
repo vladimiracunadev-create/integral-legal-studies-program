@@ -3,9 +3,9 @@
 
 # 🧮 Auditoría de cobertura
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-Se revisaron **12 familias** del conocimiento jurídico y su ubicación en el temario.
+Se revisaron **13 familias** del conocimiento jurídico y su ubicación en el temario.
 
 | # | Familia | Módulos |
 |:-:|---|---|
@@ -30,12 +30,13 @@ Se revisaron **12 familias** del conocimiento jurídico y su ubicación en el te
 | 10 | Diseño institucional y gestión | 79 |
 | 11 | Tecnología | 42, 80 |
 | 12 | Integración y actualización permanente | 08, 81–83 y las 3 clases de cierre de cada módulo |
+| 13 | Materias especiales y enfoques transversales | 84–94 |
 
 ## Brechas cubiertas expresamente
 
 | Brecha | Dónde se trabaja |
 |---|---|
-| Epistemología y estadística probatoria | 04, 75 |
+| Epistemología y estadística probatoria | 04, 75, 93 |
 | Psicología del testimonio | 39, 75 |
 | Errores judiciales | 81 |
 | Contabilidad forense | 53 |
@@ -52,8 +53,25 @@ Se revisaron **12 familias** del conocimiento jurídico y su ubicación en el te
 | Control de vigencia | 08 y clase de cierre de cada módulo |
 | Penal adolescente y ejecución de penas | 43 |
 | Medios alternativos de solución de conflictos | 28 |
+| Derecho electoral y partidos políticos | 84 |
+| Pueblos indígenas y pluralismo jurídico | 85 |
+| Género, no discriminación y violencia contra las mujeres | 86 |
+| Previsión social y pensiones | 87 |
+| Fundaciones y organizaciones sin fines de lucro | 88 |
+| Defensa nacional y justicia militar | 89 |
+| Pesca, acuicultura y recursos forestales | 90 |
+| Análisis económico del Derecho y políticas públicas | 91 |
+| Sociología jurídica | 92 |
+| Emergencias y protección civil | 94 |
+| Recursos penales, cautelares y salidas alternativas con más de una clase | 33, 34 |
+| Insolvencia transfronteriza, extradición y cooperación penal | 69, 70 |
+| Litigación de interés público y clínica de interés público | 66, 82 |
 
 > La asignación es una guía de lectura. Si cambia el temario, esta tabla se revisa a mano.
+
+## Auditoría de vacíos (diciembre de 2026)
+
+Tres revisiones independientes recorrieron los ocho bloques originales buscando materias ausentes. Resultado: **11 módulos nuevos** (bloque I) y **109 clases insertadas** en módulos existentes (recursos y cautelares penales, derecho del mar, ambiental y climático internacional, integración regional, cooperación penal, contratos y datos transfronterizos, mediación comunitaria, pro bono, ética de la IA, clínica de interés público, entre otras). Se sumaron además 17 rutas por rol. La verificación posterior de qué sigue faltando está en la hoja de ruta.
 
 <!-- pie:inicio -->
 ---

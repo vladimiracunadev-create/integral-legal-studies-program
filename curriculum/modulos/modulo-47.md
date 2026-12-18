@@ -3,9 +3,9 @@
 
 # Módulo 47 · Sociedades y gobierno corporativo
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 47](../../assets/modulos/modulo-47.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 19 clases (16 de contenido y 3 de cierre) · Clases 0786–0804 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 22 clases (19 de contenido y 3 de cierre) · Clases 0854–0875 · Jurisdicción principal: Chile
 
 [← Módulo 46](modulo-46.md) · [Módulo 48 →](modulo-48.md)
 
@@ -35,35 +35,40 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0786 | Contrato de sociedad y personalidad jurídica | contenido | planificada |
-| 0787 | Clasificación de las sociedades y sus elementos | contenido | planificada |
-| 0788 | Sociedad colectiva y sociedad en comandita | contenido | planificada |
-| 0789 | Sociedad de responsabilidad limitada | contenido | planificada |
-| 0790 | Sociedad por acciones | contenido | planificada |
-| 0791 | Sociedad anónima: constitución y capital | contenido | planificada |
-| 0792 | Sociedades anónimas abiertas y cerradas | contenido | planificada |
-| 0793 | Acciones, series y derechos de los accionistas | contenido | planificada |
-| 0794 | Junta de accionistas y quórum | contenido | planificada |
-| 0795 | Directorio: deberes, responsabilidad y comités | contenido | planificada |
-| 0796 | Gerencia y administración de la sociedad | contenido | planificada |
-| 0797 | Derechos de minorías y derecho a retiro | contenido | planificada |
-| 0798 | Transformación, fusión y división de sociedades | contenido | planificada |
-| 0799 | Disolución y liquidación societaria | contenido | planificada |
-| 0800 | Grupos empresariales y sociedades relacionadas | contenido | planificada |
-| 0801 | Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica | contenido | planificada |
-| 0802 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0803 | Evaluación aplicada | cierre | planificada |
-| 0804 | Integración y control de vigencia | cierre | planificada |
+| 0854 | Contrato de sociedad y personalidad jurídica | contenido | planificada |
+| 0855 | Clasificación de las sociedades y sus elementos | contenido | planificada |
+| 0856 | Sociedad colectiva y sociedad en comandita | contenido | planificada |
+| 0857 | Sociedad de responsabilidad limitada | contenido | planificada |
+| 0858 | Sociedad por acciones | contenido | planificada |
+| 0859 | Empresa individual de responsabilidad limitada y empresas de menor tamaño | contenido | planificada |
+| 0860 | Sociedad anónima: constitución y capital | contenido | planificada |
+| 0861 | Sociedades anónimas abiertas y cerradas | contenido | planificada |
+| 0862 | Acciones, series y derechos de los accionistas | contenido | planificada |
+| 0863 | Junta de accionistas y quórum | contenido | planificada |
+| 0864 | Directorio: deberes, responsabilidad y comités | contenido | planificada |
+| 0865 | Gerencia y administración de la sociedad | contenido | planificada |
+| 0866 | Derechos de minorías y derecho a retiro | contenido | planificada |
+| 0867 | Transformación, fusión y división de sociedades | contenido | planificada |
+| 0868 | Disolución y liquidación societaria | contenido | planificada |
+| 0869 | Cooperativas y otras organizaciones de la economía social | contenido | planificada |
+| 0870 | Grupos empresariales y sociedades relacionadas | contenido | planificada |
+| 0871 | Empresa familiar: protocolo, sucesión y gobierno | contenido | planificada |
+| 0872 | Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica | contenido | planificada |
+| 0873 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0874 | Evaluación aplicada | cierre | planificada |
+| 0875 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0802. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0803, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0873. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0874, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Corporativo y M&A](../../rutas/corporativo.md)
+- [Organizaciones sin fines de lucro](../../rutas/tercer-sector.md)
+- [Abogado interno de empresa](../../rutas/abogado-in-house.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

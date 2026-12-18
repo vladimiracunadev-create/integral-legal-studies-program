@@ -33,7 +33,7 @@ class TestPlan(unittest.TestCase):
 
     def test_bloques_cubren_todos_los_modulos(self):
         for n, _, _ in self.mods:
-            self.assertIn(c.bloque_de(n)[0], "ABCDEFGH")
+            self.assertIn(c.bloque_de(n)[0], "ABCDEFGHI")
         with self.assertRaises(ValueError):
             c.bloque_de(len(self.mods) + 1)
 

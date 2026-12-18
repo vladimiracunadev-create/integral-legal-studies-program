@@ -3,9 +3,9 @@
 
 # Módulo 45 · Derecho colectivo del trabajo
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 45](../../assets/modulos/modulo-45.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 13 clases (10 de contenido y 3 de cierre) · Clases 0756–0768 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 13 clases (10 de contenido y 3 de cierre) · Clases 0824–0836 · Jurisdicción principal: Chile
 
 [← Módulo 44](modulo-44.md) · [Módulo 46 →](modulo-46.md)
 
@@ -34,29 +34,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0756 | Libertad sindical y estándares de la OIT | contenido | planificada |
-| 0757 | Organizaciones sindicales: constitución y tipos | contenido | planificada |
-| 0758 | Fuero sindical y protección de dirigentes | contenido | planificada |
-| 0759 | Prácticas antisindicales y desleales | contenido | planificada |
-| 0760 | Negociación colectiva: titulares y procedimiento reglado | contenido | planificada |
-| 0761 | Instrumento colectivo: contenido y efectos | contenido | planificada |
-| 0762 | Servicios mínimos y equipos de emergencia | contenido | planificada |
-| 0763 | Huelga: concepto, efectos y reemplazo | contenido | planificada |
-| 0764 | Negociación colectiva en el sector público y sus límites | contenido | planificada |
-| 0765 | Derecho colectivo comparado y diálogo social | contenido | planificada |
-| 0766 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0767 | Evaluación aplicada | cierre | planificada |
-| 0768 | Integración y control de vigencia | cierre | planificada |
+| 0824 | Libertad sindical y estándares de la OIT | contenido | planificada |
+| 0825 | Organizaciones sindicales: constitución y tipos | contenido | planificada |
+| 0826 | Fuero sindical y protección de dirigentes | contenido | planificada |
+| 0827 | Prácticas antisindicales y desleales | contenido | planificada |
+| 0828 | Negociación colectiva: titulares y procedimiento reglado | contenido | planificada |
+| 0829 | Instrumento colectivo: contenido y efectos | contenido | planificada |
+| 0830 | Servicios mínimos y equipos de emergencia | contenido | planificada |
+| 0831 | Huelga: concepto, efectos y reemplazo | contenido | planificada |
+| 0832 | Negociación colectiva en el sector público y sus límites | contenido | planificada |
+| 0833 | Derecho colectivo comparado y diálogo social | contenido | planificada |
+| 0834 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0835 | Evaluación aplicada | cierre | planificada |
+| 0836 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0766. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0767, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0834. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0835, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Laboral](../../rutas/laboral.md)
+- [Previsión social y pensiones](../../rutas/previsional.md)
+- [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -3,9 +3,9 @@
 
 # Módulo 44 · Derecho del trabajo individual
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 44](../../assets/modulos/modulo-44.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 19 clases (16 de contenido y 3 de cierre) · Clases 0737–0755 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 0798–0823 · Jurisdicción principal: Chile
 
 [← Módulo 43](modulo-43.md) · [Módulo 45 →](modulo-45.md)
 
@@ -35,35 +35,45 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0737 | Principios del derecho del trabajo y fuentes laborales | contenido | planificada |
-| 0738 | Código del Trabajo: ámbito de aplicación y exclusiones | contenido | planificada |
-| 0739 | Concepto de trabajador y empleador | contenido | planificada |
-| 0740 | Subordinación, dependencia y primacía de la realidad | contenido | planificada |
-| 0741 | Trabajadores a honorarios y presunción de laboralidad | contenido | planificada |
-| 0742 | Contrato de trabajo: formación, contenido y escrituración | contenido | planificada |
-| 0743 | Modalidades contractuales: plazo fijo, indefinido y por obra o faena | contenido | planificada |
-| 0744 | Contratos especiales: trabajadores agrícolas, de casa particular y artistas | contenido | planificada |
-| 0745 | Jornada de trabajo, descansos y horas extraordinarias | contenido | planificada |
-| 0746 | Remuneraciones: concepto, protección y descuentos | contenido | planificada |
-| 0747 | Gratificaciones, feriado anual y permisos | contenido | planificada |
-| 0748 | Protección de la maternidad y la parentalidad | contenido | planificada |
-| 0749 | Subcontratación, suministro de trabajadores y responsabilidad del mandante | contenido | planificada |
-| 0750 | Derechos fundamentales del trabajador en la empresa | contenido | planificada |
-| 0751 | Terminación del contrato: causales y finiquito | contenido | planificada |
-| 0752 | Despido injustificado, indemnizaciones y tutela laboral | contenido | planificada |
-| 0753 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0754 | Evaluación aplicada | cierre | planificada |
-| 0755 | Integración y control de vigencia | cierre | planificada |
+| 0798 | Principios del derecho del trabajo y fuentes laborales | contenido | planificada |
+| 0799 | Código del Trabajo: ámbito de aplicación y exclusiones | contenido | planificada |
+| 0800 | Concepto de trabajador y empleador | contenido | planificada |
+| 0801 | Subordinación, dependencia y primacía de la realidad | contenido | planificada |
+| 0802 | Trabajadores a honorarios y presunción de laboralidad | contenido | planificada |
+| 0803 | Trabajo en plataformas digitales de servicios | contenido | planificada |
+| 0804 | Teletrabajo y trabajo a distancia: derechos y desconexión | contenido | planificada |
+| 0805 | Contrato de trabajo: formación, contenido y escrituración | contenido | planificada |
+| 0806 | Modalidades contractuales: plazo fijo, indefinido y por obra o faena | contenido | planificada |
+| 0807 | Contratos especiales: trabajadores agrícolas, de casa particular y artistas | contenido | planificada |
+| 0808 | Trabajo de niños, niñas y adolescentes y personas con discapacidad | contenido | planificada |
+| 0809 | Jornada de trabajo, descansos y horas extraordinarias | contenido | planificada |
+| 0810 | Sistemas excepcionales de jornada y trabajo por turnos | contenido | planificada |
+| 0811 | Remuneraciones: concepto, protección y descuentos | contenido | planificada |
+| 0812 | Gratificaciones, feriado anual y permisos | contenido | planificada |
+| 0813 | Protección de la maternidad y la parentalidad | contenido | planificada |
+| 0814 | Subcontratación, suministro de trabajadores y responsabilidad del mandante | contenido | planificada |
+| 0815 | Responsabilidad solidaria y subsidiaria del mandante: casos de litigio | contenido | planificada |
+| 0816 | Derechos fundamentales del trabajador en la empresa | contenido | planificada |
+| 0817 | Ley Karin: acoso laboral, sexual y violencia en el trabajo | contenido | planificada |
+| 0818 | Terminación del contrato: causales y finiquito | contenido | planificada |
+| 0819 | Despido por necesidades de la empresa y autodespido | contenido | planificada |
+| 0820 | Despido injustificado, indemnizaciones y tutela laboral | contenido | planificada |
+| 0821 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0822 | Evaluación aplicada | cierre | planificada |
+| 0823 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0753. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0754, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0821. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0822, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Laboral](../../rutas/laboral.md)
+- [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
+- [Previsión social y pensiones](../../rutas/previsional.md)
+- [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -3,9 +3,9 @@
 
 # Bloque C · Derecho privado y procesal civil
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -23,6 +23,7 @@ Prerrequisitos: 01, 02
 - Comienzo de la existencia de la persona natural
 - Fin de la existencia: muerte natural y muerte presunta
 - Atributos de la personalidad: nombre y estado civil
+- Cambio de nombre y rectificación de partidas del Registro Civil
 - Atributos de la personalidad: domicilio y nacionalidad
 - Capacidad de goce y capacidad de ejercicio
 - Incapacidades absolutas y relativas
@@ -56,7 +57,9 @@ Objetivo: Dominar la teoría general de las obligaciones, sus efectos y modos de
 Prerrequisitos: 17, 18
 - Concepto y elementos de la obligación
 - Fuentes de las obligaciones
+- Cuasicontratos: gestión de negocios ajenos y pago de lo no debido
 - Obligaciones civiles y naturales
+- Enriquecimiento sin causa y su acción de restitución
 - Obligaciones de dar, hacer y no hacer
 - Obligaciones de especie o cuerpo cierto y de género
 - Obligaciones condicionales, a plazo y modales
@@ -64,29 +67,38 @@ Prerrequisitos: 17, 18
 - Obligaciones indivisibles y divisibles
 - Obligaciones alternativas y facultativas
 - Cumplimiento voluntario: el pago
+- Prueba de las obligaciones y de su extinción
 - Pago con subrogación y pago por consignación
 - Dación en pago y novación
 - Remisión, compensación y confusión
 - Pérdida de la cosa debida e imposibilidad de cumplimiento
 - Prescripción extintiva
 - Cumplimiento forzado y derechos del acreedor
+- Mora del deudor: requisitos y efectos
 - Indemnización de perjuicios por incumplimiento
+- Cláusula penal y estipulaciones sobre la indemnización
 - Garantías y prelación de créditos
+- Acción oblicua, acción pauliana y medidas conservativas del acreedor
 
 ## 20 · Contratos civiles
 Objetivo: Conocer la teoría general del contrato y los principales contratos civiles.
 Prerrequisitos: 18, 19
 - Concepto y clasificación de los contratos
+- Contratos atípicos, mixtos y buena fe contractual
 - Principios: autonomía de la voluntad y fuerza obligatoria
 - Formación del consentimiento: oferta y aceptación
+- Responsabilidad precontractual y contratación electrónica
 - Efectos del contrato y efecto relativo
+- Imprevisión y revisión del contrato por cambio de circunstancias
 - Contratos preparatorios: la promesa
 - Resolución por incumplimiento y excepción de contrato no cumplido
 - Compraventa: elementos y obligaciones de las partes
 - Compraventa: saneamiento y vicios redhibitorios
 - Pactos accesorios a la compraventa
+- Lesión enorme y rescisión por lesión
 - Permuta y cesión de derechos
 - Arrendamiento de cosas
+- Arrendamiento de predios urbanos: renta, plazo y término
 - Arrendamiento de servicios y contrato de obra
 - Mandato civil
 - Mutuo y comodato
@@ -123,6 +135,7 @@ Prerrequisitos: 17
 - Posesión regular e irregular
 - La inscripción conservatoria y la posesión inscrita
 - Acciones posesorias
+- Precario, denuncia de obra nueva y obra ruinosa
 - El derecho de propiedad y sus atributos
 - Modos de adquirir el dominio
 - Ocupación y accesión
@@ -142,8 +155,11 @@ Prerrequisitos: 17, 18
 - Celebración del matrimonio y su prueba
 - Derechos y deberes entre los cónyuges
 - Régimen de sociedad conyugal
+- Patrimonio reservado de la mujer casada en sociedad conyugal
 - Régimen de separación de bienes
+- Capitulaciones y pactos matrimoniales
 - Régimen de participación en los gananciales
+- Liquidación y partición de los regímenes matrimoniales
 - Bienes familiares
 - Separación judicial
 - Nulidad del matrimonio
@@ -151,8 +167,11 @@ Prerrequisitos: 17, 18
 - Compensación económica
 - Acuerdo de unión civil
 - Filiación: determinación y acciones
+- Reclamación e impugnación de filiación: legitimación y plazos
 - Patria potestad y autoridad parental
+- Guardas: tutelas, curadurías e interdicción por demencia
 - Alimentos y cuidado personal
+- Cumplimiento de la pensión de alimentos: apremios y retención
 - Tribunales de familia y procedimiento ordinario
 
 ## 24 · Infancia, adolescencia y violencia intrafamiliar
@@ -183,8 +202,10 @@ Prerrequisitos: 17, 19, 22, 23
 - Asignaciones condicionales y modales
 - Sucesión intestada y órdenes de sucesión
 - Legítimas, mejoras y cuarta de libre disposición
+- Desheredamiento y acción de reforma del testamento
 - Derecho de representación y de acrecimiento
 - Aceptación y repudiación de la herencia
+- Acción de petición de herencia y albaceas
 - Beneficio de inventario
 - Partición de bienes y comunidad hereditaria
 - Posesión efectiva y pago de las deudas hereditarias
@@ -204,6 +225,7 @@ Prerrequisitos: 17, 18, 19
 - Demanda y requisitos
 - Emplazamiento y contestación de la demanda
 - Excepciones dilatorias y perentorias
+- Incidentes, nulidad procesal y abandono del procedimiento
 - Réplica, dúplica y conciliación
 - Prueba: carga y medios de prueba
 - Prueba instrumental, testimonial y confesional
@@ -218,15 +240,18 @@ Objetivo: Conocer los procedimientos especiales, los recursos procesales y la ej
 Prerrequisitos: 26
 - Procedimiento sumario
 - Procedimiento de menor cuantía y de mínima cuantía
+- Juzgados de policía local: competencia y procedimiento
 - Procedimientos especiales en materia de arrendamiento
 - Juicios de partición
 - Procedimientos no contenciosos o actos judiciales no contenciosos
+- Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda
 - Recurso de reposición
 - Recurso de apelación
 - Recurso de casación en la forma
 - Recurso de casación en el fondo
 - Recurso de queja y de revisión
 - Juicio ejecutivo: título ejecutivo y requerimiento
+- Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas
 - Excepciones del juicio ejecutivo
 - Embargo y bienes inembargables
 - Realización de bienes embargados
@@ -240,6 +265,7 @@ Prerrequisitos: 19, 26
 - Autocomposición y heterocomposición
 - Negociación colaborativa
 - Conciliación judicial
+- Justicia vecinal y solución de conflictos comunitarios
 - Mediación: principios y rol del mediador
 - Mediación familiar
 - Mediación en salud y consumo
@@ -261,6 +287,7 @@ Prerrequisitos: 18, 22
 - Conservadores de Bienes Raíces
 - Registro de propiedad, hipotecas y prohibiciones
 - Registro de comercio y otros registros públicos
+- Registro Civil: inscripciones de nacimiento, matrimonio y defunción
 - Archivero judicial y funcionarios auxiliares
 - Responsabilidad y fiscalización de la función notarial
 

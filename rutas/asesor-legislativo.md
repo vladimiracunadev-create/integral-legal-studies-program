@@ -3,9 +3,9 @@
 
 # 📜 Asesor legislativo
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -47,6 +47,7 @@ El programa **no** te da experiencia en el Congreso real, ni contactos, ni la se
 - Fuentes chilenas, vigencia, derogación e historia fidedigna de la ley.
 - Transparencia, datos personales y gobierno abierto.
 - Técnica legislativa y lenguaje claro.
+- Análisis económico del Derecho, evaluación de impacto regulatorio y derecho electoral.
 
 ### Fuentes y herramientas
 
@@ -68,16 +69,20 @@ El programa **no** te da experiencia en el Congreso real, ni contactos, ni la se
 
 1. 📚 [**Módulo 08 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-08.md) (clases 0104–0116). Es tu caja de herramientas diaria: vigencia, derogaciones, historia fidedigna y tramitación.
    Clases clave: [0107 · Modificación, derogación expresa y derogación tácita](../curriculum/modulos/modulo-08.md), [0110 · Historia fidedigna del establecimiento de la ley](../curriculum/modulos/modulo-08.md), [0111 · Tramitación legislativa y sus documentos](../curriculum/modulos/modulo-08.md), [0113 · Verificación de una norma antes de citarla](../curriculum/modulos/modulo-08.md)
-2. 📚 [**Módulo 09 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-09.md) (clases 0117–0131). Para el marco constitucional dentro del cual se legisla: supremacía, reforma y límites.
-   Clases clave: [0119 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-09.md), [0122 · Interpretación constitucional y sus métodos](../curriculum/modulos/modulo-09.md), [0128 · Reforma constitucional y sus límites](../curriculum/modulos/modulo-09.md)
-3. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 0168–0184). Es el módulo central: materias de ley, iniciativa, tramitación, urgencias y veto.
-   Clases clave: [0176 · Materias de ley y jerarquía de las leyes](../curriculum/modulos/modulo-12.md), [0177 · Iniciativa, tramitación y urgencias legislativas](../curriculum/modulos/modulo-12.md), [0178 · Veto y promulgación de la ley](../curriculum/modulos/modulo-12.md)
-4. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 0185–0203). Para entender potestades administrativas, el procedimiento y la reglamentación que desarrolla la ley.
-   Clases clave: [0171 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [0189 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [0192 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md)
-5. 📚 [**Módulo 16 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-16.md) (clases 0234–0244). Transparencia, datos personales y gobierno abierto: lo que toda ley moderna debe considerar.
-   Clases clave: [0234 · Principio de transparencia y publicidad](../curriculum/modulos/modulo-16.md), [0238 · Derecho a la protección de datos personales](../curriculum/modulos/modulo-16.md), [0241 · Gobierno abierto y datos abiertos](../curriculum/modulos/modulo-16.md)
-6. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1196–1212). Técnica legislativa: estructura del proyecto, definiciones, remisiones y revisión de calidad.
-   Clases clave: [1207 · Técnica legislativa: estructura de un proyecto de ley](../curriculum/modulos/modulo-73.md), [1208 · Definiciones, remisiones y coherencia normativa en la redacción de leyes](../curriculum/modulos/modulo-73.md), [1209 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-73.md)
+2. 📚 [**Módulo 09 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-09.md) (clases 0117–0133). Para el marco constitucional dentro del cual se legisla: supremacía, reforma y límites.
+   Clases clave: [0119 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-09.md), [0122 · Interpretación constitucional y sus métodos](../curriculum/modulos/modulo-09.md), [0130 · Reforma constitucional y sus límites](../curriculum/modulos/modulo-09.md)
+3. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 0173–0190). Es el módulo central: materias de ley, iniciativa, tramitación, urgencias y veto.
+   Clases clave: [0181 · Materias de ley y jerarquía de las leyes](../curriculum/modulos/modulo-12.md), [0182 · Iniciativa, tramitación y urgencias legislativas](../curriculum/modulos/modulo-12.md), [0184 · Veto y promulgación de la ley](../curriculum/modulos/modulo-12.md)
+4. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 0191–0212). Para entender potestades administrativas, el procedimiento y la reglamentación que desarrolla la ley.
+   Clases clave: [0176 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [0196 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [0199 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md)
+5. 📚 [**Módulo 16 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-16.md) (clases 0247–0257). Transparencia, datos personales y gobierno abierto: lo que toda ley moderna debe considerar.
+   Clases clave: [0247 · Principio de transparencia y publicidad](../curriculum/modulos/modulo-16.md), [0251 · Derecho a la protección de datos personales](../curriculum/modulos/modulo-16.md), [0254 · Gobierno abierto y datos abiertos](../curriculum/modulos/modulo-16.md)
+6. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1297–1314). Técnica legislativa: estructura del proyecto, definiciones, remisiones y revisión de calidad.
+   Clases clave: [1309 · Técnica legislativa: estructura de un proyecto de ley](../curriculum/modulos/modulo-73.md), [1310 · Definiciones, remisiones y coherencia normativa en la redacción de leyes](../curriculum/modulos/modulo-73.md), [1311 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-73.md)
+7. 📚 [**Módulo 84 — Derecho electoral, partidos políticos y participación ciudadana**](../curriculum/modulos/modulo-84.md) (clases 1472–1486). Ordena las reglas electorales y de financiamiento de la política, base de muchas reformas.
+   Clases clave: [1476 · Tribunal Calificador de Elecciones y tribunales electorales regionales](../curriculum/modulos/modulo-84.md), [1477 · Reclamaciones, calificación y escrutinio de elecciones](../curriculum/modulos/modulo-84.md), [1479 · Financiamiento público y privado de la política](../curriculum/modulos/modulo-84.md)
+8. 📚 [**Módulo 91 — Análisis económico del Derecho y políticas públicas**](../curriculum/modulos/modulo-91.md) (clases 1575–1589). Entrega herramientas de análisis costo-beneficio y evaluación de impacto regulatorio para diseñar normas.
+   Clases clave: [1575 · Fundamentos del análisis económico del Derecho](../curriculum/modulos/modulo-91.md), [1583 · Análisis costo-beneficio de normas y proyectos](../curriculum/modulos/modulo-91.md), [1584 · Evaluación de impacto regulatorio y mejora regulatoria](../curriculum/modulos/modulo-91.md)
 
 ### Ampliación
 

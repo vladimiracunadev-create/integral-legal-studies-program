@@ -3,9 +3,9 @@
 
 # ✅ Compliance y derecho penal económico
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,16 +61,16 @@ El programa te da método y casos ficticios. **No** te da experiencia investigan
 
 Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
-1. 📚 [**Módulo 41 — Delitos económicos, corrupción, lavado de activos y compliance**](../curriculum/modulos/modulo-41.md) (clases 0686–0706). Es el núcleo: delitos económicos, corrupción, lavado y programas de cumplimiento.
-   Clases clave: [0686 · Concepto y bien jurídico del derecho penal económico](../curriculum/modulos/modulo-41.md), [0695 · Corrupción pública y privada](../curriculum/modulos/modulo-41.md), [0701 · Programas de cumplimiento y compliance](../curriculum/modulos/modulo-41.md)
-1. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 0707–0723). Evidencia digital y límites legales de la investigación en fuentes abiertas.
-   Clases clave: [0715 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0719 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-42.md), [0721 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-42.md)
-1. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 0888–0902). Entender controles contables y auditoría para detectar anomalías.
-   Clases clave: [0892 · Auditoría externa y control interno](../curriculum/modulos/modulo-53.md), [0898 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md), [0900 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-53.md)
-1. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 0903–0919). Prevención de lavado y abuso de mercado en banca y valores.
-   Clases clave: [0911 · Información privilegiada y manipulación de mercado](../curriculum/modulos/modulo-54.md), [0913 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-54.md), [0917 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-54.md)
-1. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1301–1321). IA, datos y ciberseguridad aplicados al cumplimiento.
-   Clases clave: [1307 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-80.md), [1313 · Delitos informáticos y respuesta a incidentes](../curriculum/modulos/modulo-80.md), [1319 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-80.md)
+1. 📚 [**Módulo 41 — Delitos económicos, corrupción, lavado de activos y compliance**](../curriculum/modulos/modulo-41.md) (clases 0743–0766). Es el núcleo: delitos económicos, corrupción, lavado y programas de cumplimiento.
+   Clases clave: [0743 · Concepto y bien jurídico del derecho penal económico](../curriculum/modulos/modulo-41.md), [0754 · Corrupción pública y privada](../curriculum/modulos/modulo-41.md), [0761 · Programas de cumplimiento y compliance](../curriculum/modulos/modulo-41.md)
+1. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 0767–0783). Evidencia digital y límites legales de la investigación en fuentes abiertas.
+   Clases clave: [0775 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0779 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-42.md), [0781 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-42.md)
+1. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 0961–0975). Entender controles contables y auditoría para detectar anomalías.
+   Clases clave: [0965 · Auditoría externa y control interno](../curriculum/modulos/modulo-53.md), [0971 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md), [0973 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-53.md)
+1. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 0976–0995). Prevención de lavado y abuso de mercado en banca y valores.
+   Clases clave: [0987 · Información privilegiada y manipulación de mercado](../curriculum/modulos/modulo-54.md), [0989 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-54.md), [0993 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-54.md)
+1. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1407–1428). IA, datos y ciberseguridad aplicados al cumplimiento.
+   Clases clave: [1413 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-80.md), [1420 · Delitos informáticos y respuesta a incidentes](../curriculum/modulos/modulo-80.md), [1426 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-80.md)
 
 ### Ampliación
 

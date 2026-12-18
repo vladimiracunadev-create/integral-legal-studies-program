@@ -3,9 +3,9 @@
 
 # Módulo 28 · Medios alternativos: negociación, mediación y arbitraje
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 28](../../assets/modulos/modulo-28.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 15 clases (12 de contenido y 3 de cierre) · Clases 0453–0467 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 16 clases (13 de contenido y 3 de cierre) · Clases 0491–0506 · Jurisdicción principal: Chile
 
 [← Módulo 27](modulo-27.md) · [Módulo 29 →](modulo-29.md)
 
@@ -35,26 +35,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0453 | Autocomposición y heterocomposición | contenido | planificada |
-| 0454 | Negociación colaborativa | contenido | planificada |
-| 0455 | Conciliación judicial | contenido | planificada |
-| 0456 | Mediación: principios y rol del mediador | contenido | planificada |
-| 0457 | Mediación familiar | contenido | planificada |
-| 0458 | Mediación en salud y consumo | contenido | planificada |
-| 0459 | Arbitraje: concepto y clases | contenido | planificada |
-| 0460 | Cláusula compromisoria y compromiso | contenido | planificada |
-| 0461 | Árbitro de derecho, arbitrador y mixto | contenido | planificada |
-| 0462 | Procedimiento arbitral | contenido | planificada |
-| 0463 | Recursos y cumplimiento del laudo | contenido | planificada |
-| 0464 | Arbitraje comercial internacional | contenido | planificada |
-| 0465 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0466 | Evaluación aplicada | cierre | planificada |
-| 0467 | Integración y control de vigencia | cierre | planificada |
+| 0491 | Autocomposición y heterocomposición | contenido | planificada |
+| 0492 | Negociación colaborativa | contenido | planificada |
+| 0493 | Conciliación judicial | contenido | planificada |
+| 0494 | Justicia vecinal y solución de conflictos comunitarios | contenido | planificada |
+| 0495 | Mediación: principios y rol del mediador | contenido | planificada |
+| 0496 | Mediación familiar | contenido | planificada |
+| 0497 | Mediación en salud y consumo | contenido | planificada |
+| 0498 | Arbitraje: concepto y clases | contenido | planificada |
+| 0499 | Cláusula compromisoria y compromiso | contenido | planificada |
+| 0500 | Árbitro de derecho, arbitrador y mixto | contenido | planificada |
+| 0501 | Procedimiento arbitral | contenido | planificada |
+| 0502 | Recursos y cumplimiento del laudo | contenido | planificada |
+| 0503 | Arbitraje comercial internacional | contenido | planificada |
+| 0504 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0505 | Evaluación aplicada | cierre | planificada |
+| 0506 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0465. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0466, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0504. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0505, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -62,6 +63,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Civil](../../rutas/civil.md)
 - [Familia](../../rutas/familia.md)
 - [Árbitro y mediador](../../rutas/arbitro-mediador.md)
+- [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

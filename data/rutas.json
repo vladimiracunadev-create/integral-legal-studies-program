@@ -1,378 +1,643 @@
 [
-  {
-    "id": "fundamentos",
-    "nombre": "Fundamentos",
-    "para": "Quien empieza desde cero o quiere una base sólida antes de especializarse",
-    "modulos": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-    ],
-    "emoji": "🧱"
-  },
-  {
-    "id": "litigacion",
-    "nombre": "Litigación",
-    "para": "Quien quiere representar y litigar con método",
-    "modulos": [
-      1,
-      4,
-      7,
-      8,
-      26,
-      27,
-      33,
-      34,
-      73,
-      74,
-      75,
-      82
-    ],
-    "emoji": "⚔️"
-  },
-  {
-    "id": "fiscalia",
-    "nombre": "Fiscalía",
-    "para": "Quien quiere dirigir la investigación y sostener la acusación",
-    "modulos": [
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      41,
-      75
-    ],
-    "emoji": "🏛️"
-  },
-  {
-    "id": "defensa-penal",
-    "nombre": "Defensa penal",
-    "para": "Quien quiere defender con garantías y teoría del caso",
-    "modulos": [
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      39,
-      43,
-      74,
-      75
-    ],
-    "emoji": "🛡️"
-  },
-  {
-    "id": "judicatura",
-    "nombre": "Judicatura",
-    "para": "Quien se prepara para decidir y fundamentar",
-    "modulos": [
-      9,
-      10,
-      11,
-      26,
-      27,
-      33,
-      73,
-      75,
-      76,
-      79
-    ],
-    "emoji": "⚖️"
-  },
-  {
-    "id": "civil",
-    "nombre": "Civil",
-    "para": "Quien trabaja personas, bienes, contratos, responsabilidad y ejecución",
-    "modulos": [
-      17,
-      18,
-      19,
-      20,
-      21,
-      22,
-      26,
-      27,
-      28
-    ],
-    "emoji": "📘"
-  },
-  {
-    "id": "familia",
-    "nombre": "Familia",
-    "para": "Quien trabaja familia, infancia, violencia intrafamiliar y sucesiones",
-    "modulos": [
-      23,
-      24,
-      25,
-      28,
-      39
-    ],
-    "emoji": "👪"
-  },
-  {
-    "id": "laboral",
-    "nombre": "Laboral",
-    "para": "Quien trabaja relaciones laborales, proceso y seguridad social",
-    "modulos": [
-      44,
-      45,
-      46,
-      61
-    ],
-    "emoji": "👷"
-  },
-  {
-    "id": "corporativo",
-    "nombre": "Corporativo y M&A",
-    "para": "Quien asesora empresas, sociedades y operaciones",
-    "modulos": [
-      47,
-      48,
-      49,
-      50,
-      53,
-      54,
-      56
-    ],
-    "emoji": "💼"
-  },
-  {
-    "id": "compliance",
-    "nombre": "Compliance y derecho penal económico",
-    "para": "Quien previene y responde a delitos económicos y corrupción",
-    "modulos": [
-      41,
-      42,
-      53,
-      54,
-      80
-    ],
-    "emoji": "✅"
-  },
-  {
-    "id": "tributario",
-    "nombre": "Tributario",
-    "para": "Quien trabaja derecho tributario y su litigación",
-    "modulos": [
-      51,
-      52,
-      53
-    ],
-    "emoji": "🧾"
-  },
-  {
-    "id": "administrativo",
-    "nombre": "Administrativo",
-    "para": "Quien trabaja Administración, sanciones y contratación pública",
-    "modulos": [
-      12,
-      13,
-      14,
-      15,
-      16
-    ],
-    "emoji": "🏢"
-  },
-  {
-    "id": "ambiental",
-    "nombre": "Ambiental",
-    "para": "Quien trabaja ambiente, aguas, minería, energía y urbanismo",
-    "modulos": [
-      13,
-      14,
-      57,
-      58,
-      59
-    ],
-    "emoji": "🌿"
-  },
-  {
-    "id": "sanitario",
-    "nombre": "Sanitario",
-    "para": "Quien trabaja salud, bioética y responsabilidad médica",
-    "modulos": [
-      38,
-      60,
-      61
-    ],
-    "emoji": "🩺"
-  },
-  {
-    "id": "propiedad-intelectual",
-    "nombre": "Propiedad intelectual",
-    "para": "Quien trabaja marcas, patentes, autoría y medios",
-    "modulos": [
-      62,
-      63,
-      80
-    ],
-    "emoji": "💡"
-  },
-  {
-    "id": "financiero",
-    "nombre": "Financiero y fintech",
-    "para": "Quien trabaja banca, valores, seguros, competencia y consumo",
-    "modulos": [
-      41,
-      54,
-      55,
-      56,
-      80
-    ],
-    "emoji": "🏦"
-  },
-  {
-    "id": "internacional",
-    "nombre": "Internacional y derechos humanos",
-    "para": "Quien trabaja sistemas internacionales, tratados y comparado",
-    "modulos": [
-      66,
-      67,
-      68,
-      69,
-      70,
-      71,
-      72
-    ],
-    "emoji": "🌎"
-  },
-  {
-    "id": "criminalistica",
-    "nombre": "Criminalística y forense",
-    "para": "Quien trabaja investigación, evidencia, peritajes y ciencias forenses",
-    "modulos": [
-      36,
-      37,
-      38,
-      39,
-      42,
-      75
-    ],
-    "emoji": "🔬"
-  },
-  {
-    "id": "academico",
-    "nombre": "Académico",
-    "para": "Quien investiga, escribe y enseña Derecho",
-    "modulos": [
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      72,
-      73
-    ],
-    "emoji": "🎓"
-  },
-  {
-    "id": "notarial",
-    "nombre": "Notarial y registral",
-    "para": "Quien trabaja notarías, conservadores y fe pública",
-    "modulos": [
-      8,
-      17,
-      22,
-      25,
-      29,
-      59,
-      76
-    ],
-    "emoji": "🖋️"
-  },
-  {
-    "id": "legaltech",
-    "nombre": "LegalTech e IA",
-    "para": "Quien diseña o evalúa tecnología jurídica",
-    "modulos": [
-      16,
-      42,
-      63,
-      79,
-      80
-    ],
-    "emoji": "💻"
-  },
-  {
-    "id": "gestion-judicial",
-    "nombre": "Gestión judicial y de estudios",
-    "para": "Quien administra tribunales, estudios y servicios jurídicos",
-    "modulos": [
-      76,
-      77,
-      78,
-      79,
-      80
-    ],
-    "emoji": "🗂️"
-  },
-  {
-    "id": "arbitro-mediador",
-    "nombre": "Árbitro y mediador",
-    "para": "Quien resuelve o facilita la solución de conflictos fuera del juicio ordinario",
-    "modulos": [
-      19,
-      20,
-      28,
-      48,
-      71,
-      74,
-      77
-    ],
-    "emoji": "🤝"
-  },
-  {
-    "id": "perito",
-    "nombre": "Perito judicial",
-    "para": "Quien aporta conocimiento técnico especializado al proceso",
-    "modulos": [
-      33,
-      37,
-      38,
-      42,
-      53,
-      75
-    ],
-    "emoji": "🔍"
-  },
-  {
-    "id": "policia-investigativa",
-    "nombre": "Policía y análisis de investigación",
-    "para": "Quien participa en la investigación penal bajo dirección del Ministerio Público",
-    "modulos": [
-      33,
-      35,
-      36,
-      37,
-      40,
-      42
-    ],
-    "emoji": "🚓"
-  },
-  {
-    "id": "asesor-legislativo",
-    "nombre": "Asesor legislativo",
-    "para": "Quien analiza, redacta y evalúa proyectos de ley y normativa",
-    "modulos": [
-      8,
-      9,
-      12,
-      13,
-      16,
-      73
-    ],
-    "emoji": "📜"
-  }
+ {
+  "id": "fundamentos",
+  "nombre": "Fundamentos",
+  "para": "Quien empieza desde cero o quiere una base sólida antes de especializarse",
+  "modulos": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "emoji": "🧱"
+ },
+ {
+  "id": "litigacion",
+  "nombre": "Litigación",
+  "para": "Quien quiere representar y litigar con método",
+  "modulos": [
+   1,
+   4,
+   7,
+   8,
+   26,
+   27,
+   33,
+   34,
+   73,
+   74,
+   75,
+   82,
+   83
+  ],
+  "emoji": "⚔️"
+ },
+ {
+  "id": "fiscalia",
+  "nombre": "Fiscalía",
+  "para": "Quien quiere dirigir la investigación y sostener la acusación",
+  "modulos": [
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   41,
+   75
+  ],
+  "emoji": "🏛️"
+ },
+ {
+  "id": "defensa-penal",
+  "nombre": "Defensa penal",
+  "para": "Quien quiere defender con garantías y teoría del caso",
+  "modulos": [
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   39,
+   43,
+   74,
+   75
+  ],
+  "emoji": "🛡️"
+ },
+ {
+  "id": "judicatura",
+  "nombre": "Judicatura",
+  "para": "Quien se prepara para decidir y fundamentar",
+  "modulos": [
+   9,
+   10,
+   11,
+   26,
+   27,
+   33,
+   73,
+   75,
+   76,
+   79,
+   81,
+   86,
+   93
+  ],
+  "emoji": "⚖️"
+ },
+ {
+  "id": "civil",
+  "nombre": "Civil",
+  "para": "Quien trabaja personas, bienes, contratos, responsabilidad y ejecución",
+  "modulos": [
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   26,
+   27,
+   28
+  ],
+  "emoji": "📘"
+ },
+ {
+  "id": "familia",
+  "nombre": "Familia",
+  "para": "Quien trabaja familia, infancia, violencia intrafamiliar y sucesiones",
+  "modulos": [
+   23,
+   24,
+   25,
+   28,
+   39,
+   86
+  ],
+  "emoji": "👪"
+ },
+ {
+  "id": "laboral",
+  "nombre": "Laboral",
+  "para": "Quien trabaja relaciones laborales, proceso y seguridad social",
+  "modulos": [
+   44,
+   45,
+   46,
+   61,
+   87
+  ],
+  "emoji": "👷"
+ },
+ {
+  "id": "corporativo",
+  "nombre": "Corporativo y M&A",
+  "para": "Quien asesora empresas, sociedades y operaciones",
+  "modulos": [
+   47,
+   48,
+   49,
+   50,
+   53,
+   54,
+   56
+  ],
+  "emoji": "💼"
+ },
+ {
+  "id": "compliance",
+  "nombre": "Compliance y derecho penal económico",
+  "para": "Quien previene y responde a delitos económicos y corrupción",
+  "modulos": [
+   41,
+   42,
+   53,
+   54,
+   80
+  ],
+  "emoji": "✅"
+ },
+ {
+  "id": "tributario",
+  "nombre": "Tributario",
+  "para": "Quien trabaja derecho tributario y su litigación",
+  "modulos": [
+   51,
+   52,
+   53
+  ],
+  "emoji": "🧾"
+ },
+ {
+  "id": "administrativo",
+  "nombre": "Administrativo",
+  "para": "Quien trabaja Administración, sanciones y contratación pública",
+  "modulos": [
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "emoji": "🏢"
+ },
+ {
+  "id": "ambiental",
+  "nombre": "Ambiental",
+  "para": "Quien trabaja ambiente, aguas, minería, energía y urbanismo",
+  "modulos": [
+   13,
+   14,
+   57,
+   58,
+   59,
+   90,
+   94
+  ],
+  "emoji": "🌿"
+ },
+ {
+  "id": "sanitario",
+  "nombre": "Sanitario",
+  "para": "Quien trabaja salud, bioética y responsabilidad médica",
+  "modulos": [
+   38,
+   60,
+   61
+  ],
+  "emoji": "🩺"
+ },
+ {
+  "id": "propiedad-intelectual",
+  "nombre": "Propiedad intelectual",
+  "para": "Quien trabaja marcas, patentes, autoría y medios",
+  "modulos": [
+   62,
+   63,
+   80
+  ],
+  "emoji": "💡"
+ },
+ {
+  "id": "financiero",
+  "nombre": "Financiero y fintech",
+  "para": "Quien trabaja banca, valores, seguros, competencia y consumo",
+  "modulos": [
+   41,
+   54,
+   55,
+   56,
+   80
+  ],
+  "emoji": "🏦"
+ },
+ {
+  "id": "internacional",
+  "nombre": "Internacional y derechos humanos",
+  "para": "Quien trabaja sistemas internacionales, tratados y comparado",
+  "modulos": [
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72
+  ],
+  "emoji": "🌎"
+ },
+ {
+  "id": "criminalistica",
+  "nombre": "Criminalística y forense",
+  "para": "Quien trabaja investigación, evidencia, peritajes y ciencias forenses",
+  "modulos": [
+   36,
+   37,
+   38,
+   39,
+   42,
+   75,
+   93
+  ],
+  "emoji": "🔬"
+ },
+ {
+  "id": "academico",
+  "nombre": "Académico",
+  "para": "Quien investiga, escribe y enseña Derecho",
+  "modulos": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   72,
+   73,
+   81,
+   92
+  ],
+  "emoji": "🎓"
+ },
+ {
+  "id": "notarial",
+  "nombre": "Notarial y registral",
+  "para": "Quien trabaja notarías, conservadores y fe pública",
+  "modulos": [
+   8,
+   17,
+   22,
+   25,
+   29,
+   59,
+   76
+  ],
+  "emoji": "🖋️"
+ },
+ {
+  "id": "legaltech",
+  "nombre": "LegalTech e IA",
+  "para": "Quien diseña o evalúa tecnología jurídica",
+  "modulos": [
+   16,
+   42,
+   63,
+   79,
+   80
+  ],
+  "emoji": "💻"
+ },
+ {
+  "id": "gestion-judicial",
+  "nombre": "Gestión judicial y de estudios",
+  "para": "Quien administra tribunales, estudios y servicios jurídicos",
+  "modulos": [
+   76,
+   77,
+   78,
+   79,
+   80
+  ],
+  "emoji": "🗂️"
+ },
+ {
+  "id": "arbitro-mediador",
+  "nombre": "Árbitro y mediador",
+  "para": "Quien resuelve o facilita la solución de conflictos fuera del juicio ordinario",
+  "modulos": [
+   19,
+   20,
+   28,
+   48,
+   71,
+   74,
+   77
+  ],
+  "emoji": "🤝"
+ },
+ {
+  "id": "perito",
+  "nombre": "Perito judicial",
+  "para": "Quien aporta conocimiento técnico especializado al proceso",
+  "modulos": [
+   33,
+   37,
+   38,
+   42,
+   53,
+   75,
+   93
+  ],
+  "emoji": "🔍"
+ },
+ {
+  "id": "policia-investigativa",
+  "nombre": "Policía y análisis de investigación",
+  "para": "Quien participa en la investigación penal bajo dirección del Ministerio Público",
+  "modulos": [
+   33,
+   35,
+   36,
+   37,
+   40,
+   42
+  ],
+  "emoji": "🚓"
+ },
+ {
+  "id": "asesor-legislativo",
+  "nombre": "Asesor legislativo",
+  "para": "Quien analiza, redacta y evalúa proyectos de ley y normativa",
+  "modulos": [
+   8,
+   9,
+   12,
+   13,
+   16,
+   73,
+   84,
+   91
+  ],
+  "emoji": "📜"
+ },
+ {
+  "id": "electoral-politico",
+  "nombre": "Derecho electoral y político",
+  "para": "quien trabaja elecciones, partidos, financiamiento político y participación ciudadana",
+  "modulos": [
+   9,
+   10,
+   11,
+   12,
+   84,
+   92
+  ],
+  "emoji": "🗳️"
+ },
+ {
+  "id": "pueblos-indigenas",
+  "nombre": "Pueblos indígenas y derechos de grupos",
+  "para": "quien trabaja derechos indígenas, consulta, tierras y pluralismo jurídico",
+  "modulos": [
+   9,
+   10,
+   57,
+   58,
+   66,
+   67,
+   85
+  ],
+  "emoji": "🪶"
+ },
+ {
+  "id": "genero-no-discriminacion",
+  "nombre": "Género y no discriminación",
+  "para": "quien trabaja igualdad, violencia contra las mujeres y perspectiva de género en la decisión judicial",
+  "modulos": [
+   10,
+   23,
+   24,
+   39,
+   44,
+   66,
+   86
+  ],
+  "emoji": "🟣"
+ },
+ {
+  "id": "previsional",
+  "nombre": "Previsión social y pensiones",
+  "para": "quien trabaja pensiones, seguridad social y litigación previsional",
+  "modulos": [
+   44,
+   45,
+   46,
+   61,
+   87
+  ],
+  "emoji": "🧓"
+ },
+ {
+  "id": "tercer-sector",
+  "nombre": "Organizaciones sin fines de lucro",
+  "para": "quien asesora fundaciones, corporaciones y organizaciones de la sociedad civil",
+  "modulos": [
+   12,
+   15,
+   17,
+   47,
+   88
+  ],
+  "emoji": "🤲"
+ },
+ {
+  "id": "justicia-militar-defensa",
+  "nombre": "Defensa nacional y justicia militar",
+  "para": "quien trabaja en defensa, seguridad pública y jurisdicción militar",
+  "modulos": [
+   9,
+   10,
+   11,
+   30,
+   70,
+   89
+  ],
+  "emoji": "🎖️"
+ },
+ {
+  "id": "recursos-naturales-pesca",
+  "nombre": "Recursos naturales, pesca y mar",
+  "para": "quien trabaja pesca, acuicultura, recursos forestales y del mar",
+  "modulos": [
+   13,
+   57,
+   58,
+   64,
+   65,
+   90
+  ],
+  "emoji": "🐟"
+ },
+ {
+  "id": "politicas-publicas",
+  "nombre": "Políticas públicas y análisis económico",
+  "para": "quien diseña, evalúa o litiga políticas públicas con datos y análisis económico",
+  "modulos": [
+   12,
+   13,
+   15,
+   56,
+   91,
+   92,
+   93
+  ],
+  "emoji": "📊"
+ },
+ {
+  "id": "emergencias-proteccion-civil",
+  "nombre": "Emergencias y protección civil",
+  "para": "quien trabaja catástrofes, estados de excepción, reparación y reconstrucción",
+  "modulos": [
+   12,
+   13,
+   21,
+   55,
+   59,
+   94
+  ],
+  "emoji": "🚨"
+ },
+ {
+  "id": "abogado-municipal",
+  "nombre": "Abogado municipal",
+  "para": "quien asesora a municipalidades, concejos y alcaldías en juicios, sumarios y contratación",
+  "modulos": [
+   12,
+   13,
+   14,
+   15,
+   16,
+   59
+  ],
+  "emoji": "🏘️"
+ },
+ {
+  "id": "abogado-del-estado",
+  "nombre": "Abogado del Estado y defensa fiscal",
+  "para": "quien defiende al Fisco y a órganos públicos en juicios",
+  "modulos": [
+   13,
+   14,
+   15,
+   21,
+   26,
+   27,
+   50,
+   51,
+   52,
+   74
+  ],
+  "emoji": "🏛️"
+ },
+ {
+  "id": "defensor-ninez",
+  "nombre": "Defensor de la niñez",
+  "para": "quien protege a niñas, niños y adolescentes ante la Administración y los tribunales",
+  "modulos": [
+   10,
+   23,
+   24,
+   43,
+   61,
+   66,
+   67
+  ],
+  "emoji": "🧒"
+ },
+ {
+  "id": "juez-policia-local",
+  "nombre": "Juez de policía local",
+  "para": "quien resuelve infracciones de tránsito, consumo y contravenciones municipales",
+  "modulos": [
+   13,
+   14,
+   15,
+   26,
+   56,
+   59,
+   73,
+   75
+  ],
+  "emoji": "🚦"
+ },
+ {
+  "id": "inspector-del-trabajo",
+  "nombre": "Fiscalizador y conciliador laboral",
+  "para": "quien fiscaliza el cumplimiento laboral y media en la Dirección del Trabajo",
+  "modulos": [
+   13,
+   14,
+   28,
+   44,
+   45,
+   46,
+   61
+  ],
+  "emoji": "📋"
+ },
+ {
+  "id": "abogado-in-house",
+  "nombre": "Abogado interno de empresa",
+  "para": "quien dirige el área jurídica de una empresa y coordina abogados externos",
+  "modulos": [
+   47,
+   48,
+   53,
+   56,
+   62,
+   77,
+   78,
+   80
+  ],
+  "emoji": "🏢"
+ },
+ {
+  "id": "derechos-humanos",
+  "nombre": "Derechos humanos y litigio de interés público",
+  "para": "quien litiga causas de derechos y de interés general ante tribunales nacionales e internacionales",
+  "modulos": [
+   9,
+   10,
+   11,
+   66,
+   67,
+   68,
+   70,
+   74,
+   82
+  ],
+  "emoji": "✊"
+ },
+ {
+  "id": "abogado-migratorio",
+  "nombre": "Abogado migratorio",
+  "para": "quien asesora a personas migrantes y refugiadas en residencia, expulsión y asilo",
+  "modulos": [
+   10,
+   13,
+   61,
+   66,
+   69
+  ],
+  "emoji": "🧳"
+ }
 ]

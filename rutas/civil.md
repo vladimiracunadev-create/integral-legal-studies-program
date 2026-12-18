@@ -3,9 +3,9 @@
 
 # 📘 Civil
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,24 +61,24 @@ El programa te da método, estructura y práctica con casos ficticios. **No** te
 
 Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
-1. 📚 [**Módulo 17 — Personas y bienes**](../curriculum/modulos/modulo-17.md) (clases 0245–0261). Es el vocabulario de base: capacidad, personas jurídicas y clasificación de bienes aparecen en todo conflicto.
-   Clases clave: [0245 · El Código Civil chileno: estructura y principios](../curriculum/modulos/modulo-17.md), [0251 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-17.md), [0255 · Concepto y clasificación de los bienes](../curriculum/modulos/modulo-17.md)
-1. 📚 [**Módulo 18 — Acto jurídico**](../curriculum/modulos/modulo-18.md) (clases 0262–0278). Define si un contrato o acto existe, es válido o puede anularse.
-   Clases clave: [0264 · Requisitos de existencia y de validez](../curriculum/modulos/modulo-18.md), [0266 · El error como vicio del consentimiento](../curriculum/modulos/modulo-18.md), [0272 · Representación en los actos jurídicos](../curriculum/modulos/modulo-18.md)
-1. 📚 [**Módulo 19 — Obligaciones**](../curriculum/modulos/modulo-19.md) (clases 0279–0299). Es el centro del rol: qué se debe, cómo se paga y qué puede exigir el acreedor.
-   Clases clave: [0279 · Concepto y elementos de la obligación](../curriculum/modulos/modulo-19.md), [0288 · Cumplimiento voluntario: el pago](../curriculum/modulos/modulo-19.md), [0294 · Cumplimiento forzado y derechos del acreedor](../curriculum/modulos/modulo-19.md)
-1. 📚 [**Módulo 20 — Contratos civiles**](../curriculum/modulos/modulo-20.md) (clases 0300–0324). Los contratos son la materia prima del trabajo diario, desde la promesa hasta las garantías.
-   Clases clave: [0300 · Concepto y clasificación de los contratos](../curriculum/modulos/modulo-20.md), [0304 · Contratos preparatorios: la promesa](../curriculum/modulos/modulo-20.md), [0312 · Mandato civil](../curriculum/modulos/modulo-20.md)
-1. 📚 [**Módulo 21 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-21.md) (clases 0325–0339). Para cobrar o defenderse de un daño: culpa, causalidad y eximentes.
-   Clases clave: [0325 · Fundamentos de la responsabilidad civil](../curriculum/modulos/modulo-21.md), [0329 · Elementos: hecho, culpa o dolo, daño y causalidad](../curriculum/modulos/modulo-21.md), [0335 · Causales de exoneración y eximentes](../curriculum/modulos/modulo-21.md)
-1. 📚 [**Módulo 22 — Derechos reales, posesión y propiedad**](../curriculum/modulos/modulo-22.md) (clases 0340–0356). Propiedad, posesión y tradición: base para conflictos sobre inmuebles y muebles.
-   Clases clave: [0342 · Posesión regular e irregular](../curriculum/modulos/modulo-22.md), [0346 · Modos de adquirir el dominio](../curriculum/modulos/modulo-22.md), [0350 · Acción reivindicatoria y prestaciones mutuas](../curriculum/modulos/modulo-22.md)
-1. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 0410–0432). El camino de una demanda, de la competencia a la sentencia.
-   Clases clave: [0413 · Competencia absoluta y relativa](../curriculum/modulos/modulo-26.md), [0419 · Demanda y requisitos](../curriculum/modulos/modulo-26.md), [0428 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-26.md)
-1. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 0433–0452). Recursos, procedimientos especiales y ejecución: lo que hace efectivo el derecho.
-   Clases clave: [0439 · Recurso de apelación](../curriculum/modulos/modulo-27.md), [0445 · Embargo y bienes inembargables](../curriculum/modulos/modulo-27.md), [0448 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-27.md)
-1. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 0453–0467). Muchos conflictos civiles se resuelven por acuerdo o arbitraje.
-   Clases clave: [0455 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0459 · Arbitraje: concepto y clases](../curriculum/modulos/modulo-28.md), [0463 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-28.md)
+1. 📚 [**Módulo 17 — Personas y bienes**](../curriculum/modulos/modulo-17.md) (clases 0258–0275). Es el vocabulario de base: capacidad, personas jurídicas y clasificación de bienes aparecen en todo conflicto.
+   Clases clave: [0258 · El Código Civil chileno: estructura y principios](../curriculum/modulos/modulo-17.md), [0265 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-17.md), [0269 · Concepto y clasificación de los bienes](../curriculum/modulos/modulo-17.md)
+1. 📚 [**Módulo 18 — Acto jurídico**](../curriculum/modulos/modulo-18.md) (clases 0276–0292). Define si un contrato o acto existe, es válido o puede anularse.
+   Clases clave: [0278 · Requisitos de existencia y de validez](../curriculum/modulos/modulo-18.md), [0280 · El error como vicio del consentimiento](../curriculum/modulos/modulo-18.md), [0286 · Representación en los actos jurídicos](../curriculum/modulos/modulo-18.md)
+1. 📚 [**Módulo 19 — Obligaciones**](../curriculum/modulos/modulo-19.md) (clases 0293–0319). Es el centro del rol: qué se debe, cómo se paga y qué puede exigir el acreedor.
+   Clases clave: [0293 · Concepto y elementos de la obligación](../curriculum/modulos/modulo-19.md), [0304 · Cumplimiento voluntario: el pago](../curriculum/modulos/modulo-19.md), [0311 · Cumplimiento forzado y derechos del acreedor](../curriculum/modulos/modulo-19.md)
+1. 📚 [**Módulo 20 — Contratos civiles**](../curriculum/modulos/modulo-20.md) (clases 0320–0349). Los contratos son la materia prima del trabajo diario, desde la promesa hasta las garantías.
+   Clases clave: [0320 · Concepto y clasificación de los contratos](../curriculum/modulos/modulo-20.md), [0327 · Contratos preparatorios: la promesa](../curriculum/modulos/modulo-20.md), [0337 · Mandato civil](../curriculum/modulos/modulo-20.md)
+1. 📚 [**Módulo 21 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-21.md) (clases 0350–0364). Para cobrar o defenderse de un daño: culpa, causalidad y eximentes.
+   Clases clave: [0350 · Fundamentos de la responsabilidad civil](../curriculum/modulos/modulo-21.md), [0354 · Elementos: hecho, culpa o dolo, daño y causalidad](../curriculum/modulos/modulo-21.md), [0360 · Causales de exoneración y eximentes](../curriculum/modulos/modulo-21.md)
+1. 📚 [**Módulo 22 — Derechos reales, posesión y propiedad**](../curriculum/modulos/modulo-22.md) (clases 0365–0382). Propiedad, posesión y tradición: base para conflictos sobre inmuebles y muebles.
+   Clases clave: [0367 · Posesión regular e irregular](../curriculum/modulos/modulo-22.md), [0372 · Modos de adquirir el dominio](../curriculum/modulos/modulo-22.md), [0376 · Acción reivindicatoria y prestaciones mutuas](../curriculum/modulos/modulo-22.md)
+1. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 0444–0467). El camino de una demanda, de la competencia a la sentencia.
+   Clases clave: [0447 · Competencia absoluta y relativa](../curriculum/modulos/modulo-26.md), [0453 · Demanda y requisitos](../curriculum/modulos/modulo-26.md), [0463 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-26.md)
+1. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 0468–0490). Recursos, procedimientos especiales y ejecución: lo que hace efectivo el derecho.
+   Clases clave: [0476 · Recurso de apelación](../curriculum/modulos/modulo-27.md), [0483 · Embargo y bienes inembargables](../curriculum/modulos/modulo-27.md), [0486 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-27.md)
+1. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 0491–0506). Muchos conflictos civiles se resuelven por acuerdo o arbitraje.
+   Clases clave: [0493 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0498 · Arbitraje: concepto y clases](../curriculum/modulos/modulo-28.md), [0502 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-28.md)
 
 ### Ampliación
 

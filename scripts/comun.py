@@ -13,7 +13,7 @@ SITIO = "https://vladimiracunadev-create.github.io/integral-legal-studies-progra
 VERSION = "0.2.0"
 
 COLORES = {"A": "#1d4ed8", "B": "#7c3aed", "C": "#0f766e", "D": "#b91c1c", "E": "#b45309",
-           "F": "#0369a1", "G": "#be185d", "H": "#475569"}
+           "F": "#0369a1", "G": "#be185d", "H": "#475569", "I": "#0d9488"}
 ESTADOS = ("planificada", "borrador", "verificada", "vigente")
 CIERRE = ("Laboratorio adversarial: errores, sesgos y trampas de IA",
           "Evaluación aplicada",

@@ -60,8 +60,9 @@ def validar_plan(err):
 
 def validar_datos(err, mods):
     roles = json.loads((R / "data" / "roles.json").read_text(encoding="utf-8"))
-    if len(roles) != 21:
-        err.append(f"roles: se esperaban 21 y hay {len(roles)}")
+    nombres = [r["rol"] for r in roles]
+    if len(set(nombres)) != len(nombres):
+        err.append("roles: hay roles repetidos")
     for r in roles:
         for campo in ("competencias", "limites", "documentos", "fuentes"):
             if not r.get(campo):

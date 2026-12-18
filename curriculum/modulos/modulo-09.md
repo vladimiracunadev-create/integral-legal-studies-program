@@ -3,9 +3,9 @@
 
 # Módulo 09 · Teoría de la Constitución y bases de la institucionalidad
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 09](../../assets/modulos/modulo-09.svg)
 
-**Bloque B · Derecho público** · 15 clases (12 de contenido y 3 de cierre) · Clases 0117–0131 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 17 clases (14 de contenido y 3 de cierre) · Clases 0117–0133 · Jurisdicción principal: Chile
 
 [← Módulo 08](modulo-08.md) · [Módulo 10 →](modulo-10.md)
 
@@ -42,25 +42,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0121 | Proceso constituyente reciente y sus lecciones | contenido | planificada |
 | 0122 | Interpretación constitucional y sus métodos | contenido | planificada |
 | 0123 | Bases de la institucionalidad | contenido | planificada |
-| 0124 | Dignidad de la persona y servicio del Estado | contenido | planificada |
-| 0125 | Estado de Derecho y principio de juridicidad | contenido | planificada |
-| 0126 | Forma de Estado unitario y descentralización | contenido | planificada |
-| 0127 | Soberanía, nacionalidad y ciudadanía | contenido | planificada |
-| 0128 | Reforma constitucional y sus límites | contenido | planificada |
-| 0129 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0130 | Evaluación aplicada | cierre | planificada |
-| 0131 | Integración y control de vigencia | cierre | planificada |
+| 0124 | Principio de subsidiariedad y Estado social: modelos y debates | contenido | planificada |
+| 0125 | Dignidad de la persona y servicio del Estado | contenido | planificada |
+| 0126 | Estado de Derecho y principio de juridicidad | contenido | planificada |
+| 0127 | Forma de Estado unitario y descentralización | contenido | planificada |
+| 0128 | Soberanía, nacionalidad y ciudadanía | contenido | planificada |
+| 0129 | Adquisición y pérdida de la nacionalidad: acción de reclamación | contenido | planificada |
+| 0130 | Reforma constitucional y sus límites | contenido | planificada |
+| 0131 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0132 | Evaluación aplicada | cierre | planificada |
+| 0133 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0129. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0130, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0131. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0132, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Judicatura](../../rutas/judicatura.md)
 - [Asesor legislativo](../../rutas/asesor-legislativo.md)
+- [Derecho electoral y político](../../rutas/electoral-politico.md)
+- [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
+- [Defensa nacional y justicia militar](../../rutas/justicia-militar-defensa.md)
+- [Derechos humanos y litigio de interés público](../../rutas/derechos-humanos.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

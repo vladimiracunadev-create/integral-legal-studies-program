@@ -3,9 +3,9 @@
 
 # Bloque D · Penal, investigación y ciencias forenses
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -42,6 +42,7 @@ Prerrequisitos: ninguno
 - Participación: inducción, cooperación y encubrimiento
 - Concurso de delitos y concurso aparente de leyes
 - Responsabilidad penal de las personas jurídicas
+- Delitos de omisión, de peligro y de resultado: clasificación
 
 ## 31 · Penas y consecuencias jurídicas del delito
 Objetivo: Conocer el sistema de penas, su determinación y las demás consecuencias jurídicas del delito.
@@ -67,12 +68,17 @@ Prerrequisitos: 30, 31
 - Lesiones y su gradación
 - Delitos contra la libertad: secuestro y sustracción de menores
 - Amenazas y coacciones
+- Delitos contra la integridad de niños, niñas y adolescentes
 - Delitos contra la libertad e indemnidad sexual
+- Violación, abuso sexual y estupro: tipos y prueba
+- Acoso sexual, exhibicionismo y otros delitos sexuales menores
 - Delitos contra la inviolabilidad del domicilio y la intimidad
 - Delitos contra el honor: injuria y calumnia
 - Hurto y robo con fuerza
+- Robo en lugar habitado, no habitado y por sorpresa
 - Robo con violencia o intimidación
 - Receptación y abigeato
+- Usurpación y delitos contra la propiedad inmueble
 - Estafa y otros engaños
 - Apropiación indebida y administración desleal
 - Daños e incendio
@@ -81,8 +87,10 @@ Prerrequisitos: 30, 31
 - Delitos de la función pública cometidos por funcionarios
 - Cohecho y soborno
 - Malversación de caudales públicos y fraude al fisco
+- Tráfico de influencias, negociación incompatible y enriquecimiento ilícito
 - Delitos en materia de tráfico de drogas
 - Delitos de tránsito y conducción bajo la influencia del alcohol
+- Control de armas y delitos de porte y tenencia
 - Delitos contra la seguridad del Estado y terrorismo
 
 ## 33 · Proceso penal: etapas y garantías
@@ -99,17 +107,24 @@ Prerrequisitos: 30
 - Principio de oportunidad y facultad de no investigar
 - Formalización de la investigación
 - Medidas cautelares personales
+- Medidas cautelares personales distintas de la prisión preventiva
 - Prisión preventiva y sus requisitos
+- Audiencia de revisión, sustitución y apelación de cautelares
 - Medidas cautelares reales
 - Detención y control de detención
+- Acción de amparo ante el juez de garantía
 - Salidas alternativas: suspensión condicional del procedimiento
 - Acuerdos reparatorios
+- Salidas alternativas: condiciones, incumplimiento y revocación
 - Cierre de la investigación y decisiones del fiscal
 - Sobreseimiento y su impugnación
 - Acusación y audiencia de preparación del juicio oral
 - Exclusión de prueba y prueba ilícita
+- Audiencia de juicio oral: desarrollo y reglas de dirección
 - Procedimiento simplificado y monitorio
+- Juzgados de policía local y justicia vecinal
 - Procedimiento abreviado
+- Procedimiento por delito de acción penal privada
 
 ## 34 · Litigación penal y juicio oral
 Objetivo: Desarrollar las destrezas de litigación para preparar y ejecutar un juicio oral penal.
@@ -127,6 +142,8 @@ Prerrequisitos: 33
 - Alegato de clausura: valoración de la prueba en juicio penal
 - Veredicto, sentencia y determinación de pena
 - Recursos: nulidad penal y apelación
+- Recurso de nulidad penal: causales y requisitos de procedencia
+- Tramitación del recurso de nulidad y recursos extraordinarios en lo penal
 - Ética de la litigación penal
 
 ## 35 · Ministerio Público, defensa, querellante y víctima
@@ -237,7 +254,9 @@ Prerrequisitos: 30, 32, 33
 - Concepto y bien jurídico del derecho penal económico
 - Régimen de delitos económicos en Chile
 - Delitos de la ley de sociedades anónimas y mercado de valores
+- Delitos bancarios y de la intermediación financiera
 - Delitos tributarios
+- Delitos ambientales: tipos penales y daño al ecosistema
 - Delitos aduaneros y contrabando
 - Delitos contra la libre competencia
 - Delitos concursales y de insolvencia
@@ -249,6 +268,7 @@ Prerrequisitos: 30, 32, 33
 - Financiamiento del terrorismo
 - Unidad de Análisis Financiero y reportes de operaciones
 - Responsabilidad penal de la persona jurídica y modelo de prevención
+- Derecho penal de la empresa: posiciones de garante y delegación de funciones
 - Programas de cumplimiento y compliance
 - Canal de denuncias y protección del denunciante
 - Investigación interna y debida diligencia
@@ -284,6 +304,7 @@ Prerrequisitos: 31, 33
 - Juez de garantía y control de la ejecución
 - Indultos y eliminación de antecedentes
 - Estándares internacionales sobre privación de libertad
+- Seguridad privada y vigilancia: régimen jurídico
 
 <!-- pie:inicio -->
 ---

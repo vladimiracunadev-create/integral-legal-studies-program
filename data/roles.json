@@ -499,5 +499,297 @@
     ],
     "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
     "estado": "borrador"
+  },
+  {
+    "rol": "juez de policía local",
+    "competencias": [
+      "Conocer y resolver infracciones y causas de su competencia",
+      "Dirigir el procedimiento con inmediación y oralidad cuando corresponda",
+      "Fundar sus resoluciones",
+      "Aplicar sanciones dentro de los marcos legales"
+    ],
+    "limites": [
+      "Competencia limitada a las materias que la ley le asigna",
+      "Imparcialidad e inhabilitación por causales legales",
+      "No actuar sin fundamento normativo verificable"
+    ],
+    "documentos": [
+      "sentencia",
+      "resolución",
+      "citación a audiencia",
+      "acta de audiencia"
+    ],
+    "fuentes": [
+      "Ley que crea los Juzgados de Policía Local",
+      "Ley de Tránsito",
+      "Ley sobre Protección de los Derechos de los Consumidores",
+      "Poder Judicial"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
+  },
+  {
+    "rol": "fiscalizador y conciliador laboral (Dirección del Trabajo)",
+    "competencias": [
+      "Fiscalizar el cumplimiento de la normativa laboral y previsional",
+      "Citar a comparendos de conciliación",
+      "Facilitar acuerdos entre trabajador y empleador",
+      "Emitir informes y dictámenes dentro de sus facultades"
+    ],
+    "limites": [
+      "Actuar solo dentro de las facultades legales del servicio",
+      "Imparcialidad frente a las partes",
+      "No renunciar derechos irrenunciables por acuerdo",
+      "Reserva de la información obtenida en fiscalización"
+    ],
+    "documentos": [
+      "acta de fiscalización",
+      "acta de conciliación",
+      "informe de fiscalización",
+      "citación a comparendo"
+    ],
+    "fuentes": [
+      "Código del Trabajo",
+      "Dirección del Trabajo",
+      "Ley de Subcontratación",
+      "Superintendencia de Seguridad Social"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
+  },
+  {
+    "rol": "abogado municipal",
+    "competencias": [
+      "Asesorar al alcalde y al concejo en materias jurídicas",
+      "Informar sumarios administrativos y procedimientos",
+      "Representar a la municipalidad cuando corresponda",
+      "Revisar ordenanzas, convenios y contratos municipales"
+    ],
+    "limites": [
+      "Sujeción al principio de legalidad de la Administración",
+      "Probidad y manejo de conflictos de interés",
+      "Competencia municipal fijada por ley",
+      "Control de la Contraloría sobre sus actos"
+    ],
+    "documentos": [
+      "informe jurídico",
+      "ordenanza",
+      "convenio",
+      "contestación de demanda"
+    ],
+    "fuentes": [
+      "Ley Orgánica Constitucional de Municipalidades",
+      "Ley de Bases Generales de la Administración del Estado",
+      "Ley de Bases de los Procedimientos Administrativos",
+      "Contraloría General de la República"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
+  },
+  {
+    "rol": "abogado del Estado y defensa fiscal (Consejo de Defensa del Estado)",
+    "competencias": [
+      "Defender judicialmente los intereses del Fisco",
+      "Representar al Estado en juicios en que corresponda",
+      "Asesorar en materias jurídicas de interés fiscal",
+      "Ejercer acciones de interés público que la ley le encomiende"
+    ],
+    "limites": [
+      "Actuar solo dentro de la competencia legal del organismo",
+      "Deber de lealtad y probidad funcionaria",
+      "Respeto de las reglas de transacción y desistimiento aplicables al Fisco",
+      "Secreto de antecedentes reservados"
+    ],
+    "documentos": [
+      "contestación de demanda",
+      "recurso",
+      "informe en derecho",
+      "querella"
+    ],
+    "fuentes": [
+      "Ley Orgánica del Consejo de Defensa del Estado",
+      "Código de Procedimiento Civil",
+      "Código Procesal Penal",
+      "Consejo de Defensa del Estado"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
+  },
+  {
+    "rol": "defensor de la niñez",
+    "competencias": [
+      "Difundir y promover los derechos de niños, niñas y adolescentes",
+      "Observar y fiscalizar la actuación de órganos del Estado en esta materia",
+      "Formular recomendaciones y requerimientos a la autoridad",
+      "Ejercer las acciones que la ley le atribuya"
+    ],
+    "limites": [
+      "Actuar dentro de las atribuciones legales de la institución",
+      "Interés superior del niño como criterio rector",
+      "Reserva y protección de datos de niños y adolescentes",
+      "No sustituir a los tribunales ni al sistema de protección"
+    ],
+    "documentos": [
+      "informe",
+      "recomendación",
+      "oficio",
+      "presentación de acciones"
+    ],
+    "fuentes": [
+      "Ley que crea la Defensoría de los Derechos de la Niñez",
+      "Convención sobre los Derechos del Niño",
+      "Ley de Garantías de la Niñez",
+      "Defensoría de la Niñez"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
+  },
+  {
+    "rol": "abogado de derechos humanos y litigio de interés público",
+    "competencias": [
+      "Identificar casos estratégicos y construir la teoría del caso",
+      "Usar acciones constitucionales y recursos internos",
+      "Acudir al sistema interamericano y universal cuando proceda",
+      "Documentar hechos y preparar amicus y presentaciones"
+    ],
+    "limites": [
+      "Agotamiento de recursos internos cuando corresponda",
+      "Consentimiento informado y protección de víctimas y testigos",
+      "No inventar hechos ni autoridad",
+      "Distinguir estándares vinculantes de la soft law"
+    ],
+    "documentos": [
+      "recurso de protección",
+      "denuncia ante organismo internacional",
+      "amicus curiae",
+      "informe de documentación"
+    ],
+    "fuentes": [
+      "Constitución Política de la República",
+      "Convención Americana sobre Derechos Humanos",
+      "Pacto Internacional de Derechos Civiles y Políticos",
+      "Instituto Nacional de Derechos Humanos",
+      "Corte Interamericana de Derechos Humanos"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
+  },
+  {
+    "rol": "abogado migratorio",
+    "competencias": [
+      "Asesorar en solicitudes de visas, residencia y nacionalización",
+      "Representar ante la autoridad migratoria",
+      "Orientar en refugio y regularización",
+      "Recurrir contra resoluciones administrativas y judiciales"
+    ],
+    "limites": [
+      "Plazos y requisitos fijados por la autoridad, verificar vigencia",
+      "No asegurar el otorgamiento de permisos",
+      "Confidencialidad de la situación migratoria del cliente",
+      "Respeto de garantías y non-refoulement"
+    ],
+    "documentos": [
+      "solicitud de residencia",
+      "recurso administrativo",
+      "recurso de amparo",
+      "escrito de refugio"
+    ],
+    "fuentes": [
+      "Ley de Migración y Extranjería",
+      "Ley de Protección a Refugiados",
+      "Servicio Nacional de Migraciones",
+      "Ministerio de Relaciones Exteriores"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
+  },
+  {
+    "rol": "abogado interno de empresa",
+    "competencias": [
+      "Asesorar a las áreas de negocio en riesgo legal",
+      "Revisar y negociar contratos",
+      "Coordinar cumplimiento normativo y asesores externos",
+      "Gestionar litigios y contingencias de la empresa"
+    ],
+    "limites": [
+      "Cliente único: la empresa, no sus directivos individuales",
+      "Confidencialidad y límites del privilegio de la asesoría interna, verificar",
+      "Independencia técnica frente a presiones comerciales",
+      "No sustituye asesoría financiera ni contable"
+    ],
+    "documentos": [
+      "contrato",
+      "informe jurídico",
+      "política de cumplimiento",
+      "opinión legal"
+    ],
+    "fuentes": [
+      "Código de Comercio",
+      "Código del Trabajo",
+      "Ley sobre Protección de la Vida Privada",
+      "Ley de Responsabilidad Penal de las Personas Jurídicas",
+      "Unidad de Análisis Financiero"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
+  },
+  {
+    "rol": "funcionario del Servicio Electoral y justicia electoral",
+    "competencias": [
+      "Administrar y fiscalizar procesos electorales conforme a la ley",
+      "Fiscalizar padrones, partidos políticos y financiamiento de campañas",
+      "Aplicar el procedimiento sancionatorio dentro de sus atribuciones",
+      "Conocer de la justicia electoral según la competencia de cada tribunal"
+    ],
+    "limites": [
+      "Actuar solo dentro de las atribuciones legales del servicio",
+      "Imparcialidad y reserva sobre antecedentes",
+      "Plazos electorales estrictos, verificar calendario oficial",
+      "Resoluciones sujetas a los recursos que la ley establece"
+    ],
+    "documentos": [
+      "resolución",
+      "oficio",
+      "informe de fiscalización",
+      "reclamación"
+    ],
+    "fuentes": [
+      "Ley Orgánica Constitucional sobre Votaciones Populares y Escrutinios",
+      "Ley sobre Partidos Políticos",
+      "Ley sobre Transparencia, Límite y Control del Gasto Electoral",
+      "Servicio Electoral de Chile",
+      "Tribunal Calificador de Elecciones"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
+  },
+  {
+    "rol": "fiscal o auditor militar y de la defensa",
+    "competencias": [
+      "Intervenir en causas de justicia militar dentro de su competencia",
+      "Dirigir o asesorar la investigación y acusación en ese ámbito",
+      "Asesorar jurídicamente a las Fuerzas Armadas y al Ministerio de Defensa",
+      "Aplicar el derecho disciplinario militar"
+    ],
+    "limites": [
+      "Competencia de la justicia militar restringida por la ley, verificar reformas vigentes",
+      "Garantías del debido proceso y control judicial",
+      "Jerarquía militar no excusa la ilegalidad",
+      "Respeto del derecho internacional humanitario y de los derechos humanos"
+    ],
+    "documentos": [
+      "requerimiento",
+      "informe jurídico",
+      "acusación",
+      "resolución disciplinaria"
+    ],
+    "fuentes": [
+      "Código de Justicia Militar",
+      "Código Procesal Penal",
+      "Ministerio de Defensa Nacional",
+      "Convenios de Ginebra"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   }
 ]

@@ -3,9 +3,9 @@
 
 # 🔬 Criminalística y forense
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -44,6 +44,7 @@ El programa **no** te forma como perito ni como técnico de laboratorio: faltan 
 - Medicina legal, toxicología, genética y antropología forense, en lo básico.
 - Criminología y psicología del testimonio como contexto de la prueba.
 - Teoría de la prueba: valoración, estándares, prueba ilícita y sesgos cognitivos.
+- Probabilidad y estadística forense: ADN, cotejos y sus límites.
 
 ### Fuentes y herramientas
 
@@ -65,18 +66,20 @@ El programa **no** te forma como perito ni como técnico de laboratorio: faltan 
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 36 — Policías e investigación criminal**](../curriculum/modulos/modulo-36.md) (clases 0605–0619). Explica qué puede hacer la policía y bajo qué control, la frontera entre diligencia válida y prueba viciada.
-   Clases clave: [0606 · Control de identidad y sus límites](../curriculum/modulos/modulo-36.md), [0609 · Entrada y registro en lugares cerrados](../curriculum/modulos/modulo-36.md), [0616 · Control de legalidad de las diligencias policiales](../curriculum/modulos/modulo-36.md)
-2. 📚 [**Módulo 37 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-37.md) (clases 0620–0636). Es el corazón del rol: escena, levantamiento, cadena de custodia e informe pericial.
-   Clases clave: [0621 · Protocolo de actuación en el sitio del suceso](../curriculum/modulos/modulo-37.md), [0625 · Cadena de custodia y su documentación](../curriculum/modulos/modulo-37.md), [0633 · Informe pericial y valor probatorio de la evidencia](../curriculum/modulos/modulo-37.md)
-3. 📚 [**Módulo 38 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-38.md) (clases 0637–0653). Aporta el marco de la medicina legal y los protocolos de documentación de lesiones y muerte.
-   Clases clave: [0639 · Autopsia médico legal y su protocolo](../curriculum/modulos/modulo-38.md), [0644 · Genética forense y perfiles de ADN](../curriculum/modulos/modulo-38.md), [0650 · Protocolo de Estambul y documentación de la tortura](../curriculum/modulos/modulo-38.md)
-4. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 0654–0670). Da el contexto de víctimas, testimonio y peritajes psicológicos y sus límites.
-   Clases clave: [0661 · Psicología del testimonio y memoria](../curriculum/modulos/modulo-39.md), [0662 · Peritajes psicológicos y psiquiátricos forenses](../curriculum/modulos/modulo-39.md), [0665 · Perfilación criminal y sus límites](../curriculum/modulos/modulo-39.md)
-5. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 0707–0723). Extiende la evidencia al mundo digital: adquisición, preservación y límites de OSINT.
-   Clases clave: [0715 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0716 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-42.md), [0719 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-42.md)
-6. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1228–1246). Enseña cómo se valora la prueba y cómo se evita el error en su análisis.
-   Clases clave: [1231 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1237 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1240 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md)
+1. 📚 [**Módulo 36 — Policías e investigación criminal**](../curriculum/modulos/modulo-36.md) (clases 0662–0676). Explica qué puede hacer la policía y bajo qué control, la frontera entre diligencia válida y prueba viciada.
+   Clases clave: [0663 · Control de identidad y sus límites](../curriculum/modulos/modulo-36.md), [0666 · Entrada y registro en lugares cerrados](../curriculum/modulos/modulo-36.md), [0673 · Control de legalidad de las diligencias policiales](../curriculum/modulos/modulo-36.md)
+2. 📚 [**Módulo 37 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-37.md) (clases 0677–0693). Es el corazón del rol: escena, levantamiento, cadena de custodia e informe pericial.
+   Clases clave: [0678 · Protocolo de actuación en el sitio del suceso](../curriculum/modulos/modulo-37.md), [0682 · Cadena de custodia y su documentación](../curriculum/modulos/modulo-37.md), [0690 · Informe pericial y valor probatorio de la evidencia](../curriculum/modulos/modulo-37.md)
+3. 📚 [**Módulo 38 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-38.md) (clases 0694–0710). Aporta el marco de la medicina legal y los protocolos de documentación de lesiones y muerte.
+   Clases clave: [0696 · Autopsia médico legal y su protocolo](../curriculum/modulos/modulo-38.md), [0701 · Genética forense y perfiles de ADN](../curriculum/modulos/modulo-38.md), [0707 · Protocolo de Estambul y documentación de la tortura](../curriculum/modulos/modulo-38.md)
+4. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 0711–0727). Da el contexto de víctimas, testimonio y peritajes psicológicos y sus límites.
+   Clases clave: [0718 · Psicología del testimonio y memoria](../curriculum/modulos/modulo-39.md), [0719 · Peritajes psicológicos y psiquiátricos forenses](../curriculum/modulos/modulo-39.md), [0722 · Perfilación criminal y sus límites](../curriculum/modulos/modulo-39.md)
+5. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 0767–0783). Extiende la evidencia al mundo digital: adquisición, preservación y límites de OSINT.
+   Clases clave: [0775 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0776 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-42.md), [0779 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-42.md)
+6. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1331–1349). Enseña cómo se valora la prueba y cómo se evita el error en su análisis.
+   Clases clave: [1334 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1340 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1343 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md)
+7. 📚 [**Módulo 93 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-93.md) (clases 1603–1618). Permite interpretar evidencia de ADN, cotejos y estadística forense con rigor.
+   Clases clave: [1605 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-93.md), [1607 · Falacia del fiscal y falacia de la defensa](../curriculum/modulos/modulo-93.md), [1609 · Evidencia de ADN y probabilidad de coincidencia](../curriculum/modulos/modulo-93.md)
 
 ### Ampliación
 

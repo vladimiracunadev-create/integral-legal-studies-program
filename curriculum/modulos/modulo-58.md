@@ -3,9 +3,9 @@
 
 # Módulo 58 · Aguas, minería y energía
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 58](../../assets/modulos/modulo-58.svg)
 
-**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 0967–0983 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 19 clases (16 de contenido y 3 de cierre) · Clases 1044–1062 · Jurisdicción principal: Chile
 
 [← Módulo 57](modulo-57.md) · [Módulo 59 →](modulo-59.md)
 
@@ -36,33 +36,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0967 | Bienes nacionales de uso público y dominio del Estado sobre recursos naturales | contenido | planificada |
-| 0968 | Código de Aguas: dominio público y derechos de aprovechamiento | contenido | planificada |
-| 0969 | Constitución, tramitación y regularización de derechos de aguas | contenido | planificada |
-| 0970 | Organizaciones de usuarios y Dirección General de Aguas | contenido | planificada |
-| 0971 | Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso | contenido | planificada |
-| 0972 | Concesión minera: constitución de la pertenencia y amparo | contenido | planificada |
-| 0973 | Código de Minería y dominio minero | contenido | planificada |
-| 0974 | Exploración y explotación minera y contratos mineros | contenido | planificada |
-| 0975 | Pequeña minería y seguridad minera | contenido | planificada |
-| 0976 | Cierre de faenas mineras y pasivos ambientales | contenido | planificada |
-| 0977 | Litio y minerales estratégicos en la discusión regulatoria | contenido | planificada |
-| 0978 | Régimen eléctrico: generación, transmisión y distribución | contenido | planificada |
-| 0979 | Coordinador Eléctrico Nacional y Comisión Nacional de Energía | contenido | planificada |
-| 0980 | Energías renovables, servidumbres eléctricas y contratos de suministro | contenido | planificada |
-| 0981 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0982 | Evaluación aplicada | cierre | planificada |
-| 0983 | Integración y control de vigencia | cierre | planificada |
+| 1044 | Bienes nacionales de uso público y dominio del Estado sobre recursos naturales | contenido | planificada |
+| 1045 | Código de Aguas: dominio público y derechos de aprovechamiento | contenido | planificada |
+| 1046 | Constitución, tramitación y regularización de derechos de aguas | contenido | planificada |
+| 1047 | Organizaciones de usuarios y Dirección General de Aguas | contenido | planificada |
+| 1048 | Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso | contenido | planificada |
+| 1049 | Servicios sanitarios: agua potable y alcantarillado regulados | contenido | planificada |
+| 1050 | Concesión minera: constitución de la pertenencia y amparo | contenido | planificada |
+| 1051 | Código de Minería y dominio minero | contenido | planificada |
+| 1052 | Exploración y explotación minera y contratos mineros | contenido | planificada |
+| 1053 | Pequeña minería y seguridad minera | contenido | planificada |
+| 1054 | Cierre de faenas mineras y pasivos ambientales | contenido | planificada |
+| 1055 | Litio y minerales estratégicos en la discusión regulatoria | contenido | planificada |
+| 1056 | Régimen eléctrico: generación, transmisión y distribución | contenido | planificada |
+| 1057 | Hidrocarburos: exploración, combustibles y distribución | contenido | planificada |
+| 1058 | Coordinador Eléctrico Nacional y Comisión Nacional de Energía | contenido | planificada |
+| 1059 | Energías renovables, servidumbres eléctricas y contratos de suministro | contenido | planificada |
+| 1060 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1061 | Evaluación aplicada | cierre | planificada |
+| 1062 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0981. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0982, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1060. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1061, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Ambiental](../../rutas/ambiental.md)
+- [Pueblos indígenas y derechos de grupos](../../rutas/pueblos-indigenas.md)
+- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

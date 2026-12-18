@@ -3,9 +3,9 @@
 
 # Módulo 64 · Transporte, marítimo, aeronáutico y espacial
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 64](../../assets/modulos/modulo-64.svg)
 
-**Bloque F · Sectores regulados y especiales** · 13 clases (10 de contenido y 3 de cierre) · Clases 1065–1077 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 13 clases (10 de contenido y 3 de cierre) · Clases 1145–1157 · Jurisdicción principal: Chile
 
 [← Módulo 63](modulo-63.md) · [Módulo 65 →](modulo-65.md)
 
@@ -36,29 +36,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1065 | Contrato de transporte terrestre de personas y mercaderías | contenido | planificada |
-| 1066 | Ley de Tránsito, licencias y responsabilidad por accidentes | contenido | planificada |
-| 1067 | Transporte público y regulación de servicios | contenido | planificada |
-| 1068 | Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo | contenido | planificada |
-| 1069 | Contrato de fletamento, conocimiento de embarque y avería gruesa | contenido | planificada |
-| 1070 | Abordaje, salvamento y contaminación marina | contenido | planificada |
-| 1071 | Código Aeronáutico y Dirección General de Aeronáutica Civil | contenido | planificada |
-| 1072 | Transporte aéreo: Convenio de Montreal y derechos del pasajero | contenido | planificada |
-| 1073 | Seguros del transporte y responsabilidad del porteador | contenido | planificada |
-| 1074 | Derecho espacial: tratados y responsabilidad internacional | contenido | planificada |
-| 1075 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1076 | Evaluación aplicada | cierre | planificada |
-| 1077 | Integración y control de vigencia | cierre | planificada |
+| 1145 | Contrato de transporte terrestre de personas y mercaderías | contenido | planificada |
+| 1146 | Ley de Tránsito, licencias y responsabilidad por accidentes | contenido | planificada |
+| 1147 | Transporte público y regulación de servicios | contenido | planificada |
+| 1148 | Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo | contenido | planificada |
+| 1149 | Contrato de fletamento, conocimiento de embarque y avería gruesa | contenido | planificada |
+| 1150 | Abordaje, salvamento y contaminación marina | contenido | planificada |
+| 1151 | Código Aeronáutico y Dirección General de Aeronáutica Civil | contenido | planificada |
+| 1152 | Transporte aéreo: Convenio de Montreal y derechos del pasajero | contenido | planificada |
+| 1153 | Seguros del transporte y responsabilidad del porteador | contenido | planificada |
+| 1154 | Derecho espacial: tratados y responsabilidad internacional | contenido | planificada |
+| 1155 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1156 | Evaluación aplicada | cierre | planificada |
+| 1157 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1075. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1076, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1155. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1156, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- Ninguna ruta lo incluye todavía.
+- [Recursos naturales, pesca y mar](../../rutas/recursos-naturales-pesca.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

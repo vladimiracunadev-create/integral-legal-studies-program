@@ -3,9 +3,9 @@
 
 # 🧭 Rutas de aprendizaje
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -14,36 +14,53 @@
 ---
 <!-- cabecera:fin -->
 
-26 rutas por rol. Cada una tiene su **[guía completa](../rutas/README.md)** con día a día, conocimientos, módulos en orden, clases clave, práctica y evidencia. Generado desde [`data/rutas.json`](../data/rutas.json).
+43 rutas por rol. Cada una tiene su **[guía completa](../rutas/README.md)** con día a día, conocimientos, módulos en orden, clases clave, práctica y evidencia. Generado desde [`data/rutas.json`](../data/rutas.json).
 
 | Ruta | Módulos | Clases |
 |---|:-:|:-:|
 | 🧱 [Fundamentos](../rutas/fundamentos.md) | 8 | 116 |
-| ⚔️ [Litigación](../rutas/litigacion.md) | 12 | 215 |
-| 🏛️ [Fiscalía](../rutas/fiscalia.md) | 11 | 213 |
-| 🛡️ [Defensa penal](../rutas/defensa-penal.md) | 10 | 188 |
-| ⚖️ [Judicatura](../rutas/judicatura.md) | 10 | 181 |
-| 📘 [Civil](../rutas/civil.md) | 9 | 170 |
-| 👪 [Familia](../rutas/familia.md) | 5 | 85 |
-| 👷 [Laboral](../rutas/laboral.md) | 4 | 64 |
-| 💼 [Corporativo y M&A](../rutas/corporativo.md) | 7 | 115 |
-| ✅ [Compliance y derecho penal económico](../rutas/compliance.md) | 5 | 91 |
-| 🧾 [Tributario](../rutas/tributario.md) | 3 | 51 |
-| 🏢 [Administrativo](../rutas/administrativo.md) | 5 | 77 |
-| 🌿 [Ambiental](../rutas/ambiental.md) | 5 | 83 |
+| ⚔️ [Litigación](../rutas/litigacion.md) | 13 | 245 |
+| 🏛️ [Fiscalía](../rutas/fiscalia.md) | 11 | 233 |
+| 🛡️ [Defensa penal](../rutas/defensa-penal.md) | 10 | 207 |
+| ⚖️ [Judicatura](../rutas/judicatura.md) | 13 | 246 |
+| 📘 [Civil](../rutas/civil.md) | 9 | 188 |
+| 👪 [Familia](../rutas/familia.md) | 6 | 111 |
+| 👷 [Laboral](../rutas/laboral.md) | 5 | 86 |
+| 💼 [Corporativo y M&A](../rutas/corporativo.md) | 7 | 122 |
+| ✅ [Compliance y derecho penal económico](../rutas/compliance.md) | 5 | 98 |
+| 🧾 [Tributario](../rutas/tributario.md) | 3 | 53 |
+| 🏢 [Administrativo](../rutas/administrativo.md) | 5 | 85 |
+| 🌿 [Ambiental](../rutas/ambiental.md) | 7 | 118 |
 | 🩺 [Sanitario](../rutas/sanitario.md) | 3 | 49 |
-| 💡 [Propiedad intelectual](../rutas/propiedad-intelectual.md) | 3 | 55 |
-| 🏦 [Financiero y fintech](../rutas/financiero.md) | 5 | 87 |
-| 🌎 [Internacional y derechos humanos](../rutas/internacional.md) | 7 | 105 |
-| 🔬 [Criminalística y forense](../rutas/criminalistica.md) | 6 | 102 |
-| 🎓 [Académico](../rutas/academico.md) | 8 | 112 |
-| 🖋️ [Notarial y registral](../rutas/notarial.md) | 7 | 105 |
-| 💻 [LegalTech e IA](../rutas/legaltech.md) | 5 | 77 |
-| 🗂️ [Gestión judicial y de estudios](../rutas/gestion-judicial.md) | 5 | 75 |
-| 🤝 [Árbitro y mediador](../rutas/arbitro-mediador.md) | 7 | 123 |
-| 🔍 [Perito judicial](../rutas/perito.md) | 6 | 110 |
-| 🚓 [Policía y análisis de investigación](../rutas/policia-investigativa.md) | 6 | 104 |
-| 📜 [Asesor legislativo](../rutas/asesor-legislativo.md) | 6 | 92 |
+| 💡 [Propiedad intelectual](../rutas/propiedad-intelectual.md) | 3 | 56 |
+| 🏦 [Financiero y fintech](../rutas/financiero.md) | 5 | 95 |
+| 🌎 [Internacional y derechos humanos](../rutas/internacional.md) | 7 | 126 |
+| 🔬 [Criminalística y forense](../rutas/criminalistica.md) | 7 | 118 |
+| 🎓 [Académico](../rutas/academico.md) | 10 | 141 |
+| 🖋️ [Notarial y registral](../rutas/notarial.md) | 7 | 113 |
+| 💻 [LegalTech e IA](../rutas/legaltech.md) | 5 | 78 |
+| 🗂️ [Gestión judicial y de estudios](../rutas/gestion-judicial.md) | 5 | 79 |
+| 🤝 [Árbitro y mediador](../rutas/arbitro-mediador.md) | 7 | 138 |
+| 🔍 [Perito judicial](../rutas/perito.md) | 7 | 133 |
+| 🚓 [Policía y análisis de investigación](../rutas/policia-investigativa.md) | 6 | 111 |
+| 📜 [Asesor legislativo](../rutas/asesor-legislativo.md) | 8 | 129 |
+| 🗳️ [Derecho electoral y político](../rutas/electoral-politico.md) | 6 | 102 |
+| 🪶 [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md) | 7 | 132 |
+| 🟣 [Género y no discriminación](../rutas/genero-no-discriminacion.md) | 7 | 146 |
+| 🧓 [Previsión social y pensiones](../rutas/previsional.md) | 5 | 86 |
+| 🤲 [Organizaciones sin fines de lucro](../rutas/tercer-sector.md) | 5 | 91 |
+| 🎖️ [Defensa nacional y justicia militar](../rutas/justicia-militar-defensa.md) | 6 | 115 |
+| 🐟 [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) | 6 | 101 |
+| 📊 [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) | 7 | 122 |
+| 🚨 [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md) | 6 | 95 |
+| 🏘️ [Abogado municipal](../rutas/abogado-municipal.md) | 6 | 101 |
+| 🏛️ [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) | 10 | 189 |
+| 🧒 [Defensor de la niñez](../rutas/defensor-ninez.md) | 7 | 133 |
+| 🚦 [Juez de policía local](../rutas/juez-policia-local.md) | 8 | 151 |
+| 📋 [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) | 7 | 123 |
+| 🏢 [Abogado interno de empresa](../rutas/abogado-in-house.md) | 8 | 144 |
+| ✊ [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md) | 9 | 166 |
+| 🧳 [Abogado migratorio](../rutas/abogado-migratorio.md) | 5 | 98 |
 
 ## 🧱 Fundamentos
 
@@ -78,6 +95,7 @@
 | [74](../curriculum/modulos/modulo-74.md) | Oratoria, alegatos e interrogatorios |
 | [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
 | [82](../curriculum/modulos/modulo-82.md) | Clínica jurídica y expedientes integrales |
+| [83](../curriculum/modulos/modulo-83.md) | Proyecto final: juicio, recursos, ejecución y actualización |
 
 ## 🏛️ Fiscalía
 
@@ -130,6 +148,9 @@
 | [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
 | [76](../curriculum/modulos/modulo-76.md) | Profesiones jurídicas y auxiliares de la justicia |
 | [79](../curriculum/modulos/modulo-79.md) | Administración de tribunales, diseño de cortes y Oficina Judicial Virtual |
+| [81](../curriculum/modulos/modulo-81.md) | Casos históricos, errores judiciales y crisis |
+| [86](../curriculum/modulos/modulo-86.md) | Género, no discriminación y violencia contra las mujeres |
+| [93](../curriculum/modulos/modulo-93.md) | Estadística, probabilidad y razonamiento cuantitativo en la prueba |
 
 ## 📘 Civil
 
@@ -158,6 +179,7 @@
 | [25](../curriculum/modulos/modulo-25.md) | Sucesiones y patrimonio |
 | [28](../curriculum/modulos/modulo-28.md) | Medios alternativos: negociación, mediación y arbitraje |
 | [39](../curriculum/modulos/modulo-39.md) | Psicología jurídica, victimología y criminología |
+| [86](../curriculum/modulos/modulo-86.md) | Género, no discriminación y violencia contra las mujeres |
 
 ## 👷 Laboral
 
@@ -169,6 +191,7 @@
 | [45](../curriculum/modulos/modulo-45.md) | Derecho colectivo del trabajo |
 | [46](../curriculum/modulos/modulo-46.md) | Proceso laboral, seguridad social y riesgos del trabajo |
 | [61](../curriculum/modulos/modulo-61.md) | Educación, discapacidad, personas mayores y migración |
+| [87](../curriculum/modulos/modulo-87.md) | Previsión social y sistema de pensiones |
 
 ## 💼 Corporativo y M&A
 
@@ -229,6 +252,8 @@
 | [57](../curriculum/modulos/modulo-57.md) | Derecho ambiental |
 | [58](../curriculum/modulos/modulo-58.md) | Aguas, minería y energía |
 | [59](../curriculum/modulos/modulo-59.md) | Urbanismo, construcción e inmobiliario |
+| [90](../curriculum/modulos/modulo-90.md) | Pesca, acuicultura, recursos forestales y del mar |
+| [94](../curriculum/modulos/modulo-94.md) | Emergencias, catástrofes y protección civil |
 
 ## 🩺 Sanitario
 
@@ -288,6 +313,7 @@
 | [39](../curriculum/modulos/modulo-39.md) | Psicología jurídica, victimología y criminología |
 | [42](../curriculum/modulos/modulo-42.md) | Ciberdelitos, OSINT y forensia digital |
 | [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
+| [93](../curriculum/modulos/modulo-93.md) | Estadística, probabilidad y razonamiento cuantitativo en la prueba |
 
 ## 🎓 Académico
 
@@ -303,6 +329,8 @@
 | [07](../curriculum/modulos/modulo-07.md) | Investigación jurídica, doctrina y citación |
 | [72](../curriculum/modulos/modulo-72.md) | Derecho comparado: civil law y common law |
 | [73](../curriculum/modulos/modulo-73.md) | Escritura jurídica y técnica legislativa |
+| [81](../curriculum/modulos/modulo-81.md) | Casos históricos, errores judiciales y crisis |
+| [92](../curriculum/modulos/modulo-92.md) | Sociología jurídica y ciencias sociales del Derecho |
 
 ## 🖋️ Notarial y registral
 
@@ -368,6 +396,7 @@
 | [42](../curriculum/modulos/modulo-42.md) | Ciberdelitos, OSINT y forensia digital |
 | [53](../curriculum/modulos/modulo-53.md) | Contabilidad, finanzas y peritaje económico |
 | [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
+| [93](../curriculum/modulos/modulo-93.md) | Estadística, probabilidad y razonamiento cuantitativo en la prueba |
 
 ## 🚓 Policía y análisis de investigación
 
@@ -394,6 +423,242 @@
 | [13](../curriculum/modulos/modulo-13.md) | Derecho administrativo general |
 | [16](../curriculum/modulos/modulo-16.md) | Transparencia, datos personales y gobierno abierto |
 | [73](../curriculum/modulos/modulo-73.md) | Escritura jurídica y técnica legislativa |
+| [84](../curriculum/modulos/modulo-84.md) | Derecho electoral, partidos políticos y participación ciudadana |
+| [91](../curriculum/modulos/modulo-91.md) | Análisis económico del Derecho y políticas públicas |
+
+## 🗳️ Derecho electoral y político
+
+**Para:** quien trabaja elecciones, partidos, financiamiento político y participación ciudadana. [Guía completa →](../rutas/electoral-politico.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [09](../curriculum/modulos/modulo-09.md) | Teoría de la Constitución y bases de la institucionalidad |
+| [10](../curriculum/modulos/modulo-10.md) | Derechos fundamentales y garantías constitucionales |
+| [11](../curriculum/modulos/modulo-11.md) | Justicia constitucional y Tribunal Constitucional |
+| [12](../curriculum/modulos/modulo-12.md) | Orgánica del Estado: poderes, Congreso y proceso legislativo |
+| [84](../curriculum/modulos/modulo-84.md) | Derecho electoral, partidos políticos y participación ciudadana |
+| [92](../curriculum/modulos/modulo-92.md) | Sociología jurídica y ciencias sociales del Derecho |
+
+## 🪶 Pueblos indígenas y derechos de grupos
+
+**Para:** quien trabaja derechos indígenas, consulta, tierras y pluralismo jurídico. [Guía completa →](../rutas/pueblos-indigenas.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [09](../curriculum/modulos/modulo-09.md) | Teoría de la Constitución y bases de la institucionalidad |
+| [10](../curriculum/modulos/modulo-10.md) | Derechos fundamentales y garantías constitucionales |
+| [57](../curriculum/modulos/modulo-57.md) | Derecho ambiental |
+| [58](../curriculum/modulos/modulo-58.md) | Aguas, minería y energía |
+| [66](../curriculum/modulos/modulo-66.md) | Derechos humanos: sistema universal |
+| [67](../curriculum/modulos/modulo-67.md) | Derechos humanos: sistema interamericano |
+| [85](../curriculum/modulos/modulo-85.md) | Pueblos indígenas y derecho |
+
+## 🟣 Género y no discriminación
+
+**Para:** quien trabaja igualdad, violencia contra las mujeres y perspectiva de género en la decisión judicial. [Guía completa →](../rutas/genero-no-discriminacion.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [10](../curriculum/modulos/modulo-10.md) | Derechos fundamentales y garantías constitucionales |
+| [23](../curriculum/modulos/modulo-23.md) | Derecho de familia |
+| [24](../curriculum/modulos/modulo-24.md) | Infancia, adolescencia y violencia intrafamiliar |
+| [39](../curriculum/modulos/modulo-39.md) | Psicología jurídica, victimología y criminología |
+| [44](../curriculum/modulos/modulo-44.md) | Derecho del trabajo individual |
+| [66](../curriculum/modulos/modulo-66.md) | Derechos humanos: sistema universal |
+| [86](../curriculum/modulos/modulo-86.md) | Género, no discriminación y violencia contra las mujeres |
+
+## 🧓 Previsión social y pensiones
+
+**Para:** quien trabaja pensiones, seguridad social y litigación previsional. [Guía completa →](../rutas/previsional.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [44](../curriculum/modulos/modulo-44.md) | Derecho del trabajo individual |
+| [45](../curriculum/modulos/modulo-45.md) | Derecho colectivo del trabajo |
+| [46](../curriculum/modulos/modulo-46.md) | Proceso laboral, seguridad social y riesgos del trabajo |
+| [61](../curriculum/modulos/modulo-61.md) | Educación, discapacidad, personas mayores y migración |
+| [87](../curriculum/modulos/modulo-87.md) | Previsión social y sistema de pensiones |
+
+## 🤲 Organizaciones sin fines de lucro
+
+**Para:** quien asesora fundaciones, corporaciones y organizaciones de la sociedad civil. [Guía completa →](../rutas/tercer-sector.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [12](../curriculum/modulos/modulo-12.md) | Orgánica del Estado: poderes, Congreso y proceso legislativo |
+| [15](../curriculum/modulos/modulo-15.md) | Contratación pública, municipalidades, probidad y Contraloría |
+| [17](../curriculum/modulos/modulo-17.md) | Personas y bienes |
+| [47](../curriculum/modulos/modulo-47.md) | Sociedades y gobierno corporativo |
+| [88](../curriculum/modulos/modulo-88.md) | Fundaciones, corporaciones y organizaciones sin fines de lucro |
+
+## 🎖️ Defensa nacional y justicia militar
+
+**Para:** quien trabaja en defensa, seguridad pública y jurisdicción militar. [Guía completa →](../rutas/justicia-militar-defensa.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [09](../curriculum/modulos/modulo-09.md) | Teoría de la Constitución y bases de la institucionalidad |
+| [10](../curriculum/modulos/modulo-10.md) | Derechos fundamentales y garantías constitucionales |
+| [11](../curriculum/modulos/modulo-11.md) | Justicia constitucional y Tribunal Constitucional |
+| [30](../curriculum/modulos/modulo-30.md) | Ley penal y teoría del delito |
+| [70](../curriculum/modulos/modulo-70.md) | Derecho penal internacional y derecho humanitario |
+| [89](../curriculum/modulos/modulo-89.md) | Defensa nacional, derecho militar y justicia militar |
+
+## 🐟 Recursos naturales, pesca y mar
+
+**Para:** quien trabaja pesca, acuicultura, recursos forestales y del mar. [Guía completa →](../rutas/recursos-naturales-pesca.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [13](../curriculum/modulos/modulo-13.md) | Derecho administrativo general |
+| [57](../curriculum/modulos/modulo-57.md) | Derecho ambiental |
+| [58](../curriculum/modulos/modulo-58.md) | Aguas, minería y energía |
+| [64](../curriculum/modulos/modulo-64.md) | Transporte, marítimo, aeronáutico y espacial |
+| [65](../curriculum/modulos/modulo-65.md) | Deporte, alimentos, agricultura y turismo |
+| [90](../curriculum/modulos/modulo-90.md) | Pesca, acuicultura, recursos forestales y del mar |
+
+## 📊 Políticas públicas y análisis económico
+
+**Para:** quien diseña, evalúa o litiga políticas públicas con datos y análisis económico. [Guía completa →](../rutas/politicas-publicas.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [12](../curriculum/modulos/modulo-12.md) | Orgánica del Estado: poderes, Congreso y proceso legislativo |
+| [13](../curriculum/modulos/modulo-13.md) | Derecho administrativo general |
+| [15](../curriculum/modulos/modulo-15.md) | Contratación pública, municipalidades, probidad y Contraloría |
+| [56](../curriculum/modulos/modulo-56.md) | Libre competencia y protección del consumidor |
+| [91](../curriculum/modulos/modulo-91.md) | Análisis económico del Derecho y políticas públicas |
+| [92](../curriculum/modulos/modulo-92.md) | Sociología jurídica y ciencias sociales del Derecho |
+| [93](../curriculum/modulos/modulo-93.md) | Estadística, probabilidad y razonamiento cuantitativo en la prueba |
+
+## 🚨 Emergencias y protección civil
+
+**Para:** quien trabaja catástrofes, estados de excepción, reparación y reconstrucción. [Guía completa →](../rutas/emergencias-proteccion-civil.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [12](../curriculum/modulos/modulo-12.md) | Orgánica del Estado: poderes, Congreso y proceso legislativo |
+| [13](../curriculum/modulos/modulo-13.md) | Derecho administrativo general |
+| [21](../curriculum/modulos/modulo-21.md) | Responsabilidad civil contractual y extracontractual |
+| [55](../curriculum/modulos/modulo-55.md) | Seguros |
+| [59](../curriculum/modulos/modulo-59.md) | Urbanismo, construcción e inmobiliario |
+| [94](../curriculum/modulos/modulo-94.md) | Emergencias, catástrofes y protección civil |
+
+## 🏘️ Abogado municipal
+
+**Para:** quien asesora a municipalidades, concejos y alcaldías en juicios, sumarios y contratación. [Guía completa →](../rutas/abogado-municipal.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [12](../curriculum/modulos/modulo-12.md) | Orgánica del Estado: poderes, Congreso y proceso legislativo |
+| [13](../curriculum/modulos/modulo-13.md) | Derecho administrativo general |
+| [14](../curriculum/modulos/modulo-14.md) | Derecho administrativo sancionador y responsabilidad del Estado |
+| [15](../curriculum/modulos/modulo-15.md) | Contratación pública, municipalidades, probidad y Contraloría |
+| [16](../curriculum/modulos/modulo-16.md) | Transparencia, datos personales y gobierno abierto |
+| [59](../curriculum/modulos/modulo-59.md) | Urbanismo, construcción e inmobiliario |
+
+## 🏛️ Abogado del Estado y defensa fiscal
+
+**Para:** quien defiende al Fisco y a órganos públicos en juicios. [Guía completa →](../rutas/abogado-del-estado.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [13](../curriculum/modulos/modulo-13.md) | Derecho administrativo general |
+| [14](../curriculum/modulos/modulo-14.md) | Derecho administrativo sancionador y responsabilidad del Estado |
+| [15](../curriculum/modulos/modulo-15.md) | Contratación pública, municipalidades, probidad y Contraloría |
+| [21](../curriculum/modulos/modulo-21.md) | Responsabilidad civil contractual y extracontractual |
+| [26](../curriculum/modulos/modulo-26.md) | Procesal civil: teoría general y juicio ordinario |
+| [27](../curriculum/modulos/modulo-27.md) | Procesos especiales, recursos y ejecución |
+| [50](../curriculum/modulos/modulo-50.md) | Insolvencia, reorganización y cobranza |
+| [51](../curriculum/modulos/modulo-51.md) | Derecho tributario |
+| [52](../curriculum/modulos/modulo-52.md) | Litigación tributaria y aduanera |
+| [74](../curriculum/modulos/modulo-74.md) | Oratoria, alegatos e interrogatorios |
+
+## 🧒 Defensor de la niñez
+
+**Para:** quien protege a niñas, niños y adolescentes ante la Administración y los tribunales. [Guía completa →](../rutas/defensor-ninez.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [10](../curriculum/modulos/modulo-10.md) | Derechos fundamentales y garantías constitucionales |
+| [23](../curriculum/modulos/modulo-23.md) | Derecho de familia |
+| [24](../curriculum/modulos/modulo-24.md) | Infancia, adolescencia y violencia intrafamiliar |
+| [43](../curriculum/modulos/modulo-43.md) | Responsabilidad penal adolescente y ejecución de penas |
+| [61](../curriculum/modulos/modulo-61.md) | Educación, discapacidad, personas mayores y migración |
+| [66](../curriculum/modulos/modulo-66.md) | Derechos humanos: sistema universal |
+| [67](../curriculum/modulos/modulo-67.md) | Derechos humanos: sistema interamericano |
+
+## 🚦 Juez de policía local
+
+**Para:** quien resuelve infracciones de tránsito, consumo y contravenciones municipales. [Guía completa →](../rutas/juez-policia-local.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [13](../curriculum/modulos/modulo-13.md) | Derecho administrativo general |
+| [14](../curriculum/modulos/modulo-14.md) | Derecho administrativo sancionador y responsabilidad del Estado |
+| [15](../curriculum/modulos/modulo-15.md) | Contratación pública, municipalidades, probidad y Contraloría |
+| [26](../curriculum/modulos/modulo-26.md) | Procesal civil: teoría general y juicio ordinario |
+| [56](../curriculum/modulos/modulo-56.md) | Libre competencia y protección del consumidor |
+| [59](../curriculum/modulos/modulo-59.md) | Urbanismo, construcción e inmobiliario |
+| [73](../curriculum/modulos/modulo-73.md) | Escritura jurídica y técnica legislativa |
+| [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
+
+## 📋 Fiscalizador y conciliador laboral
+
+**Para:** quien fiscaliza el cumplimiento laboral y media en la Dirección del Trabajo. [Guía completa →](../rutas/inspector-del-trabajo.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [13](../curriculum/modulos/modulo-13.md) | Derecho administrativo general |
+| [14](../curriculum/modulos/modulo-14.md) | Derecho administrativo sancionador y responsabilidad del Estado |
+| [28](../curriculum/modulos/modulo-28.md) | Medios alternativos: negociación, mediación y arbitraje |
+| [44](../curriculum/modulos/modulo-44.md) | Derecho del trabajo individual |
+| [45](../curriculum/modulos/modulo-45.md) | Derecho colectivo del trabajo |
+| [46](../curriculum/modulos/modulo-46.md) | Proceso laboral, seguridad social y riesgos del trabajo |
+| [61](../curriculum/modulos/modulo-61.md) | Educación, discapacidad, personas mayores y migración |
+
+## 🏢 Abogado interno de empresa
+
+**Para:** quien dirige el área jurídica de una empresa y coordina abogados externos. [Guía completa →](../rutas/abogado-in-house.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [47](../curriculum/modulos/modulo-47.md) | Sociedades y gobierno corporativo |
+| [48](../curriculum/modulos/modulo-48.md) | Contratos comerciales y fusiones y adquisiciones |
+| [53](../curriculum/modulos/modulo-53.md) | Contabilidad, finanzas y peritaje económico |
+| [56](../curriculum/modulos/modulo-56.md) | Libre competencia y protección del consumidor |
+| [62](../curriculum/modulos/modulo-62.md) | Propiedad intelectual e industrial |
+| [77](../curriculum/modulos/modulo-77.md) | Ética y deontología profesional |
+| [78](../curriculum/modulos/modulo-78.md) | Gestión de estudio, clientes y legal operations |
+| [80](../curriculum/modulos/modulo-80.md) | LegalTech, datos, ciberseguridad e inteligencia artificial jurídica |
+
+## ✊ Derechos humanos y litigio de interés público
+
+**Para:** quien litiga causas de derechos y de interés general ante tribunales nacionales e internacionales. [Guía completa →](../rutas/derechos-humanos.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [09](../curriculum/modulos/modulo-09.md) | Teoría de la Constitución y bases de la institucionalidad |
+| [10](../curriculum/modulos/modulo-10.md) | Derechos fundamentales y garantías constitucionales |
+| [11](../curriculum/modulos/modulo-11.md) | Justicia constitucional y Tribunal Constitucional |
+| [66](../curriculum/modulos/modulo-66.md) | Derechos humanos: sistema universal |
+| [67](../curriculum/modulos/modulo-67.md) | Derechos humanos: sistema interamericano |
+| [68](../curriculum/modulos/modulo-68.md) | Derecho internacional público y tratados |
+| [70](../curriculum/modulos/modulo-70.md) | Derecho penal internacional y derecho humanitario |
+| [74](../curriculum/modulos/modulo-74.md) | Oratoria, alegatos e interrogatorios |
+| [82](../curriculum/modulos/modulo-82.md) | Clínica jurídica y expedientes integrales |
+
+## 🧳 Abogado migratorio
+
+**Para:** quien asesora a personas migrantes y refugiadas en residencia, expulsión y asilo. [Guía completa →](../rutas/abogado-migratorio.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [10](../curriculum/modulos/modulo-10.md) | Derechos fundamentales y garantías constitucionales |
+| [13](../curriculum/modulos/modulo-13.md) | Derecho administrativo general |
+| [61](../curriculum/modulos/modulo-61.md) | Educación, discapacidad, personas mayores y migración |
+| [66](../curriculum/modulos/modulo-66.md) | Derechos humanos: sistema universal |
+| [69](../curriculum/modulos/modulo-69.md) | Derecho internacional privado y cooperación judicial |
 
 > Una ruta es una guía de lectura, no un título ni una habilitación. Ver [alcance](ALCANCE.md).
 

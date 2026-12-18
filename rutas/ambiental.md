@@ -3,9 +3,9 @@
 
 # 🌿 Ambiental
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -47,6 +47,7 @@ El programa **no** te da lo más importante: experiencia con expedientes reales 
 - Fiscalización, sanción y programas de cumplimiento.
 - Responsabilidad por daño ambiental y su reparación.
 - Régimen de aguas, minería y energía; urbanismo y construcción.
+- Recursos del mar, pesca y bosque; emergencias, catástrofes y litigio climático.
 
 ### Fuentes y herramientas
 
@@ -67,16 +68,20 @@ El programa **no** te da lo más importante: experiencia con expedientes reales 
 
 Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
 
-1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 0185–0203). El ambiental es Derecho administrativo aplicado: sin esto no entenderás los permisos.
-   Clases clave: [0190 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0192 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0195 · Recursos administrativos](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 0204–0216). Para entender fiscalización, sanción y sus garantías.
-   Clases clave: [0204 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-14.md), [0207 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md), [0209 · Control judicial de las sanciones](../curriculum/modulos/modulo-14.md)
-3. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 0948–0966). Es el centro del rol: evaluación, fiscalización, daño y tribunales ambientales.
-   Clases clave: [0949 · Principios del derecho ambiental: prevención, precaución y contaminador pagador](../curriculum/modulos/modulo-57.md), [0952 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos](../curriculum/modulos/modulo-57.md), [0960 · Responsabilidad por daño ambiental y acción de reparación](../curriculum/modulos/modulo-57.md), [0961 · Tribunales Ambientales: competencia y procedimientos](../curriculum/modulos/modulo-57.md)
-4. 📚 [**Módulo 58 — Aguas, minería y energía**](../curriculum/modulos/modulo-58.md) (clases 0967–0983). Los recursos naturales son donde nacen la mayoría de los conflictos.
-   Clases clave: [0968 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-58.md), [0971 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso](../curriculum/modulos/modulo-58.md), [0976 · Cierre de faenas mineras y pasivos ambientales](../curriculum/modulos/modulo-58.md)
-5. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 0984–0998). El territorio se ordena con planes y permisos; muchos proyectos pasan por aquí.
-   Clases clave: [0985 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [0991 · Loteo, subdivisión y urbanización](../curriculum/modulos/modulo-59.md), [0994 · Expropiación y servidumbres de utilidad pública](../curriculum/modulos/modulo-59.md)
+1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 0191–0212). El ambiental es Derecho administrativo aplicado: sin esto no entenderás los permisos.
+   Clases clave: [0197 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0199 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0202 · Recursos administrativos](../curriculum/modulos/modulo-13.md)
+2. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 0213–0226). Para entender fiscalización, sanción y sus garantías.
+   Clases clave: [0213 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-14.md), [0216 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md), [0218 · Control judicial de las sanciones](../curriculum/modulos/modulo-14.md)
+3. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 1025–1043). Es el centro del rol: evaluación, fiscalización, daño y tribunales ambientales.
+   Clases clave: [1026 · Principios del derecho ambiental: prevención, precaución y contaminador pagador](../curriculum/modulos/modulo-57.md), [1029 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos](../curriculum/modulos/modulo-57.md), [1037 · Responsabilidad por daño ambiental y acción de reparación](../curriculum/modulos/modulo-57.md), [1038 · Tribunales Ambientales: competencia y procedimientos](../curriculum/modulos/modulo-57.md)
+4. 📚 [**Módulo 58 — Aguas, minería y energía**](../curriculum/modulos/modulo-58.md) (clases 1044–1062). Los recursos naturales son donde nacen la mayoría de los conflictos.
+   Clases clave: [1045 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-58.md), [1048 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso](../curriculum/modulos/modulo-58.md), [1054 · Cierre de faenas mineras y pasivos ambientales](../curriculum/modulos/modulo-58.md)
+5. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 1063–1078). El territorio se ordena con planes y permisos; muchos proyectos pasan por aquí.
+   Clases clave: [1064 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [1070 · Loteo, subdivisión y urbanización](../curriculum/modulos/modulo-59.md), [1074 · Expropiación y servidumbres de utilidad pública](../curriculum/modulos/modulo-59.md)
+6. 📚 [**Módulo 90 — Pesca, acuicultura, recursos forestales y del mar**](../curriculum/modulos/modulo-90.md) (clases 1560–1574). Amplía la regulación de los recursos naturales al mar, la pesca y el bosque nativo.
+   Clases clave: [1561 · Dominio y uso de los recursos hidrobiológicos](../curriculum/modulos/modulo-90.md), [1566 · Fiscalización pesquera, infracciones y delitos](../curriculum/modulos/modulo-90.md), [1569 · Régimen forestal y manejo de bosque nativo](../curriculum/modulos/modulo-90.md)
+7. 📚 [**Módulo 94 — Emergencias, catástrofes y protección civil**](../curriculum/modulos/modulo-94.md) (clases 1619–1631). Cubre emergencias, responsabilidad por incendios y desastres, y litigio climático.
+   Clases clave: [1621 · Zona de catástrofe y atribuciones extraordinarias](../curriculum/modulos/modulo-94.md), [1623 · Responsabilidad del Estado por omisión en emergencias](../curriculum/modulos/modulo-94.md), [1627 · Cambio climático, adaptación y litigio climático](../curriculum/modulos/modulo-94.md)
 
 ### Ampliación
 

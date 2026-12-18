@@ -3,9 +3,9 @@
 
 # Módulo 22 · Derechos reales, posesión y propiedad
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 22](../../assets/modulos/modulo-22.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 17 clases (14 de contenido y 3 de cierre) · Clases 0340–0356 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 0365–0382 · Jurisdicción principal: Chile
 
 [← Módulo 21](modulo-21.md) · [Módulo 23 →](modulo-23.md)
 
@@ -34,28 +34,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0340 | Derechos reales y derechos personales | contenido | planificada |
-| 0341 | La posesión: concepto, elementos y clases | contenido | planificada |
-| 0342 | Posesión regular e irregular | contenido | planificada |
-| 0343 | La inscripción conservatoria y la posesión inscrita | contenido | planificada |
-| 0344 | Acciones posesorias | contenido | planificada |
-| 0345 | El derecho de propiedad y sus atributos | contenido | planificada |
-| 0346 | Modos de adquirir el dominio | contenido | planificada |
-| 0347 | Ocupación y accesión | contenido | planificada |
-| 0348 | Tradición | contenido | planificada |
-| 0349 | Prescripción adquisitiva | contenido | planificada |
-| 0350 | Acción reivindicatoria y prestaciones mutuas | contenido | planificada |
-| 0351 | Copropiedad o comunidad | contenido | planificada |
-| 0352 | Usufructo, uso y habitación | contenido | planificada |
-| 0353 | Servidumbres y propiedad fiduciaria | contenido | planificada |
-| 0354 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0355 | Evaluación aplicada | cierre | planificada |
-| 0356 | Integración y control de vigencia | cierre | planificada |
+| 0365 | Derechos reales y derechos personales | contenido | planificada |
+| 0366 | La posesión: concepto, elementos y clases | contenido | planificada |
+| 0367 | Posesión regular e irregular | contenido | planificada |
+| 0368 | La inscripción conservatoria y la posesión inscrita | contenido | planificada |
+| 0369 | Acciones posesorias | contenido | planificada |
+| 0370 | Precario, denuncia de obra nueva y obra ruinosa | contenido | planificada |
+| 0371 | El derecho de propiedad y sus atributos | contenido | planificada |
+| 0372 | Modos de adquirir el dominio | contenido | planificada |
+| 0373 | Ocupación y accesión | contenido | planificada |
+| 0374 | Tradición | contenido | planificada |
+| 0375 | Prescripción adquisitiva | contenido | planificada |
+| 0376 | Acción reivindicatoria y prestaciones mutuas | contenido | planificada |
+| 0377 | Copropiedad o comunidad | contenido | planificada |
+| 0378 | Usufructo, uso y habitación | contenido | planificada |
+| 0379 | Servidumbres y propiedad fiduciaria | contenido | planificada |
+| 0380 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0381 | Evaluación aplicada | cierre | planificada |
+| 0382 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0354. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0355, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0380. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0381, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

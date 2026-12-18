@@ -3,9 +3,9 @@
 
 # Módulo 16 · Transparencia, datos personales y gobierno abierto
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 16](../../assets/modulos/modulo-16.svg)
 
-**Bloque B · Derecho público** · 11 clases (8 de contenido y 3 de cierre) · Clases 0234–0244 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 11 clases (8 de contenido y 3 de cierre) · Clases 0247–0257 · Jurisdicción principal: Chile
 
 [← Módulo 15](modulo-15.md) · [Módulo 17 →](modulo-17.md)
 
@@ -35,22 +35,22 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0234 | Principio de transparencia y publicidad | contenido | planificada |
-| 0235 | Transparencia activa y pasiva | contenido | planificada |
-| 0236 | Consejo para la Transparencia | contenido | planificada |
-| 0237 | Causales de reserva y secreto | contenido | planificada |
-| 0238 | Derecho a la protección de datos personales | contenido | planificada |
-| 0239 | Principios y derechos del titular de datos | contenido | planificada |
-| 0240 | Agencia de protección de datos y sanciones | contenido | planificada |
-| 0241 | Gobierno abierto y datos abiertos | contenido | planificada |
-| 0242 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0243 | Evaluación aplicada | cierre | planificada |
-| 0244 | Integración y control de vigencia | cierre | planificada |
+| 0247 | Principio de transparencia y publicidad | contenido | planificada |
+| 0248 | Transparencia activa y pasiva | contenido | planificada |
+| 0249 | Consejo para la Transparencia | contenido | planificada |
+| 0250 | Causales de reserva y secreto | contenido | planificada |
+| 0251 | Derecho a la protección de datos personales | contenido | planificada |
+| 0252 | Principios y derechos del titular de datos | contenido | planificada |
+| 0253 | Agencia de protección de datos y sanciones | contenido | planificada |
+| 0254 | Gobierno abierto y datos abiertos | contenido | planificada |
+| 0255 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0256 | Evaluación aplicada | cierre | planificada |
+| 0257 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0242. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0243, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0255. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0256, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -58,6 +58,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Administrativo](../../rutas/administrativo.md)
 - [LegalTech e IA](../../rutas/legaltech.md)
 - [Asesor legislativo](../../rutas/asesor-legislativo.md)
+- [Abogado municipal](../../rutas/abogado-municipal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

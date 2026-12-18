@@ -3,9 +3,9 @@
 
 # Bloque E · Laboral, empresa y finanzas
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -23,16 +23,23 @@ Prerrequisitos: 17, 18
 - Concepto de trabajador y empleador
 - Subordinación, dependencia y primacía de la realidad
 - Trabajadores a honorarios y presunción de laboralidad
+- Trabajo en plataformas digitales de servicios
+- Teletrabajo y trabajo a distancia: derechos y desconexión
 - Contrato de trabajo: formación, contenido y escrituración
 - Modalidades contractuales: plazo fijo, indefinido y por obra o faena
 - Contratos especiales: trabajadores agrícolas, de casa particular y artistas
+- Trabajo de niños, niñas y adolescentes y personas con discapacidad
 - Jornada de trabajo, descansos y horas extraordinarias
+- Sistemas excepcionales de jornada y trabajo por turnos
 - Remuneraciones: concepto, protección y descuentos
 - Gratificaciones, feriado anual y permisos
 - Protección de la maternidad y la parentalidad
 - Subcontratación, suministro de trabajadores y responsabilidad del mandante
+- Responsabilidad solidaria y subsidiaria del mandante: casos de litigio
 - Derechos fundamentales del trabajador en la empresa
+- Ley Karin: acoso laboral, sexual y violencia en el trabajo
 - Terminación del contrato: causales y finiquito
+- Despido por necesidades de la empresa y autodespido
 - Despido injustificado, indemnizaciones y tutela laboral
 
 ## 45 · Derecho colectivo del trabajo
@@ -75,6 +82,7 @@ Prerrequisitos: 19, 20
 - Sociedad colectiva y sociedad en comandita
 - Sociedad de responsabilidad limitada
 - Sociedad por acciones
+- Empresa individual de responsabilidad limitada y empresas de menor tamaño
 - Sociedad anónima: constitución y capital
 - Sociedades anónimas abiertas y cerradas
 - Acciones, series y derechos de los accionistas
@@ -84,7 +92,9 @@ Prerrequisitos: 19, 20
 - Derechos de minorías y derecho a retiro
 - Transformación, fusión y división de sociedades
 - Disolución y liquidación societaria
+- Cooperativas y otras organizaciones de la economía social
 - Grupos empresariales y sociedades relacionadas
+- Empresa familiar: protocolo, sucesión y gobierno
 - Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica
 
 ## 48 · Contratos comerciales y fusiones y adquisiciones
@@ -156,8 +166,10 @@ Prerrequisitos: 17, 18
 - Exportaciones y régimen de IVA
 - Impuestos a las herencias y donaciones
 - Impuestos específicos y contribuciones de bienes raíces
+- Tributación municipal: patentes y derechos
 - Tributación internacional y convenios para evitar la doble imposición
 - Precios de transferencia
+- Tributación internacional: residencia, fuente y establecimiento permanente
 - Infracciones y delitos tributarios
 - Planificación tributaria lícita y cumplimiento
 
@@ -197,11 +209,14 @@ Prerrequisitos: 19, 47
 - Sistema financiero chileno y sus reguladores
 - Ley General de Bancos y supervisión bancaria
 - Operaciones de crédito de dinero y contratos bancarios
+- Tarjetas de crédito, factoring y créditos al consumo
 - Cuenta corriente, cheques y medios de pago
+- Títulos de crédito: letra de cambio, pagaré y factura
 - Garantías bancarias y financiamiento estructurado
 - Mercado de valores: oferta pública y emisores
 - Intermediarios de valores y bolsas
 - Fondos de inversión y administración de fondos
+- Mercado de capitales: emisión de acciones, bonos y securitización
 - Información privilegiada y manipulación de mercado
 - Comisión para el Mercado Financiero: facultades sancionatorias
 - Prevención de lavado de activos y financiamiento del terrorismo
@@ -238,6 +253,7 @@ Prerrequisitos: 19, 51
 - Garantía legal y derecho de retracto
 - Servicio Nacional del Consumidor y procedimientos de defensa
 - Acciones colectivas y comercio electrónico
+- Protección de datos del consumidor y tratamiento comercial
 
 <!-- pie:inicio -->
 ---

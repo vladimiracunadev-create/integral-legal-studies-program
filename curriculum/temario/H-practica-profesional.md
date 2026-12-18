@@ -3,9 +3,9 @@
 
 # Bloque H · Práctica profesional
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -28,6 +28,7 @@ Prerrequisitos: ninguno
 - Redacción de sentencias y motivación de las decisiones
 - Redacción de dictámenes y memorandos jurídicos
 - Redacción de contratos y cláusulas
+- Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo
 - Plain language y lenguaje claro en documentos públicos
 - Técnica legislativa: estructura de un proyecto de ley
 - Definiciones, remisiones y coherencia normativa en la redacción de leyes
@@ -47,6 +48,7 @@ Prerrequisitos: 73
 - Técnica del alegato de clausura
 - Alegatos ante tribunales superiores y vista de la causa
 - Negociación y conversación con la contraparte
+- Mediación comunitaria y facilitación de conflictos vecinales
 - Intervención en audiencias telemáticas
 
 ## 75 · Teoría y estrategia de la prueba
@@ -77,11 +79,13 @@ Prerrequisitos: ninguno
 - Jueces y carrera judicial
 - Fiscales y Ministerio Público
 - Defensoría Penal Pública y asistencia jurídica gratuita
+- Corporaciones de asistencia judicial, pro bono y acceso a la justicia
 - Notarios, conservadores y archiveros judiciales
 - Receptores judiciales y funcionarios de tribunales
 - Procuradores del número y relatores
 - Peritos, mediadores y árbitros
 - Abogados internos, asesores y otras carreras jurídicas
+- Enseñanza del Derecho y formación jurídica continua
 
 ## 77 · Ética y deontología profesional
 Objetivo: aplicar los principios éticos y las normas de conducta que rigen el ejercicio de la profesión jurídica.
@@ -96,6 +100,7 @@ Prerrequisitos: 76
 - Responsabilidad disciplinaria y control ético
 - Responsabilidad civil y penal del abogado
 - Dilemas éticos de la práctica y toma de decisiones
+- Ética del uso de inteligencia artificial en la práctica jurídica
 
 ## 78 · Gestión de estudio, clientes y legal operations
 Objetivo: organizar un estudio jurídico o un departamento legal con criterios de gestión, eficiencia y servicio.
@@ -140,6 +145,7 @@ Prerrequisitos: 73, 75
 - Verificación humana y responsabilidad por el uso de IA
 - Sesgos algorítmicos y decisiones automatizadas
 - Regulación de la inteligencia artificial en perspectiva comparada
+- Flujos transfronterizos de datos y estándares globales de privacidad
 - Protección de datos personales y privacidad en el estudio jurídico
 - Ciberseguridad y protección de la información del cliente
 - Delitos informáticos y respuesta a incidentes
@@ -178,6 +184,7 @@ Prerrequisitos: 73, 74, 75
 - Negociación y salida alternativa del conflicto
 - Informe al cliente y evaluación de riesgos
 - Reflexión crítica sobre el desempeño
+- Clínica de interés público: litigio estratégico y trabajo con comunidades
 
 ## 83 · Proyecto final: juicio, recursos, ejecución y actualización
 Objetivo: desarrollar un proyecto que recorra todo el ciclo de un conflicto, desde el juicio hasta la ejecución y la actualización normativa.
@@ -192,6 +199,7 @@ Prerrequisitos: 82
 - Verificación de fuentes y declaración del uso de IA
 - Presentación oral del proyecto
 - Evaluación de pares y plan de mejora profesional
+- Portafolio profesional y planificación de la carrera jurídica
 
 <!-- pie:inicio -->
 ---

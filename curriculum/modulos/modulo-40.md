@@ -3,9 +3,9 @@
 
 # Módulo 40 · Crimen organizado y delitos complejos
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 40](../../assets/modulos/modulo-40.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 15 clases (12 de contenido y 3 de cierre) · Clases 0671–0685 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 15 clases (12 de contenido y 3 de cierre) · Clases 0728–0742 · Jurisdicción principal: Chile
 
 [← Módulo 39](modulo-39.md) · [Módulo 41 →](modulo-41.md)
 
@@ -35,26 +35,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0671 | Concepto y características del crimen organizado | contenido | planificada |
-| 0672 | Asociación ilícita y organizaciones criminales | contenido | planificada |
-| 0673 | Tráfico ilícito de estupefacientes y sustancias psicotrópicas | contenido | planificada |
-| 0674 | Tráfico de migrantes y trata de personas | contenido | planificada |
-| 0675 | Tráfico de armas y delitos conexos | contenido | planificada |
-| 0676 | Terrorismo y su tratamiento penal | contenido | planificada |
-| 0677 | Técnicas especiales de investigación | contenido | planificada |
-| 0678 | Colaboración eficaz y delación compensada | contenido | planificada |
-| 0679 | Protección de testigos y personas en riesgo | contenido | planificada |
-| 0680 | Decomiso de bienes y recuperación de activos | contenido | planificada |
-| 0681 | Cooperación penal internacional y asistencia mutua | contenido | planificada |
-| 0682 | Convenciones internacionales contra la delincuencia organizada | contenido | planificada |
-| 0683 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0684 | Evaluación aplicada | cierre | planificada |
-| 0685 | Integración y control de vigencia | cierre | planificada |
+| 0728 | Concepto y características del crimen organizado | contenido | planificada |
+| 0729 | Asociación ilícita y organizaciones criminales | contenido | planificada |
+| 0730 | Tráfico ilícito de estupefacientes y sustancias psicotrópicas | contenido | planificada |
+| 0731 | Tráfico de migrantes y trata de personas | contenido | planificada |
+| 0732 | Tráfico de armas y delitos conexos | contenido | planificada |
+| 0733 | Terrorismo y su tratamiento penal | contenido | planificada |
+| 0734 | Técnicas especiales de investigación | contenido | planificada |
+| 0735 | Colaboración eficaz y delación compensada | contenido | planificada |
+| 0736 | Protección de testigos y personas en riesgo | contenido | planificada |
+| 0737 | Decomiso de bienes y recuperación de activos | contenido | planificada |
+| 0738 | Cooperación penal internacional y asistencia mutua | contenido | planificada |
+| 0739 | Convenciones internacionales contra la delincuencia organizada | contenido | planificada |
+| 0740 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0741 | Evaluación aplicada | cierre | planificada |
+| 0742 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0683. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0684, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0740. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0741, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

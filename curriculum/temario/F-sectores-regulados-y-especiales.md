@@ -3,9 +3,9 @@
 
 # Bloque F · Sectores regulados y especiales
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -43,6 +43,7 @@ Prerrequisitos: 13, 14, 57
 - Constitución, tramitación y regularización de derechos de aguas
 - Organizaciones de usuarios y Dirección General de Aguas
 - Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso
+- Servicios sanitarios: agua potable y alcantarillado regulados
 - Concesión minera: constitución de la pertenencia y amparo
 - Código de Minería y dominio minero
 - Exploración y explotación minera y contratos mineros
@@ -50,6 +51,7 @@ Prerrequisitos: 13, 14, 57
 - Cierre de faenas mineras y pasivos ambientales
 - Litio y minerales estratégicos en la discusión regulatoria
 - Régimen eléctrico: generación, transmisión y distribución
+- Hidrocarburos: exploración, combustibles y distribución
 - Coordinador Eléctrico Nacional y Comisión Nacional de Energía
 - Energías renovables, servidumbres eléctricas y contratos de suministro
 
@@ -65,6 +67,7 @@ Prerrequisitos: 13, 14, 20
 - Promesa de compraventa y compraventa de inmuebles nuevos
 - Loteo, subdivisión y urbanización
 - Copropiedad inmobiliaria: régimen de condominios y administración
+- Propiedad horizontal: asamblea, gastos comunes y litigios
 - Arrendamiento de inmuebles urbanos
 - Expropiación y servidumbres de utilidad pública
 - Vivienda social, subsidios y políticas habitacionales

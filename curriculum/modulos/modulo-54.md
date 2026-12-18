@@ -3,9 +3,9 @@
 
 # Módulo 54 · Banca, mercado de valores y fintech
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 54](../../assets/modulos/modulo-54.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 0903–0919 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 0976–0995 · Jurisdicción principal: Chile
 
 [← Módulo 53](modulo-53.md) · [Módulo 55 →](modulo-55.md)
 
@@ -35,28 +35,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0903 | Sistema financiero chileno y sus reguladores | contenido | planificada |
-| 0904 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
-| 0905 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
-| 0906 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
-| 0907 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
-| 0908 | Mercado de valores: oferta pública y emisores | contenido | planificada |
-| 0909 | Intermediarios de valores y bolsas | contenido | planificada |
-| 0910 | Fondos de inversión y administración de fondos | contenido | planificada |
-| 0911 | Información privilegiada y manipulación de mercado | contenido | planificada |
-| 0912 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
-| 0913 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
-| 0914 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
-| 0915 | Criptoactivos y regulación comparada | contenido | planificada |
-| 0916 | Protección de datos y finanzas abiertas | contenido | planificada |
-| 0917 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0918 | Evaluación aplicada | cierre | planificada |
-| 0919 | Integración y control de vigencia | cierre | planificada |
+| 0976 | Sistema financiero chileno y sus reguladores | contenido | planificada |
+| 0977 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
+| 0978 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
+| 0979 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
+| 0980 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
+| 0981 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
+| 0982 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
+| 0983 | Mercado de valores: oferta pública y emisores | contenido | planificada |
+| 0984 | Intermediarios de valores y bolsas | contenido | planificada |
+| 0985 | Fondos de inversión y administración de fondos | contenido | planificada |
+| 0986 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
+| 0987 | Información privilegiada y manipulación de mercado | contenido | planificada |
+| 0988 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
+| 0989 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
+| 0990 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
+| 0991 | Criptoactivos y regulación comparada | contenido | planificada |
+| 0992 | Protección de datos y finanzas abiertas | contenido | planificada |
+| 0993 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0994 | Evaluación aplicada | cierre | planificada |
+| 0995 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0917. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0918, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0993. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0994, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

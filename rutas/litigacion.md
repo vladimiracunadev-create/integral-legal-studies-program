@@ -3,9 +3,9 @@
 
 # ⚔️ Litigación
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -46,6 +46,7 @@ Lo que el programa no puede darte: audiencias reales, el nervio de un juicio, el
 - Proceso penal: etapas, garantías y juicio oral.
 - Teoría de la prueba y valoración: prueba legal, libre y sana crítica.
 - Ética de la abogacía: secreto, conflictos de interés y veracidad.
+- Proyecto integrador de caso completo, de la discusión a la ejecución.
 
 ### Fuentes y herramientas
 
@@ -74,22 +75,24 @@ Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/
    Clases clave: [0095 · Construcción de un marco normativo y doctrinal](../curriculum/modulos/modulo-07.md), [0097 · Citación de normas, sentencias y doctrina](../curriculum/modulos/modulo-07.md), [0099 · Plagio, atribución y ética de la investigación](../curriculum/modulos/modulo-07.md)
 4. 📚 [**Módulo 8 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-08.md) (clases 0104–0116). Antes de citar una norma debes comprobar su vigencia; este módulo enseña cómo.
    Clases clave: [0106 · Texto actualizado, versiones y fecha de consulta](../curriculum/modulos/modulo-08.md), [0108 · Disposiciones transitorias y vigencia diferida](../curriculum/modulos/modulo-08.md), [0113 · Verificación de una norma antes de citarla](../curriculum/modulos/modulo-08.md)
-5. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 0410–0432). Es el esqueleto del juicio civil: demanda, contestación, prueba y sentencia.
-   Clases clave: [0419 · Demanda y requisitos](../curriculum/modulos/modulo-26.md), [0422 · Réplica, dúplica y conciliación](../curriculum/modulos/modulo-26.md), [0428 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-26.md)
-6. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 0433–0452). Cubre procedimientos especiales, recursos y la ejecución del fallo, donde se cobra lo ganado.
-   Clases clave: [0433 · Procedimiento sumario](../curriculum/modulos/modulo-27.md), [0439 · Recurso de apelación](../curriculum/modulos/modulo-27.md), [0448 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-27.md)
-7. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 0548–0572). Te sitúa en el proceso penal: etapas, sujetos y garantías.
-   Clases clave: [0552 · Sujetos procesales y sus roles](../curriculum/modulos/modulo-33.md), [0560 · Medidas cautelares reales](../curriculum/modulos/modulo-33.md), [0568 · Procedimiento simplificado y monitorio](../curriculum/modulos/modulo-33.md)
-8. 📚 [**Módulo 34 — Litigación penal y juicio oral**](../curriculum/modulos/modulo-34.md) (clases 0573–0589). Es el módulo de la audiencia penal: teoría del caso, examen, objeciones y alegato de clausura.
-   Clases clave: [0573 · Teoría del caso y estrategia de litigación](../curriculum/modulos/modulo-34.md), [0575 · Examen directo de testigos](../curriculum/modulos/modulo-34.md), [0577 · Objeciones y control de la prueba](../curriculum/modulos/modulo-34.md), [0583 · Alegato de clausura: valoración de la prueba en juicio penal](../curriculum/modulos/modulo-34.md)
-9. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1196–1212). Escribir bien es la mitad del oficio: demandas, recursos, dictámenes y lenguaje claro.
-   Clases clave: [1200 · Redacción de demandas y contestaciones](../curriculum/modulos/modulo-73.md), [1202 · Redacción de recursos y fundamentación de agravios](../curriculum/modulos/modulo-73.md), [1204 · Redacción de dictámenes y memorandos jurídicos](../curriculum/modulos/modulo-73.md)
-10. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1213–1227). Entrena oratoria, examen directo, objeciones y negociación.
-   Clases clave: [1215 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [1217 · Examen directo del testigo](../curriculum/modulos/modulo-74.md), [1219 · Objeciones durante el interrogatorio](../curriculum/modulos/modulo-74.md), [1221 · Técnica del alegato de clausura](../curriculum/modulos/modulo-74.md)
-11. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1228–1246). Sin prueba no hay caso; aquí diseñas la estrategia probatoria desde la teoría del caso.
-   Clases clave: [1231 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1237 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1240 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md), [1243 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-75.md)
-12. 📚 [**Módulo 82 — Clínica jurídica y expedientes integrales**](../curriculum/modulos/modulo-82.md) (clases 1335–1349). Integra todo en una clínica: análisis, estrategia, redacción, simulación de audiencia e informe al cliente.
-   Clases clave: [1337 · Análisis del caso y calificación jurídica](../curriculum/modulos/modulo-82.md), [1339 · Diseño de la estrategia procesal](../curriculum/modulos/modulo-82.md), [1343 · Simulación de audiencia](../curriculum/modulos/modulo-82.md), [1345 · Informe al cliente y evaluación de riesgos](../curriculum/modulos/modulo-82.md)
+5. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 0444–0467). Es el esqueleto del juicio civil: demanda, contestación, prueba y sentencia.
+   Clases clave: [0453 · Demanda y requisitos](../curriculum/modulos/modulo-26.md), [0457 · Réplica, dúplica y conciliación](../curriculum/modulos/modulo-26.md), [0463 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-26.md)
+6. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 0468–0490). Cubre procedimientos especiales, recursos y la ejecución del fallo, donde se cobra lo ganado.
+   Clases clave: [0468 · Procedimiento sumario](../curriculum/modulos/modulo-27.md), [0476 · Recurso de apelación](../curriculum/modulos/modulo-27.md), [0486 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-27.md)
+7. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 0596–0627). Te sitúa en el proceso penal: etapas, sujetos y garantías.
+   Clases clave: [0600 · Sujetos procesales y sus roles](../curriculum/modulos/modulo-33.md), [0610 · Medidas cautelares reales](../curriculum/modulos/modulo-33.md), [0621 · Procedimiento simplificado y monitorio](../curriculum/modulos/modulo-33.md)
+8. 📚 [**Módulo 34 — Litigación penal y juicio oral**](../curriculum/modulos/modulo-34.md) (clases 0628–0646). Es el módulo de la audiencia penal: teoría del caso, examen, objeciones y alegato de clausura.
+   Clases clave: [0628 · Teoría del caso y estrategia de litigación](../curriculum/modulos/modulo-34.md), [0630 · Examen directo de testigos](../curriculum/modulos/modulo-34.md), [0632 · Objeciones y control de la prueba](../curriculum/modulos/modulo-34.md), [0638 · Alegato de clausura: valoración de la prueba en juicio penal](../curriculum/modulos/modulo-34.md)
+9. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1297–1314). Escribir bien es la mitad del oficio: demandas, recursos, dictámenes y lenguaje claro.
+   Clases clave: [1301 · Redacción de demandas y contestaciones](../curriculum/modulos/modulo-73.md), [1303 · Redacción de recursos y fundamentación de agravios](../curriculum/modulos/modulo-73.md), [1305 · Redacción de dictámenes y memorandos jurídicos](../curriculum/modulos/modulo-73.md)
+10. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1315–1330). Entrena oratoria, examen directo, objeciones y negociación.
+   Clases clave: [1317 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [1319 · Examen directo del testigo](../curriculum/modulos/modulo-74.md), [1321 · Objeciones durante el interrogatorio](../curriculum/modulos/modulo-74.md), [1323 · Técnica del alegato de clausura](../curriculum/modulos/modulo-74.md)
+11. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1331–1349). Sin prueba no hay caso; aquí diseñas la estrategia probatoria desde la teoría del caso.
+   Clases clave: [1334 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1340 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1343 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md), [1346 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-75.md)
+12. 📚 [**Módulo 82 — Clínica jurídica y expedientes integrales**](../curriculum/modulos/modulo-82.md) (clases 1442–1457). Integra todo en una clínica: análisis, estrategia, redacción, simulación de audiencia e informe al cliente.
+   Clases clave: [1444 · Análisis del caso y calificación jurídica](../curriculum/modulos/modulo-82.md), [1446 · Diseño de la estrategia procesal](../curriculum/modulos/modulo-82.md), [1450 · Simulación de audiencia](../curriculum/modulos/modulo-82.md), [1452 · Informe al cliente y evaluación de riesgos](../curriculum/modulos/modulo-82.md)
+13. 📚 [**Módulo 83 — Proyecto final: juicio, recursos, ejecución y actualización**](../curriculum/modulos/modulo-83.md) (clases 1458–1471). Integra el recorrido en un caso completo, de la discusión y prueba a los recursos y la ejecución.
+   Clases clave: [1459 · Fase de discusión y prueba](../curriculum/modulos/modulo-83.md), [1461 · Recursos procedentes y fundamentación](../curriculum/modulos/modulo-83.md), [1465 · Verificación de fuentes y declaración del uso de IA](../curriculum/modulos/modulo-83.md)
 
 ### Ampliación
 

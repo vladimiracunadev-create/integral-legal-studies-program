@@ -3,9 +3,9 @@
 
 # Bloque G · Internacional y comparado
 
-**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -23,13 +23,16 @@ Prerrequisitos: 01, 02, 09
 - Pacto Internacional de Derechos Civiles y Políticos
 - Pacto Internacional de Derechos Económicos, Sociales y Culturales
 - Convenciones temáticas: tortura, discriminación racial, mujer, niñez
+- Protección internacional de personas migrantes, refugiadas y apátridas
 - Convención sobre los Derechos de las Personas con Discapacidad: sistema universal
 - Comités de tratados y observaciones generales
 - Comunicaciones individuales ante los comités
 - Consejo de Derechos Humanos y examen periódico universal
 - Procedimientos especiales y relatores temáticos
+- Empresas y derechos humanos: principios rectores y debida diligencia
 - Incorporación de tratados de derechos humanos en Chile
 - Informes periódicos de Chile y recomendaciones de los órganos
+- Litigación estratégica de derechos humanos y causas de interés público
 
 ## 67 · Derechos humanos: sistema interamericano
 Objetivo: dominar el funcionamiento de la Comisión y la Corte Interamericanas y el cumplimiento de sus decisiones en Chile.
@@ -48,6 +51,7 @@ Prerrequisitos: 66, 09, 10
 - Control de convencionalidad
 - Supervisión de cumplimiento de sentencias
 - Cumplimiento de decisiones interamericanas por el Estado de Chile
+- Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano
 
 ## 68 · Derecho internacional público y tratados
 Objetivo: aplicar las fuentes, sujetos y reglas del derecho internacional y el régimen de tratados en el contexto chileno.
@@ -59,13 +63,20 @@ Prerrequisitos: 01, 02, 09, 66
 - Convención de Viena sobre el Derecho de los Tratados
 - Celebración, reservas y entrada en vigor de tratados
 - Interpretación y terminación de tratados
+- Soft law, resoluciones y fuentes no vinculantes en la práctica
 - Procedimiento de aprobación y ratificación de tratados en Chile
 - Rango de los tratados en el ordenamiento interno chileno
 - Responsabilidad internacional del Estado
+- Inmunidades de jurisdicción y de ejecución de Estados y agentes
 - Solución pacífica de controversias internacionales
 - Corte Internacional de Justicia y tribunales internacionales
 - Territorio, mar y espacios internacionales
+- Derecho del mar: zonas marítimas, delimitación y recursos
+- Derecho internacional del medio ambiente y cambio climático
+- Antártica y espacios polares en el derecho internacional
 - Organizaciones internacionales y Naciones Unidas
+- Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR
+- Organismos internacionales especializados y funcionariado internacional
 
 ## 69 · Derecho internacional privado y cooperación judicial
 Objetivo: resolver conflictos de leyes y de jurisdicción y operar los mecanismos de cooperación judicial desde Chile.
@@ -77,9 +88,13 @@ Prerrequisitos: 03, 05, 68
 - Prueba y aplicación del derecho extranjero
 - Exhorto internacional y cartas rogatorias
 - Notificación y obtención de pruebas en el extranjero
+- Transferencia internacional de datos personales y jurisdicción digital
 - Reconocimiento y ejecución de sentencias extranjeras (exequátur)
+- Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros
 - Apostilla y legalización de documentos públicos
+- Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección
 - Sustracción internacional de menores y cooperación familiar
+- Alimentos, adopción y matrimonio con elemento extranjero
 
 ## 70 · Derecho penal internacional y derecho humanitario
 Objetivo: comprender los crímenes internacionales, la jurisdicción de la Corte Penal Internacional y las reglas del derecho humanitario.
@@ -91,11 +106,14 @@ Prerrequisitos: 66, 68, 06
 - Responsabilidad penal individual y del superior
 - Principio de complementariedad y jurisdicción universal
 - Cooperación con la Corte Penal Internacional y entrega de personas
+- Extradición, asistencia penal mutua y cooperación penal transnacional
 - Convenios de Ginebra y protocolos adicionales
 - Principios del derecho internacional humanitario
 - Protección de civiles, heridos y prisioneros de guerra
+- Sanciones internacionales, terrorismo y financiamiento transfronterizo
 - Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general
 - Justicia transicional y memoria en Chile
+- Verdad, reparación y garantías de no repetición: comisiones y programas
 
 ## 71 · Comercio internacional, inversión y arbitraje internacional
 Objetivo: analizar el marco jurídico del comercio, la inversión extranjera y los métodos de solución de controversias transnacionales.
@@ -112,12 +130,14 @@ Prerrequisitos: 68, 69, 07
 - Ley chilena de arbitraje comercial internacional: marco general
 - Convención de Nueva York sobre reconocimiento de laudos
 - Cumplimiento y anulación de laudos arbitrales
+- Responsabilidad social, sostenibilidad y cadenas de suministro internacionales
 
 ## 72 · Derecho comparado: civil law y common law
 Objetivo: comparar tradiciones jurídicas y usar el derecho extranjero como herramienta crítica, sin aplicarlo automáticamente.
 Prerrequisitos: 01, 02, 03
 - Objeto y método del derecho comparado
 - Familias jurídicas y sus clasificaciones
+- Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada
 - Tradición romano-germánica y codificación
 - Influencia del Código Civil francés y del derecho español en Chile
 - Tradición del common law y su evolución histórica
@@ -125,6 +145,7 @@ Prerrequisitos: 01, 02, 03
 - Fuentes del derecho en ambos sistemas
 - Procesos y roles del juez: sistema inquisitivo y adversarial
 - Convergencias contemporáneas entre sistemas
+- Derecho comparado latinoamericano y circulación de modelos jurídicos
 - Uso responsable del derecho extranjero en argumentación jurídica
 
 <!-- pie:inicio -->
