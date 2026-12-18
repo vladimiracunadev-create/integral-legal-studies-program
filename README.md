@@ -290,8 +290,9 @@ El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.
 | 🧪 [21 laboratorios](labs/LABORATORIOS.md) | De la carpeta investigativa al juicio integral, con una trampa en cada uno |
 | 🗂️ [Casos y carpetas](cases/CASOS_Y_CARPETAS.md) | Reales documentados, ficticios y casos maestros que se reabren desde cada rol |
 | 💯 [Rúbrica de 100 puntos](assessments/RUBRICA.md) | Inventar autoridad o no verificar vigencia obliga a rehacer |
+| 🤝 [Gestión de reuniones](docs/GESTION_DE_REUNIONES.md) | Tipos de reuniones del abogado (cliente, contraparte, peritos, testigos, equipo, previas a audiencia), con agenda, preparación, acta y seguimiento |
 | 📖 [Tres glosarios](docs/GLOSARIO.md) | [Simple](docs/GLOSARIO_SIMPLE.md) para empezar, [jurídico](docs/GLOSARIO_JURIDICO.md) para profesionales y [vocabulario forense](docs/VOCABULARIO_FORENSE.md) con latinismos, fórmulas y siglas del foro |
-| 🧾 [Plantillas](templates/) | Clase, ficha de norma, ficha de sentencia, expediente y declaración de uso de IA |
+| 🧾 [Plantillas](templates/) | Clase, ficha de norma, ficha de sentencia, expediente, acta de reunión y declaración de uso de IA |
 | 👥 [Roles del sistema](data/roles.json) | Competencias, límites, documentos y fuentes de cada actor del sistema |
 | 🤖 [Agentes de apoyo](agents/README.md) | Ocho perfiles de texto, opcionales, para estudiar con IA con controles |
 

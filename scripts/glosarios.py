@@ -16,7 +16,7 @@ import comun as c
 
 R = c.RAIZ
 CARPETA = R / "data" / "glosario"
-TIPOS = ["latinismo", "fórmula de escrito", "expresión de audiencia", "jerga", "sigla", "abreviatura"]
+TIPOS = ["latinismo", "fórmula de escrito", "expresión de audiencia", "resolución o trámite", "actor del proceso", "tipo de audiencia", "jerga", "sigla", "abreviatura"]
 LEY_NUM = re.compile(r"\b(ley|decreto|d\.?f\.?l\.?|d\.?l\.?)\s*(n[°º.o]*\s*)?\d", re.I)
 ART_NUM = re.compile(r"\bart(?:[íi]culo|\.)\s*\d", re.I)
 
