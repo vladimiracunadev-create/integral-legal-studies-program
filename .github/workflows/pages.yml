@@ -22,7 +22,7 @@ jobs:
       - run: python web/preparar.py
       - run: mkdocs build
         working-directory: dist/sitio
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: dist/sitio/html
   deploy:
