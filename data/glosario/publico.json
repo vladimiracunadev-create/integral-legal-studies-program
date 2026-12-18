@@ -1,0 +1,608 @@
+[
+ {
+  "termino": "poder constituyente originario",
+  "simple": "La fuerza que crea una Constitución nueva desde cero, sin depender de reglas anteriores. Se entiende que nace del pueblo.",
+  "tecnica": "Facultad de la comunidad política de establecer un orden constitucional nuevo sin sujeción a normas previas. Se distingue del poder constituyente derivado, que reforma la Constitución dentro de los procedimientos y límites que ella misma fija.",
+  "confundir": "Se confunde con el poder constituyente derivado, que solo modifica una Constitución ya existente.",
+  "modulos": [
+   9
+  ]
+ },
+ {
+  "termino": "poder constituyente derivado",
+  "simple": "La facultad de cambiar la Constitución siguiendo las reglas que ella misma establece, como las votaciones y mayorías exigidas.",
+  "tecnica": "Competencia para reformar el texto constitucional vigente conforme al procedimiento y los quórums que la propia Constitución prevé. Está subordinada a ella y sujeta a los límites formales y, según la doctrina, materiales que se le reconozcan.",
+  "modulos": [
+   9
+  ]
+ },
+ {
+  "termino": "supremacía constitucional",
+  "simple": "Principio según el cual la Constitución está por encima de todas las demás normas, y ninguna ley u orden puede contradecirla.",
+  "tecnica": "Principio que sitúa a la Constitución en la cúspide del ordenamiento jurídico, de modo que toda norma y todo acto de autoridad deben conformarse a ella. Fundamenta los mecanismos de control de constitucionalidad.",
+  "modulos": [
+   1,
+   9,
+   11
+  ]
+ },
+ {
+  "termino": "bases de la institucionalidad",
+  "simple": "Los principios fundamentales con que la Constitución describe cómo es el Estado y cómo debe actuar.",
+  "tecnica": "Conjunto de principios que el capítulo inicial de la Constitución fija como fundamento del orden estatal: dignidad de la persona, forma de Estado, servicio de la persona por el Estado, soberanía, juridicidad y otros. Orientan la interpretación de todo el texto.",
+  "modulos": [
+   9
+  ]
+ },
+ {
+  "termino": "principio de juridicidad",
+  "simple": "Los órganos del Estado solo pueden hacer lo que la ley les permite y deben actuar dentro de sus competencias.",
+  "tecnica": "Principio del Estado de Derecho por el cual los órganos estatales actúan válidamente previa investidura regular, dentro de su competencia y en la forma que prescribe la ley. A diferencia de los particulares, no pueden hacer lo no autorizado.",
+  "confundir": "Se confunde con la libertad de los particulares, que pueden hacer todo lo que no está prohibido.",
+  "modulos": [
+   9,
+   13
+  ]
+ },
+ {
+  "termino": "Estado de Derecho",
+  "simple": "Un Estado donde todos, también las autoridades, deben respetar la ley y sus actos pueden ser controlados.",
+  "tecnica": "Modelo en que el poder público se ejerce sometido al derecho: sujeción de los órganos estatales a la Constitución y la ley, separación de funciones, garantía de los derechos y control jurisdiccional de la actuación del poder.",
+  "modulos": [
+   1,
+   9
+  ]
+ },
+ {
+  "termino": "principio de subsidiariedad",
+  "simple": "Idea de que el Estado debe intervenir sobre todo cuando las personas o grupos no pueden hacerlo por sí mismos.",
+  "tecnica": "Criterio de organización según el cual el Estado apoya o suple la actuación de los cuerpos intermedios y los particulares solo cuando estos no alcanzan sus fines. Su alcance y compatibilidad con un Estado social son objeto de debate doctrinal.",
+  "modulos": [
+   9
+  ]
+ },
+ {
+  "termino": "soberanía",
+  "simple": "El poder supremo de una comunidad para decidir su destino, que se ejerce por votación y por las autoridades.",
+  "tecnica": "Poder supremo de la comunidad política que, según la tradición constitucional chilena, reside esencialmente en la Nación y se ejerce por el pueblo mediante plebiscitos y elecciones periódicas, y por las autoridades que la Constitución establece.",
+  "modulos": [
+   9
+  ]
+ },
+ {
+  "termino": "nacionalidad",
+  "simple": "El vínculo jurídico de una persona con un país, que le da derechos y deberes especiales.",
+  "tecnica": "Vínculo jurídico-político entre una persona y un Estado, que se adquiere por los modos previstos en la Constitución y la ley (suelo, sangre, nacionalización, gracia) y que puede perderse por las causales establecidas.",
+  "confundir": "Se confunde con ciudadanía, que además exige edad y requisitos para votar y ser elegido.",
+  "modulos": [
+   9
+  ]
+ },
+ {
+  "termino": "ciudadanía",
+  "simple": "La condición que permite votar y ser elegido para cargos públicos.",
+  "tecnica": "Calidad jurídica de quienes, siendo nacionales y cumpliendo los requisitos de edad y los demás que fija el ordenamiento, pueden ejercer derechos políticos como sufragar y optar a cargos de elección popular. Puede suspenderse o perderse en los casos previstos.",
+  "confundir": "Se confunde con nacionalidad, que es un vínculo más amplio.",
+  "modulos": [
+   9,
+   84
+  ]
+ },
+ {
+  "termino": "acción de reclamación de nacionalidad",
+  "simple": "Reclamo ante la Corte Suprema de quien ha perdido o le han desconocido su nacionalidad.",
+  "tecnica": "Acción constitucional que permite a quien ha sido afectado por acto o resolución de autoridad que lo prive de su nacionalidad o se la desconozca recurrir ante la Corte Suprema. Es un mecanismo específico de tutela de este atributo.",
+  "modulos": [
+   9
+  ]
+ },
+ {
+  "termino": "reforma constitucional",
+  "simple": "Cambio formal al texto de la Constitución, aprobado con mayorías especiales.",
+  "tecnica": "Modificación del texto constitucional mediante el procedimiento agravado que la propia Constitución prevé, con quórums superiores a los de la ley ordinaria. Se debate si existen límites materiales infranqueables a su contenido.",
+  "modulos": [
+   9
+  ]
+ },
+ {
+  "termino": "interpretación constitucional",
+  "simple": "Los métodos para entender qué significa una norma de la Constitución, que suele ser más abierta que una ley.",
+  "tecnica": "Conjunto de criterios y métodos (literal, sistemático, histórico, teleológico, evolutivo) empleados para determinar el sentido y alcance de las disposiciones constitucionales, atendida su textura abierta y su carga valorativa.",
+  "modulos": [
+   9,
+   11
+  ]
+ },
+ {
+  "termino": "derechos fundamentales",
+  "simple": "Los derechos básicos de toda persona, reconocidos por la Constitución, que el Estado debe respetar y proteger.",
+  "tecnica": "Derechos de las personas reconocidos y garantizados por la Constitución y por los tratados internacionales ratificados y vigentes, que operan como límite y fundamento del poder público y cuya protección cuenta con acciones específicas.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "bloque de constitucionalidad",
+  "simple": "Conjunto de normas, incluidas algunas de tratados de derechos humanos, que se usan junto a la Constitución para juzgar leyes y actos.",
+  "tecnica": "Categoría doctrinal que agrupa normas que, junto al texto constitucional, sirven de parámetro de validez del ordenamiento, en particular los derechos esenciales contenidos en tratados internacionales. Su rango preciso en Chile es debatido.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "control de convencionalidad",
+  "simple": "Revisar que las leyes y actos internos respeten los tratados de derechos humanos, especialmente la Convención Americana.",
+  "tecnica": "Examen de compatibilidad de las normas y prácticas internas con la Convención Americana sobre Derechos Humanos y su interpretación por la Corte Interamericana, que corresponde efectuar a los órganos del Estado, incluidos los jueces, en el ámbito de sus competencias.",
+  "modulos": [
+   10,
+   67
+  ]
+ },
+ {
+  "termino": "eficacia horizontal de los derechos",
+  "simple": "La idea de que los derechos también se deben respetar entre particulares, y no solo frente al Estado.",
+  "tecnica": "Doctrina según la cual los derechos fundamentales vinculan no solo a los poderes públicos sino también a los particulares en sus relaciones recíprocas, con matices según el derecho y la situación de poder o asimetría de las partes.",
+  "confundir": "Se confunde con la eficacia vertical, que es la oponibilidad de los derechos frente al Estado.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "igualdad ante la ley",
+  "simple": "Principio de que la ley no puede tratar distinto a las personas sin una razón justificada.",
+  "tecnica": "Garantía que prohíbe al legislador y a la autoridad establecer diferencias arbitrarias entre personas en situaciones comparables. Admite diferencias razonables y proporcionadas; no exige trato idéntico en todo caso.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "tutela judicial efectiva",
+  "simple": "El derecho a acudir a un tribunal y obtener una respuesta real a tu reclamo.",
+  "tecnica": "Derecho de acceso a la jurisdicción para obtener una decisión fundada sobre los derechos e intereses propios y la efectiva ejecución de lo resuelto, sin trabas arbitrarias ni indefensión.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "libertad de expresión",
+  "simple": "El derecho a decir y publicar lo que piensas sin censura previa, respondiendo después por abusos.",
+  "tecnica": "Derecho a emitir opiniones y a informar sin censura previa, en cualquier forma y por cualquier medio, sin perjuicio de responder de los delitos y abusos que se cometan en su ejercicio, en los términos que la ley establezca.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "expropiación",
+  "simple": "Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.",
+  "tecnica": "Privación forzosa de la propiedad o de alguno de sus atributos esenciales por acto de autoridad, fundada en una ley que la autorice por causa de utilidad pública o interés nacional, con derecho del afectado a indemnización.",
+  "modulos": [
+   10,
+   13,
+   59
+  ]
+ },
+ {
+  "termino": "orden público económico",
+  "simple": "Las reglas con que la Constitución y la ley organizan la economía y limitan la actuación del Estado y de los privados.",
+  "tecnica": "Conjunto de principios y normas que organizan la economía y establecen sus límites, como la libertad económica, la no discriminación arbitraria del Estado en materia económica y el respeto de la propiedad. Es concepto doctrinal y jurisprudencial.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "recurso de protección",
+  "simple": "Acción rápida ante la Corte de Apelaciones para proteger derechos constitucionales amenazados o vulnerados por un acto ilegal o arbitrario.",
+  "tecnica": "Acción cautelar constitucional que permite acudir a la Corte de Apelaciones para obtener medidas inmediatas de resguardo frente a actos u omisiones ilegales o arbitrarios que priven, perturben o amenacen derechos expresamente amparados, dentro de los plazos y formas que fija la ley.",
+  "confundir": "Se confunde con el amparo, que protege la libertad personal y la seguridad individual.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "amparo constitucional",
+  "simple": "Acción para pedir que se detenga una privación ilegal de la libertad personal.",
+  "tecnica": "Acción que protege la libertad personal y la seguridad individual frente a detenciones, arrestos o amenazas ilegales, y se interpone ante la Corte de Apelaciones respectiva, la que puede ordenar medidas inmediatas para restablecer el derecho.",
+  "confundir": "Se confunde con el recurso de protección, que ampara otros derechos.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "amparo económico",
+  "simple": "Acción para reclamar cuando se vulnera la libertad de emprender o el Estado actúa sin respetar las reglas de la actividad económica.",
+  "tecnica": "Acción que permite a cualquier persona reclamar contra infracciones al derecho a desarrollar actividades económicas lícitas y a las reglas sobre la actividad empresarial del Estado. Es una vía diferenciada del recurso de protección.",
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "termino": "estados de excepción constitucional",
+  "simple": "Situaciones graves, como guerra o catástrofe, en que la Constitución permite restringir temporalmente algunos derechos.",
+  "tecnica": "Regímenes extraordinarios previstos en la Constitución (guerra, conmoción interior, emergencia, catástrofe) que habilitan a la autoridad a restringir o suspender ciertos derechos por causas y plazos acotados y bajo control político y jurisdiccional.",
+  "modulos": [
+   10,
+   89,
+   94
+  ]
+ },
+ {
+  "termino": "control de constitucionalidad",
+  "simple": "Revisar si una ley o acto respeta la Constitución, y dejarlo sin efecto si no lo hace.",
+  "tecnica": "Mecanismo destinado a verificar la conformidad de normas y actos con la Constitución, que puede ser preventivo o represivo, concentrado o difuso, abstracto o concreto según el modelo adoptado.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "Tribunal Constitucional",
+  "simple": "El tribunal que revisa si leyes y otros actos respetan la Constitución.",
+  "tecnica": "Órgano jurisdiccional autónomo encargado de ejercer el control de constitucionalidad en los términos que la Constitución y su ley orgánica determinan. Sus sentencias resuelven cuestiones de constitucionalidad de normas y de actos.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "control preventivo obligatorio",
+  "simple": "Revisión previa que el Tribunal Constitucional hace de ciertas leyes antes de que entren en vigencia.",
+  "tecnica": "Control de constitucionalidad previo a la promulgación al que están sometidas obligatoriamente ciertas materias, como las leyes orgánicas constitucionales, antes de su entrada en vigor.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "ley orgánica constitucional",
+  "simple": "Una ley sobre materias que la Constitución exige regular con mayoría reforzada, como los tribunales o los partidos.",
+  "tecnica": "Categoría de ley dictada sobre materias que la Constitución encarga expresamente a normas de este tipo, aprobadas con quórum especial y sometidas a control preventivo obligatorio por el Tribunal Constitucional.",
+  "modulos": [
+   11,
+   12
+  ]
+ },
+ {
+  "termino": "inaplicabilidad por inconstitucionalidad",
+  "simple": "Pedir que no se use una ley en un caso concreto porque en ese caso viola la Constitución.",
+  "tecnica": "Acción ante el Tribunal Constitucional para que un precepto legal no se aplique en una gestión judicial pendiente porque su aplicación produciría un resultado contrario a la Constitución. Sus efectos se limitan a ese caso.",
+  "confundir": "Se confunde con la inconstitucionalidad, cuyo efecto es general y elimina la norma.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "inconstitucionalidad con efecto general",
+  "simple": "La declaración de que una ley viola la Constitución y por eso desaparece para todos.",
+  "tecnica": "Declaración por el Tribunal Constitucional de que un precepto legal es contrario a la Constitución, que produce su derogación o expulsión del ordenamiento con efectos generales, previa inaplicabilidad en la forma que la Constitución prevé.",
+  "confundir": "Se confunde con la inaplicabilidad, que solo afecta un caso.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "requerimiento parlamentario",
+  "simple": "Petición que hacen parlamentarios al Tribunal Constitucional cuando creen que un proyecto de ley viola la Constitución.",
+  "tecnica": "Acción que pueden ejercer el Presidente de la República, cualquiera de las Cámaras o un porcentaje de sus miembros en ejercicio para que el Tribunal Constitucional resuelva cuestiones de constitucionalidad surgidas durante la tramitación de un proyecto de ley, antes de su promulgación.",
+  "modulos": [
+   11
+  ]
+ },
+ {
+  "termino": "separación de funciones",
+  "simple": "El poder se reparte entre distintos órganos para que ninguno concentre todo y se controlen entre sí.",
+  "tecnica": "Principio de organización estatal por el que las funciones de dictar normas, ejecutarlas y juzgar se reparten entre órganos diversos que se limitan recíprocamente, evitando la concentración del poder.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "potestad reglamentaria",
+  "simple": "La facultad del Presidente de dictar normas para ejecutar las leyes, de rango inferior a ellas.",
+  "tecnica": "Atribución de ciertas autoridades, principalmente el Presidente de la República, de dictar normas generales y particulares subordinadas a la ley para su ejecución, en los ámbitos que la Constitución permite.",
+  "modulos": [
+   12,
+   13
+  ]
+ },
+ {
+  "termino": "fuero parlamentario",
+  "simple": "Protección que impide procesar a un diputado o senador sin un trámite previo ante los tribunales.",
+  "tecnica": "Garantía de los parlamentarios que impide acusarlos penalmente o privarlos de libertad, salvo flagrancia, sin que previamente el tribunal de alzada respectivo, en pleno, declare haber lugar a la formación de causa (desafuero). Se distingue de la inviolabilidad por las opiniones y votos.",
+  "confundir": "Se confunde con inviolabilidad, que protege las opiniones emitidas en el cargo.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "inviolabilidad parlamentaria",
+  "simple": "Los parlamentarios no pueden ser perseguidos por lo que opinan o votan en el ejercicio de su cargo.",
+  "tecnica": "Garantía de los miembros del Congreso que los exime de responsabilidad por las opiniones que manifiesten y los votos que emitan en el desempeño de sus funciones, protegiendo la libertad del debate legislativo.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "comisión investigadora",
+  "simple": "Grupo de diputados que investiga hechos del Gobierno para fiscalizarlo.",
+  "tecnica": "Comisión especial de la Cámara de Diputados creada para reunir antecedentes sobre determinados actos del Gobierno como parte de su función fiscalizadora, con facultades para citar a autoridades y funcionarios.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "veto presidencial",
+  "simple": "El Presidente devuelve una ley aprobada al Congreso con observaciones antes de promulgarla.",
+  "tecnica": "Facultad del Presidente de la República de formular observaciones a un proyecto aprobado por el Congreso, que puede ser aditivo, sustitutivo o supresivo, y que debe ser considerado por las Cámaras.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "acusación constitucional",
+  "simple": "Juicio político en el Congreso contra altas autoridades por infracciones graves a sus deberes.",
+  "tecnica": "Procedimiento político-jurisdiccional ante la Cámara de Diputados y el Senado para hacer efectiva la responsabilidad de ciertas autoridades por las causales que la Constitución establece, con efecto de destitución e inhabilidad.",
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "termino": "Contraloría General de la República",
+  "simple": "El organismo que controla que los actos del Estado respeten la ley y que revisa el uso de los dineros públicos.",
+  "tecnica": "Órgano autónomo que ejerce el control de legalidad de los actos de la Administración, fiscaliza el uso de fondos públicos y examina las cuentas, mediante toma de razón, dictámenes y auditorías, en los términos de su ley orgánica.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "dictamen",
+  "simple": "Opinión formal de la Contraloría sobre cómo interpretar la ley para los organismos públicos.",
+  "tecnica": "Pronunciamiento jurídico de la Contraloría que fija la interpretación de normas administrativas, obligatorio para los servicios sometidos a su fiscalización. La jurisprudencia administrativa que forman es fuente de práctica.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "acto administrativo",
+  "simple": "Decisión de un organismo público que produce efectos jurídicos concretos, como otorgar un permiso o aplicar una multa.",
+  "tecnica": "Decisión formal emanada de un órgano de la Administración, en que se contiene una declaración de voluntad realizada en el ejercicio de una potestad pública, y que produce efectos jurídicos respecto de sus destinatarios.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "discrecionalidad administrativa",
+  "simple": "Margen que la ley da a la autoridad para elegir entre varias decisiones válidas.",
+  "tecnica": "Espacio de apreciación que la ley otorga a la Administración para elegir entre alternativas legítimas, que no equivale a arbitrariedad y está sujeto a control de los elementos reglados y de la motivación.",
+  "confundir": "Se confunde con arbitrariedad, que carece de fundamento razonable.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "silencio administrativo",
+  "simple": "Lo que ocurre cuando la autoridad no responde una solicitud dentro del plazo, con efectos que fija la ley.",
+  "tecnica": "Falta de pronunciamiento expreso de la Administración ante una solicitud dentro del plazo legal, a la que el ordenamiento atribuye efectos positivos o negativos en ciertos casos.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "invalidación de actos administrativos",
+  "simple": "Cuando la propia Administración deja sin efecto un acto suyo por ser ilegal.",
+  "tecnica": "Facultad de la Administración de dejar sin efecto, previa audiencia del interesado y dentro del plazo legal, un acto contrario a derecho, que se distingue de la revocación por mérito.",
+  "confundir": "Se confunde con la revocación, que se basa en razones de conveniencia.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "nulidad de derecho público",
+  "simple": "Acción para declarar que un acto del Estado es nulo por vulnerar la Constitución o la ley.",
+  "tecnica": "Sanción que afecta al acto de un órgano estatal que contraviene la Constitución o la ley en cuanto a investidura, competencia o forma. Su régimen y su prescripción son materia de debate doctrinal y jurisprudencial.",
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "termino": "potestad sancionadora",
+  "simple": "La facultad de la Administración de aplicar castigos, como multas, por incumplir las normas.",
+  "tecnica": "Atribución de la Administración para imponer sanciones por infracciones de normas administrativas, sujeta a los principios de legalidad, tipicidad, proporcionalidad y debido procedimiento, con control judicial.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "tipicidad (derecho sancionador)",
+  "simple": "Una conducta solo se puede castigar si la ley la describe previamente de forma clara.",
+  "tecnica": "Exigencia de que la infracción y su sanción estén descritas en forma suficientemente precisa en la norma previa, como garantía de seguridad jurídica en materia penal y sancionadora.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "non bis in idem",
+  "simple": "Nadie debe ser castigado dos veces por el mismo hecho.",
+  "tecnica": "Principio que impide sancionar a una persona más de una vez por un mismo hecho, sobre idéntico fundamento y sujeto. Su aplicación entre sanciones penales y administrativas es objeto de debate.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "responsabilidad extracontractual del Estado",
+  "simple": "La obligación del Estado de indemnizar daños que causa a las personas sin existir un contrato.",
+  "tecnica": "Obligación de reparar los daños causados por la actividad de los órganos del Estado, cuyo fundamento y régimen se discuten entre la responsabilidad por falta de servicio y la objetiva.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "falta de servicio",
+  "simple": "Cuando un organismo público no actuó, lo hizo mal o tarde, y eso causó daño.",
+  "tecnica": "Criterio de imputación de responsabilidad al Estado basado en que el servicio no funcionó, funcionó mal o lo hizo tardíamente, causando un daño a un particular.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "sacrificio especial",
+  "simple": "Cuando una actuación legítima del Estado perjudica de forma desigual a una persona y debe compensarla.",
+  "tecnica": "Daño a una persona que, por una actividad lícita del Estado, soporta una carga desigual respecto de los demás y que, según parte de la doctrina, debe ser indemnizado.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "probidad administrativa",
+  "simple": "El deber de los funcionarios de actuar con honestidad, anteponiendo el interés general al personal.",
+  "tecnica": "Principio que exige a quienes ejercen funciones públicas observar una conducta funcionaria intachable y un desempeño honesto y leal, con preeminencia del interés general sobre el particular.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "conflicto de intereses",
+  "simple": "Cuando el interés personal de un funcionario puede influir en una decisión pública que debe tomar.",
+  "tecnica": "Situación en que el interés particular de quien ejerce una función pública puede afectar su imparcialidad, que exige abstención, declaración o inhabilidad según la normativa aplicable.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "licitación pública",
+  "simple": "Procedimiento abierto en que el Estado invita a competir para contratar al mejor oferente.",
+  "tecnica": "Procedimiento administrativo de carácter concursal mediante el cual la Administración invita a interesados a presentar ofertas y selecciona la más conveniente, bajo los principios de transparencia, igualdad de los oferentes y estricta sujeción a las bases.",
+  "confundir": "Se confunde con trato directo, que es una excepción sin competencia abierta.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "municipalidad",
+  "simple": "El gobierno local de una comuna, con alcalde y concejo, que atiende necesidades de sus vecinos.",
+  "tecnica": "Corporación autónoma de derecho público con personalidad jurídica y patrimonio propio, encargada de la administración local de cada comuna y de satisfacer las necesidades de la comunidad, compuesta por el alcalde y el concejo.",
+  "modulos": [
+   15
+  ]
+ },
+ {
+  "termino": "transparencia activa",
+  "simple": "Obligación del Estado de publicar en línea, sin que se lo pidan, información sobre su gestión.",
+  "tecnica": "Deber de los órganos del Estado de mantener a disposición permanente del público, en sus sitios electrónicos, información relevante sobre su estructura, funcionamiento y gestión.",
+  "confundir": "Se confunde con transparencia pasiva, que responde a solicitudes de las personas.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "transparencia pasiva",
+  "simple": "El derecho de cualquier persona a pedir información al Estado y obtener respuesta.",
+  "tecnica": "Derecho de acceso a la información pública mediante solicitud a un órgano del Estado, que debe responder dentro de plazos legales, salvo causales de reserva.",
+  "confundir": "Se confunde con transparencia activa, que se publica sin solicitud.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "causales de reserva",
+  "simple": "Razones legales por las que el Estado puede negarse a entregar cierta información.",
+  "tecnica": "Motivos previstos por la ley que justifican denegar el acceso a información pública, como la afectación del debido cumplimiento de funciones, derechos de terceros, la seguridad de la nación o el interés nacional.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "datos personales",
+  "simple": "Información que identifica o permite identificar a una persona, como nombre, RUT o dirección.",
+  "tecnica": "Información relativa a una persona natural identificada o identificable, cuyo tratamiento está sujeto a principios de licitud, finalidad y seguridad y a derechos del titular.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "datos sensibles",
+  "simple": "Información muy íntima, como salud o creencias, que exige protección reforzada.",
+  "tecnica": "Categoría de datos personales referidos a aspectos íntimos del titular, como salud, origen racial, convicciones u orientación, sometidos a un régimen de tratamiento más estricto.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "gobierno abierto",
+  "simple": "Forma de gobernar con información pública, participación ciudadana y rendición de cuentas.",
+  "tecnica": "Enfoque de gestión pública basado en la transparencia, la participación y la colaboración, que promueve el acceso a datos abiertos y el control ciudadano de la gestión.",
+  "modulos": [
+   16
+  ]
+ },
+ {
+  "termino": "sufragio",
+  "simple": "El derecho y acto de votar para elegir autoridades o decidir una consulta.",
+  "tecnica": "Derecho político por el cual los ciudadanos participan en la elección de autoridades y en plebiscitos. La Constitución lo caracteriza como personal, igualitario y secreto, y establece su carácter obligatorio o voluntario según el texto vigente (PENDIENTE DE VERIFICAR en la Constitución vigente).",
+  "modulos": [
+   84
+  ]
+ },
+ {
+  "termino": "sistema electoral",
+  "simple": "La forma en que los votos se transforman en cargos en cada elección.",
+  "tecnica": "Conjunto de reglas que determinan cómo se emiten los votos y cómo se convierten en escaños o cargos, incluidos distritos, listas y fórmulas de asignación.",
+  "modulos": [
+   84
+  ]
+ },
+ {
+  "termino": "Tribunal Calificador de Elecciones",
+  "simple": "El tribunal que revisa y declara oficialmente el resultado de elecciones importantes.",
+  "tecnica": "Tribunal especial que conoce el escrutinio general y la calificación de las elecciones de Presidente, parlamentarios y plebiscitos, resolviendo reclamaciones y proclamando a los elegidos.",
+  "modulos": [
+   84
+  ]
+ },
+ {
+  "termino": "plebiscito",
+  "simple": "Votación en que la ciudadanía decide directamente sobre una propuesta.",
+  "tecnica": "Mecanismo de democracia directa por el cual los ciudadanos se pronuncian mediante votación sobre una cuestión sometida a su decisión, en los casos que la Constitución o la ley prevén.",
+  "confundir": "Se confunde con consulta ciudadana, que muchas veces no es vinculante.",
+  "modulos": [
+   84
+  ]
+ },
+ {
+  "termino": "partido político",
+  "simple": "Organización de personas que busca participar en la vida pública y llegar a cargos de elección.",
+  "tecnica": "Asociación de ciudadanos con ideas comunes, regida por ley, que contribuye a la formación de la voluntad política, presenta candidaturas y se somete a reglas de democracia interna y financiamiento.",
+  "modulos": [
+   84
+  ]
+ },
+ {
+  "termino": "Convenio 169 de la OIT",
+  "simple": "Tratado internacional que reconoce derechos de pueblos indígenas, como la consulta sobre decisiones que los afectan.",
+  "tecnica": "Tratado internacional ratificado por Chile que reconoce derechos de los pueblos indígenas y tribales, incluida la consulta previa y la protección de sus tierras e instituciones.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "consulta previa indígena",
+  "simple": "Derecho de los pueblos indígenas a ser consultados antes de medidas que los puedan afectar.",
+  "tecnica": "Procedimiento por el cual el Estado debe consultar a los pueblos interesados, de buena fe y por medios apropiados, antes de adoptar medidas legislativas o administrativas susceptibles de afectarlos directamente.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "justicia militar",
+  "simple": "El sistema de tribunales y reglas especial para delitos propios de las Fuerzas Armadas.",
+  "tecnica": "Jurisdicción especial que conoce de delitos de naturaleza militar y de infracciones de la disciplina militar. Su competencia respecto de civiles y menores de edad fue limitada por ley (PENDIENTE DE VERIFICAR la norma vigente) y responde además a estándares constitucionales e interamericanos.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "Derecho internacional humanitario",
+  "simple": "Reglas que limitan la violencia en la guerra y protegen a civiles y heridos.",
+  "tecnica": "Conjunto de normas internacionales aplicables en conflictos armados que limitan los medios y métodos de guerra y protegen a quienes no participan en las hostilidades.",
+  "modulos": [
+   70,
+   89
+  ]
+ }
+]

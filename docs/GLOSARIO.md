@@ -1,7 +1,7 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# 📖 Glosario
+# 📖 Glosarios
 
 **Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
@@ -14,45 +14,21 @@
 ---
 <!-- cabecera:fin -->
 
-**33 términos semilla** · 0 con definición verificada · 33 pendientes. Fuente: [`data/glosario_semilla.csv`](../data/glosario_semilla.csv).
+Tres documentos para tres necesidades. **Elige según lo que buscas:**
 
-Una definición solo pasa de `pendiente` a `verificada` cuando tiene fuente oficial o doctrinal citada. No se rellena de memoria ni con IA.
+| Documento | Para quién | Qué contiene | Entradas |
+|---|---|---|:-:|
+| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 572 |
+| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones frecuentes y módulos | 572 |
+| 🗣️ [Vocabulario forense](VOCABULARIO_FORENSE.md) | Quien lee expedientes o asiste a audiencias | Latinismos, fórmulas, expresiones de audiencia, jerga y siglas | 199 |
 
-| Término | Estado | Definición |
-|---|---|---|
-| **acción** | pendiente | _Por desarrollar con fuente verificada._ |
-| **apelación** | pendiente | _Por desarrollar con fuente verificada._ |
-| **arbitraje** | pendiente | _Por desarrollar con fuente verificada._ |
-| **autoría** | pendiente | _Por desarrollar con fuente verificada._ |
-| **caducidad** | pendiente | _Por desarrollar con fuente verificada._ |
-| **carga de la prueba** | pendiente | _Por desarrollar con fuente verificada._ |
-| **casación** | pendiente | _Por desarrollar con fuente verificada._ |
-| **competencia** | pendiente | _Por desarrollar con fuente verificada._ |
-| **culpa** | pendiente | _Por desarrollar con fuente verificada._ |
-| **debido proceso** | pendiente | _Por desarrollar con fuente verificada._ |
-| **delito** | pendiente | _Por desarrollar con fuente verificada._ |
-| **derogación** | pendiente | _Por desarrollar con fuente verificada._ |
-| **dolo** | pendiente | _Por desarrollar con fuente verificada._ |
-| **doctrina** | pendiente | _Por desarrollar con fuente verificada._ |
-| **evidencia** | pendiente | _Por desarrollar con fuente verificada._ |
-| **excepción** | pendiente | _Por desarrollar con fuente verificada._ |
-| **flagrancia** | pendiente | _Por desarrollar con fuente verificada._ |
-| **imputación** | pendiente | _Por desarrollar con fuente verificada._ |
-| **indicio** | pendiente | _Por desarrollar con fuente verificada._ |
-| **jurisdicción** | pendiente | _Por desarrollar con fuente verificada._ |
-| **jurisprudencia** | pendiente | _Por desarrollar con fuente verificada._ |
-| **legitimación** | pendiente | _Por desarrollar con fuente verificada._ |
-| **nulidad** | pendiente | _Por desarrollar con fuente verificada._ |
-| **prescripción** | pendiente | _Por desarrollar con fuente verificada._ |
-| **prueba** | pendiente | _Por desarrollar con fuente verificada._ |
-| **querella** | pendiente | _Por desarrollar con fuente verificada._ |
-| **ratio decidendi** | pendiente | _Por desarrollar con fuente verificada._ |
-| **recurso** | pendiente | _Por desarrollar con fuente verificada._ |
-| **responsabilidad** | pendiente | _Por desarrollar con fuente verificada._ |
-| **sentencia** | pendiente | _Por desarrollar con fuente verificada._ |
-| **tipicidad** | pendiente | _Por desarrollar con fuente verificada._ |
-| **tratado** | pendiente | _Por desarrollar con fuente verificada._ |
-| **vigencia** | pendiente | _Por desarrollar con fuente verificada._ |
+> ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
+
+## Cómo se mantienen
+
+Los términos viven en [`data/glosario/`](../data/glosario/) (un archivo por familia de materias) y estos documentos se **generan** con `python run.py construir`; no se editan a mano. El validador rechaza términos repetidos, definiciones sin completar, módulos inexistentes y cualquier número de ley o de artículo.
+
+Para añadir un término: agrégalo en el archivo de su materia con definición simple (hasta 45 palabras), definición técnica y módulos, y ejecuta `python run.py validar`. Ver [cómo contribuir](../CONTRIBUTING.md).
 
 <!-- pie:inicio -->
 ---

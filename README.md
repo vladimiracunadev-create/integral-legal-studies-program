@@ -50,7 +50,7 @@ Fuente oficial y vigencia verificadas, jurisdicción siempre explícita, y la IA
 
 ## 🎯 Qué es
 
-Un currículo organizado en **bloques, módulos y clases** que recorre el Derecho como se ejerce: fundamentos y método, derecho público, privado y procesal civil, penal e investigación, empresa y finanzas, sectores regulados, internacional y comparado, y práctica profesional con clínica y proyecto final. **Cada módulo tiene las clases que su materia requiere** (no todos miden lo mismo) y cierra con tres clases comunes: laboratorio adversarial, evaluación aplicada e integración con control de vigencia.
+Un currículo organizado en **bloques, módulos y clases** que recorre el Derecho como se ejerce: fundamentos y método, derecho público, privado y procesal civil, penal e investigación, empresa y finanzas, sectores regulados, internacional y comparado, práctica profesional (con clínica y proyecto final) y materias especiales y transversales. **Cada módulo tiene las clases que su materia requiere** (no todos miden lo mismo) y cierra con tres clases comunes: laboratorio adversarial, evaluación aplicada e integración con control de vigencia.
 
 Cada clase sigue un [contrato de 26 puntos](docs/ESTANDAR_CLASE_PROFUNDA.md). **Una lista o un resumen no cuenta como clase.**
 
@@ -290,6 +290,7 @@ El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.
 | 🧪 [21 laboratorios](labs/LABORATORIOS.md) | De la carpeta investigativa al juicio integral, con una trampa en cada uno |
 | 🗂️ [Casos y carpetas](cases/CASOS_Y_CARPETAS.md) | Reales documentados, ficticios y casos maestros que se reabren desde cada rol |
 | 💯 [Rúbrica de 100 puntos](assessments/RUBRICA.md) | Inventar autoridad o no verificar vigencia obliga a rehacer |
+| 📖 [Tres glosarios](docs/GLOSARIO.md) | [Simple](docs/GLOSARIO_SIMPLE.md) para empezar, [jurídico](docs/GLOSARIO_JURIDICO.md) para profesionales y [vocabulario forense](docs/VOCABULARIO_FORENSE.md) con latinismos, fórmulas y siglas del foro |
 | 🧾 [Plantillas](templates/) | Clase, ficha de norma, ficha de sentencia, expediente y declaración de uso de IA |
 | 👥 [Roles del sistema](data/roles.json) | Competencias, límites, documentos y fuentes de cada actor del sistema |
 | 🤖 [Agentes de apoyo](agents/README.md) | Ocho perfiles de texto, opcionales, para estudiar con IA con controles |

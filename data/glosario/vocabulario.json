@@ -1,0 +1,1196 @@
+[
+ {
+  "expresion": "in dubio pro reo",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «en la duda, a favor del reo». Principio penal según el cual, si el tribunal duda de la culpabilidad, debe absolver.",
+  "uso": "Se invoca en alegatos de defensa penal. Ejemplo (FICTICIO): «La prueba deja dudas razonables; corresponde aplicar in dubio pro reo»."
+ },
+ {
+  "expresion": "ex officio",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «de oficio». Se dice de lo que el tribunal o una autoridad hace por su propia iniciativa, sin que una parte lo pida.",
+  "uso": "Se usa al hablar de actuaciones o declaraciones que el juez puede hacer sin petición de parte."
+ },
+ {
+  "expresion": "bona fide",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «de buena fe». Describe a quien actúa creyendo honestamente que su conducta es correcta y no daña a otro.",
+  "uso": "Se usa en materia de contratos, posesión y adquisición de derechos; contrasta con la mala fe."
+ },
+ {
+  "expresion": "mala fide",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «de mala fe». Actuar con conocimiento del engaño o del perjuicio que se causa a otro.",
+  "uso": "Se contrapone a bona fide; suele ser relevante para efectos de responsabilidad o pérdida de beneficios."
+ },
+ {
+  "expresion": "habeas corpus",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «que tengas el cuerpo». Acción para proteger la libertad personal y la seguridad individual frente a detenciones o amenazas ilegales.",
+  "uso": "Se menciona al hablar del amparo de la libertad personal; se plantea ante la Corte de Apelaciones."
+ },
+ {
+  "expresion": "ultra petita",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «más allá de lo pedido». Vicio de una sentencia que concede más de lo que las partes solicitaron.",
+  "uso": "Se alega en recursos contra sentencias que exceden lo pedido en la demanda."
+ },
+ {
+  "expresion": "extra petita",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «fuera de lo pedido». Vicio de una sentencia que resuelve sobre materias que nadie planteó.",
+  "uso": "Se invoca junto con ultra petita al cuestionar la congruencia de una sentencia."
+ },
+ {
+  "expresion": "citra petita",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «por debajo de lo pedido». Vicio de una sentencia que omite pronunciarse sobre algo que las partes sí pidieron.",
+  "uso": "Se usa para señalar que el fallo dejó sin resolver una petición."
+ },
+ {
+  "expresion": "non bis in idem",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «no dos veces por lo mismo». Nadie debe ser juzgado ni sancionado dos veces por el mismo hecho.",
+  "uso": "Se invoca en materia penal y sancionatoria cuando se teme una doble persecución."
+ },
+ {
+  "expresion": "iura novit curia",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «el tribunal conoce el derecho». El juez conoce y aplica el derecho; las partes aportan los hechos y las pruebas.",
+  "uso": "Se menciona para explicar que el juez puede aplicar la norma correcta aunque las partes la citen mal."
+ },
+ {
+  "expresion": "pacta sunt servanda",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «los pactos deben cumplirse». Los acuerdos válidamente celebrados obligan a las partes.",
+  "uso": "Se cita como base de la fuerza obligatoria de los contratos y de los tratados."
+ },
+ {
+  "expresion": "res iudicata",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «cosa juzgada». Lo ya resuelto por sentencia firme que no puede volver a discutirse entre las mismas partes.",
+  "uso": "Se usa para oponer la excepción de cosa juzgada frente a un nuevo juicio por lo mismo."
+ },
+ {
+  "expresion": "ratio decidendi",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «razón de decidir». El fundamento esencial que sostiene lo resuelto en una sentencia.",
+  "uso": "Se usa al analizar jurisprudencia para distinguir lo que realmente decidió el tribunal."
+ },
+ {
+  "expresion": "obiter dictum",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «dicho de paso». Comentario o razonamiento de una sentencia que no es necesario para resolver el caso.",
+  "uso": "Se usa para señalar que una frase del fallo no es parte de su fundamento obligatorio."
+ },
+ {
+  "expresion": "amicus curiae",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «amigo del tribunal». Persona u organización ajena al juicio que aporta opiniones o información para ayudar a decidir.",
+  "uso": "Se presenta como escrito en causas de interés público o constitucional."
+ },
+ {
+  "expresion": "prima facie",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «a primera vista». Lo que parece cierto o suficiente con la información inicial, mientras no se pruebe lo contrario.",
+  "uso": "Se usa para decir que algo tiene apariencia de verdad o de fundamento."
+ },
+ {
+  "expresion": "onus probandi",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «carga de probar». Quién debe acreditar un hecho para que el tribunal lo tenga por cierto.",
+  "uso": "Se discute al determinar a qué parte le corresponde probar un punto."
+ },
+ {
+  "expresion": "nulla poena sine lege",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «ninguna pena sin ley». No hay castigo sin una ley previa que lo establezca.",
+  "uso": "Se cita como expresión del principio de legalidad penal."
+ },
+ {
+  "expresion": "nullum crimen sine lege",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «ningún delito sin ley». Una conducta solo es delito si una ley previa la describe como tal.",
+  "uso": "Se menciona junto con nulla poena sine lege en materia penal."
+ },
+ {
+  "expresion": "in limine",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «en el umbral». Se dice de lo que se resuelve al comienzo, antes de entrar al fondo.",
+  "uso": "Se usa, por ejemplo, para rechazar in limine una solicitud por defectos evidentes."
+ },
+ {
+  "expresion": "a quo",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «desde el cual». Se refiere al tribunal o al momento desde el cual se cuenta o se recurre; hoy designa al tribunal que dictó la resolución impugnada.",
+  "uso": "Se usa en recursos: «el juez a quo» es el que dictó lo que se apela."
+ },
+ {
+  "expresion": "ad quem",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «hacia el cual». Designa al tribunal ante el cual se recurre o al término de un plazo.",
+  "uso": "Se usa en recursos: «el tribunal ad quem» es el que revisa lo resuelto."
+ },
+ {
+  "expresion": "de lege ferenda",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «de la ley que se ha de dictar». Se refiere a cómo debería ser el derecho, no a cómo es hoy.",
+  "uso": "Se usa en propuestas de reforma legislativa."
+ },
+ {
+  "expresion": "de lege lata",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «de la ley ya dictada». Se refiere al derecho vigente, tal como existe hoy.",
+  "uso": "Se contrapone a de lege ferenda al analizar una norma."
+ },
+ {
+  "expresion": "erga omnes",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «respecto de todos». Efecto que alcanza a toda persona y no solo a las partes del caso.",
+  "uso": "Se usa para decir que una decisión o un derecho vale frente a cualquiera."
+ },
+ {
+  "expresion": "inter partes",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «entre las partes». Efecto limitado a quienes intervinieron en el juicio o en el contrato.",
+  "uso": "Se contrapone a erga omnes; las sentencias suelen producir efectos inter partes."
+ },
+ {
+  "expresion": "ipso facto",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «por el hecho mismo». Algo que ocurre automáticamente, por el solo hecho de producirse otro.",
+  "uso": "Se usa para consecuencias que operan sin necesidad de declaración adicional."
+ },
+ {
+  "expresion": "ipso iure",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «por el derecho mismo». Efecto que se produce por mandato de la ley, sin necesidad de decisión judicial.",
+  "uso": "Se usa para efectos que operan de pleno derecho."
+ },
+ {
+  "expresion": "ab initio",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «desde el principio». Con efectos desde el comienzo.",
+  "uso": "Se usa, por ejemplo, para decir que una nulidad opera ab initio."
+ },
+ {
+  "expresion": "ad hoc",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «para esto». Algo hecho especialmente para un fin concreto.",
+  "uso": "Se usa para designar a una persona o procedimiento creado para un caso específico."
+ },
+ {
+  "expresion": "ad litem",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «para el juicio». Se aplica a quien representa a otro solo para un pleito.",
+  "uso": "Aparece en expresiones como curador ad litem."
+ },
+ {
+  "expresion": "ad solemnitatem",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «para la solemnidad». Formalidad exigida por la ley para que el acto produzca efectos; sin ella, el acto no se tiene por celebrado o es nulo.",
+  "uso": "Se contrapone a ad probationem."
+ },
+ {
+  "expresion": "ad probationem",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «para la prueba». Requisito que sirve para acreditar un acto, no para su validez.",
+  "uso": "Se usa al distinguir formalidades de validez y de prueba."
+ },
+ {
+  "expresion": "ad referendum",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «para ser referido». Aprobado a condición de una ratificación posterior.",
+  "uso": "Se usa en acuerdos o tratados sujetos a confirmación."
+ },
+ {
+  "expresion": "ad effectum videndi",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «para el efecto de ver». Se dice de un documento que se examina solo para verlo, sin que quede como prueba.",
+  "uso": "Se usa cuando se exhibe un documento solo para revisarlo."
+ },
+ {
+  "expresion": "animus",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «ánimo». Intención o voluntad con que se realiza un acto.",
+  "uso": "Se usa en expresiones como animus donandi, animus domini o animus necandi."
+ },
+ {
+  "expresion": "animus donandi",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «ánimo de donar». Intención de dar algo sin recibir nada a cambio.",
+  "uso": "Se usa para distinguir una donación de otros actos."
+ },
+ {
+  "expresion": "animus domini",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «ánimo de dueño». Comportarse como propietario de una cosa.",
+  "uso": "Se usa al hablar de posesión."
+ },
+ {
+  "expresion": "causa petendi",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «causa de pedir». Los hechos y fundamentos en que se apoya lo que se pide en la demanda.",
+  "uso": "Se usa al analizar la identidad de acciones y la cosa juzgada."
+ },
+ {
+  "expresion": "petitum",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «lo pedido». Lo que concretamente se solicita al tribunal.",
+  "uso": "Se usa junto con causa petendi."
+ },
+ {
+  "expresion": "contra legem",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «contra la ley». Que contradice lo que establece la ley.",
+  "uso": "Se usa para criticar interpretaciones que se oponen al texto legal."
+ },
+ {
+  "expresion": "praeter legem",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «más allá de la ley». Que completa lo que la ley no regula, sin contradecirla.",
+  "uso": "Se usa al hablar de reglas o interpretaciones que completan lo que la ley no regula; en derecho civil chileno la costumbre solo rige si la ley se remite a ella (PENDIENTE DE VERIFICAR la fuente)."
+ },
+ {
+  "expresion": "secundum legem",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «según la ley». Que se ajusta a lo que la ley dispone.",
+  "uso": "Se contrapone a contra legem."
+ },
+ {
+  "expresion": "dura lex sed lex",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «dura ley, pero ley». La ley debe cumplirse aunque su resultado sea severo.",
+  "uso": "Se cita en discusiones sobre rigor de la norma."
+ },
+ {
+  "expresion": "favor debitoris",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «a favor del deudor». Criterio de interpretación que ante la duda beneficia al deudor.",
+  "uso": "Se usa en interpretación de obligaciones."
+ },
+ {
+  "expresion": "favor rei",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «a favor del reo». Criterio que, ante la duda, favorece a la persona imputada.",
+  "uso": "Se usa en materia penal, cercano a in dubio pro reo."
+ },
+ {
+  "expresion": "fumus boni iuris",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «humo de buen derecho». Apariencia de que quien pide tiene un derecho que merece protección.",
+  "uso": "Se usa al fundar medidas cautelares."
+ },
+ {
+  "expresion": "periculum in mora",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «peligro en la demora». Riesgo de que, si se espera, el derecho quede sin protección efectiva.",
+  "uso": "Se usa al pedir medidas cautelares."
+ },
+ {
+  "expresion": "in fine",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «al final». Se refiere a la parte final de un texto o de una norma.",
+  "uso": "Se usa para citar la última parte de un precepto."
+ },
+ {
+  "expresion": "in situ",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «en el lugar». En el sitio mismo donde ocurrieron los hechos.",
+  "uso": "Se usa para inspecciones o diligencias en el lugar."
+ },
+ {
+  "expresion": "in flagranti",
+  "tipo": "latinismo",
+  "significado": "Del latín «in flagranti (delicto)»; literalmente «ardiendo», es decir, en el acto mismo. Sorprender a alguien cometiendo un delito.",
+  "uso": "Se usa al hablar de flagrancia."
+ },
+ {
+  "expresion": "in extenso",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «por extenso». De forma completa y detallada.",
+  "uso": "Se usa al transcribir o citar un texto íntegro."
+ },
+ {
+  "expresion": "inter vivos",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «entre vivos». Actos que producen efecto mientras sus autores viven.",
+  "uso": "Se contrapone a mortis causa."
+ },
+ {
+  "expresion": "mortis causa",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «por causa de muerte». Actos o derechos que dependen del fallecimiento de una persona.",
+  "uso": "Se usa en sucesión por causa de muerte."
+ },
+ {
+  "expresion": "intuitu personae",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «en consideración a la persona». Contrato en que importa quién es la contraparte.",
+  "uso": "Se usa para distinguir contratos en que la identidad de la persona es determinante."
+ },
+ {
+  "expresion": "lato sensu",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «en sentido amplio». Entendido de manera amplia.",
+  "uso": "Se contrapone a stricto sensu."
+ },
+ {
+  "expresion": "stricto sensu",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «en sentido estricto». Entendido de forma restringida.",
+  "uso": "Se usa para precisar el alcance de un concepto."
+ },
+ {
+  "expresion": "lex posterior derogat priori",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «la ley posterior deroga la anterior». La norma más nueva prevalece sobre la antigua cuando se contradicen.",
+  "uso": "Se usa para resolver conflictos entre normas en el tiempo."
+ },
+ {
+  "expresion": "lex specialis",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «ley especial». La norma específica prevalece sobre la general.",
+  "uso": "Se usa en interpretación de normas concurrentes."
+ },
+ {
+  "expresion": "numerus clausus",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «número cerrado». Lista limitada que no admite más elementos que los previstos.",
+  "uso": "Se usa para decir que solo existen los casos que la ley enumera."
+ },
+ {
+  "expresion": "numerus apertus",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «número abierto». Lista que admite otros casos además de los enumerados.",
+  "uso": "Se contrapone a numerus clausus."
+ },
+ {
+  "expresion": "quórum",
+  "tipo": "latinismo",
+  "significado": "Del latín, «de los cuales». Número mínimo de integrantes necesario para sesionar o decidir.",
+  "uso": "Se usa en órganos colegiados."
+ },
+ {
+  "expresion": "sine qua non",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «sin la cual no». Condición indispensable.",
+  "uso": "Se usa en expresiones como condición sine qua non."
+ },
+ {
+  "expresion": "sub iudice",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «bajo el juez». Asunto que está pendiente de decisión judicial.",
+  "uso": "Se usa para decir que un tema está en manos del tribunal."
+ },
+ {
+  "expresion": "statu quo",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «en el estado en que». Situación actual de las cosas.",
+  "uso": "Se usa para pedir mantener la situación existente."
+ },
+ {
+  "expresion": "ultra vires",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «más allá de las fuerzas». Acto realizado fuera de las atribuciones de quien lo hizo.",
+  "uso": "Se usa para cuestionar actuaciones que exceden facultades."
+ },
+ {
+  "expresion": "vacatio legis",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «vacancia de la ley». Período entre la publicación de una ley y su entrada en vigencia.",
+  "uso": "Se usa al analizar cuándo comienza a regir una norma."
+ },
+ {
+  "expresion": "verbi gratia",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «por gracia de la palabra». Equivale a «por ejemplo».",
+  "uso": "Se usa para introducir un ejemplo."
+ },
+ {
+  "expresion": "ratio legis",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «razón de la ley». La finalidad que persigue una norma.",
+  "uso": "Se usa en interpretación según el propósito de la ley."
+ },
+ {
+  "expresion": "mutatis mutandis",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «cambiando lo que haya que cambiar». Lo dicho se aplica a otro caso con los ajustes necesarios.",
+  "uso": "Se usa para extender una regla a situaciones parecidas."
+ },
+ {
+  "expresion": "rebus sic stantibus",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «estando así las cosas». Un acuerdo se mantiene mientras no cambien radicalmente las circunstancias.",
+  "uso": "Se usa al discutir la teoría de la imprevisión."
+ },
+ {
+  "expresion": "data venia",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «dada la venia». Con permiso o con la autorización de quien corresponde.",
+  "uso": "Se usa con cortesía antes de plantear algo ante el tribunal."
+ },
+ {
+  "expresion": "pro bono",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «por el bien (público)», de «pro bono publico». Servicio profesional prestado gratis por interés social.",
+  "uso": "Se usa para trabajo jurídico sin cobro."
+ },
+ {
+  "expresion": "sui generis",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «de su propio género». Figura única, que no encaja en las categorías habituales.",
+  "uso": "Se usa para instituciones con características propias."
+ },
+ {
+  "expresion": "lex artis",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «ley del arte». Conjunto de reglas técnicas de una profesión.",
+  "uso": "Se usa al evaluar si un profesional actuó correctamente."
+ },
+ {
+  "expresion": "dies a quo",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «día desde el cual». Día en que comienza a contarse un plazo.",
+  "uso": "Se usa al calcular plazos."
+ },
+ {
+  "expresion": "dies ad quem",
+  "tipo": "latinismo",
+  "significado": "Literalmente, «día hasta el cual». Día en que termina un plazo.",
+  "uso": "Se usa al calcular plazos."
+ },
+ {
+  "expresion": "en lo principal",
+  "tipo": "fórmula de escrito",
+  "significado": "Parte de un escrito que indica la solicitud central.",
+  "uso": "Se escribe al comienzo de un escrito, seguida de la petición. Ejemplo (FICTICIO): «En lo principal: contesta demanda»."
+ },
+ {
+  "expresion": "otrosí",
+  "tipo": "fórmula de escrito",
+  "significado": "Peticiones accesorias o complementarias que se agregan a la principal en el mismo escrito; del castellano antiguo «otro sí», «además».",
+  "uso": "Se numera: primer otrosí, segundo otrosí, etc. Ejemplo (FICTICIO): «Primer otrosí: acompaña documentos»."
+ },
+ {
+  "expresion": "a S.S.",
+  "tipo": "fórmula de escrito",
+  "significado": "Fórmula de tratamiento: «a Su Señoría». Es la forma de dirigirse al juez en un escrito.",
+  "uso": "Tratamiento al tribunal, frecuente en audiencias y escritos; en escritos civiles de primera instancia se encabeza habitualmente con «S.J.L.». Ejemplo (FICTICIO): «A S.S. respetuosamente digo»."
+ },
+ {
+  "expresion": "vistos",
+  "tipo": "fórmula de escrito",
+  "significado": "Palabra con que comienza una sentencia o resolución para indicar que se examinaron los antecedentes.",
+  "uso": "Se lee al inicio de las sentencias. Ejemplo (FICTICIO): «Vistos: …»."
+ },
+ {
+  "expresion": "téngase presente",
+  "tipo": "fórmula de escrito",
+  "significado": "Solicitud o resolución para que el tribunal considere algo.",
+  "uso": "Se usa en escritos que agregan información. Ejemplo (FICTICIO): «Téngase presente»."
+ },
+ {
+  "expresion": "como se pide",
+  "tipo": "fórmula de escrito",
+  "significado": "Resolución con que el tribunal acepta lo solicitado en un escrito.",
+  "uso": "Se usa en proveídos breves."
+ },
+ {
+  "expresion": "con citación",
+  "tipo": "fórmula de escrito",
+  "significado": "Resolución que admite un documento o actuación y permite a la parte contraria objetarlo o pronunciarse antes de que surta efecto.",
+  "uso": "Se usa en proveídos como «Por acompañado, con citación». Ejemplo (FICTICIO): «Por acompañado, con citación»."
+ },
+ {
+  "expresion": "traslado",
+  "tipo": "fórmula de escrito",
+  "significado": "Resolución con que se da a la otra parte la posibilidad de responder a un escrito.",
+  "uso": "Se usa en incidentes. Ejemplo (FICTICIO): «Traslado»."
+ },
+ {
+  "expresion": "autos en relación",
+  "tipo": "fórmula de escrito",
+  "significado": "Resolución que fija la causa para ser vista en tabla por la Corte.",
+  "uso": "Se usa en recursos de apelación."
+ },
+ {
+  "expresion": "cúmplase",
+  "tipo": "fórmula de escrito",
+  "significado": "Orden del tribunal para que se ejecute lo resuelto.",
+  "uso": "Se usa al final de una resolución."
+ },
+ {
+  "expresion": "ha lugar",
+  "tipo": "fórmula de escrito",
+  "significado": "Se acoge o se concede lo pedido.",
+  "uso": "Se usa en resoluciones y sentencias."
+ },
+ {
+  "expresion": "no ha lugar",
+  "tipo": "fórmula de escrito",
+  "significado": "Se rechaza o no se concede lo pedido.",
+  "uso": "Se usa en resoluciones."
+ },
+ {
+  "expresion": "por acompañado",
+  "tipo": "fórmula de escrito",
+  "significado": "Resolución que da por agregado un documento al expediente.",
+  "uso": "Se usa cuando se presentan documentos."
+ },
+ {
+  "expresion": "con costas",
+  "tipo": "fórmula de escrito",
+  "significado": "Se condena a la parte perdedora a pagar los gastos del juicio.",
+  "uso": "Se usa en sentencias. Ejemplo (FICTICIO): «Se acoge, con costas»."
+ },
+ {
+  "expresion": "sin costas",
+  "tipo": "fórmula de escrito",
+  "significado": "Cada parte asume sus propios gastos del juicio.",
+  "uso": "Se usa en sentencias."
+ },
+ {
+  "expresion": "sírvase tener",
+  "tipo": "fórmula de escrito",
+  "significado": "Fórmula de cortesía con que se pide al tribunal considerar algo.",
+  "uso": "Se usa en escritos. Ejemplo (FICTICIO): «Sírvase tener por acompañado»."
+ },
+ {
+  "expresion": "por tanto, ruego a S.S.",
+  "tipo": "fórmula de escrito",
+  "significado": "Fórmula con que se cierra el petitorio de un escrito.",
+  "uso": "Se usa tras la exposición de hechos y derecho."
+ },
+ {
+  "expresion": "es justicia",
+  "tipo": "fórmula de escrito",
+  "significado": "Fórmula con que concluye un escrito, apelando a que se resuelva justamente.",
+  "uso": "Fórmula de cierre más propia de otros países; en Chile el cierre habitual es «Por tanto, ruego a S.S. ...». Verificar antes de usar."
+ },
+ {
+  "expresion": "al tenor de",
+  "tipo": "fórmula de escrito",
+  "significado": "De acuerdo con lo que dice un texto.",
+  "uso": "Se usa para citar o remitirse a un documento."
+ },
+ {
+  "expresion": "en mérito de lo expuesto",
+  "tipo": "fórmula de escrito",
+  "significado": "A la vista de lo explicado antes.",
+  "uso": "Se usa para introducir la petición final."
+ },
+ {
+  "expresion": "en subsidio",
+  "tipo": "fórmula de escrito",
+  "significado": "De manera alternativa, para el caso de que lo primero no sea acogido.",
+  "uso": "Se usa al presentar una petición secundaria. Ejemplo (FICTICIO): «Y, en subsidio, que se rebaje el monto»."
+ },
+ {
+  "expresion": "pido tener presente",
+  "tipo": "fórmula de escrito",
+  "significado": "Forma en primera persona de solicitar que el tribunal considere cierta información; variante de «téngase presente».",
+  "uso": "Se usa en escritos breves."
+ },
+ {
+  "expresion": "evacúa traslado",
+  "tipo": "fórmula de escrito",
+  "significado": "Responde un escrito en el plazo dado por el tribunal.",
+  "uso": "Se escribe como título de un escrito."
+ },
+ {
+  "expresion": "téngase por interpuesto",
+  "tipo": "fórmula de escrito",
+  "significado": "Resolución que da por presentado un recurso.",
+  "uso": "Se usa al admitir un recurso a trámite."
+ },
+ {
+  "expresion": "resuelvo",
+  "tipo": "fórmula de escrito",
+  "significado": "Parte final de una sentencia donde se decide lo que se ordena.",
+  "uso": "Se usa en la parte resolutiva."
+ },
+ {
+  "expresion": "se declara",
+  "tipo": "fórmula de escrito",
+  "significado": "Fórmula con que una sentencia fija lo que se resuelve.",
+  "uso": "Se usa en la parte resolutiva."
+ },
+ {
+  "expresion": "se previene",
+  "tipo": "fórmula de escrito",
+  "significado": "Fórmula usada por un ministro para anotar un fundamento distinto aunque concurre al resultado.",
+  "uso": "Se usa en sentencias colegiadas."
+ },
+ {
+  "expresion": "dese cuenta",
+  "tipo": "fórmula de escrito",
+  "significado": "Orden de informar al tribunal de algo.",
+  "uso": "Se usa en resoluciones."
+ },
+ {
+  "expresion": "notifíquese",
+  "tipo": "fórmula de escrito",
+  "significado": "Orden de comunicar formalmente una resolución a las partes.",
+  "uso": "Se usa al final de resoluciones."
+ },
+ {
+  "expresion": "regístrese",
+  "tipo": "fórmula de escrito",
+  "significado": "Orden de anotar la resolución en los registros del tribunal.",
+  "uso": "Se usa al final de sentencias."
+ },
+ {
+  "expresion": "archívese",
+  "tipo": "fórmula de escrito",
+  "significado": "Orden de guardar el expediente al terminar la causa.",
+  "uso": "Se usa al final del proceso."
+ },
+ {
+  "expresion": "formalizar",
+  "tipo": "expresión de audiencia",
+  "significado": "Comunicar de forma oficial al imputado, en una audiencia, que se le investiga por un delito.",
+  "uso": "Se usa en el proceso penal. Ejemplo (FICTICIO): «La fiscalía formalizó la investigación»."
+ },
+ {
+  "expresion": "alegato",
+  "tipo": "expresión de audiencia",
+  "significado": "Exposición oral de los argumentos de una parte ante el tribunal.",
+  "uso": "Se usa en audiencias y vistas de la causa."
+ },
+ {
+  "expresion": "objeción",
+  "tipo": "expresión de audiencia",
+  "significado": "Reparo de una parte a una pregunta o actuación de la contraria.",
+  "uso": "Se plantea durante interrogatorios. Ejemplo (FICTICIO): «Objeción, S.S.»."
+ },
+ {
+  "expresion": "pregunta sugestiva",
+  "tipo": "expresión de audiencia",
+  "significado": "Pregunta que sugiere la respuesta esperada.",
+  "uso": "Se objeta durante el examen directo de testigos."
+ },
+ {
+  "expresion": "contraexamen",
+  "tipo": "expresión de audiencia",
+  "significado": "Interrogatorio del testigo por la parte contraria a la que lo presentó.",
+  "uso": "Se usa en juicios orales."
+ },
+ {
+  "expresion": "examen directo",
+  "tipo": "expresión de audiencia",
+  "significado": "Interrogatorio que hace a su testigo la parte que lo presenta.",
+  "uso": "Precede al contraexamen."
+ },
+ {
+  "expresion": "teoría del caso",
+  "tipo": "expresión de audiencia",
+  "significado": "Relato coherente de los hechos y del derecho con que una parte presenta su versión.",
+  "uso": "Se expone en alegatos de apertura."
+ },
+ {
+  "expresion": "incidente",
+  "tipo": "expresión de audiencia",
+  "significado": "Cuestión accesoria que surge durante el juicio y requiere resolución.",
+  "uso": "Se plantea por escrito u oralmente."
+ },
+ {
+  "expresion": "hacer reserva",
+  "tipo": "expresión de audiencia",
+  "significado": "Dejar constancia de que se podrá reclamar más adelante.",
+  "uso": "Se usa para conservar derechos. Ejemplo (FICTICIO): «Hago reserva de recurrir»."
+ },
+ {
+  "expresion": "dar lectura",
+  "tipo": "expresión de audiencia",
+  "significado": "Leer en voz alta un documento o una declaración.",
+  "uso": "Se usa al incorporar evidencia."
+ },
+ {
+  "expresion": "alegato de apertura",
+  "tipo": "expresión de audiencia",
+  "significado": "Exposición inicial en que cada parte presenta su teoría del caso.",
+  "uso": "Se usa al comenzar el juicio oral."
+ },
+ {
+  "expresion": "alegato de clausura",
+  "tipo": "expresión de audiencia",
+  "significado": "Exposición final que resume lo probado y pide la decisión.",
+  "uso": "Se usa al cerrar el juicio oral."
+ },
+ {
+  "expresion": "exhibir",
+  "tipo": "expresión de audiencia",
+  "significado": "Mostrar un objeto o documento a las partes o al tribunal.",
+  "uso": "Se usa al presentar prueba."
+ },
+ {
+  "expresion": "incorporar prueba",
+  "tipo": "expresión de audiencia",
+  "significado": "Introducir formalmente un elemento de prueba al juicio.",
+  "uso": "Se usa en audiencias."
+ },
+ {
+  "expresion": "refrescar memoria",
+  "tipo": "expresión de audiencia",
+  "significado": "Permitir que el testigo revise un documento para recordar lo declarado.",
+  "uso": "Se usa en el examen de testigos."
+ },
+ {
+  "expresion": "contradecir",
+  "tipo": "expresión de audiencia",
+  "significado": "Confrontar al testigo con una declaración anterior para evidenciar una contradicción con lo que declara en la audiencia.",
+  "uso": "Se usa en el contraexamen."
+ },
+ {
+  "expresion": "pregunta impertinente",
+  "tipo": "expresión de audiencia",
+  "significado": "Pregunta que no se relaciona con los hechos del caso.",
+  "uso": "Se usa para objetar."
+ },
+ {
+  "expresion": "pregunta capciosa",
+  "tipo": "expresión de audiencia",
+  "significado": "Pregunta que busca confundir o engañar al testigo.",
+  "uso": "Se objeta en interrogatorios."
+ },
+ {
+  "expresion": "se acoge la objeción",
+  "tipo": "expresión de audiencia",
+  "significado": "El tribunal admite el reparo y la pregunta no debe responderse.",
+  "uso": "Se dice tras una objeción."
+ },
+ {
+  "expresion": "se rechaza la objeción",
+  "tipo": "expresión de audiencia",
+  "significado": "El tribunal no admite el reparo y la pregunta puede responderse.",
+  "uso": "Se dice tras una objeción."
+ },
+ {
+  "expresion": "tomar declaración",
+  "tipo": "expresión de audiencia",
+  "significado": "Interrogar a un testigo o a una parte.",
+  "uso": "Se usa en audiencias y diligencias."
+ },
+ {
+  "expresion": "rendir prueba",
+  "tipo": "expresión de audiencia",
+  "significado": "Presentar evidencia ante el tribunal.",
+  "uso": "Se usa en juicios."
+ },
+ {
+  "expresion": "pedir la palabra",
+  "tipo": "expresión de audiencia",
+  "significado": "Solicitar al tribunal permiso para hablar.",
+  "uso": "Se usa en audiencias."
+ },
+ {
+  "expresion": "citar a las partes a oír sentencia",
+  "tipo": "expresión de audiencia",
+  "significado": "Resolución con que el tribunal da por terminada la tramitación y deja la causa en estado de dictar sentencia.",
+  "uso": "Se usa al terminar la tramitación."
+ },
+ {
+  "expresion": "llamar a conciliación",
+  "tipo": "expresión de audiencia",
+  "significado": "Invitar a las partes a intentar un acuerdo.",
+  "uso": "Se usa en juicios civiles y laborales."
+ },
+ {
+  "expresion": "suspender la audiencia",
+  "tipo": "expresión de audiencia",
+  "significado": "Detener temporalmente una audiencia.",
+  "uso": "Se usa por receso o imprevistos."
+ },
+ {
+  "expresion": "dejar constancia",
+  "tipo": "expresión de audiencia",
+  "significado": "Pedir que algo quede registrado en el acta o en la grabación.",
+  "uso": "Se usa para asegurar el registro."
+ },
+ {
+  "expresion": "vista de la causa",
+  "tipo": "expresión de audiencia",
+  "significado": "Audiencia en que las partes exponen sus alegatos ante la Corte.",
+  "uso": "Se usa en tribunales superiores."
+ },
+ {
+  "expresion": "meter un recurso",
+  "tipo": "jerga",
+  "significado": "Interponer un recurso.",
+  "uso": "Se usa en conversación informal."
+ },
+ {
+  "expresion": "pelear la causa",
+  "tipo": "jerga",
+  "significado": "Defender un caso con esfuerzo y dedicación.",
+  "uso": "Se usa de modo coloquial."
+ },
+ {
+  "expresion": "ganar la causa",
+  "tipo": "jerga",
+  "significado": "Obtener una sentencia favorable.",
+  "uso": "Se usa coloquialmente."
+ },
+ {
+  "expresion": "perder la causa",
+  "tipo": "jerga",
+  "significado": "Obtener una sentencia desfavorable.",
+  "uso": "Se usa coloquialmente."
+ },
+ {
+  "expresion": "el expediente",
+  "tipo": "jerga",
+  "significado": "El conjunto de escritos y resoluciones de un caso.",
+  "uso": "Se usa para hablar de la causa."
+ },
+ {
+  "expresion": "la carpeta",
+  "tipo": "jerga",
+  "significado": "Registro de la investigación penal.",
+  "uso": "Se usa en el ámbito penal."
+ },
+ {
+  "expresion": "la tabla",
+  "tipo": "jerga",
+  "significado": "Lista de causas que se verán un día determinado.",
+  "uso": "Se usa en tribunales."
+ },
+ {
+  "expresion": "cerrar el caso",
+  "tipo": "jerga",
+  "significado": "Terminar la tramitación de una causa.",
+  "uso": "Se usa coloquialmente."
+ },
+ {
+  "expresion": "armar el caso",
+  "tipo": "jerga",
+  "significado": "Reunir la prueba y los argumentos.",
+  "uso": "Se usa en el trabajo diario."
+ },
+ {
+  "expresion": "ir a tribunales",
+  "tipo": "jerga",
+  "significado": "Asistir a una audiencia o al juzgado.",
+  "uso": "Se usa coloquialmente."
+ },
+ {
+  "expresion": "el cliente",
+  "tipo": "jerga",
+  "significado": "Persona que contrata los servicios de un abogado.",
+  "uso": "Se usa en el ejercicio profesional."
+ },
+ {
+  "expresion": "el juzgado",
+  "tipo": "jerga",
+  "significado": "Oficina donde funciona el juez.",
+  "uso": "Se usa para referirse al tribunal."
+ },
+ {
+  "expresion": "el receptor",
+  "tipo": "jerga",
+  "significado": "Auxiliar de la administración de justicia que practica diligencias fuera del tribunal, como notificaciones personales, requerimientos y embargos.",
+  "uso": "Se usa para notificaciones."
+ },
+ {
+  "expresion": "el relator",
+  "tipo": "jerga",
+  "significado": "Funcionario que resume el caso ante la Corte.",
+  "uso": "Se usa en tribunales superiores."
+ },
+ {
+  "expresion": "el ministro",
+  "tipo": "jerga",
+  "significado": "Integrante de una Corte.",
+  "uso": "Se usa en tribunales superiores."
+ },
+ {
+  "expresion": "el fiscal",
+  "tipo": "jerga",
+  "significado": "Abogado que dirige la investigación penal.",
+  "uso": "Se usa en el ámbito penal."
+ },
+ {
+  "expresion": "el defensor",
+  "tipo": "jerga",
+  "significado": "Abogado que asiste al imputado.",
+  "uso": "Se usa en el ámbito penal."
+ },
+ {
+  "expresion": "la causa",
+  "tipo": "jerga",
+  "significado": "Un juicio o proceso concreto.",
+  "uso": "Se usa para hablar de un caso."
+ },
+ {
+  "expresion": "tomar la causa",
+  "tipo": "jerga",
+  "significado": "Aceptar llevar un caso como abogado.",
+  "uso": "Se usa en el ejercicio profesional."
+ },
+ {
+  "expresion": "quedar firme",
+  "tipo": "jerga",
+  "significado": "Ya no poder recurrirse la sentencia.",
+  "uso": "Se usa para sentencias ejecutoriadas."
+ },
+ {
+  "expresion": "dar curso a la demanda",
+  "tipo": "jerga",
+  "significado": "Admitirla a tramitación.",
+  "uso": "Se usa en tribunales."
+ },
+ {
+  "expresion": "CPC",
+  "tipo": "sigla",
+  "significado": "Código de Procedimiento Civil.",
+  "uso": "Se cita al hablar de juicios civiles."
+ },
+ {
+  "expresion": "CPP",
+  "tipo": "sigla",
+  "significado": "Código Procesal Penal.",
+  "uso": "Se cita al hablar del proceso penal."
+ },
+ {
+  "expresion": "COT",
+  "tipo": "sigla",
+  "significado": "Código Orgánico de Tribunales.",
+  "uso": "Se cita al hablar de organización y competencia de tribunales."
+ },
+ {
+  "expresion": "CC",
+  "tipo": "sigla",
+  "significado": "Código Civil.",
+  "uso": "Se cita en materias de derecho civil."
+ },
+ {
+  "expresion": "CP",
+  "tipo": "sigla",
+  "significado": "Código Penal.",
+  "uso": "Se cita en materias penales."
+ },
+ {
+  "expresion": "CT",
+  "tipo": "sigla",
+  "significado": "Código del Trabajo.",
+  "uso": "Se cita en materias laborales."
+ },
+ {
+  "expresion": "CPR",
+  "tipo": "sigla",
+  "significado": "Constitución Política de la República.",
+  "uso": "Se cita en materias constitucionales."
+ },
+ {
+  "expresion": "TC",
+  "tipo": "sigla",
+  "significado": "Tribunal Constitucional.",
+  "uso": "Órgano que controla la constitucionalidad de las normas."
+ },
+ {
+  "expresion": "CS",
+  "tipo": "sigla",
+  "significado": "Corte Suprema.",
+  "uso": "Tribunal superior del país."
+ },
+ {
+  "expresion": "CA",
+  "tipo": "sigla",
+  "significado": "Corte de Apelaciones.",
+  "uso": "Tribunal que revisa resoluciones de primera instancia."
+ },
+ {
+  "expresion": "MP",
+  "tipo": "sigla",
+  "significado": "Ministerio Público.",
+  "uso": "Organismo que dirige la investigación penal."
+ },
+ {
+  "expresion": "DPP",
+  "tipo": "sigla",
+  "significado": "Defensoría Penal Pública.",
+  "uso": "Organismo que presta defensa penal pública."
+ },
+ {
+  "expresion": "PDI",
+  "tipo": "sigla",
+  "significado": "Policía de Investigaciones.",
+  "uso": "Policía que apoya investigaciones."
+ },
+ {
+  "expresion": "SII",
+  "tipo": "sigla",
+  "significado": "Servicio de Impuestos Internos.",
+  "uso": "Organismo que administra tributos."
+ },
+ {
+  "expresion": "CGR",
+  "tipo": "sigla",
+  "significado": "Contraloría General de la República.",
+  "uso": "Organismo que controla la legalidad de actos administrativos."
+ },
+ {
+  "expresion": "CDE",
+  "tipo": "sigla",
+  "significado": "Consejo de Defensa del Estado.",
+  "uso": "Organismo que defiende los intereses del Estado."
+ },
+ {
+  "expresion": "TDLC",
+  "tipo": "sigla",
+  "significado": "Tribunal de Defensa de la Libre Competencia.",
+  "uso": "Tribunal especializado en competencia."
+ },
+ {
+  "expresion": "SERNAC",
+  "tipo": "sigla",
+  "significado": "Servicio Nacional del Consumidor.",
+  "uso": "Organismo de protección del consumidor."
+ },
+ {
+  "expresion": "DT",
+  "tipo": "sigla",
+  "significado": "Dirección del Trabajo.",
+  "uso": "Organismo que fiscaliza normas laborales."
+ },
+ {
+  "expresion": "RUT",
+  "tipo": "sigla",
+  "significado": "Rol Único Tributario, identificador de contribuyentes que se exige en escritos y contratos.",
+  "uso": "Se indica al identificar a las partes."
+ },
+ {
+  "expresion": "TTA",
+  "tipo": "sigla",
+  "significado": "Tribunal Tributario y Aduanero.",
+  "uso": "Tribunal que resuelve controversias tributarias y aduaneras."
+ },
+ {
+  "expresion": "CBR",
+  "tipo": "sigla",
+  "significado": "Conservador de Bienes Raíces.",
+  "uso": "Oficina de registro de inmuebles."
+ },
+ {
+  "expresion": "CAJ",
+  "tipo": "sigla",
+  "significado": "Corporación de Asistencia Judicial.",
+  "uso": "Servicio de asistencia jurídica gratuita."
+ },
+ {
+  "expresion": "art.",
+  "tipo": "abreviatura",
+  "significado": "Artículo, unidad de una norma.",
+  "uso": "Se usa al citar normas."
+ },
+ {
+  "expresion": "inc.",
+  "tipo": "abreviatura",
+  "significado": "Inciso, parte de un artículo.",
+  "uso": "Se usa al citar normas."
+ },
+ {
+  "expresion": "S.S.",
+  "tipo": "abreviatura",
+  "significado": "Su Señoría, tratamiento al juez o tribunal; ver también «a S.S.».",
+  "uso": "Se usa en escritos y audiencias."
+ },
+ {
+  "expresion": "Iltma.",
+  "tipo": "abreviatura",
+  "significado": "Ilustrísima, tratamiento a una Corte de Apelaciones.",
+  "uso": "Se usa en escritos dirigidos a la Corte."
+ },
+ {
+  "expresion": "vs.",
+  "tipo": "abreviatura",
+  "significado": "Versus, «contra».",
+  "uso": "En el foro chileno las causas se caratulan con «con» (ejemplo FICTICIO: «Pérez con López»); «vs.» aparece en citas de jurisprudencia extranjera."
+ },
+ {
+  "expresion": "cit.",
+  "tipo": "abreviatura",
+  "significado": "Citado.",
+  "uso": "Se usa en notas al pie."
+ },
+ {
+  "expresion": "ob. cit.",
+  "tipo": "abreviatura",
+  "significado": "Obra citada.",
+  "uso": "Se usa en notas al pie."
+ },
+ {
+  "expresion": "ídem",
+  "tipo": "abreviatura",
+  "significado": "El mismo o lo mismo.",
+  "uso": "Se usa para repetir una referencia."
+ },
+ {
+  "expresion": "ibíd.",
+  "tipo": "abreviatura",
+  "significado": "Ibídem, «en el mismo lugar».",
+  "uso": "Se usa en citas."
+ },
+ {
+  "expresion": "et al.",
+  "tipo": "abreviatura",
+  "significado": "Y otros.",
+  "uso": "Se usa cuando hay varios autores."
+ },
+ {
+  "expresion": "p. ej.",
+  "tipo": "abreviatura",
+  "significado": "Por ejemplo.",
+  "uso": "Se usa para ilustrar."
+ },
+ {
+  "expresion": "v. gr.",
+  "tipo": "abreviatura",
+  "significado": "Abreviatura de verbi gratia, «por ejemplo»; ver esa entrada.",
+  "uso": "Se usa para ilustrar."
+ },
+ {
+  "expresion": "op. cit.",
+  "tipo": "abreviatura",
+  "significado": "Obra citada, forma latina (opere citato); equivale a «ob. cit.».",
+  "uso": "Se usa en notas al pie."
+ },
+ {
+  "expresion": "cfr.",
+  "tipo": "abreviatura",
+  "significado": "Confrontar o comparar.",
+  "uso": "Se usa para remitir a otra fuente."
+ },
+ {
+  "expresion": "y ss.",
+  "tipo": "abreviatura",
+  "significado": "«Y siguientes»; se usa para indicar que la cita comprende además las páginas o los preceptos que siguen.",
+  "uso": "Se usa en citas, como «y ss.»."
+ },
+ {
+  "expresion": "pp.",
+  "tipo": "abreviatura",
+  "significado": "Páginas.",
+  "uso": "Se usa en citas."
+ },
+ {
+  "expresion": "lit.",
+  "tipo": "abreviatura",
+  "significado": "Letra de un artículo o literal.",
+  "uso": "Se usa al citar normas."
+ },
+ {
+  "expresion": "D.O.",
+  "tipo": "abreviatura",
+  "significado": "Diario Oficial.",
+  "uso": "Se usa al citar publicaciones."
+ },
+ {
+  "expresion": "fs.",
+  "tipo": "abreviatura",
+  "significado": "Fojas, hojas del expediente.",
+  "uso": "Se usa al citar piezas de un proceso."
+ }
+]

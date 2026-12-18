@@ -23,8 +23,9 @@
 | Temario | Sin clases repetidas, sin números de ley ni de artículo en los títulos, prerrequisitos que apuntan a módulos anteriores |
 | Manifest | Cifras de `manifest.json` coinciden con el temario |
 | Roles | Cada rol tiene competencias, límites, documentos y fuentes |
-| Rutas | Todos los módulos citados en `data/rutas.json` existen |
-| Glosario | Sin términos duplicados; estados válidos |
+| Rutas | Cada ruta de `data/rutas.json` tiene su guía en `rutas/`, enlaza todos sus módulos núcleo y sus clases clave existen con el título exacto |
+| Glosarios | Sin términos repetidos, con definiciones completas, módulos reales y sin números de ley ni de artículo |
+| Coherencia | Las cifras de los documentos (módulos, bloques, rutas, laboratorios) coinciden con el temario |
 | Enlaces | Los enlaces relativos de todos los `.md` apuntan a archivos existentes |
 | Generados | `curriculum/INDEX.md` y los README de módulo están al día |
 

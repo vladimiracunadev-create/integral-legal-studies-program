@@ -26,7 +26,7 @@ El programa se organiza en **bloques**, cada bloque en **módulos** y cada módu
 | F · Sectores regulados y especiales | 57–65 | Ambiental, aguas, minería, urbanismo, salud, propiedad intelectual, medios, transporte y otros sectores |
 | G · Internacional y comparado | 66–72 | Derechos humanos, derecho internacional público y privado, penal internacional, comercio y comparado |
 | H · Práctica profesional | 73–83 | Escritura, oratoria, prueba, profesiones, ética, gestión, LegalTech, casos, clínica y proyecto final |
-| I · Materias especiales y transversales | 84–94 | Electoral, pueblos indígenas, género, previsión, sin fines de lucro, defensa y justicia militar, pesca y mar, análisis económico, sociología jurídica, estadística en la prueba, emergencias |
+| I · Materias especiales y transversales | 84–95 | Electoral, pueblos indígenas, género, previsión, sin fines de lucro, defensa y justicia militar, pesca y mar, análisis económico, sociología jurídica, estadística en la prueba, emergencias, persuasión y comunicación jurídica |
 
 Cada módulo termina con tres clases comunes: laboratorio adversarial, evaluación aplicada e integración y control de vigencia.
 

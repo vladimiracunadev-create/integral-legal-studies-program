@@ -79,13 +79,47 @@ def validar_datos(err, mods):
         malos = [m for m in r["modulos"] if m not in validos]
         if malos:
             err.append(f"rutas: «{r['id']}» cita módulos inexistentes {malos}")
-    with open(R / "data" / "glosario_semilla.csv", encoding="utf-8-sig", newline="") as f:
-        terminos = [x["termino"] for x in csv.DictReader(f)]
-    if len(set(terminos)) != len(terminos):
-        err.append("glosario: términos duplicados")
+    import glosarios
+    glosarios.validar(err)
     for k, v in c.leer_estados().items():
         if v not in c.ESTADOS or not k.isdigit() or not 1 <= int(k) <= len(c.leer_plan()):
             err.append(f"estado.json: entrada inválida {k}: {v}")
+
+
+COHERENCIA_EXCLUIR = ("CHANGELOG.md", "docs/LICENSING_HISTORY.md", "PROMPT-MAESTRO.md")
+
+
+def validar_coherencia(err):
+    """Las cifras globales citadas en los documentos deben coincidir con el temario."""
+    bloques, tem = c.leer_temario()
+    reales = {"módulos": len(tem), "bloques": len(bloques), "rutas": len(c.leer_rutas()),
+              "clases": len(c.leer_plan())}
+    labs = len(re.findall(r"^\| \d+ \|", (R / "labs" / "LABORATORIOS.md").read_text(encoding="utf-8"), re.M))
+    reales["laboratorios"] = labs
+    patron = re.compile(r"(?<![\w.])(\d{1,3}(?:\.\d{3})?)\s+(módulos|bloques|rutas|clases|laboratorios)\b")
+    archivos = [R / "README.md", R / "ROADMAP.md", R / "INSTALL.md", R / "CITATION.cff"] + sorted((R / "docs").glob("*.md")) \
+        + sorted((R / "web").glob("*.md")) + sorted((R / "paths").glob("*.md")) + [R / "sources" / "FUENTES.md"]
+    for p in archivos:
+        if not p.exists() or p.relative_to(R).as_posix() in COHERENCIA_EXCLUIR:
+            continue
+        en_marcador = False
+        for n, linea in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+            if "<!-- cabecera:inicio" in linea or "<!-- modulos:inicio" in linea:
+                en_marcador = True
+            if "<!-- cabecera:fin" in linea or "<!-- modulos:fin" in linea:
+                en_marcador = False
+                continue
+            if en_marcador or linea.lstrip().startswith("|"):
+                continue
+            for m in patron.finditer(linea):
+                num = int(m[1].replace(".", ""))
+                unidad = m[2]
+                if unidad == "clases" and num < 1000:
+                    continue
+                if unidad in ("rutas", "módulos", "bloques", "laboratorios") and num < 8:
+                    continue
+                if num != reales[unidad]:
+                    err.append(f"coherencia: {p.relative_to(R)}:{n} dice «{m[0]}» y el programa tiene {reales[unidad]} {unidad}")
 
 
 def validar_enlaces(err):
@@ -110,6 +144,7 @@ def main():
     err = []
     mods = validar_plan(err)
     validar_datos(err, mods)
+    validar_coherencia(err)
     validar_enlaces(err)
     import validar_rutas
     validar_rutas.validar(None, err)

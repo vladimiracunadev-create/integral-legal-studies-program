@@ -1,0 +1,596 @@
+[
+ {
+  "termino": "principio preventivo",
+  "simple": "Es la idea de que conviene evitar el daño al ambiente antes de que ocurra, cuando ya se conocen sus riesgos.",
+  "tecnica": "Principio del derecho ambiental que orienta a anticipar y evitar impactos ambientales conocidos mediante evaluación, normas y medidas previas, en lugar de reparar el daño una vez producido. Fundamenta el sistema de evaluación de impacto ambiental en Chile.",
+  "modulos": [
+   57
+  ],
+  "confundir": "No es lo mismo que el principio precautorio, que opera con incertidumbre científica."
+ },
+ {
+  "termino": "principio precautorio",
+  "simple": "Si hay una duda seria sobre si una actividad puede dañar gravemente el ambiente, se actúa con cautela aunque no haya certeza científica.",
+  "tecnica": "Principio según el cual la falta de certeza científica absoluta no justifica postergar medidas de protección frente a riesgos de daño grave o irreversible al medio ambiente o la salud. Su recepción en la práctica chilena es principalmente doctrinaria y jurisprudencial.",
+  "modulos": [
+   57
+  ],
+  "confundir": "Se confunde con el principio preventivo, que se aplica cuando el riesgo ya es conocido."
+ },
+ {
+  "termino": "contaminador pagador",
+  "simple": "Quien contamina o daña el ambiente debe hacerse cargo del costo de evitarlo o repararlo.",
+  "tecnica": "Principio que internaliza las externalidades ambientales, haciendo recaer sobre quien genera la contaminación los costos de prevención, control y reparación, en lugar de la sociedad o el Estado.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "medio ambiente libre de contaminación",
+  "simple": "Es el derecho de toda persona a vivir en un entorno limpio, que la Constitución protege.",
+  "tecnica": "Garantía constitucional chilena que protege el derecho a vivir en un medio ambiente libre de contaminación, con deber del Estado de tutelarlo y de preservar la naturaleza. Se protege mediante la acción constitucional de protección frente a actos u omisiones ilegales imputables a autoridad o a persona determinada.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "Servicio de Evaluación Ambiental",
+  "simple": "Es el organismo público que revisa los proyectos para decidir si pueden hacerse y bajo qué condiciones ambientales.",
+  "tecnica": "Servicio público que administra el Sistema de Evaluación de Impacto Ambiental: tramita las evaluaciones de proyectos, coordina a los organismos con competencia ambiental y participa en el procedimiento que conduce a la calificación ambiental, según los órganos que la ley vigente designe.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "Superintendencia del Medio Ambiente",
+  "simple": "Es el organismo que vigila que las empresas cumplan sus compromisos ambientales y las sanciona si no lo hacen.",
+  "tecnica": "Servicio público fiscalizador encargado de supervisar el cumplimiento de resoluciones de calificación ambiental, planes, normas de emisión y otros instrumentos de gestión ambiental, e iniciar procedimientos sancionatorios.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "Sistema de Evaluación de Impacto Ambiental",
+  "simple": "Es el trámite en que se revisan los efectos ambientales de un proyecto antes de que pueda ejecutarse.",
+  "tecnica": "Procedimiento administrativo de carácter preventivo que permite determinar si el impacto ambiental de un proyecto o actividad se ajusta a la normativa vigente, mediante declaración o estudio de impacto ambiental, y que concluye con una resolución de calificación ambiental.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "declaración de impacto ambiental",
+  "simple": "Documento más simple que presenta una empresa para mostrar que su proyecto no causa efectos ambientales graves.",
+  "tecnica": "Instrumento de ingreso al sistema de evaluación ambiental para proyectos que no generan los efectos, características o circunstancias que exigirían un estudio de impacto ambiental. Se evalúa en menor profundidad y por plazos más breves.",
+  "modulos": [
+   57
+  ],
+  "confundir": "No es un estudio de impacto ambiental, que es más complejo y se exige cuando hay efectos significativos."
+ },
+ {
+  "termino": "estudio de impacto ambiental",
+  "simple": "Informe detallado y completo que se exige a proyectos que pueden afectar de forma importante el ambiente o a las personas.",
+  "tecnica": "Instrumento más exhaustivo de evaluación, requerido cuando el proyecto genera alguno de los efectos, características o circunstancias significativas definidas por la ley; incluye línea de base, predicción de impactos y medidas de mitigación, reparación o compensación, y participación ciudadana.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "resolución de calificación ambiental",
+  "simple": "Es la decisión oficial que aprueba o rechaza un proyecto desde el punto de vista ambiental.",
+  "tecnica": "Acto administrativo terminal del proceso de evaluación que califica favorable o desfavorablemente el proyecto, estableciendo en su caso condiciones y medidas. Es impugnable mediante reclamaciones administrativas y judiciales ante tribunales ambientales.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "línea de base",
+  "simple": "Es la fotografía del estado del ambiente en una zona antes de que un proyecto se instale.",
+  "tecnica": "Descripción detallada del área de influencia de un proyecto antes de su ejecución, que sirve como punto de comparación para predecir, evaluar y fiscalizar posteriormente los impactos ambientales.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "área de influencia",
+  "simple": "Es el territorio que puede verse afectado por un proyecto, aunque quede fuera del terreno donde se construye.",
+  "tecnica": "Zona donde se manifiestan los impactos ambientales de un proyecto o actividad, definida para efectos de su evaluación y de la delimitación de la línea de base y de las medidas ambientales.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "participación ciudadana ambiental",
+  "simple": "Es la posibilidad de que vecinos y organizaciones opinen y hagan observaciones durante la evaluación de un proyecto.",
+  "tecnica": "Mecanismo del procedimiento de evaluación ambiental por el cual personas naturales y jurídicas pueden formular observaciones fundadas a un estudio de impacto ambiental y, en los casos que la ley señala, a ciertas declaraciones de impacto ambiental, las que deben ser ponderadas en la resolución de calificación.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "consulta indígena",
+  "simple": "Es el proceso por el cual se pregunta a los pueblos indígenas antes de decidir medidas que puedan afectarlos directamente.",
+  "tecnica": "Deber estatal, de fuente internacional, de consultar de buena fe y por procedimientos apropiados a los pueblos indígenas cuando se prevean medidas administrativas o legislativas susceptibles de afectarlos directamente, con la finalidad de alcanzar acuerdo o consentimiento.",
+  "modulos": [
+   57,
+   90
+  ],
+  "confundir": "No es lo mismo que la participación ciudadana general."
+ },
+ {
+  "termino": "norma de calidad ambiental",
+  "simple": "Es un límite que fija cuánta contaminación puede haber en el aire, el agua o el suelo para proteger a las personas.",
+  "tecnica": "Norma que establece los valores de concentración o niveles máximos o mínimos permitidos de elementos, compuestos o contaminantes en el ambiente, cuyo objetivo es proteger la salud de la población y el patrimonio ambiental.",
+  "modulos": [
+   57
+  ],
+  "confundir": "Se confunde con la norma de emisión, que regula lo que sale de la fuente emisora."
+ },
+ {
+  "termino": "norma de emisión",
+  "simple": "Es el límite de contaminantes que puede liberar una fuente, como una chimenea o una planta.",
+  "tecnica": "Norma que fija la cantidad máxima de un contaminante permitida a una fuente emisora, medida en el efluente o emisión. Controla la fuente, a diferencia de la norma de calidad, que protege el ambiente receptor.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "zona latente",
+  "simple": "Es un territorio donde la contaminación está cerca del límite pero todavía no lo supera.",
+  "tecnica": "Zona en que la medición de contaminantes se sitúa en un rango próximo al límite de la norma de calidad ambiental. Su declaración da lugar a un plan de prevención.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "programa de cumplimiento",
+  "simple": "Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción.",
+  "tecnica": "Instrumento por el cual el infractor, ante un procedimiento sancionatorio ambiental, propone acciones para cumplir la normativa, corregir los efectos de la infracción y reducir riesgos. Si se aprueba y ejecuta satisfactoriamente, se pone término al procedimiento sin sanción.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "autodenuncia",
+  "simple": "Es cuando la propia empresa avisa a la autoridad que cometió una infracción ambiental.",
+  "tecnica": "Mecanismo por el cual el infractor reporta a la autoridad fiscalizadora el incumplimiento, con antecedentes, lo que puede dar acceso a beneficios en la sanción conforme a las reglas de la normativa sancionatoria ambiental.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "daño ambiental",
+  "simple": "Es una pérdida o deterioro importante del ambiente o de alguno de sus componentes.",
+  "tecnica": "Toda pérdida, disminución, detrimento o menoscabo significativo inferido al medio ambiente o a uno o más de sus componentes. Genera responsabilidad civil cuando hay culpa o dolo, y da lugar a la acción de reparación.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "acción de reparación ambiental",
+  "simple": "Es la demanda para exigir que se restaure el ambiente dañado.",
+  "tecnica": "Acción dirigida a obtener la reparación material del medio ambiente dañado, de competencia de los tribunales ambientales, distinta de la acción indemnizatoria que busca resarcir perjuicios patrimoniales de las víctimas.",
+  "modulos": [
+   57
+  ],
+  "confundir": "No es una indemnización: busca restaurar el ambiente, no compensar daños personales."
+ },
+ {
+  "termino": "tribunal ambiental",
+  "simple": "Es un tribunal especializado que resuelve conflictos ambientales.",
+  "tecnica": "Órgano jurisdiccional especial, integrado por jueces letrados y científicos, competente para conocer reclamaciones contra actos administrativos ambientales, acciones de reparación del daño ambiental y controversias sobre sanciones de la Superintendencia.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "área protegida",
+  "simple": "Es un territorio que el Estado reserva para cuidar su naturaleza, como un parque.",
+  "tecnica": "Porción del territorio, terrestre o marítimo, cuya protección se establece conforme a la normativa aplicable con fines de conservación de la biodiversidad, del patrimonio natural y de los ecosistemas.",
+  "modulos": [
+   57,
+   90
+  ]
+ },
+ {
+  "termino": "biodiversidad",
+  "simple": "Es la variedad de especies de plantas, animales y ecosistemas.",
+  "tecnica": "Variabilidad de los organismos vivos y de los complejos ecológicos de que forman parte, incluida la diversidad dentro de cada especie, entre especies y de ecosistemas; objeto de protección ambiental y de conservación.",
+  "modulos": [
+   57,
+   90
+  ]
+ },
+ {
+  "termino": "responsabilidad extendida del productor",
+  "simple": "Obliga a fabricantes e importadores a hacerse cargo de los residuos que generan sus productos cuando se descartan.",
+  "tecnica": "Régimen en que el productor de ciertos bienes prioritarios asume la responsabilidad de organizar y financiar la gestión de los residuos de sus productos una vez terminada su vida útil.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "derecho de aprovechamiento de aguas",
+  "simple": "Es el derecho a usar una cantidad de agua de ríos, lagos o napas, sin ser dueño del agua misma.",
+  "tecnica": "Derecho real que recae sobre las aguas y consiste en el uso y goce de ellas, con los requisitos y en conformidad a las reglas del Código de Aguas, cuyo régimen (duración, extinción, prioridades de uso) ha sido modificado por reformas recientes y debe verificarse en la norma vigente. Es distinto del dominio de las aguas, que es público.",
+  "modulos": [
+   58
+  ],
+  "confundir": "Quien lo tiene no es dueño del agua, sino titular de un derecho de uso."
+ },
+ {
+  "termino": "bien nacional de uso público",
+  "simple": "Es un bien que pertenece a la nación y que todos pueden usar, como calles, plazas o playas.",
+  "tecnica": "Bien cuyo dominio pertenece a la nación toda y cuyo uso corresponde a todos los habitantes. Se rige por el régimen de derecho público y se caracteriza por su inalienabilidad e imprescriptibilidad.",
+  "modulos": [
+   58,
+   90
+  ]
+ },
+ {
+  "termino": "caudal ecológico",
+  "simple": "Es la cantidad mínima de agua que debe quedar en un río para que su ecosistema siga vivo.",
+  "tecnica": "Caudal mínimo que debe mantenerse en un curso de agua para preservar la naturaleza y proteger los ecosistemas asociados. Es una limitante al ejercicio de derechos de aprovechamiento.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "Dirección General de Aguas",
+  "simple": "Es el servicio público que administra y vigila el uso de las aguas del país.",
+  "tecnica": "Servicio público técnico del Estado con competencias de administración del recurso hídrico, constitución y registro de derechos de aprovechamiento, fiscalización de organizaciones de usuarios y gestión de información hidrológica.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "junta de vigilancia",
+  "simple": "Es la organización de los usuarios de un mismo río que reparte y cuida el agua entre ellos.",
+  "tecnica": "Organización de usuarios de aguas superficiales que administra y distribuye las aguas de una misma corriente natural entre quienes tienen derechos de aprovechamiento sobre ella.",
+  "modulos": [
+   58,
+   65
+  ]
+ },
+ {
+  "termino": "servicio sanitario",
+  "simple": "Es el servicio de agua potable, alcantarillado y tratamiento de aguas servidas.",
+  "tecnica": "Servicio público prestado por empresas concesionarias sujetas a regulación y fiscalización estatal que comprende la producción y distribución de agua potable, la recolección de aguas servidas y su disposición.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "concesión minera",
+  "simple": "Es la autorización que da el Estado a una persona para explorar o explotar minerales en un lugar determinado.",
+  "tecnica": "Derecho real e inmueble, distinto y independiente del dominio del predio superficial, otorgado por resolución judicial, que otorga a su titular la facultad exclusiva de explorar o explotar sustancias concesibles dentro de ciertos límites, mediante procedimientos de constitución y con obligación de amparo.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "dominio minero",
+  "simple": "Es la idea de que el Estado es dueño de las minas y puede entregar derechos para trabajarlas.",
+  "tecnica": "Dominio absoluto, exclusivo, inalienable e imprescriptible del Estado sobre las minas, sin perjuicio de la propiedad de los dueños del suelo. El Estado confiere concesiones para su exploración y explotación.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "amparo minero",
+  "simple": "Es el pago o actividad que debe cumplir el dueño de una concesión para no perderla.",
+  "tecnica": "Obligación del titular de una concesión minera de mantener vigente su derecho, tradicionalmente mediante el pago de una patente, bajo sanción de extinción o remate del derecho.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "pertenencia minera",
+  "simple": "Es el terreno concreto sobre el que se tiene el derecho a explotar una mina.",
+  "tecnica": "Unidad de medida de la concesión minera de explotación, expresada en un sólido de profundidad indefinida delimitado por planos verticales, cuya extensión está regulada por el Código de Minería.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "pequeña minería",
+  "simple": "Es la minería hecha por productores de menor tamaño, con apoyo especial del Estado.",
+  "tecnica": "Actividad minera ejecutada por productores de menor escala, que cuenta con un régimen de fomento y asistencia estatal, sujeta a las normas generales de seguridad minera.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "cierre de faenas mineras",
+  "simple": "Es el conjunto de tareas para dejar un lugar seguro y estable cuando una mina termina de operar.",
+  "tecnica": "Obligación de ejecutar un plan aprobado por la autoridad para cerrar una faena minera, con medidas de estabilidad física y química, y de garantía financiera para asegurar su cumplimiento.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "pasivo ambiental minero",
+  "simple": "Es el daño o riesgo que una mina abandonada deja en el ambiente.",
+  "tecnica": "Instalación o depósito abandonado o paralizado que constituye un riesgo para la vida, la salud de las personas o el ambiente, derivado de la actividad minera y sin responsable que lo gestione.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "servidumbre minera",
+  "simple": "Es el derecho a usar terrenos vecinos para poder trabajar una mina.",
+  "tecnica": "Gravamen sobre predios superficiales o vecinos, establecido en favor del concesionario minero, que permite ejercer labores necesarias para la exploración y explotación de la concesión, a cambio de indemnización.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "Dirección de Obras Municipales",
+  "simple": "Es la oficina de la municipalidad que revisa y autoriza las construcciones.",
+  "tecnica": "Unidad municipal encargada de aplicar la normativa de urbanismo y construcción, otorgar permisos de edificación y recepciones, y fiscalizar el cumplimiento de las normas en la comuna.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "permiso de edificación",
+  "simple": "Es la autorización de la municipalidad para construir.",
+  "tecnica": "Acto administrativo otorgado por la Dirección de Obras Municipales que habilita la ejecución de una obra de construcción, previa verificación del cumplimiento de la normativa urbanística y técnica.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "recepción final",
+  "simple": "Es la aprobación de la municipalidad que certifica que la obra terminada cumple lo autorizado.",
+  "tecnica": "Acto de la Dirección de Obras Municipales que certifica que la edificación se ejecutó conforme al permiso y a la normativa, habilitando su uso y la venta de unidades.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "contrato a suma alzada",
+  "simple": "Contrato de construcción donde el precio total se pacta de antemano, sin importar los cambios en la cantidad exacta de obra.",
+  "tecnica": "Modalidad de contrato de construcción en que el precio se fija de manera global por la obra convenida; el constructor asume el riesgo de variación de costos, salvo modificaciones pactadas.",
+  "modulos": [
+   59
+  ],
+  "confundir": "No es lo mismo que precios unitarios, donde se paga según cantidades efectivamente ejecutadas."
+ },
+ {
+  "termino": "vicios de construcción",
+  "simple": "Son defectos o fallas en una obra terminada que afectan su calidad o seguridad.",
+  "tecnica": "Defectos en el diseño, ejecución o materiales de una edificación que dan lugar a responsabilidad del constructor, propietario primer vendedor y otros intervinientes, sujeta a plazos de prescripción y a acciones legales especiales.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "loteo",
+  "simple": "Es dividir un terreno en varios sitios para venderlos, con calles y servicios.",
+  "tecnica": "División de un predio en lotes con apertura de calles, espacios públicos u obras de urbanización, que requiere permiso y recepción conforme a la normativa urbanística.",
+  "modulos": [
+   59
+  ],
+  "confundir": "No es lo mismo que subdivisión, que no implica abrir nuevas vías públicas."
+ },
+ {
+  "termino": "gastos comunes",
+  "simple": "Son los pagos mensuales que hacen los dueños de un edificio para mantener las áreas compartidas.",
+  "tecnica": "Costos de administración, conservación y reparación de bienes comunes de una copropiedad inmobiliaria, que deben ser solventados por los copropietarios en proporción a sus derechos, y cuyo cobro tiene vía de ejecución privilegiada.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "consentimiento informado",
+  "simple": "Es la autorización que da un paciente luego de que le explican en qué consiste un tratamiento y sus riesgos.",
+  "tecnica": "Manifestación de voluntad libre y voluntaria del paciente respecto de procedimientos de salud, precedida de información adecuada, suficiente y comprensible sobre diagnóstico, riesgos y alternativas.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "ficha clínica",
+  "simple": "Es el registro donde se anotan los datos de salud y tratamientos de un paciente.",
+  "tecnica": "Instrumento obligatorio en que se registran los antecedentes, evolución y tratamientos de un paciente, con reglas de confidencialidad y acceso, que puede ser prueba relevante en litigios de responsabilidad médica.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "falta de servicio sanitario",
+  "simple": "Es cuando un hospital público atiende mal o tarde, y por eso causa un daño a un paciente.",
+  "tecnica": "Régimen de responsabilidad del Estado por el funcionamiento deficiente, tardío o ausente de un servicio público de salud, que permite demandar indemnización sin identificar la culpa personal de un funcionario.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "Superintendencia de Salud",
+  "simple": "Es el organismo que supervisa a las isapres, al Fonasa y a los prestadores de salud.",
+  "tecnica": "Organismo público que fiscaliza a las instituciones de salud previsional y al Fondo Nacional de Salud, y a los prestadores de salud en materias de acreditación y derechos de las personas.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "Isapre",
+  "simple": "Es una empresa privada de salud donde las personas pueden afiliarse y pagar su plan.",
+  "tecnica": "Institución de salud previsional privada cuyo objeto es otorgar prestaciones y beneficios de salud a sus afiliados mediante un contrato de salud con plan de cobertura.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "Fonasa",
+  "simple": "Es el seguro público de salud en Chile.",
+  "tecnica": "Fondo Nacional de Salud, organismo público que administra el seguro público de salud, otorgando cobertura a sus afiliados en la modalidad de atención institucional o de libre elección.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "garantías explícitas en salud",
+  "simple": "Es un conjunto de enfermedades con acceso, plazos y costos garantizados por ley.",
+  "tecnica": "Régimen legal que asegura acceso, oportunidad, protección financiera y calidad para un listado de problemas de salud priorizados, exigible por los beneficiarios del sistema público y privado.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "capacidad jurídica de personas con discapacidad",
+  "simple": "Es el reconocimiento de que las personas con discapacidad pueden decidir y actuar por sí mismas, con apoyos si los necesitan.",
+  "tecnica": "Principio de la Convención sobre los Derechos de las Personas con Discapacidad según el cual estas personas gozan de capacidad jurídica en igualdad de condiciones, con acceso a los apoyos necesarios para su ejercicio.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "accesibilidad universal",
+  "simple": "Es que entornos, productos y servicios puedan ser usados por todas las personas, con o sin discapacidad.",
+  "tecnica": "Condición que deben cumplir los entornos, procesos, bienes y servicios para ser comprensibles y utilizables por todas las personas en forma segura y autónoma. Su infracción puede constituir discriminación.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "ajustes razonables",
+  "simple": "Son cambios específicos que se hacen en un caso concreto para que una persona con discapacidad pueda participar en igualdad.",
+  "tecnica": "Modificaciones y adaptaciones necesarias y adecuadas que no impongan una carga desproporcionada, requeridas en un caso particular para garantizar el ejercicio de derechos en igualdad.",
+  "modulos": [
+   61
+  ],
+  "confundir": "Se confunde con accesibilidad universal, que es general y no para un caso particular."
+ },
+ {
+  "termino": "libertad de enseñanza",
+  "simple": "Es el derecho a abrir y mantener colegios y a elegir el tipo de educación.",
+  "tecnica": "Derecho constitucional que comprende la libertad de abrir, organizar y mantener establecimientos educacionales sin otra limitación que la moral, las buenas costumbres, el orden público y la seguridad nacional, y el derecho de los padres a escoger el establecimiento.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "refugio",
+  "simple": "Es la protección que da un país a quien huye de persecución en el suyo.",
+  "tecnica": "Institución de protección internacional que reconoce la condición de refugiado a quien, por fundados temores de persecución, se encuentra fuera de su país y no puede o no quiere acogerse a su protección. Impide su devolución al país de origen.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "principio de no devolución",
+  "simple": "Prohíbe enviar a una persona de vuelta a un país donde corre peligro de persecución o tortura.",
+  "tecnica": "Norma central del derecho de refugio y de los derechos humanos que impide expulsar, devolver o extraditar a una persona a un territorio donde su vida o libertad corran peligro grave.",
+  "modulos": [
+   61,
+   66,
+   70
+  ]
+ },
+ {
+  "termino": "derecho patrimonial del autor",
+  "simple": "Es el derecho del autor a ganar dinero con su obra y autorizar su uso.",
+  "tecnica": "Facultades de contenido económico del autor para utilizar, reproducir, comunicar y distribuir su obra, y autorizar o prohibir su uso por terceros, que son transferibles y de duración limitada.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "licencia de uso",
+  "simple": "Es un permiso para usar una obra o invento bajo ciertas condiciones, sin transferir su propiedad.",
+  "tecnica": "Contrato por el cual el titular de un derecho de propiedad intelectual o industrial autoriza a otro a explotarlo en términos determinados, sin ceder la titularidad.",
+  "modulos": [
+   62
+  ],
+  "confundir": "No es una cesión, que transfiere el derecho."
+ },
+ {
+  "termino": "marca notoria",
+  "simple": "Es una marca tan conocida que merece protección especial, incluso en rubros distintos.",
+  "tecnica": "Marca ampliamente conocida por el sector pertinente del público, que goza de protección reforzada frente a signos que puedan inducir a confusión o aprovechar su reputación.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "espectro radioeléctrico",
+  "simple": "Son las frecuencias del aire usadas por radios, televisión y telefonía móvil.",
+  "tecnica": "Recurso natural limitado, administrado por el Estado, que comprende las frecuencias para servicios de telecomunicaciones y cuyo uso se autoriza mediante concesiones, permisos o licencias según la normativa sectorial. PENDIENTE DE VERIFICAR su calificación jurídica en la Ley General de Telecomunicaciones.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "neutralidad de red",
+  "simple": "Es el principio de que los proveedores de internet no deben favorecer o bloquear contenidos sin justificación.",
+  "tecnica": "Principio según el cual los prestadores del servicio de acceso a internet deben tratar de forma no discriminatoria el tráfico, sin bloquear, interferir o priorizar arbitrariamente contenidos, aplicaciones o servicios.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "publicidad engañosa",
+  "simple": "Es un anuncio que induce a error sobre las características o el precio de un producto.",
+  "tecnica": "Comunicación publicitaria que, por afirmaciones falsas o por omisión, induce a error o engaño respecto de las características, condiciones o precio de un bien o servicio, sancionable conforme a la normativa de consumo.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "avería gruesa",
+  "simple": "Es cuando se sacrifica parte de la carga o del barco para salvar la expedición, y todos comparten la pérdida.",
+  "tecnica": "Institución del derecho marítimo por la que los daños o gastos extraordinarios y voluntarios hechos para la salvación común de nave y carga se reparten proporcionalmente entre los interesados.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "transporte aéreo",
+  "simple": "Es el traslado de pasajeros o carga por avión.",
+  "tecnica": "Contrato por el que un porteador aéreo se obliga a trasladar personas o mercaderías, con régimen nacional e internacional sobre responsabilidad por daños, retrasos y equipaje.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "etiquetado de alimentos",
+  "simple": "Es la información que deben llevar los envases de alimentos sobre ingredientes y nutrición.",
+  "tecnica": "Regulación sobre los datos obligatorios en los envases de alimentos, como ingredientes, información nutricional y advertencias, para proteger la salud y la información del consumidor.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "contrato de hospedaje",
+  "simple": "Es el acuerdo para alojarse en un hotel u otro lugar a cambio de un pago.",
+  "tecnica": "Contrato por el cual un establecimiento se obliga a proporcionar alojamiento temporal, con servicios conexos, a cambio de un precio, con responsabilidad por los objetos del huésped.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "espacio costero marino de pueblos originarios",
+  "simple": "Es una zona del mar que se destina a las comunidades indígenas para su uso tradicional.",
+  "tecnica": "Figura que reconoce y protege el uso consuetudinario de espacios marítimos por comunidades indígenas y les confía la administración con fines de conservación y desarrollo.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "zona económica exclusiva",
+  "simple": "Es el área del mar junto a la costa donde un país tiene derecho exclusivo a los recursos.",
+  "tecnica": "Zona marítima más allá del mar territorial en que el Estado ribereño tiene derechos soberanos sobre la exploración y explotación de recursos, según el derecho del mar.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "mar territorial",
+  "simple": "Es la franja de mar junto a la costa sobre la que un país ejerce su soberanía.",
+  "tecnica": "Zona adyacente a las costas sobre la cual el Estado ejerce soberanía, con derecho de paso inocente para naves extranjeras, conforme a la Convención del Derecho del Mar.",
+  "modulos": [
+   90
+  ]
+ }
+]

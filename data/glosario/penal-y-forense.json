@@ -1,0 +1,833 @@
+[
+ {
+  "termino": "principio de legalidad (penal)",
+  "simple": "Nadie puede ser castigado por algo que la ley no había declarado delito ni con una pena que la ley no hubiera fijado antes de que ocurriera el hecho.",
+  "tecnica": "Garantía fundamental del derecho penal según la cual solo la ley previa, escrita, estricta y cierta puede definir delitos y penas. Prohíbe la creación de delitos por costumbre o analogía en perjuicio del imputado y exige tipos penales precisos que permitan conocer lo prohibido.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "retroactividad favorable",
+  "simple": "Si después del hecho se dicta una ley más beneficiosa para el acusado, esa ley nueva se le aplica aunque el delito sea anterior.",
+  "tecnica": "Excepción a la irretroactividad de la ley penal: la ley posterior que suprime el carácter delictivo del hecho, reduce la pena o mejora de otro modo la situación del imputado se aplica a hechos anteriores, incluso si ya hay condena, en los términos que fija el Código Penal.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "extradición",
+  "simple": "Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.",
+  "tecnica": "Mecanismo de cooperación penal internacional por el cual un Estado entrega a otro a una persona imputada o condenada para su juzgamiento o ejecución de pena. Se rige por tratados y por la ley interna, y exige en general doble incriminación y control judicial.",
+  "modulos": [
+   30,
+   40,
+   70
+  ]
+ },
+ {
+  "termino": "tipicidad (penal)",
+  "simple": "Es que lo que alguien hizo calce exactamente con la descripción de un delito que está en la ley.",
+  "tecnica": "Primer elemento del concepto analítico de delito: adecuación de una conducta concreta a la descripción abstracta contenida en un tipo penal, tanto en sus elementos objetivos (sujeto, conducta, resultado, circunstancias) como subjetivos (dolo y otros ánimos exigidos).",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "bien jurídico",
+  "simple": "Es lo que la ley quiere proteger al castigar un delito, como la vida, la libertad, la propiedad o la fe pública.",
+  "tecnica": "Interés o valor social esencial que una norma penal protege mediante la amenaza de pena. Orienta la interpretación del tipo, permite clasificar los delitos y sirve de límite al legislador, que solo debiera sancionar lesiones o puestas en peligro relevantes.",
+  "modulos": [
+   30,
+   32
+  ]
+ },
+ {
+  "termino": "imputación objetiva",
+  "simple": "Es una forma de decidir si un resultado le puede atribuir a quien actuó, según si creó un riesgo prohibido que terminó realmente en ese resultado.",
+  "tecnica": "Criterio normativo que complementa la causalidad: un resultado es atribuible a la conducta si esta creó o aumentó un riesgo jurídicamente desaprobado que se concretó en el resultado, dentro del alcance de la norma. Excluye, por ejemplo, riesgos permitidos y la propia responsabilidad de la víctima.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "dolo (penal)",
+  "simple": "Es hacer algo sabiendo lo que se hace y queriéndolo, o aceptando que pueda ocurrir el resultado dañino.",
+  "tecnica": "Elemento subjetivo del tipo que consiste en el conocimiento de los elementos objetivos del delito y la voluntad o aceptación de realizarlos. Se distingue en dolo directo y dolo eventual; como estado mental, se prueba de ordinario por indicios y no por confesión.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "dolo eventual",
+  "simple": "Quien actúa sabe que su conducta puede producir un daño grave y, aun así, sigue adelante aceptando que ocurra.",
+  "tecnica": "Modalidad de dolo en que el autor se representa como posible el resultado típico y, pese a ello, actúa, aceptándolo o conformándose con él. Su frontera con la culpa consciente es discutida y se resuelve según la teoría que se adopte (de la voluntad, del consentimiento o de la probabilidad).",
+  "confundir": "Se confunde con la culpa consciente: en esta el autor confía en que el resultado no ocurrirá.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "culpa o imprudencia",
+  "simple": "Es causar un daño sin querer, pero por descuido: no tomar el cuidado que cualquier persona prudente habría tomado.",
+  "tecnica": "Forma de imputación subjetiva en que el resultado típico se produce por infracción del deber objetivo de cuidado, sin voluntad de causarlo. En Chile solo se castigan los cuasidelitos cuando la ley lo dispone expresamente, por lo general respecto de delitos contra las personas.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "error de tipo",
+  "simple": "Es equivocarse sobre un hecho importante, como creer que se toma un objeto propio cuando en realidad es ajeno.",
+  "tecnica": "Desconocimiento o falsa representación de un elemento objetivo del tipo penal. Si es invencible excluye el dolo y la responsabilidad; si es vencible puede dejar subsistente la responsabilidad por culpa, cuando existe el tipo imprudente correspondiente.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "antijuridicidad",
+  "simple": "Es que el hecho, además de calzar con un delito, sea contrario al derecho en general, es decir, que no exista un permiso que lo autorice.",
+  "tecnica": "Segundo elemento del concepto de delito: contradicción de la conducta típica con el ordenamiento jurídico en su conjunto, que se excluye cuando concurre una causa de justificación. Se distingue la dimensión formal de la material, esta última referida a la lesión o puesta en peligro del bien jurídico.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "legítima defensa",
+  "simple": "Es defenderse, o defender a otro, de un ataque ilegítimo usando un medio razonable para detenerlo.",
+  "tecnica": "Causa de justificación que ampara la reacción necesaria para repeler una agresión ilegítima actual o inminente contra la persona o derechos propios o de terceros. Exige agresión ilegítima, necesidad racional del medio empleado y falta de provocación suficiente, en los términos del Código Penal.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "culpabilidad",
+  "simple": "Es la posibilidad de reprochar personalmente a alguien lo que hizo, porque pudo comportarse de otro modo.",
+  "tecnica": "Tercer elemento del concepto de delito: juicio de reproche al autor de un hecho típico y antijurídico, que presupone imputabilidad, conocimiento de la ilicitud y exigibilidad de otra conducta. Es fundamento y límite de la pena, de modo que no hay pena sin culpabilidad.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "imputabilidad",
+  "simple": "Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.",
+  "tecnica": "Capacidad de comprender el carácter ilícito del hecho y de determinarse conforme a esa comprensión, presupuesto de la culpabilidad. Se excluye o disminuye por causas como la enajenación mental o la privación total de razón y por la minoría de edad penal.",
+  "confundir": "No es sinónimo de culpabilidad: la imputabilidad es solo uno de sus presupuestos.",
+  "modulos": [
+   30,
+   39
+  ]
+ },
+ {
+  "termino": "inimputable",
+  "simple": "Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.",
+  "tecnica": "Sujeto que carece de la capacidad de culpabilidad por causa legal, como la enajenación mental, la privación de razón o la minoría de edad. No se le impone pena, aunque puede quedar sometido a medidas de seguridad o a un régimen especial.",
+  "modulos": [
+   30,
+   39
+  ]
+ },
+ {
+  "termino": "causa de exculpación",
+  "simple": "Situaciones extremas en las que el hecho sigue siendo ilícito, pero no se puede exigir a la persona que actuara de otra forma.",
+  "tecnica": "Circunstancia que excluye la culpabilidad por inexigibilidad de otra conducta, como el miedo insuperable o la fuerza irresistible. El hecho continúa siendo antijurídico, a diferencia de lo que ocurre con las causas de justificación.",
+  "confundir": "Se confunde con las causas de justificación, que eliminan la antijuridicidad del hecho.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "iter criminis",
+  "simple": "Es el recorrido de un delito desde la idea hasta que se consuma, pasando por la preparación, el inicio de la ejecución y el resultado.",
+  "tecnica": "Conjunto de fases por las que atraviesa un delito doloso: ideación, preparación, ejecución y consumación, más el agotamiento. Su análisis permite determinar desde qué momento hay responsabilidad penal y bajo qué grado de desarrollo (tentativa, frustración, consumación).",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "tentativa",
+  "simple": "Es intentar cometer un delito y empezar a ejecutarlo, pero sin completarlo por razones ajenas a la voluntad.",
+  "tecnica": "Grado de desarrollo del delito en que el autor da principio a su ejecución por hechos directos, pero no logra completar todos los actos necesarios para su consumación por causas ajenas a su voluntad. Se sanciona con menor pena que el delito consumado.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "desistimiento",
+  "simple": "Es abandonar voluntariamente un delito ya iniciado, antes de que se produzca el daño, sin que nada externo lo haya impedido.",
+  "tecnica": "Renuncia voluntaria del autor a continuar la ejecución del delito o a evitar su consumación. Si es eficaz y voluntario, excluye la punibilidad de la tentativa, sin perjuicio de que puedan sancionarse los actos ya realizados que constituyan otro delito.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "concurso de delitos",
+  "simple": "Es cuando una misma persona comete varios delitos y la ley decide cómo se suman o se combinan las penas.",
+  "tecnica": "Situación en que a un mismo sujeto se le imputan varios hechos delictivos, ya sea por una acción que lesiona varias normas (concurso ideal) o por varias acciones (concurso real). Cada tipo de concurso tiene reglas propias para determinar la pena.",
+  "confundir": "No es el concurso aparente de leyes, donde varias normas parecen aplicables pero solo una rige.",
+  "modulos": [
+   30,
+   31
+  ]
+ },
+ {
+  "termino": "responsabilidad penal de la persona jurídica",
+  "simple": "Es que una empresa u otra organización pueda ser castigada penalmente por delitos cometidos dentro de ella o en su beneficio.",
+  "tecnica": "Régimen que permite sancionar a entes colectivos por determinados delitos cometidos por sus integrantes en su interés, cuando no adoptó modelos de prevención adecuados. En Chile procede solo respecto del catálogo de delitos que la ley señala y por vía de penas propias de las personas jurídicas.",
+  "modulos": [
+   30,
+   41,
+   47
+  ]
+ },
+ {
+  "termino": "pena sustitutiva",
+  "simple": "Es una pena que reemplaza la cárcel, como cumplir en libertad con controles o hacer trabajos para la comunidad.",
+  "tecnica": "Sanción que, cumplidos los requisitos legales, el tribunal impone en lugar de la pena privativa de libertad. Permite que el condenado cumpla en libertad bajo condiciones y control, y su incumplimiento puede llevar a convertirla en pena de cárcel.",
+  "modulos": [
+   31,
+   43
+  ]
+ },
+ {
+  "termino": "determinación de la pena",
+  "simple": "Es el proceso por el cual el juez decide cuánta pena exacta le corresponde a una persona condenada.",
+  "tecnica": "Operación judicial que fija la clase y cantidad de pena aplicable, considerando el grado de desarrollo del delito, la participación, las circunstancias modificatorias de responsabilidad y la extensión del mal causado. Se realiza dentro del marco legal.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "comiso",
+  "simple": "Es la pérdida de los bienes o instrumentos usados en un delito o ganados con él, que pasan al Estado.",
+  "tecnica": "Pena accesoria o consecuencia del delito que consiste en la privación definitiva de los efectos, instrumentos o productos del ilícito, que pasan al patrimonio del Estado. Se diferencia de las medidas cautelares reales que operan durante el proceso.",
+  "confundir": "Se suele confundir con la incautación, que es una medida provisoria durante la investigación.",
+  "modulos": [
+   31,
+   40
+  ]
+ },
+ {
+  "termino": "homicidio calificado",
+  "simple": "Es matar a otra persona con circunstancias especialmente graves, como actuar a traición, por premio o con ensañamiento.",
+  "tecnica": "Figura agravada del homicidio en que la muerte se causa concurriendo alguna circunstancia que la ley califica, como alevosía, premio o promesa remuneratoria, veneno, ensañamiento o premeditación. Se sanciona con una pena mayor que el homicidio simple.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "parricidio",
+  "simple": "Es matar a un familiar cercano, como el padre, la madre, el hijo o la pareja, según lo describe la ley.",
+  "tecnica": "Delito contra la vida que castiga el homicidio de determinados parientes o del cónyuge o conviviente, descritos taxativamente por el Código Penal. Su gravedad se funda en el vínculo entre autor y víctima.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "femicidio",
+  "simple": "Es matar a una mujer por el hecho de ser mujer, o matar a quien es o ha sido su cónyuge, conviviente o pareja, en los casos que la ley señala.",
+  "tecnica": "Figura penal que sanciona dar muerte a una mujer por razón de su género o, bajo determinados supuestos legales, a manos de su pareja o expareja. Visibiliza la violencia estructural contra las mujeres y se encuentra contemplada en el Código Penal chileno.",
+  "modulos": [
+   32,
+   86
+  ]
+ },
+ {
+  "termino": "indemnidad sexual",
+  "simple": "Es el derecho de niños y personas que no pueden consentir a no ser expuestos a conductas sexuales, para proteger su desarrollo.",
+  "tecnica": "Bien jurídico protegido en delitos sexuales contra menores y personas incapaces de prestar consentimiento válido: la intangibilidad del desarrollo sexual libre de interferencias. Se distingue de la libertad sexual de los adultos.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "injuria",
+  "simple": "Es decir o hacer algo que daña el honor o la reputación de otra persona.",
+  "tecnica": "Delito contra el honor consistente en una expresión o acción ejecutada en deshonra, descrédito o menosprecio de otro. Se persigue mediante acción penal privada y su apreciación considera el contexto y la libertad de expresión.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "robo con intimidación",
+  "simple": "Es quitar algo ajeno amenazando a la víctima o usando la fuerza sobre ella.",
+  "tecnica": "Delito contra la propiedad en que la apropiación de cosa mueble ajena, con ánimo de lucro, se logra mediante violencia o intimidación dirigida a las personas. El tipo chileno se denomina robo con violencia o intimidación y se sanciona con penas más graves que el hurto.",
+  "confundir": "Se confunde con el hurto, que no emplea fuerza ni intimidación.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "hurto",
+  "simple": "Es llevarse algo que es de otra persona, sin su permiso, sin usar fuerza ni amenazas.",
+  "tecnica": "Delito contra la propiedad que consiste en apropiarse de cosa mueble ajena, sin la voluntad de su dueño y con ánimo de lucro, sin violencia ni intimidación y sin fuerza en las cosas. Su pena se gradúa según el valor de lo sustraído.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "estafa",
+  "simple": "Es engañar a alguien para que entregue dinero u otra cosa, causándole un perjuicio.",
+  "tecnica": "Delito patrimonial en que el autor, mediante engaño, induce a error a otro y lo lleva a realizar una disposición patrimonial que le causa perjuicio, con ánimo de lucro. Se distingue de otros fraudes por la estructura de engaño, error y disposición.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "administración desleal",
+  "simple": "Es perjudicar a quien confió su patrimonio a otra persona, porque quien lo administra abusa de su cargo.",
+  "tecnica": "Delito que sanciona a quien, teniendo a su cargo la gestión de un patrimonio ajeno, lo perjudica abusando de sus facultades o ejecutando acciones manifiestamente contrarias al interés del titular. Es frecuente en el ámbito societario.",
+  "modulos": [
+   32,
+   41
+  ]
+ },
+ {
+  "termino": "cohecho",
+  "simple": "Es ofrecer, pedir o recibir dinero u otro beneficio indebido para que un funcionario haga o deje de hacer algo propio de su cargo.",
+  "tecnica": "Delito de corrupción que sanciona al funcionario público que solicita o acepta un beneficio indebido y a quien lo ofrece o consiente en darlo, en relación con su función. Admite modalidades activas y pasivas y el cohecho a funcionario extranjero.",
+  "modulos": [
+   32,
+   41
+  ]
+ },
+ {
+  "termino": "malversación de caudales públicos",
+  "simple": "Es usar para fines distintos, o apropiarse, el dinero público que un funcionario administra.",
+  "tecnica": "Delito funcionario en que quien tiene a su cargo caudales o efectos públicos los sustrae, los destina a un uso diferente o consiente que otro lo haga. Protege el patrimonio fiscal y la probidad en la función pública.",
+  "modulos": [
+   32,
+   41
+  ]
+ },
+ {
+  "termino": "principio acusatorio",
+  "simple": "El juez que decide no es quien investiga ni quien acusa: la acusación la presenta otro y el juez resuelve imparcialmente.",
+  "tecnica": "Principio estructural del proceso penal que separa las funciones de investigar y acusar, a cargo del Ministerio Público, de la función de juzgar, reservada al tribunal imparcial. Se complementa con la oralidad, la publicidad y la contradicción.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "presunción de inocencia",
+  "simple": "Toda persona debe ser tratada como inocente mientras no se pruebe su culpabilidad en un juicio con garantías.",
+  "tecnica": "Garantía que obliga a tratar al imputado como inocente hasta que una sentencia firme declare su responsabilidad, y que impone la carga de la prueba a quien acusa. Opera como regla de trato, de prueba y de juicio.",
+  "modulos": [
+   33,
+   34
+  ]
+ },
+ {
+  "termino": "debido proceso",
+  "simple": "Es el derecho a un juicio justo, con un juez imparcial, derecho a defenderse y reglas conocidas de antemano.",
+  "tecnica": "Conjunto de garantías mínimas que debe cumplir todo procedimiento para ser justo: juez natural e imparcial, defensa, contradicción, prueba, recurso y fundamentación de las decisiones. Tiene reconocimiento constitucional e internacional.",
+  "modulos": [
+   10,
+   33
+  ]
+ },
+ {
+  "termino": "juez de garantía",
+  "simple": "Es el juez que cuida que se respeten los derechos de las personas durante la investigación de un delito.",
+  "tecnica": "Juez que en el proceso penal chileno controla la legalidad de la investigación, resuelve sobre medidas cautelares y diligencias que afectan derechos, y dirige las audiencias previas al juicio oral. No es el mismo que juzga en el juicio.",
+  "modulos": [
+   33,
+   43
+  ]
+ },
+ {
+  "termino": "querella",
+  "simple": "Es presentar un escrito ante el tribunal para acusar a alguien de un delito y actuar como parte en el proceso.",
+  "tecnica": "Acto procesal por el cual el ofendido u otra persona habilitada ejerce la acción penal, solicitando investigar y sancionar un delito e incorporándose al proceso como querellante, con derecho a intervenir y recurrir.",
+  "modulos": [
+   33,
+   35
+  ]
+ },
+ {
+  "termino": "formalización de la investigación",
+  "simple": "Es cuando el fiscal le comunica oficialmente a una persona, ante el juez, que la está investigando por un delito.",
+  "tecnica": "Comunicación que el fiscal hace al imputado, en presencia del juez de garantía, de que desarrolla una investigación en su contra por determinados hechos. Produce efectos como el cómputo de plazos y permite solicitar medidas cautelares.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "medida cautelar personal",
+  "simple": "Es una medida que limita la libertad de una persona durante el proceso, como la prisión preventiva o prohibir acercarse a alguien.",
+  "tecnica": "Restricción provisoria de la libertad del imputado solicitada para asegurar los fines del procedimiento o proteger a la víctima o la sociedad. Va desde la citación hasta la prisión preventiva, y debe ser proporcional y excepcional.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "prisión preventiva",
+  "simple": "Es mantener presa a una persona mientras se investiga o se la juzga, antes de que haya sentencia.",
+  "tecnica": "Medida cautelar personal de mayor gravedad que priva de libertad al imputado durante el proceso. Exige antecedentes que justifiquen la existencia del delito y la participación, y necesidad de cautela. Es excepcional y revisable.",
+  "confundir": "No es una pena: se aplica antes de la condena y no implica culpabilidad.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "flagrancia",
+  "simple": "Es la situación en que el delito se está cometiendo o acaba de cometerse y se sorprende a quien lo hace.",
+  "tecnica": "Estado en que se descubre a una persona cometiendo un delito o inmediatamente después, o con objetos o señales que lo vinculan al hecho. Habilita ciertas actuaciones policiales, como la detención sin orden judicial.",
+  "modulos": [
+   33,
+   36
+  ]
+ },
+ {
+  "termino": "suspensión condicional del procedimiento",
+  "simple": "Es un acuerdo por el cual el caso se detiene y se cierra si la persona cumple ciertas condiciones durante un tiempo.",
+  "tecnica": "Salida alternativa en que se suspende el proceso por un plazo bajo el cumplimiento de condiciones fijadas por el juez, y que, al cumplirse, extingue la acción penal. Procede respecto de ciertos delitos y exige acuerdo entre fiscal e imputado.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "acuerdo reparatorio",
+  "simple": "Es un trato entre quien cometió ciertos delitos, como algunos patrimoniales o lesiones menos graves, y la víctima: se repara el daño, el juez lo aprueba y el caso termina.",
+  "tecnica": "Salida alternativa mediante la cual imputado y víctima convienen la reparación del daño causado, con aprobación del juez, lo que extingue la responsabilidad penal. Procede solo en delitos de contenido patrimonial u otros que la ley permite.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "sobreseimiento",
+  "simple": "Es la decisión del juez de terminar un proceso penal sin condena, porque no hay mérito para seguir.",
+  "tecnica": "Resolución judicial que pone término al procedimiento, de forma definitiva o temporal, sin pronunciarse sobre la responsabilidad del imputado en juicio. Procede por causales como la inexistencia del hecho o la extinción de la responsabilidad.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "prueba ilícita",
+  "simple": "Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.",
+  "tecnica": "Prueba obtenida con inobservancia de garantías fundamentales, que debe ser excluida del juicio. Se discute su alcance sobre la prueba derivada y las excepciones a la regla de exclusión.",
+  "modulos": [
+   33,
+   34,
+   75
+  ]
+ },
+ {
+  "termino": "procedimiento abreviado",
+  "simple": "Es un juicio más corto en el que el acusado acepta los hechos y una pena menor, sin juicio oral completo.",
+  "tecnica": "Procedimiento especial en que el imputado, con acuerdo del fiscal, acepta los hechos y los antecedentes de la investigación y renuncia al juicio oral, a cambio de una rebaja o límite de la pena. Se resuelve por el juez de garantía.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "teoría del caso",
+  "simple": "Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.",
+  "tecnica": "Visión unitaria y estratégica que cada parte construye sobre los hechos, la prueba y el derecho aplicable, que guía su actuación en el juicio. Integra una dimensión fáctica, una jurídica y una probatoria.",
+  "modulos": [
+   34,
+   74,
+   75
+  ]
+ },
+ {
+  "termino": "examen directo",
+  "simple": "Es el interrogatorio con que una parte pregunta a su propio testigo para que cuente lo que sabe.",
+  "tecnica": "Interrogatorio que realiza la parte que presenta al testigo o perito para obtener su versión, mediante preguntas abiertas, sin sugerir las respuestas. Se complementa con el contraexamen.",
+  "modulos": [
+   34,
+   74
+  ]
+ },
+ {
+  "termino": "prueba de referencia",
+  "simple": "Es cuando un testigo cuenta lo que otra persona le dijo, en vez de lo que él mismo vio o escuchó.",
+  "tecnica": "Prueba que procura demostrar la verdad de un hecho a partir de una declaración hecha fuera del juicio, sin posibilidad de contraexamen del declarante. Se regula con reglas restrictivas por afectar la inmediación y la contradicción.",
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "termino": "sana crítica",
+  "simple": "Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué.",
+  "tecnica": "Sistema de valoración de la prueba en que el tribunal no queda sujeto a reglas tasadas, pero debe respetar los principios de la lógica, las máximas de la experiencia y los conocimientos científicamente afianzados, y fundamentar su decisión.",
+  "modulos": [
+   34,
+   75
+  ]
+ },
+ {
+  "termino": "duda razonable",
+  "simple": "Es el nivel de seguridad que se exige para condenar: si queda una duda seria sobre la culpabilidad, se debe absolver.",
+  "tecnica": "Estándar de convicción para condenar: el tribunal debe adquirir certeza, más allá de toda duda razonable, de que se cometió el delito y de que el acusado tuvo participación en él. La duda razonable favorece al acusado.",
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "termino": "recurso de nulidad penal",
+  "simple": "Es el recurso para pedir que se anule un juicio o una sentencia penal porque hubo errores graves de derecho o de procedimiento.",
+  "tecnica": "Recurso extraordinario contra la sentencia definitiva y el juicio oral que procede por infracción sustancial de derechos o garantías, o por errónea aplicación del derecho que influya en lo dispositivo. Lo conoce la Corte de Apelaciones o la Corte Suprema.",
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "termino": "Ministerio Público",
+  "simple": "Es el organismo del Estado que investiga los delitos y acusa a los responsables ante los tribunales.",
+  "tecnica": "Organismo autónomo y jerarquizado a cargo de la dirección exclusiva de la investigación de los hechos punibles, del ejercicio de la acción penal pública y de la protección de víctimas y testigos. Actúa por medio de fiscales.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "principio de objetividad",
+  "simple": "Es el deber del fiscal de investigar con imparcialidad, buscando tanto lo que incrimina como lo que favorece al acusado.",
+  "tecnica": "Deber del fiscal de ajustar su actuación a criterios objetivos, investigando con igual celo los hechos y circunstancias que fundan o agravan la responsabilidad del imputado y los que la eximen, extingan o atenúen.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "Defensoría Penal Pública",
+  "simple": "Es el servicio del Estado que ofrece defensa gratuita a quienes no pueden pagar un abogado en un proceso penal.",
+  "tecnica": "Servicio público destinado a proporcionar defensa penal a imputados o acusados que carezcan de abogado, asegurando la asistencia técnica desde el primer acto del proceso. Actúa por medio de defensores locales y licitados.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "defensa técnica",
+  "simple": "Es el derecho a ser defendido por un abogado durante todo el proceso penal.",
+  "tecnica": "Garantía de contar con la asistencia de un abogado desde la primera actuación del procedimiento dirigida en contra del imputado, y de ejercer una defensa efectiva. Es irrenunciable y no puede ser reemplazada por la defensa material.",
+  "confundir": "No es lo mismo que la defensa material, que es la que ejerce personalmente el imputado.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "victimización secundaria",
+  "simple": "Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.",
+  "tecnica": "Perjuicio adicional que sufre la víctima por la forma en que las instituciones la tratan, como repetirle el relato, cuestionarla o dilatar el proceso. Se busca evitar mediante buenas prácticas y protocolos especializados.",
+  "modulos": [
+   35,
+   39,
+   86
+  ]
+ },
+ {
+  "termino": "control de identidad",
+  "simple": "Es cuando la policía pide a una persona que se identifique, en casos permitidos por la ley.",
+  "tecnica": "Facultad policial de requerir la identificación de una persona en supuestos legales, como indicios de que ha cometido o intentado cometer un delito, y de proceder al registro. Está sujeta a límites y control de legalidad.",
+  "modulos": [
+   36
+  ]
+ },
+ {
+  "termino": "agente encubierto",
+  "simple": "Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar.",
+  "tecnica": "Funcionario policial que, con autorización, oculta su identidad y se infiltra en organizaciones delictivas para obtener información y evidencias. Es una técnica especial de investigación sujeta a control y límites.",
+  "modulos": [
+   36,
+   40
+  ]
+ },
+ {
+  "termino": "interceptación de comunicaciones",
+  "simple": "Es la autorización de un juez para que la policía escuche o capte las comunicaciones de una persona en una investigación.",
+  "tecnica": "Diligencia que afecta la inviolabilidad de las comunicaciones y requiere autorización judicial previa, fundada en antecedentes de que la medida es necesaria y proporcional. Su legalidad condiciona el uso de la información en el juicio.",
+  "modulos": [
+   36,
+   42
+  ]
+ },
+ {
+  "termino": "sitio del suceso",
+  "simple": "Es el lugar donde ocurrió un delito y donde pueden estar las pruebas, que debe protegerse sin alterarlo.",
+  "tecnica": "Lugar físico donde se presume ocurrió un hecho delictivo y donde se encuentran evidencias. Su protección, observación y fijación son esenciales para la validez posterior de la prueba.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "cadena de custodia",
+  "simple": "Es el registro de cada persona que tuvo una evidencia, para asegurar que no fue alterada desde que se encontró hasta el juicio.",
+  "tecnica": "Procedimiento documentado que garantiza la trazabilidad e integridad de una evidencia desde su hallazgo hasta su presentación en juicio. Una cadena rota puede restar valor probatorio.",
+  "modulos": [
+   37,
+   75
+  ]
+ },
+ {
+  "termino": "principio de intercambio",
+  "simple": "Es la idea de que cuando dos cosas entran en contacto, siempre dejan algo una en la otra, y eso puede servir de pista.",
+  "tecnica": "Principio de la criminalística atribuido a Locard: todo contacto entre dos objetos deja un intercambio de rastros, lo que fundamenta la búsqueda de evidencias traza en personas y lugares.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "perito",
+  "simple": "Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.",
+  "tecnica": "Persona con conocimientos especiales en una ciencia, arte u oficio, llamada a informar al tribunal sobre materias técnicas. Su informe y su declaración en juicio se valoran conforme a la sana crítica.",
+  "modulos": [
+   37,
+   38,
+   39
+  ]
+ },
+ {
+  "termino": "autopsia",
+  "simple": "Es el examen médico del cuerpo de una persona fallecida para saber por qué y cómo murió.",
+  "tecnica": "Examen médico legal del cadáver, externo e interno, destinado a establecer la causa y mecanismo de muerte, la data aproximada y circunstancias relevantes para la investigación penal.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "perfil de ADN",
+  "simple": "Es la huella genética de una persona, que sirve para identificarla comparando muestras de sangre, saliva u otros restos.",
+  "tecnica": "Conjunto de marcadores genéticos analizados en una muestra biológica que permite identificar a una persona o establecer vínculos de parentesco. Su obtención y almacenamiento están regulados.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "Servicio Médico Legal",
+  "simple": "Es el organismo público de expertos que realiza autopsias, peritajes médicos y exámenes que piden fiscales y tribunales.",
+  "tecnica": "Organismo estatal que presta asesoría pericial médica y de ciencias forenses a los tribunales y al Ministerio Público, realizando autopsias, exámenes de lesiones y de agresiones sexuales, y análisis de laboratorio.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "criminología",
+  "simple": "Es el estudio científico del delito, de quienes lo cometen, de las víctimas y de cómo reacciona la sociedad.",
+  "tecnica": "Ciencia empírica e interdisciplinaria que estudia el delito, el delincuente, la víctima y el control social. Aporta explicaciones y datos para la política criminal.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "pericia psicológica",
+  "simple": "Es el informe de un psicólogo, pedido por la justicia, sobre el estado mental o el relato de una persona.",
+  "tecnica": "Peritaje realizado por profesionales de la psicología para evaluar aspectos como el daño, la credibilidad o la capacidad de una persona. Su valor depende de la rigurosidad metodológica y de la sana crítica.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "reinserción social",
+  "simple": "Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.",
+  "tecnica": "Proceso orientado a que las personas condenadas recuperen un lugar en la sociedad, mediante educación, trabajo y apoyo, y evitando la reincidencia. Es un fin de la ejecución penal.",
+  "modulos": [
+   39,
+   43
+  ]
+ },
+ {
+  "termino": "crimen organizado",
+  "simple": "Es la actividad delictiva de grupos estructurados que se coordinan para cometer delitos de forma sostenida y con fines de lucro.",
+  "tecnica": "Fenómeno criminal caracterizado por la existencia de organizaciones estables, jerarquizadas y con división de funciones, orientadas a cometer delitos graves de forma continuada para obtener beneficios.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "asociación ilícita",
+  "simple": "Es el acuerdo de varias personas para formar un grupo estable dedicado a cometer delitos.",
+  "tecnica": "Delito que sanciona el solo hecho de formar, financiar, dirigir o integrar una organización con estructura y permanencia destinada a cometer delitos, con independencia de los delitos que luego ejecute. La regulación vigente distingue grados de organización; PENDIENTE DE VERIFICAR el texto actual del Código Penal.",
+  "modulos": [
+   40,
+   32
+  ]
+ },
+ {
+  "termino": "trata de personas",
+  "simple": "Es captar, trasladar, acoger o recibir a personas, aprovechándose de ellas, para someterlas a explotación sexual, trabajos forzados, servidumbre, esclavitud o extracción de órganos.",
+  "tecnica": "Delito que consiste en captar, trasladar, acoger o recibir personas con fines de explotación, mediante coacción, engaño o abuso de una situación de vulnerabilidad. Se distingue del tráfico de migrantes.",
+  "confundir": "Se confunde con el tráfico de migrantes, que trata de la entrada irregular al país y no exige explotación.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "colaboración eficaz",
+  "simple": "Es cuando un imputado entrega información útil a la justicia, a cambio de una rebaja de pena.",
+  "tecnica": "Mecanismo, conocido en la ley chilena como cooperación eficaz, por el cual quien participa en un delito de los que la ley indica aporta antecedentes precisos, verídicos y comprobables que permiten esclarecer hechos o identificar a otros responsables, a cambio de una atenuación o exención de pena. Exige la intervención del fiscal y control judicial.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "técnicas especiales de investigación",
+  "simple": "Son métodos especiales, como infiltrarse o interceptar comunicaciones, que se usan en delitos graves y complejos.",
+  "tecnica": "Medios excepcionales de investigación, como el agente encubierto, la entrega vigilada y la interceptación de comunicaciones, que afectan derechos y requieren autorización y control.",
+  "modulos": [
+   36,
+   40
+  ]
+ },
+ {
+  "termino": "lavado de activos",
+  "simple": "Es disfrazar dinero que viene de un delito para que parezca que se obtuvo legalmente.",
+  "tecnica": "Conjunto de operaciones para ocultar o disimular el origen ilícito de bienes y reinsertarlos en la economía con apariencia de legalidad. Suele describirse en etapas de colocación, estratificación e integración.",
+  "modulos": [
+   41,
+   40
+  ]
+ },
+ {
+  "termino": "derecho penal económico",
+  "simple": "Es la parte del derecho penal que sanciona abusos y fraudes cometidos en la actividad económica y empresarial.",
+  "tecnica": "Conjunto de normas que protegen el orden económico y el funcionamiento de los mercados mediante delitos como los tributarios, bancarios, aduaneros y societarios, a menudo cometidos en el seno de empresas.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "compliance",
+  "simple": "Es el conjunto de reglas y controles que una empresa se pone para cumplir la ley y prevenir delitos.",
+  "tecnica": "Sistema de prevención y cumplimiento normativo que una organización implementa para identificar riesgos, prevenir infracciones y detectar incumplimientos. En materia penal vinculado a los modelos de prevención de delitos.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "modelo de prevención de delitos",
+  "simple": "Es el sistema que una empresa adopta para evitar que se cometan delitos dentro de ella.",
+  "tecnica": "Conjunto de políticas, controles y procedimientos adoptados por una organización para prevenir la comisión de ciertos delitos. Su adecuada implementación es relevante para eximir o atenuar su responsabilidad penal.",
+  "modulos": [
+   30,
+   41,
+   47
+  ]
+ },
+ {
+  "termino": "posición de garante",
+  "simple": "Es el deber especial de una persona de evitar que ocurra un daño, por su rol o por haber creado el riesgo.",
+  "tecnica": "Situación jurídica que obliga a una persona a proteger un bien jurídico o controlar una fuente de peligro, de modo que su omisión puede equipararse a causar el resultado. Es base de la omisión impropia.",
+  "modulos": [
+   30,
+   41
+  ]
+ },
+ {
+  "termino": "delito informático",
+  "simple": "Es un delito que se comete usando sistemas informáticos o que atenta contra ellos o contra los datos.",
+  "tecnica": "Conducta delictiva que tiene por objeto o instrumento sistemas informáticos o datos, como el acceso ilícito, el sabotaje y la interceptación. Se regula por tipos específicos.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "evidencia digital",
+  "simple": "Es la información guardada en computadores, teléfonos o redes que sirve como prueba en un juicio.",
+  "tecnica": "Información almacenada o transmitida en formato digital que puede servir de prueba. Requiere cuidados de preservación, autenticidad e integridad para ser admitida.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "OSINT",
+  "simple": "Es obtener información útil investigando solo fuentes públicas, como sitios web y redes sociales.",
+  "tecnica": "Inteligencia de fuentes abiertas: recopilación y análisis de información disponible públicamente para fines de investigación. Su uso exige respetar límites legales y éticos, en especial la protección de datos.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "forensia digital",
+  "simple": "Es el análisis técnico de aparatos y redes para recuperar y preservar datos que sirvan como prueba.",
+  "tecnica": "Disciplina que adquiere, preserva, analiza y presenta evidencia digital con métodos que garantizan su integridad, como la copia forense y el registro documentado de cada paso.",
+  "modulos": [
+   42,
+   37
+  ]
+ },
+ {
+  "termino": "responsabilidad penal adolescente",
+  "simple": "Es el sistema especial para juzgar y sancionar a adolescentes que cometen delitos, pensado para su edad.",
+  "tecnica": "Régimen penal diferenciado aplicable a adolescentes en un rango de edad que fija la ley, que privilegia sanciones con finalidad educativa y de reinserción, con garantías reforzadas y privación de libertad como último recurso.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "Gendarmería de Chile",
+  "simple": "Es la institución que vigila y administra las cárceles y controla a quienes cumplen penas.",
+  "tecnica": "Servicio público a cargo de la custodia de los detenidos y presos y de la ejecución de las penas privativas de libertad y de las penas sustitutivas, así como de la atención y reinserción de las personas condenadas.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "perspectiva de género",
+  "simple": "Es mirar un caso considerando que hombres y mujeres suelen estar en posiciones desiguales, para no repetir prejuicios.",
+  "tecnica": "Enfoque analítico que advierte las desigualdades estructurales por razón de género y su incidencia en los hechos y en la aplicación del derecho, para evitar estereotipos y decidir con igualdad sustantiva.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "estereotipo de género",
+  "simple": "Es una idea fija sobre cómo deben ser o comportarse las mujeres y los hombres, que puede llevar a trato injusto.",
+  "tecnica": "Creencia generalizada sobre atributos y roles supuestamente propios de cada género. Aplicado en decisiones judiciales puede producir discriminación y vulnerar la igualdad.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "violencia de género",
+  "simple": "Es la violencia que se ejerce contra alguien por razón de su género, principalmente contra las mujeres.",
+  "tecnica": "Toda acción u omisión basada en el género que cause daño físico, sexual, psicológico o económico. Los instrumentos internacionales la reconocen como una forma de discriminación y violación de derechos humanos.",
+  "modulos": [
+   86,
+   39
+  ]
+ },
+ {
+  "termino": "violencia intrafamiliar",
+  "simple": "Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.",
+  "tecnica": "Maltrato que afecta la vida o integridad física o psíquica de quien tiene o ha tenido la calidad de cónyuge, conviviente o pariente. Puede constituir delito o ser conocida en tribunales de familia, según su gravedad.",
+  "modulos": [
+   24,
+   39,
+   86
+  ]
+ },
+ {
+  "termino": "discriminación arbitraria",
+  "simple": "Es tratar peor a una persona sin justificación razonable por su sexo, origen, edad u otra característica.",
+  "tecnica": "Distinción, exclusión o restricción carente de justificación razonable que causa privación o perturbación de derechos fundamentales. Puede perseguirse por una acción especial de no discriminación.",
+  "modulos": [
+   10,
+   86
+  ]
+ },
+ {
+  "termino": "acoso sexual",
+  "simple": "Es el requerimiento sexual no deseado hecho por alguien, en especial en el trabajo, que perjudica a quien lo recibe.",
+  "tecnica": "Requerimientos de carácter sexual no consentidos, hechos por una persona y que amenazan o perjudican la situación laboral u oportunidades de quien los recibe. En Chile se define en el Código del Trabajo y existen regulaciones sectoriales, como en educación superior y espacios públicos; algunas conductas pueden constituir además delitos distintos.",
+  "modulos": [
+   32,
+   44,
+   86
+  ]
+ },
+ {
+  "termino": "debida diligencia reforzada",
+  "simple": "Es el deber del Estado de investigar con especial cuidado y rapidez la violencia contra las mujeres.",
+  "tecnica": "Estándar internacional que exige al Estado prevenir, investigar, sancionar y reparar la violencia contra las mujeres con mayor rigor, evitando la impunidad y la revictimización.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "interseccionalidad",
+  "simple": "Es reconocer que varias condiciones, como ser mujer, indígena y pobre, se suman y generan discriminaciones distintas.",
+  "tecnica": "Enfoque que analiza cómo se cruzan factores como género, etnia, edad, clase o discapacidad, produciendo formas específicas de discriminación que no se explican por un solo factor.",
+  "modulos": [
+   86
+  ]
+ }
+]

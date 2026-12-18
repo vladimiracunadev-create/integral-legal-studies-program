@@ -30,7 +30,7 @@ Se revisaron **13 familias** del conocimiento jurídico y su ubicación en el te
 | 10 | Diseño institucional y gestión | 79 |
 | 11 | Tecnología | 42, 80 |
 | 12 | Integración y actualización permanente | 08, 81–83 y las 3 clases de cierre de cada módulo |
-| 13 | Materias especiales y enfoques transversales | 84–94 |
+| 13 | Materias especiales y enfoques transversales | 84–95 |
 
 ## Brechas cubiertas expresamente
 
@@ -63,15 +63,16 @@ Se revisaron **13 familias** del conocimiento jurídico y su ubicación en el te
 | Análisis económico del Derecho y políticas públicas | 91 |
 | Sociología jurídica | 92 |
 | Emergencias y protección civil | 94 |
+| Persuasión, retórica y comunicación con clientes y público | 74, 95 |
 | Recursos penales, cautelares y salidas alternativas con más de una clase | 33, 34 |
 | Insolvencia transfronteriza, extradición y cooperación penal | 69, 70 |
 | Litigación de interés público y clínica de interés público | 66, 82 |
 
 > La asignación es una guía de lectura. Si cambia el temario, esta tabla se revisa a mano.
 
-## Auditoría de vacíos (diciembre de 2026)
+## Auditoría de vacíos
 
-Tres revisiones independientes recorrieron los ocho bloques originales buscando materias ausentes. Resultado: **11 módulos nuevos** (bloque I) y **109 clases insertadas** en módulos existentes (recursos y cautelares penales, derecho del mar, ambiental y climático internacional, integración regional, cooperación penal, contratos y datos transfronterizos, mediación comunitaria, pro bono, ética de la IA, clínica de interés público, entre otras). Se sumaron además 17 rutas por rol. La verificación posterior de qué sigue faltando está en la hoja de ruta.
+Tras el diseño inicial se hicieron dos rondas de auditoría independiente (una por bloques y otra con otra lupa) que buscaron materias ausentes, módulos desbalanceados, roles sin ruta y prerrequisitos dudosos. Resultado: un bloque I de materias especiales y transversales, clases insertadas en módulos existentes (penal, procesal, internacional, práctica y otros), rutas por rol adicionales y correcciones de redacción. Las cifras vigentes están en el [índice](../curriculum/INDEX.md) y en el [README](../README.md). **Sigue pendiente la revisión por personas expertas de cada área.**
 
 <!-- pie:inicio -->
 ---

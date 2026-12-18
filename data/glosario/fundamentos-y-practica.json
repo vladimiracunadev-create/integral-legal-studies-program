@@ -1,0 +1,570 @@
+[
+ {
+  "termino": "norma jurídica",
+  "simple": "Regla que dice qué se debe, se puede o no se puede hacer, y qué consecuencia sigue si no se cumple.",
+  "tecnica": "Enunciado de deber ser, de carácter general y obligatorio, que vincula un supuesto de hecho con una consecuencia jurídica y cuya observancia puede exigirse mediante la coacción del Estado.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "supuesto de hecho",
+  "simple": "La situación que la regla describe y que, si ocurre en la vida real, hace que la regla se aplique.",
+  "tecnica": "Hipótesis descrita en la norma cuya verificación en la realidad desencadena la consecuencia jurídica prevista. Su comprobación mediante prueba es el paso previo a la aplicación de la norma al caso.",
+  "modulos": [
+   1,
+   4
+  ]
+ },
+ {
+  "termino": "consecuencia jurídica",
+  "simple": "Lo que la regla ordena que suceda cuando se da la situación que describe, como una obligación, un permiso o una sanción.",
+  "tecnica": "Efecto que la norma atribuye a la realización de su supuesto de hecho: nacimiento, modificación o extinción de derechos y obligaciones, o imposición de una sanción.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "fuente formal del Derecho",
+  "simple": "Lugar o forma por donde nacen las reglas que obligan, como la ley, la costumbre o las sentencias.",
+  "tecnica": "Modo de producción o de manifestación de las normas jurídicas reconocido por el ordenamiento, como la Constitución, la ley, el reglamento, la costumbre, la jurisprudencia y la doctrina, según el valor que cada sistema les asigne.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "jerarquía normativa",
+  "simple": "Orden de importancia de las reglas: las de arriba mandan sobre las de abajo.",
+  "tecnica": "Estructura escalonada del ordenamiento por la cual las normas inferiores deben conformarse a las superiores, con la Constitución en la cúspide, de modo que la contradicción permite su control o invalidación.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "vigencia",
+  "simple": "Tiempo durante el cual una regla existe y se puede aplicar.",
+  "tecnica": "Cualidad de la norma que ha sido válidamente publicada y no ha sido derogada ni ha expirado, por lo que forma parte del ordenamiento y es susceptible de aplicarse en un momento determinado.",
+  "modulos": [
+   1,
+   8
+  ],
+  "confundir": "Se confunde con validez, que mira si la norma fue bien creada, y con eficacia, que mira si realmente se cumple."
+ },
+ {
+  "termino": "eficacia de la norma",
+  "simple": "Que la regla realmente se cumpla en la vida diaria y no quede solo escrita.",
+  "tecnica": "Grado en que una norma es observada por sus destinatarios o aplicada por los órganos competentes. Es una cuestión de hecho distinta de su validez formal y de su vigencia.",
+  "modulos": [
+   1,
+   92
+  ]
+ },
+ {
+  "termino": "irretroactividad",
+  "simple": "Regla de que las leyes nuevas miran hacia adelante y no cambian lo que pasó antes.",
+  "tecnica": "Principio según el cual la ley rige para el futuro y no afecta situaciones ya consolidadas bajo la ley anterior. Admite regulación específica en el Código Civil y excepciones, como la ley penal más favorable.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "derecho subjetivo",
+  "simple": "Poder que una persona tiene, reconocido por la ley, para exigir algo o actuar de cierta manera.",
+  "tecnica": "Facultad o poder atribuido por el ordenamiento a un sujeto para exigir de otro una conducta, o para actuar en un ámbito protegido, y que puede hacerse valer mediante acciones jurídicas.",
+  "modulos": [
+   1
+  ],
+  "confundir": "No se debe confundir con el Derecho objetivo, que es el conjunto de normas."
+ },
+ {
+  "termino": "laguna jurídica",
+  "simple": "Situación para la que ninguna regla da una respuesta directa.",
+  "tecnica": "Ausencia de norma aplicable a un caso que el ordenamiento pretende regular. Se resuelve mediante integración, por analogía o principios generales, sin que el juez pueda excusarse de resolver.",
+  "modulos": [
+   1,
+   4
+  ]
+ },
+ {
+  "termino": "analogía",
+  "simple": "Aplicar a un caso sin regla la solución prevista para un caso parecido.",
+  "tecnica": "Método de integración y de argumentación que extiende la consecuencia de una norma a un supuesto no regulado pero semejante en lo esencial. En Derecho penal está severamente limitada por la legalidad.",
+  "modulos": [
+   1,
+   4
+  ]
+ },
+ {
+  "termino": "principio de legalidad (derecho público)",
+  "simple": "Los órganos del Estado deben actuar dentro de sus competencias y en la forma que la ley establece.",
+  "tecnica": "Exigencia de que la actuación de los órganos públicos se ajuste a la Constitución y a las normas dictadas conforme a ella, dentro de su competencia y en la forma que la ley prescribe. En materia penal exige que delitos y penas estén previamente definidos en la ley.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "iusnaturalismo",
+  "simple": "Idea de que existen principios de justicia anteriores a las leyes humanas, que las leyes no deberían contradecir.",
+  "tecnica": "Corriente que sostiene la existencia de un Derecho natural, fundado en la razón o en la naturaleza humana, que limita o condiciona la validez del Derecho positivo.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "positivismo jurídico",
+  "simple": "Idea de que el Derecho es lo que las autoridades competentes dictan, sin importar si es justo.",
+  "tecnica": "Corriente que separa el concepto de Derecho de su valoración moral: una norma es jurídica por haber sido creada conforme a criterios establecidos por el propio ordenamiento, no por su contenido justo.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "principio jurídico",
+  "simple": "Mandato general y flexible que orienta cómo decidir, más amplio que una regla concreta.",
+  "tecnica": "Norma de carácter general que ordena realizar algo en la mayor medida posible según las circunstancias, y que se pondera con otros principios, a diferencia de las reglas, que se aplican por todo o nada.",
+  "modulos": [
+   3
+  ],
+  "confundir": "Se confunde con regla: la regla se cumple o no; el principio admite grados y ponderación."
+ },
+ {
+  "termino": "ponderación",
+  "simple": "Pesar dos derechos o valores que chocan para decidir cuál debe ceder más en el caso concreto.",
+  "tecnica": "Técnica de resolución de conflictos entre principios o derechos fundamentales que busca determinar, según las circunstancias, cuál tiene mayor peso, aplicando criterios de idoneidad, necesidad y proporcionalidad en sentido estricto.",
+  "modulos": [
+   3,
+   4
+  ]
+ },
+ {
+  "termino": "silogismo jurídico",
+  "simple": "Razonamiento en que la regla general y los hechos del caso llevan a una conclusión.",
+  "tecnica": "Esquema deductivo en que la premisa mayor es la norma, la premisa menor es el hecho probado y la conclusión es la consecuencia jurídica aplicable al caso. Constituye la justificación interna de la decisión.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "subsunción",
+  "simple": "Comprobar que un hecho real encaja dentro de lo que describe la regla.",
+  "tecnica": "Operación lógica por la cual se determina que un hecho concreto cae bajo el supuesto de hecho abstracto de una norma, de modo que le resulta aplicable su consecuencia.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "antinomia",
+  "simple": "Choque entre dos reglas que dicen cosas incompatibles sobre el mismo caso.",
+  "tecnica": "Contradicción entre normas del mismo ordenamiento que atribuyen consecuencias incompatibles a un mismo supuesto. Se resuelve con criterios como jerarquía, cronología y especialidad. Su existencia obliga al intérprete a determinar cuál prevalece o a armonizarlas.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "argumento a fortiori",
+  "simple": "Razonar que, si algo vale para un caso menor, con más razón vale para uno mayor.",
+  "tecnica": "Argumento que extiende una consecuencia a un caso en que concurre con mayor intensidad la razón que justifica la norma, ya sea porque con más motivo está permitido o porque con más motivo está prohibido.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "falacia",
+  "simple": "Razonamiento que parece bueno pero tiene un error que lo hace engañoso.",
+  "tecnica": "Error de razonamiento que invalida o debilita una argumentación aunque parezca persuasiva. Puede ser formal, por defecto de estructura lógica, o informal, por apelar a elementos irrelevantes o engañosos.",
+  "modulos": [
+   4,
+   93
+  ]
+ },
+ {
+  "termino": "falacia ad hominem",
+  "simple": "Atacar a la persona que opina en vez de responder a lo que dice.",
+  "tecnica": "Falacia informal que descalifica un argumento por rasgos personales de quien lo sostiene, y no por su contenido. Es frecuente en el debate forense cuando se cuestiona al testigo en lugar de su declaración.",
+  "modulos": [
+   4,
+   95
+  ]
+ },
+ {
+  "termino": "justificación interna y externa",
+  "simple": "Una decisión debe ser lógica por dentro y tener premisas bien fundadas por fuera.",
+  "tecnica": "La interna verifica que la conclusión se siga lógicamente de las premisas. La externa examina si las premisas, normativas y fácticas, son correctas y están fundadas. Ambas componen la motivación de una decisión.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "vaguedad",
+  "simple": "Falta de límites claros en una palabra, que deja dudosos algunos casos.",
+  "tecnica": "Rasgo de términos cuyo ámbito de aplicación no tiene fronteras precisas, como razonable o urgente, lo que obliga a precisar su alcance mediante interpretación y criterios de aplicación.",
+  "modulos": [
+   5
+  ],
+  "confundir": "Se confunde con ambigüedad, que es tener más de un sentido."
+ },
+ {
+  "termino": "ambigüedad",
+  "simple": "Cuando una palabra o frase puede entenderse de dos o más maneras.",
+  "tecnica": "Defecto o rasgo del lenguaje por el cual una expresión admite varios sentidos distintos, sea por una palabra polisémica o por la construcción de la frase, y exige resolverlo por contexto o interpretación.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "textura abierta",
+  "simple": "Toda regla tiene zonas dudosas donde su aplicación no es obvia.",
+  "tecnica": "Idea de Hart: el lenguaje general de las normas deja siempre casos fronterizos cuya solución no está determinada de antemano y requiere discreción del intérprete.",
+  "modulos": [
+   3,
+   5
+  ]
+ },
+ {
+  "termino": "lenguaje claro",
+  "simple": "Escribir los documentos jurídicos de forma que cualquier persona los entienda.",
+  "tecnica": "Enfoque de redacción que busca que textos jurídicos y públicos sean comprensibles para sus destinatarios mediante estructura ordenada, frases breves y vocabulario simple, sin perder precisión técnica.",
+  "modulos": [
+   5,
+   73
+  ]
+ },
+ {
+  "termino": "doctrina",
+  "simple": "Opiniones y estudios de los juristas sobre cómo entender y aplicar el Derecho.",
+  "tecnica": "Conjunto de estudios y opiniones elaborados por juristas sobre las normas e instituciones. No es obligatoria, pero sirve para interpretar y para fundamentar argumentos y resoluciones.",
+  "modulos": [
+   1,
+   7
+  ]
+ },
+ {
+  "termino": "jurisprudencia",
+  "simple": "Lo que los tribunales han resuelto antes y que sirve para entender cómo se aplica una regla.",
+  "tecnica": "Conjunto de decisiones de los tribunales que interpretan y aplican el Derecho. En Chile, por regla general, no obliga formalmente en casos futuros, pero tiene gran valor persuasivo.",
+  "modulos": [
+   1,
+   7,
+   8
+  ]
+ },
+ {
+  "termino": "ratio decidendi",
+  "simple": "Razón central que explica por qué un tribunal decidió como lo hizo.",
+  "tecnica": "Fundamento jurídico esencial de una sentencia, sin el cual la decisión no se sostendría. Se distingue de las consideraciones accesorias, que no forman el núcleo de la decisión.",
+  "modulos": [
+   6,
+   7
+  ],
+  "confundir": "Se confunde con obiter dicta, comentarios laterales del tribunal."
+ },
+ {
+  "termino": "obiter dicta",
+  "simple": "Comentarios que un juez hace de pasada en una sentencia, sin que sean la razón de su decisión.",
+  "tecnica": "Expresiones o consideraciones de un tribunal en su sentencia que no resultan necesarias para resolver el caso y que, por ello, carecen de peso como criterio de decisión.",
+  "modulos": [
+   6,
+   7
+  ]
+ },
+ {
+  "termino": "pregunta de investigación",
+  "simple": "Pregunta concreta que un estudio jurídico busca responder.",
+  "tecnica": "Formulación precisa del problema que orienta una investigación jurídica, delimita su alcance y determina las fuentes, el método y la estructura del informe o la memoria.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "marco normativo",
+  "simple": "Conjunto de normas que regulan el tema que se estudia.",
+  "tecnica": "Delimitación y ordenación de las normas vigentes, de distinto nivel, aplicables a un problema jurídico, que sirve de base para su análisis dentro de una investigación o un dictamen.",
+  "modulos": [
+   7,
+   8
+  ]
+ },
+ {
+  "termino": "citación",
+  "simple": "Indicar con precisión de dónde viene una norma, una sentencia o una idea.",
+  "tecnica": "Práctica de identificar las fuentes de normas, sentencias y doctrina según un estilo uniforme, de modo que el lector pueda verificarlas y se reconozca la autoría ajena.",
+  "modulos": [
+   7,
+   8,
+   73
+  ]
+ },
+ {
+  "termino": "Diario Oficial",
+  "simple": "Publicación oficial donde se hacen públicas las leyes y otras normas para que empiecen a regir.",
+  "tecnica": "Medio oficial de publicación de normas en Chile. La publicación, posterior a la promulgación, es el acto que hace conocida la norma y, por regla general, determina su entrada en vigor, salvo que la propia norma disponga otra fecha.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "derogación",
+  "simple": "Dejar sin efecto una regla ya existente, ya sea por otra ley nueva o por incompatibilidad.",
+  "tecnica": "Cesación de la vigencia de una norma por otra posterior. Puede ser expresa, cuando la nueva ley lo declara, o tácita, cuando contiene disposiciones incompatibles con la anterior.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "historia de la ley",
+  "simple": "Documentos de la tramitación de una ley que ayudan a entender qué quiso decir el legislador.",
+  "tecnica": "Conjunto de antecedentes del proceso legislativo, como mensajes, informes y actas de debate, utilizados como elemento histórico de interpretación para determinar el sentido de la norma.",
+  "modulos": [
+   8,
+   1
+  ]
+ },
+ {
+  "termino": "técnica legislativa",
+  "simple": "Conjunto de reglas para redactar leyes de forma clara, ordenada y coherente.",
+  "tecnica": "Conjunto de criterios de estructura, lenguaje, definiciones y remisiones aplicables a la redacción de proyectos de ley y normas, con el fin de lograr coherencia, precisión y aplicabilidad.",
+  "modulos": [
+   73,
+   8
+  ]
+ },
+ {
+  "termino": "contraexamen",
+  "simple": "Las preguntas que el abogado de la otra parte hace al testigo para ponerlo a prueba.",
+  "tecnica": "Interrogatorio realizado por la contraparte de quien presentó al testigo, para cuestionar su credibilidad o precisar su relato. En los procedimientos orales, como el penal, suele admitirse formular preguntas sugestivas. Se desarrolla tras el examen directo y está sujeto a objeciones.",
+  "modulos": [
+   74
+  ],
+  "confundir": "Es distinto del examen directo, que hace quien presentó al testigo."
+ },
+ {
+  "termino": "objeción",
+  "simple": "Reclamo que hace un abogado en pleno juicio para impedir una pregunta o prueba que considera indebida.",
+  "tecnica": "Planteamiento de una parte ante el tribunal para que no se admita una pregunta, una respuesta o un medio de prueba por considerarlos contrarios a las reglas del proceso.",
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "termino": "alegato de clausura",
+  "simple": "Discurso final del abogado, que resume por qué el tribunal debe darle la razón.",
+  "tecnica": "Exposición con la que una parte, al término de la actividad probatoria, analiza la prueba rendida, la relaciona con el Derecho y solicita una decisión favorable.",
+  "modulos": [
+   74,
+   95
+  ]
+ },
+ {
+  "termino": "carga de la prueba",
+  "simple": "Quién debe demostrar los hechos, y quien no lo logra puede perder el punto.",
+  "tecnica": "Regla que determina cuál parte debe acreditar determinados hechos y soporta las consecuencias adversas si no lo hace. Su distribución depende de la materia y de la naturaleza de los hechos.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "estándar de prueba",
+  "simple": "Qué tan convencido debe estar el tribunal para dar por probado algo.",
+  "tecnica": "Grado de convicción o de suficiencia probatoria exigido para tener por acreditado un hecho, que varía según la materia, y es más exigente en lo penal que en lo civil.",
+  "modulos": [
+   75,
+   93
+  ]
+ },
+ {
+  "termino": "presunción",
+  "simple": "Conclusión que se saca de un hecho conocido para dar por cierto otro hecho no probado directamente.",
+  "tecnica": "Operación por la cual, a partir de un hecho base acreditado, se infiere otro hecho desconocido. Puede ser legal o judicial y, según su naturaleza, admitir o no prueba en contrario.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "prueba pericial",
+  "simple": "Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina.",
+  "tecnica": "Medio de prueba consistente en el dictamen de un experto en ciencia, técnica o arte, que ilustra al tribunal sobre materias especializadas, y cuyo valor se aprecia según su metodología y fundamentos.",
+  "modulos": [
+   75,
+   93
+  ]
+ },
+ {
+  "termino": "sesgo cognitivo",
+  "simple": "Error mental habitual que nos hace razonar o decidir con inclinaciones sin darnos cuenta.",
+  "tecnica": "Tendencia sistemática de juicio, como el sesgo de confirmación, que afecta la valoración de hechos y pruebas, tanto en testigos como en abogados y jueces.",
+  "modulos": [
+   75,
+   95
+  ]
+ },
+ {
+  "termino": "secreto profesional",
+  "simple": "Deber del abogado de no revelar lo que su cliente le confía.",
+  "tecnica": "Obligación de reserva sobre la información conocida por razón del ejercicio profesional, base de la confianza en la relación abogado-cliente, con límites que la ley y la ética fijan.",
+  "modulos": [
+   77
+  ]
+ },
+ {
+  "termino": "conflicto de interés",
+  "simple": "Situación en que un abogado no puede ayudar a una persona porque sus intereses chocan con los de otra a quien también representa o ayudó.",
+  "tecnica": "Circunstancia en que la representación de un cliente se ve comprometida por deberes hacia otro cliente, anterior o actual, o por intereses propios del profesional. Exige abstención o declaración, según el caso.",
+  "modulos": [
+   77,
+   78
+  ]
+ },
+ {
+  "termino": "carta de encargo",
+  "simple": "Documento donde el abogado y el cliente dejan escrito qué servicio se prestará y bajo qué condiciones.",
+  "tecnica": "Instrumento que delimita el alcance del servicio jurídico, los honorarios, las obligaciones de cada parte y las responsabilidades, para dar claridad y prevenir conflictos en la relación profesional.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "legal operations",
+  "simple": "Forma de organizar y mejorar la gestión del trabajo legal, con procesos y tecnología.",
+  "tecnica": "Disciplina que aplica gestión, procesos, datos y tecnología a la operación de un departamento jurídico para aumentar su eficiencia, control de costos y valor para la organización.",
+  "modulos": [
+   78,
+   80
+  ]
+ },
+ {
+  "termino": "Oficina Judicial Virtual",
+  "simple": "Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet.",
+  "tecnica": "Portal electrónico del Poder Judicial de Chile por el cual las partes y abogados acceden a la tramitación electrónica de causas, presentan escritos y reciben notificaciones.",
+  "modulos": [
+   79,
+   8
+  ]
+ },
+ {
+  "termino": "alucinación de la IA",
+  "simple": "Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.",
+  "tecnica": "Salida de un modelo de lenguaje que presenta información falsa como si fuera cierta, incluyendo normas, fallos o citas inexistentes, razón por la cual toda cita producida con IA debe verificarse en fuentes oficiales.",
+  "modulos": [
+   80,
+   7
+  ]
+ },
+ {
+  "termino": "error judicial",
+  "simple": "Decisión de un tribunal que resulta equivocada. Solo en casos graves y declarados por la Corte Suprema, como una condena injustificada en lo penal, da derecho a indemnización del Estado.",
+  "tecnica": "Decisión jurisdiccional errada. En el sentido constitucional chileno, se refiere a la condena o resolución injustificadamente errónea o arbitraria declarada como tal por la Corte Suprema, que da derecho a indemnización del Estado; distinto de los recursos ordinarios y de la revisión de sentencias firmes.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "clínica jurídica",
+  "simple": "Espacio de aprendizaje donde estudiantes trabajan casos reales o simulados bajo supervisión.",
+  "tecnica": "Metodología de enseñanza práctica del Derecho en que estudiantes asumen casos, reales o ficticios, bajo la guía de docentes, desarrollando habilidades de entrevista, estrategia y litigación.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "eficacia social",
+  "simple": "Qué tanto la gente realmente sigue una regla en la sociedad.",
+  "tecnica": "Grado en que una norma modifica efectivamente conductas sociales, objeto de estudio de la sociología jurídica, que distingue entre lo que dice la ley y su aplicación práctica.",
+  "modulos": [
+   92
+  ],
+  "confundir": "Se confunde con la validez formal de la norma."
+ },
+ {
+  "termino": "jurimetría",
+  "simple": "Estudio con números y datos de cómo deciden los tribunales.",
+  "tecnica": "Aplicación de métodos cuantitativos y estadísticos al estudio de decisiones judiciales y fenómenos jurídicos, para detectar patrones, tendencias y regularidades. Su uso exige rigor metodológico y cautela al extrapolar resultados a casos individuales.",
+  "modulos": [
+   92,
+   93
+  ]
+ },
+ {
+  "termino": "teorema de Bayes",
+  "simple": "Fórmula para actualizar qué tan probable es algo cuando aparece nueva información.",
+  "tecnica": "Regla de probabilidad que permite recalcular la probabilidad de una hipótesis a la luz de nueva evidencia, y que se emplea para evitar errores en la interpretación de pruebas científicas.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "tasa base",
+  "simple": "Frecuencia general de algo en la población, que debe considerarse antes de interpretar un caso particular.",
+  "tecnica": "Probabilidad previa de un hecho o característica en la población relevante. Ignorarla conduce a errores de interpretación de pruebas, como sobrestimar la significación de un resultado de laboratorio.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "falacia del fiscal",
+  "simple": "Confundir la probabilidad de una coincidencia con la probabilidad de que el acusado sea culpable.",
+  "tecnica": "Error probabilístico de tratar la probabilidad de que la evidencia coincida, si el acusado fuera inocente, como si fuera la probabilidad de que sea inocente, pese a que son cantidades distintas.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "correlación y causalidad",
+  "simple": "Que dos cosas ocurran juntas no significa que una cause la otra.",
+  "tecnica": "Distinción esencial en el razonamiento cuantitativo: la correlación indica asociación entre variables, mientras que la causalidad exige establecer que una produce a la otra y descartar factores de confusión.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "retórica",
+  "simple": "Arte de hablar o escribir para convencer.",
+  "tecnica": "Disciplina del discurso persuasivo cuyo estudio, desde la tradición clásica, aporta técnicas de argumentación, estructura y estilo, aplicables al alegato y a los escritos jurídicos.",
+  "modulos": [
+   95
+  ]
+ },
+ {
+  "termino": "ethos, pathos y logos",
+  "simple": "Tres formas de convencer: con credibilidad, con emoción y con razones.",
+  "tecnica": "Recursos retóricos clásicos: ethos, que es la credibilidad de quien habla; pathos, que apela a las emociones del auditorio; y logos, que es la fuerza lógica de los argumentos.",
+  "modulos": [
+   95
+  ]
+ },
+ {
+  "termino": "narrativa del caso",
+  "simple": "Contar los hechos de un caso como una historia coherente y clara.",
+  "tecnica": "Presentación ordenada de los hechos con personajes, secuencia y sentido, apoyada en la prueba, que facilita la comprensión y el recuerdo del tribunal y refuerza la teoría del caso.",
+  "modulos": [
+   95,
+   74
+  ]
+ },
+ {
+  "termino": "negociación basada en intereses",
+  "simple": "Negociar atendiendo a lo que cada parte realmente necesita, no solo a lo que pide.",
+  "tecnica": "Enfoque que busca acuerdos mediante la identificación de los intereses subyacentes de las partes y de sus alternativas fuera de la negociación, en vez de la confrontación de posiciones.",
+  "modulos": [
+   95,
+   74
+  ]
+ },
+ {
+  "termino": "mejor alternativa a un acuerdo negociado",
+  "simple": "La mejor opción que tienes si la negociación fracasa.",
+  "tecnica": "Concepto de negociación que designa el curso de acción más favorable disponible si no se alcanza acuerdo, y que determina el límite hasta donde conviene ceder.",
+  "modulos": [
+   95
+  ],
+  "confundir": "Suele abreviarse como BATNA."
+ },
+ {
+  "termino": "incidencia",
+  "simple": "Esfuerzo organizado para influir en leyes, políticas o decisiones públicas.",
+  "tecnica": "Conjunto de acciones de comunicación, campaña y trabajo con autoridades y legisladores para promover cambios normativos o de política pública, complementarias al litigio. Su ejercicio debe respetar los límites éticos y la veracidad de la información.",
+  "modulos": [
+   95,
+   92
+  ]
+ }
+]

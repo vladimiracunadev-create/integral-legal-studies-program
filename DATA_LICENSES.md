@@ -21,7 +21,7 @@
 | `curriculum/temario/*.md` | Temario: módulos, objetivos, prerrequisitos y clases (fuente de verdad) | Original | CC BY-NC-SA 4.0 |
 | `curriculum/plan_clases.csv` | Plan de clases generado desde el temario | Original | CC BY-NC-SA 4.0 |
 | `data/rutas.json` | Rutas de aprendizaje por perfil | Original | CC BY-NC-SA 4.0 |
-| `data/glosario_semilla.csv` | Glosario de términos, con estado de desarrollo | Original | CC BY-NC-SA 4.0 |
+| `data/glosario/*.json` | Términos de los glosarios simple y jurídico y vocabulario forense | Original | CC BY-NC-SA 4.0 |
 | `data/roles.json` | Roles jurídicos: competencias, límites y documentos | Original | CC BY-NC-SA 4.0 |
 | `manifest.json` | Metadatos del programa | Original | MIT |
 

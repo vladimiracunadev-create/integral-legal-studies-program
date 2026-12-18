@@ -10,7 +10,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import comun as c  # noqa: E402
+import comun as c
+import glosarios  # noqa: E402
 
 R = c.RAIZ
 INI, FIN = "<!-- cabecera:inicio -->", "<!-- cabecera:fin -->"
@@ -289,20 +290,6 @@ def rutas_md(mods, rutas):
     return "\n".join(out) + "\n"
 
 
-def glosario_md():
-    with open(R / "data" / "glosario_semilla.csv", encoding="utf-8-sig", newline="") as f:
-        filas = list(csv.DictReader(f))
-    ver = sum(1 for x in filas if x["estado"] != "pendiente")
-    out = ["# 📖 Glosario", "",
-           f"**{len(filas)} términos semilla** · {ver} con definición verificada · {len(filas) - ver} pendientes. Fuente: [`data/glosario_semilla.csv`](../data/glosario_semilla.csv).", "",
-           "Una definición solo pasa de `pendiente` a `verificada` cuando tiene fuente oficial o doctrinal citada. No se rellena de memoria ni con IA.", "",
-           "| Término | Estado | Definición |", "|---|---|---|"]
-    for x in filas:
-        d = x["definicion_simple"] if x["estado"] != "pendiente" else "_Por desarrollar con fuente verificada._"
-        out.append(f"| **{x['termino']}** | {x['estado']} | {d} |")
-    return "\n".join(out) + "\n"
-
-
 def reemplazar_bloque(ruta: Path, marca: str, contenido: str):
     t = ruta.read_text(encoding="utf-8")
     a, b = f"<!-- {marca}:inicio -->", f"<!-- {marca}:fin -->"
@@ -367,7 +354,11 @@ def main(revisar=False):
     escribir(R / "docs" / "RUTAS_DE_APRENDIZAJE.md", rutas_md(mods, rutas))
     escribir(R / "rutas" / "README.md", rutas_indice(mods))
     reemplazar_bloque(R / "README.md", "rutas-rol", lista_rutas("rutas/"))
-    escribir(R / "docs" / "GLOSARIO.md", glosario_md())
+    terminos, vocab = glosarios.cargar()
+    escribir(R / "docs" / "GLOSARIO.md", glosarios.indice_md(terminos, vocab))
+    escribir(R / "docs" / "GLOSARIO_SIMPLE.md", glosarios.simple_md(terminos))
+    escribir(R / "docs" / "GLOSARIO_JURIDICO.md", glosarios.juridico_md(terminos))
+    escribir(R / "docs" / "VOCABULARIO_FORENSE.md", glosarios.vocabulario_md(vocab))
     reemplazar_bloque(R / "README.md", "modulos", tabla_modulos(mods, estados))
     reemplazar_bloque(R / "README.md", "cifras", bloque_cifras(filas, mods))
     escribir_manifest(filas, mods)

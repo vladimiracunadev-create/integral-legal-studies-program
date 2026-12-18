@@ -50,7 +50,7 @@ Base de todas las rutas; no depende de cambios legislativos frecuentes.
 ### Fase 5 — Internacional, comparado y práctica (bloques G y H)
 
 ### Transversal
-- Glosario: pasar los términos semilla de `pendiente` a `verificado`.
+- Glosarios: revisión por personas expertas de las definiciones de `data/glosario/` y ampliación continua del vocabulario forense.
 - Casos: banco de casos ficticios rotulados y casos maestros evolutivos.
 - Laboratorios: guion, datos sintéticos y rúbrica de cada uno de los 20.
 - Autoevaluaciones por módulo.

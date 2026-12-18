@@ -38,13 +38,13 @@ flowchart LR
 | `cases/`, `labs/`, `paths/`, `assessments/`, `sources/` | Casos, laboratorios, evaluación y fuentes | CC BY-NC-SA |
 | `templates/` | Fichas y plantillas reutilizables | MIT |
 | `agents/` | Perfiles de IA de apoyo (solo texto) | MIT |
-| `data/` | Glosario, roles y rutas | CC BY-NC-SA |
+| `data/` | Glosarios (`data/glosario/*.json`), roles y rutas | CC BY-NC-SA |
 | `assets/` | Gráficos SVG generados | CC BY-NC-SA |
 | `scripts/`, `tests/`, `web/`, `run.py`, `.github/` | Herramientas y CI | MIT |
 
 ## Principio
 
-**El temario (`curriculum/temario/`) es la fuente de verdad.** El plan, los índices, los README de módulo, las figuras, el resumen de rutas y el índice de `rutas/` se **generan**; las guías de cada rol (`rutas/<rol>.md`) se redactan y se validan.
+**El temario (`curriculum/temario/`) es la fuente de verdad.** El plan, los índices, los README de módulo, las figuras, el resumen de rutas, el índice de `rutas/` y los tres glosarios (desde `data/glosario/`) se **generan**; las guías de cada rol (`rutas/<rol>.md`) se redactan y se validan.
 
 <!-- pie:inicio -->
 ---

@@ -1,0 +1,796 @@
+[
+ {
+  "termino": "subordinación o dependencia",
+  "simple": "Cuando una persona trabaja bajo las órdenes y la supervisión de otra, que le indica cómo, cuándo y dónde hacer su labor.",
+  "tecnica": "Rasgo central de la relación laboral: sujeción del trabajador a instrucciones y control del empleador en la forma, el tiempo y el lugar de ejecución del trabajo. Su presencia, y no el nombre que las partes den al contrato, permite calificar un vínculo como laboral.",
+  "confundir": "No equivale a exclusividad ni a horario fijo; se aprecia por un conjunto de indicios.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "primacía de la realidad",
+  "simple": "Importa lo que de verdad ocurre en el trabajo, no lo que diga el papel firmado.",
+  "tecnica": "Principio del Derecho del Trabajo según el cual, si hay discrepancia entre lo pactado formalmente y los hechos de la prestación de servicios, prevalece la realidad para determinar la naturaleza del vínculo y sus efectos jurídicos.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "principio protector",
+  "simple": "El Derecho del Trabajo busca equilibrar la relación porque el trabajador suele tener menos poder que su empleador.",
+  "tecnica": "Orientación fundante del Derecho laboral que compensa la desigualdad entre las partes mediante normas mínimas, irrenunciabilidad de derechos y reglas de interpretación favorables al trabajador, sin eliminar la autonomía de la voluntad.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "irrenunciabilidad de derechos laborales",
+  "simple": "El trabajador no puede renunciar por adelantado a los derechos mínimos que la ley le da mientras dura el contrato.",
+  "tecnica": "Principio por el cual los derechos que el ordenamiento laboral reconoce al trabajador no pueden ser renunciados mientras subsiste el contrato, aunque el trabajador lo consienta. Opera como límite a la autonomía de la voluntad en materia laboral.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "presunción de laboralidad",
+  "simple": "Si alguien trabaja bajo las órdenes de otro, se supone que es trabajador, aunque haya firmado otro tipo de contrato.",
+  "tecnica": "Regla que, acreditada la prestación personal de servicios bajo subordinación, tiene por existente un contrato de trabajo con independencia de la denominación que las partes le hayan dado. Traslada al demandado la carga de desvirtuar el vínculo.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "trabajador a honorarios",
+  "simple": "Persona que presta servicios y emite boletas, sin ser empleada formal de quien la contrata.",
+  "tecnica": "Persona que presta servicios a cambio de honorarios, en principio bajo régimen civil y no laboral. Si concurren los rasgos de subordinación y dependencia, el vínculo puede ser recalificado judicialmente como relación de trabajo.",
+  "confundir": "Firmar como honorarios no impide ser, de hecho, un trabajador con derechos laborales.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "contrato de trabajo",
+  "simple": "Acuerdo por el cual una persona trabaja para otra bajo sus órdenes y recibe un pago.",
+  "tecnica": "Convención por la cual empleador y trabajador se obligan recíprocamente: este a prestar servicios personales bajo dependencia y subordinación, y aquel a pagar una remuneración determinada. En Chile debe constar por escrito dentro de los plazos legales.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "teletrabajo",
+  "simple": "Trabajar para la empresa desde la casa u otro lugar, usando medios tecnológicos.",
+  "tecnica": "Prestación de servicios laborales, total o parcialmente, fuera de las instalaciones de la empresa mediante tecnologías de la información y comunicación. Se asocia a reglas especiales sobre jornada, acuerdo escrito y derecho a desconexión.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "derecho a desconexión",
+  "simple": "Derecho a no contestar mensajes ni llamadas del trabajo durante el descanso.",
+  "tecnica": "Garantía del trabajador, vinculada al teletrabajo y al trabajo a distancia, de no responder comunicaciones del empleador durante los períodos de descanso, permisos y feriado anual, de modo de resguardar su vida personal y familiar.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "trabajo en plataformas digitales",
+  "simple": "Trabajo que se organiza y paga a través de una aplicación, como el reparto o el transporte.",
+  "tecnica": "Prestación de servicios intermediada por una plataforma tecnológica que asigna tareas y fija condiciones. Su calificación como relación laboral o independiente depende de si concurren los elementos de subordinación y dependencia, con regulación específica en Chile.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "jornada de trabajo",
+  "simple": "Las horas que cada día o semana la persona debe dedicar a su trabajo.",
+  "tecnica": "Tiempo durante el cual el trabajador debe prestar efectivamente sus servicios o permanecer a disposición del empleador sin realizar labores por causas que no le sean imputables. El Código del Trabajo fija límites máximos para la jornada ordinaria.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "horas extraordinarias",
+  "simple": "Horas trabajadas por sobre la jornada pactada, que se pagan con recargo.",
+  "tecnica": "Las que exceden el máximo legal o la jornada pactada, si esta es menor. Deben pactarse por escrito para atender necesidades o situaciones temporales de la empresa, y se pagan con el recargo legal. También se pagan como extraordinarias las trabajadas en exceso con conocimiento del empleador, aunque no conste pacto escrito.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "sistema excepcional de jornada",
+  "simple": "Forma especial de organizar los horarios, por ejemplo en faenas aisladas, que requiere autorización.",
+  "tecnica": "Régimen de distribución de jornada y descansos distinto del ordinario, que la autoridad laboral puede autorizar cuando la naturaleza de la faena lo justifica, como ocurre con los turnos en lugares remotos o de funcionamiento continuo.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "remuneración",
+  "simple": "Todo lo que el trabajador recibe de su empleador a cambio de su trabajo.",
+  "tecnica": "Contraprestaciones en dinero y adicionales en especie avaluables en dinero que el trabajador percibe del empleador por causa del contrato de trabajo. Está protegida por reglas sobre oportunidad de pago, forma y límites a los descuentos.",
+  "confundir": "No toda suma que paga el empleador es remuneración; ciertas asignaciones expresamente no lo son.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "fuero maternal",
+  "simple": "Protección que impide despedir a una trabajadora durante el embarazo y un tiempo después del parto sin autorización de un juez.",
+  "tecnica": "Garantía de inamovilidad que ampara a la trabajadora desde el inicio del embarazo y durante el período posterior al parto que fija la ley, de modo que el despido exige autorización judicial previa. Forma parte de la protección de la maternidad y la parentalidad. PENDIENTE DE VERIFICAR el plazo exacto en el Código del Trabajo vigente.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "subcontratación",
+  "simple": "Cuando una empresa encarga parte de su trabajo a otra, que usa a sus propios trabajadores.",
+  "tecnica": "Régimen en que un empleador, el contratista, ejecuta obras o servicios para un tercero, el mandante, con trabajadores bajo su dependencia y a su propio riesgo. Genera responsabilidades del mandante por obligaciones laborales y previsionales de los trabajadores.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "suministro de trabajadores",
+  "simple": "Una empresa pone a disposición de otra a personas que trabajan para ella.",
+  "tecnica": "Figura en que una empresa de servicios transitorios pone trabajadores a disposición de una empresa usuaria, que ejerce las facultades de organización y dirección del trabajo, sin ser su empleadora directa. Está regulada de manera separada.",
+  "confundir": "Se distingue de la subcontratación porque aquí el trabajador se integra a la organización de la usuaria.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "responsabilidad solidaria",
+  "simple": "Todos los responsables pueden ser cobrados por la deuda completa.",
+  "tecnica": "Situación en que varios deudores responden cada uno por el total de la obligación, de modo que el acreedor puede exigir el pago íntegro a cualquiera. En materia laboral se aplica al mandante respecto de las obligaciones del contratista en los supuestos legales.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "responsabilidad subsidiaria",
+  "simple": "Se cobra a un segundo responsable solo si el primero no paga.",
+  "tecnica": "Responsabilidad que se hace efectiva únicamente cuando el obligado principal no cumple. En subcontratación opera como respaldo cuando el mandante ejerció sus derechos de información y retención y, aun así, el contratista no cumplió.",
+  "confundir": "No es lo mismo que la solidaria: aquí primero se debe intentar cobrar al deudor principal.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "derechos fundamentales del trabajador",
+  "simple": "Derechos de toda persona, como la intimidad o la honra, que también rigen dentro de la empresa.",
+  "tecnica": "Garantías constitucionales que el trabajador conserva en la relación laboral y que limitan las facultades del empleador, como la vida privada, la honra, la libertad de expresión y la no discriminación. Su vulneración habilita un procedimiento especial.",
+  "modulos": [
+   44,
+   46
+  ]
+ },
+ {
+  "termino": "acoso laboral",
+  "simple": "Maltrato repetido en el trabajo que humilla o daña a la persona.",
+  "tecnica": "Conducta de hostigamiento reiterada, ejercida por el empleador o por otros trabajadores, que menoscaba, maltrata o humilla al afectado y amenaza o perjudica su situación laboral. Se regula en el Código del Trabajo y en la normativa de prevención de la violencia.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "finiquito",
+  "simple": "Documento que cierra la relación laboral y deja constancia de lo pagado.",
+  "tecnica": "Instrumento por el cual las partes dejan constancia del término del contrato y del pago de lo adeudado. Para tener poder liberatorio debe cumplir los requisitos de forma que la ley exige, como la ratificación ante ministro de fe.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "despido por necesidades de la empresa",
+  "simple": "Término del contrato por razones económicas u organizacionales, no por culpa del trabajador.",
+  "tecnica": "Causal de despido fundada en racionalización, modernización, bajas de productividad, cambios en las condiciones de mercado o de la economía. Obliga a pagar indemnización y a cumplir exigencias de comunicación y fundamentación.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "autodespido",
+  "simple": "Cuando el trabajador se va porque el empleador lo incumplió gravemente y reclama como si lo hubieran despedido.",
+  "tecnica": "Facultad del trabajador de poner término al contrato invocando incumplimientos graves del empleador y de demandar judicialmente las sanciones e indemnizaciones, si el tribunal acoge la causal que invocó. También se denomina despido indirecto.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "despido injustificado",
+  "simple": "Despido que el juez considera sin causa suficiente.",
+  "tecnica": "Despido que el tribunal declara carente de causal legal o de hechos que lo sustenten. Genera el pago de indemnizaciones con el recargo que determina la ley según la causal que el empleador invocó.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "tutela laboral",
+  "simple": "Protección especial que permite al trabajador reclamar cuando la empresa vulnera sus derechos fundamentales.",
+  "tecnica": "Procedimiento y garantía de protección de derechos fundamentales del trabajador lesionados con ocasión de la relación laboral, con reglas probatorias particulares, como los indicios suficientes, y sanciones específicas.",
+  "modulos": [
+   44,
+   46
+  ]
+ },
+ {
+  "termino": "libertad sindical",
+  "simple": "Derecho a formar sindicatos y a participar en ellos sin represalias.",
+  "tecnica": "Derecho de trabajadores y empleadores a constituir las organizaciones que estimen convenientes, afiliarse a ellas y desarrollar sus actividades sin injerencia. Está reconocido en la Constitución y en estándares de la Organización Internacional del Trabajo.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "fuero sindical",
+  "simple": "Protección que impide despedir a dirigentes sindicales sin permiso de un juez.",
+  "tecnica": "Garantía de inamovilidad de los dirigentes sindicales y de otros trabajadores vinculados a la actividad sindical, que exige autorización judicial previa para el despido. Busca evitar represalias por el ejercicio de la libertad sindical.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "práctica antisindical",
+  "simple": "Acto del empleador que perjudica o frena la actividad del sindicato.",
+  "tecnica": "Conducta que atenta contra la libertad sindical, como obstaculizar la formación o el funcionamiento de un sindicato o ejercer represalias contra sus afiliados. Es sancionable en sede judicial con multas y medidas reparatorias.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "práctica desleal en la negociación",
+  "simple": "Conducta de mala fe de las partes durante la negociación colectiva.",
+  "tecnica": "Actuación de empleador o trabajadores que entorpece la negociación colectiva o vulnera el deber de buena fe durante ella. Es sancionable por el tribunal competente conforme al procedimiento que la ley establece.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "negociación colectiva",
+  "simple": "Conversación formal entre trabajadores organizados y empleador para acordar condiciones de trabajo.",
+  "tecnica": "Proceso por el cual uno o más empleadores y una o más organizaciones de trabajadores acuerdan condiciones comunes de trabajo y de remuneración, mediante un procedimiento reglado con etapas, plazos y consecuencias establecidos en el Código del Trabajo.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "instrumento colectivo",
+  "simple": "Acuerdo escrito que resulta de la negociación entre trabajadores y empleador.",
+  "tecnica": "Contrato o convenio colectivo, y fallo arbitral en su caso, que fija condiciones de trabajo y remuneraciones para quienes se encuentran dentro de su ámbito de aplicación durante su vigencia.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "huelga",
+  "simple": "Suspensión colectiva del trabajo para presionar en una negociación.",
+  "tecnica": "Cesación o paralización colectiva y concertada del trabajo que, dentro del procedimiento de negociación colectiva, produce los efectos que regula la ley, como la suspensión de las obligaciones principales del contrato, y se vincula con las reglas sobre reemplazo.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "servicios mínimos",
+  "simple": "Trabajos que deben seguir funcionando durante una huelga para evitar daños graves.",
+  "tecnica": "Prestaciones indispensables que deben mantenerse durante la huelga para proteger bienes de la empresa, la seguridad de las personas o la atención de servicios esenciales, determinadas mediante un procedimiento legal y revisables por la autoridad.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "Dirección del Trabajo",
+  "simple": "Organismo del Estado que fiscaliza que se cumplan las leyes laborales.",
+  "tecnica": "Servicio público encargado de fiscalizar la aplicación de la normativa laboral, fijar su sentido y alcance mediante dictámenes administrativos y promover la conciliación y la mediación entre las partes.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "procedimiento monitorio",
+  "simple": "Trámite rápido para reclamos laborales de menor monto: el juez puede acoger el reclamo de inmediato y, si la otra parte no reclama a tiempo, esa decisión queda firme.",
+  "tecnica": "Procedimiento laboral simplificado, aplicable a reclamaciones de menor cuantía, en que el juez puede acoger de plano la pretensión del trabajador; si el demandado no reclama dentro de plazo, la resolución adquiere firmeza, y si reclama se cita a audiencia.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "recurso de unificación de jurisprudencia",
+  "simple": "Recurso para que la Corte Suprema uniforme criterios cuando los tribunales fallan distinto.",
+  "tecnica": "Recurso extraordinario del proceso laboral que busca unificar la jurisprudencia cuando existen interpretaciones contradictorias de tribunales superiores sobre una misma materia de derecho. Se conoce por la Corte Suprema.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "seguridad social",
+  "simple": "Sistema que protege a las personas ante riesgos como enfermedad, vejez o desempleo.",
+  "tecnica": "Conjunto de instituciones, normas y prestaciones destinadas a cubrir contingencias sociales como vejez, invalidez, enfermedad, desempleo y riesgos del trabajo, bajo principios como solidaridad, universalidad y suficiencia.",
+  "modulos": [
+   46,
+   87
+  ]
+ },
+ {
+  "termino": "seguro de cesantía",
+  "simple": "Seguro que da un ingreso temporal a quien pierde su empleo.",
+  "tecnica": "Mecanismo de seguridad social que entrega prestaciones a trabajadores que quedan cesantes, financiado mediante cotizaciones y aportes, y sujeto a requisitos legales de acceso y de duración.",
+  "modulos": [
+   46,
+   87
+  ]
+ },
+ {
+  "termino": "accidente del trabajo",
+  "simple": "Daño que sufre una persona por causa o con ocasión de su trabajo.",
+  "tecnica": "Lesión que una persona sufre a causa o con ocasión del trabajo y que le produce incapacidad o muerte, protegida por el seguro social contra riesgos laborales. Incluye, según la ley, los accidentes ocurridos en el trayecto.",
+  "modulos": [
+   46,
+   87
+  ]
+ },
+ {
+  "termino": "responsabilidad civil del empleador",
+  "simple": "Obligación de la empresa de compensar el daño que sufre un trabajador por falta de seguridad.",
+  "tecnica": "Deber del empleador de indemnizar los perjuicios derivados de accidentes o enfermedades laborales cuando no adoptó las medidas necesarias para proteger eficazmente la vida y salud de los trabajadores, sin perjuicio de las prestaciones del seguro.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "contrato de sociedad",
+  "simple": "Acuerdo entre dos o más personas para aportar bienes o trabajo y repartirse las ganancias.",
+  "tecnica": "Convención por la cual dos o más personas estipulan poner algo en común con la mira de repartir entre sí los beneficios que de ello provengan. Su formalización y publicidad varían según el tipo social.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "sociedad de responsabilidad limitada",
+  "simple": "Sociedad donde los socios arriesgan solo lo que aportaron, con pocos socios y poca formalidad.",
+  "tecnica": "Sociedad de personas en que la responsabilidad de los socios se limita a su aporte o a la suma determinada en el contrato, con administración generalmente a cargo de los socios, y con restricciones a la cesión de derechos.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "sociedad anónima",
+  "simple": "Sociedad cuyo capital está dividido en acciones y donde los accionistas responden solo por lo que aportaron.",
+  "tecnica": "Sociedad de capital cuya propiedad se divide en acciones; la responsabilidad de los accionistas se limita a su aporte y se administra mediante un directorio. Puede ser abierta o cerrada según su sujeción al mercado de valores.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "sociedad por acciones",
+  "simple": "Sociedad flexible creada con estatutos libres, que puede tener un solo dueño.",
+  "tecnica": "Tipo societario de amplia autonomía contractual, que puede constituirse por una o más personas y cuyos estatutos regulan con libertad su organización, la administración y los derechos de los accionistas.",
+  "modulos": [
+   47,
+   49
+  ]
+ },
+ {
+  "termino": "empresa individual de responsabilidad limitada",
+  "simple": "Forma de que una persona tenga su negocio con patrimonio separado del personal.",
+  "tecnica": "Persona jurídica de un solo titular, con patrimonio propio y responsabilidad limitada al capital aportado, destinada al desarrollo de actividades comerciales o de otra naturaleza que la ley permita.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "junta de accionistas",
+  "simple": "Reunión de los dueños de acciones para tomar decisiones importantes.",
+  "tecnica": "Órgano supremo de la sociedad anónima donde los accionistas deliberan y adoptan acuerdos sobre las materias de su competencia, conforme a los quórums de constitución y de votación que establece la ley y los estatutos.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "fusión de sociedades",
+  "simple": "Unión de dos empresas en una sola.",
+  "tecnica": "Operación por la cual dos o más sociedades se reúnen en una sola que adquiere sus patrimonios, o una de ellas absorbe a las otras. Los accionistas de las sociedades que se disuelven pasan a serlo de la continuadora.",
+  "modulos": [
+   47,
+   48
+  ]
+ },
+ {
+  "termino": "gobierno corporativo",
+  "simple": "Reglas y prácticas con que se dirige y controla una empresa.",
+  "tecnica": "Sistema de normas, órganos y prácticas mediante el cual se dirige y controla una sociedad, equilibrando los intereses de accionistas, administradores y otros interesados, con énfasis en transparencia y rendición de cuentas.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "prenda sin desplazamiento",
+  "simple": "Garantía sobre un bien que el deudor sigue usando.",
+  "tecnica": "Garantía real sobre bienes muebles en que el deudor conserva la tenencia de la cosa dada en garantía, lo que le permite seguir usándola en su actividad productiva mientras el acreedor mantiene su preferencia.",
+  "modulos": [
+   48,
+   50
+  ]
+ },
+ {
+  "termino": "arbitraje comercial",
+  "simple": "Solución de una disputa de negocios por un árbitro y no por un juez.",
+  "tecnica": "Mecanismo por el cual las partes someten un conflicto comercial a árbitros privados, cuya decisión, el laudo, es obligatoria. Se funda en un pacto arbitral, que puede constar en una cláusula del contrato.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "due diligence",
+  "simple": "Revisión detallada de una empresa antes de comprarla o invertir en ella.",
+  "tecnica": "Auditoría legal, y de otras áreas, previa a una operación empresarial, destinada a identificar riesgos, contingencias y el estado real de la empresa objetivo. Sus hallazgos influyen en el precio y en las garantías del contrato.",
+  "modulos": [
+   48,
+   49
+  ]
+ },
+ {
+  "termino": "declaraciones y garantías",
+  "simple": "Afirmaciones del vendedor sobre el estado del negocio, por las que responde si son falsas.",
+  "tecnica": "Cláusulas del contrato de compraventa de empresa en que una parte asegura la veracidad de hechos sobre el negocio. Si resultan falsos, dan lugar a indemnización en los términos pactados.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "oferta pública de adquisición de acciones",
+  "simple": "Oferta abierta a todos los accionistas para comprarles sus acciones.",
+  "tecnica": "Mecanismo regulado por el cual se ofrece comprar acciones de una sociedad abierta a todos los accionistas, bajo reglas de información y de trato igualitario, para adquirir o consolidar el control de la sociedad.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "pacto de socios",
+  "simple": "Acuerdo entre los socios sobre cómo se tomarán decisiones y qué pasa si alguno sale.",
+  "tecnica": "Convenio entre socios o accionistas que regula el gobierno de la sociedad, la transferencia de participaciones y la resolución de conflictos, complementario de los estatutos sociales.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "capital de riesgo",
+  "simple": "Dinero de inversionistas que apuestan por empresas nuevas con alto potencial.",
+  "tecnica": "Inversión en empresas jóvenes con alto potencial de crecimiento, asumiendo un riesgo elevado a cambio de participación en la propiedad y de derechos de protección.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "acciones preferentes",
+  "simple": "Acciones que dan ventajas, como cobrar primero.",
+  "tecnica": "Acciones que otorgan privilegios económicos o políticos respecto de las ordinarias, como preferencia en el reparto de utilidades o en la liquidación, según lo que establezcan los estatutos.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "juicio ejecutivo",
+  "simple": "Juicio rápido para cobrar una deuda que consta en un documento con fuerza.",
+  "tecnica": "Procedimiento destinado a obtener el cumplimiento forzado de una obligación que consta en un título ejecutivo, mediante el requerimiento de pago y el embargo de bienes del deudor.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "reorganización de empresa deudora",
+  "simple": "Procedimiento para que una empresa en problemas llegue a acuerdo con sus acreedores y siga funcionando.",
+  "tecnica": "Procedimiento concursal por el cual el deudor propone un acuerdo a sus acreedores para superar la crisis financiera, con el objetivo de preservar la empresa y pagar sus deudas bajo nuevas condiciones.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "liquidación concursal",
+  "simple": "Venta de los bienes de un deudor para pagar a sus acreedores.",
+  "tecnica": "Procedimiento concursal que realiza los bienes del deudor y distribuye lo obtenido entre sus acreedores según el orden de preferencias que establece la ley.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "acción revocatoria concursal",
+  "simple": "Demanda para anular actos del deudor que dejaron sin bienes a los acreedores.",
+  "tecnica": "Acción que busca dejar sin efecto actos del deudor realizados en perjuicio de los acreedores, como los que disminuyen su patrimonio antes del concurso, en los supuestos que la ley contempla.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "elusión tributaria",
+  "simple": "Usar maniobras artificiosas para pagar menos impuestos sin violar directamente la ley.",
+  "tecnica": "Conducta que evita o reduce una obligación tributaria mediante actos o negocios artificiosos que, sin infringir la letra de la ley, eluden su finalidad. Se sanciona conforme a la norma general antielusión.",
+  "confundir": "No es lo mismo que evasión: la evasión implica ocultar o engañar y puede ser delito.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "evasión tributaria",
+  "simple": "Ocultar ingresos o engañar para no pagar impuestos.",
+  "tecnica": "Incumplimiento de la obligación tributaria mediante ocultación o engaño al fisco, que puede constituir infracción administrativa o delito tributario, según su gravedad.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "impuesto al valor agregado",
+  "simple": "Impuesto que se cobra en cada venta, sobre el valor que se agrega.",
+  "tecnica": "Tributo indirecto sobre la venta de bienes y la prestación de servicios, que opera con un mecanismo de crédito por el impuesto soportado en las compras, de modo que grava el valor agregado en cada etapa.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "crédito fiscal",
+  "simple": "Descuento del IVA ya pagado en las compras contra el IVA cobrado en las ventas.",
+  "tecnica": "Mecanismo del impuesto al valor agregado que permite rebajar el impuesto soportado en las adquisiciones del impuesto cobrado en las ventas, siempre que se cumplan los requisitos de documentación y de afectación.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "establecimiento permanente",
+  "simple": "Presencia estable de una empresa extranjera en otro país, que justifica cobrarle impuestos allí.",
+  "tecnica": "Lugar fijo de negocios por el cual una empresa realiza su actividad en otro Estado. Es un concepto clave del Derecho tributario internacional para repartir la potestad de gravar entre países.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "doble imposición",
+  "simple": "Que el mismo ingreso pague impuestos en dos países.",
+  "tecnica": "Fenómeno por el cual una misma renta es gravada por dos Estados, a menudo por aplicar criterios de residencia y de fuente. Se mitiga mediante convenios internacionales.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "precios de transferencia",
+  "simple": "Precios entre empresas del mismo grupo, que deben ser similares a los del mercado.",
+  "tecnica": "Precios pactados en operaciones entre partes relacionadas, que deben ajustarse a condiciones de mercado para efectos tributarios, de modo de evitar el traslado artificial de utilidades.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "planificación tributaria",
+  "simple": "Ordenar los negocios para pagar los impuestos que corresponde, sin artificios.",
+  "tecnica": "Organización lícita de las operaciones para optimizar la carga tributaria dentro de los márgenes de la ley, con razones económicas reales.",
+  "confundir": "Distinta de la elusión, que usa artificios para evitar el impuesto.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "balance general",
+  "simple": "Foto de lo que tiene y lo que debe una empresa en un momento dado.",
+  "tecnica": "Estado financiero que muestra, a una fecha determinada, los activos, los pasivos y el patrimonio de una entidad, y permite evaluar su situación financiera.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "auditoría externa",
+  "simple": "Revisión independiente de las cuentas de una empresa.",
+  "tecnica": "Examen independiente de estados financieros que realiza un auditor para emitir una opinión sobre su razonabilidad conforme a las normas de información financiera aplicables.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "valor del dinero en el tiempo",
+  "simple": "Una suma hoy vale más que la misma suma en el futuro.",
+  "tecnica": "Principio financiero según el cual el dinero disponible hoy tiene mayor valor que el mismo monto futuro, por su capacidad de generar rendimientos. Es base del descuento de flujos y del cálculo de daños.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "sistema de capitalización individual",
+  "simple": "Sistema de pensiones donde cada persona ahorra en su propia cuenta y su pensión depende de lo ahorrado.",
+  "tecnica": "Modelo previsional en que las cotizaciones se depositan en una cuenta personal, se invierten y financian la pensión del afiliado según lo acumulado y su rentabilidad. Se contrapone al sistema de reparto. En Chile ha sido objeto de reformas sucesivas que incorporaron elementos solidarios y de seguro social; su configuración actual debe verificarse en la norma vigente.",
+  "confundir": "Se distingue del reparto, donde los aportes de los trabajadores activos financian las pensiones vigentes.",
+  "modulos": [
+   87,
+   46
+  ]
+ },
+ {
+  "termino": "pensión de vejez",
+  "simple": "Pago periódico que recibe una persona al llegar a la edad de retirarse.",
+  "tecnica": "Prestación previsional que cubre la contingencia de vejez. Sus requisitos, edad y modalidades los define la ley y han sido objeto de reformas, por lo que deben verificarse en la norma vigente.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "retiro programado",
+  "simple": "Forma de pensión donde se va retirando el ahorro acumulado mes a mes.",
+  "tecnica": "Modalidad de pensión en que el afiliado mantiene sus fondos y recibe pagos periódicos calculados con base en el saldo y la expectativa de vida. Se distingue de la renta vitalicia.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "pilar solidario",
+  "simple": "Parte del sistema de pensiones financiada por el Estado para ayudar a quienes tienen pensiones bajas.",
+  "tecnica": "Componente de financiamiento público del sistema previsional que busca asegurar un ingreso básico a personas con menor ahorro. Su diseño y prestaciones han sido modificados por reformas sucesivas (por ejemplo, la Pensión Garantizada Universal), por lo que deben verificarse en la norma vigente.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "análisis económico del Derecho",
+  "simple": "Uso de la economía para entender cómo las normas influyen en la conducta de las personas.",
+  "tecnica": "Enfoque que aplica herramientas económicas para explicar y evaluar normas e instituciones jurídicas según sus efectos e incentivos.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "óptimo de Pareto",
+  "simple": "Situación en la que nadie puede mejorar sin que otro empeore.",
+  "tecnica": "Criterio de eficiencia según el cual una asignación es óptima si no es posible mejorar a una persona sin perjudicar a otra.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "criterio de Kaldor-Hicks",
+  "simple": "Un cambio es bueno si quienes ganan podrían compensar a quienes pierden, aunque no lo hagan.",
+  "tecnica": "Criterio de eficiencia potencial: un cambio es eficiente si los beneficiados podrían compensar a los perjudicados y aún así quedar mejor.",
+  "confundir": "Se distingue del óptimo de Pareto, que no admite perjudicados.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "costos de transacción",
+  "simple": "Gastos de negociar, vigilar y hacer cumplir un acuerdo.",
+  "tecnica": "Costos de búsqueda, negociación, formalización y exigibilidad de los intercambios. Su magnitud influye en cómo se asignan los derechos y en la eficiencia de las normas.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "teorema de Coase",
+  "simple": "Si negociar no cuesta nada, las partes llegan al mismo resultado eficiente sin importar a quién la ley dé el derecho.",
+  "tecnica": "Proposición según la cual, sin costos de transacción y con derechos bien definidos, la negociación conduce a una asignación eficiente independiente de la asignación inicial del derecho.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "riesgo moral",
+  "simple": "Cambio de conducta de quien se siente protegido de las consecuencias, por ejemplo por tener un seguro.",
+  "tecnica": "Situación en que una parte, al estar protegida del riesgo, actúa con menos cuidado porque otra asume el costo.",
+  "confundir": "Distinto de la selección adversa, que ocurre antes de contratar.",
+  "modulos": [
+   91,
+   55
+  ]
+ },
+ {
+  "termino": "selección adversa",
+  "simple": "Que quienes más riesgo tienen sean quienes más buscan contratar, porque la otra parte no lo sabe.",
+  "tecnica": "Fenómeno originado en asimetrías de información previas al contrato, que lleva a que participen más quienes representan mayor riesgo.",
+  "modulos": [
+   91,
+   55
+  ]
+ },
+ {
+  "termino": "asimetría de información",
+  "simple": "Cuando una parte sabe más que la otra en un negocio.",
+  "tecnica": "Situación en que una de las partes dispone de información relevante que la otra no tiene, lo que puede distorsionar el intercambio y justificar la regulación.",
+  "modulos": [
+   91,
+   56
+  ]
+ },
+ {
+  "termino": "externalidad",
+  "simple": "Efecto de la actividad de alguien sobre terceros que no se refleja en su precio.",
+  "tecnica": "Costo o beneficio que una actividad produce a terceros sin compensación, y que genera divergencias entre costos privados y costos sociales.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "análisis costo-beneficio",
+  "simple": "Comparar lo que cuesta una medida con lo que aporta, para decidir si conviene.",
+  "tecnica": "Técnica de evaluación de normas, proyectos o políticas que compara costos y beneficios para estimar su conveniencia.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "litigio estratégico",
+  "simple": "Llevar un caso a tribunales para lograr cambios que beneficien a muchas personas.",
+  "tecnica": "Uso planificado de acciones judiciales para producir cambios normativos o de política pública que trasciendan el caso concreto.",
+  "modulos": [
+   66,
+   67,
+   82
+  ]
+ },
+ {
+  "termino": "Comisión para el Mercado Financiero",
+  "simple": "Organismo del Estado que supervisa bancos, bolsa y seguros.",
+  "tecnica": "Servicio público que supervisa el mercado financiero, incluidos bancos, valores y seguros, con facultades sancionatorias.",
+  "modulos": [
+   54,
+   55
+  ]
+ },
+ {
+  "termino": "información privilegiada",
+  "simple": "Datos importantes y no públicos que dan ventaja al comprar o vender valores.",
+  "tecnica": "Información reservada, no divulgada, capaz de influir en el precio de valores, cuyo uso indebido es sancionado.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "contrato de seguro",
+  "simple": "Acuerdo donde, a cambio de una prima, una aseguradora asume un riesgo.",
+  "tecnica": "Contrato por el cual el asegurador asume un riesgo y se obliga a indemnizar al asegurado si ocurre el siniestro.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "libre competencia",
+  "simple": "Que las empresas compitan sin trampas, en beneficio de los consumidores.",
+  "tecnica": "Principio y bien jurídico que protege el funcionamiento competitivo de los mercados.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "mercado relevante",
+  "simple": "Ámbito de productos y zona geográfica donde compiten las empresas.",
+  "tecnica": "Espacio de producto y geografía en que se evalúa la competencia para analizar el poder de mercado.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "colusión",
+  "simple": "Acuerdo secreto entre competidores para no competir.",
+  "tecnica": "Acuerdo entre competidores para fijar precios, repartirse mercado o limitar producción, sancionado en Chile.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "abuso de posición dominante",
+  "simple": "Que una empresa muy poderosa use su fuerza para perjudicar a competidores.",
+  "tecnica": "Conducta de empresa con poder de mercado que explota o excluye indebidamente a competidores o clientes.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "contrato de adhesión",
+  "simple": "Contrato con cláusulas fijadas por una parte, que la otra solo acepta o rechaza.",
+  "tecnica": "Contrato cuyo contenido es dispuesto por una parte sin posibilidad real de discusión por la otra.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "cláusula abusiva",
+  "simple": "Cláusula injusta puesta por la empresa que daña al consumidor.",
+  "tecnica": "Estipulación que genera un desequilibrio injustificado en contra del consumidor.",
+  "modulos": [
+   56
+  ]
+ }
+]
