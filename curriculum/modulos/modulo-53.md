@@ -3,9 +3,9 @@
 
 # Módulo 53 · Contabilidad, finanzas y peritaje económico
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 53](../../assets/modulos/modulo-53.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 0961–0975 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 0973–0987 · Jurisdicción principal: Chile
 
 [← Módulo 52](modulo-52.md) · [Módulo 54 →](modulo-54.md)
 
@@ -34,26 +34,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0961 | Principios contables y normas de información financiera | contenido | planificada |
-| 0962 | Balance general y estado de resultados | contenido | planificada |
-| 0963 | Flujo de efectivo y patrimonio | contenido | planificada |
-| 0964 | Análisis de estados financieros e indicadores | contenido | planificada |
-| 0965 | Auditoría externa y control interno | contenido | planificada |
-| 0966 | Valor del dinero en el tiempo | contenido | planificada |
-| 0967 | Valoración de empresas y de activos | contenido | planificada |
-| 0968 | Costo de capital y estructura de financiamiento | contenido | planificada |
-| 0969 | Cálculo de daños y lucro cesante | contenido | planificada |
-| 0970 | Peritaje contable y económico en juicio | contenido | planificada |
-| 0971 | Informe pericial: contenido y valoración probatoria | contenido | planificada |
-| 0972 | Detección de fraudes y análisis forense financiero | contenido | planificada |
-| 0973 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0974 | Evaluación aplicada | cierre | planificada |
-| 0975 | Integración y control de vigencia | cierre | planificada |
+| 0973 | Principios contables y normas de información financiera | contenido | planificada |
+| 0974 | Balance general y estado de resultados | contenido | planificada |
+| 0975 | Flujo de efectivo y patrimonio | contenido | planificada |
+| 0976 | Análisis de estados financieros e indicadores | contenido | planificada |
+| 0977 | Auditoría externa y control interno | contenido | planificada |
+| 0978 | Valor del dinero en el tiempo | contenido | planificada |
+| 0979 | Valoración de empresas y de activos | contenido | planificada |
+| 0980 | Costo de capital y estructura de financiamiento | contenido | planificada |
+| 0981 | Cálculo de daños y lucro cesante | contenido | planificada |
+| 0982 | Peritaje contable y económico en juicio | contenido | planificada |
+| 0983 | Informe pericial: contenido y valoración probatoria | contenido | planificada |
+| 0984 | Detección de fraudes y análisis forense financiero | contenido | planificada |
+| 0985 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0986 | Evaluación aplicada | cierre | planificada |
+| 0987 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0973. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0974, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0985. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0986, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -63,6 +63,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Tributario](../../rutas/tributario.md)
 - [Perito judicial](../../rutas/perito.md)
 - [Abogado interno de empresa](../../rutas/abogado-in-house.md)
+- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

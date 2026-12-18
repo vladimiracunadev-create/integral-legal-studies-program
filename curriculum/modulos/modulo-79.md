@@ -3,9 +3,9 @@
 
 # Módulo 79 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 79](../../assets/modulos/modulo-79.svg)
 
-**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 1394–1406 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 1410–1422 · Jurisdicción principal: Chile
 
 [← Módulo 78](modulo-78.md) · [Módulo 80 →](modulo-80.md)
 
@@ -34,24 +34,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1394 | Organización y administración de los tribunales en Chile | contenido | planificada |
-| 1395 | Corporación Administrativa del Poder Judicial | contenido | planificada |
-| 1396 | Gestión de causas y flujo de trabajo del tribunal | contenido | planificada |
-| 1397 | Estadísticas judiciales y medición del desempeño | contenido | planificada |
-| 1398 | Diseño y arquitectura de salas y edificios judiciales | contenido | planificada |
-| 1399 | Acceso a la justicia y accesibilidad física | contenido | planificada |
-| 1400 | Tramitación electrónica de causas | contenido | planificada |
-| 1401 | Oficina Judicial Virtual y sus funcionalidades | contenido | planificada |
-| 1402 | Notificación electrónica y firma electrónica en el proceso | contenido | planificada |
-| 1403 | Audiencias remotas y justicia digital | contenido | planificada |
-| 1404 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1405 | Evaluación aplicada | cierre | planificada |
-| 1406 | Integración y control de vigencia | cierre | planificada |
+| 1410 | Organización y administración de los tribunales en Chile | contenido | planificada |
+| 1411 | Corporación Administrativa del Poder Judicial | contenido | planificada |
+| 1412 | Gestión de causas y flujo de trabajo del tribunal | contenido | planificada |
+| 1413 | Estadísticas judiciales y medición del desempeño | contenido | planificada |
+| 1414 | Diseño y arquitectura de salas y edificios judiciales | contenido | planificada |
+| 1415 | Acceso a la justicia y accesibilidad física | contenido | planificada |
+| 1416 | Tramitación electrónica de causas | contenido | planificada |
+| 1417 | Oficina Judicial Virtual y sus funcionalidades | contenido | planificada |
+| 1418 | Notificación electrónica y firma electrónica en el proceso | contenido | planificada |
+| 1419 | Audiencias remotas y justicia digital | contenido | planificada |
+| 1420 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1421 | Evaluación aplicada | cierre | planificada |
+| 1422 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1404. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1405, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1420. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1421, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

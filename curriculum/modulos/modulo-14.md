@@ -3,9 +3,9 @@
 
 # Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 14](../../assets/modulos/modulo-14.svg)
 
-**Bloque B · Derecho público** · 14 clases (11 de contenido y 3 de cierre) · Clases 0213–0226 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 14 clases (11 de contenido y 3 de cierre) · Clases 0214–0227 · Jurisdicción principal: Chile
 
 [← Módulo 13](modulo-13.md) · [Módulo 15 →](modulo-15.md)
 
@@ -34,25 +34,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0213 | Potestad sancionadora de la Administración | contenido | planificada |
-| 0214 | Principios del Derecho administrativo sancionador | contenido | planificada |
-| 0215 | Tipicidad y legalidad de las infracciones | contenido | planificada |
-| 0216 | Procedimiento sancionatorio y garantías | contenido | planificada |
-| 0217 | Superintendencias y órganos fiscalizadores | contenido | planificada |
-| 0218 | Control judicial de las sanciones | contenido | planificada |
-| 0219 | Responsabilidad extracontractual del Estado | contenido | planificada |
-| 0220 | Falta de servicio | contenido | planificada |
-| 0221 | Responsabilidad del Estado por actividad lícita y sacrificio especial | contenido | planificada |
-| 0222 | Responsabilidad del Estado legislador y juez | contenido | planificada |
-| 0223 | Responsabilidad administrativa de funcionarios | contenido | planificada |
-| 0224 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0225 | Evaluación aplicada | cierre | planificada |
-| 0226 | Integración y control de vigencia | cierre | planificada |
+| 0214 | Potestad sancionadora de la Administración | contenido | planificada |
+| 0215 | Principios del Derecho administrativo sancionador | contenido | planificada |
+| 0216 | Tipicidad y legalidad de las infracciones | contenido | planificada |
+| 0217 | Procedimiento sancionatorio y garantías | contenido | planificada |
+| 0218 | Superintendencias y órganos fiscalizadores | contenido | planificada |
+| 0219 | Control judicial de las sanciones | contenido | planificada |
+| 0220 | Responsabilidad extracontractual del Estado | contenido | planificada |
+| 0221 | Falta de servicio | contenido | planificada |
+| 0222 | Responsabilidad del Estado por actividad lícita y sacrificio especial | contenido | planificada |
+| 0223 | Responsabilidad del Estado legislador y juez | contenido | planificada |
+| 0224 | Responsabilidad administrativa de funcionarios | contenido | planificada |
+| 0225 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0226 | Evaluación aplicada | cierre | planificada |
+| 0227 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0224. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0225, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0225. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0226, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -63,6 +63,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
 - [Juez de policía local](../../rutas/juez-policia-local.md)
 - [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
+- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

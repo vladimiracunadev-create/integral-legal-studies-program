@@ -3,9 +3,9 @@
 
 # Módulo 52 · Litigación tributaria y aduanera
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 52](../../assets/modulos/modulo-52.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 13 clases (10 de contenido y 3 de cierre) · Clases 0948–0960 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 13 clases (10 de contenido y 3 de cierre) · Clases 0960–0972 · Jurisdicción principal: Chile
 
 [← Módulo 51](modulo-51.md) · [Módulo 53 →](modulo-53.md)
 
@@ -35,24 +35,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0948 | Fiscalización y proceso de auditoría tributaria | contenido | planificada |
-| 0949 | Procedimiento general de reclamaciones tributarias | contenido | planificada |
-| 0950 | Tribunales Tributarios y Aduaneros: competencia | contenido | planificada |
-| 0951 | Prueba y sentencia en materia tributaria | contenido | planificada |
-| 0952 | Recursos contra resoluciones tributarias | contenido | planificada |
-| 0953 | Procedimiento de cobro ejecutivo de obligaciones tributarias | contenido | planificada |
-| 0954 | Derecho aduanero: potestad y régimen de importación | contenido | planificada |
-| 0955 | Valoración, clasificación y origen de las mercancías | contenido | planificada |
-| 0956 | Infracciones aduaneras y procedimiento | contenido | planificada |
-| 0957 | Defensa del contribuyente y acciones constitucionales | contenido | planificada |
-| 0958 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0959 | Evaluación aplicada | cierre | planificada |
-| 0960 | Integración y control de vigencia | cierre | planificada |
+| 0960 | Fiscalización y proceso de auditoría tributaria | contenido | planificada |
+| 0961 | Procedimiento general de reclamaciones tributarias | contenido | planificada |
+| 0962 | Tribunales Tributarios y Aduaneros: competencia | contenido | planificada |
+| 0963 | Prueba y sentencia en materia tributaria | contenido | planificada |
+| 0964 | Recursos contra resoluciones tributarias | contenido | planificada |
+| 0965 | Procedimiento de cobro ejecutivo de obligaciones tributarias | contenido | planificada |
+| 0966 | Derecho aduanero: potestad y régimen de importación | contenido | planificada |
+| 0967 | Valoración, clasificación y origen de las mercancías | contenido | planificada |
+| 0968 | Infracciones aduaneras y procedimiento | contenido | planificada |
+| 0969 | Defensa del contribuyente y acciones constitucionales | contenido | planificada |
+| 0970 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0971 | Evaluación aplicada | cierre | planificada |
+| 0972 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0958. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0959, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0970. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0971, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

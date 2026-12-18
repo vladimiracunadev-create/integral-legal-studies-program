@@ -50,22 +50,22 @@ El programa **no** te habilita para ejercer ni sustituye el título. Te da el ma
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 47 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-47.md) (clases 0854–0875). Es tu marco de gobierno: tipos de sociedad, juntas, directorio y responsabilidad.
-   Clases clave: [0860 · Sociedad anónima: constitución y capital](../curriculum/modulos/modulo-47.md), [0864 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-47.md), [0872 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-47.md)
-2. 📚 [**Módulo 48 — Contratos comerciales y fusiones y adquisiciones**](../curriculum/modulos/modulo-48.md) (clases 0876–0894). Reúne contratos comerciales, due diligence y compraventa de empresas.
-   Clases clave: [0876 · Teoría general del contrato mercantil](../curriculum/modulos/modulo-48.md), [0887 · Due diligence legal](../curriculum/modulos/modulo-48.md), [0889 · Declaraciones, garantías e indemnizaciones](../curriculum/modulos/modulo-48.md)
-3. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 0961–0975). Te da el lenguaje contable y financiero para dialogar con gerencia y peritos.
-   Clases clave: [0961 · Principios contables y normas de información financiera](../curriculum/modulos/modulo-53.md), [0964 · Análisis de estados financieros e indicadores](../curriculum/modulos/modulo-53.md), [0969 · Cálculo de daños y lucro cesante](../curriculum/modulos/modulo-53.md)
-4. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 1007–1024). Cubre libre competencia y consumo, dos fuentes frecuentes de riesgo regulatorio.
-   Clases clave: [1007 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-56.md), [1009 · Colusión y carteles](../curriculum/modulos/modulo-56.md), [1016 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md)
-5. 📚 [**Módulo 62 — Propiedad intelectual e industrial**](../curriculum/modulos/modulo-62.md) (clases 1111–1129). Ordena marcas, patentes, derecho de autor y su gestión contractual.
-   Clases clave: [1111 · Fundamentos de la propiedad intelectual e industrial](../curriculum/modulos/modulo-62.md), [1119 · Marcas: registro, oposición y uso](../curriculum/modulos/modulo-62.md), [1121 · Patentes de invención: requisitos y procedimiento](../curriculum/modulos/modulo-62.md)
-6. 📚 [**Módulo 77 — Ética y deontología profesional**](../curriculum/modulos/modulo-77.md) (clases 1365–1378). Es la brújula del rol: secreto, conflictos de interés y lealtad.
-   Clases clave: [1366 · Código de Ética profesional del Colegio de Abogados](../curriculum/modulos/modulo-77.md), [1368 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-77.md), [1369 · Conflictos de interés](../curriculum/modulos/modulo-77.md)
-7. 📚 [**Módulo 78 — Gestión de estudio, clientes y legal operations**](../curriculum/modulos/modulo-78.md) (clases 1379–1393). Aporta gestión del área jurídica y legal operations.
-   Clases clave: [1380 · Captación, entrevista inicial y relación con el cliente](../curriculum/modulos/modulo-78.md), [1388 · Legal operations en el departamento jurídico de una empresa](../curriculum/modulos/modulo-78.md), [1389 · Contratación y supervisión de abogados externos](../curriculum/modulos/modulo-78.md)
-8. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1407–1428). Aborda LegalTech, datos, ciberseguridad e IA aplicadas a una empresa.
-   Clases clave: [1412 · Modelos de lenguaje en el trabajo jurídico](../curriculum/modulos/modulo-80.md), [1413 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-80.md), [1419 · Ciberseguridad y protección de la información del cliente](../curriculum/modulos/modulo-80.md)
+1. 📚 [**Módulo 47 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-47.md) (clases 0865–0886). Es tu marco de gobierno: tipos de sociedad, juntas, directorio y responsabilidad.
+   Clases clave: [0871 · Sociedad anónima: constitución y capital](../curriculum/modulos/modulo-47.md), [0875 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-47.md), [0883 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-47.md)
+2. 📚 [**Módulo 48 — Contratos comerciales y fusiones y adquisiciones**](../curriculum/modulos/modulo-48.md) (clases 0887–0905). Reúne contratos comerciales, due diligence y compraventa de empresas.
+   Clases clave: [0887 · Teoría general del contrato mercantil](../curriculum/modulos/modulo-48.md), [0898 · Due diligence legal](../curriculum/modulos/modulo-48.md), [0900 · Declaraciones, garantías e indemnizaciones](../curriculum/modulos/modulo-48.md)
+3. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 0973–0987). Te da el lenguaje contable y financiero para dialogar con gerencia y peritos.
+   Clases clave: [0973 · Principios contables y normas de información financiera](../curriculum/modulos/modulo-53.md), [0976 · Análisis de estados financieros e indicadores](../curriculum/modulos/modulo-53.md), [0981 · Cálculo de daños y lucro cesante](../curriculum/modulos/modulo-53.md)
+4. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 1020–1038). Cubre libre competencia y consumo, dos fuentes frecuentes de riesgo regulatorio.
+   Clases clave: [1020 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-56.md), [1022 · Colusión y carteles](../curriculum/modulos/modulo-56.md), [1029 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md)
+5. 📚 [**Módulo 62 — Propiedad intelectual e industrial**](../curriculum/modulos/modulo-62.md) (clases 1125–1143). Ordena marcas, patentes, derecho de autor y su gestión contractual.
+   Clases clave: [1125 · Fundamentos de la propiedad intelectual e industrial](../curriculum/modulos/modulo-62.md), [1133 · Marcas: registro, oposición y uso](../curriculum/modulos/modulo-62.md), [1135 · Patentes de invención: requisitos y procedimiento](../curriculum/modulos/modulo-62.md)
+6. 📚 [**Módulo 77 — Ética y deontología profesional**](../curriculum/modulos/modulo-77.md) (clases 1381–1394). Es la brújula del rol: secreto, conflictos de interés y lealtad.
+   Clases clave: [1382 · Código de Ética profesional del Colegio de Abogados](../curriculum/modulos/modulo-77.md), [1384 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-77.md), [1385 · Conflictos de interés](../curriculum/modulos/modulo-77.md)
+7. 📚 [**Módulo 78 — Gestión de estudio, clientes y legal operations**](../curriculum/modulos/modulo-78.md) (clases 1395–1409). Aporta gestión del área jurídica y legal operations.
+   Clases clave: [1396 · Captación, entrevista inicial y relación con el cliente](../curriculum/modulos/modulo-78.md), [1404 · Legal operations en el departamento jurídico de una empresa](../curriculum/modulos/modulo-78.md), [1405 · Contratación y supervisión de abogados externos](../curriculum/modulos/modulo-78.md)
+8. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1423–1444). Aborda LegalTech, datos, ciberseguridad e IA aplicadas a una empresa.
+   Clases clave: [1428 · Modelos de lenguaje en el trabajo jurídico](../curriculum/modulos/modulo-80.md), [1429 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-80.md), [1435 · Ciberseguridad y protección de la información del cliente](../curriculum/modulos/modulo-80.md)
 
 ### Ampliación
 
@@ -97,7 +97,7 @@ El programa no habilita, no certifica ni sustituye el título profesional o el c
 ## ⚖️ Límites y ética del rol
 
 - Tu cliente es la empresa, no un ejecutivo en particular; aclara esa lealtad cuando haga falta.
-- Secreto profesional y confidencialidad aplican también dentro de la organización.
+- La confidencialidad de la asesoría interna es un tema en discusión: verifica su alcance en la fuente vigente y no la des por supuesta.
 - No avales conductas ilegales: advierte y, si corresponde, escala internamente.
 - Conflictos de interés: decláralos antes de actuar.
 - Sesgos: no confundas el apuro comercial con ausencia de riesgo.

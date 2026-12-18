@@ -3,9 +3,9 @@
 
 # Módulo 67 · Derechos humanos: sistema interamericano
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 67](../../assets/modulos/modulo-67.svg)
 
-**Bloque G · Internacional y comparado** · 18 clases (15 de contenido y 3 de cierre) · Clases 1189–1206 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 18 clases (15 de contenido y 3 de cierre) · Clases 1204–1221 · Jurisdicción principal: Chile
 
 [← Módulo 66](modulo-66.md) · [Módulo 68 →](modulo-68.md)
 
@@ -36,29 +36,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1189 | Organización de los Estados Americanos y su sistema de protección | contenido | planificada |
-| 1190 | Declaración Americana de los Derechos y Deberes del Hombre | contenido | planificada |
-| 1191 | Convención Americana sobre Derechos Humanos: estructura y derechos | contenido | planificada |
-| 1192 | Obligaciones de respeto y garantía | contenido | planificada |
-| 1193 | Comisión Interamericana de Derechos Humanos y sus funciones | contenido | planificada |
-| 1194 | Procedimiento de petición individual ante la Comisión | contenido | planificada |
-| 1195 | Medidas cautelares y soluciones amistosas | contenido | planificada |
-| 1196 | Corte Interamericana de Derechos Humanos: composición y competencia | contenido | planificada |
-| 1197 | Opiniones consultivas de la Corte Interamericana | contenido | planificada |
-| 1198 | Procedimiento contencioso ante la Corte | contenido | planificada |
-| 1199 | Reparaciones integrales y garantías de no repetición | contenido | planificada |
-| 1200 | Control de convencionalidad | contenido | planificada |
-| 1201 | Supervisión de cumplimiento de sentencias | contenido | planificada |
-| 1202 | Cumplimiento de decisiones interamericanas por el Estado de Chile | contenido | planificada |
-| 1203 | Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano | contenido | planificada |
-| 1204 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1205 | Evaluación aplicada | cierre | planificada |
-| 1206 | Integración y control de vigencia | cierre | planificada |
+| 1204 | Organización de los Estados Americanos y su sistema de protección | contenido | planificada |
+| 1205 | Declaración Americana de los Derechos y Deberes del Hombre | contenido | planificada |
+| 1206 | Convención Americana sobre Derechos Humanos: estructura y derechos | contenido | planificada |
+| 1207 | Obligaciones de respeto y garantía | contenido | planificada |
+| 1208 | Comisión Interamericana de Derechos Humanos y sus funciones | contenido | planificada |
+| 1209 | Procedimiento de petición individual ante la Comisión | contenido | planificada |
+| 1210 | Medidas cautelares y soluciones amistosas | contenido | planificada |
+| 1211 | Corte Interamericana de Derechos Humanos: composición y competencia | contenido | planificada |
+| 1212 | Opiniones consultivas de la Corte Interamericana | contenido | planificada |
+| 1213 | Procedimiento contencioso ante la Corte | contenido | planificada |
+| 1214 | Reparaciones integrales y garantías de no repetición | contenido | planificada |
+| 1215 | Control de convencionalidad | contenido | planificada |
+| 1216 | Supervisión de cumplimiento de sentencias | contenido | planificada |
+| 1217 | Cumplimiento de decisiones interamericanas por el Estado de Chile | contenido | planificada |
+| 1218 | Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano | contenido | planificada |
+| 1219 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1220 | Evaluación aplicada | cierre | planificada |
+| 1221 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1204. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1205, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1219. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1220, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

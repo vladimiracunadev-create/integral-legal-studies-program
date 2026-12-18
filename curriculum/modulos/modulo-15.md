@@ -3,9 +3,9 @@
 
 # Módulo 15 · Contratación pública, municipalidades, probidad y Contraloría
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 15](../../assets/modulos/modulo-15.svg)
 
-**Bloque B · Derecho público** · 20 clases (17 de contenido y 3 de cierre) · Clases 0227–0246 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 20 clases (17 de contenido y 3 de cierre) · Clases 0228–0247 · Jurisdicción principal: Chile
 
 [← Módulo 14](modulo-14.md) · [Módulo 16 →](modulo-16.md)
 
@@ -34,31 +34,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0227 | Principios de la contratación pública | contenido | planificada |
-| 0228 | Sistema de compras públicas y su portal | contenido | planificada |
-| 0229 | Licitación pública y trato directo | contenido | planificada |
-| 0230 | Tribunal de Contratación Pública e impugnación de licitaciones | contenido | planificada |
-| 0231 | Ejecución y término de contratos administrativos | contenido | planificada |
-| 0232 | Contrato de obra pública y concesiones | contenido | planificada |
-| 0233 | Municipalidades: organización y atribuciones | contenido | planificada |
-| 0234 | Alcalde y concejo municipal | contenido | planificada |
-| 0235 | Reclamo de ilegalidad municipal y control de los actos del municipio | contenido | planificada |
-| 0236 | Finanzas y patrimonio municipal | contenido | planificada |
-| 0237 | Patentes, derechos y permisos municipales | contenido | planificada |
-| 0238 | Principio de probidad administrativa | contenido | planificada |
-| 0239 | Inhabilidades e incompatibilidades | contenido | planificada |
-| 0240 | Conflictos de intereses y declaraciones de patrimonio | contenido | planificada |
-| 0241 | Contraloría General de la República | contenido | planificada |
-| 0242 | Toma de razón y dictámenes | contenido | planificada |
-| 0243 | Juicio de cuentas y responsabilidad por la gestión de fondos | contenido | planificada |
-| 0244 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0245 | Evaluación aplicada | cierre | planificada |
-| 0246 | Integración y control de vigencia | cierre | planificada |
+| 0228 | Principios de la contratación pública | contenido | planificada |
+| 0229 | Sistema de compras públicas y su portal | contenido | planificada |
+| 0230 | Licitación pública y trato directo | contenido | planificada |
+| 0231 | Tribunal de Contratación Pública e impugnación de licitaciones | contenido | planificada |
+| 0232 | Ejecución y término de contratos administrativos | contenido | planificada |
+| 0233 | Contrato de obra pública y concesiones | contenido | planificada |
+| 0234 | Municipalidades: organización y atribuciones | contenido | planificada |
+| 0235 | Alcalde y concejo municipal | contenido | planificada |
+| 0236 | Reclamo de ilegalidad municipal y control de los actos del municipio | contenido | planificada |
+| 0237 | Finanzas y patrimonio municipal | contenido | planificada |
+| 0238 | Patentes, derechos y permisos municipales | contenido | planificada |
+| 0239 | Principio de probidad administrativa | contenido | planificada |
+| 0240 | Inhabilidades e incompatibilidades | contenido | planificada |
+| 0241 | Conflictos de intereses y declaraciones de patrimonio | contenido | planificada |
+| 0242 | Contraloría General de la República | contenido | planificada |
+| 0243 | Toma de razón y dictámenes | contenido | planificada |
+| 0244 | Juicio de cuentas y responsabilidad por la gestión de fondos | contenido | planificada |
+| 0245 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0246 | Evaluación aplicada | cierre | planificada |
+| 0247 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0244. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0245, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0245. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0246, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

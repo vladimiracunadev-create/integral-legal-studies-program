@@ -3,9 +3,9 @@
 
 # Módulo 86 · Género, no discriminación y violencia contra las mujeres
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 86](../../assets/modulos/modulo-86.svg)
 
-**Bloque I · Materias especiales y transversales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1502–1518 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1518–1534 · Jurisdicción principal: Chile
 
 [← Módulo 85](modulo-85.md) · [Módulo 87 →](modulo-87.md)
 
@@ -36,28 +36,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1502 | Igualdad formal, sustantiva y no discriminación | contenido | planificada |
-| 1503 | Categorías sospechosas y discriminación indirecta | contenido | planificada |
-| 1504 | Sexo, género y construcción jurídica de la diferencia | contenido | planificada |
-| 1505 | Perspectiva de género en el razonamiento judicial | contenido | planificada |
-| 1506 | Estereotipos de género y sesgos en la decisión judicial | contenido | planificada |
-| 1507 | Convención sobre eliminación de la discriminación contra la mujer | contenido | planificada |
-| 1508 | Convención de Belém do Pará y debida diligencia reforzada | contenido | planificada |
-| 1509 | Violencia de género: tipos y ámbitos de manifestación | contenido | planificada |
-| 1510 | Violencia en el ámbito de la pareja y medidas de protección | contenido | planificada |
-| 1511 | Femicidio y tratamiento penal de la violencia sexual | contenido | planificada |
-| 1512 | Acoso sexual y acoso laboral en el trabajo | contenido | planificada |
-| 1513 | Derechos sexuales y reproductivos en el derecho chileno | contenido | planificada |
-| 1514 | Diversidad sexual, identidad de género y reconocimiento legal | contenido | planificada |
-| 1515 | Institucionalidad de género y políticas públicas de igualdad | contenido | planificada |
-| 1516 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1517 | Evaluación aplicada | cierre | planificada |
-| 1518 | Integración y control de vigencia | cierre | planificada |
+| 1518 | Igualdad formal, sustantiva y no discriminación | contenido | planificada |
+| 1519 | Categorías sospechosas y discriminación indirecta | contenido | planificada |
+| 1520 | Sexo, género y construcción jurídica de la diferencia | contenido | planificada |
+| 1521 | Perspectiva de género en el razonamiento judicial | contenido | planificada |
+| 1522 | Estereotipos de género y sesgos en la decisión judicial | contenido | planificada |
+| 1523 | Convención sobre eliminación de la discriminación contra la mujer | contenido | planificada |
+| 1524 | Convención de Belém do Pará y debida diligencia reforzada | contenido | planificada |
+| 1525 | Violencia de género: tipos y ámbitos de manifestación | contenido | planificada |
+| 1526 | Violencia en el ámbito de la pareja y medidas de protección | contenido | planificada |
+| 1527 | Femicidio y tratamiento penal de la violencia sexual | contenido | planificada |
+| 1528 | Acoso sexual y acoso laboral en el trabajo | contenido | planificada |
+| 1529 | Derechos sexuales y reproductivos en el derecho chileno | contenido | planificada |
+| 1530 | Diversidad sexual, identidad de género y reconocimiento legal | contenido | planificada |
+| 1531 | Institucionalidad de género y políticas públicas de igualdad | contenido | planificada |
+| 1532 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1533 | Evaluación aplicada | cierre | planificada |
+| 1534 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1516. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1517, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1532. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1533, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -65,6 +65,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Judicatura](../../rutas/judicatura.md)
 - [Familia](../../rutas/familia.md)
 - [Género y no discriminación](../../rutas/genero-no-discriminacion.md)
+- [Abogado de víctimas y querellante](../../rutas/abogado-de-victimas.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

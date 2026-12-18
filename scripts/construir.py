@@ -116,10 +116,10 @@ def escribir(ruta: Path, texto: str):
 
 GRUPOS = [
     ("🧱 Base y academia", ["fundamentos", "academico"]),
-    ("⚔️ Proceso y justicia penal", ["litigacion", "fiscalia", "defensa-penal", "judicatura", "policia-investigativa", "perito", "criminalistica"]),
+    ("⚔️ Proceso y justicia penal", ["litigacion", "fiscalia", "defensa-penal", "abogado-de-victimas", "judicatura", "policia-investigativa", "perito", "criminalistica"]),
     ("📘 Privado, familia y fe pública", ["civil", "familia", "notarial", "arbitro-mediador"]),
-    ("💼 Empresa, trabajo y finanzas", ["laboral", "corporativo", "compliance", "tributario", "financiero", "propiedad-intelectual", "abogado-in-house", "inspector-del-trabajo", "previsional", "tercer-sector"]),
-    ("🏢 Estado, política y sectores", ["administrativo", "abogado-municipal", "abogado-del-estado", "juez-policia-local", "asesor-legislativo", "electoral-politico", "politicas-publicas", "justicia-militar-defensa", "emergencias-proteccion-civil", "ambiental", "recursos-naturales-pesca", "sanitario"]),
+    ("💼 Empresa, trabajo y finanzas", ["laboral", "corporativo", "compliance", "tributario", "financiero", "propiedad-intelectual", "abogado-in-house", "inspector-del-trabajo", "previsional", "tercer-sector", "liquidador-concursal"]),
+    ("🏢 Estado, política y sectores", ["administrativo", "abogado-municipal", "abogado-del-estado", "juez-policia-local", "asesor-legislativo", "electoral-politico", "politicas-publicas", "justicia-militar-defensa", "emergencias-proteccion-civil", "regulador-sectorial", "ambiental", "recursos-naturales-pesca", "sanitario"]),
     ("✊ Derechos, igualdad y sociedad", ["derechos-humanos", "pueblos-indigenas", "genero-no-discriminacion", "defensor-ninez", "abogado-migratorio"]),
     ("🌎 Internacional", ["internacional"]),
     ("💻 Gestión y tecnología", ["gestion-judicial", "legaltech"]),

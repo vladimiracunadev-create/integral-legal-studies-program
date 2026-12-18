@@ -3,9 +3,9 @@
 
 # Módulo 71 · Comercio internacional, inversión y arbitraje internacional
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 71](../../assets/modulos/modulo-71.svg)
 
-**Bloque G · Internacional y comparado** · 16 clases (13 de contenido y 3 de cierre) · Clases 1266–1281 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 16 clases (13 de contenido y 3 de cierre) · Clases 1281–1296 · Jurisdicción principal: Chile
 
 [← Módulo 70](modulo-70.md) · [Módulo 72 →](modulo-72.md)
 
@@ -36,27 +36,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1266 | Organización Mundial del Comercio y sus acuerdos | contenido | planificada |
-| 1267 | Tratados de libre comercio de Chile: panorama general | contenido | planificada |
-| 1268 | Aranceles, origen de las mercancías y aduanas | contenido | planificada |
-| 1269 | Contratos internacionales de compraventa de mercaderías | contenido | planificada |
-| 1270 | Incoterms y transporte internacional | contenido | planificada |
-| 1271 | Medios de pago y garantías en operaciones internacionales | contenido | planificada |
-| 1272 | Protección de la inversión extranjera y tratados de inversión | contenido | planificada |
-| 1273 | Solución de controversias entre inversionista y Estado | contenido | planificada |
-| 1274 | Arbitraje comercial internacional: convenio arbitral | contenido | planificada |
-| 1275 | Ley chilena de arbitraje comercial internacional: marco general | contenido | planificada |
-| 1276 | Convención de Nueva York sobre reconocimiento de laudos | contenido | planificada |
-| 1277 | Cumplimiento y anulación de laudos arbitrales | contenido | planificada |
-| 1278 | Responsabilidad social, sostenibilidad y cadenas de suministro internacionales | contenido | planificada |
-| 1279 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1280 | Evaluación aplicada | cierre | planificada |
-| 1281 | Integración y control de vigencia | cierre | planificada |
+| 1281 | Organización Mundial del Comercio y sus acuerdos | contenido | planificada |
+| 1282 | Tratados de libre comercio de Chile: panorama general | contenido | planificada |
+| 1283 | Aranceles, origen de las mercancías y aduanas | contenido | planificada |
+| 1284 | Contratos internacionales de compraventa de mercaderías | contenido | planificada |
+| 1285 | Incoterms y transporte internacional | contenido | planificada |
+| 1286 | Medios de pago y garantías en operaciones internacionales | contenido | planificada |
+| 1287 | Protección de la inversión extranjera y tratados de inversión | contenido | planificada |
+| 1288 | Solución de controversias entre inversionista y Estado | contenido | planificada |
+| 1289 | Arbitraje comercial internacional: convenio arbitral | contenido | planificada |
+| 1290 | Ley chilena de arbitraje comercial internacional: marco general | contenido | planificada |
+| 1291 | Convención de Nueva York sobre reconocimiento de laudos | contenido | planificada |
+| 1292 | Cumplimiento y anulación de laudos arbitrales | contenido | planificada |
+| 1293 | Responsabilidad social, sostenibilidad y cadenas de suministro internacionales | contenido | planificada |
+| 1294 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1295 | Evaluación aplicada | cierre | planificada |
+| 1296 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1279. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1280, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1294. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1295, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

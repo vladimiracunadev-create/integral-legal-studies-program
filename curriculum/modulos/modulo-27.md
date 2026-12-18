@@ -3,9 +3,9 @@
 
 # Módulo 27 · Procesos especiales, recursos y ejecución
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 27](../../assets/modulos/modulo-27.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 23 clases (20 de contenido y 3 de cierre) · Clases 0468–0490 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 24 clases (21 de contenido y 3 de cierre) · Clases 0476–0499 · Jurisdicción principal: Chile
 
 [← Módulo 26](modulo-26.md) · [Módulo 28 →](modulo-28.md)
 
@@ -34,34 +34,35 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0468 | Procedimiento sumario | contenido | planificada |
-| 0469 | Procedimiento de menor cuantía y de mínima cuantía | contenido | planificada |
-| 0470 | Juzgados de policía local: competencia y procedimiento | contenido | planificada |
-| 0471 | Procedimientos especiales en materia de arrendamiento | contenido | planificada |
-| 0472 | Juicios de partición | contenido | planificada |
-| 0473 | Procedimientos no contenciosos o actos judiciales no contenciosos | contenido | planificada |
-| 0474 | Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda | contenido | planificada |
-| 0475 | Recurso de reposición | contenido | planificada |
-| 0476 | Recurso de apelación | contenido | planificada |
-| 0477 | Recurso de casación en la forma | contenido | planificada |
-| 0478 | Recurso de casación en el fondo | contenido | planificada |
-| 0479 | Recurso de queja y de revisión | contenido | planificada |
-| 0480 | Juicio ejecutivo: título ejecutivo y requerimiento | contenido | planificada |
-| 0481 | Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas | contenido | planificada |
-| 0482 | Excepciones del juicio ejecutivo | contenido | planificada |
-| 0483 | Embargo y bienes inembargables | contenido | planificada |
-| 0484 | Realización de bienes embargados | contenido | planificada |
-| 0485 | Tercerías | contenido | planificada |
-| 0486 | Cumplimiento incidental de la sentencia | contenido | planificada |
-| 0487 | Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer | contenido | planificada |
-| 0488 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0489 | Evaluación aplicada | cierre | planificada |
-| 0490 | Integración y control de vigencia | cierre | planificada |
+| 0476 | Procedimiento sumario | contenido | planificada |
+| 0477 | Procedimiento de menor cuantía y de mínima cuantía | contenido | planificada |
+| 0478 | Juzgados de policía local: competencia y procedimiento | contenido | planificada |
+| 0479 | Procedimientos especiales en materia de arrendamiento | contenido | planificada |
+| 0480 | Juicios de partición | contenido | planificada |
+| 0481 | Procedimientos no contenciosos o actos judiciales no contenciosos | contenido | planificada |
+| 0482 | Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda | contenido | planificada |
+| 0483 | Recurso de reposición | contenido | planificada |
+| 0484 | Recurso de apelación | contenido | planificada |
+| 0485 | Recurso de casación en la forma | contenido | planificada |
+| 0486 | Recurso de casación en el fondo | contenido | planificada |
+| 0487 | Recurso de queja y de revisión | contenido | planificada |
+| 0488 | Juicio ejecutivo: título ejecutivo y requerimiento | contenido | planificada |
+| 0489 | Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas | contenido | planificada |
+| 0490 | Excepciones del juicio ejecutivo | contenido | planificada |
+| 0491 | Embargo y bienes inembargables | contenido | planificada |
+| 0492 | Realización de bienes embargados | contenido | planificada |
+| 0493 | Tercerías | contenido | planificada |
+| 0494 | Cumplimiento incidental de la sentencia | contenido | planificada |
+| 0495 | Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer | contenido | planificada |
+| 0496 | Recurso de hecho | contenido | planificada |
+| 0497 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0498 | Evaluación aplicada | cierre | planificada |
+| 0499 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0488. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0489, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0497. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0498, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -69,7 +70,9 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Litigación](../../rutas/litigacion.md)
 - [Judicatura](../../rutas/judicatura.md)
 - [Civil](../../rutas/civil.md)
+- [Familia](../../rutas/familia.md)
 - [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
+- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

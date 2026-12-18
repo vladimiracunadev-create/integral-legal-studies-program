@@ -3,9 +3,9 @@
 
 # Módulo 72 · Derecho comparado: civil law y common law
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 72](../../assets/modulos/modulo-72.svg)
 
-**Bloque G · Internacional y comparado** · 15 clases (12 de contenido y 3 de cierre) · Clases 1282–1296 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 15 clases (12 de contenido y 3 de cierre) · Clases 1297–1311 · Jurisdicción principal: Chile
 
 [← Módulo 71](modulo-71.md) · [Módulo 73 →](modulo-73.md)
 
@@ -36,26 +36,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1282 | Objeto y método del derecho comparado | contenido | planificada |
-| 1283 | Familias jurídicas y sus clasificaciones | contenido | planificada |
-| 1284 | Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada | contenido | planificada |
-| 1285 | Tradición romano-germánica y codificación | contenido | planificada |
-| 1286 | Influencia del Código Civil francés y del derecho español en Chile | contenido | planificada |
-| 1287 | Tradición del common law y su evolución histórica | contenido | planificada |
-| 1288 | Precedente y jurisprudencia en civil law y common law | contenido | planificada |
-| 1289 | Fuentes del derecho en ambos sistemas | contenido | planificada |
-| 1290 | Procesos y roles del juez: sistema inquisitivo y adversarial | contenido | planificada |
-| 1291 | Convergencias contemporáneas entre sistemas | contenido | planificada |
-| 1292 | Derecho comparado latinoamericano y circulación de modelos jurídicos | contenido | planificada |
-| 1293 | Uso responsable del derecho extranjero en argumentación jurídica | contenido | planificada |
-| 1294 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1295 | Evaluación aplicada | cierre | planificada |
-| 1296 | Integración y control de vigencia | cierre | planificada |
+| 1297 | Objeto y método del derecho comparado | contenido | planificada |
+| 1298 | Familias jurídicas y sus clasificaciones | contenido | planificada |
+| 1299 | Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada | contenido | planificada |
+| 1300 | Tradición romano-germánica y codificación | contenido | planificada |
+| 1301 | Influencia del Código Civil francés y del derecho español en Chile | contenido | planificada |
+| 1302 | Tradición del common law y su evolución histórica | contenido | planificada |
+| 1303 | Precedente y jurisprudencia en civil law y common law | contenido | planificada |
+| 1304 | Fuentes del derecho en ambos sistemas | contenido | planificada |
+| 1305 | Procesos y roles del juez: sistema inquisitivo y adversarial | contenido | planificada |
+| 1306 | Convergencias contemporáneas entre sistemas | contenido | planificada |
+| 1307 | Derecho comparado latinoamericano y circulación de modelos jurídicos | contenido | planificada |
+| 1308 | Uso responsable del derecho extranjero en argumentación jurídica | contenido | planificada |
+| 1309 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1310 | Evaluación aplicada | cierre | planificada |
+| 1311 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1294. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1295, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1309. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1310, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

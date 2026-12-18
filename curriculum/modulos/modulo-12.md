@@ -3,9 +3,9 @@
 
 # Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 12](../../assets/modulos/modulo-12.svg)
 
-**Bloque B · Derecho público** · 18 clases (15 de contenido y 3 de cierre) · Clases 0173–0190 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 18 clases (15 de contenido y 3 de cierre) · Clases 0174–0191 · Jurisdicción principal: Chile
 
 [← Módulo 11](modulo-11.md) · [Módulo 13 →](modulo-13.md)
 
@@ -34,29 +34,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0173 | Separación de funciones y órganos del Estado | contenido | planificada |
-| 0174 | Presidente de la República: elección y atribuciones | contenido | planificada |
-| 0175 | Ministros de Estado y gabinete | contenido | planificada |
-| 0176 | Potestad reglamentaria y decretos | contenido | planificada |
-| 0177 | Composición y funcionamiento del Congreso Nacional | contenido | planificada |
-| 0178 | Estatuto parlamentario: inviolabilidad y fuero | contenido | planificada |
-| 0179 | Atribuciones exclusivas de la Cámara y del Senado | contenido | planificada |
-| 0180 | Fiscalización parlamentaria y comisiones investigadoras | contenido | planificada |
-| 0181 | Materias de ley y jerarquía de las leyes | contenido | planificada |
-| 0182 | Iniciativa, tramitación y urgencias legislativas | contenido | planificada |
-| 0183 | Ley de Presupuestos y administración financiera del Estado | contenido | planificada |
-| 0184 | Veto y promulgación de la ley | contenido | planificada |
-| 0185 | Acusación constitucional | contenido | planificada |
-| 0186 | Poder Judicial y órganos autónomos del Estado | contenido | planificada |
-| 0187 | Gobierno y administración regional | contenido | planificada |
-| 0188 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0189 | Evaluación aplicada | cierre | planificada |
-| 0190 | Integración y control de vigencia | cierre | planificada |
+| 0174 | Separación de funciones y órganos del Estado | contenido | planificada |
+| 0175 | Presidente de la República: elección y atribuciones | contenido | planificada |
+| 0176 | Ministros de Estado y gabinete | contenido | planificada |
+| 0177 | Potestad reglamentaria y decretos | contenido | planificada |
+| 0178 | Composición y funcionamiento del Congreso Nacional | contenido | planificada |
+| 0179 | Estatuto parlamentario: inviolabilidad y fuero | contenido | planificada |
+| 0180 | Atribuciones exclusivas de la Cámara y del Senado | contenido | planificada |
+| 0181 | Fiscalización parlamentaria y comisiones investigadoras | contenido | planificada |
+| 0182 | Materias de ley y jerarquía de las leyes | contenido | planificada |
+| 0183 | Iniciativa, tramitación y urgencias legislativas | contenido | planificada |
+| 0184 | Ley de Presupuestos y administración financiera del Estado | contenido | planificada |
+| 0185 | Veto y promulgación de la ley | contenido | planificada |
+| 0186 | Acusación constitucional | contenido | planificada |
+| 0187 | Poder Judicial y órganos autónomos del Estado | contenido | planificada |
+| 0188 | Gobierno y administración regional | contenido | planificada |
+| 0189 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0190 | Evaluación aplicada | cierre | planificada |
+| 0191 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0188. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0189, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0189. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0190, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

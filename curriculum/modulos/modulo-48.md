@@ -3,9 +3,9 @@
 
 # Módulo 48 · Contratos comerciales y fusiones y adquisiciones
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 48](../../assets/modulos/modulo-48.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 19 clases (16 de contenido y 3 de cierre) · Clases 0876–0894 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 19 clases (16 de contenido y 3 de cierre) · Clases 0887–0905 · Jurisdicción principal: Chile
 
 [← Módulo 47](modulo-47.md) · [Módulo 49 →](modulo-49.md)
 
@@ -35,30 +35,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0876 | Teoría general del contrato mercantil | contenido | planificada |
-| 0877 | Compraventa mercantil y suministro | contenido | planificada |
-| 0878 | Mandato y comisión mercantil | contenido | planificada |
-| 0879 | Agencia, distribución y franquicia | contenido | planificada |
-| 0880 | Contratos de transporte y logística | contenido | planificada |
-| 0881 | Leasing, arrendamiento y contratos de colaboración | contenido | planificada |
-| 0882 | Cuentas en participación y joint ventures | contenido | planificada |
-| 0883 | Garantías mercantiles y prendas sin desplazamiento | contenido | planificada |
-| 0884 | Cláusulas de resolución de conflictos y arbitraje comercial | contenido | planificada |
-| 0885 | Operaciones de M&A: etapas y estructuración | contenido | planificada |
-| 0886 | Cartas de intención y acuerdos de confidencialidad | contenido | planificada |
-| 0887 | Due diligence legal | contenido | planificada |
-| 0888 | Contrato de compraventa de acciones o de activos | contenido | planificada |
-| 0889 | Declaraciones, garantías e indemnizaciones | contenido | planificada |
-| 0890 | Ofertas públicas de adquisición de acciones | contenido | planificada |
-| 0891 | Integración posterior y cierre de la operación | contenido | planificada |
-| 0892 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0893 | Evaluación aplicada | cierre | planificada |
-| 0894 | Integración y control de vigencia | cierre | planificada |
+| 0887 | Teoría general del contrato mercantil | contenido | planificada |
+| 0888 | Compraventa mercantil y suministro | contenido | planificada |
+| 0889 | Mandato y comisión mercantil | contenido | planificada |
+| 0890 | Agencia, distribución y franquicia | contenido | planificada |
+| 0891 | Contratos de transporte y logística | contenido | planificada |
+| 0892 | Leasing, arrendamiento y contratos de colaboración | contenido | planificada |
+| 0893 | Cuentas en participación y joint ventures | contenido | planificada |
+| 0894 | Garantías mercantiles y prendas sin desplazamiento | contenido | planificada |
+| 0895 | Cláusulas de resolución de conflictos y arbitraje comercial | contenido | planificada |
+| 0896 | Operaciones de M&A: etapas y estructuración | contenido | planificada |
+| 0897 | Cartas de intención y acuerdos de confidencialidad | contenido | planificada |
+| 0898 | Due diligence legal | contenido | planificada |
+| 0899 | Contrato de compraventa de acciones o de activos | contenido | planificada |
+| 0900 | Declaraciones, garantías e indemnizaciones | contenido | planificada |
+| 0901 | Ofertas públicas de adquisición de acciones | contenido | planificada |
+| 0902 | Integración posterior y cierre de la operación | contenido | planificada |
+| 0903 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0904 | Evaluación aplicada | cierre | planificada |
+| 0905 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0892. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0893, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0903. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0904, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

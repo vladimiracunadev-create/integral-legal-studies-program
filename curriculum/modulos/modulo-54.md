@@ -3,9 +3,9 @@
 
 # Módulo 54 · Banca, mercado de valores y fintech
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 54](../../assets/modulos/modulo-54.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 0976–0995 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 0988–1007 · Jurisdicción principal: Chile
 
 [← Módulo 53](modulo-53.md) · [Módulo 55 →](modulo-55.md)
 
@@ -27,7 +27,9 @@ Comprender la regulación bancaria, bursátil y de servicios financieros tecnol�
 ## 🧩 Prerrequisitos
 
 - [Módulo 19 · Obligaciones](modulo-19.md)
+- [Módulo 20 · Contratos civiles](modulo-20.md)
 - [Módulo 47 · Sociedades y gobierno corporativo](modulo-47.md)
+- [Módulo 51 · Derecho tributario](modulo-51.md)
 
 ## 📚 Clases
 
@@ -35,31 +37,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0976 | Sistema financiero chileno y sus reguladores | contenido | planificada |
-| 0977 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
-| 0978 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
-| 0979 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
-| 0980 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
-| 0981 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
-| 0982 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
-| 0983 | Mercado de valores: oferta pública y emisores | contenido | planificada |
-| 0984 | Intermediarios de valores y bolsas | contenido | planificada |
-| 0985 | Fondos de inversión y administración de fondos | contenido | planificada |
-| 0986 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
-| 0987 | Información privilegiada y manipulación de mercado | contenido | planificada |
-| 0988 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
-| 0989 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
-| 0990 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
-| 0991 | Criptoactivos y regulación comparada | contenido | planificada |
-| 0992 | Protección de datos y finanzas abiertas | contenido | planificada |
-| 0993 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0994 | Evaluación aplicada | cierre | planificada |
-| 0995 | Integración y control de vigencia | cierre | planificada |
+| 0988 | Sistema financiero chileno y sus reguladores | contenido | planificada |
+| 0989 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
+| 0990 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
+| 0991 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
+| 0992 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
+| 0993 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
+| 0994 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
+| 0995 | Mercado de valores: oferta pública y emisores | contenido | planificada |
+| 0996 | Intermediarios de valores y bolsas | contenido | planificada |
+| 0997 | Fondos de inversión y administración de fondos | contenido | planificada |
+| 0998 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
+| 0999 | Información privilegiada y manipulación de mercado | contenido | planificada |
+| 1000 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
+| 1001 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
+| 1002 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
+| 1003 | Criptoactivos y regulación comparada | contenido | planificada |
+| 1004 | Protección de datos y finanzas abiertas | contenido | planificada |
+| 1005 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1006 | Evaluación aplicada | cierre | planificada |
+| 1007 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0993. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0994, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1005. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1006, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -67,6 +69,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Corporativo y M&A](../../rutas/corporativo.md)
 - [Compliance y derecho penal económico](../../rutas/compliance.md)
 - [Financiero y fintech](../../rutas/financiero.md)
+- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -3,9 +3,9 @@
 
 # Módulo 26 · Procesal civil: teoría general y juicio ordinario
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 26](../../assets/modulos/modulo-26.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 24 clases (21 de contenido y 3 de cierre) · Clases 0444–0467 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 26 clases (23 de contenido y 3 de cierre) · Clases 0450–0475 · Jurisdicción principal: Chile
 
 [← Módulo 25](modulo-25.md) · [Módulo 27 →](modulo-27.md)
 
@@ -36,35 +36,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0444 | Jurisdicción: concepto, características y límites | contenido | planificada |
-| 0445 | Acción, pretensión y proceso | contenido | planificada |
-| 0446 | Organización de los tribunales civiles | contenido | planificada |
-| 0447 | Competencia absoluta y relativa | contenido | planificada |
-| 0448 | Prórroga de competencia e incompetencia | contenido | planificada |
-| 0449 | Las partes y el patrocinio | contenido | planificada |
-| 0450 | Capacidad procesal y representación en juicio | contenido | planificada |
-| 0451 | Principios formativos del procedimiento | contenido | planificada |
-| 0452 | Actos procesales, plazos y notificaciones | contenido | planificada |
-| 0453 | Demanda y requisitos | contenido | planificada |
-| 0454 | Emplazamiento y contestación de la demanda | contenido | planificada |
-| 0455 | Excepciones dilatorias y perentorias | contenido | planificada |
-| 0456 | Incidentes, nulidad procesal y abandono del procedimiento | contenido | planificada |
-| 0457 | Réplica, dúplica y conciliación | contenido | planificada |
-| 0458 | Prueba: carga y medios de prueba | contenido | planificada |
-| 0459 | Prueba instrumental, testimonial y confesional | contenido | planificada |
-| 0460 | Presunciones, inspección personal e informe de peritos | contenido | planificada |
-| 0461 | Apreciación de la prueba | contenido | planificada |
-| 0462 | Medidas prejudiciales y cautelares | contenido | planificada |
-| 0463 | La sentencia: requisitos y clases | contenido | planificada |
-| 0464 | Cosa juzgada y costas | contenido | planificada |
-| 0465 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0466 | Evaluación aplicada | cierre | planificada |
-| 0467 | Integración y control de vigencia | cierre | planificada |
+| 0450 | Jurisdicción: concepto, características y límites | contenido | planificada |
+| 0451 | Acción, pretensión y proceso | contenido | planificada |
+| 0452 | Organización de los tribunales civiles | contenido | planificada |
+| 0453 | Competencia absoluta y relativa | contenido | planificada |
+| 0454 | Prórroga de competencia e incompetencia | contenido | planificada |
+| 0455 | Las partes y el patrocinio | contenido | planificada |
+| 0456 | Capacidad procesal y representación en juicio | contenido | planificada |
+| 0457 | Principios formativos del procedimiento | contenido | planificada |
+| 0458 | Actos procesales, plazos y notificaciones | contenido | planificada |
+| 0459 | Demanda y requisitos | contenido | planificada |
+| 0460 | Emplazamiento y contestación de la demanda | contenido | planificada |
+| 0461 | Excepciones dilatorias y perentorias | contenido | planificada |
+| 0462 | Incidentes, nulidad procesal y abandono del procedimiento | contenido | planificada |
+| 0463 | Réplica, dúplica y conciliación | contenido | planificada |
+| 0464 | Prueba: carga y medios de prueba | contenido | planificada |
+| 0465 | Prueba instrumental, testimonial y confesional | contenido | planificada |
+| 0466 | Presunciones, inspección personal e informe de peritos | contenido | planificada |
+| 0467 | Apreciación de la prueba | contenido | planificada |
+| 0468 | Medidas prejudiciales y cautelares | contenido | planificada |
+| 0469 | La sentencia: requisitos y clases | contenido | planificada |
+| 0470 | Cosa juzgada y costas | contenido | planificada |
+| 0471 | Implicancias y recusaciones de los jueces | contenido | planificada |
+| 0472 | Acumulación de autos y de acciones | contenido | planificada |
+| 0473 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0474 | Evaluación aplicada | cierre | planificada |
+| 0475 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0465. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0466, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0473. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0474, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -72,8 +74,10 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Litigación](../../rutas/litigacion.md)
 - [Judicatura](../../rutas/judicatura.md)
 - [Civil](../../rutas/civil.md)
+- [Familia](../../rutas/familia.md)
 - [Abogado del Estado y defensa fiscal](../../rutas/abogado-del-estado.md)
 - [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Liquidador, veedor y asesor concursal](../../rutas/liquidador-concursal.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

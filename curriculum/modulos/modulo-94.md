@@ -3,9 +3,9 @@
 
 # Módulo 94 · Emergencias, catástrofes y protección civil
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 94](../../assets/modulos/modulo-94.svg)
 
-**Bloque I · Materias especiales y transversales** · 13 clases (10 de contenido y 3 de cierre) · Clases 1619–1631 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1635–1648 · Jurisdicción principal: Chile
 
 [← Módulo 93](modulo-93.md)  
 
@@ -28,7 +28,7 @@ analizar el marco jurídico de la gestión del riesgo, la respuesta a catástrof
 
 - [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
 - [Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-12.md)
-- [Módulo 54 · Banca, mercado de valores y fintech](modulo-54.md)
+- [Módulo 55 · Seguros](modulo-55.md)
 
 ## 📚 Clases
 
@@ -36,24 +36,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1619 | Sistema nacional de protección civil y gestión del riesgo | contenido | planificada |
-| 1620 | Servicio nacional de prevención y respuesta ante desastres | contenido | planificada |
-| 1621 | Zona de catástrofe y atribuciones extraordinarias | contenido | planificada |
-| 1622 | Estado de excepción por catástrofe y sus límites | contenido | planificada |
-| 1623 | Responsabilidad del Estado por omisión en emergencias | contenido | planificada |
-| 1624 | Responsabilidad de privados en incendios y desastres | contenido | planificada |
-| 1625 | Seguros catastróficos y mecanismos de reparación | contenido | planificada |
-| 1626 | Reconstrucción, propiedad y ordenamiento territorial | contenido | planificada |
-| 1627 | Cambio climático, adaptación y litigio climático | contenido | planificada |
-| 1628 | Desplazamiento, migración climática y protección internacional | contenido | planificada |
-| 1629 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1630 | Evaluación aplicada | cierre | planificada |
-| 1631 | Integración y control de vigencia | cierre | planificada |
+| 1635 | Sistema nacional de protección civil y gestión del riesgo | contenido | planificada |
+| 1636 | Servicio nacional de prevención y respuesta ante desastres | contenido | planificada |
+| 1637 | Zona de catástrofe y atribuciones extraordinarias | contenido | planificada |
+| 1638 | Estado de excepción por catástrofe y sus límites | contenido | planificada |
+| 1639 | Responsabilidad del Estado por omisión en emergencias | contenido | planificada |
+| 1640 | Responsabilidad de privados en incendios y desastres | contenido | planificada |
+| 1641 | Seguros catastróficos y mecanismos de reparación | contenido | planificada |
+| 1642 | Reconstrucción, propiedad y ordenamiento territorial | contenido | planificada |
+| 1643 | Cambio climático, adaptación y litigio climático | contenido | planificada |
+| 1644 | Desplazamiento, migración climática y protección internacional | contenido | planificada |
+| 1645 | Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad | contenido | planificada |
+| 1646 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1647 | Evaluación aplicada | cierre | planificada |
+| 1648 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1629. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1630, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1646. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1647, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

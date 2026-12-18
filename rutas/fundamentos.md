@@ -3,9 +3,9 @@
 
 # 🧱 Fundamentos
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -75,12 +75,12 @@ Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/
    Clases clave: [0052 · El silogismo jurídico y la subsunción](../curriculum/modulos/modulo-04.md), [0054 · Criterios de resolución de antinomias](../curriculum/modulos/modulo-04.md), [0058 · Estructura de un argumento: premisas, conclusión y supuestos](../curriculum/modulos/modulo-04.md), [0060 · Falacias propias del discurso jurídico y forense](../curriculum/modulos/modulo-04.md)
 5. 📚 [**Módulo 5 — Lenguaje jurídico, semántica y latín**](../curriculum/modulos/modulo-05.md) (clases 0065–0075). El Derecho se hace con palabras; aquí aprendes precisión, ambigüedad y lenguaje claro.
    Clases clave: [0065 · Características del lenguaje jurídico](../curriculum/modulos/modulo-05.md), [0066 · Ambigüedad, vaguedad y textura abierta](../curriculum/modulos/modulo-05.md), [0068 · Claridad y precisión en la redacción jurídica](../curriculum/modulos/modulo-05.md), [0072 · Lenguaje claro y su aplicación a documentos jurídicos](../curriculum/modulos/modulo-05.md)
-6. 📚 [**Módulo 6 — Lectura jurídica, memoria y estudio**](../curriculum/modulos/modulo-06.md) (clases 0076–0088). Enseña a leer leyes, sentencias y manuales sin perderte, y a estudiar con fichas.
+6. 📚 [**Módulo 6 — Lectura jurídica, memoria y estudio**](../curriculum/modulos/modulo-06.md) (clases 0076–0089). Enseña a leer leyes, sentencias y manuales sin perderte, y a estudiar con fichas.
    Clases clave: [0076 · Cómo se estructura un texto jurídico: ley, sentencia y manual](../curriculum/modulos/modulo-06.md), [0078 · Lectura de una sentencia: hechos, cuestión y decisión](../curriculum/modulos/modulo-06.md), [0080 · Anotación activa y subrayado útil](../curriculum/modulos/modulo-06.md), [0082 · Notas de estudio y fichas jurídicas](../curriculum/modulos/modulo-06.md)
-7. 📚 [**Módulo 7 — Investigación jurídica, doctrina y citación**](../curriculum/modulos/modulo-07.md) (clases 0089–0103). Es el método de investigación: marco normativo, doctrina, citación y ética de la cita.
-   Clases clave: [0089 · Qué es la investigación jurídica y sus tipos](../curriculum/modulos/modulo-07.md), [0095 · Construcción de un marco normativo y doctrinal](../curriculum/modulos/modulo-07.md), [0097 · Citación de normas, sentencias y doctrina](../curriculum/modulos/modulo-07.md), [0099 · Plagio, atribución y ética de la investigación](../curriculum/modulos/modulo-07.md)
-8. 📚 [**Módulo 8 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-08.md) (clases 0104–0116). Enseña a ubicar y verificar la norma chilena: texto actualizado, vigencia y historia de la ley.
-   Clases clave: [0104 · La Biblioteca del Congreso Nacional y la Ley Chile](../curriculum/modulos/modulo-08.md), [0106 · Texto actualizado, versiones y fecha de consulta](../curriculum/modulos/modulo-08.md), [0108 · Disposiciones transitorias y vigencia diferida](../curriculum/modulos/modulo-08.md), [0113 · Verificación de una norma antes de citarla](../curriculum/modulos/modulo-08.md)
+7. 📚 [**Módulo 7 — Investigación jurídica, doctrina y citación**](../curriculum/modulos/modulo-07.md) (clases 0090–0104). Es el método de investigación: marco normativo, doctrina, citación y ética de la cita.
+   Clases clave: [0090 · Qué es la investigación jurídica y sus tipos](../curriculum/modulos/modulo-07.md), [0096 · Construcción de un marco normativo y doctrinal](../curriculum/modulos/modulo-07.md), [0098 · Citación de normas, sentencias y doctrina](../curriculum/modulos/modulo-07.md), [0100 · Plagio, atribución y ética de la investigación](../curriculum/modulos/modulo-07.md)
+8. 📚 [**Módulo 8 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-08.md) (clases 0105–0117). Enseña a ubicar y verificar la norma chilena: texto actualizado, vigencia y historia de la ley.
+   Clases clave: [0105 · La Biblioteca del Congreso Nacional y la Ley Chile](../curriculum/modulos/modulo-08.md), [0107 · Texto actualizado, versiones y fecha de consulta](../curriculum/modulos/modulo-08.md), [0109 · Disposiciones transitorias y vigencia diferida](../curriculum/modulos/modulo-08.md), [0114 · Verificación de una norma antes de citarla](../curriculum/modulos/modulo-08.md)
 
 ### Ampliación
 

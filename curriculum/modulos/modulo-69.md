@@ -3,9 +3,9 @@
 
 # Módulo 69 · Derecho internacional privado y cooperación judicial
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 69](../../assets/modulos/modulo-69.svg)
 
-**Bloque G · Internacional y comparado** · 17 clases (14 de contenido y 3 de cierre) · Clases 1231–1247 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 17 clases (14 de contenido y 3 de cierre) · Clases 1246–1262 · Jurisdicción principal: Chile
 
 [← Módulo 68](modulo-68.md) · [Módulo 70 →](modulo-70.md)
 
@@ -36,28 +36,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1231 | Objeto y método del derecho internacional privado | contenido | planificada |
-| 1232 | Conflictos de leyes y puntos de conexión | contenido | planificada |
-| 1233 | Código de Bustamante y su aplicación en Chile | contenido | planificada |
-| 1234 | Jurisdicción internacional y competencia de tribunales chilenos | contenido | planificada |
-| 1235 | Prueba y aplicación del derecho extranjero | contenido | planificada |
-| 1236 | Exhorto internacional y cartas rogatorias | contenido | planificada |
-| 1237 | Notificación y obtención de pruebas en el extranjero | contenido | planificada |
-| 1238 | Transferencia internacional de datos personales y jurisdicción digital | contenido | planificada |
-| 1239 | Reconocimiento y ejecución de sentencias extranjeras (exequátur) | contenido | planificada |
-| 1240 | Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros | contenido | planificada |
-| 1241 | Apostilla y legalización de documentos públicos | contenido | planificada |
-| 1242 | Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección | contenido | planificada |
-| 1243 | Sustracción internacional de menores y cooperación familiar | contenido | planificada |
-| 1244 | Alimentos, adopción y matrimonio con elemento extranjero | contenido | planificada |
-| 1245 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1246 | Evaluación aplicada | cierre | planificada |
-| 1247 | Integración y control de vigencia | cierre | planificada |
+| 1246 | Objeto y método del derecho internacional privado | contenido | planificada |
+| 1247 | Conflictos de leyes y puntos de conexión | contenido | planificada |
+| 1248 | Código de Bustamante y su aplicación en Chile | contenido | planificada |
+| 1249 | Jurisdicción internacional y competencia de tribunales chilenos | contenido | planificada |
+| 1250 | Prueba y aplicación del derecho extranjero | contenido | planificada |
+| 1251 | Exhorto internacional y cartas rogatorias | contenido | planificada |
+| 1252 | Notificación y obtención de pruebas en el extranjero | contenido | planificada |
+| 1253 | Transferencia internacional de datos personales y jurisdicción digital | contenido | planificada |
+| 1254 | Reconocimiento y ejecución de sentencias extranjeras (exequátur) | contenido | planificada |
+| 1255 | Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros | contenido | planificada |
+| 1256 | Apostilla y legalización de documentos públicos | contenido | planificada |
+| 1257 | Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección | contenido | planificada |
+| 1258 | Sustracción internacional de menores y cooperación familiar | contenido | planificada |
+| 1259 | Alimentos, adopción y matrimonio con elemento extranjero | contenido | planificada |
+| 1260 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1261 | Evaluación aplicada | cierre | planificada |
+| 1262 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1245. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1246, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1260. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1261, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 63 · Telecomunicaciones, medios, publicidad y plataformas
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 63](../../assets/modulos/modulo-63.svg)
 
-**Bloque F · Sectores regulados y especiales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1130–1144 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1144–1158 · Jurisdicción principal: Chile
 
 [← Módulo 62](modulo-62.md) · [Módulo 64 →](modulo-64.md)
 
@@ -36,26 +36,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1130 | Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones | contenido | planificada |
-| 1131 | Concesiones, permisos y espectro radioeléctrico | contenido | planificada |
-| 1132 | Derechos del usuario de servicios de telecomunicaciones | contenido | planificada |
-| 1133 | Neutralidad de red y libre competencia en el sector | contenido | planificada |
-| 1134 | Libertad de expresión, prensa y derecho a la información | contenido | planificada |
-| 1135 | Consejo Nacional de Televisión y regulación de contenidos | contenido | planificada |
-| 1136 | Publicidad: límites, publicidad engañosa y autorregulación | contenido | planificada |
-| 1137 | Derecho a la honra, rectificación y responsabilidad de medios | contenido | planificada |
-| 1138 | Comercio electrónico y contratación a distancia | contenido | planificada |
-| 1139 | Responsabilidad de plataformas e intermediarios digitales | contenido | planificada |
-| 1140 | Moderación de contenidos y remoción por infracción de derechos | contenido | planificada |
-| 1141 | Inteligencia artificial y regulación de servicios digitales: comparación internacional | contenido | planificada |
-| 1142 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1143 | Evaluación aplicada | cierre | planificada |
-| 1144 | Integración y control de vigencia | cierre | planificada |
+| 1144 | Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones | contenido | planificada |
+| 1145 | Concesiones, permisos y espectro radioeléctrico | contenido | planificada |
+| 1146 | Derechos del usuario de servicios de telecomunicaciones | contenido | planificada |
+| 1147 | Neutralidad de red y libre competencia en el sector | contenido | planificada |
+| 1148 | Libertad de expresión, prensa y derecho a la información | contenido | planificada |
+| 1149 | Consejo Nacional de Televisión y regulación de contenidos | contenido | planificada |
+| 1150 | Publicidad: límites, publicidad engañosa y autorregulación | contenido | planificada |
+| 1151 | Derecho a la honra, rectificación y responsabilidad de medios | contenido | planificada |
+| 1152 | Comercio electrónico y contratación a distancia | contenido | planificada |
+| 1153 | Responsabilidad de plataformas e intermediarios digitales | contenido | planificada |
+| 1154 | Moderación de contenidos y remoción por infracción de derechos | contenido | planificada |
+| 1155 | Inteligencia artificial y regulación de servicios digitales: comparación internacional | contenido | planificada |
+| 1156 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1157 | Evaluación aplicada | cierre | planificada |
+| 1158 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1142. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1143, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1156. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1157, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -504,7 +504,7 @@
     "rol": "juez de policía local",
     "competencias": [
       "Conocer y resolver infracciones y causas de su competencia",
-      "Dirigir el procedimiento con inmediación y oralidad cuando corresponda",
+      "Dirigir el procedimiento conforme a la ley de procedimiento aplicable a cada materia",
       "Fundar sus resoluciones",
       "Aplicar sanciones dentro de los marcos legales"
     ],
@@ -520,7 +520,7 @@
       "acta de audiencia"
     ],
     "fuentes": [
-      "Ley que crea los Juzgados de Policía Local",
+      "Ley sobre organización y atribuciones de los Juzgados de Policía Local (verificar número y versión vigente en BCN)",
       "Ley de Tránsito",
       "Ley sobre Protección de los Derechos de los Consumidores",
       "Poder Judicial"
@@ -677,7 +677,7 @@
   {
     "rol": "abogado migratorio",
     "competencias": [
-      "Asesorar en solicitudes de visas, residencia y nacionalización",
+      "Asesorar en solicitudes de visas y residencia",
       "Representar ante la autoridad migratoria",
       "Orientar en refugio y regularización",
       "Recurrir contra resoluciones administrativas y judiciales"
@@ -734,12 +734,12 @@
     "estado": "borrador"
   },
   {
-    "rol": "funcionario del Servicio Electoral y justicia electoral",
+    "rol": "funcionario del Servicio Electoral",
     "competencias": [
       "Administrar y fiscalizar procesos electorales conforme a la ley",
       "Fiscalizar padrones, partidos políticos y financiamiento de campañas",
       "Aplicar el procedimiento sancionatorio dentro de sus atribuciones",
-      "Conocer de la justicia electoral según la competencia de cada tribunal"
+      "Distinguir lo que corresponde al Servel de lo que resuelven los tribunales electorales"
     ],
     "limites": [
       "Actuar solo dentro de las atribuciones legales del servicio",

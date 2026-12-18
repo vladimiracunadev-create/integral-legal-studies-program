@@ -3,9 +3,9 @@
 
 # Módulo 13 · Derecho administrativo general
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 13](../../assets/modulos/modulo-13.svg)
 
-**Bloque B · Derecho público** · 22 clases (19 de contenido y 3 de cierre) · Clases 0191–0212 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 22 clases (19 de contenido y 3 de cierre) · Clases 0192–0213 · Jurisdicción principal: Chile
 
 [← Módulo 12](modulo-12.md) · [Módulo 14 →](modulo-14.md)
 
@@ -35,33 +35,33 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0191 | Concepto y fuentes del Derecho administrativo | contenido | planificada |
-| 0192 | Principios de la Administración del Estado | contenido | planificada |
-| 0193 | Organización administrativa: centralización y descentralización | contenido | planificada |
-| 0194 | Servicios públicos y órganos autónomos | contenido | planificada |
-| 0195 | Empresas públicas y actividad empresarial del Estado | contenido | planificada |
-| 0196 | Potestades administrativas y discrecionalidad | contenido | planificada |
-| 0197 | Acto administrativo: concepto y elementos | contenido | planificada |
-| 0198 | Clasificación de los actos administrativos | contenido | planificada |
-| 0199 | Procedimiento administrativo general | contenido | planificada |
-| 0200 | Silencio administrativo | contenido | planificada |
-| 0201 | Invalidación y revocación de actos | contenido | planificada |
-| 0202 | Recursos administrativos | contenido | planificada |
-| 0203 | Contencioso administrativo y control judicial | contenido | planificada |
-| 0204 | Nulidad de derecho público y acción de plena jurisdicción | contenido | planificada |
-| 0205 | Función pública y estatuto administrativo | contenido | planificada |
-| 0206 | Bienes nacionales y dominio público | contenido | planificada |
-| 0207 | Servicios públicos y concesiones | contenido | planificada |
-| 0208 | Servicios públicos regulados: tarifas, concesionarias y derechos del usuario | contenido | planificada |
-| 0209 | Expropiación y limitaciones por utilidad pública | contenido | planificada |
-| 0210 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0211 | Evaluación aplicada | cierre | planificada |
-| 0212 | Integración y control de vigencia | cierre | planificada |
+| 0192 | Concepto y fuentes del Derecho administrativo | contenido | planificada |
+| 0193 | Principios de la Administración del Estado | contenido | planificada |
+| 0194 | Organización administrativa: centralización y descentralización | contenido | planificada |
+| 0195 | Servicios públicos y órganos autónomos | contenido | planificada |
+| 0196 | Empresas públicas y actividad empresarial del Estado | contenido | planificada |
+| 0197 | Potestades administrativas y discrecionalidad | contenido | planificada |
+| 0198 | Acto administrativo: concepto y elementos | contenido | planificada |
+| 0199 | Clasificación de los actos administrativos | contenido | planificada |
+| 0200 | Procedimiento administrativo general | contenido | planificada |
+| 0201 | Silencio administrativo | contenido | planificada |
+| 0202 | Invalidación y revocación de actos | contenido | planificada |
+| 0203 | Recursos administrativos | contenido | planificada |
+| 0204 | Contencioso administrativo y control judicial | contenido | planificada |
+| 0205 | Nulidad de derecho público y acción de plena jurisdicción | contenido | planificada |
+| 0206 | Función pública y estatuto administrativo | contenido | planificada |
+| 0207 | Bienes nacionales y dominio público | contenido | planificada |
+| 0208 | Servicios públicos y concesiones | contenido | planificada |
+| 0209 | Servicios públicos regulados: tarifas, concesionarias y derechos del usuario | contenido | planificada |
+| 0210 | Expropiación y limitaciones por utilidad pública | contenido | planificada |
+| 0211 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0212 | Evaluación aplicada | cierre | planificada |
+| 0213 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0210. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0211, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0211. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0212, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -77,6 +77,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Juez de policía local](../../rutas/juez-policia-local.md)
 - [Fiscalizador y conciliador laboral](../../rutas/inspector-del-trabajo.md)
 - [Abogado migratorio](../../rutas/abogado-migratorio.md)
+- [Abogado de superintendencias y reguladores](../../rutas/regulador-sectorial.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

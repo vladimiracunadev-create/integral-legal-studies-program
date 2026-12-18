@@ -15,7 +15,7 @@ El programa **no** te da experiencia de terreno, contacto con la autoridad secto
 - Verificar límites de captura, áreas de manejo y vedas vigentes antes de asesorar.
 - Preparar un descargo ante una fiscalización o una infracción pesquera.
 - Analizar un proyecto con efectos costeros en el sistema de evaluación ambiental.
-- Orientar a una organización de pescadores artesanales sobre sus derechos y deberes.
+- Estudiar cómo se orienta a organizaciones de pescadores artesanales sobre sus derechos y deberes (en la práctica, solo con habilitación profesional).
 - Seguir la regulación internacional que afecta a la pesca y al mar.
 - Comprobar que cada norma citada esté vigente y con fecha de consulta.
 
@@ -49,18 +49,18 @@ El programa **no** te da experiencia de terreno, contacto con la autoridad secto
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 0191–0212). Es tu base: potestades, concesiones, procedimiento y control de los actos de la autoridad.
-   Clases clave: [0191 · Concepto y fuentes del Derecho administrativo](../curriculum/modulos/modulo-13.md), [0196 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [0207 · Servicios públicos y concesiones](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 1025–1043). Ordena la evaluación ambiental, la fiscalización y la responsabilidad por daño.
-   Clases clave: [1028 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia](../curriculum/modulos/modulo-57.md), [1029 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos](../curriculum/modulos/modulo-57.md), [1035 · Fiscalización y sanción por la Superintendencia del Medio Ambiente](../curriculum/modulos/modulo-57.md)
-3. 📚 [**Módulo 58 — Aguas, minería y energía**](../curriculum/modulos/modulo-58.md) (clases 1044–1062). Aborda los bienes nacionales y los recursos que rodean al mar y la costa.
-   Clases clave: [1044 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales](../curriculum/modulos/modulo-58.md), [1045 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-58.md), [1050 · Concesión minera: constitución de la pertenencia y amparo](../curriculum/modulos/modulo-58.md)
-4. 📚 [**Módulo 64 — Transporte, marítimo, aeronáutico y espacial**](../curriculum/modulos/modulo-64.md) (clases 1145–1157). Incluye el régimen marítimo, la autoridad del territorio marítimo y la contaminación marina.
-   Clases clave: [1148 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo](../curriculum/modulos/modulo-64.md), [1149 · Contrato de fletamento, conocimiento de embarque y avería gruesa](../curriculum/modulos/modulo-64.md), [1150 · Abordaje, salvamento y contaminación marina](../curriculum/modulos/modulo-64.md)
-5. 📚 [**Módulo 65 — Deporte, alimentos, agricultura y turismo**](../curriculum/modulos/modulo-65.md) (clases 1158–1170). Cubre el campo agrícola y alimentario cercano a pesca y turismo costero.
-   Clases clave: [1162 · Reglamento Sanitario de los Alimentos y fiscalización](../curriculum/modulos/modulo-65.md), [1164 · Servicio Agrícola y Ganadero y sanidad vegetal y animal](../curriculum/modulos/modulo-65.md), [1166 · Turismo: Servicio Nacional de Turismo y prestadores de servicios](../curriculum/modulos/modulo-65.md)
-6. 📚 [**Módulo 90 — Pesca, acuicultura, recursos forestales y del mar**](../curriculum/modulos/modulo-90.md) (clases 1560–1574). Es el módulo propio del rol: recursos hidrobiológicos, cuotas, acuicultura, borde costero y fiscalización.
-   Clases clave: [1561 · Dominio y uso de los recursos hidrobiológicos](../curriculum/modulos/modulo-90.md), [1563 · Pesca industrial, cuotas y límites de captura](../curriculum/modulos/modulo-90.md), [1565 · Acuicultura y concesiones acuícolas](../curriculum/modulos/modulo-90.md), [1566 · Fiscalización pesquera, infracciones y delitos](../curriculum/modulos/modulo-90.md)
+1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 0192–0213). Es tu base: potestades, concesiones, procedimiento y control de los actos de la autoridad.
+   Clases clave: [0192 · Concepto y fuentes del Derecho administrativo](../curriculum/modulos/modulo-13.md), [0197 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [0208 · Servicios públicos y concesiones](../curriculum/modulos/modulo-13.md)
+2. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 1039–1057). Ordena la evaluación ambiental, la fiscalización y la responsabilidad por daño.
+   Clases clave: [1042 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia](../curriculum/modulos/modulo-57.md), [1043 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos](../curriculum/modulos/modulo-57.md), [1049 · Fiscalización y sanción por la Superintendencia del Medio Ambiente](../curriculum/modulos/modulo-57.md)
+3. 📚 [**Módulo 58 — Aguas, minería y energía**](../curriculum/modulos/modulo-58.md) (clases 1058–1076). Aborda los bienes nacionales y los recursos que rodean al mar y la costa.
+   Clases clave: [1058 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales](../curriculum/modulos/modulo-58.md), [1059 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-58.md), [1064 · Concesión minera: constitución de la pertenencia y amparo](../curriculum/modulos/modulo-58.md)
+4. 📚 [**Módulo 64 — Transporte, marítimo, aeronáutico y espacial**](../curriculum/modulos/modulo-64.md) (clases 1159–1171). Incluye el régimen marítimo, la autoridad del territorio marítimo y la contaminación marina.
+   Clases clave: [1162 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo](../curriculum/modulos/modulo-64.md), [1163 · Contrato de fletamento, conocimiento de embarque y avería gruesa](../curriculum/modulos/modulo-64.md), [1164 · Abordaje, salvamento y contaminación marina](../curriculum/modulos/modulo-64.md)
+5. 📚 [**Módulo 65 — Deporte, alimentos, agricultura y turismo**](../curriculum/modulos/modulo-65.md) (clases 1172–1185). Cubre el campo agrícola y alimentario cercano a pesca y turismo costero.
+   Clases clave: [1176 · Reglamento Sanitario de los Alimentos y fiscalización](../curriculum/modulos/modulo-65.md), [1178 · Servicio Agrícola y Ganadero y sanidad vegetal y animal](../curriculum/modulos/modulo-65.md), [1180 · Turismo: Servicio Nacional de Turismo y prestadores de servicios](../curriculum/modulos/modulo-65.md)
+6. 📚 [**Módulo 90 — Pesca, acuicultura, recursos forestales y del mar**](../curriculum/modulos/modulo-90.md) (clases 1576–1590). Es el módulo propio del rol: recursos hidrobiológicos, cuotas, acuicultura, borde costero y fiscalización.
+   Clases clave: [1577 · Dominio y uso de los recursos hidrobiológicos](../curriculum/modulos/modulo-90.md), [1579 · Pesca industrial, cuotas y límites de captura](../curriculum/modulos/modulo-90.md), [1581 · Acuicultura y concesiones acuícolas](../curriculum/modulos/modulo-90.md), [1582 · Fiscalización pesquera, infracciones y delitos](../curriculum/modulos/modulo-90.md)
 
 ### Ampliación
 

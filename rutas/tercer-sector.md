@@ -3,9 +3,9 @@
 
 # 🤲 Organizaciones sin fines de lucro
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,16 +65,16 @@ El programa **no** te habilita ni sustituye la asesoría de un abogado con títu
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 0173–0190). Ubica el funcionamiento del Estado con el que estas organizaciones se relacionan.
-   Clases clave: [0173 · Separación de funciones y órganos del Estado](../curriculum/modulos/modulo-12.md), [0176 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [0183 · Ley de Presupuestos y administración financiera del Estado](../curriculum/modulos/modulo-12.md)
-2. 📚 [**Módulo 15 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-15.md) (clases 0227–0246). Aporta probidad, contratación pública y control de fondos.
-   Clases clave: [0238 · Principio de probidad administrativa](../curriculum/modulos/modulo-15.md), [0240 · Conflictos de intereses y declaraciones de patrimonio](../curriculum/modulos/modulo-15.md), [0241 · Contraloría General de la República](../curriculum/modulos/modulo-15.md)
-3. 📚 [**Módulo 17 — Personas y bienes**](../curriculum/modulos/modulo-17.md) (clases 0258–0275). Define corporaciones y fundaciones, base del rol.
-   Clases clave: [0267 · Personas jurídicas: concepto, clases y constitución](../curriculum/modulos/modulo-17.md), [0268 · Corporaciones y fundaciones](../curriculum/modulos/modulo-17.md), [0265 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-17.md)
-4. 📚 [**Módulo 47 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-47.md) (clases 0854–0875). Cubre gobierno corporativo, cooperativas y organizaciones de la economía social.
-   Clases clave: [0869 · Cooperativas y otras organizaciones de la economía social](../curriculum/modulos/modulo-47.md), [0864 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-47.md), [0872 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-47.md)
-5. 📚 [**Módulo 88 — Fundaciones, corporaciones y organizaciones sin fines de lucro**](../curriculum/modulos/modulo-88.md) (clases 1534–1546). Es el módulo propio del rol: constitución, gobierno, donaciones y cumplimiento.
-   Clases clave: [1535 · Constitución, estatutos y otorgamiento de personalidad jurídica](../curriculum/modulos/modulo-88.md), [1537 · Gobierno interno: asambleas, directorio y responsabilidad de directores](../curriculum/modulos/modulo-88.md), [1540 · Donaciones, beneficios tributarios y fines de interés público](../curriculum/modulos/modulo-88.md), [1543 · Cumplimiento, transparencia y prevención de lavado en el tercer sector](../curriculum/modulos/modulo-88.md)
+1. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 0174–0191). Ubica el funcionamiento del Estado con el que estas organizaciones se relacionan.
+   Clases clave: [0174 · Separación de funciones y órganos del Estado](../curriculum/modulos/modulo-12.md), [0177 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [0184 · Ley de Presupuestos y administración financiera del Estado](../curriculum/modulos/modulo-12.md)
+2. 📚 [**Módulo 15 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-15.md) (clases 0228–0247). Aporta probidad, contratación pública y control de fondos.
+   Clases clave: [0239 · Principio de probidad administrativa](../curriculum/modulos/modulo-15.md), [0241 · Conflictos de intereses y declaraciones de patrimonio](../curriculum/modulos/modulo-15.md), [0242 · Contraloría General de la República](../curriculum/modulos/modulo-15.md)
+3. 📚 [**Módulo 17 — Personas y bienes**](../curriculum/modulos/modulo-17.md) (clases 0260–0278). Define corporaciones y fundaciones, base del rol.
+   Clases clave: [0269 · Personas jurídicas: concepto, clases y constitución](../curriculum/modulos/modulo-17.md), [0270 · Corporaciones y fundaciones](../curriculum/modulos/modulo-17.md), [0267 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-17.md)
+4. 📚 [**Módulo 47 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-47.md) (clases 0865–0886). Cubre gobierno corporativo, cooperativas y organizaciones de la economía social.
+   Clases clave: [0880 · Cooperativas y otras organizaciones de la economía social](../curriculum/modulos/modulo-47.md), [0875 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-47.md), [0883 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-47.md)
+5. 📚 [**Módulo 88 — Fundaciones, corporaciones y organizaciones sin fines de lucro**](../curriculum/modulos/modulo-88.md) (clases 1550–1562). Es el módulo propio del rol: constitución, gobierno, donaciones y cumplimiento.
+   Clases clave: [1551 · Constitución, estatutos y otorgamiento de personalidad jurídica](../curriculum/modulos/modulo-88.md), [1553 · Gobierno interno: asambleas, directorio y responsabilidad de directores](../curriculum/modulos/modulo-88.md), [1556 · Donaciones, beneficios tributarios y fines de interés público](../curriculum/modulos/modulo-88.md), [1559 · Cumplimiento, transparencia y prevención de lavado en el tercer sector](../curriculum/modulos/modulo-88.md)
 
 ### Ampliación
 

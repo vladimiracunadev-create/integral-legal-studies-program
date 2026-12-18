@@ -50,7 +50,11 @@
    36,
    37,
    38,
+   39,
+   40,
    41,
+   42,
+   43,
    75
   ],
   "emoji": "🏛️"
@@ -81,9 +85,13 @@
    9,
    10,
    11,
+   23,
    26,
    27,
+   30,
    33,
+   34,
+   44,
    73,
    75,
    76,
@@ -116,11 +124,15 @@
   "nombre": "Familia",
   "para": "Quien trabaja familia, infancia, violencia intrafamiliar y sucesiones",
   "modulos": [
+   17,
    23,
    24,
    25,
+   26,
+   27,
    28,
    39,
+   43,
    86
   ],
   "emoji": "👪"
@@ -639,5 +651,47 @@
    69
   ],
   "emoji": "🧳"
+ },
+ {
+  "id": "abogado-de-victimas",
+  "nombre": "Abogado de víctimas y querellante",
+  "para": "quien representa a víctimas de delitos y participa como querellante en el proceso penal",
+  "modulos": [
+   10,
+   24,
+   33,
+   35,
+   39,
+   86
+  ],
+  "emoji": "🕊️"
+ },
+ {
+  "id": "liquidador-concursal",
+  "nombre": "Liquidador, veedor y asesor concursal",
+  "para": "quien actúa en procedimientos de insolvencia, reorganización y liquidación de empresas y personas",
+  "modulos": [
+   19,
+   26,
+   27,
+   47,
+   50,
+   53
+  ],
+  "emoji": "⚓"
+ },
+ {
+  "id": "regulador-sectorial",
+  "nombre": "Abogado de superintendencias y reguladores",
+  "para": "quien trabaja en organismos fiscalizadores y reguladores de sectores económicos",
+  "modulos": [
+   13,
+   14,
+   54,
+   55,
+   56,
+   57
+  ],
+  "emoji": "🔎"
  }
 ]

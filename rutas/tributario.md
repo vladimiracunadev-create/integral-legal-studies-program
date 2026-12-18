@@ -3,9 +3,9 @@
 
 # 🧾 Tributario
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -61,12 +61,12 @@ El programa te da método y casos ficticios. **No** te da la experiencia de una 
 
 Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
-1. 📚 [**Módulo 51 — Derecho tributario**](../curriculum/modulos/modulo-51.md) (clases 0923–0947). Es el núcleo: principios, elusión, SII, IVA y delitos tributarios.
-   Clases clave: [0926 · Interpretación y elusión tributaria](../curriculum/modulos/modulo-51.md), [0929 · Servicio de Impuestos Internos: organización y facultades](../curriculum/modulos/modulo-51.md), [0935 · Impuesto al valor agregado: hecho gravado y crédito fiscal](../curriculum/modulos/modulo-51.md), [0943 · Infracciones y delitos tributarios](../curriculum/modulos/modulo-51.md)
-1. 📚 [**Módulo 52 — Litigación tributaria y aduanera**](../curriculum/modulos/modulo-52.md) (clases 0948–0960). Fiscalización, tribunales especializados, recursos y aduanas.
-   Clases clave: [0948 · Fiscalización y proceso de auditoría tributaria](../curriculum/modulos/modulo-52.md), [0950 · Tribunales Tributarios y Aduaneros: competencia](../curriculum/modulos/modulo-52.md), [0952 · Recursos contra resoluciones tributarias](../curriculum/modulos/modulo-52.md)
-1. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 0961–0975). Contabilidad, flujo y peritaje económico para leer y discutir números.
-   Clases clave: [0961 · Principios contables y normas de información financiera](../curriculum/modulos/modulo-53.md), [0965 · Auditoría externa y control interno](../curriculum/modulos/modulo-53.md), [0971 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md)
+1. 📚 [**Módulo 51 — Derecho tributario**](../curriculum/modulos/modulo-51.md) (clases 0934–0959). Es el núcleo: principios, elusión, SII, IVA y delitos tributarios.
+   Clases clave: [0937 · Interpretación y elusión tributaria](../curriculum/modulos/modulo-51.md), [0940 · Servicio de Impuestos Internos: organización y facultades](../curriculum/modulos/modulo-51.md), [0946 · Impuesto al valor agregado: hecho gravado y crédito fiscal](../curriculum/modulos/modulo-51.md), [0954 · Infracciones y delitos tributarios](../curriculum/modulos/modulo-51.md)
+1. 📚 [**Módulo 52 — Litigación tributaria y aduanera**](../curriculum/modulos/modulo-52.md) (clases 0960–0972). Fiscalización, tribunales especializados, recursos y aduanas.
+   Clases clave: [0960 · Fiscalización y proceso de auditoría tributaria](../curriculum/modulos/modulo-52.md), [0962 · Tribunales Tributarios y Aduaneros: competencia](../curriculum/modulos/modulo-52.md), [0964 · Recursos contra resoluciones tributarias](../curriculum/modulos/modulo-52.md)
+1. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 0973–0987). Contabilidad, flujo y peritaje económico para leer y discutir números.
+   Clases clave: [0973 · Principios contables y normas de información financiera](../curriculum/modulos/modulo-53.md), [0977 · Auditoría externa y control interno](../curriculum/modulos/modulo-53.md), [0983 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md)
 
 ### Ampliación
 

@@ -3,9 +3,9 @@
 
 # Módulo 38 · Medicina legal y ciencias forenses
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 38](../../assets/modulos/modulo-38.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0694–0710 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0704–0720 · Jurisdicción principal: Chile
 
 [← Módulo 37](modulo-37.md) · [Módulo 39 →](modulo-39.md)
 
@@ -34,28 +34,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0694 | Servicio Médico Legal: organización y funciones | contenido | planificada |
-| 0695 | Tanatología: diagnóstico de muerte y fenómenos cadavéricos | contenido | planificada |
-| 0696 | Autopsia médico legal y su protocolo | contenido | planificada |
-| 0697 | Causas y mecanismos de muerte | contenido | planificada |
-| 0698 | Lesionología y mecanismos de lesión | contenido | planificada |
-| 0699 | Asfixias y muertes violentas | contenido | planificada |
-| 0700 | Toxicología forense | contenido | planificada |
-| 0701 | Genética forense y perfiles de ADN | contenido | planificada |
-| 0702 | Bases de datos genéticas y su regulación | contenido | planificada |
-| 0703 | Antropología forense e identificación de restos | contenido | planificada |
-| 0704 | Odontología forense | contenido | planificada |
-| 0705 | Peritaje sexológico y examen de víctimas de delitos sexuales | contenido | planificada |
-| 0706 | Peritaje de lesiones y examen de detenidos | contenido | planificada |
-| 0707 | Protocolo de Estambul y documentación de la tortura | contenido | planificada |
-| 0708 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0709 | Evaluación aplicada | cierre | planificada |
-| 0710 | Integración y control de vigencia | cierre | planificada |
+| 0704 | Servicio Médico Legal: organización y funciones | contenido | planificada |
+| 0705 | Tanatología: diagnóstico de muerte y fenómenos cadavéricos | contenido | planificada |
+| 0706 | Autopsia médico legal y su protocolo | contenido | planificada |
+| 0707 | Causas y mecanismos de muerte | contenido | planificada |
+| 0708 | Lesionología y mecanismos de lesión | contenido | planificada |
+| 0709 | Asfixias y muertes violentas | contenido | planificada |
+| 0710 | Toxicología forense | contenido | planificada |
+| 0711 | Genética forense y perfiles de ADN | contenido | planificada |
+| 0712 | Bases de datos genéticas y su regulación | contenido | planificada |
+| 0713 | Antropología forense e identificación de restos | contenido | planificada |
+| 0714 | Odontología forense | contenido | planificada |
+| 0715 | Peritaje sexológico y examen de víctimas de delitos sexuales | contenido | planificada |
+| 0716 | Peritaje de lesiones y examen de detenidos | contenido | planificada |
+| 0717 | Protocolo de Estambul y documentación de la tortura | contenido | planificada |
+| 0718 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0719 | Evaluación aplicada | cierre | planificada |
+| 0720 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0708. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0709, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0718. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0719, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

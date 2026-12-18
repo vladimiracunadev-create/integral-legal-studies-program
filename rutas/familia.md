@@ -3,9 +3,9 @@
 
 # 👪 Familia
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -62,18 +62,26 @@ El programa no puede darte la experiencia de sostener a un cliente en crisis, ni
 
 Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
-1. 📚 [**Módulo 23 — Derecho de familia**](../curriculum/modulos/modulo-23.md) (clases 0383–0409). Es el núcleo: familia, matrimonio, compensación económica y relaciones parentales.
-   Clases clave: [0383 · Principios y fuentes del Derecho de familia](../curriculum/modulos/modulo-23.md), [0398 · Compensación económica](../curriculum/modulos/modulo-23.md), [0402 · Patria potestad y autoridad parental](../curriculum/modulos/modulo-23.md)
-1. 📚 [**Módulo 24 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-24.md) (clases 0410–0424). Protección de la niñez, adopción y violencia intrafamiliar, donde las urgencias son reales.
-   Clases clave: [0410 · Convención sobre los Derechos del Niño](../curriculum/modulos/modulo-24.md), [0412 · Sistema de protección de la niñez en Chile](../curriculum/modulos/modulo-24.md), [0418 · Violencia intrafamiliar: concepto y sujetos](../curriculum/modulos/modulo-24.md)
-1. 📚 [**Módulo 25 — Sucesiones y patrimonio**](../curriculum/modulos/modulo-25.md) (clases 0425–0443). Sucesiones y patrimonio: lo que ocurre cuando una persona fallece.
-   Clases clave: [0429 · Solemnidades de los testamentos](../curriculum/modulos/modulo-25.md), [0433 · Legítimas, mejoras y cuarta de libre disposición](../curriculum/modulos/modulo-25.md), [0439 · Partición de bienes y comunidad hereditaria](../curriculum/modulos/modulo-25.md)
-1. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 0491–0506). Mediación y acuerdos: la vía preferente en muchos conflictos familiares.
-   Clases clave: [0493 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0496 · Mediación familiar](../curriculum/modulos/modulo-28.md), [0502 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-28.md)
-1. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 0711–0727). Victimización secundaria, credibilidad del relato y declaración de menores.
-   Clases clave: [0717 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0721 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [0723 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
-1. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1502–1518). Aporta perspectiva de género, violencia de pareja y medidas de protección, centrales en causas de familia.
-   Clases clave: [1505 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-86.md), [1510 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-86.md), [1511 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-86.md)
+1. 📚 [**Módulo 17 — Personas y bienes**](../curriculum/modulos/modulo-17.md) (clases 0260–0278). Son las bases civiles de personas y bienes sobre las que se apoyan el estado civil, la capacidad y el patrimonio familiar.
+   Clases clave: [0261 · Concepto de persona y personalidad jurídica](../curriculum/modulos/modulo-17.md), [0264 · Atributos de la personalidad: nombre y estado civil](../curriculum/modulos/modulo-17.md), [0267 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-17.md)
+1. 📚 [**Módulo 23 — Derecho de familia**](../curriculum/modulos/modulo-23.md) (clases 0389–0415). Es el núcleo: familia, matrimonio, compensación económica y relaciones parentales.
+   Clases clave: [0389 · Principios y fuentes del Derecho de familia](../curriculum/modulos/modulo-23.md), [0404 · Compensación económica](../curriculum/modulos/modulo-23.md), [0408 · Patria potestad y autoridad parental](../curriculum/modulos/modulo-23.md)
+1. 📚 [**Módulo 24 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-24.md) (clases 0416–0430). Protección de la niñez, adopción y violencia intrafamiliar, donde las urgencias son reales.
+   Clases clave: [0416 · Convención sobre los Derechos del Niño](../curriculum/modulos/modulo-24.md), [0418 · Sistema de protección de la niñez en Chile](../curriculum/modulos/modulo-24.md), [0424 · Violencia intrafamiliar: concepto y sujetos](../curriculum/modulos/modulo-24.md)
+1. 📚 [**Módulo 25 — Sucesiones y patrimonio**](../curriculum/modulos/modulo-25.md) (clases 0431–0449). Sucesiones y patrimonio: lo que ocurre cuando una persona fallece.
+   Clases clave: [0435 · Solemnidades de los testamentos](../curriculum/modulos/modulo-25.md), [0439 · Legítimas, mejoras y cuarta de libre disposición](../curriculum/modulos/modulo-25.md), [0445 · Partición de bienes y comunidad hereditaria](../curriculum/modulos/modulo-25.md)
+1. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 0450–0475). Es el esqueleto del juicio civil, útil para los procedimientos y recursos que se apoyan en el proceso civil.
+   Clases clave: [0450 · Jurisdicción: concepto, características y límites](../curriculum/modulos/modulo-26.md), [0459 · Demanda y requisitos](../curriculum/modulos/modulo-26.md), [0469 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-26.md)
+1. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 0476–0499). Cubre los recursos y la ejecución, incluido el cumplimiento forzado de las resoluciones.
+   Clases clave: [0484 · Recurso de apelación](../curriculum/modulos/modulo-27.md), [0494 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-27.md), [0495 · Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer](../curriculum/modulos/modulo-27.md)
+1. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 0500–0515). Mediación y acuerdos: la vía preferente en muchos conflictos familiares.
+   Clases clave: [0502 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0505 · Mediación familiar](../curriculum/modulos/modulo-28.md), [0511 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-28.md)
+1. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 0721–0737). Victimización secundaria, credibilidad del relato y declaración de menores.
+   Clases clave: [0727 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0731 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [0733 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
+1. 📚 [**Módulo 43 — Responsabilidad penal adolescente y ejecución de penas**](../curriculum/modulos/modulo-43.md) (clases 0794–0807). Cubre la responsabilidad penal adolescente y la ejecución de penas, vinculada a la justicia de menores.
+   Clases clave: [0794 · Sistema de responsabilidad penal adolescente: principios](../curriculum/modulos/modulo-43.md), [0795 · Procedimiento aplicable a adolescentes infractores](../curriculum/modulos/modulo-43.md), [0796 · Sanciones y medidas en el régimen penal adolescente](../curriculum/modulos/modulo-43.md)
+1. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1518–1534). Aporta perspectiva de género, violencia de pareja y medidas de protección, centrales en causas de familia.
+   Clases clave: [1521 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-86.md), [1526 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-86.md), [1527 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-86.md)
 
 ### Ampliación
 

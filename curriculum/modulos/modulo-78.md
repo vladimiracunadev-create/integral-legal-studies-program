@@ -3,9 +3,9 @@
 
 # Módulo 78 · Gestión de estudio, clientes y legal operations
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 78](../../assets/modulos/modulo-78.svg)
 
-**Bloque H · Práctica profesional** · 15 clases (12 de contenido y 3 de cierre) · Clases 1379–1393 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 15 clases (12 de contenido y 3 de cierre) · Clases 1395–1409 · Jurisdicción principal: Chile
 
 [← Módulo 77](modulo-77.md) · [Módulo 79 →](modulo-79.md)
 
@@ -34,26 +34,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1379 | Modelos de organización de un estudio jurídico | contenido | planificada |
-| 1380 | Captación, entrevista inicial y relación con el cliente | contenido | planificada |
-| 1381 | Cartas de encargo y definición del alcance del servicio | contenido | planificada |
-| 1382 | Fijación de honorarios y modelos de cobro | contenido | planificada |
-| 1383 | Gestión de plazos, agenda y vencimientos | contenido | planificada |
-| 1384 | Gestión de casos y expedientes | contenido | planificada |
-| 1385 | Control de conflictos y gestión de riesgos del estudio | contenido | planificada |
-| 1386 | Gestión del conocimiento y plantillas | contenido | planificada |
-| 1387 | Indicadores de desempeño y rentabilidad | contenido | planificada |
-| 1388 | Legal operations en el departamento jurídico de una empresa | contenido | planificada |
-| 1389 | Contratación y supervisión de abogados externos | contenido | planificada |
-| 1390 | Marketing jurídico responsable y reputación profesional | contenido | planificada |
-| 1391 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1392 | Evaluación aplicada | cierre | planificada |
-| 1393 | Integración y control de vigencia | cierre | planificada |
+| 1395 | Modelos de organización de un estudio jurídico | contenido | planificada |
+| 1396 | Captación, entrevista inicial y relación con el cliente | contenido | planificada |
+| 1397 | Cartas de encargo y definición del alcance del servicio | contenido | planificada |
+| 1398 | Fijación de honorarios y modelos de cobro | contenido | planificada |
+| 1399 | Gestión de plazos, agenda y vencimientos | contenido | planificada |
+| 1400 | Gestión de casos y expedientes | contenido | planificada |
+| 1401 | Control de conflictos y gestión de riesgos del estudio | contenido | planificada |
+| 1402 | Gestión del conocimiento y plantillas | contenido | planificada |
+| 1403 | Indicadores de desempeño y rentabilidad | contenido | planificada |
+| 1404 | Legal operations en el departamento jurídico de una empresa | contenido | planificada |
+| 1405 | Contratación y supervisión de abogados externos | contenido | planificada |
+| 1406 | Marketing jurídico responsable y reputación profesional | contenido | planificada |
+| 1407 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1408 | Evaluación aplicada | cierre | planificada |
+| 1409 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1391. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1392, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1407. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1408, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

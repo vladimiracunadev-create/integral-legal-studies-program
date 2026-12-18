@@ -14,7 +14,7 @@ El programa **no** te prepara para operar en terreno ni te habilita para un carg
 - Revisar qué atribuciones extraordinarias permite una declaración de catástrofe.
 - Analizar los límites de un estado de excepción y los derechos que protegen.
 - Evaluar la responsabilidad del Estado o de privados por un siniestro.
-- Orientar a afectados sobre seguros y mecanismos de reparación.
+- Estudiar cómo se orienta a afectados sobre seguros y mecanismos de reparación (en la práctica, solo con habilitación profesional).
 - Estudiar reglas de reconstrucción, propiedad y ordenamiento territorial.
 - Preparar escritos y recursos ante la autoridad o los tribunales.
 - Verificar que las normas aplicadas estén vigentes y con fecha de consulta.
@@ -49,18 +49,18 @@ El programa **no** te prepara para operar en terreno ni te habilita para un carg
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 0173–0190). Explica quién decide en el Estado y con qué atribuciones.
-   Clases clave: [0173 · Separación de funciones y órganos del Estado](../curriculum/modulos/modulo-12.md), [0176 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [0183 · Ley de Presupuestos y administración financiera del Estado](../curriculum/modulos/modulo-12.md)
-2. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 0191–0212). Es tu base administrativa: actos, potestades y control de las medidas.
-   Clases clave: [0196 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [0197 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0203 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-13.md)
-3. 📚 [**Módulo 21 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-21.md) (clases 0350–0364). Aporta las reglas de responsabilidad civil aplicables a siniestros y daños.
-   Clases clave: [0353 · Responsabilidad extracontractual: delito y cuasidelito civil](../curriculum/modulos/modulo-21.md), [0354 · Elementos: hecho, culpa o dolo, daño y causalidad](../curriculum/modulos/modulo-21.md), [0357 · Responsabilidad por el hecho ajeno](../curriculum/modulos/modulo-21.md)
-4. 📚 [**Módulo 55 — Seguros**](../curriculum/modulos/modulo-55.md) (clases 0996–1006). Explica el contrato de seguro, el siniestro y la indemnización.
-   Clases clave: [0996 · Contrato de seguro: elementos y clasificación](../curriculum/modulos/modulo-55.md), [1002 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md), [1003 · Corredores, liquidadores y supervisión de aseguradoras](../curriculum/modulos/modulo-55.md)
-5. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 1063–1078). Cubre urbanismo, construcción y vivienda, centrales para reconstruir.
-   Clases clave: [1064 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [1065 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-59.md), [1075 · Vivienda social, subsidios y políticas habitacionales](../curriculum/modulos/modulo-59.md)
-6. 📚 [**Módulo 94 — Emergencias, catástrofes y protección civil**](../curriculum/modulos/modulo-94.md) (clases 1619–1631). Es el módulo propio del rol: protección civil, catástrofes, responsabilidad y reconstrucción.
-   Clases clave: [1619 · Sistema nacional de protección civil y gestión del riesgo](../curriculum/modulos/modulo-94.md), [1622 · Estado de excepción por catástrofe y sus límites](../curriculum/modulos/modulo-94.md), [1623 · Responsabilidad del Estado por omisión en emergencias](../curriculum/modulos/modulo-94.md), [1625 · Seguros catastróficos y mecanismos de reparación](../curriculum/modulos/modulo-94.md)
+1. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 0174–0191). Explica quién decide en el Estado y con qué atribuciones.
+   Clases clave: [0174 · Separación de funciones y órganos del Estado](../curriculum/modulos/modulo-12.md), [0177 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [0184 · Ley de Presupuestos y administración financiera del Estado](../curriculum/modulos/modulo-12.md)
+2. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 0192–0213). Es tu base administrativa: actos, potestades y control de las medidas.
+   Clases clave: [0197 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [0198 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0204 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-13.md)
+3. 📚 [**Módulo 21 — Responsabilidad civil contractual y extracontractual**](../curriculum/modulos/modulo-21.md) (clases 0354–0368). Aporta las reglas de responsabilidad civil aplicables a siniestros y daños.
+   Clases clave: [0357 · Responsabilidad extracontractual: delito y cuasidelito civil](../curriculum/modulos/modulo-21.md), [0358 · Elementos: hecho, culpa o dolo, daño y causalidad](../curriculum/modulos/modulo-21.md), [0361 · Responsabilidad por el hecho ajeno](../curriculum/modulos/modulo-21.md)
+4. 📚 [**Módulo 55 — Seguros**](../curriculum/modulos/modulo-55.md) (clases 1008–1019). Explica el contrato de seguro, el siniestro y la indemnización.
+   Clases clave: [1008 · Contrato de seguro: elementos y clasificación](../curriculum/modulos/modulo-55.md), [1014 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md), [1015 · Corredores, liquidadores y supervisión de aseguradoras](../curriculum/modulos/modulo-55.md)
+5. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 1077–1092). Cubre urbanismo, construcción y vivienda, centrales para reconstruir.
+   Clases clave: [1078 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [1079 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-59.md), [1089 · Vivienda social, subsidios y políticas habitacionales](../curriculum/modulos/modulo-59.md)
+6. 📚 [**Módulo 94 — Emergencias, catástrofes y protección civil**](../curriculum/modulos/modulo-94.md) (clases 1635–1648). Es el módulo propio del rol: protección civil, catástrofes, responsabilidad y reconstrucción.
+   Clases clave: [1635 · Sistema nacional de protección civil y gestión del riesgo](../curriculum/modulos/modulo-94.md), [1638 · Estado de excepción por catástrofe y sus límites](../curriculum/modulos/modulo-94.md), [1639 · Responsabilidad del Estado por omisión en emergencias](../curriculum/modulos/modulo-94.md), [1641 · Seguros catastróficos y mecanismos de reparación](../curriculum/modulos/modulo-94.md)
 
 ### Ampliación
 

@@ -3,9 +3,9 @@
 
 # Bloque C · Derecho privado y procesal civil
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -33,6 +33,7 @@ Prerrequisitos: 01, 02
 - Bienes corporales e incorporales, muebles e inmuebles
 - Bienes nacionales de uso público y bienes fiscales
 - El patrimonio y sus características
+- Derechos de la personalidad: honor, imagen e intimidad
 
 ## 18 · Acto jurídico
 Objetivo: Analizar los requisitos, vicios, efectos y extinción del acto jurídico.
@@ -51,6 +52,7 @@ Prerrequisitos: 17
 - Ineficacia: nulidad absoluta y relativa
 - Inoponibilidad y otras sanciones de ineficacia
 - Interpretación del acto jurídico
+- Principios generales: buena fe, abuso del derecho y fraude a la ley
 
 ## 19 · Obligaciones
 Objetivo: Dominar la teoría general de las obligaciones, sus efectos y modos de extinguirlas.
@@ -145,6 +147,8 @@ Prerrequisitos: 17
 - Copropiedad o comunidad
 - Usufructo, uso y habitación
 - Servidumbres y propiedad fiduciaria
+- Derechos reales de garantía: prenda e hipoteca
+- Fideicomiso y propiedad fiduciaria
 
 ## 23 · Derecho de familia
 Objetivo: Analizar el matrimonio, filiación, regímenes patrimoniales y el procedimiento ante tribunales de familia.
@@ -234,6 +238,8 @@ Prerrequisitos: 17, 18, 19
 - Medidas prejudiciales y cautelares
 - La sentencia: requisitos y clases
 - Cosa juzgada y costas
+- Implicancias y recusaciones de los jueces
+- Acumulación de autos y de acciones
 
 ## 27 · Procesos especiales, recursos y ejecución
 Objetivo: Conocer los procedimientos especiales, los recursos procesales y la ejecución civil.
@@ -258,6 +264,7 @@ Prerrequisitos: 26
 - Tercerías
 - Cumplimiento incidental de la sentencia
 - Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer
+- Recurso de hecho
 
 ## 28 · Medios alternativos: negociación, mediación y arbitraje
 Objetivo: Aplicar los mecanismos alternativos de solución de controversias.

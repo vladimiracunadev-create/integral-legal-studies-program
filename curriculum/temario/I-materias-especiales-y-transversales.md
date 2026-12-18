@@ -3,9 +3,9 @@
 
 # Bloque I · Materias especiales y transversales
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,7 +67,7 @@ Prerrequisitos: 09, 10, 66
 
 ## 87 · Previsión social y sistema de pensiones
 Objetivo: dominar la estructura y las prestaciones de la seguridad social chilena y su litigación.
-Prerrequisitos: 09, 33
+Prerrequisitos: 09, 44
 - Principios y fuentes del derecho de la seguridad social
 - Evolución histórica de la previsión en Chile
 - Sistema de capitalización individual y administradoras de fondos
@@ -103,7 +103,7 @@ Prerrequisitos: 09, 10, 70
 - Estados de excepción constitucional y empleo de las Fuerzas Armadas
 - Jurisdicción militar: competencia y límites
 - Estándares interamericanos sobre justicia militar y civiles
-- Delitos militares y código de justicia militar
+- Delitos militares y Código de Justicia Militar
 - Derecho de los conflictos armados aplicado a las fuerzas chilenas
 - Carrera militar, disciplina y régimen sancionatorio interno
 - Derechos fundamentales del personal uniformado
@@ -111,10 +111,10 @@ Prerrequisitos: 09, 10, 70
 
 ## 90 · Pesca, acuicultura, recursos forestales y del mar
 Objetivo: dominar el régimen jurídico de los recursos hidrobiológicos, forestales y del espacio marítimo.
-Prerrequisitos: 09, 12, 59
+Prerrequisitos: 09, 12, 57, 58
 - Convención sobre el Derecho del Mar y zonas marítimas
 - Dominio y uso de los recursos hidrobiológicos
-- Autoridad pesquera y Subsecretaría de Pesca
+- Autoridad pesquera y Subsecretaría de Pesca y Acuicultura
 - Pesca industrial, cuotas y límites de captura
 - Pesca artesanal y áreas de manejo
 - Acuicultura y concesiones acuícolas
@@ -174,7 +174,7 @@ Prerrequisitos: 75
 
 ## 94 · Emergencias, catástrofes y protección civil
 Objetivo: analizar el marco jurídico de la gestión del riesgo, la respuesta a catástrofes y la reparación posterior.
-Prerrequisitos: 09, 12, 54
+Prerrequisitos: 09, 12, 55
 - Sistema nacional de protección civil y gestión del riesgo
 - Servicio nacional de prevención y respuesta ante desastres
 - Zona de catástrofe y atribuciones extraordinarias
@@ -185,6 +185,7 @@ Prerrequisitos: 09, 12, 54
 - Reconstrucción, propiedad y ordenamiento territorial
 - Cambio climático, adaptación y litigio climático
 - Desplazamiento, migración climática y protección internacional
+- Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad
 
 <!-- pie:inicio -->
 ---

@@ -3,9 +3,9 @@
 
 # Bloque E · Laboral, empresa y finanzas
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -73,6 +73,7 @@ Prerrequisitos: 26, 44
 - Salud y licencias médicas
 - Accidentes del trabajo y enfermedades profesionales
 - Prevención de riesgos y responsabilidad civil del empleador
+- Recurso de unificación de jurisprudencia laboral
 
 ## 47 · Sociedades y gobierno corporativo
 Objetivo: Conocer los tipos societarios, su administración y las reglas de gobierno corporativo aplicables en Chile.
@@ -172,6 +173,7 @@ Prerrequisitos: 17, 18
 - Tributación internacional: residencia, fuente y establecimiento permanente
 - Infracciones y delitos tributarios
 - Planificación tributaria lícita y cumplimiento
+- Impuesto de timbres y estampillas y operaciones de crédito de dinero
 
 ## 52 · Litigación tributaria y aduanera
 Objetivo: Dominar los procedimientos de reclamación y defensa en materia tributaria y aduanera.
@@ -205,7 +207,7 @@ Prerrequisitos: 47
 
 ## 54 · Banca, mercado de valores y fintech
 Objetivo: Comprender la regulación bancaria, bursátil y de servicios financieros tecnológicos en Chile.
-Prerrequisitos: 19, 47
+Prerrequisitos: 19, 20, 47, 51
 - Sistema financiero chileno y sus reguladores
 - Ley General de Bancos y supervisión bancaria
 - Operaciones de crédito de dinero y contratos bancarios
@@ -235,6 +237,7 @@ Prerrequisitos: 19, 20
 - Seguro de responsabilidad civil
 - Siniestro, liquidación y pago de indemnización
 - Corredores, liquidadores y supervisión de aseguradoras
+- Seguros obligatorios y liquidadores de siniestros
 
 ## 56 · Libre competencia y protección del consumidor
 Objetivo: Conocer la defensa de la libre competencia y los derechos de los consumidores en Chile.
@@ -254,6 +257,7 @@ Prerrequisitos: 19, 51
 - Servicio Nacional del Consumidor y procedimientos de defensa
 - Acciones colectivas y comercio electrónico
 - Protección de datos del consumidor y tratamiento comercial
+- Procedimiento de consumo ante los juzgados de policía local
 
 <!-- pie:inicio -->
 ---

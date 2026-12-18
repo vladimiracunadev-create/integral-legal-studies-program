@@ -3,9 +3,9 @@
 
 # Módulo 66 · Derechos humanos: sistema universal
 
-**Integral Legal Studies Program · 94 módulos · 1.631 clases · Chile**
+**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.631-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 66](../../assets/modulos/modulo-66.svg)
 
-**Bloque G · Internacional y comparado** · 18 clases (15 de contenido y 3 de cierre) · Clases 1171–1188 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 18 clases (15 de contenido y 3 de cierre) · Clases 1186–1203 · Jurisdicción principal: Chile
 
 [← Módulo 65](modulo-65.md) · [Módulo 67 →](modulo-67.md)
 
@@ -36,29 +36,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1171 | Concepto y fundamentos de los derechos humanos | contenido | planificada |
-| 1172 | Origen histórico y la Declaración Universal de Derechos Humanos | contenido | planificada |
-| 1173 | Pacto Internacional de Derechos Civiles y Políticos | contenido | planificada |
-| 1174 | Pacto Internacional de Derechos Económicos, Sociales y Culturales | contenido | planificada |
-| 1175 | Convenciones temáticas: tortura, discriminación racial, mujer, niñez | contenido | planificada |
-| 1176 | Protección internacional de personas migrantes, refugiadas y apátridas | contenido | planificada |
-| 1177 | Convención sobre los Derechos de las Personas con Discapacidad: sistema universal | contenido | planificada |
-| 1178 | Comités de tratados y observaciones generales | contenido | planificada |
-| 1179 | Comunicaciones individuales ante los comités | contenido | planificada |
-| 1180 | Consejo de Derechos Humanos y examen periódico universal | contenido | planificada |
-| 1181 | Procedimientos especiales y relatores temáticos | contenido | planificada |
-| 1182 | Empresas y derechos humanos: principios rectores y debida diligencia | contenido | planificada |
-| 1183 | Incorporación de tratados de derechos humanos en Chile | contenido | planificada |
-| 1184 | Informes periódicos de Chile y recomendaciones de los órganos | contenido | planificada |
-| 1185 | Litigación estratégica de derechos humanos y causas de interés público | contenido | planificada |
-| 1186 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1187 | Evaluación aplicada | cierre | planificada |
-| 1188 | Integración y control de vigencia | cierre | planificada |
+| 1186 | Concepto y fundamentos de los derechos humanos | contenido | planificada |
+| 1187 | Origen histórico y la Declaración Universal de Derechos Humanos | contenido | planificada |
+| 1188 | Pacto Internacional de Derechos Civiles y Políticos | contenido | planificada |
+| 1189 | Pacto Internacional de Derechos Económicos, Sociales y Culturales | contenido | planificada |
+| 1190 | Convenciones temáticas: tortura, discriminación racial, mujer, niñez | contenido | planificada |
+| 1191 | Protección internacional de personas migrantes, refugiadas y apátridas | contenido | planificada |
+| 1192 | Convención sobre los Derechos de las Personas con Discapacidad: sistema universal | contenido | planificada |
+| 1193 | Comités de tratados y observaciones generales | contenido | planificada |
+| 1194 | Comunicaciones individuales ante los comités | contenido | planificada |
+| 1195 | Consejo de Derechos Humanos y examen periódico universal | contenido | planificada |
+| 1196 | Procedimientos especiales y relatores temáticos | contenido | planificada |
+| 1197 | Empresas y derechos humanos: principios rectores y debida diligencia | contenido | planificada |
+| 1198 | Incorporación de tratados de derechos humanos en Chile | contenido | planificada |
+| 1199 | Informes periódicos de Chile y recomendaciones de los órganos | contenido | planificada |
+| 1200 | Litigación estratégica de derechos humanos y causas de interés público | contenido | planificada |
+| 1201 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1202 | Evaluación aplicada | cierre | planificada |
+| 1203 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1186. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1187, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1201. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1202, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
