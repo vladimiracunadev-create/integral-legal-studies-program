@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 33 · Contabilidad, finanzas y peritaje económico
+# Módulo 33 · Proceso penal: etapas y garantías
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,56 +16,62 @@
 
 ![Módulo 33](../../assets/modulos/modulo-33.svg)
 
-**Bloque D · Laboral, empresa y regulación** · Clases 0641–0660 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 25 clases (22 de contenido y 3 de cierre) · Clases 0548–0572 · Jurisdicción principal: Chile
 
 [← Módulo 32](modulo-32.md) · [Módulo 34 →](modulo-34.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Dominar las etapas del proceso penal chileno, sus actores y las garantías del debido proceso.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 30 · Ley penal y teoría del delito](modulo-30.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0641 | Mapa y fundamentos | planificada |
-| 0642 | Fuentes y jerarquía | planificada |
-| 0643 | Conceptos nucleares I | planificada |
-| 0644 | Conceptos nucleares II | planificada |
-| 0645 | Normativa chilena | planificada |
-| 0646 | Jurisprudencia | planificada |
-| 0647 | Doctrina y controversias | planificada |
-| 0648 | Derecho comparado | planificada |
-| 0649 | Caso guiado I | planificada |
-| 0650 | Caso guiado II | planificada |
-| 0651 | Documentos y escritos | planificada |
-| 0652 | Prueba y evidencia | planificada |
-| 0653 | Procedimiento y flujo | planificada |
-| 0654 | Oralidad y comunicación | planificada |
-| 0655 | Ética, sesgos y riesgos | planificada |
-| 0656 | Tecnología e IA | planificada |
-| 0657 | Errores frecuentes | planificada |
-| 0658 | Laboratorio adversarial | planificada |
-| 0659 | Evaluación aplicada | planificada |
-| 0660 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0548 | Evolución del proceso penal chileno y la reforma procesal | contenido | planificada |
+| 0549 | Principios del sistema acusatorio | contenido | planificada |
+| 0550 | Debido proceso y presunción de inocencia | contenido | planificada |
+| 0551 | Competencia penal y jueces de garantía | contenido | planificada |
+| 0552 | Sujetos procesales y sus roles | contenido | planificada |
+| 0553 | Acción penal pública, privada y mixta | contenido | planificada |
+| 0554 | Inicio del procedimiento: denuncia y querella | contenido | planificada |
+| 0555 | Investigación formalizada y desformalizada | contenido | planificada |
+| 0556 | Principio de oportunidad y facultad de no investigar | contenido | planificada |
+| 0557 | Formalización de la investigación | contenido | planificada |
+| 0558 | Medidas cautelares personales | contenido | planificada |
+| 0559 | Prisión preventiva y sus requisitos | contenido | planificada |
+| 0560 | Medidas cautelares reales | contenido | planificada |
+| 0561 | Detención y control de detención | contenido | planificada |
+| 0562 | Salidas alternativas: suspensión condicional del procedimiento | contenido | planificada |
+| 0563 | Acuerdos reparatorios | contenido | planificada |
+| 0564 | Cierre de la investigación y decisiones del fiscal | contenido | planificada |
+| 0565 | Sobreseimiento y su impugnación | contenido | planificada |
+| 0566 | Acusación y audiencia de preparación del juicio oral | contenido | planificada |
+| 0567 | Exclusión de prueba y prueba ilícita | contenido | planificada |
+| 0568 | Procedimiento simplificado y monitorio | contenido | planificada |
+| 0569 | Procedimiento abreviado | contenido | planificada |
+| 0570 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0571 | Evaluación aplicada | cierre | planificada |
+| 0572 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0658. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0659, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0570. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0571, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Corporativo y M&A](../../docs/RUTAS_DE_APRENDIZAJE.md#corporativo)
-- [Compliance y derecho penal económico](../../docs/RUTAS_DE_APRENDIZAJE.md#compliance)
-- [Tributario](../../docs/RUTAS_DE_APRENDIZAJE.md#tributario)
+- [Litigación](../../docs/RUTAS_DE_APRENDIZAJE.md#litigacion)
+- [Fiscalía](../../docs/RUTAS_DE_APRENDIZAJE.md#fiscalia)
+- [Defensa penal](../../docs/RUTAS_DE_APRENDIZAJE.md#defensa-penal)
+- [Judicatura](../../docs/RUTAS_DE_APRENDIZAJE.md#judicatura)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -74,3 +80,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

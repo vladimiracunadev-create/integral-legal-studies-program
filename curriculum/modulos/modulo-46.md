@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 46 · Internacional público y tratados
+# Módulo 46 · Proceso laboral, seguridad social y riesgos del trabajo
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,54 +16,52 @@
 
 ![Módulo 46](../../assets/modulos/modulo-46.svg)
 
-**Bloque F · Internacional y comparado** · Clases 0901–0920 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 0769–0785 · Jurisdicción principal: Chile
 
 [← Módulo 45](modulo-45.md) · [Módulo 47 →](modulo-47.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Dominar los procedimientos judiciales laborales y los sistemas de seguridad social y de accidentes del trabajo.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 26 · Procesal civil: teoría general y juicio ordinario](modulo-26.md)
+- [Módulo 44 · Derecho del trabajo individual](modulo-44.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0901 | Mapa y fundamentos | planificada |
-| 0902 | Fuentes y jerarquía | planificada |
-| 0903 | Conceptos nucleares I | planificada |
-| 0904 | Conceptos nucleares II | planificada |
-| 0905 | Normativa chilena | planificada |
-| 0906 | Jurisprudencia | planificada |
-| 0907 | Doctrina y controversias | planificada |
-| 0908 | Derecho comparado | planificada |
-| 0909 | Caso guiado I | planificada |
-| 0910 | Caso guiado II | planificada |
-| 0911 | Documentos y escritos | planificada |
-| 0912 | Prueba y evidencia | planificada |
-| 0913 | Procedimiento y flujo | planificada |
-| 0914 | Oralidad y comunicación | planificada |
-| 0915 | Ética, sesgos y riesgos | planificada |
-| 0916 | Tecnología e IA | planificada |
-| 0917 | Errores frecuentes | planificada |
-| 0918 | Laboratorio adversarial | planificada |
-| 0919 | Evaluación aplicada | planificada |
-| 0920 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0769 | Justicia laboral: tribunales y principios del proceso | contenido | planificada |
+| 0770 | Procedimiento de aplicación general | contenido | planificada |
+| 0771 | Procedimiento monitorio | contenido | planificada |
+| 0772 | Procedimiento de tutela de derechos fundamentales | contenido | planificada |
+| 0773 | Prueba en el proceso laboral | contenido | planificada |
+| 0774 | Recursos en materia laboral | contenido | planificada |
+| 0775 | Cobranza laboral y previsional | contenido | planificada |
+| 0776 | Dirección del Trabajo: fiscalización y multas administrativas | contenido | planificada |
+| 0777 | Principios y estructura de la seguridad social | contenido | planificada |
+| 0778 | Sistema de pensiones: capitalización individual y pilar solidario | contenido | planificada |
+| 0779 | Seguro de cesantía | contenido | planificada |
+| 0780 | Salud y licencias médicas | contenido | planificada |
+| 0781 | Accidentes del trabajo y enfermedades profesionales | contenido | planificada |
+| 0782 | Prevención de riesgos y responsabilidad civil del empleador | contenido | planificada |
+| 0783 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0784 | Evaluación aplicada | cierre | planificada |
+| 0785 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0918. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0919, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0783. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0784, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Internacional y derechos humanos](../../docs/RUTAS_DE_APRENDIZAJE.md#internacional)
+- [Laboral](../../docs/RUTAS_DE_APRENDIZAJE.md#laboral)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -72,3 +70,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

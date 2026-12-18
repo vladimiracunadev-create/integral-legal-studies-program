@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 32 · Tributario y litigación tributaria
+# Módulo 32 · Derecho penal especial
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,54 +16,63 @@
 
 ![Módulo 32](../../assets/modulos/modulo-32.svg)
 
-**Bloque D · Laboral, empresa y regulación** · Clases 0621–0640 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 27 clases (24 de contenido y 3 de cierre) · Clases 0521–0547 · Jurisdicción principal: Chile
 
 [← Módulo 31](modulo-31.md) · [Módulo 33 →](modulo-33.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Analizar los tipos penales por bien jurídico protegido, con sus elementos, problemas y penalidad.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 30 · Ley penal y teoría del delito](modulo-30.md)
+- [Módulo 31 · Penas y consecuencias jurídicas del delito](modulo-31.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0621 | Mapa y fundamentos | planificada |
-| 0622 | Fuentes y jerarquía | planificada |
-| 0623 | Conceptos nucleares I | planificada |
-| 0624 | Conceptos nucleares II | planificada |
-| 0625 | Normativa chilena | planificada |
-| 0626 | Jurisprudencia | planificada |
-| 0627 | Doctrina y controversias | planificada |
-| 0628 | Derecho comparado | planificada |
-| 0629 | Caso guiado I | planificada |
-| 0630 | Caso guiado II | planificada |
-| 0631 | Documentos y escritos | planificada |
-| 0632 | Prueba y evidencia | planificada |
-| 0633 | Procedimiento y flujo | planificada |
-| 0634 | Oralidad y comunicación | planificada |
-| 0635 | Ética, sesgos y riesgos | planificada |
-| 0636 | Tecnología e IA | planificada |
-| 0637 | Errores frecuentes | planificada |
-| 0638 | Laboratorio adversarial | planificada |
-| 0639 | Evaluación aplicada | planificada |
-| 0640 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0521 | Delitos contra la vida: homicidio simple y calificado | contenido | planificada |
+| 0522 | Parricidio y femicidio | contenido | planificada |
+| 0523 | Infanticidio, aborto y su regulación | contenido | planificada |
+| 0524 | Auxilio al suicidio y homicidio en riña | contenido | planificada |
+| 0525 | Lesiones y su gradación | contenido | planificada |
+| 0526 | Delitos contra la libertad: secuestro y sustracción de menores | contenido | planificada |
+| 0527 | Amenazas y coacciones | contenido | planificada |
+| 0528 | Delitos contra la libertad e indemnidad sexual | contenido | planificada |
+| 0529 | Delitos contra la inviolabilidad del domicilio y la intimidad | contenido | planificada |
+| 0530 | Delitos contra el honor: injuria y calumnia | contenido | planificada |
+| 0531 | Hurto y robo con fuerza | contenido | planificada |
+| 0532 | Robo con violencia o intimidación | contenido | planificada |
+| 0533 | Receptación y abigeato | contenido | planificada |
+| 0534 | Estafa y otros engaños | contenido | planificada |
+| 0535 | Apropiación indebida y administración desleal | contenido | planificada |
+| 0536 | Daños e incendio | contenido | planificada |
+| 0537 | Delitos de falsedad: falsificación de instrumentos | contenido | planificada |
+| 0538 | Delitos contra la fe pública y el orden público | contenido | planificada |
+| 0539 | Delitos de la función pública cometidos por funcionarios | contenido | planificada |
+| 0540 | Cohecho y soborno | contenido | planificada |
+| 0541 | Malversación de caudales públicos y fraude al fisco | contenido | planificada |
+| 0542 | Delitos en materia de tráfico de drogas | contenido | planificada |
+| 0543 | Delitos de tránsito y conducción bajo la influencia del alcohol | contenido | planificada |
+| 0544 | Delitos contra la seguridad del Estado y terrorismo | contenido | planificada |
+| 0545 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0546 | Evaluación aplicada | cierre | planificada |
+| 0547 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0638. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0639, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0545. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0546, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Tributario](../../docs/RUTAS_DE_APRENDIZAJE.md#tributario)
+- [Fiscalía](../../docs/RUTAS_DE_APRENDIZAJE.md#fiscalia)
+- [Defensa penal](../../docs/RUTAS_DE_APRENDIZAJE.md#defensa-penal)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -72,3 +81,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

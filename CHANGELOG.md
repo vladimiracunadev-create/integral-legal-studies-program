@@ -3,9 +3,9 @@
 
 # 📝 Cambios
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](docs/README.md) · [🏛️ Fuentes](docs/FUENTES-OFICIALES.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
@@ -25,7 +25,8 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 - **Comunidad:** `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SECURITY_AND_ETHICS.md`, `SUPPORT.md`, `AGENTS.md`, plantillas de issues y de pull request.
 - **Guías:** `docs/` con empieza aquí, guía del estudiante y del formador, método, competencias, ética, preguntas frecuentes, arquitectura, alcance, validación, pruebas y fuentes oficiales.
 - **Rutas:** 22 rutas con sus módulos en `data/rutas.json` y `docs/RUTAS_DE_APRENDIZAJE.md`.
-- **Currículo navegable:** `curriculum/INDEX.md` y un README por cada uno de los 60 módulos, generados desde el CSV.
+- **Currículo rediseñado:** 8 bloques y 83 módulos con número de clases variable según la materia (más 3 clases de cierre por módulo). Nuevos módulos (derechos fundamentales, transparencia y datos personales, ejecución penal, seguros, ética profesional, entre otros) y bloques reordenados. Fuente de verdad en `curriculum/temario/`; el plan, el índice y un README por módulo se generan de ahí.
+- **Pie de página** generado en todos los README y documentos.
 - **Visual:** portada, mapa de módulos, flujo de clase y una tarjeta SVG por módulo, originales.
 - **Roles:** `data/roles.json` con competencias, límites, documentos y fuentes de los 21 roles.
 - **Agentes:** 8 perfiles de apoyo en `agents/` (opcionales, solo texto).
@@ -37,9 +38,24 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 - Plantillas, rúbrica, laboratorios, casos, fuentes, método y matriz de cobertura ampliados.
 - `manifest.json` pasa de `0.1-planificacion` a `0.2.0`.
 
-### Sin cambios
-- La numeración de las 1.200 clases y los 60 módulos.
+### Reemplazado
+- El plan uniforme de 1.200 clases en 60 módulos de 20 (`plan_1200_clases.csv`) por el temario por bloques.
 
 ## [0.1] — 2026-10-02
 
 - Plan base: 1.200 clases en 60 módulos, estándar de clase profunda, plantillas, fuentes, laboratorios y rutas.
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](CONTRIBUTING.md) · [📜 Licencias](LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 47 · Internacional privado y cooperación
+# Módulo 47 · Sociedades y gobierno corporativo
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,54 +16,54 @@
 
 ![Módulo 47](../../assets/modulos/modulo-47.svg)
 
-**Bloque F · Internacional y comparado** · Clases 0921–0940 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 19 clases (16 de contenido y 3 de cierre) · Clases 0786–0804 · Jurisdicción principal: Chile
 
 [← Módulo 46](modulo-46.md) · [Módulo 48 →](modulo-48.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Conocer los tipos societarios, su administración y las reglas de gobierno corporativo aplicables en Chile.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 19 · Obligaciones](modulo-19.md)
+- [Módulo 20 · Contratos civiles](modulo-20.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0921 | Mapa y fundamentos | planificada |
-| 0922 | Fuentes y jerarquía | planificada |
-| 0923 | Conceptos nucleares I | planificada |
-| 0924 | Conceptos nucleares II | planificada |
-| 0925 | Normativa chilena | planificada |
-| 0926 | Jurisprudencia | planificada |
-| 0927 | Doctrina y controversias | planificada |
-| 0928 | Derecho comparado | planificada |
-| 0929 | Caso guiado I | planificada |
-| 0930 | Caso guiado II | planificada |
-| 0931 | Documentos y escritos | planificada |
-| 0932 | Prueba y evidencia | planificada |
-| 0933 | Procedimiento y flujo | planificada |
-| 0934 | Oralidad y comunicación | planificada |
-| 0935 | Ética, sesgos y riesgos | planificada |
-| 0936 | Tecnología e IA | planificada |
-| 0937 | Errores frecuentes | planificada |
-| 0938 | Laboratorio adversarial | planificada |
-| 0939 | Evaluación aplicada | planificada |
-| 0940 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0786 | Contrato de sociedad y personalidad jurídica | contenido | planificada |
+| 0787 | Clasificación de las sociedades y sus elementos | contenido | planificada |
+| 0788 | Sociedad colectiva y sociedad en comandita | contenido | planificada |
+| 0789 | Sociedad de responsabilidad limitada | contenido | planificada |
+| 0790 | Sociedad por acciones | contenido | planificada |
+| 0791 | Sociedad anónima: constitución y capital | contenido | planificada |
+| 0792 | Sociedades anónimas abiertas y cerradas | contenido | planificada |
+| 0793 | Acciones, series y derechos de los accionistas | contenido | planificada |
+| 0794 | Junta de accionistas y quórum | contenido | planificada |
+| 0795 | Directorio: deberes, responsabilidad y comités | contenido | planificada |
+| 0796 | Gerencia y administración de la sociedad | contenido | planificada |
+| 0797 | Derechos de minorías y derecho a retiro | contenido | planificada |
+| 0798 | Transformación, fusión y división de sociedades | contenido | planificada |
+| 0799 | Disolución y liquidación societaria | contenido | planificada |
+| 0800 | Grupos empresariales y sociedades relacionadas | contenido | planificada |
+| 0801 | Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica | contenido | planificada |
+| 0802 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0803 | Evaluación aplicada | cierre | planificada |
+| 0804 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0938. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0939, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0802. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0803, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Internacional y derechos humanos](../../docs/RUTAS_DE_APRENDIZAJE.md#internacional)
+- [Corporativo y M&A](../../docs/RUTAS_DE_APRENDIZAJE.md#corporativo)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -72,3 +72,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

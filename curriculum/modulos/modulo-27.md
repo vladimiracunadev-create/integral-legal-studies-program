@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 27 · Laboral individual y colectivo
+# Módulo 27 · Procesos especiales, recursos y ejecución
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,54 +16,56 @@
 
 ![Módulo 27](../../assets/modulos/modulo-27.svg)
 
-**Bloque D · Laboral, empresa y regulación** · Clases 0521–0540 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 20 clases (17 de contenido y 3 de cierre) · Clases 0433–0452 · Jurisdicción principal: Chile
 
 [← Módulo 26](modulo-26.md) · [Módulo 28 →](modulo-28.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Conocer los procedimientos especiales, los recursos procesales y la ejecución civil.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 26 · Procesal civil: teoría general y juicio ordinario](modulo-26.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0521 | Mapa y fundamentos | planificada |
-| 0522 | Fuentes y jerarquía | planificada |
-| 0523 | Conceptos nucleares I | planificada |
-| 0524 | Conceptos nucleares II | planificada |
-| 0525 | Normativa chilena | planificada |
-| 0526 | Jurisprudencia | planificada |
-| 0527 | Doctrina y controversias | planificada |
-| 0528 | Derecho comparado | planificada |
-| 0529 | Caso guiado I | planificada |
-| 0530 | Caso guiado II | planificada |
-| 0531 | Documentos y escritos | planificada |
-| 0532 | Prueba y evidencia | planificada |
-| 0533 | Procedimiento y flujo | planificada |
-| 0534 | Oralidad y comunicación | planificada |
-| 0535 | Ética, sesgos y riesgos | planificada |
-| 0536 | Tecnología e IA | planificada |
-| 0537 | Errores frecuentes | planificada |
-| 0538 | Laboratorio adversarial | planificada |
-| 0539 | Evaluación aplicada | planificada |
-| 0540 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0433 | Procedimiento sumario | contenido | planificada |
+| 0434 | Procedimiento de menor cuantía y de mínima cuantía | contenido | planificada |
+| 0435 | Procedimientos especiales en materia de arrendamiento | contenido | planificada |
+| 0436 | Juicios de partición | contenido | planificada |
+| 0437 | Procedimientos no contenciosos o actos judiciales no contenciosos | contenido | planificada |
+| 0438 | Recurso de reposición | contenido | planificada |
+| 0439 | Recurso de apelación | contenido | planificada |
+| 0440 | Recurso de casación en la forma | contenido | planificada |
+| 0441 | Recurso de casación en el fondo | contenido | planificada |
+| 0442 | Recurso de queja y de revisión | contenido | planificada |
+| 0443 | Juicio ejecutivo: título ejecutivo y requerimiento | contenido | planificada |
+| 0444 | Excepciones del juicio ejecutivo | contenido | planificada |
+| 0445 | Embargo y bienes inembargables | contenido | planificada |
+| 0446 | Realización de bienes embargados | contenido | planificada |
+| 0447 | Tercerías | contenido | planificada |
+| 0448 | Cumplimiento incidental de la sentencia | contenido | planificada |
+| 0449 | Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer | contenido | planificada |
+| 0450 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0451 | Evaluación aplicada | cierre | planificada |
+| 0452 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0538. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0539, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0450. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0451, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Laboral](../../docs/RUTAS_DE_APRENDIZAJE.md#laboral)
+- [Litigación](../../docs/RUTAS_DE_APRENDIZAJE.md#litigacion)
+- [Judicatura](../../docs/RUTAS_DE_APRENDIZAJE.md#judicatura)
+- [Civil](../../docs/RUTAS_DE_APRENDIZAJE.md#civil)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -72,3 +74,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

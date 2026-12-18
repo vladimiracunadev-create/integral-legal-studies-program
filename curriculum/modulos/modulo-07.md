@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 07 · Investigación, doctrina, jurisprudencia y citación
+# Módulo 07 · Investigación jurídica, doctrina y citación
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,49 +16,46 @@
 
 ![Módulo 07](../../assets/modulos/modulo-07.svg)
 
-**Bloque A · Fundamentos y competencias** · Clases 0121–0140 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 0089–0103 · Jurisdicción principal: Chile
 
 [← Módulo 06](modulo-06.md) · [Módulo 08 →](modulo-08.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+investigar, contrastar y citar fuentes jurídicas con método y honestidad intelectual.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 05 · Lenguaje jurídico, semántica y latín](modulo-05.md)
+- [Módulo 06 · Lectura jurídica, memoria y estudio](modulo-06.md)
 
-Los módulos anteriores del bloque A (01–06).
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0121 | Mapa y fundamentos | planificada |
-| 0122 | Fuentes y jerarquía | planificada |
-| 0123 | Conceptos nucleares I | planificada |
-| 0124 | Conceptos nucleares II | planificada |
-| 0125 | Normativa chilena | planificada |
-| 0126 | Jurisprudencia | planificada |
-| 0127 | Doctrina y controversias | planificada |
-| 0128 | Derecho comparado | planificada |
-| 0129 | Caso guiado I | planificada |
-| 0130 | Caso guiado II | planificada |
-| 0131 | Documentos y escritos | planificada |
-| 0132 | Prueba y evidencia | planificada |
-| 0133 | Procedimiento y flujo | planificada |
-| 0134 | Oralidad y comunicación | planificada |
-| 0135 | Ética, sesgos y riesgos | planificada |
-| 0136 | Tecnología e IA | planificada |
-| 0137 | Errores frecuentes | planificada |
-| 0138 | Laboratorio adversarial | planificada |
-| 0139 | Evaluación aplicada | planificada |
-| 0140 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0089 | Qué es la investigación jurídica y sus tipos | contenido | planificada |
+| 0090 | Formulación del problema y de la pregunta de investigación | contenido | planificada |
+| 0091 | Búsqueda de doctrina: libros, revistas y tesis | contenido | planificada |
+| 0092 | Evaluación de la calidad de una fuente | contenido | planificada |
+| 0093 | Derecho comparado como método de investigación | contenido | planificada |
+| 0094 | Jurisprudencia como objeto de análisis | contenido | planificada |
+| 0095 | Construcción de un marco normativo y doctrinal | contenido | planificada |
+| 0096 | Redacción de un informe o memoria jurídica | contenido | planificada |
+| 0097 | Citación de normas, sentencias y doctrina | contenido | planificada |
+| 0098 | Sistemas y estilos de citación académica | contenido | planificada |
+| 0099 | Plagio, atribución y ética de la investigación | contenido | planificada |
+| 0100 | Uso responsable de la inteligencia artificial en la investigación | contenido | planificada |
+| 0101 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0102 | Evaluación aplicada | cierre | planificada |
+| 0103 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0138. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0139, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0101. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0102, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -74,3 +71,18 @@ Los módulos anteriores del bloque A (01–06).
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

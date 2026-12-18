@@ -1,0 +1,86 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 66 · Derechos humanos: sistema universal
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 66](../../assets/modulos/modulo-66.svg)
+
+**Bloque G · Internacional y comparado** · 15 clases (12 de contenido y 3 de cierre) · Clases 1091–1105 · Jurisdicción principal: Chile
+
+[← Módulo 65](modulo-65.md) · [Módulo 67 →](modulo-67.md)
+
+## 🎯 Objetivo
+
+comprender los órganos y mecanismos de la Organización de las Naciones Unidas y su efecto en el ordenamiento chileno.
+
+## 🧩 Prerrequisitos
+
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 02 · Historia del Derecho](modulo-02.md)
+- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1091 | Concepto y fundamentos de los derechos humanos | contenido | planificada |
+| 1092 | Origen histórico y la Declaración Universal de Derechos Humanos | contenido | planificada |
+| 1093 | Pacto Internacional de Derechos Civiles y Políticos | contenido | planificada |
+| 1094 | Pacto Internacional de Derechos Económicos, Sociales y Culturales | contenido | planificada |
+| 1095 | Convenciones temáticas: tortura, discriminación racial, mujer, niñez | contenido | planificada |
+| 1096 | Convención sobre los Derechos de las Personas con Discapacidad: sistema universal | contenido | planificada |
+| 1097 | Comités de tratados y observaciones generales | contenido | planificada |
+| 1098 | Comunicaciones individuales ante los comités | contenido | planificada |
+| 1099 | Consejo de Derechos Humanos y examen periódico universal | contenido | planificada |
+| 1100 | Procedimientos especiales y relatores temáticos | contenido | planificada |
+| 1101 | Incorporación de tratados de derechos humanos en Chile | contenido | planificada |
+| 1102 | Informes periódicos de Chile y recomendaciones de los órganos | contenido | planificada |
+| 1103 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1104 | Evaluación aplicada | cierre | planificada |
+| 1105 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1103. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1104, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- [Internacional y derechos humanos](../../docs/RUTAS_DE_APRENDIZAJE.md#internacional)
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

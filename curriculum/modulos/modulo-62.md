@@ -1,0 +1,91 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 62 · Propiedad intelectual e industrial
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 62](../../assets/modulos/modulo-62.svg)
+
+**Bloque F · Sectores regulados y especiales** · 19 clases (16 de contenido y 3 de cierre) · Clases 1031–1049 · Jurisdicción principal: Chile
+
+[← Módulo 61](modulo-61.md) · [Módulo 63 →](modulo-63.md)
+
+## 🎯 Objetivo
+
+dominar los regímenes de derecho de autor, marcas, patentes y otras creaciones, con sus procedimientos y su protección.
+
+## 🧩 Prerrequisitos
+
+- [Módulo 13 · Derecho administrativo general](modulo-13.md)
+- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
+- [Módulo 20 · Contratos civiles](modulo-20.md)
+- [Módulo 21 · Responsabilidad civil contractual y extracontractual](modulo-21.md)
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1031 | Fundamentos de la propiedad intelectual e industrial | contenido | planificada |
+| 1032 | Ley de propiedad intelectual: obra y autoría | contenido | planificada |
+| 1033 | Derechos patrimoniales y morales del autor | contenido | planificada |
+| 1034 | Limitaciones y excepciones al derecho de autor | contenido | planificada |
+| 1035 | Gestión colectiva y contratos de cesión y licencia | contenido | planificada |
+| 1036 | Derechos conexos de artistas, productores y organismos de radiodifusión | contenido | planificada |
+| 1037 | Software, bases de datos y licencias abiertas | contenido | planificada |
+| 1038 | Ley de propiedad industrial y el INAPI | contenido | planificada |
+| 1039 | Marcas: registro, oposición y uso | contenido | planificada |
+| 1040 | Marcas notorias y conflictos entre signos | contenido | planificada |
+| 1041 | Patentes de invención: requisitos y procedimiento | contenido | planificada |
+| 1042 | Modelos de utilidad, diseños industriales y secretos comerciales | contenido | planificada |
+| 1043 | Indicaciones geográficas y denominaciones de origen | contenido | planificada |
+| 1044 | Obtenciones vegetales y conocimientos tradicionales | contenido | planificada |
+| 1045 | Infracciones, medidas cautelares y acciones civiles y penales | contenido | planificada |
+| 1046 | Tratados internacionales y comparación con otros sistemas | contenido | planificada |
+| 1047 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1048 | Evaluación aplicada | cierre | planificada |
+| 1049 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1047. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1048, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- [Propiedad intelectual](../../docs/RUTAS_DE_APRENDIZAJE.md#propiedad-intelectual)
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

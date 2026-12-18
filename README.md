@@ -2,9 +2,13 @@
 
 # ⚖️ Integral Legal Studies Program
 
-![Portada del programa: 60 módulos, 1.200 clases, 22 rutas y 20 laboratorios](assets/portada.svg)
+![Portada del programa: módulos, clases, rutas y laboratorios](assets/portada.svg)
 
-## **1.200 clases · 60 módulos · de los fundamentos a la práctica y el proyecto final**
+<!-- cifras:inicio -->
+## **1.362 clases · 83 módulos · 8 bloques**
+
+[![Clases](https://img.shields.io/badge/clases-1.362%20·%2083%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
+<!-- cifras:fin -->
 
 **Programa integral de Derecho, justicia y práctica jurídica, con Chile como jurisdicción principal.**
 Fuente oficial y vigencia verificadas, jurisdicción siempre explícita, y la IA como apoyo, nunca como fuente.
@@ -12,7 +16,6 @@ Fuente oficial y vigencia verificadas, jurisdicción siempre explícita, y la IA
 [![Pruebas](https://github.com/vladimiracunadev-create/integral-legal-studies-program/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/actions/workflows/test.yml)
 [![Sitio](https://github.com/vladimiracunadev-create/integral-legal-studies-program/actions/workflows/pages.yml/badge.svg?branch=main)](https://vladimiracunadev-create.github.io/integral-legal-studies-program/)
 
-[![Clases](https://img.shields.io/badge/clases-1.200%20·%2060%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
 [![Jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=for-the-badge)](docs/ALCANCE.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-7c3aed?style=for-the-badge)](curriculum/INDEX.md)
 [![Versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=for-the-badge)](CHANGELOG.md)
@@ -43,11 +46,11 @@ Fuente oficial y vigencia verificadas, jurisdicción siempre explícita, y la IA
 > **Es un programa de estudio. No sustituye carrera, habilitación ni asesoría jurídica**, y no atiende casos reales. Base: 02-10-2026.
 
 > [!NOTE]
-> **Estado honesto:** el plan de las 1.200 clases, las guías, las plantillas, las rutas y las herramientas están completos. **Las clases se redactan una a una con fuente oficial verificada**; hoy todas figuran como `planificada`. Ver el [roadmap](ROADMAP.md).
+> **Estado honesto:** el temario completo (bloques, módulos y clases), las guías, las plantillas, las rutas y las herramientas están completos. **Las clases se redactan una a una con fuente oficial verificada**; hoy todas figuran como `planificada`. Ver el [roadmap](ROADMAP.md).
 
 ## 🎯 Qué es
 
-Un currículo de **60 módulos de 20 clases** que recorre el Derecho como se ejerce: fundamentos, razonamiento, derecho sustantivo y procesal chileno, investigación y prueba, empresa y regulación, sectores, internacional y comparado, y práctica profesional con clínica y proyecto final.
+Un currículo organizado en **bloques, módulos y clases** que recorre el Derecho como se ejerce: fundamentos y método, derecho público, privado y procesal civil, penal e investigación, empresa y finanzas, sectores regulados, internacional y comparado, y práctica profesional con clínica y proyecto final. **Cada módulo tiene las clases que su materia requiere** (no todos miden lo mismo) y cierra con tres clases comunes: laboratorio adversarial, evaluación aplicada e integración con control de vigencia.
 
 Cada clase sigue un [contrato de 26 puntos](docs/ESTANDAR_CLASE_PROFUNDA.md). **Una lista o un resumen no cuenta como clase.**
 
@@ -64,90 +67,114 @@ Cada clase sigue un [contrato de 26 puntos](docs/ESTANDAR_CLASE_PROFUNDA.md). **
 | 🚫 Nada inventado | Sin fuente verificable: `PENDIENTE DE VERIFICAR` |
 | 🏷️ Casos rotulados | Los ficticios dicen **FICTICIO** |
 
-## 🗺️ Los 60 módulos en siete bloques
+## 🗺️ Los módulos en ocho bloques
 
-![Mapa de los 60 módulos](assets/mapa-modulos.svg)
+![Mapa de los módulos](assets/mapa-modulos.svg)
 
 ```mermaid
 flowchart LR
-    A["🔵 A · Fundamentos<br/>01–08"] --> B["🟣 B · Constitucional y civil<br/>09–15"]
-    B --> C["🔴 C · Penal e investigación<br/>16–26"]
-    C --> D["🟢 D · Laboral, empresa<br/>27–34"]
-    D --> E["🟠 E · Público y sectores<br/>35–44"]
-    E --> F["🔷 F · Internacional<br/>45–50"]
-    F --> G["⚫ G · Práctica profesional<br/>51–60"]
+    A["🔵 A · Fundamentos y método"] --> B["🟣 B · Derecho público"]
+    B --> C["🟢 C · Privado y procesal civil"]
+    C --> D["🔴 D · Penal, investigación y forense"]
+    D --> E["🟠 E · Laboral, empresa y finanzas"]
+    E --> F["🔷 F · Sectores regulados"]
+    F --> G["🟣 G · Internacional y comparado"]
+    G --> H["⚫ H · Práctica profesional"]
 ```
 
 <!-- modulos:inicio -->
-| # | Módulo | Bloque | Clases | Estado |
+| # | Módulo | Bloque | Clases | Cobertura |
 |:-:|---|:-:|:-:|---|
-| 01 | [Fundamentos y pensamiento jurídico](curriculum/modulos/modulo-01.md) | A | 1–20 | 0/20 en redacción o más |
-| 02 | [Historia, filosofía y teoría del Derecho](curriculum/modulos/modulo-02.md) | A | 21–40 | 0/20 en redacción o más |
-| 03 | [Lógica, argumentación y falacias](curriculum/modulos/modulo-03.md) | A | 41–60 | 0/20 en redacción o más |
-| 04 | [Lenguaje, semántica, latín y glosario](curriculum/modulos/modulo-04.md) | A | 61–80 | 0/20 en redacción o más |
-| 05 | [Comprensión y lectura jurídica profunda](curriculum/modulos/modulo-05.md) | A | 81–100 | 0/20 en redacción o más |
-| 06 | [Lectura acelerada, memoria y estudio](curriculum/modulos/modulo-06.md) | A | 101–120 | 0/20 en redacción o más |
-| 07 | [Investigación, doctrina, jurisprudencia y citación](curriculum/modulos/modulo-07.md) | A | 121–140 | 0/20 en redacción o más |
-| 08 | [Fuentes chilenas, vigencia e historia de la ley](curriculum/modulos/modulo-08.md) | A | 141–160 | 0/20 en redacción o más |
-| 09 | [Constitucional e institucionalidad chilena](curriculum/modulos/modulo-09.md) | B | 161–180 | 0/20 en redacción o más |
-| 10 | [Justicia constitucional y Tribunal Constitucional](curriculum/modulos/modulo-10.md) | B | 181–200 | 0/20 en redacción o más |
-| 11 | [Civil: personas, bienes y acto jurídico](curriculum/modulos/modulo-11.md) | B | 201–220 | 0/20 en redacción o más |
-| 12 | [Civil: obligaciones, contratos y responsabilidad](curriculum/modulos/modulo-12.md) | B | 221–240 | 0/20 en redacción o más |
-| 13 | [Familia, infancia y violencia intrafamiliar](curriculum/modulos/modulo-13.md) | B | 241–260 | 0/20 en redacción o más |
-| 14 | [Sucesiones y patrimonio](curriculum/modulos/modulo-14.md) | B | 261–280 | 0/20 en redacción o más |
-| 15 | [Procesal civil y ejecución](curriculum/modulos/modulo-15.md) | B | 281–300 | 0/20 en redacción o más |
-| 16 | [Penal: teoría del delito](curriculum/modulos/modulo-16.md) | C | 301–320 | 0/20 en redacción o más |
-| 17 | [Penal especial](curriculum/modulos/modulo-17.md) | C | 321–340 | 0/20 en redacción o más |
-| 18 | [Proceso penal y litigación](curriculum/modulos/modulo-18.md) | C | 341–360 | 0/20 en redacción o más |
-| 19 | [Fiscalía, defensa, querellante y garantías](curriculum/modulos/modulo-19.md) | C | 361–380 | 0/20 en redacción o más |
-| 20 | [Policías e investigación criminal](curriculum/modulos/modulo-20.md) | C | 381–400 | 0/20 en redacción o más |
-| 21 | [Criminalística y cadena de custodia](curriculum/modulos/modulo-21.md) | C | 401–420 | 0/20 en redacción o más |
-| 22 | [Medicina legal y ciencias forenses](curriculum/modulos/modulo-22.md) | C | 421–440 | 0/20 en redacción o más |
-| 23 | [Psicología jurídica, victimología y criminología](curriculum/modulos/modulo-23.md) | C | 441–460 | 0/20 en redacción o más |
-| 24 | [Crimen organizado y delitos complejos](curriculum/modulos/modulo-24.md) | C | 461–480 | 0/20 en redacción o más |
-| 25 | [Delitos económicos, corrupción, lavado y compliance](curriculum/modulos/modulo-25.md) | C | 481–500 | 0/20 en redacción o más |
-| 26 | [Ciberdelitos, OSINT y forensia digital](curriculum/modulos/modulo-26.md) | C | 501–520 | 0/20 en redacción o más |
-| 27 | [Laboral individual y colectivo](curriculum/modulos/modulo-27.md) | D | 521–540 | 0/20 en redacción o más |
-| 28 | [Proceso laboral, seguridad social y riesgos](curriculum/modulos/modulo-28.md) | D | 541–560 | 0/20 en redacción o más |
-| 29 | [Comercial, sociedades y gobierno corporativo](curriculum/modulos/modulo-29.md) | D | 561–580 | 0/20 en redacción o más |
-| 30 | [Contratos, M&A, startups y venture capital](curriculum/modulos/modulo-30.md) | D | 581–600 | 0/20 en redacción o más |
-| 31 | [Insolvencia, reorganización y cobranza](curriculum/modulos/modulo-31.md) | D | 601–620 | 0/20 en redacción o más |
-| 32 | [Tributario y litigación tributaria](curriculum/modulos/modulo-32.md) | D | 621–640 | 0/20 en redacción o más |
-| 33 | [Contabilidad, finanzas y peritaje económico](curriculum/modulos/modulo-33.md) | D | 641–660 | 0/20 en redacción o más |
-| 34 | [Banca, seguros, valores, fintech, competencia y consumidor](curriculum/modulos/modulo-34.md) | D | 661–680 | 0/20 en redacción o más |
-| 35 | [Administrativo, sancionador y responsabilidad estatal](curriculum/modulos/modulo-35.md) | E | 681–700 | 0/20 en redacción o más |
-| 36 | [Contratación pública, municipal, probidad y Contraloría](curriculum/modulos/modulo-36.md) | E | 701–720 | 0/20 en redacción o más |
-| 37 | [Ambiental, aguas, minería y energía](curriculum/modulos/modulo-37.md) | E | 721–740 | 0/20 en redacción o más |
-| 38 | [Urbanismo, construcción e inmobiliario](curriculum/modulos/modulo-38.md) | E | 741–760 | 0/20 en redacción o más |
-| 39 | [Sanitario, farmacéutico, bioética y responsabilidad médica](curriculum/modulos/modulo-39.md) | E | 761–780 | 0/20 en redacción o más |
-| 40 | [Educación, discapacidad, mayores, migración y grupos protegidos](curriculum/modulos/modulo-40.md) | E | 781–800 | 0/20 en redacción o más |
-| 41 | [Propiedad intelectual e industrial](curriculum/modulos/modulo-41.md) | E | 801–820 | 0/20 en redacción o más |
-| 42 | [Telecomunicaciones, medios, publicidad y plataformas](curriculum/modulos/modulo-42.md) | E | 821–840 | 0/20 en redacción o más |
-| 43 | [Transporte, marítimo, aeronáutico y espacial](curriculum/modulos/modulo-43.md) | E | 841–860 | 0/20 en redacción o más |
-| 44 | [Deporte, alimentos, agricultura y turismo](curriculum/modulos/modulo-44.md) | E | 861–880 | 0/20 en redacción o más |
-| 45 | [Derechos humanos universal e interamericano](curriculum/modulos/modulo-45.md) | F | 881–900 | 0/20 en redacción o más |
-| 46 | [Internacional público y tratados](curriculum/modulos/modulo-46.md) | F | 901–920 | 0/20 en redacción o más |
-| 47 | [Internacional privado y cooperación](curriculum/modulos/modulo-47.md) | F | 921–940 | 0/20 en redacción o más |
-| 48 | [Penal internacional, humanitario, extradición y CPI](curriculum/modulos/modulo-48.md) | F | 941–960 | 0/20 en redacción o más |
-| 49 | [Comercio internacional, OMC, inversión y arbitraje](curriculum/modulos/modulo-49.md) | F | 961–980 | 0/20 en redacción o más |
-| 50 | [Derecho comparado: Civil Law y Common Law](curriculum/modulos/modulo-50.md) | F | 981–1000 | 0/20 en redacción o más |
-| 51 | [Escritura jurídica y técnica legislativa](curriculum/modulos/modulo-51.md) | G | 1001–1020 | 0/20 en redacción o más |
-| 52 | [Oratoria, negociación, mediación e interrogatorios](curriculum/modulos/modulo-52.md) | G | 1021–1040 | 0/20 en redacción o más |
-| 53 | [Teoría y estrategia de la prueba](curriculum/modulos/modulo-53.md) | G | 1041–1060 | 0/20 en redacción o más |
-| 54 | [Profesiones jurídicas y auxiliares de justicia](curriculum/modulos/modulo-54.md) | G | 1061–1080 | 0/20 en redacción o más |
-| 55 | [Gestión de estudio, clientes, honorarios y ética](curriculum/modulos/modulo-55.md) | G | 1081–1100 | 0/20 en redacción o más |
-| 56 | [Administración de tribunales, diseño de cortes y OJV](curriculum/modulos/modulo-56.md) | G | 1101–1120 | 0/20 en redacción o más |
-| 57 | [LegalTech, datos, ciberseguridad, blockchain e IA](curriculum/modulos/modulo-57.md) | G | 1121–1140 | 0/20 en redacción o más |
-| 58 | [Casos históricos, errores judiciales y crisis](curriculum/modulos/modulo-58.md) | G | 1141–1160 | 0/20 en redacción o más |
-| 59 | [Clínica jurídica y expedientes integrales](curriculum/modulos/modulo-59.md) | G | 1161–1180 | 0/20 en redacción o más |
-| 60 | [Proyecto final: juicio, recursos, ejecución y actualización](curriculum/modulos/modulo-60.md) | G | 1181–1200 | 0/20 en redacción o más |
+| 01 | [Introducción al Derecho y pensamiento jurídico](curriculum/modulos/modulo-01.md) | A | 21 | 0/21 en redacción o más |
+| 02 | [Historia del Derecho](curriculum/modulos/modulo-02.md) | A | 13 | 0/13 en redacción o más |
+| 03 | [Filosofía y teoría del Derecho](curriculum/modulos/modulo-03.md) | A | 15 | 0/15 en redacción o más |
+| 04 | [Lógica, argumentación y falacias](curriculum/modulos/modulo-04.md) | A | 15 | 0/15 en redacción o más |
+| 05 | [Lenguaje jurídico, semántica y latín](curriculum/modulos/modulo-05.md) | A | 11 | 0/11 en redacción o más |
+| 06 | [Lectura jurídica, memoria y estudio](curriculum/modulos/modulo-06.md) | A | 13 | 0/13 en redacción o más |
+| 07 | [Investigación jurídica, doctrina y citación](curriculum/modulos/modulo-07.md) | A | 15 | 0/15 en redacción o más |
+| 08 | [Fuentes chilenas, vigencia e historia de la ley](curriculum/modulos/modulo-08.md) | A | 13 | 0/13 en redacción o más |
+| 09 | [Teoría de la Constitución y bases de la institucionalidad](curriculum/modulos/modulo-09.md) | B | 15 | 0/15 en redacción o más |
+| 10 | [Derechos fundamentales y garantías constitucionales](curriculum/modulos/modulo-10.md) | B | 23 | 0/23 en redacción o más |
+| 11 | [Justicia constitucional y Tribunal Constitucional](curriculum/modulos/modulo-11.md) | B | 13 | 0/13 en redacción o más |
+| 12 | [Orgánica del Estado: poderes, Congreso y proceso legislativo](curriculum/modulos/modulo-12.md) | B | 17 | 0/17 en redacción o más |
+| 13 | [Derecho administrativo general](curriculum/modulos/modulo-13.md) | B | 19 | 0/19 en redacción o más |
+| 14 | [Derecho administrativo sancionador y responsabilidad del Estado](curriculum/modulos/modulo-14.md) | B | 13 | 0/13 en redacción o más |
+| 15 | [Contratación pública, municipalidades, probidad y Contraloría](curriculum/modulos/modulo-15.md) | B | 17 | 0/17 en redacción o más |
+| 16 | [Transparencia, datos personales y gobierno abierto](curriculum/modulos/modulo-16.md) | B | 11 | 0/11 en redacción o más |
+| 17 | [Personas y bienes](curriculum/modulos/modulo-17.md) | C | 17 | 0/17 en redacción o más |
+| 18 | [Acto jurídico](curriculum/modulos/modulo-18.md) | C | 17 | 0/17 en redacción o más |
+| 19 | [Obligaciones](curriculum/modulos/modulo-19.md) | C | 21 | 0/21 en redacción o más |
+| 20 | [Contratos civiles](curriculum/modulos/modulo-20.md) | C | 25 | 0/25 en redacción o más |
+| 21 | [Responsabilidad civil contractual y extracontractual](curriculum/modulos/modulo-21.md) | C | 15 | 0/15 en redacción o más |
+| 22 | [Derechos reales, posesión y propiedad](curriculum/modulos/modulo-22.md) | C | 17 | 0/17 en redacción o más |
+| 23 | [Derecho de familia](curriculum/modulos/modulo-23.md) | C | 21 | 0/21 en redacción o más |
+| 24 | [Infancia, adolescencia y violencia intrafamiliar](curriculum/modulos/modulo-24.md) | C | 15 | 0/15 en redacción o más |
+| 25 | [Sucesiones y patrimonio](curriculum/modulos/modulo-25.md) | C | 17 | 0/17 en redacción o más |
+| 26 | [Procesal civil: teoría general y juicio ordinario](curriculum/modulos/modulo-26.md) | C | 23 | 0/23 en redacción o más |
+| 27 | [Procesos especiales, recursos y ejecución](curriculum/modulos/modulo-27.md) | C | 20 | 0/20 en redacción o más |
+| 28 | [Medios alternativos: negociación, mediación y arbitraje](curriculum/modulos/modulo-28.md) | C | 15 | 0/15 en redacción o más |
+| 29 | [Función notarial, registral y fe pública](curriculum/modulos/modulo-29.md) | C | 13 | 0/13 en redacción o más |
+| 30 | [Ley penal y teoría del delito](curriculum/modulos/modulo-30.md) | D | 27 | 0/27 en redacción o más |
+| 31 | [Penas y consecuencias jurídicas del delito](curriculum/modulos/modulo-31.md) | D | 13 | 0/13 en redacción o más |
+| 32 | [Derecho penal especial](curriculum/modulos/modulo-32.md) | D | 27 | 0/27 en redacción o más |
+| 33 | [Proceso penal: etapas y garantías](curriculum/modulos/modulo-33.md) | D | 25 | 0/25 en redacción o más |
+| 34 | [Litigación penal y juicio oral](curriculum/modulos/modulo-34.md) | D | 17 | 0/17 en redacción o más |
+| 35 | [Ministerio Público, defensa, querellante y víctima](curriculum/modulos/modulo-35.md) | D | 15 | 0/15 en redacción o más |
+| 36 | [Policías e investigación criminal](curriculum/modulos/modulo-36.md) | D | 15 | 0/15 en redacción o más |
+| 37 | [Criminalística y cadena de custodia](curriculum/modulos/modulo-37.md) | D | 17 | 0/17 en redacción o más |
+| 38 | [Medicina legal y ciencias forenses](curriculum/modulos/modulo-38.md) | D | 17 | 0/17 en redacción o más |
+| 39 | [Psicología jurídica, victimología y criminología](curriculum/modulos/modulo-39.md) | D | 17 | 0/17 en redacción o más |
+| 40 | [Crimen organizado y delitos complejos](curriculum/modulos/modulo-40.md) | D | 15 | 0/15 en redacción o más |
+| 41 | [Delitos económicos, corrupción, lavado de activos y compliance](curriculum/modulos/modulo-41.md) | D | 21 | 0/21 en redacción o más |
+| 42 | [Ciberdelitos, OSINT y forensia digital](curriculum/modulos/modulo-42.md) | D | 17 | 0/17 en redacción o más |
+| 43 | [Responsabilidad penal adolescente y ejecución de penas](curriculum/modulos/modulo-43.md) | D | 13 | 0/13 en redacción o más |
+| 44 | [Derecho del trabajo individual](curriculum/modulos/modulo-44.md) | E | 19 | 0/19 en redacción o más |
+| 45 | [Derecho colectivo del trabajo](curriculum/modulos/modulo-45.md) | E | 13 | 0/13 en redacción o más |
+| 46 | [Proceso laboral, seguridad social y riesgos del trabajo](curriculum/modulos/modulo-46.md) | E | 17 | 0/17 en redacción o más |
+| 47 | [Sociedades y gobierno corporativo](curriculum/modulos/modulo-47.md) | E | 19 | 0/19 en redacción o más |
+| 48 | [Contratos comerciales y fusiones y adquisiciones](curriculum/modulos/modulo-48.md) | E | 19 | 0/19 en redacción o más |
+| 49 | [Startups, venture capital y emprendimiento](curriculum/modulos/modulo-49.md) | E | 11 | 0/11 en redacción o más |
+| 50 | [Insolvencia, reorganización y cobranza](curriculum/modulos/modulo-50.md) | E | 17 | 0/17 en redacción o más |
+| 51 | [Derecho tributario](curriculum/modulos/modulo-51.md) | E | 23 | 0/23 en redacción o más |
+| 52 | [Litigación tributaria y aduanera](curriculum/modulos/modulo-52.md) | E | 13 | 0/13 en redacción o más |
+| 53 | [Contabilidad, finanzas y peritaje económico](curriculum/modulos/modulo-53.md) | E | 15 | 0/15 en redacción o más |
+| 54 | [Banca, mercado de valores y fintech](curriculum/modulos/modulo-54.md) | E | 17 | 0/17 en redacción o más |
+| 55 | [Seguros](curriculum/modulos/modulo-55.md) | E | 11 | 0/11 en redacción o más |
+| 56 | [Libre competencia y protección del consumidor](curriculum/modulos/modulo-56.md) | E | 17 | 0/17 en redacción o más |
+| 57 | [Derecho ambiental](curriculum/modulos/modulo-57.md) | F | 19 | 0/19 en redacción o más |
+| 58 | [Aguas, minería y energía](curriculum/modulos/modulo-58.md) | F | 17 | 0/17 en redacción o más |
+| 59 | [Urbanismo, construcción e inmobiliario](curriculum/modulos/modulo-59.md) | F | 15 | 0/15 en redacción o más |
+| 60 | [Salud, farmacia, bioética y responsabilidad médica](curriculum/modulos/modulo-60.md) | F | 17 | 0/17 en redacción o más |
+| 61 | [Educación, discapacidad, personas mayores y migración](curriculum/modulos/modulo-61.md) | F | 15 | 0/15 en redacción o más |
+| 62 | [Propiedad intelectual e industrial](curriculum/modulos/modulo-62.md) | F | 19 | 0/19 en redacción o más |
+| 63 | [Telecomunicaciones, medios, publicidad y plataformas](curriculum/modulos/modulo-63.md) | F | 15 | 0/15 en redacción o más |
+| 64 | [Transporte, marítimo, aeronáutico y espacial](curriculum/modulos/modulo-64.md) | F | 13 | 0/13 en redacción o más |
+| 65 | [Deporte, alimentos, agricultura y turismo](curriculum/modulos/modulo-65.md) | F | 13 | 0/13 en redacción o más |
+| 66 | [Derechos humanos: sistema universal](curriculum/modulos/modulo-66.md) | G | 15 | 0/15 en redacción o más |
+| 67 | [Derechos humanos: sistema interamericano](curriculum/modulos/modulo-67.md) | G | 17 | 0/17 en redacción o más |
+| 68 | [Derecho internacional público y tratados](curriculum/modulos/modulo-68.md) | G | 17 | 0/17 en redacción o más |
+| 69 | [Derecho internacional privado y cooperación judicial](curriculum/modulos/modulo-69.md) | G | 13 | 0/13 en redacción o más |
+| 70 | [Derecho penal internacional y derecho humanitario](curriculum/modulos/modulo-70.md) | G | 15 | 0/15 en redacción o más |
+| 71 | [Comercio internacional, inversión y arbitraje internacional](curriculum/modulos/modulo-71.md) | G | 15 | 0/15 en redacción o más |
+| 72 | [Derecho comparado: civil law y common law](curriculum/modulos/modulo-72.md) | G | 13 | 0/13 en redacción o más |
+| 73 | [Escritura jurídica y técnica legislativa](curriculum/modulos/modulo-73.md) | H | 17 | 0/17 en redacción o más |
+| 74 | [Oratoria, alegatos e interrogatorios](curriculum/modulos/modulo-74.md) | H | 15 | 0/15 en redacción o más |
+| 75 | [Teoría y estrategia de la prueba](curriculum/modulos/modulo-75.md) | H | 19 | 0/19 en redacción o más |
+| 76 | [Profesiones jurídicas y auxiliares de la justicia](curriculum/modulos/modulo-76.md) | H | 13 | 0/13 en redacción o más |
+| 77 | [Ética y deontología profesional](curriculum/modulos/modulo-77.md) | H | 13 | 0/13 en redacción o más |
+| 78 | [Gestión de estudio, clientes y legal operations](curriculum/modulos/modulo-78.md) | H | 15 | 0/15 en redacción o más |
+| 79 | [Administración de tribunales, diseño de cortes y Oficina Judicial Virtual](curriculum/modulos/modulo-79.md) | H | 13 | 0/13 en redacción o más |
+| 80 | [LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](curriculum/modulos/modulo-80.md) | H | 21 | 0/21 en redacción o más |
+| 81 | [Casos históricos, errores judiciales y crisis](curriculum/modulos/modulo-81.md) | H | 13 | 0/13 en redacción o más |
+| 82 | [Clínica jurídica y expedientes integrales](curriculum/modulos/modulo-82.md) | H | 15 | 0/15 en redacción o más |
+| 83 | [Proyecto final: juicio, recursos, ejecución y actualización](curriculum/modulos/modulo-83.md) | H | 13 | 0/13 en redacción o más |
 <!-- modulos:fin -->
 
-➡️ **[Ver el índice completo de 1.200 clases](curriculum/INDEX.md)**
+➡️ **[Ver el índice completo de clases](curriculum/INDEX.md)** · [Temario fuente](curriculum/temario/) · [Plan en CSV](curriculum/plan_clases.csv)
 
 ## 🧭 22 rutas
 
-No hay que hacer las 1.200 clases. Elige tu perfil y sigue su ruta: fundamentos, litigación, fiscalía, defensa penal, judicatura, civil, familia, laboral, corporativo, compliance, tributario, administrativo, ambiental, sanitario, propiedad intelectual, financiero, internacional, criminalística, académico, notarial, LegalTech y gestión judicial.
+No hay que hacer todas las clases. Elige tu perfil y sigue su ruta: fundamentos, litigación, fiscalía, defensa penal, judicatura, civil, familia, laboral, corporativo, compliance, tributario, administrativo, ambiental, sanitario, propiedad intelectual, financiero, internacional, criminalística, académico, notarial, LegalTech y gestión judicial.
 
 ➡️ **[Todas las rutas con sus módulos](docs/RUTAS_DE_APRENDIZAJE.md)** · **[Empieza aquí](docs/EMPIEZA-AQUI.md)**
 
@@ -170,7 +197,7 @@ Lectura en tres pasadas y una investigación en 15 pasos, con bitácora reproduc
 
 | La IA como… | Aquí |
 |---|---|
-| 📘 Tema de estudio | El módulo 57 y cada clase «Tecnología e IA» |
+| 📘 Tema de estudio | El módulo 80 y las clases de cierre de cada módulo |
 | 🧰 Ayuda opcional | [`agents/`](agents/README.md), solo texto que tú copias |
 | ⚙️ Software del repositorio | **No hay.** No se conecta a ningún servicio de IA |
 
@@ -180,7 +207,7 @@ Reglas completas en [IA jurídica](docs/IA_JURIDICA.md).
 
 ```bash
 python run.py validar     # plan, módulos, datos y enlaces
-python run.py construir   # regenera índice, módulos, rutas, glosario y figuras
+python run.py construir   # regenera plan, índice, módulos, rutas, glosario, figuras y pies de página
 python run.py resumen     # cifras y estado de las clases
 python -m unittest discover -s tests -v
 ```
@@ -191,7 +218,7 @@ Ver [INSTALL.md](INSTALL.md), [arquitectura](docs/ARQUITECTURA.md) y [AGENTS.md]
 
 | Carpeta | Contenido |
 |---|---|
-| [`curriculum/`](curriculum/INDEX.md) | Plan (CSV y MD), índice y 60 módulos |
+| [`curriculum/`](curriculum/INDEX.md) | Temario por bloque (fuente), plan generado, índice y un README por módulo |
 | [`docs/`](docs/README.md) | Guías, método, ética, fuentes, estándares |
 | `cases/` · `labs/` · `paths/` · `assessments/` · `sources/` | Casos, laboratorios, rutas, evaluación, fuentes |
 | `templates/` · `agents/` | Material reutilizable (MIT) |
@@ -207,10 +234,17 @@ Código y plantillas: **MIT** ([LICENSE](LICENSE)). Contenido: **CC BY-NC-SA 4.0
 
 [Contribuir](CONTRIBUTING.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Soporte](SUPPORT.md) · [Seguridad](SECURITY.md) · [Ética](SECURITY_AND_ETHICS.md) · [Citar](CITATION.cff)
 
+<!-- pie:inicio -->
+
 ---
 
 <div align="center">
 
-**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Hecho con rigor, no con prisa.
+[⬆️ Volver arriba](#) · [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](CONTRIBUTING.md) · [📜 Licencias](LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
 
 </div>
+<!-- pie:fin -->

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 18 · Proceso penal y litigación
+# Módulo 18 · Acto jurídico
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,57 +16,51 @@
 
 ![Módulo 18](../../assets/modulos/modulo-18.svg)
 
-**Bloque C · Penal e investigación** · Clases 0341–0360 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 17 clases (14 de contenido y 3 de cierre) · Clases 0262–0278 · Jurisdicción principal: Chile
 
 [← Módulo 17](modulo-17.md) · [Módulo 19 →](modulo-19.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Analizar los requisitos, vicios, efectos y extinción del acto jurídico.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 17 · Personas y bienes](modulo-17.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0341 | Mapa y fundamentos | planificada |
-| 0342 | Fuentes y jerarquía | planificada |
-| 0343 | Conceptos nucleares I | planificada |
-| 0344 | Conceptos nucleares II | planificada |
-| 0345 | Normativa chilena | planificada |
-| 0346 | Jurisprudencia | planificada |
-| 0347 | Doctrina y controversias | planificada |
-| 0348 | Derecho comparado | planificada |
-| 0349 | Caso guiado I | planificada |
-| 0350 | Caso guiado II | planificada |
-| 0351 | Documentos y escritos | planificada |
-| 0352 | Prueba y evidencia | planificada |
-| 0353 | Procedimiento y flujo | planificada |
-| 0354 | Oralidad y comunicación | planificada |
-| 0355 | Ética, sesgos y riesgos | planificada |
-| 0356 | Tecnología e IA | planificada |
-| 0357 | Errores frecuentes | planificada |
-| 0358 | Laboratorio adversarial | planificada |
-| 0359 | Evaluación aplicada | planificada |
-| 0360 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0262 | Hecho jurídico y acto jurídico: concepto y clasificación | contenido | planificada |
+| 0263 | Clasificación de los actos jurídicos | contenido | planificada |
+| 0264 | Requisitos de existencia y de validez | contenido | planificada |
+| 0265 | La voluntad y la manifestación de voluntad | contenido | planificada |
+| 0266 | El error como vicio del consentimiento | contenido | planificada |
+| 0267 | La fuerza como vicio del consentimiento | contenido | planificada |
+| 0268 | El dolo como vicio del consentimiento | contenido | planificada |
+| 0269 | Objeto lícito y causa lícita | contenido | planificada |
+| 0270 | Solemnidades y formalidades | contenido | planificada |
+| 0271 | Modalidades: condición, plazo y modo | contenido | planificada |
+| 0272 | Representación en los actos jurídicos | contenido | planificada |
+| 0273 | Ineficacia: nulidad absoluta y relativa | contenido | planificada |
+| 0274 | Inoponibilidad y otras sanciones de ineficacia | contenido | planificada |
+| 0275 | Interpretación del acto jurídico | contenido | planificada |
+| 0276 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0277 | Evaluación aplicada | cierre | planificada |
+| 0278 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0358. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0359, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0276. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0277, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../docs/RUTAS_DE_APRENDIZAJE.md#litigacion)
-- [Fiscalía](../../docs/RUTAS_DE_APRENDIZAJE.md#fiscalia)
-- [Defensa penal](../../docs/RUTAS_DE_APRENDIZAJE.md#defensa-penal)
-- [Judicatura](../../docs/RUTAS_DE_APRENDIZAJE.md#judicatura)
+- [Civil](../../docs/RUTAS_DE_APRENDIZAJE.md#civil)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -75,3 +69,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

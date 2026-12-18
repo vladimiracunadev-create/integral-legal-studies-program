@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 05 · Comprensión y lectura jurídica profunda
+# Módulo 05 · Lenguaje jurídico, semántica y latín
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,49 +16,40 @@
 
 ![Módulo 05](../../assets/modulos/modulo-05.svg)
 
-**Bloque A · Fundamentos y competencias** · Clases 0081–0100 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 11 clases (8 de contenido y 3 de cierre) · Clases 0065–0075 · Jurisdicción principal: Chile
 
 [← Módulo 04](modulo-04.md) · [Módulo 06 →](modulo-06.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+leer y redactar con precisión el lenguaje técnico del Derecho.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
 
-Los módulos anteriores del bloque A (01–04).
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0081 | Mapa y fundamentos | planificada |
-| 0082 | Fuentes y jerarquía | planificada |
-| 0083 | Conceptos nucleares I | planificada |
-| 0084 | Conceptos nucleares II | planificada |
-| 0085 | Normativa chilena | planificada |
-| 0086 | Jurisprudencia | planificada |
-| 0087 | Doctrina y controversias | planificada |
-| 0088 | Derecho comparado | planificada |
-| 0089 | Caso guiado I | planificada |
-| 0090 | Caso guiado II | planificada |
-| 0091 | Documentos y escritos | planificada |
-| 0092 | Prueba y evidencia | planificada |
-| 0093 | Procedimiento y flujo | planificada |
-| 0094 | Oralidad y comunicación | planificada |
-| 0095 | Ética, sesgos y riesgos | planificada |
-| 0096 | Tecnología e IA | planificada |
-| 0097 | Errores frecuentes | planificada |
-| 0098 | Laboratorio adversarial | planificada |
-| 0099 | Evaluación aplicada | planificada |
-| 0100 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0065 | Características del lenguaje jurídico | contenido | planificada |
+| 0066 | Ambigüedad, vaguedad y textura abierta | contenido | planificada |
+| 0067 | Definiciones legales y términos técnicos | contenido | planificada |
+| 0068 | Claridad y precisión en la redacción jurídica | contenido | planificada |
+| 0069 | Brocardos y máximas latinas de uso corriente | contenido | planificada |
+| 0070 | Locuciones latinas procesales | contenido | planificada |
+| 0071 | Expresiones latinas de uso en el Derecho civil | contenido | planificada |
+| 0072 | Lenguaje claro y su aplicación a documentos jurídicos | contenido | planificada |
+| 0073 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0074 | Evaluación aplicada | cierre | planificada |
+| 0075 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0098. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0099, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0073. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0074, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -73,3 +64,18 @@ Los módulos anteriores del bloque A (01–04).
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

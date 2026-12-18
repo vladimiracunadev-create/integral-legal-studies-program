@@ -5,7 +5,6 @@ Uso: python scripts/construir.py            (escribe)
      python scripts/construir.py --revisar   (falla si algo está desactualizado)
 """
 import csv
-import os
 import re
 import sys
 from pathlib import Path
@@ -15,7 +14,8 @@ import comun as c  # noqa: E402
 
 R = c.RAIZ
 INI, FIN = "<!-- cabecera:inicio -->", "<!-- cabecera:fin -->"
-SIN_CABECERA = {"README.md", "AGENTS.md", "curriculum/PLAN_1200_CLASES.md"}
+PINI, PFIN = "<!-- pie:inicio -->", "<!-- pie:fin -->"
+SIN_CABECERA = {"README.md", "AGENTS.md", "curriculum/PLAN_DE_CLASES.md"}
 CARPETAS_SIN = ("templates/", ".github/", "dist/", "node_modules/")
 
 
@@ -27,20 +27,52 @@ def md_con_cabecera():
         yield p, rel
 
 
+def cifras():
+    filas = c.leer_plan()
+    return len(filas), len(c.modulos(filas)), len(c.leer_temario()[0])
+
+
 def cabecera(rel: str, titulo: str) -> str:
+    total, nm, _ = cifras()
     sube = "../" * rel.count("/")
     b = lambda etq, val, color, url: f"[![{etq}](https://img.shields.io/badge/{etq}-{val}-{color}?style=flat-square)]({sube}{url})"
     insignias = " ".join([
         b("versión", c.VERSION, "e67e22", "CHANGELOG.md"),
-        b("clases", "1.200", "1d4ed8", "curriculum/INDEX.md"),
-        b("módulos", "60", "7c3aed", "curriculum/INDEX.md"),
+        b("clases", c.NUM(total), "1d4ed8", "curriculum/INDEX.md"),
+        b("módulos", str(nm), "7c3aed", "curriculum/INDEX.md"),
         b("jurisdicción", "Chile", "b91c1c", "docs/ALCANCE.md"),
         b("contenido", "CC%20BY--NC--SA%204.0", "3fb950", "LICENSE-CONTENT.md"),
     ])
     nav = (f"[🏠 Inicio]({sube}README.md) · [📋 Clases]({sube}curriculum/INDEX.md) · [🧭 Rutas]({sube}docs/RUTAS_DE_APRENDIZAJE.md) · "
            f"[📖 Docs]({sube}docs/README.md) · [🏛️ Fuentes]({sube}docs/FUENTES-OFICIALES.md) · [❓ FAQ]({sube}docs/PREGUNTAS_FRECUENTES.md)")
-    return (f"{INI}\n<div align=\"center\">\n\n# {titulo}\n\n**{c.NOMBRE} · 60 módulos · 1.200 clases · Chile**\n\n"
+    return (f"{INI}\n<div align=\"center\">\n\n# {titulo}\n\n**{c.NOMBRE} · {nm} módulos · {c.NUM(total)} clases · Chile**\n\n"
             f"{insignias}\n\n{nav}\n\n</div>\n\n---\n{FIN}\n")
+
+
+def pie(rel: str) -> str:
+    sube = "../" * rel.count("/")
+    return (f"{PINI}\n\n---\n\n<div align=\"center\">\n\n"
+            f"[⬆️ Volver arriba](#) · [🏠 Inicio]({sube}README.md) · [📋 Clases]({sube}curriculum/INDEX.md) · "
+            f"[🧭 Rutas]({sube}docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir]({sube}CONTRIBUTING.md) · [📜 Licencias]({sube}LICENSE-CONTENT.md)\n\n"
+            f"**{c.NOMBRE}** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT\n\n"
+            f"<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>\n\n</div>\n{PFIN}\n")
+
+
+def aplicar_pies():
+    n = 0
+    for p in sorted(R.rglob("*.md")):
+        rel = p.relative_to(R).as_posix()
+        if rel == "AGENTS.md" or rel.startswith(CARPETAS_SIN) or "/." in rel:
+            continue
+        t = p.read_text(encoding="utf-8")
+        if PINI in t:
+            nuevo = re.sub(re.escape(PINI) + r".*?" + re.escape(PFIN) + r"\n?", lambda _: pie(rel), t, count=1, flags=re.S)
+        else:
+            nuevo = t.rstrip("\n") + "\n\n" + pie(rel)
+        if nuevo != t:
+            p.write_text(nuevo, encoding="utf-8", newline="\n")
+            n += 1
+    return n
 
 
 def aplicar_cabeceras():
@@ -77,60 +109,68 @@ def rutas_de_modulo(rutas):
 
 
 def tabla_modulos(mods, estados):
-    out = ["| # | Módulo | Bloque | Clases | Estado |", "|:-:|---|:-:|:-:|---|"]
+    tem = c.leer_temario()[1]
+    out = ["| # | Módulo | Bloque | Clases | Cobertura |", "|:-:|---|:-:|:-:|---|"]
     for n, area, clases in mods:
-        letra, _, _ = c.bloque_de(n)
         hechas = sum(1 for k in clases if c.estado_de(k["clase"], estados) != "planificada")
-        out.append(f"| {n:02d} | [{area}](curriculum/modulos/modulo-{n:02d}.md) | {letra} | {clases[0]['clase']}–{clases[-1]['clase']} | {hechas}/{len(clases)} en redacción o más |")
+        out.append(f"| {n:02d} | [{area}](curriculum/modulos/modulo-{n:02d}.md) | {tem[n]['bloque']} | {len(clases)} | {hechas}/{len(clases)} en redacción o más |")
     return "\n".join(out)
 
 
 def indice(mods, estados):
-    out = ["# 📋 Índice de las 1.200 clases", "",
-           "![Mapa de los 60 módulos](../assets/mapa-modulos.svg)", "",
-           "Generado desde [`plan_1200_clases.csv`](plan_1200_clases.csv). Estados: `planificada` → `borrador` → `verificada` → `vigente` ([roadmap](../ROADMAP.md)).", ""]
-    for letra, nombre, rango, _ in c.BLOQUES:
-        out += [f"## Bloque {letra} · {nombre}", "", "| # | Módulo | Clases | Rutas |", "|:-:|---|:-:|---|"]
-        rm = rutas_de_modulo(c.leer_rutas())
+    total, nm, nb = cifras()
+    tem = c.leer_temario()[1]
+    rm = rutas_de_modulo(c.leer_rutas())
+    out = [f"# 📋 Índice de las {c.NUM(total)} clases", "",
+           "![Mapa de los módulos](../assets/mapa-modulos.svg)", "",
+           f"{nm} módulos en {nb} bloques. Cada módulo tiene las clases que su materia requiere, más tres de cierre (laboratorio, evaluación e integración). "
+           "Generado desde [`temario/`](temario/). Estados: `planificada` → `borrador` → `verificada` → `vigente` ([roadmap](../ROADMAP.md)).", ""]
+    for b in c.leer_temario()[0]:
+        out += [f"## Bloque {b['letra']} · {b['nombre']}", "", f"_{b['desc']}_", "",
+                "| # | Módulo | Clases | Desde–hasta | Rutas |", "|:-:|---|:-:|:-:|---|"]
         for n, area, clases in mods:
-            if n in rango:
+            if n in b["modulos"]:
                 rs = ", ".join(r["nombre"] for r in rm.get(n, [])) or "—"
-                out.append(f"| {n:02d} | [{area}](modulos/modulo-{n:02d}.md) | {clases[0]['clase']}–{clases[-1]['clase']} | {rs} |")
+                out.append(f"| {n:02d} | [{area}](modulos/modulo-{n:02d}.md) | {len(clases)} | {clases[0]['clase']}–{clases[-1]['clase']} | {rs} |")
         out.append("")
     return "\n".join(out)
 
 
 def modulo(n, area, clases, mods, estados, rm):
     letra, bnombre, _ = c.bloque_de(n)
+    m = c.leer_temario()[1][n]
     prev = f"[← Módulo {n - 1:02d}](modulo-{n - 1:02d}.md)" if n > 1 else ""
     nxt = f"[Módulo {n + 1:02d} →](modulo-{n + 1:02d}.md)" if n < len(mods) else ""
     rs = "\n".join(f"- [{r['nombre']}](../../docs/RUTAS_DE_APRENDIZAJE.md#{r['id']})" for r in rm.get(n, [])) or "- Ninguna ruta lo incluye todavía."
-    filas = "\n".join(f"| {k['clase']:04d} | {k['etapa']} | {c.estado_de(k['clase'], estados)} |" for k in clases)
-    cierre = [k for k in clases if k["etapa"] == "Evaluación aplicada"][0]["clase"]
-    lab = [k for k in clases if k["etapa"] == "Laboratorio adversarial"][0]["clase"]
-    previos = "Ninguno." if n == 1 else ("Módulos 01 a 08 (bloque A), salvo los del propio bloque." if letra != "A" else f"Los módulos anteriores del bloque A (01–{n - 1:02d}).")
+    filas = "\n".join(f"| {k['clase']:04d} | {k['titulo']} | {'cierre' if k['tipo'] == 'cierre' else 'contenido'} | {c.estado_de(k['clase'], estados)} |" for k in clases)
+    cierre = [k for k in clases if k["titulo"] == "Evaluación aplicada"][0]["clase"]
+    lab = [k for k in clases if k["titulo"].startswith("Laboratorio")][0]["clase"]
+    if m["prereqs"]:
+        previos = "\n".join(f"- [Módulo {x:02d} · {mods[x - 1][1]}](modulo-{x:02d}.md)" for x in m["prereqs"])
+    else:
+        previos = "Ninguno."
     return f"""# Módulo {n:02d} · {area}
 
 ![Módulo {n:02d}](../../assets/modulos/modulo-{n:02d}.svg)
 
-**Bloque {letra} · {bnombre}** · Clases {clases[0]['clase']:04d}–{clases[-1]['clase']:04d} · Jurisdicción principal: Chile
+**Bloque {letra} · {bnombre}** · {len(clases)} clases ({len(clases) - 3} de contenido y 3 de cierre) · Clases {clases[0]['clase']:04d}–{clases[-1]['clase']:04d} · Jurisdicción principal: Chile
 
 {prev} {"·" if prev and nxt else ""} {nxt}
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+{m['objetivo']}
 
-**Estructura de cada clase:** {clases[0]['estructura_profunda']}.
-
-## 🧩 Prerrequisitos sugeridos
+## 🧩 Prerrequisitos
 
 {previos}
 
-## 📚 Las 20 clases
+## 📚 Clases
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
 {filas}
 
 ## 🧪 Práctica y cierre
@@ -193,6 +233,44 @@ def reemplazar_bloque(ruta: Path, marca: str, contenido: str):
         ruta.write_text(nuevo, encoding="utf-8", newline="\n")
 
 
+def plan_csv(filas):
+    import io
+    s = io.StringIO()
+    w = csv.writer(s, lineterminator="\n")
+    w.writerow(["clase", "modulo", "bloque", "modulo_titulo", "tema", "tipo"])
+    for f in filas:
+        w.writerow([f["clase"], f["modulo"], f["bloque"], f["area"], f["titulo"], f["tipo"]])
+    return s.getvalue()
+
+
+def plan_md(mods):
+    total, nm, _ = cifras()
+    out = [f"# Plan de clases ({c.NUM(total)} clases en {nm} módulos)", "",
+           "Generado desde [`temario/`](temario/). Para editar el temario, cambia los archivos de `temario/` y ejecuta `python run.py construir`.", ""]
+    for n, area, clases in mods:
+        out += [f"## {n:02d}. {area}", ""]
+        out += [f"- **Clase {k['clase']:04d}:** {k['titulo']}" for k in clases]
+        out.append("")
+    return "\n".join(out)
+
+
+def bloque_cifras(filas, mods):
+    total, nm, nb = cifras()
+    return (f"## **{c.NUM(total)} clases · {nm} módulos · {nb} bloques**\n\n"
+            f"[![Clases](https://img.shields.io/badge/clases-{c.NUM(total)}%20·%20{nm}%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)")
+
+
+def escribir_manifest(filas, mods):
+    import json
+    ruta = R / "manifest.json"
+    m = json.loads(ruta.read_text(encoding="utf-8"))
+    for k in ("clases_troncales",):
+        m.pop(k, None)
+    m.update(nombre=c.NOMBRE, version=c.VERSION, clases=len(filas), modulos=len(mods),
+             bloques=len(c.leer_temario()[0]), rutas=len(c.leer_rutas()))
+    escribir(ruta, json.dumps(m, ensure_ascii=False, indent=2) + "\n")
+
+
 def main(revisar=False):
     import generar_figuras
     filas = c.leer_plan()
@@ -202,13 +280,18 @@ def main(revisar=False):
     rm = rutas_de_modulo(rutas)
     antes = {p: p.read_bytes() for p in R.rglob("*") if p.is_file() and ".git" not in p.parts}
     escribir(R / "curriculum" / "INDEX.md", indice(mods, estados))
+    escribir(R / "curriculum" / "plan_clases.csv", plan_csv(filas))
+    escribir(R / "curriculum" / "PLAN_DE_CLASES.md", plan_md(mods))
     for n, area, clases in mods:
         escribir(R / "curriculum" / "modulos" / f"modulo-{n:02d}.md", modulo(n, area, clases, mods, estados, rm))
     escribir(R / "docs" / "RUTAS_DE_APRENDIZAJE.md", rutas_md(mods, rutas))
     escribir(R / "docs" / "GLOSARIO.md", glosario_md())
     reemplazar_bloque(R / "README.md", "modulos", tabla_modulos(mods, estados))
+    reemplazar_bloque(R / "README.md", "cifras", bloque_cifras(filas, mods))
+    escribir_manifest(filas, mods)
     generar_figuras.main()
     aplicar_cabeceras()
+    aplicar_pies()
     cambios = [p for p in R.rglob("*") if p.is_file() and ".git" not in p.parts and antes.get(p) != p.read_bytes()]
     if revisar:
         if cambios:

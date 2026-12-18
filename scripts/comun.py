@@ -2,8 +2,8 @@
 
 Solo biblioteca estándar. El CSV de curriculum/ es la fuente de verdad.
 """
-import csv
 import json
+import re
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -12,32 +12,72 @@ REPO = "vladimiracunadev-create/integral-legal-studies-program"
 SITIO = "https://vladimiracunadev-create.github.io/integral-legal-studies-program/"
 VERSION = "0.2.0"
 
-BLOQUES = [
-    ("A", "Fundamentos y competencias", range(1, 9), "#1d4ed8"),
-    ("B", "Constitucional y civil", range(9, 16), "#7c3aed"),
-    ("C", "Penal e investigación", range(16, 27), "#b91c1c"),
-    ("D", "Laboral, empresa y regulación", range(27, 35), "#0f766e"),
-    ("E", "Público y sectores", range(35, 45), "#b45309"),
-    ("F", "Internacional y comparado", range(45, 51), "#0369a1"),
-    ("G", "Práctica profesional", range(51, 61), "#475569"),
-]
+COLORES = {"A": "#1d4ed8", "B": "#7c3aed", "C": "#0f766e", "D": "#b91c1c", "E": "#b45309",
+           "F": "#0369a1", "G": "#be185d", "H": "#475569"}
 ESTADOS = ("planificada", "borrador", "verificada", "vigente")
+CIERRE = ("Laboratorio adversarial: errores, sesgos y trampas de IA",
+          "Evaluación aplicada",
+          "Integración y control de vigencia")
+NUM = lambda n: f"{n:,}".replace(",", ".")
+
+
+def leer_temario():
+    """Parsea curriculum/temario/*.md. Devuelve (bloques, modulos).
+
+    bloques: [{letra, nombre, desc, modulos:[n]}]; modulos: {n: {titulo, objetivo, prereqs, temas, bloque}}
+    """
+    bloques, mods = [], {}
+    for p in sorted((RAIZ / "curriculum" / "temario").glob("*.md")):
+        actual = None
+        for linea in p.read_text(encoding="utf-8").splitlines():
+            m = re.match(r"# Bloque ([A-Z]) · (.+)", linea)
+            if m:
+                bloques.append({"letra": m[1], "nombre": m[2].strip(), "desc": "", "modulos": []})
+                continue
+            if linea.startswith("> ") and bloques and not bloques[-1]["desc"] and actual is None:
+                bloques[-1]["desc"] = linea[2:].strip()
+                continue
+            m = re.match(r"## (\d+) · (.+)", linea)
+            if m:
+                n = int(m[1])
+                actual = {"titulo": m[2].strip(), "objetivo": "", "prereqs": [], "temas": [], "bloque": bloques[-1]["letra"]}
+                mods[n] = actual
+                bloques[-1]["modulos"].append(n)
+                continue
+            if actual is None:
+                continue
+            if linea.startswith("Objetivo:"):
+                actual["objetivo"] = linea.split(":", 1)[1].strip()
+            elif linea.startswith("Prerrequisitos:"):
+                actual["prereqs"] = [int(x) for x in re.findall(r"\d+", linea)]
+            elif linea.startswith("- "):
+                actual["temas"].append(linea[2:].strip())
+    bloques.sort(key=lambda b: b["letra"])
+    return bloques, dict(sorted(mods.items()))
+
+
+def bloques():
+    return [(b["letra"], b["nombre"], b["modulos"], COLORES[b["letra"]]) for b in leer_temario()[0]]
 
 
 def bloque_de(modulo: int):
-    for letra, nombre, rango, color in BLOQUES:
-        if modulo in rango:
-            return letra, nombre, color
-    raise ValueError(modulo)
+    _, mods = leer_temario()
+    if modulo not in mods:
+        raise ValueError(modulo)
+    letra = mods[modulo]["bloque"]
+    nombre = next(b["nombre"] for b in leer_temario()[0] if b["letra"] == letra)
+    return letra, nombre, COLORES[letra]
 
 
 def leer_plan():
-    with open(RAIZ / "curriculum" / "plan_1200_clases.csv", encoding="utf-8-sig", newline="") as f:
-        filas = list(csv.DictReader(f))
-    for f in filas:
-        f["clase"] = int(f["clase"])
-        f["modulo"] = int(f["modulo"])
-        f["etapa"] = f["titulo"].split(" — ", 1)[-1]
+    """Una fila por clase: los temas de cada módulo y tres clases de cierre."""
+    _, mods = leer_temario()
+    filas, k = [], 0
+    for n, m in mods.items():
+        for i, tema in enumerate(list(m["temas"]) + list(CIERRE)):
+            k += 1
+            filas.append({"clase": k, "modulo": n, "bloque": m["bloque"], "area": m["titulo"],
+                          "titulo": tema, "etapa": tema, "tipo": "cierre" if i >= len(m["temas"]) else "tema"})
     return filas
 
 

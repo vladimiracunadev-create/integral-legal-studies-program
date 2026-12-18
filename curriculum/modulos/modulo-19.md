@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 19 · Fiscalía, defensa, querellante y garantías
+# Módulo 19 · Obligaciones
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,56 +16,56 @@
 
 ![Módulo 19](../../assets/modulos/modulo-19.svg)
 
-**Bloque C · Penal e investigación** · Clases 0361–0380 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 21 clases (18 de contenido y 3 de cierre) · Clases 0279–0299 · Jurisdicción principal: Chile
 
 [← Módulo 18](modulo-18.md) · [Módulo 20 →](modulo-20.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Dominar la teoría general de las obligaciones, sus efectos y modos de extinguirlas.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 17 · Personas y bienes](modulo-17.md)
+- [Módulo 18 · Acto jurídico](modulo-18.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0361 | Mapa y fundamentos | planificada |
-| 0362 | Fuentes y jerarquía | planificada |
-| 0363 | Conceptos nucleares I | planificada |
-| 0364 | Conceptos nucleares II | planificada |
-| 0365 | Normativa chilena | planificada |
-| 0366 | Jurisprudencia | planificada |
-| 0367 | Doctrina y controversias | planificada |
-| 0368 | Derecho comparado | planificada |
-| 0369 | Caso guiado I | planificada |
-| 0370 | Caso guiado II | planificada |
-| 0371 | Documentos y escritos | planificada |
-| 0372 | Prueba y evidencia | planificada |
-| 0373 | Procedimiento y flujo | planificada |
-| 0374 | Oralidad y comunicación | planificada |
-| 0375 | Ética, sesgos y riesgos | planificada |
-| 0376 | Tecnología e IA | planificada |
-| 0377 | Errores frecuentes | planificada |
-| 0378 | Laboratorio adversarial | planificada |
-| 0379 | Evaluación aplicada | planificada |
-| 0380 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0279 | Concepto y elementos de la obligación | contenido | planificada |
+| 0280 | Fuentes de las obligaciones | contenido | planificada |
+| 0281 | Obligaciones civiles y naturales | contenido | planificada |
+| 0282 | Obligaciones de dar, hacer y no hacer | contenido | planificada |
+| 0283 | Obligaciones de especie o cuerpo cierto y de género | contenido | planificada |
+| 0284 | Obligaciones condicionales, a plazo y modales | contenido | planificada |
+| 0285 | Obligaciones solidarias | contenido | planificada |
+| 0286 | Obligaciones indivisibles y divisibles | contenido | planificada |
+| 0287 | Obligaciones alternativas y facultativas | contenido | planificada |
+| 0288 | Cumplimiento voluntario: el pago | contenido | planificada |
+| 0289 | Pago con subrogación y pago por consignación | contenido | planificada |
+| 0290 | Dación en pago y novación | contenido | planificada |
+| 0291 | Remisión, compensación y confusión | contenido | planificada |
+| 0292 | Pérdida de la cosa debida e imposibilidad de cumplimiento | contenido | planificada |
+| 0293 | Prescripción extintiva | contenido | planificada |
+| 0294 | Cumplimiento forzado y derechos del acreedor | contenido | planificada |
+| 0295 | Indemnización de perjuicios por incumplimiento | contenido | planificada |
+| 0296 | Garantías y prelación de créditos | contenido | planificada |
+| 0297 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0298 | Evaluación aplicada | cierre | planificada |
+| 0299 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0378. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0379, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0297. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0298, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../docs/RUTAS_DE_APRENDIZAJE.md#litigacion)
-- [Fiscalía](../../docs/RUTAS_DE_APRENDIZAJE.md#fiscalia)
-- [Defensa penal](../../docs/RUTAS_DE_APRENDIZAJE.md#defensa-penal)
+- [Civil](../../docs/RUTAS_DE_APRENDIZAJE.md#civil)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -74,3 +74,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

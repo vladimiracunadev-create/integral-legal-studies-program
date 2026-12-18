@@ -11,8 +11,9 @@ import comun as c  # noqa: E402
 class TestDatos(unittest.TestCase):
     def test_manifest_coincide_con_plan(self):
         m = json.loads((RAIZ / "manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(m["clases_troncales"], 1200)
-        self.assertEqual(m["modulos"], 60)
+        filas = c.leer_plan()
+        self.assertEqual(m["clases"], len(filas))
+        self.assertEqual(m["modulos"], len(c.modulos(filas)))
         self.assertEqual(m["version"], c.VERSION)
 
     def test_roles_completos(self):
@@ -27,7 +28,7 @@ class TestDatos(unittest.TestCase):
         self.assertEqual(len(rutas), 22)
         self.assertEqual(len({r["id"] for r in rutas}), 22)
         for r in rutas:
-            self.assertTrue(all(1 <= m <= 60 for m in r["modulos"]), r["id"])
+            self.assertTrue(all(1 <= m <= len(c.modulos(c.leer_plan())) for m in r["modulos"]), r["id"])
 
     def test_licencias_presentes(self):
         for f in ("LICENSE", "LICENSE-CONTENT.md", "DATA_LICENSES.md", "THIRD_PARTY_NOTICES.md"):

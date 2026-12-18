@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 58 · Casos históricos, errores judiciales y crisis
+# Módulo 58 · Aguas, minería y energía
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,54 +16,53 @@
 
 ![Módulo 58](../../assets/modulos/modulo-58.svg)
 
-**Bloque G · Práctica profesional** · Clases 1141–1160 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 0967–0983 · Jurisdicción principal: Chile
 
 [← Módulo 57](modulo-57.md) · [Módulo 59 →](modulo-59.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+dominar el régimen de los recursos naturales de uso económico y su relación con propiedad, concesiones y regulación sectorial.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 13 · Derecho administrativo general](modulo-13.md)
+- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
+- [Módulo 57 · Derecho ambiental](modulo-57.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 1141 | Mapa y fundamentos | planificada |
-| 1142 | Fuentes y jerarquía | planificada |
-| 1143 | Conceptos nucleares I | planificada |
-| 1144 | Conceptos nucleares II | planificada |
-| 1145 | Normativa chilena | planificada |
-| 1146 | Jurisprudencia | planificada |
-| 1147 | Doctrina y controversias | planificada |
-| 1148 | Derecho comparado | planificada |
-| 1149 | Caso guiado I | planificada |
-| 1150 | Caso guiado II | planificada |
-| 1151 | Documentos y escritos | planificada |
-| 1152 | Prueba y evidencia | planificada |
-| 1153 | Procedimiento y flujo | planificada |
-| 1154 | Oralidad y comunicación | planificada |
-| 1155 | Ética, sesgos y riesgos | planificada |
-| 1156 | Tecnología e IA | planificada |
-| 1157 | Errores frecuentes | planificada |
-| 1158 | Laboratorio adversarial | planificada |
-| 1159 | Evaluación aplicada | planificada |
-| 1160 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0967 | Bienes nacionales de uso público y dominio del Estado sobre recursos naturales | contenido | planificada |
+| 0968 | Código de Aguas: dominio público y derechos de aprovechamiento | contenido | planificada |
+| 0969 | Constitución, tramitación y regularización de derechos de aguas | contenido | planificada |
+| 0970 | Organizaciones de usuarios y Dirección General de Aguas | contenido | planificada |
+| 0971 | Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso | contenido | planificada |
+| 0972 | Concesión minera: constitución de la pertenencia y amparo | contenido | planificada |
+| 0973 | Código de Minería y dominio minero | contenido | planificada |
+| 0974 | Exploración y explotación minera y contratos mineros | contenido | planificada |
+| 0975 | Pequeña minería y seguridad minera | contenido | planificada |
+| 0976 | Cierre de faenas mineras y pasivos ambientales | contenido | planificada |
+| 0977 | Litio y minerales estratégicos en la discusión regulatoria | contenido | planificada |
+| 0978 | Régimen eléctrico: generación, transmisión y distribución | contenido | planificada |
+| 0979 | Coordinador Eléctrico Nacional y Comisión Nacional de Energía | contenido | planificada |
+| 0980 | Energías renovables, servidumbres eléctricas y contratos de suministro | contenido | planificada |
+| 0981 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0982 | Evaluación aplicada | cierre | planificada |
+| 0983 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1158. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1159, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0981. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0982, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- Ninguna ruta lo incluye todavía.
+- [Ambiental](../../docs/RUTAS_DE_APRENDIZAJE.md#ambiental)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -72,3 +71,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

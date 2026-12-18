@@ -1,0 +1,84 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 79 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 79](../../assets/modulos/modulo-79.svg)
+
+**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 1288–1300 · Jurisdicción principal: Chile
+
+[← Módulo 78](modulo-78.md) · [Módulo 80 →](modulo-80.md)
+
+## 🎯 Objetivo
+
+entender cómo se organiza, administra y digitaliza el funcionamiento de los tribunales.
+
+## 🧩 Prerrequisitos
+
+- [Módulo 76 · Profesiones jurídicas y auxiliares de la justicia](modulo-76.md)
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1288 | Organización y administración de los tribunales en Chile | contenido | planificada |
+| 1289 | Corporación Administrativa del Poder Judicial | contenido | planificada |
+| 1290 | Gestión de causas y flujo de trabajo del tribunal | contenido | planificada |
+| 1291 | Estadísticas judiciales y medición del desempeño | contenido | planificada |
+| 1292 | Diseño y arquitectura de salas y edificios judiciales | contenido | planificada |
+| 1293 | Acceso a la justicia y accesibilidad física | contenido | planificada |
+| 1294 | Tramitación electrónica de causas | contenido | planificada |
+| 1295 | Oficina Judicial Virtual y sus funcionalidades | contenido | planificada |
+| 1296 | Notificación electrónica y firma electrónica en el proceso | contenido | planificada |
+| 1297 | Audiencias remotas y justicia digital | contenido | planificada |
+| 1298 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1299 | Evaluación aplicada | cierre | planificada |
+| 1300 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1298. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1299, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- [Judicatura](../../docs/RUTAS_DE_APRENDIZAJE.md#judicatura)
+- [LegalTech e IA](../../docs/RUTAS_DE_APRENDIZAJE.md#legaltech)
+- [Gestión judicial y de estudios](../../docs/RUTAS_DE_APRENDIZAJE.md#gestion-judicial)
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

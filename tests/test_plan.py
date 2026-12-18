@@ -11,24 +11,31 @@ class TestPlan(unittest.TestCase):
         self.filas = c.leer_plan()
         self.mods = c.modulos(self.filas)
 
-    def test_cifras(self):
-        self.assertEqual(len(self.filas), 1200)
-        self.assertEqual(len(self.mods), 60)
+    def test_hay_plan(self):
+        self.assertGreater(len(self.filas), 1000)
+        self.assertGreater(len(self.mods), 60)
 
     def test_numeracion_continua(self):
-        self.assertEqual([f["clase"] for f in self.filas], list(range(1, 1201)))
+        self.assertEqual([f["clase"] for f in self.filas], list(range(1, len(self.filas) + 1)))
 
-    def test_veinte_por_modulo_con_mismas_etapas(self):
-        base = [k["etapa"] for k in self.mods[0][2]]
+    def test_cada_modulo_termina_con_tres_clases_de_cierre(self):
         for n, _, clases in self.mods:
-            self.assertEqual(len(clases), 20, n)
-            self.assertEqual([k["etapa"] for k in clases], base, n)
+            self.assertEqual([k["tipo"] for k in clases[-3:]], ["cierre"] * 3, n)
+            self.assertEqual([k["titulo"] for k in clases[-3:]], list(c.CIERRE), n)
+
+    def test_los_modulos_tienen_tamano_variable(self):
+        self.assertGreater(len({len(cl) for _, _, cl in self.mods}), 5)
+
+    def test_prerrequisitos_apuntan_atras(self):
+        _, tem = c.leer_temario()
+        for n, m in tem.items():
+            self.assertTrue(all(p < n and p in tem for p in m["prereqs"]), n)
 
     def test_bloques_cubren_todos_los_modulos(self):
-        for n in range(1, 61):
-            self.assertIn(c.bloque_de(n)[0], "ABCDEFG")
+        for n, _, _ in self.mods:
+            self.assertIn(c.bloque_de(n)[0], "ABCDEFGH")
         with self.assertRaises(ValueError):
-            c.bloque_de(61)
+            c.bloque_de(len(self.mods) + 1)
 
     def test_estado_por_defecto(self):
         self.assertEqual(c.estado_de(1, {}), "planificada")

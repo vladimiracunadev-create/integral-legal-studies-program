@@ -1,0 +1,84 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 64 · Transporte, marítimo, aeronáutico y espacial
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 64](../../assets/modulos/modulo-64.svg)
+
+**Bloque F · Sectores regulados y especiales** · 13 clases (10 de contenido y 3 de cierre) · Clases 1065–1077 · Jurisdicción principal: Chile
+
+[← Módulo 63](modulo-63.md) · [Módulo 65 →](modulo-65.md)
+
+## 🎯 Objetivo
+
+conocer los regímenes del transporte terrestre, marítimo, aéreo y espacial y sus reglas de responsabilidad.
+
+## 🧩 Prerrequisitos
+
+- [Módulo 13 · Derecho administrativo general](modulo-13.md)
+- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
+- [Módulo 21 · Responsabilidad civil contractual y extracontractual](modulo-21.md)
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1065 | Contrato de transporte terrestre de personas y mercaderías | contenido | planificada |
+| 1066 | Ley de Tránsito, licencias y responsabilidad por accidentes | contenido | planificada |
+| 1067 | Transporte público y regulación de servicios | contenido | planificada |
+| 1068 | Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo | contenido | planificada |
+| 1069 | Contrato de fletamento, conocimiento de embarque y avería gruesa | contenido | planificada |
+| 1070 | Abordaje, salvamento y contaminación marina | contenido | planificada |
+| 1071 | Código Aeronáutico y Dirección General de Aeronáutica Civil | contenido | planificada |
+| 1072 | Transporte aéreo: Convenio de Montreal y derechos del pasajero | contenido | planificada |
+| 1073 | Seguros del transporte y responsabilidad del porteador | contenido | planificada |
+| 1074 | Derecho espacial: tratados y responsabilidad internacional | contenido | planificada |
+| 1075 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1076 | Evaluación aplicada | cierre | planificada |
+| 1077 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1075. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1076, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- Ninguna ruta lo incluye todavía.
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

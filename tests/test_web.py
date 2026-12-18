@@ -17,7 +17,7 @@ class TestWeb(unittest.TestCase):
         self.assertEqual(p.reescribir_enlace("../README.md", "docs/x.md"), "../index.md")
 
     def test_enlace_a_csv_va_a_github(self):
-        r = p.reescribir_enlace("../curriculum/plan_1200_clases.csv", "docs/x.md")
+        r = p.reescribir_enlace("../curriculum/plan_clases.csv", "docs/x.md")
         self.assertTrue(r.startswith("https://github.com/"))
 
     def test_enlace_externo_intacto(self):

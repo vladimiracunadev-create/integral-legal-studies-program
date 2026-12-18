@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 14 · Sucesiones y patrimonio
+# Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,56 +16,48 @@
 
 ![Módulo 14](../../assets/modulos/modulo-14.svg)
 
-**Bloque B · Constitucional y civil** · Clases 0261–0280 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 13 clases (10 de contenido y 3 de cierre) · Clases 0204–0216 · Jurisdicción principal: Chile
 
 [← Módulo 13](modulo-13.md) · [Módulo 15 →](modulo-15.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+analizar la potestad sancionadora de la Administración y la responsabilidad patrimonial del Estado.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 13 · Derecho administrativo general](modulo-13.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0261 | Mapa y fundamentos | planificada |
-| 0262 | Fuentes y jerarquía | planificada |
-| 0263 | Conceptos nucleares I | planificada |
-| 0264 | Conceptos nucleares II | planificada |
-| 0265 | Normativa chilena | planificada |
-| 0266 | Jurisprudencia | planificada |
-| 0267 | Doctrina y controversias | planificada |
-| 0268 | Derecho comparado | planificada |
-| 0269 | Caso guiado I | planificada |
-| 0270 | Caso guiado II | planificada |
-| 0271 | Documentos y escritos | planificada |
-| 0272 | Prueba y evidencia | planificada |
-| 0273 | Procedimiento y flujo | planificada |
-| 0274 | Oralidad y comunicación | planificada |
-| 0275 | Ética, sesgos y riesgos | planificada |
-| 0276 | Tecnología e IA | planificada |
-| 0277 | Errores frecuentes | planificada |
-| 0278 | Laboratorio adversarial | planificada |
-| 0279 | Evaluación aplicada | planificada |
-| 0280 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0204 | Potestad sancionadora de la Administración | contenido | planificada |
+| 0205 | Principios del Derecho administrativo sancionador | contenido | planificada |
+| 0206 | Tipicidad y legalidad de las infracciones | contenido | planificada |
+| 0207 | Procedimiento sancionatorio y garantías | contenido | planificada |
+| 0208 | Superintendencias y órganos fiscalizadores | contenido | planificada |
+| 0209 | Control judicial de las sanciones | contenido | planificada |
+| 0210 | Responsabilidad extracontractual del Estado | contenido | planificada |
+| 0211 | Falta de servicio | contenido | planificada |
+| 0212 | Responsabilidad del Estado legislador y juez | contenido | planificada |
+| 0213 | Responsabilidad administrativa de funcionarios | contenido | planificada |
+| 0214 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0215 | Evaluación aplicada | cierre | planificada |
+| 0216 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0278. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0279, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0214. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0215, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Civil](../../docs/RUTAS_DE_APRENDIZAJE.md#civil)
-- [Familia](../../docs/RUTAS_DE_APRENDIZAJE.md#familia)
-- [Notarial y registral](../../docs/RUTAS_DE_APRENDIZAJE.md#notarial)
+- [Administrativo](../../docs/RUTAS_DE_APRENDIZAJE.md#administrativo)
+- [Ambiental](../../docs/RUTAS_DE_APRENDIZAJE.md#ambiental)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -74,3 +66,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

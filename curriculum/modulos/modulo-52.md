@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 52 · Oratoria, negociación, mediación e interrogatorios
+# Módulo 52 · Litigación tributaria y aduanera
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,55 +16,48 @@
 
 ![Módulo 52](../../assets/modulos/modulo-52.svg)
 
-**Bloque G · Práctica profesional** · Clases 1021–1040 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 13 clases (10 de contenido y 3 de cierre) · Clases 0875–0887 · Jurisdicción principal: Chile
 
 [← Módulo 51](modulo-51.md) · [Módulo 53 →](modulo-53.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Dominar los procedimientos de reclamación y defensa en materia tributaria y aduanera.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 26 · Procesal civil: teoría general y juicio ordinario](modulo-26.md)
+- [Módulo 51 · Derecho tributario](modulo-51.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 1021 | Mapa y fundamentos | planificada |
-| 1022 | Fuentes y jerarquía | planificada |
-| 1023 | Conceptos nucleares I | planificada |
-| 1024 | Conceptos nucleares II | planificada |
-| 1025 | Normativa chilena | planificada |
-| 1026 | Jurisprudencia | planificada |
-| 1027 | Doctrina y controversias | planificada |
-| 1028 | Derecho comparado | planificada |
-| 1029 | Caso guiado I | planificada |
-| 1030 | Caso guiado II | planificada |
-| 1031 | Documentos y escritos | planificada |
-| 1032 | Prueba y evidencia | planificada |
-| 1033 | Procedimiento y flujo | planificada |
-| 1034 | Oralidad y comunicación | planificada |
-| 1035 | Ética, sesgos y riesgos | planificada |
-| 1036 | Tecnología e IA | planificada |
-| 1037 | Errores frecuentes | planificada |
-| 1038 | Laboratorio adversarial | planificada |
-| 1039 | Evaluación aplicada | planificada |
-| 1040 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0875 | Fiscalización y proceso de auditoría tributaria | contenido | planificada |
+| 0876 | Procedimiento general de reclamaciones tributarias | contenido | planificada |
+| 0877 | Tribunales Tributarios y Aduaneros: competencia | contenido | planificada |
+| 0878 | Prueba y sentencia en materia tributaria | contenido | planificada |
+| 0879 | Recursos contra resoluciones tributarias | contenido | planificada |
+| 0880 | Procedimiento de cobro ejecutivo de obligaciones tributarias | contenido | planificada |
+| 0881 | Derecho aduanero: potestad y régimen de importación | contenido | planificada |
+| 0882 | Valoración, clasificación y origen de las mercancías | contenido | planificada |
+| 0883 | Infracciones aduaneras y procedimiento | contenido | planificada |
+| 0884 | Defensa del contribuyente y acciones constitucionales | contenido | planificada |
+| 0885 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0886 | Evaluación aplicada | cierre | planificada |
+| 0887 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1038. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1039, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0885. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0886, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../docs/RUTAS_DE_APRENDIZAJE.md#litigacion)
-- [Defensa penal](../../docs/RUTAS_DE_APRENDIZAJE.md#defensa-penal)
+- [Tributario](../../docs/RUTAS_DE_APRENDIZAJE.md#tributario)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -73,3 +66,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

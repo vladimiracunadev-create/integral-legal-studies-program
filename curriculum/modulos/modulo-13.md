@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 13 · Familia, infancia y violencia intrafamiliar
+# Módulo 13 · Derecho administrativo general
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,54 +16,55 @@
 
 ![Módulo 13](../../assets/modulos/modulo-13.svg)
 
-**Bloque B · Constitucional y civil** · Clases 0241–0260 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 19 clases (16 de contenido y 3 de cierre) · Clases 0185–0203 · Jurisdicción principal: Chile
 
 [← Módulo 12](modulo-12.md) · [Módulo 14 →](modulo-14.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+dominar los principios, la organización y los actos de la Administración del Estado.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
+- [Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-12.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0241 | Mapa y fundamentos | planificada |
-| 0242 | Fuentes y jerarquía | planificada |
-| 0243 | Conceptos nucleares I | planificada |
-| 0244 | Conceptos nucleares II | planificada |
-| 0245 | Normativa chilena | planificada |
-| 0246 | Jurisprudencia | planificada |
-| 0247 | Doctrina y controversias | planificada |
-| 0248 | Derecho comparado | planificada |
-| 0249 | Caso guiado I | planificada |
-| 0250 | Caso guiado II | planificada |
-| 0251 | Documentos y escritos | planificada |
-| 0252 | Prueba y evidencia | planificada |
-| 0253 | Procedimiento y flujo | planificada |
-| 0254 | Oralidad y comunicación | planificada |
-| 0255 | Ética, sesgos y riesgos | planificada |
-| 0256 | Tecnología e IA | planificada |
-| 0257 | Errores frecuentes | planificada |
-| 0258 | Laboratorio adversarial | planificada |
-| 0259 | Evaluación aplicada | planificada |
-| 0260 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0185 | Concepto y fuentes del Derecho administrativo | contenido | planificada |
+| 0186 | Principios de la Administración del Estado | contenido | planificada |
+| 0187 | Organización administrativa: centralización y descentralización | contenido | planificada |
+| 0188 | Servicios públicos y órganos autónomos | contenido | planificada |
+| 0189 | Potestades administrativas y discrecionalidad | contenido | planificada |
+| 0190 | Acto administrativo: concepto y elementos | contenido | planificada |
+| 0191 | Clasificación de los actos administrativos | contenido | planificada |
+| 0192 | Procedimiento administrativo general | contenido | planificada |
+| 0193 | Silencio administrativo | contenido | planificada |
+| 0194 | Invalidación y revocación de actos | contenido | planificada |
+| 0195 | Recursos administrativos | contenido | planificada |
+| 0196 | Contencioso administrativo y control judicial | contenido | planificada |
+| 0197 | Función pública y estatuto administrativo | contenido | planificada |
+| 0198 | Bienes nacionales y dominio público | contenido | planificada |
+| 0199 | Servicios públicos y concesiones | contenido | planificada |
+| 0200 | Expropiación y limitaciones por utilidad pública | contenido | planificada |
+| 0201 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0202 | Evaluación aplicada | cierre | planificada |
+| 0203 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0258. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0259, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0201. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0202, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Familia](../../docs/RUTAS_DE_APRENDIZAJE.md#familia)
+- [Administrativo](../../docs/RUTAS_DE_APRENDIZAJE.md#administrativo)
+- [Ambiental](../../docs/RUTAS_DE_APRENDIZAJE.md#ambiental)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -72,3 +73,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

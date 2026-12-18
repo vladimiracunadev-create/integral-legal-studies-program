@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 43 · Transporte, marítimo, aeronáutico y espacial
+# Módulo 43 · Responsabilidad penal adolescente y ejecución de penas
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,54 +16,48 @@
 
 ![Módulo 43](../../assets/modulos/modulo-43.svg)
 
-**Bloque E · Público y sectores** · Clases 0841–0860 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 13 clases (10 de contenido y 3 de cierre) · Clases 0724–0736 · Jurisdicción principal: Chile
 
 [← Módulo 42](modulo-42.md) · [Módulo 44 →](modulo-44.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Conocer el sistema penal juvenil y el régimen de cumplimiento y control de las penas.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 31 · Penas y consecuencias jurídicas del delito](modulo-31.md)
+- [Módulo 33 · Proceso penal: etapas y garantías](modulo-33.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0841 | Mapa y fundamentos | planificada |
-| 0842 | Fuentes y jerarquía | planificada |
-| 0843 | Conceptos nucleares I | planificada |
-| 0844 | Conceptos nucleares II | planificada |
-| 0845 | Normativa chilena | planificada |
-| 0846 | Jurisprudencia | planificada |
-| 0847 | Doctrina y controversias | planificada |
-| 0848 | Derecho comparado | planificada |
-| 0849 | Caso guiado I | planificada |
-| 0850 | Caso guiado II | planificada |
-| 0851 | Documentos y escritos | planificada |
-| 0852 | Prueba y evidencia | planificada |
-| 0853 | Procedimiento y flujo | planificada |
-| 0854 | Oralidad y comunicación | planificada |
-| 0855 | Ética, sesgos y riesgos | planificada |
-| 0856 | Tecnología e IA | planificada |
-| 0857 | Errores frecuentes | planificada |
-| 0858 | Laboratorio adversarial | planificada |
-| 0859 | Evaluación aplicada | planificada |
-| 0860 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0724 | Sistema de responsabilidad penal adolescente: principios | contenido | planificada |
+| 0725 | Procedimiento aplicable a adolescentes infractores | contenido | planificada |
+| 0726 | Sanciones y medidas en el régimen penal adolescente | contenido | planificada |
+| 0727 | Sistema penitenciario y Gendarmería de Chile | contenido | planificada |
+| 0728 | Derechos de las personas privadas de libertad | contenido | planificada |
+| 0729 | Libertad condicional y beneficios penitenciarios | contenido | planificada |
+| 0730 | Cumplimiento de penas sustitutivas y su control | contenido | planificada |
+| 0731 | Juez de garantía y control de la ejecución | contenido | planificada |
+| 0732 | Indultos y eliminación de antecedentes | contenido | planificada |
+| 0733 | Estándares internacionales sobre privación de libertad | contenido | planificada |
+| 0734 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0735 | Evaluación aplicada | cierre | planificada |
+| 0736 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0858. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0859, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0734. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0735, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- Ninguna ruta lo incluye todavía.
+- [Defensa penal](../../docs/RUTAS_DE_APRENDIZAJE.md#defensa-penal)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -72,3 +66,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 40 · Educación, discapacidad, mayores, migración y grupos protegidos
+# Módulo 40 · Crimen organizado y delitos complejos
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,56 +16,50 @@
 
 ![Módulo 40](../../assets/modulos/modulo-40.svg)
 
-**Bloque E · Público y sectores** · Clases 0781–0800 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 15 clases (12 de contenido y 3 de cierre) · Clases 0671–0685 · Jurisdicción principal: Chile
 
 [← Módulo 39](modulo-39.md) · [Módulo 41 →](modulo-41.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Analizar las estructuras criminales y los instrumentos jurídicos para su persecución.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 33 · Proceso penal: etapas y garantías](modulo-33.md)
+- [Módulo 36 · Policías e investigación criminal](modulo-36.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0781 | Mapa y fundamentos | planificada |
-| 0782 | Fuentes y jerarquía | planificada |
-| 0783 | Conceptos nucleares I | planificada |
-| 0784 | Conceptos nucleares II | planificada |
-| 0785 | Normativa chilena | planificada |
-| 0786 | Jurisprudencia | planificada |
-| 0787 | Doctrina y controversias | planificada |
-| 0788 | Derecho comparado | planificada |
-| 0789 | Caso guiado I | planificada |
-| 0790 | Caso guiado II | planificada |
-| 0791 | Documentos y escritos | planificada |
-| 0792 | Prueba y evidencia | planificada |
-| 0793 | Procedimiento y flujo | planificada |
-| 0794 | Oralidad y comunicación | planificada |
-| 0795 | Ética, sesgos y riesgos | planificada |
-| 0796 | Tecnología e IA | planificada |
-| 0797 | Errores frecuentes | planificada |
-| 0798 | Laboratorio adversarial | planificada |
-| 0799 | Evaluación aplicada | planificada |
-| 0800 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0671 | Concepto y características del crimen organizado | contenido | planificada |
+| 0672 | Asociación ilícita y organizaciones criminales | contenido | planificada |
+| 0673 | Tráfico ilícito de estupefacientes y sustancias psicotrópicas | contenido | planificada |
+| 0674 | Tráfico de migrantes y trata de personas | contenido | planificada |
+| 0675 | Tráfico de armas y delitos conexos | contenido | planificada |
+| 0676 | Terrorismo y su tratamiento penal | contenido | planificada |
+| 0677 | Técnicas especiales de investigación | contenido | planificada |
+| 0678 | Colaboración eficaz y delación compensada | contenido | planificada |
+| 0679 | Protección de testigos y personas en riesgo | contenido | planificada |
+| 0680 | Decomiso de bienes y recuperación de activos | contenido | planificada |
+| 0681 | Cooperación penal internacional y asistencia mutua | contenido | planificada |
+| 0682 | Convenciones internacionales contra la delincuencia organizada | contenido | planificada |
+| 0683 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0684 | Evaluación aplicada | cierre | planificada |
+| 0685 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0798. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0799, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0683. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0684, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Familia](../../docs/RUTAS_DE_APRENDIZAJE.md#familia)
-- [Laboral](../../docs/RUTAS_DE_APRENDIZAJE.md#laboral)
-- [Sanitario](../../docs/RUTAS_DE_APRENDIZAJE.md#sanitario)
+- Ninguna ruta lo incluye todavía.
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -74,3 +68,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

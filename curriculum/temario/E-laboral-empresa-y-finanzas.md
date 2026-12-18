@@ -1,0 +1,255 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Bloque E · Laboral, empresa y finanzas
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+> Relaciones laborales, organización de la empresa, financiamiento, tributación, mercados y competencia.
+
+## 44 · Derecho del trabajo individual
+Objetivo: Comprender la relación individual de trabajo, sus modalidades, su terminación y los derechos del trabajador en Chile.
+Prerrequisitos: 17, 18
+- Principios del derecho del trabajo y fuentes laborales
+- Código del Trabajo: ámbito de aplicación y exclusiones
+- Concepto de trabajador y empleador
+- Subordinación, dependencia y primacía de la realidad
+- Trabajadores a honorarios y presunción de laboralidad
+- Contrato de trabajo: formación, contenido y escrituración
+- Modalidades contractuales: plazo fijo, indefinido y por obra o faena
+- Contratos especiales: trabajadores agrícolas, de casa particular y artistas
+- Jornada de trabajo, descansos y horas extraordinarias
+- Remuneraciones: concepto, protección y descuentos
+- Gratificaciones, feriado anual y permisos
+- Protección de la maternidad y la parentalidad
+- Subcontratación, suministro de trabajadores y responsabilidad del mandante
+- Derechos fundamentales del trabajador en la empresa
+- Terminación del contrato: causales y finiquito
+- Despido injustificado, indemnizaciones y tutela laboral
+
+## 45 · Derecho colectivo del trabajo
+Objetivo: Analizar la organización sindical, la negociación colectiva y la huelga en el sistema chileno.
+Prerrequisitos: 44
+- Libertad sindical y estándares de la OIT
+- Organizaciones sindicales: constitución y tipos
+- Fuero sindical y protección de dirigentes
+- Prácticas antisindicales y desleales
+- Negociación colectiva: titulares y procedimiento reglado
+- Instrumento colectivo: contenido y efectos
+- Servicios mínimos y equipos de emergencia
+- Huelga: concepto, efectos y reemplazo
+- Negociación colectiva en el sector público y sus límites
+- Derecho colectivo comparado y diálogo social
+
+## 46 · Proceso laboral, seguridad social y riesgos del trabajo
+Objetivo: Dominar los procedimientos judiciales laborales y los sistemas de seguridad social y de accidentes del trabajo.
+Prerrequisitos: 26, 44
+- Justicia laboral: tribunales y principios del proceso
+- Procedimiento de aplicación general
+- Procedimiento monitorio
+- Procedimiento de tutela de derechos fundamentales
+- Prueba en el proceso laboral
+- Recursos en materia laboral
+- Cobranza laboral y previsional
+- Dirección del Trabajo: fiscalización y multas administrativas
+- Principios y estructura de la seguridad social
+- Sistema de pensiones: capitalización individual y pilar solidario
+- Seguro de cesantía
+- Salud y licencias médicas
+- Accidentes del trabajo y enfermedades profesionales
+- Prevención de riesgos y responsabilidad civil del empleador
+
+## 47 · Sociedades y gobierno corporativo
+Objetivo: Conocer los tipos societarios, su administración y las reglas de gobierno corporativo aplicables en Chile.
+Prerrequisitos: 19, 20
+- Contrato de sociedad y personalidad jurídica
+- Clasificación de las sociedades y sus elementos
+- Sociedad colectiva y sociedad en comandita
+- Sociedad de responsabilidad limitada
+- Sociedad por acciones
+- Sociedad anónima: constitución y capital
+- Sociedades anónimas abiertas y cerradas
+- Acciones, series y derechos de los accionistas
+- Junta de accionistas y quórum
+- Directorio: deberes, responsabilidad y comités
+- Gerencia y administración de la sociedad
+- Derechos de minorías y derecho a retiro
+- Transformación, fusión y división de sociedades
+- Disolución y liquidación societaria
+- Grupos empresariales y sociedades relacionadas
+- Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica
+
+## 48 · Contratos comerciales y fusiones y adquisiciones
+Objetivo: Estructurar contratos mercantiles y operaciones de adquisición y reorganización empresarial.
+Prerrequisitos: 19, 47
+- Teoría general del contrato mercantil
+- Compraventa mercantil y suministro
+- Mandato y comisión mercantil
+- Agencia, distribución y franquicia
+- Contratos de transporte y logística
+- Leasing, arrendamiento y contratos de colaboración
+- Cuentas en participación y joint ventures
+- Garantías mercantiles y prendas sin desplazamiento
+- Cláusulas de resolución de conflictos y arbitraje comercial
+- Operaciones de M&A: etapas y estructuración
+- Cartas de intención y acuerdos de confidencialidad
+- Due diligence legal
+- Contrato de compraventa de acciones o de activos
+- Declaraciones, garantías e indemnizaciones
+- Ofertas públicas de adquisición de acciones
+- Integración posterior y cierre de la operación
+
+## 49 · Startups, venture capital y emprendimiento
+Objetivo: Aplicar el derecho societario y contractual a la creación y financiamiento de empresas de base tecnológica.
+Prerrequisitos: 47
+- Elección de vehículo jurídico para emprender
+- Pacto de socios y fundadores
+- Propiedad intelectual y cesión de activos al emprendimiento
+- Rondas de financiamiento y capital de riesgo
+- Instrumentos de inversión: convertibles y acciones preferentes
+- Planes de opciones y compensación a equipos
+- Valorización y cláusulas de protección del inversionista
+- Salidas del emprendimiento y financiamiento colectivo
+
+## 50 · Insolvencia, reorganización y cobranza
+Objetivo: Manejar los procedimientos concursales y las herramientas de cobranza y recuperación de créditos.
+Prerrequisitos: 20, 26, 27
+- Derecho de prenda general y preferencias de créditos
+- Cobranza extrajudicial y prescripción de deudas
+- Juicio ejecutivo y cumplimiento de títulos
+- Embargo, remate y tercerías
+- Ley de reorganización y liquidación de empresas y personas
+- Procedimiento concursal de reorganización de la empresa deudora
+- Acuerdo de reorganización judicial y extrajudicial
+- Procedimiento concursal de liquidación de la empresa deudora
+- Verificación de créditos y junta de acreedores
+- Realización de bienes y pago a los acreedores
+- Acciones revocatorias y responsabilidad concursal
+- Procedimientos para personas deudoras
+- Delitos concursales
+- Insolvencia transfronteriza y derecho comparado
+
+## 51 · Derecho tributario
+Objetivo: Comprender el sistema tributario chileno, sus principales impuestos y las reglas de aplicación e interpretación.
+Prerrequisitos: 17, 18
+- Principios constitucionales de la tributación
+- Potestad tributaria y fuentes del derecho tributario
+- Hecho gravado, obligación tributaria y sujetos
+- Interpretación y elusión tributaria
+- Norma general antielusión
+- Código Tributario: deberes formales del contribuyente
+- Servicio de Impuestos Internos: organización y facultades
+- Impuesto a la renta: conceptos de renta y de ingreso
+- Rentas del capital y primera categoría
+- Rentas del trabajo y segunda categoría
+- Impuestos finales: global complementario y adicional
+- Regímenes de tributación de la empresa
+- Impuesto al valor agregado: hecho gravado y crédito fiscal
+- Exportaciones y régimen de IVA
+- Impuestos a las herencias y donaciones
+- Impuestos específicos y contribuciones de bienes raíces
+- Tributación internacional y convenios para evitar la doble imposición
+- Precios de transferencia
+- Infracciones y delitos tributarios
+- Planificación tributaria lícita y cumplimiento
+
+## 52 · Litigación tributaria y aduanera
+Objetivo: Dominar los procedimientos de reclamación y defensa en materia tributaria y aduanera.
+Prerrequisitos: 26, 51
+- Fiscalización y proceso de auditoría tributaria
+- Procedimiento general de reclamaciones tributarias
+- Tribunales Tributarios y Aduaneros: competencia
+- Prueba y sentencia en materia tributaria
+- Recursos contra resoluciones tributarias
+- Procedimiento de cobro ejecutivo de obligaciones tributarias
+- Derecho aduanero: potestad y régimen de importación
+- Valoración, clasificación y origen de las mercancías
+- Infracciones aduaneras y procedimiento
+- Defensa del contribuyente y acciones constitucionales
+
+## 53 · Contabilidad, finanzas y peritaje económico
+Objetivo: Leer información financiera y emplear herramientas económicas en la práctica jurídica y pericial.
+Prerrequisitos: 47
+- Principios contables y normas de información financiera
+- Balance general y estado de resultados
+- Flujo de efectivo y patrimonio
+- Análisis de estados financieros e indicadores
+- Auditoría externa y control interno
+- Valor del dinero en el tiempo
+- Valoración de empresas y de activos
+- Costo de capital y estructura de financiamiento
+- Cálculo de daños y lucro cesante
+- Peritaje contable y económico en juicio
+- Informe pericial: contenido y valoración probatoria
+- Detección de fraudes y análisis forense financiero
+
+## 54 · Banca, mercado de valores y fintech
+Objetivo: Comprender la regulación bancaria, bursátil y de servicios financieros tecnológicos en Chile.
+Prerrequisitos: 19, 47
+- Sistema financiero chileno y sus reguladores
+- Ley General de Bancos y supervisión bancaria
+- Operaciones de crédito de dinero y contratos bancarios
+- Cuenta corriente, cheques y medios de pago
+- Garantías bancarias y financiamiento estructurado
+- Mercado de valores: oferta pública y emisores
+- Intermediarios de valores y bolsas
+- Fondos de inversión y administración de fondos
+- Información privilegiada y manipulación de mercado
+- Comisión para el Mercado Financiero: facultades sancionatorias
+- Prevención de lavado de activos y financiamiento del terrorismo
+- Ley Fintec y servicios financieros tecnológicos
+- Criptoactivos y regulación comparada
+- Protección de datos y finanzas abiertas
+
+## 55 · Seguros
+Objetivo: Analizar el contrato de seguro, su regulación y los conflictos que genera.
+Prerrequisitos: 19, 20
+- Contrato de seguro: elementos y clasificación
+- Póliza, riesgo asegurable y declaración del riesgo
+- Interés asegurable y prima
+- Obligaciones del asegurado y del asegurador
+- Seguros de daños y seguros de personas
+- Seguro de responsabilidad civil
+- Siniestro, liquidación y pago de indemnización
+- Corredores, liquidadores y supervisión de aseguradoras
+
+## 56 · Libre competencia y protección del consumidor
+Objetivo: Conocer la defensa de la libre competencia y los derechos de los consumidores en Chile.
+Prerrequisitos: 19, 51
+- Libre competencia: bien jurídico y principios
+- Mercado relevante y poder de mercado
+- Colusión y carteles
+- Abuso de posición dominante
+- Prácticas verticales y restricciones
+- Control de operaciones de concentración
+- Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia
+- Delitos y sanciones por colusión
+- Ley de Protección de los Derechos del Consumidor: ámbito y derechos
+- Contratos de adhesión y cláusulas abusivas
+- Publicidad engañosa y deberes de información
+- Garantía legal y derecho de retracto
+- Servicio Nacional del Consumidor y procedimientos de defensa
+- Acciones colectivas y comercio electrónico
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

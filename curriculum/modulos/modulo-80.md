@@ -1,0 +1,95 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 80 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 80](../../assets/modulos/modulo-80.svg)
+
+**Bloque H · Práctica profesional** · 21 clases (18 de contenido y 3 de cierre) · Clases 1301–1321 · Jurisdicción principal: Chile
+
+[← Módulo 79](modulo-79.md) · [Módulo 81 →](modulo-81.md)
+
+## 🎯 Objetivo
+
+usar y evaluar críticamente la tecnología en el ejercicio del Derecho, con atención a sus riesgos y límites.
+
+## 🧩 Prerrequisitos
+
+- [Módulo 73 · Escritura jurídica y técnica legislativa](modulo-73.md)
+- [Módulo 75 · Teoría y estrategia de la prueba](modulo-75.md)
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1301 | Panorama del LegalTech y su ecosistema | contenido | planificada |
+| 1302 | Automatización de documentos y flujos de trabajo | contenido | planificada |
+| 1303 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
+| 1304 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
+| 1305 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
+| 1306 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
+| 1307 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
+| 1308 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
+| 1309 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
+| 1310 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
+| 1311 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
+| 1312 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
+| 1313 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
+| 1314 | Evidencia digital y su preservación | contenido | planificada |
+| 1315 | Deepfakes y pruebas manipuladas | contenido | planificada |
+| 1316 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
+| 1317 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
+| 1318 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
+| 1319 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1320 | Evaluación aplicada | cierre | planificada |
+| 1321 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1319. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1320, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- [Compliance y derecho penal económico](../../docs/RUTAS_DE_APRENDIZAJE.md#compliance)
+- [Propiedad intelectual](../../docs/RUTAS_DE_APRENDIZAJE.md#propiedad-intelectual)
+- [Financiero y fintech](../../docs/RUTAS_DE_APRENDIZAJE.md#financiero)
+- [LegalTech e IA](../../docs/RUTAS_DE_APRENDIZAJE.md#legaltech)
+- [Gestión judicial y de estudios](../../docs/RUTAS_DE_APRENDIZAJE.md#gestion-judicial)
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

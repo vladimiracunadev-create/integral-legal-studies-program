@@ -1,0 +1,84 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 65 · Deporte, alimentos, agricultura y turismo
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 65](../../assets/modulos/modulo-65.svg)
+
+**Bloque F · Sectores regulados y especiales** · 13 clases (10 de contenido y 3 de cierre) · Clases 1078–1090 · Jurisdicción principal: Chile
+
+[← Módulo 64](modulo-64.md) · [Módulo 66 →](modulo-66.md)
+
+## 🎯 Objetivo
+
+analizar regulaciones sectoriales de actividades económicas y sociales con normativa propia.
+
+## 🧩 Prerrequisitos
+
+- [Módulo 13 · Derecho administrativo general](modulo-13.md)
+- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
+- [Módulo 20 · Contratos civiles](modulo-20.md)
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1078 | Ley del Deporte e institucionalidad deportiva | contenido | planificada |
+| 1079 | Contrato de trabajo del deportista profesional | contenido | planificada |
+| 1080 | Violencia en los estadios y régimen disciplinario deportivo | contenido | planificada |
+| 1081 | Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte | contenido | planificada |
+| 1082 | Reglamento Sanitario de los Alimentos y fiscalización | contenido | planificada |
+| 1083 | Etiquetado de alimentos y protección del consumidor | contenido | planificada |
+| 1084 | Servicio Agrícola y Ganadero y sanidad vegetal y animal | contenido | planificada |
+| 1085 | Contratos agrarios y tenencia de tierras rurales | contenido | planificada |
+| 1086 | Turismo: Servicio Nacional de Turismo y prestadores de servicios | contenido | planificada |
+| 1087 | Contrato de hospedaje y paquetes turísticos | contenido | planificada |
+| 1088 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1089 | Evaluación aplicada | cierre | planificada |
+| 1090 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1088. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1089, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- Ninguna ruta lo incluye todavía.
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

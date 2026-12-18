@@ -1,0 +1,209 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Bloque H · Práctica profesional
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+> Destrezas, ética, gestión, tecnología y casos integrados que convierten el conocimiento jurídico en ejercicio profesional competente.
+
+## 73 · Escritura jurídica y técnica legislativa
+Objetivo: redactar textos jurídicos claros, precisos y bien estructurados, desde un escrito judicial hasta un proyecto de ley.
+Prerrequisitos: ninguno
+- Claridad, precisión y concisión en el lenguaje jurídico
+- Errores frecuentes de redacción y vicios del lenguaje forense
+- Estructura lógica de un texto jurídico
+- Citación de normas, jurisprudencia y doctrina
+- Redacción de demandas y contestaciones
+- Redacción de escritos de trámite y presentaciones breves
+- Redacción de recursos y fundamentación de agravios
+- Redacción de sentencias y motivación de las decisiones
+- Redacción de dictámenes y memorandos jurídicos
+- Redacción de contratos y cláusulas
+- Plain language y lenguaje claro en documentos públicos
+- Técnica legislativa: estructura de un proyecto de ley
+- Definiciones, remisiones y coherencia normativa en la redacción de leyes
+- Revisión, edición y control de calidad de textos jurídicos
+
+## 74 · Oratoria, alegatos e interrogatorios
+Objetivo: desarrollar la expresión oral jurídica para alegar, interrogar y persuadir ante un tribunal.
+Prerrequisitos: 73
+- Fundamentos de la oratoria forense
+- Voz, lenguaje corporal y presencia en la audiencia
+- Preparación de la audiencia y teoría del caso oral
+- Técnica del alegato de apertura
+- Examen directo del testigo
+- Contraexamen y técnicas de confrontación
+- Objeciones durante el interrogatorio
+- Interrogatorio de peritos y contraexamen pericial
+- Técnica del alegato de clausura
+- Alegatos ante tribunales superiores y vista de la causa
+- Negociación y conversación con la contraparte
+- Intervención en audiencias telemáticas
+
+## 75 · Teoría y estrategia de la prueba
+Objetivo: comprender cómo se acredita un hecho y diseñar la estrategia probatoria de un caso.
+Prerrequisitos: 26, 33
+- Concepto y función de la prueba en el proceso
+- Objeto de la prueba y hechos controvertidos
+- Carga de la prueba y su distribución
+- Sistemas de valoración: prueba legal, libre y sana crítica
+- Estándares de prueba en materia civil y penal
+- Presunciones, indicios y prueba indirecta
+- Prueba documental e instrumentos públicos y privados
+- Prueba testimonial y psicología del testimonio
+- Confesión y declaración de parte
+- Prueba pericial y valoración de informes técnicos
+- Inspección personal del tribunal y otros medios
+- Prueba ilícita y exclusión de prueba
+- Cadena de custodia y conservación de la evidencia
+- Prueba electrónica y su incorporación al proceso
+- Sesgos cognitivos y errores en la valoración de la prueba
+- Diseño de una estrategia probatoria a partir de la teoría del caso
+
+## 76 · Profesiones jurídicas y auxiliares de la justicia
+Objetivo: conocer las profesiones jurídicas y los auxiliares que participan en el sistema de justicia chileno.
+Prerrequisitos: ninguno
+- La abogacía: acceso, título y habilitación
+- Colegiatura y Colegio de Abogados en Chile
+- Jueces y carrera judicial
+- Fiscales y Ministerio Público
+- Defensoría Penal Pública y asistencia jurídica gratuita
+- Notarios, conservadores y archiveros judiciales
+- Receptores judiciales y funcionarios de tribunales
+- Procuradores del número y relatores
+- Peritos, mediadores y árbitros
+- Abogados internos, asesores y otras carreras jurídicas
+
+## 77 · Ética y deontología profesional
+Objetivo: aplicar los principios éticos y las normas de conducta que rigen el ejercicio de la profesión jurídica.
+Prerrequisitos: 76
+- Fundamentos filosóficos de la ética profesional
+- Código de Ética profesional del Colegio de Abogados
+- Probidad, lealtad y veracidad ante el tribunal
+- Secreto profesional y confidencialidad
+- Conflictos de interés
+- Honorarios, transparencia y relación con el cliente
+- Publicidad y captación de clientela
+- Responsabilidad disciplinaria y control ético
+- Responsabilidad civil y penal del abogado
+- Dilemas éticos de la práctica y toma de decisiones
+
+## 78 · Gestión de estudio, clientes y legal operations
+Objetivo: organizar un estudio jurídico o un departamento legal con criterios de gestión, eficiencia y servicio.
+Prerrequisitos: 77
+- Modelos de organización de un estudio jurídico
+- Captación, entrevista inicial y relación con el cliente
+- Cartas de encargo y definición del alcance del servicio
+- Fijación de honorarios y modelos de cobro
+- Gestión de plazos, agenda y vencimientos
+- Gestión de casos y expedientes
+- Control de conflictos y gestión de riesgos del estudio
+- Gestión del conocimiento y plantillas
+- Indicadores de desempeño y rentabilidad
+- Legal operations en el departamento jurídico de una empresa
+- Contratación y supervisión de abogados externos
+- Marketing jurídico responsable y reputación profesional
+
+## 79 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
+Objetivo: entender cómo se organiza, administra y digitaliza el funcionamiento de los tribunales.
+Prerrequisitos: 76
+- Organización y administración de los tribunales en Chile
+- Corporación Administrativa del Poder Judicial
+- Gestión de causas y flujo de trabajo del tribunal
+- Estadísticas judiciales y medición del desempeño
+- Diseño y arquitectura de salas y edificios judiciales
+- Acceso a la justicia y accesibilidad física
+- Tramitación electrónica de causas
+- Oficina Judicial Virtual y sus funcionalidades
+- Notificación electrónica y firma electrónica en el proceso
+- Audiencias remotas y justicia digital
+
+## 80 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
+Objetivo: usar y evaluar críticamente la tecnología en el ejercicio del Derecho, con atención a sus riesgos y límites.
+Prerrequisitos: 73, 75
+- Panorama del LegalTech y su ecosistema
+- Automatización de documentos y flujos de trabajo
+- Bases de datos jurídicas y búsqueda de información legal
+- Analítica de datos y jurisprudencia cuantitativa
+- Fundamentos de la inteligencia artificial aplicada al Derecho
+- Modelos de lenguaje en el trabajo jurídico
+- Alucinaciones de la IA y citas inexistentes
+- Verificación humana y responsabilidad por el uso de IA
+- Sesgos algorítmicos y decisiones automatizadas
+- Regulación de la inteligencia artificial en perspectiva comparada
+- Protección de datos personales y privacidad en el estudio jurídico
+- Ciberseguridad y protección de la información del cliente
+- Delitos informáticos y respuesta a incidentes
+- Evidencia digital y su preservación
+- Deepfakes y pruebas manipuladas
+- Peritaje informático y autenticidad de documentos digitales
+- Blockchain, contratos inteligentes y su valor jurídico
+- Criptoactivos y activos digitales ante el Derecho
+
+## 81 · Casos históricos, errores judiciales y crisis
+Objetivo: aprender de casos emblemáticos, errores de justicia y crisis institucionales para mejorar la práctica.
+Prerrequisitos: 75, 77
+- Método de estudio de casos y su uso crítico
+- Causas de los errores judiciales
+- Condenas erróneas y revisión de sentencias
+- Reconocimiento de testigos y confesiones falsas
+- Prueba pericial defectuosa y ciencia dudosa
+- Juicios históricos y su impacto institucional
+- Crisis de confianza en el sistema judicial
+- Reformas procesales motivadas por casos emblemáticos
+- Responsabilidad del Estado por error judicial
+- Lecciones de prevención y buenas prácticas
+
+## 82 · Clínica jurídica y expedientes integrales
+Objetivo: resolver casos completos simulados que integran investigación, escritura, prueba y litigación.
+Prerrequisitos: 73, 74, 75
+- Metodología de la clínica jurídica
+- Entrevista al cliente y levantamiento de hechos
+- Análisis del caso y calificación jurídica
+- Investigación de normas y jurisprudencia aplicable
+- Diseño de la estrategia procesal
+- Elaboración del expediente ficticio
+- Redacción de la demanda o acusación del caso
+- Gestión de la prueba del caso
+- Simulación de audiencia
+- Negociación y salida alternativa del conflicto
+- Informe al cliente y evaluación de riesgos
+- Reflexión crítica sobre el desempeño
+
+## 83 · Proyecto final: juicio, recursos, ejecución y actualización
+Objetivo: desarrollar un proyecto que recorra todo el ciclo de un conflicto, desde el juicio hasta la ejecución y la actualización normativa.
+Prerrequisitos: 82
+- Definición del caso y plan de trabajo del proyecto
+- Fase de discusión y prueba
+- Sentencia y análisis de su motivación
+- Recursos procedentes y fundamentación
+- Cumplimiento de la sentencia y ejecución
+- Análisis ético y de gestión del caso
+- Informe de actualización normativa y jurisprudencial
+- Verificación de fuentes y declaración del uso de IA
+- Presentación oral del proyecto
+- Evaluación de pares y plan de mejora profesional
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

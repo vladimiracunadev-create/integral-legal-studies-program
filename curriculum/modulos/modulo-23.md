@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 23 · Psicología jurídica, victimología y criminología
+# Módulo 23 · Derecho de familia
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,56 +16,56 @@
 
 ![Módulo 23](../../assets/modulos/modulo-23.svg)
 
-**Bloque C · Penal e investigación** · Clases 0441–0460 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 21 clases (18 de contenido y 3 de cierre) · Clases 0357–0377 · Jurisdicción principal: Chile
 
 [← Módulo 22](modulo-22.md) · [Módulo 24 →](modulo-24.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Analizar el matrimonio, filiación, regímenes patrimoniales y el procedimiento ante tribunales de familia.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 17 · Personas y bienes](modulo-17.md)
+- [Módulo 18 · Acto jurídico](modulo-18.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0441 | Mapa y fundamentos | planificada |
-| 0442 | Fuentes y jerarquía | planificada |
-| 0443 | Conceptos nucleares I | planificada |
-| 0444 | Conceptos nucleares II | planificada |
-| 0445 | Normativa chilena | planificada |
-| 0446 | Jurisprudencia | planificada |
-| 0447 | Doctrina y controversias | planificada |
-| 0448 | Derecho comparado | planificada |
-| 0449 | Caso guiado I | planificada |
-| 0450 | Caso guiado II | planificada |
-| 0451 | Documentos y escritos | planificada |
-| 0452 | Prueba y evidencia | planificada |
-| 0453 | Procedimiento y flujo | planificada |
-| 0454 | Oralidad y comunicación | planificada |
-| 0455 | Ética, sesgos y riesgos | planificada |
-| 0456 | Tecnología e IA | planificada |
-| 0457 | Errores frecuentes | planificada |
-| 0458 | Laboratorio adversarial | planificada |
-| 0459 | Evaluación aplicada | planificada |
-| 0460 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0357 | Principios y fuentes del Derecho de familia | contenido | planificada |
+| 0358 | Parentesco y sus efectos | contenido | planificada |
+| 0359 | Esponsales y requisitos del matrimonio | contenido | planificada |
+| 0360 | Celebración del matrimonio y su prueba | contenido | planificada |
+| 0361 | Derechos y deberes entre los cónyuges | contenido | planificada |
+| 0362 | Régimen de sociedad conyugal | contenido | planificada |
+| 0363 | Régimen de separación de bienes | contenido | planificada |
+| 0364 | Régimen de participación en los gananciales | contenido | planificada |
+| 0365 | Bienes familiares | contenido | planificada |
+| 0366 | Separación judicial | contenido | planificada |
+| 0367 | Nulidad del matrimonio | contenido | planificada |
+| 0368 | Divorcio y sus causales | contenido | planificada |
+| 0369 | Compensación económica | contenido | planificada |
+| 0370 | Acuerdo de unión civil | contenido | planificada |
+| 0371 | Filiación: determinación y acciones | contenido | planificada |
+| 0372 | Patria potestad y autoridad parental | contenido | planificada |
+| 0373 | Alimentos y cuidado personal | contenido | planificada |
+| 0374 | Tribunales de familia y procedimiento ordinario | contenido | planificada |
+| 0375 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0376 | Evaluación aplicada | cierre | planificada |
+| 0377 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0458. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0459, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0375. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0376, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Defensa penal](../../docs/RUTAS_DE_APRENDIZAJE.md#defensa-penal)
 - [Familia](../../docs/RUTAS_DE_APRENDIZAJE.md#familia)
-- [Criminalística y forense](../../docs/RUTAS_DE_APRENDIZAJE.md#criminalistica)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -74,3 +74,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

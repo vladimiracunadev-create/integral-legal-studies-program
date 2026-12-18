@@ -1,0 +1,1363 @@
+clase,modulo,bloque,modulo_titulo,tema,tipo
+1,1,A,Introducción al Derecho y pensamiento jurídico,Qué es el Derecho y para qué sirve,tema
+2,1,A,Introducción al Derecho y pensamiento jurídico,"Derecho y otros órdenes normativos: moral, religión y usos sociales",tema
+3,1,A,Introducción al Derecho y pensamiento jurídico,Derecho público y derecho privado: criterios de distinción,tema
+4,1,A,Introducción al Derecho y pensamiento jurídico,Ramas del Derecho y su ubicación en el ordenamiento chileno,tema
+5,1,A,Introducción al Derecho y pensamiento jurídico,Panorama del sistema jurídico chileno y su tradición continental,tema
+6,1,A,Introducción al Derecho y pensamiento jurídico,Fuentes formales del Derecho: concepto y clasificación,tema
+7,1,A,Introducción al Derecho y pensamiento jurídico,"La Constitución, la ley, el reglamento y el decreto",tema
+8,1,A,Introducción al Derecho y pensamiento jurídico,Jerarquía normativa y control de la supremacía constitucional,tema
+9,1,A,Introducción al Derecho y pensamiento jurídico,"La costumbre, la jurisprudencia y la doctrina como fuentes",tema
+10,1,A,Introducción al Derecho y pensamiento jurídico,"La norma jurídica: estructura, supuesto de hecho y consecuencia",tema
+11,1,A,Introducción al Derecho y pensamiento jurídico,"Clasificación de las normas: imperativas, prohibitivas, permisivas y supletorias",tema
+12,1,A,Introducción al Derecho y pensamiento jurídico,"Validez, vigencia y eficacia de la norma",tema
+13,1,A,Introducción al Derecho y pensamiento jurídico,"Interpretación de la ley: elementos gramatical, lógico, histórico y sistemático",tema
+14,1,A,Introducción al Derecho y pensamiento jurídico,Aplicación de la ley en el tiempo: irretroactividad y derechos adquiridos,tema
+15,1,A,Introducción al Derecho y pensamiento jurídico,Aplicación de la ley en el espacio: territorialidad y extraterritorialidad,tema
+16,1,A,Introducción al Derecho y pensamiento jurídico,"Integración del Derecho: lagunas, analogía y principios generales",tema
+17,1,A,Introducción al Derecho y pensamiento jurídico,"Relación jurídica, sujetos, objeto y derecho subjetivo",tema
+18,1,A,Introducción al Derecho y pensamiento jurídico,"Estado de derecho, legalidad y división de poderes",tema
+19,1,A,Introducción al Derecho y pensamiento jurídico,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+20,1,A,Introducción al Derecho y pensamiento jurídico,Evaluación aplicada,cierre
+21,1,A,Introducción al Derecho y pensamiento jurídico,Integración y control de vigencia,cierre
+22,2,A,Historia del Derecho,El Derecho romano: periodos y fuentes principales,tema
+23,2,A,Historia del Derecho,"Personas, cosas y acciones en el Derecho romano",tema
+24,2,A,Historia del Derecho,El Corpus Iuris Civilis y su recepción posterior,tema
+25,2,A,Historia del Derecho,El derecho común: glosadores y comentaristas,tema
+26,2,A,Historia del Derecho,El derecho canónico y su influencia en el Derecho privado,tema
+27,2,A,Historia del Derecho,El derecho castellano y el derecho indiano,tema
+28,2,A,Historia del Derecho,El movimiento codificador y el Código Civil francés,tema
+29,2,A,Historia del Derecho,Andrés Bello y la codificación civil chilena,tema
+30,2,A,Historia del Derecho,Historia constitucional de Chile: de la Independencia a 1925,tema
+31,2,A,Historia del Derecho,"Constitución de 1925, Constitución de 1980 y debates de reforma",tema
+32,2,A,Historia del Derecho,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+33,2,A,Historia del Derecho,Evaluación aplicada,cierre
+34,2,A,Historia del Derecho,Integración y control de vigencia,cierre
+35,3,A,Filosofía y teoría del Derecho,Iusnaturalismo clásico y moderno,tema
+36,3,A,Filosofía y teoría del Derecho,Positivismo jurídico: origen y tesis centrales,tema
+37,3,A,Filosofía y teoría del Derecho,Kelsen y la teoría pura del Derecho,tema
+38,3,A,Filosofía y teoría del Derecho,Hart y el concepto de Derecho como reglas,tema
+39,3,A,Filosofía y teoría del Derecho,Realismo jurídico y estudio empírico del Derecho,tema
+40,3,A,Filosofía y teoría del Derecho,El problema de la justicia en el Derecho,tema
+41,3,A,Filosofía y teoría del Derecho,Neoconstitucionalismo y la teoría de Dworkin,tema
+42,3,A,Filosofía y teoría del Derecho,Principios y reglas: la teoría de Alexy,tema
+43,3,A,Filosofía y teoría del Derecho,Teorías del fundamento de los derechos humanos,tema
+44,3,A,Filosofía y teoría del Derecho,Derecho y poder: perspectivas críticas,tema
+45,3,A,Filosofía y teoría del Derecho,Derecho y sociedad: enfoque sociológico del Derecho,tema
+46,3,A,Filosofía y teoría del Derecho,"Eficacia, obediencia al Derecho y objeción de conciencia",tema
+47,3,A,Filosofía y teoría del Derecho,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+48,3,A,Filosofía y teoría del Derecho,Evaluación aplicada,cierre
+49,3,A,Filosofía y teoría del Derecho,Integración y control de vigencia,cierre
+50,4,A,"Lógica, argumentación y falacias","Proposiciones, términos y enunciados normativos",tema
+51,4,A,"Lógica, argumentación y falacias",Razonamiento deductivo e inductivo,tema
+52,4,A,"Lógica, argumentación y falacias",El silogismo jurídico y la subsunción,tema
+53,4,A,"Lógica, argumentación y falacias",Lógica de las normas y conflictos normativos,tema
+54,4,A,"Lógica, argumentación y falacias",Criterios de resolución de antinomias,tema
+55,4,A,"Lógica, argumentación y falacias","Argumentos jurídicos clásicos: analogía, a contrario y a fortiori",tema
+56,4,A,"Lógica, argumentación y falacias","Argumento de autoridad, sistemático y teleológico",tema
+57,4,A,"Lógica, argumentación y falacias",Justificación interna y externa de la decisión,tema
+58,4,A,"Lógica, argumentación y falacias","Estructura de un argumento: premisas, conclusión y supuestos",tema
+59,4,A,"Lógica, argumentación y falacias",Falacias formales y falacias informales frecuentes,tema
+60,4,A,"Lógica, argumentación y falacias",Falacias propias del discurso jurídico y forense,tema
+61,4,A,"Lógica, argumentación y falacias",Contraargumentación y refutación en el debate jurídico,tema
+62,4,A,"Lógica, argumentación y falacias","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+63,4,A,"Lógica, argumentación y falacias",Evaluación aplicada,cierre
+64,4,A,"Lógica, argumentación y falacias",Integración y control de vigencia,cierre
+65,5,A,"Lenguaje jurídico, semántica y latín",Características del lenguaje jurídico,tema
+66,5,A,"Lenguaje jurídico, semántica y latín","Ambigüedad, vaguedad y textura abierta",tema
+67,5,A,"Lenguaje jurídico, semántica y latín",Definiciones legales y términos técnicos,tema
+68,5,A,"Lenguaje jurídico, semántica y latín",Claridad y precisión en la redacción jurídica,tema
+69,5,A,"Lenguaje jurídico, semántica y latín",Brocardos y máximas latinas de uso corriente,tema
+70,5,A,"Lenguaje jurídico, semántica y latín",Locuciones latinas procesales,tema
+71,5,A,"Lenguaje jurídico, semántica y latín",Expresiones latinas de uso en el Derecho civil,tema
+72,5,A,"Lenguaje jurídico, semántica y latín",Lenguaje claro y su aplicación a documentos jurídicos,tema
+73,5,A,"Lenguaje jurídico, semántica y latín","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+74,5,A,"Lenguaje jurídico, semántica y latín",Evaluación aplicada,cierre
+75,5,A,"Lenguaje jurídico, semántica y latín",Integración y control de vigencia,cierre
+76,6,A,"Lectura jurídica, memoria y estudio","Cómo se estructura un texto jurídico: ley, sentencia y manual",tema
+77,6,A,"Lectura jurídica, memoria y estudio",Lectura profunda de una norma,tema
+78,6,A,"Lectura jurídica, memoria y estudio","Lectura de una sentencia: hechos, cuestión y decisión",tema
+79,6,A,"Lectura jurídica, memoria y estudio",Lectura acelerada con control de comprensión,tema
+80,6,A,"Lectura jurídica, memoria y estudio",Anotación activa y subrayado útil,tema
+81,6,A,"Lectura jurídica, memoria y estudio",Mapas conceptuales y esquemas de instituciones,tema
+82,6,A,"Lectura jurídica, memoria y estudio",Notas de estudio y fichas jurídicas,tema
+83,6,A,"Lectura jurídica, memoria y estudio",Estudio espaciado y repaso activo,tema
+84,6,A,"Lectura jurídica, memoria y estudio",Técnicas de memoria aplicadas a normas y conceptos,tema
+85,6,A,"Lectura jurídica, memoria y estudio",Planificación del estudio y preparación de evaluaciones,tema
+86,6,A,"Lectura jurídica, memoria y estudio","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+87,6,A,"Lectura jurídica, memoria y estudio",Evaluación aplicada,cierre
+88,6,A,"Lectura jurídica, memoria y estudio",Integración y control de vigencia,cierre
+89,7,A,"Investigación jurídica, doctrina y citación",Qué es la investigación jurídica y sus tipos,tema
+90,7,A,"Investigación jurídica, doctrina y citación",Formulación del problema y de la pregunta de investigación,tema
+91,7,A,"Investigación jurídica, doctrina y citación","Búsqueda de doctrina: libros, revistas y tesis",tema
+92,7,A,"Investigación jurídica, doctrina y citación",Evaluación de la calidad de una fuente,tema
+93,7,A,"Investigación jurídica, doctrina y citación",Derecho comparado como método de investigación,tema
+94,7,A,"Investigación jurídica, doctrina y citación",Jurisprudencia como objeto de análisis,tema
+95,7,A,"Investigación jurídica, doctrina y citación",Construcción de un marco normativo y doctrinal,tema
+96,7,A,"Investigación jurídica, doctrina y citación",Redacción de un informe o memoria jurídica,tema
+97,7,A,"Investigación jurídica, doctrina y citación","Citación de normas, sentencias y doctrina",tema
+98,7,A,"Investigación jurídica, doctrina y citación",Sistemas y estilos de citación académica,tema
+99,7,A,"Investigación jurídica, doctrina y citación","Plagio, atribución y ética de la investigación",tema
+100,7,A,"Investigación jurídica, doctrina y citación",Uso responsable de la inteligencia artificial en la investigación,tema
+101,7,A,"Investigación jurídica, doctrina y citación","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+102,7,A,"Investigación jurídica, doctrina y citación",Evaluación aplicada,cierre
+103,7,A,"Investigación jurídica, doctrina y citación",Integración y control de vigencia,cierre
+104,8,A,"Fuentes chilenas, vigencia e historia de la ley",La Biblioteca del Congreso Nacional y la Ley Chile,tema
+105,8,A,"Fuentes chilenas, vigencia e historia de la ley",El Diario Oficial como medio de publicación,tema
+106,8,A,"Fuentes chilenas, vigencia e historia de la ley","Texto actualizado, versiones y fecha de consulta",tema
+107,8,A,"Fuentes chilenas, vigencia e historia de la ley","Modificación, derogación expresa y derogación tácita",tema
+108,8,A,"Fuentes chilenas, vigencia e historia de la ley",Disposiciones transitorias y vigencia diferida,tema
+109,8,A,"Fuentes chilenas, vigencia e historia de la ley","Textos refundidos, coordinados y sistematizados",tema
+110,8,A,"Fuentes chilenas, vigencia e historia de la ley",Historia fidedigna del establecimiento de la ley,tema
+111,8,A,"Fuentes chilenas, vigencia e historia de la ley",Tramitación legislativa y sus documentos,tema
+112,8,A,"Fuentes chilenas, vigencia e historia de la ley",Oficina Judicial Virtual y bases de jurisprudencia oficiales,tema
+113,8,A,"Fuentes chilenas, vigencia e historia de la ley",Verificación de una norma antes de citarla,tema
+114,8,A,"Fuentes chilenas, vigencia e historia de la ley","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+115,8,A,"Fuentes chilenas, vigencia e historia de la ley",Evaluación aplicada,cierre
+116,8,A,"Fuentes chilenas, vigencia e historia de la ley",Integración y control de vigencia,cierre
+117,9,B,Teoría de la Constitución y bases de la institucionalidad,Concepto y clases de Constitución,tema
+118,9,B,Teoría de la Constitución y bases de la institucionalidad,Poder constituyente originario y derivado,tema
+119,9,B,Teoría de la Constitución y bases de la institucionalidad,Supremacía constitucional y fuerza normativa,tema
+120,9,B,Teoría de la Constitución y bases de la institucionalidad,Historia constitucional de Chile,tema
+121,9,B,Teoría de la Constitución y bases de la institucionalidad,Proceso constituyente reciente y sus lecciones,tema
+122,9,B,Teoría de la Constitución y bases de la institucionalidad,Interpretación constitucional y sus métodos,tema
+123,9,B,Teoría de la Constitución y bases de la institucionalidad,Bases de la institucionalidad,tema
+124,9,B,Teoría de la Constitución y bases de la institucionalidad,Dignidad de la persona y servicio del Estado,tema
+125,9,B,Teoría de la Constitución y bases de la institucionalidad,Estado de Derecho y principio de juridicidad,tema
+126,9,B,Teoría de la Constitución y bases de la institucionalidad,Forma de Estado unitario y descentralización,tema
+127,9,B,Teoría de la Constitución y bases de la institucionalidad,"Soberanía, nacionalidad y ciudadanía",tema
+128,9,B,Teoría de la Constitución y bases de la institucionalidad,Reforma constitucional y sus límites,tema
+129,9,B,Teoría de la Constitución y bases de la institucionalidad,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+130,9,B,Teoría de la Constitución y bases de la institucionalidad,Evaluación aplicada,cierre
+131,9,B,Teoría de la Constitución y bases de la institucionalidad,Integración y control de vigencia,cierre
+132,10,B,Derechos fundamentales y garantías constitucionales,Teoría general de los derechos fundamentales,tema
+133,10,B,Derechos fundamentales y garantías constitucionales,Titularidad y eficacia horizontal de los derechos,tema
+134,10,B,Derechos fundamentales y garantías constitucionales,"Limitaciones, regulación y afectación de derechos",tema
+135,10,B,Derechos fundamentales y garantías constitucionales,Igualdad ante la ley y no discriminación,tema
+136,10,B,Derechos fundamentales y garantías constitucionales,Derecho a la vida y a la integridad,tema
+137,10,B,Derechos fundamentales y garantías constitucionales,Libertad personal y seguridad individual,tema
+138,10,B,Derechos fundamentales y garantías constitucionales,Debido proceso y garantías penales constitucionales,tema
+139,10,B,Derechos fundamentales y garantías constitucionales,"Vida privada, honra e inviolabilidad del hogar",tema
+140,10,B,Derechos fundamentales y garantías constitucionales,Libertad de conciencia y de culto,tema
+141,10,B,Derechos fundamentales y garantías constitucionales,Libertad de expresión y de información,tema
+142,10,B,Derechos fundamentales y garantías constitucionales,"Derechos de reunión, asociación y petición",tema
+143,10,B,Derechos fundamentales y garantías constitucionales,Libertad de enseñanza y derecho a la educación,tema
+144,10,B,Derechos fundamentales y garantías constitucionales,Derecho a la salud y a la seguridad social,tema
+145,10,B,Derechos fundamentales y garantías constitucionales,Derecho de propiedad y expropiación,tema
+146,10,B,Derechos fundamentales y garantías constitucionales,Libertad económica y orden público económico,tema
+147,10,B,Derechos fundamentales y garantías constitucionales,Derecho a vivir en un medio ambiente libre de contaminación,tema
+148,10,B,Derechos fundamentales y garantías constitucionales,Derechos de los pueblos indígenas,tema
+149,10,B,Derechos fundamentales y garantías constitucionales,Recurso de protección,tema
+150,10,B,Derechos fundamentales y garantías constitucionales,Amparo constitucional y acción de amparo económico,tema
+151,10,B,Derechos fundamentales y garantías constitucionales,Estados de excepción constitucional,tema
+152,10,B,Derechos fundamentales y garantías constitucionales,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+153,10,B,Derechos fundamentales y garantías constitucionales,Evaluación aplicada,cierre
+154,10,B,Derechos fundamentales y garantías constitucionales,Integración y control de vigencia,cierre
+155,11,B,Justicia constitucional y Tribunal Constitucional,Modelos de control de constitucionalidad,tema
+156,11,B,Justicia constitucional y Tribunal Constitucional,Composición y estatuto del Tribunal Constitucional,tema
+157,11,B,Justicia constitucional y Tribunal Constitucional,Control preventivo obligatorio de leyes orgánicas,tema
+158,11,B,Justicia constitucional y Tribunal Constitucional,Requerimiento de parlamentarios en la tramitación,tema
+159,11,B,Justicia constitucional y Tribunal Constitucional,Inaplicabilidad por inconstitucionalidad,tema
+160,11,B,Justicia constitucional y Tribunal Constitucional,Inconstitucionalidad con efecto general,tema
+161,11,B,Justicia constitucional y Tribunal Constitucional,Control de decretos y reglamentos,tema
+162,11,B,Justicia constitucional y Tribunal Constitucional,Conflictos de competencia y contiendas,tema
+163,11,B,Justicia constitucional y Tribunal Constitucional,Partidos políticos y responsabilidad constitucional,tema
+164,11,B,Justicia constitucional y Tribunal Constitucional,Efectos de las sentencias constitucionales,tema
+165,11,B,Justicia constitucional y Tribunal Constitucional,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+166,11,B,Justicia constitucional y Tribunal Constitucional,Evaluación aplicada,cierre
+167,11,B,Justicia constitucional y Tribunal Constitucional,Integración y control de vigencia,cierre
+168,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Separación de funciones y órganos del Estado,tema
+169,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Presidente de la República: elección y atribuciones,tema
+170,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Ministros de Estado y gabinete,tema
+171,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Potestad reglamentaria y decretos,tema
+172,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Composición y funcionamiento del Congreso Nacional,tema
+173,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Estatuto parlamentario: inviolabilidad y fuero,tema
+174,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Atribuciones exclusivas de la Cámara y del Senado,tema
+175,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Fiscalización parlamentaria y comisiones investigadoras,tema
+176,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Materias de ley y jerarquía de las leyes,tema
+177,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo","Iniciativa, tramitación y urgencias legislativas",tema
+178,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Veto y promulgación de la ley,tema
+179,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Acusación constitucional,tema
+180,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Poder Judicial y órganos autónomos del Estado,tema
+181,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Gobierno y administración regional,tema
+182,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+183,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Evaluación aplicada,cierre
+184,12,B,"Orgánica del Estado: poderes, Congreso y proceso legislativo",Integración y control de vigencia,cierre
+185,13,B,Derecho administrativo general,Concepto y fuentes del Derecho administrativo,tema
+186,13,B,Derecho administrativo general,Principios de la Administración del Estado,tema
+187,13,B,Derecho administrativo general,Organización administrativa: centralización y descentralización,tema
+188,13,B,Derecho administrativo general,Servicios públicos y órganos autónomos,tema
+189,13,B,Derecho administrativo general,Potestades administrativas y discrecionalidad,tema
+190,13,B,Derecho administrativo general,Acto administrativo: concepto y elementos,tema
+191,13,B,Derecho administrativo general,Clasificación de los actos administrativos,tema
+192,13,B,Derecho administrativo general,Procedimiento administrativo general,tema
+193,13,B,Derecho administrativo general,Silencio administrativo,tema
+194,13,B,Derecho administrativo general,Invalidación y revocación de actos,tema
+195,13,B,Derecho administrativo general,Recursos administrativos,tema
+196,13,B,Derecho administrativo general,Contencioso administrativo y control judicial,tema
+197,13,B,Derecho administrativo general,Función pública y estatuto administrativo,tema
+198,13,B,Derecho administrativo general,Bienes nacionales y dominio público,tema
+199,13,B,Derecho administrativo general,Servicios públicos y concesiones,tema
+200,13,B,Derecho administrativo general,Expropiación y limitaciones por utilidad pública,tema
+201,13,B,Derecho administrativo general,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+202,13,B,Derecho administrativo general,Evaluación aplicada,cierre
+203,13,B,Derecho administrativo general,Integración y control de vigencia,cierre
+204,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Potestad sancionadora de la Administración,tema
+205,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Principios del Derecho administrativo sancionador,tema
+206,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Tipicidad y legalidad de las infracciones,tema
+207,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Procedimiento sancionatorio y garantías,tema
+208,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Superintendencias y órganos fiscalizadores,tema
+209,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Control judicial de las sanciones,tema
+210,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Responsabilidad extracontractual del Estado,tema
+211,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Falta de servicio,tema
+212,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Responsabilidad del Estado legislador y juez,tema
+213,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Responsabilidad administrativa de funcionarios,tema
+214,14,B,Derecho administrativo sancionador y responsabilidad del Estado,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+215,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Evaluación aplicada,cierre
+216,14,B,Derecho administrativo sancionador y responsabilidad del Estado,Integración y control de vigencia,cierre
+217,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Principios de la contratación pública,tema
+218,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Sistema de compras públicas y su portal,tema
+219,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Licitación pública y trato directo,tema
+220,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Ejecución y término de contratos administrativos,tema
+221,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Contrato de obra pública y concesiones,tema
+222,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Municipalidades: organización y atribuciones,tema
+223,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Alcalde y concejo municipal,tema
+224,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Finanzas y patrimonio municipal,tema
+225,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Principio de probidad administrativa,tema
+226,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Inhabilidades e incompatibilidades,tema
+227,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Conflictos de intereses y declaraciones de patrimonio,tema
+228,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Contraloría General de la República,tema
+229,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Toma de razón y dictámenes,tema
+230,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Juicio de cuentas y responsabilidad por la gestión de fondos,tema
+231,15,B,"Contratación pública, municipalidades, probidad y Contraloría","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+232,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Evaluación aplicada,cierre
+233,15,B,"Contratación pública, municipalidades, probidad y Contraloría",Integración y control de vigencia,cierre
+234,16,B,"Transparencia, datos personales y gobierno abierto",Principio de transparencia y publicidad,tema
+235,16,B,"Transparencia, datos personales y gobierno abierto",Transparencia activa y pasiva,tema
+236,16,B,"Transparencia, datos personales y gobierno abierto",Consejo para la Transparencia,tema
+237,16,B,"Transparencia, datos personales y gobierno abierto",Causales de reserva y secreto,tema
+238,16,B,"Transparencia, datos personales y gobierno abierto",Derecho a la protección de datos personales,tema
+239,16,B,"Transparencia, datos personales y gobierno abierto",Principios y derechos del titular de datos,tema
+240,16,B,"Transparencia, datos personales y gobierno abierto",Agencia de protección de datos y sanciones,tema
+241,16,B,"Transparencia, datos personales y gobierno abierto",Gobierno abierto y datos abiertos,tema
+242,16,B,"Transparencia, datos personales y gobierno abierto","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+243,16,B,"Transparencia, datos personales y gobierno abierto",Evaluación aplicada,cierre
+244,16,B,"Transparencia, datos personales y gobierno abierto",Integración y control de vigencia,cierre
+245,17,C,Personas y bienes,El Código Civil chileno: estructura y principios,tema
+246,17,C,Personas y bienes,Concepto de persona y personalidad jurídica,tema
+247,17,C,Personas y bienes,Comienzo de la existencia de la persona natural,tema
+248,17,C,Personas y bienes,Fin de la existencia: muerte natural y muerte presunta,tema
+249,17,C,Personas y bienes,Atributos de la personalidad: nombre y estado civil,tema
+250,17,C,Personas y bienes,Atributos de la personalidad: domicilio y nacionalidad,tema
+251,17,C,Personas y bienes,Capacidad de goce y capacidad de ejercicio,tema
+252,17,C,Personas y bienes,Incapacidades absolutas y relativas,tema
+253,17,C,Personas y bienes,"Personas jurídicas: concepto, clases y constitución",tema
+254,17,C,Personas y bienes,Corporaciones y fundaciones,tema
+255,17,C,Personas y bienes,Concepto y clasificación de los bienes,tema
+256,17,C,Personas y bienes,"Bienes corporales e incorporales, muebles e inmuebles",tema
+257,17,C,Personas y bienes,Bienes nacionales de uso público y bienes fiscales,tema
+258,17,C,Personas y bienes,El patrimonio y sus características,tema
+259,17,C,Personas y bienes,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+260,17,C,Personas y bienes,Evaluación aplicada,cierre
+261,17,C,Personas y bienes,Integración y control de vigencia,cierre
+262,18,C,Acto jurídico,Hecho jurídico y acto jurídico: concepto y clasificación,tema
+263,18,C,Acto jurídico,Clasificación de los actos jurídicos,tema
+264,18,C,Acto jurídico,Requisitos de existencia y de validez,tema
+265,18,C,Acto jurídico,La voluntad y la manifestación de voluntad,tema
+266,18,C,Acto jurídico,El error como vicio del consentimiento,tema
+267,18,C,Acto jurídico,La fuerza como vicio del consentimiento,tema
+268,18,C,Acto jurídico,El dolo como vicio del consentimiento,tema
+269,18,C,Acto jurídico,Objeto lícito y causa lícita,tema
+270,18,C,Acto jurídico,Solemnidades y formalidades,tema
+271,18,C,Acto jurídico,"Modalidades: condición, plazo y modo",tema
+272,18,C,Acto jurídico,Representación en los actos jurídicos,tema
+273,18,C,Acto jurídico,Ineficacia: nulidad absoluta y relativa,tema
+274,18,C,Acto jurídico,Inoponibilidad y otras sanciones de ineficacia,tema
+275,18,C,Acto jurídico,Interpretación del acto jurídico,tema
+276,18,C,Acto jurídico,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+277,18,C,Acto jurídico,Evaluación aplicada,cierre
+278,18,C,Acto jurídico,Integración y control de vigencia,cierre
+279,19,C,Obligaciones,Concepto y elementos de la obligación,tema
+280,19,C,Obligaciones,Fuentes de las obligaciones,tema
+281,19,C,Obligaciones,Obligaciones civiles y naturales,tema
+282,19,C,Obligaciones,"Obligaciones de dar, hacer y no hacer",tema
+283,19,C,Obligaciones,Obligaciones de especie o cuerpo cierto y de género,tema
+284,19,C,Obligaciones,"Obligaciones condicionales, a plazo y modales",tema
+285,19,C,Obligaciones,Obligaciones solidarias,tema
+286,19,C,Obligaciones,Obligaciones indivisibles y divisibles,tema
+287,19,C,Obligaciones,Obligaciones alternativas y facultativas,tema
+288,19,C,Obligaciones,Cumplimiento voluntario: el pago,tema
+289,19,C,Obligaciones,Pago con subrogación y pago por consignación,tema
+290,19,C,Obligaciones,Dación en pago y novación,tema
+291,19,C,Obligaciones,"Remisión, compensación y confusión",tema
+292,19,C,Obligaciones,Pérdida de la cosa debida e imposibilidad de cumplimiento,tema
+293,19,C,Obligaciones,Prescripción extintiva,tema
+294,19,C,Obligaciones,Cumplimiento forzado y derechos del acreedor,tema
+295,19,C,Obligaciones,Indemnización de perjuicios por incumplimiento,tema
+296,19,C,Obligaciones,Garantías y prelación de créditos,tema
+297,19,C,Obligaciones,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+298,19,C,Obligaciones,Evaluación aplicada,cierre
+299,19,C,Obligaciones,Integración y control de vigencia,cierre
+300,20,C,Contratos civiles,Concepto y clasificación de los contratos,tema
+301,20,C,Contratos civiles,Principios: autonomía de la voluntad y fuerza obligatoria,tema
+302,20,C,Contratos civiles,Formación del consentimiento: oferta y aceptación,tema
+303,20,C,Contratos civiles,Efectos del contrato y efecto relativo,tema
+304,20,C,Contratos civiles,Contratos preparatorios: la promesa,tema
+305,20,C,Contratos civiles,Resolución por incumplimiento y excepción de contrato no cumplido,tema
+306,20,C,Contratos civiles,Compraventa: elementos y obligaciones de las partes,tema
+307,20,C,Contratos civiles,Compraventa: saneamiento y vicios redhibitorios,tema
+308,20,C,Contratos civiles,Pactos accesorios a la compraventa,tema
+309,20,C,Contratos civiles,Permuta y cesión de derechos,tema
+310,20,C,Contratos civiles,Arrendamiento de cosas,tema
+311,20,C,Contratos civiles,Arrendamiento de servicios y contrato de obra,tema
+312,20,C,Contratos civiles,Mandato civil,tema
+313,20,C,Contratos civiles,Mutuo y comodato,tema
+314,20,C,Contratos civiles,Depósito y secuestro,tema
+315,20,C,Contratos civiles,Fianza,tema
+316,20,C,Contratos civiles,Prenda e hipoteca,tema
+317,20,C,Contratos civiles,Contrato de transacción,tema
+318,20,C,Contratos civiles,Sociedad civil,tema
+319,20,C,Contratos civiles,Renta vitalicia y juegos de azar,tema
+320,20,C,Contratos civiles,Donación entre vivos,tema
+321,20,C,Contratos civiles,Contratos de adhesión y protección del consumidor,tema
+322,20,C,Contratos civiles,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+323,20,C,Contratos civiles,Evaluación aplicada,cierre
+324,20,C,Contratos civiles,Integración y control de vigencia,cierre
+325,21,C,Responsabilidad civil contractual y extracontractual,Fundamentos de la responsabilidad civil,tema
+326,21,C,Responsabilidad civil contractual y extracontractual,Responsabilidad contractual: requisitos,tema
+327,21,C,Responsabilidad civil contractual y extracontractual,"Incumplimiento, culpa y dolo contractual",tema
+328,21,C,Responsabilidad civil contractual y extracontractual,Responsabilidad extracontractual: delito y cuasidelito civil,tema
+329,21,C,Responsabilidad civil contractual y extracontractual,"Elementos: hecho, culpa o dolo, daño y causalidad",tema
+330,21,C,Responsabilidad civil contractual y extracontractual,El daño: patrimonial y moral,tema
+331,21,C,Responsabilidad civil contractual y extracontractual,Relación de causalidad,tema
+332,21,C,Responsabilidad civil contractual y extracontractual,Responsabilidad por el hecho ajeno,tema
+333,21,C,Responsabilidad civil contractual y extracontractual,Responsabilidad por el hecho de las cosas y de los animales,tema
+334,21,C,Responsabilidad civil contractual y extracontractual,Responsabilidad por daños en materia de consumo y productos,tema
+335,21,C,Responsabilidad civil contractual y extracontractual,Causales de exoneración y eximentes,tema
+336,21,C,Responsabilidad civil contractual y extracontractual,"Acción indemnizatoria, prescripción y avaluación del daño",tema
+337,21,C,Responsabilidad civil contractual y extracontractual,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+338,21,C,Responsabilidad civil contractual y extracontractual,Evaluación aplicada,cierre
+339,21,C,Responsabilidad civil contractual y extracontractual,Integración y control de vigencia,cierre
+340,22,C,"Derechos reales, posesión y propiedad",Derechos reales y derechos personales,tema
+341,22,C,"Derechos reales, posesión y propiedad","La posesión: concepto, elementos y clases",tema
+342,22,C,"Derechos reales, posesión y propiedad",Posesión regular e irregular,tema
+343,22,C,"Derechos reales, posesión y propiedad",La inscripción conservatoria y la posesión inscrita,tema
+344,22,C,"Derechos reales, posesión y propiedad",Acciones posesorias,tema
+345,22,C,"Derechos reales, posesión y propiedad",El derecho de propiedad y sus atributos,tema
+346,22,C,"Derechos reales, posesión y propiedad",Modos de adquirir el dominio,tema
+347,22,C,"Derechos reales, posesión y propiedad",Ocupación y accesión,tema
+348,22,C,"Derechos reales, posesión y propiedad",Tradición,tema
+349,22,C,"Derechos reales, posesión y propiedad",Prescripción adquisitiva,tema
+350,22,C,"Derechos reales, posesión y propiedad",Acción reivindicatoria y prestaciones mutuas,tema
+351,22,C,"Derechos reales, posesión y propiedad",Copropiedad o comunidad,tema
+352,22,C,"Derechos reales, posesión y propiedad","Usufructo, uso y habitación",tema
+353,22,C,"Derechos reales, posesión y propiedad",Servidumbres y propiedad fiduciaria,tema
+354,22,C,"Derechos reales, posesión y propiedad","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+355,22,C,"Derechos reales, posesión y propiedad",Evaluación aplicada,cierre
+356,22,C,"Derechos reales, posesión y propiedad",Integración y control de vigencia,cierre
+357,23,C,Derecho de familia,Principios y fuentes del Derecho de familia,tema
+358,23,C,Derecho de familia,Parentesco y sus efectos,tema
+359,23,C,Derecho de familia,Esponsales y requisitos del matrimonio,tema
+360,23,C,Derecho de familia,Celebración del matrimonio y su prueba,tema
+361,23,C,Derecho de familia,Derechos y deberes entre los cónyuges,tema
+362,23,C,Derecho de familia,Régimen de sociedad conyugal,tema
+363,23,C,Derecho de familia,Régimen de separación de bienes,tema
+364,23,C,Derecho de familia,Régimen de participación en los gananciales,tema
+365,23,C,Derecho de familia,Bienes familiares,tema
+366,23,C,Derecho de familia,Separación judicial,tema
+367,23,C,Derecho de familia,Nulidad del matrimonio,tema
+368,23,C,Derecho de familia,Divorcio y sus causales,tema
+369,23,C,Derecho de familia,Compensación económica,tema
+370,23,C,Derecho de familia,Acuerdo de unión civil,tema
+371,23,C,Derecho de familia,Filiación: determinación y acciones,tema
+372,23,C,Derecho de familia,Patria potestad y autoridad parental,tema
+373,23,C,Derecho de familia,Alimentos y cuidado personal,tema
+374,23,C,Derecho de familia,Tribunales de familia y procedimiento ordinario,tema
+375,23,C,Derecho de familia,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+376,23,C,Derecho de familia,Evaluación aplicada,cierre
+377,23,C,Derecho de familia,Integración y control de vigencia,cierre
+378,24,C,"Infancia, adolescencia y violencia intrafamiliar",Convención sobre los Derechos del Niño,tema
+379,24,C,"Infancia, adolescencia y violencia intrafamiliar",Interés superior del niño y derecho a ser oído,tema
+380,24,C,"Infancia, adolescencia y violencia intrafamiliar",Sistema de protección de la niñez en Chile,tema
+381,24,C,"Infancia, adolescencia y violencia intrafamiliar",Medidas de protección judiciales,tema
+382,24,C,"Infancia, adolescencia y violencia intrafamiliar",Adopción,tema
+383,24,C,"Infancia, adolescencia y violencia intrafamiliar",Relación directa y regular con los hijos,tema
+384,24,C,"Infancia, adolescencia y violencia intrafamiliar",Sustracción internacional de menores,tema
+385,24,C,"Infancia, adolescencia y violencia intrafamiliar",Responsabilidad penal adolescente,tema
+386,24,C,"Infancia, adolescencia y violencia intrafamiliar",Violencia intrafamiliar: concepto y sujetos,tema
+387,24,C,"Infancia, adolescencia y violencia intrafamiliar",Procedimiento y medidas cautelares en violencia intrafamiliar,tema
+388,24,C,"Infancia, adolescencia y violencia intrafamiliar",Delitos de violencia en el ámbito familiar,tema
+389,24,C,"Infancia, adolescencia y violencia intrafamiliar",Mediación familiar y derivación a redes de apoyo,tema
+390,24,C,"Infancia, adolescencia y violencia intrafamiliar","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+391,24,C,"Infancia, adolescencia y violencia intrafamiliar",Evaluación aplicada,cierre
+392,24,C,"Infancia, adolescencia y violencia intrafamiliar",Integración y control de vigencia,cierre
+393,25,C,Sucesiones y patrimonio,Concepto de sucesión por causa de muerte,tema
+394,25,C,Sucesiones y patrimonio,Apertura de la sucesión y delación de la herencia,tema
+395,25,C,Sucesiones y patrimonio,Capacidad e indignidad para suceder,tema
+396,25,C,Sucesiones y patrimonio,Sucesión testada: el testamento y sus clases,tema
+397,25,C,Sucesiones y patrimonio,Solemnidades de los testamentos,tema
+398,25,C,Sucesiones y patrimonio,Asignaciones testamentarias: herencias y legados,tema
+399,25,C,Sucesiones y patrimonio,Asignaciones condicionales y modales,tema
+400,25,C,Sucesiones y patrimonio,Sucesión intestada y órdenes de sucesión,tema
+401,25,C,Sucesiones y patrimonio,"Legítimas, mejoras y cuarta de libre disposición",tema
+402,25,C,Sucesiones y patrimonio,Derecho de representación y de acrecimiento,tema
+403,25,C,Sucesiones y patrimonio,Aceptación y repudiación de la herencia,tema
+404,25,C,Sucesiones y patrimonio,Beneficio de inventario,tema
+405,25,C,Sucesiones y patrimonio,Partición de bienes y comunidad hereditaria,tema
+406,25,C,Sucesiones y patrimonio,Posesión efectiva y pago de las deudas hereditarias,tema
+407,25,C,Sucesiones y patrimonio,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+408,25,C,Sucesiones y patrimonio,Evaluación aplicada,cierre
+409,25,C,Sucesiones y patrimonio,Integración y control de vigencia,cierre
+410,26,C,Procesal civil: teoría general y juicio ordinario,"Jurisdicción: concepto, características y límites",tema
+411,26,C,Procesal civil: teoría general y juicio ordinario,"Acción, pretensión y proceso",tema
+412,26,C,Procesal civil: teoría general y juicio ordinario,Organización de los tribunales civiles,tema
+413,26,C,Procesal civil: teoría general y juicio ordinario,Competencia absoluta y relativa,tema
+414,26,C,Procesal civil: teoría general y juicio ordinario,Prórroga de competencia e incompetencia,tema
+415,26,C,Procesal civil: teoría general y juicio ordinario,Las partes y el patrocinio,tema
+416,26,C,Procesal civil: teoría general y juicio ordinario,Capacidad procesal y representación en juicio,tema
+417,26,C,Procesal civil: teoría general y juicio ordinario,Principios formativos del procedimiento,tema
+418,26,C,Procesal civil: teoría general y juicio ordinario,"Actos procesales, plazos y notificaciones",tema
+419,26,C,Procesal civil: teoría general y juicio ordinario,Demanda y requisitos,tema
+420,26,C,Procesal civil: teoría general y juicio ordinario,Emplazamiento y contestación de la demanda,tema
+421,26,C,Procesal civil: teoría general y juicio ordinario,Excepciones dilatorias y perentorias,tema
+422,26,C,Procesal civil: teoría general y juicio ordinario,"Réplica, dúplica y conciliación",tema
+423,26,C,Procesal civil: teoría general y juicio ordinario,Prueba: carga y medios de prueba,tema
+424,26,C,Procesal civil: teoría general y juicio ordinario,"Prueba instrumental, testimonial y confesional",tema
+425,26,C,Procesal civil: teoría general y juicio ordinario,"Presunciones, inspección personal e informe de peritos",tema
+426,26,C,Procesal civil: teoría general y juicio ordinario,Apreciación de la prueba,tema
+427,26,C,Procesal civil: teoría general y juicio ordinario,Medidas prejudiciales y cautelares,tema
+428,26,C,Procesal civil: teoría general y juicio ordinario,La sentencia: requisitos y clases,tema
+429,26,C,Procesal civil: teoría general y juicio ordinario,Cosa juzgada y costas,tema
+430,26,C,Procesal civil: teoría general y juicio ordinario,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+431,26,C,Procesal civil: teoría general y juicio ordinario,Evaluación aplicada,cierre
+432,26,C,Procesal civil: teoría general y juicio ordinario,Integración y control de vigencia,cierre
+433,27,C,"Procesos especiales, recursos y ejecución",Procedimiento sumario,tema
+434,27,C,"Procesos especiales, recursos y ejecución",Procedimiento de menor cuantía y de mínima cuantía,tema
+435,27,C,"Procesos especiales, recursos y ejecución",Procedimientos especiales en materia de arrendamiento,tema
+436,27,C,"Procesos especiales, recursos y ejecución",Juicios de partición,tema
+437,27,C,"Procesos especiales, recursos y ejecución",Procedimientos no contenciosos o actos judiciales no contenciosos,tema
+438,27,C,"Procesos especiales, recursos y ejecución",Recurso de reposición,tema
+439,27,C,"Procesos especiales, recursos y ejecución",Recurso de apelación,tema
+440,27,C,"Procesos especiales, recursos y ejecución",Recurso de casación en la forma,tema
+441,27,C,"Procesos especiales, recursos y ejecución",Recurso de casación en el fondo,tema
+442,27,C,"Procesos especiales, recursos y ejecución",Recurso de queja y de revisión,tema
+443,27,C,"Procesos especiales, recursos y ejecución",Juicio ejecutivo: título ejecutivo y requerimiento,tema
+444,27,C,"Procesos especiales, recursos y ejecución",Excepciones del juicio ejecutivo,tema
+445,27,C,"Procesos especiales, recursos y ejecución",Embargo y bienes inembargables,tema
+446,27,C,"Procesos especiales, recursos y ejecución",Realización de bienes embargados,tema
+447,27,C,"Procesos especiales, recursos y ejecución",Tercerías,tema
+448,27,C,"Procesos especiales, recursos y ejecución",Cumplimiento incidental de la sentencia,tema
+449,27,C,"Procesos especiales, recursos y ejecución",Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer,tema
+450,27,C,"Procesos especiales, recursos y ejecución","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+451,27,C,"Procesos especiales, recursos y ejecución",Evaluación aplicada,cierre
+452,27,C,"Procesos especiales, recursos y ejecución",Integración y control de vigencia,cierre
+453,28,C,"Medios alternativos: negociación, mediación y arbitraje",Autocomposición y heterocomposición,tema
+454,28,C,"Medios alternativos: negociación, mediación y arbitraje",Negociación colaborativa,tema
+455,28,C,"Medios alternativos: negociación, mediación y arbitraje",Conciliación judicial,tema
+456,28,C,"Medios alternativos: negociación, mediación y arbitraje",Mediación: principios y rol del mediador,tema
+457,28,C,"Medios alternativos: negociación, mediación y arbitraje",Mediación familiar,tema
+458,28,C,"Medios alternativos: negociación, mediación y arbitraje",Mediación en salud y consumo,tema
+459,28,C,"Medios alternativos: negociación, mediación y arbitraje",Arbitraje: concepto y clases,tema
+460,28,C,"Medios alternativos: negociación, mediación y arbitraje",Cláusula compromisoria y compromiso,tema
+461,28,C,"Medios alternativos: negociación, mediación y arbitraje","Árbitro de derecho, arbitrador y mixto",tema
+462,28,C,"Medios alternativos: negociación, mediación y arbitraje",Procedimiento arbitral,tema
+463,28,C,"Medios alternativos: negociación, mediación y arbitraje",Recursos y cumplimiento del laudo,tema
+464,28,C,"Medios alternativos: negociación, mediación y arbitraje",Arbitraje comercial internacional,tema
+465,28,C,"Medios alternativos: negociación, mediación y arbitraje","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+466,28,C,"Medios alternativos: negociación, mediación y arbitraje",Evaluación aplicada,cierre
+467,28,C,"Medios alternativos: negociación, mediación y arbitraje",Integración y control de vigencia,cierre
+468,29,C,"Función notarial, registral y fe pública",Fe pública y su fundamento,tema
+469,29,C,"Función notarial, registral y fe pública",El Código Orgánico de Tribunales y los auxiliares de la administración de justicia,tema
+470,29,C,"Función notarial, registral y fe pública",Notarios: nombramiento y funciones,tema
+471,29,C,"Función notarial, registral y fe pública",Escrituras públicas e instrumentos privados autorizados,tema
+472,29,C,"Función notarial, registral y fe pública",Protocolización y firma electrónica,tema
+473,29,C,"Función notarial, registral y fe pública",Conservadores de Bienes Raíces,tema
+474,29,C,"Función notarial, registral y fe pública","Registro de propiedad, hipotecas y prohibiciones",tema
+475,29,C,"Función notarial, registral y fe pública",Registro de comercio y otros registros públicos,tema
+476,29,C,"Función notarial, registral y fe pública",Archivero judicial y funcionarios auxiliares,tema
+477,29,C,"Función notarial, registral y fe pública",Responsabilidad y fiscalización de la función notarial,tema
+478,29,C,"Función notarial, registral y fe pública","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+479,29,C,"Función notarial, registral y fe pública",Evaluación aplicada,cierre
+480,29,C,"Función notarial, registral y fe pública",Integración y control de vigencia,cierre
+481,30,D,Ley penal y teoría del delito,Función y fines del derecho penal,tema
+482,30,D,Ley penal y teoría del delito,Principios limitadores del ius puniendi,tema
+483,30,D,Ley penal y teoría del delito,Principio de legalidad y sus garantías,tema
+484,30,D,Ley penal y teoría del delito,Ley penal en el tiempo y retroactividad favorable,tema
+485,30,D,Ley penal y teoría del delito,Ley penal en el espacio y extradición,tema
+486,30,D,Ley penal y teoría del delito,Interpretación de la ley penal y analogía,tema
+487,30,D,Ley penal y teoría del delito,Concepto analítico de delito y escuelas dogmáticas,tema
+488,30,D,Ley penal y teoría del delito,"La conducta: acción, omisión y voluntad",tema
+489,30,D,Ley penal y teoría del delito,Tipicidad: elementos objetivos y subjetivos del tipo,tema
+490,30,D,Ley penal y teoría del delito,Causalidad e imputación objetiva,tema
+491,30,D,Ley penal y teoría del delito,Dolo: clases y prueba,tema
+492,30,D,Ley penal y teoría del delito,Culpa o imprudencia y cuasidelito,tema
+493,30,D,Ley penal y teoría del delito,Error de tipo y error de prohibición,tema
+494,30,D,Ley penal y teoría del delito,Antijuridicidad y causas de justificación,tema
+495,30,D,Ley penal y teoría del delito,Legítima defensa y estado de necesidad,tema
+496,30,D,Ley penal y teoría del delito,Cumplimiento de un deber y ejercicio legítimo de un derecho,tema
+497,30,D,Ley penal y teoría del delito,Culpabilidad e imputabilidad,tema
+498,30,D,Ley penal y teoría del delito,Exigibilidad de otra conducta y causales de exculpación,tema
+499,30,D,Ley penal y teoría del delito,Iter criminis: tentativa y delito frustrado,tema
+500,30,D,Ley penal y teoría del delito,Desistimiento y actos preparatorios,tema
+501,30,D,Ley penal y teoría del delito,"Autoría, coautoría y autoría mediata",tema
+502,30,D,Ley penal y teoría del delito,"Participación: inducción, cooperación y encubrimiento",tema
+503,30,D,Ley penal y teoría del delito,Concurso de delitos y concurso aparente de leyes,tema
+504,30,D,Ley penal y teoría del delito,Responsabilidad penal de las personas jurídicas,tema
+505,30,D,Ley penal y teoría del delito,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+506,30,D,Ley penal y teoría del delito,Evaluación aplicada,cierre
+507,30,D,Ley penal y teoría del delito,Integración y control de vigencia,cierre
+508,31,D,Penas y consecuencias jurídicas del delito,Teorías de la pena y fines de la sanción,tema
+509,31,D,Penas y consecuencias jurídicas del delito,Catálogo de penas en el Código Penal chileno,tema
+510,31,D,Penas y consecuencias jurídicas del delito,Penas privativas y restrictivas de libertad,tema
+511,31,D,Penas y consecuencias jurídicas del delito,Penas pecuniarias y multas,tema
+512,31,D,Penas y consecuencias jurídicas del delito,Penas accesorias e inhabilitaciones,tema
+513,31,D,Penas y consecuencias jurídicas del delito,Circunstancias atenuantes y agravantes,tema
+514,31,D,Penas y consecuencias jurídicas del delito,Determinación judicial de la pena,tema
+515,31,D,Penas y consecuencias jurídicas del delito,Penas sustitutivas a la privación de libertad,tema
+516,31,D,Penas y consecuencias jurídicas del delito,Extinción de la responsabilidad penal y prescripción,tema
+517,31,D,Penas y consecuencias jurídicas del delito,Responsabilidad civil derivada del delito y comiso,tema
+518,31,D,Penas y consecuencias jurídicas del delito,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+519,31,D,Penas y consecuencias jurídicas del delito,Evaluación aplicada,cierre
+520,31,D,Penas y consecuencias jurídicas del delito,Integración y control de vigencia,cierre
+521,32,D,Derecho penal especial,Delitos contra la vida: homicidio simple y calificado,tema
+522,32,D,Derecho penal especial,Parricidio y femicidio,tema
+523,32,D,Derecho penal especial,"Infanticidio, aborto y su regulación",tema
+524,32,D,Derecho penal especial,Auxilio al suicidio y homicidio en riña,tema
+525,32,D,Derecho penal especial,Lesiones y su gradación,tema
+526,32,D,Derecho penal especial,Delitos contra la libertad: secuestro y sustracción de menores,tema
+527,32,D,Derecho penal especial,Amenazas y coacciones,tema
+528,32,D,Derecho penal especial,Delitos contra la libertad e indemnidad sexual,tema
+529,32,D,Derecho penal especial,Delitos contra la inviolabilidad del domicilio y la intimidad,tema
+530,32,D,Derecho penal especial,Delitos contra el honor: injuria y calumnia,tema
+531,32,D,Derecho penal especial,Hurto y robo con fuerza,tema
+532,32,D,Derecho penal especial,Robo con violencia o intimidación,tema
+533,32,D,Derecho penal especial,Receptación y abigeato,tema
+534,32,D,Derecho penal especial,Estafa y otros engaños,tema
+535,32,D,Derecho penal especial,Apropiación indebida y administración desleal,tema
+536,32,D,Derecho penal especial,Daños e incendio,tema
+537,32,D,Derecho penal especial,Delitos de falsedad: falsificación de instrumentos,tema
+538,32,D,Derecho penal especial,Delitos contra la fe pública y el orden público,tema
+539,32,D,Derecho penal especial,Delitos de la función pública cometidos por funcionarios,tema
+540,32,D,Derecho penal especial,Cohecho y soborno,tema
+541,32,D,Derecho penal especial,Malversación de caudales públicos y fraude al fisco,tema
+542,32,D,Derecho penal especial,Delitos en materia de tráfico de drogas,tema
+543,32,D,Derecho penal especial,Delitos de tránsito y conducción bajo la influencia del alcohol,tema
+544,32,D,Derecho penal especial,Delitos contra la seguridad del Estado y terrorismo,tema
+545,32,D,Derecho penal especial,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+546,32,D,Derecho penal especial,Evaluación aplicada,cierre
+547,32,D,Derecho penal especial,Integración y control de vigencia,cierre
+548,33,D,Proceso penal: etapas y garantías,Evolución del proceso penal chileno y la reforma procesal,tema
+549,33,D,Proceso penal: etapas y garantías,Principios del sistema acusatorio,tema
+550,33,D,Proceso penal: etapas y garantías,Debido proceso y presunción de inocencia,tema
+551,33,D,Proceso penal: etapas y garantías,Competencia penal y jueces de garantía,tema
+552,33,D,Proceso penal: etapas y garantías,Sujetos procesales y sus roles,tema
+553,33,D,Proceso penal: etapas y garantías,"Acción penal pública, privada y mixta",tema
+554,33,D,Proceso penal: etapas y garantías,Inicio del procedimiento: denuncia y querella,tema
+555,33,D,Proceso penal: etapas y garantías,Investigación formalizada y desformalizada,tema
+556,33,D,Proceso penal: etapas y garantías,Principio de oportunidad y facultad de no investigar,tema
+557,33,D,Proceso penal: etapas y garantías,Formalización de la investigación,tema
+558,33,D,Proceso penal: etapas y garantías,Medidas cautelares personales,tema
+559,33,D,Proceso penal: etapas y garantías,Prisión preventiva y sus requisitos,tema
+560,33,D,Proceso penal: etapas y garantías,Medidas cautelares reales,tema
+561,33,D,Proceso penal: etapas y garantías,Detención y control de detención,tema
+562,33,D,Proceso penal: etapas y garantías,Salidas alternativas: suspensión condicional del procedimiento,tema
+563,33,D,Proceso penal: etapas y garantías,Acuerdos reparatorios,tema
+564,33,D,Proceso penal: etapas y garantías,Cierre de la investigación y decisiones del fiscal,tema
+565,33,D,Proceso penal: etapas y garantías,Sobreseimiento y su impugnación,tema
+566,33,D,Proceso penal: etapas y garantías,Acusación y audiencia de preparación del juicio oral,tema
+567,33,D,Proceso penal: etapas y garantías,Exclusión de prueba y prueba ilícita,tema
+568,33,D,Proceso penal: etapas y garantías,Procedimiento simplificado y monitorio,tema
+569,33,D,Proceso penal: etapas y garantías,Procedimiento abreviado,tema
+570,33,D,Proceso penal: etapas y garantías,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+571,33,D,Proceso penal: etapas y garantías,Evaluación aplicada,cierre
+572,33,D,Proceso penal: etapas y garantías,Integración y control de vigencia,cierre
+573,34,D,Litigación penal y juicio oral,Teoría del caso y estrategia de litigación,tema
+574,34,D,Litigación penal y juicio oral,Alegato de apertura: teoría del caso en juicio penal,tema
+575,34,D,Litigación penal y juicio oral,Examen directo de testigos,tema
+576,34,D,Litigación penal y juicio oral,Contraexamen y técnicas de refutación,tema
+577,34,D,Litigación penal y juicio oral,Objeciones y control de la prueba,tema
+578,34,D,Litigación penal y juicio oral,Incorporación de prueba documental y material,tema
+579,34,D,Litigación penal y juicio oral,Declaración de peritos y su examen,tema
+580,34,D,Litigación penal y juicio oral,Prueba de referencia y testigo de oídas,tema
+581,34,D,Litigación penal y juicio oral,Valoración de la prueba y sana crítica,tema
+582,34,D,Litigación penal y juicio oral,Estándar de convicción más allá de toda duda razonable,tema
+583,34,D,Litigación penal y juicio oral,Alegato de clausura: valoración de la prueba en juicio penal,tema
+584,34,D,Litigación penal y juicio oral,"Veredicto, sentencia y determinación de pena",tema
+585,34,D,Litigación penal y juicio oral,Recursos: nulidad penal y apelación,tema
+586,34,D,Litigación penal y juicio oral,Ética de la litigación penal,tema
+587,34,D,Litigación penal y juicio oral,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+588,34,D,Litigación penal y juicio oral,Evaluación aplicada,cierre
+589,34,D,Litigación penal y juicio oral,Integración y control de vigencia,cierre
+590,35,D,"Ministerio Público, defensa, querellante y víctima",Organización y autonomía del Ministerio Público,tema
+591,35,D,"Ministerio Público, defensa, querellante y víctima",Rol del fiscal y principio de objetividad,tema
+592,35,D,"Ministerio Público, defensa, querellante y víctima",Persecución penal y política de persecución,tema
+593,35,D,"Ministerio Público, defensa, querellante y víctima",Defensoría Penal Pública y defensa técnica,tema
+594,35,D,"Ministerio Público, defensa, querellante y víctima",Derecho a la defensa y asistencia letrada,tema
+595,35,D,"Ministerio Público, defensa, querellante y víctima",Defensa privada y deberes del abogado defensor,tema
+596,35,D,"Ministerio Público, defensa, querellante y víctima",Querellante y su intervención en el proceso,tema
+597,35,D,"Ministerio Público, defensa, querellante y víctima",Derechos de la víctima en el proceso penal,tema
+598,35,D,"Ministerio Público, defensa, querellante y víctima",Unidades de atención a víctimas y testigos,tema
+599,35,D,"Ministerio Público, defensa, querellante y víctima",Medidas de protección de víctimas y testigos,tema
+600,35,D,"Ministerio Público, defensa, querellante y víctima",Reparación a la víctima y acción civil,tema
+601,35,D,"Ministerio Público, defensa, querellante y víctima",Control disciplinario y responsabilidad de los intervinientes,tema
+602,35,D,"Ministerio Público, defensa, querellante y víctima","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+603,35,D,"Ministerio Público, defensa, querellante y víctima",Evaluación aplicada,cierre
+604,35,D,"Ministerio Público, defensa, querellante y víctima",Integración y control de vigencia,cierre
+605,36,D,Policías e investigación criminal,Carabineros y Policía de Investigaciones: organización y funciones,tema
+606,36,D,Policías e investigación criminal,Control de identidad y sus límites,tema
+607,36,D,Policías e investigación criminal,Actuaciones policiales autónomas y bajo instrucción,tema
+608,36,D,Policías e investigación criminal,"Registro, incautación e instrucciones generales",tema
+609,36,D,Policías e investigación criminal,Entrada y registro en lugares cerrados,tema
+610,36,D,Policías e investigación criminal,Interceptación de comunicaciones y autorización judicial,tema
+611,36,D,Policías e investigación criminal,Agente encubierto y entrega vigilada,tema
+612,36,D,Policías e investigación criminal,Informantes y fuentes de información,tema
+613,36,D,Policías e investigación criminal,Técnicas de entrevista e interrogatorio,tema
+614,36,D,Policías e investigación criminal,Análisis criminal y hipótesis de investigación,tema
+615,36,D,Policías e investigación criminal,Planificación de la investigación y coordinación con el fiscal,tema
+616,36,D,Policías e investigación criminal,Control de legalidad de las diligencias policiales,tema
+617,36,D,Policías e investigación criminal,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+618,36,D,Policías e investigación criminal,Evaluación aplicada,cierre
+619,36,D,Policías e investigación criminal,Integración y control de vigencia,cierre
+620,37,D,Criminalística y cadena de custodia,Fundamentos de la criminalística y principio de intercambio,tema
+621,37,D,Criminalística y cadena de custodia,Protocolo de actuación en el sitio del suceso,tema
+622,37,D,Criminalística y cadena de custodia,Protección y aislamiento de la escena,tema
+623,37,D,Criminalística y cadena de custodia,"Observación, fijación fotográfica y planimétrica",tema
+624,37,D,Criminalística y cadena de custodia,"Búsqueda, levantamiento y embalaje de evidencias",tema
+625,37,D,Criminalística y cadena de custodia,Cadena de custodia y su documentación,tema
+626,37,D,Criminalística y cadena de custodia,Dactiloscopía y huellas dactilares,tema
+627,37,D,Criminalística y cadena de custodia,Balística forense,tema
+628,37,D,Criminalística y cadena de custodia,Documentos dubitados y grafotecnia,tema
+629,37,D,Criminalística y cadena de custodia,Huellas de calzado y marcas de herramientas,tema
+630,37,D,Criminalística y cadena de custodia,"Fibras, pelos y evidencias traza",tema
+631,37,D,Criminalística y cadena de custodia,Incendios y explosiones: investigación de origen,tema
+632,37,D,Criminalística y cadena de custodia,Accidentes de tránsito y reconstrucción,tema
+633,37,D,Criminalística y cadena de custodia,Informe pericial y valor probatorio de la evidencia,tema
+634,37,D,Criminalística y cadena de custodia,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+635,37,D,Criminalística y cadena de custodia,Evaluación aplicada,cierre
+636,37,D,Criminalística y cadena de custodia,Integración y control de vigencia,cierre
+637,38,D,Medicina legal y ciencias forenses,Servicio Médico Legal: organización y funciones,tema
+638,38,D,Medicina legal y ciencias forenses,Tanatología: diagnóstico de muerte y fenómenos cadavéricos,tema
+639,38,D,Medicina legal y ciencias forenses,Autopsia médico legal y su protocolo,tema
+640,38,D,Medicina legal y ciencias forenses,Causas y mecanismos de muerte,tema
+641,38,D,Medicina legal y ciencias forenses,Lesionología y mecanismos de lesión,tema
+642,38,D,Medicina legal y ciencias forenses,Asfixias y muertes violentas,tema
+643,38,D,Medicina legal y ciencias forenses,Toxicología forense,tema
+644,38,D,Medicina legal y ciencias forenses,Genética forense y perfiles de ADN,tema
+645,38,D,Medicina legal y ciencias forenses,Bases de datos genéticas y su regulación,tema
+646,38,D,Medicina legal y ciencias forenses,Antropología forense e identificación de restos,tema
+647,38,D,Medicina legal y ciencias forenses,Odontología forense,tema
+648,38,D,Medicina legal y ciencias forenses,Peritaje sexológico y examen de víctimas de delitos sexuales,tema
+649,38,D,Medicina legal y ciencias forenses,Peritaje de lesiones y examen de detenidos,tema
+650,38,D,Medicina legal y ciencias forenses,Protocolo de Estambul y documentación de la tortura,tema
+651,38,D,Medicina legal y ciencias forenses,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+652,38,D,Medicina legal y ciencias forenses,Evaluación aplicada,cierre
+653,38,D,Medicina legal y ciencias forenses,Integración y control de vigencia,cierre
+654,39,D,"Psicología jurídica, victimología y criminología","Criminología: objeto, método y escuelas",tema
+655,39,D,"Psicología jurídica, victimología y criminología",Teorías explicativas del delito,tema
+656,39,D,"Psicología jurídica, victimología y criminología",Criminología crítica y política criminal,tema
+657,39,D,"Psicología jurídica, victimología y criminología",Estadística criminal y cifra negra,tema
+658,39,D,"Psicología jurídica, victimología y criminología",Prevención del delito y seguridad ciudadana,tema
+659,39,D,"Psicología jurídica, victimología y criminología",Victimología y tipologías de víctimas,tema
+660,39,D,"Psicología jurídica, victimología y criminología",Victimización secundaria,tema
+661,39,D,"Psicología jurídica, victimología y criminología",Psicología del testimonio y memoria,tema
+662,39,D,"Psicología jurídica, victimología y criminología",Peritajes psicológicos y psiquiátricos forenses,tema
+663,39,D,"Psicología jurídica, victimología y criminología",Imputabilidad y salud mental en el proceso penal,tema
+664,39,D,"Psicología jurídica, victimología y criminología",Credibilidad del relato y declaración de menores,tema
+665,39,D,"Psicología jurídica, victimología y criminología",Perfilación criminal y sus límites,tema
+666,39,D,"Psicología jurídica, victimología y criminología",Violencia intrafamiliar y violencia de género,tema
+667,39,D,"Psicología jurídica, victimología y criminología",Reinserción social y desistimiento delictivo,tema
+668,39,D,"Psicología jurídica, victimología y criminología","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+669,39,D,"Psicología jurídica, victimología y criminología",Evaluación aplicada,cierre
+670,39,D,"Psicología jurídica, victimología y criminología",Integración y control de vigencia,cierre
+671,40,D,Crimen organizado y delitos complejos,Concepto y características del crimen organizado,tema
+672,40,D,Crimen organizado y delitos complejos,Asociación ilícita y organizaciones criminales,tema
+673,40,D,Crimen organizado y delitos complejos,Tráfico ilícito de estupefacientes y sustancias psicotrópicas,tema
+674,40,D,Crimen organizado y delitos complejos,Tráfico de migrantes y trata de personas,tema
+675,40,D,Crimen organizado y delitos complejos,Tráfico de armas y delitos conexos,tema
+676,40,D,Crimen organizado y delitos complejos,Terrorismo y su tratamiento penal,tema
+677,40,D,Crimen organizado y delitos complejos,Técnicas especiales de investigación,tema
+678,40,D,Crimen organizado y delitos complejos,Colaboración eficaz y delación compensada,tema
+679,40,D,Crimen organizado y delitos complejos,Protección de testigos y personas en riesgo,tema
+680,40,D,Crimen organizado y delitos complejos,Decomiso de bienes y recuperación de activos,tema
+681,40,D,Crimen organizado y delitos complejos,Cooperación penal internacional y asistencia mutua,tema
+682,40,D,Crimen organizado y delitos complejos,Convenciones internacionales contra la delincuencia organizada,tema
+683,40,D,Crimen organizado y delitos complejos,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+684,40,D,Crimen organizado y delitos complejos,Evaluación aplicada,cierre
+685,40,D,Crimen organizado y delitos complejos,Integración y control de vigencia,cierre
+686,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Concepto y bien jurídico del derecho penal económico,tema
+687,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Régimen de delitos económicos en Chile,tema
+688,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Delitos de la ley de sociedades anónimas y mercado de valores,tema
+689,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Delitos tributarios,tema
+690,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Delitos aduaneros y contrabando,tema
+691,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Delitos contra la libre competencia,tema
+692,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Delitos concursales y de insolvencia,tema
+693,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Delitos contra la propiedad intelectual e industrial,tema
+694,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Delitos ambientales,tema
+695,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Corrupción pública y privada,tema
+696,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Cohecho a funcionario público nacional y extranjero,tema
+697,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Lavado de activos: tipo penal y etapas,tema
+698,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Financiamiento del terrorismo,tema
+699,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Unidad de Análisis Financiero y reportes de operaciones,tema
+700,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Responsabilidad penal de la persona jurídica y modelo de prevención,tema
+701,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Programas de cumplimiento y compliance,tema
+702,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Canal de denuncias y protección del denunciante,tema
+703,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Investigación interna y debida diligencia,tema
+704,41,D,"Delitos económicos, corrupción, lavado de activos y compliance","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+705,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Evaluación aplicada,cierre
+706,41,D,"Delitos económicos, corrupción, lavado de activos y compliance",Integración y control de vigencia,cierre
+707,42,D,"Ciberdelitos, OSINT y forensia digital",Delincuencia informática: concepto y clasificación,tema
+708,42,D,"Ciberdelitos, OSINT y forensia digital",Normativa chilena sobre delitos informáticos,tema
+709,42,D,"Ciberdelitos, OSINT y forensia digital",Acceso ilícito y sabotaje informático,tema
+710,42,D,"Ciberdelitos, OSINT y forensia digital",Fraude informático y suplantación de identidad,tema
+711,42,D,"Ciberdelitos, OSINT y forensia digital",Interceptación y espionaje informático,tema
+712,42,D,"Ciberdelitos, OSINT y forensia digital",Ransomware y extorsión digital,tema
+713,42,D,"Ciberdelitos, OSINT y forensia digital",Delitos sexuales en línea y material de explotación sexual infantil,tema
+714,42,D,"Ciberdelitos, OSINT y forensia digital",Convenio de Budapest sobre ciberdelincuencia,tema
+715,42,D,"Ciberdelitos, OSINT y forensia digital",Evidencia digital y su admisibilidad,tema
+716,42,D,"Ciberdelitos, OSINT y forensia digital",Forensia digital: adquisición y preservación,tema
+717,42,D,"Ciberdelitos, OSINT y forensia digital",Análisis forense de dispositivos móviles y redes,tema
+718,42,D,"Ciberdelitos, OSINT y forensia digital",OSINT: fuentes abiertas y metodología,tema
+719,42,D,"Ciberdelitos, OSINT y forensia digital","Ética, límites y legalidad de la investigación en fuentes abiertas",tema
+720,42,D,"Ciberdelitos, OSINT y forensia digital",Protección de datos personales en la investigación penal,tema
+721,42,D,"Ciberdelitos, OSINT y forensia digital","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+722,42,D,"Ciberdelitos, OSINT y forensia digital",Evaluación aplicada,cierre
+723,42,D,"Ciberdelitos, OSINT y forensia digital",Integración y control de vigencia,cierre
+724,43,D,Responsabilidad penal adolescente y ejecución de penas,Sistema de responsabilidad penal adolescente: principios,tema
+725,43,D,Responsabilidad penal adolescente y ejecución de penas,Procedimiento aplicable a adolescentes infractores,tema
+726,43,D,Responsabilidad penal adolescente y ejecución de penas,Sanciones y medidas en el régimen penal adolescente,tema
+727,43,D,Responsabilidad penal adolescente y ejecución de penas,Sistema penitenciario y Gendarmería de Chile,tema
+728,43,D,Responsabilidad penal adolescente y ejecución de penas,Derechos de las personas privadas de libertad,tema
+729,43,D,Responsabilidad penal adolescente y ejecución de penas,Libertad condicional y beneficios penitenciarios,tema
+730,43,D,Responsabilidad penal adolescente y ejecución de penas,Cumplimiento de penas sustitutivas y su control,tema
+731,43,D,Responsabilidad penal adolescente y ejecución de penas,Juez de garantía y control de la ejecución,tema
+732,43,D,Responsabilidad penal adolescente y ejecución de penas,Indultos y eliminación de antecedentes,tema
+733,43,D,Responsabilidad penal adolescente y ejecución de penas,Estándares internacionales sobre privación de libertad,tema
+734,43,D,Responsabilidad penal adolescente y ejecución de penas,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+735,43,D,Responsabilidad penal adolescente y ejecución de penas,Evaluación aplicada,cierre
+736,43,D,Responsabilidad penal adolescente y ejecución de penas,Integración y control de vigencia,cierre
+737,44,E,Derecho del trabajo individual,Principios del derecho del trabajo y fuentes laborales,tema
+738,44,E,Derecho del trabajo individual,Código del Trabajo: ámbito de aplicación y exclusiones,tema
+739,44,E,Derecho del trabajo individual,Concepto de trabajador y empleador,tema
+740,44,E,Derecho del trabajo individual,"Subordinación, dependencia y primacía de la realidad",tema
+741,44,E,Derecho del trabajo individual,Trabajadores a honorarios y presunción de laboralidad,tema
+742,44,E,Derecho del trabajo individual,"Contrato de trabajo: formación, contenido y escrituración",tema
+743,44,E,Derecho del trabajo individual,"Modalidades contractuales: plazo fijo, indefinido y por obra o faena",tema
+744,44,E,Derecho del trabajo individual,"Contratos especiales: trabajadores agrícolas, de casa particular y artistas",tema
+745,44,E,Derecho del trabajo individual,"Jornada de trabajo, descansos y horas extraordinarias",tema
+746,44,E,Derecho del trabajo individual,"Remuneraciones: concepto, protección y descuentos",tema
+747,44,E,Derecho del trabajo individual,"Gratificaciones, feriado anual y permisos",tema
+748,44,E,Derecho del trabajo individual,Protección de la maternidad y la parentalidad,tema
+749,44,E,Derecho del trabajo individual,"Subcontratación, suministro de trabajadores y responsabilidad del mandante",tema
+750,44,E,Derecho del trabajo individual,Derechos fundamentales del trabajador en la empresa,tema
+751,44,E,Derecho del trabajo individual,Terminación del contrato: causales y finiquito,tema
+752,44,E,Derecho del trabajo individual,"Despido injustificado, indemnizaciones y tutela laboral",tema
+753,44,E,Derecho del trabajo individual,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+754,44,E,Derecho del trabajo individual,Evaluación aplicada,cierre
+755,44,E,Derecho del trabajo individual,Integración y control de vigencia,cierre
+756,45,E,Derecho colectivo del trabajo,Libertad sindical y estándares de la OIT,tema
+757,45,E,Derecho colectivo del trabajo,Organizaciones sindicales: constitución y tipos,tema
+758,45,E,Derecho colectivo del trabajo,Fuero sindical y protección de dirigentes,tema
+759,45,E,Derecho colectivo del trabajo,Prácticas antisindicales y desleales,tema
+760,45,E,Derecho colectivo del trabajo,Negociación colectiva: titulares y procedimiento reglado,tema
+761,45,E,Derecho colectivo del trabajo,Instrumento colectivo: contenido y efectos,tema
+762,45,E,Derecho colectivo del trabajo,Servicios mínimos y equipos de emergencia,tema
+763,45,E,Derecho colectivo del trabajo,"Huelga: concepto, efectos y reemplazo",tema
+764,45,E,Derecho colectivo del trabajo,Negociación colectiva en el sector público y sus límites,tema
+765,45,E,Derecho colectivo del trabajo,Derecho colectivo comparado y diálogo social,tema
+766,45,E,Derecho colectivo del trabajo,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+767,45,E,Derecho colectivo del trabajo,Evaluación aplicada,cierre
+768,45,E,Derecho colectivo del trabajo,Integración y control de vigencia,cierre
+769,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Justicia laboral: tribunales y principios del proceso,tema
+770,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Procedimiento de aplicación general,tema
+771,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Procedimiento monitorio,tema
+772,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Procedimiento de tutela de derechos fundamentales,tema
+773,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Prueba en el proceso laboral,tema
+774,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Recursos en materia laboral,tema
+775,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Cobranza laboral y previsional,tema
+776,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Dirección del Trabajo: fiscalización y multas administrativas,tema
+777,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Principios y estructura de la seguridad social,tema
+778,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Sistema de pensiones: capitalización individual y pilar solidario,tema
+779,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Seguro de cesantía,tema
+780,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Salud y licencias médicas,tema
+781,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Accidentes del trabajo y enfermedades profesionales,tema
+782,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Prevención de riesgos y responsabilidad civil del empleador,tema
+783,46,E,"Proceso laboral, seguridad social y riesgos del trabajo","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+784,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Evaluación aplicada,cierre
+785,46,E,"Proceso laboral, seguridad social y riesgos del trabajo",Integración y control de vigencia,cierre
+786,47,E,Sociedades y gobierno corporativo,Contrato de sociedad y personalidad jurídica,tema
+787,47,E,Sociedades y gobierno corporativo,Clasificación de las sociedades y sus elementos,tema
+788,47,E,Sociedades y gobierno corporativo,Sociedad colectiva y sociedad en comandita,tema
+789,47,E,Sociedades y gobierno corporativo,Sociedad de responsabilidad limitada,tema
+790,47,E,Sociedades y gobierno corporativo,Sociedad por acciones,tema
+791,47,E,Sociedades y gobierno corporativo,Sociedad anónima: constitución y capital,tema
+792,47,E,Sociedades y gobierno corporativo,Sociedades anónimas abiertas y cerradas,tema
+793,47,E,Sociedades y gobierno corporativo,"Acciones, series y derechos de los accionistas",tema
+794,47,E,Sociedades y gobierno corporativo,Junta de accionistas y quórum,tema
+795,47,E,Sociedades y gobierno corporativo,"Directorio: deberes, responsabilidad y comités",tema
+796,47,E,Sociedades y gobierno corporativo,Gerencia y administración de la sociedad,tema
+797,47,E,Sociedades y gobierno corporativo,Derechos de minorías y derecho a retiro,tema
+798,47,E,Sociedades y gobierno corporativo,"Transformación, fusión y división de sociedades",tema
+799,47,E,Sociedades y gobierno corporativo,Disolución y liquidación societaria,tema
+800,47,E,Sociedades y gobierno corporativo,Grupos empresariales y sociedades relacionadas,tema
+801,47,E,Sociedades y gobierno corporativo,"Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica",tema
+802,47,E,Sociedades y gobierno corporativo,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+803,47,E,Sociedades y gobierno corporativo,Evaluación aplicada,cierre
+804,47,E,Sociedades y gobierno corporativo,Integración y control de vigencia,cierre
+805,48,E,Contratos comerciales y fusiones y adquisiciones,Teoría general del contrato mercantil,tema
+806,48,E,Contratos comerciales y fusiones y adquisiciones,Compraventa mercantil y suministro,tema
+807,48,E,Contratos comerciales y fusiones y adquisiciones,Mandato y comisión mercantil,tema
+808,48,E,Contratos comerciales y fusiones y adquisiciones,"Agencia, distribución y franquicia",tema
+809,48,E,Contratos comerciales y fusiones y adquisiciones,Contratos de transporte y logística,tema
+810,48,E,Contratos comerciales y fusiones y adquisiciones,"Leasing, arrendamiento y contratos de colaboración",tema
+811,48,E,Contratos comerciales y fusiones y adquisiciones,Cuentas en participación y joint ventures,tema
+812,48,E,Contratos comerciales y fusiones y adquisiciones,Garantías mercantiles y prendas sin desplazamiento,tema
+813,48,E,Contratos comerciales y fusiones y adquisiciones,Cláusulas de resolución de conflictos y arbitraje comercial,tema
+814,48,E,Contratos comerciales y fusiones y adquisiciones,Operaciones de M&A: etapas y estructuración,tema
+815,48,E,Contratos comerciales y fusiones y adquisiciones,Cartas de intención y acuerdos de confidencialidad,tema
+816,48,E,Contratos comerciales y fusiones y adquisiciones,Due diligence legal,tema
+817,48,E,Contratos comerciales y fusiones y adquisiciones,Contrato de compraventa de acciones o de activos,tema
+818,48,E,Contratos comerciales y fusiones y adquisiciones,"Declaraciones, garantías e indemnizaciones",tema
+819,48,E,Contratos comerciales y fusiones y adquisiciones,Ofertas públicas de adquisición de acciones,tema
+820,48,E,Contratos comerciales y fusiones y adquisiciones,Integración posterior y cierre de la operación,tema
+821,48,E,Contratos comerciales y fusiones y adquisiciones,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+822,48,E,Contratos comerciales y fusiones y adquisiciones,Evaluación aplicada,cierre
+823,48,E,Contratos comerciales y fusiones y adquisiciones,Integración y control de vigencia,cierre
+824,49,E,"Startups, venture capital y emprendimiento",Elección de vehículo jurídico para emprender,tema
+825,49,E,"Startups, venture capital y emprendimiento",Pacto de socios y fundadores,tema
+826,49,E,"Startups, venture capital y emprendimiento",Propiedad intelectual y cesión de activos al emprendimiento,tema
+827,49,E,"Startups, venture capital y emprendimiento",Rondas de financiamiento y capital de riesgo,tema
+828,49,E,"Startups, venture capital y emprendimiento",Instrumentos de inversión: convertibles y acciones preferentes,tema
+829,49,E,"Startups, venture capital y emprendimiento",Planes de opciones y compensación a equipos,tema
+830,49,E,"Startups, venture capital y emprendimiento",Valorización y cláusulas de protección del inversionista,tema
+831,49,E,"Startups, venture capital y emprendimiento",Salidas del emprendimiento y financiamiento colectivo,tema
+832,49,E,"Startups, venture capital y emprendimiento","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+833,49,E,"Startups, venture capital y emprendimiento",Evaluación aplicada,cierre
+834,49,E,"Startups, venture capital y emprendimiento",Integración y control de vigencia,cierre
+835,50,E,"Insolvencia, reorganización y cobranza",Derecho de prenda general y preferencias de créditos,tema
+836,50,E,"Insolvencia, reorganización y cobranza",Cobranza extrajudicial y prescripción de deudas,tema
+837,50,E,"Insolvencia, reorganización y cobranza",Juicio ejecutivo y cumplimiento de títulos,tema
+838,50,E,"Insolvencia, reorganización y cobranza","Embargo, remate y tercerías",tema
+839,50,E,"Insolvencia, reorganización y cobranza",Ley de reorganización y liquidación de empresas y personas,tema
+840,50,E,"Insolvencia, reorganización y cobranza",Procedimiento concursal de reorganización de la empresa deudora,tema
+841,50,E,"Insolvencia, reorganización y cobranza",Acuerdo de reorganización judicial y extrajudicial,tema
+842,50,E,"Insolvencia, reorganización y cobranza",Procedimiento concursal de liquidación de la empresa deudora,tema
+843,50,E,"Insolvencia, reorganización y cobranza",Verificación de créditos y junta de acreedores,tema
+844,50,E,"Insolvencia, reorganización y cobranza",Realización de bienes y pago a los acreedores,tema
+845,50,E,"Insolvencia, reorganización y cobranza",Acciones revocatorias y responsabilidad concursal,tema
+846,50,E,"Insolvencia, reorganización y cobranza",Procedimientos para personas deudoras,tema
+847,50,E,"Insolvencia, reorganización y cobranza",Delitos concursales,tema
+848,50,E,"Insolvencia, reorganización y cobranza",Insolvencia transfronteriza y derecho comparado,tema
+849,50,E,"Insolvencia, reorganización y cobranza","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+850,50,E,"Insolvencia, reorganización y cobranza",Evaluación aplicada,cierre
+851,50,E,"Insolvencia, reorganización y cobranza",Integración y control de vigencia,cierre
+852,51,E,Derecho tributario,Principios constitucionales de la tributación,tema
+853,51,E,Derecho tributario,Potestad tributaria y fuentes del derecho tributario,tema
+854,51,E,Derecho tributario,"Hecho gravado, obligación tributaria y sujetos",tema
+855,51,E,Derecho tributario,Interpretación y elusión tributaria,tema
+856,51,E,Derecho tributario,Norma general antielusión,tema
+857,51,E,Derecho tributario,Código Tributario: deberes formales del contribuyente,tema
+858,51,E,Derecho tributario,Servicio de Impuestos Internos: organización y facultades,tema
+859,51,E,Derecho tributario,Impuesto a la renta: conceptos de renta y de ingreso,tema
+860,51,E,Derecho tributario,Rentas del capital y primera categoría,tema
+861,51,E,Derecho tributario,Rentas del trabajo y segunda categoría,tema
+862,51,E,Derecho tributario,Impuestos finales: global complementario y adicional,tema
+863,51,E,Derecho tributario,Regímenes de tributación de la empresa,tema
+864,51,E,Derecho tributario,Impuesto al valor agregado: hecho gravado y crédito fiscal,tema
+865,51,E,Derecho tributario,Exportaciones y régimen de IVA,tema
+866,51,E,Derecho tributario,Impuestos a las herencias y donaciones,tema
+867,51,E,Derecho tributario,Impuestos específicos y contribuciones de bienes raíces,tema
+868,51,E,Derecho tributario,Tributación internacional y convenios para evitar la doble imposición,tema
+869,51,E,Derecho tributario,Precios de transferencia,tema
+870,51,E,Derecho tributario,Infracciones y delitos tributarios,tema
+871,51,E,Derecho tributario,Planificación tributaria lícita y cumplimiento,tema
+872,51,E,Derecho tributario,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+873,51,E,Derecho tributario,Evaluación aplicada,cierre
+874,51,E,Derecho tributario,Integración y control de vigencia,cierre
+875,52,E,Litigación tributaria y aduanera,Fiscalización y proceso de auditoría tributaria,tema
+876,52,E,Litigación tributaria y aduanera,Procedimiento general de reclamaciones tributarias,tema
+877,52,E,Litigación tributaria y aduanera,Tribunales Tributarios y Aduaneros: competencia,tema
+878,52,E,Litigación tributaria y aduanera,Prueba y sentencia en materia tributaria,tema
+879,52,E,Litigación tributaria y aduanera,Recursos contra resoluciones tributarias,tema
+880,52,E,Litigación tributaria y aduanera,Procedimiento de cobro ejecutivo de obligaciones tributarias,tema
+881,52,E,Litigación tributaria y aduanera,Derecho aduanero: potestad y régimen de importación,tema
+882,52,E,Litigación tributaria y aduanera,"Valoración, clasificación y origen de las mercancías",tema
+883,52,E,Litigación tributaria y aduanera,Infracciones aduaneras y procedimiento,tema
+884,52,E,Litigación tributaria y aduanera,Defensa del contribuyente y acciones constitucionales,tema
+885,52,E,Litigación tributaria y aduanera,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+886,52,E,Litigación tributaria y aduanera,Evaluación aplicada,cierre
+887,52,E,Litigación tributaria y aduanera,Integración y control de vigencia,cierre
+888,53,E,"Contabilidad, finanzas y peritaje económico",Principios contables y normas de información financiera,tema
+889,53,E,"Contabilidad, finanzas y peritaje económico",Balance general y estado de resultados,tema
+890,53,E,"Contabilidad, finanzas y peritaje económico",Flujo de efectivo y patrimonio,tema
+891,53,E,"Contabilidad, finanzas y peritaje económico",Análisis de estados financieros e indicadores,tema
+892,53,E,"Contabilidad, finanzas y peritaje económico",Auditoría externa y control interno,tema
+893,53,E,"Contabilidad, finanzas y peritaje económico",Valor del dinero en el tiempo,tema
+894,53,E,"Contabilidad, finanzas y peritaje económico",Valoración de empresas y de activos,tema
+895,53,E,"Contabilidad, finanzas y peritaje económico",Costo de capital y estructura de financiamiento,tema
+896,53,E,"Contabilidad, finanzas y peritaje económico",Cálculo de daños y lucro cesante,tema
+897,53,E,"Contabilidad, finanzas y peritaje económico",Peritaje contable y económico en juicio,tema
+898,53,E,"Contabilidad, finanzas y peritaje económico",Informe pericial: contenido y valoración probatoria,tema
+899,53,E,"Contabilidad, finanzas y peritaje económico",Detección de fraudes y análisis forense financiero,tema
+900,53,E,"Contabilidad, finanzas y peritaje económico","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+901,53,E,"Contabilidad, finanzas y peritaje económico",Evaluación aplicada,cierre
+902,53,E,"Contabilidad, finanzas y peritaje económico",Integración y control de vigencia,cierre
+903,54,E,"Banca, mercado de valores y fintech",Sistema financiero chileno y sus reguladores,tema
+904,54,E,"Banca, mercado de valores y fintech",Ley General de Bancos y supervisión bancaria,tema
+905,54,E,"Banca, mercado de valores y fintech",Operaciones de crédito de dinero y contratos bancarios,tema
+906,54,E,"Banca, mercado de valores y fintech","Cuenta corriente, cheques y medios de pago",tema
+907,54,E,"Banca, mercado de valores y fintech",Garantías bancarias y financiamiento estructurado,tema
+908,54,E,"Banca, mercado de valores y fintech",Mercado de valores: oferta pública y emisores,tema
+909,54,E,"Banca, mercado de valores y fintech",Intermediarios de valores y bolsas,tema
+910,54,E,"Banca, mercado de valores y fintech",Fondos de inversión y administración de fondos,tema
+911,54,E,"Banca, mercado de valores y fintech",Información privilegiada y manipulación de mercado,tema
+912,54,E,"Banca, mercado de valores y fintech",Comisión para el Mercado Financiero: facultades sancionatorias,tema
+913,54,E,"Banca, mercado de valores y fintech",Prevención de lavado de activos y financiamiento del terrorismo,tema
+914,54,E,"Banca, mercado de valores y fintech",Ley Fintec y servicios financieros tecnológicos,tema
+915,54,E,"Banca, mercado de valores y fintech",Criptoactivos y regulación comparada,tema
+916,54,E,"Banca, mercado de valores y fintech",Protección de datos y finanzas abiertas,tema
+917,54,E,"Banca, mercado de valores y fintech","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+918,54,E,"Banca, mercado de valores y fintech",Evaluación aplicada,cierre
+919,54,E,"Banca, mercado de valores y fintech",Integración y control de vigencia,cierre
+920,55,E,Seguros,Contrato de seguro: elementos y clasificación,tema
+921,55,E,Seguros,"Póliza, riesgo asegurable y declaración del riesgo",tema
+922,55,E,Seguros,Interés asegurable y prima,tema
+923,55,E,Seguros,Obligaciones del asegurado y del asegurador,tema
+924,55,E,Seguros,Seguros de daños y seguros de personas,tema
+925,55,E,Seguros,Seguro de responsabilidad civil,tema
+926,55,E,Seguros,"Siniestro, liquidación y pago de indemnización",tema
+927,55,E,Seguros,"Corredores, liquidadores y supervisión de aseguradoras",tema
+928,55,E,Seguros,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+929,55,E,Seguros,Evaluación aplicada,cierre
+930,55,E,Seguros,Integración y control de vigencia,cierre
+931,56,E,Libre competencia y protección del consumidor,Libre competencia: bien jurídico y principios,tema
+932,56,E,Libre competencia y protección del consumidor,Mercado relevante y poder de mercado,tema
+933,56,E,Libre competencia y protección del consumidor,Colusión y carteles,tema
+934,56,E,Libre competencia y protección del consumidor,Abuso de posición dominante,tema
+935,56,E,Libre competencia y protección del consumidor,Prácticas verticales y restricciones,tema
+936,56,E,Libre competencia y protección del consumidor,Control de operaciones de concentración,tema
+937,56,E,Libre competencia y protección del consumidor,Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia,tema
+938,56,E,Libre competencia y protección del consumidor,Delitos y sanciones por colusión,tema
+939,56,E,Libre competencia y protección del consumidor,Ley de Protección de los Derechos del Consumidor: ámbito y derechos,tema
+940,56,E,Libre competencia y protección del consumidor,Contratos de adhesión y cláusulas abusivas,tema
+941,56,E,Libre competencia y protección del consumidor,Publicidad engañosa y deberes de información,tema
+942,56,E,Libre competencia y protección del consumidor,Garantía legal y derecho de retracto,tema
+943,56,E,Libre competencia y protección del consumidor,Servicio Nacional del Consumidor y procedimientos de defensa,tema
+944,56,E,Libre competencia y protección del consumidor,Acciones colectivas y comercio electrónico,tema
+945,56,E,Libre competencia y protección del consumidor,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+946,56,E,Libre competencia y protección del consumidor,Evaluación aplicada,cierre
+947,56,E,Libre competencia y protección del consumidor,Integración y control de vigencia,cierre
+948,57,F,Derecho ambiental,Constitución y derecho a vivir en un medio ambiente libre de contaminación,tema
+949,57,F,Derecho ambiental,"Principios del derecho ambiental: prevención, precaución y contaminador pagador",tema
+950,57,F,Derecho ambiental,Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos,tema
+951,57,F,Derecho ambiental,"Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia",tema
+952,57,F,Derecho ambiental,Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos,tema
+953,57,F,Derecho ambiental,Declaración y Estudio de Impacto Ambiental: contenido y diferencias,tema
+954,57,F,Derecho ambiental,Participación ciudadana y consulta indígena en la evaluación ambiental,tema
+955,57,F,Derecho ambiental,Resolución de calificación ambiental y sus recursos administrativos,tema
+956,57,F,Derecho ambiental,Normas de calidad y de emisión,tema
+957,57,F,Derecho ambiental,Planes de prevención y de descontaminación,tema
+958,57,F,Derecho ambiental,Fiscalización y sanción por la Superintendencia del Medio Ambiente,tema
+959,57,F,Derecho ambiental,Programas de cumplimiento y autodenuncia,tema
+960,57,F,Derecho ambiental,Responsabilidad por daño ambiental y acción de reparación,tema
+961,57,F,Derecho ambiental,Tribunales Ambientales: competencia y procedimientos,tema
+962,57,F,Derecho ambiental,"Protección de la biodiversidad, áreas protegidas y recursos forestales",tema
+963,57,F,Derecho ambiental,"Cambio climático, residuos y responsabilidad extendida del productor",tema
+964,57,F,Derecho ambiental,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+965,57,F,Derecho ambiental,Evaluación aplicada,cierre
+966,57,F,Derecho ambiental,Integración y control de vigencia,cierre
+967,58,F,"Aguas, minería y energía",Bienes nacionales de uso público y dominio del Estado sobre recursos naturales,tema
+968,58,F,"Aguas, minería y energía",Código de Aguas: dominio público y derechos de aprovechamiento,tema
+969,58,F,"Aguas, minería y energía","Constitución, tramitación y regularización de derechos de aguas",tema
+970,58,F,"Aguas, minería y energía",Organizaciones de usuarios y Dirección General de Aguas,tema
+971,58,F,"Aguas, minería y energía","Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso",tema
+972,58,F,"Aguas, minería y energía",Concesión minera: constitución de la pertenencia y amparo,tema
+973,58,F,"Aguas, minería y energía",Código de Minería y dominio minero,tema
+974,58,F,"Aguas, minería y energía",Exploración y explotación minera y contratos mineros,tema
+975,58,F,"Aguas, minería y energía",Pequeña minería y seguridad minera,tema
+976,58,F,"Aguas, minería y energía",Cierre de faenas mineras y pasivos ambientales,tema
+977,58,F,"Aguas, minería y energía",Litio y minerales estratégicos en la discusión regulatoria,tema
+978,58,F,"Aguas, minería y energía","Régimen eléctrico: generación, transmisión y distribución",tema
+979,58,F,"Aguas, minería y energía",Coordinador Eléctrico Nacional y Comisión Nacional de Energía,tema
+980,58,F,"Aguas, minería y energía","Energías renovables, servidumbres eléctricas y contratos de suministro",tema
+981,58,F,"Aguas, minería y energía","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+982,58,F,"Aguas, minería y energía",Evaluación aplicada,cierre
+983,58,F,"Aguas, minería y energía",Integración y control de vigencia,cierre
+984,59,F,"Urbanismo, construcción e inmobiliario",Ley General de Urbanismo y Construcciones y su ordenanza,tema
+985,59,F,"Urbanismo, construcción e inmobiliario","Instrumentos de planificación territorial: regional, intercomunal y comunal",tema
+986,59,F,"Urbanismo, construcción e inmobiliario","Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales",tema
+987,59,F,"Urbanismo, construcción e inmobiliario","Responsabilidad de propietario, constructor, arquitecto y revisor",tema
+988,59,F,"Urbanismo, construcción e inmobiliario",Contrato de construcción: suma alzada y precios unitarios,tema
+989,59,F,"Urbanismo, construcción e inmobiliario",Garantías y responsabilidad por vicios de construcción,tema
+990,59,F,"Urbanismo, construcción e inmobiliario",Promesa de compraventa y compraventa de inmuebles nuevos,tema
+991,59,F,"Urbanismo, construcción e inmobiliario","Loteo, subdivisión y urbanización",tema
+992,59,F,"Urbanismo, construcción e inmobiliario",Copropiedad inmobiliaria: régimen de condominios y administración,tema
+993,59,F,"Urbanismo, construcción e inmobiliario",Arrendamiento de inmuebles urbanos,tema
+994,59,F,"Urbanismo, construcción e inmobiliario",Expropiación y servidumbres de utilidad pública,tema
+995,59,F,"Urbanismo, construcción e inmobiliario","Vivienda social, subsidios y políticas habitacionales",tema
+996,59,F,"Urbanismo, construcción e inmobiliario","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+997,59,F,"Urbanismo, construcción e inmobiliario",Evaluación aplicada,cierre
+998,59,F,"Urbanismo, construcción e inmobiliario",Integración y control de vigencia,cierre
+999,60,F,"Salud, farmacia, bioética y responsabilidad médica",Derecho a la salud en la Constitución y sistema público y privado,tema
+1000,60,F,"Salud, farmacia, bioética y responsabilidad médica","Ministerio de Salud, Superintendencia de Salud y Fonasa",tema
+1001,60,F,"Salud, farmacia, bioética y responsabilidad médica",Isapres y contrato de salud previsional,tema
+1002,60,F,"Salud, farmacia, bioética y responsabilidad médica",Garantías explícitas en salud y protección financiera,tema
+1003,60,F,"Salud, farmacia, bioética y responsabilidad médica",Ley de derechos y deberes de las personas en atención de salud,tema
+1004,60,F,"Salud, farmacia, bioética y responsabilidad médica",Consentimiento informado y ficha clínica,tema
+1005,60,F,"Salud, farmacia, bioética y responsabilidad médica",Responsabilidad civil médica y falta de servicio sanitario,tema
+1006,60,F,"Salud, farmacia, bioética y responsabilidad médica",Responsabilidad penal y ética profesional en salud,tema
+1007,60,F,"Salud, farmacia, bioética y responsabilidad médica","Medicamentos, registro sanitario y fármacovigilancia",tema
+1008,60,F,"Salud, farmacia, bioética y responsabilidad médica",Farmacias y regulación de la venta de medicamentos,tema
+1009,60,F,"Salud, farmacia, bioética y responsabilidad médica",Investigación científica con seres humanos y comités de ética,tema
+1010,60,F,"Salud, farmacia, bioética y responsabilidad médica",Donación y trasplante de órganos,tema
+1011,60,F,"Salud, farmacia, bioética y responsabilidad médica",Salud mental e internación involuntaria,tema
+1012,60,F,"Salud, farmacia, bioética y responsabilidad médica",Bioética: inicio y final de la vida en el debate jurídico,tema
+1013,60,F,"Salud, farmacia, bioética y responsabilidad médica","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1014,60,F,"Salud, farmacia, bioética y responsabilidad médica",Evaluación aplicada,cierre
+1015,60,F,"Salud, farmacia, bioética y responsabilidad médica",Integración y control de vigencia,cierre
+1016,61,F,"Educación, discapacidad, personas mayores y migración",Derecho a la educación y libertad de enseñanza,tema
+1017,61,F,"Educación, discapacidad, personas mayores y migración",Ley General de Educación y sistema de aseguramiento de la calidad,tema
+1018,61,F,"Educación, discapacidad, personas mayores y migración","Educación superior: acreditación, Superintendencia y financiamiento estudiantil",tema
+1019,61,F,"Educación, discapacidad, personas mayores y migración","Convivencia escolar, inclusión y derechos de estudiantes",tema
+1020,61,F,"Educación, discapacidad, personas mayores y migración",Convención sobre los Derechos de las Personas con Discapacidad,tema
+1021,61,F,"Educación, discapacidad, personas mayores y migración",Ley de inclusión social de personas con discapacidad y capacidad jurídica,tema
+1022,61,F,"Educación, discapacidad, personas mayores y migración",Accesibilidad universal y no discriminación,tema
+1023,61,F,"Educación, discapacidad, personas mayores y migración",Protección jurídica de las personas mayores,tema
+1024,61,F,"Educación, discapacidad, personas mayores y migración","Maltrato, cuidados y mandato de salvaguarda en la vejez",tema
+1025,61,F,"Educación, discapacidad, personas mayores y migración","Ley de migración y extranjería: ingreso, residencia y expulsión",tema
+1026,61,F,"Educación, discapacidad, personas mayores y migración",Refugio y protección complementaria,tema
+1027,61,F,"Educación, discapacidad, personas mayores y migración",Derechos de personas migrantes y debido proceso en procedimientos migratorios,tema
+1028,61,F,"Educación, discapacidad, personas mayores y migración","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1029,61,F,"Educación, discapacidad, personas mayores y migración",Evaluación aplicada,cierre
+1030,61,F,"Educación, discapacidad, personas mayores y migración",Integración y control de vigencia,cierre
+1031,62,F,Propiedad intelectual e industrial,Fundamentos de la propiedad intelectual e industrial,tema
+1032,62,F,Propiedad intelectual e industrial,Ley de propiedad intelectual: obra y autoría,tema
+1033,62,F,Propiedad intelectual e industrial,Derechos patrimoniales y morales del autor,tema
+1034,62,F,Propiedad intelectual e industrial,Limitaciones y excepciones al derecho de autor,tema
+1035,62,F,Propiedad intelectual e industrial,Gestión colectiva y contratos de cesión y licencia,tema
+1036,62,F,Propiedad intelectual e industrial,"Derechos conexos de artistas, productores y organismos de radiodifusión",tema
+1037,62,F,Propiedad intelectual e industrial,"Software, bases de datos y licencias abiertas",tema
+1038,62,F,Propiedad intelectual e industrial,Ley de propiedad industrial y el INAPI,tema
+1039,62,F,Propiedad intelectual e industrial,"Marcas: registro, oposición y uso",tema
+1040,62,F,Propiedad intelectual e industrial,Marcas notorias y conflictos entre signos,tema
+1041,62,F,Propiedad intelectual e industrial,Patentes de invención: requisitos y procedimiento,tema
+1042,62,F,Propiedad intelectual e industrial,"Modelos de utilidad, diseños industriales y secretos comerciales",tema
+1043,62,F,Propiedad intelectual e industrial,Indicaciones geográficas y denominaciones de origen,tema
+1044,62,F,Propiedad intelectual e industrial,Obtenciones vegetales y conocimientos tradicionales,tema
+1045,62,F,Propiedad intelectual e industrial,"Infracciones, medidas cautelares y acciones civiles y penales",tema
+1046,62,F,Propiedad intelectual e industrial,Tratados internacionales y comparación con otros sistemas,tema
+1047,62,F,Propiedad intelectual e industrial,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1048,62,F,Propiedad intelectual e industrial,Evaluación aplicada,cierre
+1049,62,F,Propiedad intelectual e industrial,Integración y control de vigencia,cierre
+1050,63,F,"Telecomunicaciones, medios, publicidad y plataformas",Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones,tema
+1051,63,F,"Telecomunicaciones, medios, publicidad y plataformas","Concesiones, permisos y espectro radioeléctrico",tema
+1052,63,F,"Telecomunicaciones, medios, publicidad y plataformas",Derechos del usuario de servicios de telecomunicaciones,tema
+1053,63,F,"Telecomunicaciones, medios, publicidad y plataformas",Neutralidad de red y libre competencia en el sector,tema
+1054,63,F,"Telecomunicaciones, medios, publicidad y plataformas","Libertad de expresión, prensa y derecho a la información",tema
+1055,63,F,"Telecomunicaciones, medios, publicidad y plataformas",Consejo Nacional de Televisión y regulación de contenidos,tema
+1056,63,F,"Telecomunicaciones, medios, publicidad y plataformas","Publicidad: límites, publicidad engañosa y autorregulación",tema
+1057,63,F,"Telecomunicaciones, medios, publicidad y plataformas","Derecho a la honra, rectificación y responsabilidad de medios",tema
+1058,63,F,"Telecomunicaciones, medios, publicidad y plataformas",Comercio electrónico y contratación a distancia,tema
+1059,63,F,"Telecomunicaciones, medios, publicidad y plataformas",Responsabilidad de plataformas e intermediarios digitales,tema
+1060,63,F,"Telecomunicaciones, medios, publicidad y plataformas",Moderación de contenidos y remoción por infracción de derechos,tema
+1061,63,F,"Telecomunicaciones, medios, publicidad y plataformas",Inteligencia artificial y regulación de servicios digitales: comparación internacional,tema
+1062,63,F,"Telecomunicaciones, medios, publicidad y plataformas","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1063,63,F,"Telecomunicaciones, medios, publicidad y plataformas",Evaluación aplicada,cierre
+1064,63,F,"Telecomunicaciones, medios, publicidad y plataformas",Integración y control de vigencia,cierre
+1065,64,F,"Transporte, marítimo, aeronáutico y espacial",Contrato de transporte terrestre de personas y mercaderías,tema
+1066,64,F,"Transporte, marítimo, aeronáutico y espacial","Ley de Tránsito, licencias y responsabilidad por accidentes",tema
+1067,64,F,"Transporte, marítimo, aeronáutico y espacial",Transporte público y regulación de servicios,tema
+1068,64,F,"Transporte, marítimo, aeronáutico y espacial","Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo",tema
+1069,64,F,"Transporte, marítimo, aeronáutico y espacial","Contrato de fletamento, conocimiento de embarque y avería gruesa",tema
+1070,64,F,"Transporte, marítimo, aeronáutico y espacial","Abordaje, salvamento y contaminación marina",tema
+1071,64,F,"Transporte, marítimo, aeronáutico y espacial",Código Aeronáutico y Dirección General de Aeronáutica Civil,tema
+1072,64,F,"Transporte, marítimo, aeronáutico y espacial",Transporte aéreo: Convenio de Montreal y derechos del pasajero,tema
+1073,64,F,"Transporte, marítimo, aeronáutico y espacial",Seguros del transporte y responsabilidad del porteador,tema
+1074,64,F,"Transporte, marítimo, aeronáutico y espacial",Derecho espacial: tratados y responsabilidad internacional,tema
+1075,64,F,"Transporte, marítimo, aeronáutico y espacial","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1076,64,F,"Transporte, marítimo, aeronáutico y espacial",Evaluación aplicada,cierre
+1077,64,F,"Transporte, marítimo, aeronáutico y espacial",Integración y control de vigencia,cierre
+1078,65,F,"Deporte, alimentos, agricultura y turismo",Ley del Deporte e institucionalidad deportiva,tema
+1079,65,F,"Deporte, alimentos, agricultura y turismo",Contrato de trabajo del deportista profesional,tema
+1080,65,F,"Deporte, alimentos, agricultura y turismo",Violencia en los estadios y régimen disciplinario deportivo,tema
+1081,65,F,"Deporte, alimentos, agricultura y turismo",Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte,tema
+1082,65,F,"Deporte, alimentos, agricultura y turismo",Reglamento Sanitario de los Alimentos y fiscalización,tema
+1083,65,F,"Deporte, alimentos, agricultura y turismo",Etiquetado de alimentos y protección del consumidor,tema
+1084,65,F,"Deporte, alimentos, agricultura y turismo",Servicio Agrícola y Ganadero y sanidad vegetal y animal,tema
+1085,65,F,"Deporte, alimentos, agricultura y turismo",Contratos agrarios y tenencia de tierras rurales,tema
+1086,65,F,"Deporte, alimentos, agricultura y turismo",Turismo: Servicio Nacional de Turismo y prestadores de servicios,tema
+1087,65,F,"Deporte, alimentos, agricultura y turismo",Contrato de hospedaje y paquetes turísticos,tema
+1088,65,F,"Deporte, alimentos, agricultura y turismo","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1089,65,F,"Deporte, alimentos, agricultura y turismo",Evaluación aplicada,cierre
+1090,65,F,"Deporte, alimentos, agricultura y turismo",Integración y control de vigencia,cierre
+1091,66,G,Derechos humanos: sistema universal,Concepto y fundamentos de los derechos humanos,tema
+1092,66,G,Derechos humanos: sistema universal,Origen histórico y la Declaración Universal de Derechos Humanos,tema
+1093,66,G,Derechos humanos: sistema universal,Pacto Internacional de Derechos Civiles y Políticos,tema
+1094,66,G,Derechos humanos: sistema universal,"Pacto Internacional de Derechos Económicos, Sociales y Culturales",tema
+1095,66,G,Derechos humanos: sistema universal,"Convenciones temáticas: tortura, discriminación racial, mujer, niñez",tema
+1096,66,G,Derechos humanos: sistema universal,Convención sobre los Derechos de las Personas con Discapacidad: sistema universal,tema
+1097,66,G,Derechos humanos: sistema universal,Comités de tratados y observaciones generales,tema
+1098,66,G,Derechos humanos: sistema universal,Comunicaciones individuales ante los comités,tema
+1099,66,G,Derechos humanos: sistema universal,Consejo de Derechos Humanos y examen periódico universal,tema
+1100,66,G,Derechos humanos: sistema universal,Procedimientos especiales y relatores temáticos,tema
+1101,66,G,Derechos humanos: sistema universal,Incorporación de tratados de derechos humanos en Chile,tema
+1102,66,G,Derechos humanos: sistema universal,Informes periódicos de Chile y recomendaciones de los órganos,tema
+1103,66,G,Derechos humanos: sistema universal,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1104,66,G,Derechos humanos: sistema universal,Evaluación aplicada,cierre
+1105,66,G,Derechos humanos: sistema universal,Integración y control de vigencia,cierre
+1106,67,G,Derechos humanos: sistema interamericano,Organización de los Estados Americanos y su sistema de protección,tema
+1107,67,G,Derechos humanos: sistema interamericano,Declaración Americana de los Derechos y Deberes del Hombre,tema
+1108,67,G,Derechos humanos: sistema interamericano,Convención Americana sobre Derechos Humanos: estructura y derechos,tema
+1109,67,G,Derechos humanos: sistema interamericano,Obligaciones de respeto y garantía,tema
+1110,67,G,Derechos humanos: sistema interamericano,Comisión Interamericana de Derechos Humanos y sus funciones,tema
+1111,67,G,Derechos humanos: sistema interamericano,Procedimiento de petición individual ante la Comisión,tema
+1112,67,G,Derechos humanos: sistema interamericano,Medidas cautelares y soluciones amistosas,tema
+1113,67,G,Derechos humanos: sistema interamericano,Corte Interamericana de Derechos Humanos: composición y competencia,tema
+1114,67,G,Derechos humanos: sistema interamericano,Opiniones consultivas de la Corte Interamericana,tema
+1115,67,G,Derechos humanos: sistema interamericano,Procedimiento contencioso ante la Corte,tema
+1116,67,G,Derechos humanos: sistema interamericano,Reparaciones integrales y garantías de no repetición,tema
+1117,67,G,Derechos humanos: sistema interamericano,Control de convencionalidad,tema
+1118,67,G,Derechos humanos: sistema interamericano,Supervisión de cumplimiento de sentencias,tema
+1119,67,G,Derechos humanos: sistema interamericano,Cumplimiento de decisiones interamericanas por el Estado de Chile,tema
+1120,67,G,Derechos humanos: sistema interamericano,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1121,67,G,Derechos humanos: sistema interamericano,Evaluación aplicada,cierre
+1122,67,G,Derechos humanos: sistema interamericano,Integración y control de vigencia,cierre
+1123,68,G,Derecho internacional público y tratados,Concepto y evolución del derecho internacional público,tema
+1124,68,G,Derecho internacional público y tratados,"Fuentes: tratado, costumbre y principios generales",tema
+1125,68,G,Derecho internacional público y tratados,Jerarquía de normas y normas imperativas de derecho internacional,tema
+1126,68,G,Derecho internacional público y tratados,Sujetos del derecho internacional: Estados y organizaciones,tema
+1127,68,G,Derecho internacional público y tratados,Convención de Viena sobre el Derecho de los Tratados,tema
+1128,68,G,Derecho internacional público y tratados,"Celebración, reservas y entrada en vigor de tratados",tema
+1129,68,G,Derecho internacional público y tratados,Interpretación y terminación de tratados,tema
+1130,68,G,Derecho internacional público y tratados,Procedimiento de aprobación y ratificación de tratados en Chile,tema
+1131,68,G,Derecho internacional público y tratados,Rango de los tratados en el ordenamiento interno chileno,tema
+1132,68,G,Derecho internacional público y tratados,Responsabilidad internacional del Estado,tema
+1133,68,G,Derecho internacional público y tratados,Solución pacífica de controversias internacionales,tema
+1134,68,G,Derecho internacional público y tratados,Corte Internacional de Justicia y tribunales internacionales,tema
+1135,68,G,Derecho internacional público y tratados,"Territorio, mar y espacios internacionales",tema
+1136,68,G,Derecho internacional público y tratados,Organizaciones internacionales y Naciones Unidas,tema
+1137,68,G,Derecho internacional público y tratados,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1138,68,G,Derecho internacional público y tratados,Evaluación aplicada,cierre
+1139,68,G,Derecho internacional público y tratados,Integración y control de vigencia,cierre
+1140,69,G,Derecho internacional privado y cooperación judicial,Objeto y método del derecho internacional privado,tema
+1141,69,G,Derecho internacional privado y cooperación judicial,Conflictos de leyes y puntos de conexión,tema
+1142,69,G,Derecho internacional privado y cooperación judicial,Código de Bustamante y su aplicación en Chile,tema
+1143,69,G,Derecho internacional privado y cooperación judicial,Jurisdicción internacional y competencia de tribunales chilenos,tema
+1144,69,G,Derecho internacional privado y cooperación judicial,Prueba y aplicación del derecho extranjero,tema
+1145,69,G,Derecho internacional privado y cooperación judicial,Exhorto internacional y cartas rogatorias,tema
+1146,69,G,Derecho internacional privado y cooperación judicial,Notificación y obtención de pruebas en el extranjero,tema
+1147,69,G,Derecho internacional privado y cooperación judicial,Reconocimiento y ejecución de sentencias extranjeras (exequátur),tema
+1148,69,G,Derecho internacional privado y cooperación judicial,Apostilla y legalización de documentos públicos,tema
+1149,69,G,Derecho internacional privado y cooperación judicial,Sustracción internacional de menores y cooperación familiar,tema
+1150,69,G,Derecho internacional privado y cooperación judicial,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1151,69,G,Derecho internacional privado y cooperación judicial,Evaluación aplicada,cierre
+1152,69,G,Derecho internacional privado y cooperación judicial,Integración y control de vigencia,cierre
+1153,70,G,Derecho penal internacional y derecho humanitario,Origen del derecho penal internacional y tribunales ad hoc,tema
+1154,70,G,Derecho penal internacional y derecho humanitario,Estatuto de Roma y la Corte Penal Internacional,tema
+1155,70,G,Derecho penal internacional y derecho humanitario,Genocidio y crímenes de lesa humanidad,tema
+1156,70,G,Derecho penal internacional y derecho humanitario,Crímenes de guerra y crimen de agresión,tema
+1157,70,G,Derecho penal internacional y derecho humanitario,Responsabilidad penal individual y del superior,tema
+1158,70,G,Derecho penal internacional y derecho humanitario,Principio de complementariedad y jurisdicción universal,tema
+1159,70,G,Derecho penal internacional y derecho humanitario,Cooperación con la Corte Penal Internacional y entrega de personas,tema
+1160,70,G,Derecho penal internacional y derecho humanitario,Convenios de Ginebra y protocolos adicionales,tema
+1161,70,G,Derecho penal internacional y derecho humanitario,Principios del derecho internacional humanitario,tema
+1162,70,G,Derecho penal internacional y derecho humanitario,"Protección de civiles, heridos y prisioneros de guerra",tema
+1163,70,G,Derecho penal internacional y derecho humanitario,Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general,tema
+1164,70,G,Derecho penal internacional y derecho humanitario,Justicia transicional y memoria en Chile,tema
+1165,70,G,Derecho penal internacional y derecho humanitario,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1166,70,G,Derecho penal internacional y derecho humanitario,Evaluación aplicada,cierre
+1167,70,G,Derecho penal internacional y derecho humanitario,Integración y control de vigencia,cierre
+1168,71,G,"Comercio internacional, inversión y arbitraje internacional",Organización Mundial del Comercio y sus acuerdos,tema
+1169,71,G,"Comercio internacional, inversión y arbitraje internacional",Tratados de libre comercio de Chile: panorama general,tema
+1170,71,G,"Comercio internacional, inversión y arbitraje internacional","Aranceles, origen de las mercancías y aduanas",tema
+1171,71,G,"Comercio internacional, inversión y arbitraje internacional",Contratos internacionales de compraventa de mercaderías,tema
+1172,71,G,"Comercio internacional, inversión y arbitraje internacional",Incoterms y transporte internacional,tema
+1173,71,G,"Comercio internacional, inversión y arbitraje internacional",Medios de pago y garantías en operaciones internacionales,tema
+1174,71,G,"Comercio internacional, inversión y arbitraje internacional",Protección de la inversión extranjera y tratados de inversión,tema
+1175,71,G,"Comercio internacional, inversión y arbitraje internacional",Solución de controversias entre inversionista y Estado,tema
+1176,71,G,"Comercio internacional, inversión y arbitraje internacional",Arbitraje comercial internacional: convenio arbitral,tema
+1177,71,G,"Comercio internacional, inversión y arbitraje internacional",Ley chilena de arbitraje comercial internacional: marco general,tema
+1178,71,G,"Comercio internacional, inversión y arbitraje internacional",Convención de Nueva York sobre reconocimiento de laudos,tema
+1179,71,G,"Comercio internacional, inversión y arbitraje internacional",Cumplimiento y anulación de laudos arbitrales,tema
+1180,71,G,"Comercio internacional, inversión y arbitraje internacional","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1181,71,G,"Comercio internacional, inversión y arbitraje internacional",Evaluación aplicada,cierre
+1182,71,G,"Comercio internacional, inversión y arbitraje internacional",Integración y control de vigencia,cierre
+1183,72,G,Derecho comparado: civil law y common law,Objeto y método del derecho comparado,tema
+1184,72,G,Derecho comparado: civil law y common law,Familias jurídicas y sus clasificaciones,tema
+1185,72,G,Derecho comparado: civil law y common law,Tradición romano-germánica y codificación,tema
+1186,72,G,Derecho comparado: civil law y common law,Influencia del Código Civil francés y del derecho español en Chile,tema
+1187,72,G,Derecho comparado: civil law y common law,Tradición del common law y su evolución histórica,tema
+1188,72,G,Derecho comparado: civil law y common law,Precedente y jurisprudencia en civil law y common law,tema
+1189,72,G,Derecho comparado: civil law y common law,Fuentes del derecho en ambos sistemas,tema
+1190,72,G,Derecho comparado: civil law y common law,Procesos y roles del juez: sistema inquisitivo y adversarial,tema
+1191,72,G,Derecho comparado: civil law y common law,Convergencias contemporáneas entre sistemas,tema
+1192,72,G,Derecho comparado: civil law y common law,Uso responsable del derecho extranjero en argumentación jurídica,tema
+1193,72,G,Derecho comparado: civil law y common law,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1194,72,G,Derecho comparado: civil law y common law,Evaluación aplicada,cierre
+1195,72,G,Derecho comparado: civil law y common law,Integración y control de vigencia,cierre
+1196,73,H,Escritura jurídica y técnica legislativa,"Claridad, precisión y concisión en el lenguaje jurídico",tema
+1197,73,H,Escritura jurídica y técnica legislativa,Errores frecuentes de redacción y vicios del lenguaje forense,tema
+1198,73,H,Escritura jurídica y técnica legislativa,Estructura lógica de un texto jurídico,tema
+1199,73,H,Escritura jurídica y técnica legislativa,"Citación de normas, jurisprudencia y doctrina",tema
+1200,73,H,Escritura jurídica y técnica legislativa,Redacción de demandas y contestaciones,tema
+1201,73,H,Escritura jurídica y técnica legislativa,Redacción de escritos de trámite y presentaciones breves,tema
+1202,73,H,Escritura jurídica y técnica legislativa,Redacción de recursos y fundamentación de agravios,tema
+1203,73,H,Escritura jurídica y técnica legislativa,Redacción de sentencias y motivación de las decisiones,tema
+1204,73,H,Escritura jurídica y técnica legislativa,Redacción de dictámenes y memorandos jurídicos,tema
+1205,73,H,Escritura jurídica y técnica legislativa,Redacción de contratos y cláusulas,tema
+1206,73,H,Escritura jurídica y técnica legislativa,Plain language y lenguaje claro en documentos públicos,tema
+1207,73,H,Escritura jurídica y técnica legislativa,Técnica legislativa: estructura de un proyecto de ley,tema
+1208,73,H,Escritura jurídica y técnica legislativa,"Definiciones, remisiones y coherencia normativa en la redacción de leyes",tema
+1209,73,H,Escritura jurídica y técnica legislativa,"Revisión, edición y control de calidad de textos jurídicos",tema
+1210,73,H,Escritura jurídica y técnica legislativa,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1211,73,H,Escritura jurídica y técnica legislativa,Evaluación aplicada,cierre
+1212,73,H,Escritura jurídica y técnica legislativa,Integración y control de vigencia,cierre
+1213,74,H,"Oratoria, alegatos e interrogatorios",Fundamentos de la oratoria forense,tema
+1214,74,H,"Oratoria, alegatos e interrogatorios","Voz, lenguaje corporal y presencia en la audiencia",tema
+1215,74,H,"Oratoria, alegatos e interrogatorios",Preparación de la audiencia y teoría del caso oral,tema
+1216,74,H,"Oratoria, alegatos e interrogatorios",Técnica del alegato de apertura,tema
+1217,74,H,"Oratoria, alegatos e interrogatorios",Examen directo del testigo,tema
+1218,74,H,"Oratoria, alegatos e interrogatorios",Contraexamen y técnicas de confrontación,tema
+1219,74,H,"Oratoria, alegatos e interrogatorios",Objeciones durante el interrogatorio,tema
+1220,74,H,"Oratoria, alegatos e interrogatorios",Interrogatorio de peritos y contraexamen pericial,tema
+1221,74,H,"Oratoria, alegatos e interrogatorios",Técnica del alegato de clausura,tema
+1222,74,H,"Oratoria, alegatos e interrogatorios",Alegatos ante tribunales superiores y vista de la causa,tema
+1223,74,H,"Oratoria, alegatos e interrogatorios",Negociación y conversación con la contraparte,tema
+1224,74,H,"Oratoria, alegatos e interrogatorios",Intervención en audiencias telemáticas,tema
+1225,74,H,"Oratoria, alegatos e interrogatorios","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1226,74,H,"Oratoria, alegatos e interrogatorios",Evaluación aplicada,cierre
+1227,74,H,"Oratoria, alegatos e interrogatorios",Integración y control de vigencia,cierre
+1228,75,H,Teoría y estrategia de la prueba,Concepto y función de la prueba en el proceso,tema
+1229,75,H,Teoría y estrategia de la prueba,Objeto de la prueba y hechos controvertidos,tema
+1230,75,H,Teoría y estrategia de la prueba,Carga de la prueba y su distribución,tema
+1231,75,H,Teoría y estrategia de la prueba,"Sistemas de valoración: prueba legal, libre y sana crítica",tema
+1232,75,H,Teoría y estrategia de la prueba,Estándares de prueba en materia civil y penal,tema
+1233,75,H,Teoría y estrategia de la prueba,"Presunciones, indicios y prueba indirecta",tema
+1234,75,H,Teoría y estrategia de la prueba,Prueba documental e instrumentos públicos y privados,tema
+1235,75,H,Teoría y estrategia de la prueba,Prueba testimonial y psicología del testimonio,tema
+1236,75,H,Teoría y estrategia de la prueba,Confesión y declaración de parte,tema
+1237,75,H,Teoría y estrategia de la prueba,Prueba pericial y valoración de informes técnicos,tema
+1238,75,H,Teoría y estrategia de la prueba,Inspección personal del tribunal y otros medios,tema
+1239,75,H,Teoría y estrategia de la prueba,Prueba ilícita y exclusión de prueba,tema
+1240,75,H,Teoría y estrategia de la prueba,Cadena de custodia y conservación de la evidencia,tema
+1241,75,H,Teoría y estrategia de la prueba,Prueba electrónica y su incorporación al proceso,tema
+1242,75,H,Teoría y estrategia de la prueba,Sesgos cognitivos y errores en la valoración de la prueba,tema
+1243,75,H,Teoría y estrategia de la prueba,Diseño de una estrategia probatoria a partir de la teoría del caso,tema
+1244,75,H,Teoría y estrategia de la prueba,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1245,75,H,Teoría y estrategia de la prueba,Evaluación aplicada,cierre
+1246,75,H,Teoría y estrategia de la prueba,Integración y control de vigencia,cierre
+1247,76,H,Profesiones jurídicas y auxiliares de la justicia,"La abogacía: acceso, título y habilitación",tema
+1248,76,H,Profesiones jurídicas y auxiliares de la justicia,Colegiatura y Colegio de Abogados en Chile,tema
+1249,76,H,Profesiones jurídicas y auxiliares de la justicia,Jueces y carrera judicial,tema
+1250,76,H,Profesiones jurídicas y auxiliares de la justicia,Fiscales y Ministerio Público,tema
+1251,76,H,Profesiones jurídicas y auxiliares de la justicia,Defensoría Penal Pública y asistencia jurídica gratuita,tema
+1252,76,H,Profesiones jurídicas y auxiliares de la justicia,"Notarios, conservadores y archiveros judiciales",tema
+1253,76,H,Profesiones jurídicas y auxiliares de la justicia,Receptores judiciales y funcionarios de tribunales,tema
+1254,76,H,Profesiones jurídicas y auxiliares de la justicia,Procuradores del número y relatores,tema
+1255,76,H,Profesiones jurídicas y auxiliares de la justicia,"Peritos, mediadores y árbitros",tema
+1256,76,H,Profesiones jurídicas y auxiliares de la justicia,"Abogados internos, asesores y otras carreras jurídicas",tema
+1257,76,H,Profesiones jurídicas y auxiliares de la justicia,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1258,76,H,Profesiones jurídicas y auxiliares de la justicia,Evaluación aplicada,cierre
+1259,76,H,Profesiones jurídicas y auxiliares de la justicia,Integración y control de vigencia,cierre
+1260,77,H,Ética y deontología profesional,Fundamentos filosóficos de la ética profesional,tema
+1261,77,H,Ética y deontología profesional,Código de Ética profesional del Colegio de Abogados,tema
+1262,77,H,Ética y deontología profesional,"Probidad, lealtad y veracidad ante el tribunal",tema
+1263,77,H,Ética y deontología profesional,Secreto profesional y confidencialidad,tema
+1264,77,H,Ética y deontología profesional,Conflictos de interés,tema
+1265,77,H,Ética y deontología profesional,"Honorarios, transparencia y relación con el cliente",tema
+1266,77,H,Ética y deontología profesional,Publicidad y captación de clientela,tema
+1267,77,H,Ética y deontología profesional,Responsabilidad disciplinaria y control ético,tema
+1268,77,H,Ética y deontología profesional,Responsabilidad civil y penal del abogado,tema
+1269,77,H,Ética y deontología profesional,Dilemas éticos de la práctica y toma de decisiones,tema
+1270,77,H,Ética y deontología profesional,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1271,77,H,Ética y deontología profesional,Evaluación aplicada,cierre
+1272,77,H,Ética y deontología profesional,Integración y control de vigencia,cierre
+1273,78,H,"Gestión de estudio, clientes y legal operations",Modelos de organización de un estudio jurídico,tema
+1274,78,H,"Gestión de estudio, clientes y legal operations","Captación, entrevista inicial y relación con el cliente",tema
+1275,78,H,"Gestión de estudio, clientes y legal operations",Cartas de encargo y definición del alcance del servicio,tema
+1276,78,H,"Gestión de estudio, clientes y legal operations",Fijación de honorarios y modelos de cobro,tema
+1277,78,H,"Gestión de estudio, clientes y legal operations","Gestión de plazos, agenda y vencimientos",tema
+1278,78,H,"Gestión de estudio, clientes y legal operations",Gestión de casos y expedientes,tema
+1279,78,H,"Gestión de estudio, clientes y legal operations",Control de conflictos y gestión de riesgos del estudio,tema
+1280,78,H,"Gestión de estudio, clientes y legal operations",Gestión del conocimiento y plantillas,tema
+1281,78,H,"Gestión de estudio, clientes y legal operations",Indicadores de desempeño y rentabilidad,tema
+1282,78,H,"Gestión de estudio, clientes y legal operations",Legal operations en el departamento jurídico de una empresa,tema
+1283,78,H,"Gestión de estudio, clientes y legal operations",Contratación y supervisión de abogados externos,tema
+1284,78,H,"Gestión de estudio, clientes y legal operations",Marketing jurídico responsable y reputación profesional,tema
+1285,78,H,"Gestión de estudio, clientes y legal operations","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1286,78,H,"Gestión de estudio, clientes y legal operations",Evaluación aplicada,cierre
+1287,78,H,"Gestión de estudio, clientes y legal operations",Integración y control de vigencia,cierre
+1288,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Organización y administración de los tribunales en Chile,tema
+1289,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Corporación Administrativa del Poder Judicial,tema
+1290,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Gestión de causas y flujo de trabajo del tribunal,tema
+1291,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Estadísticas judiciales y medición del desempeño,tema
+1292,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Diseño y arquitectura de salas y edificios judiciales,tema
+1293,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Acceso a la justicia y accesibilidad física,tema
+1294,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Tramitación electrónica de causas,tema
+1295,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Oficina Judicial Virtual y sus funcionalidades,tema
+1296,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Notificación electrónica y firma electrónica en el proceso,tema
+1297,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Audiencias remotas y justicia digital,tema
+1298,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1299,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Evaluación aplicada,cierre
+1300,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Integración y control de vigencia,cierre
+1301,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Panorama del LegalTech y su ecosistema,tema
+1302,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Automatización de documentos y flujos de trabajo,tema
+1303,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Bases de datos jurídicas y búsqueda de información legal,tema
+1304,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Analítica de datos y jurisprudencia cuantitativa,tema
+1305,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Fundamentos de la inteligencia artificial aplicada al Derecho,tema
+1306,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Modelos de lenguaje en el trabajo jurídico,tema
+1307,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Alucinaciones de la IA y citas inexistentes,tema
+1308,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Verificación humana y responsabilidad por el uso de IA,tema
+1309,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Sesgos algorítmicos y decisiones automatizadas,tema
+1310,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Regulación de la inteligencia artificial en perspectiva comparada,tema
+1311,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Protección de datos personales y privacidad en el estudio jurídico,tema
+1312,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Ciberseguridad y protección de la información del cliente,tema
+1313,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Delitos informáticos y respuesta a incidentes,tema
+1314,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Evidencia digital y su preservación,tema
+1315,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Deepfakes y pruebas manipuladas,tema
+1316,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Peritaje informático y autenticidad de documentos digitales,tema
+1317,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Blockchain, contratos inteligentes y su valor jurídico",tema
+1318,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Criptoactivos y activos digitales ante el Derecho,tema
+1319,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1320,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Evaluación aplicada,cierre
+1321,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Integración y control de vigencia,cierre
+1322,81,H,"Casos históricos, errores judiciales y crisis",Método de estudio de casos y su uso crítico,tema
+1323,81,H,"Casos históricos, errores judiciales y crisis",Causas de los errores judiciales,tema
+1324,81,H,"Casos históricos, errores judiciales y crisis",Condenas erróneas y revisión de sentencias,tema
+1325,81,H,"Casos históricos, errores judiciales y crisis",Reconocimiento de testigos y confesiones falsas,tema
+1326,81,H,"Casos históricos, errores judiciales y crisis",Prueba pericial defectuosa y ciencia dudosa,tema
+1327,81,H,"Casos históricos, errores judiciales y crisis",Juicios históricos y su impacto institucional,tema
+1328,81,H,"Casos históricos, errores judiciales y crisis",Crisis de confianza en el sistema judicial,tema
+1329,81,H,"Casos históricos, errores judiciales y crisis",Reformas procesales motivadas por casos emblemáticos,tema
+1330,81,H,"Casos históricos, errores judiciales y crisis",Responsabilidad del Estado por error judicial,tema
+1331,81,H,"Casos históricos, errores judiciales y crisis",Lecciones de prevención y buenas prácticas,tema
+1332,81,H,"Casos históricos, errores judiciales y crisis","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1333,81,H,"Casos históricos, errores judiciales y crisis",Evaluación aplicada,cierre
+1334,81,H,"Casos históricos, errores judiciales y crisis",Integración y control de vigencia,cierre
+1335,82,H,Clínica jurídica y expedientes integrales,Metodología de la clínica jurídica,tema
+1336,82,H,Clínica jurídica y expedientes integrales,Entrevista al cliente y levantamiento de hechos,tema
+1337,82,H,Clínica jurídica y expedientes integrales,Análisis del caso y calificación jurídica,tema
+1338,82,H,Clínica jurídica y expedientes integrales,Investigación de normas y jurisprudencia aplicable,tema
+1339,82,H,Clínica jurídica y expedientes integrales,Diseño de la estrategia procesal,tema
+1340,82,H,Clínica jurídica y expedientes integrales,Elaboración del expediente ficticio,tema
+1341,82,H,Clínica jurídica y expedientes integrales,Redacción de la demanda o acusación del caso,tema
+1342,82,H,Clínica jurídica y expedientes integrales,Gestión de la prueba del caso,tema
+1343,82,H,Clínica jurídica y expedientes integrales,Simulación de audiencia,tema
+1344,82,H,Clínica jurídica y expedientes integrales,Negociación y salida alternativa del conflicto,tema
+1345,82,H,Clínica jurídica y expedientes integrales,Informe al cliente y evaluación de riesgos,tema
+1346,82,H,Clínica jurídica y expedientes integrales,Reflexión crítica sobre el desempeño,tema
+1347,82,H,Clínica jurídica y expedientes integrales,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1348,82,H,Clínica jurídica y expedientes integrales,Evaluación aplicada,cierre
+1349,82,H,Clínica jurídica y expedientes integrales,Integración y control de vigencia,cierre
+1350,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Definición del caso y plan de trabajo del proyecto,tema
+1351,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Fase de discusión y prueba,tema
+1352,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Sentencia y análisis de su motivación,tema
+1353,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Recursos procedentes y fundamentación,tema
+1354,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Cumplimiento de la sentencia y ejecución,tema
+1355,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Análisis ético y de gestión del caso,tema
+1356,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Informe de actualización normativa y jurisprudencial,tema
+1357,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Verificación de fuentes y declaración del uso de IA,tema
+1358,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Presentación oral del proyecto,tema
+1359,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Evaluación de pares y plan de mejora profesional,tema
+1360,83,H,"Proyecto final: juicio, recursos, ejecución y actualización","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1361,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Evaluación aplicada,cierre
+1362,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Integración y control de vigencia,cierre

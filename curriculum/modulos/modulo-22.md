@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 22 · Medicina legal y ciencias forenses
+# Módulo 22 · Derechos reales, posesión y propiedad
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,56 +16,52 @@
 
 ![Módulo 22](../../assets/modulos/modulo-22.svg)
 
-**Bloque C · Penal e investigación** · Clases 0421–0440 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 17 clases (14 de contenido y 3 de cierre) · Clases 0340–0356 · Jurisdicción principal: Chile
 
 [← Módulo 21](modulo-21.md) · [Módulo 23 →](modulo-23.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Estudiar los derechos reales, la posesión y los modos de adquirir el dominio.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 17 · Personas y bienes](modulo-17.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0421 | Mapa y fundamentos | planificada |
-| 0422 | Fuentes y jerarquía | planificada |
-| 0423 | Conceptos nucleares I | planificada |
-| 0424 | Conceptos nucleares II | planificada |
-| 0425 | Normativa chilena | planificada |
-| 0426 | Jurisprudencia | planificada |
-| 0427 | Doctrina y controversias | planificada |
-| 0428 | Derecho comparado | planificada |
-| 0429 | Caso guiado I | planificada |
-| 0430 | Caso guiado II | planificada |
-| 0431 | Documentos y escritos | planificada |
-| 0432 | Prueba y evidencia | planificada |
-| 0433 | Procedimiento y flujo | planificada |
-| 0434 | Oralidad y comunicación | planificada |
-| 0435 | Ética, sesgos y riesgos | planificada |
-| 0436 | Tecnología e IA | planificada |
-| 0437 | Errores frecuentes | planificada |
-| 0438 | Laboratorio adversarial | planificada |
-| 0439 | Evaluación aplicada | planificada |
-| 0440 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0340 | Derechos reales y derechos personales | contenido | planificada |
+| 0341 | La posesión: concepto, elementos y clases | contenido | planificada |
+| 0342 | Posesión regular e irregular | contenido | planificada |
+| 0343 | La inscripción conservatoria y la posesión inscrita | contenido | planificada |
+| 0344 | Acciones posesorias | contenido | planificada |
+| 0345 | El derecho de propiedad y sus atributos | contenido | planificada |
+| 0346 | Modos de adquirir el dominio | contenido | planificada |
+| 0347 | Ocupación y accesión | contenido | planificada |
+| 0348 | Tradición | contenido | planificada |
+| 0349 | Prescripción adquisitiva | contenido | planificada |
+| 0350 | Acción reivindicatoria y prestaciones mutuas | contenido | planificada |
+| 0351 | Copropiedad o comunidad | contenido | planificada |
+| 0352 | Usufructo, uso y habitación | contenido | planificada |
+| 0353 | Servidumbres y propiedad fiduciaria | contenido | planificada |
+| 0354 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0355 | Evaluación aplicada | cierre | planificada |
+| 0356 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0438. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0439, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0354. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0355, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Fiscalía](../../docs/RUTAS_DE_APRENDIZAJE.md#fiscalia)
-- [Sanitario](../../docs/RUTAS_DE_APRENDIZAJE.md#sanitario)
-- [Criminalística y forense](../../docs/RUTAS_DE_APRENDIZAJE.md#criminalistica)
+- [Civil](../../docs/RUTAS_DE_APRENDIZAJE.md#civil)
+- [Notarial y registral](../../docs/RUTAS_DE_APRENDIZAJE.md#notarial)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -74,3 +70,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

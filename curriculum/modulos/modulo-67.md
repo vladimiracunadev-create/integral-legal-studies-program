@@ -1,0 +1,88 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 67 · Derechos humanos: sistema interamericano
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 67](../../assets/modulos/modulo-67.svg)
+
+**Bloque G · Internacional y comparado** · 17 clases (14 de contenido y 3 de cierre) · Clases 1106–1122 · Jurisdicción principal: Chile
+
+[← Módulo 66](modulo-66.md) · [Módulo 68 →](modulo-68.md)
+
+## 🎯 Objetivo
+
+dominar el funcionamiento de la Comisión y la Corte Interamericanas y el cumplimiento de sus decisiones en Chile.
+
+## 🧩 Prerrequisitos
+
+- [Módulo 66 · Derechos humanos: sistema universal](modulo-66.md)
+- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
+- [Módulo 10 · Derechos fundamentales y garantías constitucionales](modulo-10.md)
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1106 | Organización de los Estados Americanos y su sistema de protección | contenido | planificada |
+| 1107 | Declaración Americana de los Derechos y Deberes del Hombre | contenido | planificada |
+| 1108 | Convención Americana sobre Derechos Humanos: estructura y derechos | contenido | planificada |
+| 1109 | Obligaciones de respeto y garantía | contenido | planificada |
+| 1110 | Comisión Interamericana de Derechos Humanos y sus funciones | contenido | planificada |
+| 1111 | Procedimiento de petición individual ante la Comisión | contenido | planificada |
+| 1112 | Medidas cautelares y soluciones amistosas | contenido | planificada |
+| 1113 | Corte Interamericana de Derechos Humanos: composición y competencia | contenido | planificada |
+| 1114 | Opiniones consultivas de la Corte Interamericana | contenido | planificada |
+| 1115 | Procedimiento contencioso ante la Corte | contenido | planificada |
+| 1116 | Reparaciones integrales y garantías de no repetición | contenido | planificada |
+| 1117 | Control de convencionalidad | contenido | planificada |
+| 1118 | Supervisión de cumplimiento de sentencias | contenido | planificada |
+| 1119 | Cumplimiento de decisiones interamericanas por el Estado de Chile | contenido | planificada |
+| 1120 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1121 | Evaluación aplicada | cierre | planificada |
+| 1122 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1120. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1121, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- [Internacional y derechos humanos](../../docs/RUTAS_DE_APRENDIZAJE.md#internacional)
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

@@ -1,0 +1,183 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Bloque F · Sectores regulados y especiales
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+> Regímenes jurídicos sectoriales de Chile donde la regulación técnica, la fiscalización administrativa y el derecho privado se cruzan.
+
+## 57 · Derecho ambiental
+Objetivo: comprender el sistema chileno de protección ambiental, su institucionalidad, instrumentos de gestión y mecanismos de reparación y sanción.
+Prerrequisitos: 13, 14, 15
+- Constitución y derecho a vivir en un medio ambiente libre de contaminación
+- Principios del derecho ambiental: prevención, precaución y contaminador pagador
+- Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos
+- Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia
+- Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos
+- Declaración y Estudio de Impacto Ambiental: contenido y diferencias
+- Participación ciudadana y consulta indígena en la evaluación ambiental
+- Resolución de calificación ambiental y sus recursos administrativos
+- Normas de calidad y de emisión
+- Planes de prevención y de descontaminación
+- Fiscalización y sanción por la Superintendencia del Medio Ambiente
+- Programas de cumplimiento y autodenuncia
+- Responsabilidad por daño ambiental y acción de reparación
+- Tribunales Ambientales: competencia y procedimientos
+- Protección de la biodiversidad, áreas protegidas y recursos forestales
+- Cambio climático, residuos y responsabilidad extendida del productor
+
+## 58 · Aguas, minería y energía
+Objetivo: dominar el régimen de los recursos naturales de uso económico y su relación con propiedad, concesiones y regulación sectorial.
+Prerrequisitos: 13, 14, 57
+- Bienes nacionales de uso público y dominio del Estado sobre recursos naturales
+- Código de Aguas: dominio público y derechos de aprovechamiento
+- Constitución, tramitación y regularización de derechos de aguas
+- Organizaciones de usuarios y Dirección General de Aguas
+- Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso
+- Concesión minera: constitución de la pertenencia y amparo
+- Código de Minería y dominio minero
+- Exploración y explotación minera y contratos mineros
+- Pequeña minería y seguridad minera
+- Cierre de faenas mineras y pasivos ambientales
+- Litio y minerales estratégicos en la discusión regulatoria
+- Régimen eléctrico: generación, transmisión y distribución
+- Coordinador Eléctrico Nacional y Comisión Nacional de Energía
+- Energías renovables, servidumbres eléctricas y contratos de suministro
+
+## 59 · Urbanismo, construcción e inmobiliario
+Objetivo: manejar el marco normativo de uso del suelo, edificación y negocios inmobiliarios, incluyendo la protección de compradores.
+Prerrequisitos: 13, 14, 20
+- Ley General de Urbanismo y Construcciones y su ordenanza
+- Instrumentos de planificación territorial: regional, intercomunal y comunal
+- Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales
+- Responsabilidad de propietario, constructor, arquitecto y revisor
+- Contrato de construcción: suma alzada y precios unitarios
+- Garantías y responsabilidad por vicios de construcción
+- Promesa de compraventa y compraventa de inmuebles nuevos
+- Loteo, subdivisión y urbanización
+- Copropiedad inmobiliaria: régimen de condominios y administración
+- Arrendamiento de inmuebles urbanos
+- Expropiación y servidumbres de utilidad pública
+- Vivienda social, subsidios y políticas habitacionales
+
+## 60 · Salud, farmacia, bioética y responsabilidad médica
+Objetivo: analizar el sistema de salud chileno, los derechos de los pacientes y la responsabilidad de los prestadores.
+Prerrequisitos: 13, 14, 30
+- Derecho a la salud en la Constitución y sistema público y privado
+- Ministerio de Salud, Superintendencia de Salud y Fonasa
+- Isapres y contrato de salud previsional
+- Garantías explícitas en salud y protección financiera
+- Ley de derechos y deberes de las personas en atención de salud
+- Consentimiento informado y ficha clínica
+- Responsabilidad civil médica y falta de servicio sanitario
+- Responsabilidad penal y ética profesional en salud
+- Medicamentos, registro sanitario y fármacovigilancia
+- Farmacias y regulación de la venta de medicamentos
+- Investigación científica con seres humanos y comités de ética
+- Donación y trasplante de órganos
+- Salud mental e internación involuntaria
+- Bioética: inicio y final de la vida en el debate jurídico
+
+## 61 · Educación, discapacidad, personas mayores y migración
+Objetivo: estudiar la protección jurídica de grupos que requieren regulación especial y de la movilidad humana.
+Prerrequisitos: 13, 14, 15
+- Derecho a la educación y libertad de enseñanza
+- Ley General de Educación y sistema de aseguramiento de la calidad
+- Educación superior: acreditación, Superintendencia y financiamiento estudiantil
+- Convivencia escolar, inclusión y derechos de estudiantes
+- Convención sobre los Derechos de las Personas con Discapacidad
+- Ley de inclusión social de personas con discapacidad y capacidad jurídica
+- Accesibilidad universal y no discriminación
+- Protección jurídica de las personas mayores
+- Maltrato, cuidados y mandato de salvaguarda en la vejez
+- Ley de migración y extranjería: ingreso, residencia y expulsión
+- Refugio y protección complementaria
+- Derechos de personas migrantes y debido proceso en procedimientos migratorios
+
+## 62 · Propiedad intelectual e industrial
+Objetivo: dominar los regímenes de derecho de autor, marcas, patentes y otras creaciones, con sus procedimientos y su protección.
+Prerrequisitos: 13, 14, 20, 21
+- Fundamentos de la propiedad intelectual e industrial
+- Ley de propiedad intelectual: obra y autoría
+- Derechos patrimoniales y morales del autor
+- Limitaciones y excepciones al derecho de autor
+- Gestión colectiva y contratos de cesión y licencia
+- Derechos conexos de artistas, productores y organismos de radiodifusión
+- Software, bases de datos y licencias abiertas
+- Ley de propiedad industrial y el INAPI
+- Marcas: registro, oposición y uso
+- Marcas notorias y conflictos entre signos
+- Patentes de invención: requisitos y procedimiento
+- Modelos de utilidad, diseños industriales y secretos comerciales
+- Indicaciones geográficas y denominaciones de origen
+- Obtenciones vegetales y conocimientos tradicionales
+- Infracciones, medidas cautelares y acciones civiles y penales
+- Tratados internacionales y comparación con otros sistemas
+
+## 63 · Telecomunicaciones, medios, publicidad y plataformas
+Objetivo: comprender la regulación de comunicaciones, contenidos y servicios digitales y sus efectos sobre derechos y consumidores.
+Prerrequisitos: 13, 14, 20
+- Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones
+- Concesiones, permisos y espectro radioeléctrico
+- Derechos del usuario de servicios de telecomunicaciones
+- Neutralidad de red y libre competencia en el sector
+- Libertad de expresión, prensa y derecho a la información
+- Consejo Nacional de Televisión y regulación de contenidos
+- Publicidad: límites, publicidad engañosa y autorregulación
+- Derecho a la honra, rectificación y responsabilidad de medios
+- Comercio electrónico y contratación a distancia
+- Responsabilidad de plataformas e intermediarios digitales
+- Moderación de contenidos y remoción por infracción de derechos
+- Inteligencia artificial y regulación de servicios digitales: comparación internacional
+
+## 64 · Transporte, marítimo, aeronáutico y espacial
+Objetivo: conocer los regímenes del transporte terrestre, marítimo, aéreo y espacial y sus reglas de responsabilidad.
+Prerrequisitos: 13, 14, 21
+- Contrato de transporte terrestre de personas y mercaderías
+- Ley de Tránsito, licencias y responsabilidad por accidentes
+- Transporte público y regulación de servicios
+- Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo
+- Contrato de fletamento, conocimiento de embarque y avería gruesa
+- Abordaje, salvamento y contaminación marina
+- Código Aeronáutico y Dirección General de Aeronáutica Civil
+- Transporte aéreo: Convenio de Montreal y derechos del pasajero
+- Seguros del transporte y responsabilidad del porteador
+- Derecho espacial: tratados y responsabilidad internacional
+
+## 65 · Deporte, alimentos, agricultura y turismo
+Objetivo: analizar regulaciones sectoriales de actividades económicas y sociales con normativa propia.
+Prerrequisitos: 13, 14, 20
+- Ley del Deporte e institucionalidad deportiva
+- Contrato de trabajo del deportista profesional
+- Violencia en los estadios y régimen disciplinario deportivo
+- Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte
+- Reglamento Sanitario de los Alimentos y fiscalización
+- Etiquetado de alimentos y protección del consumidor
+- Servicio Agrícola y Ganadero y sanidad vegetal y animal
+- Contratos agrarios y tenencia de tierras rurales
+- Turismo: Servicio Nacional de Turismo y prestadores de servicios
+- Contrato de hospedaje y paquetes turísticos
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

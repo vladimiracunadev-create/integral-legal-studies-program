@@ -1,0 +1,86 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 71 · Comercio internacional, inversión y arbitraje internacional
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 71](../../assets/modulos/modulo-71.svg)
+
+**Bloque G · Internacional y comparado** · 15 clases (12 de contenido y 3 de cierre) · Clases 1168–1182 · Jurisdicción principal: Chile
+
+[← Módulo 70](modulo-70.md) · [Módulo 72 →](modulo-72.md)
+
+## 🎯 Objetivo
+
+analizar el marco jurídico del comercio, la inversión extranjera y los métodos de solución de controversias transnacionales.
+
+## 🧩 Prerrequisitos
+
+- [Módulo 68 · Derecho internacional público y tratados](modulo-68.md)
+- [Módulo 69 · Derecho internacional privado y cooperación judicial](modulo-69.md)
+- [Módulo 07 · Investigación jurídica, doctrina y citación](modulo-07.md)
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1168 | Organización Mundial del Comercio y sus acuerdos | contenido | planificada |
+| 1169 | Tratados de libre comercio de Chile: panorama general | contenido | planificada |
+| 1170 | Aranceles, origen de las mercancías y aduanas | contenido | planificada |
+| 1171 | Contratos internacionales de compraventa de mercaderías | contenido | planificada |
+| 1172 | Incoterms y transporte internacional | contenido | planificada |
+| 1173 | Medios de pago y garantías en operaciones internacionales | contenido | planificada |
+| 1174 | Protección de la inversión extranjera y tratados de inversión | contenido | planificada |
+| 1175 | Solución de controversias entre inversionista y Estado | contenido | planificada |
+| 1176 | Arbitraje comercial internacional: convenio arbitral | contenido | planificada |
+| 1177 | Ley chilena de arbitraje comercial internacional: marco general | contenido | planificada |
+| 1178 | Convención de Nueva York sobre reconocimiento de laudos | contenido | planificada |
+| 1179 | Cumplimiento y anulación de laudos arbitrales | contenido | planificada |
+| 1180 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1181 | Evaluación aplicada | cierre | planificada |
+| 1182 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1180. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1181, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- [Internacional y derechos humanos](../../docs/RUTAS_DE_APRENDIZAJE.md#internacional)
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 10 · Justicia constitucional y Tribunal Constitucional
+# Módulo 10 · Derechos fundamentales y garantías constitucionales
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,49 +16,52 @@
 
 ![Módulo 10](../../assets/modulos/modulo-10.svg)
 
-**Bloque B · Constitucional y civil** · Clases 0181–0200 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 23 clases (20 de contenido y 3 de cierre) · Clases 0132–0154 · Jurisdicción principal: Chile
 
 [← Módulo 09](modulo-09.md) · [Módulo 11 →](modulo-11.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+dominar la teoría de los derechos fundamentales, sus grupos principales y sus mecanismos de protección.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0181 | Mapa y fundamentos | planificada |
-| 0182 | Fuentes y jerarquía | planificada |
-| 0183 | Conceptos nucleares I | planificada |
-| 0184 | Conceptos nucleares II | planificada |
-| 0185 | Normativa chilena | planificada |
-| 0186 | Jurisprudencia | planificada |
-| 0187 | Doctrina y controversias | planificada |
-| 0188 | Derecho comparado | planificada |
-| 0189 | Caso guiado I | planificada |
-| 0190 | Caso guiado II | planificada |
-| 0191 | Documentos y escritos | planificada |
-| 0192 | Prueba y evidencia | planificada |
-| 0193 | Procedimiento y flujo | planificada |
-| 0194 | Oralidad y comunicación | planificada |
-| 0195 | Ética, sesgos y riesgos | planificada |
-| 0196 | Tecnología e IA | planificada |
-| 0197 | Errores frecuentes | planificada |
-| 0198 | Laboratorio adversarial | planificada |
-| 0199 | Evaluación aplicada | planificada |
-| 0200 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0132 | Teoría general de los derechos fundamentales | contenido | planificada |
+| 0133 | Titularidad y eficacia horizontal de los derechos | contenido | planificada |
+| 0134 | Limitaciones, regulación y afectación de derechos | contenido | planificada |
+| 0135 | Igualdad ante la ley y no discriminación | contenido | planificada |
+| 0136 | Derecho a la vida y a la integridad | contenido | planificada |
+| 0137 | Libertad personal y seguridad individual | contenido | planificada |
+| 0138 | Debido proceso y garantías penales constitucionales | contenido | planificada |
+| 0139 | Vida privada, honra e inviolabilidad del hogar | contenido | planificada |
+| 0140 | Libertad de conciencia y de culto | contenido | planificada |
+| 0141 | Libertad de expresión y de información | contenido | planificada |
+| 0142 | Derechos de reunión, asociación y petición | contenido | planificada |
+| 0143 | Libertad de enseñanza y derecho a la educación | contenido | planificada |
+| 0144 | Derecho a la salud y a la seguridad social | contenido | planificada |
+| 0145 | Derecho de propiedad y expropiación | contenido | planificada |
+| 0146 | Libertad económica y orden público económico | contenido | planificada |
+| 0147 | Derecho a vivir en un medio ambiente libre de contaminación | contenido | planificada |
+| 0148 | Derechos de los pueblos indígenas | contenido | planificada |
+| 0149 | Recurso de protección | contenido | planificada |
+| 0150 | Amparo constitucional y acción de amparo económico | contenido | planificada |
+| 0151 | Estados de excepción constitucional | contenido | planificada |
+| 0152 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0153 | Evaluación aplicada | cierre | planificada |
+| 0154 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0198. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0199, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0152. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0153, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -72,3 +75,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

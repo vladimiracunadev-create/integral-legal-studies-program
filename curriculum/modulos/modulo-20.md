@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 20 · Policías e investigación criminal
+# Módulo 20 · Contratos civiles
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,55 +16,60 @@
 
 ![Módulo 20](../../assets/modulos/modulo-20.svg)
 
-**Bloque C · Penal e investigación** · Clases 0381–0400 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 25 clases (22 de contenido y 3 de cierre) · Clases 0300–0324 · Jurisdicción principal: Chile
 
 [← Módulo 19](modulo-19.md) · [Módulo 21 →](modulo-21.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Conocer la teoría general del contrato y los principales contratos civiles.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 18 · Acto jurídico](modulo-18.md)
+- [Módulo 19 · Obligaciones](modulo-19.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0381 | Mapa y fundamentos | planificada |
-| 0382 | Fuentes y jerarquía | planificada |
-| 0383 | Conceptos nucleares I | planificada |
-| 0384 | Conceptos nucleares II | planificada |
-| 0385 | Normativa chilena | planificada |
-| 0386 | Jurisprudencia | planificada |
-| 0387 | Doctrina y controversias | planificada |
-| 0388 | Derecho comparado | planificada |
-| 0389 | Caso guiado I | planificada |
-| 0390 | Caso guiado II | planificada |
-| 0391 | Documentos y escritos | planificada |
-| 0392 | Prueba y evidencia | planificada |
-| 0393 | Procedimiento y flujo | planificada |
-| 0394 | Oralidad y comunicación | planificada |
-| 0395 | Ética, sesgos y riesgos | planificada |
-| 0396 | Tecnología e IA | planificada |
-| 0397 | Errores frecuentes | planificada |
-| 0398 | Laboratorio adversarial | planificada |
-| 0399 | Evaluación aplicada | planificada |
-| 0400 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0300 | Concepto y clasificación de los contratos | contenido | planificada |
+| 0301 | Principios: autonomía de la voluntad y fuerza obligatoria | contenido | planificada |
+| 0302 | Formación del consentimiento: oferta y aceptación | contenido | planificada |
+| 0303 | Efectos del contrato y efecto relativo | contenido | planificada |
+| 0304 | Contratos preparatorios: la promesa | contenido | planificada |
+| 0305 | Resolución por incumplimiento y excepción de contrato no cumplido | contenido | planificada |
+| 0306 | Compraventa: elementos y obligaciones de las partes | contenido | planificada |
+| 0307 | Compraventa: saneamiento y vicios redhibitorios | contenido | planificada |
+| 0308 | Pactos accesorios a la compraventa | contenido | planificada |
+| 0309 | Permuta y cesión de derechos | contenido | planificada |
+| 0310 | Arrendamiento de cosas | contenido | planificada |
+| 0311 | Arrendamiento de servicios y contrato de obra | contenido | planificada |
+| 0312 | Mandato civil | contenido | planificada |
+| 0313 | Mutuo y comodato | contenido | planificada |
+| 0314 | Depósito y secuestro | contenido | planificada |
+| 0315 | Fianza | contenido | planificada |
+| 0316 | Prenda e hipoteca | contenido | planificada |
+| 0317 | Contrato de transacción | contenido | planificada |
+| 0318 | Sociedad civil | contenido | planificada |
+| 0319 | Renta vitalicia y juegos de azar | contenido | planificada |
+| 0320 | Donación entre vivos | contenido | planificada |
+| 0321 | Contratos de adhesión y protección del consumidor | contenido | planificada |
+| 0322 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0323 | Evaluación aplicada | cierre | planificada |
+| 0324 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0398. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0399, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0322. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0323, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Fiscalía](../../docs/RUTAS_DE_APRENDIZAJE.md#fiscalia)
-- [Criminalística y forense](../../docs/RUTAS_DE_APRENDIZAJE.md#criminalistica)
+- [Civil](../../docs/RUTAS_DE_APRENDIZAJE.md#civil)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -73,3 +78,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

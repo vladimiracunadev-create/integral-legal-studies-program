@@ -1,0 +1,85 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 72 · Derecho comparado: civil law y common law
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 72](../../assets/modulos/modulo-72.svg)
+
+**Bloque G · Internacional y comparado** · 13 clases (10 de contenido y 3 de cierre) · Clases 1183–1195 · Jurisdicción principal: Chile
+
+[← Módulo 71](modulo-71.md) · [Módulo 73 →](modulo-73.md)
+
+## 🎯 Objetivo
+
+comparar tradiciones jurídicas y usar el derecho extranjero como herramienta crítica, sin aplicarlo automáticamente.
+
+## 🧩 Prerrequisitos
+
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 02 · Historia del Derecho](modulo-02.md)
+- [Módulo 03 · Filosofía y teoría del Derecho](modulo-03.md)
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1183 | Objeto y método del derecho comparado | contenido | planificada |
+| 1184 | Familias jurídicas y sus clasificaciones | contenido | planificada |
+| 1185 | Tradición romano-germánica y codificación | contenido | planificada |
+| 1186 | Influencia del Código Civil francés y del derecho español en Chile | contenido | planificada |
+| 1187 | Tradición del common law y su evolución histórica | contenido | planificada |
+| 1188 | Precedente y jurisprudencia en civil law y common law | contenido | planificada |
+| 1189 | Fuentes del derecho en ambos sistemas | contenido | planificada |
+| 1190 | Procesos y roles del juez: sistema inquisitivo y adversarial | contenido | planificada |
+| 1191 | Convergencias contemporáneas entre sistemas | contenido | planificada |
+| 1192 | Uso responsable del derecho extranjero en argumentación jurídica | contenido | planificada |
+| 1193 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1194 | Evaluación aplicada | cierre | planificada |
+| 1195 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1193. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1194, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- [Internacional y derechos humanos](../../docs/RUTAS_DE_APRENDIZAJE.md#internacional)
+- [Académico](../../docs/RUTAS_DE_APRENDIZAJE.md#academico)
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

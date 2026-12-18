@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 17 · Penal especial
+# Módulo 17 · Personas y bienes
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,55 +16,53 @@
 
 ![Módulo 17](../../assets/modulos/modulo-17.svg)
 
-**Bloque C · Penal e investigación** · Clases 0321–0340 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 17 clases (14 de contenido y 3 de cierre) · Clases 0245–0261 · Jurisdicción principal: Chile
 
 [← Módulo 16](modulo-16.md) · [Módulo 18 →](modulo-18.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Comprender la persona natural y jurídica y la clasificación de los bienes en el Código Civil chileno.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 02 · Historia del Derecho](modulo-02.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0321 | Mapa y fundamentos | planificada |
-| 0322 | Fuentes y jerarquía | planificada |
-| 0323 | Conceptos nucleares I | planificada |
-| 0324 | Conceptos nucleares II | planificada |
-| 0325 | Normativa chilena | planificada |
-| 0326 | Jurisprudencia | planificada |
-| 0327 | Doctrina y controversias | planificada |
-| 0328 | Derecho comparado | planificada |
-| 0329 | Caso guiado I | planificada |
-| 0330 | Caso guiado II | planificada |
-| 0331 | Documentos y escritos | planificada |
-| 0332 | Prueba y evidencia | planificada |
-| 0333 | Procedimiento y flujo | planificada |
-| 0334 | Oralidad y comunicación | planificada |
-| 0335 | Ética, sesgos y riesgos | planificada |
-| 0336 | Tecnología e IA | planificada |
-| 0337 | Errores frecuentes | planificada |
-| 0338 | Laboratorio adversarial | planificada |
-| 0339 | Evaluación aplicada | planificada |
-| 0340 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0245 | El Código Civil chileno: estructura y principios | contenido | planificada |
+| 0246 | Concepto de persona y personalidad jurídica | contenido | planificada |
+| 0247 | Comienzo de la existencia de la persona natural | contenido | planificada |
+| 0248 | Fin de la existencia: muerte natural y muerte presunta | contenido | planificada |
+| 0249 | Atributos de la personalidad: nombre y estado civil | contenido | planificada |
+| 0250 | Atributos de la personalidad: domicilio y nacionalidad | contenido | planificada |
+| 0251 | Capacidad de goce y capacidad de ejercicio | contenido | planificada |
+| 0252 | Incapacidades absolutas y relativas | contenido | planificada |
+| 0253 | Personas jurídicas: concepto, clases y constitución | contenido | planificada |
+| 0254 | Corporaciones y fundaciones | contenido | planificada |
+| 0255 | Concepto y clasificación de los bienes | contenido | planificada |
+| 0256 | Bienes corporales e incorporales, muebles e inmuebles | contenido | planificada |
+| 0257 | Bienes nacionales de uso público y bienes fiscales | contenido | planificada |
+| 0258 | El patrimonio y sus características | contenido | planificada |
+| 0259 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0260 | Evaluación aplicada | cierre | planificada |
+| 0261 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0338. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0339, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0259. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0260, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Fiscalía](../../docs/RUTAS_DE_APRENDIZAJE.md#fiscalia)
-- [Defensa penal](../../docs/RUTAS_DE_APRENDIZAJE.md#defensa-penal)
+- [Civil](../../docs/RUTAS_DE_APRENDIZAJE.md#civil)
+- [Notarial y registral](../../docs/RUTAS_DE_APRENDIZAJE.md#notarial)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -73,3 +71,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

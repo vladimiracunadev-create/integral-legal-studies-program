@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 48 · Penal internacional, humanitario, extradición y CPI
+# Módulo 48 · Contratos comerciales y fusiones y adquisiciones
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,54 +16,54 @@
 
 ![Módulo 48](../../assets/modulos/modulo-48.svg)
 
-**Bloque F · Internacional y comparado** · Clases 0941–0960 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 19 clases (16 de contenido y 3 de cierre) · Clases 0805–0823 · Jurisdicción principal: Chile
 
 [← Módulo 47](modulo-47.md) · [Módulo 49 →](modulo-49.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+Estructurar contratos mercantiles y operaciones de adquisición y reorganización empresarial.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 19 · Obligaciones](modulo-19.md)
+- [Módulo 47 · Sociedades y gobierno corporativo](modulo-47.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0941 | Mapa y fundamentos | planificada |
-| 0942 | Fuentes y jerarquía | planificada |
-| 0943 | Conceptos nucleares I | planificada |
-| 0944 | Conceptos nucleares II | planificada |
-| 0945 | Normativa chilena | planificada |
-| 0946 | Jurisprudencia | planificada |
-| 0947 | Doctrina y controversias | planificada |
-| 0948 | Derecho comparado | planificada |
-| 0949 | Caso guiado I | planificada |
-| 0950 | Caso guiado II | planificada |
-| 0951 | Documentos y escritos | planificada |
-| 0952 | Prueba y evidencia | planificada |
-| 0953 | Procedimiento y flujo | planificada |
-| 0954 | Oralidad y comunicación | planificada |
-| 0955 | Ética, sesgos y riesgos | planificada |
-| 0956 | Tecnología e IA | planificada |
-| 0957 | Errores frecuentes | planificada |
-| 0958 | Laboratorio adversarial | planificada |
-| 0959 | Evaluación aplicada | planificada |
-| 0960 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0805 | Teoría general del contrato mercantil | contenido | planificada |
+| 0806 | Compraventa mercantil y suministro | contenido | planificada |
+| 0807 | Mandato y comisión mercantil | contenido | planificada |
+| 0808 | Agencia, distribución y franquicia | contenido | planificada |
+| 0809 | Contratos de transporte y logística | contenido | planificada |
+| 0810 | Leasing, arrendamiento y contratos de colaboración | contenido | planificada |
+| 0811 | Cuentas en participación y joint ventures | contenido | planificada |
+| 0812 | Garantías mercantiles y prendas sin desplazamiento | contenido | planificada |
+| 0813 | Cláusulas de resolución de conflictos y arbitraje comercial | contenido | planificada |
+| 0814 | Operaciones de M&A: etapas y estructuración | contenido | planificada |
+| 0815 | Cartas de intención y acuerdos de confidencialidad | contenido | planificada |
+| 0816 | Due diligence legal | contenido | planificada |
+| 0817 | Contrato de compraventa de acciones o de activos | contenido | planificada |
+| 0818 | Declaraciones, garantías e indemnizaciones | contenido | planificada |
+| 0819 | Ofertas públicas de adquisición de acciones | contenido | planificada |
+| 0820 | Integración posterior y cierre de la operación | contenido | planificada |
+| 0821 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0822 | Evaluación aplicada | cierre | planificada |
+| 0823 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0958. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0959, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0821. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0822, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Internacional y derechos humanos](../../docs/RUTAS_DE_APRENDIZAJE.md#internacional)
+- [Corporativo y M&A](../../docs/RUTAS_DE_APRENDIZAJE.md#corporativo)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -72,3 +72,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

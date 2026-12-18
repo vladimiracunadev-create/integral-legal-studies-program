@@ -1,0 +1,167 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Bloque B · Derecho público
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+> Constitución, derechos fundamentales, justicia constitucional, orgánica del Estado y Derecho administrativo chileno, con su control y su responsabilidad.
+
+## 09 · Teoría de la Constitución y bases de la institucionalidad
+Objetivo: comprender el concepto, la supremacía y la estructura de la Constitución chilena y sus bases institucionales.
+Prerrequisitos: 01, 02
+- Concepto y clases de Constitución
+- Poder constituyente originario y derivado
+- Supremacía constitucional y fuerza normativa
+- Historia constitucional de Chile
+- Proceso constituyente reciente y sus lecciones
+- Interpretación constitucional y sus métodos
+- Bases de la institucionalidad
+- Dignidad de la persona y servicio del Estado
+- Estado de Derecho y principio de juridicidad
+- Forma de Estado unitario y descentralización
+- Soberanía, nacionalidad y ciudadanía
+- Reforma constitucional y sus límites
+
+## 10 · Derechos fundamentales y garantías constitucionales
+Objetivo: dominar la teoría de los derechos fundamentales, sus grupos principales y sus mecanismos de protección.
+Prerrequisitos: 09
+- Teoría general de los derechos fundamentales
+- Titularidad y eficacia horizontal de los derechos
+- Limitaciones, regulación y afectación de derechos
+- Igualdad ante la ley y no discriminación
+- Derecho a la vida y a la integridad
+- Libertad personal y seguridad individual
+- Debido proceso y garantías penales constitucionales
+- Vida privada, honra e inviolabilidad del hogar
+- Libertad de conciencia y de culto
+- Libertad de expresión y de información
+- Derechos de reunión, asociación y petición
+- Libertad de enseñanza y derecho a la educación
+- Derecho a la salud y a la seguridad social
+- Derecho de propiedad y expropiación
+- Libertad económica y orden público económico
+- Derecho a vivir en un medio ambiente libre de contaminación
+- Derechos de los pueblos indígenas
+- Recurso de protección
+- Amparo constitucional y acción de amparo económico
+- Estados de excepción constitucional
+
+## 11 · Justicia constitucional y Tribunal Constitucional
+Objetivo: conocer la composición, atribuciones y procedimientos del control de constitucionalidad.
+Prerrequisitos: 09, 10
+- Modelos de control de constitucionalidad
+- Composición y estatuto del Tribunal Constitucional
+- Control preventivo obligatorio de leyes orgánicas
+- Requerimiento de parlamentarios en la tramitación
+- Inaplicabilidad por inconstitucionalidad
+- Inconstitucionalidad con efecto general
+- Control de decretos y reglamentos
+- Conflictos de competencia y contiendas
+- Partidos políticos y responsabilidad constitucional
+- Efectos de las sentencias constitucionales
+
+## 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo
+Objetivo: entender la organización de los poderes del Estado y el proceso de formación de la ley.
+Prerrequisitos: 09
+- Separación de funciones y órganos del Estado
+- Presidente de la República: elección y atribuciones
+- Ministros de Estado y gabinete
+- Potestad reglamentaria y decretos
+- Composición y funcionamiento del Congreso Nacional
+- Estatuto parlamentario: inviolabilidad y fuero
+- Atribuciones exclusivas de la Cámara y del Senado
+- Fiscalización parlamentaria y comisiones investigadoras
+- Materias de ley y jerarquía de las leyes
+- Iniciativa, tramitación y urgencias legislativas
+- Veto y promulgación de la ley
+- Acusación constitucional
+- Poder Judicial y órganos autónomos del Estado
+- Gobierno y administración regional
+
+## 13 · Derecho administrativo general
+Objetivo: dominar los principios, la organización y los actos de la Administración del Estado.
+Prerrequisitos: 09, 12
+- Concepto y fuentes del Derecho administrativo
+- Principios de la Administración del Estado
+- Organización administrativa: centralización y descentralización
+- Servicios públicos y órganos autónomos
+- Potestades administrativas y discrecionalidad
+- Acto administrativo: concepto y elementos
+- Clasificación de los actos administrativos
+- Procedimiento administrativo general
+- Silencio administrativo
+- Invalidación y revocación de actos
+- Recursos administrativos
+- Contencioso administrativo y control judicial
+- Función pública y estatuto administrativo
+- Bienes nacionales y dominio público
+- Servicios públicos y concesiones
+- Expropiación y limitaciones por utilidad pública
+
+## 14 · Derecho administrativo sancionador y responsabilidad del Estado
+Objetivo: analizar la potestad sancionadora de la Administración y la responsabilidad patrimonial del Estado.
+Prerrequisitos: 13
+- Potestad sancionadora de la Administración
+- Principios del Derecho administrativo sancionador
+- Tipicidad y legalidad de las infracciones
+- Procedimiento sancionatorio y garantías
+- Superintendencias y órganos fiscalizadores
+- Control judicial de las sanciones
+- Responsabilidad extracontractual del Estado
+- Falta de servicio
+- Responsabilidad del Estado legislador y juez
+- Responsabilidad administrativa de funcionarios
+
+## 15 · Contratación pública, municipalidades, probidad y Contraloría
+Objetivo: conocer la contratación del Estado, el régimen municipal y los controles de probidad.
+Prerrequisitos: 13
+- Principios de la contratación pública
+- Sistema de compras públicas y su portal
+- Licitación pública y trato directo
+- Ejecución y término de contratos administrativos
+- Contrato de obra pública y concesiones
+- Municipalidades: organización y atribuciones
+- Alcalde y concejo municipal
+- Finanzas y patrimonio municipal
+- Principio de probidad administrativa
+- Inhabilidades e incompatibilidades
+- Conflictos de intereses y declaraciones de patrimonio
+- Contraloría General de la República
+- Toma de razón y dictámenes
+- Juicio de cuentas y responsabilidad por la gestión de fondos
+
+## 16 · Transparencia, datos personales y gobierno abierto
+Objetivo: comprender los regímenes de acceso a la información pública y de protección de datos personales.
+Prerrequisitos: 10, 13
+- Principio de transparencia y publicidad
+- Transparencia activa y pasiva
+- Consejo para la Transparencia
+- Causales de reserva y secreto
+- Derecho a la protección de datos personales
+- Principios y derechos del titular de datos
+- Agencia de protección de datos y sanciones
+- Gobierno abierto y datos abiertos
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

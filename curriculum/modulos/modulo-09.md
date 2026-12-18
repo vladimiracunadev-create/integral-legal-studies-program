@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 09 · Constitucional e institucionalidad chilena
+# Módulo 09 · Teoría de la Constitución y bases de la institucionalidad
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,55 +16,50 @@
 
 ![Módulo 09](../../assets/modulos/modulo-09.svg)
 
-**Bloque B · Constitucional y civil** · Clases 0161–0180 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 15 clases (12 de contenido y 3 de cierre) · Clases 0117–0131 · Jurisdicción principal: Chile
 
 [← Módulo 08](modulo-08.md) · [Módulo 10 →](modulo-10.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+comprender el concepto, la supremacía y la estructura de la Constitución chilena y sus bases institucionales.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)
+- [Módulo 02 · Historia del Derecho](modulo-02.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 0161 | Mapa y fundamentos | planificada |
-| 0162 | Fuentes y jerarquía | planificada |
-| 0163 | Conceptos nucleares I | planificada |
-| 0164 | Conceptos nucleares II | planificada |
-| 0165 | Normativa chilena | planificada |
-| 0166 | Jurisprudencia | planificada |
-| 0167 | Doctrina y controversias | planificada |
-| 0168 | Derecho comparado | planificada |
-| 0169 | Caso guiado I | planificada |
-| 0170 | Caso guiado II | planificada |
-| 0171 | Documentos y escritos | planificada |
-| 0172 | Prueba y evidencia | planificada |
-| 0173 | Procedimiento y flujo | planificada |
-| 0174 | Oralidad y comunicación | planificada |
-| 0175 | Ética, sesgos y riesgos | planificada |
-| 0176 | Tecnología e IA | planificada |
-| 0177 | Errores frecuentes | planificada |
-| 0178 | Laboratorio adversarial | planificada |
-| 0179 | Evaluación aplicada | planificada |
-| 0180 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0117 | Concepto y clases de Constitución | contenido | planificada |
+| 0118 | Poder constituyente originario y derivado | contenido | planificada |
+| 0119 | Supremacía constitucional y fuerza normativa | contenido | planificada |
+| 0120 | Historia constitucional de Chile | contenido | planificada |
+| 0121 | Proceso constituyente reciente y sus lecciones | contenido | planificada |
+| 0122 | Interpretación constitucional y sus métodos | contenido | planificada |
+| 0123 | Bases de la institucionalidad | contenido | planificada |
+| 0124 | Dignidad de la persona y servicio del Estado | contenido | planificada |
+| 0125 | Estado de Derecho y principio de juridicidad | contenido | planificada |
+| 0126 | Forma de Estado unitario y descentralización | contenido | planificada |
+| 0127 | Soberanía, nacionalidad y ciudadanía | contenido | planificada |
+| 0128 | Reforma constitucional y sus límites | contenido | planificada |
+| 0129 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0130 | Evaluación aplicada | cierre | planificada |
+| 0131 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0178. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0179, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0129. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0130, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
 - [Judicatura](../../docs/RUTAS_DE_APRENDIZAJE.md#judicatura)
-- [Administrativo](../../docs/RUTAS_DE_APRENDIZAJE.md#administrativo)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -73,3 +68,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# Módulo 59 · Clínica jurídica y expedientes integrales
+# Módulo 59 · Urbanismo, construcción e inmobiliario
 
-**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,54 +16,52 @@
 
 ![Módulo 59](../../assets/modulos/modulo-59.svg)
 
-**Bloque G · Práctica profesional** · Clases 1161–1180 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 15 clases (12 de contenido y 3 de cierre) · Clases 0984–0998 · Jurisdicción principal: Chile
 
 [← Módulo 58](modulo-58.md) · [Módulo 60 →](modulo-60.md)
 
-## 🎯 Qué se trabaja
+## 🎯 Objetivo
 
-El módulo recorre su materia con las 20 etapas del [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md): desde el mapa y las fuentes hasta el laboratorio adversarial, la evaluación y la actualización.
+manejar el marco normativo de uso del suelo, edificación y negocios inmobiliarios, incluyendo la protección de compradores.
 
-**Estructura de cada clase:** Concepto → fuente → norma → jurisprudencia/caso → controversia → práctica → errores → evaluación → actualización.
+## 🧩 Prerrequisitos
 
-## 🧩 Prerrequisitos sugeridos
+- [Módulo 13 · Derecho administrativo general](modulo-13.md)
+- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
+- [Módulo 20 · Contratos civiles](modulo-20.md)
 
-Módulos 01 a 08 (bloque A), salvo los del propio bloque.
+## 📚 Clases
 
-## 📚 Las 20 clases
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
 
-| Clase | Etapa | Estado |
-|:-:|---|---|
-| 1161 | Mapa y fundamentos | planificada |
-| 1162 | Fuentes y jerarquía | planificada |
-| 1163 | Conceptos nucleares I | planificada |
-| 1164 | Conceptos nucleares II | planificada |
-| 1165 | Normativa chilena | planificada |
-| 1166 | Jurisprudencia | planificada |
-| 1167 | Doctrina y controversias | planificada |
-| 1168 | Derecho comparado | planificada |
-| 1169 | Caso guiado I | planificada |
-| 1170 | Caso guiado II | planificada |
-| 1171 | Documentos y escritos | planificada |
-| 1172 | Prueba y evidencia | planificada |
-| 1173 | Procedimiento y flujo | planificada |
-| 1174 | Oralidad y comunicación | planificada |
-| 1175 | Ética, sesgos y riesgos | planificada |
-| 1176 | Tecnología e IA | planificada |
-| 1177 | Errores frecuentes | planificada |
-| 1178 | Laboratorio adversarial | planificada |
-| 1179 | Evaluación aplicada | planificada |
-| 1180 | Integración y actualización | planificada |
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 0984 | Ley General de Urbanismo y Construcciones y su ordenanza | contenido | planificada |
+| 0985 | Instrumentos de planificación territorial: regional, intercomunal y comunal | contenido | planificada |
+| 0986 | Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales | contenido | planificada |
+| 0987 | Responsabilidad de propietario, constructor, arquitecto y revisor | contenido | planificada |
+| 0988 | Contrato de construcción: suma alzada y precios unitarios | contenido | planificada |
+| 0989 | Garantías y responsabilidad por vicios de construcción | contenido | planificada |
+| 0990 | Promesa de compraventa y compraventa de inmuebles nuevos | contenido | planificada |
+| 0991 | Loteo, subdivisión y urbanización | contenido | planificada |
+| 0992 | Copropiedad inmobiliaria: régimen de condominios y administración | contenido | planificada |
+| 0993 | Arrendamiento de inmuebles urbanos | contenido | planificada |
+| 0994 | Expropiación y servidumbres de utilidad pública | contenido | planificada |
+| 0995 | Vivienda social, subsidios y políticas habitacionales | contenido | planificada |
+| 0996 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0997 | Evaluación aplicada | cierre | planificada |
+| 0998 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1178. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1179, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0996. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0997, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
-- [Litigación](../../docs/RUTAS_DE_APRENDIZAJE.md#litigacion)
+- [Ambiental](../../docs/RUTAS_DE_APRENDIZAJE.md#ambiental)
+- [Notarial y registral](../../docs/RUTAS_DE_APRENDIZAJE.md#notarial)
 
 ## ✅ Antes de dar por estudiada una clase
 
@@ -72,3 +70,18 @@ Módulos 01 a 08 (bloque A), salvo los del propio bloque.
 3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
 
 > ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

@@ -2,7 +2,8 @@
 
 - Identidad: **Integral Legal Studies Program**, programa integral de Derecho, justicia y práctica jurídica. Jurisdicción principal: Chile.
 - Leer `README.md`, `docs/ESTANDAR_CLASE_PROFUNDA.md` y `curriculum/INDEX.md` antes de editar.
-- Preservar la numeración de las 1.200 clases y los 60 módulos; ampliar sin renumerar. El número es un tronco estable, no un techo.
+- La fuente de verdad del currículo es `curriculum/temario/*.md` (bloques, módulos, objetivos, prerrequisitos y clases). Cada módulo tiene el número de clases que su materia requiere, más 3 de cierre. Cambiar el temario cambia la numeración global: ejecutar `python run.py construir` y revisar rutas (`data/rutas.json`) y documentos que citen módulos.
+- Una «clase» es cada título del temario más las 3 de cierre de su módulo. No usar «tema» como unidad distinta.
 - **Nunca inventar** artículos, fallos, plazos, roles ni citas. Si no hay fuente oficial verificada, escribir `PENDIENTE DE VERIFICAR`.
 - Toda norma lleva jurisdicción, número, publicación, vigencia y fecha de consulta. Toda sentencia, tribunal, rol y fecha.
 - La IA nunca es fuente. Si se usó, declararlo.

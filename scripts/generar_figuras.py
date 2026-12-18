@@ -13,7 +13,8 @@ FUENTE = "font-family='Segoe UI, Helvetica, Arial, sans-serif'"
 
 
 def portada(filas, mods):
-    stats = [(f"{len(mods)}", "módulos"), (f"{len(filas):,}".replace(",", "."), "clases"), ("22", "rutas"), ("20", "laboratorios")]
+    bl = c.bloques()
+    stats = [(str(len(mods)), "módulos"), (c.NUM(len(filas)), "clases"), (str(len(c.leer_rutas())), "rutas"), ("20", "laboratorios")]
     caj = ""
     for i, (v, l) in enumerate(stats):
         x = 40 + i * 222
@@ -21,15 +22,15 @@ def portada(filas, mods):
                 f"<text x='{x + 104}' y='218' text-anchor='middle' font-size='42' font-weight='700' fill='#fff'>{v}</text>"
                 f"<text x='{x + 104}' y='247' text-anchor='middle' font-size='17' fill='#cbd5e1'>{l}</text>")
     franjas = ""
-    ancho = 880 / len(c.BLOQUES)
-    for i, (letra, nombre, rango, color) in enumerate(c.BLOQUES):
+    ancho = 880 / len(bl)
+    for i, (letra, nombre, rango, color) in enumerate(bl):
         x = 40 + i * ancho
         franjas += (f"<rect x='{x + 2:.0f}' y='296' width='{ancho - 4:.0f}' height='84' rx='10' fill='{color}'/>"
                     f"<text x='{x + ancho / 2:.0f}' y='328' text-anchor='middle' font-size='20' font-weight='700' fill='#fff'>{letra}</text>"
-                    f"<text x='{x + ancho / 2:.0f}' y='352' text-anchor='middle' font-size='12' fill='#fff'>{rango[0]:02d}–{rango[-1]:02d}</text>")
+                    f"<text x='{x + ancho / 2:.0f}' y='352' text-anchor='middle' font-size='12' fill='#fff'>{min(rango):02d}–{max(rango):02d}</text>")
     return (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 420' {FUENTE} role='img'>"
             f"<title>{c.NOMBRE}</title>"
-            "<desc>Portada: 60 módulos, 1.200 clases, 22 rutas y 20 laboratorios de Derecho, justicia y práctica jurídica con Chile como jurisdicción principal.</desc>"
+            "<desc>Portada: módulos, clases, rutas y laboratorios de Derecho, justicia y práctica jurídica con Chile como jurisdicción principal.</desc>"
             "<defs><linearGradient id='f' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0f172a'/><stop offset='1' stop-color='#1e3a8a'/></linearGradient></defs>"
             "<rect width='960' height='420' rx='18' fill='url(#f)'/>"
             "<text x='480' y='66' text-anchor='middle' font-size='36' font-weight='700' fill='#fff'>Integral Legal Studies Program</text>"
@@ -39,6 +40,8 @@ def portada(filas, mods):
 
 
 def mapa(mods):
+    filas_n = -(-len(mods) // 10)
+    alto = 70 + filas_n * 76 + 56
     celdas = ""
     for n, area, _ in mods:
         col, fila = (n - 1) % 10, (n - 1) // 10
@@ -54,14 +57,15 @@ def mapa(mods):
                    f"<text x='{x + 44}' y='{y + 30}' text-anchor='middle' font-size='22' font-weight='700' fill='#fff'>{n:02d}</text>"
                    f"<text x='{x + 44}' y='{y + 48}' text-anchor='middle' font-size='8.5' fill='#fff'>{corto}</text></g>")
     leyenda = ""
-    for i, (letra, nombre, rango, color) in enumerate(c.BLOQUES):
-        x = 20 + i * 134
-        leyenda += (f"<rect x='{x}' y='536' width='14' height='14' rx='3' fill='{color}'/>"
-                    f"<text x='{x + 20}' y='548' font-size='11' fill='#334155'>{letra} · {c.escapar(textwrap.shorten(nombre, 18, placeholder='…'))}</text>")
-    return (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 566' {FUENTE} role='img'>"
-            "<title>Mapa de los 60 módulos</title><desc>Seis filas de diez módulos, coloreados por bloque.</desc>"
-            "<rect width='960' height='566' rx='14' fill='#f8fafc'/>"
-            "<text x='480' y='40' text-anchor='middle' font-size='24' font-weight='700' fill='#0f172a'>60 módulos · 1.200 clases</text>"
+    ly = 70 + filas_n * 76 + 14
+    for i, (letra, nombre, rango, color) in enumerate(c.bloques()):
+        x = 20 + i * 118
+        leyenda += (f"<rect x='{x}' y='{ly}' width='14' height='14' rx='3' fill='{color}'/>"
+                    f"<text x='{x + 20}' y='{ly + 12}' font-size='11' fill='#334155'>{letra} · {c.escapar(textwrap.shorten(nombre, 14, placeholder='…'))}</text>")
+    return (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 {alto}' {FUENTE} role='img'>"
+            f"<title>Mapa de los {len(mods)} módulos</title><desc>Módulos en filas de diez, coloreados por bloque.</desc>"
+            f"<rect width='960' height='{alto}' rx='14' fill='#f8fafc'/>"
+            f"<text x='480' y='40' text-anchor='middle' font-size='24' font-weight='700' fill='#0f172a'>{len(mods)} módulos · {c.NUM(sum(len(m[2]) for m in mods))} clases</text>"
             f"{celdas}{leyenda}</svg>\n")
 
 

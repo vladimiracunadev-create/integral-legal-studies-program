@@ -1,0 +1,155 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Bloque A · Fundamentos y método
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+> Base conceptual, histórica, lógica y metodológica que sostiene el estudio de todas las ramas del Derecho chileno.
+
+## 01 · Introducción al Derecho y pensamiento jurídico
+Objetivo: comprender qué es el Derecho, cómo se organiza el ordenamiento chileno y cómo se interpretan y aplican sus normas.
+Prerrequisitos: ninguno
+- Qué es el Derecho y para qué sirve
+- Derecho y otros órdenes normativos: moral, religión y usos sociales
+- Derecho público y derecho privado: criterios de distinción
+- Ramas del Derecho y su ubicación en el ordenamiento chileno
+- Panorama del sistema jurídico chileno y su tradición continental
+- Fuentes formales del Derecho: concepto y clasificación
+- La Constitución, la ley, el reglamento y el decreto
+- Jerarquía normativa y control de la supremacía constitucional
+- La costumbre, la jurisprudencia y la doctrina como fuentes
+- La norma jurídica: estructura, supuesto de hecho y consecuencia
+- Clasificación de las normas: imperativas, prohibitivas, permisivas y supletorias
+- Validez, vigencia y eficacia de la norma
+- Interpretación de la ley: elementos gramatical, lógico, histórico y sistemático
+- Aplicación de la ley en el tiempo: irretroactividad y derechos adquiridos
+- Aplicación de la ley en el espacio: territorialidad y extraterritorialidad
+- Integración del Derecho: lagunas, analogía y principios generales
+- Relación jurídica, sujetos, objeto y derecho subjetivo
+- Estado de derecho, legalidad y división de poderes
+
+## 02 · Historia del Derecho
+Objetivo: reconocer las tradiciones históricas que dieron forma al Derecho chileno actual.
+Prerrequisitos: 01
+- El Derecho romano: periodos y fuentes principales
+- Personas, cosas y acciones en el Derecho romano
+- El Corpus Iuris Civilis y su recepción posterior
+- El derecho común: glosadores y comentaristas
+- El derecho canónico y su influencia en el Derecho privado
+- El derecho castellano y el derecho indiano
+- El movimiento codificador y el Código Civil francés
+- Andrés Bello y la codificación civil chilena
+- Historia constitucional de Chile: de la Independencia a 1925
+- Constitución de 1925, Constitución de 1980 y debates de reforma
+
+## 03 · Filosofía y teoría del Derecho
+Objetivo: examinar las principales concepciones sobre la naturaleza, validez y justicia del Derecho.
+Prerrequisitos: 01, 02
+- Iusnaturalismo clásico y moderno
+- Positivismo jurídico: origen y tesis centrales
+- Kelsen y la teoría pura del Derecho
+- Hart y el concepto de Derecho como reglas
+- Realismo jurídico y estudio empírico del Derecho
+- El problema de la justicia en el Derecho
+- Neoconstitucionalismo y la teoría de Dworkin
+- Principios y reglas: la teoría de Alexy
+- Teorías del fundamento de los derechos humanos
+- Derecho y poder: perspectivas críticas
+- Derecho y sociedad: enfoque sociológico del Derecho
+- Eficacia, obediencia al Derecho y objeción de conciencia
+
+## 04 · Lógica, argumentación y falacias
+Objetivo: construir y evaluar razonamientos jurídicos con rigor lógico y argumentativo.
+Prerrequisitos: 01
+- Proposiciones, términos y enunciados normativos
+- Razonamiento deductivo e inductivo
+- El silogismo jurídico y la subsunción
+- Lógica de las normas y conflictos normativos
+- Criterios de resolución de antinomias
+- Argumentos jurídicos clásicos: analogía, a contrario y a fortiori
+- Argumento de autoridad, sistemático y teleológico
+- Justificación interna y externa de la decisión
+- Estructura de un argumento: premisas, conclusión y supuestos
+- Falacias formales y falacias informales frecuentes
+- Falacias propias del discurso jurídico y forense
+- Contraargumentación y refutación en el debate jurídico
+
+## 05 · Lenguaje jurídico, semántica y latín
+Objetivo: leer y redactar con precisión el lenguaje técnico del Derecho.
+Prerrequisitos: 01
+- Características del lenguaje jurídico
+- Ambigüedad, vaguedad y textura abierta
+- Definiciones legales y términos técnicos
+- Claridad y precisión en la redacción jurídica
+- Brocardos y máximas latinas de uso corriente
+- Locuciones latinas procesales
+- Expresiones latinas de uso en el Derecho civil
+- Lenguaje claro y su aplicación a documentos jurídicos
+
+## 06 · Lectura jurídica, memoria y estudio
+Objetivo: desarrollar técnicas eficaces de lectura, retención y estudio del material jurídico.
+Prerrequisitos: 01
+- Cómo se estructura un texto jurídico: ley, sentencia y manual
+- Lectura profunda de una norma
+- Lectura de una sentencia: hechos, cuestión y decisión
+- Lectura acelerada con control de comprensión
+- Anotación activa y subrayado útil
+- Mapas conceptuales y esquemas de instituciones
+- Notas de estudio y fichas jurídicas
+- Estudio espaciado y repaso activo
+- Técnicas de memoria aplicadas a normas y conceptos
+- Planificación del estudio y preparación de evaluaciones
+
+## 07 · Investigación jurídica, doctrina y citación
+Objetivo: investigar, contrastar y citar fuentes jurídicas con método y honestidad intelectual.
+Prerrequisitos: 01, 05, 06
+- Qué es la investigación jurídica y sus tipos
+- Formulación del problema y de la pregunta de investigación
+- Búsqueda de doctrina: libros, revistas y tesis
+- Evaluación de la calidad de una fuente
+- Derecho comparado como método de investigación
+- Jurisprudencia como objeto de análisis
+- Construcción de un marco normativo y doctrinal
+- Redacción de un informe o memoria jurídica
+- Citación de normas, sentencias y doctrina
+- Sistemas y estilos de citación académica
+- Plagio, atribución y ética de la investigación
+- Uso responsable de la inteligencia artificial en la investigación
+
+## 08 · Fuentes chilenas, vigencia e historia de la ley
+Objetivo: localizar y verificar normas, su vigencia y su historia en fuentes oficiales chilenas.
+Prerrequisitos: 01, 07
+- La Biblioteca del Congreso Nacional y la Ley Chile
+- El Diario Oficial como medio de publicación
+- Texto actualizado, versiones y fecha de consulta
+- Modificación, derogación expresa y derogación tácita
+- Disposiciones transitorias y vigencia diferida
+- Textos refundidos, coordinados y sistematizados
+- Historia fidedigna del establecimiento de la ley
+- Tramitación legislativa y sus documentos
+- Oficina Judicial Virtual y bases de jurisprudencia oficiales
+- Verificación de una norma antes de citarla
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

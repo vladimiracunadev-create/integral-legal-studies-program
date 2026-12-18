@@ -1,0 +1,88 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 73 · Escritura jurídica y técnica legislativa
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 73](../../assets/modulos/modulo-73.svg)
+
+**Bloque H · Práctica profesional** · 17 clases (14 de contenido y 3 de cierre) · Clases 1196–1212 · Jurisdicción principal: Chile
+
+[← Módulo 72](modulo-72.md) · [Módulo 74 →](modulo-74.md)
+
+## 🎯 Objetivo
+
+redactar textos jurídicos claros, precisos y bien estructurados, desde un escrito judicial hasta un proyecto de ley.
+
+## 🧩 Prerrequisitos
+
+Ninguno.
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1196 | Claridad, precisión y concisión en el lenguaje jurídico | contenido | planificada |
+| 1197 | Errores frecuentes de redacción y vicios del lenguaje forense | contenido | planificada |
+| 1198 | Estructura lógica de un texto jurídico | contenido | planificada |
+| 1199 | Citación de normas, jurisprudencia y doctrina | contenido | planificada |
+| 1200 | Redacción de demandas y contestaciones | contenido | planificada |
+| 1201 | Redacción de escritos de trámite y presentaciones breves | contenido | planificada |
+| 1202 | Redacción de recursos y fundamentación de agravios | contenido | planificada |
+| 1203 | Redacción de sentencias y motivación de las decisiones | contenido | planificada |
+| 1204 | Redacción de dictámenes y memorandos jurídicos | contenido | planificada |
+| 1205 | Redacción de contratos y cláusulas | contenido | planificada |
+| 1206 | Plain language y lenguaje claro en documentos públicos | contenido | planificada |
+| 1207 | Técnica legislativa: estructura de un proyecto de ley | contenido | planificada |
+| 1208 | Definiciones, remisiones y coherencia normativa en la redacción de leyes | contenido | planificada |
+| 1209 | Revisión, edición y control de calidad de textos jurídicos | contenido | planificada |
+| 1210 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1211 | Evaluación aplicada | cierre | planificada |
+| 1212 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1210. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1211, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- [Litigación](../../docs/RUTAS_DE_APRENDIZAJE.md#litigacion)
+- [Judicatura](../../docs/RUTAS_DE_APRENDIZAJE.md#judicatura)
+- [Académico](../../docs/RUTAS_DE_APRENDIZAJE.md#academico)
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

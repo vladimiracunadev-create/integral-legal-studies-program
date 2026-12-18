@@ -1,0 +1,87 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# Módulo 61 · Educación, discapacidad, personas mayores y migración
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+![Módulo 61](../../assets/modulos/modulo-61.svg)
+
+**Bloque F · Sectores regulados y especiales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1016–1030 · Jurisdicción principal: Chile
+
+[← Módulo 60](modulo-60.md) · [Módulo 62 →](modulo-62.md)
+
+## 🎯 Objetivo
+
+estudiar la protección jurídica de grupos que requieren regulación especial y de la movilidad humana.
+
+## 🧩 Prerrequisitos
+
+- [Módulo 13 · Derecho administrativo general](modulo-13.md)
+- [Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado](modulo-14.md)
+- [Módulo 15 · Contratación pública, municipalidades, probidad y Contraloría](modulo-15.md)
+
+## 📚 Clases
+
+Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTANDAR_CLASE_PROFUNDA.md).
+
+| Clase | Título | Tipo | Estado |
+|:-:|---|---|---|
+| 1016 | Derecho a la educación y libertad de enseñanza | contenido | planificada |
+| 1017 | Ley General de Educación y sistema de aseguramiento de la calidad | contenido | planificada |
+| 1018 | Educación superior: acreditación, Superintendencia y financiamiento estudiantil | contenido | planificada |
+| 1019 | Convivencia escolar, inclusión y derechos de estudiantes | contenido | planificada |
+| 1020 | Convención sobre los Derechos de las Personas con Discapacidad | contenido | planificada |
+| 1021 | Ley de inclusión social de personas con discapacidad y capacidad jurídica | contenido | planificada |
+| 1022 | Accesibilidad universal y no discriminación | contenido | planificada |
+| 1023 | Protección jurídica de las personas mayores | contenido | planificada |
+| 1024 | Maltrato, cuidados y mandato de salvaguarda en la vejez | contenido | planificada |
+| 1025 | Ley de migración y extranjería: ingreso, residencia y expulsión | contenido | planificada |
+| 1026 | Refugio y protección complementaria | contenido | planificada |
+| 1027 | Derechos de personas migrantes y debido proceso en procedimientos migratorios | contenido | planificada |
+| 1028 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1029 | Evaluación aplicada | cierre | planificada |
+| 1030 | Integración y control de vigencia | cierre | planificada |
+
+## 🧪 Práctica y cierre
+
+- **Laboratorio adversarial:** clase 1028. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1029, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+
+## 🧭 Rutas que incluyen este módulo
+
+- [Laboral](../../docs/RUTAS_DE_APRENDIZAJE.md#laboral)
+- [Sanitario](../../docs/RUTAS_DE_APRENDIZAJE.md#sanitario)
+
+## ✅ Antes de dar por estudiada una clase
+
+1. Verificaste cada norma y cada fallo en [fuente oficial](../../docs/FUENTES-OFICIALES.md), con fecha de consulta.
+2. Separaste hechos acreditados, alegaciones y decisiones.
+3. Declaraste el uso de IA ([plantilla](../../templates/DECLARACION_USO_IA.md)).
+
+> ⚖️ Material de estudio; no sustituye carrera, habilitación ni asesoría jurídica. Las clases en estado `planificada` aún no tienen texto: ver el [roadmap](../../ROADMAP.md).
+
+<!-- pie:inicio -->
+
+---
+
+<div align="center">
+
+[⬆️ Volver arriba](#) · [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas](../../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../../CONTRIBUTING.md) · [📜 Licencias](../../LICENSE-CONTENT.md)
+
+**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+</div>
+<!-- pie:fin -->

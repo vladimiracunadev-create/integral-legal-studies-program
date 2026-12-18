@@ -18,25 +18,41 @@ R = c.RAIZ
 
 
 def validar_plan(err):
+    bloques, tem = c.leer_temario()
     filas = c.leer_plan()
-    if len(filas) != 1200:
-        err.append(f"plan: se esperaban 1200 clases y hay {len(filas)}")
+    if not filas:
+        err.append("plan: vacío")
     if [f["clase"] for f in filas] != list(range(1, len(filas) + 1)):
         err.append("plan: la numeración no es 1..N sin saltos")
     mods = c.modulos(filas)
-    if [m[0] for m in mods] != list(range(1, 61)):
-        err.append("plan: los módulos no son 1..60")
-    etapas0 = [f["etapa"] for f in mods[0][2]]
-    for n, area, clases in mods:
-        if len(clases) != 20:
-            err.append(f"módulo {n}: tiene {len(clases)} clases, no 20")
-        if [k["etapa"] for k in clases] != etapas0:
-            err.append(f"módulo {n}: las etapas no coinciden con las del módulo 1")
-        if clases[0]["clase"] != (n - 1) * 20 + 1:
-            err.append(f"módulo {n}: la primera clase no es la {(n - 1) * 20 + 1}")
+    if [m[0] for m in mods] != list(range(1, len(mods) + 1)):
+        err.append("temario: los módulos no son 1..N sin saltos")
+    letras = [b["letra"] for b in bloques]
+    if letras != sorted(set(letras)) or letras[0] != "A":
+        err.append(f"temario: bloques mal ordenados o repetidos: {letras}")
+    contados = [n for b in bloques for n in b["modulos"]]
+    if contados != sorted(contados):
+        err.append("temario: los módulos no siguen el orden de los bloques")
+    vistos = {}
+    for n, m in tem.items():
+        if not m["objetivo"]:
+            err.append(f"módulo {n}: sin objetivo")
+        if len(m["temas"]) < 5:
+            err.append(f"módulo {n}: menos de 5 temas")
+        if any(p >= n or p not in tem for p in m["prereqs"]):
+            err.append(f"módulo {n}: prerrequisitos inválidos {m['prereqs']}")
+        if len(set(m["temas"])) != len(m["temas"]):
+            err.append(f"módulo {n}: temas repetidos")
+        for tema in m["temas"]:
+            if re.search(r"\b(ley|decreto)\s*(n[°ºo.]*\s*)?\d", tema, re.I) or re.search(r"art[ií]culo\s+\d", tema, re.I):
+                err.append(f"módulo {n}: el tema cita número de ley o artículo (verificar en fuente): {tema}")
+            vistos.setdefault(tema.lower(), []).append(n)
+    for tema, ns in vistos.items():
+        if len(ns) > 1:
+            err.append(f"tema repetido en los módulos {ns}: {tema}")
     man = json.loads((R / "manifest.json").read_text(encoding="utf-8"))
-    if man.get("clases_troncales") != len(filas) or man.get("modulos") != len(mods):
-        err.append("manifest.json: cifras distintas al plan")
+    if man.get("clases") != len(filas) or man.get("modulos") != len(mods) or man.get("bloques") != len(bloques):
+        err.append("manifest.json: cifras distintas al plan (ejecuta python run.py construir)")
     if man.get("version") != c.VERSION:
         err.append(f"manifest.json: versión {man.get('version')} distinta de {c.VERSION}")
     return mods
@@ -66,7 +82,7 @@ def validar_datos(err, mods):
     if len(set(terminos)) != len(terminos):
         err.append("glosario: términos duplicados")
     for k, v in c.leer_estados().items():
-        if v not in c.ESTADOS or not k.isdigit() or not 1 <= int(k) <= 1200:
+        if v not in c.ESTADOS or not k.isdigit() or not 1 <= int(k) <= len(c.leer_plan()):
             err.append(f"estado.json: entrada inválida {k}: {v}")
 
 
