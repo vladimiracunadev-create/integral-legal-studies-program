@@ -24,7 +24,7 @@ Fuente oficial y vigencia verificadas, jurisdicción siempre explícita, y la IA
 
 [👋 Empieza aquí](docs/EMPIEZA-AQUI.md) ·
 [📋 Índice de clases](curriculum/INDEX.md) ·
-[🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) ·
+[🧭 Rutas por rol](rutas/README.md) ·
 [🎓 Guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.md) ·
 [🧑‍🏫 Guía del formador](docs/GUIA_DEL_FORMADOR.md) ·
 [📖 Glosario](docs/GLOSARIO.md) ·
@@ -172,11 +172,79 @@ flowchart LR
 
 ➡️ **[Ver el índice completo de clases](curriculum/INDEX.md)** · [Temario fuente](curriculum/temario/) · [Plan en CSV](curriculum/plan_clases.csv)
 
-## 🧭 22 rutas
+## 🧭 Rutas sugeridas por rol
 
-No hay que hacer todas las clases. Elige tu perfil y sigue su ruta: fundamentos, litigación, fiscalía, defensa penal, judicatura, civil, familia, laboral, corporativo, compliance, tributario, administrativo, ambiental, sanitario, propiedad intelectual, financiero, internacional, criminalística, académico, notarial, LegalTech y gestión judicial.
+No hay que hacer todas las clases. Cada rol tiene una **guía completa** (qué es, día a día, qué necesitas saber, tu ruta en el programa con módulos y clases clave, práctica, acceso y habilitación, límites éticos y mitos). Haz clic en el nombre. Todas parten de la base común: módulos [01](curriculum/modulos/modulo-01.md), [07](curriculum/modulos/modulo-07.md), [08](curriculum/modulos/modulo-08.md) y [77](curriculum/modulos/modulo-77.md).
 
-➡️ **[Todas las rutas con sus módulos](docs/RUTAS_DE_APRENDIZAJE.md)** · **[Empieza aquí](docs/EMPIEZA-AQUI.md)**
+<!-- rutas-rol:inicio -->
+### 🧱 Base y academia
+
+- 🧱 **[Fundamentos](rutas/fundamentos.md)** → Módulos 01, 02, 03, 04, 05, 06, 07, 08 · quien empieza desde cero o quiere una base sólida antes de especializarse.
+- 🎓 **[Académico](rutas/academico.md)** → Módulos 02, 03, 04, 05, 06, 07, 72, 73 · quien investiga, escribe y enseña Derecho.
+
+### ⚔️ Proceso y justicia penal
+
+- ⚔️ **[Litigación](rutas/litigacion.md)** → Módulos 01, 04, 07, 08, 26, 27, 33, 34, 73, 74, 75, 82 · quien quiere representar y litigar con método.
+- 🏛️ **[Fiscalía](rutas/fiscalia.md)** → Módulos 30, 31, 32, 33, 34, 35, 36, 37, 38, 41, 75 · quien quiere dirigir la investigación y sostener la acusación.
+- 🛡️ **[Defensa penal](rutas/defensa-penal.md)** → Módulos 30, 31, 32, 33, 34, 35, 39, 43, 74, 75 · quien quiere defender con garantías y teoría del caso.
+- ⚖️ **[Judicatura](rutas/judicatura.md)** → Módulos 09, 10, 11, 26, 27, 33, 73, 75, 76, 79 · quien se prepara para decidir y fundamentar.
+- 🚓 **[Policía y análisis de investigación](rutas/policia-investigativa.md)** → Módulos 33, 35, 36, 37, 40, 42 · quien participa en la investigación penal bajo dirección del Ministerio Público.
+- 🔍 **[Perito judicial](rutas/perito.md)** → Módulos 33, 37, 38, 42, 53, 75 · quien aporta conocimiento técnico especializado al proceso.
+- 🔬 **[Criminalística y forense](rutas/criminalistica.md)** → Módulos 36, 37, 38, 39, 42, 75 · quien trabaja investigación, evidencia, peritajes y ciencias forenses.
+
+### 📘 Privado, familia y fe pública
+
+- 📘 **[Civil](rutas/civil.md)** → Módulos 17, 18, 19, 20, 21, 22, 26, 27, 28 · quien trabaja personas, bienes, contratos, responsabilidad y ejecución.
+- 👪 **[Familia](rutas/familia.md)** → Módulos 23, 24, 25, 28, 39 · quien trabaja familia, infancia, violencia intrafamiliar y sucesiones.
+- 🖋️ **[Notarial y registral](rutas/notarial.md)** → Módulos 08, 17, 22, 25, 29, 59, 76 · quien trabaja notarías, conservadores y fe pública.
+- 🤝 **[Árbitro y mediador](rutas/arbitro-mediador.md)** → Módulos 19, 20, 28, 48, 71, 74, 77 · quien resuelve o facilita la solución de conflictos fuera del juicio ordinario.
+
+### 💼 Empresa, trabajo y finanzas
+
+- 👷 **[Laboral](rutas/laboral.md)** → Módulos 44, 45, 46, 61 · quien trabaja relaciones laborales, proceso y seguridad social.
+- 💼 **[Corporativo y M&A](rutas/corporativo.md)** → Módulos 47, 48, 49, 50, 53, 54, 56 · quien asesora empresas, sociedades y operaciones.
+- ✅ **[Compliance y derecho penal económico](rutas/compliance.md)** → Módulos 41, 42, 53, 54, 80 · quien previene y responde a delitos económicos y corrupción.
+- 🧾 **[Tributario](rutas/tributario.md)** → Módulos 51, 52, 53 · quien trabaja derecho tributario y su litigación.
+- 🏦 **[Financiero y fintech](rutas/financiero.md)** → Módulos 41, 54, 55, 56, 80 · quien trabaja banca, valores, seguros, competencia y consumo.
+- 💡 **[Propiedad intelectual](rutas/propiedad-intelectual.md)** → Módulos 62, 63, 80 · quien trabaja marcas, patentes, autoría y medios.
+
+### 🏢 Público y sectores
+
+- 🏢 **[Administrativo](rutas/administrativo.md)** → Módulos 12, 13, 14, 15, 16 · quien trabaja Administración, sanciones y contratación pública.
+- 🌿 **[Ambiental](rutas/ambiental.md)** → Módulos 13, 14, 57, 58, 59 · quien trabaja ambiente, aguas, minería, energía y urbanismo.
+- 🩺 **[Sanitario](rutas/sanitario.md)** → Módulos 38, 60, 61 · quien trabaja salud, bioética y responsabilidad médica.
+- 📜 **[Asesor legislativo](rutas/asesor-legislativo.md)** → Módulos 08, 09, 12, 13, 16, 73 · quien analiza, redacta y evalúa proyectos de ley y normativa.
+
+### 🌎 Internacional
+
+- 🌎 **[Internacional y derechos humanos](rutas/internacional.md)** → Módulos 66, 67, 68, 69, 70, 71, 72 · quien trabaja sistemas internacionales, tratados y comparado.
+
+### 💻 Gestión y tecnología
+
+- 🗂️ **[Gestión judicial y de estudios](rutas/gestion-judicial.md)** → Módulos 76, 77, 78, 79, 80 · quien administra tribunales, estudios y servicios jurídicos.
+- 💻 **[LegalTech e IA](rutas/legaltech.md)** → Módulos 16, 42, 63, 79, 80 · quien diseña o evalúa tecnología jurídica.
+
+<!-- rutas-rol:fin -->
+
+➡️ **[Índice de rutas con matriz módulo × rol](rutas/README.md)** · **[Empieza aquí](docs/EMPIEZA-AQUI.md)** · **[Roles del sistema judicial](data/roles.json)**
+
+## 👩‍🏫 Para instructores
+
+- 📅 **[Guía del formador](docs/GUIA_DEL_FORMADOR.md)**: cómo dictar una clase, dar retroalimentación y evaluar cuando hay IA disponible.
+- 💯 **[Rúbrica de evaluación](assessments/RUBRICA.md)**: 100 puntos y reglas de rehacer.
+- 🏆 **[Competencias y niveles](docs/COMPETENCIAS.md)**: criterios de avance por nivel.
+- 📐 **[Estándar de clase profunda](docs/ESTANDAR_CLASE_PROFUNDA.md)**: el contrato de 26 puntos que debe cumplir cada clase.
+- 🧮 **[Matriz de cobertura](docs/MATRIZ_COBERTURA.md)**: qué familias del Derecho cubre el temario y qué brechas se cerraron.
+
+## 🚀 Cómo usar el programa
+
+1. **Elige tu rol** en las [rutas](rutas/README.md) o parte por la [base común](rutas/fundamentos.md). Si ya dominas un módulo, sáltalo.
+2. **Intenta la pregunta guía antes de leer**, aunque tu respuesta sea mala.
+3. **Verifica en fuente oficial.** Toda norma y todo fallo, con fecha de consulta ([fuentes oficiales](docs/FUENTES-OFICIALES.md)).
+4. **Haz el laboratorio y la evaluación** de cada módulo con la [rúbrica](assessments/RUBRICA.md).
+5. **Declara el uso de IA** ([plantilla](templates/DECLARACION_USO_IA.md)) y repasa a los 7 y 30 días.
+
+El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.md).
 
 ## 🧪 Práctica, casos y evaluación
 
@@ -203,10 +271,21 @@ Lectura en tres pasadas y una investigación en 15 pasos, con bitácora reproduc
 
 Reglas completas en [IA jurídica](docs/IA_JURIDICA.md).
 
-## 🛠️ Mantener el repositorio
+## ✅ Calidad y CI
+
+El repositorio no se publica a ciegas: cada `push` y cada PR pasan por integración continua. Nada llega a `main` en rojo.
+
+| ⚙️ Workflow | Qué cubre |
+|---|---|
+| 🧪 [test.yml](.github/workflows/test.yml) | validación del temario (numeración, prerrequisitos, títulos sin números de ley), de las **guías de rutas** (módulos núcleo enlazados, clases clave que existen y coinciden con el plan), enlaces internos y datos; pruebas en Python 3.11, 3.12 y 3.13 |
+| 🚀 [pages.yml](.github/workflows/pages.yml) | genera el sitio con MkDocs Material y lo despliega en GitHub Pages |
+| 🔗 [enlaces.yml](.github/workflows/enlaces.yml) | revisa cada mes los enlaces a fuentes oficiales y abre un aviso si alguno se rompe |
+| 📦 [release.yml](.github/workflows/release.yml) | valida y publica el release al crear una etiqueta `v*` |
+
+Los mismos validadores corren en local:
 
 ```bash
-python run.py validar     # plan, módulos, datos y enlaces
+python run.py validar     # temario, rutas por rol, datos, enlaces y archivos generados
 python run.py construir   # regenera plan, índice, módulos, rutas, glosario, figuras y pies de página
 python run.py resumen     # cifras y estado de las clases
 python -m unittest discover -s tests -v
@@ -214,37 +293,93 @@ python -m unittest discover -s tests -v
 
 Ver [INSTALL.md](INSTALL.md), [arquitectura](docs/ARQUITECTURA.md) y [AGENTS.md](AGENTS.md).
 
+## 🎯 Qué es y qué no es este programa
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### ✅ Lo que sí es
+
+- 📚 un currículo **por bloques y módulos**, con las clases que cada materia requiere;
+- 🧭 una **guía de ruta por rol**, con módulos, clases clave, práctica y evidencia;
+- 🏛️ un programa con **fuente oficial y vigencia** como regla de cada clase;
+- 🧪 práctica con **laboratorios, casos ficticios, rúbrica y plantillas**;
+- 🌐 material **abierto, en español** y con Chile como jurisdicción principal.
+
+</td>
+<td valign="top" width="50%">
+
+### ❌ Lo que no es
+
+- 🚫 una carrera, un título ni una habilitación para ejercer;
+- 🚫 asesoría jurídica ni un servicio que atienda casos reales;
+- 🚫 un repositorio de normas o fallos: se remite a la fuente oficial;
+- 🚫 un chatbot ni software de IA: la IA nunca es fuente;
+- 🚫 material revisado por pares: las clases están **planificadas** y aún no las ha revisado una persona experta.
+
+</td>
+</tr>
+</table>
+
+## 💡 Idea fuerza
+
+> El valor de este programa no está en memorizar normas, sino en **aprender a razonar con fuentes verificadas**: ubicar la norma vigente, separar hechos de alegaciones, enfrentar la mejor objeción y poder defender una conclusión sin inventar autoridad.
+
+## 🔍 Programas hermanos
+
+- [🎓 Aprendizaje avanzado e investigación aumentada por IA](https://github.com/vladimiracunadev-create/ai-augmented-learning-and-research-program), para aprender a investigar, escribir y publicar
+- [🛡️ Ciberseguridad moderna](https://github.com/vladimiracunadev-create/modern-cybersecurity-program), para evidencia digital, ciberdelitos y seguridad de la información
+- [🏛️ Crear y operar una empresa en Chile](https://github.com/vladimiracunadev-create/modern-business-creation-program), el lado práctico del derecho de empresa
+- [🏦 Finanzas y banca](https://github.com/vladimiracunadev-create/finance-and-banking-evolution-program), para el contexto financiero y regulatorio
+- [🎓 Pedagogía y ciencias del aprendizaje](https://github.com/vladimiracunadev-create/education-pedagogy-learning-sciences-program), para enseñar y evaluar mejor
+- [🧭 Ecosistema de aprendizaje permanente](https://github.com/vladimiracunadev-create/lifelong-learning-ecosystem), el mapa de todos los programas
+
 ## 📁 Estructura
 
 | Carpeta | Contenido |
 |---|---|
 | [`curriculum/`](curriculum/INDEX.md) | Temario por bloque (fuente), plan generado, índice y un README por módulo |
+| [`rutas/`](rutas/README.md) | Una guía por rol, con módulos, clases clave, práctica y evidencia |
 | [`docs/`](docs/README.md) | Guías, método, ética, fuentes, estándares |
-| `cases/` · `labs/` · `paths/` · `assessments/` · `sources/` | Casos, laboratorios, rutas, evaluación, fuentes |
+| `cases/` · `labs/` · `assessments/` · `sources/` | Casos, laboratorios, evaluación, fuentes |
 | `templates/` · `agents/` | Material reutilizable (MIT) |
 | `data/` | Glosario, roles y rutas |
 | `assets/` | Gráficos SVG originales |
 | `scripts/` · `tests/` · `web/` · `.github/` | Herramientas, pruebas, sitio y CI |
 
-## 📜 Licencias
+## 📄 Licencias y propiedad intelectual
 
-Código y plantillas: **MIT** ([LICENSE](LICENSE)). Contenido: **CC BY-NC-SA 4.0** ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)). Datos, terceros y marcas: [DATA_LICENSES](DATA_LICENSES.md) · [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md) · [TRADEMARKS](TRADEMARKS.md) · [auditoría](LICENSING_AUDIT.md).
+- **Clases, guías, rutas, rúbricas y diagramas:** [CC BY-NC-SA 4.0](LICENSE-CONTENT.md), con atribución y sin uso comercial.
+- **Código, scripts, plantillas y perfiles de agentes:** [MIT](LICENSE).
+- **Datos, recursos gráficos y material de terceros:** [DATA_LICENSES.md](DATA_LICENSES.md), [ASSET_LICENSES.md](ASSET_LICENSES.md) y [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Las normas, sentencias y obras citadas conservan sus derechos y se consultan en su fuente oficial.
+
+Copyright © 2026 **Vladimir Acuña**. Ver el [historial de licencias](docs/LICENSING_HISTORY.md) y la [auditoría](LICENSING_AUDIT.md).
 
 ## 🤝 Comunidad
 
 [Contribuir](CONTRIBUTING.md) · [Código de conducta](CODE_OF_CONDUCT.md) · [Soporte](SUPPORT.md) · [Seguridad](SECURITY.md) · [Ética](SECURITY_AND_ETHICS.md) · [Citar](CITATION.cff)
 
 <!-- pie:inicio -->
-
 ---
 
 <div align="center">
 
-[⬆️ Volver arriba](#) · [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](CONTRIBUTING.md) · [📜 Licencias](LICENSE-CONTENT.md)
+**Hecho para quien quiere estudiar Derecho en serio, empezando desde donde esté.**
 
-**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+[⬆️ Empezar por el índice de clases](curriculum/INDEX.md) · [👋 ¿No sabes por dónde entrar?](docs/EMPIEZA-AQUI.md) · [🧭 Elige tu rol](rutas/README.md)
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
 
 <sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
 
 </div>
 <!-- pie:fin -->

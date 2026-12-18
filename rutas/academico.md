@@ -1,0 +1,167 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🎓 Académico
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+Investigas, escribes y enseñas Derecho con rigor: planteas problemas, lees fuentes y contrastas posiciones.
+Tu aporte es el criterio: ordenar lo que otros dan por obvio y decir con claridad qué se sabe y qué no.
+
+> **Nivel de entrada:** de inicial a avanzado (el nivel lo marca tu área; la escritura se aprende desde el principio) · **Foco:** investigación, teoría, argumentación y escritura jurídica · **Habilitación:** la docencia y la investigación suelen exigir grados y procesos propios; el programa no habilita
+
+## 🧭 Qué es y por qué importa
+
+El académico del Derecho estudia el sistema desde fuera y desde dentro: su historia, sus teorías, sus argumentos, su aplicación real. Escribe artículos, tesis, informes y clases, y forma el criterio de quienes después litigan, juzgan o legislan.
+Importa porque la práctica depende de ideas que alguien tuvo que ordenar: interpretación, jerarquía de normas, estándares de prueba, derechos. Una buena investigación evita que se repitan errores y que una opinión pase por derecho vigente.
+El programa **no** reemplaza posgrados, tutorías ni la revisión por pares. Tampoco te da publicaciones, redes ni experiencia docente. Te da método de lectura, de citación y de escritura, y una base amplia para elegir un área.
+
+## 🗓️ Un día en el puesto
+
+- Formular una pregunta de investigación acotada y delimitar su jurisdicción.
+- Buscar doctrina y jurisprudencia y evaluar la calidad de cada fuente.
+- Leer normas y sentencias de forma crítica, anotando hechos, cuestión y decisión.
+- Construir un marco normativo y doctrinal con vigencia verificada.
+- Redactar y reescribir: un texto jurídico se corrige varias veces.
+- Preparar una clase o un seminario con ejemplos propios, no copiados.
+- Atender evaluaciones, tutorías y revisiones de pares, y responder con apertura.
+
+## 🧠 Qué necesitas saber
+
+### Conocimiento jurídico
+
+- Historia, filosofía y teoría del Derecho como lentes para entender instituciones.
+- Lógica y argumentación: premisas, falacias y contraargumento.
+- Metodología de la investigación jurídica y derecho comparado.
+- Técnica legislativa y redacción de textos jurídicos.
+- Un área sustantiva donde profundizar: sin una, la teoría queda en el aire.
+
+### Fuentes y herramientas
+
+- BCN Ley Chile y Diario Oficial para normas; Poder Judicial y Tribunal Constitucional para sentencias (enlaces en las fuentes oficiales).
+- Bases de datos de doctrina y bibliotecas: usa las de tu institución y cita siempre el original.
+- Gestor de citas y fichas: [Ficha de norma](../templates/FICHA_NORMA.md) y [Ficha de sentencia](../templates/FICHA_SENTENCIA.md) para no perder trazabilidad.
+- El método de [investigación y lectura](../docs/METODO_INVESTIGACION_Y_LECTURA.md) del programa.
+
+### Habilidades no técnicas
+
+- Paciencia con la lectura lenta y la reescritura.
+- Honestidad intelectual: citar, reconocer límites y corregir.
+- Capacidad de recibir críticas de pares y estudiantes.
+- Claridad oral y escrita para públicos distintos.
+
+## 🗺️ Tu ruta en el programa
+
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+
+Módulos núcleo de este rol, en orden numérico:
+
+1. 📚 [**Módulo 02 — Historia del Derecho**](../curriculum/modulos/modulo-02.md) (clases 0022–0034). Da perspectiva histórica: sin ella, las instituciones parecen arbitrarias.
+   Clases clave: [0022 · El Derecho romano: periodos y fuentes principales](../curriculum/modulos/modulo-02.md), [0029 · Andrés Bello y la codificación civil chilena](../curriculum/modulos/modulo-02.md), [0031 · Constitución de 1925, Constitución de 1980 y debates de reforma](../curriculum/modulos/modulo-02.md)
+2. 📚 [**Módulo 03 — Filosofía y teoría del Derecho**](../curriculum/modulos/modulo-03.md) (clases 0035–0049). Es el repertorio de teorías con que se discute qué es el Derecho y cómo se justifica.
+   Clases clave: [0036 · Positivismo jurídico: origen y tesis centrales](../curriculum/modulos/modulo-03.md), [0038 · Hart y el concepto de Derecho como reglas](../curriculum/modulos/modulo-03.md), [0042 · Principios y reglas: la teoría de Alexy](../curriculum/modulos/modulo-03.md)
+3. 📚 [**Módulo 04 — Lógica, argumentación y falacias**](../curriculum/modulos/modulo-04.md) (clases 0050–0064). Entrena la argumentación y la detección de falacias, base de cualquier texto serio.
+   Clases clave: [0052 · El silogismo jurídico y la subsunción](../curriculum/modulos/modulo-04.md), [0059 · Falacias formales y falacias informales frecuentes](../curriculum/modulos/modulo-04.md), [0061 · Contraargumentación y refutación en el debate jurídico](../curriculum/modulos/modulo-04.md)
+4. 📚 [**Módulo 05 — Lenguaje jurídico, semántica y latín**](../curriculum/modulos/modulo-05.md) (clases 0065–0075). Cuida el lenguaje: ambigüedad, definiciones y lenguaje claro.
+   Clases clave: [0066 · Ambigüedad, vaguedad y textura abierta](../curriculum/modulos/modulo-05.md), [0068 · Claridad y precisión en la redacción jurídica](../curriculum/modulos/modulo-05.md), [0072 · Lenguaje claro y su aplicación a documentos jurídicos](../curriculum/modulos/modulo-05.md)
+5. 📚 [**Módulo 06 — Lectura jurídica, memoria y estudio**](../curriculum/modulos/modulo-06.md) (clases 0076–0088). Mejora la lectura de normas y sentencias y las técnicas de estudio.
+   Clases clave: [0077 · Lectura profunda de una norma](../curriculum/modulos/modulo-06.md), [0078 · Lectura de una sentencia: hechos, cuestión y decisión](../curriculum/modulos/modulo-06.md), [0083 · Estudio espaciado y repaso activo](../curriculum/modulos/modulo-06.md)
+6. 📚 [**Módulo 07 — Investigación jurídica, doctrina y citación**](../curriculum/modulos/modulo-07.md) (clases 0089–0103). Es el método propio del rol: problema, fuentes, citación e integridad.
+   Clases clave: [0090 · Formulación del problema y de la pregunta de investigación](../curriculum/modulos/modulo-07.md), [0097 · Citación de normas, sentencias y doctrina](../curriculum/modulos/modulo-07.md), [0099 · Plagio, atribución y ética de la investigación](../curriculum/modulos/modulo-07.md)
+7. 📚 [**Módulo 72 — Derecho comparado: civil law y common law**](../curriculum/modulos/modulo-72.md) (clases 1183–1195). Introduce el comparado, que sostiene gran parte de la investigación de calidad.
+   Clases clave: [1183 · Objeto y método del derecho comparado](../curriculum/modulos/modulo-72.md), [1188 · Precedente y jurisprudencia en civil law y common law](../curriculum/modulos/modulo-72.md), [1192 · Uso responsable del derecho extranjero en argumentación jurídica](../curriculum/modulos/modulo-72.md)
+8. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1196–1212). Lleva el método a la escritura: informes, dictámenes y técnica legislativa.
+   Clases clave: [1198 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-73.md), [1204 · Redacción de dictámenes y memorandos jurídicos](../curriculum/modulos/modulo-73.md), [1209 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-73.md)
+
+### Ampliación
+
+- [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md): base común; releerlo con ojo crítico ayuda a docentes y tesistas.
+- [Módulo 09 — Teoría de la Constitución y bases de la institucionalidad](../curriculum/modulos/modulo-09.md): teoría de la Constitución, un campo clásico de investigación.
+- [Módulo 10 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-10.md): derechos fundamentales, tema frecuente de tesis.
+- [Módulo 26 — Procesal civil: teoría general y juicio ordinario](../curriculum/modulos/modulo-26.md): procesal civil, para quien enseña procedimiento.
+- [Módulo 66 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-66.md): derechos humanos, con fuerte producción académica.
+- [Módulo 74 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-74.md): oratoria, útil para clases y defensa de tesis.
+- [Módulo 81 — Casos históricos, errores judiciales y crisis](../curriculum/modulos/modulo-81.md): casos históricos y errores judiciales como material docente.
+
+### Práctica
+
+- Laboratorios 3 (Jurisprudencia contradictoria), 4 (Escritura) y 18 (Alucinaciones de IA). Ver [Laboratorios](../labs/LABORATORIOS.md).
+- Plantillas: [Ficha de norma](../templates/FICHA_NORMA.md), [Ficha de sentencia](../templates/FICHA_SENTENCIA.md) y [Declaración de uso de IA](../templates/DECLARACION_USO_IA.md).
+- Casos: elige un área en [Casos y carpetas](../cases/CASOS_Y_CARPETAS.md) y reabre el caso desde el rol «academia».
+- Autoevalúa tus textos con la [rúbrica de 100 puntos](../assessments/RUBRICA.md).
+
+### Evidencia de aprendizaje
+
+Un ensayo o memoria de 8 a 10 páginas con pregunta, marco normativo vigente, doctrina y jurisprudencia citadas, contraargumento y bibliografía verificada, más una bitácora de fuentes y la declaración de uso de IA. Se evalúa con la rúbrica, con foco en fuentes y vigencia, razonamiento y trazabilidad.
+
+## 🏛️ Acceso, habilitación y vías
+
+La carrera académica no tiene una puerta única y los requisitos (grados, publicaciones, concursos) varían por institución y cambian. **Verifica los requisitos vigentes en la fuente oficial** de la universidad o programa que te interese; no los des por supuestos.
+Para fuentes públicas que usarás a diario: [BCN Ley Chile](https://www.bcn.cl/leychile), [Poder Judicial](https://www.pjud.cl) y [Tribunal Constitucional](https://www.tcchile.cl).
+El programa no habilita ni certifica para enseñar ni investigar. Es un apoyo de estudio, no un grado académico.
+
+## ⚖️ Límites y ética del rol
+
+- Integridad: citar, no plagiar y declarar conflictos de interés.
+- No confundir tu opinión con derecho vigente: marca la diferencia en el texto.
+- Datos: no uses expedientes reales ni datos personales en ejemplos.
+- IA: nunca es fuente. Si la usaste, decláralo con la [Declaración de uso de IA](../templates/DECLARACION_USO_IA.md) y revisa [IA jurídica](../docs/IA_JURIDICA.md).
+- Sesgos: de confirmación, de escuela y de jurisdicción; busca la mejor objeción a tu tesis.
+
+## ❌ Mitos
+
+- **Mito: «Investigar en Derecho es compilar normas.»** Es plantear un problema y justificar una respuesta con fuentes y argumento.
+- **Mito: «Más citas, mejor texto.»** Importa la calidad y la verificación, no la cantidad.
+- **Mito: «La doctrina dice lo que el derecho es.»** La doctrina interpreta; el derecho vigente se verifica en la fuente oficial.
+- **Mito: «La IA puede escribirme la bibliografía.»** Puede inventar autores y fallos; cada cita se comprueba.
+- **Mito: «La teoría no sirve en la práctica.»** Sostiene la interpretación y los argumentos de cada escrito.
+
+## 🚀 Siguientes pasos
+
+1. Haz la base común: módulos 01, 07, 08 y 77.
+2. Redacta una pregunta de investigación de una sola frase y valida su alcance.
+3. Completa una [Ficha de norma](../templates/FICHA_NORMA.md) y una [Ficha de sentencia](../templates/FICHA_SENTENCIA.md) con fuentes oficiales.
+4. Escribe el ensayo y revísalo contra la rúbrica.
+5. Pide al [Revisor de escritos](../agents/revisor-de-escritos.md) comentarios por párrafo y decide qué aceptas.
+6. Presenta el texto a un par y registra lo que cambiaste y por qué.
+
+---
+
+- ⬅️ [Volver al índice de rutas](./README.md)
+- 🏠 [Inicio del programa](../README.md)
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

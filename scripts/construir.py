@@ -43,7 +43,7 @@ def cabecera(rel: str, titulo: str) -> str:
         b("jurisdicción", "Chile", "b91c1c", "docs/ALCANCE.md"),
         b("contenido", "CC%20BY--NC--SA%204.0", "3fb950", "LICENSE-CONTENT.md"),
     ])
-    nav = (f"[🏠 Inicio]({sube}README.md) · [📋 Clases]({sube}curriculum/INDEX.md) · [🧭 Rutas]({sube}docs/RUTAS_DE_APRENDIZAJE.md) · "
+    nav = (f"[🏠 Inicio]({sube}README.md) · [📋 Clases]({sube}curriculum/INDEX.md) · [🧭 Rutas por rol]({sube}rutas/README.md) · "
            f"[📖 Docs]({sube}docs/README.md) · [🏛️ Fuentes]({sube}docs/FUENTES-OFICIALES.md) · [❓ FAQ]({sube}docs/PREGUNTAS_FRECUENTES.md)")
     return (f"{INI}\n<div align=\"center\">\n\n# {titulo}\n\n**{c.NOMBRE} · {nm} módulos · {c.NUM(total)} clases · Chile**\n\n"
             f"{insignias}\n\n{nav}\n\n</div>\n\n---\n{FIN}\n")
@@ -51,11 +51,25 @@ def cabecera(rel: str, titulo: str) -> str:
 
 def pie(rel: str) -> str:
     sube = "../" * rel.count("/")
-    return (f"{PINI}\n\n---\n\n<div align=\"center\">\n\n"
-            f"[⬆️ Volver arriba](#) · [🏠 Inicio]({sube}README.md) · [📋 Clases]({sube}curriculum/INDEX.md) · "
-            f"[🧭 Rutas]({sube}docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir]({sube}CONTRIBUTING.md) · [📜 Licencias]({sube}LICENSE-CONTENT.md)\n\n"
-            f"**{c.NOMBRE}** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT\n\n"
-            f"<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>\n\n</div>\n{PFIN}\n")
+    u = c.REPO
+    lema = "**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**"
+    nav = (f"**[Inicio]({sube}README.md)** · **[Índice]({sube}curriculum/INDEX.md)** · **[Rutas por rol]({sube}rutas/README.md)** ·\n"
+           f"**[Glosario]({sube}docs/GLOSARIO.md)** · **[Fuentes]({sube}docs/FUENTES-OFICIALES.md)** · **[Roadmap]({sube}ROADMAP.md)** ·\n"
+           f"**[Cambios]({sube}CHANGELOG.md)** · **[Contribuir]({sube}CONTRIBUTING.md)** · **[Seguridad]({sube}SECURITY.md)** ·\n"
+           f"**[Soporte]({sube}SUPPORT.md)** · **[Licencias]({sube}LICENSING_AUDIT.md)**")
+    cierre = ""
+    if rel == "README.md":
+        lema = "**Hecho para quien quiere estudiar Derecho en serio, empezando desde donde esté.**"
+        nav = (f"[⬆️ Empezar por el índice de clases]({sube}curriculum/INDEX.md) · "
+               f"[👋 ¿No sabes por dónde entrar?]({sube}docs/EMPIEZA-AQUI.md) · [🧭 Elige tu rol]({sube}rutas/README.md)")
+    return (f"{PINI}\n---\n\n<div align=\"center\">\n\n{lema}\n\n{nav}\n\n<br>\n\n"
+            "**¿Te resulta útil? ⭐ Dale una estrella al repo.**\n\n"
+            f"[![GitHub stars](https://img.shields.io/github/stars/{u}?style=social)](https://github.com/{u}/stargazers)\n"
+            f"[![GitHub forks](https://img.shields.io/github/forks/{u}?style=social)](https://github.com/{u}/network/members)\n"
+            "[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)\n\n"
+            "<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>\n\n"
+            "Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)\n\n</div>\n"
+            f"{PFIN}\n")
 
 
 def aplicar_pies():
@@ -100,6 +114,67 @@ def escribir(ruta: Path, texto: str):
         ruta.write_text(texto, encoding="utf-8", newline="\n")
 
 
+GRUPOS = [
+    ("🧱 Base y academia", ["fundamentos", "academico"]),
+    ("⚔️ Proceso y justicia penal", ["litigacion", "fiscalia", "defensa-penal", "judicatura", "policia-investigativa", "perito", "criminalistica"]),
+    ("📘 Privado, familia y fe pública", ["civil", "familia", "notarial", "arbitro-mediador"]),
+    ("💼 Empresa, trabajo y finanzas", ["laboral", "corporativo", "compliance", "tributario", "financiero", "propiedad-intelectual"]),
+    ("🏢 Público y sectores", ["administrativo", "ambiental", "sanitario", "asesor-legislativo"]),
+    ("🌎 Internacional", ["internacional"]),
+    ("💻 Gestión y tecnología", ["gestion-judicial", "legaltech"]),
+]
+
+
+def lista_rutas(carpeta: str = "rutas/"):
+    rutas = {r["id"]: r for r in c.leer_rutas()}
+    ids = [i for _, g in GRUPOS for i in g]
+    assert sorted(ids) == sorted(rutas), f"GRUPOS no coincide con data/rutas.json: {set(ids) ^ set(rutas)}"
+    out = []
+    for titulo, g in GRUPOS:
+        out += [f"### {titulo}", ""]
+        for i in g:
+            r = rutas[i]
+            mods = ", ".join(f"{m:02d}" for m in r["modulos"])
+            out.append(f"- {r['emoji']} **[{r['nombre']}]({carpeta}{i}.md)** → Módulos {mods} · {r['para'][0].lower() + r['para'][1:]}.")
+        out.append("")
+    return "\n".join(out)
+
+
+def rutas_indice(mods):
+    rutas = c.leer_rutas()
+    nom = {n: a for n, a, _ in mods}
+    out = ["# 🧭 Rutas sugeridas por rol", "",
+           "El programa es amplio y **no todas las clases son para todos a la vez**. Estas rutas ordenan el recorrido según el rol al que apuntas: "
+           "qué módulos hacer, en qué orden, qué clases mirar primero, con qué laboratorios practicar y qué evidencia entregar. "
+           "Todas parten de una **base común**: módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), "
+           "[08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md).", "",
+           "> Leyenda: 📚 módulo · 🔑 clases clave · 🧪 laboratorio · 🎯 evidencia de aprendizaje · 🏛️ acceso y habilitación.", ">",
+           "> ⚖️ Una ruta es una guía de lectura, **no un título ni una habilitación**. Los requisitos para ejercer un rol los fija la ley y se verifican en la fuente oficial.", "",
+           "## 🗂️ Elige tu rol", "", lista_rutas(""), "",
+           "## 📐 Qué trae cada guía", "",
+           "| Sección | Para qué sirve |", "|---|---|",
+           "| 🧭 Qué es y por qué importa | Entender el rol y lo que el programa no puede darte |",
+           "| 🗓️ Un día en el puesto | Ver tareas reales |",
+           "| 🧠 Qué necesitas saber | Conocimiento jurídico, fuentes y habilidades |",
+           "| 🗺️ Tu ruta en el programa | Módulos núcleo en orden, clases clave, ampliación, práctica y evidencia |",
+           "| 🏛️ Acceso, habilitación y vías | Cómo se llega al rol (siempre a verificar en fuente oficial) |",
+           "| ⚖️ Límites y ética del rol | Qué no puede hacer y qué sesgos vigilar |",
+           "| ❌ Mitos | Errores frecuentes sobre el rol |",
+           "| 🚀 Siguientes pasos | Qué hacer esta semana |", "",
+           "## 🧮 Matriz: qué módulos usa cada rol", "",
+           "Una fila por módulo; las columnas son las rutas que lo incluyen.", ""]
+    out += ["| Módulo | Rutas |", "|---|---|"]
+    rm = rutas_de_modulo(rutas)
+    for n in sorted(nom):
+        rs = " · ".join(f"[{r['nombre']}]({r['id']}.md)" for r in rm.get(n, []))
+        out.append(f"| [{n:02d} · {nom[n]}](../curriculum/modulos/modulo-{n:02d}.md) | {rs or '—'} |")
+    out += ["", "## 🔗 Ver también", "",
+            "- [Empieza aquí](../docs/EMPIEZA-AQUI.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md) · [Guía del formador](../docs/GUIA_DEL_FORMADOR.md)",
+            "- [Roles del sistema judicial](../data/roles.json): competencias, límites y documentos de cada actor",
+            "- [Laboratorios](../labs/LABORATORIOS.md) · [Casos](../cases/CASOS_Y_CARPETAS.md) · [Rúbrica](../assessments/RUBRICA.md)"]
+    return "\n".join(out) + "\n"
+
+
 def rutas_de_modulo(rutas):
     d = {}
     for r in rutas:
@@ -130,7 +205,7 @@ def indice(mods, estados):
                 "| # | Módulo | Clases | Desde–hasta | Rutas |", "|:-:|---|:-:|:-:|---|"]
         for n, area, clases in mods:
             if n in b["modulos"]:
-                rs = ", ".join(r["nombre"] for r in rm.get(n, [])) or "—"
+                rs = ", ".join(f"[{r['nombre']}](../rutas/{r['id']}.md)" for r in rm.get(n, [])) or "—"
                 out.append(f"| {n:02d} | [{area}](modulos/modulo-{n:02d}.md) | {len(clases)} | {clases[0]['clase']}–{clases[-1]['clase']} | {rs} |")
         out.append("")
     return "\n".join(out)
@@ -141,7 +216,7 @@ def modulo(n, area, clases, mods, estados, rm):
     m = c.leer_temario()[1][n]
     prev = f"[← Módulo {n - 1:02d}](modulo-{n - 1:02d}.md)" if n > 1 else ""
     nxt = f"[Módulo {n + 1:02d} →](modulo-{n + 1:02d}.md)" if n < len(mods) else ""
-    rs = "\n".join(f"- [{r['nombre']}](../../docs/RUTAS_DE_APRENDIZAJE.md#{r['id']})" for r in rm.get(n, [])) or "- Ninguna ruta lo incluye todavía."
+    rs = "\n".join(f"- [{r['nombre']}](../../rutas/{r['id']}.md)" for r in rm.get(n, [])) or "- Ninguna ruta lo incluye todavía."
     filas = "\n".join(f"| {k['clase']:04d} | {k['titulo']} | {'cierre' if k['tipo'] == 'cierre' else 'contenido'} | {c.estado_de(k['clase'], estados)} |" for k in clases)
     cierre = [k for k in clases if k["titulo"] == "Evaluación aplicada"][0]["clase"]
     lab = [k for k in clases if k["titulo"].startswith("Laboratorio")][0]["clase"]
@@ -196,13 +271,17 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 def rutas_md(mods, rutas):
     nom = {n: a for n, a, _ in mods}
     out = ["# 🧭 Rutas de aprendizaje", "",
-           "22 rutas por perfil profesional. Cada una indica sus módulos; recórrelos en el orden numérico. Generado desde [`data/rutas.json`](../data/rutas.json).", "",
+           f"{len(rutas)} rutas por rol. Cada una tiene su **[guía completa](../rutas/README.md)** con día a día, conocimientos, módulos en orden, clases clave, práctica y evidencia. "
+           "Generado desde [`data/rutas.json`](../data/rutas.json).", "",
            "| Ruta | Módulos | Clases |", "|---|:-:|:-:|"]
+    por = {}
+    for n, a, cl in mods:
+        por[n] = len(cl)
     for r in rutas:
-        out.append(f"| [{r['nombre']}](#{r['id']}) | {len(r['modulos'])} | {len(r['modulos']) * 20} |")
+        out.append(f"| {r['emoji']} [{r['nombre']}](../rutas/{r['id']}.md) | {len(r['modulos'])} | {sum(por[m] for m in r['modulos'])} |")
     out.append("")
     for r in rutas:
-        out += [f'<a id="{r["id"]}"></a>', "", f"## {r['nombre']}", "", f"**Para:** {r['para']}.", "", "| Módulo | Tema |", "|:-:|---|"]
+        out += [f"## {r['emoji']} {r['nombre']}", "", f"**Para:** {r['para']}. [Guía completa →](../rutas/{r['id']}.md)", "", "| Módulo | Tema |", "|:-:|---|"]
         out += [f"| [{m:02d}](../curriculum/modulos/modulo-{m:02d}.md) | {nom[m]} |" for m in r["modulos"]]
         out.append("")
     out.append("> Una ruta es una guía de lectura, no un título ni una habilitación. Ver [alcance](ALCANCE.md).")
@@ -285,6 +364,8 @@ def main(revisar=False):
     for n, area, clases in mods:
         escribir(R / "curriculum" / "modulos" / f"modulo-{n:02d}.md", modulo(n, area, clases, mods, estados, rm))
     escribir(R / "docs" / "RUTAS_DE_APRENDIZAJE.md", rutas_md(mods, rutas))
+    escribir(R / "rutas" / "README.md", rutas_indice(mods))
+    reemplazar_bloque(R / "README.md", "rutas-rol", lista_rutas("rutas/"))
     escribir(R / "docs" / "GLOSARIO.md", glosario_md())
     reemplazar_bloque(R / "README.md", "modulos", tabla_modulos(mods, estados))
     reemplazar_bloque(R / "README.md", "cifras", bloque_cifras(filas, mods))

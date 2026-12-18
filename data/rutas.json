@@ -12,7 +12,8 @@
       6,
       7,
       8
-    ]
+    ],
+    "emoji": "🧱"
   },
   {
     "id": "litigacion",
@@ -31,7 +32,8 @@
       74,
       75,
       82
-    ]
+    ],
+    "emoji": "⚔️"
   },
   {
     "id": "fiscalia",
@@ -49,7 +51,8 @@
       38,
       41,
       75
-    ]
+    ],
+    "emoji": "🏛️"
   },
   {
     "id": "defensa-penal",
@@ -66,7 +69,8 @@
       43,
       74,
       75
-    ]
+    ],
+    "emoji": "🛡️"
   },
   {
     "id": "judicatura",
@@ -83,7 +87,8 @@
       75,
       76,
       79
-    ]
+    ],
+    "emoji": "⚖️"
   },
   {
     "id": "civil",
@@ -99,7 +104,8 @@
       26,
       27,
       28
-    ]
+    ],
+    "emoji": "📘"
   },
   {
     "id": "familia",
@@ -111,7 +117,8 @@
       25,
       28,
       39
-    ]
+    ],
+    "emoji": "👪"
   },
   {
     "id": "laboral",
@@ -122,7 +129,8 @@
       45,
       46,
       61
-    ]
+    ],
+    "emoji": "👷"
   },
   {
     "id": "corporativo",
@@ -136,7 +144,8 @@
       53,
       54,
       56
-    ]
+    ],
+    "emoji": "💼"
   },
   {
     "id": "compliance",
@@ -148,7 +157,8 @@
       53,
       54,
       80
-    ]
+    ],
+    "emoji": "✅"
   },
   {
     "id": "tributario",
@@ -158,7 +168,8 @@
       51,
       52,
       53
-    ]
+    ],
+    "emoji": "🧾"
   },
   {
     "id": "administrativo",
@@ -170,7 +181,8 @@
       14,
       15,
       16
-    ]
+    ],
+    "emoji": "🏢"
   },
   {
     "id": "ambiental",
@@ -182,7 +194,8 @@
       57,
       58,
       59
-    ]
+    ],
+    "emoji": "🌿"
   },
   {
     "id": "sanitario",
@@ -192,7 +205,8 @@
       38,
       60,
       61
-    ]
+    ],
+    "emoji": "🩺"
   },
   {
     "id": "propiedad-intelectual",
@@ -202,7 +216,8 @@
       62,
       63,
       80
-    ]
+    ],
+    "emoji": "💡"
   },
   {
     "id": "financiero",
@@ -214,7 +229,8 @@
       55,
       56,
       80
-    ]
+    ],
+    "emoji": "🏦"
   },
   {
     "id": "internacional",
@@ -228,7 +244,8 @@
       70,
       71,
       72
-    ]
+    ],
+    "emoji": "🌎"
   },
   {
     "id": "criminalistica",
@@ -241,7 +258,8 @@
       39,
       42,
       75
-    ]
+    ],
+    "emoji": "🔬"
   },
   {
     "id": "academico",
@@ -256,7 +274,8 @@
       7,
       72,
       73
-    ]
+    ],
+    "emoji": "🎓"
   },
   {
     "id": "notarial",
@@ -270,7 +289,8 @@
       29,
       59,
       76
-    ]
+    ],
+    "emoji": "🖋️"
   },
   {
     "id": "legaltech",
@@ -282,7 +302,8 @@
       63,
       79,
       80
-    ]
+    ],
+    "emoji": "💻"
   },
   {
     "id": "gestion-judicial",
@@ -294,6 +315,64 @@
       78,
       79,
       80
-    ]
+    ],
+    "emoji": "🗂️"
+  },
+  {
+    "id": "arbitro-mediador",
+    "nombre": "Árbitro y mediador",
+    "para": "Quien resuelve o facilita la solución de conflictos fuera del juicio ordinario",
+    "modulos": [
+      19,
+      20,
+      28,
+      48,
+      71,
+      74,
+      77
+    ],
+    "emoji": "🤝"
+  },
+  {
+    "id": "perito",
+    "nombre": "Perito judicial",
+    "para": "Quien aporta conocimiento técnico especializado al proceso",
+    "modulos": [
+      33,
+      37,
+      38,
+      42,
+      53,
+      75
+    ],
+    "emoji": "🔍"
+  },
+  {
+    "id": "policia-investigativa",
+    "nombre": "Policía y análisis de investigación",
+    "para": "Quien participa en la investigación penal bajo dirección del Ministerio Público",
+    "modulos": [
+      33,
+      35,
+      36,
+      37,
+      40,
+      42
+    ],
+    "emoji": "🚓"
+  },
+  {
+    "id": "asesor-legislativo",
+    "nombre": "Asesor legislativo",
+    "para": "Quien analiza, redacta y evalúa proyectos de ley y normativa",
+    "modulos": [
+      8,
+      9,
+      12,
+      13,
+      16,
+      73
+    ],
+    "emoji": "📜"
   }
 ]

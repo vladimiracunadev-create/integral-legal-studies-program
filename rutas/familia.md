@@ -1,0 +1,157 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 👪 Familia
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+> Acompañas a personas y familias en separaciones, cuidado de hijos, protección y herencias.
+> Combinas rigor jurídico con trato humano en conflictos que no admiten errores.
+>
+> **Nivel de entrada:** inicial a intermedio (sensibilidad humana imprescindible) · **Foco:** familia, infancia, violencia intrafamiliar y sucesiones · **Habilitación:** la define la normativa vigente; el programa no habilita
+
+## 🧭 Qué es y por qué importa
+
+El derecho de familia regula vínculos: matrimonio, filiación, cuidado, alimentos, protección de niños y sucesión. Es un área donde el conflicto jurídico y el emocional se mezclan, y donde cada decisión afecta a personas concretas, muchas veces niños.
+
+Importa porque aquí los errores no son solo económicos: un mal consejo puede prolongar un conflicto, exponer a una víctima o perjudicar el interés de un niño. Se necesita técnica, pero también criterio y prudencia.
+
+El programa no puede darte la experiencia de sostener a un cliente en crisis, ni la práctica con casos reales, ni la habilitación. Los casos aquí son ficticios y rotulados; la realidad exige supervisión y reserva absoluta.
+
+## 🗓️ Un día en el puesto
+
+- Escuchar a un cliente en crisis y ordenar qué es urgente y qué puede esperar.
+- Evaluar si procede mediación antes de demandar.
+- Redactar una demanda o una solicitud de medida de protección.
+- Preparar una audiencia con foco en el interés superior del niño.
+- Reunir documentos para una partición o una posesión efectiva.
+- Coordinarte con otros profesionales (psicólogos, trabajadores sociales) sin romper la reserva.
+- Verificar que las reglas aplicadas estén vigentes y no hayan sido modificadas.
+
+## 🧠 Qué necesitas saber
+
+### Conocimiento jurídico
+
+- Matrimonio, regímenes de bienes, compensación económica, cuidado personal y autoridad parental.
+- Protección de la niñez, adopción y violencia intrafamiliar.
+- Sucesiones: testamentos, legítimas, partición y comunidad hereditaria.
+
+### Fuentes y herramientas
+
+- BCN · Ley Chile; Poder Judicial para causas; Registro Civil para estados civiles.
+- [Ficha de norma](../templates/FICHA_NORMA.md) y [Ficha de sentencia](../templates/FICHA_SENTENCIA.md) para llevar el registro de cada autoridad.
+- Guías de mediación y trabajo con peritos psicosociales (ver módulo 39).
+
+### Habilidades no técnicas
+
+- Empatía con límites: acompañar sin confundir roles.
+- Negociación y mediación.
+- Manejo de emociones propias y del cliente.
+
+## 🗺️ Tu ruta en el programa
+
+Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
+
+1. 📚 [**Módulo 23 — Derecho de familia**](../curriculum/modulos/modulo-23.md) (clases 0357–0377). Es el núcleo: familia, matrimonio, compensación económica y relaciones parentales.
+   Clases clave: [0357 · Principios y fuentes del Derecho de familia](../curriculum/modulos/modulo-23.md), [0369 · Compensación económica](../curriculum/modulos/modulo-23.md), [0372 · Patria potestad y autoridad parental](../curriculum/modulos/modulo-23.md)
+1. 📚 [**Módulo 24 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-24.md) (clases 0378–0392). Protección de la niñez, adopción y violencia intrafamiliar, donde las urgencias son reales.
+   Clases clave: [0378 · Convención sobre los Derechos del Niño](../curriculum/modulos/modulo-24.md), [0380 · Sistema de protección de la niñez en Chile](../curriculum/modulos/modulo-24.md), [0386 · Violencia intrafamiliar: concepto y sujetos](../curriculum/modulos/modulo-24.md)
+1. 📚 [**Módulo 25 — Sucesiones y patrimonio**](../curriculum/modulos/modulo-25.md) (clases 0393–0409). Sucesiones y patrimonio: lo que ocurre cuando una persona fallece.
+   Clases clave: [0397 · Solemnidades de los testamentos](../curriculum/modulos/modulo-25.md), [0401 · Legítimas, mejoras y cuarta de libre disposición](../curriculum/modulos/modulo-25.md), [0405 · Partición de bienes y comunidad hereditaria](../curriculum/modulos/modulo-25.md)
+1. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 0453–0467). Mediación y acuerdos: la vía preferente en muchos conflictos familiares.
+   Clases clave: [0455 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0457 · Mediación familiar](../curriculum/modulos/modulo-28.md), [0463 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-28.md)
+1. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 0654–0670). Victimización secundaria, credibilidad del relato y declaración de menores.
+   Clases clave: [0660 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0664 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [0666 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
+
+### Ampliación
+
+- [Módulo 10 — Derechos fundamentales y garantías constitucionales](../curriculum/modulos/modulo-10.md): derechos fundamentales como marco del interés superior del niño.
+- [Módulo 66 — Derechos humanos: sistema universal](../curriculum/modulos/modulo-66.md): estándares universales sobre infancia y mujer.
+- [Módulo 69 — Derecho internacional privado y cooperación judicial](../curriculum/modulos/modulo-69.md): cooperación internacional en casos con elemento extranjero.
+- [Módulo 74 — Oratoria, alegatos e interrogatorios](../curriculum/modulos/modulo-74.md): audiencias y manejo de la voz en procesos sensibles.
+
+### Práctica
+
+- [Laboratorio 6 · Entrevista al cliente](../labs/LABORATORIOS.md): obtener hechos sin revictimizar.
+- [Laboratorio 8 · Mediación](../labs/LABORATORIOS.md): facilitar sin decidir.
+- [Laboratorio 7 · Negociación](../labs/LABORATORIOS.md): acuerdo o informe de impasse.
+- [Laboratorio 12 · Peritos](../labs/LABORATORIOS.md): preparar y cuestionar una pericia psicosocial.
+- Plantillas: [Expediente](../templates/EXPEDIENTE.md) y [Ficha de norma](../templates/FICHA_NORMA.md). Casos: [Casos y carpetas](../cases/CASOS_Y_CARPETAS.md) (área familia).
+- Evalúa cada producto con la [rúbrica de 100 puntos](../assessments/RUBRICA.md) y cita según el [estándar de evidencia](../docs/ESTANDARES_DE_EVIDENCIA.md).
+
+### Evidencia de aprendizaje
+
+Un expediente ficticio de separación con hijos: ficha de hechos, propuesta de acuerdo, acta de mediación simulada y una solicitud de medida de protección, con normas verificadas. Se evalúa con la rúbrica.
+
+## 🏛️ Acceso, habilitación y vías
+
+El ejercicio como abogado exige la habilitación que fija la normativa vigente. Verifica los requisitos vigentes en la fuente oficial: [Poder Judicial](https://www.pjud.cl).
+
+Hay vías en ejercicio independiente, en organismos públicos y en instituciones de apoyo a familias; otras profesiones (mediación, psicología, trabajo social) tienen sus propias vías. Para registros civiles consulta el [Registro Civil e Identificación](https://www.registrocivil.cl). El programa no habilita ni certifica.
+
+## ⚖️ Límites y ética del rol
+
+- Reserva estricta: la información de familias y niños es especialmente sensible.
+- Interés superior del niño por sobre el del adulto que contrata.
+- No instrumentalizar a los hijos ni a las medidas de protección en el conflicto.
+- No inventar hechos ni autoridad; verificar vigencia antes de citar.
+- Sesgos a vigilar: estereotipos de género y creer o descreer a priori.
+- IA: nunca es fuente; si la usas, decláralo con la [plantilla de declaración de uso de IA](../templates/DECLARACION_USO_IA.md) y sigue [IA jurídica](../docs/IA_JURIDICA.md). Más en [Ética](../docs/ETICA.md).
+
+## ❌ Mitos
+
+- **«Un buen abogado de familia siempre litiga.»** Falso: muchos casos se resuelven mejor con acuerdo o mediación.
+- **«El que más grita más derechos tiene.»** Falso: las decisiones se fundan en prueba y en el interés del niño.
+- **«La herencia se reparte en partes iguales.»** Falso: hay reglas de legítimas y de libre disposición; revisa el módulo 25.
+- **«La violencia intrafamiliar se prueba solo con testigos.»** Falso: hay otros medios y el trato a la víctima importa.
+- **«La IA puede redactar la medida de protección.»** Falso: no es fuente y puede inventar; todo se verifica.
+
+## 🚀 Siguientes pasos
+
+1. Completa la base común: módulos 01, 07, 08 y 77.
+2. Lee el módulo 23 completo antes de pasar a 24.
+3. Resuelve un caso ficticio con mediación en el Laboratorio 8.
+4. Estudia el módulo 39 para comprender el impacto en las víctimas.
+5. Haz una ficha de sentencia sobre un fallo de familia verificado en el Poder Judicial.
+6. Revisa los requisitos vigentes en la fuente oficial y busca práctica supervisada.
+
+---
+
+- ⬅️ [Volver al índice de rutas](./README.md)
+- 🏠 [Inicio del programa](../README.md)
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

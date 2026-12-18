@@ -1,0 +1,165 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🖋️ Notarial y registral
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+Das forma y fe pública a los actos de las personas: escrituras, firmas, inscripciones y certificados.
+Tu trabajo exige exactitud formal, memoria de registros y mucha prudencia con lo que no debes afirmar.
+
+> **Nivel de entrada:** intermedio (requiere base civil: personas, bienes, derechos reales y sucesiones) · **Foco:** fe pública, instrumentos, registros y propiedad · **Habilitación:** notarios, conservadores y archiveros tienen régimen propio de acceso; el programa no habilita
+
+## 🧭 Qué es y por qué importa
+
+La función notarial y registral da certeza a lo que las personas acuerdan y poseen: quién compró, quién heredó, qué grava un inmueble. El notario autoriza instrumentos y da fe; el conservador inscribe y certifica; el archivero custodia. Cada uno es ministro de fe o funcionario con límites claros.
+Importa porque un error de forma puede anular un acto o dejar un dominio sin respaldo. Un trabajo prolijo evita litigios, y uno descuidado los genera. La fe pública es un bien colectivo: se pierde con un solo error grave.
+El programa **no** te autoriza a ejercer ninguna de estas funciones ni sustituye la formación y el acceso oficial. Te da el marco civil y registral, el vocabulario y el método de revisión. La práctica con instrumentos reales no la reemplaza.
+
+## 🗓️ Un día en el puesto
+
+- Revisar la identidad y la capacidad de quienes comparecen a otorgar un acto.
+- Verificar la vigencia de una norma y los requisitos formales del instrumento.
+- Redactar o revisar una escritura y leerla en voz alta a los otorgantes.
+- Estudiar títulos: revisar la cadena de inscripciones de un inmueble.
+- Inscribir, anotar o certificar un acto en el registro correspondiente.
+- Atender consultas sobre herencias, posesiones y comunidades sin dar asesoría a una sola parte.
+- Custodiar y archivar documentos con orden, integridad y reserva.
+
+## 🧠 Qué necesitas saber
+
+### Conocimiento jurídico
+
+- Personas y bienes: capacidad, personas jurídicas, bienes muebles e inmuebles.
+- Derechos reales, posesión inscrita, tradición y prescripción.
+- Sucesiones: testamentos, posesión efectiva, partición y herencia.
+- Función notarial, registros y fe pública, y su responsabilidad.
+- Urbanismo e inmobiliario: lo que rodea a una compraventa de inmueble.
+
+### Fuentes y herramientas
+
+- BCN Ley Chile y Diario Oficial para versiones vigentes (enlaces en las fuentes oficiales).
+- [Registro Civil e Identificación](https://www.registrocivil.cl) para registros civiles y certificados.
+- [Poder Judicial](https://www.pjud.cl) para tribunales y auxiliares.
+- Plantillas de [Expediente](../templates/EXPEDIENTE.md) y [Ficha de norma](../templates/FICHA_NORMA.md); firma electrónica y registros digitales cambian: verifica la norma vigente.
+
+### Habilidades no técnicas
+
+- Atención al detalle y orden documental.
+- Imparcialidad frente a todas las partes.
+- Claridad para explicar un acto a quien no es abogado.
+- Discreción y respeto estricto de la reserva.
+
+## 🗺️ Tu ruta en el programa
+
+**Base común.** Todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md) y [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md). Hazlos primero; el resto se apoya en ellos.
+
+Módulos núcleo de este rol, en orden numérico:
+
+1. 📚 [**Módulo 08 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-08.md) (clases 0104–0116). Es tu método de verificación: vigencia, versiones, derogaciones y fecha de consulta.
+   Clases clave: [0106 · Texto actualizado, versiones y fecha de consulta](../curriculum/modulos/modulo-08.md), [0107 · Modificación, derogación expresa y derogación tácita](../curriculum/modulos/modulo-08.md), [0113 · Verificación de una norma antes de citarla](../curriculum/modulos/modulo-08.md)
+2. 📚 [**Módulo 17 — Personas y bienes**](../curriculum/modulos/modulo-17.md) (clases 0245–0261). Define quién puede actuar y sobre qué: capacidad, personas jurídicas y bienes.
+   Clases clave: [0251 · Capacidad de goce y capacidad de ejercicio](../curriculum/modulos/modulo-17.md), [0253 · Personas jurídicas: concepto, clases y constitución](../curriculum/modulos/modulo-17.md), [0256 · Bienes corporales e incorporales, muebles e inmuebles](../curriculum/modulos/modulo-17.md)
+3. 📚 [**Módulo 22 — Derechos reales, posesión y propiedad**](../curriculum/modulos/modulo-22.md) (clases 0340–0356). Es el centro de lo registral: posesión inscrita, tradición y modos de adquirir.
+   Clases clave: [0343 · La inscripción conservatoria y la posesión inscrita](../curriculum/modulos/modulo-22.md), [0348 · Tradición](../curriculum/modulos/modulo-22.md), [0349 · Prescripción adquisitiva](../curriculum/modulos/modulo-22.md)
+4. 📚 [**Módulo 25 — Sucesiones y patrimonio**](../curriculum/modulos/modulo-25.md) (clases 0393–0409). Aborda herencias, testamentos y posesión efectiva, trabajo diario en el ámbito notarial.
+   Clases clave: [0397 · Solemnidades de los testamentos](../curriculum/modulos/modulo-25.md), [0401 · Legítimas, mejoras y cuarta de libre disposición](../curriculum/modulos/modulo-25.md), [0406 · Posesión efectiva y pago de las deudas hereditarias](../curriculum/modulos/modulo-25.md)
+5. 📚 [**Módulo 29 — Función notarial, registral y fe pública**](../curriculum/modulos/modulo-29.md) (clases 0468–0480). Es el módulo propio del rol: fe pública, instrumentos, registros y responsabilidad.
+   Clases clave: [0468 · Fe pública y su fundamento](../curriculum/modulos/modulo-29.md), [0471 · Escrituras públicas e instrumentos privados autorizados](../curriculum/modulos/modulo-29.md), [0473 · Conservadores de Bienes Raíces](../curriculum/modulos/modulo-29.md)
+6. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 0984–0998). Ordena el entorno del inmueble: permisos, copropiedad y compraventa.
+   Clases clave: [0984 · Ley General de Urbanismo y Construcciones y su ordenanza](../curriculum/modulos/modulo-59.md), [0990 · Promesa de compraventa y compraventa de inmuebles nuevos](../curriculum/modulos/modulo-59.md), [0992 · Copropiedad inmobiliaria: régimen de condominios y administración](../curriculum/modulos/modulo-59.md)
+7. 📚 [**Módulo 76 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-76.md) (clases 1247–1259). Ubica a notarios, conservadores y archiveros dentro de las profesiones jurídicas.
+   Clases clave: [1247 · La abogacía: acceso, título y habilitación](../curriculum/modulos/modulo-76.md), [1252 · Notarios, conservadores y archiveros judiciales](../curriculum/modulos/modulo-76.md), [1256 · Abogados internos, asesores y otras carreras jurídicas](../curriculum/modulos/modulo-76.md)
+
+### Ampliación
+
+- [Módulo 18 — Acto jurídico](../curriculum/modulos/modulo-18.md): acto jurídico: forma, validez y vicios de lo que se autoriza.
+- [Módulo 19 — Obligaciones](../curriculum/modulos/modulo-19.md): obligaciones: efectos y extinción de lo que se otorga.
+- [Módulo 20 — Contratos civiles](../curriculum/modulos/modulo-20.md): contratos civiles, base de la mayoría de las escrituras.
+- [Módulo 23 — Derecho de familia](../curriculum/modulos/modulo-23.md): familia: régimen patrimonial y capacidad de los otorgantes.
+- [Módulo 16 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-16.md): datos personales y reserva de lo que custodias.
+- [Módulo 78 — Gestión de estudio, clientes y legal operations](../curriculum/modulos/modulo-78.md): gestión de estudio y legal operations para organizar la oficina.
+- [Módulo 73 — Escritura jurídica y técnica legislativa](../curriculum/modulos/modulo-73.md): escritura jurídica para redactar con claridad.
+
+### Práctica
+
+- Laboratorio 13 (Contratos), 4 (Escritura) y 18 (Alucinaciones de IA). Ver [Laboratorios](../labs/LABORATORIOS.md).
+- Plantillas: [Ficha de norma](../templates/FICHA_NORMA.md), [Expediente](../templates/EXPEDIENTE.md) y [Declaración de uso de IA](../templates/DECLARACION_USO_IA.md).
+- Casos: áreas civil y empresa de [Casos y carpetas](../cases/CASOS_Y_CARPETAS.md), con instrumentos FICTICIOS.
+- Evalúa con la [rúbrica de 100 puntos](../assessments/RUBRICA.md).
+
+### Evidencia de aprendizaje
+
+Un estudio de títulos FICTICIO: cadena de inscripciones de un inmueble inventado, observaciones sobre cada eslabón, normas verificadas con fecha de consulta y una lista de lo que queda PENDIENTE DE VERIFICAR. Se evalúa con la rúbrica, con foco en fuentes y vigencia, hechos y prueba y procedimiento.
+
+## 🏛️ Acceso, habilitación y vías
+
+Notarios, conservadores y archiveros tienen régimen de nombramiento y acceso propio, regulado por ley y por el sistema judicial, con requisitos que cambian. No los inventes ni los des por sabidos. **Verifica los requisitos vigentes en la fuente oficial.**
+Para empezar a informarte: [BCN Ley Chile](https://www.bcn.cl/leychile), [Diario Oficial](https://www.diariooficial.interior.gob.cl) y [Poder Judicial](https://www.pjud.cl). Los organismos específicos de cada cargo no figuran en este directorio: confírmalos en esas fuentes.
+El programa no habilita, no certifica ni autoriza ninguna función de fe pública. Tampoco reemplaza el título profesional que cada vía exija.
+
+## ⚖️ Límites y ética del rol
+
+- Eres ministro de fe o funcionario: no asesoras a una parte en contra de otra.
+- Cuidas la legalidad formal; no autorices lo que no puedes verificar.
+- Reserva y custodia: no divulgues contenidos de instrumentos ni de archivos.
+- IA: nunca es fuente y no firma ni da fe. Declárala con la [Declaración de uso de IA](../templates/DECLARACION_USO_IA.md) y revisa [IA jurídica](../docs/IA_JURIDICA.md).
+- Sesgos: no presumir capacidad, buena fe ni identidad por apariencia; verifica.
+
+## ❌ Mitos
+
+- **Mito: «El notario garantiza que el contenido del acto es justo.»** Da fe de lo que ocurre y de la forma, no de la justicia del acuerdo.
+- **Mito: «Inscribir es lo mismo que adquirir.»** Depende del acto y del modo de adquirir; revisa derechos reales.
+- **Mito: «Un certificado vale para siempre.»** Refleja una fecha; verifica fecha y vigencia.
+- **Mito: «La firma electrónica cambia todo y ya.»** Hay reglas, tipos y límites; verifícalos en la norma vigente.
+- **Mito: «Un archivo es solo guardar papeles.»** Es conservación, integridad y reserva.
+
+## 🚀 Siguientes pasos
+
+1. Haz la base común: módulos 01, 07, 08 y 77.
+2. Estudia el módulo 29 y dibuja quién hace qué: notario, conservador y archivero.
+3. Lee el módulo 22 y arma la cadena de inscripciones de un inmueble FICTICIO.
+4. Redacta una cláusula con el laboratorio 13 y revísala con el [Revisor de escritos](../agents/revisor-de-escritos.md).
+5. Verifica una norma de punta a punta con el [Auditor de vigencia](../agents/auditor-de-vigencia.md) y [Ficha de norma](../templates/FICHA_NORMA.md).
+6. Entrega el estudio de títulos y contrástalo con la rúbrica.
+
+---
+
+- ⬅️ [Volver al índice de rutas](./README.md)
+- 🏠 [Inicio del programa](../README.md)
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

@@ -1,0 +1,169 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# ⚖️ Judicatura
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+> Decides conflictos con imparcialidad y fundamentas cada decisión para que pueda ser entendida y revisada.
+> Tu autoridad viene de la razón expuesta, no de quien la firma.
+>
+> **Nivel de entrada:** avanzado, requiere base jurídica sólida · **Foco:** decisión, fundamentación y gestión de causas · **Habilitación:** cargo público; el programa no habilita
+
+## 🧭 Qué es y por qué importa
+
+El juez resuelve controversias aplicando el Derecho a los hechos probados. Eso supone dirigir la audiencia, ponderar la prueba, interpretar normas y, sobre todo, explicar por qué decide así. Importa porque su decisión afecta derechos, bienes y libertad, y porque su legitimidad depende de la imparcialidad y de la calidad de sus razones.
+
+Gran parte del trabajo es menos visible: gestionar el flujo de causas, controlar plazos, tramitar electrónicamente y escribir sentencias claras. Un fallo bien fundado es una pieza de lenguaje, lógica y prueba.
+
+Lo que el programa no puede darte: la experiencia de resolver con un expediente real y partes reales, la presión de la agenda ni el acceso al cargo. Con casos ficticios puedes practicar la fundamentación, no la responsabilidad de decidir.
+
+## 🗓️ Un día en el puesto
+
+- Estudiar el expediente antes de la audiencia y fijar los puntos controvertidos.
+- Dirigir la audiencia con igualdad de armas y control de objeciones.
+- Valorar la prueba rendida con las reglas que corresponden y dejarlo expresado.
+- Resolver incidentes y medidas cautelares con razones suficientes.
+- Redactar la sentencia: hechos probados, normas aplicables, razonamiento y decisión.
+- Controlar plazos, notificaciones y la tramitación electrónica.
+- Revisar por vigencia y jurisprudencia contradictoria antes de citar.
+
+## 🧠 Qué necesitas saber
+
+### Conocimiento jurídico
+
+- Teoría de la Constitución, derechos fundamentales y control de constitucionalidad.
+- Procesal civil y penal: etapas, recursos y garantías.
+- Teoría de la prueba y valoración, incluida la sana crítica.
+- Argumentación y motivación de las decisiones.
+- Organización y administración de los tribunales.
+
+### Fuentes y herramientas
+
+- Poder Judicial, Oficina Judicial Virtual y Tribunal Constitucional; ver [Fuentes oficiales](../docs/FUENTES-OFICIALES.md).
+- Jurisprudencia oficial con rol, tribunal y fecha; [ficha de sentencia](../templates/FICHA_SENTENCIA.md).
+- Auditor de vigencia y detector de alucinaciones entre los [agentes de apoyo](../agents/README.md).
+- Sentencias propias y ajenas para análisis comparado.
+
+### Habilidades no técnicas
+
+- Imparcialidad y control del propio sesgo.
+- Escritura clara y fundamentada.
+- Escucha equilibrada a ambas partes.
+- Gestión del tiempo y del volumen de trabajo.
+- Serenidad ante la presión y las críticas.
+
+## 🗺️ Tu ruta en el programa
+
+Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md). Después sigue el orden numérico de abajo.
+
+1. 📚 [**Módulo 9 — Teoría de la Constitución y bases de la institucionalidad**](../curriculum/modulos/modulo-09.md) (clases 0117–0131). Para ubicar toda decisión en el marco de la Constitución y las bases de la institucionalidad.
+   Clases clave: [0119 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-09.md), [0123 · Bases de la institucionalidad](../curriculum/modulos/modulo-09.md), [0125 · Estado de Derecho y principio de juridicidad](../curriculum/modulos/modulo-09.md)
+2. 📚 [**Módulo 10 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-10.md) (clases 0132–0154). Es el catálogo de derechos que el juez debe respetar y ponderar, con foco en el debido proceso.
+   Clases clave: [0132 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-10.md), [0135 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-10.md), [0138 · Debido proceso y garantías penales constitucionales](../curriculum/modulos/modulo-10.md), [0150 · Amparo constitucional y acción de amparo económico](../curriculum/modulos/modulo-10.md)
+3. 📚 [**Módulo 11 — Justicia constitucional y Tribunal Constitucional**](../curriculum/modulos/modulo-11.md) (clases 0155–0167). Entender el control de constitucionalidad y la inaplicabilidad.
+   Clases clave: [0155 · Modelos de control de constitucionalidad](../curriculum/modulos/modulo-11.md), [0157 · Control preventivo obligatorio de leyes orgánicas](../curriculum/modulos/modulo-11.md), [0159 · Inaplicabilidad por inconstitucionalidad](../curriculum/modulos/modulo-11.md), [0161 · Control de decretos y reglamentos](../curriculum/modulos/modulo-11.md)
+4. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 0410–0432). Es el esqueleto del juicio civil, desde la demanda hasta la sentencia.
+   Clases clave: [0410 · Jurisdicción: concepto, características y límites](../curriculum/modulos/modulo-26.md), [0413 · Competencia absoluta y relativa](../curriculum/modulos/modulo-26.md), [0428 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-26.md)
+5. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 0433–0452). Recursos, ejecución y cumplimiento del fallo.
+   Clases clave: [0439 · Recurso de apelación](../curriculum/modulos/modulo-27.md), [0442 · Recurso de queja y de revisión](../curriculum/modulos/modulo-27.md), [0448 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-27.md)
+6. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 0548–0572). Proceso penal: etapas, garantías y control de las partes.
+   Clases clave: [0552 · Sujetos procesales y sus roles](../curriculum/modulos/modulo-33.md), [0560 · Medidas cautelares reales](../curriculum/modulos/modulo-33.md), [0564 · Cierre de la investigación y decisiones del fiscal](../curriculum/modulos/modulo-33.md), [0568 · Procedimiento simplificado y monitorio](../curriculum/modulos/modulo-33.md)
+7. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1196–1212). Redactar la sentencia exige claridad, estructura y motivación.
+   Clases clave: [1196 · Claridad, precisión y concisión en el lenguaje jurídico](../curriculum/modulos/modulo-73.md), [1198 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-73.md), [1206 · Plain language y lenguaje claro en documentos públicos](../curriculum/modulos/modulo-73.md), [1212 · Integración y control de vigencia](../curriculum/modulos/modulo-73.md)
+8. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1228–1246). Valoración de la prueba, sistemas y estrategia probatoria desde la perspectiva de quien decide.
+   Clases clave: [1231 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1234 · Prueba documental e instrumentos públicos y privados](../curriculum/modulos/modulo-75.md), [1237 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1240 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md)
+9. 📚 [**Módulo 76 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-76.md) (clases 1247–1259). Describe la carrera judicial, otras profesiones y a quienes colaboran con la justicia.
+   Clases clave: [1247 · La abogacía: acceso, título y habilitación](../curriculum/modulos/modulo-76.md), [1249 · Jueces y carrera judicial](../curriculum/modulos/modulo-76.md), [1253 · Receptores judiciales y funcionarios de tribunales](../curriculum/modulos/modulo-76.md), [1255 · Peritos, mediadores y árbitros](../curriculum/modulos/modulo-76.md)
+10. 📚 [**Módulo 79 — Administración de tribunales, diseño de cortes y Oficina Judicial Virtual**](../curriculum/modulos/modulo-79.md) (clases 1288–1300). Gestión de causas, tramitación electrónica y organización del tribunal.
+   Clases clave: [1288 · Organización y administración de los tribunales en Chile](../curriculum/modulos/modulo-79.md), [1290 · Gestión de causas y flujo de trabajo del tribunal](../curriculum/modulos/modulo-79.md), [1294 · Tramitación electrónica de causas](../curriculum/modulos/modulo-79.md), [1296 · Notificación electrónica y firma electrónica en el proceso](../curriculum/modulos/modulo-79.md)
+
+### Ampliación
+
+- 🔭 [**Módulo 1 — Introducción al Derecho y pensamiento jurídico**](../curriculum/modulos/modulo-01.md): interpretación, jerarquía y aplicación de la ley en el tiempo.
+- 🔭 [**Módulo 4 — Lógica, argumentación y falacias**](../curriculum/modulos/modulo-04.md): argumentación jurídica y falacias, base de toda motivación.
+- 🔭 [**Módulo 8 — Fuentes chilenas, vigencia e historia de la ley**](../curriculum/modulos/modulo-08.md): vigencia de las normas y verificación antes de citarlas.
+- 🔭 [**Módulo 34 — Litigación penal y juicio oral**](../curriculum/modulos/modulo-34.md): litigación oral, para anticipar cómo trabajan las partes ante ti.
+- 🔭 [**Módulo 77 — Ética y deontología profesional**](../curriculum/modulos/modulo-77.md): deberes de probidad e imparcialidad.
+
+### Práctica
+
+- [laboratorios](../labs/LABORATORIOS.md): **3 · Jurisprudencia contradictoria**, **4 · Escritura**, **5 · OJV simulada**, **18 · Alucinaciones de IA**, **19 · Diseño de corte** y **20 · Juicio integral**.
+- Plantillas: [ficha de sentencia](../templates/FICHA_SENTENCIA.md), [ficha de norma](../templates/FICHA_NORMA.md) y [expediente](../templates/EXPEDIENTE.md).
+- Carpetas de [casos y carpetas](../cases/CASOS_Y_CARPETAS.md), siempre ficticias.
+- Evalúa tus sentencias con la [rúbrica de 100 puntos](../assessments/RUBRICA.md).
+
+### Evidencia de aprendizaje
+
+Una sentencia ficticia completa: hechos probados con la prueba que los respalda, norma aplicable con vigencia verificada, razonamiento que confronte ambas posiciones y decisión. Se evalúa con la rúbrica; cualquier cita no verificable obliga a rehacerla.
+
+## 🏛️ Acceso, habilitación y vías
+
+El ingreso a la carrera judicial es por cargo público, con procesos de selección y formación propios que cambian. El programa no los reemplaza ni los anticipa. Verifica los requisitos vigentes en la fuente oficial: [Poder Judicial](https://www.pjud.cl). El módulo 76 describe el panorama general de la carrera judicial. Para el control constitucional puedes revisar el [Tribunal Constitucional](https://www.tcchile.cl). El programa no habilita ni certifica.
+
+## ⚖️ Límites y ética del rol
+
+- Imparcialidad: sin prejuicios, sin trato preferente y sin contactos indebidos con una parte.
+- Reserva de las deliberaciones y de los datos personales del expediente.
+- Inhabilitación y abstención ante conflictos de interés.
+- Motivar siempre: una decisión sin razones no se puede revisar.
+- IA como apoyo y nunca como fuente ni como autora del fallo; declara su uso. Ver [IA jurídica](../docs/IA_JURIDICA.md).
+- Sesgos a vigilar: anclaje en la primera versión, sesgo de confirmación y trato desigual por origen o condición.
+
+## ❌ Mitos
+
+- **Mito: "El juez solo aplica la ley."** Interpreta, pondera y valora prueba; por eso debe fundamentar.
+- **Mito: "Ser imparcial es no tener opinión."** Es decidir según la prueba y la ley, aun cuando se tenga una opinión previa.
+- **Mito: "Una sentencia larga está mejor fundada."** Lo que importa es que las razones sean claras, pertinentes y completas.
+- **Mito: "La IA puede redactar el fallo."** Puede inventar normas y hechos; la responsabilidad y el criterio siguen siendo humanos.
+- **Mito: "El juez decide solo con lo que le dice su convicción."** Debe ajustarse al sistema de valoración aplicable y expresar sus razones.
+
+## 🚀 Siguientes pasos
+
+1. Completa la base común (01, 07, 08, 77).
+2. Estudia los módulos constitucionales (09 a 11).
+3. Estudia procesal civil y penal (26, 27 y 33) con foco en recursos y garantías.
+4. Trabaja prueba y escritura (75 y 73) y redacta una sentencia ficticia.
+5. Haz los laboratorios 3, 18 y 20 y revisa tus citas con el agente verificador.
+6. Verifica en la fuente oficial los requisitos vigentes para ingresar a la carrera judicial.
+
+---
+
+- ⬅️ [Volver al índice de rutas](./README.md)
+- 🏠 [Inicio del programa](../README.md)
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

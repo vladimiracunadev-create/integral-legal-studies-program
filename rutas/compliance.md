@@ -1,0 +1,158 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# ✅ Compliance y derecho penal económico
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+> Diseñas y vigilas los controles que evitan que una organización cometa delitos o infracciones.
+> Conviertes la ley en políticas, controles y respuestas que se pueden auditar.
+>
+> **Nivel de entrada:** intermedio · **Foco:** prevención de delitos económicos, corrupción y lavado de activos · **Habilitación:** no hay una única vía; verifica las exigencias vigentes
+
+## 🧭 Qué es y por qué importa
+
+Compliance es la función que previene, detecta y responde a incumplimientos dentro de una organización. Se apoya en el derecho penal económico, en la regulación del mercado y en el control interno.
+
+Importa porque una organización responde por lo que ocurre en su interior, y porque un programa bien diseñado y operativo reduce riesgos y orienta a las personas. Un programa de papel, que no se aplica, no protege a nadie.
+
+El programa te da método y casos ficticios. **No** te da experiencia investigando casos reales, ni la autoridad dentro de una organización, ni una certificación. La experiencia viene del trabajo y de la madurez de cada entidad.
+
+## 🗓️ Un día en el puesto
+
+- Actualizar el mapa de riesgos de la organización.
+- Revisar políticas de integridad y canal de denuncias.
+- Capacitar a equipos sobre qué se espera de ellos.
+- Revisar operaciones sospechosas y decidir cómo escalarlas.
+- Coordinar una investigación interna con garantías y reserva.
+- Dialogar con auditoría, finanzas y el directorio.
+- Verificar que las normas del programa sigan vigentes.
+
+## 🧠 Qué necesitas saber
+
+### Conocimiento jurídico
+
+- Delitos económicos, corrupción y lavado de activos; programas de cumplimiento.
+- Evidencia digital y límites de la investigación en fuentes abiertas.
+- Banca, mercado de valores y prevención de lavado; IA y datos.
+
+### Fuentes y herramientas
+
+- BCN · Ley Chile; [Comisión para el Mercado Financiero](https://www.cmfchile.cl) y [Fiscalía Nacional Económica](https://www.fne.gob.cl) para criterios y guías.
+- [Ficha de norma](../templates/FICHA_NORMA.md) y [Ficha de sentencia](../templates/FICHA_SENTENCIA.md); [Estándares de evidencia](../docs/ESTANDARES_DE_EVIDENCIA.md).
+- Matriz de riesgos y cadena de custodia digital.
+
+### Habilidades no técnicas
+
+- Integridad y criterio ante la presión.
+- Comunicación a todos los niveles.
+- Trato respetuoso en investigaciones internas.
+
+## 🗺️ Tu ruta en el programa
+
+Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
+
+1. 📚 [**Módulo 41 — Delitos económicos, corrupción, lavado de activos y compliance**](../curriculum/modulos/modulo-41.md) (clases 0686–0706). Es el núcleo: delitos económicos, corrupción, lavado y programas de cumplimiento.
+   Clases clave: [0686 · Concepto y bien jurídico del derecho penal económico](../curriculum/modulos/modulo-41.md), [0695 · Corrupción pública y privada](../curriculum/modulos/modulo-41.md), [0701 · Programas de cumplimiento y compliance](../curriculum/modulos/modulo-41.md)
+1. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 0707–0723). Evidencia digital y límites legales de la investigación en fuentes abiertas.
+   Clases clave: [0715 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0719 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-42.md), [0721 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-42.md)
+1. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 0888–0902). Entender controles contables y auditoría para detectar anomalías.
+   Clases clave: [0892 · Auditoría externa y control interno](../curriculum/modulos/modulo-53.md), [0898 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md), [0900 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-53.md)
+1. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 0903–0919). Prevención de lavado y abuso de mercado en banca y valores.
+   Clases clave: [0911 · Información privilegiada y manipulación de mercado](../curriculum/modulos/modulo-54.md), [0913 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-54.md), [0917 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-54.md)
+1. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1301–1321). IA, datos y ciberseguridad aplicados al cumplimiento.
+   Clases clave: [1307 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-80.md), [1313 · Delitos informáticos y respuesta a incidentes](../curriculum/modulos/modulo-80.md), [1319 · Laboratorio adversarial: errores, sesgos y trampas de IA](../curriculum/modulos/modulo-80.md)
+
+### Ampliación
+
+- [Módulo 47 — Sociedades y gobierno corporativo](../curriculum/modulos/modulo-47.md): gobierno corporativo y responsabilidad penal de la persona jurídica.
+- [Módulo 16 — Transparencia, datos personales y gobierno abierto](../curriculum/modulos/modulo-16.md): datos personales y transparencia.
+- [Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-14.md): potestad sancionadora.
+- [Módulo 75 — Teoría y estrategia de la prueba](../curriculum/modulos/modulo-75.md): prueba en investigaciones internas.
+
+### Práctica
+
+- [Laboratorio 14 · Compliance](../labs/LABORATORIOS.md): mapa de riesgos y controles.
+- [Laboratorio 15 · Due diligence](../labs/LABORATORIOS.md): hallazgos sobre una empresa ficticia.
+- [Laboratorio 16 · Investigación patrimonial](../labs/LABORATORIOS.md): rastrear bienes con fuentes públicas.
+- [Laboratorio 17 · Evidencia digital](../labs/LABORATORIOS.md): preservar y analizar datos.
+- [Laboratorio 18 · Alucinaciones de IA](../labs/LABORATORIOS.md): detectar autoridad inventada.
+- Plantillas: [Expediente](../templates/EXPEDIENTE.md) y [Ficha de norma](../templates/FICHA_NORMA.md). Casos: [Casos y carpetas](../cases/CASOS_Y_CARPETAS.md) (empresa y tecnología).
+- Evalúa cada producto con la [rúbrica de 100 puntos](../assessments/RUBRICA.md) y cita según el [estándar de evidencia](../docs/ESTANDARES_DE_EVIDENCIA.md).
+
+### Evidencia de aprendizaje
+
+Una matriz de riesgos con controles para una empresa ficticia, más un protocolo de investigación interna y un informe de verificación de IA. Se evalúa con la rúbrica.
+
+## 🏛️ Acceso, habilitación y vías
+
+No hay un único camino regulado: depende de la entidad y del sector. Verifica los requisitos vigentes en la fuente oficial, por ejemplo en la [Comisión para el Mercado Financiero](https://www.cmfchile.cl) si trabajas en el mercado.
+
+Las vías habituales son áreas de cumplimiento de empresas, asesoría externa y reguladores. Si ejerces como abogado, la habilitación la define la normativa vigente. El programa no habilita ni certifica.
+
+## ⚖️ Límites y ética del rol
+
+- Independencia y acceso a la dirección para poder decir lo que nadie quiere oír.
+- Confidencialidad de denuncias y protección del denunciante.
+- Garantías del investigado: presunción de inocencia y derecho a ser oído.
+- No usar IA como fuente; declararla y verificarla.
+- Sesgos a vigilar: confirmar la sospecha inicial y tratar el cumplimiento como mero trámite.
+- IA: nunca es fuente; si la usas, decláralo con la [plantilla de declaración de uso de IA](../templates/DECLARACION_USO_IA.md) y sigue [IA jurídica](../docs/IA_JURIDICA.md). Más en [Ética](../docs/ETICA.md).
+
+## ❌ Mitos
+
+- **«Compliance es poner políticas.»** Falso: sin aplicación y supervisión, las políticas no protegen.
+- **«Si hay programa, no hay riesgo.»** Falso: el riesgo se reduce, no desaparece.
+- **«Compliance es la policía de la empresa.»** Falso: orienta y previene antes de sancionar.
+- **«Una denuncia siempre es verdadera.»** Falso: se investiga con garantías y reserva.
+- **«La IA detecta fraude sola.»** Falso: es una herramienta y exige revisión humana.
+
+## 🚀 Siguientes pasos
+
+1. Completa la base común: módulos 01, 07, 08 y 77.
+2. Estudia el módulo 41 con la normativa vigente verificada.
+3. Arma una matriz de riesgos con el Laboratorio 14.
+4. Practica una investigación patrimonial ficticia en el Laboratorio 16.
+5. Revisa el módulo 80 para el uso responsable de IA y datos.
+6. Verifica las exigencias vigentes del sector donde quieres trabajar.
+
+---
+
+- ⬅️ [Volver al índice de rutas](./README.md)
+- 🏠 [Inicio del programa](../README.md)
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

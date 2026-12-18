@@ -67,8 +67,9 @@ def validar_datos(err, mods):
             if not r.get(campo):
                 err.append(f"roles: «{r['rol']}» sin {campo}")
     rutas = c.leer_rutas()
-    if len(rutas) != 22:
-        err.append(f"rutas: se esperaban 22 y hay {len(rutas)}")
+    guias = {q.stem for q in (R / "rutas").glob("*.md")} - {"README"}
+    if guias != {r["id"] for r in rutas}:
+        err.append(f"rutas: guías y data/rutas.json no coinciden: {guias ^ {r['id'] for r in rutas}}")
     ids = [r["id"] for r in rutas]
     if len(set(ids)) != len(ids):
         err.append("rutas: ids repetidos")
@@ -109,6 +110,8 @@ def main():
     mods = validar_plan(err)
     validar_datos(err, mods)
     validar_enlaces(err)
+    import validar_rutas
+    validar_rutas.validar(None, err)
     r = subprocess.run([sys.executable, str(R / "scripts" / "construir.py"), "--revisar"], capture_output=True, text=True)
     if r.returncode:
         err.append("archivos generados desactualizados: ejecuta python run.py construir")

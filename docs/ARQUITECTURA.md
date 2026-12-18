@@ -7,7 +7,7 @@
 
 [![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
 </div>
 
@@ -16,12 +16,12 @@
 
 ```mermaid
 flowchart LR
-    CSV["curriculum/plan_clases.csv<br/>fuente de verdad"] --> B["scripts/construir.py"]
+    CSV["curriculum/temario/*.md<br/>fuente de verdad"] --> B["scripts/construir.py"]
     RUT["data/rutas.json"] --> B
     B --> IDX["curriculum/INDEX.md"]
     B --> MOD["curriculum/modulos/*.md"]
     B --> SVG["assets/*.svg"]
-    B --> RR["docs/RUTAS_DE_APRENDIZAJE.md"]
+    B --> RR["docs/RUTAS_DE_APRENDIZAJE.md y rutas/README.md"]
     B --> HDR["cabeceras de los .md"]
     CSV --> V["scripts/validar.py"]
     V --> CI["GitHub Actions"]
@@ -32,9 +32,10 @@ flowchart LR
 
 | Carpeta | Contenido | Licencia |
 |---|---|---|
-| `curriculum/` | Plan en CSV y Markdown, índice y un README por módulo | CC BY-NC-SA |
+| `curriculum/` | Temario por bloque (fuente), plan generado en CSV y Markdown, índice y un README por módulo | CC BY-NC-SA |
 | `docs/` | Guías, método, ética, fuentes y estándares | CC BY-NC-SA |
-| `cases/`, `labs/`, `paths/`, `assessments/`, `sources/` | Casos, laboratorios, rutas, evaluación y fuentes | CC BY-NC-SA |
+| `rutas/` | Una guía por rol (índice y matriz generados; guías redactadas) | CC BY-NC-SA |
+| `cases/`, `labs/`, `paths/`, `assessments/`, `sources/` | Casos, laboratorios, evaluación y fuentes | CC BY-NC-SA |
 | `templates/` | Fichas y plantillas reutilizables | MIT |
 | `agents/` | Perfiles de IA de apoyo (solo texto) | MIT |
 | `data/` | Glosario, roles y rutas | CC BY-NC-SA |
@@ -43,19 +44,31 @@ flowchart LR
 
 ## Principio
 
-**El CSV es la fuente de verdad.** Los índices, READMEs de módulo, figuras y rutas se **generan**; no se editan a mano.
+**El temario (`curriculum/temario/`) es la fuente de verdad.** El plan, los índices, los README de módulo, las figuras, el resumen de rutas y el índice de `rutas/` se **generan**; las guías de cada rol (`rutas/<rol>.md`) se redactan y se validan.
 
 <!-- pie:inicio -->
-
 ---
 
 <div align="center">
 
-[⬆️ Volver arriba](#) · [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../CONTRIBUTING.md) · [📜 Licencias](../LICENSE-CONTENT.md)
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
 
-**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
 
 <sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
 
 </div>
 <!-- pie:fin -->

@@ -7,7 +7,7 @@
 
 [![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
-[🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](docs/README.md) · [🏛️ Fuentes](docs/FUENTES-OFICIALES.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas por rol](rutas/README.md) · [📖 Docs](docs/README.md) · [🏛️ Fuentes](docs/FUENTES-OFICIALES.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
 </div>
 
@@ -24,7 +24,8 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 - **Gobernanza y licencias:** `LICENSE` (MIT), `LICENSE-CONTENT.md` (CC BY-NC-SA 4.0), `DATA_LICENSES.md`, `ASSET_LICENSES.md`, `THIRD_PARTY_NOTICES.md`, `TRADEMARKS.md`, `LICENSING_AUDIT.md`, `NOTICE`, `CITATION.cff`.
 - **Comunidad:** `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SECURITY_AND_ETHICS.md`, `SUPPORT.md`, `AGENTS.md`, plantillas de issues y de pull request.
 - **Guías:** `docs/` con empieza aquí, guía del estudiante y del formador, método, competencias, ética, preguntas frecuentes, arquitectura, alcance, validación, pruebas y fuentes oficiales.
-- **Rutas:** 22 rutas con sus módulos en `data/rutas.json` y `docs/RUTAS_DE_APRENDIZAJE.md`.
+- **Rutas sugeridas por rol:** 26 guías en `rutas/` (día a día, conocimientos, módulos núcleo en orden, clases clave, práctica, acceso y habilitación, límites éticos y mitos), con índice y matriz módulo × rol generados desde `data/rutas.json`. Incluye 4 roles nuevos: árbitro y mediador, perito judicial, policía y análisis de investigación, asesor legislativo.
+- **Pie de página completo** (navegación, estrellas, firma) en todos los README y documentos, como en los programas hermanos; README principal con rutas por rol, instructores, calidad y CI, qué es y qué no es, idea fuerza y programas hermanos.
 - **Currículo rediseñado:** 8 bloques y 83 módulos con número de clases variable según la materia (más 3 clases de cierre por módulo). Nuevos módulos (derechos fundamentales, transparencia y datos personales, ejecución penal, seguros, ética profesional, entre otros) y bloques reordenados. Fuente de verdad en `curriculum/temario/`; el plan, el índice y un README por módulo se generan de ahí.
 - **Pie de página** generado en todos los README y documentos.
 - **Visual:** portada, mapa de módulos, flujo de clase y una tarjeta SVG por módulo, originales.
@@ -46,16 +47,28 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 - Plan base: 1.200 clases en 60 módulos, estándar de clase profunda, plantillas, fuentes, laboratorios y rutas.
 
 <!-- pie:inicio -->
-
 ---
 
 <div align="center">
 
-[⬆️ Volver arriba](#) · [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas](docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](CONTRIBUTING.md) · [📜 Licencias](LICENSE-CONTENT.md)
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
 
-**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+**[Inicio](README.md)** · **[Índice](curriculum/INDEX.md)** · **[Rutas por rol](rutas/README.md)** ·
+**[Glosario](docs/GLOSARIO.md)** · **[Fuentes](docs/FUENTES-OFICIALES.md)** · **[Roadmap](ROADMAP.md)** ·
+**[Cambios](CHANGELOG.md)** · **[Contribuir](CONTRIBUTING.md)** · **[Seguridad](SECURITY.md)** ·
+**[Soporte](SUPPORT.md)** · **[Licencias](LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
 
 <sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
 
 </div>
 <!-- pie:fin -->

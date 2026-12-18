@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "dist" / "sitio"
 REPO = "https://github.com/vladimiracunadev-create/integral-legal-studies-program"
 SITE = "https://vladimiracunadev-create.github.io/integral-legal-studies-program/"
-CARPETAS = ["agents", "assessments", "assets", "cases", "curriculum", "docs", "labs", "paths", "sources", "templates"]
+CARPETAS = ["agents", "assessments", "assets", "cases", "curriculum", "docs", "labs", "paths", "rutas", "sources", "templates"]
 EXTRA = {"CHANGELOG.md", "ROADMAP.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "SECURITY.md", "SECURITY_AND_ETHICS.md",
          "SUPPORT.md", "INSTALL.md", "PROMPT-MAESTRO.md", "LICENSE-CONTENT.md", "DATA_LICENSES.md", "ASSET_LICENSES.md",
          "THIRD_PARTY_NOTICES.md", "TRADEMARKS.md", "LICENSING_AUDIT.md"}

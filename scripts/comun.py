@@ -77,7 +77,7 @@ def leer_plan():
         for i, tema in enumerate(list(m["temas"]) + list(CIERRE)):
             k += 1
             filas.append({"clase": k, "modulo": n, "bloque": m["bloque"], "area": m["titulo"],
-                          "titulo": tema, "etapa": tema, "tipo": "cierre" if i >= len(m["temas"]) else "tema"})
+                          "titulo": tema, "etapa": tema, "tipo": "cierre" if i >= len(m["temas"]) else "contenido"})
     return filas
 
 

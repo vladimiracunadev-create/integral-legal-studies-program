@@ -25,8 +25,9 @@ class TestDatos(unittest.TestCase):
 
     def test_rutas_validas(self):
         rutas = c.leer_rutas()
-        self.assertEqual(len(rutas), 22)
-        self.assertEqual(len({r["id"] for r in rutas}), 22)
+        self.assertEqual(len({r["id"] for r in rutas}), len(rutas))
+        guias = {q.stem for q in (RAIZ / "rutas").glob("*.md")} - {"README"}
+        self.assertEqual(guias, {r["id"] for r in rutas})
         for r in rutas:
             self.assertTrue(all(1 <= m <= len(c.modulos(c.leer_plan())) for m in r["modulos"]), r["id"])
 

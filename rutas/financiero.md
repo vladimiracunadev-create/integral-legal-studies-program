@@ -1,0 +1,164 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🏦 Financiero y fintech
+
+**Integral Legal Studies Program · 83 módulos · 1.362 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+> Trabajas con dinero regulado: bancos, valores, seguros, mercados, consumo y competencia.
+> Tu trabajo es que lo que se hace sea legal, informado y demostrable ante el regulador.
+>
+> **Nivel de entrada:** intermedio-avanzado (requiere contratos, obligaciones y Derecho administrativo) · **Foco:** regulación financiera, seguros, competencia y consumo · **Habilitación:** depende de la vía elegida; verifica en la fuente oficial
+
+## 🧭 Qué es y por qué importa
+
+El Derecho financiero regula quiénes pueden captar dinero, ofrecer crédito, emitir valores, asegurar riesgos o prestar servicios financieros por medios tecnológicos, y bajo qué supervisión. Se cruza con los delitos económicos, la prevención del lavado de activos, la libre competencia y la protección del consumidor, porque el mismo hecho puede ser un contrato, una infracción regulatoria y un delito.
+
+Importa porque en este mundo el cumplimiento no es opcional y los errores se pagan caro: sanciones del regulador, nulidad de contratos, reclamos de consumidores y responsabilidad de los directivos. El abogado de esta área diseña productos, revisa contratos, responde a fiscalizaciones y construye programas de cumplimiento.
+
+El programa **no** te da lo que más pesa en el puesto: conocimiento de cómo opera realmente un banco o una fintech, relación con reguladores, ni criterio sobre el apetito de riesgo de un cliente. Tampoco entrega asesoría de inversión. Aprendes el marco, a verificar fuentes y a documentar tus decisiones.
+
+## 🗓️ Un día en el puesto
+
+- Revisar un contrato de crédito o de seguro y detectar cláusulas abusivas o deberes de información incumplidos.
+- Preparar la respuesta a un requerimiento de un regulador, con evidencia ordenada.
+- Mapear qué autorización necesita un producto financiero tecnológico antes de lanzarlo.
+- Evaluar una operación sospechosa con la matriz de riesgos y decidir si debe reportarse.
+- Revisar una fusión o adquisición desde el prisma de libre competencia.
+- Auditar un canal de denuncias o un modelo de prevención de delitos.
+- Explicar al área comercial qué puede prometer y qué no en publicidad.
+
+## 🧠 Qué necesitas saber
+
+### Conocimiento jurídico
+
+- Sistema financiero, banca, mercado de valores, intermediarios y fondos.
+- Información privilegiada, manipulación de mercado y facultades sancionatorias del regulador.
+- Servicios financieros tecnológicos y criptoactivos en perspectiva comparada.
+- Seguros: póliza, riesgo, siniestro y liquidación.
+- Libre competencia: mercado relevante, colusión, abuso y operaciones de concentración.
+- Consumidor: cláusulas abusivas, publicidad y acciones colectivas.
+- Delitos económicos, lavado de activos y modelos de prevención.
+
+### Fuentes y herramientas
+
+- [Comisión para el Mercado Financiero](https://www.cmfchile.cl) para regulación y sanciones.
+- [Fiscalía Nacional Económica](https://www.fne.gob.cl) y [Tribunal de Defensa de la Libre Competencia](https://www.tdlc.cl).
+- [SERNAC](https://www.sernac.cl) para consumo.
+- [Ley Chile (BCN)](https://www.bcn.cl/leychile) y [Diario Oficial](https://www.diariooficial.interior.gob.cl) para normas y vigencia.
+- [OMC](https://www.wto.org) y [OMPI](https://www.wipo.int) si hay dimensión internacional.
+- Fichas: [ficha de norma](../templates/FICHA_NORMA.md) y [ficha de sentencia](../templates/FICHA_SENTENCIA.md).
+
+### Habilidades no técnicas
+
+- Rigor con la vigencia: la regulación financiera cambia con frecuencia.
+- Lectura de cifras y de estados financieros sin dejar que ahoguen el análisis jurídico.
+- Capacidad de decir «no» con alternativas, a un área comercial con prisa.
+- Documentar decisiones: en este mundo el papel es defensa.
+
+## 🗺️ Tu ruta en el programa
+
+Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
+
+1. 📚 [**Módulo 41 — Delitos económicos, corrupción, lavado de activos y compliance**](../curriculum/modulos/modulo-41.md) (clases 0686–0706). Porque aquí la infracción regulatoria puede ser delito, y el cumplimiento es la defensa.
+   Clases clave: [0688 · Delitos de la ley de sociedades anónimas y mercado de valores](../curriculum/modulos/modulo-41.md), [0697 · Lavado de activos: tipo penal y etapas](../curriculum/modulos/modulo-41.md), [0700 · Responsabilidad penal de la persona jurídica y modelo de prevención](../curriculum/modulos/modulo-41.md), [0702 · Canal de denuncias y protección del denunciante](../curriculum/modulos/modulo-41.md)
+2. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 0903–0919). Es el centro del rol: reguladores, productos y servicios financieros tecnológicos.
+   Clases clave: [0903 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-54.md), [0905 · Operaciones de crédito de dinero y contratos bancarios](../curriculum/modulos/modulo-54.md), [0911 · Información privilegiada y manipulación de mercado](../curriculum/modulos/modulo-54.md), [0914 · Ley Fintec y servicios financieros tecnológicos](../curriculum/modulos/modulo-54.md)
+3. 📚 [**Módulo 55 — Seguros**](../curriculum/modulos/modulo-55.md) (clases 0920–0930). Para entender el contrato de seguro, el siniestro y la supervisión.
+   Clases clave: [0921 · Póliza, riesgo asegurable y declaración del riesgo](../curriculum/modulos/modulo-55.md), [0923 · Obligaciones del asegurado y del asegurador](../curriculum/modulos/modulo-55.md), [0926 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md)
+4. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 0931–0947). Dos controles que atraviesan todo producto financiero: el mercado y el cliente.
+   Clases clave: [0932 · Mercado relevante y poder de mercado](../curriculum/modulos/modulo-56.md), [0933 · Colusión y carteles](../curriculum/modulos/modulo-56.md), [0940 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md), [0944 · Acciones colectivas y comercio electrónico](../curriculum/modulos/modulo-56.md)
+5. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1301–1321). Porque el producto financiero actual es software: datos, incidentes y criptoactivos.
+   Clases clave: [1311 · Protección de datos personales y privacidad en el estudio jurídico](../curriculum/modulos/modulo-80.md), [1313 · Delitos informáticos y respuesta a incidentes](../curriculum/modulos/modulo-80.md), [1318 · Criptoactivos y activos digitales ante el Derecho](../curriculum/modulos/modulo-80.md)
+
+### Ampliación
+
+- [Módulo 20 — Contratos civiles](../curriculum/modulos/modulo-20.md) y [Módulo 48 — Contratos comerciales y fusiones y adquisiciones](../curriculum/modulos/modulo-48.md): base contractual.
+- [Módulo 47 — Sociedades y gobierno corporativo](../curriculum/modulos/modulo-47.md): deberes de los directores.
+- [Módulo 50 — Insolvencia, reorganización y cobranza](../curriculum/modulos/modulo-50.md): cuando el deudor no paga.
+- [Módulo 53 — Contabilidad, finanzas y peritaje económico](../curriculum/modulos/modulo-53.md): leer estados financieros.
+- [Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado](../curriculum/modulos/modulo-14.md): garantías ante sanciones de reguladores.
+- [Módulo 51 — Derecho tributario](../curriculum/modulos/modulo-51.md): efectos tributarios de las operaciones.
+
+### Práctica
+
+- Laboratorios de [LABORATORIOS.md](../labs/LABORATORIOS.md): 13 Contratos, 14 Compliance, 15 Due diligence, 16 Investigación patrimonial y 18 Alucinaciones de IA.
+- Plantillas: [ficha de norma](../templates/FICHA_NORMA.md), [ficha de sentencia](../templates/FICHA_SENTENCIA.md) y [expediente](../templates/EXPEDIENTE.md).
+- Casos de [cases/CASOS_Y_CARPETAS.md](../cases/CASOS_Y_CARPETAS.md), áreas empresa y tributario.
+- Evaluación con la [rúbrica](../assessments/RUBRICA.md).
+
+### Evidencia de aprendizaje
+
+Un dossier **FICTICIO** de lanzamiento de un servicio financiero tecnológico: mapa de reguladores y autorizaciones con fuente y fecha de consulta, matriz de riesgos y controles, revisión de cláusulas para el consumidor y análisis de riesgo de libre competencia. Se evalúa con la rúbrica.
+
+## 🏛️ Acceso, habilitación y vías
+
+Se trabaja en estudios, bancos, aseguradoras, fintech, reguladores, áreas de cumplimiento o consultoras. Para litigar como abogado se requiere el título y la habilitación que fije la ley; para ciertos cargos regulados pueden existir exigencias propias.
+
+**Verifica los requisitos vigentes en la fuente oficial.** Puntos de partida: [Comisión para el Mercado Financiero](https://www.cmfchile.cl), [Fiscalía Nacional Económica](https://www.fne.gob.cl) y [SERNAC](https://www.sernac.cl). El programa no habilita ni certifica.
+
+## ⚖️ Límites y ética del rol
+
+- No das asesoría de inversión personalizada ni garantizas rentabilidades: este programa tampoco.
+- Conflictos de interés: asesorar al banco y al cliente en el mismo producto, o usar información privilegiada. Ver [módulo 77](../curriculum/modulos/modulo-77.md).
+- Reserva: la información de clientes y de mercado es sensible; protégela y no la pegues en herramientas externas.
+- IA: nunca es fuente y suele inventar regulación financiera. Lee [IA jurídica](../docs/IA_JURIDICA.md) y declara su uso con la [plantilla](../templates/DECLARACION_USO_IA.md).
+- Sesgos a vigilar: privilegiar el negocio sobre el cumplimiento, o tratar toda innovación como sospechosa.
+
+## ❌ Mitos
+
+- **«Fintech es innovación sin regulación».** Muchas actividades financieras son reguladas aunque sean digitales.
+- **«Cumplir es llenar un formulario».** Un programa de cumplimiento es una práctica viva con controles reales.
+- **«Si el cliente firmó, la cláusula vale».** Los contratos de adhesión tienen límites en materia de consumo.
+- **«La colusión solo ocurre con reuniones secretas».** También puede probarse con indicios; verifica el estándar en la fuente.
+- **«Un criptoactivo es solo dinero».** Su calificación jurídica se discute; no la afirmes sin fuente.
+
+## 🚀 Siguientes pasos
+
+1. Completa la base común (módulos 01, 07, 08 y 77).
+2. Estudia el módulo 54 y dibuja el mapa de reguladores con la función de cada uno.
+3. Haz el laboratorio 14 (Compliance): una matriz de riesgos de un servicio financiero ficticio.
+4. Lee el módulo 56 y revisa un contrato de adhesión inventado en busca de cláusulas abusivas.
+5. Estudia el módulo 55 y analiza un siniestro ficticio con su póliza.
+6. Entrega la evidencia de aprendizaje y revisa tu trabajo con la rúbrica.
+
+---
+
+- ⬅️ [Volver al índice de rutas](./README.md)
+- 🏠 [Inicio del programa](../README.md)
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
+
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

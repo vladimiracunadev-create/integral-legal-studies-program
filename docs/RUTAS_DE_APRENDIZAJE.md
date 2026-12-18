@@ -7,45 +7,47 @@
 
 [![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
 </div>
 
 ---
 <!-- cabecera:fin -->
 
-22 rutas por perfil profesional. Cada una indica sus módulos; recórrelos en el orden numérico. Generado desde [`data/rutas.json`](../data/rutas.json).
+26 rutas por rol. Cada una tiene su **[guía completa](../rutas/README.md)** con día a día, conocimientos, módulos en orden, clases clave, práctica y evidencia. Generado desde [`data/rutas.json`](../data/rutas.json).
 
 | Ruta | Módulos | Clases |
 |---|:-:|:-:|
-| [Fundamentos](#fundamentos) | 8 | 160 |
-| [Litigación](#litigacion) | 12 | 240 |
-| [Fiscalía](#fiscalia) | 11 | 220 |
-| [Defensa penal](#defensa-penal) | 10 | 200 |
-| [Judicatura](#judicatura) | 10 | 200 |
-| [Civil](#civil) | 9 | 180 |
-| [Familia](#familia) | 5 | 100 |
-| [Laboral](#laboral) | 4 | 80 |
-| [Corporativo y M&A](#corporativo) | 7 | 140 |
-| [Compliance y derecho penal económico](#compliance) | 5 | 100 |
-| [Tributario](#tributario) | 3 | 60 |
-| [Administrativo](#administrativo) | 5 | 100 |
-| [Ambiental](#ambiental) | 5 | 100 |
-| [Sanitario](#sanitario) | 3 | 60 |
-| [Propiedad intelectual](#propiedad-intelectual) | 3 | 60 |
-| [Financiero y fintech](#financiero) | 5 | 100 |
-| [Internacional y derechos humanos](#internacional) | 7 | 140 |
-| [Criminalística y forense](#criminalistica) | 6 | 120 |
-| [Académico](#academico) | 8 | 160 |
-| [Notarial y registral](#notarial) | 7 | 140 |
-| [LegalTech e IA](#legaltech) | 5 | 100 |
-| [Gestión judicial y de estudios](#gestion-judicial) | 5 | 100 |
+| 🧱 [Fundamentos](../rutas/fundamentos.md) | 8 | 116 |
+| ⚔️ [Litigación](../rutas/litigacion.md) | 12 | 215 |
+| 🏛️ [Fiscalía](../rutas/fiscalia.md) | 11 | 213 |
+| 🛡️ [Defensa penal](../rutas/defensa-penal.md) | 10 | 188 |
+| ⚖️ [Judicatura](../rutas/judicatura.md) | 10 | 181 |
+| 📘 [Civil](../rutas/civil.md) | 9 | 170 |
+| 👪 [Familia](../rutas/familia.md) | 5 | 85 |
+| 👷 [Laboral](../rutas/laboral.md) | 4 | 64 |
+| 💼 [Corporativo y M&A](../rutas/corporativo.md) | 7 | 115 |
+| ✅ [Compliance y derecho penal económico](../rutas/compliance.md) | 5 | 91 |
+| 🧾 [Tributario](../rutas/tributario.md) | 3 | 51 |
+| 🏢 [Administrativo](../rutas/administrativo.md) | 5 | 77 |
+| 🌿 [Ambiental](../rutas/ambiental.md) | 5 | 83 |
+| 🩺 [Sanitario](../rutas/sanitario.md) | 3 | 49 |
+| 💡 [Propiedad intelectual](../rutas/propiedad-intelectual.md) | 3 | 55 |
+| 🏦 [Financiero y fintech](../rutas/financiero.md) | 5 | 87 |
+| 🌎 [Internacional y derechos humanos](../rutas/internacional.md) | 7 | 105 |
+| 🔬 [Criminalística y forense](../rutas/criminalistica.md) | 6 | 102 |
+| 🎓 [Académico](../rutas/academico.md) | 8 | 112 |
+| 🖋️ [Notarial y registral](../rutas/notarial.md) | 7 | 105 |
+| 💻 [LegalTech e IA](../rutas/legaltech.md) | 5 | 77 |
+| 🗂️ [Gestión judicial y de estudios](../rutas/gestion-judicial.md) | 5 | 75 |
+| 🤝 [Árbitro y mediador](../rutas/arbitro-mediador.md) | 7 | 123 |
+| 🔍 [Perito judicial](../rutas/perito.md) | 6 | 110 |
+| 🚓 [Policía y análisis de investigación](../rutas/policia-investigativa.md) | 6 | 104 |
+| 📜 [Asesor legislativo](../rutas/asesor-legislativo.md) | 6 | 92 |
 
-<a id="fundamentos"></a>
+## 🧱 Fundamentos
 
-## Fundamentos
-
-**Para:** Quien empieza desde cero o quiere una base sólida antes de especializarse.
+**Para:** Quien empieza desde cero o quiere una base sólida antes de especializarse. [Guía completa →](../rutas/fundamentos.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -58,11 +60,9 @@
 | [07](../curriculum/modulos/modulo-07.md) | Investigación jurídica, doctrina y citación |
 | [08](../curriculum/modulos/modulo-08.md) | Fuentes chilenas, vigencia e historia de la ley |
 
-<a id="litigacion"></a>
+## ⚔️ Litigación
 
-## Litigación
-
-**Para:** Quien quiere representar y litigar con método.
+**Para:** Quien quiere representar y litigar con método. [Guía completa →](../rutas/litigacion.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -79,11 +79,9 @@
 | [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
 | [82](../curriculum/modulos/modulo-82.md) | Clínica jurídica y expedientes integrales |
 
-<a id="fiscalia"></a>
+## 🏛️ Fiscalía
 
-## Fiscalía
-
-**Para:** Quien quiere dirigir la investigación y sostener la acusación.
+**Para:** Quien quiere dirigir la investigación y sostener la acusación. [Guía completa →](../rutas/fiscalia.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -99,11 +97,9 @@
 | [41](../curriculum/modulos/modulo-41.md) | Delitos económicos, corrupción, lavado de activos y compliance |
 | [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
 
-<a id="defensa-penal"></a>
+## 🛡️ Defensa penal
 
-## Defensa penal
-
-**Para:** Quien quiere defender con garantías y teoría del caso.
+**Para:** Quien quiere defender con garantías y teoría del caso. [Guía completa →](../rutas/defensa-penal.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -118,11 +114,9 @@
 | [74](../curriculum/modulos/modulo-74.md) | Oratoria, alegatos e interrogatorios |
 | [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
 
-<a id="judicatura"></a>
+## ⚖️ Judicatura
 
-## Judicatura
-
-**Para:** Quien se prepara para decidir y fundamentar.
+**Para:** Quien se prepara para decidir y fundamentar. [Guía completa →](../rutas/judicatura.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -137,11 +131,9 @@
 | [76](../curriculum/modulos/modulo-76.md) | Profesiones jurídicas y auxiliares de la justicia |
 | [79](../curriculum/modulos/modulo-79.md) | Administración de tribunales, diseño de cortes y Oficina Judicial Virtual |
 
-<a id="civil"></a>
+## 📘 Civil
 
-## Civil
-
-**Para:** Quien trabaja personas, bienes, contratos, responsabilidad y ejecución.
+**Para:** Quien trabaja personas, bienes, contratos, responsabilidad y ejecución. [Guía completa →](../rutas/civil.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -155,11 +147,9 @@
 | [27](../curriculum/modulos/modulo-27.md) | Procesos especiales, recursos y ejecución |
 | [28](../curriculum/modulos/modulo-28.md) | Medios alternativos: negociación, mediación y arbitraje |
 
-<a id="familia"></a>
+## 👪 Familia
 
-## Familia
-
-**Para:** Quien trabaja familia, infancia, violencia intrafamiliar y sucesiones.
+**Para:** Quien trabaja familia, infancia, violencia intrafamiliar y sucesiones. [Guía completa →](../rutas/familia.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -169,11 +159,9 @@
 | [28](../curriculum/modulos/modulo-28.md) | Medios alternativos: negociación, mediación y arbitraje |
 | [39](../curriculum/modulos/modulo-39.md) | Psicología jurídica, victimología y criminología |
 
-<a id="laboral"></a>
+## 👷 Laboral
 
-## Laboral
-
-**Para:** Quien trabaja relaciones laborales, proceso y seguridad social.
+**Para:** Quien trabaja relaciones laborales, proceso y seguridad social. [Guía completa →](../rutas/laboral.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -182,11 +170,9 @@
 | [46](../curriculum/modulos/modulo-46.md) | Proceso laboral, seguridad social y riesgos del trabajo |
 | [61](../curriculum/modulos/modulo-61.md) | Educación, discapacidad, personas mayores y migración |
 
-<a id="corporativo"></a>
+## 💼 Corporativo y M&A
 
-## Corporativo y M&A
-
-**Para:** Quien asesora empresas, sociedades y operaciones.
+**Para:** Quien asesora empresas, sociedades y operaciones. [Guía completa →](../rutas/corporativo.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -198,11 +184,9 @@
 | [54](../curriculum/modulos/modulo-54.md) | Banca, mercado de valores y fintech |
 | [56](../curriculum/modulos/modulo-56.md) | Libre competencia y protección del consumidor |
 
-<a id="compliance"></a>
+## ✅ Compliance y derecho penal económico
 
-## Compliance y derecho penal económico
-
-**Para:** Quien previene y responde a delitos económicos y corrupción.
+**Para:** Quien previene y responde a delitos económicos y corrupción. [Guía completa →](../rutas/compliance.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -212,11 +196,9 @@
 | [54](../curriculum/modulos/modulo-54.md) | Banca, mercado de valores y fintech |
 | [80](../curriculum/modulos/modulo-80.md) | LegalTech, datos, ciberseguridad e inteligencia artificial jurídica |
 
-<a id="tributario"></a>
+## 🧾 Tributario
 
-## Tributario
-
-**Para:** Quien trabaja derecho tributario y su litigación.
+**Para:** Quien trabaja derecho tributario y su litigación. [Guía completa →](../rutas/tributario.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -224,11 +206,9 @@
 | [52](../curriculum/modulos/modulo-52.md) | Litigación tributaria y aduanera |
 | [53](../curriculum/modulos/modulo-53.md) | Contabilidad, finanzas y peritaje económico |
 
-<a id="administrativo"></a>
+## 🏢 Administrativo
 
-## Administrativo
-
-**Para:** Quien trabaja Administración, sanciones y contratación pública.
+**Para:** Quien trabaja Administración, sanciones y contratación pública. [Guía completa →](../rutas/administrativo.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -238,11 +218,9 @@
 | [15](../curriculum/modulos/modulo-15.md) | Contratación pública, municipalidades, probidad y Contraloría |
 | [16](../curriculum/modulos/modulo-16.md) | Transparencia, datos personales y gobierno abierto |
 
-<a id="ambiental"></a>
+## 🌿 Ambiental
 
-## Ambiental
-
-**Para:** Quien trabaja ambiente, aguas, minería, energía y urbanismo.
+**Para:** Quien trabaja ambiente, aguas, minería, energía y urbanismo. [Guía completa →](../rutas/ambiental.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -252,11 +230,9 @@
 | [58](../curriculum/modulos/modulo-58.md) | Aguas, minería y energía |
 | [59](../curriculum/modulos/modulo-59.md) | Urbanismo, construcción e inmobiliario |
 
-<a id="sanitario"></a>
+## 🩺 Sanitario
 
-## Sanitario
-
-**Para:** Quien trabaja salud, bioética y responsabilidad médica.
+**Para:** Quien trabaja salud, bioética y responsabilidad médica. [Guía completa →](../rutas/sanitario.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -264,11 +240,9 @@
 | [60](../curriculum/modulos/modulo-60.md) | Salud, farmacia, bioética y responsabilidad médica |
 | [61](../curriculum/modulos/modulo-61.md) | Educación, discapacidad, personas mayores y migración |
 
-<a id="propiedad-intelectual"></a>
+## 💡 Propiedad intelectual
 
-## Propiedad intelectual
-
-**Para:** Quien trabaja marcas, patentes, autoría y medios.
+**Para:** Quien trabaja marcas, patentes, autoría y medios. [Guía completa →](../rutas/propiedad-intelectual.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -276,11 +250,9 @@
 | [63](../curriculum/modulos/modulo-63.md) | Telecomunicaciones, medios, publicidad y plataformas |
 | [80](../curriculum/modulos/modulo-80.md) | LegalTech, datos, ciberseguridad e inteligencia artificial jurídica |
 
-<a id="financiero"></a>
+## 🏦 Financiero y fintech
 
-## Financiero y fintech
-
-**Para:** Quien trabaja banca, valores, seguros, competencia y consumo.
+**Para:** Quien trabaja banca, valores, seguros, competencia y consumo. [Guía completa →](../rutas/financiero.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -290,11 +262,9 @@
 | [56](../curriculum/modulos/modulo-56.md) | Libre competencia y protección del consumidor |
 | [80](../curriculum/modulos/modulo-80.md) | LegalTech, datos, ciberseguridad e inteligencia artificial jurídica |
 
-<a id="internacional"></a>
+## 🌎 Internacional y derechos humanos
 
-## Internacional y derechos humanos
-
-**Para:** Quien trabaja sistemas internacionales, tratados y comparado.
+**Para:** Quien trabaja sistemas internacionales, tratados y comparado. [Guía completa →](../rutas/internacional.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -306,11 +276,9 @@
 | [71](../curriculum/modulos/modulo-71.md) | Comercio internacional, inversión y arbitraje internacional |
 | [72](../curriculum/modulos/modulo-72.md) | Derecho comparado: civil law y common law |
 
-<a id="criminalistica"></a>
+## 🔬 Criminalística y forense
 
-## Criminalística y forense
-
-**Para:** Quien trabaja investigación, evidencia, peritajes y ciencias forenses.
+**Para:** Quien trabaja investigación, evidencia, peritajes y ciencias forenses. [Guía completa →](../rutas/criminalistica.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -321,11 +289,9 @@
 | [42](../curriculum/modulos/modulo-42.md) | Ciberdelitos, OSINT y forensia digital |
 | [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
 
-<a id="academico"></a>
+## 🎓 Académico
 
-## Académico
-
-**Para:** Quien investiga, escribe y enseña Derecho.
+**Para:** Quien investiga, escribe y enseña Derecho. [Guía completa →](../rutas/academico.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -338,11 +304,9 @@
 | [72](../curriculum/modulos/modulo-72.md) | Derecho comparado: civil law y common law |
 | [73](../curriculum/modulos/modulo-73.md) | Escritura jurídica y técnica legislativa |
 
-<a id="notarial"></a>
+## 🖋️ Notarial y registral
 
-## Notarial y registral
-
-**Para:** Quien trabaja notarías, conservadores y fe pública.
+**Para:** Quien trabaja notarías, conservadores y fe pública. [Guía completa →](../rutas/notarial.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -354,11 +318,9 @@
 | [59](../curriculum/modulos/modulo-59.md) | Urbanismo, construcción e inmobiliario |
 | [76](../curriculum/modulos/modulo-76.md) | Profesiones jurídicas y auxiliares de la justicia |
 
-<a id="legaltech"></a>
+## 💻 LegalTech e IA
 
-## LegalTech e IA
-
-**Para:** Quien diseña o evalúa tecnología jurídica.
+**Para:** Quien diseña o evalúa tecnología jurídica. [Guía completa →](../rutas/legaltech.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -368,11 +330,9 @@
 | [79](../curriculum/modulos/modulo-79.md) | Administración de tribunales, diseño de cortes y Oficina Judicial Virtual |
 | [80](../curriculum/modulos/modulo-80.md) | LegalTech, datos, ciberseguridad e inteligencia artificial jurídica |
 
-<a id="gestion-judicial"></a>
+## 🗂️ Gestión judicial y de estudios
 
-## Gestión judicial y de estudios
-
-**Para:** Quien administra tribunales, estudios y servicios jurídicos.
+**Para:** Quien administra tribunales, estudios y servicios jurídicos. [Guía completa →](../rutas/gestion-judicial.md)
 
 | Módulo | Tema |
 |:-:|---|
@@ -382,19 +342,84 @@
 | [79](../curriculum/modulos/modulo-79.md) | Administración de tribunales, diseño de cortes y Oficina Judicial Virtual |
 | [80](../curriculum/modulos/modulo-80.md) | LegalTech, datos, ciberseguridad e inteligencia artificial jurídica |
 
+## 🤝 Árbitro y mediador
+
+**Para:** Quien resuelve o facilita la solución de conflictos fuera del juicio ordinario. [Guía completa →](../rutas/arbitro-mediador.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [19](../curriculum/modulos/modulo-19.md) | Obligaciones |
+| [20](../curriculum/modulos/modulo-20.md) | Contratos civiles |
+| [28](../curriculum/modulos/modulo-28.md) | Medios alternativos: negociación, mediación y arbitraje |
+| [48](../curriculum/modulos/modulo-48.md) | Contratos comerciales y fusiones y adquisiciones |
+| [71](../curriculum/modulos/modulo-71.md) | Comercio internacional, inversión y arbitraje internacional |
+| [74](../curriculum/modulos/modulo-74.md) | Oratoria, alegatos e interrogatorios |
+| [77](../curriculum/modulos/modulo-77.md) | Ética y deontología profesional |
+
+## 🔍 Perito judicial
+
+**Para:** Quien aporta conocimiento técnico especializado al proceso. [Guía completa →](../rutas/perito.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [33](../curriculum/modulos/modulo-33.md) | Proceso penal: etapas y garantías |
+| [37](../curriculum/modulos/modulo-37.md) | Criminalística y cadena de custodia |
+| [38](../curriculum/modulos/modulo-38.md) | Medicina legal y ciencias forenses |
+| [42](../curriculum/modulos/modulo-42.md) | Ciberdelitos, OSINT y forensia digital |
+| [53](../curriculum/modulos/modulo-53.md) | Contabilidad, finanzas y peritaje económico |
+| [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
+
+## 🚓 Policía y análisis de investigación
+
+**Para:** Quien participa en la investigación penal bajo dirección del Ministerio Público. [Guía completa →](../rutas/policia-investigativa.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [33](../curriculum/modulos/modulo-33.md) | Proceso penal: etapas y garantías |
+| [35](../curriculum/modulos/modulo-35.md) | Ministerio Público, defensa, querellante y víctima |
+| [36](../curriculum/modulos/modulo-36.md) | Policías e investigación criminal |
+| [37](../curriculum/modulos/modulo-37.md) | Criminalística y cadena de custodia |
+| [40](../curriculum/modulos/modulo-40.md) | Crimen organizado y delitos complejos |
+| [42](../curriculum/modulos/modulo-42.md) | Ciberdelitos, OSINT y forensia digital |
+
+## 📜 Asesor legislativo
+
+**Para:** Quien analiza, redacta y evalúa proyectos de ley y normativa. [Guía completa →](../rutas/asesor-legislativo.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [08](../curriculum/modulos/modulo-08.md) | Fuentes chilenas, vigencia e historia de la ley |
+| [09](../curriculum/modulos/modulo-09.md) | Teoría de la Constitución y bases de la institucionalidad |
+| [12](../curriculum/modulos/modulo-12.md) | Orgánica del Estado: poderes, Congreso y proceso legislativo |
+| [13](../curriculum/modulos/modulo-13.md) | Derecho administrativo general |
+| [16](../curriculum/modulos/modulo-16.md) | Transparencia, datos personales y gobierno abierto |
+| [73](../curriculum/modulos/modulo-73.md) | Escritura jurídica y técnica legislativa |
+
 > Una ruta es una guía de lectura, no un título ni una habilitación. Ver [alcance](ALCANCE.md).
 
 <!-- pie:inicio -->
-
 ---
 
 <div align="center">
 
-[⬆️ Volver arriba](#) · [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../CONTRIBUTING.md) · [📜 Licencias](../LICENSE-CONTENT.md)
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
 
-**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
 
 <sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
 
 </div>
 <!-- pie:fin -->

@@ -7,7 +7,7 @@
 
 [![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.362-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-83-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
-[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
 </div>
 
@@ -18,13 +18,13 @@ No tienes que hacer todas las clases. Elige la frase que más se parece a ti y s
 
 | Si eres… | Y quieres… | Empieza por |
 |---|---|---|
-| 🎓 Estudiante de Derecho | Una base sólida y hábitos de estudio | [Ruta Fundamentos](RUTAS_DE_APRENDIZAJE.md#fundamentos) · [módulo 01](../curriculum/modulos/modulo-01.md) |
+| 🎓 Estudiante de Derecho | Una base sólida y hábitos de estudio | [Ruta Fundamentos](../rutas/fundamentos.md) · [módulo 01](../curriculum/modulos/modulo-01.md) |
 | ⚖️ Abogada o abogado | Ordenar tu método de investigación y escritura | [Módulo 07](../curriculum/modulos/modulo-07.md) · [módulo 73](../curriculum/modulos/modulo-73.md) |
-| 🏛️ Persona que se prepara para fiscalía, defensa o judicatura | Una ruta de práctica penal o de decisión | [Fiscalía](RUTAS_DE_APRENDIZAJE.md#fiscalia) · [Defensa penal](RUTAS_DE_APRENDIZAJE.md#defensa-penal) · [Judicatura](RUTAS_DE_APRENDIZAJE.md#judicatura) |
-| 💼 Profesional de empresa o compliance | Entender el marco económico y regulatorio | [Corporativo](RUTAS_DE_APRENDIZAJE.md#corporativo) · [Compliance](RUTAS_DE_APRENDIZAJE.md#compliance) |
-| 🔬 Peritos, criminalística, forense | Cadena de custodia y prueba | [Criminalística](RUTAS_DE_APRENDIZAJE.md#criminalistica) |
-| 🌎 Interés internacional | Derechos humanos y tratados | [Internacional](RUTAS_DE_APRENDIZAJE.md#internacional) |
-| 💻 LegalTech | IA, datos y ciberseguridad jurídica | [LegalTech e IA](RUTAS_DE_APRENDIZAJE.md#legaltech) · [IA jurídica](IA_JURIDICA.md) |
+| 🏛️ Persona que se prepara para fiscalía, defensa o judicatura | Una ruta de práctica penal o de decisión | [Fiscalía](../rutas/fiscalia.md) · [Defensa penal](../rutas/defensa-penal.md) · [Judicatura](../rutas/judicatura.md) |
+| 💼 Profesional de empresa o compliance | Entender el marco económico y regulatorio | [Corporativo](../rutas/corporativo.md) · [Compliance](../rutas/compliance.md) |
+| 🔬 Peritos, criminalística, forense | Cadena de custodia y prueba | [Criminalística](../rutas/criminalistica.md) |
+| 🌎 Interés internacional | Derechos humanos y tratados | [Internacional](../rutas/internacional.md) |
+| 💻 LegalTech | IA, datos y ciberseguridad jurídica | [LegalTech e IA](../rutas/legaltech.md) · [IA jurídica](IA_JURIDICA.md) |
 | 📚 Docente o formador | Planificar y evaluar | [Guía del formador](GUIA_DEL_FORMADOR.md) |
 | 🧭 No sé | Ver el mapa completo | [Índice de módulos](../curriculum/INDEX.md) |
 
@@ -37,16 +37,28 @@ No tienes que hacer todas las clases. Elige la frase que más se parece a ti y s
 > ⚖️ **Integral Legal Studies Program no sustituye carrera, habilitación ni asesoría jurídica.** Es un programa de estudio.
 
 <!-- pie:inicio -->
-
 ---
 
 <div align="center">
 
-[⬆️ Volver arriba](#) · [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) · [🤝 Contribuir](../CONTRIBUTING.md) · [📜 Licencias](../LICENSE-CONTENT.md)
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
 
-**Integral Legal Studies Program** · © 2026 Vladimir Acuña · Contenido CC BY-NC-SA 4.0 · Código MIT
+**[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
+**[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
 
 <sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
 
 </div>
 <!-- pie:fin -->
