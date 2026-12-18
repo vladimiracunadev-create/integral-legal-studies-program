@@ -1,0 +1,80 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🏛️ Fuentes oficiales
+
+**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+Directorio de dónde verificar. Se cita la fuente oficial, no una copia. **Registra siempre:** jurisdicción, organismo, identificador, versión, publicación, vigencia, fecha de consulta y enlace.
+
+## Chile · normas y legislación
+
+| Fuente | Qué contiene | Enlace |
+|---|---|---|
+| BCN · Ley Chile | Normas con versiones y concordancias | <https://www.bcn.cl/leychile> |
+| Diario Oficial | Publicación oficial de leyes y decretos | <https://www.diariooficial.interior.gob.cl> |
+| Cámara de Diputadas y Diputados | Tramitación legislativa | <https://www.camara.cl> |
+| Senado | Tramitación legislativa | <https://www.senado.cl> |
+
+## Chile · tribunales y justicia
+
+| Fuente | Qué contiene | Enlace |
+|---|---|---|
+| Poder Judicial | Tribunales, sentencias, estadísticas | <https://www.pjud.cl> |
+| Oficina Judicial Virtual | Tramitación electrónica | <https://oficinajudicialvirtual.pjud.cl> |
+| Tribunal Constitucional | Sentencias y control constitucional | <https://www.tcchile.cl> |
+| Ministerio Público (Fiscalía) | Persecución penal | <https://www.fiscaliadechile.cl> |
+| Defensoría Penal Pública | Defensa penal | <https://www.dpp.cl> |
+| Servicio Médico Legal | Pericias médico-legales | <https://www.sml.gob.cl> |
+| Registro Civil e Identificación | Registros civiles | <https://www.registrocivil.cl> |
+
+## Chile · Administración y reguladores
+
+| Fuente | Enlace |
+|---|---|
+| Contraloría General de la República (dictámenes) | <https://www.contraloria.cl> |
+| Dirección del Trabajo | <https://www.dt.gob.cl> |
+| Servicio de Impuestos Internos | <https://www.sii.cl> |
+| Tesorería General de la República | <https://www.tgr.cl> |
+| Servicio Nacional de Aduanas | <https://www.aduana.cl> |
+| Comisión para el Mercado Financiero | <https://www.cmfchile.cl> |
+| Fiscalía Nacional Económica | <https://www.fne.gob.cl> |
+| Tribunal de Defensa de la Libre Competencia | <https://www.tdlc.cl> |
+| SERNAC | <https://www.sernac.cl> |
+| Superintendencia del Medio Ambiente | <https://portal.sma.gob.cl> |
+| Servicio de Evaluación Ambiental | <https://www.sea.gob.cl> |
+| INAPI (propiedad industrial) | <https://www.inapi.cl> |
+| Consejo para la Transparencia | <https://www.consejotransparencia.cl> |
+
+## Internacional
+
+| Fuente | Enlace |
+|---|---|
+| ONU · Derechos Humanos (OHCHR) | <https://www.ohchr.org> |
+| Comisión Interamericana de Derechos Humanos | <https://www.oas.org/es/cidh> |
+| Corte Interamericana de Derechos Humanos | <https://www.corteidh.or.cr> |
+| Corte Internacional de Justicia | <https://www.icj-cij.org> |
+| Corte Penal Internacional | <https://www.icc-cpi.int> |
+| OIT · NORMLEX | <https://normlex.ilo.org> |
+| Organización Mundial del Comercio | <https://www.wto.org> |
+| OMPI | <https://www.wipo.int> |
+| CNUDMI / UNCITRAL | <https://uncitral.un.org> |
+
+## Cómo verificar una norma en 5 pasos
+
+1. Busca la norma por tipo y número en Ley Chile.
+2. Confirma la **fecha de publicación** en el Diario Oficial.
+3. Revisa si la versión consultada es la **vigente** y qué modificaciones tiene.
+4. Revisa **derogaciones y normas transitorias**.
+5. Anota la **fecha de consulta** y el enlace.
+
+> Los enlaces se revisan mensualmente con [`scripts/revisar_enlaces.py`](../scripts/revisar_enlaces.py). Si uno falla, abre un issue.

@@ -1,2 +1,21 @@
-# Sentencia
-Tribunal | rol | fecha | jurisdicción | hechos | cuestión | normas | argumentos | prueba | decisión | razón decisoria | disidencias | efectos | crítica | relacionados | fuente oficial | consulta.
+# Ficha de sentencia
+
+| Campo | Contenido |
+|---|---|
+| Tribunal | |
+| Rol | |
+| Fecha | |
+| Jurisdicción | |
+| Hechos | |
+| Cuestión jurídica | |
+| Normas aplicadas | |
+| Argumentos de las partes | |
+| Prueba | |
+| Decisión | |
+| Razón decisoria (*ratio decidendi*) | |
+| Disidencias y prevenciones | |
+| Efectos | |
+| Crítica | |
+| Sentencias relacionadas | |
+| Fuente oficial (enlace) | |
+| Fecha de consulta | |

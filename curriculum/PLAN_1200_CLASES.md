@@ -1,4 +1,4 @@
-# LEGALIS — 1.200 clases (60 × 20)
+# Integral Legal Studies Program — 1.200 clases (60 × 20)
 
 ## 01. Fundamentos y pensamiento jurídico
 

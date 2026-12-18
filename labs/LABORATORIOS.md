@@ -1,2 +1,46 @@
-# 20 laboratorios
-Carpeta investigativa; escena/evidencia; jurisprudencia contradictoria; escritura; OJV simulada; entrevista cliente; negociación; mediación; interrogatorio; contrainterrogatorio; alegatos; peritos; contratos; compliance; due diligence; investigación patrimonial; evidencia digital; alucinaciones de IA; diseño de corte; juicio integral.
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 🧪 Los 20 laboratorios
+
+**Integral Legal Studies Program · 60 módulos · 1.200 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.200-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-60-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas](../docs/RUTAS_DE_APRENDIZAJE.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+Cada laboratorio se hace con **materiales ficticios rotulados** y termina en un producto evaluable con la [rúbrica](../assessments/RUBRICA.md).
+
+| # | Laboratorio | Qué se practica | Producto |
+|:-:|---|---|---|
+| 1 | Carpeta investigativa | Armar y leer una carpeta de investigación | Índice y cronología |
+| 2 | Escena y evidencia | Resguardo y registro de la evidencia | Acta de levantamiento |
+| 3 | Jurisprudencia contradictoria | Conciliar o distinguir fallos opuestos | Memo comparativo |
+| 4 | Escritura | Redactar con estructura y claridad | Escrito corto |
+| 5 | OJV simulada | Tramitación electrónica | Registro de actuaciones |
+| 6 | Entrevista al cliente | Obtener hechos relevantes | Ficha de hechos |
+| 7 | Negociación | Intereses, alternativas y acuerdo | Acuerdo o informe de impasse |
+| 8 | Mediación | Facilitar sin decidir | Acta de mediación |
+| 9 | Interrogatorio | Preguntas abiertas y directas | Guion de interrogatorio |
+| 10 | Contrainterrogatorio | Preguntas cerradas, control | Guion de contrainterrogatorio |
+| 11 | Alegatos | Exposición y réplica | Alegato de 10 minutos |
+| 12 | Peritos | Preparar y cuestionar una pericia | Informe de objeciones |
+| 13 | Contratos | Redactar y revisar cláusulas | Contrato comentado |
+| 14 | Compliance | Mapa de riesgos y controles | Matriz de riesgos |
+| 15 | Due diligence | Revisión de una empresa ficticia | Informe de hallazgos |
+| 16 | Investigación patrimonial | Rastrear bienes con fuentes públicas | Informe patrimonial |
+| 17 | Evidencia digital | Preservar y analizar datos | Informe de preservación |
+| 18 | Alucinaciones de IA | Detectar autoridad inventada | Informe de verificación |
+| 19 | Diseño de corte | Organizar un tribunal | Propuesta de diseño |
+| 20 | Juicio integral | Todo el ciclo, de la investigación a la sentencia | Expediente completo |
+
+## Reglas
+
+- Casos **ficticios**, rotulados.
+- Cada laboratorio incluye una **trampa**: un dato falso, una cita inventada o una prueba débil.
+- Se rotan los roles entre participantes.

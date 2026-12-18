@@ -1,0 +1,20 @@
+name: Propuesta de clase o mejora
+description: Quiero proponer o escribir una clase, un caso o un laboratorio
+labels: ["propuesta"]
+body:
+  - type: input
+    id: clase
+    attributes:
+      label: Clase o módulo
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+    validations:
+      required: true
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: Fuentes oficiales previstas

@@ -1,9 +1,13 @@
 {
-  "nombre": "LEGALIS",
-  "version": "0.1-planificacion",
+  "nombre": "Integral Legal Studies Program",
+  "version": "0.2.0",
   "fecha_base": "2026-10-02",
   "jurisdiccion_principal": "Chile",
   "clases_troncales": 1200,
   "modulos": 60,
-  "regla": "contenido profundo y fuentes oficiales verificadas"
+  "regla": "contenido profundo y fuentes oficiales verificadas",
+  "fecha_version": "2026-12-18",
+  "rutas": 22,
+  "laboratorios": 20,
+  "roles": 21
 }

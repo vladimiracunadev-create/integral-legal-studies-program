@@ -1,149 +1,503 @@
 [
   {
     "rol": "abogado litigante",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Analizar hechos y construir teoría del caso",
+      "Redactar demandas, contestaciones y recursos",
+      "Producir y controlar prueba",
+      "Alegar y negociar"
+    ],
+    "limites": [
+      "No inventar hechos ni autoridad",
+      "Secreto profesional",
+      "No asegurar resultados",
+      "Respetar conflictos de interés"
+    ],
+    "documentos": [
+      "demanda",
+      "contestación",
+      "escrito de prueba",
+      "recurso",
+      "alegato"
+    ],
+    "fuentes": [
+      "Código de Procedimiento Civil",
+      "Código Procesal Penal",
+      "Código Orgánico de Tribunales"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "abogado corporativo",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Asesorar sociedades y gobierno corporativo",
+      "Redactar y negociar contratos",
+      "Conducir due diligence",
+      "Gestionar riesgo legal"
+    ],
+    "limites": [
+      "Confidencialidad comercial",
+      "Conflictos de interés entre socios y sociedad",
+      "No sustituye auditoría ni asesoría financiera"
+    ],
+    "documentos": [
+      "contrato",
+      "informe de due diligence",
+      "acta de directorio",
+      "pacto de accionistas"
+    ],
+    "fuentes": [
+      "Ley de Sociedades Anónimas",
+      "Código de Comercio",
+      "CMF"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "fiscal",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Dirigir la investigación penal",
+      "Decidir formalizar, acusar o archivar",
+      "Proteger a víctimas y testigos",
+      "Sostener la acusación en juicio"
+    ],
+    "limites": [
+      "Objetividad: debe investigar también lo favorable al imputado",
+      "Control judicial de medidas que afecten garantías",
+      "Respeto de plazos de investigación"
+    ],
+    "documentos": [
+      "formalización",
+      "acusación",
+      "orden de investigar",
+      "solicitud de medidas cautelares"
+    ],
+    "fuentes": [
+      "Ley Orgánica Constitucional del Ministerio Público",
+      "Código Procesal Penal",
+      "Ministerio Público"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "defensor penal público",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Defender a imputados con garantías",
+      "Construir teoría del caso",
+      "Controlar legalidad de la investigación",
+      "Recurrir"
+    ],
+    "limites": [
+      "No inducir falsedad",
+      "Secreto profesional",
+      "Lealtad al representado"
+    ],
+    "documentos": [
+      "escrito de defensa",
+      "solicitud de nulidad",
+      "recurso",
+      "alegato"
+    ],
+    "fuentes": [
+      "Ley de la Defensoría Penal Pública",
+      "Código Procesal Penal",
+      "Defensoría Penal Pública"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "querellante",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Intervenir como persona ofendida en el proceso penal",
+      "Aportar diligencias y prueba",
+      "Acusar, también de forma autónoma cuando corresponda"
+    ],
+    "limites": [
+      "No puede usar el proceso para fines ajenos a la persecución",
+      "Plazos y requisitos de la querella"
+    ],
+    "documentos": [
+      "querella",
+      "acusación particular",
+      "solicitud de diligencias"
+    ],
+    "fuentes": [
+      "Código Procesal Penal"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "juez",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Dirigir el proceso con imparcialidad",
+      "Valorar la prueba",
+      "Fundamentar la decisión",
+      "Resguardar el debido proceso"
+    ],
+    "limites": [
+      "Imparcialidad e independencia",
+      "Deber de fundamentación",
+      "Límites de competencia y de congruencia"
+    ],
+    "documentos": [
+      "resolución",
+      "sentencia",
+      "acta de audiencia"
+    ],
+    "fuentes": [
+      "Constitución Política",
+      "Código Orgánico de Tribunales",
+      "Poder Judicial"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "ministro de corte",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Resolver recursos y acciones en tribunales superiores",
+      "Integrar salas y redactar fallos",
+      "Uniformar criterios"
+    ],
+    "limites": [
+      "Independencia",
+      "Deber de fundamentación",
+      "Competencia por instancia"
+    ],
+    "documentos": [
+      "sentencia de alzada",
+      "voto de minoría",
+      "prevención"
+    ],
+    "fuentes": [
+      "Código Orgánico de Tribunales",
+      "Poder Judicial"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "relator",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Dar cuenta de los asuntos a la sala",
+      "Sintetizar hechos y antecedentes",
+      "Preparar la vista de la causa"
+    ],
+    "limites": [
+      "No decide ni opina sobre el fondo",
+      "Fidelidad al expediente"
+    ],
+    "documentos": [
+      "relación de la causa",
+      "tabla"
+    ],
+    "fuentes": [
+      "Código Orgánico de Tribunales"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "secretario",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Autorizar actuaciones y resoluciones",
+      "Custodiar expedientes",
+      "Dar fe de lo obrado"
+    ],
+    "limites": [
+      "Fe pública acotada a sus funciones",
+      "No resuelve"
+    ],
+    "documentos": [
+      "certificado",
+      "acta",
+      "notificación"
+    ],
+    "fuentes": [
+      "Código Orgánico de Tribunales"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "receptor judicial",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Notificar y practicar diligencias por encargo del tribunal",
+      "Dar fe de su actuación"
+    ],
+    "limites": [
+      "Fe pública limitada a sus actuaciones",
+      "Observar formalidades de la notificación"
+    ],
+    "documentos": [
+      "acta de notificación",
+      "certificado de diligencia"
+    ],
+    "fuentes": [
+      "Código Orgánico de Tribunales",
+      "Código de Procedimiento Civil"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "notario",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Autorizar instrumentos públicos",
+      "Dar fe de actos y firmas",
+      "Protocolizar documentos"
+    ],
+    "limites": [
+      "Ministro de fe",
+      "No asesora a una parte en contra de otra",
+      "Debe velar por legalidad formal"
+    ],
+    "documentos": [
+      "escritura pública",
+      "autorización de firma",
+      "protocolización"
+    ],
+    "fuentes": [
+      "Código Orgánico de Tribunales",
+      "Registro civil",
+      "Conservador de Bienes Raíces"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "conservador",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Llevar registros públicos de propiedad, comercio y otros",
+      "Inscribir, anotar y certificar"
+    ],
+    "limites": [
+      "Calificación registral dentro de los límites legales",
+      "Fe registral"
+    ],
+    "documentos": [
+      "inscripción",
+      "certificado de dominio y gravámenes"
+    ],
+    "fuentes": [
+      "Código Orgánico de Tribunales",
+      "Código Civil",
+      "Reglamento del Registro Conservatorio de Bienes Raíces"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "archivero",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Custodiar y conservar archivos judiciales y notariales",
+      "Certificar copias"
+    ],
+    "limites": [
+      "Conservación e integridad documental",
+      "Reserva cuando corresponda"
+    ],
+    "documentos": [
+      "copia autorizada",
+      "certificado"
+    ],
+    "fuentes": [
+      "Código Orgánico de Tribunales"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "árbitro",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Resolver conflictos por mandato de las partes",
+      "Conducir el procedimiento arbitral",
+      "Dictar laudo"
+    ],
+    "limites": [
+      "Competencia limitada al convenio arbitral",
+      "Independencia e imparcialidad",
+      "Debido proceso"
+    ],
+    "documentos": [
+      "laudo",
+      "resolución procesal arbitral",
+      "acta de bases"
+    ],
+    "fuentes": [
+      "Código Orgánico de Tribunales",
+      "Ley sobre arbitraje comercial internacional"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "mediador",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Facilitar el diálogo entre las partes",
+      "Ayudar a construir acuerdos"
+    ],
+    "limites": [
+      "No decide ni asesora a una parte",
+      "Confidencialidad",
+      "Neutralidad"
+    ],
+    "documentos": [
+      "acta de mediación",
+      "acta de acuerdo"
+    ],
+    "fuentes": [
+      "Ley de Tribunales de Familia (mediación familiar)"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "perito",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Aportar conocimiento técnico especializado",
+      "Emitir informe y declarar en juicio"
+    ],
+    "limites": [
+      "Limitarse a su especialidad",
+      "No resuelve el derecho",
+      "Imparcialidad y método explicitado"
+    ],
+    "documentos": [
+      "informe pericial",
+      "declaración en audiencia"
+    ],
+    "fuentes": [
+      "Código Procesal Penal",
+      "Código de Procedimiento Civil",
+      "Servicio Médico Legal"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "Carabineros",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Prevenir delitos y mantener el orden público",
+      "Actuar en flagrancia",
+      "Realizar diligencias por instrucción del fiscal"
+    ],
+    "limites": [
+      "Legalidad del uso de la fuerza",
+      "Control de identidad solo en los casos legales",
+      "Resguardo de evidencia y cadena de custodia"
+    ],
+    "documentos": [
+      "parte policial",
+      "acta de detención",
+      "acta de procedimiento"
+    ],
+    "fuentes": [
+      "Código Procesal Penal",
+      "Ley Orgánica de Carabineros"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "PDI",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Investigar delitos bajo la dirección del fiscal",
+      "Realizar peritajes policiales",
+      "Controlar migración"
+    ],
+    "limites": [
+      "Actúa bajo instrucción del Ministerio Público en la investigación",
+      "Legalidad en medidas intrusivas",
+      "Cadena de custodia"
+    ],
+    "documentos": [
+      "informe policial",
+      "acta de diligencia"
+    ],
+    "fuentes": [
+      "Código Procesal Penal",
+      "Ley Orgánica de la PDI"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "asesor legislativo",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Analizar proyectos de ley",
+      "Redactar indicaciones y minutas",
+      "Evaluar impacto normativo"
+    ],
+    "limites": [
+      "Técnica legislativa rigurosa",
+      "Transparencia sobre intereses representados"
+    ],
+    "documentos": [
+      "minuta",
+      "indicación",
+      "informe de impacto"
+    ],
+    "fuentes": [
+      "Ley Orgánica Constitucional del Congreso Nacional",
+      "Cámara de Diputadas y Diputados",
+      "Senado"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "compliance officer",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Diseñar y operar el modelo de prevención de delitos",
+      "Capacitar y monitorear",
+      "Gestionar canal de denuncias e investigaciones internas"
+    ],
+    "limites": [
+      "Independencia funcional respecto de las áreas controladas",
+      "Confidencialidad y no represalias",
+      "No sustituye a la defensa de la empresa"
+    ],
+    "documentos": [
+      "matriz de riesgos",
+      "política",
+      "informe de investigación interna"
+    ],
+    "fuentes": [
+      "Ley de responsabilidad penal de las personas jurídicas",
+      "Ley de delitos económicos",
+      "CMF"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   },
   {
     "rol": "académico",
-    "competencias": [],
-    "limites": [],
-    "documentos": [],
-    "fuentes": []
+    "competencias": [
+      "Investigar, enseñar y publicar",
+      "Formar criterio crítico",
+      "Contrastar posiciones"
+    ],
+    "limites": [
+      "Integridad académica y citación",
+      "No confundir opinión con derecho vigente",
+      "Declarar conflictos de interés"
+    ],
+    "documentos": [
+      "artículo",
+      "tesis",
+      "informe de investigación"
+    ],
+    "fuentes": [
+      "Ley de Educación Superior",
+      "Bases de datos académicas"
+    ],
+    "verificacion": "Verificar versión vigente en BCN Ley Chile antes de citar",
+    "estado": "borrador"
   }
 ]

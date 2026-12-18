@@ -1,0 +1,42 @@
+name: Enlaces externos
+on:
+  schedule:
+    - cron: "17 12 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: enlaces
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: revision
+        run: |
+          set +e
+          python scripts/revisar_enlaces.py "$RUNNER_TEMP/informe.md"
+          codigo=$?
+          cat "$RUNNER_TEMP/informe.md" >> "$GITHUB_STEP_SUMMARY"
+          echo "codigo=$codigo" >> "$GITHUB_OUTPUT"
+      - name: Abrir, actualizar o cerrar el aviso
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CODIGO: ${{ steps.revision.outputs.codigo }}
+        run: |
+          titulo="🔗 Enlaces rotos en el programa"
+          numero=$(gh issue list --state open --author "app/github-actions" --limit 100 \
+            --json number,title --jq "[.[] | select(.title == \"$titulo\")][0].number // empty")
+          if [ "$CODIGO" = "1" ]; then
+            head -c 60000 "$RUNNER_TEMP/informe.md" > "$RUNNER_TEMP/aviso.md"
+            if [ -n "$numero" ]; then gh issue edit "$numero" --body-file "$RUNNER_TEMP/aviso.md"
+            else gh issue create --title "$titulo" --body-file "$RUNNER_TEMP/aviso.md"; fi
+          elif [ -n "$numero" ]; then
+            gh issue close "$numero" --comment "La última revisión no encontró enlaces rotos."
+          fi

@@ -1,0 +1,30 @@
+name: Error o norma desactualizada
+description: Algo está mal, desactualizado o sin fuente
+labels: ["contenido"]
+body:
+  - type: input
+    id: archivo
+    attributes:
+      label: Archivo o clase
+      placeholder: curriculum/modulos/modulo-16.md · clase 301
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué dice y qué debería decir
+    validations:
+      required: true
+  - type: input
+    id: fuente
+    attributes:
+      label: Fuente oficial (enlace)
+    validations:
+      required: true
+  - type: input
+    id: consulta
+    attributes:
+      label: Fecha de consulta
+  - type: markdown
+    attributes:
+      value: "No incluyas datos personales ni de casos reales."

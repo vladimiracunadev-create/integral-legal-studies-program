@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si usas este programa en docencia o investigación, cítalo así."
+title: "Integral Legal Studies Program — Derecho, Justicia y Práctica Jurídica"
+type: dataset
+authors:
+  - family-names: "Acuña"
+    given-names: "Vladimir"
+version: "0.2.0"
+date-released: "2026-12-18"
+license: "CC-BY-NC-SA-4.0"
+repository-code: "https://github.com/vladimiracunadev-create/integral-legal-studies-program"
+url: "https://vladimiracunadev-create.github.io/integral-legal-studies-program/"
+keywords:
+  - derecho
+  - Chile
+  - educación jurídica
+  - currículo
+  - práctica jurídica
+language: es
