@@ -1,0 +1,1424 @@
+[
+ {
+  "termino": "criminalística",
+  "simple": "Ciencia que usa métodos técnicos para estudiar los rastros de un delito y ayudar a esclarecerlo.",
+  "tecnica": "Disciplina auxiliar de la investigación penal que aplica conocimientos científicos y técnicos al examen de la escena y de la evidencia física, con el fin de establecer cómo ocurrió un hecho y quién pudo participar en él.",
+  "modulos": [
+   37
+  ],
+  "confundir": "No es lo mismo que criminología, que estudia las causas sociales del delito."
+ },
+ {
+  "termino": "escena del crimen",
+  "simple": "Lugar donde ocurrió un delito y donde pueden quedar huellas útiles.",
+  "tecnica": "Espacio físico en que se habría cometido un hecho delictivo y en que se encuentran indicios relevantes. Su preservación y examen metódico son condición para que la evidencia sea confiable y pueda usarse en juicio.",
+  "modulos": [
+   37
+  ],
+  "confundir": "A veces el lugar del hallazgo no es el lugar donde ocurrió el hecho."
+ },
+ {
+  "termino": "evidencia física",
+  "simple": "Objeto o rastro material que puede mostrar qué pasó en un hecho.",
+  "tecnica": "Elemento material hallado en la escena, en la víctima o en el imputado, susceptible de análisis técnico y de valorarse como prueba una vez incorporado legalmente al proceso.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "indicio",
+  "simple": "Señal o rastro que sugiere que algo ocurrió, aunque por sí solo no lo prueba.",
+  "tecnica": "Elemento material o circunstancial que, mediante análisis y relacionado con otros datos, puede conducir a establecer un hecho. Se distingue de la prueba, que es el indicio ya incorporado y valorado en el proceso.",
+  "modulos": [
+   37
+  ],
+  "confundir": "Indicio y prueba no son sinónimos."
+ },
+ {
+  "termino": "trasposición de evidencia",
+  "simple": "Traspaso de rastros de un objeto o persona a otro por contacto.",
+  "tecnica": "Transferencia de material entre superficies, personas u objetos por contacto; sustenta el principio de intercambio y permite vincular a una persona con un lugar o con otra persona.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "contaminación de la escena",
+  "simple": "Alteración de un lugar del delito que hace perder o confundir los rastros.",
+  "tecnica": "Introducción, pérdida o modificación de elementos en la escena por intervención de personas ajenas o por manejo inadecuado, lo que puede restar valor a la evidencia y debilitar su fuerza probatoria.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "perímetro de seguridad",
+  "simple": "Zona acordonada para que nadie ingrese y altere la escena.",
+  "tecnica": "Delimitación física del sitio del suceso que restringe el acceso de personas y protege los indicios mientras se realizan las diligencias iniciales.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "primer respondiente",
+  "simple": "Primer funcionario que llega a un hecho y cuida la escena.",
+  "tecnica": "Funcionario policial o de emergencia que primero concurre al lugar, presta auxilio si corresponde, asegura el sitio y da aviso a quienes deben continuar la investigación, dejando constancia de lo que encontró.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "levantamiento de evidencia",
+  "simple": "Retiro cuidadoso de un rastro del lugar para llevarlo a análisis.",
+  "tecnica": "Operación mediante la cual se recoge un indicio de la escena aplicando técnicas que eviten su alteración, tras su observación y fijación previa, con registro de quién lo hizo y cómo.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "embalaje de evidencia",
+  "simple": "Forma de guardar y sellar un rastro para que no se dañe ni se cambie.",
+  "tecnica": "Acondicionamiento de cada indicio en envases adecuados a su naturaleza, rotulados y sellados, para evitar pérdida, deterioro o contaminación durante su traslado y almacenamiento.",
+  "modulos": [
+   37,
+   75
+  ]
+ },
+ {
+  "termino": "fijación de la escena",
+  "simple": "Dejar registrada la escena por fotos, planos y descripción antes de moverla.",
+  "tecnica": "Registro objetivo y completo del estado de la escena y de los indicios mediante fotografía, video, planimetría y descripción escrita, previo a su levantamiento.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "planimetría forense",
+  "simple": "Plano que muestra dónde estaba cada cosa en la escena.",
+  "tecnica": "Representación gráfica a escala de la escena y de la ubicación de los indicios, que permite comprender y reconstruir su disposición espacial.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "dactiloscopía",
+  "simple": "Identificación de personas por sus huellas dactilares.",
+  "tecnica": "Técnica que identifica personas mediante el estudio de los dibujos formados por las crestas papilares de los dedos, característicos de cada individuo.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "huella latente",
+  "simple": "Huella dactilar casi invisible que se revela con técnicas especiales.",
+  "tecnica": "Impresión de crestas papilares dejada por el contacto, no visible a simple vista, que requiere reactivos o técnicas de revelado para ser detectada y levantada.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "cotejo dactilar",
+  "simple": "Comparación de una huella hallada con la de una persona conocida.",
+  "tecnica": "Examen comparativo entre una huella indubitada y una dubitada para determinar si provienen de la misma persona, a cargo de un perito.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "balística",
+  "simple": "Estudio de las armas de fuego, sus proyectiles y los efectos que producen.",
+  "tecnica": "Rama de la criminalística que analiza armas, municiones, proyectiles y vainas, así como su comportamiento y los daños que provocan.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "balística comparativa",
+  "simple": "Comparación de proyectiles o vainas para saber si salieron de una misma arma.",
+  "tecnica": "Examen de las marcas que un arma deja en vainas y proyectiles para determinar si ciertos elementos fueron disparados por una misma arma.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "documento dubitado",
+  "simple": "Documento cuya autenticidad o autoría se pone en duda.",
+  "tecnica": "Documento sometido a pericia por existir dudas sobre su origen, su autoría o su alteración, que se compara con otros de origen cierto.",
+  "modulos": [
+   37
+  ],
+  "confundir": "Dubitado es el que se duda; indubitado, el de origen cierto."
+ },
+ {
+  "termino": "grafotecnia",
+  "simple": "Estudio de la letra y las firmas para saber quién las hizo.",
+  "tecnica": "Pericia que compara escrituras y firmas para determinar su autenticidad o autoría, analizando rasgos propios del trazo de cada persona.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "evidencia traza",
+  "simple": "Rastros muy pequeños, como fibras o pelos, que pueden vincular a personas con lugares.",
+  "tecnica": "Materiales de dimensiones mínimas, como fibras, cabellos, vidrios o pinturas, que se transfieren por contacto y cuyo análisis puede relacionar personas, objetos y lugares.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "reconstrucción de hechos",
+  "simple": "Intento de reproducir cómo ocurrió un hecho a partir de las evidencias.",
+  "tecnica": "Procedimiento técnico que ordena los datos periciales y testimoniales para explicar la secuencia probable de un suceso, como un accidente o un delito.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "peritaje de incendios",
+  "simple": "Estudio para saber dónde y cómo empezó un incendio.",
+  "tecnica": "Análisis técnico del lugar siniestrado para determinar el punto de origen, la causa probable y la propagación del fuego.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "informe pericial",
+  "simple": "Documento escrito donde el perito explica su examen y conclusiones.",
+  "tecnica": "Documento en que el perito consigna el objeto de su examen, la metodología, los resultados y las conclusiones, que debe poder sustentar y explicar en la audiencia.",
+  "modulos": [
+   37,
+   38,
+   39
+  ]
+ },
+ {
+  "termino": "peritaje de accidentes de tránsito",
+  "simple": "Estudio técnico que explica cómo ocurrió un choque o atropello.",
+  "tecnica": "Análisis de vehículos, huellas y condiciones del lugar para establecer la dinámica del accidente, la velocidad probable y las posibles causas.",
+  "modulos": [
+   37
+  ]
+ },
+ {
+  "termino": "medicina legal",
+  "simple": "Rama de la medicina que ayuda a la justicia con conocimientos médicos.",
+  "tecnica": "Disciplina que aplica conocimientos médicos y biológicos a cuestiones jurídicas, como la determinación de causas de muerte, lesiones y delitos sexuales.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "tanatología",
+  "simple": "Estudio de la muerte y de los cambios del cuerpo después de ella.",
+  "tecnica": "Rama de la medicina legal que estudia la muerte, su diagnóstico y los fenómenos que sufre el cadáver tras ella.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "fenómenos cadavéricos",
+  "simple": "Cambios que sufre el cuerpo tras la muerte.",
+  "tecnica": "Modificaciones físicas y químicas del cuerpo posteriores a la muerte, como el enfriamiento, la rigidez y las manchas, utilizadas para estimar el tiempo transcurrido.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "data de muerte",
+  "simple": "Cálculo aproximado de cuándo murió una persona.",
+  "tecnica": "Estimación pericial del tiempo transcurrido desde el fallecimiento, basada en fenómenos cadavéricos y circunstancias del hallazgo; es aproximada, no exacta.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "levantamiento del cadáver",
+  "simple": "Retiro oficial del cuerpo desde el lugar del hallazgo.",
+  "tecnica": "Diligencia que se realiza en el sitio del suceso para examinar el cuerpo y trasladarlo, con registro de su posición y estado, previo a la autopsia.",
+  "modulos": [
+   38,
+   37
+  ]
+ },
+ {
+  "termino": "causa de muerte",
+  "simple": "Lo que originó la muerte, como una enfermedad o una herida.",
+  "tecnica": "Lesión o enfermedad que desencadena el proceso que termina en el fallecimiento, determinada por el perito médico.",
+  "modulos": [
+   38
+  ],
+  "confundir": "No es lo mismo que la manera de muerte."
+ },
+ {
+  "termino": "manera de muerte",
+  "simple": "Si la muerte fue natural, accidental, suicida u homicida.",
+  "tecnica": "Clasificación médico legal del origen de la muerte según su contexto, que orienta la investigación, pero no equivale a una conclusión jurídica de responsabilidad.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "lesiones graves",
+  "simple": "Lesiones de mayor entidad, que dejan secuelas o incapacidad prolongada.",
+  "tecnica": "Categoría penal de lesiones que, por sus consecuencias, tienen mayor sanción que las menos graves; su calificación exige informe médico y se remite a lo que disponga el Código Penal.",
+  "modulos": [
+   38,
+   32
+  ]
+ },
+ {
+  "termino": "asfixia",
+  "simple": "Falta de oxígeno que puede causar la muerte.",
+  "tecnica": "Privación de oxígeno a los tejidos por obstrucción de la vía aérea, compresión del cuello u otras causas; sus tipos incluyen ahorcadura, estrangulación y sofocación.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "toxicología forense",
+  "simple": "Detección de drogas, alcohol y venenos en el cuerpo o en muestras.",
+  "tecnica": "Disciplina que identifica y mide sustancias químicas en fluidos y tejidos para establecer su relación con una muerte, lesión o conducta.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "alcoholemia",
+  "simple": "Medición de alcohol en la sangre de una persona.",
+  "tecnica": "Determinación de la concentración de alcohol en la sangre, relevante en delitos y faltas del tránsito y en otras investigaciones.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "genética forense",
+  "simple": "Uso del ADN para identificar personas en una investigación.",
+  "tecnica": "Aplicación de la genética a la identificación de personas y al vínculo de muestras biológicas con individuos determinados.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "ADN",
+  "simple": "Material genético propio de cada persona, que sirve para identificarla.",
+  "tecnica": "Ácido desoxirribonucleico, molécula que contiene la información genética de cada individuo y permite identificarlo mediante el análisis de ciertas regiones.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "muestra biológica",
+  "simple": "Sangre, saliva u otro fluido del cuerpo que se analiza.",
+  "tecnica": "Material de origen humano recogido para análisis genético o toxicológico, cuya obtención y custodia deben respetar garantías y protocolos.",
+  "modulos": [
+   38,
+   37
+  ]
+ },
+ {
+  "termino": "cotejo genético",
+  "simple": "Comparación del ADN de una muestra con el de una persona.",
+  "tecnica": "Análisis que compara perfiles genéticos para establecer coincidencia o exclusión entre una muestra de la escena y un sujeto.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "base de datos genética",
+  "simple": "Registro de perfiles de ADN para compararlos en investigaciones.",
+  "tecnica": "Sistema que almacena perfiles genéticos con fines de investigación penal, sujeto a reglas sobre ingreso, acceso, conservación y eliminación.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "antropología forense",
+  "simple": "Estudio de huesos y restos para saber quién era la persona y qué le pasó.",
+  "tecnica": "Disciplina que analiza restos óseos para establecer identidad, edad, sexo, estatura y posibles causas de muerte.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "odontología forense",
+  "simple": "Identificación de personas y lesiones a partir de los dientes.",
+  "tecnica": "Aplicación del estudio dental a la identificación de personas y al análisis de lesiones, mediante comparación de registros dentales.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "examen sexológico",
+  "simple": "Examen médico a una persona que denuncia un delito sexual.",
+  "tecnica": "Peritaje que busca lesiones o rastros biológicos en víctimas de delitos sexuales, realizado con protocolos de respeto a la dignidad y consentimiento de la persona.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "constatación de lesiones",
+  "simple": "Examen médico que deja constancia de las heridas de una persona.",
+  "tecnica": "Evaluación médica que describe lesiones, su origen probable y su data, útil como antecedente en investigaciones penales.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "Protocolo de Estambul",
+  "simple": "Guía internacional para investigar y documentar la tortura.",
+  "tecnica": "Manual internacional de buenas prácticas para la investigación y documentación de la tortura y otros tratos crueles, utilizado como estándar pericial.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "tortura",
+  "simple": "Daño grave, físico o mental, causado a una persona por funcionarios para castigarla u obtener algo.",
+  "tecnica": "Conducta de graves sufrimientos infligidos con determinados fines por agentes del Estado o con su aquiescencia, prohibida de forma absoluta por el derecho internacional y sancionada penalmente.",
+  "modulos": [
+   38,
+   43
+  ]
+ },
+ {
+  "termino": "cadáver",
+  "simple": "Cuerpo de una persona fallecida.",
+  "tecnica": "Cuerpo humano sin vida, sujeto a normas especiales de manejo, examen y sepultura; en muertes sospechosas se somete a autopsia.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "informe de autopsia",
+  "simple": "Documento donde el médico escribe lo que halló al examinar el cuerpo.",
+  "tecnica": "Documento pericial que registra hallazgos externos e internos, resultados de exámenes complementarios y conclusiones sobre causa y mecanismo de la muerte.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "mecanismo de muerte",
+  "simple": "Forma en que el cuerpo dejó de funcionar hasta fallecer.",
+  "tecnica": "Proceso fisiológico mediante el cual una causa produce la muerte, por ejemplo una hemorragia; se distingue de la causa que lo origina.",
+  "modulos": [
+   38
+  ]
+ },
+ {
+  "termino": "escuela clásica",
+  "simple": "Corriente que veía al delincuente como alguien que elige actuar y debe ser castigado con proporcionalidad.",
+  "tecnica": "Corriente criminológica que concibe el delito como acto de libre voluntad y propone penas proporcionales y legales, con base en la razón y el contrato social.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "escuela positivista",
+  "simple": "Corriente que busca explicar el delito por causas científicas, biológicas o sociales.",
+  "tecnica": "Corriente que estudia el delito como fenómeno condicionado por factores individuales o sociales y busca su explicación empírica.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "teoría de la asociación diferencial",
+  "simple": "Idea de que se aprende a delinquir en el trato con otras personas.",
+  "tecnica": "Explicación que sostiene que la conducta delictiva se aprende en la interacción con grupos cercanos que la valoran favorablemente.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "teoría del etiquetamiento",
+  "simple": "Idea de que ser rotulado como delincuente puede reforzar esa conducta.",
+  "tecnica": "Enfoque que sostiene que la reacción social y la atribución de la etiqueta de desviado influyen en la conducta y la identidad posterior.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "política criminal",
+  "simple": "Decisiones del Estado sobre cómo prevenir y responder al delito.",
+  "tecnica": "Conjunto de decisiones y criterios sobre qué conductas sancionar, con qué penas y por qué medios prevenir y perseguir el delito.",
+  "modulos": [
+   39,
+   40
+  ]
+ },
+ {
+  "termino": "cifra negra",
+  "simple": "Delitos que ocurren pero nunca llegan a conocerse.",
+  "tecnica": "Delitos cometidos que no son denunciados ni registrados oficialmente, por lo que no aparecen en las estadísticas.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "prevención situacional",
+  "simple": "Medidas que reducen la oportunidad de cometer delitos, como mejor iluminación.",
+  "tecnica": "Estrategia que modifica el entorno físico y social para disminuir oportunidades delictivas, sin intervenir sobre el autor.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "prevención social del delito",
+  "simple": "Programas que atacan causas sociales como la exclusión o la violencia temprana.",
+  "tecnica": "Intervenciones sobre factores sociales y familiares asociados al delito, especialmente en niñez y juventud.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "victimología",
+  "simple": "Estudio de las víctimas de los delitos y de lo que viven.",
+  "tecnica": "Disciplina que analiza a la víctima, su relación con el hecho, sus necesidades y la respuesta institucional que recibe.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "víctima",
+  "simple": "Persona que sufre un delito o sus consecuencias.",
+  "tecnica": "Persona afectada directamente por un hecho punible, titular de derechos de información, protección y participación en el proceso penal.",
+  "modulos": [
+   39,
+   86
+  ]
+ },
+ {
+  "termino": "victimización primaria",
+  "simple": "Daño que produce el propio delito a la víctima.",
+  "tecnica": "Efectos físicos, psicológicos y patrimoniales sufridos directamente por la víctima a causa del hecho delictivo.",
+  "modulos": [
+   39
+  ],
+  "confundir": "No es lo mismo que la secundaria, que causa la respuesta institucional."
+ },
+ {
+  "termino": "psicología del testimonio",
+  "simple": "Estudio de cómo las personas recuerdan y relatan lo que vieron.",
+  "tecnica": "Área que investiga la memoria, la percepción y la fiabilidad del relato para evaluar la calidad de los testimonios.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "entrevista investigativa",
+  "simple": "Conversación técnica para obtener el relato de una persona sin influir en él.",
+  "tecnica": "Técnica de entrevista a víctimas y testigos que busca recoger información precisa evitando preguntas sugestivas.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "pregunta sugestiva",
+  "simple": "Pregunta que ya insinúa la respuesta esperada.",
+  "tecnica": "Pregunta formulada de modo que induce o sugiere la respuesta, restringida en juicio, especialmente en el examen directo.",
+  "modulos": [
+   39,
+   63
+  ]
+ },
+ {
+  "termino": "pericia psiquiátrica",
+  "simple": "Evaluación de un médico psiquiatra sobre la salud mental de una persona.",
+  "tecnica": "Examen realizado por un psiquiatra para valorar la salud mental, que puede incidir en la imputabilidad o en la capacidad.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "salud mental",
+  "simple": "Estado de bienestar psicológico de una persona.",
+  "tecnica": "Condición psíquica que, cuando se altera gravemente, puede afectar la comprensión o el control de la conducta, con efectos penales y civiles.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "enajenación mental",
+  "simple": "Estado en que una persona no comprende ni controla lo que hace por grave enfermedad mental.",
+  "tecnica": "Alteración psíquica grave que priva de la capacidad de comprender o determinarse, y que puede eximir de responsabilidad penal según la normativa.",
+  "modulos": [
+   39
+  ],
+  "confundir": "Es un concepto jurídico, no un diagnóstico clínico exacto."
+ },
+ {
+  "termino": "evaluación de credibilidad",
+  "simple": "Análisis técnico para ver si un relato es consistente y fiable.",
+  "tecnica": "Examen pericial del relato mediante criterios técnicos, que no reemplaza la valoración que hace el tribunal.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "perfilación criminal",
+  "simple": "Intento de describir rasgos probables de un autor a partir del delito.",
+  "tecnica": "Técnica que infiere características probables de un autor a partir de la escena y la conducta; tiene límites científicos y no es prueba por sí misma.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "desistimiento delictivo",
+  "simple": "Proceso por el cual alguien deja de delinquir.",
+  "tecnica": "Proceso gradual de abandono de la conducta delictiva, estudiado en reinserción social.",
+  "modulos": [
+   39,
+   43
+  ]
+ },
+ {
+  "termino": "factores de riesgo",
+  "simple": "Circunstancias que aumentan la probabilidad de delinquir o de ser víctima.",
+  "tecnica": "Condiciones individuales, familiares o sociales asociadas a mayor probabilidad de conductas delictivas o de victimización.",
+  "modulos": [
+   39,
+   43
+  ]
+ },
+ {
+  "termino": "factores protectores",
+  "simple": "Condiciones que reducen la probabilidad de delinquir.",
+  "tecnica": "Elementos individuales, familiares o comunitarios que disminuyen el riesgo de conductas delictivas y favorecen la reinserción.",
+  "modulos": [
+   39
+  ]
+ },
+ {
+  "termino": "seguridad ciudadana",
+  "simple": "Condición de tranquilidad frente al delito en la vida diaria.",
+  "tecnica": "Situación de protección de las personas frente a amenazas de delito y violencia, y conjunto de políticas públicas orientadas a lograrla.",
+  "modulos": [
+   39,
+   43
+  ]
+ },
+ {
+  "termino": "organización criminal",
+  "simple": "Grupo estable de personas que se unen para cometer delitos.",
+  "tecnica": "Estructura de varias personas con cierta permanencia y reparto de funciones, destinada a cometer delitos de manera concertada.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "banda criminal",
+  "simple": "Grupo que actúa en conjunto para delinquir.",
+  "tecnica": "Agrupación de varias personas que actúa de forma coordinada en la comisión de delitos, de menor complejidad que una organización.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "tráfico de drogas",
+  "simple": "Producción o comercio ilegal de sustancias prohibidas.",
+  "tecnica": "Conjunto de conductas de producción, comercialización y transporte de sustancias ilícitas, sancionadas por la ley especial.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "microtráfico",
+  "simple": "Venta de drogas en pequeñas cantidades.",
+  "tecnica": "Venta o transferencia de pequeñas cantidades de droga, sancionada específicamente por la ley.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "estupefacientes",
+  "simple": "Drogas que alteran el sistema nervioso y causan dependencia.",
+  "tecnica": "Sustancias psicoactivas sujetas a fiscalización y control penal conforme a la normativa de drogas.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "tráfico de migrantes",
+  "simple": "Facilitar que personas crucen fronteras ilegalmente a cambio de dinero.",
+  "tecnica": "Facilitación de la entrada ilegal de personas a un país con ánimo de lucro; se distingue de la trata porque no necesariamente hay explotación.",
+  "modulos": [
+   40
+  ],
+  "confundir": "En la trata la persona es explotada; en el tráfico de migrantes, solo cruza."
+ },
+ {
+  "termino": "explotación de personas",
+  "simple": "Aprovecharse de alguien para obtener beneficios mediante trabajo o servicios forzados.",
+  "tecnica": "Aprovechamiento de una persona mediante fuerza, engaño o abuso, para trabajos forzados, servicios sexuales u otros fines.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "tráfico de armas",
+  "simple": "Venta o traslado ilegal de armas.",
+  "tecnica": "Fabricación, comercio o transporte ilícito de armas y municiones, penado por la normativa de control de armas.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "terrorismo",
+  "simple": "Violencia para sembrar miedo y presionar a la sociedad o al Estado.",
+  "tecnica": "Delitos cometidos con finalidad de causar temor en la población o de imponer decisiones a la autoridad, sujetos a ley especial.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "entrega vigilada",
+  "simple": "Dejar que un envío ilegal avance bajo observación para descubrir a los responsables.",
+  "tecnica": "Técnica de investigación en que se permite el traslado de bienes ilícitos bajo control de las autoridades para identificar a los involucrados.",
+  "modulos": [
+   40,
+   36
+  ]
+ },
+ {
+  "termino": "operación encubierta",
+  "simple": "Investigación en que un agente se infiltra para obtener información.",
+  "tecnica": "Técnica especial en que funcionarios actúan ocultando su identidad con autorización, para obtener información sobre una organización criminal.",
+  "modulos": [
+   40,
+   36
+  ]
+ },
+ {
+  "termino": "informante",
+  "simple": "Persona que entrega información reservada a la policía o fiscalía.",
+  "tecnica": "Persona que aporta datos a los órganos de persecución penal, cuya identidad puede protegerse según la ley.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "delación compensada",
+  "simple": "Rebaja de pena a quien colabora entregando información sobre otros.",
+  "tecnica": "Mecanismo que puede otorgar beneficios penales al partícipe que coopera en la investigación, en los términos que fije la ley.",
+  "modulos": [
+   40,
+   41
+  ]
+ },
+ {
+  "termino": "testigo protegido",
+  "simple": "Testigo cuya identidad y seguridad se resguardan.",
+  "tecnica": "Testigo respecto del cual se adoptan medidas de protección debido a un riesgo para su vida o integridad.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "medidas de protección a testigos",
+  "simple": "Resguardos para que quien declara no sea dañado.",
+  "tecnica": "Medidas adoptadas por el Ministerio Público o el tribunal para proteger a testigos y víctimas en riesgo.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "decomiso",
+  "simple": "Pérdida de bienes ligados a un delito a favor del Estado.",
+  "tecnica": "Consecuencia accesoria de la condena por la cual el Estado se apropia de instrumentos, productos o ganancias del delito.",
+  "modulos": [
+   40,
+   31
+  ],
+  "confundir": "No es lo mismo que el embargo, que es una medida para asegurar el pago de una deuda."
+ },
+ {
+  "termino": "incautación",
+  "simple": "Retención de bienes por la autoridad durante una investigación.",
+  "tecnica": "Medida que priva temporalmente de bienes relacionados con un delito, mientras se investiga o se decide su destino.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "recuperación de activos",
+  "simple": "Proceso de ubicar y recobrar bienes obtenidos con el delito.",
+  "tecnica": "Conjunto de acciones para identificar, asegurar y restituir bienes provenientes de actividades criminales.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "asistencia penal mutua",
+  "simple": "Ayuda entre países para investigar y juzgar delitos.",
+  "tecnica": "Cooperación formal entre Estados para obtener pruebas, notificar o ejecutar medidas en procesos penales.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "Convención de Palermo",
+  "simple": "Tratado internacional contra la delincuencia organizada.",
+  "tecnica": "Convención de Naciones Unidas sobre delincuencia organizada transnacional, base de la cooperación entre Estados.",
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "termino": "blanqueo de capitales",
+  "simple": "Disimular el origen ilegal de dinero para hacerlo pasar como legítimo.",
+  "tecnica": "Expresión equivalente a lavado de activos, referida a ocultar el origen ilícito de bienes.",
+  "modulos": [
+   40,
+   41
+  ]
+ },
+ {
+  "termino": "delito económico",
+  "simple": "Delito que afecta el orden económico, como fraudes o corrupción en la empresa.",
+  "tecnica": "Conducta penal que lesiona el orden económico en sentido amplio, normalmente vinculada a la actividad empresarial o financiera.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "delito de cuello blanco",
+  "simple": "Delito cometido por personas respetables en el ámbito de su profesión.",
+  "tecnica": "Expresión que designa delitos de personas de posición social alta cometidos en el ejercicio de su actividad.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "bien jurídico supraindividual",
+  "simple": "Interés que pertenece a la sociedad entera, no a una persona.",
+  "tecnica": "Valor colectivo protegido por el derecho penal, como el orden económico o la fe pública.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "mercado de valores",
+  "simple": "Lugar donde se compran y venden acciones y bonos.",
+  "tecnica": "Conjunto de operaciones de emisión y transacción de valores, regulado y supervisado por la autoridad financiera.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "manipulación de mercado",
+  "simple": "Maniobras para alterar artificialmente el precio de un valor.",
+  "tecnica": "Conductas que distorsionan precios o volúmenes de transacción de valores para obtener beneficio indebido.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "delito tributario",
+  "simple": "Engaño al fisco para pagar menos impuestos.",
+  "tecnica": "Conducta penal que, mediante ocultación o maniobras, perjudica el interés fiscal.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "contrabando",
+  "simple": "Introducir o sacar mercancías del país evadiendo la aduana.",
+  "tecnica": "Introducción o extracción ilícita de mercancías eludiendo el control aduanero.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "quiebra",
+  "simple": "Situación de una empresa que no puede pagar sus deudas y entra a un procedimiento concursal.",
+  "tecnica": "Estado de insolvencia sometido a procedimiento concursal para liquidar bienes y pagar a los acreedores.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "insolvencia",
+  "simple": "Incapacidad de pagar las deudas.",
+  "tecnica": "Estado en que el patrimonio no alcanza para cumplir las obligaciones exigibles.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "propiedad intelectual",
+  "simple": "Derechos del autor sobre sus obras.",
+  "tecnica": "Conjunto de derechos de creadores sobre obras literarias, artísticas y científicas.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "propiedad industrial",
+  "simple": "Derechos sobre marcas, patentes y diseños.",
+  "tecnica": "Régimen de protección de marcas, patentes, modelos y otros signos distintivos.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "delito ambiental",
+  "simple": "Daño grave al medio ambiente sancionado penalmente.",
+  "tecnica": "Conducta que afecta gravemente recursos naturales, tipificada en la normativa penal o ambiental.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "corrupción",
+  "simple": "Uso indebido de un cargo o poder para obtener beneficios privados.",
+  "tecnica": "Abuso de una posición pública o privada para obtener ventajas indebidas.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "soborno",
+  "simple": "Entregar o prometer beneficios para obtener favores indebidos.",
+  "tecnica": "Oferta o entrega de beneficio a una persona para que actúe contra sus deberes, base del cohecho.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "fraude al fisco",
+  "simple": "Engaño que perjudica el patrimonio del Estado.",
+  "tecnica": "Delito que se comete mediante engaño en perjuicio de recursos públicos.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "negociación incompatible",
+  "simple": "Que un funcionario o gestor se interese en un negocio donde debe actuar con imparcialidad.",
+  "tecnica": "Delito consistente en interesarse indebidamente en contratos u operaciones en que se interviene por razón del cargo.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "etapas del lavado de activos",
+  "simple": "Pasos con que se disimula el dinero ilícito: introducirlo, moverlo y reincorporarlo.",
+  "tecnica": "Fases que suelen distinguirse en el lavado: colocación, estratificación e integración de los bienes.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "operación sospechosa",
+  "simple": "Movimiento de dinero que parece raro y se reporta a la autoridad.",
+  "tecnica": "Acto, operación o transacción que, según los usos y la legislación, resulta inusual y debe reportarse a la autoridad financiera.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "persona expuesta políticamente",
+  "simple": "Persona con cargo público relevante, sujeta a mayor vigilancia financiera.",
+  "tecnica": "Persona que ejerce o ejerció funciones públicas destacadas y cuyas operaciones requieren debida diligencia reforzada.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "debida diligencia",
+  "simple": "Revisión cuidadosa para conocer a quien se contrata y prevenir riesgos.",
+  "tecnica": "Procedimiento de verificación de antecedentes y riesgos de contrapartes, clientes o terceros.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "oficial de cumplimiento",
+  "simple": "Encargado de que la empresa cumpla las normas.",
+  "tecnica": "Persona o unidad responsable de supervisar el modelo de prevención y el cumplimiento normativo de la entidad.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "canal de denuncias",
+  "simple": "Medio seguro para que se informen irregularidades en una organización.",
+  "tecnica": "Mecanismo interno que permite reportar conductas ilícitas, con resguardo de la identidad del denunciante.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "denunciante protegido",
+  "simple": "Persona que alerta una irregularidad y debe estar a resguardo de represalias.",
+  "tecnica": "Persona que informa hechos irregulares y a quien la normativa puede otorgar protección contra represalias.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "investigación interna",
+  "simple": "Revisión que hace la empresa para aclarar una irregularidad.",
+  "tecnica": "Procedimiento por el que una organización indaga hechos eventualmente ilícitos respetando derechos de las personas.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "delegación de funciones",
+  "simple": "Entregar a otro ciertas tareas con sus responsabilidades.",
+  "tecnica": "Traspaso de competencias dentro de una organización que puede trasladar deberes de control y responsabilidad.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "administración desleal de empresa",
+  "simple": "Abuso del manejo de bienes ajenos en perjuicio de su dueño.",
+  "tecnica": "Perjuicio patrimonial causado abusando de facultades de administración sobre bienes ajenos.",
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "termino": "ciberdelito",
+  "simple": "Delito cometido usando computadores o redes.",
+  "tecnica": "Conducta penal ejecutada mediante sistemas informáticos o contra ellos. Incluye tanto delitos tradicionales cometidos por medios digitales como delitos que solo existen en el entorno informático.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "sistema informático",
+  "simple": "Equipos y programas que procesan datos.",
+  "tecnica": "Conjunto de dispositivos y programas dedicados al tratamiento automatizado de información.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "dato informático",
+  "simple": "Información digital almacenada o transmitida por un sistema.",
+  "tecnica": "Representación de hechos o información en forma procesable por un sistema informático.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "acceso ilícito",
+  "simple": "Entrar a un sistema sin permiso.",
+  "tecnica": "Ingreso no autorizado a un sistema informático, sancionado penalmente. Constituye una de las conductas básicas de la delincuencia informática, según lo que disponga la legislación vigente.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "sabotaje informático",
+  "simple": "Dañar o inutilizar un sistema o sus datos.",
+  "tecnica": "Conducta de obstaculizar, alterar o destruir sistemas o datos informáticos.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "phishing",
+  "simple": "Engaño por correo o mensaje para robar claves o dinero.",
+  "tecnica": "Técnica de fraude que suplanta una identidad para obtener datos o dinero de la víctima.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "suplantación de identidad",
+  "simple": "Hacerse pasar por otra persona.",
+  "tecnica": "Uso indebido de la identidad de otra persona para engañar u obtener beneficios.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "ransomware",
+  "simple": "Programa que bloquea datos y exige pago para liberarlos.",
+  "tecnica": "Software malicioso que cifra información y exige un rescate, base de extorsión digital.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "malware",
+  "simple": "Programa malicioso que daña o espía.",
+  "tecnica": "Programa informático diseñado para dañar, espiar o controlar sistemas. Comprende virus, troyanos y otros programas usados para cometer delitos informáticos.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "grooming",
+  "simple": "Engaño de un adulto a un menor por internet con fines sexuales.",
+  "tecnica": "Conducta de contacto con un menor mediante medios tecnológicos con propósito sexual.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "material de explotación sexual infantil",
+  "simple": "Imágenes de abuso de menores, cuya posesión y difusión son delito.",
+  "tecnica": "Contenido que representa abuso sexual de menores, cuya producción, tenencia y difusión se sancionan.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "Convenio de Budapest",
+  "simple": "Tratado internacional sobre ciberdelincuencia.",
+  "tecnica": "Instrumento internacional que armoniza delitos informáticos y regula la cooperación probatoria.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "prueba digital",
+  "simple": "Información electrónica usada para probar hechos.",
+  "tecnica": "Datos electrónicos admitidos como prueba, que exigen autenticidad e integridad.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "hash",
+  "simple": "Huella matemática que permite verificar que un archivo no cambió.",
+  "tecnica": "Resultado de una función criptográfica usada para comprobar la integridad de la evidencia digital.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "imagen forense",
+  "simple": "Copia exacta de un dispositivo digital para analizarla sin alterar el original.",
+  "tecnica": "Copia bit a bit de un medio de almacenamiento, realizada para preservar y analizar la evidencia.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "fuente abierta",
+  "simple": "Información accesible al público sin permisos especiales.",
+  "tecnica": "Información disponible públicamente, utilizada en investigaciones de inteligencia de fuentes abiertas.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "adolescente infractor",
+  "simple": "Joven que cometió un delito y es juzgado por un sistema especial.",
+  "tecnica": "Persona que, en la edad legalmente fijada, es responsable penalmente bajo un régimen propio.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "sanción penal adolescente",
+  "simple": "Consecuencia del delito para un joven, enfocada en su reinserción.",
+  "tecnica": "Sanciones del régimen adolescente, con finalidad educativa y de reintegración social.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "internación en régimen cerrado",
+  "simple": "Privación de libertad del adolescente en un centro.",
+  "tecnica": "Sanción privativa de libertad para adolescentes que se cumple en centros especializados.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "libertad asistida",
+  "simple": "Sanción en que el joven vive en comunidad con apoyo y control.",
+  "tecnica": "Sanción que sujeta al adolescente a supervisión y programas, sin privarlo de libertad.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "Servicio Nacional de Menores",
+  "simple": "Institución que atiende a jóvenes en protección y justicia penal.",
+  "tecnica": "Servicio público que administra centros y programas para niños y adolescentes.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "pena privativa de libertad",
+  "simple": "Castigo que consiste en encierro.",
+  "tecnica": "Pena que restringe la libertad ambulatoria mediante reclusión. Puede cumplirse en distintos regímenes según su duración y la normativa penitenciaria vigente.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "libertad condicional",
+  "simple": "Salida anticipada de la cárcel con condiciones.",
+  "tecnica": "Beneficio que permite cumplir parte de la condena en libertad, sujeto a requisitos.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "beneficio intrapenitenciario",
+  "simple": "Permiso o ventaja que se obtiene en la cárcel por buen comportamiento.",
+  "tecnica": "Beneficio otorgado a condenados en razón de su conducta, como los permisos de salida.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "régimen penitenciario",
+  "simple": "Reglas de vida y trato en las cárceles.",
+  "tecnica": "Conjunto de normas que regulan el funcionamiento de los establecimientos penales.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "conmutación de pena",
+  "simple": "Reemplazo de una pena por otra menos gravosa.",
+  "tecnica": "Gracia por la cual se sustituye una pena por otra más benigna.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "indulto particular",
+  "simple": "Perdón de la pena a una persona concreta.",
+  "tecnica": "Gracia que remite o reduce una pena, concedida en los casos que la ley permite.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "eliminación de antecedentes",
+  "simple": "Borrar el registro de condena una vez cumplida la pena.",
+  "tecnica": "Procedimiento que permite cancelar anotaciones penales una vez cumplidos los requisitos.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "Reglas Mandela",
+  "simple": "Reglas internacionales sobre trato digno a las personas presas.",
+  "tecnica": "Estándares de Naciones Unidas para el tratamiento de reclusos. Sirven de parámetro para evaluar las condiciones de reclusión, aunque no son un tratado vinculante.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "seguridad privada",
+  "simple": "Servicios de vigilancia ofrecidos por empresas particulares.",
+  "tecnica": "Actividades de protección de personas y bienes ejercidas por privados bajo regulación estatal.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "guardia de seguridad",
+  "simple": "Persona que vigila un lugar contratada por privados.",
+  "tecnica": "Trabajador de seguridad privada autorizado para vigilar y proteger instalaciones.",
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "termino": "igualdad formal",
+  "simple": "Que la ley trate igual a todas las personas.",
+  "tecnica": "Principio de igualdad ante la ley sin distinciones arbitrarias. Es el punto de partida del principio de igualdad, que se complementa con la igualdad sustantiva.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "igualdad sustantiva",
+  "simple": "Igualdad real en resultados, no solo en el texto de la ley.",
+  "tecnica": "Enfoque que considera las condiciones reales de las personas y exige medidas para corregir desigualdades.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "categoría sospechosa",
+  "simple": "Característica, como el sexo, cuyo uso para distinguir se mira con mucha desconfianza.",
+  "tecnica": "Criterio de distinción presumido discriminatorio, que requiere justificación estricta. Su uso exige un control más estricto de razonabilidad y proporcionalidad por parte del juez.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "discriminación indirecta",
+  "simple": "Regla neutra en apariencia que perjudica a un grupo.",
+  "tecnica": "Discriminación que surge de normas o prácticas aparentemente neutras que afectan desproporcionadamente a un grupo.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "discriminación directa",
+  "simple": "Trato desigual explícito por una característica.",
+  "tecnica": "Trato diferenciado desfavorable basado de forma expresa en un motivo prohibido.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "acción afirmativa",
+  "simple": "Medida temporal para corregir desigualdades históricas.",
+  "tecnica": "Medida especial que favorece a grupos en desventaja para alcanzar igualdad sustantiva.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "género",
+  "simple": "Roles y características que la sociedad asigna a hombres y mujeres.",
+  "tecnica": "Construcción social de atributos y roles asociados a lo masculino y femenino, distinta del sexo biológico.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "sexo",
+  "simple": "Características biológicas que distinguen a hombres y mujeres.",
+  "tecnica": "Conjunto de rasgos biológicos, distinto del género como construcción social.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "identidad de género",
+  "simple": "Vivencia interna de cada persona sobre su género.",
+  "tecnica": "Experiencia personal del género, que puede o no corresponder con el sexo asignado al nacer.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "orientación sexual",
+  "simple": "Atracción afectiva y sexual hacia otras personas.",
+  "tecnica": "Capacidad de atracción emocional y sexual hacia personas de un sexo, de otro o de ambos.",
+  "modulos": [
+   86
+  ],
+  "confundir": "No es lo mismo que la identidad de género."
+ },
+ {
+  "termino": "sesgo de género",
+  "simple": "Prejuicio que afecta decisiones por el género de las personas.",
+  "tecnica": "Predisposición basada en estereotipos de género que puede distorsionar un razonamiento o decisión.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "CEDAW",
+  "simple": "Convención internacional contra la discriminación hacia las mujeres.",
+  "tecnica": "Convención de Naciones Unidas sobre eliminación de toda forma de discriminación contra la mujer.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "Convención de Belém do Pará",
+  "simple": "Tratado americano contra la violencia hacia las mujeres.",
+  "tecnica": "Convención interamericana para prevenir, sancionar y erradicar la violencia contra la mujer.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "violencia psicológica",
+  "simple": "Maltrato que daña la mente o la autoestima.",
+  "tecnica": "Forma de violencia que afecta la integridad emocional mediante humillación, control o amenazas.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "violencia económica",
+  "simple": "Control del dinero para dominar a otra persona.",
+  "tecnica": "Conducta que limita o controla recursos económicos de la víctima como forma de dominio.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "violencia sexual",
+  "simple": "Cualquier acto sexual impuesto sin consentimiento.",
+  "tecnica": "Actos de naturaleza sexual cometidos sin consentimiento, mediante fuerza, coacción o abuso.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "violencia en el pololeo",
+  "simple": "Maltrato dentro de relaciones de pareja sin convivencia.",
+  "tecnica": "Violencia ocurrida en relaciones de pareja sin convivencia, reconocida por la normativa.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "medida cautelar de protección",
+  "simple": "Medida urgente para proteger a una víctima durante el proceso.",
+  "tecnica": "Medida provisoria decretada para resguardar a la víctima mientras se tramita el proceso.",
+  "modulos": [
+   86,
+   34
+  ]
+ },
+ {
+  "termino": "femicidio íntimo",
+  "simple": "Muerte de una mujer a manos de su pareja o expareja.",
+  "tecnica": "Homicidio de una mujer cometido por su pareja o ex pareja, hipótesis agravada.",
+  "modulos": [
+   86,
+   32
+  ]
+ },
+ {
+  "termino": "derechos reproductivos",
+  "simple": "Derecho a decidir sobre tener o no hijos.",
+  "tecnica": "Derechos relativos a la autonomía de las personas en materia de procreación.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "derechos sexuales",
+  "simple": "Derecho a vivir la sexualidad libremente y con seguridad.",
+  "tecnica": "Derechos a decidir de forma libre sobre la propia sexualidad y a no sufrir violencia.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "cambio de sexo registral",
+  "simple": "Modificar el nombre y sexo en el registro civil.",
+  "tecnica": "Procedimiento de reconocimiento legal de la identidad de género ante autoridad competente.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "transversalización de género",
+  "simple": "Incorporar el enfoque de género en toda política pública.",
+  "tecnica": "Estrategia de integrar la perspectiva de género en el diseño y evaluación de políticas.",
+  "modulos": [
+   86
+  ]
+ },
+ {
+  "termino": "brecha de género",
+  "simple": "Diferencia entre hombres y mujeres en acceso a recursos u oportunidades.",
+  "tecnica": "Diferencia medible entre mujeres y hombres en indicadores como empleo, ingresos o participación.",
+  "modulos": [
+   86
+  ]
+ }
+]

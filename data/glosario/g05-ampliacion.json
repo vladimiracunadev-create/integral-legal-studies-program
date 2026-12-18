@@ -1,0 +1,1156 @@
+[
+ {
+  "termino": "ius puniendi",
+  "simple": "Es el poder del Estado para castigar a quien comete un delito. Ese poder tiene límites que protegen a las personas.",
+  "tecnica": "Facultad del Estado de crear delitos y aplicar penas. En un Estado de derecho está limitada por la Constitución, los tratados de derechos humanos y los principios penales, como legalidad, lesividad, culpabilidad y proporcionalidad.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "principio de lesividad",
+  "simple": "Solo debería castigarse lo que daña o pone en peligro algo importante para la sociedad.",
+  "tecnica": "Principio que exige que la conducta lesione o ponga en peligro un bien jurídico para ser punible. Limita la creación de delitos que sancionan meras conductas inmorales o desobedientes sin afectación de bienes.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "última ratio",
+  "simple": "El castigo penal debe ser el último recurso, cuando otras soluciones no bastan.",
+  "tecnica": "Idea de que el derecho penal es subsidiario y fragmentario: solo debe intervenir frente a las lesiones más graves de bienes jurídicos cuando otros medios de control, civiles o administrativos, resultan insuficientes.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "ley penal en blanco",
+  "simple": "Es una ley penal que prohíbe algo pero deja a otra norma el detalle de qué conducta exacta se castiga.",
+  "tecnica": "Norma que describe la sanción pero remite, para completar la conducta típica, a otra norma de igual o inferior jerarquía. Su validez se discute frente a la exigencia de ley en materia penal y su certeza.",
+  "confundir": "No es una ley incompleta o defectuosa: el complemento viene de otra norma.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "analogía in malam partem",
+  "simple": "Aplicar una ley penal a un caso parecido que la ley no menciona, perjudicando al acusado. Está prohibido.",
+  "tecnica": "Aplicación de un tipo o de una pena a un caso no previsto, por semejanza con uno regulado, en perjuicio del imputado. Está prohibida por el principio de legalidad; la analogía favorable al reo es discutida.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "delito",
+  "simple": "Es una conducta que la ley castiga con una pena, realizada de forma voluntaria y culpable.",
+  "tecnica": "Conducta típica, antijurídica y culpable, según el concepto dogmático. El Código Penal lo define como acción u omisión voluntaria penada por la ley y clasifica los hechos punibles según su gravedad.",
+  "modulos": [
+   30,
+   32
+  ]
+ },
+ {
+  "termino": "crimen, simple delito y falta",
+  "simple": "Son las tres categorías de gravedad de los hechos castigados: de más grave a menos grave.",
+  "tecnica": "Clasificación tripartita del Código Penal según la pena asignada al hecho: crímenes, simples delitos y faltas. Incide en reglas de procedimiento, de tentativa, de prescripción y de competencia.",
+  "modulos": [
+   30,
+   31,
+   33
+  ]
+ },
+ {
+  "termino": "tipo penal",
+  "simple": "Es la descripción que hace la ley de la conducta prohibida.",
+  "tecnica": "Descripción legal de una conducta que se amenaza con una pena. Tiene elementos objetivos (conducta, resultado, sujetos, circunstancias) y subjetivos (dolo y, en ciertos casos, otros elementos).",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "sujeto activo y sujeto pasivo",
+  "simple": "El activo es quien comete el delito y el pasivo es quien sufre el daño directo.",
+  "tecnica": "El sujeto activo es quien realiza la conducta típica. El sujeto pasivo es el titular del bien jurídico protegido. No siempre coincide con quien resulta perjudicado en general ni con la víctima procesal.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "nexo causal",
+  "simple": "Es el vínculo que muestra que el resultado dañoso fue producido por la conducta del acusado.",
+  "tecnica": "Relación entre la conducta y el resultado exigida en los delitos de resultado. Se analiza con teorías como la equivalencia de condiciones, corregida luego por criterios de imputación objetiva.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "omisión (penal)",
+  "simple": "Es no hacer algo que la ley esperaba que hicieras y que podías hacer.",
+  "tecnica": "Forma de conducta consistente en no realizar la acción esperada. La omisión propia está descrita en un tipo específico; la impropia o comisión por omisión supone un deber de garante respecto del resultado.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "omisión impropia",
+  "simple": "Es cuando alguien que tenía el deber de proteger algo no actúa y por eso ocurre un daño grave.",
+  "tecnica": "También llamada comisión por omisión: quien tiene posición de garante no evita un resultado típico y responde como si lo hubiera producido. Es discutida su compatibilidad con la legalidad cuando el tipo no la prevé.",
+  "confundir": "Se confunde con la omisión propia, que es un delito autónomo de no actuar.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "delito de resultado",
+  "simple": "Es un delito que se completa cuando ocurre un daño o efecto concreto.",
+  "tecnica": "Tipo que exige la producción de un resultado separable de la acción, como la muerte en el homicidio. Requiere relación causal e imputación objetiva entre la conducta y ese resultado.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "delito de peligro",
+  "simple": "Se castiga aunque no ocurra daño, porque la conducta crea un riesgo para algo importante.",
+  "tecnica": "Tipo que sanciona la creación de un riesgo para un bien jurídico, sin exigir lesión. Puede ser de peligro concreto, si el riesgo debe producirse efectivamente, o abstracto, si la ley presume el riesgo.",
+  "modulos": [
+   30,
+   32
+  ]
+ },
+ {
+  "termino": "delito de mera actividad",
+  "simple": "Es un delito que se comete con realizar la conducta, sin importar un resultado posterior.",
+  "tecnica": "Tipo que se consuma con la ejecución de la conducta descrita, sin exigir un resultado separado. Se distingue de los delitos de resultado en la causalidad y en la tentativa.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "dolo directo",
+  "simple": "Es cuando la persona quiere el resultado y actúa para lograrlo.",
+  "tecnica": "Forma de dolo en que el autor persigue el resultado o sabe con certeza que se producirá. Se distingue del dolo eventual, donde acepta como posible un resultado que no busca.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "cuasidelito",
+  "simple": "Es un delito cometido sin intención de causar el daño, por descuido o imprudencia.",
+  "tecnica": "Hecho que causa un mal y que, si se hubiera ejecutado con malicia, constituiría delito, pero se comete por culpa. Solo se castiga cuando la ley lo dispone expresamente.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "error de prohibición",
+  "simple": "Es creer por equivocación que lo que haces está permitido por la ley.",
+  "tecnica": "Falsa representación sobre la ilicitud de la conducta o sobre la existencia de una justificante. Si es inevitable excluye la culpabilidad; si es evitable puede atenuar la responsabilidad.",
+  "confundir": "No es el error de tipo, que recae sobre los hechos y no sobre su prohibición.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "causa de justificación",
+  "simple": "Es una situación en que la ley permite hacer algo que normalmente sería delito.",
+  "tecnica": "Circunstancia que excluye la antijuridicidad de una conducta típica porque el ordenamiento la autoriza, como la legítima defensa, el estado de necesidad justificante y el cumplimiento de un deber.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "estado de necesidad",
+  "simple": "Es causar un daño menor para evitar uno mayor que amenaza a alguien.",
+  "tecnica": "Situación en que se sacrifica un bien jurídico para evitar un mal mayor, propio o ajeno, no evitable de otro modo. Puede justificar o exculpar según la ponderación entre los bienes en conflicto.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "cumplimiento de un deber",
+  "simple": "Es actuar porque la ley o una orden legítima lo exige, aunque se cause un daño.",
+  "tecnica": "Causa de justificación que exime de responsabilidad a quien realiza una conducta típica por exigírselo un deber jurídico, como el funcionario que cumple su función dentro de los límites legales.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "ejercicio legítimo de un derecho",
+  "simple": "Es hacer algo que normalmente sería delito pero que la ley reconoce como un derecho.",
+  "tecnica": "Causa de justificación según la cual la conducta típica realizada en ejercicio de un derecho, dentro de sus límites, no es antijurídica. El exceso puede quedar fuera de la justificante.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "inexigibilidad de otra conducta",
+  "simple": "Es cuando no se puede pedir razonablemente a alguien que actúe de otro modo.",
+  "tecnica": "Fundamento general de varias causas de exculpación: en circunstancias extraordinarias no se puede exigir al autor un comportamiento conforme a derecho, por lo que se excluye o disminuye la culpabilidad.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "fuerza irresistible y miedo insuperable",
+  "simple": "Son presiones tan fuertes que la persona no tuvo verdadera posibilidad de actuar de otro modo.",
+  "tecnica": "Eximentes de responsabilidad vinculadas a la exculpación: obrar violentado por una fuerza irresistible o impulsado por un miedo insuperable. Exigen que la presión sea tal que no pueda reprocharse la conducta.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "delito frustrado",
+  "simple": "Es cuando la persona hizo todo lo necesario para cometer el delito, pero el resultado no ocurrió por causas ajenas.",
+  "tecnica": "Grado de desarrollo en que el autor realiza todo lo que de su parte es necesario para consumar el delito, pero el resultado no se produce por causas independientes de su voluntad.",
+  "confundir": "No es lo mismo que la tentativa, donde el autor no alcanza a ejecutar todo.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "actos preparatorios",
+  "simple": "Son los pasos previos, como planear o conseguir herramientas, que normalmente no se castigan.",
+  "tecnica": "Conductas anteriores al comienzo de ejecución del delito. Por regla general son impunes, salvo que la ley los sancione expresamente, como la conspiración y proposición en ciertos delitos.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "autoría",
+  "simple": "Autor es quien realiza el delito y tiene dominio de lo que ocurre.",
+  "tecnica": "Calidad de quien ejecuta el hecho típico como propio. Comprende al autor directo, al coautor y al autor mediato. Se distingue de la participación, que supone intervención accesoria.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "coautoría",
+  "simple": "Son varias personas que cometen juntas el delito, repartiéndose las tareas.",
+  "tecnica": "Realización conjunta del hecho por varias personas con división del trabajo y concierto previo o simultáneo. Cada coautor responde por el hecho completo dentro de lo acordado.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "autoría mediata",
+  "simple": "Es cuando alguien comete un delito usando a otra persona como un instrumento.",
+  "tecnica": "Forma de autoría en que el autor realiza el hecho a través de otro que actúa sin responsabilidad plena, por error, coacción o inimputabilidad, o a través de un aparato organizado de poder.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "inducción",
+  "simple": "Es convencer a otra persona de cometer un delito que antes no pensaba cometer.",
+  "tecnica": "Forma de participación en que se determina directamente a otro a ejecutar un delito. Exige que el inducido tome la decisión y la ejecute, y se sanciona como autor en el sistema chileno.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "cómplice",
+  "simple": "Es quien ayuda a cometer el delito, pero sin ser su autor principal.",
+  "tecnica": "Quien coopera a la ejecución del hecho por actos anteriores o simultáneos sin ser autor ni inductor. Su pena es, por regla general, menor que la del autor.",
+  "confundir": "Se confunde con el encubridor, cuya ayuda ocurre después del delito.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "encubrimiento",
+  "simple": "Es ayudar a alguien después de un delito, por ejemplo escondiendo a la persona o las pruebas.",
+  "tecnica": "Intervención posterior a la ejecución del delito, sin acuerdo previo, consistente en aprovecharse de sus efectos, ocultar al responsable o los instrumentos, o favorecerlo. Tiene tratamiento punitivo propio.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "concurso aparente de leyes",
+  "simple": "Es cuando parece que varias leyes penales se aplican, pero en realidad solo una corresponde.",
+  "tecnica": "Situación en que una misma conducta parece caer en varios tipos penales, pero solo uno la abarca por completo, según criterios como especialidad, consunción y subsidiariedad. No hay verdadero concurso de delitos.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "concurso ideal",
+  "simple": "Es cuando un solo hecho constituye dos o más delitos a la vez.",
+  "tecnica": "Supuesto en que una sola conducta infringe varias disposiciones penales o un mismo tipo repetidamente. Se aplica en general la pena del delito más grave.",
+  "modulos": [
+   30,
+   31
+  ]
+ },
+ {
+  "termino": "concurso real",
+  "simple": "Son varios hechos distintos que constituyen varios delitos, juzgados juntos.",
+  "tecnica": "Pluralidad de conductas independientes que configuran varios delitos de un mismo autor. Su tratamiento punitivo depende de las reglas de acumulación o absorción previstas por la ley.",
+  "modulos": [
+   30,
+   31
+  ]
+ },
+ {
+  "termino": "delito continuado",
+  "simple": "Son varias acciones parecidas, con un mismo propósito, que se tratan como un solo delito.",
+  "tecnica": "Figura dogmática en que varias acciones homogéneas, con unidad de designio y de bien jurídico, se consideran jurídicamente un solo delito. Su admisión en la ley chilena es discutida.",
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "termino": "pena",
+  "simple": "Es el castigo que impone un tribunal a quien es declarado culpable de un delito.",
+  "tecnica": "Sanción jurídica que el Estado impone, mediante sentencia firme, a quien ha cometido un delito. Se orienta por fines de prevención, retribución y reinserción según la teoría que se adopte.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "presidio y reclusión",
+  "simple": "Son dos nombres de penas de cárcel, que varían en gravedad y en duración.",
+  "tecnica": "Penas privativas de libertad previstas en el Código Penal, divididas en grados según su duración (menor, mayor, perpetuo). Presidio es en general más grave que reclusión en su régimen.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "pena restrictiva de libertad",
+  "simple": "Es una pena que limita dónde puede estar la persona, sin encerrarla en una cárcel.",
+  "tecnica": "Sanción que restringe la libertad de residencia o de circulación del condenado, como el confinamiento, el extrañamiento, el relegamiento y el destierro, según el catálogo del Código Penal.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "multa",
+  "simple": "Es una pena que obliga a pagar una suma de dinero al Estado.",
+  "tecnica": "Pena pecuniaria consistente en el pago de una cantidad de dinero, que se determina según la ley y la situación del condenado. Su incumplimiento puede dar lugar a sustitución o apremios.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "inhabilitación",
+  "simple": "Es la pérdida del derecho a ejercer un cargo, un oficio o ciertos derechos por un tiempo.",
+  "tecnica": "Pena que priva o suspende al condenado de cargos públicos, derechos políticos o profesiones, de forma absoluta o especial, perpetua o temporal. Puede ser pena principal o accesoria.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "pena accesoria",
+  "simple": "Es una pena adicional que se agrega automáticamente a la pena principal.",
+  "tecnica": "Sanción que la ley impone en conjunto con la pena principal, como la suspensión o inhabilitación de cargos u oficios mientras dura la condena. Sigue la suerte de la pena principal.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "circunstancia atenuante",
+  "simple": "Es un hecho que permite bajar la pena porque reduce la gravedad o la culpa del acusado.",
+  "tecnica": "Circunstancia modificatoria que disminuye la responsabilidad penal, como la irreprochable conducta anterior o la colaboración sustancial. Incide en la determinación de la pena dentro del marco legal.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "circunstancia agravante",
+  "simple": "Es un hecho que permite subir la pena porque hace el delito más grave o reprochable.",
+  "tecnica": "Circunstancia modificatoria que aumenta la responsabilidad penal, como la alevosía o la reincidencia. Opera en la determinación de la pena conforme a las reglas legales de compensación.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "circunstancia eximente",
+  "simple": "Es una situación que impide que el acusado sea castigado, aunque haya realizado el hecho.",
+  "tecnica": "Circunstancia que excluye la responsabilidad penal, como la legítima defensa o la demencia. Distinta de la mera atenuante, que solo reduce la pena.",
+  "modulos": [
+   30,
+   31
+  ]
+ },
+ {
+  "termino": "reincidencia",
+  "simple": "Es cometer un nuevo delito después de haber sido condenado antes por otro.",
+  "tecnica": "Circunstancia agravante que se configura cuando el condenado comete un nuevo delito tras haber sido sentenciado por otro anterior, en los términos que fija el Código Penal.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "irreprochable conducta anterior",
+  "simple": "Es no tener condenas previas ni antecedentes penales, lo que puede rebajar la pena.",
+  "tecnica": "Circunstancia atenuante que beneficia a quien no ha sido condenado antes por delito. Se acredita normalmente con el extracto de filiación y antecedentes del imputado.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "libertad vigilada",
+  "simple": "Es cumplir la pena en libertad, pero con control y obligaciones impuestas por un delegado.",
+  "tecnica": "Pena sustitutiva que permite al condenado cumplir en libertad bajo la supervisión de un delegado, con un plan de intervención individual y condiciones fijadas por el tribunal.",
+  "modulos": [
+   31,
+   43
+  ]
+ },
+ {
+  "termino": "remisión condicional de la pena",
+  "simple": "Es no cumplir la pena en la cárcel si se cumplen ciertas condiciones durante un tiempo.",
+  "tecnica": "Pena sustitutiva que suspende el cumplimiento de la pena privativa mientras el condenado observe condiciones y sea controlado periódicamente. Su incumplimiento puede llevar a ejecutar la pena original.",
+  "modulos": [
+   31,
+   43
+  ]
+ },
+ {
+  "termino": "reclusión nocturna y reclusión parcial",
+  "simple": "Es cumplir la pena durmiendo en un recinto, pero pudiendo salir durante el día.",
+  "tecnica": "Pena sustitutiva consistente en permanecer en el domicilio o recinto durante ciertos períodos, usualmente la noche, manteniendo la libertad en otras horas, bajo control.",
+  "confundir": "No es el arresto domiciliario cautelar, que es una medida previa a la condena.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "abono de tiempo",
+  "simple": "Es descontar de la condena el tiempo que la persona ya estuvo detenida o en prisión preventiva.",
+  "tecnica": "Cómputo, en la sentencia, del tiempo que el condenado estuvo privado de libertad en la causa, que se abona a la pena impuesta.",
+  "modulos": [
+   31,
+   33
+  ]
+ },
+ {
+  "termino": "prescripción de la acción penal",
+  "simple": "Es perder la posibilidad de perseguir un delito porque ha pasado demasiado tiempo.",
+  "tecnica": "Causal de extinción de la responsabilidad penal por el transcurso del tiempo sin que se persiga el delito. El plazo depende de la gravedad del hecho y se computa conforme a la ley.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "prescripción de la pena",
+  "simple": "Es perder la posibilidad de hacer cumplir una pena porque ha pasado demasiado tiempo.",
+  "tecnica": "Causal de extinción de la responsabilidad penal por el transcurso del tiempo sin que la pena impuesta sea ejecutada. Sus plazos y su cómputo dependen del tipo de pena.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "indulto",
+  "simple": "Es el perdón total o parcial de una pena concedido por la autoridad.",
+  "tecnica": "Gracia que perdona o conmuta una pena impuesta por sentencia firme, en los casos y condiciones que fije la ley. No borra el delito ni sus efectos civiles.",
+  "confundir": "No es la amnistía, que borra el delito y sus efectos penales.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "amnistía",
+  "simple": "Es una ley que borra un delito o sus efectos penales, como si no se hubiera cometido.",
+  "tecnica": "Medida legal que extingue la responsabilidad penal por ciertos hechos y elimina los efectos de las condenas. Su alcance respecto de delitos graves está limitado por el derecho internacional de los derechos humanos.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "extinción de la responsabilidad penal",
+  "simple": "Son las razones por las que ya no se puede castigar, como la muerte o el paso del tiempo.",
+  "tecnica": "Conjunto de causas que ponen fin a la responsabilidad penal, como la muerte del condenado, el cumplimiento de la condena, el indulto, la amnistía y la prescripción.",
+  "modulos": [
+   31
+  ]
+ },
+ {
+  "termino": "acción civil en el proceso penal",
+  "simple": "Es la demanda para exigir una indemnización por el daño causado por el delito, presentada dentro del juicio penal.",
+  "tecnica": "Acción para obtener la reparación de los perjuicios derivados del delito. Puede ejercerse en el proceso penal o ante el tribunal civil, con reglas de competencia y de incompatibilidad.",
+  "modulos": [
+   31,
+   35
+  ]
+ },
+ {
+  "termino": "homicidio simple",
+  "simple": "Es matar a otra persona sin que concurran las circunstancias que lo hacen más grave.",
+  "tecnica": "Delito contra la vida que consiste en matar a otro sin que concurran las circunstancias del homicidio calificado ni de los tipos especiales, como el parricidio o el infanticidio.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "infanticidio",
+  "simple": "Es el delito de matar a un recién nacido dentro de un tiempo cercano al parto.",
+  "tecnica": "Delito contra la vida en que se mata a un niño dentro de las primeras horas o días tras el parto, según el tipo penal. Su vigencia y su alcance deben verificarse en el texto legal vigente.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "aborto",
+  "simple": "Es la interrupción del embarazo, regulada de forma especial por la ley penal.",
+  "tecnica": "Delito contra la vida del que está por nacer, con tipos distintos según quién lo ejecute y con qué consentimiento. Existen causales de despenalización. PENDIENTE DE VERIFICAR su régimen vigente.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "auxilio al suicidio",
+  "simple": "Es ayudar a otra persona a quitarse la vida, lo que la ley castiga.",
+  "tecnica": "Delito consistente en prestar ayuda para que otra persona se quite la vida. Se distingue del homicidio porque la decisión y el acto final corresponden a la víctima.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "homicidio en riña",
+  "simple": "Es una muerte ocurrida en una pelea entre varias personas, sin que se sepa quién la causó.",
+  "tecnica": "Figura en que, en una riña o pelea confusa, se produce una muerte sin que conste su autor concreto. La ley establece una responsabilidad especial para los que ejercieron violencia.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "lesiones",
+  "simple": "Son los daños al cuerpo o la salud de una persona causados por otra.",
+  "tecnica": "Delitos contra la integridad corporal y la salud, graduados según su gravedad, como lesiones graves, menos graves y leves. La gradación depende del daño y del tiempo de incapacidad o enfermedad.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "sustracción de menores",
+  "simple": "Es llevarse a un niño o niña de su casa o de quien lo cuida, sin autorización.",
+  "tecnica": "Delito contra la libertad que consiste en sacar a un menor de la guarda de quien la ejerce, o retenerlo, sin su autorización legítima. Tiene reglas propias cuando la comete un padre o madre.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "amenazas",
+  "simple": "Es anunciar a alguien que se le hará un mal, para asustarlo o presionarlo.",
+  "tecnica": "Delito contra la libertad e integridad moral consistente en anunciar un mal grave y verosímil a otro, a su familia o bienes. Se distingue según se exija o no una condición.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "coacción",
+  "simple": "Es obligar a alguien, con violencia o amenaza, a hacer o dejar de hacer algo.",
+  "tecnica": "Delito que consiste en forzar a otro, mediante violencia o intimidación, a ejecutar u omitir algo contra su voluntad. Protege la libertad de decisión y de actuar.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "violación",
+  "simple": "Es el acto sexual sin consentimiento, con fuerza, amenaza o aprovechando la indefensión de la víctima.",
+  "tecnica": "Delito sexual consistente en el acceso carnal por vías determinadas, sin consentimiento válido, con fuerza, intimidación, privación de sentido o con menores de la edad que fija la ley.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "abuso sexual",
+  "simple": "Son actos sexuales sin consentimiento que no llegan a ser una violación.",
+  "tecnica": "Delito sexual que consiste en acciones de significación sexual y relevancia, sin acceso carnal, realizadas sin consentimiento o aprovechando la edad o vulnerabilidad de la víctima.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "estupro",
+  "simple": "Es el acto sexual con una persona menor, que no es violación, pero en que hay engaño o abuso de confianza.",
+  "tecnica": "Delito sexual en que se accede carnalmente a una persona mayor de cierta edad legal pero menor de la edad que fija la ley, aprovechando abuso de confianza, engaño o desamparo.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "exhibicionismo",
+  "simple": "Es mostrar los genitales o realizar actos sexuales ante otros, sin su consentimiento.",
+  "tecnica": "Delito consistente en realizar actos de significación sexual ante terceros sin su aceptación, o exhibir sus partes íntimas, en lugares públicos o privados según el tipo.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "violación de morada",
+  "simple": "Es entrar a la casa de otra persona sin su permiso y contra su voluntad.",
+  "tecnica": "Delito contra la inviolabilidad del domicilio que consiste en entrar en morada ajena contra la voluntad de quien la habita. Protege la intimidad y la privacidad del espacio domiciliario.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "calumnia",
+  "simple": "Es acusar falsamente a alguien de haber cometido un delito.",
+  "tecnica": "Delito contra el honor que consiste en imputar falsamente a otro un delito determinado, perseguible de oficio. Se distingue de la injuria, que ofende sin atribuir un delito específico.",
+  "confundir": "No es injuria: la calumnia atribuye un delito específico falso.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "robo con fuerza",
+  "simple": "Es apropiarse de cosas ajenas entrando o rompiendo algo para llegar a ellas.",
+  "tecnica": "Apropiación de cosa mueble ajena, sin voluntad de su dueño, con ánimo de lucro, empleando fuerza en las cosas, como escalamiento o fractura. Se distingue del robo con violencia o intimidación.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "robo en lugar habitado",
+  "simple": "Es entrar a una casa donde vive gente y llevarse cosas.",
+  "tecnica": "Modalidad de robo con fuerza que se comete entrando por medios señalados en la ley a una casa o lugar destinado a la habitación. Tiene una pena mayor que en lugar no habitado.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "robo por sorpresa",
+  "simple": "Es quitar una cosa de las manos o del cuerpo de alguien de forma rápida e inesperada.",
+  "tecnica": "Modalidad de robo en que la sustracción se realiza arrebatando la especie de las manos o del cuerpo de la víctima, sin violencia ni intimidación, aprovechando la sorpresa.",
+  "confundir": "No es el robo con violencia, que emplea fuerza sobre la persona.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "receptación",
+  "simple": "Es comprar, guardar o vender cosas que se sabe, o se debía saber, que eran robadas.",
+  "tecnica": "Delito consistente en tener, transportar, comprar, vender o comercializar especies provenientes de hurto, robo u otros delitos, conociendo su origen o no pudiendo menos que conocerlo.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "abigeato",
+  "simple": "Es el robo de animales de campo, como vacas, caballos u ovejas.",
+  "tecnica": "Delito contra la propiedad consistente en sustraer ganado u otros animales de las especies que la ley señala. Tiene un tratamiento penal propio y distinto del hurto común.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "usurpación",
+  "simple": "Es ocupar un terreno o una propiedad ajena sin derecho para ello.",
+  "tecnica": "Delito contra la propiedad inmueble que consiste en ocupar un inmueble ajeno con violencia o intimidación, o sin ellas, o en alterar sus límites o aprovechar aguas ajenas, según el tipo.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "apropiación indebida",
+  "simple": "Es quedarse con algo que se recibió con obligación de devolverlo o entregarlo.",
+  "tecnica": "Delito que consiste en apropiarse o distraer dinero, efectos o cosas muebles recibidas en depósito, comisión o administración, o por otro título que obligue a restituirlas.",
+  "confundir": "No es el hurto, donde la cosa no se recibe legítimamente.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "daños",
+  "simple": "Es destruir o estropear una cosa que pertenece a otra persona.",
+  "tecnica": "Delito contra la propiedad que consiste en destruir o deteriorar cosa ajena. Se distingue en los tipos según la causa o el medio empleado y el valor del perjuicio.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "incendio",
+  "simple": "Es provocar fuego en un lugar poniendo en peligro a las personas o los bienes.",
+  "tecnica": "Delito que consiste en incendiar edificios, bosques u otros objetos, con penas que varían según el lugar, la presencia de personas y el peligro que se genere.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "falsificación de instrumento público",
+  "simple": "Es hacer o alterar un documento oficial para que parezca verdadero.",
+  "tecnica": "Delito contra la fe pública que consiste en contrahacer o alterar un documento público, o hacerlo aparecer con contenido falso, en perjuicio de terceros o del interés social.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "enriquecimiento ilícito",
+  "simple": "Es tener un patrimonio que no se puede explicar con los ingresos legales de un funcionario.",
+  "tecnica": "Delito de la función pública que sanciona al funcionario que aumenta su patrimonio de manera significativa sin poder justificarlo con sus ingresos legítimos.",
+  "modulos": [
+   32,
+   41
+  ]
+ },
+ {
+  "termino": "tráfico ilícito de drogas",
+  "simple": "Es producir, vender o transportar sustancias prohibidas sin autorización.",
+  "tecnica": "Delito consistente en elaborar, producir, distribuir, transportar o comercializar sustancias estupefacientes o psicotrópicas sin autorización. Se distingue del consumo y del microtráfico según la ley.",
+  "modulos": [
+   32,
+   40
+  ]
+ },
+ {
+  "termino": "conducción en estado de ebriedad",
+  "simple": "Es manejar un vehículo con alcohol en el cuerpo en niveles que la ley castiga.",
+  "tecnica": "Delito de tránsito que sanciona conducir bajo la influencia del alcohol o de sustancias, cuando se supera el umbral legal o se acredita deterioro. Puede agravarse si causa lesiones o muerte.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "porte ilegal de arma",
+  "simple": "Es llevar consigo un arma sin tener autorización de la ley.",
+  "tecnica": "Delito de la legislación de control de armas que sanciona portar un arma de fuego o elemento controlado sin la inscripción, el permiso o la autorización legal respectivos.",
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "termino": "denuncia",
+  "simple": "Es avisar a la policía o a la fiscalía que ocurrió un delito.",
+  "tecnica": "Acto por el cual una persona pone en conocimiento de la autoridad la existencia de un hecho que puede ser delito. Algunos deben denunciar por mandato legal, como los funcionarios.",
+  "modulos": [
+   33,
+   35
+  ]
+ },
+ {
+  "termino": "carpeta investigativa",
+  "simple": "Es el archivo donde la fiscalía guarda todo lo que se investiga en un caso penal.",
+  "tecnica": "Expediente de la fiscalía con los antecedentes, diligencias, declaraciones y evidencias reunidos en la investigación. En Chile la ley la reserva a terceros y regula el acceso de los intervinientes.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "acción penal pública",
+  "simple": "Es la acción para perseguir delitos que el Estado investiga por sí mismo, sin que lo pida la víctima.",
+  "tecnica": "Acción que ejerce el Ministerio Público respecto de los delitos de persecución estatal, sin necesidad de instancia previa de la víctima. Es la regla general en el sistema.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "acción penal privada",
+  "simple": "Es la acción para delitos que solo se persiguen si la víctima presenta una querella.",
+  "tecnica": "Acción que solo puede ejercer la víctima, mediante querella, respecto de ciertos delitos menores señalados en la ley, como las injurias. La fiscalía no interviene en su persecución.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "acción penal previa instancia particular",
+  "simple": "Es cuando el Estado puede investigar solo si antes la víctima lo denuncia.",
+  "tecnica": "Categoría de delitos cuya persecución exige que la víctima o sus representantes den noticia a la autoridad antes de que el Ministerio Público inicie la investigación.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "investigación desformalizada",
+  "simple": "Es la etapa de investigación antes de que la persona sea informada formalmente de que se le investiga.",
+  "tecnica": "Fase en que el fiscal reúne antecedentes sin haber formalizado, de modo reservado. La ley limita lo que puede hacerse en ella sin intervención judicial.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "principio de oportunidad",
+  "simple": "Es la facultad de la fiscalía de no perseguir un caso cuando es de poca gravedad.",
+  "tecnica": "Facultad del Ministerio Público de no iniciar o abandonar la persecución cuando el hecho no compromete gravemente el interés público, en los casos y con los controles que fije la ley.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "facultad de no investigar",
+  "simple": "Es la decisión de la fiscalía de no investigar porque los hechos no constituyen delito.",
+  "tecnica": "Potestad del fiscal de no iniciar una investigación cuando los hechos no son constitutivos de delito o la responsabilidad penal está extinguida. Es controlable por la víctima.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "imputado",
+  "simple": "Es la persona a la que se investiga o acusa de un delito, antes de ser condenada.",
+  "tecnica": "Persona a quien se atribuye participación en un hecho punible, desde la primera actuación del procedimiento dirigida en su contra hasta la terminación del proceso. Goza de la presunción de inocencia.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "intervinientes",
+  "simple": "Son quienes participan en el proceso penal con derechos, como fiscal, imputado, defensor y víctima.",
+  "tecnica": "Sujetos procesales con facultades reconocidas por el Código Procesal Penal en el procedimiento: el Ministerio Público, el imputado y su defensor, la víctima y el querellante.",
+  "modulos": [
+   33,
+   35
+  ]
+ },
+ {
+  "termino": "audiencia de formalización",
+  "simple": "Es la audiencia donde el fiscal informa al imputado, ante el juez, que se le investiga por un delito.",
+  "tecnica": "Audiencia ante el juez de garantía en que el fiscal comunica verbalmente al imputado los hechos y su calificación. Suele ir seguida de debate sobre medidas cautelares.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "audiencia de control de detención",
+  "simple": "Es la audiencia en que un juez revisa si la detención fue legal.",
+  "tecnica": "Audiencia ante el juez de garantía a la que se lleva al detenido, en que se examina la legalidad de la detención y se resuelve si se formaliza y qué medidas cautelares se piden.",
+  "modulos": [
+   33,
+   36
+  ]
+ },
+ {
+  "termino": "detención",
+  "simple": "Es privar de libertad a alguien por un corto tiempo para ponerlo ante un juez.",
+  "tecnica": "Medida que priva a una persona de libertad ambulatoria por orden judicial o en casos de flagrancia, con el fin de ponerla a disposición del juez de garantía. Está sujeta a control.",
+  "modulos": [
+   33,
+   36
+  ]
+ },
+ {
+  "termino": "arresto domiciliario",
+  "simple": "Es permanecer en la casa, como medida cautelar mientras dura el proceso.",
+  "tecnica": "Medida cautelar personal que consiste en permanecer en el domicilio del imputado, total o parcialmente, mientras se tramita la causa. No es una condena.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "arraigo",
+  "simple": "Es la prohibición de salir del país o de la ciudad mientras dura la causa.",
+  "tecnica": "Medida cautelar personal que impide al imputado salir de la región o del país mientras dure el proceso, para asegurar su comparecencia. Puede aplicarse según los requisitos legales.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "medida cautelar real",
+  "simple": "Es la medida que protege bienes, como prohibir vender una propiedad, mientras dura el juicio.",
+  "tecnica": "Medida que recae sobre bienes del imputado o demandado para asegurar el cumplimiento de una eventual sentencia o evitar que se oculten, como la prohibición de gravar o enajenar.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "amparo ante el juez de garantía",
+  "simple": "Es pedir al juez que revise si una detención o una privación de libertad es legal.",
+  "tecnica": "Acción que puede ejercer toda persona privada de libertad, para que el juez de garantía examine la legalidad de su detención o las condiciones en que se encuentra.",
+  "modulos": [
+   33,
+   36
+  ]
+ },
+ {
+  "termino": "salida alternativa",
+  "simple": "Es una forma de terminar un caso penal sin llegar a un juicio completo.",
+  "tecnica": "Mecanismo que permite poner término al procedimiento sin sentencia condenatoria: la suspensión condicional del procedimiento y el acuerdo reparatorio. Exigen requisitos y aprobación del juez.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "sobreseimiento definitivo",
+  "simple": "Es una decisión que cierra para siempre un caso penal.",
+  "tecnica": "Resolución judicial que pone término al procedimiento respecto del imputado, con efecto de cosa juzgada, por las causales que fija la ley, como la inexistencia del hecho o la falta de participación.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "sobreseimiento temporal",
+  "simple": "Es una decisión que suspende un caso penal por un tiempo, hasta que aparezcan nuevos antecedentes.",
+  "tecnica": "Resolución que suspende el procedimiento cuando no hay fundamento para acusar pero sí posibilidad de que surjan nuevos antecedentes. No tiene efecto de cosa juzgada.",
+  "confundir": "No es el sobreseimiento definitivo, que cierra el caso en forma permanente.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "archivo provisional",
+  "simple": "Es cuando la fiscalía deja el caso guardado porque no hay datos para seguir investigando.",
+  "tecnica": "Decisión del Ministerio Público de suspender la investigación cuando no existen antecedentes para esclarecer el delito. Puede reabrirse si aparecen nuevos antecedentes.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "comunicación de no perseverar",
+  "simple": "Es cuando la fiscalía informa que no seguirá con el proceso porque no tiene pruebas suficientes.",
+  "tecnica": "Decisión del fiscal, tras formalizar, de no continuar con la persecución por falta de fundamento para acusar. Se comunica al juez y permite a la víctima formular su acusación particular.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "acusación",
+  "simple": "Es el documento donde la fiscalía dice qué delito atribuye al imputado y qué pruebas presentará.",
+  "tecnica": "Acto de la fiscalía que cierra la investigación y fija los hechos y la calificación jurídica por los que solicita pena. Debe cumplir los requisitos del Código Procesal Penal.",
+  "modulos": [
+   33,
+   34
+  ]
+ },
+ {
+  "termino": "audiencia de preparación del juicio oral",
+  "simple": "Es la audiencia en que se define qué pruebas se usarán en el juicio.",
+  "tecnica": "Audiencia ante el juez de garantía en que se discuten la acusación, se ofrece y se excluye prueba y se fija el objeto del juicio. Termina con el auto de apertura del juicio oral.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "auto de apertura del juicio oral",
+  "simple": "Es la resolución que fija qué se va a juzgar y con qué pruebas.",
+  "tecnica": "Resolución del juez de garantía que cierra la preparación, delimita la acusación, las pruebas admitidas y las partes, y se envía al tribunal de juicio oral.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "exclusión de prueba",
+  "simple": "Es la decisión del juez de dejar fuera una prueba que no puede usarse en el juicio.",
+  "tecnica": "Decisión del juez de garantía de no admitir pruebas por ser impertinentes, sobreabundantes, obtenidas con vulneración de garantías o por otras causales legales.",
+  "modulos": [
+   33,
+   34
+  ]
+ },
+ {
+  "termino": "juicio oral",
+  "simple": "Es la audiencia pública donde se presentan las pruebas ante los jueces y se decide si el acusado es culpable.",
+  "tecnica": "Etapa central del proceso penal, oral y pública, donde las partes presentan y debaten la prueba ante el tribunal. Se rige por inmediación, contradicción y concentración.",
+  "modulos": [
+   33,
+   34
+  ]
+ },
+ {
+  "termino": "tribunal de juicio oral en lo penal",
+  "simple": "Es el tribunal formado por tres jueces que dicta sentencia en los juicios orales.",
+  "tecnica": "Tribunal colegiado compuesto por jueces, que conoce del juicio oral y dicta sentencia en los casos de procedimiento ordinario. Es distinto del juez de garantía, que controla la investigación.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "procedimiento simplificado",
+  "simple": "Es una forma rápida de juzgar delitos menores y faltas.",
+  "tecnica": "Procedimiento para faltas y delitos de menor gravedad, con tramitación más breve y menos formal. Se basa en un requerimiento y se resuelve en una audiencia única.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "apelación (penal)",
+  "simple": "Es pedir a un tribunal superior que revise una resolución que se considera injusta o equivocada.",
+  "tecnica": "Recurso procesal penal para que un tribunal superior revise resoluciones del juez de garantía, en los casos que la ley señala. Procede en medidas cautelares y sobreseimientos, según el Código Procesal Penal.",
+  "modulos": [
+   33,
+   34
+  ]
+ },
+ {
+  "termino": "litigación",
+  "simple": "Es el trabajo del abogado para presentar un caso ante un tribunal con técnica y estrategia.",
+  "tecnica": "Conjunto de técnicas para defender un caso ante un tribunal. Incluye teoría del caso, examen de testigos, objeciones y alegatos, con reglas de ética y lealtad procesal.",
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "termino": "alegato de apertura",
+  "simple": "Es el discurso inicial del abogado donde explica al tribunal qué probará.",
+  "tecnica": "Intervención inicial de cada parte en el juicio oral, que presenta la teoría del caso y la prueba que se rendirá, sin argumentar ni valorar pruebas todavía.",
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "termino": "testigo de oídas",
+  "simple": "Es un testigo que no vio los hechos, solo escuchó que otro se los contó.",
+  "tecnica": "Testigo cuyo conocimiento proviene de lo que le informó un tercero, no de su percepción directa. Su valor probatorio es limitado y está sujeto a las reglas de la prueba de referencia.",
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "termino": "veredicto",
+  "simple": "Es la decisión del tribunal sobre si el acusado es culpable o inocente.",
+  "tecnica": "Decisión del tribunal oral sobre la absolución o condena. Se comunica de forma verbal al terminar la deliberación y luego se fundamenta en la sentencia escrita.",
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "termino": "sentencia condenatoria y absolutoria",
+  "simple": "Es la sentencia que declara culpable al acusado o que lo declara inocente.",
+  "tecnica": "Resolución final del juicio penal: la condenatoria determina la responsabilidad y fija la pena; la absolutoria declara que no se acreditó el hecho, la participación o hay causa que excluya la responsabilidad.",
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "termino": "carga de la prueba (penal)",
+  "simple": "Es la obligación de la fiscalía de demostrar la culpabilidad, no del acusado de probar su inocencia.",
+  "tecnica": "Regla según la cual corresponde a la parte acusadora acreditar los hechos y la participación del imputado. Deriva de la presunción de inocencia.",
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "termino": "recurso de revisión (penal)",
+  "simple": "Es pedir reabrir un caso ya juzgado, cuando aparecen razones graves que muestran un error.",
+  "tecnica": "Recurso extraordinario que permite anular sentencias condenatorias firmes en los casos de error o injusticia previstos en la ley, ante la Corte Suprema.",
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "termino": "fiscal del Ministerio Público",
+  "simple": "Es el abogado del Estado que dirige la investigación de los delitos y acusa en el juicio.",
+  "tecnica": "Funcionario del Ministerio Público que dirige la investigación, ejerce la acción penal pública y sostiene la acusación. Actúa conforme al principio de objetividad.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "Fiscal Nacional",
+  "simple": "Es la autoridad máxima del Ministerio Público en el país.",
+  "tecnica": "Jefe superior del Ministerio Público, que dirige la institución y fija sus criterios de actuación y la política de persecución a nivel nacional.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "fiscalía regional",
+  "simple": "Es la oficina de la fiscalía que dirige las investigaciones en una región.",
+  "tecnica": "Unidad regional del Ministerio Público dirigida por un fiscal regional, que organiza las fiscalías locales y coordina la persecución penal en su territorio.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "defensor penal público",
+  "simple": "Es el abogado del Estado que defiende gratuitamente a quienes no tienen defensor.",
+  "tecnica": "Abogado que presta defensa penal pública a imputados y acusados que carecen de defensor privado, bajo la organización de la Defensoría Penal Pública.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "abogado defensor",
+  "simple": "Es el abogado que representa y protege los derechos de quien es investigado.",
+  "tecnica": "Profesional que asiste al imputado en todas las etapas del proceso penal, con deberes de lealtad, confidencialidad y diligencia. Puede ser privado o público.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "derecho a guardar silencio",
+  "simple": "Es el derecho a no declarar si no se quiere, y que eso no pueda usarse en contra.",
+  "tecnica": "Garantía del imputado de no declarar ni autoincriminarse. Su ejercicio no puede interpretarse como indicio de culpabilidad.",
+  "modulos": [
+   33,
+   35
+  ]
+ },
+ {
+  "termino": "querellante particular",
+  "simple": "Es la víctima que decide participar activamente en el juicio, con sus propios abogados.",
+  "tecnica": "Víctima o persona facultada que ejerce la acción penal mediante querella y participa del proceso como interviniente, con facultades propias frente al fiscal.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "política de persecución penal",
+  "simple": "Son los criterios que fija la fiscalía para decidir en qué casos concentrar sus recursos.",
+  "tecnica": "Conjunto de criterios de actuación de la fiscalía para priorizar investigaciones y salidas. Se fija mediante instrucciones generales dentro de la autonomía del Ministerio Público.",
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "termino": "Carabineros de Chile",
+  "simple": "Es la policía uniformada que mantiene el orden público y la seguridad.",
+  "tecnica": "Institución policial de carácter militarizado, encargada del orden público y la seguridad, y que colabora con la fiscalía en la investigación de delitos bajo su dirección.",
+  "modulos": [
+   36
+  ]
+ },
+ {
+  "termino": "Policía de Investigaciones",
+  "simple": "Es la policía civil que investiga los delitos y ayuda a la fiscalía.",
+  "tecnica": "Institución policial civil, con funciones de investigación criminal, control migratorio y cooperación con el Ministerio Público, en actuaciones ordenadas por el fiscal.",
+  "modulos": [
+   36
+  ]
+ },
+ {
+  "termino": "orden de investigar",
+  "simple": "Es la instrucción del fiscal a la policía para que haga ciertas diligencias.",
+  "tecnica": "Instrucción que el fiscal imparte a la policía para realizar diligencias de investigación. La policía debe cumplirla bajo su dirección y control.",
+  "modulos": [
+   36
+  ]
+ },
+ {
+  "termino": "orden de detención",
+  "simple": "Es el mandato de un juez para detener a una persona.",
+  "tecnica": "Resolución del juez de garantía que autoriza detener a una persona, dictada a solicitud del fiscal, cuando existen antecedentes que justifican la medida.",
+  "modulos": [
+   36
+  ]
+ },
+ {
+  "termino": "parte policial",
+  "simple": "Es el informe escrito que la policía hace sobre lo que ocurrió y lo que hizo.",
+  "tecnica": "Documento en que la policía informa al fiscal sobre las circunstancias de una detención o actuación. No sustituye la declaración del funcionario en el juicio.",
+  "modulos": [
+   36
+  ]
+ },
+ {
+  "termino": "hipótesis de investigación",
+  "simple": "Es la explicación provisional que se maneja sobre cómo ocurrió un delito, para guiar las diligencias.",
+  "tecnica": "Explicación tentativa de los hechos, formulada a partir de los antecedentes disponibles, que orienta la planificación de diligencias y debe contrastarse con la evidencia.",
+  "modulos": [
+   36
+  ]
+ },
+ {
+  "termino": "interrogatorio policial",
+  "simple": "Es cuando la policía pregunta a un imputado sobre los hechos, con sus derechos garantizados.",
+  "tecnica": "Actuación en que el imputado es preguntado sobre los hechos, con presencia de su defensor y respeto a su derecho a guardar silencio. Su validez depende del cumplimiento de las garantías.",
+  "modulos": [
+   36
+  ]
+ },
+ {
+  "termino": "entrada y registro",
+  "simple": "Es cuando la policía entra a un lugar cerrado, como una casa, para buscar pruebas.",
+  "tecnica": "Diligencia que permite ingresar a lugares cerrados y registrarlos para buscar evidencia o personas, normalmente con autorización judicial, salvo excepciones legales como la flagrancia.",
+  "modulos": [
+   36
+  ]
+ },
+ {
+  "termino": "análisis criminal",
+  "simple": "Es el estudio de datos de delitos para entender patrones y ayudar a investigar.",
+  "tecnica": "Disciplina que estudia información sobre delitos, personas y lugares para detectar patrones, vincular casos y orientar la investigación y la política de persecución.",
+  "modulos": [
+   36
+  ]
+ }
+]

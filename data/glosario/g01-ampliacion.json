@@ -1,0 +1,1392 @@
+[
+ {
+  "termino": "derecho público",
+  "simple": "Parte del Derecho que regula al Estado y su relación con las personas, donde el Estado actúa con autoridad.",
+  "tecnica": "Conjunto de normas que organizan el Estado y sus órganos y regulan sus relaciones con los particulares cuando actúa investido de potestades públicas, como el derecho constitucional, administrativo, penal y tributario.",
+  "modulos": [
+   1
+  ],
+  "confundir": "No toda norma estatal es de derecho público: el Estado también puede actuar como un particular en ciertos actos."
+ },
+ {
+  "termino": "derecho privado",
+  "simple": "Parte del Derecho que regula las relaciones entre particulares en condición de igualdad, como comprar, casarse o heredar.",
+  "tecnica": "Conjunto de normas que regulan las relaciones entre particulares, o del Estado cuando actúa sin potestad pública, bajo el principio de autonomía de la voluntad. Comprende el derecho civil y el derecho comercial, entre otras ramas.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "moral",
+  "simple": "Conjunto de ideas personales o sociales sobre lo bueno y lo malo, que no se puede imponer por la fuerza del Estado.",
+  "tecnica": "Orden normativo que valora la conducta según su bondad interna, cuya exigencia es de conciencia y no de coacción institucional. Se distingue del Derecho por su unilateralidad, interioridad y falta de sanción organizada, aunque ambos órdenes se influyen.",
+  "modulos": [
+   1
+  ],
+  "confundir": "Una conducta inmoral no siempre es ilícita, ni toda conducta ilícita es inmoral."
+ },
+ {
+  "termino": "usos sociales",
+  "simple": "Costumbres de trato social, como saludar o vestirse de cierta forma, que se cumplen por presión del grupo y no por ley.",
+  "tecnica": "Reglas de conducta de origen social y sin sanción jurídica organizada, cuyo incumplimiento acarrea reproche del grupo. Se distinguen de la costumbre jurídica porque carecen de reconocimiento como fuente de obligaciones exigibles.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "coercibilidad",
+  "simple": "Posibilidad de que el Estado obligue por la fuerza a cumplir una norma o aplique una sanción.",
+  "tecnica": "Característica del Derecho consistente en la posibilidad de imponer el cumplimiento de las normas, o sus consecuencias, mediante el aparato coactivo del Estado. Distingue al Derecho de otros órdenes normativos como la moral.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "bilateralidad",
+  "simple": "Característica del Derecho: frente a un deber de una persona siempre hay un derecho de otra para exigirlo.",
+  "tecnica": "Rasgo de la norma jurídica según el cual toda obligación se corresponde con una facultad de otro sujeto, de modo que existe una relación entre al menos dos partes. Lo distingue de la moral, que es unilateral.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "rama del Derecho",
+  "simple": "Cada gran área en que se ordena el estudio del Derecho, como el derecho civil, penal o laboral.",
+  "tecnica": "División de la sistematización del ordenamiento jurídico por materia, objeto o método, como derecho civil, penal, laboral, administrativo o procesal. Es una clasificación con fines didácticos y de aplicación; las ramas se interrelacionan.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "derecho adjetivo",
+  "simple": "Normas que dicen cómo se hace valer un derecho ante un tribunal, es decir, el procedimiento.",
+  "tecnica": "Conjunto de normas que regulan los procedimientos y medios para hacer efectivos los derechos, también llamadas normas procesales o de forma. Se contrapone al derecho sustantivo, que establece los derechos y obligaciones en sí.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "derecho sustantivo",
+  "simple": "Normas que dicen qué derechos y deberes tienen las personas, no cómo se reclaman.",
+  "tecnica": "Conjunto de normas que establecen derechos, obligaciones, delitos y sus consecuencias, y definen el contenido de las relaciones jurídicas. Se distingue del derecho adjetivo, que regula los procedimientos para hacerlos valer.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "tradición continental",
+  "simple": "Modelo jurídico de países como Chile, basado principalmente en leyes escritas y códigos.",
+  "tecnica": "Familia jurídica de origen romano-germánico, caracterizada por la primacía de la ley escrita y la codificación, y por un rol de la jurisprudencia distinto al del precedente obligatorio. Chile se inscribe en esta tradición, también llamada derecho civil o civil law.",
+  "modulos": [
+   1
+  ],
+  "confundir": "«Derecho civil» como familia jurídica no es lo mismo que la rama del derecho civil."
+ },
+ {
+  "termino": "Constitución",
+  "simple": "La ley más importante del país: organiza el Estado y reconoce los derechos de las personas.",
+  "tecnica": "Norma suprema del ordenamiento jurídico que organiza los poderes del Estado, establece sus límites y reconoce derechos fundamentales. En Chile es la Constitución Política de la República; las demás normas deben conformarse a ella.",
+  "modulos": [
+   1,
+   2
+  ]
+ },
+ {
+  "termino": "ley (fuente formal)",
+  "simple": "Norma general y obligatoria dictada por el órgano competente siguiendo el procedimiento que fija la Constitución.",
+  "tecnica": "Norma jurídica de carácter general y obligatorio, emanada del órgano legislativo conforme al procedimiento constitucional. En Chile existen distintas clases según la materia y el quórum, y se ubica bajo la Constitución y sobre el reglamento.",
+  "modulos": [
+   1,
+   8
+  ]
+ },
+ {
+  "termino": "reglamento",
+  "simple": "Norma dictada por la autoridad administrativa, especialmente el Presidente, para aplicar y detallar una ley.",
+  "tecnica": "Norma de carácter general dictada por el Presidente de la República u otra autoridad administrativa habilitada, que complementa o ejecuta la ley dentro de su ámbito. Está subordinado a la ley y a la Constitución.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "decreto",
+  "simple": "Orden escrita de una autoridad administrativa, de alcance general o particular, que se somete a control de legalidad.",
+  "tecnica": "Acto administrativo escrito dictado por el Presidente de la República o por un ministro por orden de este, que puede contener normas generales o decisiones particulares. Se distingue de la ley por su origen y su jerarquía inferior.",
+  "modulos": [
+   1
+  ],
+  "confundir": "No es sinónimo de ley, aunque se publique también en el Diario Oficial."
+ },
+ {
+  "termino": "costumbre jurídica",
+  "simple": "Práctica repetida por la gente porque la considera obligatoria, que la ley reconoce en ciertos casos.",
+  "tecnica": "Fuente del Derecho consistente en una práctica general y uniforme, repetida en el tiempo con convicción de obligatoriedad. En el ordenamiento chileno solo rige cuando la ley se remite a ella, y en materia comercial tiene mayor relevancia.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "norma imperativa",
+  "simple": "Norma que ordena hacer algo obligatoriamente.",
+  "tecnica": "Norma que manda una conducta positiva, es decir, un hacer determinado, de modo que su omisión constituye infracción. Se distingue de la prohibitiva, que veda una conducta, y de la permisiva, que la autoriza.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "norma prohibitiva",
+  "simple": "Norma que prohíbe hacer algo.",
+  "tecnica": "Norma que veda una conducta determinada, de modo que su ejecución constituye una infracción. Su efecto sobre los actos contrarios, como la nulidad, depende de lo que la ley disponga.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "norma permisiva",
+  "simple": "Norma que permite o autoriza hacer algo.",
+  "tecnica": "Norma que faculta a un sujeto para realizar o no una conducta, reconociéndole un ámbito de libertad dentro del Derecho. No impone un deber, sino que habilita su ejercicio.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "norma supletoria",
+  "simple": "Norma que se aplica solo si las partes no acordaron algo distinto.",
+  "tecnica": "Norma de derecho dispositivo que rige a falta de voluntad expresa de los interesados y puede ser modificada por ellos. Se contrapone a las normas imperativas o de orden público, que no admiten pacto en contrario.",
+  "modulos": [
+   1
+  ],
+  "confundir": "No confundir con una norma «subsidiaria» de otra fuente."
+ },
+ {
+  "termino": "orden público",
+  "simple": "Reglas tan importantes para la sociedad que las personas no pueden dejarlas sin efecto por acuerdo entre ellas.",
+  "tecnica": "Conjunto de principios e intereses esenciales de la organización social que limitan la autonomía privada. Las normas de orden público son irrenunciables y los actos que las contravengan pueden ser nulos.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "validez de la norma",
+  "simple": "Que la norma fue creada por quien podía y por el procedimiento correcto.",
+  "tecnica": "Cualidad de una norma de pertenecer al ordenamiento por haber sido dictada por el órgano competente, con el procedimiento debido y sin contradecir normas superiores. Se distingue de la vigencia y de la eficacia.",
+  "modulos": [
+   1,
+   3
+  ],
+  "confundir": "Validez, vigencia y eficacia son cosas distintas."
+ },
+ {
+  "termino": "interpretación de la ley",
+  "simple": "Determinar qué quiere decir una ley para aplicarla a un caso concreto.",
+  "tecnica": "Operación por la cual se fija el sentido y alcance de una norma para su aplicación. El Código Civil establece reglas de interpretación y los elementos gramatical, lógico, histórico y sistemático; también puede ser doctrinal, judicial o auténtica.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "elemento gramatical",
+  "simple": "Interpretar una ley fijándose en el significado de las palabras que usa.",
+  "tecnica": "Criterio interpretativo que atiende al tenor literal de la norma y al sentido natural y obvio de las palabras, o al técnico cuando el legislador las define. Es el punto de partida de la interpretación.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "elemento histórico",
+  "simple": "Interpretar una ley según las discusiones y circunstancias de cuando se creó.",
+  "tecnica": "Criterio interpretativo que recurre a los antecedentes de la formación de la norma y a su contexto de origen para determinar su sentido. Se vincula con la historia fidedigna de la ley.",
+  "modulos": [
+   1,
+   8
+  ]
+ },
+ {
+  "termino": "elemento sistemático",
+  "simple": "Interpretar una ley leyéndola en conjunto con las demás normas del ordenamiento.",
+  "tecnica": "Criterio interpretativo que busca la coherencia de la norma dentro del cuerpo legal y del ordenamiento, de modo que las partes se iluminen entre sí. Complementa el elemento lógico y el gramatical.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "elemento lógico",
+  "simple": "Interpretar una ley buscando su sentido razonable y coherente con su finalidad.",
+  "tecnica": "Criterio interpretativo que examina la conexión interna entre las partes de la ley y su finalidad, para dar un sentido armónico y evitar contradicciones. Es uno de los elementos que reconoce el Código Civil.",
+  "modulos": [
+   1,
+   4
+  ]
+ },
+ {
+  "termino": "derechos adquiridos",
+  "simple": "Derechos que ya entraron al patrimonio de una persona y que una ley nueva no debería quitarle.",
+  "tecnica": "Facultades que se han incorporado definitivamente al patrimonio de su titular conforme a la ley vigente al tiempo de su constitución. Se contraponen a las meras expectativas, que la ley posterior sí puede modificar.",
+  "modulos": [
+   1
+  ],
+  "confundir": "Una simple expectativa no es un derecho adquirido."
+ },
+ {
+  "termino": "efecto inmediato de la ley",
+  "simple": "Que una ley nueva rige desde que entra en vigencia para situaciones futuras y en curso.",
+  "tecnica": "Principio por el cual la ley nueva se aplica a las situaciones que ocurran desde su entrada en vigencia y a los efectos futuros de las situaciones anteriores, salvo regla transitoria. Su alcance debe verificarse en las disposiciones transitorias.",
+  "modulos": [
+   1,
+   8
+  ]
+ },
+ {
+  "termino": "territorialidad de la ley",
+  "simple": "Principio según el cual la ley chilena rige en el territorio de Chile para todos los que están en él.",
+  "tecnica": "Principio de aplicación de la ley en el espacio por el cual las normas de un Estado obligan a quienes habitan o se encuentran en su territorio, sean nacionales o extranjeros. Admite excepciones y regulación especial.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "extraterritorialidad",
+  "simple": "Que una ley de un país se aplica a hechos o personas fuera de su territorio en casos excepcionales.",
+  "tecnica": "Aplicación excepcional de la ley de un Estado fuera de su territorio, por ejemplo respecto de ciertos actos de sus nacionales o de determinados delitos. Debe estar prevista en el ordenamiento y es distinta del derecho internacional privado.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "analogía jurídica",
+  "simple": "Aplicar a un caso no regulado la norma de un caso parecido, por la misma razón.",
+  "tecnica": "Método de integración del Derecho que extiende la solución de un caso regulado a otro no previsto que presenta semejanza esencial. Tiene límites, y en materia penal está restringida por el principio de legalidad.",
+  "modulos": [
+   1,
+   4
+  ],
+  "confundir": "La analogía no es lo mismo que la interpretación extensiva."
+ },
+ {
+  "termino": "principios generales del Derecho",
+  "simple": "Ideas básicas de justicia que sirven para resolver cuando la ley no dice nada claro.",
+  "tecnica": "Criterios fundamentales que informan el ordenamiento y que se emplean para integrar o interpretar el Derecho a falta de norma expresa. El Código Civil alude a la equidad natural y al espíritu general de la legislación.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "equidad natural",
+  "simple": "Criterio de justicia aplicado al caso concreto cuando la ley es insuficiente.",
+  "tecnica": "Criterio de justicia del caso particular al que el ordenamiento remite para integrar las lagunas, en ausencia de norma aplicable. No autoriza desconocer la ley expresa.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "relación jurídica",
+  "simple": "Vínculo entre personas regulado por el Derecho que les da derechos y deberes.",
+  "tecnica": "Vínculo entre dos o más sujetos, regulado por el ordenamiento, de que surgen facultades y deberes. Sus elementos son los sujetos, el objeto y el contenido, y puede tener su origen en un hecho jurídico.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "sujeto de derecho",
+  "simple": "Persona, natural o jurídica, que puede tener derechos y deberes.",
+  "tecnica": "Ente capaz de ser titular de derechos y obligaciones: las personas naturales y las personas jurídicas. La capacidad de goce es la aptitud para ser titular; la de ejercicio permite actuar por sí mismo.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "objeto del derecho",
+  "simple": "Aquello sobre lo cual recae un derecho: una cosa, una prestación o un bien.",
+  "tecnica": "Elemento de la relación jurídica sobre el cual recae el derecho o el deber, como una cosa o una prestación de dar, hacer o no hacer. Debe ser determinado o determinable y lícito.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "hecho jurídico",
+  "simple": "Suceso que la ley toma en cuenta para crear, cambiar o extinguir derechos.",
+  "tecnica": "Acontecimiento, natural o humano, al que el ordenamiento atribuye consecuencias jurídicas, como el nacimiento, la muerte o un contrato. Se distingue entre hechos naturales y hechos humanos, voluntarios o involuntarios.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "separación de poderes",
+  "simple": "Reparto del poder del Estado en órganos distintos para que se controlen entre sí.",
+  "tecnica": "Principio de organización del Estado que distribuye las funciones legislativa, ejecutiva y judicial entre órganos separados, con controles recíprocos, para limitar el poder y proteger las libertades.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "poder legislativo",
+  "simple": "El órgano que hace las leyes.",
+  "tecnica": "Órgano del Estado encargado de la función de dictar las leyes. En Chile corresponde al Congreso Nacional, junto al Presidente en la formación de la ley.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "poder judicial",
+  "simple": "El conjunto de tribunales que resuelve conflictos y aplica la ley.",
+  "tecnica": "Órgano del Estado al que corresponde la función de conocer y resolver conflictos jurídicos con efecto de cosa juzgada. En Chile comprende los tribunales ordinarios, con competencias fijadas por ley y la Constitución.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "poder ejecutivo",
+  "simple": "El Presidente y la administración, que gobiernan y ejecutan las leyes.",
+  "tecnica": "Órgano del Estado a quien corresponde el gobierno y la administración, que en Chile ejerce el Presidente de la República con sus colaboradores. Participa también en la formación de la ley y dicta reglamentos y decretos.",
+  "modulos": [
+   1
+  ]
+ },
+ {
+  "termino": "Derecho romano",
+  "simple": "Sistema jurídico de la antigua Roma, base de gran parte del Derecho occidental.",
+  "tecnica": "Ordenamiento jurídico de la antigua Roma, desarrollado desde la monarquía hasta la época justinianea, que es antecedente de la tradición continental y fuente de gran parte del vocabulario e instituciones del derecho civil.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Corpus Iuris Civilis",
+  "simple": "Gran recopilación de textos jurídicos romanos ordenada por el emperador Justiniano.",
+  "tecnica": "Compilación de derecho romano mandada a elaborar por el emperador Justiniano, compuesta por el Código, el Digesto, las Instituciones y las Novelas. Fue la base del estudio medieval y de la recepción del Derecho romano.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "glosadores",
+  "simple": "Juristas medievales que explicaban los textos romanos con notas al margen.",
+  "tecnica": "Escuela de juristas medievales de Bolonia que estudiaron el Corpus Iuris Civilis mediante glosas, es decir, explicaciones breves escritas junto al texto. Fueron seguidos por los comentaristas.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "comentaristas",
+  "simple": "Juristas medievales posteriores que aplicaron el Derecho romano a los problemas de su época.",
+  "tecnica": "Escuela de juristas de los siglos posteriores a los glosadores que adaptaron el Derecho romano a la práctica y las necesidades de su tiempo mediante comentarios sistemáticos, también llamados posglosadores.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "derecho común",
+  "simple": "Derecho formado por el Derecho romano y el canónico que se aplicó en gran parte de Europa en la Edad Media.",
+  "tecnica": "Conjunto de normas y doctrinas derivadas del Derecho romano justinianeo y del derecho canónico, que sirvió de sistema común en Europa y fue subsidiario de los derechos locales durante la Edad Media y parte de la Moderna.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "derecho canónico",
+  "simple": "Normas propias de la Iglesia Católica, que influyeron en el derecho de familia y de contratos.",
+  "tecnica": "Ordenamiento jurídico de la Iglesia Católica. Influyó históricamente en materias como el matrimonio, el procedimiento y la buena fe contractual, y su desarrollo histórico es objeto de estudio en la formación del derecho privado.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "derecho indiano",
+  "simple": "Derecho dictado por la Corona española para sus territorios de América.",
+  "tecnica": "Conjunto de normas dictadas por la monarquía española o por autoridades en su nombre para las Indias, que se aplicó junto con el derecho castellano en América, incluido el territorio de Chile durante la Colonia.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "codificación",
+  "simple": "Reunir las leyes de una materia en un solo cuerpo ordenado, llamado código.",
+  "tecnica": "Proceso de sistematización de las normas de una rama del Derecho en un cuerpo único, ordenado y coherente. Su auge se produjo en el siglo XIX; el Código Civil chileno es obra de Andrés Bello.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Código Civil francés",
+  "simple": "Código de 1804 que sirvió de modelo a muchos códigos civiles del mundo.",
+  "tecnica": "Código promulgado en Francia en la época napoleónica, que influyó en la codificación civil de numerosos países. El Código Civil chileno se inspiró en él y en otras fuentes.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Andrés Bello",
+  "simple": "Jurista y humanista venezolano que redactó el Código Civil de Chile.",
+  "tecnica": "Jurista, filólogo y educador venezolano radicado en Chile, principal redactor del Código Civil chileno y fundador de la Universidad de Chile, figura central de la codificación en América Latina.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Código Civil de Chile",
+  "simple": "Texto de 1855 que ordena el derecho privado chileno: personas, bienes, herencia y contratos.",
+  "tecnica": "Cuerpo legal base del derecho privado chileno, elaborado por Andrés Bello y vigente con múltiples modificaciones. Regula personas, bienes, sucesión por causa de muerte, obligaciones y contratos.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "constitucionalismo",
+  "simple": "Movimiento y teoría que busca limitar el poder del Estado mediante una constitución.",
+  "tecnica": "Doctrina y proceso histórico que propone someter el poder a normas supremas para garantizar derechos y separar funciones. Su desarrollo en Chile se estudia desde la Independencia.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Independencia de Chile",
+  "simple": "Proceso del siglo XIX por el cual Chile dejó de depender de la monarquía española.",
+  "tecnica": "Proceso político e institucional que marcó el paso del régimen colonial al Estado independiente, con los primeros reglamentos y constituciones. Su cronología y textos deben consultarse en fuentes históricas verificadas.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "filosofía del Derecho",
+  "simple": "Rama que reflexiona sobre qué es el Derecho, qué lo hace justo y por qué obliga.",
+  "tecnica": "Disciplina que investiga la naturaleza del Derecho, sus fundamentos, su relación con la justicia y la moral, y los conceptos con que se piensa. Abarca ontología, epistemología y axiología jurídicas.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "iuspositivismo normativista",
+  "simple": "Teoría que entiende el Derecho como un sistema de normas válidas por su origen y no por su contenido moral.",
+  "tecnica": "Corriente del positivismo jurídico, asociada a Kelsen, que concibe el Derecho como conjunto jerarquizado de normas cuya validez depende de otra norma superior y no de su justicia.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "norma fundamental",
+  "simple": "Idea de Kelsen de una norma básica que da validez a todo el sistema jurídico.",
+  "tecnica": "Concepto de la teoría pura del Derecho de Kelsen: norma supuesta, no puesta, que fundamenta la validez de la Constitución y del ordenamiento. Es una hipótesis lógica y no una norma positiva.",
+  "modulos": [
+   3
+  ],
+  "confundir": "No es la Constitución misma."
+ },
+ {
+  "termino": "regla de reconocimiento",
+  "simple": "Regla que usan los jueces y funcionarios para identificar qué normas son parte del Derecho.",
+  "tecnica": "Concepto de H. L. A. Hart: regla social última que determina los criterios de validez de las demás normas de un sistema jurídico. Se manifiesta en la práctica de funcionarios.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "realismo jurídico",
+  "simple": "Corriente que dice que el Derecho es lo que los jueces y los tribunales realmente hacen.",
+  "tecnica": "Corriente que estudia el Derecho a partir de su aplicación efectiva por tribunales y operadores, y destaca los factores sociales y psicológicos de la decisión. Tiene versiones norteamericana y escandinava.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "justicia",
+  "simple": "Dar a cada uno lo que le corresponde; valor que se espera del Derecho.",
+  "tecnica": "Valor y criterio de evaluación de las normas y decisiones, vinculado a dar a cada uno lo suyo y a la igualdad. Se distingue entre justicia conmutativa, distributiva y legal, entre otras.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "neoconstitucionalismo",
+  "simple": "Enfoque que da gran peso a la Constitución y sus principios en todas las áreas del Derecho.",
+  "tecnica": "Corriente que enfatiza la fuerza normativa de la Constitución, la importancia de los principios y derechos fundamentales y la ponderación en la aplicación del Derecho por los jueces.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "regla (norma)",
+  "simple": "Norma que se cumple o no se cumple, de forma todo o nada.",
+  "tecnica": "Norma que establece un deber definitivo que se cumple o se incumple. Se distingue de los principios, que son mandatos de optimización en la teoría de Alexy y de Dworkin.",
+  "modulos": [
+   3,
+   4
+  ],
+  "confundir": "Regla y principio no son sinónimos en la teoría de los principios."
+ },
+ {
+  "termino": "objeción de conciencia",
+  "simple": "Negarse a cumplir una norma por razones de conciencia, asumiendo las consecuencias.",
+  "tecnica": "Rechazo a cumplir un deber jurídico por convicciones morales o religiosas profundas. Su reconocimiento depende del ordenamiento y se estudia en la discusión sobre obediencia al Derecho.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "desobediencia civil",
+  "simple": "Incumplir una ley públicamente y sin violencia para protestar contra su injusticia.",
+  "tecnica": "Acto público, no violento y consciente de incumplimiento de la ley con fines de cambio político o moral, cuya justificación se discute en teoría del Derecho.",
+  "modulos": [
+   3
+  ]
+ },
+ {
+  "termino": "sociología del Derecho",
+  "simple": "Estudia cómo funciona el Derecho dentro de la sociedad.",
+  "tecnica": "Disciplina que analiza el Derecho como fenómeno social, su origen, funciones, efectos y relación con la conducta de las personas, con métodos empíricos.",
+  "modulos": [
+   3,
+   92
+  ]
+ },
+ {
+  "termino": "lógica jurídica",
+  "simple": "Reglas del buen razonamiento aplicadas al Derecho.",
+  "tecnica": "Disciplina que estudia la estructura formal de los razonamientos jurídicos y las condiciones de su corrección. Sus aportes se complementan con la teoría de la argumentación.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "razonamiento deductivo",
+  "simple": "Partir de una regla general para llegar a una conclusión sobre un caso particular.",
+  "tecnica": "Forma de inferencia en que la conclusión se sigue necesariamente de las premisas si estas son verdaderas. Es el modelo del silogismo jurídico.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "razonamiento inductivo",
+  "simple": "Partir de casos particulares para sacar una regla general probable.",
+  "tecnica": "Inferencia que generaliza a partir de observaciones y concluye con probabilidad y no con necesidad. Es relevante en la estadística, la prueba indiciaria y el análisis de jurisprudencia.",
+  "modulos": [
+   4,
+   93
+  ]
+ },
+ {
+  "termino": "premisa",
+  "simple": "Afirmación de la que parte un argumento para llegar a una conclusión.",
+  "tecnica": "Proposición que sirve de punto de partida o de apoyo en un argumento. En el silogismo jurídico hay una premisa mayor normativa y una menor fáctica.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "argumento a contrario",
+  "simple": "Concluir que lo que la ley no menciona queda excluido de su regla.",
+  "tecnica": "Argumento que, a partir de una norma que regula un supuesto, concluye que los demás supuestos no previstos tienen la consecuencia opuesta. Se opone a la analogía.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "argumento de autoridad",
+  "simple": "Apoyar una tesis en que la sostiene una persona o fuente respetada.",
+  "tecnica": "Argumento que respalda una conclusión en la opinión de una autoridad, como un tratadista o un tribunal. Es legítimo si la autoridad es pertinente, y falaz cuando se invoca sin razones.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "argumento teleológico",
+  "simple": "Interpretar la norma según el fin que busca lograr.",
+  "tecnica": "Argumento que justifica una interpretación en el propósito o finalidad perseguida por la norma o la institución. Se vincula con la interpretación sistemática y lógica.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "conflicto normativo",
+  "simple": "Cuando dos normas ordenan cosas incompatibles para el mismo caso.",
+  "tecnica": "Situación en que dos normas aplicables a un mismo supuesto atribuyen consecuencias incompatibles. Se resuelve con criterios como jerarquía, cronología y especialidad.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "criterio de jerarquía",
+  "simple": "Si dos normas chocan, prevalece la de rango superior.",
+  "tecnica": "Criterio de solución de antinomias según el cual la norma de rango superior prevalece sobre la inferior. Corresponde al principio de jerarquía normativa.",
+  "modulos": [
+   4,
+   1
+  ]
+ },
+ {
+  "termino": "criterio cronológico",
+  "simple": "Si dos normas chocan, prevalece la más reciente.",
+  "tecnica": "Criterio de solución de antinomias por el cual la norma posterior deroga o desplaza a la anterior de igual rango en lo incompatible.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "criterio de especialidad",
+  "simple": "Si dos normas chocan, prevalece la más específica sobre la general.",
+  "tecnica": "Criterio de solución de antinomias por el cual la norma especial prevalece sobre la general en el ámbito que regula.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "falacia formal",
+  "simple": "Error en la forma del razonamiento que hace inválida la conclusión aunque las premisas parezcan ciertas.",
+  "tecnica": "Error de estructura lógica de un argumento, como afirmar el consecuente, que invalida la inferencia con independencia del contenido de sus premisas.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "falacia informal",
+  "simple": "Error de razonamiento que depende del contenido o del contexto, no de la forma.",
+  "tecnica": "Error argumentativo vinculado a la relevancia, ambigüedad o presunción indebida, como el ataque personal, el hombre de paja o la generalización apresurada.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "argumento de hombre de paja",
+  "simple": "Deformar la postura del contrario para atacarla más fácilmente.",
+  "tecnica": "Falacia que consiste en distorsionar o exagerar la tesis del adversario para refutar una versión más débil que la realmente sostenida.",
+  "modulos": [
+   4,
+   95
+  ]
+ },
+ {
+  "termino": "pendiente resbaladiza",
+  "simple": "Sostener sin pruebas que un paso llevará inevitablemente a una cadena de males.",
+  "tecnica": "Falacia que afirma que una medida inicial provocará una serie de consecuencias negativas sin justificar cada eslabón de la cadena causal.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "petición de principio",
+  "simple": "Dar por probado en la premisa lo mismo que se quiere demostrar.",
+  "tecnica": "Falacia en que la conclusión se presupone en las premisas, es decir, un razonamiento circular que no aporta justificación independiente.",
+  "modulos": [
+   4
+  ]
+ },
+ {
+  "termino": "refutación",
+  "simple": "Mostrar con razones que un argumento es incorrecto.",
+  "tecnica": "Operación argumentativa que cuestiona las premisas, la inferencia o la conclusión de la tesis contraria, aportando razones o pruebas en contrario.",
+  "modulos": [
+   4,
+   95
+  ]
+ },
+ {
+  "termino": "contraargumento",
+  "simple": "Argumento que se opone a otro para debilitarlo.",
+  "tecnica": "Razón que se presenta contra una tesis o contra el argumento de otro. En la práctica forense incluye la anticipación de objeciones.",
+  "modulos": [
+   4,
+   95
+  ]
+ },
+ {
+  "termino": "lenguaje jurídico",
+  "simple": "Forma de hablar y escribir propia del Derecho, con términos técnicos.",
+  "tecnica": "Variedad del lenguaje con vocabulario, estructuras y convenciones propias, empleada en leyes, sentencias, contratos y escritos, con rasgos de formalidad y precisión.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "tecnicismo",
+  "simple": "Palabra propia de una disciplina, con un sentido preciso.",
+  "tecnica": "Término de significado específico en el ámbito jurídico, que puede diferir de su uso común. Dominar los tecnicismos es parte de la formación jurídica.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "definición legal",
+  "simple": "Significado de una palabra que la propia ley establece para sus fines.",
+  "tecnica": "Definición que fija el legislador para un término, obligatoria en la aplicación de esa norma. Prevalece sobre el significado común.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "brocardo",
+  "simple": "Frase breve, casi siempre en latín, que resume una regla del Derecho.",
+  "tecnica": "Máxima o aforismo jurídico, generalmente en latín, que condensa un principio y se utiliza en la argumentación y la docencia.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "locución latina",
+  "simple": "Expresión en latín que se usa en el lenguaje jurídico.",
+  "tecnica": "Expresión de origen latino incorporada al vocabulario jurídico, como las de uso procesal o civil. Su uso debe respetar el sentido que le asigna la doctrina.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "lenguaje inclusivo en el Derecho",
+  "simple": "Uso de expresiones que no excluyan a personas, especialmente por género.",
+  "tecnica": "Criterios de redacción que evitan expresiones que invisibilicen a personas por género u otras condiciones, sin sacrificar la precisión técnica.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "redacción jurídica",
+  "simple": "Escritura propia de contratos, escritos y sentencias, clara y ordenada.",
+  "tecnica": "Disciplina de la escritura de documentos jurídicos, que exige exactitud, orden, coherencia y adecuación al destinatario y al tipo de documento.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "polisemia",
+  "simple": "Cuando una palabra tiene más de un significado.",
+  "tecnica": "Propiedad de los términos que poseen varios sentidos, fuente de ambigüedad en textos jurídicos. Se resuelve por el contexto o la definición legal.",
+  "modulos": [
+   5
+  ],
+  "confundir": "Distinta de la vaguedad, que es imprecisión de límites."
+ },
+ {
+  "termino": "sentencia",
+  "simple": "Decisión final de un tribunal que resuelve un conflicto.",
+  "tecnica": "Resolución judicial que pone fin a la instancia resolviendo el asunto controvertido. Su estructura tradicional comprende parte expositiva, considerativa y resolutiva.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "considerando",
+  "simple": "Cada razón o fundamento numerado que el juez expone en la sentencia.",
+  "tecnica": "Párrafo de la parte considerativa de una sentencia en que el tribunal expone hechos y razones jurídicas que fundan su decisión.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "parte resolutiva",
+  "simple": "Parte final de la sentencia donde el tribunal dice qué decide.",
+  "tecnica": "Sección de la sentencia que contiene la decisión del tribunal sobre las pretensiones, también llamada fallo o dispositivo.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "ficha de estudio",
+  "simple": "Tarjeta o resumen breve de una norma, sentencia o concepto para repasar.",
+  "tecnica": "Registro sintético de una fuente o concepto, con datos de identificación, ideas centrales y fecha de consulta, que sirve de apoyo para el repaso.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "repaso espaciado",
+  "simple": "Repasar lo aprendido a intervalos crecientes para recordarlo mejor.",
+  "tecnica": "Técnica de estudio basada en revisar el contenido en intervalos crecientes de tiempo para consolidar la memoria a largo plazo.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "recuerdo activo",
+  "simple": "Estudiar tratando de recordar sin mirar los apuntes.",
+  "tecnica": "Técnica que consiste en evocar la información sin consultarla, por ejemplo con preguntas o casos, lo que fortalece el aprendizaje.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "mapa conceptual",
+  "simple": "Esquema que une ideas con flechas para ver cómo se relacionan.",
+  "tecnica": "Representación gráfica de conceptos y relaciones entre ellos, útil para organizar instituciones jurídicas y comprender su estructura.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "examen de grado",
+  "simple": "Examen final con que se obtiene el grado o título universitario en Derecho.",
+  "tecnica": "Prueba final de la carrera cuya modalidad depende de cada universidad. Su estructura debe consultarse en la normativa de la institución. PENDIENTE DE VERIFICAR por universidad.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "memoria de prueba",
+  "simple": "Trabajo de investigación escrito para obtener el grado en Derecho.",
+  "tecnica": "Trabajo de investigación individual o grupal que algunas universidades exigen para la graduación. Su exigencia varía según el reglamento de cada institución.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "lectura crítica",
+  "simple": "Leer evaluando argumentos, supuestos y calidad de las fuentes.",
+  "tecnica": "Lectura analítica que busca identificar la tesis, premisas y evidencias de un texto y juzgar su solidez.",
+  "modulos": [
+   6,
+   7
+  ]
+ },
+ {
+  "termino": "investigación jurídica",
+  "simple": "Estudio ordenado de un problema de Derecho para llegar a una conclusión fundada.",
+  "tecnica": "Actividad metódica de indagación sobre normas, doctrina, jurisprudencia o fenómenos jurídicos, con método explícito y fuentes verificables.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "investigación dogmática",
+  "simple": "Estudio de lo que dicen las normas y la doctrina sobre una institución.",
+  "tecnica": "Tipo de investigación que analiza y sistematiza normas y conceptos del ordenamiento positivo, con enfoque interno al Derecho.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "investigación empírica",
+  "simple": "Estudio del Derecho a partir de datos observados de la realidad.",
+  "tecnica": "Investigación que recoge y analiza datos sobre la aplicación del Derecho, por ejemplo mediante encuestas, entrevistas o estadísticas.",
+  "modulos": [
+   7,
+   92
+  ]
+ },
+ {
+  "termino": "hipótesis",
+  "simple": "Respuesta provisional a la pregunta de investigación que se somete a prueba.",
+  "tecnica": "Proposición tentativa formulada para guiar una investigación, que se acepta o rechaza según el análisis de las fuentes o datos.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "fuente primaria",
+  "simple": "Documento original, como la ley o la sentencia misma.",
+  "tecnica": "Fuente que contiene el texto original de la norma, sentencia u otro documento, sin interpretación de terceros.",
+  "modulos": [
+   7,
+   8
+  ]
+ },
+ {
+  "termino": "fuente secundaria",
+  "simple": "Texto que explica o comenta las fuentes originales, como un manual.",
+  "tecnica": "Obra que analiza, interpreta o resume fuentes primarias, como manuales, tratados y artículos. Es una fuente de apoyo, no la norma misma.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "estado del arte",
+  "simple": "Resumen de lo que ya se ha escrito sobre el tema que se investiga.",
+  "tecnica": "Revisión sistemática de la literatura sobre un problema, para identificar aportes existentes y vacíos de conocimiento.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "revisión de literatura",
+  "simple": "Lectura ordenada de lo escrito sobre un tema para fundar una investigación.",
+  "tecnica": "Análisis de las fuentes doctrinales y académicas pertinentes a un problema, que permite situar la investigación y evitar repeticiones.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "memoria jurídica",
+  "simple": "Informe escrito que analiza un problema de Derecho con método y fuentes.",
+  "tecnica": "Trabajo escrito que desarrolla un problema jurídico con estructura académica: introducción, desarrollo, conclusiones y bibliografía.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "bibliografía",
+  "simple": "Lista de las obras que se usaron o citaron en un trabajo.",
+  "tecnica": "Listado de fuentes consultadas, presentado según un sistema de citación consistente y que permite verificarlas.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "plagio",
+  "simple": "Presentar ideas o palabras de otro como propias.",
+  "tecnica": "Apropiación de la obra ajena sin atribución. Constituye falta ética y puede tener consecuencias académicas y legales.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "paráfrasis",
+  "simple": "Expresar con tus palabras la idea de otro, citando igual la fuente.",
+  "tecnica": "Reformulación del contenido de una fuente con palabras propias, que exige la cita de la fuente para evitar el plagio.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "cita textual",
+  "simple": "Reproducir las palabras exactas de una fuente entre comillas y con referencia.",
+  "tecnica": "Reproducción literal de un fragmento de una fuente, entrecomillada y con indicación de autor, obra y página.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "sistema de citación",
+  "simple": "Conjunto de reglas para citar fuentes de forma uniforme.",
+  "tecnica": "Normas de formato para referenciar autores, obras, normas y sentencias, como los estilos académicos y las convenciones locales.",
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "termino": "muestreo",
+  "simple": "Elegir un grupo representativo de casos para estudiar en lugar de todos.",
+  "tecnica": "Procedimiento de selección de una parte de la población para investigar, cuya calidad determina la validez de las conclusiones.",
+  "modulos": [
+   7,
+   93
+  ]
+ },
+ {
+  "termino": "Biblioteca del Congreso Nacional",
+  "simple": "Institución que mantiene la base oficial de leyes y su historia.",
+  "tecnica": "Institución del Congreso Nacional que, entre otras funciones, administra la base de legislación vigente y la historia de la ley en su portal Ley Chile.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "Ley Chile",
+  "simple": "Sitio de la Biblioteca del Congreso con las leyes de Chile y sus versiones.",
+  "tecnica": "Plataforma de consulta de normas del Congreso con textos, versiones y antecedentes. Debe citarse con fecha de consulta.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "derogación expresa",
+  "simple": "Cuando una ley nueva dice claramente que deja sin efecto a una anterior.",
+  "tecnica": "Pérdida de vigencia de una norma por declaración explícita de otra posterior que la deja sin efecto.",
+  "modulos": [
+   8
+  ],
+  "confundir": "No es lo mismo que la derogación tácita."
+ },
+ {
+  "termino": "derogación tácita",
+  "simple": "Cuando una ley nueva es incompatible con una anterior y esta queda sin efecto sin decirlo.",
+  "tecnica": "Pérdida de vigencia de una norma por la dictación de otra posterior de contenido incompatible, sin declaración expresa.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "vacancia legal",
+  "simple": "Plazo entre la publicación de una ley y el momento en que empieza a regir.",
+  "tecnica": "Período entre la publicación y la entrada en vigencia de una norma, cuando la propia ley así lo establece.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "disposición transitoria",
+  "simple": "Regla que dice cómo pasar de la ley antigua a la nueva.",
+  "tecnica": "Norma que regula la transición entre regímenes y la aplicación de la ley nueva a situaciones en curso.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "texto refundido",
+  "simple": "Versión que reúne en un solo texto una ley con sus modificaciones, ordenada oficialmente.",
+  "tecnica": "Texto elaborado por mandato legal que integra una ley y sus modificaciones, con numeración ordenada, a fin de facilitar su aplicación.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "proyecto de ley",
+  "simple": "Propuesta de ley que se discute en el Congreso antes de ser aprobada.",
+  "tecnica": "Iniciativa legislativa, por mensaje del Presidente o por moción de parlamentarios, que sigue un procedimiento de tramitación en las cámaras.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "mensaje",
+  "simple": "Proyecto de ley presentado por el Presidente de la República.",
+  "tecnica": "Iniciativa legislativa del Presidente de la República, distinta de la moción parlamentaria.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "moción parlamentaria",
+  "simple": "Proyecto de ley presentado por diputados o senadores.",
+  "tecnica": "Iniciativa legislativa originada en parlamentarios, sujeta a las limitaciones de iniciativa que fija la Constitución.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "promulgación",
+  "simple": "Acto del Presidente que declara que una ley existe y ordena publicarla.",
+  "tecnica": "Acto formal por el cual el Presidente de la República ordena cumplir y publicar una norma ya aprobada.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "publicación de la ley",
+  "simple": "Dar a conocer la ley en el Diario Oficial para que rija.",
+  "tecnica": "Acto de difusión oficial de la ley, generalmente en el Diario Oficial, que condiciona su obligatoriedad.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "fecha de consulta",
+  "simple": "Día en que se miró una norma, para saber qué versión se usó.",
+  "tecnica": "Dato de cita que registra cuándo se revisó una fuente, esencial en normas que se modifican y en páginas web.",
+  "modulos": [
+   8,
+   7
+  ]
+ },
+ {
+  "termino": "verificación de la norma",
+  "simple": "Comprobar que la ley que se cita está vigente y bien transcrita.",
+  "tecnica": "Procedimiento de contraste de la norma con fuente oficial, versión, vigencia y modificaciones antes de citarla.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "Banco de sentencias",
+  "simple": "Base oficial de sentencias de tribunales de consulta pública.",
+  "tecnica": "Plataformas oficiales que permiten buscar jurisprudencia. Las bases disponibles y su alcance deben verificarse en el portal institucional.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "tramitación legislativa",
+  "simple": "Camino que sigue un proyecto desde su ingreso hasta que es ley.",
+  "tecnica": "Conjunto de etapas del proceso legislativo: ingreso, comisiones, discusión en cada cámara, aprobación, y promulgación.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "comisión legislativa",
+  "simple": "Grupo de parlamentarios que estudia un proyecto antes de votarlo en la sala.",
+  "tecnica": "Órgano interno de cada cámara que analiza los proyectos de ley, escucha invitados y emite informes.",
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "termino": "anomia",
+  "simple": "Situación en que las normas pierden fuerza o no se cumplen en la sociedad.",
+  "tecnica": "Concepto sociológico asociado a Durkheim que designa la debilitación de las normas sociales y la pérdida de su capacidad de orientar la conducta.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "Durkheim",
+  "simple": "Sociólogo clásico que estudió cómo las normas y el derecho cohesionan a la sociedad.",
+  "tecnica": "Autor clásico de la sociología que vinculó el tipo de derecho con la forma de solidaridad social y estudió la anomia.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "Max Weber",
+  "simple": "Sociólogo clásico que estudió la autoridad y el tipo de racionalidad del Derecho.",
+  "tecnica": "Autor clásico que analizó el Derecho moderno como racional y formal y tipificó formas de dominación legítima.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "control social",
+  "simple": "Mecanismos con que la sociedad hace que las personas cumplan las normas.",
+  "tecnica": "Conjunto de medios formales e informales para orientar la conducta y sancionar desviaciones, entre ellos el Derecho.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "brecha entre ley y práctica",
+  "simple": "Diferencia entre lo que dice la norma y lo que realmente ocurre.",
+  "tecnica": "Distancia observable entre la norma formal y su aplicación efectiva, objeto de estudio de la sociología jurídica.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "acceso a la justicia",
+  "simple": "Posibilidad real de las personas de reclamar sus derechos ante los tribunales.",
+  "tecnica": "Posibilidad efectiva de acudir a instituciones de justicia y obtener una solución justa, afectada por barreras económicas, geográficas, culturales y de información.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "barreras de acceso a la justicia",
+  "simple": "Obstáculos que impiden que alguien reclame sus derechos, como costos o distancia.",
+  "tecnica": "Factores económicos, geográficos, culturales, lingüísticos o institucionales que limitan el acceso real a los tribunales.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "cultura jurídica",
+  "simple": "Ideas y actitudes de la gente y de los juristas sobre el Derecho.",
+  "tecnica": "Conjunto de valores, creencias y prácticas sobre el Derecho en una sociedad, interna cuando es de operadores y externa cuando es de la población.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "movimiento social",
+  "simple": "Grupo organizado que busca cambios sociales, a veces usando el Derecho.",
+  "tecnica": "Acción colectiva organizada que busca cambios en la sociedad y que puede utilizar litigio, lobby o reformas normativas.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "investigación cualitativa",
+  "simple": "Estudio basado en entrevistas y observación, no en números.",
+  "tecnica": "Enfoque que busca comprender significados y prácticas mediante entrevistas, observación y análisis de textos.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "investigación cuantitativa",
+  "simple": "Estudio basado en datos numéricos y estadísticas.",
+  "tecnica": "Enfoque que mide fenómenos mediante datos numéricos y análisis estadístico.",
+  "modulos": [
+   92,
+   93
+  ]
+ },
+ {
+  "termino": "trabajo de campo",
+  "simple": "Observar y recoger datos en el lugar donde ocurre el fenómeno, como un tribunal.",
+  "tecnica": "Recolección directa de datos en el entorno, mediante observación, entrevistas o encuestas, en el estudio empírico del Derecho.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "encuesta",
+  "simple": "Cuestionario aplicado a una muestra de personas para medir opiniones o hechos.",
+  "tecnica": "Técnica de recolección de datos mediante preguntas estandarizadas a una muestra. Su validez depende del diseño y del muestreo.",
+  "modulos": [
+   92,
+   93
+  ]
+ },
+ {
+  "termino": "profesiones jurídicas",
+  "simple": "Oficios del Derecho como la abogacía, la judicatura y el notariado.",
+  "tecnica": "Ocupaciones especializadas en el ejercicio del Derecho, objeto de estudio de la sociología de las profesiones.",
+  "modulos": [
+   92
+  ]
+ },
+ {
+  "termino": "probabilidad",
+  "simple": "Medida de qué tan posible es que algo ocurra.",
+  "tecnica": "Medida numérica de la posibilidad de un evento, entre cero y uno. Es base del razonamiento sobre la prueba incierta.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "espacio muestral",
+  "simple": "Todos los resultados posibles de una situación incierta.",
+  "tecnica": "Conjunto de todos los resultados posibles de un experimento aleatorio, sobre el que se definen eventos y probabilidades.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "evento",
+  "simple": "Un resultado o grupo de resultados de interés dentro de una situación incierta.",
+  "tecnica": "Subconjunto del espacio muestral al que se le asigna una probabilidad.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "probabilidad condicional",
+  "simple": "Probabilidad de que algo ocurra sabiendo que otra cosa ya ocurrió.",
+  "tecnica": "Probabilidad de un evento dado que otro ya se verificó. Es clave para interpretar la evidencia correctamente.",
+  "modulos": [
+   93
+  ],
+  "confundir": "No es lo mismo que la probabilidad inversa."
+ },
+ {
+  "termino": "independencia estadística",
+  "simple": "Dos hechos son independientes si saber uno no cambia la probabilidad del otro.",
+  "tecnica": "Propiedad de dos eventos cuando la ocurrencia de uno no altera la probabilidad del otro. Suponerla sin fundamento es un error frecuente.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "falacia de la defensa",
+  "simple": "Error de restar importancia a una coincidencia de evidencia alegando que otras personas también podrían coincidir.",
+  "tecnica": "Error de razonamiento probabilístico que minimiza la fuerza de una evidencia comparando con el total de la población sin considerar el resto de la prueba.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "falso positivo",
+  "simple": "Resultado que dice que algo está presente cuando en realidad no.",
+  "tecnica": "Resultado de una prueba que indica positivo para una condición ausente. Su frecuencia afecta el valor de la prueba.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "falso negativo",
+  "simple": "Resultado que dice que algo no está presente cuando sí lo está.",
+  "tecnica": "Resultado de una prueba que indica negativo para una condición presente.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "probabilidad de coincidencia",
+  "simple": "Probabilidad de que otra persona al azar tenga el mismo perfil que una muestra.",
+  "tecnica": "Medida estadística, usada en pericias como las de ADN, de la frecuencia con que un perfil aparece en una población de referencia.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "prueba de ADN",
+  "simple": "Examen del material genético para comparar muestras e identificar personas.",
+  "tecnica": "Pericia biológica que compara perfiles genéticos. Su valor depende de la cadena de custodia, del laboratorio y de la interpretación estadística.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "sesgo de selección",
+  "simple": "Error por estudiar un grupo que no representa al total.",
+  "tecnica": "Distorsión que ocurre cuando la muestra no representa a la población, y afecta las conclusiones del estudio.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "variable de confusión",
+  "simple": "Factor oculto que hace parecer que dos cosas se relacionan sin que sea así.",
+  "tecnica": "Variable que influye en dos fenómenos y genera una asociación aparente entre ellos, sin relación causal directa.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "sesgo de confirmación",
+  "simple": "Tendencia a buscar solo datos que apoyan lo que ya se cree.",
+  "tecnica": "Sesgo cognitivo consistente en privilegiar la información que confirma una hipótesis previa y descartar la contraria.",
+  "modulos": [
+   93,
+   4
+  ]
+ },
+ {
+  "termino": "gráfico engañoso",
+  "simple": "Gráfico que distorsiona la realidad, por ejemplo con ejes recortados.",
+  "tecnica": "Representación visual que induce a error por escalas manipuladas, omisiones o comparaciones inadecuadas.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "estadística descriptiva",
+  "simple": "Resume datos con promedios, porcentajes y gráficos.",
+  "tecnica": "Rama que organiza y resume datos mediante medidas como promedio y mediana y representaciones gráficas.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "promedio",
+  "simple": "Valor típico que resulta de sumar datos y dividir por la cantidad.",
+  "tecnica": "Medida de tendencia central. Puede ser engañosa si hay valores extremos, por lo que se complementa con la mediana.",
+  "modulos": [
+   93
+  ],
+  "confundir": "Promedio y mediana no son lo mismo."
+ },
+ {
+  "termino": "mediana",
+  "simple": "Valor que queda en el centro al ordenar los datos de menor a mayor.",
+  "tecnica": "Medida de tendencia central que divide en dos mitades los datos ordenados y es menos sensible a valores extremos.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "población estadística",
+  "simple": "Total del grupo que se quiere estudiar.",
+  "tecnica": "Conjunto completo de elementos sobre el cual se desea concluir, del cual se toma una muestra.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "peritaje estadístico",
+  "simple": "Opinión de un experto que usa estadística para aclarar un hecho en un juicio.",
+  "tecnica": "Pericia que aplica métodos estadísticos para interpretar datos relevantes en un proceso. Debe someterse a contradicción.",
+  "modulos": [
+   93,
+   75
+  ]
+ },
+ {
+  "termino": "datos judiciales abiertos",
+  "simple": "Información de tribunales que se publica para que cualquiera la analice.",
+  "tecnica": "Datos de causas y resoluciones puestos a disposición pública con fines de transparencia y estudio, con resguardo de datos personales.",
+  "modulos": [
+   93
+  ]
+ },
+ {
+  "termino": "anonimización",
+  "simple": "Quitar datos que identifican a las personas de una base de datos.",
+  "tecnica": "Tratamiento que impide identificar a las personas titulares de la información, necesario al publicar datos judiciales.",
+  "modulos": [
+   93,
+   92
+  ]
+ },
+ {
+  "termino": "valor probatorio",
+  "simple": "Fuerza con que una prueba convence al juez de un hecho.",
+  "tecnica": "Peso que el tribunal asigna a un medio de prueba, según el sistema de valoración aplicable al procedimiento.",
+  "modulos": [
+   93
+  ]
+ }
+]

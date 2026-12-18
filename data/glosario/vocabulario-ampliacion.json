@@ -1,0 +1,1274 @@
+[
+ {
+  "expresion": "control de detención",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que un juez revisa si la detención de una persona fue legal y la presenta ante el tribunal, normalmente con el fiscal y el defensor presentes.",
+  "uso": "Es la primera audiencia en muchos casos penales. Ejemplo (FICTICIO): «El juez declaró legal la detención del imputado Pedro Soto y continuó con la formalización»."
+ },
+ {
+  "expresion": "formalización de la investigación",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que el fiscal comunica al imputado, ante el juez de garantía, que lo investiga por determinados hechos.",
+  "uso": "Fija el hecho y el delito que se atribuyen. Ejemplo (FICTICIO): «El fiscal formalizó por estafa a la imputada Ana Rojas y pidió cautelares»."
+ },
+ {
+  "expresion": "preparación del juicio oral",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia previa al juicio penal donde se depuran la acusación, la defensa y la prueba que se podrá presentar.",
+  "uso": "Se discute qué prueba se admite y cuál se excluye. Ejemplo (FICTICIO): «En la preparación se excluyó un peritaje por vicios de obtención»."
+ },
+ {
+  "expresion": "juicio oral",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia central del proceso penal, pública y ante un tribunal colegiado, donde se rinde la prueba y se debate la responsabilidad del acusado.",
+  "uso": "Concluye con la deliberación y la decisión del tribunal. Ejemplo (FICTICIO): «El juicio oral se inició con los alegatos de apertura»."
+ },
+ {
+  "expresion": "audiencia de conciliación",
+  "tipo": "tipo de audiencia",
+  "significado": "Comparecencia en que el juez propone a las partes una solución acordada antes de seguir con el juicio.",
+  "uso": "Existe en varios procedimientos civiles, laborales y de familia. Ejemplo (FICTICIO): «En la audiencia de conciliación las partes no lograron acuerdo y se pasó a prueba»."
+ },
+ {
+  "expresion": "audiencia preparatoria",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia previa al juicio donde se fijan los hechos controvertidos y se ofrece y admite la prueba.",
+  "uso": "Se usa en procedimientos orales laborales y de familia. Ejemplo (FICTICIO): «Tras la conciliación fallida se fijó la audiencia preparatoria»."
+ },
+ {
+  "expresion": "audiencia de juicio laboral",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia oral donde se rinde la prueba del juicio laboral y las partes alegan antes de que el juez resuelva.",
+  "uso": "Se concentra en una o pocas jornadas. Ejemplo (FICTICIO): «En la audiencia de juicio declararon el trabajador y dos testigos»."
+ },
+ {
+  "expresion": "audiencia de prueba",
+  "tipo": "tipo de audiencia",
+  "significado": "Comparecencia destinada a rendir las pruebas ofrecidas: testigos, peritos, documentos y otras.",
+  "uso": "Sigue el orden que fija el tribunal. Ejemplo (FICTICIO): «La audiencia de prueba se suspendió por la ausencia de un perito»."
+ },
+ {
+  "expresion": "audiencia de lectura de sentencia",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que el tribunal da a conocer su decisión, total o parcialmente, a las partes.",
+  "uso": "Es habitual tras la deliberación en juicios orales. Ejemplo (FICTICIO): «Se citó a lectura de sentencia para el día siguiente»."
+ },
+ {
+  "expresion": "audiencia de revisión de medidas cautelares",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia donde se pide mantener, cambiar o levantar una medida cautelar personal impuesta a un imputado.",
+  "uso": "La pide la defensa o la fiscalía si cambian las circunstancias. Ejemplo (FICTICIO): «La defensa pidió sustituir la prisión preventiva por arresto domiciliario»."
+ },
+ {
+  "expresion": "audiencia de verificación de acuerdo reparatorio",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que el juez comprueba que las partes aceptaron libremente una reparación y evalúa si procede.",
+  "uso": "Puede poner término al caso penal cuando el delito lo permite. Ejemplo (FICTICIO): «El juez aprobó el acuerdo reparatorio entre víctima e imputado»."
+ },
+ {
+  "expresion": "audiencia de suspensión condicional del procedimiento",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia donde se acuerda suspender el proceso penal bajo condiciones que el imputado debe cumplir.",
+  "uso": "Si cumple, el caso termina sin condena. Ejemplo (FICTICIO): «Se aprobó la suspensión con firma mensual y reparación a la víctima»."
+ },
+ {
+  "expresion": "audiencia de juicio simplificado",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia abreviada para delitos de menor gravedad, resuelta por un juez unipersonal tras reconocer los hechos.",
+  "uso": "Evita un juicio oral completo. Ejemplo (FICTICIO): «El imputado aceptó los hechos y se tramitó en juicio simplificado»."
+ },
+ {
+  "expresion": "audiencia de procedimiento abreviado",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia donde el imputado acepta los hechos y los antecedentes de la investigación, y se resuelve sin juicio oral completo.",
+  "uso": "Requiere conformidad de las partes y control judicial. Ejemplo (FICTICIO): «El juez verificó que la aceptación fuera libre e informada»."
+ },
+ {
+  "expresion": "audiencia de mediación",
+  "tipo": "tipo de audiencia",
+  "significado": "Reunión con un mediador para que las partes busquen un acuerdo con ayuda de un tercero neutral.",
+  "uso": "Es voluntaria u obligatoria según la materia. Ejemplo (FICTICIO): «En la sesión de mediación se acordó el régimen de cuidado de los hijos»."
+ },
+ {
+  "expresion": "audiencia de prueba anticipada",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que se recibe una prueba, como una declaración, antes del juicio porque podría perderse después.",
+  "uso": "Se pide por riesgo de que el testigo no pueda declarar luego. Ejemplo (FICTICIO): «Se rindió anticipada la declaración de un testigo que viajaba al extranjero»."
+ },
+ {
+  "expresion": "audiencia de alegatos",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia ante la corte en que los abogados exponen oralmente sus argumentos sobre un recurso.",
+  "uso": "Sigue a la relación de la causa. Ejemplo (FICTICIO): «El abogado alegó cinco minutos por el recurrente»."
+ },
+ {
+  "expresion": "audiencia de determinación de pena",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia posterior a la declaración de culpabilidad en que se discuten las circunstancias que fijan la pena.",
+  "uso": "Interviene la fiscalía, la defensa y a veces la víctima. Ejemplo (FICTICIO): «La defensa invocó la irreprochable conducta anterior»."
+ },
+ {
+  "expresion": "audiencia de medidas de protección",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia que busca resguardar a una persona en riesgo, por ejemplo en violencia intrafamiliar o infancia.",
+  "uso": "El juez decide medidas como alejamiento o resguardo. Ejemplo (FICTICIO): «Se decretó prohibición de acercamiento a la víctima»."
+ },
+ {
+  "expresion": "audiencia de sobreseimiento",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que se pide poner término al proceso penal sin condena por causales previstas.",
+  "uso": "Puede ser definitivo o temporal. Ejemplo (FICTICIO): «La defensa solicitó el sobreseimiento por falta de antecedentes»."
+ },
+ {
+  "expresion": "audiencia de cautela de garantías",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia solicitada por el imputado o su defensa cuando estima que se vulneran sus derechos en la investigación.",
+  "uso": "El juez de garantía puede adoptar medidas para corregirlo. Ejemplo (FICTICIO): «Se pidió cautela por una diligencia sin autorización»."
+ },
+ {
+  "expresion": "audiencia de comunicación de la decisión de no perseverar",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia donde la fiscalía informa que no continuará adelante con la investigación formalizada.",
+  "uso": "Afecta los derechos de la víctima, que puede reaccionar. Ejemplo (FICTICIO): «La querellante manifestó su disconformidad con la decisión»."
+ },
+ {
+  "expresion": "audiencia de absolución de posiciones",
+  "tipo": "tipo de audiencia",
+  "significado": "Comparecencia donde una parte responde bajo juramento preguntas formuladas por la contraria.",
+  "uso": "Es la prueba confesional en algunos procedimientos civiles. Ejemplo (FICTICIO): «El demandado absolvió posiciones sobre la entrega del inmueble»."
+ },
+ {
+  "expresion": "audiencia de inspección personal del tribunal",
+  "tipo": "tipo de audiencia",
+  "significado": "Diligencia en que el juez examina directamente un lugar o cosa vinculada con el pleito.",
+  "uso": "Se deja constancia de lo observado. Ejemplo (FICTICIO): «El tribunal inspeccionó el predio disputado con las partes presentes»."
+ },
+ {
+  "expresion": "audiencia de exhibición de documentos",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que una parte debe poner a la vista del tribunal y de la contraria documentos que obran en su poder.",
+  "uso": "Se pide cuando la contraria los necesita como prueba. Ejemplo (FICTICIO): «Se ordenó exhibir los libros contables de la sociedad»."
+ },
+ {
+  "expresion": "audiencia de familia",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia ante un juzgado de familia para resolver conflictos como cuidado personal, alimentos o relación directa y regular.",
+  "uso": "Suele partir con un intento de acuerdo. Ejemplo (FICTICIO): «En la audiencia de familia el juez escuchó a ambos progenitores»."
+ },
+ {
+  "expresion": "audiencia de ratificación de acuerdo",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que las partes confirman ante el juez un acuerdo para que adquiera valor judicial.",
+  "uso": "Se usa en materias de familia y civiles. Ejemplo (FICTICIO): «Las partes ratificaron el convenio sobre alimentos»."
+ },
+ {
+  "expresion": "audiencia de remate",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia pública donde se subasta un bien embargado para pagar una deuda.",
+  "uso": "Se adjudica al mejor postor según las bases. Ejemplo (FICTICIO): «El inmueble se adjudicó en la audiencia de remate»."
+ },
+ {
+  "expresion": "audiencia de apelación de medida cautelar",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia ante la corte para revisar la decisión del juez de garantía sobre una medida cautelar personal.",
+  "uso": "Es breve y se resuelve a menudo en el acto. Ejemplo (FICTICIO): «La corte confirmó la prisión preventiva»."
+ },
+ {
+  "expresion": "audiencia de cambio de medida cautelar",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia donde se solicita reemplazar una medida cautelar por otra más o menos intensa.",
+  "uso": "Se sustenta en hechos nuevos. Ejemplo (FICTICIO): «Se sustituyó la prisión preventiva por arresto domiciliario nocturno»."
+ },
+ {
+  "expresion": "audiencia de ampliación de la detención",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que el fiscal pide que la detención dure más tiempo para preparar su solicitud al tribunal.",
+  "uso": "El juez decide si lo autoriza. Ejemplo (FICTICIO): «El fiscal solicitó ampliar la detención para reunir peritajes»."
+ },
+ {
+  "expresion": "audiencia de saneamiento",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que el juez corrige vicios del proceso para que siga válidamente.",
+  "uso": "Evita nulidades posteriores. Ejemplo (FICTICIO): «En el saneamiento se subsanó una notificación defectuosa»."
+ },
+ {
+  "expresion": "audiencia de interrogatorio de testigos",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia en que declaran los testigos, interrogados primero por quien los presenta y luego por la contraria.",
+  "uso": "Se rige por reglas sobre preguntas permitidas. Ejemplo (FICTICIO): «El testigo declaró sobre las circunstancias de la entrega»."
+ },
+ {
+  "expresion": "audiencia de juicio de familia",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia de prueba oral en materia familiar donde se rinden pruebas y se alega antes de la sentencia.",
+  "uso": "Sigue a la preparatoria. Ejemplo (FICTICIO): «En el juicio declararon la madre y una profesional del consejo técnico»."
+ },
+ {
+  "expresion": "audiencia de debate de nulidad",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia ante la corte en que se discuten los vicios alegados contra una sentencia o juicio, para pedir su anulación.",
+  "uso": "Participan recurrente y recurrido. Ejemplo (FICTICIO): «El recurrente alegó infracción de garantías»."
+ },
+ {
+  "expresion": "audiencia de reconocimiento de hechos",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia donde el imputado reconoce los hechos que se le atribuyen para acceder a una vía abreviada.",
+  "uso": "El juez verifica que sea voluntario. Ejemplo (FICTICIO): «El imputado reconoció los hechos asesorado por su defensor»."
+ },
+ {
+  "expresion": "audiencia de fijación de alimentos",
+  "tipo": "tipo de audiencia",
+  "significado": "Audiencia de familia que determina la pensión de alimentos a favor de quien los necesita.",
+  "uso": "Se discuten ingresos, necesidades y capacidad. Ejemplo (FICTICIO): «Se fijaron alimentos provisorios a favor del niño»."
+ },
+ {
+  "expresion": "decreto",
+  "tipo": "resolución o trámite",
+  "significado": "Resolución judicial de mero trámite, que ordena un paso del procedimiento sin resolver el fondo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Por decreto se citó a las partes a audiencia»."
+ },
+ {
+  "expresion": "auto",
+  "tipo": "resolución o trámite",
+  "significado": "Resolución que decide una cuestión del proceso sin ser sentencia, como una medida o la apertura de un trámite.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El auto de apertura fijó los puntos de prueba»."
+ },
+ {
+  "expresion": "sentencia interlocutoria",
+  "tipo": "resolución o trámite",
+  "significado": "Resolución que resuelve un incidente o establece derechos permanentes para las partes, sin terminar el juicio.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La interlocutoria rechazó la excepción de incompetencia»."
+ },
+ {
+  "expresion": "sentencia definitiva",
+  "tipo": "resolución o trámite",
+  "significado": "Resolución que pone fin a la instancia y resuelve el asunto principal del juicio.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La sentencia definitiva acogió la demanda»."
+ },
+ {
+  "expresion": "notificación personal",
+  "tipo": "resolución o trámite",
+  "significado": "Forma de comunicar una resolución entregándola directamente a la persona por un funcionario habilitado.",
+  "uso": "Es la más segura; se usa para la primera notificación. Ejemplo (FICTICIO): «El receptor notificó personalmente la demanda»."
+ },
+ {
+  "expresion": "notificación por cédula",
+  "tipo": "resolución o trámite",
+  "significado": "Notificación en que se entrega copia de la resolución en el domicilio, cuando la persona no es habida.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se notificó por cédula la resolución del tribunal»."
+ },
+ {
+  "expresion": "notificación por el estado diario",
+  "tipo": "resolución o trámite",
+  "significado": "Comunicación de ciertas resoluciones mediante su publicación en una lista del tribunal.",
+  "uso": "Evita notificar caso a caso. Ejemplo (FICTICIO): «El decreto se notificó por estado diario»."
+ },
+ {
+  "expresion": "notificación por avisos",
+  "tipo": "resolución o trámite",
+  "significado": "Notificación hecha mediante publicaciones en un medio, cuando no se puede localizar al destinatario.",
+  "uso": "Es excepcional y requiere autorización del tribunal. Ejemplo (FICTICIO): «Se autorizó notificar por avisos a un demandado de domicilio desconocido»."
+ },
+ {
+  "expresion": "emplazamiento",
+  "tipo": "resolución o trámite",
+  "significado": "Acto por el cual se llama al demandado a comparecer y defenderse dentro del plazo legal.",
+  "uso": "Comienza con la notificación de la demanda. Ejemplo (FICTICIO): «Tras el emplazamiento, el demandado contestó»."
+ },
+ {
+  "expresion": "rebeldía",
+  "tipo": "resolución o trámite",
+  "significado": "Situación de quien, habiendo sido notificado, no comparece ni actúa en el proceso.",
+  "uso": "Permite seguir adelante sin su intervención. Ejemplo (FICTICIO): «Se declaró la rebeldía del demandado»."
+ },
+ {
+  "expresion": "oficio",
+  "tipo": "resolución o trámite",
+  "significado": "Comunicación escrita formal entre el tribunal y otro órgano para pedir o enviar información.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se despachó oficio al registro para obtener un certificado»."
+ },
+ {
+  "expresion": "exhorto",
+  "tipo": "resolución o trámite",
+  "significado": "Comunicación de un tribunal a otro, de otra jurisdicción, para que realice una diligencia.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se libró exhorto para notificar en otra ciudad»."
+ },
+ {
+  "expresion": "certificación",
+  "tipo": "resolución o trámite",
+  "significado": "Constancia escrita de un funcionario del tribunal sobre un hecho del proceso.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El secretario certificó que no hubo oposición»."
+ },
+ {
+  "expresion": "apercibimiento",
+  "tipo": "resolución o trámite",
+  "significado": "Advertencia del tribunal sobre la consecuencia de no cumplir lo ordenado.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se ordenó acompañar documentos bajo apercibimiento de tener por no presentados»."
+ },
+ {
+  "expresion": "medidas para mejor resolver",
+  "tipo": "resolución o trámite",
+  "significado": "Diligencias que el juez ordena de oficio, antes de fallar, para aclarar puntos dudosos.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El tribunal dispuso como medida para mejor resolver un peritaje adicional»."
+ },
+ {
+  "expresion": "archivo provisional",
+  "tipo": "resolución o trámite",
+  "significado": "Decisión de la fiscalía de no continuar por ahora la investigación por falta de antecedentes, sin cerrarla definitivamente.",
+  "uso": "Se puede reabrir si aparecen datos nuevos. Ejemplo (FICTICIO): «La fiscalía archivó provisionalmente la causa»."
+ },
+ {
+  "expresion": "decisión de no perseverar",
+  "tipo": "resolución o trámite",
+  "significado": "Resolución del fiscal de no continuar con la investigación formalizada por falta de fundamento suficiente.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La fiscalía comunicó su decisión de no perseverar»."
+ },
+ {
+  "expresion": "principio de oportunidad",
+  "tipo": "resolución o trámite",
+  "significado": "Facultad del fiscal de no iniciar o abandonar la persecución penal en casos de bajo interés público.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se aplicó el principio de oportunidad por la escasa gravedad del hecho»."
+ },
+ {
+  "expresion": "sobreseimiento",
+  "tipo": "resolución o trámite",
+  "significado": "Resolución que pone término al proceso penal sin condena, por causales determinadas.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se decretó el sobreseimiento definitivo»."
+ },
+ {
+  "expresion": "acusación",
+  "tipo": "resolución o trámite",
+  "significado": "Escrito de la fiscalía o del querellante que pide condena e individualiza los hechos y la prueba.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La acusación fue notificada a la defensa»."
+ },
+ {
+  "expresion": "auto de apertura del juicio oral",
+  "tipo": "resolución o trámite",
+  "significado": "Resolución que fija lo que se juzgará y la prueba admitida, y remite al tribunal de juicio.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El auto de apertura indicó los testigos que declararían»."
+ },
+ {
+  "expresion": "llamamiento a conciliación",
+  "tipo": "resolución o trámite",
+  "significado": "Actuación en que el juez invita a las partes a acordar antes de continuar con el pleito.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez efectuó el llamamiento a conciliación y las partes lo rechazaron»."
+ },
+ {
+  "expresion": "transacción",
+  "tipo": "resolución o trámite",
+  "significado": "Acuerdo en que las partes ponen término a un litigio o lo evitan con concesiones recíprocas.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Las partes celebraron una transacción y el juicio terminó»."
+ },
+ {
+  "expresion": "desistimiento",
+  "tipo": "resolución o trámite",
+  "significado": "Acto por el cual el demandante renuncia al proceso o a su pretensión.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El actor se desistió de la demanda»."
+ },
+ {
+  "expresion": "allanamiento",
+  "tipo": "resolución o trámite",
+  "significado": "Reconocimiento del demandado de que la pretensión del actor es fundada.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El demandado se allanó a la demanda»."
+ },
+ {
+  "expresion": "abandono del procedimiento",
+  "tipo": "resolución o trámite",
+  "significado": "Término del juicio por la inactividad prolongada de las partes.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se alegó el abandono por inactividad del demandante»."
+ },
+ {
+  "expresion": "prescripción",
+  "tipo": "resolución o trámite",
+  "significado": "Extinción de un derecho o acción por el paso del tiempo sin ejercerlo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El demandado opuso la prescripción de la acción»."
+ },
+ {
+  "expresion": "caducidad",
+  "tipo": "resolución o trámite",
+  "significado": "Pérdida de un derecho por no ejercerlo dentro del plazo fijado.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El tribunal declaró la caducidad de la acción»."
+ },
+ {
+  "expresion": "excepción dilatoria",
+  "tipo": "resolución o trámite",
+  "significado": "Defensa del demandado que busca corregir defectos formales del juicio sin discutir el fondo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Opuso la excepción dilatoria de incompetencia»."
+ },
+ {
+  "expresion": "excepción perentoria",
+  "tipo": "resolución o trámite",
+  "significado": "Defensa que ataca el fondo de la pretensión, buscando extinguir el derecho reclamado.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se opuso la excepción perentoria de pago»."
+ },
+ {
+  "expresion": "reconvención",
+  "tipo": "resolución o trámite",
+  "significado": "Demanda que el demandado dirige contra el demandante dentro del mismo juicio.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El demandado reconvino pidiendo indemnización»."
+ },
+ {
+  "expresion": "medida precautoria",
+  "tipo": "resolución o trámite",
+  "significado": "Medida que asegura el resultado de un juicio, como el embargo o la prohibición de enajenar.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se decretó una medida precautoria sobre el inmueble»."
+ },
+ {
+  "expresion": "medida cautelar",
+  "tipo": "resolución o trámite",
+  "significado": "Medida decretada para proteger derechos o personas mientras el proceso avanza.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se impuso arraigo nacional como medida cautelar»."
+ },
+ {
+  "expresion": "embargo",
+  "tipo": "resolución o trámite",
+  "significado": "Retención judicial de bienes del deudor para garantizar el pago de una deuda.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se trabó embargo sobre un vehículo»."
+ },
+ {
+  "expresion": "mandamiento de ejecución y embargo",
+  "tipo": "resolución o trámite",
+  "significado": "Resolución inicial del juicio ejecutivo que ordena requerir de pago y embargar bienes.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se despachó mandamiento de ejecución y embargo»."
+ },
+ {
+  "expresion": "requerimiento de pago",
+  "tipo": "resolución o trámite",
+  "significado": "Acto en que se exige al deudor pagar la deuda reclamada en el juicio ejecutivo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El receptor requirió de pago al deudor»."
+ },
+ {
+  "expresion": "liquidación del crédito",
+  "tipo": "resolución o trámite",
+  "significado": "Cálculo de lo adeudado, con intereses y costas, para continuar la ejecución.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se practicó la liquidación del crédito»."
+ },
+ {
+  "expresion": "cumplimiento incidental",
+  "tipo": "resolución o trámite",
+  "significado": "Trámite para exigir ante el mismo tribunal lo ordenado en una sentencia ya firme.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se solicitó el cumplimiento incidental de la condena»."
+ },
+ {
+  "expresion": "ejecutoria",
+  "tipo": "resolución o trámite",
+  "significado": "Estado de una sentencia firme y que puede cumplirse forzosamente.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se certificó que la sentencia estaba ejecutoriada»."
+ },
+ {
+  "expresion": "cosa juzgada",
+  "tipo": "resolución o trámite",
+  "significado": "Efecto de una sentencia firme que impide volver a discutir lo ya resuelto.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Alegó cosa juzgada por un juicio anterior»."
+ },
+ {
+  "expresion": "recurso de reposición",
+  "tipo": "resolución o trámite",
+  "significado": "Recurso para que el mismo tribunal revise y modifique su propia resolución.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se dedujo reposición contra el decreto»."
+ },
+ {
+  "expresion": "recurso de apelación",
+  "tipo": "resolución o trámite",
+  "significado": "Recurso para que un tribunal superior revise la resolución del inferior.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La demandada apeló de la sentencia»."
+ },
+ {
+  "expresion": "recurso de casación",
+  "tipo": "resolución o trámite",
+  "significado": "Recurso extraordinario ante la Corte Suprema para anular una sentencia por errores de derecho señalados.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se interpuso casación en el fondo»."
+ },
+ {
+  "expresion": "recurso de nulidad",
+  "tipo": "resolución o trámite",
+  "significado": "Recurso que pide anular un juicio o sentencia penal por vicios graves.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La defensa interpuso nulidad por infracción de garantías»."
+ },
+ {
+  "expresion": "recurso de hecho",
+  "tipo": "resolución o trámite",
+  "significado": "Recurso para que la corte ordene conceder una apelación negada por el tribunal inferior.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se acudió de hecho tras negarse la apelación»."
+ },
+ {
+  "expresion": "recurso de queja",
+  "tipo": "resolución o trámite",
+  "significado": "Recurso disciplinario contra graves faltas o abusos cometidos al dictar una resolución.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se interpuso queja por falta grave»."
+ },
+ {
+  "expresion": "recurso de protección",
+  "tipo": "resolución o trámite",
+  "significado": "Acción constitucional urgente ante la corte para amparar derechos fundamentales amenazados.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se recurrió de protección por un corte de servicio»."
+ },
+ {
+  "expresion": "recurso de amparo",
+  "tipo": "resolución o trámite",
+  "significado": "Acción para proteger la libertad personal frente a detenciones o restricciones ilegales.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se interpuso amparo por una detención arbitraria»."
+ },
+ {
+  "expresion": "recurso de revisión",
+  "tipo": "resolución o trámite",
+  "significado": "Recurso extraordinario para anular una sentencia firme por causas excepcionales.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se pidió revisión por documentos falsos»."
+ },
+ {
+  "expresion": "recurso de inaplicabilidad",
+  "tipo": "resolución o trámite",
+  "significado": "Acción ante el Tribunal Constitucional para que una norma no se aplique a un caso concreto.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se dedujo inaplicabilidad contra una norma del caso»."
+ },
+ {
+  "expresion": "desafuero",
+  "tipo": "resolución o trámite",
+  "significado": "Declaración que permite procesar a quien goza de inmunidad por su cargo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se solicitó el desafuero de la autoridad»."
+ },
+ {
+  "expresion": "exequátur",
+  "tipo": "resolución o trámite",
+  "significado": "Procedimiento para dar valor en Chile a una sentencia extranjera.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se tramitó el exequátur del fallo extranjero»."
+ },
+ {
+  "expresion": "citación",
+  "tipo": "resolución o trámite",
+  "significado": "Orden de comparecer ante el tribunal o autoridad en fecha y lugar determinados.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se citó a declarar al testigo»."
+ },
+ {
+  "expresion": "peritaje",
+  "tipo": "resolución o trámite",
+  "significado": "Informe técnico de un experto sobre materias que exigen conocimiento especial.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se ordenó peritaje contable»."
+ },
+ {
+  "expresion": "careo",
+  "tipo": "resolución o trámite",
+  "significado": "Confrontación de declaraciones de dos personas para aclarar contradicciones.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se dispuso un careo entre testigos»."
+ },
+ {
+  "expresion": "vista fiscal",
+  "tipo": "resolución o trámite",
+  "significado": "Trámite en que el fiscal judicial emite su opinión sobre un asunto antes del fallo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se pidió vista fiscal previo al fallo»."
+ },
+ {
+  "expresion": "demandante",
+  "tipo": "actor del proceso",
+  "significado": "Persona que presenta una demanda para reclamar un derecho ante un tribunal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La demandante, María Pérez, reclamó el pago»."
+ },
+ {
+  "expresion": "demandado",
+  "tipo": "actor del proceso",
+  "significado": "Persona contra quien se dirige una demanda y que debe defenderse.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El demandado contestó dentro de plazo»."
+ },
+ {
+  "expresion": "querellante",
+  "tipo": "actor del proceso",
+  "significado": "Persona que se presenta en un proceso penal para impulsarlo, normalmente la víctima.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La querellante adhirió a la acusación»."
+ },
+ {
+  "expresion": "querellado",
+  "tipo": "actor del proceso",
+  "significado": "Persona contra la cual se dirige una querella penal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El querellado negó los hechos»."
+ },
+ {
+  "expresion": "imputado",
+  "tipo": "actor del proceso",
+  "significado": "Persona a quien se atribuye participación en un delito durante la investigación.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El imputado ejerció su derecho a guardar silencio»."
+ },
+ {
+  "expresion": "acusado",
+  "tipo": "actor del proceso",
+  "significado": "Persona contra quien se presenta acusación formal y que va a juicio oral.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El acusado declaró en el juicio»."
+ },
+ {
+  "expresion": "condenado",
+  "tipo": "actor del proceso",
+  "significado": "Persona declarada culpable por sentencia en materia penal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El condenado cumplirá pena en libertad vigilada»."
+ },
+ {
+  "expresion": "víctima",
+  "tipo": "actor del proceso",
+  "significado": "Persona directamente afectada por un delito, con derechos propios en el proceso.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La víctima fue informada de la audiencia»."
+ },
+ {
+  "expresion": "fiscal",
+  "tipo": "actor del proceso",
+  "significado": "Funcionario del Ministerio Público que dirige la investigación penal y sostiene la acusación.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El fiscal presentó su teoría del caso»."
+ },
+ {
+  "expresion": "defensor",
+  "tipo": "actor del proceso",
+  "significado": "Abogado que asume la defensa técnica de una persona imputada.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El defensor contraexaminó al perito»."
+ },
+ {
+  "expresion": "defensor público",
+  "tipo": "actor del proceso",
+  "significado": "Abogado que presta defensa penal gratuita a quienes no tienen defensor privado.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se designó defensor público al imputado»."
+ },
+ {
+  "expresion": "juez de garantía",
+  "tipo": "actor del proceso",
+  "significado": "Juez que vigila los derechos de los intervinientes durante la investigación penal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez de garantía rechazó la cautelar»."
+ },
+ {
+  "expresion": "tribunal de juicio oral en lo penal",
+  "tipo": "actor del proceso",
+  "significado": "Tribunal que conoce y resuelve el juicio oral penal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El tribunal de juicio oral absolvió al acusado»."
+ },
+ {
+  "expresion": "juez de letras",
+  "tipo": "actor del proceso",
+  "significado": "Juez que conoce asuntos civiles y otras materias en primera instancia.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez de letras citó a audiencia»."
+ },
+ {
+  "expresion": "juez de familia",
+  "tipo": "actor del proceso",
+  "significado": "Juez especializado en conflictos familiares.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez de familia dictó medidas de protección»."
+ },
+ {
+  "expresion": "juez del trabajo",
+  "tipo": "actor del proceso",
+  "significado": "Juez especializado en conflictos laborales.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez del trabajo dispuso audiencia preparatoria»."
+ },
+ {
+  "expresion": "ministro de corte",
+  "tipo": "actor del proceso",
+  "significado": "Juez integrante de una corte de apelaciones o de la Corte Suprema.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El ministro redactor preparó el fallo»."
+ },
+ {
+  "expresion": "relator",
+  "tipo": "actor del proceso",
+  "significado": "Funcionario que expone ante la corte el contenido de la causa antes de los alegatos.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El relator dio cuenta del recurso»."
+ },
+ {
+  "expresion": "receptor judicial",
+  "tipo": "actor del proceso",
+  "significado": "Auxiliar que practica notificaciones y otras diligencias fuera del tribunal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El receptor notificó en el domicilio»."
+ },
+ {
+  "expresion": "secretario",
+  "tipo": "actor del proceso",
+  "significado": "Funcionario que da fe de los actos del tribunal y certifica el expediente.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El secretario certificó la resolución»."
+ },
+ {
+  "expresion": "oficial de sala",
+  "tipo": "actor del proceso",
+  "significado": "Funcionario que apoya el desarrollo de la audiencia y custodia el orden.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El oficial de sala llamó al testigo»."
+ },
+ {
+  "expresion": "administrador del tribunal",
+  "tipo": "actor del proceso",
+  "significado": "Funcionario que gestiona los recursos y la agenda del tribunal en el sistema oral.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El administrador programó la audiencia»."
+ },
+ {
+  "expresion": "perito",
+  "tipo": "actor del proceso",
+  "significado": "Experto que informa al tribunal sobre materias que requieren conocimiento especial.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La perito explicó su informe»."
+ },
+ {
+  "expresion": "testigo",
+  "tipo": "actor del proceso",
+  "significado": "Persona que declara sobre hechos que percibió y son relevantes para el caso.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El testigo relató lo que vio»."
+ },
+ {
+  "expresion": "tercerista",
+  "tipo": "actor del proceso",
+  "significado": "Tercero que interviene en un juicio ajeno para defender un derecho propio.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Un tercerista reclamó dominio sobre el bien embargado»."
+ },
+ {
+  "expresion": "curador ad litem",
+  "tipo": "actor del proceso",
+  "significado": "Persona designada para representar en un juicio a quien no puede hacerlo por sí.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se nombró curador ad litem a un menor»."
+ },
+ {
+  "expresion": "mediador",
+  "tipo": "actor del proceso",
+  "significado": "Tercero neutral que ayuda a las partes a negociar un acuerdo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La mediadora facilitó el diálogo»."
+ },
+ {
+  "expresion": "consejero técnico",
+  "tipo": "actor del proceso",
+  "significado": "Profesional que asesora al juez de familia con informes psicosociales.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El consejero técnico entregó su informe»."
+ },
+ {
+  "expresion": "abogado patrocinante",
+  "tipo": "actor del proceso",
+  "significado": "Abogado que firma la demanda y asume la dirección jurídica de la causa.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El abogado patrocinante firmó el escrito»."
+ },
+ {
+  "expresion": "apoderado",
+  "tipo": "actor del proceso",
+  "significado": "Persona con mandato para actuar en juicio en nombre de otra.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La apoderada compareció a la audiencia»."
+ },
+ {
+  "expresion": "notario",
+  "tipo": "actor del proceso",
+  "significado": "Ministro de fe que autoriza escrituras y documentos.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El notario autorizó la escritura»."
+ },
+ {
+  "expresion": "conservador de bienes raíces",
+  "tipo": "actor del proceso",
+  "significado": "Ministro de fe que lleva los registros de propiedad y gravámenes.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se inscribió en el conservador»."
+ },
+ {
+  "expresion": "albacea",
+  "tipo": "actor del proceso",
+  "significado": "Persona encargada de ejecutar la voluntad de un fallecido en su testamento.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El albacea repartió legados»."
+ },
+ {
+  "expresion": "heredero",
+  "tipo": "actor del proceso",
+  "significado": "Persona que sucede a un fallecido en su patrimonio.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La heredera aceptó la herencia»."
+ },
+ {
+  "expresion": "legatario",
+  "tipo": "actor del proceso",
+  "significado": "Persona a quien se deja un bien determinado en un testamento.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El legatario recibió el vehículo»."
+ },
+ {
+  "expresion": "interviniente",
+  "tipo": "actor del proceso",
+  "significado": "Persona o institución que participa en el proceso, como el fiscal, el imputado o la víctima.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Los intervinientes expusieron en audiencia»."
+ },
+ {
+  "expresion": "para efectos de la audiencia",
+  "tipo": "expresión de audiencia",
+  "significado": "Fórmula con que se introduce lo que se pide o se hará en esa comparecencia.",
+  "uso": "Se usa al abrir una intervención. Ejemplo (FICTICIO): «Para efectos de la audiencia, solicito la palabra»."
+ },
+ {
+  "expresion": "con la venia del tribunal",
+  "tipo": "expresión de audiencia",
+  "significado": "Fórmula de cortesía para pedir permiso al juez antes de hacer una actuación.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Con la venia del tribunal, quisiera exhibir un documento»."
+ },
+ {
+  "expresion": "solicito se deje constancia",
+  "tipo": "expresión de audiencia",
+  "significado": "Petición para que algo quede registrado en el acta o la grabación.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Solicito se deje constancia de mi protesta»."
+ },
+ {
+  "expresion": "me opongo",
+  "tipo": "expresión de audiencia",
+  "significado": "Manifestación de rechazo a lo solicitado por la contraria o a una pregunta.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Me opongo por impertinente»."
+ },
+ {
+  "expresion": "reservo mis derechos",
+  "tipo": "expresión de audiencia",
+  "significado": "Declaración de que se mantiene la facultad de actuar después, sin renunciar a ella.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Reservo mis derechos para accionar por separado»."
+ },
+ {
+  "expresion": "pido la palabra para fundamentar",
+  "tipo": "expresión de audiencia",
+  "significado": "Solicitud de turno para explicar la razón de una petición.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Pido la palabra para fundamentar la solicitud»."
+ },
+ {
+  "expresion": "sin perjuicio de",
+  "tipo": "expresión de audiencia",
+  "significado": "Se usa para indicar que algo se mantiene aunque se haga otra cosa.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Sin perjuicio de lo anterior, apelaremos»."
+ },
+ {
+  "expresion": "se solicita la lectura",
+  "tipo": "expresión de audiencia",
+  "significado": "Pedido de leer un documento o parte de un registro en la audiencia.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Solicito se dé lectura a la declaración»."
+ },
+ {
+  "expresion": "no tengo más preguntas",
+  "tipo": "expresión de audiencia",
+  "significado": "Fórmula con que el abogado cierra su interrogatorio.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «No tengo más preguntas, su señoría»."
+ },
+ {
+  "expresion": "nada más, su señoría",
+  "tipo": "expresión de audiencia",
+  "significado": "Cierre breve de una intervención.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Nada más, su señoría»."
+ },
+ {
+  "expresion": "se tiene presente",
+  "tipo": "expresión de audiencia",
+  "significado": "Expresión por la que el tribunal toma nota de lo informado.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se tiene presente lo señalado»."
+ },
+ {
+  "expresion": "lo resolveré en la sentencia",
+  "tipo": "expresión de audiencia",
+  "significado": "Anuncio del juez de que decidirá más adelante.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Lo resolveré en la sentencia definitiva»."
+ },
+ {
+  "expresion": "queda a firme",
+  "tipo": "expresión de audiencia",
+  "significado": "Indica que una decisión ya no admite impugnación.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La resolución quedó a firme»."
+ },
+ {
+  "expresion": "se pone término a la audiencia",
+  "tipo": "expresión de audiencia",
+  "significado": "Cierre formal de la comparecencia.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se pone término a la audiencia a las diez»."
+ },
+ {
+  "expresion": "quedan debidamente notificados",
+  "tipo": "expresión de audiencia",
+  "significado": "Se informa que los presentes quedan al tanto de lo resuelto.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Las partes quedan debidamente notificadas en este acto»."
+ },
+ {
+  "expresion": "pido la revocación",
+  "tipo": "expresión de audiencia",
+  "significado": "Solicitud de que se deje sin efecto una resolución.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Pido la revocación de la medida»."
+ },
+ {
+  "expresion": "a esta parte",
+  "tipo": "expresión de audiencia",
+  "significado": "Forma con que un abogado se refiere a su propio cliente o a sí mismo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «A esta parte le consta que no hubo aviso»."
+ },
+ {
+  "expresion": "a mi representada",
+  "tipo": "expresión de audiencia",
+  "significado": "Forma de aludir a la clienta que representa.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «A mi representada se le notificó tarde»."
+ },
+ {
+  "expresion": "su señoría",
+  "tipo": "expresión de audiencia",
+  "significado": "Tratamiento al juez en audiencia.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Gracias, su señoría»."
+ },
+ {
+  "expresion": "honorable tribunal",
+  "tipo": "expresión de audiencia",
+  "significado": "Tratamiento de respeto al tribunal colegiado.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Honorable tribunal, la defensa sostiene…»."
+ },
+ {
+  "expresion": "demanda",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito que inicia el juicio civil y contiene los hechos, el derecho y lo que se pide.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La demanda reclama el pago de una deuda»."
+ },
+ {
+  "expresion": "contestación de la demanda",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito en que el demandado responde la demanda y opone defensas.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se presentó la contestación en plazo»."
+ },
+ {
+  "expresion": "réplica",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito del demandante que responde a la contestación del demandado.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La réplica reiteró la pretensión»."
+ },
+ {
+  "expresion": "dúplica",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito del demandado que responde a la réplica.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «En la dúplica se mantuvo la defensa»."
+ },
+ {
+  "expresion": "escrito de apelación",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito con que se recurre de una resolución ante la corte, con fundamentos y peticiones.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El escrito pidió revocar la sentencia»."
+ },
+ {
+  "expresion": "escrito de adhesión",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito por el que una parte se suma al recurso de la contraria.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se adhirió a la apelación»."
+ },
+ {
+  "expresion": "querella",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito que inicia o impulsa un proceso penal, con hechos y petición de investigación.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Presentó querella por estafa»."
+ },
+ {
+  "expresion": "denuncia",
+  "tipo": "fórmula de escrito",
+  "significado": "Comunicación de un hecho que podría ser delito a la autoridad.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se hizo la denuncia en fiscalía»."
+ },
+ {
+  "expresion": "escrito de téngase presente",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito que aporta información sin pedir nada concreto, para que conste.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se acompañó documento con téngase presente»."
+ },
+ {
+  "expresion": "escrito de acompaña documentos",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito que incorpora documentos al expediente.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se acompañó contrato por escrito»."
+ },
+ {
+  "expresion": "escrito de solicita copias",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito para obtener copias de piezas del expediente.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se solicitaron copias autorizadas»."
+ },
+ {
+  "expresion": "escrito de solicita audiencia",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito que pide fijar una audiencia para tratar un tema.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se solicitó audiencia urgente»."
+ },
+ {
+  "expresion": "escrito de solicita medida cautelar",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito que pide una medida de protección del proceso o de una persona.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se pidió una precautoria»."
+ },
+ {
+  "expresion": "escrito de desistimiento",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito por el que se renuncia a la acción o al recurso.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se presentó desistimiento»."
+ },
+ {
+  "expresion": "escrito de nulidad procesal",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito que pide anular un acto del proceso por vicios.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se pidió nulidad de la notificación»."
+ },
+ {
+  "expresion": "escrito de excepciones",
+  "tipo": "fórmula de escrito",
+  "significado": "Escrito con que el demandado opone defensas en juicio ejecutivo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se opusieron excepciones al cobro»."
+ },
+ {
+  "expresion": "minuta",
+  "tipo": "fórmula de escrito",
+  "significado": "Documento breve que resume argumentos para una audiencia.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se preparó una minuta de alegato»."
+ },
+ {
+  "expresion": "hechos y fundamentos de derecho",
+  "tipo": "fórmula de escrito",
+  "significado": "Secciones del escrito que narran los hechos y razonan jurídicamente.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «En los hechos se relató el contrato»."
+ },
+ {
+  "expresion": "petitorio",
+  "tipo": "fórmula de escrito",
+  "significado": "Parte final del escrito donde se enumera lo que se solicita.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El petitorio pidió acoger la demanda»."
+ },
+ {
+  "expresion": "exordio",
+  "tipo": "fórmula de escrito",
+  "significado": "Parte inicial del escrito que identifica al tribunal, partes y causa.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El exordio indica rol y carátula»."
+ },
+ {
+  "expresion": "patrocinio y poder",
+  "tipo": "fórmula de escrito",
+  "significado": "Petición para tener por acreditado el abogado y su mandato.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Téngase presente patrocinio y poder»."
+ },
+ {
+  "expresion": "alegar de bueno",
+  "tipo": "jerga",
+  "significado": "Argumentar con claridad y fuerza ante el tribunal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Alegó de bueno y convenció»."
+ },
+ {
+  "expresion": "estar al día en la causa",
+  "tipo": "jerga",
+  "significado": "Conocer el estado actual del proceso.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Siempre estoy al día»."
+ },
+ {
+  "expresion": "sacar copias",
+  "tipo": "jerga",
+  "significado": "Obtener copias de las piezas del expediente.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Fui a sacar copias»."
+ },
+ {
+  "expresion": "estar en tabla",
+  "tipo": "jerga",
+  "significado": "Tener la causa fijada para ser vista en una fecha.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La causa está en tabla mañana»."
+ },
+ {
+  "expresion": "pasar a la tabla",
+  "tipo": "jerga",
+  "significado": "Incluir la causa en la lista de vistas.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Pasó a la tabla»."
+ },
+ {
+  "expresion": "poner un recurso",
+  "tipo": "jerga",
+  "significado": "Interponer un recurso contra una decisión.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Pondremos recurso»."
+ },
+ {
+  "expresion": "echar andar la causa",
+  "tipo": "jerga",
+  "significado": "Dar impulso a un proceso detenido.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Hay que echar andar la causa»."
+ },
+ {
+  "expresion": "la contraria",
+  "tipo": "jerga",
+  "significado": "La parte opuesta en el pleito.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La contraria no acompañó prueba»."
+ },
+ {
+  "expresion": "hacer un escrito",
+  "tipo": "jerga",
+  "significado": "Redactar una presentación al tribunal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Voy a hacer el escrito»."
+ },
+ {
+  "expresion": "llevar causas",
+  "tipo": "jerga",
+  "significado": "Patrocinar o gestionar juicios.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Llevo causas de familia»."
+ },
+ {
+  "expresion": "revisar la carpeta",
+  "tipo": "jerga",
+  "significado": "Estudiar el expediente de la causa.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Revisé la carpeta antes de la audiencia»."
+ },
+ {
+  "expresion": "estar en el cuaderno",
+  "tipo": "jerga",
+  "significado": "Referirse a una parte del expediente separada por tema.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Está en el cuaderno de medidas»."
+ },
+ {
+  "expresion": "ir a estrados",
+  "tipo": "jerga",
+  "significado": "Concurrir a la sala para alegar.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Fui a estrados por la apelación»."
+ },
+ {
+  "expresion": "arreglarse fuera del juicio",
+  "tipo": "jerga",
+  "significado": "Resolver el conflicto por acuerdo sin sentencia.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se arreglaron fuera del juicio»."
+ },
+ {
+  "expresion": "ab intestato",
+  "tipo": "latinismo",
+  "significado": "Sucesión de quien murió sin testamento.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La herencia se rigió ab intestato»."
+ },
+ {
+  "expresion": "de cuius",
+  "tipo": "latinismo",
+  "significado": "Persona fallecida de cuya sucesión se trata.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Los bienes del de cuius»."
+ },
+ {
+  "expresion": "in extremis",
+  "tipo": "latinismo",
+  "significado": "En el último momento; en situación límite.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Testó in extremis»."
+ },
+ {
+  "expresion": "iuris tantum",
+  "tipo": "latinismo",
+  "significado": "Presunción que admite prueba en contrario.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Presunción iuris tantum»."
+ },
+ {
+  "expresion": "iuris et de iure",
+  "tipo": "latinismo",
+  "significado": "Presunción que no admite prueba en contrario.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Presunción de derecho, iuris et de iure»."
+ },
+ {
+  "expresion": "lex fori",
+  "tipo": "latinismo",
+  "significado": "Ley del tribunal que conoce el caso.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se aplicó la lex fori»."
+ },
+ {
+  "expresion": "lex loci",
+  "tipo": "latinismo",
+  "significado": "Ley del lugar donde ocurrió el hecho.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Rige la lex loci»."
+ },
+ {
+  "expresion": "ratione materiae",
+  "tipo": "latinismo",
+  "significado": "Por razón de la materia, a efectos de competencia.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Incompetencia ratione materiae»."
+ },
+ {
+  "expresion": "ratione personae",
+  "tipo": "latinismo",
+  "significado": "Por razón de la persona.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Competencia ratione personae»."
+ },
+ {
+  "expresion": "ratione loci",
+  "tipo": "latinismo",
+  "significado": "Por razón del lugar.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Ratione loci corresponde a otro tribunal»."
+ },
+ {
+  "expresion": "per se",
+  "tipo": "latinismo",
+  "significado": "Por sí mismo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «No constituye delito per se»."
+ },
+ {
+  "expresion": "de iure",
+  "tipo": "latinismo",
+  "significado": "De derecho; conforme a la ley.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Situación de iure»."
+ },
+ {
+  "expresion": "de facto",
+  "tipo": "latinismo",
+  "significado": "De hecho.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Posesión de facto»."
+ },
+ {
+  "expresion": "in re ipsa",
+  "tipo": "latinismo",
+  "significado": "Implícito en la cosa misma, sin prueba adicional.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El daño in re ipsa»."
+ },
+ {
+  "expresion": "pro forma",
+  "tipo": "latinismo",
+  "significado": "Por mera formalidad.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Trámite pro forma»."
+ },
+ {
+  "expresion": "a priori",
+  "tipo": "latinismo",
+  "significado": "Antes de examinar el caso.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «No se puede afirmar a priori»."
+ },
+ {
+  "expresion": "a posteriori",
+  "tipo": "latinismo",
+  "significado": "Después de ocurrido.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Control a posteriori»."
+ },
+ {
+  "expresion": "ex nunc",
+  "tipo": "latinismo",
+  "significado": "Con efectos hacia adelante.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Efectos ex nunc»."
+ },
+ {
+  "expresion": "ex tunc",
+  "tipo": "latinismo",
+  "significado": "Con efectos retroactivos.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Efectos ex tunc»."
+ },
+ {
+  "expresion": "de plano",
+  "tipo": "latinismo",
+  "significado": "Sin trámite ni debate previo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se rechazó de plano»."
+ },
+ {
+  "expresion": "sine die",
+  "tipo": "latinismo",
+  "significado": "Sin fecha fijada.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Audiencia suspendida sine die»."
+ },
+ {
+  "expresion": "OPD",
+  "tipo": "sigla",
+  "significado": "Oficinas de Protección de Derechos de la Infancia.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La OPD derivó el caso»."
+ },
+ {
+  "expresion": "SML",
+  "tipo": "sigla",
+  "significado": "Servicio Médico Legal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El SML emitió informe»."
+ },
+ {
+  "expresion": "INDH",
+  "tipo": "sigla",
+  "significado": "Instituto Nacional de Derechos Humanos.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Informe del INDH»."
+ },
+ {
+  "expresion": "RIT",
+  "tipo": "sigla",
+  "significado": "Rol interno del tribunal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «RIT de la causa»."
+ },
+ {
+  "expresion": "RUC",
+  "tipo": "sigla",
+  "significado": "Rol único de causa penal.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «RUC de la investigación»."
+ },
+ {
+  "expresion": "OIT",
+  "tipo": "sigla",
+  "significado": "Organización Internacional del Trabajo.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Convenio de la OIT»."
+ },
+ {
+  "expresion": "CIDH",
+  "tipo": "sigla",
+  "significado": "Sigla de la Comisión y de la Corte Interamericana de Derechos Humanos, órganos del sistema regional.",
+  "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Petición ante la CIDH»."
+ }
+]

@@ -36,7 +36,10 @@ def cargar():
     terminos, vocab = [], []
     for p in sorted(CARPETA.glob("*.json")):
         datos = json.loads(p.read_text(encoding="utf-8"))
-        (vocab if p.stem == "vocabulario" else terminos).extend(datos if p.stem == "vocabulario" else [dict(d, _area=p.stem) for d in datos])
+        if p.stem.startswith("vocabulario"):
+            vocab.extend(datos)
+        else:
+            terminos.extend(dict(d, _area=p.stem) for d in datos)
     return terminos, vocab
 
 
@@ -52,7 +55,7 @@ def validar(err=None, archivos=None):
         except json.JSONDecodeError as e:
             err.append(f"glosario {p.name}: JSON inválido ({e})")
             continue
-        voc = p.stem == "vocabulario"
+        voc = p.stem.startswith("vocabulario")
         req = ["expresion", "tipo", "significado", "uso"] if voc else ["termino", "simple", "tecnica", "modulos"]
         for d in datos:
             nombre = d.get("expresion" if voc else "termino", "?")

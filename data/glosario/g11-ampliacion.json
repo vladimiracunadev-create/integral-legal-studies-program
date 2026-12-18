@@ -1,0 +1,1054 @@
+[
+ {
+  "termino": "escrito de trámite",
+  "simple": "Escrito breve que pide o informa algo simple dentro de un juicio ya iniciado, como pedir copias o fijar domicilio.",
+  "tecnica": "Presentación de menor complejidad que impulsa el procedimiento sin discutir el fondo: solicita diligencias, acompaña documentos, fija domicilio o pide resoluciones de mero trámite. Exige claridad y precisión petitoria.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "fundamentación de agravios",
+  "simple": "Explicación que da quien recurre sobre qué le perjudica de la resolución y por qué está equivocada.",
+  "tecnica": "Parte del recurso en que el recurrente identifica el perjuicio que le causa la resolución impugnada, señala el error de hecho o de derecho y justifica la enmienda que solicita. Es clave para la admisibilidad y éxito del recurso.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "motivación de la sentencia",
+  "simple": "Las razones que el juez explica por escrito para justificar su decisión, de modo que las partes entiendan por qué se resolvió así.",
+  "tecnica": "Exigencia de que la sentencia exponga los fundamentos fácticos y jurídicos de la decisión, incluyendo la valoración de la prueba. Permite el control por las partes y por los tribunales superiores y es garantía del debido proceso.",
+  "modulos": [
+   73,
+   83
+  ]
+ },
+ {
+  "termino": "dictamen jurídico",
+  "simple": "Opinión escrita de un abogado que responde una consulta legal y recomienda qué hacer.",
+  "tecnica": "Informe razonado en que un abogado analiza una consulta, expone hechos, normas y jurisprudencia aplicables y concluye con una opinión fundada. Se distingue del memorando por su carácter más formal y de pronunciamiento.",
+  "confundir": "Se confunde con el memorando, que es un documento interno de análisis y no siempre concluye con recomendación formal.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "memorando jurídico",
+  "simple": "Nota interna que resume un problema legal, las normas y los riesgos para que otro abogado decida.",
+  "tecnica": "Documento interno, habitualmente estructurado en hechos, cuestión jurídica, análisis y conclusión, que sistematiza la investigación para orientar una decisión del equipo o del cliente. Prioriza la objetividad sobre la persuasión.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "cláusula contractual",
+  "simple": "Cada una de las reglas o acuerdos escritos dentro de un contrato.",
+  "tecnica": "Estipulación que forma parte del contenido de un contrato y regula derechos, obligaciones, plazos, garantías u otras condiciones. Su redacción debe ser clara para evitar vacíos e interpretaciones contradictorias.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "definiciones contractuales",
+  "simple": "Parte del contrato donde se explica qué significan las palabras importantes que se usarán después.",
+  "tecnica": "Sección que fija el significado de términos clave usados en el contrato para uniformar su interpretación y reducir disputas. Debe usarse de forma consistente en todo el texto.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "remisión normativa",
+  "simple": "Cuando una norma dice que, para algo, hay que aplicar otra norma.",
+  "tecnica": "Técnica por la cual un texto legal o contractual se refiere a otra disposición para completar su contenido. Exige verificar vigencia y coherencia de la norma a la que se remite.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "vicios del lenguaje forense",
+  "simple": "Defectos comunes al escribir en Derecho, como frases enredadas, palabras innecesarias o expresiones antiguas.",
+  "tecnica": "Errores de redacción frecuentes en textos jurídicos: oraciones excesivamente largas, arcaísmos, redundancias, ambigüedades, voz pasiva abusiva y latinismos innecesarios, que afectan la claridad y la eficacia del escrito.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "estructura lógica del escrito",
+  "simple": "Orden con que se presenta un escrito: qué se afirma, por qué y qué se pide.",
+  "tecnica": "Disposición del texto jurídico en partes coherentes, típicamente identificación, hechos, fundamentos de derecho y petitorio, de modo que cada afirmación se apoye en la anterior y el lector siga el razonamiento.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "control de calidad del texto jurídico",
+  "simple": "Revisión final de un escrito para corregir errores, citas y claridad antes de presentarlo.",
+  "tecnica": "Etapa de revisión y edición en que se verifican fuentes, citas de normas y jurisprudencia, coherencia interna, ortografía, plazos y petitorio. Reduce riesgos de error material y de rechazo del escrito.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "oratoria forense",
+  "simple": "Arte de hablar en juicios y audiencias de manera clara, ordenada y convincente.",
+  "tecnica": "Técnica de comunicación oral aplicada al litigio, que combina estructura del discurso, voz, lenguaje corporal y adecuación al auditorio para exponer la posición de una parte ante un tribunal.",
+  "modulos": [
+   74,
+   95
+  ]
+ },
+ {
+  "termino": "examen de testigos",
+  "simple": "Preguntas que las partes hacen a quien declara en el juicio para que cuente lo que sabe.",
+  "tecnica": "Conjunto de interrogatorios a un testigo en audiencia, compuesto por examen directo, contraexamen y, en su caso, nuevos exámenes. Se rige por reglas sobre el tipo de preguntas permitidas.",
+  "modulos": [
+   74,
+   75
+  ]
+ },
+ {
+  "termino": "pregunta abierta",
+  "simple": "Pregunta que deja al testigo explicar con sus propias palabras, como «¿qué ocurrió luego?».",
+  "tecnica": "Pregunta que no sugiere la respuesta y permite al testigo narrar libremente. Es la técnica habitual del examen directo para obtener un relato propio y creíble.",
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "termino": "pregunta cerrada",
+  "simple": "Pregunta que se responde con pocas palabras, como sí, no o un dato exacto.",
+  "tecnica": "Pregunta que limita la respuesta a una afirmación, negación o dato concreto. Es útil para precisar hechos y controlar al testigo, especialmente en el contraexamen.",
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "termino": "credibilidad del testigo",
+  "simple": "Qué tan confiable resulta lo que cuenta una persona que declara.",
+  "tecnica": "Valoración de la fiabilidad de un testigo, atendiendo a coherencia, verosimilitud, percepción de los hechos, posibles intereses y consistencia con otra prueba. Puede ser cuestionada en el contraexamen.",
+  "modulos": [
+   74,
+   75
+  ]
+ },
+ {
+  "termino": "impugnación de credibilidad",
+  "simple": "Intento de mostrar que lo que dijo un testigo no es confiable, por ejemplo porque antes dijo otra cosa.",
+  "tecnica": "Técnica del contraexamen para desacreditar al testigo, mediante contradicciones con declaraciones previas, intereses o limitaciones de percepción. Puede acompañarse de la lectura de declaraciones anteriores conforme a las reglas procesales.",
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "termino": "alegato ante tribunal superior",
+  "simple": "Exposición oral de los abogados ante los jueces que revisan una resolución.",
+  "tecnica": "Intervención oral en la vista de la causa ante una Corte, centrada en los errores de la resolución impugnada y en la solicitud de enmienda. Es más breve y técnica que el juicio oral.",
+  "modulos": [
+   74,
+   95
+  ]
+ },
+ {
+  "termino": "vista de la causa",
+  "simple": "Audiencia en que una Corte escucha a los abogados antes de resolver un recurso.",
+  "tecnica": "Etapa en que el tribunal superior oye los alegatos de los abogados respecto del recurso, tras la relación de la causa. En algunos recursos procede sin alegatos según su regulación.",
+  "modulos": [
+   74,
+   76
+  ]
+ },
+ {
+  "termino": "relación de la causa",
+  "simple": "Resumen oral o escrito del caso que hace un funcionario ante la Corte antes de los alegatos.",
+  "tecnica": "Exposición que hace el relator del contenido y estado de la causa ante la sala de la Corte antes de que los abogados aleguen.",
+  "modulos": [
+   74,
+   76
+  ]
+ },
+ {
+  "termino": "negociación distributiva",
+  "simple": "Negociación donde lo que gana una parte lo pierde la otra, como discutir solo el precio.",
+  "tecnica": "Modelo en que se negocia sobre un recurso fijo y cada concesión de una parte supone ganancia de la otra. Se asocia a posiciones y regateo.",
+  "confundir": "Se confunde con la negociación integrativa, que busca ampliar el valor total en juego.",
+  "modulos": [
+   74,
+   95
+  ]
+ },
+ {
+  "termino": "negociación integrativa",
+  "simple": "Negociación que busca soluciones que beneficien a ambas partes, descubriendo qué le importa a cada una.",
+  "tecnica": "Enfoque que identifica intereses, necesidades y prioridades de las partes para generar opciones de valor mutuo, en lugar de limitarse a posiciones fijas.",
+  "modulos": [
+   74,
+   95
+  ]
+ },
+ {
+  "termino": "posición e interés",
+  "simple": "La posición es lo que alguien exige; el interés es la necesidad o razón que hay detrás.",
+  "tecnica": "En negociación, posición es la demanda declarada y interés la necesidad subyacente que la explica. Distinguirlos permite encontrar soluciones creativas no visibles al discutir solo posiciones.",
+  "modulos": [
+   74,
+   95
+  ]
+ },
+ {
+  "termino": "mediación comunitaria",
+  "simple": "Ayuda de un tercero neutral para que vecinos o grupos conversen y resuelvan un conflicto cotidiano.",
+  "tecnica": "Mecanismo colaborativo en que un mediador facilita el diálogo entre vecinos o miembros de una comunidad para alcanzar acuerdos propios sobre conflictos locales, sin imponer una decisión.",
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "termino": "facilitación de conflictos",
+  "simple": "Guiar una conversación difícil para que las personas se escuchen y avancen hacia acuerdos.",
+  "tecnica": "Intervención de un tercero que ordena la comunicación entre partes en conflicto, aclara intereses y propone procesos, sin resolver el fondo. Puede preceder o complementar la mediación.",
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "termino": "audiencia telemática",
+  "simple": "Audiencia realizada por videollamada, en que las personas participan desde distintos lugares.",
+  "tecnica": "Audiencia realizada mediante medios tecnológicos de transmisión audiovisual, conforme a las reglas procesales que la autoricen. Exige verificar conectividad, identidad de los intervinientes y resguardo de garantías.",
+  "modulos": [
+   74,
+   79
+  ]
+ },
+ {
+  "termino": "medio de prueba",
+  "simple": "Forma permitida por la ley de demostrar ante el tribunal que algo ocurrió, como un documento o un testigo.",
+  "tecnica": "Instrumento o procedimiento por el que se incorporan al proceso elementos de convicción sobre los hechos. Su admisibilidad y valor dependen de la ley y del procedimiento aplicable.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "hecho controvertido",
+  "simple": "Hecho que las partes no están de acuerdo en si ocurrió o cómo ocurrió, y que por eso debe probarse.",
+  "tecnica": "Hecho sustancial y pertinente afirmado por una parte y negado por la otra, que constituye el objeto concreto de la prueba. Se determina en la etapa de discusión o en la audiencia correspondiente.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "hecho pertinente",
+  "simple": "Hecho que tiene relación directa con lo que se discute en el juicio.",
+  "tecnica": "Hecho que guarda relación lógica con la pretensión o la defensa y puede influir en su decisión. La prueba sobre hechos impertinentes puede ser excluida.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "prueba legal o tasada",
+  "simple": "Sistema donde la ley dice cuánto vale cada prueba, sin dejar que el juez lo decida a su criterio.",
+  "tecnica": "Sistema de valoración en que la ley asigna de antemano valor a ciertos medios de prueba, limitando la apreciación del juez. Se contrapone a la libre valoración.",
+  "confundir": "Se confunde con la sana crítica, donde el juez valora con reglas de lógica y experiencia.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "libre valoración de la prueba",
+  "simple": "El juez evalúa la prueba según su convicción, explicando sus razones.",
+  "tecnica": "Sistema en que el tribunal aprecia la prueba sin valores predeterminados por la ley, pero debe fundamentar su decisión. En Chile suele operar bajo límites como la lógica y la experiencia.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "convicción del juez",
+  "simple": "Seguridad que alcanza el juez, después de revisar la prueba, de que algo ocurrió o no.",
+  "tecnica": "Estado de certeza o persuasión que debe alcanzar el tribunal respecto de los hechos, conforme al estándar de prueba aplicable. Debe expresarse con razones en la sentencia.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "prueba directa",
+  "simple": "Prueba que muestra el hecho mismo, por ejemplo un testigo que lo vio.",
+  "tecnica": "Medio que se refiere inmediatamente al hecho que se quiere probar, sin necesidad de inferencias intermedias.",
+  "confundir": "Se confunde con la prueba indirecta o indiciaria, que exige razonar a partir de otros hechos.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "prueba indiciaria",
+  "simple": "Prueba que no muestra el hecho, sino otros hechos que permiten concluir que probablemente ocurrió.",
+  "tecnica": "Prueba por indicios: a partir de hechos probados se infiere, mediante reglas de lógica o experiencia, otro hecho no acreditado directamente. Exige inferencias razonadas y suficientes.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "confesión judicial",
+  "simple": "Cuando una parte reconoce ante el tribunal un hecho que le perjudica.",
+  "tecnica": "Reconocimiento que una parte hace en juicio de hechos que le son desfavorables. Su valor y efectos varían según la naturaleza del proceso.",
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "termino": "prueba electrónica",
+  "simple": "Prueba que consiste en información digital, como correos, mensajes, fotos o registros informáticos.",
+  "tecnica": "Medios de prueba basados en soportes o registros electrónicos, cuya autenticidad, integridad y trazabilidad deben acreditarse. Pueden requerir peritaje informático.",
+  "modulos": [
+   75,
+   80
+  ]
+ },
+ {
+  "termino": "estrategia probatoria",
+  "simple": "Plan de qué pruebas presentar y cómo, para demostrar lo que la parte necesita probar.",
+  "tecnica": "Diseño de las pruebas que se ofrecerán, su orden y propósito, derivado de la teoría del caso y de los hechos que la parte debe acreditar.",
+  "modulos": [
+   75,
+   82
+  ]
+ },
+ {
+  "termino": "ofrecimiento de prueba",
+  "simple": "Etapa en que las partes dicen qué pruebas quieren presentar en el juicio.",
+  "tecnica": "Acto procesal por el cual cada parte señala los medios de prueba que pretende rendir y su finalidad, sujeto a control de admisibilidad.",
+  "modulos": [
+   75,
+   82
+  ]
+ },
+ {
+  "termino": "abogado",
+  "simple": "Profesional del Derecho habilitado para asesorar y representar a otros en asuntos legales.",
+  "tecnica": "Profesional habilitado conforme a la ley para ejercer la profesión, tras cumplir los requisitos de formación y juramento ante la Corte Suprema, que asesora y representa a personas ante tribunales y otros órganos.",
+  "modulos": [
+   76,
+   77
+  ]
+ },
+ {
+  "termino": "juramento de abogado",
+  "simple": "Promesa formal que hace quien se recibe de abogado de ejercer con honradez.",
+  "tecnica": "Acto solemne ante la Corte Suprema mediante el cual la persona que cumple los requisitos legales se recibe de abogado. Verificar el procedimiento vigente.",
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "termino": "carrera judicial",
+  "simple": "Camino profesional de quienes trabajan como jueces, con ingreso, ascensos y evaluación.",
+  "tecnica": "Régimen de ingreso, formación, calificación y ascenso de los miembros del Poder Judicial. En Chile la Academia Judicial cumple un rol relevante en la formación.",
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "termino": "Academia Judicial",
+  "simple": "Institución que forma a quienes quieren ser jueces y capacita a los que ya lo son.",
+  "tecnica": "Corporación del Poder Judicial encargada de la formación y perfeccionamiento de jueces, funcionarios y postulantes a cargos judiciales.",
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "termino": "juez",
+  "simple": "Persona a cargo de resolver conflictos y decidir casos aplicando la ley.",
+  "tecnica": "Titular de un tribunal con potestad de resolver conflictos de relevancia jurídica con efecto vinculante, sujeto a imparcialidad, independencia y a la ley.",
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "termino": "fiscal",
+  "simple": "Abogado del Ministerio Público que investiga delitos y sostiene la acusación.",
+  "tecnica": "Funcionario del Ministerio Público que dirige la investigación penal, decide diligencias y representa la acusación ante los tribunales.",
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "termino": "asistencia jurídica gratuita",
+  "simple": "Ayuda legal sin costo para personas que no pueden pagar un abogado.",
+  "tecnica": "Servicios jurídicos prestados sin cobro a personas de escasos recursos, por corporaciones de asistencia judicial, defensorías, clínicas o voluntariado. Se vincula con el derecho de acceso a la justicia.",
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "termino": "trabajo pro bono",
+  "simple": "Trabajo jurídico voluntario y gratuito que realiza un abogado por interés público.",
+  "tecnica": "Servicios legales prestados sin remuneración a personas o causas que lo necesitan, como parte de la responsabilidad social de la profesión.",
+  "modulos": [
+   76,
+   77
+  ]
+ },
+ {
+  "termino": "Corte de Apelaciones",
+  "simple": "Tribunal que revisa lo resuelto por juzgados y ve ciertos recursos y acciones.",
+  "tecnica": "Tribunal colegiado de segunda instancia que conoce apelaciones y otros recursos, y acciones constitucionales como el recurso de protección, dentro de su territorio.",
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "termino": "Corte Suprema",
+  "simple": "El tribunal más alto del país, que revisa recursos y supervigila a los demás tribunales.",
+  "tecnica": "Tribunal superior del Poder Judicial con facultades jurisdiccionales y de superintendencia directiva, correccional y económica sobre los tribunales, en los términos de la Constitución.",
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "termino": "superintendencia directiva, correccional y económica",
+  "simple": "Facultad de la Corte Suprema de vigilar, corregir y administrar a los tribunales.",
+  "tecnica": "Conjunto de atribuciones de supervigilancia de la Corte Suprema sobre el funcionamiento de los tribunales, distintas de la función de resolver causas.",
+  "modulos": [
+   76,
+   79
+  ]
+ },
+ {
+  "termino": "ética profesional",
+  "simple": "Conjunto de reglas y valores que guían cómo debe actuar un abogado.",
+  "tecnica": "Conjunto de deberes morales y normas de conducta que rigen el ejercicio de la profesión, como probidad, lealtad y reserva, contenidos en códigos y en principios generales.",
+  "modulos": [
+   77
+  ]
+ },
+ {
+  "termino": "deber de veracidad",
+  "simple": "Obligación de no mentir ni engañar al tribunal.",
+  "tecnica": "Deber del abogado de no inducir a error al tribunal ni presentar hechos o documentos que sabe falsos.",
+  "modulos": [
+   77
+  ]
+ },
+ {
+  "termino": "deber de información al cliente",
+  "simple": "Obligación de explicar al cliente cómo va su caso, sus riesgos y costos.",
+  "tecnica": "Deber del abogado de mantener informado al cliente sobre el estado del asunto, sus perspectivas y honorarios, en lenguaje comprensible.",
+  "modulos": [
+   77,
+   78
+  ]
+ },
+ {
+  "termino": "deber de reserva",
+  "simple": "Obligación de no revelar lo que el cliente cuenta, salvo excepciones.",
+  "tecnica": "Obligación de confidencialidad que cubre la información conocida por el abogado en el ejercicio profesional y subsiste tras el término del encargo.",
+  "modulos": [
+   77
+  ]
+ },
+ {
+  "termino": "honorarios",
+  "simple": "Pago que recibe un abogado por sus servicios.",
+  "tecnica": "Retribución por servicios profesionales, pactada por las partes, con reglas éticas sobre transparencia y razonabilidad.",
+  "modulos": [
+   77,
+   78
+  ]
+ },
+ {
+  "termino": "pacto de cuota litis",
+  "simple": "Acuerdo en que el abogado cobra solo un porcentaje de lo que se gane en el juicio.",
+  "tecnica": "Convenio por el cual los honorarios se vinculan al resultado obtenido. Su licitud y límites éticos deben verificarse en el código y normativa vigente.",
+  "modulos": [
+   77,
+   78
+  ]
+ },
+ {
+  "termino": "captación de clientes",
+  "simple": "Forma de conseguir nuevos clientes, que tiene límites éticos.",
+  "tecnica": "Prácticas para obtener clientela, sujetas a límites éticos sobre publicidad veraz y respeto a la dignidad de la profesión.",
+  "modulos": [
+   77,
+   78
+  ]
+ },
+ {
+  "termino": "responsabilidad disciplinaria",
+  "simple": "Sanción profesional que puede recibir un abogado por faltar a sus deberes éticos.",
+  "tecnica": "Responsabilidad ante el Colegio de Abogados o los tribunales por infracciones a normas éticas o legales, que puede derivar en sanciones disciplinarias.",
+  "modulos": [
+   77
+  ]
+ },
+ {
+  "termino": "responsabilidad civil del abogado",
+  "simple": "Obligación de indemnizar al cliente si el abogado causa un daño por negligencia.",
+  "tecnica": "Deber de reparar perjuicios causados al cliente por incumplimiento del encargo o negligencia profesional, según reglas contractuales o extracontractuales.",
+  "modulos": [
+   77
+  ]
+ },
+ {
+  "termino": "negligencia profesional",
+  "simple": "Falta de cuidado de un profesional que causa un daño, como perder un plazo.",
+  "tecnica": "Incumplimiento del estándar de diligencia exigible a un abogado, que puede generar responsabilidad civil o disciplinaria.",
+  "modulos": [
+   77
+  ]
+ },
+ {
+  "termino": "dilema ético",
+  "simple": "Situación donde dos deberes chocan y hay que decidir con criterio.",
+  "tecnica": "Conflicto entre valores o deberes profesionales cuya solución exige ponderación razonada y apego a los principios éticos.",
+  "modulos": [
+   77
+  ]
+ },
+ {
+  "termino": "estudio jurídico",
+  "simple": "Oficina donde uno o más abogados prestan servicios legales.",
+  "tecnica": "Organización de uno o varios abogados que prestan servicios jurídicos, bajo modelos como individual, sociedad, asociación o estudio con socios y asociados.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "socio y asociado",
+  "simple": "El socio es dueño o copropietario del estudio; el asociado trabaja allí sin ser dueño.",
+  "tecnica": "Roles en un estudio jurídico: el socio participa en la propiedad y las utilidades; el asociado presta servicios y suele ascender según desempeño.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "entrevista inicial",
+  "simple": "Primera conversación con el cliente para entender su problema.",
+  "tecnica": "Reunión inicial en que el abogado recoge hechos, objetivos y documentos, aclara expectativas y evalúa viabilidad y conflictos de interés.",
+  "modulos": [
+   78,
+   95
+  ]
+ },
+ {
+  "termino": "alcance del servicio",
+  "simple": "Lo que el abogado se compromete a hacer, y lo que no.",
+  "tecnica": "Definición de las tareas, límites y entregables incluidos en el encargo profesional, para evitar malentendidos.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "modelo de cobro",
+  "simple": "Forma en que se calculan los honorarios, por hora, tarifa fija o por resultado.",
+  "tecnica": "Esquema de honorarios: por hora, tarifa fija (flat fee), retainer mensual o éxito, según el tipo de asunto y la voluntad de las partes.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "retainer",
+  "simple": "Pago periódico que el cliente hace para tener al abogado disponible.",
+  "tecnica": "Pago anticipado o mensual por servicios jurídicos recurrentes o reserva de disponibilidad profesional.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "plazo procesal",
+  "simple": "Tiempo que la ley da para realizar un acto en el juicio, como apelar.",
+  "tecnica": "Término dentro del cual debe realizarse un acto en el proceso. Su incumplimiento puede acarrear caducidad o preclusión.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "agenda de vencimientos",
+  "simple": "Calendario de fechas límite de los casos.",
+  "tecnica": "Registro y control sistemático de plazos, audiencias y obligaciones de cada causa, para evitar vencimientos.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "gestión de casos",
+  "simple": "Forma de organizar los datos, documentos y tareas de cada caso.",
+  "tecnica": "Sistema de seguimiento y control de expedientes, tareas y responsables dentro de un estudio.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "gestión de riesgos del estudio",
+  "simple": "Medidas para evitar errores y reclamos en la oficina.",
+  "tecnica": "Prácticas de prevención de errores profesionales, conflictos de interés y pérdidas de plazo, mediante controles internos.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "gestión del conocimiento",
+  "simple": "Forma de guardar y compartir lo que aprende el equipo.",
+  "tecnica": "Sistematización de plantillas, precedentes y experiencia interna para reutilizar y mejorar la calidad.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "indicador de desempeño",
+  "simple": "Medida que muestra qué tan bien funciona el estudio.",
+  "tecnica": "Métrica para evaluar productividad, rentabilidad y calidad del servicio jurídico, como horas facturadas o tiempo de respuesta.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "abogado externo",
+  "simple": "Abogado independiente al que una empresa contrata para casos puntuales.",
+  "tecnica": "Profesional o estudio contratado por una empresa o departamento jurídico para asuntos específicos, con supervisión del abogado interno.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "abogado interno",
+  "simple": "Abogado que trabaja dentro de una empresa y asesora a su organización.",
+  "tecnica": "Abogado dependiente de una organización que presta asesoría jurídica permanente a esa entidad.",
+  "modulos": [
+   76,
+   78
+  ]
+ },
+ {
+  "termino": "fiscalía interna de empresa",
+  "simple": "Equipo legal de una empresa.",
+  "tecnica": "Departamento jurídico interno que gestiona la asesoría legal, contratos y litigios de una organización.",
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "termino": "marketing jurídico",
+  "simple": "Forma de dar a conocer los servicios de un abogado respetando límites éticos.",
+  "tecnica": "Estrategias de comunicación y reputación de estudios jurídicos, sujetas a normas éticas sobre publicidad.",
+  "modulos": [
+   77,
+   78
+  ]
+ },
+ {
+  "termino": "juzgado",
+  "simple": "Tribunal con un solo juez que conoce y resuelve causas.",
+  "tecnica": "Tribunal unipersonal de primera instancia, organizado por materia, como civil, de familia, laboral o de garantía.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "tribunal oral en lo penal",
+  "simple": "Tribunal de tres jueces que realiza el juicio oral y decide si hay condena.",
+  "tecnica": "Tribunal colegiado que dirige el juicio oral en materia penal y dicta sentencia de absolución o condena.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "juzgado de garantía",
+  "simple": "Tribunal penal que controla que se respeten derechos durante la investigación.",
+  "tecnica": "Tribunal que resguarda las garantías del imputado en la etapa de investigación y decide medidas cautelares, entre otras funciones.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "juzgado de familia",
+  "simple": "Tribunal que ve asuntos de familia, como pensiones, cuidado de hijos o divorcio.",
+  "tecnica": "Tribunal especializado en materias familiares, con procedimiento oral y apoyo de consejeros técnicos.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "tribunal de primera instancia",
+  "simple": "Tribunal donde parte un juicio.",
+  "tecnica": "Tribunal que conoce por primera vez el asunto, cuyas resoluciones pueden revisarse por tribunal superior.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "primera y segunda instancia",
+  "simple": "Las dos etapas en que un caso puede ser revisado: primero en el juzgado y luego en la Corte.",
+  "tecnica": "Doble grado de conocimiento: primera instancia ante el tribunal inicial y segunda ante la Corte vía apelación.",
+  "modulos": [
+   79,
+   76
+  ]
+ },
+ {
+  "termino": "distribución de causas",
+  "simple": "Forma en que se asigna cada caso al juez que lo verá.",
+  "tecnica": "Sistema de asignación de causas a tribunales o salas, orientado a equilibrar cargas.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "carga de trabajo judicial",
+  "simple": "Cantidad de causas que debe atender un tribunal.",
+  "tecnica": "Volumen de causas ingresadas, pendientes y terminadas por tribunal, que se usa para medir eficiencia.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "tramitación electrónica",
+  "simple": "Hacer los trámites del juicio por internet, sin papel.",
+  "tecnica": "Gestión del procedimiento mediante sistemas informáticos, incluidas presentaciones, resoluciones y notificaciones electrónicas.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "notificación electrónica",
+  "simple": "Aviso oficial de una resolución enviado por correo o sistema digital.",
+  "tecnica": "Comunicación formal de una resolución mediante medios electrónicos, conforme a la regulación procesal.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "accesibilidad judicial",
+  "simple": "Posibilidad de que cualquier persona entre y use los tribunales sin barreras.",
+  "tecnica": "Condiciones físicas, lingüísticas y tecnológicas que permiten el acceso efectivo de las personas a la justicia.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "legaltech",
+  "simple": "Tecnología para hacer más eficiente el trabajo jurídico.",
+  "tecnica": "Conjunto de herramientas tecnológicas aplicadas a servicios jurídicos, como automatización, búsqueda y analítica.",
+  "modulos": [
+   80
+  ]
+ },
+ {
+  "termino": "automatización de documentos",
+  "simple": "Crear contratos o escritos a partir de plantillas rellenando solo algunos datos.",
+  "tecnica": "Generación de documentos a partir de plantillas y cuestionarios, que reduce errores y tiempo. Exige revisión humana.",
+  "modulos": [
+   80
+  ]
+ },
+ {
+  "termino": "inteligencia artificial",
+  "simple": "Programas que hacen tareas que normalmente requieren inteligencia humana, como leer textos.",
+  "tecnica": "Sistemas computacionales que realizan tareas de análisis, predicción o generación de contenido. Su uso jurídico exige verificación humana.",
+  "modulos": [
+   80,
+   77
+  ]
+ },
+ {
+  "termino": "modelo de lenguaje",
+  "simple": "Programa que predice y genera texto a partir de grandes cantidades de datos.",
+  "tecnica": "Sistema de IA entrenado en grandes volúmenes de texto que genera respuestas plausibles, sin garantía de exactitud.",
+  "modulos": [
+   80
+  ]
+ },
+ {
+  "termino": "verificación humana",
+  "simple": "Revisión que hace una persona de lo que produjo una IA antes de usarlo.",
+  "tecnica": "Control del profesional sobre resultados automatizados, indispensable para responder por su exactitud.",
+  "modulos": [
+   80,
+   77
+  ]
+ },
+ {
+  "termino": "sesgo algorítmico",
+  "simple": "Error sistemático de un programa que perjudica a ciertos grupos.",
+  "tecnica": "Distorsión en resultados automatizados causada por datos o diseño sesgados, que puede producir decisiones discriminatorias.",
+  "modulos": [
+   80
+  ]
+ },
+ {
+  "termino": "protección de datos personales",
+  "simple": "Reglas para cuidar la información privada de las personas.",
+  "tecnica": "Conjunto de normas y prácticas sobre el tratamiento de datos de personas naturales. En Chile el régimen está en transición, verificar norma vigente.",
+  "modulos": [
+   80
+  ]
+ },
+ {
+  "termino": "ciberseguridad",
+  "simple": "Medidas para proteger sistemas y datos de ataques o filtraciones.",
+  "tecnica": "Prácticas técnicas y organizativas para resguardar confidencialidad, integridad y disponibilidad de la información.",
+  "modulos": [
+   80
+  ]
+ },
+ {
+  "termino": "incidente de seguridad",
+  "simple": "Hecho que compromete la seguridad de los datos, como un hackeo o una filtración.",
+  "tecnica": "Evento que afecta la confidencialidad, integridad o disponibilidad de la información y exige respuesta y, en su caso, aviso.",
+  "modulos": [
+   80
+  ]
+ },
+ {
+  "termino": "deepfake",
+  "simple": "Video, audio o imagen falsa creada con IA que parece real.",
+  "tecnica": "Contenido sintético generado con IA que imita a personas, y plantea riesgos probatorios y de fraude.",
+  "modulos": [
+   80
+  ]
+ },
+ {
+  "termino": "contrato inteligente",
+  "simple": "Programa que ejecuta automáticamente lo pactado cuando se cumple una condición.",
+  "tecnica": "Código en cadena de bloques que ejecuta cláusulas automáticamente. Su valor jurídico depende de si cumple los requisitos del contrato.",
+  "modulos": [
+   80
+  ]
+ },
+ {
+  "termino": "cadena de bloques",
+  "simple": "Registro digital compartido y difícil de alterar.",
+  "tecnica": "Tecnología de registro distribuido en que los datos se encadenan y son difíciles de modificar.",
+  "modulos": [
+   80
+  ]
+ },
+ {
+  "termino": "condena errónea",
+  "simple": "Condena de una persona que en realidad no cometió el delito.",
+  "tecnica": "Condena dictada por error, sea porque la persona es inocente o porque se violaron garantías, que puede dar lugar a revisión.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "reconocimiento de personas",
+  "simple": "Cuando un testigo señala a alguien como autor, por ejemplo en una rueda.",
+  "tecnica": "Diligencia en que un testigo o víctima identifica a una persona. Su fiabilidad se ve afectada por memoria y sugestión.",
+  "modulos": [
+   81,
+   75
+  ]
+ },
+ {
+  "termino": "confesión falsa",
+  "simple": "Declaración de culpa de alguien que no cometió el hecho, por presión o error.",
+  "tecnica": "Reconocimiento de responsabilidad no veraz, a menudo por coacción, vulnerabilidad o sugestión.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "ciencia dudosa",
+  "simple": "Pruebas periciales sin base científica sólida.",
+  "tecnica": "Técnicas periciales sin validación científica suficiente, que pueden inducir a error judicial.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "caso emblemático",
+  "simple": "Caso muy conocido que provocó cambios o debates en el sistema.",
+  "tecnica": "Caso de alta relevancia pública que impulsa reformas o cambios de práctica.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "responsabilidad del Estado por error judicial",
+  "simple": "Posibilidad de que el Estado indemnice a quien fue perjudicado por una decisión judicial errónea.",
+  "tecnica": "Obligación del Estado de reparar daños por errores judiciales graves, en los términos de la Constitución y la ley.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "clínica de interés público",
+  "simple": "Proyecto donde estudiantes ayudan a causas que benefician a comunidades.",
+  "tecnica": "Modalidad de clínica jurídica orientada a casos de interés colectivo, derechos humanos y litigio estratégico.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "calificación jurídica",
+  "simple": "Decidir qué figura legal corresponde a los hechos de un caso.",
+  "tecnica": "Operación de subsumir los hechos en una norma o institución jurídica determinada.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "expediente ficticio",
+  "simple": "Carpeta de práctica con un caso inventado para ejercitar el trabajo del abogado.",
+  "tecnica": "Conjunto de piezas procesales creadas con fines docentes. Debe rotularse FICTICIO.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "simulación de audiencia",
+  "simple": "Práctica en que estudiantes actúan una audiencia como si fuera real.",
+  "tecnica": "Ejercicio en que se representan roles procesales para desarrollar habilidades de litigación.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "informe al cliente",
+  "simple": "Explicación escrita u oral al cliente sobre el estado y riesgos de su caso.",
+  "tecnica": "Comunicación al cliente sobre análisis, estrategia, probabilidades y alternativas, en lenguaje claro.",
+  "modulos": [
+   82,
+   95
+  ]
+ },
+ {
+  "termino": "evaluación de riesgos del caso",
+  "simple": "Cálculo de qué puede salir bien o mal en un caso.",
+  "tecnica": "Análisis de probabilidades, costos y consecuencias de las opciones procesales.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "plan de trabajo",
+  "simple": "Calendario y pasos para llevar a cabo un proyecto.",
+  "tecnica": "Planificación de etapas, tareas, plazos y responsables de un proyecto.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "cumplimiento de la sentencia",
+  "simple": "Hacer efectivo lo que ordenó el tribunal.",
+  "tecnica": "Fase en que se ejecuta lo resuelto, voluntaria o forzadamente.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "portafolio profesional",
+  "simple": "Carpeta con trabajos que muestran las habilidades de quien lo presenta.",
+  "tecnica": "Colección organizada de producciones y reflexiones que evidencia el desarrollo profesional.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "evaluación de pares",
+  "simple": "Revisión del trabajo de alguien hecha por compañeros.",
+  "tecnica": "Retroalimentación estructurada entre compañeros sobre el desempeño y los productos de un proyecto, orientada a identificar fortalezas y definir un plan de mejora profesional.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "declaración de uso de IA",
+  "simple": "Aviso que indica si se usó inteligencia artificial en un trabajo y cómo.",
+  "tecnica": "Transparencia sobre la herramienta empleada y verificación humana de sus resultados.",
+  "modulos": [
+   83,
+   80
+  ]
+ },
+ {
+  "termino": "actualización normativa",
+  "simple": "Revisión de qué cambios en leyes o fallos afectan un tema.",
+  "tecnica": "Verificación de vigencia y modificaciones de normas y jurisprudencia aplicables.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "retórica forense",
+  "simple": "Arte de persuadir en el ámbito judicial.",
+  "tecnica": "Aplicación de la retórica al discurso ante tribunales, con atención al auditorio y a la estructura argumentativa.",
+  "modulos": [
+   95
+  ]
+ },
+ {
+  "termino": "auditorio",
+  "simple": "Personas a quienes se dirige un discurso.",
+  "tecnica": "Destinatario del discurso persuasivo, cuyas características condicionan la forma de argumentar.",
+  "modulos": [
+   95
+  ]
+ },
+ {
+  "termino": "exordio",
+  "simple": "Introducción de un discurso que capta la atención.",
+  "tecnica": "Parte inicial del discurso en la retórica clásica, que presenta el tema y busca la atención del auditorio.",
+  "modulos": [
+   95
+  ]
+ },
+ {
+  "termino": "peroración",
+  "simple": "Cierre de un discurso que resume y apela a la decisión.",
+  "tecnica": "Parte final del discurso que recapitula los argumentos y mueve a decidir.",
+  "modulos": [
+   95
+  ]
+ },
+ {
+  "termino": "refutación de argumentos",
+  "simple": "Responder punto por punto a lo que sostiene la parte contraria.",
+  "tecnica": "Parte del discurso en que se rebaten los argumentos contrarios.",
+  "modulos": [
+   95
+  ]
+ },
+ {
+  "termino": "intereses y alternativas",
+  "simple": "Lo que importa a cada parte y lo que haría si no hay acuerdo.",
+  "tecnica": "Elementos centrales de la negociación: necesidades subyacentes y opciones fuera de acuerdo.",
+  "modulos": [
+   95
+  ]
+ },
+ {
+  "termino": "concesión",
+  "simple": "Ceder algo en una negociación a cambio de otra cosa.",
+  "tecnica": "Renuncia parcial a una pretensión en el curso de la negociación, normalmente recíproca.",
+  "modulos": [
+   95
+  ]
+ },
+ {
+  "termino": "litigio de alto impacto",
+  "simple": "Caso elegido para producir un cambio más allá de las partes.",
+  "tecnica": "Litigio con efectos que trascienden el caso concreto, como cambios de práctica.",
+  "modulos": [
+   95,
+   82
+  ]
+ },
+ {
+  "termino": "vocería pública",
+  "simple": "Hablar a la prensa o al público sobre un caso con cuidado.",
+  "tecnica": "Comunicación pública sobre un caso, respetando reserva y presunción de inocencia.",
+  "modulos": [
+   95
+  ]
+ },
+ {
+  "termino": "manipulación",
+  "simple": "Influir en alguien engañándolo o aprovechándose de sus debilidades.",
+  "tecnica": "Influencia que oculta información o explota vulnerabilidades, contraria a la ética de la persuasión.",
+  "modulos": [
+   95,
+   77
+  ]
+ }
+]

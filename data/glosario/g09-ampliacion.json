@@ -1,0 +1,2920 @@
+[
+ {
+  "termino": "evaluación ambiental estratégica",
+  "simple": "Análisis ambiental que se hace a una política o plan del Estado antes de aprobarlo, no a un proyecto concreto.",
+  "tecnica": "Instrumento de gestión ambiental que incorpora consideraciones ambientales en la formulación de políticas y planes de carácter general, de modo previo a su adopción; se distingue de la evaluación de proyectos del sistema de evaluación de impacto ambiental. Su alcance y obligatoriedad se rigen por la normativa vigente.",
+  "confundir": "Evaluación de un proyecto específico.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "titular del proyecto",
+  "simple": "Persona o empresa que quiere realizar una obra o actividad y que debe pedir los permisos ambientales.",
+  "tecnica": "Persona natural o jurídica que propone ejecutar un proyecto o actividad sometido a evaluación ambiental y que asume las obligaciones derivadas de la resolución de calificación y de la fiscalización posterior.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "ingreso al sistema de evaluación",
+  "simple": "Momento en que el titular presenta formalmente su proyecto para que sea revisado ambientalmente.",
+  "tecnica": "Presentación de la declaración o del estudio de impacto ambiental ante la autoridad ambiental, que da inicio a la tramitación y a la revisión de admisibilidad formal, previa a la evaluación de fondo.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "adenda ambiental",
+  "simple": "Documento donde el titular responde las dudas y observaciones que le hacen los organismos durante la evaluación.",
+  "tecnica": "Respuesta escrita del titular a las observaciones formuladas por los organismos con competencia ambiental y por la ciudadanía durante la evaluación; complementa los antecedentes del estudio o declaración presentados.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "organismos con competencia ambiental",
+  "simple": "Servicios públicos que revisan un proyecto según su materia: agua, patrimonio, salud, suelo, etc.",
+  "tecnica": "Órganos de la Administración del Estado con atribuciones en materias relacionadas con el proyecto evaluado, que informan sobre la compatibilidad con la normativa y los permisos sectoriales de su competencia.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "permiso ambiental sectorial",
+  "simple": "Autorización de un servicio específico que el proyecto necesita además de la aprobación ambiental.",
+  "tecnica": "Pronunciamiento o autorización de un organismo sectorial exigida por la normativa para ejecutar el proyecto, que se evalúa dentro del procedimiento ambiental y debe constar favorable para la aprobación.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "pertinencia de ingreso",
+  "simple": "Consulta previa para saber si un proyecto o su modificación necesita pasar por evaluación ambiental.",
+  "tecnica": "Consulta que el titular puede formular a la autoridad ambiental para que determine si un proyecto o su modificación debe someterse al sistema de evaluación; el pronunciamiento es de carácter administrativo y puede ser revisado.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "medidas de mitigación, reparación y compensación",
+  "simple": "Acciones que el proyecto debe hacer para reducir, arreglar o compensar el daño ambiental que causará.",
+  "tecnica": "Conjunto de medidas que el titular propone para hacerse cargo de los efectos adversos significativos: mitigar los reduce o minimiza, reparar restablece el componente afectado y compensar produce un efecto positivo alternativo equivalente.",
+  "confundir": "Mitigar, reparar y compensar no son sinónimos.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "plan de seguimiento ambiental",
+  "simple": "Controles que el titular debe hacer durante la vida del proyecto para ver si cumple lo prometido.",
+  "tecnica": "Conjunto de variables y mediciones a las que el titular se obliga para verificar la evolución de los componentes ambientales y la eficacia de las medidas comprometidas, e informar a la autoridad fiscalizadora.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "evaluación ambiental con condiciones",
+  "simple": "Aprobación de un proyecto, pero obligándolo a cumplir exigencias específicas.",
+  "tecnica": "Efecto de la resolución de calificación favorable que impone condiciones o exigencias que el titular debe cumplir en la ejecución del proyecto, cuyo incumplimiento puede ser sancionado.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "revisión de la resolución de calificación",
+  "simple": "Posibilidad de que la autoridad modifique una aprobación ambiental si cambian las circunstancias previstas.",
+  "tecnica": "Facultad administrativa de revisar la resolución de calificación ambiental, en los casos y condiciones que fija la ley, cuando las variables evaluadas y establecidas como relevantes cambian sustantivamente.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "reclamación ambiental",
+  "simple": "Reclamo ante un tribunal especializado contra actos de la autoridad ambiental.",
+  "tecnica": "Acción de impugnación de actos administrativos ambientales (por ejemplo, resoluciones de calificación o sanciones) ante los Tribunales Ambientales, dentro del plazo legal y por quienes tengan legitimación activa.",
+  "confundir": "Recurso administrativo ante la propia autoridad.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "instrumento de gestión ambiental",
+  "simple": "Herramienta que usa el Estado para proteger el ambiente: normas, planes, evaluaciones, educación.",
+  "tecnica": "Mecanismo previsto en la legislación ambiental para prevenir, controlar o reparar efectos ambientales, como las normas de calidad y de emisión, los planes, la evaluación de impacto y los incentivos económicos.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "impacto ambiental",
+  "simple": "Cambio en el ambiente provocado por una obra o actividad humana.",
+  "tecnica": "Alteración del medio ambiente, provocada directa o indirectamente por un proyecto o actividad en un área determinada; para el derecho chileno se evalúa su significancia respecto de los elementos del ambiente.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "estándar de remediación ambiental",
+  "simple": "Nivel de limpieza que se exige a un sitio contaminado para considerarlo reparado.",
+  "tecnica": "Parámetro técnico que determina el grado de restauración que debe alcanzarse en un componente ambiental afectado por daño, cuya fijación corresponde a la autoridad o al tribunal con apoyo pericial. PENDIENTE DE VERIFICAR su regulación específica vigente.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "sanción administrativa ambiental",
+  "simple": "Castigo que impone la Superintendencia a quien incumple una exigencia ambiental.",
+  "tecnica": "Medida punitiva aplicada por la autoridad fiscalizadora ambiental tras un procedimiento sancionatorio, que puede consistir en amonestación, multa, clausura o revocación de la resolución de calificación, graduada según criterios legales.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "procedimiento sancionatorio ambiental",
+  "simple": "Proceso administrativo en que se investiga si una empresa incumplió y se decide su castigo.",
+  "tecnica": "Procedimiento regulado que se inicia con la formulación de cargos, continúa con descargos y prueba del presunto infractor, y termina con una resolución sancionatoria o absolutoria, susceptible de reclamación.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "ordenanza ambiental municipal",
+  "simple": "Norma que dicta una municipalidad para proteger el ambiente en su comuna.",
+  "tecnica": "Norma local dictada por la municipalidad en ejercicio de sus atribuciones, dirigida a regular materias ambientales de interés comunal, como residuos, ruido o áreas verdes, dentro del marco legal vigente.",
+  "modulos": [
+   57,
+   59
+  ]
+ },
+ {
+  "termino": "residuo",
+  "simple": "Lo que se desecha después de usar algo.",
+  "tecnica": "Sustancia u objeto que su generador desecha o tiene la obligación de desechar, conforme a la normativa sectorial; su clasificación determina el régimen de manejo, transporte y disposición final.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "reciclaje",
+  "simple": "Convertir desechos en materiales para volver a usarlos.",
+  "tecnica": "Proceso de valorización mediante el cual los residuos son transformados en nuevos productos o materias primas, regulado en el marco de la gestión de residuos y la responsabilidad extendida del productor.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "humedal",
+  "simple": "Zona con agua que sirve de refugio a muchas especies, como lagunas y pantanos.",
+  "tecnica": "Extensión de terreno de naturaleza acuática temporal o permanente que cumple funciones ecológicas relevantes y que puede gozar de protección específica, incluida su calidad de sitio protegido o urbano según la normativa aplicable.",
+  "modulos": [
+   57,
+   90
+  ]
+ },
+ {
+  "termino": "glaciar",
+  "simple": "Gran masa de hielo en las montañas o zonas frías, que guarda agua dulce.",
+  "tecnica": "Masa de hielo permanente con valor ecosistémico e hídrico, cuyo régimen de protección en el ordenamiento chileno es materia de debate y regulación en evolución. PENDIENTE DE VERIFICAR la norma vigente.",
+  "modulos": [
+   57,
+   58
+  ]
+ },
+ {
+  "termino": "evaluación de riesgo ambiental",
+  "simple": "Estudio que calcula qué tan probable y grave puede ser un daño al ambiente.",
+  "tecnica": "Análisis técnico que estima la probabilidad y la magnitud de efectos adversos de una sustancia, actividad o proyecto sobre el ambiente o la salud, utilizado en la toma de decisiones regulatorias.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "especie en peligro de extinción",
+  "simple": "Animal o planta de la que quedan tan pocos ejemplares que podría desaparecer.",
+  "tecnica": "Categoría de conservación que se aplica a especies con riesgo alto de desaparecer, cuya clasificación se efectúa mediante un procedimiento oficial y produce efectos de protección reforzada.",
+  "modulos": [
+   57,
+   90
+  ]
+ },
+ {
+  "termino": "ecosistema",
+  "simple": "Conjunto de seres vivos y el lugar donde viven y se relacionan entre sí.",
+  "tecnica": "Complejo dinámico de comunidades de organismos y su medio físico que interactúan como unidad funcional; es la base conceptual de la protección ambiental y de la noción de patrimonio ambiental.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "patrimonio ambiental",
+  "simple": "Los recursos naturales y culturales de un lugar que se consideran valiosos de proteger.",
+  "tecnica": "Conjunto de elementos naturales y culturales, tanto componentes del ambiente como del paisaje, cuya protección el ordenamiento reconoce por su valor para la sociedad y las generaciones futuras.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "justicia ambiental",
+  "simple": "Idea de que los beneficios y los daños ambientales deben repartirse de manera justa entre las personas.",
+  "tecnica": "Enfoque que reclama distribución equitativa de cargas y beneficios ambientales, participación efectiva y acceso a la justicia, especialmente para comunidades vulnerables; no es una categoría legal autónoma sino un criterio interpretativo y de política pública.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "zona de sacrificio",
+  "simple": "Territorio donde se concentran muchas industrias contaminantes y la población sufre sus efectos.",
+  "tecnica": "Expresión usada en el debate público y académico para describir áreas con alta concentración de actividades contaminantes y afectación de derechos de sus habitantes; no es una categoría jurídica formal.",
+  "confundir": "Zona saturada, que sí es una categoría legal.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "zona saturada",
+  "simple": "Lugar donde la contaminación supera lo permitido por la norma de calidad ambiental.",
+  "tecnica": "Zona geográfica en que una o más normas de calidad ambiental se encuentran sobrepasadas, lo que da origen a un plan de descontaminación.",
+  "confundir": "Zona latente, donde la contaminación está en un nivel intermedio.",
+  "modulos": [
+   57
+  ]
+ },
+ {
+  "termino": "aguas superficiales",
+  "simple": "Aguas que corren o están sobre la tierra, como ríos y lagos.",
+  "tecnica": "Aguas que se encuentran naturalmente en la superficie del terreno, corrientes o detenidas, cuyo aprovechamiento se rige por el Código de Aguas y por los derechos constituidos sobre ellas.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "aguas subterráneas",
+  "simple": "Aguas que están bajo la tierra y se sacan con pozos.",
+  "tecnica": "Aguas que se encuentran bajo la superficie del terreno y cuyo alumbramiento y uso se sujetan a un régimen especial de exploración y de otorgamiento de derechos.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "derecho de aprovechamiento consuntivo",
+  "simple": "Derecho a usar el agua gastándola, sin devolverla a su cauce.",
+  "tecnica": "Derecho que faculta a consumir totalmente las aguas en cualquier actividad, de modo que el titular no está obligado a restituirlas; se distingue del no consuntivo.",
+  "confundir": "Derecho no consuntivo, que obliga a devolver el agua.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "derecho de aprovechamiento no consuntivo",
+  "simple": "Derecho a usar el agua y devolverla, como en una central hidroeléctrica.",
+  "tecnica": "Derecho que permite emplear el agua sin consumirla, obligando a restituirla en la forma que determine el acto de constitución del derecho.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "derecho de aprovechamiento de ejercicio permanente",
+  "simple": "Derecho a usar agua de manera continua, todo el año.",
+  "tecnica": "Derecho cuyo ejercicio puede efectuarse en forma constante, a diferencia del eventual, que está sujeto a la disponibilidad del caudal.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "derecho de aprovechamiento de ejercicio eventual",
+  "simple": "Derecho a usar agua solo cuando sobra después de atender a los demás.",
+  "tecnica": "Derecho que se ejerce únicamente cuando el caudal es suficiente tras cubrir los derechos permanentes.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "merced de agua",
+  "simple": "Antiguo nombre de los permisos para usar agua dados antes del código vigente.",
+  "tecnica": "Concesión histórica de uso de aguas otorgada bajo regímenes anteriores, que en muchos casos subsiste como derecho de aprovechamiento por regularización o inscripción.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "regularización de derechos de agua",
+  "simple": "Trámite para formalizar el uso de agua que se venía haciendo sin papeles al día.",
+  "tecnica": "Procedimiento administrativo o judicial que permite reconocer y registrar derechos sobre aguas utilizadas de hecho, bajo los requisitos que establece la normativa vigente.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "registro de propiedad de aguas",
+  "simple": "Libro público donde se anotan los derechos de agua y sus traspasos.",
+  "tecnica": "Registro conservatorio en que se inscriben los derechos de aprovechamiento y sus transferencias, transmisiones y gravámenes; se vincula con el catastro público de aguas.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "catastro público de aguas",
+  "simple": "Base de datos oficial con información de las aguas y sus derechos.",
+  "tecnica": "Sistema de información a cargo de la autoridad de aguas que reúne antecedentes técnicos y jurídicos sobre cuencas, derechos y obras hidráulicas.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "cauce",
+  "simple": "El lugar por donde corre un río o arroyo.",
+  "tecnica": "Álveo o lecho natural por donde escurren las aguas; su delimitación es relevante para el dominio de riberas, el uso y las obras que se ejecuten en él.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "cuenca hidrográfica",
+  "simple": "Territorio cuyas aguas desembocan en un mismo río, lago o mar.",
+  "tecnica": "Unidad territorial delimitada por las líneas divisorias de aguas, que sirve de base para la gestión y planificación de los recursos hídricos.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "comunidad de aguas",
+  "simple": "Grupo de personas que comparten un mismo canal o fuente de agua.",
+  "tecnica": "Organización de usuarios formada por titulares de derechos que se sirven de una misma obra de captación o conducción, con facultades de administración y distribución interna.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "asociación de canalistas",
+  "simple": "Agrupación de regantes que usan un mismo canal.",
+  "tecnica": "Organización de usuarios que reúne a titulares de derechos que utilizan un canal común, para su administración, mantención y reparto de aguas.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "junta de vigilancia (cuenca)",
+  "simple": "Organización que reparte el agua entre usuarios de un río o sección de él.",
+  "tecnica": "Organización de usuarios que administra y distribuye las aguas de una cuenca o sección, vela por el cumplimiento de los derechos y coordina a los canalistas y comunidades.",
+  "confundir": "No confundir con la junta de vecinos.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "sequía",
+  "simple": "Período largo con mucha menos agua de la normal.",
+  "tecnica": "Escasez hídrica prolongada que puede dar lugar a declaraciones de zona de escasez y a medidas administrativas especiales sobre uso y distribución de las aguas.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "zona de escasez hídrica",
+  "simple": "Territorio donde se declara que falta agua y se permiten medidas especiales.",
+  "tecnica": "Declaración administrativa que, por razones de sequía extraordinaria, habilita medidas excepcionales de redistribución y extracción de aguas, con duración y requisitos establecidos por la normativa.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "servidumbre de acueducto",
+  "simple": "Derecho a hacer pasar agua por un terreno ajeno.",
+  "tecnica": "Gravamen que permite conducir aguas por predios ajenos mediante canales o tuberías, con derecho del dueño a indemnización según corresponda.",
+  "confundir": "Servidumbre de tránsito, que permite pasar personas o vehículos.",
+  "modulos": [
+   58,
+   65
+  ]
+ },
+ {
+  "termino": "concesión sanitaria",
+  "simple": "Autorización para que una empresa preste agua potable o alcantarillado en un territorio.",
+  "tecnica": "Título habilitante otorgado a prestadores de servicios sanitarios para operar en un territorio operacional determinado, sujeto a fiscalización y a regulación tarifaria.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "empresa de servicios sanitarios",
+  "simple": "Compañía que entrega agua potable y recoge aguas servidas.",
+  "tecnica": "Entidad prestadora de los servicios de producción y distribución de agua potable y de recolección y tratamiento de aguas servidas, sujeta al régimen de concesiones y a la fiscalización de la superintendencia sectorial.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "tarifa de servicios sanitarios",
+  "simple": "Precio regulado que se cobra por el agua potable y alcantarillado.",
+  "tecnica": "Valor de los servicios sanitarios fijado conforme a procesos regulatorios periódicos, con criterios de eficiencia y cobertura establecidos en la ley sectorial.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "mina",
+  "simple": "Lugar de donde se extraen minerales.",
+  "tecnica": "Yacimiento o conjunto de labores destinadas a explotar sustancias minerales; en derecho minero distingue entre la sustancia concesible y las no concesibles.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "sustancia concesible",
+  "simple": "Mineral que cualquier persona puede pedir permiso para explotar.",
+  "tecnica": "Sustancia mineral susceptible de ser objeto de concesión minera conforme al Código de Minería, con exclusión de las reservadas al Estado o con régimen especial.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "concesión de exploración",
+  "simple": "Permiso para buscar minerales en un terreno.",
+  "tecnica": "Título que confiere el derecho exclusivo de explorar un área determinada para determinar la existencia de sustancias minerales, con plazo y obligaciones de pago de patente.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "concesión de explotación",
+  "simple": "Permiso para extraer y aprovechar los minerales descubiertos.",
+  "tecnica": "Título que otorga el derecho de explotar y apropiarse de las sustancias concesibles dentro del perímetro concedido, sujeto al pago de patente y a la obligación de amparo.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "patente minera",
+  "simple": "Pago anual que debe hacer el dueño de una concesión para mantenerla.",
+  "tecnica": "Tributo que grava las concesiones mineras y cuya falta de pago puede acarrear su remate; constituye el amparo por pago, a diferencia del amparo por trabajo previsto en regímenes anteriores.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "manifestación minera",
+  "simple": "Aviso que hace quien descubre un mineral para iniciar el trámite de su concesión.",
+  "tecnica": "Acto de solicitud mediante el cual se inicia el procedimiento para constituir una concesión de explotación, con requisitos de ubicación, plazos y publicidad.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "demanda de mensura",
+  "simple": "Solicitud para medir y fijar los límites exactos de una concesión minera.",
+  "tecnica": "Presentación ante el tribunal que da inicio a la mensura, es decir, a la delimitación topográfica de la pertenencia dentro del procedimiento de constitución.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "sentencia constitutiva de concesión minera",
+  "simple": "Resolución del juez que crea la concesión minera.",
+  "tecnica": "Sentencia judicial que, cumplidos los trámites de mensura y publicidad, constituye la concesión y debe inscribirse en el registro competente.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "juicio de oposición minero",
+  "simple": "Pleito para impugnar una solicitud minera que afecta derechos propios.",
+  "tecnica": "Contienda en que un tercero se opone a la constitución de una concesión por afectar derechos anteriores o por defectos del procedimiento.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "relave",
+  "simple": "Residuo líquido o pastoso que queda tras procesar el mineral.",
+  "tecnica": "Desecho resultante del procesamiento de minerales, depositado en tranques o instalaciones que requieren permisos específicos y están sujetos a fiscalización especial por riesgo ambiental y de seguridad.",
+  "modulos": [
+   58,
+   57
+  ]
+ },
+ {
+  "termino": "contrato de opción minero",
+  "simple": "Acuerdo por el cual una persona se reserva el derecho de comprar una concesión minera dentro de un plazo.",
+  "tecnica": "Contrato por el cual el dueño de una concesión se obliga a venderla en términos pactados si el optante manifiesta su voluntad dentro del plazo convenido.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "regalía minera",
+  "simple": "Pago adicional que una empresa minera hace al Estado por explotar recursos que pertenecen a todos.",
+  "tecnica": "Prestación patrimonial asociada a la explotación de recursos mineros; su diseño y régimen en Chile son materia de legislación específica. PENDIENTE DE VERIFICAR la normativa vigente.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "generación eléctrica",
+  "simple": "Producción de electricidad en centrales, solares, eólicas, hidráulicas u otras.",
+  "tecnica": "Etapa del sistema eléctrico consistente en producir energía, realizada por empresas generadoras que pueden vender su producción en el mercado o mediante contratos de suministro.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "transmisión eléctrica",
+  "simple": "Transporte de electricidad en alta tensión desde las centrales hacia las ciudades.",
+  "tecnica": "Etapa del sistema eléctrico que conduce la energía a grandes distancias mediante líneas y subestaciones, sujeta a un régimen de acceso abierto y regulación especial.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "distribución eléctrica",
+  "simple": "Entrega de la electricidad a hogares, comercios e industrias.",
+  "tecnica": "Etapa del sistema eléctrico que lleva la energía hasta los usuarios finales, desarrollada por concesionarias con zona asignada y tarifas reguladas.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "cliente regulado",
+  "simple": "Consumidor de electricidad que paga una tarifa fijada por la autoridad.",
+  "tecnica": "Usuario final cuyo precio de suministro se determina conforme a un régimen de tarifas reguladas, en contraposición al cliente libre que negocia su contrato.",
+  "confundir": "Cliente libre.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "cliente libre",
+  "simple": "Consumidor grande que negocia directamente el precio de su electricidad.",
+  "tecnica": "Usuario final que, por su nivel de consumo o por opción, pacta libremente precio y condiciones de suministro con generadores o distribuidoras.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "concesión eléctrica",
+  "simple": "Autorización del Estado para instalar y operar líneas u obras eléctricas.",
+  "tecnica": "Título que habilita a ejecutar obras como centrales hidroeléctricas, líneas de transmisión y distribución, y otorga derecho a establecer servidumbres, conforme a la ley sectorial.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "servidumbre eléctrica",
+  "simple": "Derecho a pasar líneas o instalar torres eléctricas en terrenos ajenos.",
+  "tecnica": "Gravamen legal que afecta predios ajenos para el establecimiento de líneas, postes y obras eléctricas, con derecho a indemnización del propietario afectado.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "net billing",
+  "simple": "Sistema para que un hogar con paneles solares venda a la red la energía que le sobra.",
+  "tecnica": "Mecanismo de generación distribuida que permite inyectar excedentes a la red y recibir una compensación por ellos; el régimen concreto se rige por la normativa sectorial vigente.",
+  "confundir": "Generación distribuida (concepto general).",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "hidrocarburo",
+  "simple": "Combustible natural como el petróleo y el gas.",
+  "tecnica": "Compuesto de carbono e hidrógeno de origen fósil, como petróleo y gas natural, cuya exploración y explotación se sujetan a un régimen especial de propiedad y concesión.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "combustible líquido",
+  "simple": "Producto como bencina o diésel que se usa para mover motores.",
+  "tecnica": "Derivado del petróleo destinado a uso energético, cuya distribución y comercialización están reguladas y fiscalizadas por la autoridad sectorial.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "contrato especial de operación petrolera",
+  "simple": "Acuerdo entre el Estado y una empresa para explorar o explotar petróleo.",
+  "tecnica": "Instrumento previsto para que empresas ejecuten actividades de exploración y explotación de hidrocarburos en nombre y bajo condiciones fijadas por el Estado, sin que éste pierda su dominio.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "contrato de suministro eléctrico",
+  "simple": "Acuerdo por el que una empresa se obliga a entregar electricidad a un cliente.",
+  "tecnica": "Contrato en que un generador o distribuidor se obliga a proveer energía y potencia en las condiciones pactadas o reguladas, con régimen de precios, plazo y condiciones de calidad.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "estudio de impacto en la red eléctrica",
+  "simple": "Análisis que ve cómo afectará un nuevo proyecto de energía al sistema.",
+  "tecnica": "Análisis técnico que evalúa los efectos de una conexión o proyecto sobre la operación del sistema eléctrico, exigido en procesos de interconexión por la normativa sectorial.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "litio",
+  "simple": "Metal liviano usado en baterías, que genera debate sobre quién debe explotarlo.",
+  "tecnica": "Mineral cuya calidad de sustancia no concesible y régimen especial lo vincula a la reserva del Estado y a contratos o autorizaciones específicas. PENDIENTE DE VERIFICAR el régimen vigente.",
+  "modulos": [
+   58
+  ]
+ },
+ {
+  "termino": "Ordenanza General de Urbanismo y Construcciones",
+  "simple": "Reglamento detallado que dice cómo se debe construir y urbanizar.",
+  "tecnica": "Norma reglamentaria que desarrolla las disposiciones de la ley general de urbanismo y construcciones, regulando aspectos técnicos de planificación, urbanización y edificación.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "uso de suelo",
+  "simple": "Para qué actividad está permitido usar un terreno: vivienda, comercio, industria.",
+  "tecnica": "Destino admitido por el instrumento de planificación territorial para un terreno, que determina qué actividades pueden desarrollarse en él.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "certificado de informaciones previas",
+  "simple": "Documento municipal que informa qué se puede construir en un terreno.",
+  "tecnica": "Certificado emitido por la dirección de obras que informa las condiciones aplicables a un predio según los instrumentos de planificación, base para solicitar permisos.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "anteproyecto de edificación",
+  "simple": "Primer diseño de una obra que se somete a revisión antes del proyecto definitivo.",
+  "tecnica": "Presentación preliminar que permite obtener un pronunciamiento de la dirección de obras sobre la normativa aplicable, con vigencia limitada por la ley.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "altura máxima y densidad",
+  "simple": "Reglas que limitan qué tan alto y con cuántas viviendas se puede construir.",
+  "tecnica": "Normas urbanísticas contenidas en los instrumentos de planificación que fijan condiciones de edificación como altura, coeficiente de ocupación y densidad.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "ocupación de suelo",
+  "simple": "Parte del terreno que se puede cubrir con construcción.",
+  "tecnica": "Coeficiente urbanístico que limita la superficie del predio que puede ser edificada, en relación con su superficie total.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "antejardín",
+  "simple": "Espacio libre entre la calle y la fachada de la casa.",
+  "tecnica": "Área de un predio comprendida entre la línea oficial y la línea de edificación, sujeta a restricciones de uso y construcción.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "línea oficial",
+  "simple": "Límite entre el terreno privado y la calle o espacio público.",
+  "tecnica": "Deslinde entre propiedad particular y bien nacional de uso público, que sirve de referencia para las construcciones.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "urbanización",
+  "simple": "Obras de calles, agua, luz y alcantarillado necesarias para que un terreno sea habitable.",
+  "tecnica": "Conjunto de obras que dotan a un terreno de vías, redes de servicios y áreas verdes, exigidas para que pueda ser edificado en sectores urbanos.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "subdivisión predial",
+  "simple": "Dividir un terreno en terrenos más pequeños.",
+  "tecnica": "Partición de un predio en dos o más lotes, sujeta a aprobación de la autoridad según se trate de suelo urbano o rural.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "cambio de uso de suelo rural",
+  "simple": "Autorización para usar un terreno rural en algo que no sea agrícola.",
+  "tecnica": "Trámite administrativo que habilita destinar terrenos rurales a fines no agrícolas bajo ciertos requisitos legales.",
+  "modulos": [
+   59,
+   65
+  ]
+ },
+ {
+  "termino": "límite urbano",
+  "simple": "Línea que separa la ciudad del campo para efectos de planificación.",
+  "tecnica": "Límite que define el área urbana en un instrumento de planificación territorial, cuya modificación implica un procedimiento especial.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "plan regulador intercomunal",
+  "simple": "Plan que ordena el uso del suelo de varias comunas que forman una unidad urbana.",
+  "tecnica": "Instrumento de planificación territorial aplicable a comunas con relaciones de continuidad urbana, que fija normas generales de uso y desarrollo.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "plan regulador metropolitano",
+  "simple": "Plan que ordena el territorio de una gran área urbana compuesta de varias comunas.",
+  "tecnica": "Instrumento de planificación que regula áreas metropolitanas con funciones superiores al plan intercomunal, respecto de vialidad, usos y densidades.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "seccional",
+  "simple": "Plan de detalle para una zona pequeña de una comuna.",
+  "tecnica": "Instrumento que desarrolla en detalle las disposiciones del plan regulador comunal respecto de un sector específico.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "inmueble de conservación histórica",
+  "simple": "Construcción que se protege por su valor histórico o arquitectónico.",
+  "tecnica": "Inmueble identificado en un plan regulador por su valor patrimonial local, que por esa calificación tiene restricciones de intervención.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "monumento nacional",
+  "simple": "Bien histórico, natural o arqueológico protegido por el Estado.",
+  "tecnica": "Categoría de protección patrimonial regulada por la ley respectiva, que incluye monumentos históricos, zonas típicas, santuarios de la naturaleza y monumentos arqueológicos.",
+  "modulos": [
+   59,
+   57
+  ]
+ },
+ {
+  "termino": "arquitecto proyectista",
+  "simple": "Profesional que diseña los planos de una obra.",
+  "tecnica": "Profesional responsable del proyecto de arquitectura y de su conformidad con la normativa urbanística, con responsabilidad en caso de infracción.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "constructor",
+  "simple": "Persona o empresa que ejecuta la obra de construcción.",
+  "tecnica": "Sujeto que ejecuta materialmente la obra, con responsabilidad por la correcta ejecución, por los vicios y por el cumplimiento del proyecto aprobado.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "inspección técnica de obra",
+  "simple": "Revisión independiente de que la obra se construya según lo proyectado.",
+  "tecnica": "Fiscalización técnica de la ejecución de una obra conforme al proyecto, exigible en ciertos casos por la normativa.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "contrato a precios unitarios",
+  "simple": "Contrato de obra en que se paga según la cantidad de trabajo realizado.",
+  "tecnica": "Modalidad de contrato de construcción donde el precio se calcula multiplicando el valor de cada unidad de obra por las cantidades efectivamente ejecutadas.",
+  "confundir": "Suma alzada, en que el precio es único y fijo.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "estado de pago",
+  "simple": "Cobro parcial de una obra según su avance.",
+  "tecnica": "Documento mediante el cual el contratista solicita el pago de las obras ejecutadas en un período, sujeto a revisión del mandante.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "retención de garantía",
+  "simple": "Parte del pago que el cliente guarda para asegurar la buena calidad de la obra.",
+  "tecnica": "Porcentaje del precio retenido por el mandante hasta la recepción definitiva, destinado a cubrir eventuales defectos.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "copropiedad inmobiliaria",
+  "simple": "Régimen que regula edificios y condominios con partes comunes y partes privadas.",
+  "tecnica": "Régimen jurídico aplicable a condominios y edificios cuyas unidades pertenecen a distintos dueños y comparten bienes comunes.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "bien común",
+  "simple": "Parte de un edificio o condominio que pertenece a todos los dueños.",
+  "tecnica": "Espacio o elemento de un condominio de uso compartido, como pasillos, fachada o jardines, que no pertenece a una unidad en particular.",
+  "confundir": "No es lo mismo que bien nacional de uso público.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "comité de administración",
+  "simple": "Grupo de copropietarios que supervisa al administrador del edificio.",
+  "tecnica": "Órgano elegido por la asamblea, con facultades de fiscalización y representación de los copropietarios dentro de los límites legales.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "administrador de condominio",
+  "simple": "Persona encargada de gestionar el edificio o condominio.",
+  "tecnica": "Persona natural o jurídica designada para administrar los bienes comunes y cobrar los gastos comunes, bajo supervisión de la asamblea.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "reglamento de copropiedad",
+  "simple": "Reglas internas que rigen la convivencia en un edificio o condominio.",
+  "tecnica": "Instrumento que regula derechos y obligaciones de los copropietarios, el uso de bienes comunes y la administración, dentro del marco legal.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "arrendamiento de inmuebles urbanos",
+  "simple": "Contrato para usar una casa o departamento a cambio de un pago periódico.",
+  "tecnica": "Contrato por el cual una parte cede el goce de un inmueble urbano a otra por un precio determinado, regulado por ley especial en cuanto a renta, término y restitución.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "restitución del inmueble arrendado",
+  "simple": "Devolver la propiedad al dueño cuando termina el arriendo.",
+  "tecnica": "Obligación del arrendatario de devolver el inmueble al término del contrato, exigible judicialmente por el arrendador.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "servidumbre de utilidad pública",
+  "simple": "Restricción que se impone a un terreno por una necesidad colectiva.",
+  "tecnica": "Limitación al dominio fundada en un interés público, con posibilidad de indemnización según la ley.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "subsidio habitacional",
+  "simple": "Ayuda económica del Estado para comprar, construir o arrendar una vivienda.",
+  "tecnica": "Aporte estatal otorgado conforme a programas sectoriales a familias que cumplen los requisitos de postulación y ahorro, destinado a acceso a vivienda.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "vivienda social",
+  "simple": "Casa o departamento de bajo costo para familias con menos recursos.",
+  "tecnica": "Vivienda de valor y superficie acotados, destinada a sectores vulnerables bajo la normativa de vivienda.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "campamento",
+  "simple": "Asentamiento informal de viviendas en terrenos sin autorización.",
+  "tecnica": "Agrupación de viviendas precarias establecidas sin título sobre el terreno, sujeta a políticas habitacionales y a regularización.",
+  "modulos": [
+   59
+  ]
+ },
+ {
+  "termino": "seguro de salud",
+  "simple": "Sistema que cubre parte de los gastos médicos de una persona.",
+  "tecnica": "Cobertura financiera de prestaciones médicas, ya sea a través del régimen público o de entidades privadas del sistema de salud.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "cotización de salud",
+  "simple": "Parte del sueldo que se destina a financiar la salud del trabajador.",
+  "tecnica": "Aporte obligatorio que se destina al financiamiento del seguro de salud elegido por el afiliado, conforme a la ley previsional de salud.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "urgencia vital",
+  "simple": "Situación en que una persona puede morir o quedar con grave daño si no la atienden de inmediato.",
+  "tecnica": "Condición de riesgo vital o secuela funcional grave que obliga a atención inmediata, con reglas especiales de cobertura.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "prestador de salud",
+  "simple": "Hospital, clínica, consultorio o profesional que entrega atención médica.",
+  "tecnica": "Persona o institución, pública o privada, que otorga prestaciones de salud, sujeta a regulación y fiscalización.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "acreditación de prestadores",
+  "simple": "Certificación de que un centro de salud cumple estándares de calidad.",
+  "tecnica": "Proceso de evaluación de la calidad y seguridad de los prestadores institucionales de salud por entidades autorizadas.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "autorización sanitaria",
+  "simple": "Permiso que da la autoridad de salud para funcionar a locales y establecimientos.",
+  "tecnica": "Acto administrativo que habilita a establecimientos a operar bajo estándares sanitarios mínimos, condicionando su funcionamiento.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "receta médica",
+  "simple": "Documento donde el médico indica un medicamento.",
+  "tecnica": "Instrucción escrita de un profesional habilitado que prescribe un tratamiento o medicamento, con regulación sobre su emisión y venta bajo receta.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "registro sanitario",
+  "simple": "Autorización para vender un medicamento o alimento.",
+  "tecnica": "Inscripción obligatoria de productos farmacéuticos y otros ante la autoridad sanitaria, que verifica su seguridad y eficacia antes de comercializarlos.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "farmacovigilancia",
+  "simple": "Vigilancia de los efectos no deseados de los medicamentos.",
+  "tecnica": "Actividad de detección, evaluación y prevención de reacciones adversas de fármacos ya comercializados.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "ensayo clínico",
+  "simple": "Estudio con personas para ver si un tratamiento funciona y es seguro.",
+  "tecnica": "Investigación biomédica con seres humanos para evaluar eficacia y seguridad de intervenciones, sujeta a aprobación por comités de ética y a consentimiento informado.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "comité ético científico",
+  "simple": "Grupo que revisa si una investigación con personas es ética.",
+  "tecnica": "Órgano colegiado que evalúa los protocolos de investigación biomédica con seres humanos y resguarda los derechos de los participantes.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "negligencia médica",
+  "simple": "Error o descuido grave de un profesional de la salud que daña al paciente.",
+  "tecnica": "Incumplimiento de la lex artis que genera responsabilidad civil o penal cuando causa daño, sujeto a prueba pericial.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "lex artis",
+  "simple": "Reglas y buenas prácticas de una profesión, como la medicina.",
+  "tecnica": "Conjunto de estándares técnicos y éticos aplicables a una profesión, que sirve de parámetro para juzgar la actuación de un profesional.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "obligación de medios",
+  "simple": "Compromiso de hacer lo posible, sin garantizar un resultado.",
+  "tecnica": "Obligación en que el deudor debe actuar con diligencia y conforme a la técnica, sin asegurar el éxito; típica de la medicina, salvo excepciones.",
+  "confundir": "Obligación de resultado.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "alta médica",
+  "simple": "Autorización del médico para que el paciente deje el hospital.",
+  "tecnica": "Decisión clínica de término de la hospitalización o tratamiento, con efectos en el tratamiento, cobertura y deberes del paciente.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "donante de órganos",
+  "simple": "Persona que permite que sus órganos se usen para salvar a otros.",
+  "tecnica": "Persona que, en vida o por expresión de voluntad respecto de su fallecimiento, consiente la donación de órganos o tejidos, con la regulación vigente de la manifestación de voluntad.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "trasplante",
+  "simple": "Cirugía en que un órgano sano reemplaza a uno enfermo.",
+  "tecnica": "Procedimiento médico de sustitución de un órgano o tejido, sujeto a regulación de donación, asignación y prohibición de comercio.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "muerte encefálica",
+  "simple": "Pérdida total y definitiva de funciones del cerebro.",
+  "tecnica": "Criterio clínico y legal de determinación de la muerte para efectos de ciertas actuaciones, entre ellas la donación de órganos, con exigencias de certificación.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "internación involuntaria",
+  "simple": "Hospitalización psiquiátrica que se hace sin que la persona la acepte.",
+  "tecnica": "Hospitalización de una persona con trastorno mental sin su consentimiento, solo en situaciones previstas por la ley y con control de autoridades.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "directriz anticipada",
+  "simple": "Instrucciones que alguien deja para su tratamiento si no puede decidir después.",
+  "tecnica": "Manifestación de voluntad previa sobre tratamientos futuros, cuyo reconocimiento legal en Chile es materia de debate. PENDIENTE DE VERIFICAR regulación vigente.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "eutanasia",
+  "simple": "Poner fin a la vida de una persona enferma para evitar su sufrimiento.",
+  "tecnica": "Acto o conducta dirigida a causar la muerte de un paciente por razones compasivas, de tratamiento jurídico controvertido y distinto del rechazo de tratamiento.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "cuidados paliativos",
+  "simple": "Atención para aliviar el dolor y mejorar la calidad de vida de enfermos graves.",
+  "tecnica": "Atención integral a pacientes con enfermedades graves o terminales, orientada al alivio del sufrimiento y apoyo a la familia.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "interrupción del embarazo",
+  "simple": "Término voluntario de un embarazo en las situaciones que la ley permite.",
+  "tecnica": "Procedimiento médico de término de la gestación, cuya regulación legal se limita a causales determinadas. PENDIENTE DE VERIFICAR régimen vigente.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "secreto profesional médico",
+  "simple": "Deber del médico de no revelar lo que sabe de su paciente.",
+  "tecnica": "Obligación de reserva respecto de información conocida en el ejercicio profesional, con excepciones previstas por la ley.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "historia clínica",
+  "simple": "Registro de la atención y evolución de un paciente.",
+  "tecnica": "Conjunto de antecedentes médicos de una persona, usado indistintamente con ficha clínica, sujeto a reglas de custodia y acceso.",
+  "modulos": [
+   60
+  ]
+ },
+ {
+  "termino": "sostenedor educacional",
+  "simple": "Persona o entidad que mantiene y administra un colegio.",
+  "tecnica": "Persona natural o jurídica que, como titular del reconocimiento oficial, administra un establecimiento educacional y responde por el cumplimiento de la normativa.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "reconocimiento oficial",
+  "simple": "Autorización del Estado para que un colegio entregue títulos válidos.",
+  "tecnica": "Acto administrativo que habilita a un establecimiento a impartir educación con validez oficial, condicionado al cumplimiento de requisitos legales.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "subvención escolar",
+  "simple": "Dinero que el Estado entrega a los colegios por cada alumno.",
+  "tecnica": "Aporte estatal a establecimientos subvencionados para financiar su funcionamiento, sujeto a reglas de asistencia y condiciones legales.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "colegio particular pagado",
+  "simple": "Colegio financiado solo por las familias.",
+  "tecnica": "Establecimiento educacional que se financia directamente con aportes de los apoderados, sin subvención estatal.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "Superintendencia de Educación",
+  "simple": "Organismo que fiscaliza que los colegios cumplan la ley.",
+  "tecnica": "Institución pública encargada de fiscalizar el cumplimiento de la normativa educacional, atender denuncias e imponer sanciones a establecimientos.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "reglamento interno escolar",
+  "simple": "Normas de convivencia que cada colegio fija.",
+  "tecnica": "Documento que regula las relaciones del establecimiento con la comunidad educativa y debe ajustarse a los derechos reconocidos por la ley.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "expulsión y cancelación de matrícula",
+  "simple": "Medidas más graves que un colegio puede aplicar a un estudiante, solo bajo condiciones.",
+  "tecnica": "Medidas disciplinarias extremas sujetas a procedimiento previo, causales y garantías de defensa, y a revisión.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "convivencia escolar",
+  "simple": "Forma en que se relacionan estudiantes, familias y docentes en un colegio.",
+  "tecnica": "Conjunto de interacciones de la comunidad educativa que se regula mediante políticas de buen trato, prevención de violencia y protocolos.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "acoso escolar",
+  "simple": "Maltrato repetido hacia un estudiante por parte de otros.",
+  "tecnica": "Conducta de hostigamiento reiterado entre estudiantes, que obliga al establecimiento a adoptar medidas de protección y sanción.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "educación parvularia",
+  "simple": "Educación de niños pequeños antes de entrar al colegio.",
+  "tecnica": "Nivel educativo previo a la enseñanza básica, con regulación y reconocimiento propios.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "acreditación institucional",
+  "simple": "Certificación de que una universidad o instituto cumple estándares de calidad.",
+  "tecnica": "Proceso de evaluación externa de la calidad de instituciones de educación superior por la entidad competente.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "crédito con garantía estatal",
+  "simple": "Préstamo para estudios superiores que el Estado respalda.",
+  "tecnica": "Mecanismo de financiamiento estudiantil con aval del Estado, cuyo régimen ha cambiado por reformas. PENDIENTE DE VERIFICAR el sistema vigente.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "gratuidad en educación superior",
+  "simple": "Beneficio para que ciertos estudiantes no paguen su carrera.",
+  "tecnica": "Política de financiamiento que cubre aranceles y matrícula para estudiantes que cumplen requisitos de acceso e instituciones adheridas.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "discapacidad",
+  "simple": "Condición en que una persona enfrenta barreras para participar plenamente en la sociedad.",
+  "tecnica": "Concepto reconocido en la convención internacional como resultado de la interacción entre deficiencias y barreras del entorno que impiden la participación en igualdad.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "diseño universal",
+  "simple": "Diseñar espacios y productos para que puedan usarlos todas las personas.",
+  "tecnica": "Concepción de entornos, productos y servicios utilizables por todas las personas, en la mayor medida posible, sin adaptaciones especiales.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "apoyos para el ejercicio de la capacidad jurídica",
+  "simple": "Ayudas para que una persona con discapacidad tome sus propias decisiones.",
+  "tecnica": "Medidas de asistencia que sustituyen modelos de sustitución de voluntad, respetando la autonomía de la persona.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "discriminación por discapacidad",
+  "simple": "Trato injusto a una persona por su discapacidad.",
+  "tecnica": "Distinción, exclusión o restricción basada en la discapacidad que impide el ejercicio de derechos en igualdad, incluida la denegación de ajustes razonables.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "persona mayor",
+  "simple": "Persona de edad avanzada con derechos especiales de protección.",
+  "tecnica": "Titular de derechos reconocidos por instrumentos internacionales y legislación nacional sobre envejecimiento, cuidado y no discriminación.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "establecimiento de larga estadía",
+  "simple": "Residencia donde viven personas mayores que necesitan cuidados.",
+  "tecnica": "Institución que brinda alojamiento y cuidados a personas mayores, sujeta a autorización y fiscalización sanitaria.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "abandono de personas mayores",
+  "simple": "Dejar sin cuidado a una persona mayor que depende de otros.",
+  "tecnica": "Conducta de desprotección que puede dar origen a medidas de protección y responsabilidad civil o penal.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "mandato de salvaguarda",
+  "simple": "Documento en que una persona nombra a alguien de confianza para decidir por ella si pierde sus facultades.",
+  "tecnica": "Instrumento por el cual una persona anticipa la designación de quien administrará sus asuntos en caso de pérdida de capacidad. PENDIENTE DE VERIFICAR su regulación.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "extranjero",
+  "simple": "Persona que no tiene la nacionalidad chilena.",
+  "tecnica": "Persona que no ostenta la nacionalidad del país, sujeta al régimen de migración y extranjería para ingreso, permanencia y salida.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "visa de residencia",
+  "simple": "Autorización para vivir en Chile por un tiempo.",
+  "tecnica": "Permiso administrativo que habilita a un extranjero a residir en el país de manera temporal o definitiva, bajo los requisitos y categorías vigentes.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "permanencia definitiva",
+  "simple": "Autorización para vivir en Chile sin límite de tiempo.",
+  "tecnica": "Título migratorio que permite residir de manera indefinida, tras cumplir tiempo y condiciones exigidas.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "expulsión de extranjeros",
+  "simple": "Orden de abandonar el país a un extranjero por razones legales.",
+  "tecnica": "Medida administrativa o judicial de salida obligatoria, sujeta a causales y garantías de debido proceso y recursos.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "solicitante de asilo",
+  "simple": "Persona que pide protección porque no puede volver a su país.",
+  "tecnica": "Persona que ha solicitado reconocimiento de la condición de refugiado y cuya solicitud está pendiente de resolución.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "reunificación familiar",
+  "simple": "Posibilidad de que un migrante traiga a su familia al país.",
+  "tecnica": "Procedimiento por el cual familiares directos pueden obtener visa por su vínculo con residente, bajo condiciones normativas.",
+  "modulos": [
+   61
+  ]
+ },
+ {
+  "termino": "obra",
+  "simple": "Creación intelectual original, como un libro, canción o pintura.",
+  "tecnica": "Creación intelectual original expresada en una forma perceptible, objeto de protección por el derecho de autor con independencia de su mérito.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "autor",
+  "simple": "Persona que crea una obra.",
+  "tecnica": "Persona natural que crea la obra y a quien se atribuyen derechos morales y patrimoniales conforme a la ley.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "obra derivada",
+  "simple": "Obra que se basa en otra anterior, como una traducción o adaptación.",
+  "tecnica": "Creación que transforma una obra preexistente y que requiere la autorización del titular de la obra original para su explotación.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "obra colectiva",
+  "simple": "Obra hecha por varias personas bajo la dirección de una sola.",
+  "tecnica": "Obra creada por iniciativa y bajo la coordinación de una persona natural o jurídica, que la divulga bajo su nombre.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "obra en colaboración",
+  "simple": "Obra creada entre varios autores en conjunto.",
+  "tecnica": "Obra en cuya creación participan dos o más autores cuyos aportes no pueden separarse.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "derecho moral del autor",
+  "simple": "Derecho a que se reconozca la autoría y se respete la obra.",
+  "tecnica": "Conjunto de derechos personales, perpetuos y no renunciables, como paternidad, integridad y divulgación, ligados a la persona del autor.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "dominio público (propiedad intelectual)",
+  "simple": "Obras que ya pueden usarse libremente porque terminaron los derechos económicos.",
+  "tecnica": "Situación de las obras cuyo plazo de protección patrimonial ha vencido y que pueden utilizarse sin autorización, respetando los derechos morales.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "cita legítima",
+  "simple": "Uso de un fragmento de una obra ajena indicando el autor, dentro de lo permitido.",
+  "tecnica": "Excepción al derecho de autor que permite reproducir fragmentos para fines de comentario o crítica, con mención de fuente y autor.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "uso justo",
+  "simple": "Uso permitido de obras sin pagar, en casos limitados.",
+  "tecnica": "Noción comparada de excepción amplia a derechos de autor; en Chile existen excepciones tasadas y no una cláusula general abierta. PENDIENTE DE VERIFICAR alcances actuales.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "licencia Creative Commons",
+  "simple": "Permiso estándar que da el autor para usar su obra bajo ciertas condiciones.",
+  "tecnica": "Familia de licencias que permiten reutilizar obras bajo condiciones elegidas por el titular, como atribución o uso no comercial.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "cesión de derechos de autor",
+  "simple": "Traspaso de derechos económicos sobre una obra.",
+  "tecnica": "Acto jurídico por el cual el titular transfiere total o parcialmente derechos patrimoniales, que debe constar por escrito en los casos previstos.",
+  "confundir": "Licencia, que solo autoriza usos.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "sociedad de gestión colectiva",
+  "simple": "Organización que cobra y reparte pagos por el uso de obras.",
+  "tecnica": "Entidad que administra derechos de autores y conexos y recauda remuneraciones por usos masivos de obras.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "derechos conexos",
+  "simple": "Derechos de artistas, productores y emisoras sobre sus interpretaciones o emisiones.",
+  "tecnica": "Derechos afines al de autor que protegen a intérpretes, productores de fonogramas y organismos de radiodifusión.",
+  "confundir": "Derecho de autor.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "software",
+  "simple": "Programas de computador.",
+  "tecnica": "Conjunto de instrucciones que hace funcionar un computador, protegido como obra por el derecho de autor.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "licencia de software libre",
+  "simple": "Permiso que deja usar, copiar y modificar un programa.",
+  "tecnica": "Licencia que otorga libertades de uso, estudio, distribución y modificación de un programa, con condiciones de reciprocidad según el tipo.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "registro de propiedad intelectual",
+  "simple": "Anotación oficial de una obra que sirve como prueba de autoría.",
+  "tecnica": "Inscripción en el registro correspondiente, declarativa y no constitutiva, que facilita la prueba de titularidad.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "marca comercial",
+  "simple": "Signo que distingue los productos o servicios de una empresa.",
+  "tecnica": "Signo susceptible de representación gráfica que distingue productos o servicios en el mercado, protegido mediante registro en el organismo competente.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "registro de marca",
+  "simple": "Inscripción que da derecho exclusivo a usar una marca.",
+  "tecnica": "Procedimiento administrativo que concede el derecho exclusivo sobre la marca para ciertos productos o servicios, por tiempo renovable.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "oposición de marca",
+  "simple": "Reclamo contra el registro de una marca por parte de un tercero.",
+  "tecnica": "Acto en que un tercero se opone a una solicitud de marca por afectar derechos anteriores o por prohibiciones legales.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "caducidad de marca",
+  "simple": "Pérdida del registro de una marca.",
+  "tecnica": "Pérdida del derecho sobre una marca por causas como falta de uso o renovación, declarada por el organismo competente.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "nulidad de marca",
+  "simple": "Anulación de un registro que no debió concederse.",
+  "tecnica": "Acción para dejar sin efecto el registro de una marca que infringía una prohibición legal al concederse.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "patente de invención",
+  "simple": "Derecho exclusivo temporal sobre una invención.",
+  "tecnica": "Título que concede derecho exclusivo de explotación a la invención que cumple novedad, nivel inventivo y aplicación industrial.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "modelo de utilidad",
+  "simple": "Protección para una mejora práctica a un objeto ya conocido.",
+  "tecnica": "Título que protege mejoras o novedades en la forma o disposición de objetos de uso práctico.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "diseño industrial",
+  "simple": "Protección de la apariencia externa de un producto.",
+  "tecnica": "Derecho sobre la forma ornamental de un producto industrial. Se protege mediante registro ante el organismo competente de propiedad industrial y se distingue de la patente de invención porque no protege la función técnica.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "secreto empresarial",
+  "simple": "Información confidencial valiosa que una empresa protege.",
+  "tecnica": "Información no divulgada con valor comercial, protegida mediante medidas de reserva razonable y con acciones contra su uso indebido.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "indicación geográfica",
+  "simple": "Nombre que identifica un producto por el lugar de donde viene.",
+  "tecnica": "Signo que identifica un producto como originario de una zona cuya calidad o reputación se debe a ese origen.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "denominación de origen",
+  "simple": "Nombre de un lugar que vincula la calidad de un producto con ese territorio.",
+  "tecnica": "Signo que identifica productos cuyas cualidades se deben exclusiva o esencialmente al medio geográfico.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "obtención vegetal",
+  "simple": "Variedad nueva de planta que su creador puede proteger.",
+  "tecnica": "Derecho exclusivo sobre una variedad vegetal nueva, estable y homogénea, concedido a su obtentor.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "falsificación de marcas",
+  "simple": "Imitar o copiar una marca para vender productos como si fueran del titular.",
+  "tecnica": "Conducta ilícita de reproducir signos protegidos, con sanciones civiles y penales.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "competencia desleal",
+  "simple": "Prácticas poco honestas para quitar clientes a otros comerciantes.",
+  "tecnica": "Conducta contraria a la buena fe o a las buenas costumbres que, por medios ilegítimos, persigue desviar clientela de un agente del mercado.",
+  "modulos": [
+   62,
+   63
+  ]
+ },
+ {
+  "termino": "concesión de servicio público de telecomunicaciones",
+  "simple": "Autorización para ofrecer servicios como telefonía o internet al público.",
+  "tecnica": "Título otorgado por la autoridad sectorial que habilita a prestar servicios de telecomunicaciones al público, con obligaciones de calidad y continuidad.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "servicio de telecomunicaciones",
+  "simple": "Servicio de comunicación a distancia, como telefonía, radio o internet.",
+  "tecnica": "Transmisión, emisión o recepción de signos, señales o datos por medios electrónicos, regulada por la ley sectorial.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "portabilidad numérica",
+  "simple": "Derecho a cambiar de compañía manteniendo el mismo número de teléfono.",
+  "tecnica": "Derecho del usuario a conservar su numeración al cambiar de prestador, regulado por la ley.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "neutralidad de red (principio)",
+  "simple": "Principio de que los proveedores no deben discriminar contenidos en internet.",
+  "tecnica": "Principio que obliga a proveedores de acceso a tratar de forma no discriminatoria el tráfico, con las excepciones legales.",
+  "confundir": "Neutralidad de red, entrada general.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "derecho a la información",
+  "simple": "Derecho a recibir y buscar información de interés público.",
+  "tecnica": "Derecho a acceder a información, base de la transparencia y del periodismo, con límites por derechos de terceros.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "libertad de prensa",
+  "simple": "Libertad de los medios de comunicación para informar.",
+  "tecnica": "Garantía del ejercicio de la actividad periodística y de la difusión de información e ideas sin interferencias indebidas.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "derecho de rectificación",
+  "simple": "Derecho a corregir en el mismo medio algo falso o agraviante.",
+  "tecnica": "Derecho de quien es afectado por informaciones inexactas o agraviantes a que el medio difunda su rectificación.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "derecho al olvido",
+  "simple": "Derecho a que información antigua sobre uno deje de aparecer en internet.",
+  "tecnica": "Pretensión de eliminar o desindexar datos personales obsoletos o irrelevantes, con regulación y alcance en desarrollo. PENDIENTE DE VERIFICAR su régimen vigente.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "contrato a distancia",
+  "simple": "Compra o contrato hecho por internet o teléfono sin presencia física.",
+  "tecnica": "Contrato celebrado sin presencia física simultánea de las partes, regulado por la ley de protección al consumidor.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "derecho de retracto",
+  "simple": "Derecho a arrepentirse de una compra dentro de un plazo.",
+  "tecnica": "Facultad del consumidor de dejar sin efecto ciertos contratos en un plazo legal, en las condiciones previstas por la ley.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "firma electrónica",
+  "simple": "Forma digital de firmar documentos.",
+  "tecnica": "Conjunto de datos asociados a un documento electrónico que identifican al firmante, con distintos efectos según sea simple o avanzada.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "intermediario digital",
+  "simple": "Plataforma que conecta a usuarios o aloja contenidos de terceros.",
+  "tecnica": "Prestador de servicios de la sociedad de la información que transmite o aloja contenidos creados por terceros.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "notificación y retirada",
+  "simple": "Aviso a una plataforma para que quite un contenido ilícito.",
+  "tecnica": "Mecanismo por el cual se comunica a un intermediario la existencia de contenido infractor para su remoción.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "autorregulación publicitaria",
+  "simple": "Normas éticas que se da el propio sector de la publicidad.",
+  "tecnica": "Sistema de códigos y tribunales privados creados por la industria para controlar contenidos publicitarios.",
+  "modulos": [
+   63
+  ]
+ },
+ {
+  "termino": "porteador",
+  "simple": "Quien se encarga de transportar.",
+  "tecnica": "Persona que asume la obligación de transportar personas o mercaderías.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "carta de porte",
+  "simple": "Documento que acredita el transporte terrestre de mercaderías.",
+  "tecnica": "Documento que acredita el contrato de transporte terrestre y las condiciones de la carga.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "licencia de conducir",
+  "simple": "Permiso para manejar vehículos.",
+  "tecnica": "Autorización administrativa para conducir vehículos motorizados, por clase, con requisitos y causales de suspensión o cancelación.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "seguro obligatorio de accidentes personales",
+  "simple": "Seguro que cubre a las víctimas de accidentes de tránsito.",
+  "tecnica": "Seguro obligatorio de vehículos motorizados que cubre lesiones corporales y muerte en accidentes de tránsito.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "accidente de tránsito",
+  "simple": "Choque o hecho en que participan vehículos en la vía y hay daños.",
+  "tecnica": "Suceso vial con consecuencias dañosas, que puede generar responsabilidad civil, infraccional y penal.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "infracción de tránsito",
+  "simple": "Falta cometida al manejar o circular.",
+  "tecnica": "Conducta contraria a las reglas del tránsito, sancionada por multa u otra medida y conocida por Juzgados de Policía Local.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "revisión técnica",
+  "simple": "Control periódico de que un vehículo está en condiciones de circular.",
+  "tecnica": "Inspección obligatoria de condiciones de seguridad y emisiones de los vehículos.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "permiso de circulación",
+  "simple": "Pago y autorización anual para usar un vehículo.",
+  "tecnica": "Autorización municipal anual para circular, cuyo pago se vincula a obligaciones y a la validez del seguro.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "nave",
+  "simple": "Barco, embarcación apta para navegar.",
+  "tecnica": "Construcción destinada a navegar, regulada en el derecho marítimo con régimen de matrícula y nacionalidad.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "armador",
+  "simple": "Persona que explota un barco con fines comerciales.",
+  "tecnica": "Persona que utiliza una nave en su propio nombre y asume responsabilidad por ella frente a terceros.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "naviero",
+  "simple": "Empresario que se dedica a la navegación mercante.",
+  "tecnica": "Persona dedicada a la explotación comercial de naves, con responsabilidades propias de la navegación.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "capitán de nave",
+  "simple": "Persona que manda un barco.",
+  "tecnica": "Jefe de la nave con facultades de mando, disciplina y representación del armador en ciertos casos.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "contrato de fletamento",
+  "simple": "Alquiler de un barco o de espacio en él para transportar carga.",
+  "tecnica": "Contrato por el cual el fletante pone a disposición del fletador una nave o espacio de ella para transportar mercaderías.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "abordaje",
+  "simple": "Choque entre dos barcos.",
+  "tecnica": "Colisión entre naves que genera responsabilidad civil y reglas de determinación de culpa.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "salvamento marítimo",
+  "simple": "Rescate de un barco o carga en peligro en el mar.",
+  "tecnica": "Auxilio a naves o bienes en peligro, con derecho a remuneración a favor del salvador.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "varadura",
+  "simple": "Cuando un barco queda atascado en el fondo.",
+  "tecnica": "Detención de una nave por quedar apoyada en el fondo.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "arribada forzosa",
+  "simple": "Llegada a un puerto distinto por una emergencia.",
+  "tecnica": "Entrada de una nave a un puerto no previsto por causa de peligro o accidente.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "Dirección General del Territorio Marítimo",
+  "simple": "Autoridad marítima que controla puertos, naves y costas.",
+  "tecnica": "Autoridad con atribuciones de fiscalización y policía marítima, incluida la autorización de concesiones marítimas y el control de naves.",
+  "modulos": [
+   64,
+   90
+  ]
+ },
+ {
+  "termino": "aeronave",
+  "simple": "Vehículo que vuela, como avión o helicóptero.",
+  "tecnica": "Aparato que puede sustentarse en la atmósfera, sujeto a matrícula, nacionalidad y certificación.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "denegación de embarque",
+  "simple": "Cuando la aerolínea no deja subir a un pasajero que tenía pasaje.",
+  "tecnica": "Negativa de abordo que puede generar derechos de compensación al pasajero conforme a la normativa.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "sobreventa de pasajes",
+  "simple": "Venta de más pasajes que asientos disponibles.",
+  "tecnica": "Práctica comercial que obliga a la aerolínea a reubicar o compensar a pasajeros afectados.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "retraso y cancelación de vuelo",
+  "simple": "Cuando el vuelo sale muy tarde o no se realiza.",
+  "tecnica": "Incumplimiento de horario que genera responsabilidad del porteador en las condiciones legales y convencionales.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "seguro de transporte",
+  "simple": "Seguro que cubre pérdidas de mercaderías durante el viaje.",
+  "tecnica": "Contrato que cubre riesgos de pérdida o daño de las mercaderías transportadas, a favor del dueño de la carga.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "límite de responsabilidad del porteador",
+  "simple": "Tope de dinero que el transportista debe pagar si hay daño a la carga.",
+  "tecnica": "Restricción cuantitativa de la indemnización del porteador fijada por ley o convenio, con excepciones por dolo.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "derecho espacial",
+  "simple": "Reglas jurídicas sobre actividades en el espacio ultraterrestre.",
+  "tecnica": "Rama del derecho internacional que regula actividades en el espacio, como la responsabilidad por objetos lanzados.",
+  "modulos": [
+   64
+  ]
+ },
+ {
+  "termino": "deportista profesional",
+  "simple": "Persona que vive de practicar un deporte.",
+  "tecnica": "Persona que practica un deporte como actividad remunerada, con régimen laboral especial.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "club deportivo",
+  "simple": "Organización que agrupa a personas para practicar un deporte.",
+  "tecnica": "Asociación con personalidad jurídica dedicada al desarrollo del deporte, sometida a normas especiales.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "federación deportiva",
+  "simple": "Organización que agrupa a clubes de un mismo deporte.",
+  "tecnica": "Entidad que agrupa a clubes o asociaciones para regir un deporte a nivel nacional.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "transferencia de jugador",
+  "simple": "Traspaso de un deportista de un club a otro.",
+  "tecnica": "Cambio de club de un deportista, regido por contrato y reglas del deporte respectivo.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "cláusula de salida",
+  "simple": "Monto pactado para que un jugador pueda dejar un club antes del término del contrato.",
+  "tecnica": "Cláusula que permite al deportista poner término anticipado a su contrato bajo condiciones.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "dopaje",
+  "simple": "Uso de sustancias prohibidas para mejorar el rendimiento.",
+  "tecnica": "Infracción deportiva por el uso o posesión de sustancias o métodos prohibidos, sujeta a control antidopaje.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "estadio seguro",
+  "simple": "Programa de seguridad en recintos deportivos.",
+  "tecnica": "Política orientada a prevenir violencia en recintos deportivos, con registro de personas con prohibición de ingreso.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "sanción deportiva",
+  "simple": "Castigo impuesto por incumplir normas de un deporte.",
+  "tecnica": "Medida disciplinaria aplicada por órganos deportivos, como multas, suspensiones o descenso.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "tribunal de disciplina deportivo",
+  "simple": "Órgano que juzga infracciones en un deporte.",
+  "tecnica": "Órgano interno de una federación o liga que conoce y sanciona infracciones deportivas.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "alimento",
+  "simple": "Producto que se come o bebe para nutrirse.",
+  "tecnica": "Cualquier sustancia destinada al consumo humano por vía oral, regulada por el reglamento sanitario.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "rotulación de alimentos",
+  "simple": "Información escrita en el envase de un alimento.",
+  "tecnica": "Conjunto de menciones obligatorias en alimentos envasados, como ingredientes y nutrientes.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "inocuidad alimentaria",
+  "simple": "Garantía de que un alimento no hace daño a quien lo consume.",
+  "tecnica": "Condición del alimento que asegura que no causará daño a la salud cuando se prepara y consume conforme a su uso.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "sumario sanitario",
+  "simple": "Investigación de la autoridad de salud ante una infracción.",
+  "tecnica": "Procedimiento administrativo para constatar infracciones sanitarias y aplicar sanciones. Se tramita ante la autoridad sanitaria regional, con notificación al afectado, plazo para descargos y resolución sujeta a reclamación judicial.",
+  "modulos": [
+   65,
+   60
+  ]
+ },
+ {
+  "termino": "sanidad vegetal",
+  "simple": "Salud de las plantas y control de plagas.",
+  "tecnica": "Conjunto de medidas orientadas a prevenir y controlar plagas y enfermedades de los vegetales.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "sanidad animal",
+  "simple": "Salud de los animales y control de enfermedades.",
+  "tecnica": "Conjunto de medidas preventivas y de control de enfermedades en animales, con autoridad sanitaria agrícola.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "plaga",
+  "simple": "Organismo que daña cultivos o animales.",
+  "tecnica": "Organismo nocivo que causa daño a vegetales o animales, objeto de control o erradicación.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "cuarentena agrícola",
+  "simple": "Aislamiento para evitar que entren o se propaguen plagas.",
+  "tecnica": "Medida sanitaria de retención o aislamiento de productos para evitar la diseminación de plagas.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "arrendamiento de predios rústicos",
+  "simple": "Contrato para usar un campo a cambio de dinero.",
+  "tecnica": "Contrato de arriendo de predios agrícolas con régimen civil y reglas especiales.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "mediería",
+  "simple": "Contrato en que dueño y trabajador de un campo reparten lo producido.",
+  "tecnica": "Contrato agrario en que una parte aporta la tierra y otra el trabajo, repartiéndose frutos.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "aparcería",
+  "simple": "Contrato agrario en que se reparte la producción entre dueño y quien trabaja la tierra.",
+  "tecnica": "Figura agraria de cultivo compartido, cuya regulación depende del contrato y la ley.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "predio rústico",
+  "simple": "Terreno ubicado en el campo y usado para agricultura o ganadería.",
+  "tecnica": "Inmueble con destino agrícola, ganadero o forestal, ubicado fuera del área urbana.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "reforma agraria",
+  "simple": "Redistribución de tierras agrícolas hecha por el Estado en el siglo pasado.",
+  "tecnica": "Proceso histórico de expropiación y redistribución de tierras rurales con consecuencias en la propiedad rural.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "prestador de servicios turísticos",
+  "simple": "Persona o empresa que ofrece hospedaje, viajes o excursiones.",
+  "tecnica": "Persona natural o jurídica que presta servicios turísticos, sujeta a registro y reglas de protección al consumidor.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "paquete turístico",
+  "simple": "Conjunto de servicios de viaje vendidos juntos.",
+  "tecnica": "Combinación de servicios de transporte, alojamiento y otros, vendida por un precio global.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "agencia de viajes",
+  "simple": "Empresa que organiza y vende viajes.",
+  "tecnica": "Empresa que intermedia o vende servicios turísticos al público. Responde frente al consumidor por los servicios que organiza o vende, conforme a la ley de protección de los derechos del consumidor y al contrato.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "sobrerreserva",
+  "simple": "Reservar más cupos que los disponibles.",
+  "tecnica": "Práctica de aceptar reservas por sobre la capacidad, que puede generar responsabilidad hacia el cliente.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "zona de interés turístico",
+  "simple": "Territorio declarado de valor para el turismo.",
+  "tecnica": "Área declarada por la autoridad por su potencial turístico, con efectos de planificación.",
+  "modulos": [
+   65,
+   57
+  ]
+ },
+ {
+  "termino": "riego",
+  "simple": "Aportar agua a los cultivos de forma artificial.",
+  "tecnica": "Aplicación de agua a los cultivos mediante obras, ligada al régimen de aguas y a organizaciones de usuarios.",
+  "modulos": [
+   65,
+   58
+  ]
+ },
+ {
+  "termino": "bono de riego",
+  "simple": "Subsidio del Estado para obras de riego.",
+  "tecnica": "Incentivo económico para fomentar la inversión en obras de riego y drenaje.",
+  "modulos": [
+   65
+  ]
+ },
+ {
+  "termino": "pueblo indígena",
+  "simple": "Pueblo originario con cultura e historia propias que existía antes del Estado.",
+  "tecnica": "Colectivo humano reconocido por la ley como descendiente de poblaciones originarias, titular de derechos colectivos.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "comunidad indígena",
+  "simple": "Grupo de personas del mismo pueblo que se organiza formalmente.",
+  "tecnica": "Agrupación de personas de una misma etnia, constituida conforme a la ley indígena y con personalidad jurídica.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "asociación indígena",
+  "simple": "Organización de personas indígenas con fines comunes.",
+  "tecnica": "Organización de indígenas con personalidad jurídica, reconocida por la ley, que persigue fines culturales, económicos o de otro tipo.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "calidad indígena",
+  "simple": "Condición de ser reconocido legalmente como indígena.",
+  "tecnica": "Condición jurídica acreditada conforme a la ley indígena, que otorga acceso a ciertos derechos y beneficios.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "tierra indígena",
+  "simple": "Tierras que la ley protege por ser de personas o comunidades indígenas.",
+  "tecnica": "Tierras reconocidas por la ley como indígenas, con restricciones a su enajenación para resguardarlas.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "título de merced",
+  "simple": "Documento histórico que reconoció tierras a comunidades mapuche.",
+  "tecnica": "Título otorgado por el Estado en el siglo XIX a comunidades mapuche, base de reivindicaciones territoriales.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "Fondo de Tierras y Aguas Indígenas",
+  "simple": "Mecanismo para comprar o regularizar tierras y aguas para indígenas.",
+  "tecnica": "Instrumento administrado por la corporación de desarrollo indígena para subsidiar la adquisición o regularización de tierras y aguas.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "territorio indígena",
+  "simple": "Espacio ocupado y utilizado por un pueblo indígena.",
+  "tecnica": "Hábitat total de las regiones que los pueblos ocupan o utilizan de alguna otra manera, según el derecho internacional.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "autodeterminación",
+  "simple": "Derecho de los pueblos a decidir su propio desarrollo.",
+  "tecnica": "Derecho reconocido por instrumentos internacionales a los pueblos para determinar libremente su condición política y desarrollo.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "autonomía indígena",
+  "simple": "Capacidad de un pueblo para gobernarse en sus asuntos internos.",
+  "tecnica": "Facultad de los pueblos indígenas de autogobierno en asuntos internos y locales, reconocida en grados diversos por los ordenamientos.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "consentimiento libre, previo e informado",
+  "simple": "Acuerdo de un pueblo antes de una decisión que lo afecta gravemente.",
+  "tecnica": "Estándar internacional reforzado de consulta que busca el consentimiento de los pueblos en medidas de gran impacto.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "medida administrativa susceptible de afectar directamente",
+  "simple": "Decisión del Estado que puede cambiar la vida de un pueblo y exige consulta.",
+  "tecnica": "Acto cuyo contenido puede afectar directamente a los pueblos y que, conforme al Convenio, gatilla el deber de consulta.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "buena fe en la consulta",
+  "simple": "Que el Estado consulte con ánimo real de llegar a acuerdo.",
+  "tecnica": "Principio según el cual la consulta debe realizarse sin presiones y con el propósito genuino de alcanzar acuerdo o consentimiento.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "pluralismo jurídico",
+  "simple": "Existencia de varios sistemas de normas en un mismo territorio.",
+  "tecnica": "Coexistencia de ordenamientos jurídicos distintos, como el estatal y el indígena.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "derecho consuetudinario indígena",
+  "simple": "Costumbres y normas propias de los pueblos indígenas.",
+  "tecnica": "Conjunto de normas de origen consuetudinario aplicadas por los pueblos, reconocidas con límites en los ordenamientos.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "peritaje antropológico",
+  "simple": "Informe de un experto que explica la cultura de una persona indígena ante un tribunal.",
+  "tecnica": "Prueba pericial que informa sobre cultura, costumbres e identidad de personas indígenas, y su relevancia en la causa.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "peritaje cultural",
+  "simple": "Informe experto sobre prácticas culturales relevantes en un caso.",
+  "tecnica": "Medio probatorio que ilustra al tribunal sobre aspectos culturales que influyen en la valoración de hechos.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "costumbre indígena como atenuante",
+  "simple": "Consideración de la cultura de la persona al juzgar delitos.",
+  "tecnica": "Reconocimiento de la costumbre como elemento relevante en la determinación de la responsabilidad penal, conforme a la ley.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "intérprete intercultural",
+  "simple": "Persona que traduce la lengua y la cultura en un proceso.",
+  "tecnica": "Persona que facilita la comunicación entre el sistema judicial y personas que hablan lenguas indígenas.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "Corporación Nacional de Desarrollo Indígena",
+  "simple": "Organismo del Estado encargado de políticas para pueblos indígenas.",
+  "tecnica": "Servicio público que promueve el desarrollo de personas y comunidades indígenas y administra fondos de tierras y aguas.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "reconocimiento constitucional de pueblos indígenas",
+  "simple": "Mención en la Constitución de que existen y tienen derechos.",
+  "tecnica": "Incorporación expresa de los pueblos indígenas en la norma fundamental; su estado en Chile requiere revisión actualizada. PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "Corte Interamericana de Derechos Humanos (pueblos indígenas)",
+  "simple": "Tribunal regional que ha fallado sobre derechos de pueblos indígenas.",
+  "tecnica": "Órgano jurisdiccional del sistema interamericano cuya jurisprudencia desarrolla estándares sobre propiedad comunal y consulta.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "propiedad comunal indígena",
+  "simple": "Propiedad de la tierra que pertenece a toda la comunidad.",
+  "tecnica": "Forma de propiedad colectiva reconocida por el sistema interamericano respecto de tierras ancestrales.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "pueblo tribal",
+  "simple": "Pueblo con identidad cultural propia no necesariamente originario.",
+  "tecnica": "Categoría del derecho internacional que protege a pueblos con condiciones sociales y culturales distintas del resto de la sociedad.",
+  "modulos": [
+   85
+  ]
+ },
+ {
+  "termino": "Fuerzas Armadas",
+  "simple": "Instituciones militares del Estado: Ejército, Armada y Fuerza Aérea.",
+  "tecnica": "Instituciones del Estado dedicadas a la defensa nacional, obedientes y no deliberantes, bajo autoridad civil.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "Fuerzas de Orden y Seguridad Pública",
+  "simple": "Carabineros y Policía de Investigaciones.",
+  "tecnica": "Instituciones policiales encargadas de garantizar el orden público y la seguridad pública interior.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "Ministerio de Defensa Nacional",
+  "simple": "Ministerio civil a cargo de la política de defensa.",
+  "tecnica": "Secretaría de Estado a cargo de la política de defensa y de la conducción civil de las Fuerzas Armadas.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "Estado Mayor Conjunto",
+  "simple": "Organismo que asesora en la planificación militar.",
+  "tecnica": "Órgano de asesoría del ministro en la planificación y coordinación conjunta de las ramas.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "conducción de la defensa",
+  "simple": "Quién dirige las fuerzas: autoridades civiles elegidas.",
+  "tecnica": "Mando político supremo sobre la defensa en manos del Presidente de la República conforme a la Constitución.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "no deliberación militar",
+  "simple": "Los militares no pueden opinar políticamente como institución.",
+  "tecnica": "Principio constitucional que prohíbe a las fuerzas deliberar y ejercer funciones políticas.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "tribunal militar",
+  "simple": "Tribunal que juzga delitos y faltas militares.",
+  "tecnica": "Órgano de la jurisdicción militar con competencia sobre delitos militares, con límites estrictos respecto de civiles.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "fiscalía militar",
+  "simple": "Órgano que investiga delitos militares.",
+  "tecnica": "Entidad con funciones de persecución penal en la jurisdicción militar.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "Corte Marcial",
+  "simple": "Tribunal de apelación de la justicia militar.",
+  "tecnica": "Tribunal que conoce recursos contra resoluciones de tribunales militares. Su integración, competencia y relación con la Corte Suprema se rigen por el Código Orgánico de Tribunales y el Código de Justicia Militar.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "tiempo de paz y tiempo de guerra",
+  "simple": "Dos situaciones distintas en que cambian las reglas militares.",
+  "tecnica": "Distinción de régimen aplicable en el Código de Justicia Militar, con reglas de competencia y penalidad diferenciadas.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "delito militar",
+  "simple": "Delito que afecta bienes o deberes propios de la función militar.",
+  "tecnica": "Delito tipificado en el código castrense por lesionar intereses propios de las Fuerzas Armadas.",
+  "confundir": "Delito común cometido por un militar.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "desobediencia militar",
+  "simple": "No cumplir una orden de un superior.",
+  "tecnica": "Infracción al deber de obediencia, sancionada según el Código de Justicia Militar.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "abandono de servicio",
+  "simple": "Dejar el puesto o servicio sin autorización.",
+  "tecnica": "Delito o falta consistente en dejar sin autorización el lugar de servicio.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "deserción",
+  "simple": "Ausentarse sin permiso por un tiempo prolongado y sin intención de volver.",
+  "tecnica": "Delito militar consistente en ausentarse sin autorización del servicio con ánimo de no regresar.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "obediencia debida",
+  "simple": "Cumplir órdenes del superior, con límites.",
+  "tecnica": "Deber de cumplimiento de órdenes del servicio, que no ampara órdenes manifiestamente ilícitas.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "sumario administrativo militar",
+  "simple": "Investigación interna de faltas disciplinarias.",
+  "tecnica": "Procedimiento disciplinario interno para establecer responsabilidad administrativa de personal uniformado.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "dado de baja",
+  "simple": "Término del servicio de un militar o policía.",
+  "tecnica": "Cesación de funciones del personal uniformado, con causales y garantías de reclamación.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "conscripción",
+  "simple": "Servicio militar obligatorio.",
+  "tecnica": "Incorporación obligatoria a las Fuerzas Armadas conforme a la ley de reclutamiento y movilización.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "reservista",
+  "simple": "Persona que ya cumplió servicio y puede ser llamada.",
+  "tecnica": "Persona incorporada a la reserva que puede ser movilizada en circunstancias legales.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "derecho de los conflictos armados",
+  "simple": "Reglas que limitan cómo se hace la guerra.",
+  "tecnica": "Conjunto de normas que regulan la conducción de hostilidades y protegen a quienes no participan.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "uso de la fuerza",
+  "simple": "Empleo de medios coercitivos por agentes del Estado, con límites.",
+  "tecnica": "Empleo de medios coercitivos por funcionarios, sujeto a legalidad, necesidad y proporcionalidad.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "control de orden público",
+  "simple": "Medidas para mantener la paz y seguridad en la calle.",
+  "tecnica": "Actividades de policía para el resguardo de la tranquilidad pública, con límites en derechos fundamentales.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "jefe de la defensa nacional",
+  "simple": "Autoridad militar a cargo de un territorio en un estado de excepción.",
+  "tecnica": "Autoridad designada en estados de excepción para conducir fuerzas en el territorio, con atribuciones fijadas por ley.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "toque de queda",
+  "simple": "Prohibición de circular en ciertas horas.",
+  "tecnica": "Restricción de la libertad de locomoción durante horas determinadas en estados de excepción.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "seguridad nacional",
+  "simple": "Protección del Estado frente a amenazas graves.",
+  "tecnica": "Concepto de protección del Estado contra amenazas, cuyo alcance es controvertido y debe interpretarse restrictivamente.",
+  "modulos": [
+   89
+  ]
+ },
+ {
+  "termino": "recursos hidrobiológicos",
+  "simple": "Seres vivos del agua que se pueden pescar o cultivar.",
+  "tecnica": "Especies de organismos que viven en el agua y que son susceptibles de explotación, regidas por la ley de pesca.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "pesca artesanal",
+  "simple": "Pesca hecha por pescadores en embarcaciones pequeñas.",
+  "tecnica": "Actividad pesquera extractiva realizada por personas inscritas en registro artesanal con embarcaciones menores.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "pesca industrial",
+  "simple": "Pesca hecha por empresas con barcos grandes.",
+  "tecnica": "Actividad extractiva realizada por armadores industriales sujetos a cuotas y autorizaciones.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "cuota de captura",
+  "simple": "Cantidad máxima de pesca permitida.",
+  "tecnica": "Límite de extracción por especie fijado por la autoridad con base en informes científicos.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "veda",
+  "simple": "Prohibición temporal de pescar o cazar para proteger una especie.",
+  "tecnica": "Prohibición temporal de captura de una especie, con fines de conservación.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "talla mínima",
+  "simple": "Tamaño mínimo de un pez para poder pescarlo.",
+  "tecnica": "Medida de conservación que prohíbe la extracción de ejemplares bajo cierto tamaño.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "arte de pesca",
+  "simple": "Instrumento usado para pescar, como redes o anzuelos.",
+  "tecnica": "Instrumento o aparejo para la captura de recursos, con regulación de uso.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "autorización de pesca",
+  "simple": "Permiso para pescar una especie en una zona.",
+  "tecnica": "Título administrativo que habilita a realizar actividades extractivas bajo condiciones.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "registro pesquero artesanal",
+  "simple": "Lista oficial de pescadores artesanales y sus embarcaciones.",
+  "tecnica": "Registro público que habilita a ejercer pesca artesanal. La inscripción es requisito para operar legalmente y para acceder a los beneficios y regímenes de acceso reservados a la pesca artesanal.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "caleta",
+  "simple": "Lugar de la costa donde desembarcan pescadores artesanales.",
+  "tecnica": "Unidad territorial de pesca artesanal dotada de infraestructura y reconocida por la autoridad.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "área de manejo",
+  "simple": "Zona de la costa que organizaciones de pescadores administran para cuidar los recursos.",
+  "tecnica": "Área asignada a organizaciones de pescadores artesanales para la explotación sustentable de recursos bentónicos.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "acuicultura",
+  "simple": "Cultivo de peces, algas y mariscos.",
+  "tecnica": "Actividad de cultivo de especies hidrobiológicas en cuerpos de agua o instalaciones.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "concesión de acuicultura",
+  "simple": "Autorización para cultivar peces o mariscos en un lugar determinado.",
+  "tecnica": "Título para realizar actividades de acuicultura en bienes nacionales, otorgado por la autoridad competente.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "centro de cultivo",
+  "simple": "Instalación donde se crían peces o mariscos.",
+  "tecnica": "Establecimiento de acuicultura sujeto a normas sanitarias y ambientales. Su operación exige concesión o autorización, cumplimiento de normas sanitarias y ambientales y fiscalización de la autoridad pesquera.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "sernapesca",
+  "simple": "Servicio que fiscaliza la pesca y la acuicultura.",
+  "tecnica": "Servicio público a cargo de fiscalización pesquera, cumplimiento de normas y sanidad acuícola.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "pesca ilegal, no declarada y no reglamentada",
+  "simple": "Pesca fuera de la ley o sin informar a la autoridad.",
+  "tecnica": "Categoría internacional de pesca que incumple normas, no se informa o carece de regulación.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "concesión marítima",
+  "simple": "Permiso para usar la playa o el mar para actividades.",
+  "tecnica": "Título que otorga el derecho de uso y goce de bienes nacionales de uso público sobre la costa.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "borde costero",
+  "simple": "Franja de tierra y mar junto a la costa.",
+  "tecnica": "Franja del territorio comprendida por playa, terrenos de playa y mar adyacente, objeto de planificación.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "playa",
+  "simple": "Orilla del mar donde llegan las olas.",
+  "tecnica": "Bien nacional de uso público que se extiende hasta donde llegan las más altas mareas.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "terreno de playa",
+  "simple": "Terreno cerca de la costa, de propiedad fiscal.",
+  "tecnica": "Faja de terreno contigua a la playa, en principio de dominio fiscal.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "alta mar",
+  "simple": "Mar que está fuera de la jurisdicción de cualquier Estado.",
+  "tecnica": "Espacio marítimo que no forma parte de zonas bajo jurisdicción nacional, de libre uso con límites.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "plataforma continental",
+  "simple": "Fondo marino que se extiende desde la costa.",
+  "tecnica": "Lecho y subsuelo marino prolongación natural del territorio, en que el Estado ejerce derechos sobre recursos.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "zona contigua",
+  "simple": "Franja de mar junto al mar territorial donde el Estado puede controlar algunas materias.",
+  "tecnica": "Zona adyacente al mar territorial donde el Estado ejerce control sobre materias específicas como aduana o sanidad.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "bosque nativo",
+  "simple": "Bosque con árboles y especies originales del país.",
+  "tecnica": "Formación vegetal con especies nativas, regulada por ley de recuperación y fomento, con planes de manejo.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "plan de manejo forestal",
+  "simple": "Documento técnico que explica cómo se explotará un bosque.",
+  "tecnica": "Instrumento técnico requerido para intervenir bosque con criterios de sustentabilidad.",
+  "modulos": [
+   90,
+   57
+  ]
+ },
+ {
+  "termino": "parque nacional",
+  "simple": "Área protegida de gran valor natural, de uso restringido.",
+  "tecnica": "Categoría de área protegida donde se preserva ecosistemas de interés, con uso limitado.",
+  "modulos": [
+   90,
+   57
+  ]
+ },
+ {
+  "termino": "reserva marina",
+  "simple": "Zona del mar protegida para conservar especies.",
+  "tecnica": "Área marina protegida destinada a conservación y estudio. Su creación limita o prohíbe actividades extractivas dentro del área y se establece mediante acto de la autoridad pesquera competente.",
+  "modulos": [
+   90
+  ]
+ },
+ {
+  "termino": "santuario de la naturaleza",
+  "simple": "Lugar protegido por su valor científico o natural.",
+  "tecnica": "Categoría de protección de sitios de interés científico o natural, con intervención regulada.",
+  "modulos": [
+   90,
+   57
+  ]
+ },
+ {
+  "termino": "protección civil",
+  "simple": "Sistema para proteger a las personas y bienes ante desastres.",
+  "tecnica": "Conjunto de acciones de prevención, respuesta y rehabilitación frente a emergencias.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "gestión del riesgo de desastres",
+  "simple": "Forma de prevenir y reducir daños por catástrofes.",
+  "tecnica": "Proceso de identificación, reducción y manejo de riesgos que incluye prevención, preparación, respuesta y recuperación.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "emergencia",
+  "simple": "Situación grave y repentina que exige actuar rápido.",
+  "tecnica": "Situación sobrevenida que amenaza personas o bienes y requiere respuesta inmediata.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "desastre",
+  "simple": "Daño muy grande causado por un fenómeno natural o humano.",
+  "tecnica": "Alteración intensa de personas, bienes y medio ambiente que supera la capacidad de respuesta local.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "amenaza natural",
+  "simple": "Fenómeno como un terremoto o inundación que puede causar daño.",
+  "tecnica": "Fenómeno de origen natural capaz de ocasionar daño, como sismos, tsunamis o aluviones.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "vulnerabilidad",
+  "simple": "Condición que hace más probable sufrir daño por un desastre.",
+  "tecnica": "Características de personas, bienes o sistemas que aumentan su susceptibilidad frente a amenazas.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "alerta temprana",
+  "simple": "Aviso anticipado para que la población se proteja.",
+  "tecnica": "Sistema de advertencia que emite avisos previos a la ocurrencia de un evento.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "evacuación",
+  "simple": "Salida ordenada de personas de una zona peligrosa.",
+  "tecnica": "Desplazamiento organizado de personas fuera de zonas de riesgo, con responsabilidad de autoridad.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "plan de emergencia",
+  "simple": "Documento que dice qué hacer ante una emergencia.",
+  "tecnica": "Instrumento planificado de respuesta con roles, recursos y procedimientos. Su elaboración y actualización corresponde a los órganos del sistema de protección civil, y su incumplimiento puede dar lugar a responsabilidad.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "zona de catástrofe",
+  "simple": "Área declarada afectada por un desastre.",
+  "tecnica": "Declaración que permite medidas extraordinarias de respuesta y reconstrucción en un territorio.",
+  "confundir": "Estado de excepción constitucional de catástrofe.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "reconstrucción",
+  "simple": "Reparación y levantamiento de lo destruido por un desastre.",
+  "tecnica": "Fase posterior a la emergencia que restituye infraestructura y viviendas, con políticas y subsidios.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "seguro contra incendio",
+  "simple": "Seguro que cubre daños por fuego.",
+  "tecnica": "Contrato de seguro que cubre pérdidas por incendio, con cláusulas adicionales de otros riesgos catastróficos.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "seguro catastrófico",
+  "simple": "Seguro que cubre terremoto, tsunami y otras catástrofes.",
+  "tecnica": "Cobertura adicional frente a eventos de gran escala, con condiciones y deducibles.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "incendio forestal",
+  "simple": "Fuego que se propaga en bosques o campos.",
+  "tecnica": "Fuego que se expande sin control en vegetación, con responsabilidad penal, civil y administrativa por su origen.",
+  "modulos": [
+   94,
+   57
+  ]
+ },
+ {
+  "termino": "daño por caso fortuito",
+  "simple": "Daño inevitable por un hecho imprevisto, que puede eximir de responsabilidad.",
+  "tecnica": "Eventos imprevisibles e irresistibles que pueden eximir de responsabilidad, según el caso y la prueba.",
+  "confundir": "Fuerza mayor, que se trata como equivalente en Chile.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "fuerza mayor",
+  "simple": "Hecho imprevisible que no se puede resistir, como un terremoto.",
+  "tecnica": "Imprevisto imposible de resistir, que libera al deudor del cumplimiento si se cumplen los requisitos.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "litigio climático",
+  "simple": "Juicio para exigir acciones frente al cambio climático.",
+  "tecnica": "Litigio que persigue medidas de mitigación, adaptación o reparación por efectos del cambio climático.",
+  "modulos": [
+   94,
+   57
+  ]
+ },
+ {
+  "termino": "adaptación al cambio climático",
+  "simple": "Ajustes para reducir daños del cambio climático.",
+  "tecnica": "Ajustes en sistemas naturales o humanos en respuesta a efectos climáticos esperados.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "mitigación del cambio climático",
+  "simple": "Acciones para reducir emisiones que causan el cambio climático.",
+  "tecnica": "Medidas dirigidas a reducir emisiones de gases de efecto invernadero o aumentar sumideros.",
+  "modulos": [
+   94,
+   57
+  ]
+ },
+ {
+  "termino": "desplazado ambiental",
+  "simple": "Persona que debe dejar su hogar por causas ambientales.",
+  "tecnica": "Persona que abandona su residencia por efectos de desastres o deterioro ambiental; sin definición jurídica uniforme.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "bombero voluntario",
+  "simple": "Persona que combate incendios y atiende emergencias sin sueldo.",
+  "tecnica": "Persona integrante de una institución voluntaria de socorro, con estatuto jurídico propio.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "Cuerpo de Bomberos",
+  "simple": "Institución voluntaria que combate incendios y atiende emergencias.",
+  "tecnica": "Corporación de derecho privado que cumple funciones de servicio público de combate de incendios y rescates.",
+  "modulos": [
+   94
+  ]
+ },
+ {
+  "termino": "Servicio Nacional de Prevención y Respuesta ante Desastres",
+  "simple": "Servicio público que coordina el manejo de emergencias.",
+  "tecnica": "Organismo estatal a cargo de la gestión del riesgo, la coordinación del sistema y la respuesta ante emergencias.",
+  "modulos": [
+   94
+  ]
+ }
+]

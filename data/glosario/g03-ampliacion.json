@@ -1,0 +1,2202 @@
+[
+ {
+  "termino": "Código Civil",
+  "simple": "Es el gran libro de la ley que ordena las reglas básicas de la vida privada: personas, familia, bienes, herencias y contratos.",
+  "tecnica": "Cuerpo normativo chileno que regula el derecho privado común: personas, bienes, sucesión por causa de muerte, obligaciones y contratos. Se organiza en un título preliminar y libros, y es supletorio de otras ramas privadas en lo no regulado especialmente.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "título preliminar",
+  "simple": "Es la parte inicial del Código Civil con reglas generales sobre cómo entender y aplicar las leyes.",
+  "tecnica": "Sección introductoria del Código Civil que contiene normas generales sobre la ley, su publicación, efectos, interpretación y derogación, además de definiciones de uso común en todo el ordenamiento.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "persona",
+  "simple": "Es todo ser capaz de tener derechos y deberes: las personas naturales y las organizaciones reconocidas por la ley.",
+  "tecnica": "Sujeto de derecho, esto es, ente susceptible de ser titular de derechos y obligaciones. En el derecho chileno comprende a las personas naturales y a las personas jurídicas.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "existencia legal de la persona",
+  "simple": "Es el momento desde el cual la ley reconoce a alguien como persona, al nacer.",
+  "tecnica": "Comienzo de la personalidad de la persona natural, que la ley fija en el nacimiento, cuando la criatura se separa completamente de la madre y sobrevive aunque sea un instante. Antes, el no nacido recibe protección especial.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "criatura que está por nacer",
+  "simple": "Es el bebé aún no nacido, a quien la ley protege y le reserva sus derechos hasta que nazca.",
+  "tecnica": "Ser humano en gestación (el que está por nacer), que no es aún persona para la ley pero cuyos derechos eventuales quedan suspensos hasta el nacimiento; si nace vivo, se radican retroactivamente.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "muerte natural",
+  "simple": "Es el fallecimiento comprobado de una persona, con el que se acaba su existencia legal.",
+  "tecnica": "Fin de la existencia de la persona natural por su fallecimiento, acreditado mediante certificación médica e inscripción en el Registro Civil. Produce, entre otros efectos, la apertura de la sucesión.",
+  "modulos": [
+   17,
+   25
+  ]
+ },
+ {
+  "termino": "declaración de muerte presunta",
+  "simple": "Es la decisión del juez que da por muerta a una persona desaparecida que no da noticias por mucho tiempo.",
+  "tecnica": "Resolución judicial que declara presuntamente muerta a la persona de cuyo paradero se ignora, tras el procedimiento y los plazos legales de ausencia. Permite abrir su sucesión, con reglas diferenciadas según el tipo de desaparición.",
+  "confundir": "No equivale a la certeza de la muerte: es una presunción legal basada en la ausencia.",
+  "modulos": [
+   17,
+   25
+  ]
+ },
+ {
+  "termino": "comurientes",
+  "simple": "Son personas que mueren en el mismo accidente y no se sabe quién murió primero.",
+  "tecnica": "Personas que fallecen en un mismo acontecimiento sin poder determinarse el orden de sus muertes. La ley las considera muertas al mismo tiempo, de modo que no se suceden entre sí.",
+  "modulos": [
+   17,
+   25
+  ]
+ },
+ {
+  "termino": "nombre",
+  "simple": "Es la palabra o palabras con que se identifica a cada persona: sus nombres y apellidos.",
+  "tecnica": "Atributo de la personalidad que individualiza a la persona en la sociedad y el derecho. Se compone del nombre propio y de los apellidos, y se inscribe en el Registro Civil.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "seudónimo",
+  "simple": "Es un nombre falso o artístico que alguien usa en vez del suyo, por ejemplo para publicar o actuar.",
+  "tecnica": "Nombre ficticio adoptado por una persona para su actividad, especialmente artística o literaria, que no reemplaza su nombre legal pero puede gozar de protección en ciertos ámbitos.",
+  "confundir": "No sustituye el nombre civil registrado.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "Registro Civil",
+  "simple": "Es la oficina del Estado donde se anotan nacimientos, matrimonios y defunciones de las personas.",
+  "tecnica": "Servicio público encargado de llevar los registros del estado civil de las personas, como nacimientos, matrimonios y defunciones, y de emitir los certificados que acreditan esos hechos.",
+  "modulos": [
+   17,
+   23
+  ]
+ },
+ {
+  "termino": "partida de nacimiento",
+  "simple": "Es el documento que prueba cuándo y de quién nació una persona.",
+  "tecnica": "Inscripción del Registro Civil que acredita el nacimiento, la identidad y la filiación de una persona. Su rectificación se tramita administrativa o judicialmente según la naturaleza del error.",
+  "modulos": [
+   17,
+   23
+  ]
+ },
+ {
+  "termino": "rectificación de partida",
+  "simple": "Es corregir un error de escritura en un documento del Registro Civil, como un nombre mal anotado.",
+  "tecnica": "Procedimiento para subsanar errores u omisiones en una inscripción del Registro Civil. Según el caso se hace ante el propio Registro o por resolución judicial; no sirve para alterar el estado civil de fondo.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "cambio de nombre",
+  "simple": "Es el trámite para modificar legalmente el nombre propio o los apellidos de una persona.",
+  "tecnica": "Procedimiento judicial excepcional, regulado por ley especial, que autoriza a modificar el nombre o apellidos por causas calificadas. Requiere sentencia y subinscripción en el Registro Civil.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "nacionalización",
+  "simple": "Es el proceso por el que un extranjero obtiene la nacionalidad de un país.",
+  "tecnica": "Acto por el cual un extranjero que cumple los requisitos legales adquiere la nacionalidad chilena mediante el trámite administrativo establecido por la ley.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "domicilio civil",
+  "simple": "Es el lugar donde una persona vive con ánimo de quedarse, y que importa para trámites y juicios.",
+  "tecnica": "Residencia en un lugar determinado acompañada del ánimo real o presunto de permanecer en ella. Fija competencia, lugar de pago y notificaciones, y se distingue de la simple residencia.",
+  "confundir": "No es lo mismo que la residencia, que es solo la presencia en un lugar sin ánimo de permanencia.",
+  "modulos": [
+   17,
+   26
+  ]
+ },
+ {
+  "termino": "residencia",
+  "simple": "Es el lugar donde la persona está o vive, aunque sea de paso.",
+  "tecnica": "Lugar en que una persona se encuentra de hecho, sin necesariamente tener ánimo de permanecer. Puede coincidir o no con su domicilio.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "domicilio político",
+  "simple": "Es el lugar de la nación o región donde alguien vive, sin importar en qué casa exacta.",
+  "tecnica": "Territorio del Estado, o de una de sus divisiones, en que se radica la persona, relevante para derechos políticos; contrasta con el domicilio civil, que se refiere a un lugar específico.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "capacidad",
+  "simple": "Es la aptitud de una persona para tener derechos y para ejercerlos por sí misma.",
+  "tecnica": "Aptitud legal para ser titular de derechos y obligaciones (capacidad de goce) y para ejercerlos personalmente sin ayuda de otro (capacidad de ejercicio). Es la regla general; la incapacidad es la excepción.",
+  "modulos": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "persona incapaz",
+  "simple": "Es quien la ley no permite que celebre contratos solo, porque necesita representante o autorización.",
+  "tecnica": "Persona que carece de capacidad de ejercicio, total o parcial, y que actúa mediante representante legal o con autorización, bajo sanción de nulidad de sus actos.",
+  "modulos": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "menor adulto",
+  "simple": "Es un adolescente que la ley trata distinto a un niño pequeño: puede actuar con ciertos apoyos.",
+  "tecnica": "Persona menor de edad que ha superado la edad de la infancia legal según el Código Civil; es incapaz relativo, por lo que actúa mediante representante o autorización, con excepciones en ciertos actos.",
+  "modulos": [
+   17,
+   23
+  ]
+ },
+ {
+  "termino": "impúber",
+  "simple": "Es un niño menor de cierta edad, que la ley considera sin capacidad para actuar solo.",
+  "tecnica": "Menor que no ha alcanzado la edad legal que marca la pubertad; es incapaz absoluto y sus actos no producen obligaciones ni siquiera naturales.",
+  "modulos": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "demente",
+  "simple": "Es la persona con una enfermedad mental grave que le impide manejar sus asuntos, según el término antiguo del Código.",
+  "tecnica": "Término del Código Civil para la persona con grave trastorno mental, incapaz absoluto; la terminología está en revisión y su régimen vigente debe consultarse en la normativa actual. PENDIENTE DE VERIFICAR el régimen actualizado.",
+  "modulos": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "sordo o sordomudo que no puede darse a entender",
+  "simple": "Es una persona sorda que no logra comunicar su voluntad y por eso la ley le exige apoyo para actuar.",
+  "tecnica": "Categoría de incapaz absoluto prevista en el Código Civil para quien no puede expresar su voluntad claramente; su régimen está sujeto a reformas, por lo que debe verificarse la norma vigente. PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   17,
+   18
+  ]
+ },
+ {
+  "termino": "disipador",
+  "simple": "Es quien gasta sin sentido todo su dinero y por eso un juez puede limitarle la administración de sus bienes.",
+  "tecnica": "Persona que, por gastos desmedidos y sin justificación, es declarada en interdicción por el juez y queda sujeta a curaduría, como incapaz relativo en la administración de sus bienes.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "tutor",
+  "simple": "Es la persona encargada del cuidado de un menor cuando faltan sus padres que lo representen.",
+  "tecnica": "Representante legal de un menor no sujeto a patria potestad. El régimen actual de guardas está en revisión; debe consultarse la normativa vigente. PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   17,
+   23
+  ]
+ },
+ {
+  "termino": "guarda",
+  "simple": "Es la institución legal para proteger a una persona incapaz y manejar sus asuntos.",
+  "tecnica": "Institución que comprende tutelas y curadurías, destinada a la protección de la persona y bienes de quienes no pueden dirigirse por sí mismos ni están bajo patria potestad.",
+  "modulos": [
+   17,
+   23
+  ]
+ },
+ {
+  "termino": "emancipación",
+  "simple": "Es cuando un hijo menor sale del control legal de sus padres.",
+  "tecnica": "Hecho que pone fin a la patria potestad respecto de los hijos; en la legislación chilena opera por causas legales, como la muerte de los padres o la mayoría de edad.",
+  "modulos": [
+   17,
+   23
+  ]
+ },
+ {
+  "termino": "mayoría de edad",
+  "simple": "Es la edad desde la cual la ley considera que una persona puede actuar por sí misma en todos sus asuntos.",
+  "tecnica": "Edad fijada por la ley a partir de la cual la persona natural alcanza la plena capacidad de ejercicio, salvo que esté en interdicción.",
+  "modulos": [
+   17,
+   23
+  ]
+ },
+ {
+  "termino": "persona jurídica de derecho privado",
+  "simple": "Es una organización formada por particulares a la que la ley reconoce como si fuera una persona.",
+  "tecnica": "Ente colectivo reconocido por el derecho, formado por particulares y regido por normas privadas, que puede ser con fines de lucro, como las sociedades, o sin ellos, como las corporaciones y fundaciones.",
+  "modulos": [
+   17,
+   88
+  ]
+ },
+ {
+  "termino": "persona jurídica de derecho público",
+  "simple": "Es un organismo del Estado que la ley reconoce como persona con derechos y deberes propios.",
+  "tecnica": "Ente creado por el Estado, como el Fisco, las municipalidades o los servicios públicos, regido por el derecho público y con personalidad propia.",
+  "modulos": [
+   17,
+   45
+  ]
+ },
+ {
+  "termino": "personería jurídica",
+  "simple": "Es el reconocimiento oficial de que una organización existe como persona ante la ley.",
+  "tecnica": "Reconocimiento estatal de la existencia de una persona jurídica, otorgado mediante el procedimiento legal. No debe confundirse con la acreditación de quién la representa.",
+  "confundir": "Se confunde con la facultad de representar a la persona jurídica, que también suele llamarse personería.",
+  "modulos": [
+   17,
+   88
+  ]
+ },
+ {
+  "termino": "representante legal",
+  "simple": "Es la persona autorizada por la ley para actuar a nombre de otra o de una organización.",
+  "tecnica": "Persona que, por mandato de la ley o de los estatutos, representa a otra o a una persona jurídica y actúa en su nombre en actos y contratos.",
+  "modulos": [
+   17,
+   18,
+   26
+  ]
+ },
+ {
+  "termino": "sociedad",
+  "simple": "Es la unión de personas que ponen dinero o trabajo en común para obtener ganancias que se reparten.",
+  "tecnica": "Contrato por el cual dos o más personas estipulan poner algo en común con la mira de repartir los beneficios; da lugar, según el tipo, a una persona jurídica distinta de los socios.",
+  "modulos": [
+   17,
+   20,
+   88
+  ]
+ },
+ {
+  "termino": "sociedad civil",
+  "simple": "Es una sociedad que se dedica a negocios que no son comerciales, como servicios profesionales o agrícolas.",
+  "tecnica": "Sociedad regulada por el Código Civil y destinada a actividades no mercantiles; se rige por las reglas del contrato de sociedad civil y supletoriamente por las de comercio cuando corresponde.",
+  "modulos": [
+   17,
+   20,
+   88
+  ]
+ },
+ {
+  "termino": "fines de lucro",
+  "simple": "Son las ganancias que una organización busca repartir entre sus integrantes.",
+  "tecnica": "Propósito de obtener utilidades para distribuirlas a sus miembros; es la nota que distingue a las sociedades de las corporaciones y fundaciones, que no persiguen repartir ganancias.",
+  "modulos": [
+   17,
+   88
+  ]
+ },
+ {
+  "termino": "cosa",
+  "simple": "Es cualquier objeto o realidad que puede ser sujeto de derechos, como un auto, una casa o un crédito.",
+  "tecnica": "Término genérico que designa lo que no es persona; en el derecho civil las cosas corporales e incorporales pueden ser objeto de derechos y constituyen bienes cuando son susceptibles de apropiación.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "bien incorporal",
+  "simple": "Es un derecho que no se puede tocar, como un crédito o una deuda a favor.",
+  "tecnica": "Cosa que consiste en meros derechos, reales o personales, y carece de existencia física; ejemplos son un crédito o un usufructo.",
+  "confundir": "No es sinónimo de bien inmueble o mueble: estas son otras clasificaciones.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "bien mueble por naturaleza",
+  "simple": "Es un objeto que se puede mover de un lugar a otro, como un auto o un celular.",
+  "tecnica": "Cosa corporal que puede trasladarse de un lugar a otro, ya sea moviéndose por sí misma o por una fuerza externa.",
+  "modulos": [
+   17,
+   22
+  ]
+ },
+ {
+  "termino": "inmueble por adherencia",
+  "simple": "Es un objeto que está pegado a un terreno, como un árbol o una construcción.",
+  "tecnica": "Cosa que está unida de forma permanente a un inmueble, como los árboles y las construcciones, y como tal se considera inmueble mientras permanezca adherida.",
+  "modulos": [
+   17,
+   22
+  ]
+ },
+ {
+  "termino": "inmueble por destinación",
+  "simple": "Es un objeto móvil que se pone al servicio de un terreno de forma permanente y se considera parte de él.",
+  "tecnica": "Cosa mueble que se destina permanentemente al uso, cultivo o beneficio de un inmueble y que la ley considera inmueble mientras mantiene esa destinación.",
+  "modulos": [
+   17,
+   22
+  ]
+ },
+ {
+  "termino": "bien fungible",
+  "simple": "Es una cosa intercambiable por otra igual, como el dinero o el trigo.",
+  "tecnica": "Cosa que se puede reemplazar por otra de la misma especie y calidad, y que se mide por cantidad, número o peso; opuesto a bien no fungible.",
+  "modulos": [
+   17,
+   19
+  ]
+ },
+ {
+  "termino": "bien consumible",
+  "simple": "Es una cosa que se acaba al usarla, como la comida o el combustible.",
+  "tecnica": "Bien cuyo uso normal implica su destrucción o consumo, de modo que su goce no puede separarse de su desaparición.",
+  "modulos": [
+   17,
+   22
+  ]
+ },
+ {
+  "termino": "bien singular",
+  "simple": "Es una cosa considerada sola, como un libro o una silla.",
+  "tecnica": "Cosa individual y determinada considerada por sí misma, a diferencia de las universalidades como el patrimonio o la herencia.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "universalidad jurídica",
+  "simple": "Es un conjunto de bienes y deudas que la ley trata como una sola unidad, como una herencia.",
+  "tecnica": "Conjunto de bienes, derechos y obligaciones considerado como un todo unitario por la ley; el patrimonio y la herencia son ejemplos.",
+  "modulos": [
+   17,
+   25
+  ]
+ },
+ {
+  "termino": "bien público",
+  "simple": "Es lo que pertenece a la nación y sirve a toda la comunidad.",
+  "tecnica": "Término genérico para bienes de dominio del Estado, que comprenden los bienes nacionales de uso público y los bienes fiscales.",
+  "modulos": [
+   17,
+   45
+  ]
+ },
+ {
+  "termino": "bien nacional",
+  "simple": "Es un bien que pertenece al Estado y a toda la nación, como una calle o una playa.",
+  "tecnica": "Bien cuyo dominio pertenece a la nación toda; puede ser de uso público o fiscal, y su régimen es regulado por el derecho civil y administrativo.",
+  "modulos": [
+   17,
+   45
+  ]
+ },
+ {
+  "termino": "bien de uso público",
+  "simple": "Son los espacios que todos pueden usar, como plazas, calles y playas.",
+  "tecnica": "Bien nacional cuyo uso pertenece a todos los habitantes, como calles, plazas y puentes; es inalienable, imprescriptible e inembargable mientras mantenga esa calidad.",
+  "modulos": [
+   17,
+   45
+  ]
+ },
+ {
+  "termino": "bien fiscal (Estado)",
+  "simple": "Son bienes del Estado que no usa el público en general, como edificios de oficinas.",
+  "tecnica": "Bien nacional cuyo uso no pertenece generalmente a los habitantes y que el Estado administra como propietario, por ejemplo inmuebles destinados a servicios públicos.",
+  "modulos": [
+   17,
+   45
+  ]
+ },
+ {
+  "termino": "bien de familia",
+  "simple": "Es una casa que la ley protege para que no se pierda por deudas ni se venda fácilmente.",
+  "tecnica": "Inmueble que se declara tal conforme a la ley para proteger el hogar familiar, quedando sujeto a restricciones de enajenación y embargo. PENDIENTE DE VERIFICAR el régimen vigente.",
+  "modulos": [
+   17,
+   23
+  ]
+ },
+ {
+  "termino": "derecho personal",
+  "simple": "Es un derecho que se tiene contra una persona determinada, como el derecho a que me paguen una deuda.",
+  "tecnica": "Derecho que sólo puede reclamarse de ciertas personas que, por un hecho suyo o por la ley, han contraído obligaciones correlativas; es sinónimo de crédito.",
+  "modulos": [
+   17,
+   22
+  ]
+ },
+ {
+  "termino": "derecho real",
+  "simple": "Es un derecho que se tiene directamente sobre una cosa, como ser dueño de una casa.",
+  "tecnica": "Derecho que se tiene sobre una cosa sin respecto a determinada persona; incluye el dominio, la herencia, el usufructo, las servidumbres, la prenda y la hipoteca.",
+  "modulos": [
+   17,
+   22
+  ]
+ },
+ {
+  "termino": "activo del patrimonio",
+  "simple": "Son los bienes y derechos que alguien tiene a su favor.",
+  "tecnica": "Conjunto de bienes y derechos avaluables en dinero de que es titular una persona, que forman la parte positiva de su patrimonio.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "pasivo del patrimonio",
+  "simple": "Son las deudas y obligaciones que alguien debe.",
+  "tecnica": "Conjunto de deudas y obligaciones de contenido económico de una persona, que forman la parte negativa de su patrimonio.",
+  "modulos": [
+   17,
+   19
+  ]
+ },
+ {
+  "termino": "derecho a la honra",
+  "simple": "Es el derecho a que no se dañe la buena fama y dignidad de una persona.",
+  "tecnica": "Derecho fundamental y de la personalidad que protege la reputación y dignidad personal, amparado por la Constitución y susceptible de tutela civil y penal.",
+  "modulos": [
+   17,
+   45
+  ]
+ },
+ {
+  "termino": "derecho a la imagen",
+  "simple": "Es el derecho a que nadie use mi foto o mi imagen sin permiso.",
+  "tecnica": "Derecho de la personalidad que protege la representación física de la persona frente a su uso o difusión no consentidos.",
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "termino": "derecho a la intimidad",
+  "simple": "Es el derecho a que se respete la vida privada de cada persona.",
+  "tecnica": "Derecho de la personalidad que protege la esfera privada y familiar frente a intromisiones y divulgación indebidas.",
+  "modulos": [
+   17,
+   45
+  ]
+ },
+ {
+  "termino": "acto jurídico",
+  "simple": "Es una decisión de una persona hecha para producir un efecto que la ley reconoce, como vender una casa.",
+  "tecnica": "Manifestación de voluntad realizada con la intención de crear, modificar o extinguir derechos, y que el ordenamiento reconoce con ese efecto.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "acto jurídico unilateral",
+  "simple": "Es el que nace de la voluntad de una sola persona, como un testamento.",
+  "tecnica": "Acto que requiere la manifestación de voluntad de una sola parte, que puede estar formada por una o varias personas.",
+  "modulos": [
+   18,
+   25
+  ]
+ },
+ {
+  "termino": "acto jurídico bilateral",
+  "simple": "Es el que nace del acuerdo entre dos o más personas, como un contrato.",
+  "tecnica": "Acto que requiere el concurso de voluntades de dos o más partes; si genera obligaciones, se denomina convención o contrato.",
+  "modulos": [
+   18,
+   20
+  ]
+ },
+ {
+  "termino": "convención",
+  "simple": "Es un acuerdo entre personas para crear, cambiar o terminar derechos.",
+  "tecnica": "Acuerdo de voluntades dirigido a crear, modificar o extinguir derechos y obligaciones; el contrato es la convención que genera obligaciones.",
+  "confundir": "Se confunde con contrato, que es solo la convención que crea obligaciones.",
+  "modulos": [
+   18,
+   20
+  ]
+ },
+ {
+  "termino": "acto a título gratuito",
+  "simple": "Es el que beneficia a una persona sin que esta pague nada a cambio, como una donación.",
+  "tecnica": "Acto que sólo tiene por objeto la utilidad de una de las partes, sufriendo la otra el gravamen.",
+  "modulos": [
+   18,
+   20
+  ]
+ },
+ {
+  "termino": "acto a título oneroso",
+  "simple": "Es el que beneficia a ambas partes, que se dan algo una a la otra, como una compraventa.",
+  "tecnica": "Acto que tiene por objeto la utilidad de ambos contratantes, gravándose cada uno a beneficio del otro.",
+  "modulos": [
+   18,
+   20
+  ]
+ },
+ {
+  "termino": "acto entre vivos",
+  "simple": "Es el que produce efectos mientras las personas viven, como una compraventa.",
+  "tecnica": "Acto cuyos efectos se producen en vida de los otorgantes, en oposición a los actos por causa de muerte.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "acto por causa de muerte",
+  "simple": "Es el que produce efectos recién cuando la persona fallece, como un testamento.",
+  "tecnica": "Acto cuyos efectos se verifican a partir del fallecimiento de su autor, siendo el testamento el principal ejemplo.",
+  "modulos": [
+   18,
+   25
+  ]
+ },
+ {
+  "termino": "acto de administración",
+  "simple": "Es el que busca conservar o hacer producir los bienes, como arrendar una casa.",
+  "tecnica": "Acto tendiente a conservar y hacer fructificar el patrimonio sin alterar sustancialmente su composición.",
+  "modulos": [
+   18,
+   26
+  ]
+ },
+ {
+  "termino": "acto de disposición",
+  "simple": "Es el que cambia la propiedad de un bien, como venderlo o regalarlo.",
+  "tecnica": "Acto que implica enajenar o gravar un bien o derecho del patrimonio, modificando su composición.",
+  "modulos": [
+   18,
+   26
+  ]
+ },
+ {
+  "termino": "elementos de la esencia, de la naturaleza y accidentales",
+  "simple": "Son las partes de un contrato: lo imprescindible, lo que va de forma automática y lo que se agrega.",
+  "tecnica": "Clasificación de los elementos de un acto: los de la esencia sin los cuales no existe o degenera en otro; los de la naturaleza, que la ley supone sin cláusula; y los accidentales, que sólo existen si las partes los pactan.",
+  "modulos": [
+   18,
+   20
+  ]
+ },
+ {
+  "termino": "requisito de existencia",
+  "simple": "Es lo mínimo que debe tener un acto para que exista: voluntad, objeto, causa y a veces formalidades.",
+  "tecnica": "Condición sin la cual el acto jurídico no nace a la vida del derecho; su falta produce inexistencia o, según la doctrina chilena, nulidad absoluta.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "requisito de validez",
+  "simple": "Es lo que debe cumplir un acto para ser plenamente válido: capacidad, voluntad sin vicios, objeto y causa lícitos.",
+  "tecnica": "Condición necesaria para que un acto producto de voluntad existente genere efectos sin ser anulable: voluntad sin vicios, capacidad, objeto y causa lícitos y formalidades legales.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "consentimiento",
+  "simple": "Es el acuerdo de las partes en celebrar un contrato.",
+  "tecnica": "Concurso real de las voluntades de las partes sobre los elementos de un acto; en los contratos se forma por oferta y aceptación.",
+  "modulos": [
+   18,
+   20
+  ]
+ },
+ {
+  "termino": "manifestación de voluntad",
+  "simple": "Es expresar de algún modo la decisión, por palabras, por escrito o por hechos.",
+  "tecnica": "Exteriorización de la voluntad interna, que puede ser expresa o tácita, y excepcionalmente deducirse del silencio cuando la ley lo permite.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "voluntad tácita",
+  "simple": "Es la que se entiende por actos, sin palabras, como seguir pagando el arriendo.",
+  "tecnica": "Manifestación de voluntad que se deduce de hechos o conductas inequívocas, sin declaración expresa.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "silencio como manifestación de voluntad",
+  "simple": "Es el caso excepcional en que no decir nada se toma como aceptación.",
+  "tecnica": "Regla de que el silencio, por regla general, no es manifestación de voluntad, salvo que la ley o las circunstancias le asignen un valor.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "error de hecho",
+  "simple": "Es equivocarse sobre un dato real del negocio, como creer que compro un caballo y es una yegua.",
+  "tecnica": "Falsa representación de una circunstancia fáctica, que puede ser obstáculo, sustancial o accidental según su gravedad y su incidencia en el consentimiento.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "error de derecho",
+  "simple": "Es equivocarse sobre la ley, creer que algo está permitido cuando no lo está.",
+  "tecnica": "Ignorancia o falsa creencia sobre una norma jurídica, que no vicia el consentimiento: nadie puede alegar ignorancia de la ley.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "error obstáculo",
+  "simple": "Es un error tan grande que las partes no se están entendiendo ni sobre lo básico del negocio.",
+  "tecnica": "Error sobre la naturaleza del acto o la identidad de la cosa específica, que impide la formación del consentimiento.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "error sustancial",
+  "simple": "Es un error sobre la calidad esencial de lo que se compra, como creer que es oro y es bronce.",
+  "tecnica": "Error sobre la sustancia o calidad esencial del objeto, que vicia el consentimiento y da lugar a nulidad relativa.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "error accidental",
+  "simple": "Es un error sobre una cualidad secundaria de la cosa, que importa solo si fue lo que movió a contratar.",
+  "tecnica": "Error sobre una calidad no esencial de la cosa, que vicia el consentimiento solo si esa calidad fue el principal motivo de una parte y era conocida por la otra.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "error sobre la persona",
+  "simple": "Es equivocarse sobre quién es la otra parte, cuando esa persona era decisiva para el contrato.",
+  "tecnica": "Error acerca de la identidad o cualidades de la persona con quien se contrata; vicia el consentimiento solo cuando la consideración de esa persona fue la causa principal del acto.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "fuerza física y moral",
+  "simple": "Es amenazar o presionar a alguien para que firme algo que no quería.",
+  "tecnica": "Presión ilegítima que lo induce a consentir; la fuerza moral vicia el consentimiento si es grave, injusta y determinante, mientras la fuerza física suele excluir la voluntad.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "temor reverencial",
+  "simple": "Es el miedo a desagradar a una persona a la que se respeta mucho, como un padre o un jefe.",
+  "tecnica": "Temor de disgustar a ascendientes u otras personas a quienes se debe sumisión y respeto; por sí solo no basta para viciar el consentimiento.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "dolo como engaño",
+  "simple": "Es engañar a alguien con maniobras para que contrate.",
+  "tecnica": "Intención positiva de inferir injuria a la persona o propiedad de otro; como vicio del consentimiento exige engaño que sea obra de una parte y determinante para contratar.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "dolo principal e incidental",
+  "simple": "Es la diferencia entre un engaño que hizo contratar y uno que solo hizo contratar peor.",
+  "tecnica": "El dolo principal es el que determina a contratar y causa nulidad relativa; el incidental solo aumenta el perjuicio o altera las condiciones, y da lugar a indemnización.",
+  "confundir": "No todo dolo anula el contrato: sólo el principal y obra de una parte.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "lesión",
+  "simple": "Es el perjuicio económico que sufre quien da mucho más de lo que recibe en un negocio.",
+  "tecnica": "Perjuicio patrimonial que sufre una parte por la desproporción entre las prestaciones; en Chile solo constituye vicio en casos expresamente señalados por la ley.",
+  "modulos": [
+   18,
+   20
+  ]
+ },
+ {
+  "termino": "capacidad para contratar",
+  "simple": "Es la aptitud de las partes para firmar un contrato válido por sí mismas.",
+  "tecnica": "Requisito de validez consistente en la capacidad legal de ejercicio de cada contratante, que no esté afectada por incapacidad absoluta o relativa.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "objeto del acto jurídico",
+  "simple": "Es sobre qué recae el acuerdo: la cosa que se da o el servicio que se presta.",
+  "tecnica": "Contenido de la declaración de voluntad, que consiste en la prestación o la cosa sobre la que recae, y que debe ser real, comerciable y determinado o determinable.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "causa del acto jurídico",
+  "simple": "Es la razón inmediata por la que alguien se obliga, como recibir el precio al vender.",
+  "tecnica": "Motivo que induce al acto o contrato; el Código la entiende como el motivo que induce a celebrarlo y exige que sea real y lícita.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "causa ilícita",
+  "simple": "Es cuando el motivo del negocio va contra la ley, el orden público o las buenas costumbres.",
+  "tecnica": "Causa prohibida por la ley o contraria a las buenas costumbres o al orden público, que acarrea nulidad absoluta del acto.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "solemnidad (acto)",
+  "simple": "Es un requisito de forma que la ley exige para que el acto exista, como una escritura pública.",
+  "tecnica": "Requisito externo prescrito por la ley, exigido en atención a la naturaleza del acto, cuya omisión impide su validez.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "formalidad habilitante",
+  "simple": "Es una autorización que permite a un incapaz actuar, como el permiso del juez.",
+  "tecnica": "Requisito destinado a completar la capacidad de ciertas personas para realizar un acto, cuya omisión produce nulidad relativa.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "formalidad por vía de prueba",
+  "simple": "Es una forma que sirve para probar el acto, pero que no lo hace nulo si falta.",
+  "tecnica": "Requisito de forma exigido solo para acreditar la existencia del acto, cuya omisión no lo invalida pero limita los medios para probarlo.",
+  "modulos": [
+   18,
+   50
+  ]
+ },
+ {
+  "termino": "formalidad de publicidad",
+  "simple": "Es una forma que busca que otros se enteren del acto, como inscribirlo o notificarlo.",
+  "tecnica": "Requisito destinado a poner el acto en conocimiento de terceros, cuya omisión suele producir inoponibilidad.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "condición suspensiva",
+  "simple": "Es un hecho futuro e incierto del que depende que el derecho nazca.",
+  "tecnica": "Hecho futuro e incierto de cuyo cumplimiento depende el nacimiento de un derecho. Mientras no se cumple, el derecho no existe y sólo hay una expectativa.",
+  "modulos": [
+   18,
+   19
+  ]
+ },
+ {
+  "termino": "condición resolutoria",
+  "simple": "Es un hecho futuro e incierto que, si ocurre, hace desaparecer un derecho ya adquirido.",
+  "tecnica": "Hecho futuro e incierto cuyo cumplimiento extingue un derecho; puede ser expresa o tácita, esta última presente en los contratos bilaterales por incumplimiento.",
+  "modulos": [
+   18,
+   19,
+   20
+  ]
+ },
+ {
+  "termino": "plazo suspensivo y extintivo",
+  "simple": "Es la fecha desde la cual comienza o hasta la cual dura un derecho.",
+  "tecnica": "Hecho futuro y cierto del que depende la exigibilidad (suspensivo) o la extinción (extintivo) de un derecho u obligación.",
+  "modulos": [
+   18,
+   19
+  ]
+ },
+ {
+  "termino": "modo",
+  "simple": "Es una carga que se impone a quien recibe algo, como destinar una herencia a una obra.",
+  "tecnica": "Gravamen impuesto al beneficiario de una liberalidad, que debe cumplir para conservar lo recibido.",
+  "modulos": [
+   18,
+   25
+  ]
+ },
+ {
+  "termino": "poder de representación",
+  "simple": "Es la autorización que permite a una persona actuar a nombre de otra.",
+  "tecnica": "Facultad conferida por la ley o por la voluntad del representado para actuar a su nombre, produciendo efectos directamente en su patrimonio.",
+  "modulos": [
+   18,
+   20,
+   26
+  ]
+ },
+ {
+  "termino": "representación legal",
+  "simple": "Es la que la ley otorga a ciertas personas para actuar por quienes no pueden, como los padres respecto de sus hijos.",
+  "tecnica": "Representación que emana de la ley, como la de los padres o curadores respecto de incapaces.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "representación voluntaria",
+  "simple": "Es la que una persona entrega a otra para que actúe en su nombre, como con un poder.",
+  "tecnica": "Representación que emana de la voluntad del representado, por ejemplo mediante un mandato o poder.",
+  "modulos": [
+   18,
+   26
+  ]
+ },
+ {
+  "termino": "nulidad",
+  "simple": "Es la sanción que deja sin efecto un acto por no cumplir lo que la ley exige para su validez.",
+  "tecnica": "Sanción de ineficacia por omisión de un requisito exigido por la ley para el valor de un acto, según su naturaleza y no la calidad de las partes; puede ser absoluta o relativa.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "rescisión",
+  "simple": "Es el nombre antiguo de la nulidad relativa, que deja sin efecto un acto por un vicio.",
+  "tecnica": "Término tradicional del Código para la nulidad relativa; el vocabulario puede variar según la época.",
+  "modulos": [
+   18,
+   20
+  ]
+ },
+ {
+  "termino": "saneamiento de la nulidad",
+  "simple": "Es corregir un acto defectuoso para que quede válido, por ejemplo por confirmación o por el paso del tiempo.",
+  "tecnica": "Situaciones en que el vicio que afecta un acto deja de poder ser alegado, por ratificación o prescripción, según el tipo de nulidad.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "simulación",
+  "simple": "Es fingir un acto que no es real o esconder el real tras otro aparente.",
+  "tecnica": "Declaración de voluntad deliberadamente discordante con la voluntad real, acordada por las partes para engañar a terceros.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "interpretación de los contratos",
+  "simple": "Es descubrir qué quisieron realmente las partes cuando el contrato es poco claro.",
+  "tecnica": "Operación que fija el sentido y alcance de las cláusulas contractuales, guiada por la intención común de las partes y las reglas de interpretación del Código Civil.",
+  "modulos": [
+   18,
+   20
+  ]
+ },
+ {
+  "termino": "fraude a la ley",
+  "simple": "Es usar un camino aparentemente legal para lograr algo que la ley prohíbe.",
+  "tecnica": "Utilización de normas legales para eludir otra norma imperativa, logrando un resultado que ella prohíbe.",
+  "modulos": [
+   18
+  ]
+ },
+ {
+  "termino": "deudor",
+  "simple": "Es quien debe dar, hacer o no hacer algo a otra persona.",
+  "tecnica": "Sujeto pasivo de la obligación, obligado a cumplir la prestación a favor del acreedor.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "prestación",
+  "simple": "Es lo que debe cumplir el deudor: dar, hacer o no hacer algo.",
+  "tecnica": "Objeto de la obligación, consistente en una conducta del deudor que puede ser de dar, hacer o no hacer.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "vínculo jurídico",
+  "simple": "Es el lazo que obliga al deudor a cumplir y da al acreedor el derecho de exigirlo.",
+  "tecnica": "Elemento de la obligación que permite al acreedor exigir coercitivamente el cumplimiento de la prestación.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "fuente de las obligaciones",
+  "simple": "Es el origen de una deuda: un contrato, un daño, una ley o un cuasicontrato.",
+  "tecnica": "Hecho jurídico que da nacimiento a una obligación; el Código reconoce contrato, cuasicontrato, delito, cuasidelito y la ley.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "gestión de negocios ajenos",
+  "simple": "Es administrar sin permiso los asuntos de otro porque no puede hacerlo, y luego rendirle cuentas.",
+  "tecnica": "Cuasicontrato en el que una persona administra sin mandato los negocios de otra, quedando ambas obligadas recíprocamente.",
+  "modulos": [
+   19,
+   20
+  ]
+ },
+ {
+  "termino": "pago de lo no debido",
+  "simple": "Es pagar algo por error que en realidad no se debía y poder pedir su devolución.",
+  "tecnica": "Cuasicontrato por el cual quien recibe un pago indebido queda obligado a restituirlo.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "comunidad como cuasicontrato",
+  "simple": "Es la situación en que varios dueños comparten un bien sin haberlo pactado.",
+  "tecnica": "Cuasicontrato que surge entre los comuneros sin que hayan contratado, regido por reglas del Código Civil.",
+  "modulos": [
+   19,
+   22
+  ]
+ },
+ {
+  "termino": "obligación civil",
+  "simple": "Es la deuda que el acreedor puede exigir por la vía judicial.",
+  "tecnica": "Obligación dotada de acción, que da derecho al acreedor para exigir su cumplimiento forzado.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación de dar",
+  "simple": "Es la deuda de entregar una cosa o transferir su propiedad.",
+  "tecnica": "Obligación que consiste en transferir el dominio o constituir un derecho real, que según el Código incluye la entrega.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación de hacer",
+  "simple": "Es la deuda de realizar una actividad, como construir o pintar.",
+  "tecnica": "Obligación cuyo objeto es un hecho positivo del deudor; puede ser de hacer personalísima o fungible.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación de no hacer",
+  "simple": "Es la deuda de abstenerse de algo, como no competir.",
+  "tecnica": "Obligación cuyo objeto es una abstención o conducta negativa del deudor.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación de especie o cuerpo cierto",
+  "simple": "Es la deuda de entregar una cosa determinada e individual, como este auto en particular.",
+  "tecnica": "Obligación de entregar una cosa específica y determinada dentro de su género; el deudor sólo se libera entregándola.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación de género",
+  "simple": "Es la deuda de entregar una cantidad de cosas de una clase, como diez sacos de trigo.",
+  "tecnica": "Obligación cuyo objeto es indeterminado dentro de una clase; el género nunca perece y el deudor debe una cosa de calidad media.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación de dinero",
+  "simple": "Es la deuda de pagar una suma de plata.",
+  "tecnica": "Obligación de género que consiste en pagar una cantidad de dinero, con reglas especiales de intereses, reajustes y mora.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación condicional",
+  "simple": "Es la que nace o desaparece según ocurra o no un hecho incierto.",
+  "tecnica": "Obligación sujeta a condición, es decir, a un hecho futuro e incierto que suspende o extingue sus efectos.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación a plazo",
+  "simple": "Es la que debe cumplirse o termina en una fecha futura.",
+  "tecnica": "Obligación sujeta a plazo, hecho futuro y cierto que suspende su exigibilidad o determina su extinción.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación modal",
+  "simple": "Es la que impone una carga específica al beneficiado.",
+  "tecnica": "Obligación de dar o hacer que se impone junto a una liberalidad, con el fin de cumplir una finalidad determinada.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación de sujeto múltiple",
+  "simple": "Es la deuda en que hay varios acreedores o varios deudores.",
+  "tecnica": "Obligación en la que hay pluralidad de sujetos, que puede ser simplemente conjunta, solidaria o indivisible.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación simplemente conjunta",
+  "simple": "Es la deuda donde cada deudor debe solo su parte.",
+  "tecnica": "Obligación con pluralidad de sujetos en la que cada acreedor puede exigir solo su cuota y cada deudor debe solo la suya.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "solidaridad pasiva",
+  "simple": "Es cuando cada deudor responde por toda la deuda.",
+  "tecnica": "Obligación en la que cada deudor está obligado al total, y pagando uno se extingue la deuda para todos.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "solidaridad activa",
+  "simple": "Es cuando cada acreedor puede cobrar toda la deuda.",
+  "tecnica": "Obligación en que cada acreedor tiene derecho a exigir el total de la prestación, y el pago a uno extingue la deuda frente a todos.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación divisible",
+  "simple": "Es la deuda que se puede cumplir en partes.",
+  "tecnica": "Obligación cuya prestación puede cumplirse por partes sin perder su naturaleza, a diferencia de la indivisible.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación indivisible",
+  "simple": "Es la deuda que no se puede cumplir por partes, como entregar un caballo.",
+  "tecnica": "Obligación cuyo objeto no puede dividirse sin perder su valor, o que se debe cumplir íntegramente.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación alternativa",
+  "simple": "Es la deuda en que se puede cumplir con una u otra cosa, pero no con ambas.",
+  "tecnica": "Obligación que tiene varios objetos, de los cuales se debe uno solo a elección del deudor, salvo pacto contrario.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "obligación facultativa",
+  "simple": "Es la deuda de una cosa, pero se puede pagar con otra si el deudor lo prefiere.",
+  "tecnica": "Obligación que tiene por objeto una sola cosa, aunque el deudor puede pagar con otra que se haya estipulado.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "pago",
+  "simple": "Es cumplir con lo que se debe, entregando o haciendo lo pactado.",
+  "tecnica": "Prestación de lo que se debe, que extingue la obligación; debe hacerse al acreedor, en el tiempo y lugar convenidos.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "pago por subrogación",
+  "simple": "Es cuando un tercero paga la deuda y pasa a ocupar el lugar del acreedor.",
+  "tecnica": "Modo de extinción de la obligación frente al acreedor primitivo y su traspaso a quien paga, que adquiere sus derechos.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "dación en pago",
+  "simple": "Es cuando el acreedor acepta recibir otra cosa distinta de lo que se le debía.",
+  "tecnica": "Modo de extinguir una obligación mediante la entrega de una prestación distinta de la debida, aceptada por el acreedor.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "remisión",
+  "simple": "Es el perdón de una deuda por parte del acreedor.",
+  "tecnica": "Condonación de la deuda por el acreedor, que extingue la obligación y requiere capacidad para disponer.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "confusión",
+  "simple": "Es cuando una misma persona queda como deudora y acreedora de la misma deuda.",
+  "tecnica": "Modo de extinguir obligaciones que ocurre cuando las calidades de acreedor y deudor se reúnen en una misma persona.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "imposibilidad de cumplimiento",
+  "simple": "Es cuando algo ocurre que hace imposible cumplir lo debido, sin culpa del deudor.",
+  "tecnica": "Modo de extinguir la obligación por pérdida de la cosa debida o hecho que impide la prestación, sin culpa del deudor.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "caso fortuito o fuerza mayor",
+  "simple": "Es un hecho imprevisible e imposible de resistir, como un terremoto.",
+  "tecnica": "Imprevisto a que no es posible resistir; exime de responsabilidad cuando impide el cumplimiento.",
+  "modulos": [
+   19,
+   21
+  ]
+ },
+ {
+  "termino": "prescripción liberatoria",
+  "simple": "Es la pérdida del derecho a cobrar una deuda por no haberla reclamado a tiempo.",
+  "tecnica": "Sinónimo de prescripción extintiva: modo de extinguir acciones y derechos ajenos por no haberse ejercido durante cierto lapso.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "cumplimiento forzado",
+  "simple": "Es obligar judicialmente al deudor a cumplir lo pactado.",
+  "tecnica": "Facultad del acreedor de exigir por vía judicial el cumplimiento específico o por equivalente de la prestación.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "cumplimiento específico",
+  "simple": "Es exigir exactamente lo prometido, no dinero a cambio.",
+  "tecnica": "Derecho del acreedor a obtener la prestación debida en la forma originalmente convenida.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "mora del deudor",
+  "simple": "Es el retraso culpable en cumplir una deuda, después de haber sido requerido.",
+  "tecnica": "Retardo imputable en el cumplimiento de la obligación, que normalmente exige requerimiento y genera indemnización.",
+  "modulos": [
+   19,
+   21
+  ]
+ },
+ {
+  "termino": "mora del acreedor",
+  "simple": "Es cuando el acreedor se niega sin motivo a recibir lo que se le debe.",
+  "tecnica": "Retardo injustificado del acreedor en recibir la prestación ofrecida, que puede llevar al pago por consignación.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "cláusula penal",
+  "simple": "Es una multa pactada de antemano si alguien incumple el contrato.",
+  "tecnica": "Avalúo anticipado de los perjuicios, en que una persona se sujeta a una pena para asegurar el cumplimiento de una obligación.",
+  "modulos": [
+   19,
+   20
+  ]
+ },
+ {
+  "termino": "intereses",
+  "simple": "Es la ganancia que produce el dinero prestado o adeudado.",
+  "tecnica": "Frutos civiles del dinero; pueden ser corrientes, moratorios o convencionales, con topes y límites fijados por la ley.",
+  "modulos": [
+   19,
+   20
+  ]
+ },
+ {
+  "termino": "reajuste",
+  "simple": "Es el aumento de una deuda para mantener su valor ante la inflación.",
+  "tecnica": "Mecanismo de actualización del monto de una obligación de dinero conforme a un índice, según la ley o la convención.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "garantía",
+  "simple": "Es algo que se da para asegurar que una deuda se pagará.",
+  "tecnica": "Mecanismo destinado a asegurar el cumplimiento de una obligación, personal como la fianza o real como la prenda y la hipoteca.",
+  "modulos": [
+   19,
+   20
+  ]
+ },
+ {
+  "termino": "derecho de prenda general",
+  "simple": "Es el derecho del acreedor sobre todos los bienes del deudor para cobrar su deuda.",
+  "tecnica": "Facultad del acreedor de perseguir la ejecución sobre todos los bienes presentes y futuros del deudor, salvo los inembargables.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "prelación de créditos",
+  "simple": "Es el orden en que se pagan las deudas cuando no alcanza para todos.",
+  "tecnica": "Conjunto de reglas legales que ordenan el pago a los acreedores según la clase de crédito, cuando los bienes del deudor no bastan.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "acción oblicua",
+  "simple": "Es cuando el acreedor ejerce los derechos que su deudor no usa.",
+  "tecnica": "Medio por el cual el acreedor ejerce derechos de su deudor para proteger su crédito; su régimen debe consultarse en doctrina y jurisprudencia nacional.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "beneficio de separación",
+  "simple": "Es proteger a los acreedores de una herencia para que cobren antes que los acreedores del heredero.",
+  "tecnica": "Derecho de los acreedores hereditarios para que se separen los bienes del causante de los del heredero.",
+  "modulos": [
+   19,
+   25
+  ]
+ },
+ {
+  "termino": "contrato",
+  "simple": "Es un acuerdo entre personas que las obliga a cumplir lo que pactaron.",
+  "tecnica": "Acto por el cual una parte se obliga para con otra a dar, hacer o no hacer alguna cosa; las partes pueden ser una o muchas personas.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato unilateral",
+  "simple": "Es el contrato en que solo una parte queda obligada, como el préstamo.",
+  "tecnica": "Contrato en el que una sola de las partes se obliga para con otra que no contrae obligación alguna.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato conmutativo",
+  "simple": "Es el contrato en que ambas partes saben desde el inicio lo que darán y recibirán.",
+  "tecnica": "Contrato oneroso en que cada parte se obliga a una prestación que se mira como equivalente a la de la otra.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato aleatorio",
+  "simple": "Es el contrato en que lo que se gana o se pierde depende del azar, como un seguro.",
+  "tecnica": "Contrato oneroso en que la equivalencia depende de un acontecimiento incierto que determina ganancia o pérdida.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato principal y accesorio",
+  "simple": "Es la diferencia entre un contrato que vale solo y otro que depende de otro, como la fianza.",
+  "tecnica": "Los contratos principales subsisten por sí mismos; los accesorios tienen por objeto asegurar el cumplimiento de una obligación principal.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato consensual",
+  "simple": "Es el que se perfecciona con el simple acuerdo, sin papeles especiales.",
+  "tecnica": "Contrato que se perfecciona por el solo consentimiento de las partes.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato real",
+  "simple": "Es el que se perfecciona solo al entregar la cosa, como el préstamo.",
+  "tecnica": "Contrato que requiere la entrega de la cosa para perfeccionarse.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato solemne",
+  "simple": "Es el que requiere cumplir una forma especial, como una escritura.",
+  "tecnica": "Contrato cuya validez exige el cumplimiento de formalidades que la ley establece.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato nominado",
+  "simple": "Es el que la ley regula con nombre propio, como la compraventa.",
+  "tecnica": "Contrato que tiene nombre y regulación legal específica. Se opone al contrato atípico, que carece de regulación legal propia.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato atípico",
+  "simple": "Es un contrato que no está regulado por la ley, sino creado por las partes.",
+  "tecnica": "Contrato no regulado especialmente por la ley, que se rige por la voluntad de las partes y las reglas generales.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato dirigido",
+  "simple": "Es el contrato cuyo contenido está fijado en parte por la ley.",
+  "tecnica": "Contrato en que la ley impone un contenido total o parcial a las partes.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato de ejecución instantánea",
+  "simple": "Es el que se cumple de una vez, como comprar un producto en una tienda.",
+  "tecnica": "Contrato cuyas obligaciones se cumplen en un solo acto. Se opone al contrato de tracto sucesivo y influye en los efectos de la resolución y la imprevisión.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato de tracto sucesivo",
+  "simple": "Es el que se cumple en el tiempo, como un arriendo.",
+  "tecnica": "Contrato cuyas obligaciones se ejecutan de manera continua o periódica.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "oferta y aceptación",
+  "simple": "Es la propuesta de contratar y la respuesta que la acepta, y juntas forman el acuerdo.",
+  "tecnica": "Declaraciones sucesivas que forman el consentimiento: la oferta propone y la aceptación adhiere a ella.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "aceptación",
+  "simple": "Es responder que sí a la oferta.",
+  "tecnica": "Manifestación de voluntad por la cual el destinatario de la oferta adhiere a ella, perfeccionando el consentimiento.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "retractación de la oferta",
+  "simple": "Es arrepentirse de una oferta antes de que sea aceptada.",
+  "tecnica": "Facultad del oferente de retirar la oferta antes de su aceptación, con límites legales.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contratación electrónica",
+  "simple": "Son contratos celebrados por internet o medios digitales.",
+  "tecnica": "Contratación realizada por medios electrónicos, regida por reglas generales y por normas especiales de consumo y firma electrónica.",
+  "modulos": [
+   20,
+   89
+  ]
+ },
+ {
+  "termino": "responsabilidad precontractual",
+  "simple": "Es la responsabilidad por romper negociaciones de mala fe antes de firmar un contrato.",
+  "tecnica": "Responsabilidad que surge por conductas contrarias a la buena fe durante las tratativas, cuyo régimen en Chile es discutido.",
+  "modulos": [
+   20,
+   21
+  ]
+ },
+ {
+  "termino": "efecto relativo de los contratos",
+  "simple": "Significa que el contrato obliga a quienes lo firman, no a terceros.",
+  "tecnica": "Principio según el cual los contratos producen efectos solo entre las partes y no benefician ni perjudican a terceros.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "estipulación a favor de otro",
+  "simple": "Es cuando un contrato otorga un beneficio a un tercero que no lo firmó.",
+  "tecnica": "Contrato en que una parte estipula para un tercero, que puede exigir el beneficio una vez aceptado.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "promesa de compraventa",
+  "simple": "Es un contrato en que las partes se comprometen a firmar más adelante la compraventa.",
+  "tecnica": "Contrato preparatorio por el cual las partes se obligan a celebrar un contrato futuro, sujeto a requisitos de validez.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "teoría de la imprevisión",
+  "simple": "Es la idea de ajustar un contrato cuando algo imprevisible lo hace injusto.",
+  "tecnica": "Doctrina que admite revisar un contrato ante hechos sobrevinientes e imprevisibles que alteran gravemente su equilibrio; su aplicación es discutida en el derecho chileno.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "resolución del contrato",
+  "simple": "Es dejar sin efecto un contrato porque una parte no cumplió.",
+  "tecnica": "Sanción que deja sin efecto un contrato bilateral por incumplimiento, con opción de pedir cumplimiento o resolución, más indemnización.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "precio",
+  "simple": "Es el dinero que se paga por una cosa en una compraventa.",
+  "tecnica": "Contraprestación en dinero que el comprador paga al vendedor, que debe ser real, serio y determinado o determinable.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "arras",
+  "simple": "Es una suma que se entrega para asegurar un contrato o para poder retractarse.",
+  "tecnica": "Cosa o suma entregada en garantía de la celebración o cumplimiento de un contrato, o como pena por el arrepentimiento.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "pacto de retroventa",
+  "simple": "Es una cláusula que permite al vendedor recomprar la cosa.",
+  "tecnica": "Pacto accesorio a la compraventa por el cual el vendedor se reserva la facultad de recobrar la cosa vendida.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "pacto de retracto",
+  "simple": "Es una cláusula que permite arrepentirse de la compraventa dentro de un plazo.",
+  "tecnica": "Pacto accesorio a la compraventa que permite a una parte dejar sin efecto la venta dentro del plazo acordado.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "pacto comisorio",
+  "simple": "Es una cláusula que dice que el contrato termina si no se paga.",
+  "tecnica": "Condición resolutoria que se pacta en la compraventa por falta de pago del precio.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "saneamiento de la evicción",
+  "simple": "Es la obligación del vendedor de proteger al comprador si un tercero le quita la cosa.",
+  "tecnica": "Obligación del vendedor de amparar al comprador en el dominio y posesión de la cosa vendida frente a reclamos de terceros.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "evicción",
+  "simple": "Es perder la cosa comprada porque un tercero demuestra ser el dueño.",
+  "tecnica": "Privación total o parcial de la cosa comprada por sentencia judicial a favor de un tercero con mejor derecho.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "cesión de derechos",
+  "simple": "Es transferir un crédito o derecho a otra persona.",
+  "tecnica": "Acto de transferencia de un crédito o derecho personal por el acreedor a otra persona, con notificación o aceptación del deudor.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "arrendador y arrendatario",
+  "simple": "Son quien da en arriendo una cosa y quien la recibe pagando una renta.",
+  "tecnica": "Partes del contrato de arrendamiento: el arrendador concede el goce y el arrendatario paga la renta.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "renta de arrendamiento",
+  "simple": "Es el pago periódico que se hace por usar una cosa arrendada.",
+  "tecnica": "Precio periódico que el arrendatario paga al arrendador por el goce de la cosa, que debe ser determinado o determinable.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "subarriendo",
+  "simple": "Es arrendar a otro lo que uno ya tiene arrendado.",
+  "tecnica": "Contrato por el cual el arrendatario cede el goce de la cosa arrendada a un tercero, sujeto a autorización legal o contractual.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "desahucio",
+  "simple": "Es el aviso de que el contrato de arriendo no continuará.",
+  "tecnica": "Aviso que da una de las partes a la otra para poner término a un arrendamiento sin plazo fijo.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato de obra",
+  "simple": "Es el contrato en que alguien se obliga a hacer una obra a cambio de un precio.",
+  "tecnica": "Contrato por el cual una parte se obliga a ejecutar una obra material a cambio de un precio determinado.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "mandante y mandatario",
+  "simple": "Son quien encarga un negocio y quien lo realiza a su nombre.",
+  "tecnica": "Partes del mandato: el mandante confía la gestión y el mandatario la desempeña por cuenta del primero.",
+  "modulos": [
+   20,
+   26
+  ]
+ },
+ {
+  "termino": "poder",
+  "simple": "Es el documento que autoriza a alguien a actuar por otro.",
+  "tecnica": "Instrumento o facultad por el que una persona confiere a otra la facultad de representarla.",
+  "modulos": [
+   20,
+   26
+  ]
+ },
+ {
+  "termino": "depósito",
+  "simple": "Es entregar una cosa a otro para que la guarde y la devuelva.",
+  "tecnica": "Contrato real en que se confía una cosa corporal a una persona que se encarga de guardarla y restituirla.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "secuestro",
+  "simple": "Es dejar una cosa en disputa en manos de un tercero hasta que se resuelva.",
+  "tecnica": "Depósito de una cosa que se disputa entre varias personas, en manos de un tercero que la restituirá al que obtenga a su favor la decisión.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "fiador",
+  "simple": "Es quien se obliga a pagar si el deudor no cumple.",
+  "tecnica": "Persona que garantiza el cumplimiento de una obligación ajena, obligándose subsidiariamente.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "beneficio de excusión",
+  "simple": "Es el derecho del fiador a exigir que primero se cobre al deudor principal.",
+  "tecnica": "Facultad del fiador de exigir que se persiga primero los bienes del deudor principal antes de los suyos.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "transacción",
+  "simple": "Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.",
+  "tecnica": "Contrato en que las partes terminan extrajudicialmente un litigio pendiente o precaven uno eventual, haciéndose concesiones recíprocas.",
+  "modulos": [
+   20,
+   26,
+   29
+  ]
+ },
+ {
+  "termino": "donación",
+  "simple": "Es regalar un bien en vida sin recibir nada a cambio.",
+  "tecnica": "Acto por el cual una persona transfiere gratuita e irrevocablemente una parte de sus bienes a otra que los acepta.",
+  "modulos": [
+   20,
+   25
+  ]
+ },
+ {
+  "termino": "insinuación de donación",
+  "simple": "Es la autorización judicial que se exige para ciertas donaciones de cierto monto.",
+  "tecnica": "Trámite judicial que la ley exige para validar ciertas donaciones; su régimen específico debe consultarse en la norma vigente.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "consumidor",
+  "simple": "Es quien compra o usa productos o servicios como destinatario final.",
+  "tecnica": "Persona natural o jurídica que adquiere o usa bienes o servicios como destinatario final, protegida por la normativa de consumo.",
+  "modulos": [
+   20,
+   89
+  ]
+ },
+ {
+  "termino": "proveedor",
+  "simple": "Es quien vende productos o presta servicios de manera habitual.",
+  "tecnica": "Persona que habitualmente desarrolla actividades de producción, venta o prestación de servicios a consumidores.",
+  "modulos": [
+   20,
+   89
+  ]
+ },
+ {
+  "termino": "responsabilidad contractual",
+  "simple": "Es la obligación de reparar el daño por incumplir un contrato.",
+  "tecnica": "Deber de indemnizar los perjuicios derivados del incumplimiento de obligaciones nacidas de un contrato.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "delito civil",
+  "simple": "Es un hecho ilícito hecho con la intención de dañar, que obliga a reparar.",
+  "tecnica": "Hecho ilícito cometido con dolo que causa daño a otro, y que da origen a responsabilidad extracontractual.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "cuasidelito civil",
+  "simple": "Es un hecho ilícito por descuido que daña a otro y obliga a reparar.",
+  "tecnica": "Hecho ilícito cometido con culpa, sin intención de dañar, que causa un daño a otro y obliga a repararlo.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "culpa",
+  "simple": "Es el descuido o falta de cuidado que causa un daño.",
+  "tecnica": "Falta de la diligencia debida en la ejecución de una obligación o en el actuar, que en materia civil se gradúa en grave, leve y levísima.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "culpa grave, leve y levísima",
+  "simple": "Son los grados de descuido que la ley distingue, de mayor a menor.",
+  "tecnica": "Gradación de la culpa según el nivel de diligencia exigido: grave, la falta de cuidado que aun personas negligentes aplicarían; leve, el cuidado ordinario; y levísima, la esmerada diligencia.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "culpa infraccional",
+  "simple": "Es el descuido que consiste en violar una norma de seguridad.",
+  "tecnica": "Culpa que se presume por la infracción de una norma legal o reglamentaria.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "daño",
+  "simple": "Es el perjuicio o menoscabo que sufre una persona en su patrimonio o persona.",
+  "tecnica": "Detrimento, menoscabo o lesión a un interés legítimo, patrimonial o extrapatrimonial, que es presupuesto de la responsabilidad.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "daño emergente",
+  "simple": "Es lo que se pierde o gasta realmente por culpa de otro, como reparar un auto.",
+  "tecnica": "Pérdida efectiva o desembolso que sufre el patrimonio de la víctima como consecuencia del hecho dañoso.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "daño directo",
+  "simple": "Es el daño que es consecuencia inmediata y necesaria del hecho.",
+  "tecnica": "Daño que es consecuencia inmediata y necesaria del incumplimiento o del hecho ilícito.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "daño previsto e imprevisto",
+  "simple": "Es la diferencia entre el daño que se podía anticipar y el que no.",
+  "tecnica": "Clasificación para la responsabilidad contractual: en la culpa y el incumplimiento sin dolo sólo se responde por los daños previstos.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "daño por repercusión",
+  "simple": "Es el daño que sufre una persona por el daño causado a otra.",
+  "tecnica": "Daño que sufre un tercero por el hecho dañoso de otro, como familiares de la víctima.",
+  "confundir": "No es lo mismo que daño directo.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "causalidad",
+  "simple": "Es el vínculo entre el hecho y el daño: que el daño se deba realmente al hecho.",
+  "tecnica": "Relación de causa a efecto entre el hecho del responsable y el daño, requisito de la responsabilidad civil.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "responsabilidad por hecho propio",
+  "simple": "Es responder de los daños que uno mismo causa.",
+  "tecnica": "Responsabilidad que surge por los hechos de la propia persona.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "responsabilidad por el hecho ajeno",
+  "simple": "Es responder por daños causados por otra persona bajo nuestro cuidado, como un hijo.",
+  "tecnica": "Responsabilidad de una persona por los daños causados por otros que están bajo su cuidado o dependencia.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "responsabilidad del empleador",
+  "simple": "Es la responsabilidad de quien contrata por los daños que causa su trabajador.",
+  "tecnica": "Responsabilidad por hecho ajeno de quien tiene la dirección de la actividad por los daños del dependiente.",
+  "modulos": [
+   21,
+   27
+  ]
+ },
+ {
+  "termino": "responsabilidad del hecho de los animales",
+  "simple": "Es la responsabilidad del dueño por los daños que causa su animal.",
+  "tecnica": "Responsabilidad del dueño o quien lo usa por los daños causados por un animal.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "responsabilidad por ruina de edificio",
+  "simple": "Es la responsabilidad del dueño por daños de un edificio que se cae por falta de cuidado.",
+  "tecnica": "Responsabilidad del propietario por los daños causados por la ruina de su edificio por falta de reparaciones o vicios.",
+  "modulos": [
+   21,
+   22
+  ]
+ },
+ {
+  "termino": "eximente de responsabilidad",
+  "simple": "Es una circunstancia que libera a alguien de pagar por el daño.",
+  "tecnica": "Circunstancia que excluye o limita la responsabilidad, como el caso fortuito o la culpa de la víctima.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "culpa de la víctima",
+  "simple": "Es cuando la propia víctima contribuyó al daño y por eso se rebaja lo que recibe.",
+  "tecnica": "Exposición imprudente al daño de la víctima, que reduce la apreciación de la indemnización.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "acción indemnizatoria",
+  "simple": "Es la demanda para exigir que se pague por el daño sufrido.",
+  "tecnica": "Acción judicial para exigir la reparación de los perjuicios. Prescribe dentro del plazo legal, que varía según el tipo de responsabilidad.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "avaluación del daño",
+  "simple": "Es calcular cuánto vale el daño para fijar la indemnización.",
+  "tecnica": "Operación que cuantifica el daño en dinero, hecha por el juez con la prueba disponible.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "reparación en naturaleza",
+  "simple": "Es reparar el daño devolviendo las cosas a su estado anterior, no con dinero.",
+  "tecnica": "Forma de reparación que restituye el estado anterior al daño en lugar de compensar en dinero.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "solidaridad en la responsabilidad",
+  "simple": "Es cuando varios que causaron un daño responden todos por el total.",
+  "tecnica": "Regla por la cual quienes han cometido un delito o cuasidelito responden solidariamente por los perjuicios.",
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "termino": "posesión regular",
+  "simple": "Es la posesión que se apoya en un título justo y buena fe.",
+  "tecnica": "Posesión que procede de justo título y ha sido adquirida de buena fe, con tradición cuando es necesaria.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "posesión irregular",
+  "simple": "Es la posesión a la que le falta alguno de los requisitos de la regular.",
+  "tecnica": "Posesión que no cumple los requisitos de la regular, como la falta de justo título o de buena fe.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "posesión inscrita",
+  "simple": "Es la posesión de un inmueble que consta en el Conservador de Bienes Raíces.",
+  "tecnica": "Posesión de bienes raíces acreditada por la inscripción en el Registro del Conservador de Bienes Raíces.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "mera tenencia",
+  "simple": "Es tener una cosa reconociendo que es de otro, como un arrendatario.",
+  "tecnica": "Tenencia de una cosa reconociendo dominio ajeno, sin ánimo de señor y dueño.",
+  "confundir": "No es posesión, porque falta el ánimo de dueño.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "corpus y ánimo",
+  "simple": "Son los dos elementos de la posesión: tener la cosa y creerse dueño.",
+  "tecnica": "Elementos de la posesión: corpus, tenencia material, y ánimo de señor y dueño.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "justo título",
+  "simple": "Es el acto que sirve de base para ser dueño, como una compraventa válida.",
+  "tecnica": "Hecho o acto jurídico que por su naturaleza sirve para transferir el dominio.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "buena fe en la posesión",
+  "simple": "Es creer que se adquirió la cosa legítimamente, sin fraude.",
+  "tecnica": "Convicción de haber adquirido el dominio por medios legítimos, exentos de fraude o vicios.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "Conservador de Bienes Raíces",
+  "simple": "Es el funcionario y oficina donde se inscriben las propiedades y sus cambios.",
+  "tecnica": "Oficina pública que lleva los registros de propiedad, hipotecas y prohibiciones sobre bienes raíces.",
+  "modulos": [
+   22,
+   33
+  ]
+ },
+ {
+  "termino": "inscripción conservatoria",
+  "simple": "Es la anotación de una propiedad o derecho en el registro del Conservador.",
+  "tecnica": "Anotación en los registros del Conservador de Bienes Raíces que sirve de tradición y publicidad de derechos reales sobre inmuebles.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "acción posesoria",
+  "simple": "Es la acción para proteger o recuperar la posesión de un inmueble.",
+  "tecnica": "Acción judicial que protege la posesión de bienes raíces o derechos reales constituidos sobre ellos.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "querella de amparo",
+  "simple": "Es la acción para frenar que molesten a alguien en su posesión.",
+  "tecnica": "Acción posesoria destinada a proteger al poseedor frente a perturbaciones o embarazos de su posesión.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "querella de restitución",
+  "simple": "Es la acción para recuperar la posesión que fue arrebatada.",
+  "tecnica": "Acción posesoria que busca recuperar la posesión de un inmueble de la que fue despojado el poseedor.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "querella de restablecimiento",
+  "simple": "Es la acción para recuperar la posesión perdida por actos violentos.",
+  "tecnica": "Acción posesoria especial para restablecer la posesión perdida por violencia.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "precario",
+  "simple": "Es el uso de una cosa ajena sin contrato ni permiso del dueño.",
+  "tecnica": "Tenencia de una cosa ajena sin previo contrato y por ignorancia o mera tolerancia del dueño.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "denuncia de obra nueva",
+  "simple": "Es la acción para detener una obra que amenaza perjudicar a otro.",
+  "tecnica": "Acción posesoria que busca suspender la construcción de una obra que perjudicaría la propiedad ajena.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "dominio",
+  "simple": "Es el derecho de ser dueño de una cosa y usarla como se quiera dentro de la ley.",
+  "tecnica": "Derecho real en una cosa corporal, para gozar y disponer de ella arbitrariamente, no siendo contra ley o derecho ajeno.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "uso, goce y disposición",
+  "simple": "Son los poderes del dueño: usar, aprovechar y vender o regalar.",
+  "tecnica": "Atributos del dominio: uso, goce o aprovechamiento de frutos, y disposición.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "nuda propiedad",
+  "simple": "Es la propiedad que queda al dueño cuando otro tiene el usufructo.",
+  "tecnica": "Dominio separado del goce, que corresponde al propietario cuando otro tiene el usufructo.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "modo de adquirir",
+  "simple": "Es la forma legal para llegar a ser dueño de algo.",
+  "tecnica": "Hecho al que la ley atribuye la facultad de hacer adquirir el dominio: ocupación, accesión, tradición, sucesión y prescripción.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "título",
+  "simple": "Es el acto que justifica adquirir el dominio, como un contrato de compraventa.",
+  "tecnica": "Hecho o acto jurídico que da la causa o fundamento para adquirir un derecho, pero que por sí solo no transfiere el dominio.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "ocupación",
+  "simple": "Es adquirir una cosa de nadie, como pescar un pez.",
+  "tecnica": "Modo de adquirir el dominio de las cosas que no pertenecen a nadie y cuya adquisición no esté prohibida.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "accesión",
+  "simple": "Es adquirir lo que se une a lo que ya es nuestro, como el aluvión.",
+  "tecnica": "Modo de adquirir por el cual el dueño de una cosa pasa a serlo de lo que se junta a ella.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "aluvión",
+  "simple": "Es el terreno que el río va dejando poco a poco pegado a un predio.",
+  "tecnica": "Aumento de terreno que se forma lentamente en una ribera, que accede al dueño del predio.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "edificación y plantación en suelo ajeno",
+  "simple": "Es construir o plantar en terreno de otro, lo que genera reglas especiales.",
+  "tecnica": "Hipótesis de accesión en que se edifica o planta en terreno ajeno, con reglas según buena o mala fe.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "tradición de inmuebles",
+  "simple": "Es entregar un inmueble inscribiéndolo a nombre del comprador.",
+  "tecnica": "Modo de adquirir el dominio de bienes raíces que se efectúa por la inscripción del título en el Conservador.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "tradición de muebles",
+  "simple": "Es entregar un bien mueble de manera real o simbólica.",
+  "tecnica": "Modo de adquirir el dominio de bienes muebles mediante entrega real o formas simbólicas como la llave.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "usucapión",
+  "simple": "Es otro nombre para adquirir un bien por haberlo poseído mucho tiempo.",
+  "tecnica": "Sinónimo de prescripción adquisitiva: adquisición del dominio por la posesión durante el lapso legal.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "prescripción ordinaria y extraordinaria",
+  "simple": "Son dos tipos de prescripción para adquirir, con distintos requisitos.",
+  "tecnica": "La ordinaria exige posesión regular y plazo menor; la extraordinaria no requiere título ni buena fe y plazo mayor.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "mejoras",
+  "simple": "Son las obras o gastos que aumentan o conservan el valor de una cosa.",
+  "tecnica": "Obras hechas en una cosa para conservarla, aumentarla o embellecerla, que pueden ser necesarias, útiles o voluptuarias.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "prestaciones mutuas",
+  "simple": "Son las devoluciones recíprocas entre quien gana y quien pierde un juicio por la cosa.",
+  "tecnica": "Obligaciones recíprocas entre poseedor y dueño derivadas de una reivindicación, sobre frutos, mejoras y deterioros.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "frutos naturales y civiles",
+  "simple": "Son lo que produce una cosa: cosechas o rentas.",
+  "tecnica": "Los naturales los da la naturaleza con o sin cultivo; los civiles son rentas, como el arriendo.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "acción de dominio",
+  "simple": "Es la demanda del dueño para que se reconozca su propiedad.",
+  "tecnica": "Acción real que protege el dominio; entre ellas la reivindicatoria.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "copropietario o comunero",
+  "simple": "Es cada uno de los dueños de una cosa en común.",
+  "tecnica": "Persona que comparte la titularidad de un bien con otras, con una cuota sobre el todo.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "partición",
+  "simple": "Es dividir un bien común entre quienes son dueños.",
+  "tecnica": "Operación por la cual se termina la comunidad, adjudicando los bienes a los comuneros.",
+  "modulos": [
+   22,
+   25
+  ]
+ },
+ {
+  "termino": "usufructuario",
+  "simple": "Es quien puede usar y aprovechar una cosa ajena sin ser dueño.",
+  "tecnica": "Titular del derecho real de usufructo, con la obligación de conservar y restituir la cosa.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "derecho de uso y habitación",
+  "simple": "Son derechos para usar una cosa o vivir en una casa sin ser dueño.",
+  "tecnica": "Derechos reales limitados al uso de la cosa y a lo necesario para el usuario y su familia.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "servidumbre",
+  "simple": "Es un gravamen sobre un predio en favor de otro, como un derecho de paso.",
+  "tecnica": "Gravamen impuesto sobre un predio en utilidad de otro predio de distinto dueño.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "predio dominante y sirviente",
+  "simple": "Son el predio que se beneficia de la servidumbre y el que la soporta.",
+  "tecnica": "Predio dominante, el que goza de la servidumbre; sirviente, el que la soporta.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "servidumbre de tránsito",
+  "simple": "Es el derecho de pasar por un terreno ajeno para llegar al propio.",
+  "tecnica": "Servidumbre legal que permite el paso por un predio ajeno a quien tiene un inmueble sin salida.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "fideicomiso",
+  "simple": "Es un bien que pasa a otra persona al ocurrir un hecho futuro e incierto.",
+  "tecnica": "Institución en que la propiedad de un bien se encuentra sujeta al gravamen de pasar a otra persona por un hecho condicional.",
+  "modulos": [
+   22,
+   25
+  ]
+ },
+ {
+  "termino": "propietario fiduciario",
+  "simple": "Es quien tiene un bien por ahora, pero deberá entregarlo cuando se cumpla una condición.",
+  "tecnica": "Titular del dominio sometido a la condición de pasar a otra persona, el fideicomisario.",
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "termino": "derechos reales administrativos",
+  "simple": "Son derechos sobre bienes del Estado, como las concesiones.",
+  "tecnica": "Derechos concedidos sobre bienes del dominio público; su régimen es específico.",
+  "modulos": [
+   22,
+   45
+  ]
+ }
+]

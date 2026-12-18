@@ -1,0 +1,1752 @@
+[
+ {
+  "termino": "trabajador",
+  "simple": "Persona que presta servicios a otra, bajo su dirección, a cambio de un pago.",
+  "tecnica": "Persona natural que presta servicios personales intelectuales o materiales, bajo dependencia o subordinación y en virtud de un contrato de trabajo, conforme al Código del Trabajo.",
+  "confundir": "No todo el que presta servicios es trabajador: quien trabaja de forma independiente no lo es.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "empleador",
+  "simple": "Persona o empresa que contrata a un trabajador y le paga por su trabajo.",
+  "tecnica": "Persona natural o jurídica que utiliza los servicios intelectuales o materiales de una o más personas en virtud de un contrato de trabajo, y que responde por las obligaciones laborales y previsionales.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "empresa (laboral)",
+  "simple": "Conjunto de personas y medios organizados bajo una dirección para un fin, aunque tenga varios locales.",
+  "tecnica": "Organización de medios personales, materiales e inmateriales bajo la dirección de un empleador para lograr fines económicos, sociales, culturales o benéficos, dotada de una individualidad legal determinada; es un concepto propio del derecho laboral.",
+  "confundir": "No es lo mismo que la sociedad: la empresa laboral es una organización, la sociedad es una persona jurídica.",
+  "modulos": [
+   44,
+   47
+  ]
+ },
+ {
+  "termino": "Código del Trabajo",
+  "simple": "Ley que reúne las reglas principales sobre contratos de trabajo, jornada, sueldos y despidos.",
+  "tecnica": "Cuerpo normativo chileno que regula las relaciones individuales y colectivas entre empleadores y trabajadores, así como el procedimiento laboral. Se aplica a la mayoría de las relaciones de trabajo, con exclusiones y regímenes especiales.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "fuentes del derecho del trabajo",
+  "simple": "Los lugares de donde salen las reglas laborales: la ley, los contratos, los acuerdos y la costumbre.",
+  "tecnica": "Conjunto de normas que originan derechos y obligaciones laborales: Constitución, tratados, ley, reglamentos, instrumentos colectivos, contrato individual, costumbre y jurisprudencia administrativa y judicial, ordenadas bajo el principio de norma más favorable cuando corresponde.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "principio de continuidad laboral",
+  "simple": "La idea de que, en lo posible, el contrato de trabajo debe mantenerse en el tiempo.",
+  "tecnica": "Principio que favorece la estabilidad de la relación laboral, presumiendo su duración indefinida y limitando las causales de término; explica que la terminación deba justificarse legalmente.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "norma más favorable",
+  "simple": "Si dos reglas se aplican al mismo caso, se usa la que más beneficia al trabajador.",
+  "tecnica": "Criterio de interpretación del derecho del trabajo conforme al cual, ante varias normas aplicables, prevalece la que otorga mayor protección al trabajador, siempre dentro de los límites que fije el orden público laboral.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "ajenidad",
+  "simple": "Trabajar para otro, que se queda con los frutos y asume los riesgos del negocio.",
+  "tecnica": "Rasgo de la relación laboral por el cual los frutos del trabajo y los riesgos de la actividad corresponden al empleador y no al trabajador; se usa como indicio junto con la subordinación.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "indicios de laboralidad",
+  "simple": "Señales de la vida real que muestran que alguien en verdad trabaja como empleado.",
+  "tecnica": "Hechos que permiten calificar una relación como laboral aunque se haya pactado otra figura: horario, control, obligación de asistencia, uso de medios del empleador, pago periódico, exclusividad e integración en la organización.",
+  "modulos": [
+   44,
+   46
+  ]
+ },
+ {
+  "termino": "contrato a honorarios",
+  "simple": "Acuerdo para prestar un servicio pagando por boleta, sin ser empleado.",
+  "tecnica": "Contrato civil o administrativo de prestación de servicios independientes, regido por el Código Civil o por reglas del sector público, que pierde su naturaleza si en los hechos concurren los elementos de una relación laboral.",
+  "confundir": "Se confunde con contrato de trabajo cuando hay horario, jefatura y control, pese al nombre.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "trabajador independiente",
+  "simple": "Quien trabaja por cuenta propia, sin jefe ni horario impuesto.",
+  "tecnica": "Persona que presta servicios sin vínculo de subordinación y dependencia, asumiendo el riesgo de su actividad, con un régimen distinto de protección laboral y de seguridad social.",
+  "modulos": [
+   44,
+   46
+  ]
+ },
+ {
+  "termino": "contrato de trabajo (elementos)",
+  "simple": "Lo que debe haber para que exista un contrato de trabajo: servicio, pago y dependencia.",
+  "tecnica": "Elementos esenciales de la relación laboral: prestación de servicios personales, remuneración y vínculo de subordinación o dependencia. Su concurrencia hace aplicable el estatuto laboral con independencia de la denominación del contrato.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "escrituración del contrato",
+  "simple": "Dejar el contrato de trabajo por escrito y firmado dentro del plazo legal.",
+  "tecnica": "Obligación del empleador de constar por escrito el contrato de trabajo, en duplicado, dentro del plazo legal. Su incumplimiento acarrea sanciones y efectos probatorios favorables al trabajador.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "cláusula del contrato de trabajo",
+  "simple": "Cada punto que se acuerda en el contrato: sueldo, horario, lugar y tareas.",
+  "tecnica": "Estipulación contractual que determina funciones, lugar de prestación, jornada, remuneración y demás condiciones. Debe contener las menciones mínimas exigidas por ley y no puede pactar menos que los derechos irrenunciables.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "anexo de contrato",
+  "simple": "Documento firmado después que cambia algo del contrato de trabajo.",
+  "tecnica": "Instrumento escrito, firmado por las partes, que modifica una o más estipulaciones del contrato de trabajo por mutuo acuerdo, sin alterar las restantes.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "ius variandi",
+  "simple": "Facultad del empleador de cambiar algunas condiciones del trabajo, dentro de límites legales.",
+  "tecnica": "Potestad del empleador para alterar unilateralmente ciertos elementos del contrato (naturaleza de los servicios, sitio o jornada) bajo requisitos legales: que no cause menoscabo al trabajador y se respete su calidad. Excederlos habilita acciones del trabajador.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "contrato a plazo fijo",
+  "simple": "Contrato de trabajo que termina en una fecha acordada.",
+  "tecnica": "Contrato de duración determinada que expira al llegar el término pactado. La ley limita su duración y renovaciones; superados los límites, se entiende indefinido.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "contrato indefinido",
+  "simple": "Contrato de trabajo sin fecha de término.",
+  "tecnica": "Contrato de duración no determinada, que se extingue solo por las causales legales; es la regla general de contratación laboral.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "contrato por obra o faena",
+  "simple": "Contrato que dura lo que dura una tarea o proyecto concreto.",
+  "tecnica": "Contrato cuya vigencia se vincula a la ejecución de una obra o servicio determinado y termina al concluir la faena, conforme al Código del Trabajo.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "trabajador agrícola",
+  "simple": "Persona que trabaja en el campo, en cultivos y labores de temporada.",
+  "tecnica": "Trabajador sujeto a normas especiales del Código del Trabajo por la naturaleza estacional de las labores agrícolas, con reglas propias sobre jornada, contratación de temporeros y obligaciones del empleador.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "trabajador de casa particular",
+  "simple": "Persona que hace aseo y cuidados en un hogar a cambio de un pago.",
+  "tecnica": "Persona natural que presta servicios de aseo y asistencia propios del hogar de modo continuo, sujeto a un contrato especial con reglas propias de jornada, descanso y remuneración.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "trabajador artista y de espectáculos",
+  "simple": "Quien trabaja en actividades artísticas, como actores, músicos o técnicos de escena.",
+  "tecnica": "Trabajador que presta servicios en espectáculos o actividades artísticas, sujeto a reglas especiales del Código del Trabajo sobre contrato, jornada y remuneración por funciones, obras o temporadas.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "trabajo infantil",
+  "simple": "Trabajo realizado por menores de edad que la ley prohíbe o limita.",
+  "tecnica": "Actividad laboral de niños, niñas y adolescentes, que el ordenamiento prohíbe bajo la edad mínima legal y regula, con autorizaciones y límites de jornada y de labores, para personas de mayor edad pero menores de dieciocho.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "inclusión laboral de personas con discapacidad",
+  "simple": "Reglas para que las personas con discapacidad puedan trabajar en igualdad.",
+  "tecnica": "Régimen que impone a ciertos empleadores obligaciones de contratación, ajustes razonables y no discriminación respecto de personas con discapacidad, con fiscalización administrativa.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "descanso semanal",
+  "simple": "Días libres a la semana en que no se debe trabajar.",
+  "tecnica": "Derecho del trabajador a días de descanso en la semana, normalmente domingos y festivos, con excepciones legales para actividades que no pueden interrumpirse, con compensación.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "jornada parcial",
+  "simple": "Jornada de trabajo más corta que la completa.",
+  "tecnica": "Jornada pactada que no excede de una proporción de la máxima legal, que genera derechos proporcionales y reglas especiales de remuneración y horas.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "pacto de horas extraordinarias",
+  "simple": "Acuerdo escrito para trabajar horas extra cuando haya necesidad de la empresa.",
+  "tecnica": "Convenio escrito, de duración limitada y renovable, mediante el cual el trabajador acepta realizar horas sobre la jornada ordinaria ante necesidades temporales, con recargo legal sobre el valor hora.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "control de asistencia",
+  "simple": "Sistema donde se anota la hora de entrada y salida del trabajador.",
+  "tecnica": "Mecanismo que debe llevar el empleador para registrar horas de ingreso y salida y otros datos de jornada. Es prueba clave en juicios por horas extras.",
+  "modulos": [
+   44,
+   46
+  ]
+ },
+ {
+  "termino": "jornada pasiva",
+  "simple": "Tiempo que se está a disposición sin trabajar activamente, como en traslados.",
+  "tecnica": "Tiempo que el trabajador permanece a disposición del empleador sin prestar labores efectivas, regulado en ciertos transportes; no se computa como jornada ordinaria.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "turno",
+  "simple": "Horario rotativo en que se reparte el trabajo en varios equipos.",
+  "tecnica": "Organización del trabajo en períodos sucesivos que se alternan entre grupos de trabajadores para cubrir la actividad de forma continua.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "sueldo base",
+  "simple": "Pago fijo mensual que recibe el trabajador, sin extras.",
+  "tecnica": "Remuneración fija, en dinero, por la prestación de servicios en una jornada, que sirve de base para calcular recargos, gratificaciones e indemnizaciones, con un mínimo legal.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "ingreso mínimo",
+  "simple": "Monto mínimo que la ley permite pagar por una jornada completa.",
+  "tecnica": "Remuneración mínima mensual fijada por ley para jornadas completas; su valor se actualiza periódicamente y debe consultarse en la norma vigente.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "comisión",
+  "simple": "Pago que depende del resultado de las ventas realizadas.",
+  "tecnica": "Remuneración variable, calculada sobre un porcentaje del valor de operaciones concretadas por el trabajador.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "asignación",
+  "simple": "Pago adicional por un gasto o condición, como movilización o colación.",
+  "tecnica": "Beneficio pecuniario asociado a una causa específica, que puede o no ser remuneración según su naturaleza; las de movilización, colación y desgaste de herramientas no se consideran remuneración.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "descuento legal",
+  "simple": "Monto que se rebaja del sueldo porque la ley lo exige, como cotizaciones.",
+  "tecnica": "Deducción de la remuneración autorizada por ley o por acuerdo escrito, con límites, destinada a cotizaciones previsionales, impuestos y otras obligaciones.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "liquidación de sueldo",
+  "simple": "Documento que muestra qué se pagó y qué se descontó en el mes.",
+  "tecnica": "Comprobante mensual que detalla haberes, descuentos y líquido a pagar, que el empleador debe entregar al trabajador.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "gratificación",
+  "simple": "Parte de las utilidades o pago adicional que reciben los trabajadores.",
+  "tecnica": "Participación del trabajador en utilidades o beneficio equivalente, pagada según las formas que establece el Código del Trabajo, con topes legales.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "feriado anual",
+  "simple": "Vacaciones pagadas del trabajador.",
+  "tecnica": "Descanso anual remunerado, de duración legal, al que accede el trabajador tras cumplir cierto tiempo de servicios, con reglas sobre acumulación y compensación.",
+  "confundir": "No se pueden cambiar las vacaciones por dinero salvo término del contrato.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "permiso laboral",
+  "simple": "Autorización para ausentarse del trabajo por un motivo legal, como nacimiento o fallecimiento.",
+  "tecnica": "Derecho del trabajador a ausentarse con goce de remuneración en casos previstos por ley, como nacimiento de un hijo, matrimonio o fallecimiento de familiares cercanos.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "prenatal y postnatal",
+  "simple": "Descansos pagados de la madre antes y después del parto.",
+  "tecnica": "Períodos de descanso obligatorio de la trabajadora en torno al parto, con subsidio, de duración legal; el período posterior puede ser compartido en parte con el padre en los términos legales.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "sala cuna",
+  "simple": "Servicio de cuidado de hijos pequeños que ciertas empresas deben ofrecer o pagar.",
+  "tecnica": "Obligación del empleador, con requisitos legales, de proveer o costear el cuidado infantil de trabajadoras con hijos pequeños; su régimen está en reforma, por lo que debe consultarse la norma vigente.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "permiso postnatal parental",
+  "simple": "Tiempo adicional de descanso tras el parto, que puede usar la madre o el padre.",
+  "tecnica": "Período de permiso posterior al descanso postnatal, con subsidio, que puede ejercerse total o parcialmente por madre o padre según la regulación vigente.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "empresa principal",
+  "simple": "La empresa que contrata a otra para que haga parte de su trabajo.",
+  "tecnica": "Empresa que encarga obras o servicios a un contratista, y que responde de obligaciones laborales y previsionales en los términos de la subcontratación.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "contratista",
+  "simple": "Empresa que se obliga a hacer un trabajo para otra, con sus propios trabajadores.",
+  "tecnica": "Empleador que, bajo su propia cuenta y riesgo y con trabajadores bajo su dependencia, ejecuta obras o servicios para una empresa principal.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "empresa de servicios transitorios",
+  "simple": "Empresa que pone trabajadores a disposición de otra por tiempo limitado.",
+  "tecnica": "Empresa que suministra trabajadores a usuarias para labores temporales en los casos que la ley autoriza, bajo contrato de trabajo de servicio transitorio con la empresa suministradora.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "derecho a información y retención",
+  "simple": "Facultad de la empresa principal de exigir antecedentes y retener pagos para cumplir obligaciones laborales.",
+  "tecnica": "Mecanismo por el cual el mandante puede exigir al contratista acreditar el pago de obligaciones laborales y previsionales y retener sumas para pagarlas directamente, para limitar su responsabilidad.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "derecho de reunión y de no discriminación laboral",
+  "simple": "Garantía de que en el trabajo no se discrimine por motivos prohibidos.",
+  "tecnica": "Prohibición de distinciones, exclusiones o preferencias fundadas en motivos arbitrarios en el empleo, con tutela y sanciones frente a actos discriminatorios.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "reglamento interno",
+  "simple": "Documento con las reglas de orden, higiene y seguridad de la empresa.",
+  "tecnica": "Reglamento que debe dictar la empresa que supere cierto tamaño, con normas de orden, higiene y seguridad, obligaciones y prohibiciones y sanciones, sujeto a control administrativo.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "acoso laboral (procedimiento de denuncia)",
+  "simple": "Camino interno o administrativo para denunciar maltrato en el trabajo.",
+  "tecnica": "Vía formal de denuncia ante el empleador o la Dirección del Trabajo, con medidas de resguardo e investigación, prevista para acoso laboral, sexual y violencia en el trabajo. Detalle sujeto a la norma vigente.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "violencia en el trabajo",
+  "simple": "Agresiones o maltrato, físico o verbal, dentro del ámbito laboral.",
+  "tecnica": "Conductas de agresión de terceros o compañeros en el ámbito laboral, que la normativa vigente exige prevenir y sancionar junto con el acoso.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "causal de término del contrato",
+  "simple": "Razón que la ley permite para terminar un contrato de trabajo.",
+  "tecnica": "Causa legal que extingue el vínculo laboral: mutuo acuerdo, renuncia, vencimiento del plazo, conclusión de la obra, caso fortuito, conductas del trabajador o necesidades de la empresa.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "renuncia del trabajador",
+  "simple": "Decisión del propio trabajador de terminar su contrato.",
+  "tecnica": "Término del contrato por voluntad unilateral del trabajador, con aviso previo, sin derecho a indemnización por años de servicio, salvo pacto.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "mutuo acuerdo de las partes",
+  "simple": "Terminar el contrato porque ambas partes lo deciden.",
+  "tecnica": "Causal de término fundada en el consentimiento de empleador y trabajador, que debe constar con claridad y sin vicios en el finiquito o documento respectivo.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "despido disciplinario",
+  "simple": "Despido que se funda en faltas o incumplimientos del trabajador.",
+  "tecnica": "Término del contrato por conductas graves del trabajador previstas por la ley, como incumplimientos graves, faltas de probidad o abandono, que no genera indemnización por años de servicio.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "caducidad del contrato",
+  "simple": "Pérdida del contrato por una falta grave del trabajador.",
+  "tecnica": "Expresión usada para el término del contrato por causales imputables al trabajador, distinta de la caducidad de plazos procesales.",
+  "confundir": "No se confunde con la caducidad de una acción.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "carta de despido",
+  "simple": "Documento que informa al trabajador por qué se le despide.",
+  "tecnica": "Comunicación escrita que el empleador debe entregar con la causal y hechos fundantes, personalmente o por correo, y copia a la Inspección del Trabajo.",
+  "modulos": [
+   44,
+   46
+  ]
+ },
+ {
+  "termino": "indemnización sustitutiva del aviso previo",
+  "simple": "Dinero que se paga cuando no se avisó con anticipación el despido.",
+  "tecnica": "Pago que sustituye el aviso previo del término por necesidades de la empresa, en la forma que fija la ley.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "indemnización por años de servicio",
+  "simple": "Pago que recibe el trabajador por el tiempo trabajado cuando lo despiden sin causa.",
+  "tecnica": "Compensación por término del contrato por necesidades de la empresa u otras causales legales, calculada según años de servicio con topes legales.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "recargo legal de la indemnización",
+  "simple": "Aumento del pago cuando el despido se declara injustificado.",
+  "tecnica": "Incremento porcentual sobre la indemnización por años de servicio cuando el tribunal declara injustificada, indebida o improcedente la causal invocada.",
+  "modulos": [
+   44,
+   46
+  ]
+ },
+ {
+  "termino": "nulidad del despido",
+  "simple": "Sanción que obliga a pagar sueldos si no se pagaron las cotizaciones al despedir.",
+  "tecnica": "Sanción por la cual el empleador que despide sin tener al día las cotizaciones previsionales debe seguir pagando remuneraciones hasta la convalidación del despido, con límites legales.",
+  "modulos": [
+   44,
+   46
+  ]
+ },
+ {
+  "termino": "ley de protección al empleo",
+  "simple": "Reglas que permiten suspender o reducir jornada en crisis, manteniendo el vínculo.",
+  "tecnica": "Régimen excepcional que ha permitido pactos de suspensión o reducción de jornada con apoyo del seguro de cesantía. Su vigencia y contenido deben consultarse en la norma actual.",
+  "modulos": [
+   44,
+   46
+  ]
+ },
+ {
+  "termino": "sindicato",
+  "simple": "Organización de trabajadores para defender sus intereses ante el empleador.",
+  "tecnica": "Organización de trabajadores o empleadores, constituida libremente, para promover y defender sus intereses, con personalidad jurídica otorgada por el depósito de sus estatutos.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "sindicato de empresa",
+  "simple": "Sindicato formado por trabajadores de una misma empresa.",
+  "tecnica": "Organización sindical cuyos afiliados prestan servicios en la misma empresa.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "sindicato interempresa",
+  "simple": "Sindicato que reúne trabajadores de distintas empresas.",
+  "tecnica": "Sindicato integrado por trabajadores de dos o más empleadores distintos.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "sindicato de trabajadores independientes",
+  "simple": "Sindicato de personas que trabajan por cuenta propia.",
+  "tecnica": "Organización formada por trabajadores que no dependen de empleador, para defender sus intereses comunes.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "sindicato de trabajadores transitorios",
+  "simple": "Sindicato de quienes trabajan por temporadas o por obra.",
+  "tecnica": "Organización de trabajadores eventuales o de temporada, reconocida por el Código del Trabajo para su representación colectiva.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "federación y confederación",
+  "simple": "Agrupaciones de sindicatos de distintos niveles.",
+  "tecnica": "Organizaciones sindicales de grado superior: la federación agrupa a sindicatos y la confederación a federaciones y sindicatos, con funciones de representación y apoyo.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "estatutos sindicales",
+  "simple": "Reglas internas del sindicato.",
+  "tecnica": "Normas que rigen la organización, autoridades, derechos y obligaciones de los socios y funcionamiento del sindicato.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "dirigente sindical",
+  "simple": "Trabajador elegido para representar al sindicato.",
+  "tecnica": "Miembro de la directiva sindical con derechos de fuero y permiso para ejercer sus funciones, según la ley.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "cuota sindical",
+  "simple": "Aporte que pagan los socios para sostener el sindicato.",
+  "tecnica": "Contribución ordinaria o extraordinaria de los afiliados, descontada de la remuneración conforme a ley y estatutos.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "afiliación sindical",
+  "simple": "Hacerse miembro de un sindicato.",
+  "tecnica": "Acto voluntario por el cual un trabajador pasa a ser parte de una organización sindical.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "desafuero",
+  "simple": "Autorización judicial para despedir a quien tiene fuero.",
+  "tecnica": "Procedimiento judicial por el cual se solicita levantar la protección del fuero de un trabajador para poder poner término a su contrato por causa legal.",
+  "modulos": [
+   44,
+   45,
+   46
+  ]
+ },
+ {
+  "termino": "negociación colectiva reglada",
+  "simple": "Negociación con etapas y plazos que fija la ley.",
+  "tecnica": "Procedimiento de negociación entre empleador y sindicato u otra agrupación con etapas legales, que puede culminar en contrato colectivo o en huelga.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "negociación colectiva no reglada",
+  "simple": "Negociación sin las etapas formales que fija la ley.",
+  "tecnica": "Negociación directa, sin procedimiento legal, que no otorga fuero ni derecho a huelga.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "proyecto de contrato colectivo",
+  "simple": "Propuesta que presenta el sindicato al empleador para negociar.",
+  "tecnica": "Documento con las cláusulas que los trabajadores proponen en la negociación reglada.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "respuesta del empleador",
+  "simple": "Contestación formal a la propuesta de los trabajadores.",
+  "tecnica": "Documento por el cual el empleador responde al proyecto colectivo, aceptando o proponiendo cambios.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "mediación laboral",
+  "simple": "Intervención de un tercero para ayudar a llegar a acuerdo en la negociación.",
+  "tecnica": "Procedimiento voluntario o legal en que un mediador, normalmente de la Dirección del Trabajo, facilita acuerdo entre las partes.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "arbitraje laboral",
+  "simple": "Decisión de un árbitro que resuelve el conflicto colectivo.",
+  "tecnica": "Mecanismo por el cual las partes encomiendan a un árbitro resolver su conflicto colectivo, con efectos de fallo obligatorio.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "última oferta",
+  "simple": "Propuesta final del empleador antes de la huelga.",
+  "tecnica": "Oferta que el empleador entrega al término del proceso, que los trabajadores votan al decidir sobre la huelga.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "votación de huelga",
+  "simple": "Votación de los trabajadores para decidir si paran o aceptan.",
+  "tecnica": "Acuerdo adoptado por los trabajadores involucrados en la negociación para aprobar o rechazar la última oferta y declarar huelga, bajo reglas legales.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "reemplazo en huelga",
+  "simple": "Contratar a otras personas para hacer las tareas de quienes están en huelga.",
+  "tecnica": "Facultad limitada del empleador para sustituir trabajadores en huelga, sujeta a condiciones legales, con sanciones si es indebido.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "adecuaciones necesarias",
+  "simple": "Ajustes que debe hacer la empresa para mantener servicios esenciales durante la huelga.",
+  "tecnica": "Medidas que el empleador y sindicato deben adoptar para que la empresa funcione en los mínimos indispensables durante la huelga.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "contrato colectivo",
+  "simple": "Contrato que fija las condiciones de trabajo de un grupo de trabajadores.",
+  "tecnica": "Instrumento colectivo celebrado entre empleador y sindicato o grupo de trabajadores como resultado de la negociación reglada.",
+  "confundir": "Distinto del convenio colectivo, de efectos menos protegidos.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "convenio colectivo",
+  "simple": "Acuerdo entre empleador y trabajadores fuera de la negociación reglada.",
+  "tecnica": "Instrumento colectivo celebrado por acuerdo directo, sin procedimiento reglado, que no habilita huelga.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "fallo arbitral",
+  "simple": "Decisión del árbitro en un conflicto colectivo.",
+  "tecnica": "Resolución del árbitro que, a falta de acuerdo, fija las condiciones del instrumento colectivo.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "extensión de beneficios",
+  "simple": "Dar a otros trabajadores los beneficios logrados en la negociación.",
+  "tecnica": "Aplicación de beneficios del instrumento colectivo a trabajadores no afiliados, sujeta al pago de cuota o aporte y a reglas legales.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "piso de la negociación",
+  "simple": "Beneficios mínimos que el nuevo contrato colectivo debe mantener.",
+  "tecnica": "Condiciones del instrumento anterior que sirven de mínimo en la negociación siguiente, conforme a la ley.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "diálogo social",
+  "simple": "Conversación organizada entre trabajadores, empresas y Estado.",
+  "tecnica": "Proceso de consulta, negociación e intercambio entre actores laborales y autoridades sobre políticas del trabajo.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "Organización Internacional del Trabajo",
+  "simple": "Organismo internacional que fija estándares laborales y de libertad sindical.",
+  "tecnica": "Organismo tripartito de Naciones Unidas que adopta convenios y recomendaciones sobre trabajo y supervisa su aplicación por los Estados.",
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "termino": "Juzgado de Letras del Trabajo",
+  "simple": "Tribunal que resuelve conflictos entre trabajadores y empleadores.",
+  "tecnica": "Tribunal de primera instancia con competencia en materias laborales y de seguridad social, que conoce los procedimientos del Código del Trabajo.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "principio de oralidad",
+  "simple": "El juicio se hace hablando en audiencia, no solo por escrito.",
+  "tecnica": "Principio del proceso laboral según el cual las actuaciones se realizan en audiencias orales, con inmediación del juez.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "principio de inmediación",
+  "simple": "El juez debe presenciar directamente las pruebas.",
+  "tecnica": "Principio por el cual el juez conoce directamente las alegaciones y pruebas, sin delegarlas, para dictar sentencia.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "principio de concentración",
+  "simple": "Se trata de resolver todo en pocas audiencias seguidas.",
+  "tecnica": "Principio que busca concentrar los actos procesales en pocas audiencias para evitar dilaciones.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "impulso procesal de oficio",
+  "simple": "El tribunal avanza el juicio sin que las partes tengan que pedirlo.",
+  "tecnica": "Facultad del juez laboral de dar curso progresivo al proceso sin esperar solicitud de parte.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "conciliación laboral",
+  "simple": "Acuerdo entre las partes propuesto por el juez para terminar el conflicto.",
+  "tecnica": "Solución de la controversia por acuerdo, que el juez promueve y aprueba y que produce efecto de sentencia ejecutoriada.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "demanda laboral",
+  "simple": "Escrito con el que el trabajador reclama sus derechos ante el tribunal.",
+  "tecnica": "Acto que inicia el procedimiento laboral, con los hechos, peticiones y fundamentos.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "prueba confesional",
+  "simple": "Declaración de la parte sobre hechos que la perjudican.",
+  "tecnica": "Medio de prueba en que una parte responde bajo juramento preguntas formuladas por la contraria.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "exhibición de documentos",
+  "simple": "Obligación de mostrar documentos pedidos por la otra parte.",
+  "tecnica": "Medida probatoria por la que el tribunal ordena a una parte exhibir documentos en su poder.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "recurso de nulidad laboral",
+  "simple": "Recurso para anular una sentencia laboral por graves errores.",
+  "tecnica": "Recurso ante la Corte de Apelaciones contra sentencias definitivas laborales por infracción de garantías o errores de derecho, y vicios de procedimiento.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "recurso de apelación (laboral)",
+  "simple": "Pedir a un tribunal superior que revise ciertas resoluciones laborales.",
+  "tecnica": "Recurso de alcance limitado en el procedimiento laboral, que procede solo contra ciertas resoluciones definidas por la ley.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "liquidación de cobranza",
+  "simple": "Cálculo de lo que se debe pagar tras la sentencia.",
+  "tecnica": "Operación que determina el monto exacto de lo adeudado al trabajador o a las instituciones previsionales.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "cobranza previsional",
+  "simple": "Cobrar al empleador las cotizaciones que no pagó.",
+  "tecnica": "Procedimiento ejecutivo para obtener el pago de cotizaciones adeudadas por el empleador, por parte de instituciones previsionales.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "Inspección del Trabajo",
+  "simple": "Oficina pública que fiscaliza que se cumplan las leyes laborales.",
+  "tecnica": "Órgano dependiente de la Dirección del Trabajo que fiscaliza el cumplimiento de la normativa laboral y atiende reclamos.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "multa administrativa laboral",
+  "simple": "Sanción en dinero que impone la autoridad por incumplir normas laborales.",
+  "tecnica": "Sanción pecuniaria aplicada por la Dirección del Trabajo, reclamable ante el tribunal.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "reclamo de multa",
+  "simple": "Reclamar judicialmente una sanción de la Inspección del Trabajo.",
+  "tecnica": "Procedimiento por el cual el empleador impugna ante el tribunal la multa impuesta.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "pensión",
+  "simple": "Pago periódico que recibe una persona al retirarse o por invalidez o muerte.",
+  "tecnica": "Prestación en dinero del sistema previsional por vejez, invalidez o sobrevivencia.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "pensión de invalidez",
+  "simple": "Pensión para quien no puede trabajar por enfermedad o accidente.",
+  "tecnica": "Prestación por pérdida de capacidad de trabajo, determinada por comisiones médicas.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "pensión de sobrevivencia",
+  "simple": "Pensión para la familia de la persona fallecida.",
+  "tecnica": "Prestación para cónyuge, hijos y otros beneficiarios tras la muerte del afiliado o pensionado.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "administradora de fondos de pensiones",
+  "simple": "Empresa que administra el ahorro previsional de los trabajadores.",
+  "tecnica": "Entidad que gestiona cuentas individuales de afiliados y otorga prestaciones, bajo fiscalización estatal; su régimen está en reforma.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "cotización previsional",
+  "simple": "Aporte mensual que se descuenta del sueldo para pensión y salud.",
+  "tecnica": "Aporte obligatorio calculado sobre la remuneración para financiar pensiones, salud y otros seguros.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "afiliado",
+  "simple": "Persona inscrita en el sistema de pensiones o de salud.",
+  "tecnica": "Persona que ingresa a un régimen de seguridad social y es sujeto de derechos y obligaciones.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "licencia médica",
+  "simple": "Autorización de reposo del trabajador por enfermedad.",
+  "tecnica": "Documento médico que autoriza ausentarse del trabajo y da derecho a subsidio por incapacidad laboral.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "subsidio por incapacidad laboral",
+  "simple": "Dinero que reemplaza el sueldo mientras se está con licencia.",
+  "tecnica": "Prestación económica pagada durante la licencia médica por el sistema de salud o mutual.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "seguro de accidentes del trabajo",
+  "simple": "Seguro que cubre accidentes y enfermedades causados por el trabajo.",
+  "tecnica": "Régimen de seguridad social obligatorio que protege a trabajadores frente a riesgos laborales, administrado por mutualidades y otras entidades.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "mutualidad",
+  "simple": "Entidad que administra el seguro de accidentes laborales.",
+  "tecnica": "Corporación privada sin fines de lucro que administra el seguro de accidentes del trabajo y enfermedades profesionales.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "enfermedad profesional",
+  "simple": "Enfermedad causada por el trabajo que se hace.",
+  "tecnica": "Patología causada de manera directa por el ejercicio de la profesión o trabajo y que produce incapacidad.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "accidente de trayecto",
+  "simple": "Accidente ocurrido en el camino directo entre la casa y el trabajo.",
+  "tecnica": "Accidente sufrido en el trayecto directo de ida o regreso entre la habitación y el lugar de trabajo.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "comité paritario",
+  "simple": "Grupo de trabajadores y empresa que cuida la seguridad en el trabajo.",
+  "tecnica": "Órgano mixto de representantes de la empresa y trabajadores para vigilar medidas de higiene y seguridad.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "prevención de riesgos",
+  "simple": "Medidas para evitar accidentes y enfermedades laborales.",
+  "tecnica": "Conjunto de acciones, normas y programas que el empleador debe adoptar para proteger la vida y salud de los trabajadores.",
+  "modulos": [
+   46
+  ]
+ },
+ {
+  "termino": "deber de protección del empleador",
+  "simple": "Obligación de cuidar la vida y salud de quienes trabajan.",
+  "tecnica": "Obligación del empleador de adoptar todas las medidas necesarias para proteger eficazmente a los trabajadores.",
+  "modulos": [
+   44,
+   46
+  ]
+ },
+ {
+  "termino": "socio",
+  "simple": "Persona que forma parte de una sociedad aportando algo.",
+  "tecnica": "Persona que aporta capital o trabajo a una sociedad y participa en sus resultados.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "aporte social",
+  "simple": "Lo que cada socio pone en la sociedad: dinero, bienes o trabajo.",
+  "tecnica": "Contribución en dinero, especies o industria con la cual se forma el patrimonio social.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "capital social",
+  "simple": "Suma de aportes que los socios entregan a la sociedad.",
+  "tecnica": "Cifra de aportes comprometidos por los socios que constituye el patrimonio inicial y límite de responsabilidad en algunas formas sociales.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "razón social",
+  "simple": "Nombre bajo el cual actúa una sociedad.",
+  "tecnica": "Denominación de la sociedad, que en ciertos tipos debe incluir nombres de socios.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "objeto social",
+  "simple": "Actividad a la que se dedica la sociedad.",
+  "tecnica": "Giro o actividades que la sociedad se propone realizar, que limita las facultades de administración.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "escritura de constitución",
+  "simple": "Documento donde se crea una sociedad.",
+  "tecnica": "Instrumento público que contiene el pacto social, que luego se inscribe y se publica.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "estatutos sociales",
+  "simple": "Reglas internas que gobiernan la sociedad.",
+  "tecnica": "Conjunto de cláusulas que regulan funcionamiento, administración y derechos de los socios.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "sociedad colectiva",
+  "simple": "Sociedad donde los socios responden con todo su patrimonio personal.",
+  "tecnica": "Sociedad de personas en que los socios responden solidaria e ilimitadamente por las obligaciones sociales.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "sociedad en comandita",
+  "simple": "Sociedad con socios gestores y socios que solo ponen capital.",
+  "tecnica": "Sociedad en que los socios gestores administran y responden ilimitadamente y los comanditarios aportan capital con responsabilidad limitada.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "sociedad comercial",
+  "simple": "Sociedad creada para actos de comercio.",
+  "tecnica": "Sociedad cuyo objeto son actos de comercio, regida por el Código de Comercio y leyes especiales.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "sociedad de personas",
+  "simple": "Sociedad donde importa quién es cada socio.",
+  "tecnica": "Sociedad en que las calidades personales de los socios son determinantes y la cesión de derechos requiere acuerdo.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "sociedad de capital",
+  "simple": "Sociedad donde importa el dinero aportado y no quién lo aporta.",
+  "tecnica": "Sociedad en que el elemento determinante es el capital, con acciones libremente transferibles en principio.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "sociedad anónima abierta",
+  "simple": "Sociedad cuyas acciones se transan en el mercado de valores.",
+  "tecnica": "Sociedad anónima inscrita en el registro de valores, sujeta a fiscalización de la Comisión para el Mercado Financiero.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "sociedad anónima cerrada",
+  "simple": "Sociedad cuyas acciones no se ofrecen al público.",
+  "tecnica": "Sociedad anónima no inscrita en el registro de valores, con menores exigencias de información.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "acción",
+  "simple": "Parte de la propiedad de una sociedad anónima.",
+  "tecnica": "Título representativo de una fracción del capital que otorga derechos económicos y políticos al accionista.",
+  "modulos": [
+   47,
+   49
+  ]
+ },
+ {
+  "termino": "accionista",
+  "simple": "Dueño de acciones de una sociedad.",
+  "tecnica": "Titular de acciones de una sociedad con derechos de voto, dividendo e información.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "dividendo",
+  "simple": "Parte de las ganancias que se reparte a los accionistas.",
+  "tecnica": "Distribución de utilidades de la sociedad entre accionistas conforme a la ley y los estatutos.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "series de acciones",
+  "simple": "Clases de acciones con derechos distintos.",
+  "tecnica": "Categorías de acciones con privilegios o características diferentes, fijadas en estatutos.",
+  "modulos": [
+   47,
+   49
+  ]
+ },
+ {
+  "termino": "junta ordinaria de accionistas",
+  "simple": "Reunión anual de dueños para revisar el balance y elegir directores.",
+  "tecnica": "Junta que se celebra en la época del año que señalan los estatutos para aprobar estados financieros y elegir directorio.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "junta extraordinaria de accionistas",
+  "simple": "Reunión especial de dueños para decidir temas importantes.",
+  "tecnica": "Junta convocada en cualquier tiempo para materias propias de la competencia reservada, como modificaciones estatutarias.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "derecho a voto",
+  "simple": "Poder de los accionistas para decidir en las juntas.",
+  "tecnica": "Facultad de participar y votar en juntas, en proporción a las acciones.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "derecho a retiro",
+  "simple": "Derecho a salirse de la sociedad recibiendo el valor de las acciones.",
+  "tecnica": "Facultad del accionista disidente de que la sociedad le pague el valor de sus acciones en los casos que la ley determina.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "director",
+  "simple": "Persona elegida para integrar el directorio de una sociedad anónima.",
+  "tecnica": "Miembro del órgano de administración, con deberes de diligencia, lealtad y reserva.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "deber de lealtad",
+  "simple": "Obligación de no anteponer el interés propio al de la sociedad.",
+  "tecnica": "Deber del administrador de actuar en interés social, evitando conflictos de interés y usos indebidos de información.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "deber de diligencia",
+  "simple": "Obligación de administrar con el cuidado de una persona prudente.",
+  "tecnica": "Estándar de cuidado exigible al administrador en la gestión de negocios sociales.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "comité de directores",
+  "simple": "Grupo de directores que revisa operaciones sensibles de la sociedad.",
+  "tecnica": "Órgano interno de ciertas sociedades abiertas con funciones de examen de operaciones con partes relacionadas y otras.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "operación con partes relacionadas",
+  "simple": "Negocio entre la sociedad y personas ligadas a ella.",
+  "tecnica": "Acto entre la sociedad y sus directores, gerentes, accionistas controladores u otros vinculados, sujeto a condiciones de equidad.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "gerente",
+  "simple": "Persona que administra el día a día de la empresa.",
+  "tecnica": "Mandatario de la sociedad, nombrado por el directorio, que ejecuta los acuerdos y representa a la sociedad dentro de sus facultades.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "accionista controlador",
+  "simple": "Accionista que decide en la práctica los rumbos de la sociedad.",
+  "tecnica": "Persona o grupo que, por su participación o acuerdos, puede influir decisivamente en la administración.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "minoría",
+  "simple": "Socios con menos votos, que la ley protege de abusos.",
+  "tecnica": "Accionistas que no alcanzan el control y cuentan con derechos de información, impugnación y retiro.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "transformación de sociedad",
+  "simple": "Cambiar el tipo de sociedad sin que la sociedad desaparezca.",
+  "tecnica": "Cambio de la forma jurídica de una sociedad que conserva su personalidad jurídica.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "división de sociedad",
+  "simple": "Repartir una sociedad en dos o más nuevas.",
+  "tecnica": "Operación por la cual una sociedad se divide, con asignación de patrimonio a nuevas sociedades.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "disolución de sociedad",
+  "simple": "Término de la sociedad por causa legal o por acuerdo.",
+  "tecnica": "Extinción del vínculo social por causales legales o estatutarias, que da paso a la liquidación.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "liquidación de sociedad",
+  "simple": "Proceso de vender bienes y pagar deudas al terminar la sociedad.",
+  "tecnica": "Etapa que sigue a la disolución para realizar activos, pagar pasivos y repartir el saldo.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "cooperativa",
+  "simple": "Organización de personas que se unen para hacer actividades útiles a todas.",
+  "tecnica": "Entidad asociativa que busca el beneficio común de sus socios, con gestión democrática y reparto de excedentes según su participación.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "grupo empresarial",
+  "simple": "Conjunto de empresas bajo un mismo control.",
+  "tecnica": "Conjunto de sociedades con relaciones de propiedad o de dirección común.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "empresa filial y coligada",
+  "simple": "Empresas controladas por otra o con participación importante de otra.",
+  "tecnica": "La filial está controlada por una matriz; la coligada tiene participación relevante sin control.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "protocolo familiar",
+  "simple": "Acuerdo escrito de una familia sobre cómo manejar su empresa.",
+  "tecnica": "Instrumento que regula relaciones entre la familia, la propiedad y la gestión de una empresa familiar, y su sucesión.",
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "termino": "contrato mercantil",
+  "simple": "Contrato que se hace en el ámbito del comercio.",
+  "tecnica": "Acuerdo regulado por el Código de Comercio y leyes especiales, con reglas propias de buena fe y formalidad.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "acto de comercio",
+  "simple": "Operación que la ley considera propia del comercio.",
+  "tecnica": "Actos que la ley califica de mercantiles, determinantes para aplicar el Código de Comercio.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "comerciante",
+  "simple": "Persona que se dedica de forma habitual a actos de comercio.",
+  "tecnica": "Quien ejerce actividades mercantiles habituales. Esta calidad determina la aplicación del Código de Comercio y de obligaciones como llevar contabilidad, conforme a la ley.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "compraventa mercantil",
+  "simple": "Compra y venta de bienes con fines de reventa.",
+  "tecnica": "Compraventa de cosas muebles para su reventa o arrendamiento, regida por reglas comerciales.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "contrato de suministro",
+  "simple": "Acuerdo para entregar bienes de manera periódica.",
+  "tecnica": "Contrato en que una parte se obliga a entregar prestaciones periódicas o continuas a cambio de un precio.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "mandato mercantil",
+  "simple": "Encargo para hacer negocios por cuenta de otro.",
+  "tecnica": "Contrato en que el mandatario ejecuta actos de comercio por cuenta del mandante.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "comisión mercantil",
+  "simple": "Encargo de hacer una operación a nombre propio y por cuenta de otro.",
+  "tecnica": "Mandato en que el comisionista actúa en su nombre, por cuenta del comitente.",
+  "confundir": "Distinto del mandato: el comisionista contrata a nombre propio.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "contrato de agencia",
+  "simple": "Acuerdo para promover negocios de otro de forma estable.",
+  "tecnica": "Contrato en que el agente promueve operaciones por cuenta del empresario, de manera independiente.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "contrato de distribución",
+  "simple": "Acuerdo para vender los productos de un fabricante.",
+  "tecnica": "Contrato en que un distribuidor adquiere y revende productos del proveedor dentro de condiciones pactadas.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "franquicia",
+  "simple": "Derecho a usar la marca y el sistema de negocio de otro.",
+  "tecnica": "Contrato por el cual el franquiciante otorga licencia de marca y modelo de negocio al franquiciado a cambio de contraprestación.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "contrato de transporte",
+  "simple": "Acuerdo para llevar personas o mercancías de un lugar a otro.",
+  "tecnica": "Contrato por el cual el porteador se obliga a trasladar personas o cosas, por un precio.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "conocimiento de embarque",
+  "simple": "Documento que prueba el transporte de mercancías por mar.",
+  "tecnica": "Título representativo de mercancías transportadas, con valor probatorio y de entrega.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "leasing",
+  "simple": "Arriendo de un bien con opción de compra al final.",
+  "tecnica": "Contrato de arrendamiento con opción de compra, usado como financiamiento.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "contrato de colaboración empresarial",
+  "simple": "Acuerdo para trabajar juntos sin fundirse en una sola empresa.",
+  "tecnica": "Pacto entre empresas para ejecutar un proyecto común sin crear sociedad.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "cuentas en participación",
+  "simple": "Negocio donde un gestor actúa y otro aporta y comparte resultados.",
+  "tecnica": "Contrato en que el gestor actúa en su nombre y el partícipe aporta y comparte beneficios, sin personalidad jurídica propia.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "joint venture",
+  "simple": "Alianza de empresas para un proyecto común.",
+  "tecnica": "Acuerdo, de estructura variable, para realizar un negocio conjunto mediante sociedad o contrato.",
+  "modulos": [
+   48,
+   49
+  ]
+ },
+ {
+  "termino": "fianza y aval",
+  "simple": "Garantía en que un tercero se obliga a pagar si el deudor no cumple.",
+  "tecnica": "Garantías personales: en la fianza un tercero se obliga a cumplir; el aval lo hace en títulos de crédito.",
+  "modulos": [
+   48,
+   50
+  ]
+ },
+ {
+  "termino": "mediación comercial",
+  "simple": "Procedimiento para resolver conflictos con ayuda de un tercero neutral.",
+  "tecnica": "Mecanismo voluntario donde un mediador facilita el acuerdo. El mediador no decide el conflicto; el acuerdo alcanzado vale como contrato entre las partes y puede hacerse cumplir en la forma que corresponda.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "carta de intención",
+  "simple": "Documento previo donde las partes expresan su interés en negociar.",
+  "tecnica": "Escrito de pre-contrato que fija bases de la negociación; su obligatoriedad depende de lo pactado.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "acuerdo de confidencialidad",
+  "simple": "Pacto de no revelar información reservada.",
+  "tecnica": "Contrato por el cual las partes protegen información sensible compartida en una negociación.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "cierre de la operación",
+  "simple": "Momento final en que se firman y pagan los acuerdos de una compra de empresa.",
+  "tecnica": "Etapa en que se cumplen condiciones, se firman transferencias y se paga el precio.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "cláusula de indemnización",
+  "simple": "Cláusula que obliga a compensar daños por incumplimientos.",
+  "tecnica": "Estipulación que fija la responsabilidad de una parte por incumplimiento de declaraciones y garantías.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "ajuste de precio",
+  "simple": "Corrección del precio de compra según cifras reales.",
+  "tecnica": "Mecanismo contractual para modificar el precio tras el cierre según balances de referencia.",
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "termino": "startup",
+  "simple": "Empresa joven con ideas nuevas y gran potencial de crecimiento.",
+  "tecnica": "Emprendimiento de base innovadora con escalabilidad, sin categoría jurídica propia; se organiza mediante figuras societarias existentes.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "vesting",
+  "simple": "Obtener poco a poco el derecho a las acciones con el tiempo.",
+  "tecnica": "Mecanismo contractual de adquisición gradual de derechos sobre acciones o participaciones.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "cliff",
+  "simple": "Plazo inicial en que no se obtiene nada del vesting.",
+  "tecnica": "Período mínimo de permanencia antes de consolidar derechos. Si el fundador o trabajador se retira antes de ese período, no consolida derecho alguno; superado, suele consolidar una parte y el resto se gana gradualmente.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "opciones de acciones",
+  "simple": "Derecho a comprar acciones a un precio fijado.",
+  "tecnica": "Instrumento que da derecho a adquirir acciones bajo condiciones. Se usan como compensación a equipos; el titular decide si ejerce la opción pagando el precio pactado, según el plan respectivo y sus condiciones.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "inversionista ángel",
+  "simple": "Persona que invierte su dinero en emprendimientos tempranos.",
+  "tecnica": "Inversionista individual que aporta capital en etapas iniciales. Suele aportar además experiencia y contactos, y se incorpora al emprendimiento mediante aumento de capital o instrumento convertible.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "ronda de inversión",
+  "simple": "Etapa en que una startup recibe dinero de inversionistas.",
+  "tecnica": "Proceso de captación de capital con documentación, valorización y condiciones.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "nota convertible",
+  "simple": "Préstamo que luego se convierte en acciones.",
+  "tecnica": "Instrumento de deuda convertible en capital bajo condiciones futuras. Mientras no se convierte es una deuda; al ocurrir el evento pactado, como una ronda posterior, el monto adeudado se transforma en acciones con las condiciones acordadas.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "SAFE",
+  "simple": "Acuerdo para recibir acciones futuras a cambio de dinero hoy.",
+  "tecnica": "Instrumento de inversión convertible en capital en una ronda futura; su uso en Chile debe verificarse.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "cláusula antidilución",
+  "simple": "Cláusula que protege al inversionista si se emiten acciones más baratas.",
+  "tecnica": "Mecanismo que ajusta la participación del inversionista ante emisiones a menor valor.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "dilución",
+  "simple": "Pérdida de porcentaje de propiedad cuando entran nuevos socios.",
+  "tecnica": "Reducción del porcentaje de participación por nuevas emisiones. Ocurre cuando entran inversionistas con nuevas acciones y los socios previos mantienen sus acciones pero con menor porcentaje sobre el total.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "derecho de arrastre",
+  "simple": "Obligación de vender si la mayoría vende.",
+  "tecnica": "Cláusula que permite a ciertos socios obligar a los demás a vender en una operación.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "derecho de acompañamiento",
+  "simple": "Derecho a vender junto con quien vende.",
+  "tecnica": "Cláusula que permite al socio minoritario sumarse a una venta.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "preferencia de liquidación",
+  "simple": "Prioridad del inversionista para recuperar su dinero.",
+  "tecnica": "Cláusula que otorga prioridad en el pago al liquidar o vender la sociedad.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "term sheet",
+  "simple": "Resumen no vinculante de las condiciones de una inversión.",
+  "tecnica": "Documento previo con términos básicos de una ronda. Suele regular valorización, derechos del inversionista y gobierno, y normalmente solo obliga en confidencialidad y exclusividad; el contrato definitivo se firma después.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "valorización de empresa",
+  "simple": "Cálculo de cuánto vale una empresa.",
+  "tecnica": "Estimación del valor económico de una sociedad. Sirve de base para fijar el precio de acciones en rondas y ventas, mediante métodos como flujos descontados o comparables, y es objeto de negociación.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "financiamiento colectivo",
+  "simple": "Reunir dinero de muchas personas para un proyecto.",
+  "tecnica": "Mecanismo de captación de recursos de múltiples aportantes mediante plataforma; régimen sujeto a norma vigente.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "salida del emprendimiento",
+  "simple": "Cómo los inversionistas recuperan su inversión.",
+  "tecnica": "Venta de la empresa, venta de participación u oferta pública que permite liquidar la inversión.",
+  "modulos": [
+   49
+  ]
+ },
+ {
+  "termino": "prenda general de los acreedores",
+  "simple": "Todos los bienes del deudor sirven para pagar sus deudas.",
+  "tecnica": "Derecho de los acreedores a perseguir el patrimonio del deudor, salvo bienes inembargables.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "preferencia de créditos",
+  "simple": "Orden en que se pagan las deudas cuando no alcanza para todos.",
+  "tecnica": "Prelación legal de pago entre acreedores, por clases. Se rige por las reglas de prelación del Código Civil y leyes especiales, que ordenan los créditos por clases y determinan quién cobra primero sobre el producto de la realización.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "crédito privilegiado",
+  "simple": "Deuda que se paga antes que otras.",
+  "tecnica": "Crédito favorecido por la ley con prioridad de pago. Los privilegios los fija la ley y no las partes; se agrupan por clases y se pagan con preferencia sobre los créditos comunes en la distribución del producto.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "crédito valista",
+  "simple": "Deuda sin garantía ni privilegio.",
+  "tecnica": "Crédito común, que se paga con lo que quede tras los preferentes.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "cobranza judicial",
+  "simple": "Cobro de una deuda mediante tribunales.",
+  "tecnica": "Gestión de cobro realizada mediante procedimientos judiciales. Se ejerce mediante demanda ejecutiva u otro procedimiento y permite medidas como embargo y remate de bienes del deudor, bajo control del tribunal.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "cobranza extrajudicial",
+  "simple": "Cobro de deudas sin ir a tribunales.",
+  "tecnica": "Gestiones de cobro por vías amistosas o administrativas, sujetas a límites legales de conducta.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "prescripción de la deuda",
+  "simple": "Pérdida del derecho a cobrar por el paso del tiempo.",
+  "tecnica": "Extinción de acciones por el transcurso del tiempo legal sin ejercerlas.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "oposición a la ejecución",
+  "simple": "Defensa del deudor contra el cobro.",
+  "tecnica": "Escrito mediante el cual el ejecutado opone excepciones en el juicio ejecutivo.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "veedor",
+  "simple": "Persona que supervisa el proceso de reorganización.",
+  "tecnica": "Auxiliar del procedimiento concursal que fiscaliza la administración durante la reorganización.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "liquidador",
+  "simple": "Persona que vende los bienes del deudor en una liquidación.",
+  "tecnica": "Auxiliar designado para realizar los bienes y pagar a acreedores.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "Superintendencia de Insolvencia y Reemprendimiento",
+  "simple": "Organismo que supervisa procesos de insolvencia.",
+  "tecnica": "Servicio público que fiscaliza a veedores, liquidadores y otros participantes concursales.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "verificación de créditos",
+  "simple": "Acreditar ante el proceso la deuda que se tiene contra el deudor.",
+  "tecnica": "Trámite por el cual los acreedores justifican sus créditos en el concurso.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "junta de acreedores",
+  "simple": "Reunión de acreedores para decidir sobre el concurso.",
+  "tecnica": "Asamblea de acreedores que adopta decisiones, como aprobar un acuerdo.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "acuerdo de reorganización",
+  "simple": "Pacto entre deudor y acreedores para pagar de otra forma.",
+  "tecnica": "Convenio que modifica obligaciones del deudor y evita su liquidación.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "persona deudora",
+  "simple": "Persona natural en situación de sobreendeudamiento.",
+  "tecnica": "Persona natural que puede acceder a procedimientos concursales propios. Puede acudir a procedimientos de renegociación o liquidación voluntaria o forzosa, según la normativa concursal vigente, que debe consultarse.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "renegociación de deudas",
+  "simple": "Nuevo acuerdo de pago para una persona endeudada.",
+  "tecnica": "Procedimiento concursal para repactar deudas de personas naturales. Busca un acuerdo con los acreedores bajo supervisión de la autoridad concursal y del tribunal, para reorganizar el pago de pasivos sin liquidar de inmediato.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "delito concursal",
+  "simple": "Delito cometido en el contexto de una insolvencia.",
+  "tecnica": "Conductas penadas, como ocultar bienes, vinculadas al concurso. Se tipifican en el Código Penal y leyes especiales, e incluyen conductas fraudulentas de deudor o terceros; su detalle debe verificarse en la norma vigente.",
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "termino": "insolvencia transfronteriza",
+  "simple": "Concurso con bienes o acreedores en varios países.",
+  "tecnica": "Procedimiento con elementos extranjeros, regido por reglas de reconocimiento. Plantea cuestiones de jurisdicción, reconocimiento de procedimientos extranjeros y cooperación entre tribunales, y se estudia con modelos comparados de insolvencia internacional.",
+  "modulos": [
+   50
+  ]
+ }
+]

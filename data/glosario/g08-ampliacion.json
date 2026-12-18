@@ -1,0 +1,1493 @@
+[
+ {
+  "termino": "tributo",
+  "simple": "Pago obligatorio que las personas y empresas hacen al Estado para financiar los gastos públicos.",
+  "tecnica": "Prestación pecuniaria exigida coactivamente por el Estado en ejercicio de su potestad de imperio, establecida por ley, para financiar el gasto público. Comprende impuestos, tasas y contribuciones, que se distinguen según exista o no una contraprestación directa al contribuyente.",
+  "confundir": "No todo tributo es impuesto: la tasa se paga por un servicio específico recibido.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "impuesto",
+  "simple": "Pago al Estado que no da nada a cambio en forma directa; sirve para financiar el gasto de todos.",
+  "tecnica": "Especie de tributo cuyo hecho gravado es independiente de toda actividad estatal específica respecto del contribuyente. Se establece por ley y se destina a financiar necesidades generales del Estado.",
+  "confundir": "Se confunde con tasa, que sí remunera un servicio determinado.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "tasa",
+  "simple": "Pago por un servicio concreto que el Estado presta a quien lo pide, como un trámite.",
+  "tecnica": "Tributo que remunera un servicio o actuación individualizable de un órgano público prestado al contribuyente. A diferencia del impuesto, existe una contraprestación directa, aunque su fijación sigue sometida a reserva legal.",
+  "confundir": "No es lo mismo que impuesto: este no tiene contraprestación directa.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "contribución de bienes raíces",
+  "simple": "Impuesto que se paga cada año por ser dueño de una casa, terreno u otro inmueble.",
+  "tecnica": "Impuesto territorial que grava la propiedad raíz según su avalúo fiscal, administrado por el Servicio de Impuestos Internos y recaudado a favor de las municipalidades. Su pago recae sobre el propietario, con regímenes de exención que deben verificarse en la norma vigente.",
+  "confundir": "Se llama «contribución» pero es un impuesto, no una cuota por servicios.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "avalúo fiscal",
+  "simple": "Valor que el Estado le asigna a una propiedad para calcular los impuestos que debe pagar.",
+  "tecnica": "Valor de un inmueble determinado administrativamente por el Servicio de Impuestos Internos, que sirve de base imponible para el impuesto territorial. Se reajusta mediante procesos de reavalúo conforme a la normativa vigente.",
+  "confundir": "No es el valor comercial ni el precio de venta.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "base imponible",
+  "simple": "Monto sobre el cual se calcula el impuesto que hay que pagar.",
+  "tecnica": "Magnitud económica, determinada según la ley, a la que se aplica la tasa o alícuota para establecer el monto del impuesto. Su correcta determinación es elemento esencial de la obligación tributaria.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "tasa impositiva",
+  "simple": "Porcentaje que se aplica sobre el monto gravado para saber cuánto impuesto se paga.",
+  "tecnica": "Alícuota o proporción fijada por la ley que, aplicada a la base imponible, determina el monto del impuesto. Puede ser proporcional o progresiva, según varíe o no con el nivel de la base.",
+  "confundir": "No confundir con la tasa como tributo por un servicio.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "contribuyente",
+  "simple": "Persona o empresa que debe pagar un impuesto.",
+  "tecnica": "Sujeto pasivo de la obligación tributaria, es decir, la persona natural o jurídica sobre quien recae el deber de pagar el impuesto por haberse verificado en su respecto el hecho gravado, o a quien la ley impone deberes formales.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "sujeto pasivo",
+  "simple": "Quien tiene que pagar el impuesto o cumplir lo que la ley tributaria le exige.",
+  "tecnica": "En la relación tributaria, persona obligada al cumplimiento de la prestación tributaria, ya sea como contribuyente o como responsable por deuda ajena. Se contrapone al sujeto activo, que es el Estado acreedor.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "sujeto activo",
+  "simple": "El Estado o ente público que tiene derecho a cobrar el impuesto.",
+  "tecnica": "Titular del crédito tributario que puede exigir su pago al sujeto pasivo. En Chile corresponde al Fisco o a entes con potestad de recaudación autorizada por ley, como las municipalidades en ciertos tributos.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "principio de legalidad tributaria",
+  "simple": "Solo una ley puede crear o cambiar impuestos; ni una autoridad ni un reglamento pueden hacerlo por sí solos.",
+  "tecnica": "Garantía constitucional conforme a la cual los elementos esenciales del tributo, como hecho gravado, sujetos, base y tasa, deben estar establecidos en una norma con rango legal. Opera como límite a la potestad tributaria del Estado.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "igualdad tributaria",
+  "simple": "Los impuestos deben tratar de igual forma a quienes están en la misma situación y no discriminar sin razón.",
+  "tecnica": "Principio constitucional que exige que la carga tributaria se distribuya con criterios objetivos, sin diferencias arbitrarias entre contribuyentes en situación equivalente. Se vincula con la proporcionalidad y la prohibición de tributos manifiestamente desproporcionados o injustos.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "no confiscatoriedad",
+  "simple": "Los impuestos no pueden ser tan altos que le quiten a la persona lo que es suyo.",
+  "tecnica": "Límite constitucional a la potestad tributaria que prohíbe que un tributo, por su magnitud, afecte la esencia del derecho de propiedad o de otras garantías, equivaliendo en la práctica a una privación del patrimonio.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "exención tributaria",
+  "simple": "Caso en que la ley dice que, aunque se cumpla la situación gravada, no se paga el impuesto.",
+  "tecnica": "Disposición legal que, verificado el hecho gravado, dispensa del pago del tributo en todo o parte. Es de interpretación estricta y debe estar contemplada expresamente en la ley.",
+  "confundir": "No es lo mismo que no afectación, donde ni siquiera nace el hecho gravado.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "hecho gravado",
+  "simple": "Situación que, cuando ocurre, hace nacer la obligación de pagar un impuesto.",
+  "tecnica": "Presupuesto de hecho descrito por la ley cuya verificación da origen a la obligación tributaria. Su análisis comprende aspectos materiales, personales, espaciales y temporales.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "obligación tributaria",
+  "simple": "Deber de pagar un impuesto que nace cuando se cumple lo que la ley describe.",
+  "tecnica": "Vínculo jurídico de derecho público entre el Estado y el contribuyente, de fuente legal, por el cual este debe pagar una suma de dinero al verificarse el hecho gravado. Se distingue de los deberes formales, que son obligaciones de hacer o no hacer.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "norma general antielusión",
+  "simple": "Regla que permite al Fisco desconocer operaciones hechas solo para no pagar impuestos.",
+  "tecnica": "Cláusula contenida en el Código Tributario que faculta a la autoridad para desconocer los efectos tributarios de actos o negocios jurídicos abusivos o simulados que eluden el hecho gravado, previo procedimiento judicial especial. Su aplicación debe verificarse en el texto vigente.",
+  "confundir": "No sanciona evasión: persigue la elusión, que no es necesariamente delito.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "abuso de formas jurídicas",
+  "simple": "Usar contratos o estructuras legales solo para pagar menos impuesto, sin una razón real de negocio.",
+  "tecnica": "Figura asociada a la elusión en que se emplean actos o negocios con apariencia legal, pero sin efecto económico propio relevante, para evitar el hecho gravado o reducir su base. Es objeto de control por la norma antielusión.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "simulación tributaria",
+  "simple": "Fingir un acto o negocio que en realidad no es el que se hizo, para pagar menos impuesto.",
+  "tecnica": "Disimulo del verdadero negocio celebrado mediante otro aparente, con fines de ocultar o alterar los efectos tributarios. Puede dar lugar a sanciones administrativas y, en ciertos casos, a responsabilidad penal.",
+  "confundir": "Se confunde con elusión; la simulación implica ocultar la realidad del acto.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "sociedad de inversiones",
+  "simple": "Empresa creada para administrar inversiones de sus socios, no para producir bienes o servicios.",
+  "tecnica": "Persona jurídica cuyo objeto principal es mantener y administrar activos financieros o participaciones. Su tratamiento tributario depende del régimen aplicable, que debe consultarse en la normativa vigente.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "contabilidad tributaria",
+  "simple": "Registros de la empresa que sirven para calcular y justificar los impuestos que paga.",
+  "tecnica": "Conjunto de libros y registros que el contribuyente obligado debe llevar conforme al Código Tributario y a las instrucciones del Servicio de Impuestos Internos, base para determinar rentas y respaldar su declaración.",
+  "modulos": [
+   51,
+   53
+  ]
+ },
+ {
+  "termino": "inicio de actividades",
+  "simple": "Aviso formal al Servicio de Impuestos Internos de que una persona o empresa comienza a trabajar o a vender.",
+  "tecnica": "Trámite obligatorio ante el Servicio de Impuestos Internos por el cual el contribuyente declara el comienzo de actividades susceptibles de generar rentas afectas a impuesto. Es presupuesto para obtener rol único tributario y emitir documentos tributarios.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "rol único tributario",
+  "simple": "Número de identificación que usan personas y empresas para sus trámites tributarios.",
+  "tecnica": "Identificador único asignado a personas naturales y jurídicas que permite individualizarlas ante el Servicio de Impuestos Internos y otros órganos. Es indispensable para el cumplimiento de obligaciones tributarias.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "documento tributario electrónico",
+  "simple": "Factura, boleta u otro papel de venta emitido por medios electrónicos y reconocido por el Fisco.",
+  "tecnica": "Instrumento de respaldo de operaciones, como facturas o boletas, emitido y registrado por medios electrónicos según los requisitos del Servicio de Impuestos Internos. Sirve para acreditar transacciones y ejercer derechos tributarios, como el crédito fiscal.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "factura",
+  "simple": "Documento que un vendedor entrega para registrar una venta, con datos del comprador y los impuestos.",
+  "tecnica": "Documento tributario que respalda una operación comercial, detallando bienes o servicios, precio e impuestos. Puede constituir título ejecutivo en ciertos casos conforme a su ley especial y, además, es base para el crédito fiscal.",
+  "confundir": "No equivale a boleta: esta se entrega a consumidores finales.",
+  "modulos": [
+   51,
+   54
+  ]
+ },
+ {
+  "termino": "boleta",
+  "simple": "Comprobante que se entrega a quien compra como consumidor final.",
+  "tecnica": "Documento tributario emitido por vendedores o prestadores de servicios a consumidores finales que acredita la operación y el impuesto cobrado. No da derecho a crédito fiscal en la forma de la factura.",
+  "confundir": "Distinta de la factura, que identifica al comprador y habilita crédito fiscal.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "declaración de impuestos",
+  "simple": "Informe que se presenta al Servicio de Impuestos Internos con los ingresos y datos para calcular el impuesto.",
+  "tecnica": "Acto por el cual el contribuyente informa a la administración tributaria los antecedentes de su situación fiscal, en la forma y plazos que determina la ley, y que sirve de base para liquidar o pagar el tributo.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "operación renta",
+  "simple": "Período anual en que las personas y empresas declaran sus rentas del año anterior.",
+  "tecnica": "Proceso anual de declaración y pago o devolución del impuesto a la renta por los ingresos del año comercial precedente, según las fechas que fije la autoridad tributaria cada año.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "devolución de impuestos",
+  "simple": "Dinero que el Fisco regresa al contribuyente cuando pagó de más.",
+  "tecnica": "Restitución al contribuyente de sumas pagadas o retenidas en exceso respecto de su obligación tributaria, previa solicitud o determinación, conforme a las reglas del Código Tributario y de la ley de impuesto a la renta.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "retención de impuestos",
+  "simple": "Descuento que un tercero hace de un pago para enterarlo al Fisco por cuenta de otro.",
+  "tecnica": "Mecanismo por el cual un tercero, obligado por ley, deduce del pago que efectúa una suma por concepto de impuesto y la entera al Fisco. El retenedor responde por lo retenido.",
+  "confundir": "Distinta del pago provisional, que hace el propio contribuyente.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "pago provisional mensual",
+  "simple": "Anticipo mensual de impuestos que las empresas pagan antes de la declaración anual.",
+  "tecnica": "Anticipo de impuestos que se imputa contra el impuesto anual definitivo, calculado habitualmente sobre ingresos mensuales. Si excede lo adeudado, puede dar derecho a devolución.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "renta",
+  "simple": "Ganancia o ingreso que una persona o empresa obtiene y que la ley considera sujeto a impuesto.",
+  "tecnica": "En el derecho tributario, ingresos que constituyen utilidades o beneficios que rinda una cosa o actividad y todos los beneficios, cualquiera sea su origen, naturaleza o denominación, según la definición legal. Su alcance debe leerse en la ley de impuesto a la renta vigente.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "ingreso no constitutivo de renta",
+  "simple": "Dinero que recibes pero que la ley dice que no cuenta como ganancia para efectos de impuesto.",
+  "tecnica": "Percepción que, por disposición expresa de la ley, no se considera renta y por tanto no tributa con impuesto a la renta. Debe distinguirse de la renta exenta, que sí es renta pero está dispensada del pago.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "impuesto de primera categoría",
+  "simple": "Impuesto que pagan las empresas por las utilidades de su actividad.",
+  "tecnica": "Impuesto a la renta que grava las rentas del capital y de actividades comerciales, industriales, mineras y otras, obtenidas por empresas y ciertos contribuyentes. Su régimen específico debe consultarse en la normativa vigente.",
+  "confundir": "Se distingue del impuesto de segunda categoría, que grava rentas del trabajo.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "impuesto de segunda categoría",
+  "simple": "Impuesto que pagan trabajadores dependientes y algunos profesionales sobre sus sueldos.",
+  "tecnica": "Impuesto a la renta que grava las rentas del trabajo, sean de trabajadores dependientes, o de ciertas actividades profesionales. Su aplicación, tramos y mecanismos de retención deben verificarse en la norma vigente.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "impuesto global complementario",
+  "simple": "Impuesto anual que pagan las personas por el total de sus ingresos del año.",
+  "tecnica": "Impuesto personal y progresivo que grava la renta global de las personas naturales residentes en Chile, sumando distintas fuentes. Las empresas pueden usar créditos asociados al impuesto de primera categoría, según el régimen vigente.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "impuesto adicional",
+  "simple": "Impuesto que paga quien no vive ni tiene domicilio en Chile por rentas obtenidas en el país.",
+  "tecnica": "Impuesto final aplicable a personas sin domicilio ni residencia en Chile, por rentas de fuente chilena, normalmente retenido en el momento del pago o remesa. Sus tasas y excepciones deben consultarse en la norma vigente.",
+  "modulos": [
+   51,
+   52
+  ]
+ },
+ {
+  "termino": "residencia tributaria",
+  "simple": "Lugar donde una persona o empresa se considera vinculada para efectos de pagar impuestos.",
+  "tecnica": "Vínculo de una persona con un Estado que lo faculta a gravar su renta mundial. Se determina según criterios legales como el domicilio o la permanencia, y es central en los convenios para evitar la doble tributación.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "renta de fuente chilena",
+  "simple": "Ingresos que provienen de bienes o actividades en Chile y que pagan impuesto aquí.",
+  "tecnica": "Rentas que, según la ley, tienen su origen en bienes situados o actividades desarrolladas en el país, por lo que quedan afectas a impuesto aunque el perceptor sea extranjero.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "convenio para evitar la doble tributación",
+  "simple": "Tratado entre países para que una misma ganancia no pague impuestos dos veces.",
+  "tecnica": "Tratado internacional bilateral que reparte entre los Estados contratantes la potestad de gravar ciertas rentas y establece métodos para evitar o mitigar la doble imposición, así como cooperación entre administraciones tributarias.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "intercambio de información tributaria",
+  "simple": "Cooperación entre autoridades de distintos países para compartir datos y controlar impuestos.",
+  "tecnica": "Mecanismo previsto en convenios y acuerdos por el cual administraciones tributarias de diferentes Estados se transmiten información relevante para determinar impuestos y combatir la evasión, con resguardos de confidencialidad.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "régimen de renta atribuida",
+  "simple": "Forma de tributar en que los dueños pagan impuesto por las utilidades de la empresa, se retiren o no.",
+  "tecnica": "Denominación usada para un régimen tributario en que las rentas se atribuyen a los propietarios en el año en que se generan. Su vigencia y modalidades actuales PENDIENTE DE VERIFICAR en la normativa vigente.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "régimen pro pyme",
+  "simple": "Forma simplificada de tributar pensada para empresas pequeñas y medianas.",
+  "tecnica": "Régimen tributario de contabilidad simplificada previsto para micro, pequeñas y medianas empresas, que ofrece beneficios y reglas especiales. Requisitos y alcance PENDIENTE DE VERIFICAR en la norma vigente.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "débito fiscal",
+  "simple": "El IVA que cobra el vendedor a sus clientes y debe entregar al Fisco.",
+  "tecnica": "Monto del impuesto al valor agregado que el vendedor o prestador recarga en sus operaciones afectas. Se compara con el crédito fiscal para determinar el impuesto por pagar.",
+  "confundir": "Se compensa con el crédito fiscal.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "remanente de crédito fiscal",
+  "simple": "Saldo de IVA a favor que queda cuando el IVA pagado en compras supera el cobrado en ventas.",
+  "tecnica": "Excedente del crédito fiscal sobre el débito fiscal de un período, que puede imputarse a períodos siguientes o solicitarse en ciertos casos conforme a la ley de impuesto a las ventas y servicios.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "exportación",
+  "simple": "Venta de bienes o servicios al extranjero.",
+  "tecnica": "Operación de salida de bienes o prestación de servicios a personas fuera del territorio, que en materia tributaria suele recibir un tratamiento especial en el impuesto al valor agregado para no gravar el consumo en el exterior.",
+  "modulos": [
+   51,
+   52
+  ]
+ },
+ {
+  "termino": "impuesto a la herencia",
+  "simple": "Impuesto que se paga al recibir bienes de una persona fallecida.",
+  "tecnica": "Tributo que grava las asignaciones por causa de muerte, calculado sobre el valor de la masa hereditaria según reglas de la ley sobre impuesto a las herencias, asignaciones y donaciones. Los montos y tramos deben consultarse en la norma vigente.",
+  "modulos": [
+   51,
+   25
+  ]
+ },
+ {
+  "termino": "impuesto a las donaciones",
+  "simple": "Impuesto por recibir bienes en vida como regalo de otra persona.",
+  "tecnica": "Tributo que grava las donaciones entre vivos, en los términos de la ley sobre herencias, asignaciones y donaciones. Rigen reglas de insinuación y de valoración que deben verificarse en la norma vigente.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "patente municipal",
+  "simple": "Permiso y pago anual a la municipalidad para poder operar un negocio.",
+  "tecnica": "Tributo municipal que habilita el ejercicio de una actividad lucrativa en una comuna, calculado conforme a reglas de la ley de rentas municipales. Su cumplimiento es requisito para funcionar legalmente.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "derechos municipales",
+  "simple": "Pagos que se hacen a la municipalidad por permisos y servicios, como construir.",
+  "tecnica": "Prestaciones pecuniarias exigidas por las municipalidades por permisos, concesiones o servicios, regidas por la ley de rentas municipales y por ordenanzas, sujetas a reserva legal en sus elementos esenciales.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "paraíso tributario",
+  "simple": "País o territorio con impuestos muy bajos o poca transparencia usado para ocultar ingresos.",
+  "tecnica": "Jurisdicción con tratamiento fiscal preferente y escasa transparencia, frecuentemente incluida en listados oficiales para aplicar reglas especiales. Su calificación depende de normas y listados vigentes.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "infracción tributaria",
+  "simple": "Incumplimiento de una norma tributaria que puede ser sancionado con multa.",
+  "tecnica": "Conducta contraria a una obligación tributaria, sancionada por el Código Tributario con multas u otras sanciones administrativas. No toda infracción es delito; solo algunas configuran ilícitos penales.",
+  "confundir": "No es lo mismo que delito tributario.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "querella por delito tributario",
+  "simple": "Acción penal que el Fisco presenta contra quien cometió un delito de impuestos.",
+  "tecnica": "Acción penal que, en delitos tributarios, normalmente se inicia previa decisión de la administración tributaria. Sus condiciones se rigen por el Código Tributario.",
+  "modulos": [
+   51,
+   52
+  ]
+ },
+ {
+  "termino": "giro de impuestos",
+  "simple": "Cobro formal que el Fisco emite cuando determina que se debe un impuesto.",
+  "tecnica": "Orden de cobro de una suma determinada que emite la administración tributaria, por sí o previa liquidación, para exigir el pago de un tributo o multa.",
+  "modulos": [
+   51,
+   52
+  ]
+ },
+ {
+  "termino": "liquidación de impuestos",
+  "simple": "Cálculo que hace el Fisco de cuánto debe pagar un contribuyente tras revisar sus datos.",
+  "tecnica": "Acto administrativo por el cual el Servicio de Impuestos Internos determina la diferencia de impuesto a pagar, tras una fiscalización. Su notificación abre la vía de reclamo o de cobro.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "citación tributaria",
+  "simple": "Aviso del Fisco que pide a un contribuyente aclarar o probar información de su declaración.",
+  "tecnica": "Requerimiento formal de la administración tributaria que solicita al contribuyente justificar o aclarar antecedentes de su declaración. Antecede a la liquidación y está sujeta a plazos legales.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "reclamación tributaria",
+  "simple": "Demanda para discutir ante un tribunal una liquidación o cobro del Fisco.",
+  "tecnica": "Acción judicial del contribuyente ante el tribunal tributario y aduanero para impugnar liquidaciones, giros, resoluciones o actuaciones de la administración. Se tramita según el procedimiento general o especial y dentro del plazo legal.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "Tribunal Tributario y Aduanero",
+  "simple": "Tribunal que resuelve los desacuerdos entre contribuyentes y el Fisco o la Aduana.",
+  "tecnica": "Tribunal especial, independiente de la administración, que conoce de reclamaciones y otros asuntos tributarios y aduaneros en primera instancia. Sus fallos son apelables ante las Cortes de Apelaciones según la ley.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "prescripción tributaria",
+  "simple": "Pérdida del derecho del Fisco de cobrar o del contribuyente de pedir por el paso del tiempo.",
+  "tecnica": "Modo de extinguir la facultad del Fisco para revisar, liquidar o cobrar tributos, o del contribuyente para solicitar devolución, tras el transcurso del plazo legal, el cual depende de la naturaleza de la obligación.",
+  "modulos": [
+   52,
+   51
+  ]
+ },
+ {
+  "termino": "cobro ejecutivo tributario",
+  "simple": "Procedimiento con que la Tesorería cobra por la vía forzada los impuestos que no se pagaron.",
+  "tecnica": "Procedimiento especial que realiza la Tesorería General de la República para exigir el pago de deudas tributarias liquidadas y exigibles, mediante requerimiento y, en su caso, embargo de bienes.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "Tesorería General de la República",
+  "simple": "Organismo del Estado que recauda impuestos y cobra las deudas con el Fisco.",
+  "tecnica": "Servicio público a cargo de la recaudación de ingresos fiscales y de la cobranza de deudas tributarias, entre otras funciones. Interviene en el cobro administrativo y judicial.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "aduana",
+  "simple": "Servicio público que controla lo que entra y sale del país y cobra los derechos correspondientes.",
+  "tecnica": "Servicio nacional encargado de fiscalizar el ingreso y salida de mercancías, cobrar derechos e impuestos y aplicar normas aduaneras, bajo el marco de la Ordenanza de Aduanas y normas conexas.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "arancel aduanero",
+  "simple": "Tabla de porcentajes de impuesto que se cobran a los productos importados.",
+  "tecnica": "Instrumento que fija los derechos de aduana aplicables a mercancías importadas según su clasificación arancelaria. Está conectado con acuerdos comerciales que pueden reducirlos.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "derechos de aduana",
+  "simple": "Impuesto que se paga al hacer entrar productos desde el extranjero.",
+  "tecnica": "Tributo exigido por el ingreso de mercancías al territorio aduanero, calculado según su valor y clasificación. Puede ser rebajado o eliminado por tratados comerciales.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "importación",
+  "simple": "Entrada de productos del extranjero para consumo o uso dentro del país.",
+  "tecnica": "Operación aduanera por la cual se introducen mercancías extranjeras al territorio nacional para su uso o consumo, sujeta a documentación, control y pago de derechos e impuestos.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "despachador de aduanas",
+  "simple": "Profesional autorizado que tramita ante la Aduana la entrada o salida de mercancías.",
+  "tecnica": "Agente auxiliar de la función aduanera autorizado para representar a los interesados en las operaciones de despacho. Responde por la veracidad de las declaraciones que formula, según la Ordenanza de Aduanas.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "declaración de ingreso",
+  "simple": "Documento que presenta el importador a la Aduana para declarar las mercancías que traen.",
+  "tecnica": "Declaración aduanera mediante la cual el interesado individualiza las mercancías y solicita su despacho a consumo u otro régimen. Su exactitud determina derechos e impuestos exigibles.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "origen de las mercancías",
+  "simple": "País donde se produjo un bien, relevante para pagar menos arancel si hay un tratado.",
+  "tecnica": "Criterio que identifica el país de producción de una mercancía y que determina el trato arancelario preferente cuando existen acuerdos comerciales. Debe acreditarse con certificados de origen.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "clasificación arancelaria",
+  "simple": "Asignar a cada producto importado un código para saber qué arancel le corresponde.",
+  "tecnica": "Determinación de la partida del sistema armonizado que corresponde a una mercancía, de la que depende el arancel y las restricciones aplicables.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "valor aduanero",
+  "simple": "Precio con que la Aduana mide un producto importado para cobrar los derechos.",
+  "tecnica": "Valor de las mercancías base del cálculo de derechos de aduana, determinado según las reglas del acuerdo de valoración aduanera de la OMC y la normativa nacional.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "zona franca",
+  "simple": "Área del país donde las mercancías pueden entrar sin pagar ciertos impuestos mientras estén allí.",
+  "tecnica": "Territorio delimitado con tratamiento aduanero y tributario especial, que permite el ingreso, almacenaje y manufactura de mercancías con suspensión de derechos o impuestos conforme a un régimen especial.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "recurso de apelación tributario",
+  "simple": "Petición de que un tribunal superior revise lo resuelto por el tribunal tributario.",
+  "tecnica": "Recurso procesal que permite a la parte afectada solicitar a la Corte de Apelaciones la revisión de la sentencia dictada por el Tribunal Tributario y Aduanero, dentro del plazo legal y con las reglas del Código Tributario.",
+  "confundir": "No es lo mismo que la reposición administrativa ante el mismo órgano.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "recurso de protección tributario",
+  "simple": "Acción que se usa en casos excepcionales para pedir a una Corte que ampare derechos afectados por el Fisco.",
+  "tecnica": "Acción constitucional que en materia tributaria procede de forma excepcional frente a actos ilegales o arbitrarios que amenacen o priven de garantías protegidas, subordinada a la existencia de otras vías.",
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "termino": "activo",
+  "simple": "Todo lo que una empresa posee y tiene valor, como dinero, bienes y derechos.",
+  "tecnica": "En contabilidad, recurso controlado por la entidad como resultado de hechos pasados, del cual se espera obtener beneficios económicos futuros. Se presenta en el balance junto con el pasivo y el patrimonio.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "pasivo",
+  "simple": "Todas las deudas y obligaciones que una empresa debe pagar.",
+  "tecnica": "Obligación presente de la entidad surgida de hechos pasados, cuya liquidación se espera que produzca una salida de recursos con beneficios económicos.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "patrimonio contable",
+  "simple": "Lo que realmente le queda a los dueños de la empresa después de pagar todas sus deudas.",
+  "tecnica": "Parte residual de los activos de la entidad una vez deducidos todos sus pasivos. Incluye el capital aportado y las utilidades acumuladas, entre otros componentes.",
+  "confundir": "No es lo mismo que el patrimonio como universalidad jurídica.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "estado de resultados",
+  "simple": "Documento que muestra cuánto ganó o perdió una empresa en un período.",
+  "tecnica": "Estado financiero que presenta los ingresos, costos y gastos del período y determina la utilidad o pérdida neta. Complementa al balance y al flujo de efectivo.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "flujo de efectivo",
+  "simple": "Registro de cuánto dinero entró y salió de una empresa en un período.",
+  "tecnica": "Estado financiero que informa los movimientos de efectivo y equivalentes clasificados en actividades operacionales, de inversión y de financiamiento, y permite evaluar la capacidad de generar liquidez.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "utilidad",
+  "simple": "Ganancia que queda a una empresa después de restar todos sus costos y gastos.",
+  "tecnica": "Resultado positivo de un ejercicio, calculado como diferencia entre ingresos y costos o gastos. Su reparto a los socios o accionistas está sujeto a normas societarias.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "amortización",
+  "simple": "Reducción gradual de una deuda con pagos, o reparto del costo de un bien intangible en el tiempo.",
+  "tecnica": "Término con doble uso. En contabilidad, distribución sistemática del costo de un activo intangible a lo largo de su vida útil. En finanzas, pago gradual de una deuda en cuotas.",
+  "confundir": "Se confunde con depreciación, aplicable a bienes físicos.",
+  "modulos": [
+   53,
+   54
+  ]
+ },
+ {
+  "termino": "depreciación",
+  "simple": "Pérdida de valor de un bien físico por el uso o el paso del tiempo.",
+  "tecnica": "Distribución sistemática del costo de un activo tangible durante su vida útil. Es un gasto contable que no implica salida de efectivo.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "provisión",
+  "simple": "Dinero que la empresa aparta en sus cuentas por una deuda probable pero aún incierta.",
+  "tecnica": "Pasivo de monto o vencimiento inciertos cuya obligación es probable y puede estimarse con fiabilidad. Su reconocimiento depende de las normas contables aplicables.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "liquidez",
+  "simple": "Facilidad con que una empresa puede pagar sus deudas de corto plazo.",
+  "tecnica": "Capacidad de una entidad para cumplir sus obligaciones de corto plazo con sus activos corrientes. Se mide por indicadores como la razón corriente.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "solvencia",
+  "simple": "Capacidad de una empresa para pagar todas sus deudas a largo plazo.",
+  "tecnica": "Aptitud de una entidad para cumplir con sus obligaciones totales, evaluada a partir de la relación entre activos y pasivos y la estructura de financiamiento. Es central en insolvencia y quiebras.",
+  "confundir": "No es igual a liquidez, que mira solo el corto plazo.",
+  "modulos": [
+   53,
+   54
+  ]
+ },
+ {
+  "termino": "apalancamiento financiero",
+  "simple": "Uso de deuda para financiar un negocio y aumentar lo que podría ganar, a costa de más riesgo.",
+  "tecnica": "Utilización de financiamiento mediante deuda para incrementar la rentabilidad de los recursos propios, con mayor riesgo financiero. Se mide con razones de endeudamiento.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "indicador financiero",
+  "simple": "Cifra calculada con los estados financieros para entender cómo anda una empresa.",
+  "tecnica": "Razón o proporción derivada de partidas de los estados financieros que permite evaluar rentabilidad, liquidez, endeudamiento y eficiencia de una entidad.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "normas internacionales de información financiera",
+  "simple": "Reglas contables comunes que usan muchos países para que los estados financieros sean comparables.",
+  "tecnica": "Conjunto de estándares emitidos por un organismo internacional, adoptados en Chile para la preparación de estados financieros de entidades. Su adopción obligatoria para ciertas entidades debe verificarse en la norma vigente.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "estados financieros",
+  "simple": "Informes que muestran la situación y los resultados de una empresa.",
+  "tecnica": "Conjunto de informes que incluye el estado de situación financiera, estado de resultados, flujo de efectivo y cambios en el patrimonio, además de notas explicativas. Son la base del análisis contable y pericial.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "control interno",
+  "simple": "Procedimientos de una empresa para evitar errores y fraudes y cuidar sus recursos.",
+  "tecnica": "Proceso diseñado y ejecutado por la administración para dar seguridad razonable sobre la confiabilidad de la información, el cumplimiento normativo y la eficiencia de las operaciones. Es clave en compliance.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "auditoría interna",
+  "simple": "Revisión que una empresa hace de sus propios procesos para detectar fallas.",
+  "tecnica": "Función independiente dentro de la organización que evalúa riesgos, controles y gobierno corporativo para asesorar a la administración y apoyar el cumplimiento.",
+  "confundir": "No es lo mismo que la auditoría externa, hecha por un tercero.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "opinión de auditoría",
+  "simple": "Conclusión final del auditor sobre si los estados financieros son confiables.",
+  "tecnica": "Dictamen del auditor externo sobre si los estados financieros presentan razonablemente la situación de la entidad. Puede ser limpia, con salvedades, adversa o abstenerse de opinar.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "tasa de descuento",
+  "simple": "Porcentaje usado para calcular cuánto vale hoy un dinero que se recibirá en el futuro.",
+  "tecnica": "Tasa aplicada en el cálculo del valor actual de flujos futuros, que refleja el costo de oportunidad del capital y el riesgo. Es esencial en valoración y cálculo de daños.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "valor actual",
+  "simple": "Lo que vale hoy una suma de dinero que se recibirá más adelante.",
+  "tecnica": "Valor presente de un flujo futuro descontado a una tasa. Se utiliza para comparar cantidades de dinero en distintos momentos.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "interés compuesto",
+  "simple": "Interés que se calcula sobre el capital más los intereses ya acumulados.",
+  "tecnica": "Forma de cálculo en que los intereses se capitalizan y generan nuevos intereses. Se distingue del interés simple, calculado solo sobre el capital inicial.",
+  "modulos": [
+   53,
+   54
+  ]
+ },
+ {
+  "termino": "flujo de caja descontado",
+  "simple": "Método para valorar un negocio sumando el valor actual de lo que se espera que genere.",
+  "tecnica": "Técnica de valoración que estima los flujos de caja futuros y los descuenta a una tasa que refleja el riesgo, para determinar el valor de un activo o empresa.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "costo de capital",
+  "simple": "Lo que le cuesta a una empresa financiarse con deuda o con aportes de sus dueños.",
+  "tecnica": "Retorno mínimo exigido por quienes financian una empresa, combinando el costo de deuda y de capital propio. Se usa como tasa de descuento en valoraciones.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "peritaje contable",
+  "simple": "Informe de un experto en contabilidad que ayuda al juez a entender cuentas y cifras.",
+  "tecnica": "Medio de prueba pericial en que un profesional con conocimientos contables o financieros informa al tribunal sobre aspectos técnicos de la contabilidad o de los daños económicos.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "fraude contable",
+  "simple": "Falsear los registros de una empresa para engañar sobre su situación real.",
+  "tecnica": "Manipulación intencional de registros o estados financieros para ocultar o distorsionar información. Puede dar lugar a responsabilidades civiles, administrativas y penales.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "análisis forense financiero",
+  "simple": "Rastreo de movimientos de dinero para descubrir fraudes o pérdidas, usable como prueba.",
+  "tecnica": "Aplicación de técnicas contables y de investigación para reunir evidencia sobre irregularidades financieras destinada a ser usada en procesos judiciales o administrativos.",
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "termino": "encaje bancario",
+  "simple": "Parte del dinero de los clientes que el banco debe mantener guardado como reserva.",
+  "tecnica": "Reserva que las entidades bancarias deben mantener según normas de la autoridad, destinada a resguardar la liquidez ante retiros. Su determinación se encuentra en regulación del banco central.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "depósito a plazo",
+  "simple": "Dinero que se deja en el banco por un tiempo fijo a cambio de intereses.",
+  "tecnica": "Contrato bancario por el cual el cliente entrega una suma al banco, que la restituirá con intereses en una fecha determinada.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "interés convencional",
+  "simple": "Interés acordado libremente entre quien presta y quien recibe el préstamo, dentro de lo que la ley permite.",
+  "tecnica": "Interés pactado por las partes en un contrato de crédito, sujeto a límites legales que impiden que se supere el máximo permitido. Su regulación debe verificarse en la norma vigente.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "interés máximo convencional",
+  "simple": "Tope que la ley fija a los intereses que se pueden cobrar.",
+  "tecnica": "Límite legal a la tasa de interés en operaciones de crédito de dinero, determinado por la autoridad financiera conforme a la ley. Su cobro excesivo puede reducirse y acarrear sanciones.",
+  "confundir": "Se confunde con la tasa pactada, que debe respetar ese tope.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "usura",
+  "simple": "Cobrar intereses que superan lo que la ley permite.",
+  "tecnica": "Cobro de intereses por sobre el máximo legal en operaciones de crédito. Puede dar lugar a la rebaja de la tasa y, en ciertos casos, a sanciones penales según la ley vigente.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "aval",
+  "simple": "Garantía personal que una persona da para responder del pago de un pagaré o letra.",
+  "tecnica": "Declaración que asegura el pago de un título de crédito por parte de un tercero, obligándolo en forma solidaria con el deudor principal. Se rige por la ley de cheques o letras según el título.",
+  "confundir": "Diferente de la fianza civil en su forma y efectos.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "garantía bancaria",
+  "simple": "Compromiso del banco de pagar si su cliente no cumple una obligación.",
+  "tecnica": "Instrumento por el cual un banco se obliga a pagar un monto determinado a un beneficiario ante el incumplimiento de su cliente, usado en contratos y licitaciones.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "boleta de garantía",
+  "simple": "Documento bancario que asegura que se cumplirá un contrato o una oferta.",
+  "tecnica": "Garantía emitida por un banco a solicitud de un cliente, a favor de un tercero, para cubrir el cumplimiento de obligaciones contractuales. Se hace efectiva ante el incumplimiento.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "cuenta corriente",
+  "simple": "Cuenta bancaria desde la que se puede girar dinero con cheques y otros medios.",
+  "tecnica": "Contrato bancario por el cual el banco recibe depósitos y pagos por orden de su cliente, que puede girar por cheques o medios electrónicos, en la forma regulada por la ley de cheques.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "cheque",
+  "simple": "Orden escrita para que el banco pague una suma de dinero de la cuenta de quien lo firma.",
+  "tecnica": "Título de crédito por el cual el librador ordena a un banco pagar una suma determinada a la vista a un beneficiario. Su regulación incluye consecuencias por falta de fondos.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "protesto de cheque",
+  "simple": "Constancia de que un cheque no fue pagado por el banco.",
+  "tecnica": "Acto formal que acredita el no pago de un cheque, útil para ejercer acciones ejecutivas. La ley fija plazos y efectos para el girador.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "letra de cambio",
+  "simple": "Documento en que alguien ordena a otro pagar una suma a un tercero en una fecha.",
+  "tecnica": "Título de crédito formal por el cual el girador ordena al girado pagar una suma al tomador o a su orden. Regulado por la ley de letra de cambio y pagaré.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "pagaré",
+  "simple": "Documento en que una persona promete pagar una suma a otra en una fecha.",
+  "tecnica": "Título de crédito por el cual el suscriptor se obliga a pagar una suma determinada. Puede tener mérito ejecutivo si cumple los requisitos legales.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "endoso",
+  "simple": "Firma al reverso de un título para pasarlo a otra persona.",
+  "tecnica": "Acto por el cual el tenedor transfiere un título de crédito a otra persona, con los efectos que determina la ley, incluyendo la responsabilidad del endosante.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "factoring",
+  "simple": "Venta de facturas por cobrar a una empresa financiera para obtener dinero antes.",
+  "tecnica": "Operación por la cual una empresa cede sus créditos a otra a cambio de un pago anticipado. Su regulación y la transferencia de las facturas deben verificarse en la normativa vigente.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "cesión de créditos",
+  "simple": "Traspaso de un derecho de cobro de una persona a otra.",
+  "tecnica": "Contrato por el cual el acreedor transfiere su crédito a otra persona, requiriendo notificación o aceptación del deudor para producir efectos frente a él, según el Código Civil.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "tarjeta de crédito",
+  "simple": "Tarjeta que permite comprar hoy y pagar después, con un límite de crédito.",
+  "tecnica": "Instrumento que habilita al titular para adquirir bienes o servicios o retirar dinero, con financiamiento otorgado por un emisor. Genera obligaciones de pago con intereses si no se cancela dentro del plazo.",
+  "modulos": [
+   54,
+   56
+  ]
+ },
+ {
+  "termino": "crédito de consumo",
+  "simple": "Préstamo que una persona pide para gastos personales, no para su negocio.",
+  "tecnica": "Operación de crédito otorgada a personas naturales para adquirir bienes o servicios de consumo. Está sujeta a la ley de protección al consumidor y a reglas sobre información financiera.",
+  "modulos": [
+   54,
+   56
+  ]
+ },
+ {
+  "termino": "costo total del crédito",
+  "simple": "Valor total que cuesta un préstamo, sumando intereses y otros cargos.",
+  "tecnica": "Indicador que informa al consumidor el costo completo de un crédito, incluyendo intereses, comisiones y gastos, para facilitar la comparación entre ofertas, según la normativa de consumo y bancaria.",
+  "modulos": [
+   54,
+   56
+  ]
+ },
+ {
+  "termino": "oferta pública de valores",
+  "simple": "Invitar al público en general a comprar acciones, bonos u otros valores.",
+  "tecnica": "Ofrecimiento de valores dirigido al público en general o a sectores específicos, sujeto a inscripción y exigencias de información conforme a la ley del mercado de valores.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "valores",
+  "simple": "Documentos o derechos negociables, como acciones y bonos, que representan inversión.",
+  "tecnica": "Títulos transferibles que representan derechos de crédito, de propiedad o de participación en un negocio y que pueden ofrecerse al público, como acciones o bonos, conforme a la ley del mercado de valores.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "bono",
+  "simple": "Documento por el cual una empresa o el Estado se compromete a devolver un dinero con intereses.",
+  "tecnica": "Instrumento de deuda emitido por una entidad que se obliga a pagar capital e intereses en condiciones establecidas. Se coloca en el mercado de capitales.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "bolsa de valores",
+  "simple": "Mercado organizado donde se compran y venden acciones y otros valores.",
+  "tecnica": "Entidad que facilita la negociación de valores mediante sistemas autorizados, sujeta a supervisión de la autoridad financiera.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "corredor de bolsa",
+  "simple": "Profesional o empresa que compra y vende valores por encargo de otros.",
+  "tecnica": "Intermediario autorizado para ejecutar órdenes de compra y venta de valores en mercados organizados por cuenta de sus clientes, sujeto a deberes de información y lealtad.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "fondo mutuo",
+  "simple": "Dinero de muchas personas juntado y administrado por una empresa para invertirlo.",
+  "tecnica": "Patrimonio integrado por aportes de personas, destinado a invertir en valores, administrado por una sociedad administradora y dividido en cuotas. Su regulación debe consultarse en la ley vigente.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "securitización",
+  "simple": "Convertir deudas por cobrar en títulos que se pueden vender a inversionistas.",
+  "tecnica": "Operación en que ciertos activos o créditos se agrupan y financian mediante la emisión de títulos de deuda. Su estructura y requisitos deben verificarse en la norma vigente.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "sujeto obligado",
+  "simple": "Persona o empresa a la que la ley le exige informar y controlar sus operaciones para prevenir delitos financieros.",
+  "tecnica": "Entidad o profesional a quien la normativa de prevención de lavado de activos impone deberes de debida diligencia y reporte de operaciones sospechosas.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "criptoactivo",
+  "simple": "Activo digital que se transfiere en redes electrónicas, como las criptomonedas.",
+  "tecnica": "Representación digital de valor que puede transferirse o negociarse electrónicamente mediante tecnologías de registro distribuido. Su régimen jurídico está en evolución y debe verificarse en la norma vigente.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "finanzas abiertas",
+  "simple": "Sistema donde los clientes pueden compartir sus datos financieros con otras empresas con su permiso.",
+  "tecnica": "Esquema regulado que permite el intercambio seguro de información financiera entre instituciones, con consentimiento del cliente. Su alcance se determina por la normativa vigente.",
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "termino": "póliza",
+  "simple": "Documento que contiene las condiciones del seguro contratado.",
+  "tecnica": "Instrumento que formaliza el contrato de seguro y recoge sus condiciones generales y particulares, incluyendo riesgos cubiertos, exclusiones, prima y suma asegurada.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "asegurador",
+  "simple": "Empresa que se compromete a pagar si ocurre el evento cubierto por el seguro.",
+  "tecnica": "Parte del contrato de seguro que asume el riesgo y se obliga a indemnizar o pagar un capital, a cambio de la prima. Es una entidad autorizada y fiscalizada por la autoridad financiera.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "asegurado",
+  "simple": "Persona cuyo bien, vida o responsabilidad está protegida por el seguro.",
+  "tecnica": "Persona sobre quien o sobre cuyos bienes recae el riesgo cubierto, y que tiene interés asegurable. Puede coincidir o no con el contratante.",
+  "confundir": "Distinto del beneficiario, quien recibe el pago.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "beneficiario de seguro",
+  "simple": "Persona que recibe el dinero del seguro cuando ocurre el evento.",
+  "tecnica": "Persona designada en la póliza para percibir la indemnización o el capital asegurado. En seguros de vida suele ser distinta del asegurado.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "contratante de seguro",
+  "simple": "Persona que firma el seguro y paga la prima.",
+  "tecnica": "Parte que celebra el contrato de seguro con el asegurador y se obliga al pago de la prima. Puede ser distinto del asegurado.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "prima",
+  "simple": "Precio que se paga por tener un seguro.",
+  "tecnica": "Retribución que el contratante paga al asegurador a cambio de la asunción del riesgo. Su falta de pago puede afectar la vigencia de la cobertura.",
+  "confundir": "No es la prima del derecho civil como ventaja ni un premio.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "riesgo asegurable",
+  "simple": "Posible evento incierto y no deseado que un seguro puede cubrir.",
+  "tecnica": "Evento futuro e incierto, cuya ocurrencia no depende exclusivamente de la voluntad del asegurado, y que puede ser cubierto por contrato de seguro.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "declaración del riesgo",
+  "simple": "Información que el asegurado entrega al asegurador sobre lo que quiere asegurar.",
+  "tecnica": "Deber del contratante de informar con exactitud las circunstancias que permiten al asegurador apreciar el riesgo. La inexactitud puede acarrear consecuencias sobre la cobertura.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "interés asegurable",
+  "simple": "Relación económica con lo asegurado, de modo que si ocurre algo uno pierde algo.",
+  "tecnica": "Interés económico legítimo del asegurado en que el siniestro no ocurra. Es requisito de validez en seguros de daños.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "siniestro",
+  "simple": "Hecho que activa la cobertura del seguro, como un incendio o accidente.",
+  "tecnica": "Ocurrencia del riesgo asegurado, que obliga al asegurador a pagar la indemnización conforme al contrato. El asegurado debe dar aviso dentro del plazo pactado o legal.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "indemnización de seguro",
+  "simple": "Pago que hace el asegurador por la pérdida cubierta.",
+  "tecnica": "Prestación que debe efectuar el asegurador al verificarse el siniestro, limitada a la suma asegurada y a la pérdida efectiva en seguros de daños.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "deducible",
+  "simple": "Parte del daño que debe pagar el asegurado de su bolsillo antes de que el seguro pague.",
+  "tecnica": "Monto o porcentaje de la pérdida que queda de cargo del asegurado conforme a la póliza, y que el asegurador no cubre.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "suma asegurada",
+  "simple": "Máximo que el seguro pagará por el siniestro.",
+  "tecnica": "Límite máximo de la obligación del asegurador, pactado en la póliza, que en seguros de daños no puede exceder el valor real de la cosa asegurada.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "exclusión de cobertura",
+  "simple": "Situaciones que el seguro no cubre, aunque ocurran.",
+  "tecnica": "Cláusula que delimita los riesgos o hechos no amparados por la póliza. Debe interpretarse con criterios de protección al asegurado cuando es ambigua.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "infraseguro",
+  "simple": "Cuando se asegura un bien por menos de lo que vale y el seguro paga proporcionalmente menos.",
+  "tecnica": "Situación en que la suma asegurada es inferior al valor del interés asegurado, lo que puede reducir proporcionalmente la indemnización según la póliza.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "sobreseguro",
+  "simple": "Asegurar algo por más de su valor real, lo que no da derecho a cobrar de más.",
+  "tecnica": "Situación en que la suma asegurada excede el valor del bien, sin que la indemnización pueda superar el daño efectivo en seguros de daños.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "seguro de vida",
+  "simple": "Seguro que paga a los beneficiarios cuando fallece el asegurado.",
+  "tecnica": "Seguro de personas que garantiza el pago de un capital o renta al ocurrir el fallecimiento o sobrevivencia del asegurado, en los términos de la póliza.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "seguro de daños",
+  "simple": "Seguro que cubre pérdidas en bienes o en el patrimonio del asegurado.",
+  "tecnica": "Categoría de seguros destinada a reparar el perjuicio patrimonial causado por el siniestro, sujeta al principio indemnizatorio.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "seguro de responsabilidad civil",
+  "simple": "Seguro que paga lo que el asegurado deba a otro por un daño que le causó.",
+  "tecnica": "Seguro de daños que cubre las consecuencias patrimoniales de la responsabilidad civil del asegurado frente a terceros dentro de los límites de la póliza.",
+  "modulos": [
+   55,
+   21
+  ]
+ },
+ {
+  "termino": "seguro obligatorio",
+  "simple": "Seguro que la ley exige tener, como el de vehículos.",
+  "tecnica": "Seguro cuya contratación impone la ley para ciertas actividades o bienes, con cobertura mínima fijada normativamente. Debe consultarse la norma vigente.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "subrogación del asegurador",
+  "simple": "El asegurador que pagó puede cobrar al responsable del daño lo que pagó.",
+  "tecnica": "Derecho del asegurador que ha indemnizado de ocupar la posición del asegurado frente al tercero responsable, hasta el monto pagado.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "corredor de seguros",
+  "simple": "Intermediario que asesora y ayuda a contratar seguros.",
+  "tecnica": "Profesional independiente que asesora y ofrece cobertura a los interesados en contratar un seguro. Es supervisado por la autoridad conforme a la ley.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "liquidador de siniestros",
+  "simple": "Experto que evalúa el daño y propone el monto que debe pagar el seguro.",
+  "tecnica": "Persona autorizada que investiga las circunstancias de un siniestro, determina su cobertura y avalúa la indemnización, con deberes de imparcialidad y oportunidad.",
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "termino": "Tribunal de Defensa de la Libre Competencia",
+  "simple": "Tribunal especial que decide casos de prácticas que dañan la competencia.",
+  "tecnica": "Órgano jurisdiccional especializado que conoce de infracciones al régimen de libre competencia, de consultas sobre operaciones y de otros asuntos, con competencia económica y jurídica.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "Fiscalía Nacional Económica",
+  "simple": "Organismo que investiga y acusa atentados contra la libre competencia.",
+  "tecnica": "Servicio público encargado de investigar, instar por la sanción y promover la libre competencia, con facultades de fiscalización.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "cartel",
+  "simple": "Acuerdo entre empresas competidoras para no competir, como fijar precios.",
+  "tecnica": "Acuerdo entre competidores para fijar precios, repartir mercados, limitar producción o afectar licitaciones. Es una de las conductas más graves en libre competencia.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "integración horizontal",
+  "simple": "Unión de empresas que compiten en el mismo mercado.",
+  "tecnica": "Concentración entre empresas del mismo nivel de la cadena productiva, que puede reducir la competencia y estar sujeta a control de fusiones.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "integración vertical",
+  "simple": "Unión de empresas de distintos niveles de la cadena, como proveedor y distribuidor.",
+  "tecnica": "Operación entre agentes de distintas etapas de una misma cadena productiva, que puede tener eficiencias y riesgos de exclusión.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "barrera de entrada",
+  "simple": "Obstáculo que dificulta que nuevas empresas ingresen a un mercado.",
+  "tecnica": "Factor legal, técnico o económico que dificulta el ingreso de nuevos competidores y puede sostener poder de mercado.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "posición dominante",
+  "simple": "Situación de una empresa tan fuerte que puede actuar sin depender de sus competidores.",
+  "tecnica": "Capacidad de una empresa de influir sustancialmente en los precios o condiciones del mercado. No es ilícita por sí sola, sino su abuso.",
+  "confundir": "Tener posición dominante no es ilegal; abusar de ella sí.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "Servicio Nacional del Consumidor",
+  "simple": "Organismo del Estado que defiende los derechos de quienes compran o usan servicios.",
+  "tecnica": "Servicio público que vela por el cumplimiento de la ley de protección de consumidores, con facultades de mediación, fiscalización y representación de intereses colectivos.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "juzgado de policía local",
+  "simple": "Tribunal local que conoce infracciones menores y los reclamos de consumidores.",
+  "tecnica": "Tribunal con competencia sobre infracciones menores, faltas de tránsito y asuntos de consumo, conforme a su ley orgánica y a la ley de consumidores.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "retracto",
+  "simple": "Derecho de arrepentirse de una compra dentro de un plazo y devolver el producto.",
+  "tecnica": "Facultad del consumidor de dejar sin efecto ciertos contratos dentro del plazo legal, en los casos que la ley lo permite, como compras a distancia.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "garantía legal del consumidor",
+  "simple": "Derecho a reparación, cambio o devolución cuando un producto nuevo viene defectuoso.",
+  "tecnica": "Derecho del consumidor, dentro del plazo legal, a exigir reparación, cambio del bien o devolución del dinero si el producto presenta fallas de fabricación o idoneidad.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "comercio electrónico",
+  "simple": "Compra y venta de bienes o servicios por internet.",
+  "tecnica": "Actividad de contratación a distancia por medios electrónicos, sujeta a deberes de información y retracto previstos en la ley de consumidores.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "acción colectiva de consumo",
+  "simple": "Demanda que defiende los intereses de muchos consumidores afectados por una misma situación.",
+  "tecnica": "Acción judicial destinada a proteger el interés colectivo o difuso de consumidores, ejercida por entidades legitimadas por la ley, con efectos para el grupo afectado.",
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "termino": "cuenta de capitalización individual",
+  "simple": "Cuenta personal donde se acumula el dinero ahorrado para la pensión.",
+  "tecnica": "Registro personal del trabajador en que se abonan las cotizaciones y su rentabilidad, destinado a financiar su futura pensión.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "Superintendencia de Pensiones",
+  "simple": "Organismo que vigila a las administradoras de fondos de pensiones y los beneficios.",
+  "tecnica": "Servicio público que fiscaliza el sistema de pensiones y de seguridad social contributiva, con facultades normativas y sancionatorias.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "renta vitalicia",
+  "simple": "Pensión pagada por una aseguradora de por vida a cambio del ahorro del afiliado.",
+  "tecnica": "Modalidad de pensión en que el afiliado contrata con una compañía de seguros el pago mensual vitalicio a cambio de traspasar su saldo.",
+  "confundir": "Distinta del retiro programado, que sale de la propia cuenta.",
+  "modulos": [
+   87,
+   55
+  ]
+ },
+ {
+  "termino": "beneficiario de pensión",
+  "simple": "Persona con derecho a recibir una pensión por su relación con el afiliado.",
+  "tecnica": "Persona a quien la ley reconoce derecho a pensión de sobrevivencia, o titular del beneficio, según la clase de prestación.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "comisión médica",
+  "simple": "Equipo de médicos que evalúa la capacidad de trabajo para pensiones de invalidez.",
+  "tecnica": "Organismo técnico que evalúa y califica el grado de invalidez de una persona, cuyas decisiones pueden reclamarse en la vía legal.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "plan de salud",
+  "simple": "Contrato en que la isapre o Fonasa define qué prestaciones cubre y a qué costo.",
+  "tecnica": "Conjunto de prestaciones y coberturas pactadas con la entidad aseguradora de salud, a cambio de una cotización o precio.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "fondo de cesantía solidario",
+  "simple": "Fondo que ayuda a trabajadores que pierden el empleo y no tienen suficientes ahorros.",
+  "tecnica": "Componente del seguro de cesantía que complementa prestaciones cuando el trabajador cumple condiciones legales. Su alcance debe verificarse en la norma vigente.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "reclamación previsional",
+  "simple": "Reclamo para discutir una decisión de una entidad previsional.",
+  "tecnica": "Impugnación que el interesado presenta contra resoluciones de entidades de seguridad social, ante organismos o tribunales según el caso.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "pensión garantizada universal",
+  "simple": "Pensión básica que el Estado entrega a quienes cumplen ciertos requisitos.",
+  "tecnica": "Beneficio del pilar solidario de pensiones. Su régimen vigente debe verificarse en la norma vigente.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "eficiencia económica",
+  "simple": "Usar los recursos de la mejor manera para lograr lo máximo con lo que hay.",
+  "tecnica": "Criterio que evalúa si los recursos se asignan para maximizar el bienestar social. En análisis económico del Derecho sirve para evaluar normas.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "racionalidad económica",
+  "simple": "Idea de que las personas eligen lo que más les conviene según costos y beneficios.",
+  "tecnica": "Supuesto de que los agentes eligen entre alternativas para maximizar su bienestar. Se usa para predecir respuestas a incentivos.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "incentivo",
+  "simple": "Algo que empuja a las personas a actuar de cierta forma.",
+  "tecnica": "Factor que modifica los costos o beneficios de una conducta y, por tanto, la decisión de los agentes, como multas o premios.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "disuasión",
+  "simple": "Efecto de una sanción que hace que las personas eviten cometer una infracción.",
+  "tecnica": "Función de la sanción consistente en desincentivar conductas ilícitas aumentando su costo esperado.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "fallo de mercado",
+  "simple": "Situación en que el mercado por sí solo no logra un resultado eficiente.",
+  "tecnica": "Circunstancia que impide que el mercado asigne eficientemente, como externalidades, bienes públicos o información asimétrica.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "regulación económica",
+  "simple": "Reglas del Estado para controlar precios, calidad o acceso en ciertos mercados.",
+  "tecnica": "Intervención estatal que fija condiciones de operación en mercados con fallas, como monopolios naturales o asimetrías de información.",
+  "modulos": [
+   91,
+   56
+  ]
+ },
+ {
+  "termino": "evaluación de impacto regulatorio",
+  "simple": "Análisis previo de los efectos que tendría una nueva norma.",
+  "tecnica": "Procedimiento para estimar costos, beneficios y efectos de una regulación antes de su adopción. Su uso formal en Chile debe verificarse.",
+  "modulos": [
+   91
+  ]
+ },
+ {
+  "termino": "política pública",
+  "simple": "Plan de acción del Estado para resolver un problema de la sociedad.",
+  "tecnica": "Conjunto de decisiones y acciones de las autoridades para abordar problemas públicos mediante normas, programas y recursos.",
+  "modulos": [
+   91
+  ]
+ }
+]

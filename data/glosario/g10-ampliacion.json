@@ -1,0 +1,1440 @@
+[
+ {
+  "termino": "universalidad de los derechos humanos",
+  "simple": "La idea de que todas las personas tienen derechos humanos, sin importar dónde nacieron o quiénes son.",
+  "tecnica": "Principio según el cual los derechos humanos corresponden a toda persona por su sola condición de tal, sin distinción de nacionalidad, sexo, origen, religión u otra condición, y obligan a todos los Estados con independencia de su sistema político o cultural.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "indivisibilidad e interdependencia de los derechos",
+  "simple": "Los derechos humanos forman un conjunto: no se puede proteger bien unos si se dejan de lado los otros.",
+  "tecnica": "Principio que sostiene que los derechos civiles, políticos, económicos, sociales y culturales se encuentran vinculados entre sí, no admiten jerarquías rígidas y el goce de unos condiciona el de los otros.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "progresividad y no regresividad",
+  "simple": "Los derechos deben ir mejorando con el tiempo, y el Estado no puede quitar sin buenas razones lo que ya se logró.",
+  "tecnica": "Estándar de los derechos humanos, especialmente de los económicos, sociales y culturales, que obliga al Estado a avanzar gradualmente en su plena realización hasta el máximo de los recursos disponibles y que presume contrarias a esa obligación las medidas regresivas, salvo justificación estricta.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "principio de igualdad y no discriminación",
+  "simple": "Nadie puede ser tratado peor por razones como su origen, sexo, religión o condición, sin una razón válida.",
+  "tecnica": "Principio basal de los derechos humanos que prohíbe distinciones, exclusiones o restricciones arbitrarias que anulen o menoscaben el goce de derechos, y que exige además medidas para corregir desigualdades estructurales de grupos en situación de vulnerabilidad.",
+  "modulos": [
+   66,
+   67
+  ]
+ },
+ {
+  "termino": "principio pro persona",
+  "simple": "Cuando hay dudas sobre qué norma aplicar, se elige la que protege mejor a la persona.",
+  "tecnica": "Criterio de interpretación según el cual, entre varias normas o interpretaciones posibles, se prefiere la que más favorece los derechos de la persona y la que menos restringe su ejercicio.",
+  "modulos": [
+   66,
+   67
+  ]
+ },
+ {
+  "termino": "derechos de tercera generación",
+  "simple": "Derechos que se reconocen a las personas y grupos en conjunto, como vivir en un ambiente sano o a la paz.",
+  "tecnica": "Expresión doctrinal para designar derechos de solidaridad o colectivos, como el ambiente sano, la paz o el desarrollo. Es una clasificación histórica y no vinculante; su contenido se determina en cada tratado o norma interna.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "Carta Internacional de Derechos Humanos",
+  "simple": "El conjunto de los textos básicos de la ONU sobre derechos humanos.",
+  "tecnica": "Expresión que agrupa la Declaración Universal de Derechos Humanos, el Pacto de Derechos Civiles y Políticos y el Pacto de Derechos Económicos, Sociales y Culturales, junto con sus protocolos facultativos, como núcleo del sistema universal.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "protocolo facultativo",
+  "simple": "Un tratado adicional que agrega algo a otro tratado, y que cada Estado decide si acepta o no.",
+  "tecnica": "Instrumento anexo a un tratado principal que regula procedimientos, como las denuncias individuales, o amplía su contenido, y que obliga solo a los Estados que lo ratifican de forma separada.",
+  "modulos": [
+   66,
+   68
+  ]
+ },
+ {
+  "termino": "observación general",
+  "simple": "Un texto en que un comité de expertos explica cómo entiende un derecho de un tratado.",
+  "tecnica": "Interpretación autorizada, no vinculante en sentido estricto, que emite un comité de tratados sobre el alcance de un derecho o de una obligación estatal. Es una referencia relevante para jueces y órganos internos.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "informe periódico",
+  "simple": "Un reporte que cada Estado entrega cada cierto tiempo para contar cómo cumple un tratado.",
+  "tecnica": "Documento que los Estados parte presentan ante el comité de cada tratado de derechos humanos, dentro del plazo fijado, sobre las medidas adoptadas y los avances y dificultades en su aplicación. El comité responde con observaciones finales.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "observaciones finales",
+  "simple": "Las conclusiones y recomendaciones que un comité da a un Estado después de revisar su informe.",
+  "tecnica": "Pronunciamiento del comité de un tratado tras examinar el informe periódico de un Estado, que señala aspectos positivos, preocupaciones y recomendaciones concretas. No es sentencia, pero sirve de guía de cumplimiento.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "dictamen de comité",
+  "simple": "La decisión de un comité de la ONU sobre una queja individual.",
+  "tecnica": "Resultado de una comunicación individual examinada por un comité de tratado, que concluye si hubo o no violación del tratado y puede recomendar reparaciones. Su carácter obligatorio es discutido; se espera su cumplimiento de buena fe.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
+  "simple": "El funcionario de la ONU y su oficina que se ocupan de promover y vigilar los derechos humanos.",
+  "tecnica": "Órgano de la Secretaría de las Naciones Unidas encargado de promover y proteger los derechos humanos, prestar asistencia técnica a los Estados y apoyar a los mecanismos del sistema universal, mediante informes, oficinas regionales y diálogo con los gobiernos.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "Consejo de Derechos Humanos",
+  "simple": "El órgano de la ONU formado por Estados que vigila la situación de los derechos humanos en el mundo.",
+  "tecnica": "Órgano intergubernamental de las Naciones Unidas que examina situaciones de derechos humanos, dirige el examen periódico universal, y designa o supervisa los procedimientos especiales y las comisiones de investigación.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "relator especial",
+  "simple": "Un experto independiente de la ONU que estudia un tema o un país en derechos humanos y publica informes.",
+  "tecnica": "Titular de mandato de los procedimientos especiales que actúa a título personal y sin remuneración estatal, examina un tema o un país, realiza visitas, recibe denuncias y emite informes y comunicaciones a los Estados.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "apátrida",
+  "simple": "Persona a la que ningún país reconoce como nacional.",
+  "tecnica": "Persona que ningún Estado considera su nacional conforme a su legislación. Su situación se protege mediante convenciones específicas y exige estatuto, documentación y acceso a una nacionalidad.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "trabajador migrante",
+  "simple": "Persona que viaja a otro país para trabajar o que trabaja en un país que no es el suyo.",
+  "tecnica": "Persona que realizará, realiza o ha realizado actividad remunerada en un Estado del que no es nacional. Cuenta con protección específica en tratados universales y regionales, y con la protección general contra la explotación laboral.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "discriminación racial",
+  "simple": "Tratar peor a alguien por su raza, color, linaje u origen.",
+  "tecnica": "Toda distinción, exclusión, restricción o preferencia basada en raza, color, linaje u origen nacional o étnico que anule o menoscabe el goce de derechos en condiciones de igualdad, conforme a la convención universal de la materia.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "discriminación contra la mujer",
+  "simple": "Cualquier trato que perjudique a las mujeres por ser mujeres y les impida ejercer sus derechos.",
+  "tecnica": "Toda distinción, exclusión o restricción basada en el sexo que tenga por objeto o resultado menoscabar el reconocimiento o ejercicio de derechos por las mujeres. Es regulada por la convención universal de la materia, que exige medidas de eliminación.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "discapacidad (enfoque de derechos)",
+  "simple": "Hoy se entiende que la discapacidad nace de las barreras que pone la sociedad, no solo de la condición de la persona.",
+  "tecnica": "Concepto de la convención universal de la materia que ve la discapacidad como resultado de la interacción entre deficiencias de la persona y barreras del entorno, y reemplaza el modelo médico o de beneficencia por el modelo social y de derechos.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "ajuste razonable",
+  "simple": "Un cambio concreto y posible que se hace para que una persona con discapacidad pueda ejercer sus derechos en igualdad.",
+  "tecnica": "Modificación o adaptación necesaria y adecuada que no impone una carga desproporcionada, destinada a asegurar a una persona con discapacidad el goce o ejercicio de derechos en igualdad de condiciones. Su denegación constituye discriminación.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "capacidad jurídica (derechos humanos)",
+  "simple": "El reconocimiento de que toda persona, también con discapacidad, puede decidir y actuar en el derecho.",
+  "tecnica": "Concepto de la convención de personas con discapacidad que reconoce capacidad jurídica en igualdad de condiciones y exige sistemas de apoyo para la toma de decisiones en lugar de sustituir la voluntad de la persona. Su adecuación al derecho interno es materia de reforma.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "debida diligencia empresarial",
+  "simple": "Revisar con cuidado si la actividad de una empresa puede dañar derechos de otros y actuar para evitarlo.",
+  "tecnica": "Proceso mediante el cual la empresa identifica, previene, mitiga y rinde cuenta de los impactos adversos de sus actividades y relaciones comerciales sobre los derechos humanos, conforme a los principios rectores de la ONU sobre empresas y derechos humanos.",
+  "modulos": [
+   66,
+   71
+  ]
+ },
+ {
+  "termino": "acceso a remedio",
+  "simple": "El derecho de las víctimas de abusos de empresas a obtener una solución real: reclamo, sanción o reparación.",
+  "tecnica": "Tercer pilar de los principios rectores de empresas y derechos humanos, que exige al Estado y a las empresas ofrecer mecanismos judiciales y no judiciales eficaces para que las personas afectadas obtengan reparación.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "plan nacional de empresas y derechos humanos",
+  "simple": "Un documento del Estado que fija cómo exigirá a las empresas respetar derechos humanos.",
+  "tecnica": "Instrumento de política pública con el que el Estado define medidas para implementar los principios rectores de la ONU en su territorio. Su contenido y vigencia en Chile deben consultarse en la fuente oficial: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "derechos esenciales que emanan de la naturaleza humana",
+  "simple": "Expresión de la Constitución que reconoce derechos que existen aunque no estén todos escritos en ella.",
+  "tecnica": "Fórmula constitucional chilena que establece como límite de la soberanía el respeto a los derechos esenciales, y que ha servido para incorporar los derechos de los tratados ratificados y vigentes al ordenamiento interno. Su alcance exacto es objeto de debate.",
+  "modulos": [
+   66,
+   68
+  ]
+ },
+ {
+  "termino": "interés público (litigación)",
+  "simple": "Casos que se llevan a tribunales no solo por una persona, sino por un problema que afecta a muchas.",
+  "tecnica": "Calificación de causas cuyo objeto trasciende el interés de las partes y busca cambios normativos, jurisprudenciales o de política pública que beneficien a grupos amplios, usualmente apoyadas por organizaciones de la sociedad civil.",
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "termino": "amicus curiae",
+  "simple": "Un tercero que presenta un escrito al tribunal para ayudarle con su experiencia, sin ser parte del juicio.",
+  "tecnica": "Presentación de una persona u organización ajena al litigio que aporta argumentos o información relevante para la decisión del tribunal. Es habitual en tribunales internacionales y su admisión en el derecho interno depende de la regulación y práctica de cada sede.",
+  "modulos": [
+   66,
+   67
+  ]
+ },
+ {
+  "termino": "víctima (derechos humanos)",
+  "simple": "La persona cuyos derechos humanos fueron vulnerados, y a veces también sus familiares.",
+  "tecnica": "Persona afectada directamente por una violación de derechos humanos atribuible a un Estado; en el sistema interamericano puede incluir a familiares cuando también sufren daño propio. La Corte exige su identificación en el caso.",
+  "modulos": [
+   66,
+   67
+  ]
+ },
+ {
+  "termino": "Carta de las Naciones Unidas",
+  "simple": "El tratado fundacional de la ONU, que fija sus objetivos y órganos.",
+  "tecnica": "Tratado constitutivo de la Organización de las Naciones Unidas que establece sus propósitos, principios, órganos y reglas básicas, como la prohibición del uso de la fuerza y la solución pacífica de controversias.",
+  "modulos": [
+   66,
+   68
+  ]
+ },
+ {
+  "termino": "Carta de la Organización de los Estados Americanos",
+  "simple": "El tratado que creó la OEA y define cómo funciona.",
+  "tecnica": "Tratado constitutivo de la Organización de los Estados Americanos, que establece sus fines, principios y órganos, entre ellos la Asamblea General y la Comisión Interamericana de Derechos Humanos como órgano principal.",
+  "modulos": [
+   67,
+   68
+  ]
+ },
+ {
+  "termino": "Pacto de San José",
+  "simple": "Otro nombre de la Convención Americana sobre Derechos Humanos.",
+  "tecnica": "Denominación coloquial de la Convención Americana sobre Derechos Humanos, por haberse adoptado en San José de Costa Rica, y que crea el sistema de protección a cargo de la Comisión y la Corte.",
+  "modulos": [
+   67
+  ]
+ },
+ {
+  "termino": "Protocolo de San Salvador",
+  "simple": "Tratado americano que agrega derechos económicos, sociales y culturales a la Convención Americana.",
+  "tecnica": "Protocolo adicional a la Convención Americana en materia de derechos económicos, sociales y culturales, que permite peticiones individuales solo respecto de ciertos derechos. Su estado de ratificación por Chile debe verificarse: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   67
+  ]
+ },
+ {
+  "termino": "deber de adoptar disposiciones de derecho interno",
+  "simple": "La obligación del Estado de cambiar sus leyes o prácticas para que los derechos se puedan cumplir.",
+  "tecnica": "Obligación prevista en la Convención Americana por la cual el Estado debe adoptar las medidas legislativas o de otro carácter necesarias para hacer efectivos los derechos, y suprimir normas o prácticas contrarias a ellos.",
+  "modulos": [
+   67
+  ]
+ },
+ {
+  "termino": "suspensión de garantías",
+  "simple": "La posibilidad, en emergencias graves, de limitar temporalmente algunos derechos, con reglas estrictas.",
+  "tecnica": "Facultad excepcional del Estado, en situaciones de guerra, peligro público u otra emergencia, de suspender ciertos derechos por el tiempo estrictamente necesario, sin discriminar y sin afectar los derechos que la Convención declara inderogables.",
+  "modulos": [
+   67
+  ]
+ },
+ {
+  "termino": "restricción legítima de derechos",
+  "simple": "Una limitación a un derecho que sí es aceptable porque cumple condiciones estrictas.",
+  "tecnica": "Limitación que debe estar prevista en la ley, perseguir un fin legítimo y ser necesaria y proporcional en una sociedad democrática. Es el test habitual de los órganos de derechos humanos para evaluar injerencias estatales.",
+  "modulos": [
+   66,
+   67
+  ]
+ },
+ {
+  "termino": "informe de admisibilidad",
+  "simple": "Decisión de la Comisión sobre si una petición cumple los requisitos para ser examinada.",
+  "tecnica": "Pronunciamiento de la Comisión Interamericana que verifica requisitos de forma y competencia de una petición, como el agotamiento de recursos internos y el plazo de presentación, antes de analizar el fondo.",
+  "modulos": [
+   67
+  ]
+ },
+ {
+  "termino": "informe de fondo",
+  "simple": "Documento de la Comisión que decide si el Estado violó derechos y recomienda qué hacer.",
+  "tecnica": "Informe en que la Comisión Interamericana establece si hubo violación de la Convención y formula recomendaciones al Estado. Si no se cumplen, el caso puede ser sometido a la Corte Interamericana.",
+  "modulos": [
+   67
+  ]
+ },
+ {
+  "termino": "solución amistosa",
+  "simple": "Acuerdo al que llegan la víctima y el Estado, con ayuda de la Comisión, para cerrar el caso.",
+  "tecnica": "Mecanismo del procedimiento ante la Comisión Interamericana por el cual las partes acuerdan una reparación sobre bases de respeto a los derechos humanos, con homologación por la Comisión.",
+  "modulos": [
+   67
+  ]
+ },
+ {
+  "termino": "medidas provisionales",
+  "simple": "Órdenes urgentes de la Corte Interamericana para evitar un daño grave e irreparable a personas.",
+  "tecnica": "Medidas que dicta la Corte Interamericana en casos de extrema gravedad y urgencia para evitar daños irreparables a personas, aunque el asunto aún no esté sometido a ella cuando la Comisión lo solicita. Son obligatorias para el Estado.",
+  "confundir": "Las medidas cautelares las otorga la Comisión; las provisionales, la Corte.",
+  "modulos": [
+   67
+  ]
+ },
+ {
+  "termino": "excepción preliminar",
+  "simple": "Alegación del Estado, al inicio de un caso internacional, para que no se examine el fondo.",
+  "tecnica": "Planteamiento previo del Estado ante la Corte Interamericana que busca impedir el examen del fondo por razones de competencia o admisibilidad, como el no agotamiento de recursos internos.",
+  "modulos": [
+   67,
+   68
+  ]
+ },
+ {
+  "termino": "allanamiento (ante la Corte Interamericana)",
+  "simple": "Cuando el Estado reconoce los hechos o su responsabilidad en un caso internacional.",
+  "tecnica": "Reconocimiento parcial o total de hechos o pretensiones por parte del Estado demandado ante la Corte Interamericana, que lo valora y puede dar por establecidos los hechos y continuar el proceso solo en cuanto a reparaciones.",
+  "modulos": [
+   67
+  ]
+ },
+ {
+  "termino": "medidas de satisfacción",
+  "simple": "Reparaciones no económicas que reconocen el daño, como disculpas públicas o recordatorios.",
+  "tecnica": "Modalidad de reparación integral que busca reconocer la dignidad de las víctimas y restablecer su memoria, mediante actos públicos, publicación de la sentencia, monumentos o conmemoraciones.",
+  "modulos": [
+   67,
+   70
+  ]
+ },
+ {
+  "termino": "restitución",
+  "simple": "Reparación que intenta devolver a la víctima a la situación en que estaba antes de la violación.",
+  "tecnica": "Medida de reparación que busca restablecer la situación anterior a la violación, por ejemplo devolviendo la libertad, bienes o el empleo, cuando ello es posible y adecuado.",
+  "modulos": [
+   67,
+   70
+  ]
+ },
+ {
+  "termino": "rehabilitación",
+  "simple": "Atención médica, psicológica o social para que las víctimas se recuperen del daño sufrido.",
+  "tecnica": "Medida de reparación consistente en atención médica, psicológica, psicosocial o social destinada a mitigar las secuelas físicas y mentales de la violación.",
+  "modulos": [
+   67,
+   70
+  ]
+ },
+ {
+  "termino": "indemnización compensatoria",
+  "simple": "Dinero que se paga a la víctima por los daños sufridos.",
+  "tecnica": "Reparación pecuniaria por daños materiales e inmateriales causados por la violación, fijada en equidad por la Corte Interamericana según las circunstancias del caso.",
+  "modulos": [
+   67,
+   70
+  ]
+ },
+ {
+  "termino": "obligación de investigar, juzgar y sancionar",
+  "simple": "Deber del Estado de investigar las violaciones graves y castigar a los responsables.",
+  "tecnica": "Obligación derivada del deber de garantía que exige realizar una investigación seria, diligente e imparcial de violaciones de derechos humanos y sancionar a los responsables, sin que las leyes de amnistía o la prescripción lo impidan en violaciones graves.",
+  "modulos": [
+   67,
+   70
+  ]
+ },
+ {
+  "termino": "desaparición forzada",
+  "simple": "Cuando agentes del Estado o personas con su apoyo privan de libertad a alguien y niegan saber dónde está.",
+  "tecnica": "Privación de libertad de una persona por agentes estatales o con su aquiescencia, seguida de la negativa a reconocerla u ocultar su paradero. Es violación múltiple y continua de derechos y, en contexto sistemático, crimen de lesa humanidad.",
+  "modulos": [
+   67,
+   70
+  ]
+ },
+ {
+  "termino": "ejecución extrajudicial",
+  "simple": "Matar a una persona por orden o con apoyo del Estado, sin juicio ni proceso legal.",
+  "tecnica": "Privación arbitraria de la vida cometida por agentes estatales o con su aquiescencia, fuera de todo proceso legal. Genera obligaciones de investigación y reparación.",
+  "modulos": [
+   67,
+   70
+  ]
+ },
+ {
+  "termino": "estándar interamericano",
+  "simple": "Lo que la jurisprudencia de la Corte Interamericana exige a los Estados en un tema.",
+  "tecnica": "Criterio construido por la Comisión y la Corte Interamericanas en su jurisprudencia sobre el contenido y alcance de un derecho, usado como parámetro de evaluación y de argumentación ante tribunales internos.",
+  "modulos": [
+   67
+  ]
+ },
+ {
+  "termino": "cosa juzgada internacional",
+  "simple": "El caso ya resuelto por un tribunal internacional no se vuelve a discutir igual.",
+  "tecnica": "Efecto de definitividad de las sentencias de tribunales internacionales respecto de las partes y del asunto decidido. En el sistema interamericano, sus fallos son definitivos e inapelables y obligan al Estado condenado.",
+  "modulos": [
+   67,
+   68
+  ]
+ },
+ {
+  "termino": "derecho a la verdad",
+  "simple": "Derecho de las víctimas y de la sociedad a conocer lo que ocurrió en graves violaciones de derechos humanos.",
+  "tecnica": "Derecho reconocido en el derecho internacional de los derechos humanos a conocer las circunstancias de violaciones graves y sus responsables, que se vincula con las obligaciones de investigar y de reparar.",
+  "modulos": [
+   67,
+   70
+  ]
+ },
+ {
+  "termino": "territorio (derecho internacional)",
+  "simple": "El espacio de tierra, mar y aire sobre el que un Estado ejerce su autoridad.",
+  "tecnica": "Elemento del Estado que comprende el espacio terrestre, el mar territorial y el espacio aéreo sobre los cuales ejerce soberanía exclusiva, sin perjuicio de las limitaciones del derecho internacional.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "Estado (derecho internacional)",
+  "simple": "Una comunidad con territorio, población y gobierno propios, reconocida como país.",
+  "tecnica": "Sujeto principal del derecho internacional, que según la doctrina clásica requiere población permanente, territorio determinado, gobierno efectivo y capacidad de relacionarse con otros Estados.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "reconocimiento de Estados y gobiernos",
+  "simple": "Cuando un país acepta que otro es un Estado o que cierto gobierno lo representa.",
+  "tecnica": "Acto unilateral de un Estado por el cual admite la existencia de otro Estado o de un gobierno y se dispone a mantener relaciones con él. Las teorías sobre su efecto, constitutivo o declarativo, son discutidas.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "organización internacional",
+  "simple": "Una entidad creada por varios Estados para cumplir fines comunes, como la ONU.",
+  "tecnica": "Entidad creada por tratado entre Estados, con órganos propios y personalidad jurídica internacional, para perseguir fines comunes. Sus competencias dependen de su acto constitutivo.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "tratado internacional",
+  "simple": "Acuerdo escrito entre Estados u organizaciones, regido por el derecho internacional.",
+  "tecnica": "Acuerdo internacional celebrado por escrito entre Estados u otros sujetos de derecho internacional y regido por este, cualquiera sea su denominación: convención, pacto, protocolo, acuerdo.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "tratado bilateral y multilateral",
+  "simple": "Un tratado entre dos Estados es bilateral; entre muchos, es multilateral.",
+  "tecnica": "Clasificación de los tratados según el número de partes: los bilaterales vinculan a dos sujetos, y los multilaterales a varios, con frecuente apertura a la adhesión posterior de otros Estados.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "negociación, adopción y firma del tratado",
+  "simple": "Las primeras etapas para hacer un tratado: conversar los términos, aprobar el texto y firmarlo.",
+  "tecnica": "Etapas iniciales de la celebración: los plenipotenciarios negocian y adoptan el texto, y la firma lo autentica o expresa un compromiso provisional sujeto a ratificación, según lo acordado.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "adhesión",
+  "simple": "Cuando un Estado se une a un tratado que otros ya negociaron y firmaron.",
+  "tecnica": "Acto por el cual un Estado que no participó en la negociación o no firmó el tratado manifiesta su consentimiento en obligarse por él, si el tratado lo permite.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "depositario de un tratado",
+  "simple": "La entidad que guarda el texto del tratado y los documentos de los Estados que lo aceptan.",
+  "tecnica": "Estado u organización designado en el tratado para custodiar el texto original y recibir los instrumentos de ratificación, adhesión y otras notificaciones, y para informar a las partes.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "denuncia de un tratado",
+  "simple": "Cuando un Estado anuncia que se retira de un tratado.",
+  "tecnica": "Acto unilateral por el cual un Estado parte manifiesta su voluntad de dejar de estar obligado por un tratado, conforme a lo previsto en él o a las reglas generales del derecho de los tratados.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "nulidad de los tratados",
+  "simple": "Causas que dejan sin valor a un tratado, como el engaño o la fuerza.",
+  "tecnica": "Efecto de vicios del consentimiento o de la contradicción con una norma imperativa, como el error, el dolo, la corrupción o la coacción, que permiten invocar la invalidez del tratado según las reglas del derecho de los tratados.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "cambio fundamental de circunstancias",
+  "simple": "Una situación nueva y muy distinta que, en casos muy limitados, permite terminar un tratado.",
+  "tecnica": "Causal excepcional y restrictiva de terminación de tratados, cuando un cambio sustancial e imprevisto de las circunstancias existentes en la celebración altera radicalmente el alcance de las obligaciones pendientes.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "tratado ejecutivo o acuerdo en forma simplificada",
+  "simple": "Acuerdo que entra en vigor sin pasar por todo el trámite de aprobación de un tratado completo.",
+  "tecnica": "Acuerdo internacional que se perfecciona por la sola firma o por intercambio de notas, sin ratificación solemne, y cuya procedencia en Chile depende de las reglas constitucionales y de la práctica vigente: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "jurisprudencia y doctrina (fuentes auxiliares)",
+  "simple": "Fallos y opiniones de expertos que ayudan a determinar qué dice el derecho internacional.",
+  "tecnica": "Medios auxiliares para determinar las reglas del derecho internacional: las decisiones judiciales y las enseñanzas de los publicistas más calificados. No crean obligaciones por sí mismos.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "ius cogens",
+  "simple": "Normas tan fundamentales que ningún tratado puede contradecirlas.",
+  "tecnica": "Otra denominación de la norma imperativa de derecho internacional general, aceptada por la comunidad internacional como inderogable y que solo puede modificarse por una norma posterior del mismo carácter.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "obligación erga omnes",
+  "simple": "Obligación que un Estado debe a toda la comunidad internacional, no solo a otro país en particular.",
+  "tecnica": "Obligación cuya importancia es tal que todos los Estados tienen interés jurídico en su cumplimiento, como la prohibición del genocidio o de la esclavitud. Habilita reclamos de Estados no directamente lesionados.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "hecho ilícito internacional",
+  "simple": "Una conducta de un Estado que incumple una obligación internacional.",
+  "tecnica": "Acción u omisión atribuible al Estado según el derecho internacional que constituye violación de una obligación internacional. Es el presupuesto de la responsabilidad internacional.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "atribución de conducta al Estado",
+  "simple": "Reglas que determinan cuándo lo que hizo una persona se considera hecho por el Estado.",
+  "tecnica": "Criterios para imputar al Estado la conducta de sus órganos, de personas facultadas para ejercer autoridad pública y, en ciertos casos, de particulares que actúan bajo su instrucción o control.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "circunstancias que excluyen la ilicitud",
+  "simple": "Situaciones, como la legítima defensa o la fuerza mayor, que justifican una conducta que normalmente sería ilegal.",
+  "tecnica": "Causas como el consentimiento, la legítima defensa, las contramedidas, la fuerza mayor, el peligro extremo y el estado de necesidad, que excluyen la ilicitud de un acto estatal dentro de límites estrictos.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "contramedida",
+  "simple": "Reacción de un Estado que responde a un acto ilegal de otro con una medida que normalmente sería ilegal.",
+  "tecnica": "Medida adoptada por un Estado lesionado, no implicando uso de la fuerza, dirigida a lograr que el Estado responsable cese el hecho ilícito y repare, con requisitos de proporcionalidad y notificación.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "protección diplomática",
+  "simple": "El Estado reclama a otro Estado en nombre de un nacional suyo perjudicado.",
+  "tecnica": "Institución por la cual un Estado hace valer la responsabilidad de otro por el daño causado a uno de sus nacionales, previo agotamiento de los recursos internos.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "inmunidad de ejecución",
+  "simple": "Protección de los bienes de un Estado extranjero frente a embargos o remates.",
+  "tecnica": "Regla que limita la adopción de medidas coercitivas sobre bienes de un Estado extranjero en el foro. Admite excepciones, por ejemplo para bienes destinados a fines comerciales, según el derecho aplicable.",
+  "modulos": [
+   68,
+   69
+  ]
+ },
+ {
+  "termino": "inmunidad diplomática",
+  "simple": "Protección que tienen los diplomáticos para que el país donde trabajan no los juzgue ni los detenga.",
+  "tecnica": "Conjunto de privilegios e inmunidades de los agentes diplomáticos, reconocidos por la convención de la materia, para el ejercicio independiente de sus funciones, como la inviolabilidad personal y la inmunidad de jurisdicción.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "negociación, buenos oficios, mediación y conciliación",
+  "simple": "Formas amistosas de resolver una disputa entre Estados, con o sin ayuda de un tercero.",
+  "tecnica": "Medios diplomáticos de solución de controversias internacionales: la negociación directa; los buenos oficios y la mediación, con intervención de un tercero; y la conciliación, en la que una comisión propone términos no vinculantes.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "arbitraje interestatal",
+  "simple": "Los Estados en disputa aceptan que un árbitro decida y respetan su decisión.",
+  "tecnica": "Medio jurisdiccional de solución de controversias entre Estados mediante un tribunal elegido por ellas, cuyo laudo es obligatorio. Se funda en un compromiso, cláusula o tratado previo.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "jurisdicción de la Corte Internacional de Justicia",
+  "simple": "Los casos que puede resolver la Corte de La Haya, que dependen de que los Estados la acepten.",
+  "tecnica": "Competencia basada en el consentimiento de los Estados, expresado por compromiso especial, cláusula en un tratado o declaración de aceptación de su jurisdicción obligatoria. También emite opiniones consultivas.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "Tribunal Internacional del Derecho del Mar",
+  "simple": "Tribunal especializado en disputas sobre el uso del mar.",
+  "tecnica": "Tribunal creado por la convención sobre derecho del mar para resolver controversias sobre su interpretación y aplicación, incluidas medidas provisionales y asuntos relativos a los fondos marinos.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "espacio ultraterrestre",
+  "simple": "El espacio más allá de la atmósfera, que no puede ser apropiado por ningún país.",
+  "tecnica": "Espacio exterior regido por los tratados espaciales, que lo declaran libre para la exploración y no susceptible de apropiación nacional, y atribuyen responsabilidad a los Estados por las actividades espaciales.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "cambio climático (derecho internacional)",
+  "simple": "El calentamiento del planeta y las reglas internacionales para reducir sus causas y efectos.",
+  "tecnica": "Materia regulada por un tratado marco y acuerdos posteriores, que establecen obligaciones de reducción de emisiones, adaptación y cooperación, bajo el principio de responsabilidades comunes pero diferenciadas.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "principio de precaución",
+  "simple": "Ante un riesgo grave para el ambiente, se actúa para prevenirlo aunque falte certeza científica total.",
+  "tecnica": "Principio ambiental según el cual la falta de certeza científica absoluta no debe impedir la adopción de medidas eficaces para evitar daños graves o irreversibles al ambiente.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "Sistema del Tratado Antártico",
+  "simple": "El conjunto de acuerdos que regulan el uso pacífico y científico de la Antártica.",
+  "tecnica": "Régimen convencional que dedica la Antártica a fines pacíficos y a la investigación científica, y congela las reivindicaciones territoriales. Su contenido fino debe verificarse en los instrumentos vigentes: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "integración regional",
+  "simple": "Cuando varios países se unen para coordinar su economía o su política.",
+  "tecnica": "Proceso de cooperación entre Estados de una región mediante instituciones y normas comunes, con distintos grados, como zona de libre comercio, unión aduanera o mercado común.",
+  "modulos": [
+   68,
+   71
+  ]
+ },
+ {
+  "termino": "Secretaría General de las Naciones Unidas",
+  "simple": "El órgano administrativo de la ONU, dirigido por su Secretario General.",
+  "tecnica": "Órgano de la Organización de las Naciones Unidas, encabezado por el Secretario General, que desempeña funciones administrativas, depositarias y de buenos oficios en la organización.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "Consejo de Seguridad",
+  "simple": "El órgano de la ONU encargado de mantener la paz y la seguridad internacionales.",
+  "tecnica": "Órgano de las Naciones Unidas con responsabilidad primordial en el mantenimiento de la paz y la seguridad internacionales, que puede adoptar decisiones obligatorias para los Estados miembros.",
+  "modulos": [
+   68,
+   70
+  ]
+ },
+ {
+  "termino": "Asamblea General de las Naciones Unidas",
+  "simple": "El órgano de la ONU donde están representados todos los Estados miembros.",
+  "tecnica": "Órgano plenario de las Naciones Unidas que delibera sobre cualquier asunto de la Carta y emite resoluciones, generalmente recomendatorias, además de decidir sobre presupuesto y admisión de miembros.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "competencia judicial internacional",
+  "simple": "La pregunta de si un tribunal de un país puede resolver un caso con elementos de otro país.",
+  "tecnica": "Aptitud de los tribunales de un Estado para conocer litigios con elementos extranjeros, determinada por las reglas internas, tratados y convenios, y por criterios como domicilio, lugar de ejecución o sumisión de las partes.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "punto de conexión",
+  "simple": "El dato que decide qué ley se aplica a un caso con elementos de varios países, como el domicilio o el lugar del contrato.",
+  "tecnica": "Elemento de la norma de conflicto, como la nacionalidad, el domicilio, la ubicación del bien o el lugar de celebración, que determina el ordenamiento aplicable a una relación jurídica con elementos extranjeros.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "ley personal (nacionalidad y domicilio)",
+  "simple": "La ley que sigue a la persona, según su nacionalidad o el lugar donde vive.",
+  "tecnica": "Criterio de conexión para estado civil y capacidad. Los sistemas se dividen entre el de la nacionalidad y el del domicilio; el chileno mezcla reglas internas y las del convenio regional aplicable.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "lex loci celebrationis y lex loci executionis",
+  "simple": "Reglas sobre la ley aplicable a un contrato: la del lugar donde se firma o la del lugar donde se cumple.",
+  "tecnica": "Puntos de conexión contractuales: la ley del lugar de celebración rige la formalidad y validez, y la del lugar de ejecución rige el cumplimiento. Su aplicación en Chile depende del tipo de acto y de las normas aplicables.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "lex fori",
+  "simple": "La ley del país donde se tramita el juicio.",
+  "tecnica": "Ley del tribunal que conoce el asunto. Rige, por lo general, las normas de procedimiento y es la regla subsidiaria cuando no hay conexión determinante.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "calificación (derecho internacional privado)",
+  "simple": "Decidir a qué categoría jurídica pertenece un asunto para saber qué ley le toca.",
+  "tecnica": "Operación previa por la cual se precisa a qué institución o categoría pertenece una relación para determinar la norma de conflicto aplicable. Plantea el problema de si se califica según la ley del foro o la extranjera.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "reenvío",
+  "simple": "Cuando la ley extranjera aplicable remite de vuelta a la ley del país del juez o a la de un tercer país.",
+  "tecnica": "Fenómeno que se produce cuando la norma de conflicto extranjera declarada aplicable se remite a otro ordenamiento. Su admisión depende de cada sistema y de la regulación convencional.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "cláusula de elección de ley",
+  "simple": "Parte de un contrato en que las partes acuerdan qué ley regirá.",
+  "tecnica": "Estipulación que expresa la autonomía de la voluntad en contratos internacionales, sujeta a los límites de orden público y de normas imperativas del foro.",
+  "modulos": [
+   69,
+   71
+  ]
+ },
+ {
+  "termino": "cláusula de sumisión a jurisdicción",
+  "simple": "Parte de un contrato en que las partes acuerdan qué tribunales resolverán sus disputas.",
+  "tecnica": "Pacto por el que las partes eligen los tribunales competentes para sus conflictos. Su validez en Chile depende de la naturaleza del asunto y de las reglas de competencia internacional aplicables.",
+  "modulos": [
+   69,
+   71
+  ]
+ },
+ {
+  "termino": "carta rogatoria",
+  "simple": "Una petición de un tribunal a otro, de otro país, para que realice una diligencia, como notificar o tomar declaración.",
+  "tecnica": "Comunicación mediante la cual un tribunal solicita la cooperación de uno extranjero para realizar una actuación procesal, tramitada por vía diplomática o autoridades centrales según los tratados aplicables.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "autoridad central (cooperación judicial)",
+  "simple": "El organismo de cada país designado para recibir y enviar los pedidos de cooperación entre tribunales.",
+  "tecnica": "Órgano designado por un Estado conforme a convenios de cooperación para recibir, tramitar y responder solicitudes de notificación, prueba o restitución con elementos de otro Estado.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "legalización de documentos",
+  "simple": "Trámite para que un documento de un país sea aceptado como auténtico en otro.",
+  "tecnica": "Procedimiento de autenticación de la firma y calidad del funcionario que otorgó un documento público extranjero, que la apostilla sustituye entre los países parte del convenio respectivo.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "sentencia extranjera",
+  "simple": "Fallo dictado por un tribunal de otro país, que puede o no valer en Chile.",
+  "tecnica": "Resolución de un tribunal de otro Estado que, para producir efectos en Chile, debe someterse al procedimiento de reconocimiento y cumplir los requisitos fijados por tratado o ley interna.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "reciprocidad (reconocimiento de sentencias)",
+  "simple": "Chile reconoce los fallos de un país si ese país reconoce los fallos chilenos.",
+  "tecnica": "Criterio de reconocimiento de sentencias extranjeras que condiciona su eficacia a la existencia de trato recíproco con el Estado de origen, cuando no hay tratado aplicable.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "restitución internacional de menores",
+  "simple": "El regreso de un niño llevado ilegalmente a otro país por uno de sus padres, al país donde vivía.",
+  "tecnica": "Procedimiento regido por el convenio de la materia que busca el retorno inmediato del niño trasladado o retenido ilícitamente a su residencia habitual, sin resolver el fondo de la tuición.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "residencia habitual",
+  "simple": "El lugar donde una persona, especialmente un niño, vive de manera estable.",
+  "tecnica": "Punto de conexión basado en el centro de vida estable de la persona, usado en convenios sobre menores y obligaciones alimentarias; se determina según las circunstancias de cada caso.",
+  "modulos": [
+   69
+  ]
+ },
+ {
+  "termino": "tribunal penal internacional ad hoc",
+  "simple": "Tribunal creado especialmente para juzgar crímenes graves de un conflicto concreto.",
+  "tecnica": "Tribunal establecido por el Consejo de Seguridad para un conflicto determinado, como los de la antigua Yugoslavia y Ruanda, con competencia temporal y territorial limitada.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "tribunales de Núremberg y Tokio",
+  "simple": "Los primeros tribunales internacionales que juzgaron a líderes por crímenes cometidos en la Segunda Guerra Mundial.",
+  "tecnica": "Tribunales militares internacionales posteriores a la Segunda Guerra Mundial, precedente de la responsabilidad penal individual por crímenes de derecho internacional, entre ellos los crímenes contra la paz y contra la humanidad.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "crimen de agresión",
+  "simple": "El uso ilegal de la fuerza armada por un Estado contra otro, cometido por sus máximos dirigentes.",
+  "tecnica": "Crimen de competencia de la Corte Penal Internacional que castiga la planificación, preparación o ejecución de un acto de agresión por personas con control efectivo sobre la acción política o militar de un Estado, en las condiciones del Estatuto.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "crimen internacional",
+  "simple": "Delito tan grave que afecta a toda la comunidad internacional y que se puede juzgar en el plano internacional.",
+  "tecnica": "Categoría que agrupa genocidio, crímenes de lesa humanidad, crímenes de guerra y agresión, que generan responsabilidad individual directa en el derecho internacional.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "responsabilidad penal individual",
+  "simple": "Las personas, no solo los Estados, pueden ser juzgadas por crímenes internacionales.",
+  "tecnica": "Principio por el cual los individuos responden directamente ante el derecho internacional por crímenes internacionales, incluso si actuaron como agentes del Estado, sin que el cargo oficial excluya su responsabilidad.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "imprescriptibilidad",
+  "simple": "Los crímenes más graves se pueden perseguir sin importar el tiempo que haya pasado.",
+  "tecnica": "Regla del derecho internacional por la cual ciertos crímenes, como el genocidio y los de lesa humanidad, no se extinguen por el transcurso del tiempo. Su aplicación interna debe revisarse en la normativa y jurisprudencia vigentes.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "fiscalía de la Corte Penal Internacional",
+  "simple": "El órgano de la Corte encargado de investigar y acusar.",
+  "tecnica": "Órgano independiente de la Corte Penal Internacional que recibe información sobre crímenes de su competencia, investiga y ejerce la acción penal ante la Corte, con control judicial en etapas clave.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "remisión de situación a la Corte Penal Internacional",
+  "simple": "La forma en que un caso llega a la Corte: por un Estado, por el Consejo de Seguridad o por iniciativa de la Fiscalía.",
+  "tecnica": "Mecanismos de activación de la competencia de la Corte Penal Internacional: remisión por un Estado parte, por el Consejo de Seguridad, o inicio de investigación de oficio por el Fiscal con autorización judicial.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "orden de detención internacional",
+  "simple": "Una orden de un tribunal para arrestar a una persona buscada, que otros países deben ayudar a cumplir.",
+  "tecnica": "Resolución judicial que ordena arrestar a una persona para ponerla a disposición de un tribunal; en el plano internacional, activa los deberes de cooperación de los Estados conforme a los tratados.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "entrega (cooperación con la Corte Penal Internacional)",
+  "simple": "Enviar a una persona buscada a la Corte Penal Internacional.",
+  "tecnica": "Traslado de una persona a la Corte Penal Internacional, distinto de la extradición porque se hace a un tribunal internacional y no a otro Estado, y regido por las normas del Estatuto y de cooperación.",
+  "confundir": "La entrega es a la Corte; la extradición es a otro Estado.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "extradición activa y pasiva",
+  "simple": "Pedir a otro país que entregue a una persona es extradición activa; recibir ese pedido es pasiva.",
+  "tecnica": "Clasificación según el Estado: la activa es la solicitud que Chile hace a otro Estado, y la pasiva, la que otro Estado formula a Chile. Las condiciones dependen de los tratados y de la ley interna.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "principio de especialidad (extradición)",
+  "simple": "A una persona extraditada solo se la puede juzgar por lo que se pidió al extraditarla.",
+  "tecnica": "Regla según la cual el Estado requirente solo puede juzgar o sancionar a la persona entregada por los hechos que motivaron la extradición, salvo consentimiento del Estado requerido.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "delito político (extradición)",
+  "simple": "Los delitos de motivación política suelen estar excluidos de la extradición.",
+  "tecnica": "Categoría de hechos que tradicionalmente se excluyen de la extradición por razones políticas, con límites en los crímenes graves de derecho internacional. Su calificación depende del tratado y del caso.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "derecho internacional humanitario (conflicto armado internacional y no internacional)",
+  "simple": "Las reglas de la guerra distinguen entre conflictos entre Estados y conflictos dentro de un Estado.",
+  "tecnica": "Clasificación que determina el conjunto de normas aplicables: los conflictos armados internacionales se rigen por los cuatro convenios y su primer protocolo, y los no internacionales por el artículo común y su segundo protocolo, junto con la costumbre.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "combatiente y persona civil",
+  "simple": "El combatiente puede participar en las hostilidades; el civil no, y debe ser protegido.",
+  "tecnica": "Distinción básica del derecho humanitario: los civiles no pueden ser objeto de ataque salvo que participen directamente en las hostilidades, y los combatientes pueden ser atacados y, si son capturados, tienen derecho a estatuto de prisionero de guerra.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "principio de distinción",
+  "simple": "En una guerra hay que diferenciar siempre entre objetivos militares y personas o bienes civiles.",
+  "tecnica": "Principio del derecho humanitario que obliga a las partes a distinguir entre combatientes y civiles, y entre objetivos militares y bienes civiles, y a dirigir los ataques solo contra los primeros.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "principio de proporcionalidad (humanitario)",
+  "simple": "Un ataque militar no puede causar daños a civiles excesivos frente a la ventaja militar buscada.",
+  "tecnica": "Principio que prohíbe ataques que puedan causar pérdidas civiles incidentales excesivas en relación con la ventaja militar concreta y directa esperada.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "principio de precaución en el ataque",
+  "simple": "Quien ataca debe tomar medidas para evitar o reducir los daños a civiles.",
+  "tecnica": "Obligación de las partes de adoptar todas las precauciones factibles en la elección de medios y métodos de ataque para evitar o minimizar daños incidentales a civiles y bienes civiles.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "prisionero de guerra",
+  "simple": "Combatiente capturado por el enemigo, que debe ser tratado con humanidad.",
+  "tecnica": "Combatiente que cae en poder de la parte adversa, con derecho a trato humano, a no ser sometido a procesos arbitrarios y a ser liberado y repatriado al término de las hostilidades, conforme al convenio de la materia.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "emblema protector",
+  "simple": "Símbolos, como la cruz roja, que indican que una persona o lugar debe ser respetado en la guerra.",
+  "tecnica": "Signos distintivos reconocidos en los convenios de Ginebra, como la cruz roja o la media luna roja, que identifican personal y establecimientos sanitarios y religiosos y no pueden ser atacados ni usados indebidamente.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "Comité Internacional de la Cruz Roja",
+  "simple": "Organización humanitaria que protege a víctimas de conflictos y promueve el cumplimiento de las reglas de la guerra.",
+  "tecnica": "Institución humanitaria imparcial con un mandato reconocido en los convenios de Ginebra, que protege y asiste a las víctimas de conflictos armados, visita detenidos y difunde el derecho humanitario.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "sanciones internacionales",
+  "simple": "Medidas, como bloqueos o restricciones, adoptadas contra Estados, empresas o personas para que cambien su conducta.",
+  "tecnica": "Medidas coercitivas no armadas, como embargos, congelamiento de activos y prohibiciones de viaje, adoptadas por organismos internacionales o por Estados, cuya implementación en Chile debe verificarse en la norma vigente.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "terrorismo (derecho internacional)",
+  "simple": "Actos violentos para infundir terror y presionar a gobiernos o poblaciones, cuyo combate se coordina entre países.",
+  "tecnica": "Materia regulada por numerosos convenios sectoriales y resoluciones; no existe una definición general plenamente aceptada. Su tipificación en Chile debe revisarse en la ley vigente: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "financiamiento transfronterizo del delito",
+  "simple": "Mover dinero entre países para pagar o esconder actividades criminales.",
+  "tecnica": "Conjunto de conductas de traslado internacional de fondos destinadas a financiar delitos o a ocultar su origen, que se combaten por la cooperación entre unidades de inteligencia financiera y tratados específicos.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "ley de amnistía",
+  "simple": "Una ley que perdona delitos del pasado, de modo que no se castigue a sus autores.",
+  "tecnica": "Norma que extingue la responsabilidad penal de hechos cometidos en un período. Los órganos internacionales la consideran incompatible con la Convención Americana respecto de violaciones graves de derechos humanos.",
+  "modulos": [
+   67,
+   70
+  ]
+ },
+ {
+  "termino": "comisión de la verdad",
+  "simple": "Grupo creado para investigar y contar lo ocurrido durante graves violaciones de derechos humanos.",
+  "tecnica": "Órgano temporal y no judicial que investiga patrones de violaciones graves en un período, establece hechos, escucha a las víctimas y formula recomendaciones de reparación y no repetición.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "memoria histórica",
+  "simple": "El esfuerzo de una sociedad por recordar y comprender los hechos graves de su pasado.",
+  "tecnica": "Conjunto de procesos sociales, educativos y simbólicos que preservan el recuerdo de violaciones masivas de derechos humanos como forma de reparación y de prevención de su repetición.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "reformas institucionales (justicia transicional)",
+  "simple": "Cambios en las instituciones para que los abusos del pasado no se repitan.",
+  "tecnica": "Medidas orientadas a transformar estructuras estatales que participaron en violaciones, como la depuración de funcionarios y la reforma de la justicia y de las fuerzas de seguridad, como garantía de no repetición.",
+  "modulos": [
+   70
+  ]
+ },
+ {
+  "termino": "organización de comercio y sistema multilateral",
+  "simple": "El conjunto de reglas mundiales para que el comercio entre países sea previsible.",
+  "tecnica": "Sistema de normas de la Organización Mundial del Comercio sobre comercio de mercancías, servicios y propiedad intelectual, basado en no discriminación, transparencia y solución de diferencias.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "cláusula de nación más favorecida",
+  "simple": "Si un país da una ventaja comercial a otro, debe darla también a los demás miembros.",
+  "tecnica": "Principio de no discriminación según el cual toda ventaja concedida a un socio comercial debe extenderse a los demás miembros, con excepciones como las zonas de libre comercio.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "trato nacional",
+  "simple": "Los productos extranjeros, una vez dentro del país, no pueden ser tratados peor que los nacionales.",
+  "tecnica": "Principio comercial que obliga a otorgar a productos y servicios importados un trato no menos favorable que el dado a los nacionales, una vez ingresados al mercado.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "solución de diferencias de la Organización Mundial del Comercio",
+  "simple": "El procedimiento en que los países resuelven sus disputas comerciales ante la OMC.",
+  "tecnica": "Mecanismo de consultas, paneles y apelación para resolver diferencias entre miembros, con posible autorización de medidas si no se cumple. Su funcionamiento actual debe verificarse: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "arancel",
+  "simple": "Impuesto que se paga al introducir un producto importado a un país.",
+  "tecnica": "Gravamen aduanero que se aplica a las mercancías que ingresan al territorio aduanero, calculado generalmente sobre su valor, y que puede reducirse o eliminarse por tratados comerciales.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "zona de libre comercio y unión aduanera",
+  "simple": "En la zona de libre comercio los países se rebajan impuestos entre sí; en la unión aduanera, además, cobran lo mismo a terceros.",
+  "tecnica": "Formas de integración comercial: la zona de libre comercio elimina barreras entre sus miembros manteniendo cada uno su política arancelaria; la unión aduanera añade un arancel externo común.",
+  "modulos": [
+   68,
+   71
+  ]
+ },
+ {
+  "termino": "importación y exportación",
+  "simple": "Importar es traer productos de otro país; exportar es enviarlos a otro país.",
+  "tecnica": "Operaciones de comercio exterior de ingreso o salida de mercancías del territorio aduanero, sujetas a declaración, a pago de derechos cuando corresponda y a las formalidades aduaneras.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "dumping y subvenciones",
+  "simple": "Vender fuera a un precio menor al normal, o recibir ayudas del Estado que distorsionan la competencia.",
+  "tecnica": "Prácticas desleales del comercio internacional: el dumping consiste en exportar a un precio inferior al normal; la subvención es la ayuda estatal que otorga ventaja a los exportadores. Pueden dar lugar a derechos compensatorios o antidumping.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "medidas de salvaguardia",
+  "simple": "Restricciones temporales a las importaciones cuando un aumento súbito daña a la industria local.",
+  "tecnica": "Medidas de emergencia y temporales que restringen importaciones cuando su aumento causa o amenaza causar daño grave a la rama de producción nacional, reguladas por el sistema multilateral.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "compraventa internacional de mercaderías",
+  "simple": "Una compra y venta en que comprador y vendedor están en países distintos.",
+  "tecnica": "Contrato de compraventa entre partes con establecimientos en Estados diferentes, regido por la convención aplicable, la ley elegida por las partes y los usos del comercio internacional.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "transporte multimodal",
+  "simple": "Un transporte de mercancías que combina barco, tren, camión o avión bajo un solo contrato.",
+  "tecnica": "Transporte de mercancías por dos o más modos distintos bajo un único contrato y un operador responsable de todo el trayecto, con documentos de transporte propios.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "carta de crédito",
+  "simple": "Compromiso de un banco de pagar al vendedor cuando este cumple lo pactado y presenta los documentos.",
+  "tecnica": "Instrumento de pago por el cual un banco, por encargo del comprador, se obliga a pagar al vendedor contra la presentación de documentos conformes con las condiciones del crédito, regido por reglas y usos internacionales.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "garantía a primer requerimiento",
+  "simple": "Garantía que el banco paga apenas el beneficiario la pide, sin discutir antes si hubo incumplimiento.",
+  "tecnica": "Garantía autónoma de un contrato base, cuyo pago procede ante el simple requerimiento conforme a sus términos, y que solo cede ante el abuso manifiesto. Su régimen en Chile debe verificarse.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "inversión extranjera",
+  "simple": "Dinero o bienes que una persona o empresa de otro país pone en un negocio dentro del país.",
+  "tecnica": "Aporte de capital o activos por un inversionista de un Estado en la economía de otro, que puede ser directa, con control o vínculo duradero, o de cartera. Su protección se rige por la ley interna y los tratados de inversión.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "expropiación indirecta",
+  "simple": "Cuando una medida del Estado reduce tanto el valor de una inversión que equivale a quitarla.",
+  "tecnica": "Medida estatal que sin transferir formalmente la propiedad priva sustancialmente al inversionista del valor o uso de su inversión, y que puede generar obligación de indemnizar según los tratados.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "trato justo y equitativo",
+  "simple": "Estándar que exige al Estado tratar con equidad y estabilidad a los inversionistas extranjeros.",
+  "tecnica": "Estándar de protección de los tratados de inversión cuyo contenido incluye, según su redacción, el debido proceso, la protección de expectativas legítimas y la no arbitrariedad. Su alcance varía en cada tratado.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "CIADI",
+  "simple": "Centro del Banco Mundial donde se resuelven disputas entre inversionistas y Estados.",
+  "tecnica": "Centro Internacional de Arreglo de Diferencias relativas a Inversiones, institución que administra procedimientos de arbitraje y conciliación entre Estados e inversionistas bajo su convenio, con sus propias reglas de ejecución de laudos.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "sede del arbitraje",
+  "simple": "El lugar legal en que se considera que ocurre el arbitraje, que determina qué tribunales lo controlan.",
+  "tecnica": "Lugar jurídico del arbitraje, elegido por las partes o la institución, que determina la ley procesal aplicable y los tribunales competentes para su apoyo y control, incluido el recurso de nulidad.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "arbitraje institucional y ad hoc",
+  "simple": "El arbitraje institucional lo administra una entidad con reglas fijas; el ad hoc lo organizan las partes por su cuenta.",
+  "tecnica": "Modalidades del arbitraje: institucional, administrado por un centro conforme a su reglamento; ad hoc, sin institución administradora, con reglas pactadas por las partes o un reglamento general.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "árbitro (comercio internacional)",
+  "simple": "Persona particular elegida por las partes para resolver su disputa en lugar de un tribunal.",
+  "tecnica": "Persona o tribunal colegiado designado conforme al convenio arbitral para resolver la controversia, con deberes de independencia, imparcialidad y revelación de conflictos.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "medida cautelar arbitral",
+  "simple": "Orden urgente de un árbitro para proteger derechos mientras dura el arbitraje.",
+  "tecnica": "Medida provisional que el tribunal arbitral puede dictar para conservar el statu quo, evitar perjuicios o proteger bienes y pruebas. Su ejecución puede requerir auxilio judicial.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "recurso de nulidad del laudo",
+  "simple": "Petición a un tribunal para anular el fallo arbitral por causas muy limitadas.",
+  "tecnica": "Mecanismo excepcional de impugnación de un laudo por vicios taxativos, como la invalidez del convenio o la afectación del debido proceso, sin revisión del fondo del asunto.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "Lex mercatoria",
+  "simple": "Conjunto de usos y prácticas que los comerciantes de todo el mundo siguen en sus negocios.",
+  "tecnica": "Denominación de usos, costumbres y reglas comerciales transnacionales aplicables a contratos internacionales, cuya fuerza obligatoria deriva de la voluntad de las partes o del reconocimiento de la ley aplicable.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "cadena de suministro",
+  "simple": "El recorrido completo de un producto, desde las materias primas hasta que llega al consumidor.",
+  "tecnica": "Conjunto de proveedores y etapas que intervienen en la producción y distribución de un bien. Los estándares de sostenibilidad y derechos humanos buscan extender la diligencia empresarial a toda ella.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "sostenibilidad empresarial",
+  "simple": "Que una empresa cuide el ambiente, a las personas y su gobierno interno, además de ganar dinero.",
+  "tecnica": "Enfoque de gestión que integra criterios ambientales, sociales y de gobernanza en la actividad empresarial, con estándares voluntarios y obligaciones crecientes de reporte según la norma aplicable.",
+  "modulos": [
+   71
+  ]
+ },
+ {
+  "termino": "método comparativo",
+  "simple": "La forma de estudiar el derecho de varios países para ver parecidos y diferencias.",
+  "tecnica": "Conjunto de procedimientos para contrastar sistemas, instituciones o normas de distintos ordenamientos, atendiendo a su función, contexto y fuentes, con fines académicos, de reforma o de argumentación.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "método funcional",
+  "simple": "Comparar instituciones de distintos países según el problema que resuelven, no solo por su nombre.",
+  "tecnica": "Enfoque comparativo que contrasta instituciones por la función que cumplen frente a un mismo problema social, reconociendo que soluciones distintas pueden ser equivalentes.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "microcomparación y macrocomparación",
+  "simple": "Comparar una institución concreta es microcomparación; comparar sistemas enteros es macrocomparación.",
+  "tecnica": "Niveles del análisis comparado: la microcomparación contrasta normas e instituciones específicas, y la macrocomparación, el estilo, las fuentes y la estructura global de los sistemas jurídicos.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "familia jurídica",
+  "simple": "Grupo de sistemas jurídicos que comparten origen, técnicas y estilo.",
+  "tecnica": "Clasificación que agrupa ordenamientos por rasgos comunes como historia, fuentes y estilo de razonamiento. Las más estudiadas son la romano-germánica y el common law, con otras religiosas, consuetudinarias y mixtas.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "derecho romano-germánico",
+  "simple": "Tradición jurídica basada en códigos y en el derecho romano, a la que pertenece Chile.",
+  "tecnica": "Familia jurídica de origen romano y universitario europeo, caracterizada por la codificación, la primacía de la ley escrita y el papel de la doctrina. Es el sistema de base del derecho chileno.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "Código Civil francés (influencia)",
+  "simple": "El código napoleónico, que sirvió de modelo a muchos códigos de América Latina.",
+  "tecnica": "Cuerpo de 1804 que influyó en la codificación civil de numerosos países, entre ellos Chile, junto con el derecho español y romano. Su influencia en Chile se refiere a estructura e instituciones, no a una copia literal.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "derecho consuetudinario (sistema)",
+  "simple": "Sistemas jurídicos en que las normas se basan sobre todo en la costumbre y la tradición de la comunidad.",
+  "tecnica": "Familia o conjunto de ordenamientos fundados principalmente en costumbres comunitarias transmitidas y aplicadas por autoridades tradicionales, con distinto grado de convivencia con el derecho estatal.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "derecho religioso (sistema)",
+  "simple": "Sistemas jurídicos en que las reglas provienen de textos y tradiciones religiosas.",
+  "tecnica": "Ordenamientos cuya fuente principal son textos y tradiciones religiosas, como el derecho islámico o el hebreo, con variada intensidad de aplicación estatal, de allí que se hable de sistemas mixtos.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "sistema jurídico mixto",
+  "simple": "Un país cuyo derecho combina elementos de más de una tradición.",
+  "tecnica": "Ordenamiento que reúne rasgos de dos o más familias jurídicas, como civil law y common law, o derecho estatal y consuetudinario o religioso.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "equity",
+  "simple": "Reglas del common law inglés creadas para corregir la rigidez de la ley y dar soluciones más justas.",
+  "tecnica": "Conjunto de principios y remedios de origen inglés, desarrollados por tribunales distintos de los del common law, para suplir las insuficiencias de este. Hoy se aplica por tribunales unificados en muchos sistemas.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "precedente vinculante y persuasivo",
+  "simple": "Un fallo anterior puede obligar a un tribunal a seguirlo, o solo servirle de guía.",
+  "tecnica": "Distinción propia del common law: el precedente vinculante debe ser seguido por tribunales de menor o igual rango en esa jurisdicción, y el persuasivo solo orienta la decisión.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "ratio decidendi y obiter dictum",
+  "simple": "La razón central de un fallo y los comentarios laterales que contiene.",
+  "tecnica": "Distinción de la técnica del precedente: la ratio decidendi es el fundamento jurídico necesario para la decisión y sirve de precedente; el obiter dictum son consideraciones incidentales sin fuerza vinculante.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "jurisprudencia (civil law)",
+  "simple": "El conjunto de fallos de los tribunales que ayudan a interpretar la ley.",
+  "tecnica": "En los sistemas romano-germánicos, las decisiones reiteradas de los tribunales, que orientan la interpretación de la ley, aunque en general no obligan formalmente a otros jueces.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "fuentes formales del derecho",
+  "simple": "Las vías por las que nacen las normas: ley, costumbre, jurisprudencia, doctrina, entre otras.",
+  "tecnica": "Modos de producción de normas jurídicas reconocidos en un ordenamiento. Su jerarquía y peso difieren entre el civil law, que prioriza la ley, y el common law, que da gran relevancia a las decisiones judiciales.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "sistema inquisitivo",
+  "simple": "Modelo de proceso en que el juez dirige la investigación y gran parte del caso.",
+  "tecnica": "Modelo procesal en que el juez concentra funciones de investigación y decisión y conduce activamente el proceso. Muchos sistemas modernos mantienen elementos mixtos.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "jurado y juez profesional",
+  "simple": "En algunos países un grupo de ciudadanos decide los hechos; en otros, lo hace un juez profesional.",
+  "tecnica": "Variable de organización judicial comparada: en ciertos sistemas, principalmente de common law, ciudadanos integran un jurado que determina los hechos; en otros, los jueces profesionales deciden hechos y derecho.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "convergencia de sistemas",
+  "simple": "Cada vez se parecen más los sistemas de distintos países en la forma de resolver conflictos.",
+  "tecnica": "Tendencia a la aproximación entre sistemas por la influencia de tratados, jurisprudencia internacional, armonización y circulación de modelos. No elimina las diferencias estructurales.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "trasplante jurídico",
+  "simple": "Cuando una institución jurídica de un país se copia o adapta en otro.",
+  "tecnica": "Transferencia de una norma o institución de un ordenamiento a otro, cuyo éxito depende de la adaptación al contexto cultural e institucional receptor.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "circulación de modelos jurídicos",
+  "simple": "El paso de ideas y reglas jurídicas de unos países a otros.",
+  "tecnica": "Fenómeno de difusión de modelos normativos, doctrinales y jurisprudenciales entre ordenamientos, por colonización, recepción, influencia académica o armonización regional.",
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "termino": "derecho extranjero (uso en argumentación)",
+  "simple": "Citar leyes o fallos de otros países para apoyar un argumento, con cuidado.",
+  "tecnica": "Empleo de normas, jurisprudencia o doctrina de otros ordenamientos como ilustración o apoyo argumentativo, sin valor vinculante, y con rigor sobre la fuente, el contexto y su verificación.",
+  "modulos": [
+   69,
+   72
+  ]
+ }
+]
