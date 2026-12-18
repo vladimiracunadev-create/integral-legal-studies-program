@@ -1,0 +1,3 @@
+# Contrato obligatorio de profundidad
+Cada clase: (1) pregunta guía, (2) resultados, (3) prerrequisitos, (4) glosario, (5) contexto, (6) desarrollo conceptual extenso, (7) norma con jurisdicción/versión/vigencia, (8) verificación de fuente, (9) jurisprudencia, (10) doctrina y posiciones opuestas, (11) actores/competencias, (12) flujo, (13) prueba, (14) ejemplo, (15) contraejemplo, (16) caso incremental, (17) lectura obligatoria, (18) laboratorio, (19) errores, (20) ética/sesgos, (21) IA y límites, (22) recuperación activa, (23) evaluación, (24) solución/rúbrica, (25) bibliografía/fuentes, (26) fecha/disparadores de actualización.
+Una lista o resumen NO cuenta como clase.

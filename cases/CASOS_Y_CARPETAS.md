@@ -1,0 +1,2 @@
+# Casos
+Banco real documentado + ficticio pedagógico + casos maestros evolutivos. Penal, civil, familia, laboral, constitucional, público, tributario, empresa, ambiental, sanitario, tecnología, DD.HH. e internacional. Reabrir el mismo expediente desde acusación, defensa, víctima, policía, perito, juez, alzada, regulador y academia cuando corresponda. Incluir condenas, absoluciones, errores judiciales, nulidades, acuerdos y prevención.
