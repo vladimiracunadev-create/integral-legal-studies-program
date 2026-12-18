@@ -3,9 +3,9 @@
 
 # Módulo 73 · Escritura jurídica y técnica legislativa
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 73](../../assets/modulos/modulo-73.svg)
 
-**Bloque H · Práctica profesional** · 18 clases (15 de contenido y 3 de cierre) · Clases 1312–1329 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 18 clases (15 de contenido y 3 de cierre) · Clases 1316–1333 · Jurisdicción principal: Chile
 
 [← Módulo 72](modulo-72.md) · [Módulo 74 →](modulo-74.md)
 
@@ -34,30 +34,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1312 | Claridad, precisión y concisión en el lenguaje jurídico | contenido | planificada |
-| 1313 | Errores frecuentes de redacción y vicios del lenguaje forense | contenido | planificada |
-| 1314 | Estructura lógica de un texto jurídico | contenido | planificada |
-| 1315 | Citación de normas, jurisprudencia y doctrina | contenido | planificada |
-| 1316 | Redacción de demandas y contestaciones | contenido | planificada |
-| 1317 | Redacción de escritos de trámite y presentaciones breves | contenido | planificada |
-| 1318 | Redacción de recursos y fundamentación de agravios | contenido | planificada |
-| 1319 | Redacción de sentencias y motivación de las decisiones | contenido | planificada |
-| 1320 | Redacción de dictámenes y memorandos jurídicos | contenido | planificada |
-| 1321 | Redacción de contratos y cláusulas | contenido | planificada |
-| 1322 | Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo | contenido | planificada |
-| 1323 | Plain language y lenguaje claro en documentos públicos | contenido | planificada |
-| 1324 | Técnica legislativa: estructura de un proyecto de ley | contenido | planificada |
-| 1325 | Definiciones, remisiones y coherencia normativa en la redacción de leyes | contenido | planificada |
-| 1326 | Revisión, edición y control de calidad de textos jurídicos | contenido | planificada |
-| 1327 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1328 | Evaluación aplicada | cierre | planificada |
-| 1329 | Integración y control de vigencia | cierre | planificada |
+| 1316 | Claridad, precisión y concisión en el lenguaje jurídico | contenido | planificada |
+| 1317 | Errores frecuentes de redacción y vicios del lenguaje forense | contenido | planificada |
+| 1318 | Estructura lógica de un texto jurídico | contenido | planificada |
+| 1319 | Citación de normas, jurisprudencia y doctrina | contenido | planificada |
+| 1320 | Redacción de demandas y contestaciones | contenido | planificada |
+| 1321 | Redacción de escritos de trámite y presentaciones breves | contenido | planificada |
+| 1322 | Redacción de recursos y fundamentación de agravios | contenido | planificada |
+| 1323 | Redacción de sentencias y motivación de las decisiones | contenido | planificada |
+| 1324 | Redacción de dictámenes y memorandos jurídicos | contenido | planificada |
+| 1325 | Redacción de contratos y cláusulas | contenido | planificada |
+| 1326 | Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo | contenido | planificada |
+| 1327 | Plain language y lenguaje claro en documentos públicos | contenido | planificada |
+| 1328 | Técnica legislativa: estructura de un proyecto de ley | contenido | planificada |
+| 1329 | Definiciones, remisiones y coherencia normativa en la redacción de leyes | contenido | planificada |
+| 1330 | Revisión, edición y control de calidad de textos jurídicos | contenido | planificada |
+| 1331 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1332 | Evaluación aplicada | cierre | planificada |
+| 1333 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1327. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1328, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 1331. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1332, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
@@ -66,6 +66,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Académico](../../rutas/academico.md)
 - [Asesor legislativo](../../rutas/asesor-legislativo.md)
 - [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

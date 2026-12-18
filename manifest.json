@@ -3,12 +3,12 @@
   "version": "0.2.0",
   "fecha_base": "2026-10-02",
   "jurisdiccion_principal": "Chile",
-  "modulos": 94,
+  "modulos": 95,
   "regla": "contenido profundo y fuentes oficiales verificadas",
   "fecha_version": "2026-12-18",
-  "rutas": 46,
+  "rutas": 47,
   "laboratorios": 20,
   "roles": 21,
-  "clases": 1648,
+  "clases": 1671,
   "bloques": 9
 }

@@ -3,9 +3,9 @@
 
 # Módulo 93 · Estadística, probabilidad y razonamiento cuantitativo en la prueba
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 93](../../assets/modulos/modulo-93.svg)
 
-**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1619–1634 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1623–1638 · Jurisdicción principal: Chile
 
 [← Módulo 92](modulo-92.md) · [Módulo 94 →](modulo-94.md)
 
@@ -34,28 +34,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1619 | Probabilidad básica: eventos, espacio muestral y reglas | contenido | planificada |
-| 1620 | Probabilidad condicional e independencia | contenido | planificada |
-| 1621 | Teorema de Bayes aplicado a la prueba | contenido | planificada |
-| 1622 | Tasas base y errores de interpretación | contenido | planificada |
-| 1623 | Falacia del fiscal y falacia de la defensa | contenido | planificada |
-| 1624 | Otras falacias probabilísticas en el razonamiento judicial | contenido | planificada |
-| 1625 | Evidencia de ADN y probabilidad de coincidencia | contenido | planificada |
-| 1626 | Estadística forense: huellas, balística y cotejos | contenido | planificada |
-| 1627 | Valor probatorio de las pruebas científicas | contenido | planificada |
-| 1628 | Estudios, muestreo y sesgos de selección | contenido | planificada |
-| 1629 | Correlación, causalidad y variables de confusión | contenido | planificada |
-| 1630 | Visualización crítica de datos y gráficos engañosos | contenido | planificada |
-| 1631 | Estadísticas oficiales y datos judiciales abiertos | contenido | planificada |
-| 1632 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1633 | Evaluación aplicada | cierre | planificada |
-| 1634 | Integración y control de vigencia | cierre | planificada |
+| 1623 | Probabilidad básica: eventos, espacio muestral y reglas | contenido | planificada |
+| 1624 | Probabilidad condicional e independencia | contenido | planificada |
+| 1625 | Teorema de Bayes aplicado a la prueba | contenido | planificada |
+| 1626 | Tasas base y errores de interpretación | contenido | planificada |
+| 1627 | Falacia del fiscal y falacia de la defensa | contenido | planificada |
+| 1628 | Otras falacias probabilísticas en el razonamiento judicial | contenido | planificada |
+| 1629 | Evidencia de ADN y probabilidad de coincidencia | contenido | planificada |
+| 1630 | Estadística forense: huellas, balística y cotejos | contenido | planificada |
+| 1631 | Valor probatorio de las pruebas científicas | contenido | planificada |
+| 1632 | Estudios, muestreo y sesgos de selección | contenido | planificada |
+| 1633 | Correlación, causalidad y variables de confusión | contenido | planificada |
+| 1634 | Visualización crítica de datos y gráficos engañosos | contenido | planificada |
+| 1635 | Estadísticas oficiales y datos judiciales abiertos | contenido | planificada |
+| 1636 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1637 | Evaluación aplicada | cierre | planificada |
+| 1638 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1632. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1633, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 1636. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1637, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 

@@ -3,9 +3,9 @@
 
 # Módulo 30 · Ley penal y teoría del delito
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 30](../../assets/modulos/modulo-30.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 28 clases (25 de contenido y 3 de cierre) · Clases 0530–0557 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 28 clases (25 de contenido y 3 de cierre) · Clases 0532–0559 · Jurisdicción principal: Chile
 
 [← Módulo 29](modulo-29.md) · [Módulo 31 →](modulo-31.md)
 
@@ -34,40 +34,40 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0530 | Función y fines del derecho penal | contenido | planificada |
-| 0531 | Principios limitadores del ius puniendi | contenido | planificada |
-| 0532 | Principio de legalidad y sus garantías | contenido | planificada |
-| 0533 | Ley penal en el tiempo y retroactividad favorable | contenido | planificada |
-| 0534 | Ley penal en el espacio y extradición | contenido | planificada |
-| 0535 | Interpretación de la ley penal y analogía | contenido | planificada |
-| 0536 | Concepto analítico de delito y escuelas dogmáticas | contenido | planificada |
-| 0537 | La conducta: acción, omisión y voluntad | contenido | planificada |
-| 0538 | Tipicidad: elementos objetivos y subjetivos del tipo | contenido | planificada |
-| 0539 | Causalidad e imputación objetiva | contenido | planificada |
-| 0540 | Dolo: clases y prueba | contenido | planificada |
-| 0541 | Culpa o imprudencia y cuasidelito | contenido | planificada |
-| 0542 | Error de tipo y error de prohibición | contenido | planificada |
-| 0543 | Antijuridicidad y causas de justificación | contenido | planificada |
-| 0544 | Legítima defensa y estado de necesidad | contenido | planificada |
-| 0545 | Cumplimiento de un deber y ejercicio legítimo de un derecho | contenido | planificada |
-| 0546 | Culpabilidad e imputabilidad | contenido | planificada |
-| 0547 | Exigibilidad de otra conducta y causales de exculpación | contenido | planificada |
-| 0548 | Iter criminis: tentativa y delito frustrado | contenido | planificada |
-| 0549 | Desistimiento y actos preparatorios | contenido | planificada |
-| 0550 | Autoría, coautoría y autoría mediata | contenido | planificada |
-| 0551 | Participación: inducción, cooperación y encubrimiento | contenido | planificada |
-| 0552 | Concurso de delitos y concurso aparente de leyes | contenido | planificada |
-| 0553 | Responsabilidad penal de las personas jurídicas | contenido | planificada |
-| 0554 | Delitos de omisión, de peligro y de resultado: clasificación | contenido | planificada |
-| 0555 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0556 | Evaluación aplicada | cierre | planificada |
-| 0557 | Integración y control de vigencia | cierre | planificada |
+| 0532 | Función y fines del derecho penal | contenido | planificada |
+| 0533 | Principios limitadores del ius puniendi | contenido | planificada |
+| 0534 | Principio de legalidad y sus garantías | contenido | planificada |
+| 0535 | Ley penal en el tiempo y retroactividad favorable | contenido | planificada |
+| 0536 | Ley penal en el espacio y extradición | contenido | planificada |
+| 0537 | Interpretación de la ley penal y analogía | contenido | planificada |
+| 0538 | Concepto analítico de delito y escuelas dogmáticas | contenido | planificada |
+| 0539 | La conducta: acción, omisión y voluntad | contenido | planificada |
+| 0540 | Tipicidad: elementos objetivos y subjetivos del tipo | contenido | planificada |
+| 0541 | Causalidad e imputación objetiva | contenido | planificada |
+| 0542 | Dolo: clases y prueba | contenido | planificada |
+| 0543 | Culpa o imprudencia y cuasidelito | contenido | planificada |
+| 0544 | Error de tipo y error de prohibición | contenido | planificada |
+| 0545 | Antijuridicidad y causas de justificación | contenido | planificada |
+| 0546 | Legítima defensa y estado de necesidad | contenido | planificada |
+| 0547 | Cumplimiento de un deber y ejercicio legítimo de un derecho | contenido | planificada |
+| 0548 | Culpabilidad e imputabilidad | contenido | planificada |
+| 0549 | Exigibilidad de otra conducta y causales de exculpación | contenido | planificada |
+| 0550 | Iter criminis: tentativa y delito frustrado | contenido | planificada |
+| 0551 | Desistimiento y actos preparatorios | contenido | planificada |
+| 0552 | Autoría, coautoría y autoría mediata | contenido | planificada |
+| 0553 | Participación: inducción, cooperación y encubrimiento | contenido | planificada |
+| 0554 | Concurso de delitos y concurso aparente de leyes | contenido | planificada |
+| 0555 | Responsabilidad penal de las personas jurídicas | contenido | planificada |
+| 0556 | Delitos de omisión, de peligro y de resultado: clasificación | contenido | planificada |
+| 0557 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0558 | Evaluación aplicada | cierre | planificada |
+| 0559 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0555. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0556, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 0557. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0558, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 

@@ -3,9 +3,9 @@
 
 # 🧭 Rutas de aprendizaje
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -14,17 +14,17 @@
 ---
 <!-- cabecera:fin -->
 
-46 rutas por rol. Cada una tiene su **[guía completa](../rutas/README.md)** con día a día, conocimientos, módulos en orden, clases clave, práctica y evidencia. Generado desde [`data/rutas.json`](../data/rutas.json).
+47 rutas por rol. Cada una tiene su **[guía completa](../rutas/README.md)** con día a día, conocimientos, módulos en orden, clases clave, práctica y evidencia. Generado desde [`data/rutas.json`](../data/rutas.json).
 
 | Ruta | Módulos | Clases |
 |---|:-:|:-:|
 | 🧱 [Fundamentos](../rutas/fundamentos.md) | 8 | 117 |
-| ⚔️ [Litigación](../rutas/litigacion.md) | 13 | 249 |
+| ⚔️ [Litigación](../rutas/litigacion.md) | 14 | 269 |
 | 🏛️ [Fiscalía](../rutas/fiscalia.md) | 15 | 297 |
 | 🛡️ [Defensa penal](../rutas/defensa-penal.md) | 10 | 208 |
-| ⚖️ [Judicatura](../rutas/judicatura.md) | 17 | 351 |
-| 📘 [Civil](../rutas/civil.md) | 9 | 195 |
-| 👪 [Familia](../rutas/familia.md) | 10 | 194 |
+| ⚖️ [Judicatura](../rutas/judicatura.md) | 18 | 371 |
+| 📘 [Civil](../rutas/civil.md) | 9 | 196 |
+| 👪 [Familia](../rutas/familia.md) | 10 | 195 |
 | 👷 [Laboral](../rutas/laboral.md) | 5 | 87 |
 | 💼 [Corporativo y M&A](../rutas/corporativo.md) | 7 | 123 |
 | ✅ [Compliance y derecho penal económico](../rutas/compliance.md) | 5 | 98 |
@@ -37,7 +37,7 @@
 | 🌎 [Internacional y derechos humanos](../rutas/internacional.md) | 7 | 126 |
 | 🔬 [Criminalística y forense](../rutas/criminalistica.md) | 7 | 118 |
 | 🎓 [Académico](../rutas/academico.md) | 10 | 142 |
-| 🖋️ [Notarial y registral](../rutas/notarial.md) | 7 | 117 |
+| 🖋️ [Notarial y registral](../rutas/notarial.md) | 8 | 145 |
 | 💻 [LegalTech e IA](../rutas/legaltech.md) | 5 | 79 |
 | 🗂️ [Gestión judicial y de estudios](../rutas/gestion-judicial.md) | 5 | 80 |
 | 🤝 [Árbitro y mediador](../rutas/arbitro-mediador.md) | 7 | 138 |
@@ -50,20 +50,21 @@
 | 🧓 [Previsión social y pensiones](../rutas/previsional.md) | 5 | 87 |
 | 🤲 [Organizaciones sin fines de lucro](../rutas/tercer-sector.md) | 5 | 92 |
 | 🎖️ [Defensa nacional y justicia militar](../rutas/justicia-militar-defensa.md) | 6 | 115 |
-| 🐟 [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) | 6 | 102 |
+| 🐟 [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) | 6 | 104 |
 | 📊 [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) | 7 | 123 |
 | 🚨 [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md) | 6 | 97 |
 | 🏘️ [Abogado municipal](../rutas/abogado-municipal.md) | 6 | 102 |
-| 🏛️ [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) | 10 | 193 |
+| 🏛️ [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) | 10 | 194 |
 | 🧒 [Defensor de la niñez](../rutas/defensor-ninez.md) | 7 | 133 |
 | 🚦 [Juez de policía local](../rutas/juez-policia-local.md) | 8 | 154 |
 | 📋 [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) | 7 | 124 |
-| 🏢 [Abogado interno de empresa](../rutas/abogado-in-house.md) | 8 | 145 |
+| 🏢 [Abogado interno de empresa](../rutas/abogado-in-house.md) | 9 | 164 |
 | ✊ [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md) | 9 | 166 |
 | 🧳 [Abogado migratorio](../rutas/abogado-migratorio.md) | 5 | 98 |
 | 🕊️ [Abogado de víctimas y querellante](../rutas/abogado-de-victimas.md) | 6 | 122 |
-| ⚓ [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) | 6 | 131 |
+| ⚓ [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) | 6 | 132 |
 | 🔎 [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) | 6 | 106 |
+| 🗣️ [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) | 6 | 103 |
 
 ## 🧱 Fundamentos
 
@@ -99,6 +100,7 @@
 | [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
 | [82](../curriculum/modulos/modulo-82.md) | Clínica jurídica y expedientes integrales |
 | [83](../curriculum/modulos/modulo-83.md) | Proyecto final: juicio, recursos, ejecución y actualización |
+| [95](../curriculum/modulos/modulo-95.md) | Persuasión, retórica y comunicación jurídica |
 
 ## 🏛️ Fiscalía
 
@@ -162,6 +164,7 @@
 | [81](../curriculum/modulos/modulo-81.md) | Casos históricos, errores judiciales y crisis |
 | [86](../curriculum/modulos/modulo-86.md) | Género, no discriminación y violencia contra las mujeres |
 | [93](../curriculum/modulos/modulo-93.md) | Estadística, probabilidad y razonamiento cuantitativo en la prueba |
+| [95](../curriculum/modulos/modulo-95.md) | Persuasión, retórica y comunicación jurídica |
 
 ## 📘 Civil
 
@@ -356,6 +359,7 @@
 | [08](../curriculum/modulos/modulo-08.md) | Fuentes chilenas, vigencia e historia de la ley |
 | [17](../curriculum/modulos/modulo-17.md) | Personas y bienes |
 | [22](../curriculum/modulos/modulo-22.md) | Derechos reales, posesión y propiedad |
+| [23](../curriculum/modulos/modulo-23.md) | Derecho de familia |
 | [25](../curriculum/modulos/modulo-25.md) | Sucesiones y patrimonio |
 | [29](../curriculum/modulos/modulo-29.md) | Función notarial, registral y fe pública |
 | [59](../curriculum/modulos/modulo-59.md) | Urbanismo, construcción e inmobiliario |
@@ -646,6 +650,7 @@
 | [77](../curriculum/modulos/modulo-77.md) | Ética y deontología profesional |
 | [78](../curriculum/modulos/modulo-78.md) | Gestión de estudio, clientes y legal operations |
 | [80](../curriculum/modulos/modulo-80.md) | LegalTech, datos, ciberseguridad e inteligencia artificial jurídica |
+| [95](../curriculum/modulos/modulo-95.md) | Persuasión, retórica y comunicación jurídica |
 
 ## ✊ Derechos humanos y litigio de interés público
 
@@ -713,6 +718,19 @@
 | [55](../curriculum/modulos/modulo-55.md) | Seguros |
 | [56](../curriculum/modulos/modulo-56.md) | Libre competencia y protección del consumidor |
 | [57](../curriculum/modulos/modulo-57.md) | Derecho ambiental |
+
+## 🗣️ Comunicación y persuasión jurídica
+
+**Para:** quien quiere convencer con método: hablar, escribir, negociar y llevar un caso a instancias superiores. [Guía completa →](../rutas/comunicacion-persuasion.md)
+
+| Módulo | Tema |
+|:-:|---|
+| [04](../curriculum/modulos/modulo-04.md) | Lógica, argumentación y falacias |
+| [28](../curriculum/modulos/modulo-28.md) | Medios alternativos: negociación, mediación y arbitraje |
+| [73](../curriculum/modulos/modulo-73.md) | Escritura jurídica y técnica legislativa |
+| [74](../curriculum/modulos/modulo-74.md) | Oratoria, alegatos e interrogatorios |
+| [75](../curriculum/modulos/modulo-75.md) | Teoría y estrategia de la prueba |
+| [95](../curriculum/modulos/modulo-95.md) | Persuasión, retórica y comunicación jurídica |
 
 > Una ruta es una guía de lectura, no un título ni una habilitación. Ver [alcance](ALCANCE.md).
 

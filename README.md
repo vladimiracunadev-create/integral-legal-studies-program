@@ -5,9 +5,9 @@
 ![Portada del programa: módulos, clases, rutas y laboratorios](assets/portada.svg)
 
 <!-- cifras:inicio -->
-## **1.648 clases · 94 módulos · 9 bloques**
+## **1.671 clases · 95 módulos · 9 bloques**
 
-[![Clases](https://img.shields.io/badge/clases-1.648%20·%2094%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-1.671%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
 <!-- cifras:fin -->
 
 **Programa integral de Derecho, justicia y práctica jurídica, con Chile como jurisdicción principal.**
@@ -112,9 +112,9 @@ flowchart LR
 | 24 | [Infancia, adolescencia y violencia intrafamiliar](curriculum/modulos/modulo-24.md) | C | 15 | 0/15 en redacción o más |
 | 25 | [Sucesiones y patrimonio](curriculum/modulos/modulo-25.md) | C | 19 | 0/19 en redacción o más |
 | 26 | [Procesal civil: teoría general y juicio ordinario](curriculum/modulos/modulo-26.md) | C | 26 | 0/26 en redacción o más |
-| 27 | [Procesos especiales, recursos y ejecución](curriculum/modulos/modulo-27.md) | C | 24 | 0/24 en redacción o más |
+| 27 | [Procesos especiales, recursos y ejecución](curriculum/modulos/modulo-27.md) | C | 25 | 0/25 en redacción o más |
 | 28 | [Medios alternativos: negociación, mediación y arbitraje](curriculum/modulos/modulo-28.md) | C | 16 | 0/16 en redacción o más |
-| 29 | [Función notarial, registral y fe pública](curriculum/modulos/modulo-29.md) | C | 14 | 0/14 en redacción o más |
+| 29 | [Función notarial, registral y fe pública](curriculum/modulos/modulo-29.md) | C | 15 | 0/15 en redacción o más |
 | 30 | [Ley penal y teoría del delito](curriculum/modulos/modulo-30.md) | D | 28 | 0/28 en redacción o más |
 | 31 | [Penas y consecuencias jurídicas del delito](curriculum/modulos/modulo-31.md) | D | 13 | 0/13 en redacción o más |
 | 32 | [Derecho penal especial](curriculum/modulos/modulo-32.md) | D | 34 | 0/34 en redacción o más |
@@ -150,7 +150,7 @@ flowchart LR
 | 62 | [Propiedad intelectual e industrial](curriculum/modulos/modulo-62.md) | F | 19 | 0/19 en redacción o más |
 | 63 | [Telecomunicaciones, medios, publicidad y plataformas](curriculum/modulos/modulo-63.md) | F | 15 | 0/15 en redacción o más |
 | 64 | [Transporte, marítimo, aeronáutico y espacial](curriculum/modulos/modulo-64.md) | F | 13 | 0/13 en redacción o más |
-| 65 | [Deporte, alimentos, agricultura y turismo](curriculum/modulos/modulo-65.md) | F | 14 | 0/14 en redacción o más |
+| 65 | [Deporte, alimentos, agricultura y turismo](curriculum/modulos/modulo-65.md) | F | 16 | 0/16 en redacción o más |
 | 66 | [Derechos humanos: sistema universal](curriculum/modulos/modulo-66.md) | G | 18 | 0/18 en redacción o más |
 | 67 | [Derechos humanos: sistema interamericano](curriculum/modulos/modulo-67.md) | G | 18 | 0/18 en redacción o más |
 | 68 | [Derecho internacional público y tratados](curriculum/modulos/modulo-68.md) | G | 24 | 0/24 en redacción o más |
@@ -180,6 +180,7 @@ flowchart LR
 | 92 | [Sociología jurídica y ciencias sociales del Derecho](curriculum/modulos/modulo-92.md) | I | 13 | 0/13 en redacción o más |
 | 93 | [Estadística, probabilidad y razonamiento cuantitativo en la prueba](curriculum/modulos/modulo-93.md) | I | 16 | 0/16 en redacción o más |
 | 94 | [Emergencias, catástrofes y protección civil](curriculum/modulos/modulo-94.md) | I | 14 | 0/14 en redacción o más |
+| 95 | [Persuasión, retórica y comunicación jurídica](curriculum/modulos/modulo-95.md) | I | 19 | 0/19 en redacción o más |
 <!-- modulos:fin -->
 
 ➡️ **[Ver el índice completo de clases](curriculum/INDEX.md)** · [Temario fuente](curriculum/temario/) · [Plan en CSV](curriculum/plan_clases.csv)
@@ -193,14 +194,15 @@ No hay que hacer todas las clases. Cada rol tiene una **guía completa** (qué e
 
 - 🧱 **[Fundamentos](rutas/fundamentos.md)** → Módulos 01, 02, 03, 04, 05, 06, 07, 08 · quien empieza desde cero o quiere una base sólida antes de especializarse.
 - 🎓 **[Académico](rutas/academico.md)** → Módulos 02, 03, 04, 05, 06, 07, 72, 73, 81, 92 · quien investiga, escribe y enseña Derecho.
+- 🗣️ **[Comunicación y persuasión jurídica](rutas/comunicacion-persuasion.md)** → Módulos 04, 28, 73, 74, 75, 95 · quien quiere convencer con método: hablar, escribir, negociar y llevar un caso a instancias superiores.
 
 ### ⚔️ Proceso y justicia penal
 
-- ⚔️ **[Litigación](rutas/litigacion.md)** → Módulos 01, 04, 07, 08, 26, 27, 33, 34, 73, 74, 75, 82, 83 · quien quiere representar y litigar con método.
+- ⚔️ **[Litigación](rutas/litigacion.md)** → Módulos 01, 04, 07, 08, 26, 27, 33, 34, 73, 74, 75, 82, 83, 95 · quien quiere representar y litigar con método.
 - 🏛️ **[Fiscalía](rutas/fiscalia.md)** → Módulos 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 75 · quien quiere dirigir la investigación y sostener la acusación.
 - 🛡️ **[Defensa penal](rutas/defensa-penal.md)** → Módulos 30, 31, 32, 33, 34, 35, 39, 43, 74, 75 · quien quiere defender con garantías y teoría del caso.
 - 🕊️ **[Abogado de víctimas y querellante](rutas/abogado-de-victimas.md)** → Módulos 10, 24, 33, 35, 39, 86 · quien representa a víctimas de delitos y participa como querellante en el proceso penal.
-- ⚖️ **[Judicatura](rutas/judicatura.md)** → Módulos 09, 10, 11, 23, 26, 27, 30, 33, 34, 44, 73, 75, 76, 79, 81, 86, 93 · quien se prepara para decidir y fundamentar.
+- ⚖️ **[Judicatura](rutas/judicatura.md)** → Módulos 09, 10, 11, 23, 26, 27, 30, 33, 34, 44, 73, 75, 76, 79, 81, 86, 93, 95 · quien se prepara para decidir y fundamentar.
 - 🚓 **[Policía y análisis de investigación](rutas/policia-investigativa.md)** → Módulos 33, 35, 36, 37, 40, 42 · quien participa en la investigación penal bajo dirección del Ministerio Público.
 - 🔍 **[Perito judicial](rutas/perito.md)** → Módulos 33, 37, 38, 42, 53, 75, 93 · quien aporta conocimiento técnico especializado al proceso.
 - 🔬 **[Criminalística y forense](rutas/criminalistica.md)** → Módulos 36, 37, 38, 39, 42, 75, 93 · quien trabaja investigación, evidencia, peritajes y ciencias forenses.
@@ -209,7 +211,7 @@ No hay que hacer todas las clases. Cada rol tiene una **guía completa** (qué e
 
 - 📘 **[Civil](rutas/civil.md)** → Módulos 17, 18, 19, 20, 21, 22, 26, 27, 28 · quien trabaja personas, bienes, contratos, responsabilidad y ejecución.
 - 👪 **[Familia](rutas/familia.md)** → Módulos 17, 23, 24, 25, 26, 27, 28, 39, 43, 86 · quien trabaja familia, infancia, violencia intrafamiliar y sucesiones.
-- 🖋️ **[Notarial y registral](rutas/notarial.md)** → Módulos 08, 17, 22, 25, 29, 59, 76 · quien trabaja notarías, conservadores y fe pública.
+- 🖋️ **[Notarial y registral](rutas/notarial.md)** → Módulos 08, 17, 22, 23, 25, 29, 59, 76 · quien trabaja notarías, conservadores y fe pública.
 - 🤝 **[Árbitro y mediador](rutas/arbitro-mediador.md)** → Módulos 19, 20, 28, 48, 71, 74, 77 · quien resuelve o facilita la solución de conflictos fuera del juicio ordinario.
 
 ### 💼 Empresa, trabajo y finanzas
@@ -220,7 +222,7 @@ No hay que hacer todas las clases. Cada rol tiene una **guía completa** (qué e
 - 🧾 **[Tributario](rutas/tributario.md)** → Módulos 51, 52, 53 · quien trabaja derecho tributario y su litigación.
 - 🏦 **[Financiero y fintech](rutas/financiero.md)** → Módulos 41, 54, 55, 56, 80 · quien trabaja banca, valores, seguros, competencia y consumo.
 - 💡 **[Propiedad intelectual](rutas/propiedad-intelectual.md)** → Módulos 62, 63, 80 · quien trabaja marcas, patentes, autoría y medios.
-- 🏢 **[Abogado interno de empresa](rutas/abogado-in-house.md)** → Módulos 47, 48, 53, 56, 62, 77, 78, 80 · quien dirige el área jurídica de una empresa y coordina abogados externos.
+- 🏢 **[Abogado interno de empresa](rutas/abogado-in-house.md)** → Módulos 47, 48, 53, 56, 62, 77, 78, 80, 95 · quien dirige el área jurídica de una empresa y coordina abogados externos.
 - 📋 **[Fiscalizador y conciliador laboral](rutas/inspector-del-trabajo.md)** → Módulos 13, 14, 28, 44, 45, 46, 61 · quien fiscaliza el cumplimiento laboral y media en la Dirección del Trabajo.
 - 🧓 **[Previsión social y pensiones](rutas/previsional.md)** → Módulos 44, 45, 46, 61, 87 · quien trabaja pensiones, seguridad social y litigación previsional.
 - 🤲 **[Organizaciones sin fines de lucro](rutas/tercer-sector.md)** → Módulos 12, 15, 17, 47, 88 · quien asesora fundaciones, corporaciones y organizaciones de la sociedad civil.
@@ -285,7 +287,7 @@ El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.
 
 | | Qué es |
 |---|---|
-| 🧪 [20 laboratorios](labs/LABORATORIOS.md) | De la carpeta investigativa al juicio integral, con una trampa en cada uno |
+| 🧪 [21 laboratorios](labs/LABORATORIOS.md) | De la carpeta investigativa al juicio integral, con una trampa en cada uno |
 | 🗂️ [Casos y carpetas](cases/CASOS_Y_CARPETAS.md) | Reales documentados, ficticios y casos maestros que se reabren desde cada rol |
 | 💯 [Rúbrica de 100 puntos](assessments/RUBRICA.md) | Inventar autoridad o no verificar vigencia obliga a rehacer |
 | 🧾 [Plantillas](templates/) | Clase, ficha de norma, ficha de sentencia, expediente y declaración de uso de IA |

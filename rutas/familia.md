@@ -3,9 +3,9 @@
 
 # 👪 Familia
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -72,16 +72,16 @@ Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/mod
    Clases clave: [0435 · Solemnidades de los testamentos](../curriculum/modulos/modulo-25.md), [0439 · Legítimas, mejoras y cuarta de libre disposición](../curriculum/modulos/modulo-25.md), [0445 · Partición de bienes y comunidad hereditaria](../curriculum/modulos/modulo-25.md)
 1. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 0450–0475). Es el esqueleto del juicio civil, útil para los procedimientos y recursos que se apoyan en el proceso civil.
    Clases clave: [0450 · Jurisdicción: concepto, características y límites](../curriculum/modulos/modulo-26.md), [0459 · Demanda y requisitos](../curriculum/modulos/modulo-26.md), [0469 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-26.md)
-1. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 0476–0499). Cubre los recursos y la ejecución, incluido el cumplimiento forzado de las resoluciones.
+1. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 0476–0500). Cubre los recursos y la ejecución, incluido el cumplimiento forzado de las resoluciones.
    Clases clave: [0484 · Recurso de apelación](../curriculum/modulos/modulo-27.md), [0494 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-27.md), [0495 · Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer](../curriculum/modulos/modulo-27.md)
-1. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 0500–0515). Mediación y acuerdos: la vía preferente en muchos conflictos familiares.
-   Clases clave: [0502 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0505 · Mediación familiar](../curriculum/modulos/modulo-28.md), [0511 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-28.md)
-1. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 0721–0737). Victimización secundaria, credibilidad del relato y declaración de menores.
-   Clases clave: [0727 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0731 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [0733 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
-1. 📚 [**Módulo 43 — Responsabilidad penal adolescente y ejecución de penas**](../curriculum/modulos/modulo-43.md) (clases 0794–0807). Cubre la responsabilidad penal adolescente y la ejecución de penas, vinculada a la justicia de menores.
-   Clases clave: [0794 · Sistema de responsabilidad penal adolescente: principios](../curriculum/modulos/modulo-43.md), [0795 · Procedimiento aplicable a adolescentes infractores](../curriculum/modulos/modulo-43.md), [0796 · Sanciones y medidas en el régimen penal adolescente](../curriculum/modulos/modulo-43.md)
-1. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1518–1534). Aporta perspectiva de género, violencia de pareja y medidas de protección, centrales en causas de familia.
-   Clases clave: [1521 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-86.md), [1526 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-86.md), [1527 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-86.md)
+1. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 0501–0516). Mediación y acuerdos: la vía preferente en muchos conflictos familiares.
+   Clases clave: [0503 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0506 · Mediación familiar](../curriculum/modulos/modulo-28.md), [0512 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-28.md)
+1. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 0723–0739). Victimización secundaria, credibilidad del relato y declaración de menores.
+   Clases clave: [0729 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0733 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [0735 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
+1. 📚 [**Módulo 43 — Responsabilidad penal adolescente y ejecución de penas**](../curriculum/modulos/modulo-43.md) (clases 0796–0809). Cubre la responsabilidad penal adolescente y la ejecución de penas, vinculada a la justicia de menores.
+   Clases clave: [0796 · Sistema de responsabilidad penal adolescente: principios](../curriculum/modulos/modulo-43.md), [0797 · Procedimiento aplicable a adolescentes infractores](../curriculum/modulos/modulo-43.md), [0798 · Sanciones y medidas en el régimen penal adolescente](../curriculum/modulos/modulo-43.md)
+1. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1522–1538). Aporta perspectiva de género, violencia de pareja y medidas de protección, centrales en causas de familia.
+   Clases clave: [1525 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-86.md), [1530 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-86.md), [1531 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-86.md)
 
 ### Ampliación
 

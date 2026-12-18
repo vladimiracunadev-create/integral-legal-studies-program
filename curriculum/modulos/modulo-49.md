@@ -3,9 +3,9 @@
 
 # Módulo 49 · Startups, venture capital y emprendimiento
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 49](../../assets/modulos/modulo-49.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 11 clases (8 de contenido y 3 de cierre) · Clases 0906–0916 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 11 clases (8 de contenido y 3 de cierre) · Clases 0908–0918 · Jurisdicción principal: Chile
 
 [← Módulo 48](modulo-48.md) · [Módulo 50 →](modulo-50.md)
 
@@ -34,23 +34,23 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0906 | Elección de vehículo jurídico para emprender | contenido | planificada |
-| 0907 | Pacto de socios y fundadores | contenido | planificada |
-| 0908 | Propiedad intelectual y cesión de activos al emprendimiento | contenido | planificada |
-| 0909 | Rondas de financiamiento y capital de riesgo | contenido | planificada |
-| 0910 | Instrumentos de inversión: convertibles y acciones preferentes | contenido | planificada |
-| 0911 | Planes de opciones y compensación a equipos | contenido | planificada |
-| 0912 | Valorización y cláusulas de protección del inversionista | contenido | planificada |
-| 0913 | Salidas del emprendimiento y financiamiento colectivo | contenido | planificada |
-| 0914 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0915 | Evaluación aplicada | cierre | planificada |
-| 0916 | Integración y control de vigencia | cierre | planificada |
+| 0908 | Elección de vehículo jurídico para emprender | contenido | planificada |
+| 0909 | Pacto de socios y fundadores | contenido | planificada |
+| 0910 | Propiedad intelectual y cesión de activos al emprendimiento | contenido | planificada |
+| 0911 | Rondas de financiamiento y capital de riesgo | contenido | planificada |
+| 0912 | Instrumentos de inversión: convertibles y acciones preferentes | contenido | planificada |
+| 0913 | Planes de opciones y compensación a equipos | contenido | planificada |
+| 0914 | Valorización y cláusulas de protección del inversionista | contenido | planificada |
+| 0915 | Salidas del emprendimiento y financiamiento colectivo | contenido | planificada |
+| 0916 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0917 | Evaluación aplicada | cierre | planificada |
+| 0918 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0914. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0915, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 0916. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0917, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 

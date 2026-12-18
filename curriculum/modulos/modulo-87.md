@@ -3,9 +3,9 @@
 
 # Módulo 87 · Previsión social y sistema de pensiones
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,13 +16,13 @@
 
 ![Módulo 87](../../assets/modulos/modulo-87.svg)
 
-**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1535–1549 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1539–1553 · Jurisdicción principal: Chile
 
 [← Módulo 86](modulo-86.md) · [Módulo 88 →](modulo-88.md)
 
 ## 🎯 Objetivo
 
-dominar la estructura y las prestaciones de la seguridad social chilena y su litigación.
+(Materia en reforma: la vigencia de cada institución es PENDIENTE DE VERIFICAR al redactar la clase.) dominar la estructura y las prestaciones de la seguridad social chilena y su litigación.
 
 ## 🧩 Prerrequisitos
 
@@ -35,27 +35,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1535 | Principios y fuentes del derecho de la seguridad social | contenido | planificada |
-| 1536 | Evolución histórica de la previsión en Chile | contenido | planificada |
-| 1537 | Sistema de capitalización individual y administradoras de fondos | contenido | planificada |
-| 1538 | Superintendencia de Pensiones y órganos de fiscalización | contenido | planificada |
-| 1539 | Pensión de vejez: requisitos, modalidades y retiro programado | contenido | planificada |
-| 1540 | Pensión de invalidez y evaluación de la capacidad de trabajo | contenido | planificada |
-| 1541 | Pensiones de sobrevivencia y beneficiarios | contenido | planificada |
-| 1542 | Pilar solidario y pensión garantizada universal | contenido | planificada |
-| 1543 | Salud previsional: Fonasa, isapres y garantías explícitas | contenido | planificada |
-| 1544 | Seguro de cesantía y fondo solidario | contenido | planificada |
-| 1545 | Régimen previsional de accidentes del trabajo y enfermedades profesionales | contenido | planificada |
-| 1546 | Reclamaciones previsionales y litigación ante tribunales | contenido | planificada |
-| 1547 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1548 | Evaluación aplicada | cierre | planificada |
-| 1549 | Integración y control de vigencia | cierre | planificada |
+| 1539 | Principios y fuentes del derecho de la seguridad social | contenido | planificada |
+| 1540 | Evolución histórica de la previsión en Chile | contenido | planificada |
+| 1541 | Sistema de capitalización individual y administradoras de fondos | contenido | planificada |
+| 1542 | Superintendencia de Pensiones y órganos de fiscalización | contenido | planificada |
+| 1543 | Pensión de vejez: requisitos, modalidades y retiro programado | contenido | planificada |
+| 1544 | Pensión de invalidez y evaluación de la capacidad de trabajo | contenido | planificada |
+| 1545 | Pensiones de sobrevivencia y beneficiarios | contenido | planificada |
+| 1546 | Pilar solidario y pensión garantizada universal | contenido | planificada |
+| 1547 | Salud previsional: Fonasa, isapres y garantías explícitas | contenido | planificada |
+| 1548 | Seguro de cesantía y fondo solidario | contenido | planificada |
+| 1549 | Régimen previsional de accidentes del trabajo y enfermedades profesionales | contenido | planificada |
+| 1550 | Reclamaciones previsionales y litigación ante tribunales | contenido | planificada |
+| 1551 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1552 | Evaluación aplicada | cierre | planificada |
+| 1553 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1547. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1548, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 1551. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1552, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 

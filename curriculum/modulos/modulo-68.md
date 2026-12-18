@@ -3,9 +3,9 @@
 
 # Módulo 68 · Derecho internacional público y tratados
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 68](../../assets/modulos/modulo-68.svg)
 
-**Bloque G · Internacional y comparado** · 24 clases (21 de contenido y 3 de cierre) · Clases 1222–1245 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 24 clases (21 de contenido y 3 de cierre) · Clases 1226–1249 · Jurisdicción principal: Chile
 
 [← Módulo 67](modulo-67.md) · [Módulo 69 →](modulo-69.md)
 
@@ -37,36 +37,36 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1222 | Concepto y evolución del derecho internacional público | contenido | planificada |
-| 1223 | Fuentes: tratado, costumbre y principios generales | contenido | planificada |
-| 1224 | Jerarquía de normas y normas imperativas de derecho internacional | contenido | planificada |
-| 1225 | Sujetos del derecho internacional: Estados y organizaciones | contenido | planificada |
-| 1226 | Convención de Viena sobre el Derecho de los Tratados | contenido | planificada |
-| 1227 | Celebración, reservas y entrada en vigor de tratados | contenido | planificada |
-| 1228 | Interpretación y terminación de tratados | contenido | planificada |
-| 1229 | Soft law, resoluciones y fuentes no vinculantes en la práctica | contenido | planificada |
-| 1230 | Procedimiento de aprobación y ratificación de tratados en Chile | contenido | planificada |
-| 1231 | Rango de los tratados en el ordenamiento interno chileno | contenido | planificada |
-| 1232 | Responsabilidad internacional del Estado | contenido | planificada |
-| 1233 | Inmunidades de jurisdicción y de ejecución de Estados y agentes | contenido | planificada |
-| 1234 | Solución pacífica de controversias internacionales | contenido | planificada |
-| 1235 | Corte Internacional de Justicia y tribunales internacionales | contenido | planificada |
-| 1236 | Territorio, mar y espacios internacionales | contenido | planificada |
-| 1237 | Derecho del mar: zonas marítimas, delimitación y recursos | contenido | planificada |
-| 1238 | Derecho internacional del medio ambiente y cambio climático | contenido | planificada |
-| 1239 | Antártica y espacios polares en el derecho internacional | contenido | planificada |
-| 1240 | Organizaciones internacionales y Naciones Unidas | contenido | planificada |
-| 1241 | Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR | contenido | planificada |
-| 1242 | Organismos internacionales especializados y funcionariado internacional | contenido | planificada |
-| 1243 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1244 | Evaluación aplicada | cierre | planificada |
-| 1245 | Integración y control de vigencia | cierre | planificada |
+| 1226 | Concepto y evolución del derecho internacional público | contenido | planificada |
+| 1227 | Fuentes: tratado, costumbre y principios generales | contenido | planificada |
+| 1228 | Jerarquía de normas y normas imperativas de derecho internacional | contenido | planificada |
+| 1229 | Sujetos del derecho internacional: Estados y organizaciones | contenido | planificada |
+| 1230 | Convención de Viena sobre el Derecho de los Tratados | contenido | planificada |
+| 1231 | Celebración, reservas y entrada en vigor de tratados | contenido | planificada |
+| 1232 | Interpretación y terminación de tratados | contenido | planificada |
+| 1233 | Soft law, resoluciones y fuentes no vinculantes en la práctica | contenido | planificada |
+| 1234 | Procedimiento de aprobación y ratificación de tratados en Chile | contenido | planificada |
+| 1235 | Rango de los tratados en el ordenamiento interno chileno | contenido | planificada |
+| 1236 | Responsabilidad internacional del Estado | contenido | planificada |
+| 1237 | Inmunidades de jurisdicción y de ejecución de Estados y agentes | contenido | planificada |
+| 1238 | Solución pacífica de controversias internacionales | contenido | planificada |
+| 1239 | Corte Internacional de Justicia y tribunales internacionales | contenido | planificada |
+| 1240 | Territorio, mar y espacios internacionales | contenido | planificada |
+| 1241 | Derecho del mar: zonas marítimas, delimitación y recursos | contenido | planificada |
+| 1242 | Derecho internacional del medio ambiente y cambio climático | contenido | planificada |
+| 1243 | Antártica y espacios polares en el derecho internacional | contenido | planificada |
+| 1244 | Organizaciones internacionales y Naciones Unidas | contenido | planificada |
+| 1245 | Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR | contenido | planificada |
+| 1246 | Organismos internacionales especializados y funcionariado internacional | contenido | planificada |
+| 1247 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1248 | Evaluación aplicada | cierre | planificada |
+| 1249 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1243. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1244, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 1247. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1248, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 

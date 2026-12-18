@@ -3,9 +3,9 @@
 
 # Módulo 75 · Teoría y estrategia de la prueba
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 75](../../assets/modulos/modulo-75.svg)
 
-**Bloque H · Práctica profesional** · 19 clases (16 de contenido y 3 de cierre) · Clases 1346–1364 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 19 clases (16 de contenido y 3 de cierre) · Clases 1350–1368 · Jurisdicción principal: Chile
 
 [← Módulo 74](modulo-74.md) · [Módulo 76 →](modulo-76.md)
 
@@ -35,31 +35,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1346 | Concepto y función de la prueba en el proceso | contenido | planificada |
-| 1347 | Objeto de la prueba y hechos controvertidos | contenido | planificada |
-| 1348 | Carga de la prueba y su distribución | contenido | planificada |
-| 1349 | Sistemas de valoración: prueba legal, libre y sana crítica | contenido | planificada |
-| 1350 | Estándares de prueba en materia civil y penal | contenido | planificada |
-| 1351 | Presunciones, indicios y prueba indirecta | contenido | planificada |
-| 1352 | Prueba documental e instrumentos públicos y privados | contenido | planificada |
-| 1353 | Prueba testimonial y psicología del testimonio | contenido | planificada |
-| 1354 | Confesión y declaración de parte | contenido | planificada |
-| 1355 | Prueba pericial y valoración de informes técnicos | contenido | planificada |
-| 1356 | Inspección personal del tribunal y otros medios | contenido | planificada |
-| 1357 | Prueba ilícita y exclusión de prueba | contenido | planificada |
-| 1358 | Cadena de custodia y conservación de la evidencia | contenido | planificada |
-| 1359 | Prueba electrónica y su incorporación al proceso | contenido | planificada |
-| 1360 | Sesgos cognitivos y errores en la valoración de la prueba | contenido | planificada |
-| 1361 | Diseño de una estrategia probatoria a partir de la teoría del caso | contenido | planificada |
-| 1362 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1363 | Evaluación aplicada | cierre | planificada |
-| 1364 | Integración y control de vigencia | cierre | planificada |
+| 1350 | Concepto y función de la prueba en el proceso | contenido | planificada |
+| 1351 | Objeto de la prueba y hechos controvertidos | contenido | planificada |
+| 1352 | Carga de la prueba y su distribución | contenido | planificada |
+| 1353 | Sistemas de valoración: prueba legal, libre y sana crítica | contenido | planificada |
+| 1354 | Estándares de prueba en materia civil y penal | contenido | planificada |
+| 1355 | Presunciones, indicios y prueba indirecta | contenido | planificada |
+| 1356 | Prueba documental e instrumentos públicos y privados | contenido | planificada |
+| 1357 | Prueba testimonial y psicología del testimonio | contenido | planificada |
+| 1358 | Confesión y declaración de parte | contenido | planificada |
+| 1359 | Prueba pericial y valoración de informes técnicos | contenido | planificada |
+| 1360 | Inspección personal del tribunal y otros medios | contenido | planificada |
+| 1361 | Prueba ilícita y exclusión de prueba | contenido | planificada |
+| 1362 | Cadena de custodia y conservación de la evidencia | contenido | planificada |
+| 1363 | Prueba electrónica y su incorporación al proceso | contenido | planificada |
+| 1364 | Sesgos cognitivos y errores en la valoración de la prueba | contenido | planificada |
+| 1365 | Diseño de una estrategia probatoria a partir de la teoría del caso | contenido | planificada |
+| 1366 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1367 | Evaluación aplicada | cierre | planificada |
+| 1368 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1362. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1363, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 1366. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1367, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 
@@ -70,6 +70,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - [Criminalística y forense](../../rutas/criminalistica.md)
 - [Perito judicial](../../rutas/perito.md)
 - [Juez de policía local](../../rutas/juez-policia-local.md)
+- [Comunicación y persuasión jurídica](../../rutas/comunicacion-persuasion.md)
 
 ## ✅ Antes de dar por estudiada una clase
 

@@ -3,9 +3,9 @@
 
 # 💡 Propiedad intelectual
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,12 +67,12 @@ El programa **no** te da la práctica de tramitar registros reales, trato con cr
 
 Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
 
-1. 📚 [**Módulo 62 — Propiedad intelectual e industrial**](../curriculum/modulos/modulo-62.md) (clases 1125–1143). Es el centro del rol: autoría, marcas, patentes y acciones.
-   Clases clave: [1127 · Derechos patrimoniales y morales del autor](../curriculum/modulos/modulo-62.md), [1129 · Gestión colectiva y contratos de cesión y licencia](../curriculum/modulos/modulo-62.md), [1133 · Marcas: registro, oposición y uso](../curriculum/modulos/modulo-62.md), [1139 · Infracciones, medidas cautelares y acciones civiles y penales](../curriculum/modulos/modulo-62.md)
-2. 📚 [**Módulo 63 — Telecomunicaciones, medios, publicidad y plataformas**](../curriculum/modulos/modulo-63.md) (clases 1144–1158). Donde circulan las obras y las marcas: medios, publicidad y plataformas.
-   Clases clave: [1150 · Publicidad: límites, publicidad engañosa y autorregulación](../curriculum/modulos/modulo-63.md), [1153 · Responsabilidad de plataformas e intermediarios digitales](../curriculum/modulos/modulo-63.md), [1154 · Moderación de contenidos y remoción por infracción de derechos](../curriculum/modulos/modulo-63.md)
-3. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1423–1444). Software, datos, IA generativa y pruebas digitales atraviesan hoy la autoría.
-   Clases clave: [1427 · Fundamentos de la inteligencia artificial aplicada al Derecho](../curriculum/modulos/modulo-80.md), [1429 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-80.md), [1437 · Evidencia digital y su preservación](../curriculum/modulos/modulo-80.md)
+1. 📚 [**Módulo 62 — Propiedad intelectual e industrial**](../curriculum/modulos/modulo-62.md) (clases 1127–1145). Es el centro del rol: autoría, marcas, patentes y acciones.
+   Clases clave: [1129 · Derechos patrimoniales y morales del autor](../curriculum/modulos/modulo-62.md), [1131 · Gestión colectiva y contratos de cesión y licencia](../curriculum/modulos/modulo-62.md), [1135 · Marcas: registro, oposición y uso](../curriculum/modulos/modulo-62.md), [1141 · Infracciones, medidas cautelares y acciones civiles y penales](../curriculum/modulos/modulo-62.md)
+2. 📚 [**Módulo 63 — Telecomunicaciones, medios, publicidad y plataformas**](../curriculum/modulos/modulo-63.md) (clases 1146–1160). Donde circulan las obras y las marcas: medios, publicidad y plataformas.
+   Clases clave: [1152 · Publicidad: límites, publicidad engañosa y autorregulación](../curriculum/modulos/modulo-63.md), [1155 · Responsabilidad de plataformas e intermediarios digitales](../curriculum/modulos/modulo-63.md), [1156 · Moderación de contenidos y remoción por infracción de derechos](../curriculum/modulos/modulo-63.md)
+3. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1427–1448). Software, datos, IA generativa y pruebas digitales atraviesan hoy la autoría.
+   Clases clave: [1431 · Fundamentos de la inteligencia artificial aplicada al Derecho](../curriculum/modulos/modulo-80.md), [1433 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-80.md), [1441 · Evidencia digital y su preservación](../curriculum/modulos/modulo-80.md)
 
 ### Ampliación
 

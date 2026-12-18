@@ -3,9 +3,9 @@
 
 # Módulo 29 · Función notarial, registral y fe pública
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 29](../../assets/modulos/modulo-29.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 14 clases (11 de contenido y 3 de cierre) · Clases 0516–0529 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 15 clases (12 de contenido y 3 de cierre) · Clases 0517–0531 · Jurisdicción principal: Chile
 
 [← Módulo 28](modulo-28.md) · [Módulo 30 →](modulo-30.md)
 
@@ -35,26 +35,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0516 | Fe pública y su fundamento | contenido | planificada |
-| 0517 | El Código Orgánico de Tribunales y los auxiliares de la administración de justicia | contenido | planificada |
-| 0518 | Notarios: nombramiento y funciones | contenido | planificada |
-| 0519 | Escrituras públicas e instrumentos privados autorizados | contenido | planificada |
-| 0520 | Protocolización y firma electrónica | contenido | planificada |
-| 0521 | Conservadores de Bienes Raíces | contenido | planificada |
-| 0522 | Registro de propiedad, hipotecas y prohibiciones | contenido | planificada |
-| 0523 | Registro de comercio y otros registros públicos | contenido | planificada |
-| 0524 | Registro Civil: inscripciones de nacimiento, matrimonio y defunción | contenido | planificada |
-| 0525 | Archivero judicial y funcionarios auxiliares | contenido | planificada |
-| 0526 | Responsabilidad y fiscalización de la función notarial | contenido | planificada |
-| 0527 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0528 | Evaluación aplicada | cierre | planificada |
-| 0529 | Integración y control de vigencia | cierre | planificada |
+| 0517 | Fe pública y su fundamento | contenido | planificada |
+| 0518 | El Código Orgánico de Tribunales y los auxiliares de la administración de justicia | contenido | planificada |
+| 0519 | Notarios: nombramiento y funciones | contenido | planificada |
+| 0520 | Escrituras públicas e instrumentos privados autorizados | contenido | planificada |
+| 0521 | Protocolización y firma electrónica | contenido | planificada |
+| 0522 | Conservadores de Bienes Raíces | contenido | planificada |
+| 0523 | Registro de propiedad, hipotecas y prohibiciones | contenido | planificada |
+| 0524 | Registro de comercio y otros registros públicos | contenido | planificada |
+| 0525 | Registro Civil: inscripciones de nacimiento, matrimonio y defunción | contenido | planificada |
+| 0526 | Archivero judicial y funcionarios auxiliares | contenido | planificada |
+| 0527 | Responsabilidad y fiscalización de la función notarial | contenido | planificada |
+| 0528 | Firma electrónica avanzada, certificación y documento electrónico | contenido | planificada |
+| 0529 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0530 | Evaluación aplicada | cierre | planificada |
+| 0531 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0527. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0528, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 0529. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0530, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 

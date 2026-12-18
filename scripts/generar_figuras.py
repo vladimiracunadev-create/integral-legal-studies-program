@@ -14,7 +14,7 @@ FUENTE = "font-family='Segoe UI, Helvetica, Arial, sans-serif'"
 
 def portada(filas, mods):
     bl = c.bloques()
-    stats = [(str(len(mods)), "módulos"), (c.NUM(len(filas)), "clases"), (str(len(c.leer_rutas())), "rutas"), ("20", "laboratorios")]
+    stats = [(str(len(mods)), "módulos"), (c.NUM(len(filas)), "clases"), (str(len(c.leer_rutas())), "rutas"), ("21", "laboratorios")]
     caj = ""
     for i, (v, l) in enumerate(stats):
         x = 40 + i * 222

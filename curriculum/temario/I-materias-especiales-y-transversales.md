@@ -3,9 +3,9 @@
 
 # Bloque I · Materias especiales y transversales
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -66,7 +66,7 @@ Prerrequisitos: 09, 10, 66
 - Institucionalidad de género y políticas públicas de igualdad
 
 ## 87 · Previsión social y sistema de pensiones
-Objetivo: dominar la estructura y las prestaciones de la seguridad social chilena y su litigación.
+Objetivo: (Materia en reforma: la vigencia de cada institución es PENDIENTE DE VERIFICAR al redactar la clase.) dominar la estructura y las prestaciones de la seguridad social chilena y su litigación.
 Prerrequisitos: 09, 44
 - Principios y fuentes del derecho de la seguridad social
 - Evolución histórica de la previsión en Chile
@@ -186,6 +186,26 @@ Prerrequisitos: 09, 12, 55
 - Cambio climático, adaptación y litigio climático
 - Desplazamiento, migración climática y protección internacional
 - Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad
+
+## 95 · Persuasión, retórica y comunicación jurídica
+Objetivo: aprender a convencer con método, claridad y límites éticos: retórica, narrativa del caso, negociación, comunicación con el cliente y con el público, y cómo llevar un caso a instancias superiores.
+Prerrequisitos: 04, 73, 74, 77
+- Retórica clásica y su vigencia en el Derecho
+- Ethos, pathos y logos en el discurso jurídico
+- Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente
+- Narrativa del caso: hechos, personajes y coherencia
+- Estructura persuasiva del escrito y del alegato
+- Persuasión escrita: claridad, énfasis y economía del lenguaje
+- Presencia bajo presión: nervios, tiempo e imprevistos en audiencia
+- Entrevista inicial con el cliente: escucha, preguntas y expectativas
+- Explicar riesgos y alternativas al cliente en lenguaje claro
+- Negociación avanzada: intereses, alternativas y concesiones
+- Negociar con asimetría de poder y con partes difíciles
+- Comunicación pública y medios: hablar de un caso sin comprometerlo
+- Escalar un caso: recursos, instancias superiores y litigio estratégico
+- Incidencia, campañas y trabajo con comunidades y legisladores
+- Sesgos cognitivos y emociones de quien decide
+- Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal
 
 <!-- pie:inicio -->
 ---

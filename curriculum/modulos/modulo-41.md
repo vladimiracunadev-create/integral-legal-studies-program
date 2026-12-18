@@ -3,9 +3,9 @@
 
 # Módulo 41 · Delitos económicos, corrupción, lavado de activos y compliance
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 41](../../assets/modulos/modulo-41.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 24 clases (21 de contenido y 3 de cierre) · Clases 0753–0776 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 24 clases (21 de contenido y 3 de cierre) · Clases 0755–0778 · Jurisdicción principal: Chile
 
 [← Módulo 40](modulo-40.md) · [Módulo 42 →](modulo-42.md)
 
@@ -36,36 +36,36 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0753 | Concepto y bien jurídico del derecho penal económico | contenido | planificada |
-| 0754 | Régimen de delitos económicos en Chile | contenido | planificada |
-| 0755 | Delitos de la ley de sociedades anónimas y mercado de valores | contenido | planificada |
-| 0756 | Delitos bancarios y de la intermediación financiera | contenido | planificada |
-| 0757 | Delitos tributarios | contenido | planificada |
-| 0758 | Delitos ambientales: tipos penales y daño al ecosistema | contenido | planificada |
-| 0759 | Delitos aduaneros y contrabando | contenido | planificada |
-| 0760 | Delitos contra la libre competencia | contenido | planificada |
-| 0761 | Delitos concursales y de insolvencia | contenido | planificada |
-| 0762 | Delitos contra la propiedad intelectual e industrial | contenido | planificada |
-| 0763 | Delitos ambientales | contenido | planificada |
-| 0764 | Corrupción pública y privada | contenido | planificada |
-| 0765 | Cohecho a funcionario público nacional y extranjero | contenido | planificada |
-| 0766 | Lavado de activos: tipo penal y etapas | contenido | planificada |
-| 0767 | Financiamiento del terrorismo | contenido | planificada |
-| 0768 | Unidad de Análisis Financiero y reportes de operaciones | contenido | planificada |
-| 0769 | Responsabilidad penal de la persona jurídica y modelo de prevención | contenido | planificada |
-| 0770 | Derecho penal de la empresa: posiciones de garante y delegación de funciones | contenido | planificada |
-| 0771 | Programas de cumplimiento y compliance | contenido | planificada |
-| 0772 | Canal de denuncias y protección del denunciante | contenido | planificada |
-| 0773 | Investigación interna y debida diligencia | contenido | planificada |
-| 0774 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0775 | Evaluación aplicada | cierre | planificada |
-| 0776 | Integración y control de vigencia | cierre | planificada |
+| 0755 | Concepto y bien jurídico del derecho penal económico | contenido | planificada |
+| 0756 | Régimen de delitos económicos en Chile | contenido | planificada |
+| 0757 | Delitos de la ley de sociedades anónimas y mercado de valores | contenido | planificada |
+| 0758 | Delitos bancarios y de la intermediación financiera | contenido | planificada |
+| 0759 | Delitos tributarios | contenido | planificada |
+| 0760 | Delitos ambientales: tipos penales y daño al ecosistema | contenido | planificada |
+| 0761 | Delitos aduaneros y contrabando | contenido | planificada |
+| 0762 | Delitos contra la libre competencia | contenido | planificada |
+| 0763 | Delitos concursales y de insolvencia | contenido | planificada |
+| 0764 | Delitos contra la propiedad intelectual e industrial | contenido | planificada |
+| 0765 | Delitos ambientales | contenido | planificada |
+| 0766 | Corrupción pública y privada | contenido | planificada |
+| 0767 | Cohecho a funcionario público nacional y extranjero | contenido | planificada |
+| 0768 | Lavado de activos: tipo penal y etapas | contenido | planificada |
+| 0769 | Financiamiento del terrorismo | contenido | planificada |
+| 0770 | Unidad de Análisis Financiero y reportes de operaciones | contenido | planificada |
+| 0771 | Responsabilidad penal de la persona jurídica y modelo de prevención | contenido | planificada |
+| 0772 | Derecho penal de la empresa: posiciones de garante y delegación de funciones | contenido | planificada |
+| 0773 | Programas de cumplimiento y compliance | contenido | planificada |
+| 0774 | Canal de denuncias y protección del denunciante | contenido | planificada |
+| 0775 | Investigación interna y debida diligencia | contenido | planificada |
+| 0776 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0777 | Evaluación aplicada | cierre | planificada |
+| 0778 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0774. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0775, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 0776. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0777, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 

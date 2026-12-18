@@ -3,9 +3,9 @@
 
 # Módulo 42 · Ciberdelitos, OSINT y forensia digital
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 42](../../assets/modulos/modulo-42.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0777–0793 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0779–0795 · Jurisdicción principal: Chile
 
 [← Módulo 41](modulo-41.md) · [Módulo 43 →](modulo-43.md)
 
@@ -35,29 +35,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0777 | Delincuencia informática: concepto y clasificación | contenido | planificada |
-| 0778 | Normativa chilena sobre delitos informáticos | contenido | planificada |
-| 0779 | Acceso ilícito y sabotaje informático | contenido | planificada |
-| 0780 | Fraude informático y suplantación de identidad | contenido | planificada |
-| 0781 | Interceptación y espionaje informático | contenido | planificada |
-| 0782 | Ransomware y extorsión digital | contenido | planificada |
-| 0783 | Delitos sexuales en línea y material de explotación sexual infantil | contenido | planificada |
-| 0784 | Convenio de Budapest sobre ciberdelincuencia | contenido | planificada |
-| 0785 | Evidencia digital y su admisibilidad | contenido | planificada |
-| 0786 | Forensia digital: adquisición y preservación | contenido | planificada |
-| 0787 | Análisis forense de dispositivos móviles y redes | contenido | planificada |
-| 0788 | OSINT: fuentes abiertas y metodología | contenido | planificada |
-| 0789 | Ética, límites y legalidad de la investigación en fuentes abiertas | contenido | planificada |
-| 0790 | Protección de datos personales en la investigación penal | contenido | planificada |
-| 0791 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0792 | Evaluación aplicada | cierre | planificada |
-| 0793 | Integración y control de vigencia | cierre | planificada |
+| 0779 | Delincuencia informática: concepto y clasificación | contenido | planificada |
+| 0780 | Normativa chilena sobre delitos informáticos | contenido | planificada |
+| 0781 | Acceso ilícito y sabotaje informático | contenido | planificada |
+| 0782 | Fraude informático y suplantación de identidad | contenido | planificada |
+| 0783 | Interceptación y espionaje informático | contenido | planificada |
+| 0784 | Ransomware y extorsión digital | contenido | planificada |
+| 0785 | Delitos sexuales en línea y material de explotación sexual infantil | contenido | planificada |
+| 0786 | Convenio de Budapest sobre ciberdelincuencia | contenido | planificada |
+| 0787 | Evidencia digital y su admisibilidad | contenido | planificada |
+| 0788 | Forensia digital: adquisición y preservación | contenido | planificada |
+| 0789 | Análisis forense de dispositivos móviles y redes | contenido | planificada |
+| 0790 | OSINT: fuentes abiertas y metodología | contenido | planificada |
+| 0791 | Ética, límites y legalidad de la investigación en fuentes abiertas | contenido | planificada |
+| 0792 | Protección de datos personales en la investigación penal | contenido | planificada |
+| 0793 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0794 | Evaluación aplicada | cierre | planificada |
+| 0795 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0791. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0792, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 0793. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0794, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 

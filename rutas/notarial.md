@@ -3,9 +3,9 @@
 
 # 🖋️ Notarial y registral
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -73,12 +73,12 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [0372 · La inscripción conservatoria y la posesión inscrita](../curriculum/modulos/modulo-22.md), [0378 · Tradición](../curriculum/modulos/modulo-22.md), [0379 · Prescripción adquisitiva](../curriculum/modulos/modulo-22.md)
 4. 📚 [**Módulo 25 — Sucesiones y patrimonio**](../curriculum/modulos/modulo-25.md) (clases 0431–0449). Aborda herencias, testamentos y posesión efectiva, trabajo diario en el ámbito notarial.
    Clases clave: [0435 · Solemnidades de los testamentos](../curriculum/modulos/modulo-25.md), [0439 · Legítimas, mejoras y cuarta de libre disposición](../curriculum/modulos/modulo-25.md), [0446 · Posesión efectiva y pago de las deudas hereditarias](../curriculum/modulos/modulo-25.md)
-5. 📚 [**Módulo 29 — Función notarial, registral y fe pública**](../curriculum/modulos/modulo-29.md) (clases 0516–0529). Es el módulo propio del rol: fe pública, instrumentos, registros y responsabilidad.
-   Clases clave: [0516 · Fe pública y su fundamento](../curriculum/modulos/modulo-29.md), [0519 · Escrituras públicas e instrumentos privados autorizados](../curriculum/modulos/modulo-29.md), [0521 · Conservadores de Bienes Raíces](../curriculum/modulos/modulo-29.md)
-6. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 1077–1092). Ordena el entorno del inmueble: permisos, copropiedad y compraventa.
-   Clases clave: [1077 · Ley General de Urbanismo y Construcciones y su ordenanza](../curriculum/modulos/modulo-59.md), [1083 · Promesa de compraventa y compraventa de inmuebles nuevos](../curriculum/modulos/modulo-59.md), [1085 · Copropiedad inmobiliaria: régimen de condominios y administración](../curriculum/modulos/modulo-59.md)
-7. 📚 [**Módulo 76 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-76.md) (clases 1365–1380). Ubica a notarios, conservadores y archiveros dentro de las profesiones jurídicas.
-   Clases clave: [1365 · La abogacía: acceso, título y habilitación](../curriculum/modulos/modulo-76.md), [1371 · Notarios, conservadores y archiveros judiciales](../curriculum/modulos/modulo-76.md), [1375 · Abogados internos, asesores y otras carreras jurídicas](../curriculum/modulos/modulo-76.md)
+5. 📚 [**Módulo 29 — Función notarial, registral y fe pública**](../curriculum/modulos/modulo-29.md) (clases 0517–0531). Es el módulo propio del rol: fe pública, instrumentos, registros y responsabilidad.
+   Clases clave: [0517 · Fe pública y su fundamento](../curriculum/modulos/modulo-29.md), [0520 · Escrituras públicas e instrumentos privados autorizados](../curriculum/modulos/modulo-29.md), [0522 · Conservadores de Bienes Raíces](../curriculum/modulos/modulo-29.md)
+6. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 1079–1094). Ordena el entorno del inmueble: permisos, copropiedad y compraventa.
+   Clases clave: [1079 · Ley General de Urbanismo y Construcciones y su ordenanza](../curriculum/modulos/modulo-59.md), [1085 · Promesa de compraventa y compraventa de inmuebles nuevos](../curriculum/modulos/modulo-59.md), [1087 · Copropiedad inmobiliaria: régimen de condominios y administración](../curriculum/modulos/modulo-59.md)
+7. 📚 [**Módulo 76 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-76.md) (clases 1369–1384). Ubica a notarios, conservadores y archiveros dentro de las profesiones jurídicas.
+   Clases clave: [1369 · La abogacía: acceso, título y habilitación](../curriculum/modulos/modulo-76.md), [1375 · Notarios, conservadores y archiveros judiciales](../curriculum/modulos/modulo-76.md), [1379 · Abogados internos, asesores y otras carreras jurídicas](../curriculum/modulos/modulo-76.md)
 
 ### Ampliación
 

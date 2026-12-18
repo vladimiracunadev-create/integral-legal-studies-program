@@ -60,8 +60,8 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [0230 · Licitación pública y trato directo](../curriculum/modulos/modulo-15.md), [0234 · Municipalidades: organización y atribuciones](../curriculum/modulos/modulo-15.md), [0236 · Reclamo de ilegalidad municipal y control de los actos del municipio](../curriculum/modulos/modulo-15.md), [0239 · Principio de probidad administrativa](../curriculum/modulos/modulo-15.md)
 5. 📚 [**Módulo 16 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-16.md) (clases 0248–0259). Regula la transparencia que debe cumplir el municipio y la protección de datos.
    Clases clave: [0249 · Transparencia activa y pasiva](../curriculum/modulos/modulo-16.md), [0251 · Causales de reserva y secreto](../curriculum/modulos/modulo-16.md), [0253 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-16.md)
-6. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 1077–1092). Cubre permisos de edificación, planificación comunal y Dirección de Obras Municipales.
-   Clases clave: [1078 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [1079 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-59.md), [1084 · Loteo, subdivisión y urbanización](../curriculum/modulos/modulo-59.md)
+6. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 1079–1094). Cubre permisos de edificación, planificación comunal y Dirección de Obras Municipales.
+   Clases clave: [1080 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [1081 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-59.md), [1086 · Loteo, subdivisión y urbanización](../curriculum/modulos/modulo-59.md)
 
 ### Ampliación
 

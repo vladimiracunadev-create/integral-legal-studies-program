@@ -115,7 +115,7 @@ def escribir(ruta: Path, texto: str):
 
 
 GRUPOS = [
-    ("🧱 Base y academia", ["fundamentos", "academico"]),
+    ("🧱 Base y academia", ["fundamentos", "academico", "comunicacion-persuasion"]),
     ("⚔️ Proceso y justicia penal", ["litigacion", "fiscalia", "defensa-penal", "abogado-de-victimas", "judicatura", "policia-investigativa", "perito", "criminalistica"]),
     ("📘 Privado, familia y fe pública", ["civil", "familia", "notarial", "arbitro-mediador"]),
     ("💼 Empresa, trabajo y finanzas", ["laboral", "corporativo", "compliance", "tributario", "financiero", "propiedad-intelectual", "abogado-in-house", "inspector-del-trabajo", "previsional", "tercer-sector", "liquidador-concursal"]),
@@ -253,7 +253,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 - **Laboratorio adversarial:** clase {lab:04d}. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
 - **Evaluación aplicada:** clase {cierre:04d}, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 

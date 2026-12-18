@@ -3,9 +3,9 @@
 
 # Módulo 82 · Clínica jurídica y expedientes integrales
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 82](../../assets/modulos/modulo-82.svg)
 
-**Bloque H · Práctica profesional** · 16 clases (13 de contenido y 3 de cierre) · Clases 1458–1473 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 16 clases (13 de contenido y 3 de cierre) · Clases 1462–1477 · Jurisdicción principal: Chile
 
 [← Módulo 81](modulo-81.md) · [Módulo 83 →](modulo-83.md)
 
@@ -36,28 +36,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1458 | Metodología de la clínica jurídica | contenido | planificada |
-| 1459 | Entrevista al cliente y levantamiento de hechos | contenido | planificada |
-| 1460 | Análisis del caso y calificación jurídica | contenido | planificada |
-| 1461 | Investigación de normas y jurisprudencia aplicable | contenido | planificada |
-| 1462 | Diseño de la estrategia procesal | contenido | planificada |
-| 1463 | Elaboración del expediente ficticio | contenido | planificada |
-| 1464 | Redacción de la demanda o acusación del caso | contenido | planificada |
-| 1465 | Gestión de la prueba del caso | contenido | planificada |
-| 1466 | Simulación de audiencia | contenido | planificada |
-| 1467 | Negociación y salida alternativa del conflicto | contenido | planificada |
-| 1468 | Informe al cliente y evaluación de riesgos | contenido | planificada |
-| 1469 | Reflexión crítica sobre el desempeño | contenido | planificada |
-| 1470 | Clínica de interés público: litigio estratégico y trabajo con comunidades | contenido | planificada |
-| 1471 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1472 | Evaluación aplicada | cierre | planificada |
-| 1473 | Integración y control de vigencia | cierre | planificada |
+| 1462 | Metodología de la clínica jurídica | contenido | planificada |
+| 1463 | Entrevista al cliente y levantamiento de hechos | contenido | planificada |
+| 1464 | Análisis del caso y calificación jurídica | contenido | planificada |
+| 1465 | Investigación de normas y jurisprudencia aplicable | contenido | planificada |
+| 1466 | Diseño de la estrategia procesal | contenido | planificada |
+| 1467 | Elaboración del expediente ficticio | contenido | planificada |
+| 1468 | Redacción de la demanda o acusación del caso | contenido | planificada |
+| 1469 | Gestión de la prueba del caso | contenido | planificada |
+| 1470 | Simulación de audiencia | contenido | planificada |
+| 1471 | Negociación y salida alternativa del conflicto | contenido | planificada |
+| 1472 | Informe al cliente y evaluación de riesgos | contenido | planificada |
+| 1473 | Reflexión crítica sobre el desempeño | contenido | planificada |
+| 1474 | Clínica de interés público: litigio estratégico y trabajo con comunidades | contenido | planificada |
+| 1475 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1476 | Evaluación aplicada | cierre | planificada |
+| 1477 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1471. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1472, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
-- **Laboratorios del programa:** [20 laboratorios](../../labs/LABORATORIOS.md).
+- **Laboratorio adversarial:** clase 1475. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1476, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
 

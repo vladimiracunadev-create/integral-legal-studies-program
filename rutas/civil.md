@@ -3,9 +3,9 @@
 
 # 📘 Civil
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -75,10 +75,10 @@ Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/mod
    Clases clave: [0371 · Posesión regular e irregular](../curriculum/modulos/modulo-22.md), [0376 · Modos de adquirir el dominio](../curriculum/modulos/modulo-22.md), [0380 · Acción reivindicatoria y prestaciones mutuas](../curriculum/modulos/modulo-22.md)
 1. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 0450–0475). El camino de una demanda, de la competencia a la sentencia.
    Clases clave: [0453 · Competencia absoluta y relativa](../curriculum/modulos/modulo-26.md), [0459 · Demanda y requisitos](../curriculum/modulos/modulo-26.md), [0469 · La sentencia: requisitos y clases](../curriculum/modulos/modulo-26.md)
-1. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 0476–0499). Recursos, procedimientos especiales y ejecución: lo que hace efectivo el derecho.
+1. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 0476–0500). Recursos, procedimientos especiales y ejecución: lo que hace efectivo el derecho.
    Clases clave: [0484 · Recurso de apelación](../curriculum/modulos/modulo-27.md), [0491 · Embargo y bienes inembargables](../curriculum/modulos/modulo-27.md), [0494 · Cumplimiento incidental de la sentencia](../curriculum/modulos/modulo-27.md)
-1. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 0500–0515). Muchos conflictos civiles se resuelven por acuerdo o arbitraje.
-   Clases clave: [0502 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0507 · Arbitraje: concepto y clases](../curriculum/modulos/modulo-28.md), [0511 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-28.md)
+1. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 0501–0516). Muchos conflictos civiles se resuelven por acuerdo o arbitraje.
+   Clases clave: [0503 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0508 · Arbitraje: concepto y clases](../curriculum/modulos/modulo-28.md), [0512 · Recursos y cumplimiento del laudo](../curriculum/modulos/modulo-28.md)
 
 ### Ampliación
 

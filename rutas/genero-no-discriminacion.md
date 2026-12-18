@@ -3,9 +3,9 @@
 
 # 🟣 Género y no discriminación
 
-**Integral Legal Studies Program · 94 módulos · 1.648 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.648-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-94-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -71,14 +71,14 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [0404 · Compensación económica](../curriculum/modulos/modulo-23.md), [0410 · Alimentos y cuidado personal](../curriculum/modulos/modulo-23.md), [0412 · Tribunales de familia y procedimiento ordinario](../curriculum/modulos/modulo-23.md)
 3. 📚 [**Módulo 24 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-24.md) (clases 0416–0430). Cubre infancia y violencia intrafamiliar, con medidas de protección.
    Clases clave: [0424 · Violencia intrafamiliar: concepto y sujetos](../curriculum/modulos/modulo-24.md), [0425 · Procedimiento y medidas cautelares en violencia intrafamiliar](../curriculum/modulos/modulo-24.md), [0426 · Delitos de violencia en el ámbito familiar](../curriculum/modulos/modulo-24.md)
-4. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 0721–0737). Aporta victimología, victimización secundaria y violencia de género.
-   Clases clave: [0727 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0731 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [0733 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
-5. 📚 [**Módulo 44 — Derecho del trabajo individual**](../curriculum/modulos/modulo-44.md) (clases 0808–0833). Incluye protección de la maternidad y acoso laboral.
-   Clases clave: [0823 · Protección de la maternidad y la parentalidad](../curriculum/modulos/modulo-44.md), [0826 · Derechos fundamentales del trabajador en la empresa](../curriculum/modulos/modulo-44.md), [0827 · Ley Karin: acoso laboral, sexual y violencia en el trabajo](../curriculum/modulos/modulo-44.md)
-6. 📚 [**Módulo 66 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-66.md) (clases 1186–1203). Da los estándares universales sobre no discriminación de la mujer.
-   Clases clave: [1190 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-66.md), [1193 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-66.md), [1194 · Comunicaciones individuales ante los comités](../curriculum/modulos/modulo-66.md)
-7. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1518–1534). Es el módulo propio del rol: estereotipos, debida diligencia y violencia de género.
-   Clases clave: [1521 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-86.md), [1522 · Estereotipos de género y sesgos en la decisión judicial](../curriculum/modulos/modulo-86.md), [1524 · Convención de Belém do Pará y debida diligencia reforzada](../curriculum/modulos/modulo-86.md), [1527 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-86.md)
+4. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 0723–0739). Aporta victimología, victimización secundaria y violencia de género.
+   Clases clave: [0729 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0733 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [0735 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
+5. 📚 [**Módulo 44 — Derecho del trabajo individual**](../curriculum/modulos/modulo-44.md) (clases 0810–0835). Incluye protección de la maternidad y acoso laboral.
+   Clases clave: [0825 · Protección de la maternidad y la parentalidad](../curriculum/modulos/modulo-44.md), [0828 · Derechos fundamentales del trabajador en la empresa](../curriculum/modulos/modulo-44.md), [0829 · Ley Karin: acoso laboral, sexual y violencia en el trabajo](../curriculum/modulos/modulo-44.md)
+6. 📚 [**Módulo 66 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-66.md) (clases 1190–1207). Da los estándares universales sobre no discriminación de la mujer.
+   Clases clave: [1194 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-66.md), [1197 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-66.md), [1198 · Comunicaciones individuales ante los comités](../curriculum/modulos/modulo-66.md)
+7. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1522–1538). Es el módulo propio del rol: estereotipos, debida diligencia y violencia de género.
+   Clases clave: [1525 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-86.md), [1526 · Estereotipos de género y sesgos en la decisión judicial](../curriculum/modulos/modulo-86.md), [1528 · Convención de Belém do Pará y debida diligencia reforzada](../curriculum/modulos/modulo-86.md), [1531 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-86.md)
 
 ### Ampliación
 
