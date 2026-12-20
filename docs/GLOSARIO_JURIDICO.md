@@ -2852,7 +2852,7 @@ Metodología de enseñanza práctica del Derecho en que estudiantes asumen casos
 
 ### clonación de tarjeta
 
-Modalidad de fraude que consiste en copiar la información de una tarjeta de pago para realizar operaciones no autorizadas. La víctima suele poder reclamar al emisor; plazos y condiciones: a verificar.
+Modalidad de fraude que consiste en copiar la información de una tarjeta de pago para realizar operaciones no autorizadas. Una ley limita la responsabilidad del usuario si avisa al emisor y reclama dentro de plazo; para la restitución se exige denuncia penal. Plazos y montos: a verificar en la norma vigente.
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md), [54](../curriculum/modulos/modulo-54.md)
 
@@ -10276,7 +10276,7 @@ Rubro de daño patrimonial que consiste en la pérdida de ganancias que la víct
 
 ### maltrato animal
 
-Conducta que puede constituir un delito específico y, según el caso, también una infracción administrativa. Redacción y penas del tipo vigente: a verificar en la norma vigente.
+Conducta que constituye un delito específico, con pena de presidio y multa, y puede acarrear la inhabilidad de por vida para tener animales; según el caso también puede haber infracción administrativa.
 
 - **Se estudia en:** [32](../curriculum/modulos/modulo-32.md), [57](../curriculum/modulos/modulo-57.md)
 
@@ -17146,7 +17146,7 @@ Delito contra la propiedad inmueble que consiste en ocupar un inmueble ajeno con
 
 ### usurpación de identidad
 
-Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. En Chile no hay un delito general con este nombre; el encuadre (por ejemplo usurpación de nombre, fraude informático o falsedad) depende de los hechos y de la norma vigente: a verificar. La víctima puede denunciar y pedir reparar los efectos.
+Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. En Chile no hay un delito general con este nombre, pero existe el delito de usurpar el nombre de otro; el encuadre (usurpación de nombre, fraude informático o falsedad) depende de los hechos. La víctima puede denunciar y pedir reparar los efectos.
 
 - **Se estudia en:** [32](../curriculum/modulos/modulo-32.md), [42](../curriculum/modulos/modulo-42.md)
 

@@ -2,7 +2,7 @@
  {
   "termino": "usurpación de identidad",
   "simple": "Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla.",
-  "tecnica": "Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. En Chile no hay un delito general con este nombre; el encuadre (por ejemplo usurpación de nombre, fraude informático o falsedad) depende de los hechos y de la norma vigente: a verificar. La víctima puede denunciar y pedir reparar los efectos.",
+  "tecnica": "Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. En Chile no hay un delito general con este nombre, pero existe el delito de usurpar el nombre de otro; el encuadre (usurpación de nombre, fraude informático o falsedad) depende de los hechos. La víctima puede denunciar y pedir reparar los efectos.",
   "modulos": [
    42,
    32
@@ -73,7 +73,7 @@
  {
   "termino": "maltrato animal",
   "simple": "Causar sufrimiento o daño innecesario a un animal.",
-  "tecnica": "Conducta que puede constituir un delito específico y, según el caso, también una infracción administrativa. Redacción y penas del tipo vigente: a verificar en la norma vigente.",
+  "tecnica": "Conducta que constituye un delito específico, con pena de presidio y multa, y puede acarrear la inhabilidad de por vida para tener animales; según el caso también puede haber infracción administrativa.",
   "modulos": [
    32,
    57
@@ -98,7 +98,7 @@
  {
   "termino": "clonación de tarjeta",
   "simple": "Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.",
-  "tecnica": "Modalidad de fraude que consiste en copiar la información de una tarjeta de pago para realizar operaciones no autorizadas. La víctima suele poder reclamar al emisor; plazos y condiciones: a verificar.",
+  "tecnica": "Modalidad de fraude que consiste en copiar la información de una tarjeta de pago para realizar operaciones no autorizadas. Una ley limita la responsabilidad del usuario si avisa al emisor y reclama dentro de plazo; para la restitución se exige denuncia penal. Plazos y montos: a verificar en la norma vigente.",
   "modulos": [
    42,
    54
