@@ -29,6 +29,7 @@ No tienes que hacer todas las clases. Elige la frase que más se parece a ti y s
 | 📖 Una palabra que no entiendo | Una explicación en lenguaje cotidiano, la definición técnica o el significado de una expresión del foro | [Glosario simple](GLOSARIO_SIMPLE.md) · [Glosario jurídico](GLOSARIO_JURIDICO.md) · [Vocabulario forense](VOCABULARIO_FORENSE.md) |
 | 🗣️ Convencer, negociar y hablar en audiencia | Retórica, narrativa del caso y límites éticos | [Comunicación y persuasión](../rutas/comunicacion-persuasion.md) · [módulo 95](../curriculum/modulos/modulo-95.md) |
 | 🤝 Organizar mi práctica y mis reuniones | Reuniones con clientes, contraparte, peritos y equipo | [Gestión de reuniones](GESTION_DE_REUNIONES.md) · [Acta de reunión](../templates/ACTA_DE_REUNION.md) |
+| 🧭 Saber cómo llegar a ser abogado, juez o notario | Requisitos y vías de acceso a cada cargo, con lo verificado y lo pendiente | [Carreras jurídicas](CARRERAS_JURIDICAS.md) |
 | 🏛️ Conocer reuniones y audiencias | Qué es cada audiencia, en Chile y en EE. UU., y dónde se estudia | [Catálogo de actuaciones](CATALOGO_ACTUACIONES.md) · [Ciclo de un caso](CICLO_DE_VIDA_DEL_CASO.md) |
 | 🧭 No sé | Ver el mapa completo | [Índice de módulos](../curriculum/INDEX.md) |
 

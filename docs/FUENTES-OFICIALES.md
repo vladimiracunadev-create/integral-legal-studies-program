@@ -22,6 +22,8 @@ Directorio de dónde verificar. Se cita la fuente oficial, no una copia. **Regis
 |---|---|---|
 | BCN · Ley Chile | Normas con versiones y concordancias | <https://www.bcn.cl/leychile> |
 | Diario Oficial | Publicación oficial de leyes y decretos | <https://www.diariooficial.interior.gob.cl> |
+| BCN · Ley Chile, Códigos de la República y Legislación Temática | Lista oficial de códigos y materias; usada en la [auditoría](AUDITORIA_LEYCHILE.md), consultada el 20 de diciembre de 2026 | <https://www.bcn.cl/leychile/Consulta/codigos> |
+| BCN · Código Orgánico de Tribunales | Texto leído para la [guía de carreras jurídicas](CARRERAS_JURIDICAS.md), consultado el 20 de diciembre de 2026 | <https://www.bcn.cl/leychile/Navegar?idNorma=25563> |
 | Cámara de Diputadas y Diputados | Tramitación legislativa | <https://www.camara.cl> |
 | Senado | Tramitación legislativa | <https://www.senado.cl> |
 

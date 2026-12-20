@@ -1270,5 +1270,23 @@
   "tipo": "sigla",
   "significado": "Sigla de la Comisión y de la Corte Interamericana de Derechos Humanos, órganos del sistema regional.",
   "uso": "Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Petición ante la CIDH»."
+ },
+ {
+  "expresion": "juramento de abogado",
+  "tipo": "actor del proceso",
+  "significado": "Acto en que el postulante promete ejercer la profesión con lealtad y honradez ante la Corte Suprema, antes de recibir el título.",
+  "uso": "Se usa al hablar de cómo se obtiene el título. Ejemplo (FICTICIO): «María prestó juramento y la Corte Suprema la declaró abogada»."
+ },
+ {
+  "expresion": "segunda serie del escalafón secundario",
+  "tipo": "actor del proceso",
+  "significado": "Grupo de cargos judiciales que incluye notarios, conservadores y archiveros.",
+  "uso": "Se menciona en concursos y nombramientos. Ejemplo (FICTICIO): «Se abrió el concurso para un notario de la segunda serie»."
+ },
+ {
+  "expresion": "postular al programa de formación",
+  "tipo": "jerga",
+  "significado": "Pedir ingreso al curso de la Academia Judicial para ser juez.",
+  "uso": "Se usa entre quienes quieren ser jueces. Ejemplo (FICTICIO): «Luis postuló al programa de formación este año»."
  }
 ]

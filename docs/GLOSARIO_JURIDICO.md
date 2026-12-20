@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**2.842 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
+**2.860 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -861,6 +861,12 @@ Pensión que el juez fija mientras se tramita la causa, siempre que haya anteced
 Reconocimiento parcial o total de hechos o pretensiones por parte del Estado demandado ante la Corte Interamericana, que lo valora y puede dar por establecidos los hechos y continuar el proceso solo en cuanto a reparaciones.
 
 - **Se estudia en:** [67](../curriculum/modulos/modulo-67.md)
+
+### alta dirección pública
+
+Sistema de selección de directivos públicos por concurso con perfiles definidos. Se aplica por remisión a algunos cargos judiciales como notarios y conservadores.
+
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md), [76](../curriculum/modulos/modulo-76.md)
 
 ### alta mar
 
@@ -2522,6 +2528,12 @@ Convención de Naciones Unidas sobre eliminación de toda forma de discriminaci�
 
 - **Se estudia en:** [86](../curriculum/modulos/modulo-86.md)
 
+### cementerio
+
+Establecimiento de sepultación sujeto a reglas sanitarias y de funcionamiento. Es tema de derecho funerario.
+
+- **Se estudia en:** [60](../curriculum/modulos/modulo-60.md)
+
 ### censura previa
 
 Control estatal previo sobre contenidos que impide su difusión. Está proscrita en general por las garantías de libertad de expresión, sin perjuicio de la responsabilidad posterior por abusos.
@@ -4162,6 +4174,12 @@ Estado civil que adquieren quienes celebran un acuerdo de unión civil; produce 
 Cada una de las personas unidas por matrimonio válido; la calidad de cónyuge produce derechos y deberes personales y patrimoniales, incluidos derechos sucesorios.
 
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md), [25](../curriculum/modulos/modulo-25.md)
+
+### cooperación policial internacional
+
+Intercambio de información y asistencia entre policías por canales formales e informales, distinta de la asistencia judicial.
+
+- **Se estudia en:** [40](../curriculum/modulos/modulo-40.md)
 
 ### cooperativa
 
@@ -6470,6 +6488,12 @@ Situación sobrevenida que amenaza personas o bienes y requiere respuesta inmedi
 
 - **Se estudia en:** [94](../curriculum/modulos/modulo-94.md)
 
+### emergencia sanitaria
+
+Alerta o declaración que habilita medidas como cuarentenas o restricciones, sujetas a control judicial.
+
+- **Se estudia en:** [60](../curriculum/modulos/modulo-60.md), [94](../curriculum/modulos/modulo-94.md)
+
 ### emplazamiento
 
 Trámite por el cual se pone en conocimiento del demandado la demanda y se le otorga plazo para contestarla.
@@ -6683,6 +6707,12 @@ Error acerca de la identidad o cualidades de la persona con quien se contrata; v
 Error sobre la sustancia o calidad esencial del objeto, que vicia el consentimiento y da lugar a nulidad relativa.
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md)
+
+### escalafón judicial
+
+Ordenamiento de los cargos judiciales en series y categorías (primario, secundario, de empleados). Determina quién puede postular a cada cargo y cómo se arman las ternas de nombramiento.
+
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [76](../curriculum/modulos/modulo-76.md)
 
 ### escena del crimen
 
@@ -7429,6 +7459,12 @@ Resultado de una prueba que indica negativo para una condición presente.
 Resultado de una prueba que indica positivo para una condición ausente. Su frecuencia afecta el valor de la prueba.
 
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
+
+### falsos amigos
+
+Términos de apariencia similar entre dos idiomas con significado distinto, muy frecuentes en inglés jurídico. Ej.: «actual» no significa «actual» en español.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md), [73](../curriculum/modulos/modulo-73.md)
 
 ### falta de servicio
 
@@ -8969,6 +9005,12 @@ Anotación en los registros del Conservador de Bienes Raíces que sirve de tradi
 
 - **Se estudia en:** [22](../curriculum/modulos/modulo-22.md)
 
+### inserción laboral del abogado
+
+Tránsito de la formación al ejercicio: estudios, empresa, sector público o práctica independiente.
+
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md), [78](../curriculum/modulos/modulo-78.md)
+
 ### insinuación de donación
 
 Trámite judicial que la ley exige para validar ciertas donaciones; su régimen específico debe consultarse en la norma vigente.
@@ -9155,6 +9197,12 @@ Hospitalización de una persona con trastorno mental sin su consentimiento, solo
 Mecanismo de fiscalización de la Cámara de Diputados por el cual se cita a un ministro de Estado para que responda preguntas relativas a materias vinculadas con su cartera.
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md)
+
+### Interpol
+
+Organización de cooperación policial internacional. Funciona con canales formales e informales entre policías; no sustituye a la cooperación judicial.
+
+- **Se estudia en:** [40](../curriculum/modulos/modulo-40.md)
 
 ### interpretación constitucional
 
@@ -9998,6 +10046,12 @@ Documento médico que autoriza ausentarse del trabajo y da derecho a subsidio po
 
 - **Se estudia en:** [46](../curriculum/modulos/modulo-46.md)
 
+### licenciado en ciencias jurídicas
+
+Grado académico otorgado por una universidad; es requisito previo al título de abogado, que otorga la Corte Suprema. El grado no habilita por sí solo para ejercer.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md), [76](../curriculum/modulos/modulo-76.md)
+
 ### licitación privada
 
 Procedimiento de contratación en que la Administración invita a determinados proveedores a ofertar, procedente solo en casos excepcionales previstos por la ley.
@@ -10095,6 +10149,12 @@ Persona autorizada que investiga las circunstancias de un siniestro, determina s
 Capacidad de una entidad para cumplir sus obligaciones de corto plazo con sus activos corrientes. Se mide por indicadores como la razón corriente.
 
 - **Se estudia en:** [53](../curriculum/modulos/modulo-53.md)
+
+### lista de méritos
+
+Resultado de la calificación periódica de los funcionarios judiciales. Estar en ella es condición habitual para postular a un cargo superior.
+
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [76](../curriculum/modulos/modulo-76.md)
 
 ### lista electoral
 
@@ -12009,6 +12069,12 @@ Parte residual de los activos de la entidad una vez deducidos todos sus pasivos.
 - **No confundir con:** No es lo mismo que el patrimonio como universalidad jurídica.
 - **Se estudia en:** [53](../curriculum/modulos/modulo-53.md)
 
+### patrimonio cultural
+
+Bienes materiales e inmateriales con régimen de protección legal. Incluye monumentos y su declaración, y restringe su intervención.
+
+- **Se estudia en:** [63](../curriculum/modulos/modulo-63.md)
+
 ### patrocinio
 
 Designación de un abogado habilitado para que asesore y defienda a una parte en el proceso.
@@ -12704,6 +12770,12 @@ Actuación de empleador o trabajadores que entorpece la negociación colectiva o
 
 - **Se estudia en:** [45](../curriculum/modulos/modulo-45.md)
 
+### práctica profesional
+
+Práctica de duración legal fijada, cumplida en las corporaciones de asistencia judicial; la ley fija excepciones para ciertos funcionarios judiciales.
+
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md), [78](../curriculum/modulos/modulo-78.md)
+
 ### precario
 
 Tenencia de una cosa ajena sin previo contrato y por ignorancia o mera tolerancia del dueño.
@@ -13264,6 +13336,12 @@ Persona habilitada para representar a una parte en un proceso, actuando en su no
 
 - **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
+### procurador del número
+
+Auxiliar de la administración de justicia con requisitos de edad y aptitud propios. No es lo mismo que el abogado ni que el receptor.
+
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
+
 ### profesiones jurídicas
 
 Ocupaciones especializadas en el ejercicio del Derecho, objeto de estudio de la sociología de las profesiones.
@@ -13275,6 +13353,12 @@ Ocupaciones especializadas en el ejercicio del Derecho, objeto de estudio de la 
 Instrumento por el cual el infractor, ante un procedimiento sancionatorio ambiental, propone acciones para cumplir la normativa, corregir los efectos de la infracción y reducir riesgos. Si se aprueba y ejecuta satisfactoriamente, se pone término al procedimiento sin sanción.
 
 - **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
+
+### programa de formación judicial
+
+Programa de la Academia Judicial para postulantes al escalafón primario; aprobarlo es requisito para ser juez de letras.
+
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [76](../curriculum/modulos/modulo-76.md)
 
 ### progresividad y no regresividad
 
@@ -13488,6 +13572,12 @@ Medios de prueba basados en soportes o registros electrónicos, cuya autenticida
 
 - **Se estudia en:** [75](../curriculum/modulos/modulo-75.md), [80](../curriculum/modulos/modulo-80.md)
 
+### prueba habilitante
+
+Evaluación previa a un concurso que verifica conocimientos mínimos. Sus bases y temario las publica la institución convocante y cambian cada año.
+
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [76](../curriculum/modulos/modulo-76.md)
+
 ### prueba ilícita
 
 Prueba obtenida con inobservancia de garantías fundamentales, que debe ser excluida del juicio. Se discute su alcance sobre la prueba derivada y las excepciones a la regla de exclusión.
@@ -13644,6 +13734,12 @@ División de la sistematización del ordenamiento jurídico por materia, objeto 
 Software malicioso que cifra información y exige un rescate, base de extorsión digital.
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
+
+### Rapa Nui
+
+Territorio insular con régimen especial y derechos reconocidos al pueblo rapanui.
+
+- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [85](../curriculum/modulos/modulo-85.md)
 
 ### ratificación
 
@@ -15276,6 +15372,12 @@ Servicio público prestado por empresas concesionarias sujetas a regulación y f
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
 
+### servicios funerarios
+
+Prestaciones contratadas con empresas funerarias, sujetas a reglas sanitarias y de consumo.
+
+- **Se estudia en:** [60](../curriculum/modulos/modulo-60.md)
+
 ### servicios mínimos
 
 Prestaciones indispensables que deben mantenerse durante la huelga para proteger bienes de la empresa, la seguridad de las personas o la atención de servicios esenciales, determinadas mediante un procedimiento legal y revisables por la autoridad.
@@ -16369,6 +16471,12 @@ Persona natural o jurídica que propone ejecutar un proyecto o actividad sometid
 Hecho o acto jurídico que da la causa o fundamento para adquirir un derecho, pero que por sí solo no transfiere el dominio.
 
 - **Se estudia en:** [22](../curriculum/modulos/modulo-22.md)
+
+### título de abogado
+
+Título otorgado por la Corte Suprema en audiencia pública, tras comprobar los requisitos legales y el juramento del postulante. Es distinto del grado universitario.
+
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
 ### título de merced
 

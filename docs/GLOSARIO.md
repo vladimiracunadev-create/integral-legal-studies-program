@@ -18,9 +18,9 @@ Tres documentos para tres necesidades. **Elige según lo que buscas:**
 
 | Documento | Para quién | Qué contiene | Entradas |
 |---|---|---|:-:|
-| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 2.842 |
-| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones frecuentes y módulos | 2.842 |
-| 🗣️ [Vocabulario forense](VOCABULARIO_FORENSE.md) | Quien lee expedientes o asiste a audiencias | Latinismos, fórmulas, expresiones de audiencia, jerga y siglas | 411 |
+| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 2.860 |
+| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones frecuentes y módulos | 2.860 |
+| 🗣️ [Vocabulario forense](VOCABULARIO_FORENSE.md) | Quien lee expedientes o asiste a audiencias | Latinismos, fórmulas, expresiones de audiencia, jerga y siglas | 414 |
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 

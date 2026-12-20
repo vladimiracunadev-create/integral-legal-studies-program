@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**411 expresiones** que los abogados usan a diario: latinismos, fórmulas de los escritos, expresiones de audiencia, jerga del oficio, siglas y abreviaturas. Los ejemplos son **FICTICIOS**. Conviene reconocerlas al leer un expediente o escuchar una audiencia; escribirlas bien es otra tarea (módulo [73](../curriculum/modulos/modulo-73.md)).
+**414 expresiones** que los abogados usan a diario: latinismos, fórmulas de los escritos, expresiones de audiencia, jerga del oficio, siglas y abreviaturas. Los ejemplos son **FICTICIOS**. Conviene reconocerlas al leer un expediente o escuchar una audiencia; escribirlas bien es otra tarea (módulo [73](../curriculum/modulos/modulo-73.md)).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -24,9 +24,9 @@
 | fórmula de escrito | 52 |
 | expresión de audiencia | 48 |
 | resolución o trámite | 56 |
-| actor del proceso | 36 |
+| actor del proceso | 38 |
 | tipo de audiencia | 37 |
-| jerga | 35 |
+| jerga | 36 |
 | sigla | 30 |
 | abreviatura | 19 |
 
@@ -329,6 +329,7 @@
 | **juez de garantía** | Juez que vigila los derechos de los intervinientes durante la investigación penal. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez de garantía rechazó la cautelar». |
 | **juez de letras** | Juez que conoce asuntos civiles y otras materias en primera instancia. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez de letras citó a audiencia». |
 | **juez del trabajo** | Juez especializado en conflictos laborales. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez del trabajo dispuso audiencia preparatoria». |
+| **juramento de abogado** | Acto en que el postulante promete ejercer la profesión con lealtad y honradez ante la Corte Suprema, antes de recibir el título. | Se usa al hablar de cómo se obtiene el título. Ejemplo (FICTICIO): «María prestó juramento y la Corte Suprema la declaró abogada». |
 | **legatario** | Persona a quien se deja un bien determinado en un testamento. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El legatario recibió el vehículo». |
 | **mediador** | Tercero neutral que ayuda a las partes a negociar un acuerdo. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La mediadora facilitó el diálogo». |
 | **ministro de corte** | Juez integrante de una corte de apelaciones o de la Corte Suprema. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El ministro redactor preparó el fallo». |
@@ -340,6 +341,7 @@
 | **receptor judicial** | Auxiliar que practica notificaciones y otras diligencias fuera del tribunal. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El receptor notificó en el domicilio». |
 | **relator** | Funcionario que expone ante la corte el contenido de la causa antes de los alegatos. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El relator dio cuenta del recurso». |
 | **secretario** | Funcionario que da fe de los actos del tribunal y certifica el expediente. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El secretario certificó la resolución». |
+| **segunda serie del escalafón secundario** | Grupo de cargos judiciales que incluye notarios, conservadores y archiveros. | Se menciona en concursos y nombramientos. Ejemplo (FICTICIO): «Se abrió el concurso para un notario de la segunda serie». |
 | **tercerista** | Tercero que interviene en un juicio ajeno para defender un derecho propio. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Un tercerista reclamó dominio sobre el bien embargado». |
 | **testigo** | Persona que declara sobre hechos que percibió y son relevantes para el caso. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El testigo relató lo que vio». |
 | **tribunal de juicio oral en lo penal** | Tribunal que conoce y resuelve el juicio oral penal. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El tribunal de juicio oral absolvió al acusado». |
@@ -422,6 +424,7 @@
 | **pelear la causa** | Defender un caso con esfuerzo y dedicación. | Se usa de modo coloquial. |
 | **perder la causa** | Obtener una sentencia desfavorable. | Se usa coloquialmente. |
 | **poner un recurso** | Interponer un recurso contra una decisión. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Pondremos recurso». |
+| **postular al programa de formación** | Pedir ingreso al curso de la Academia Judicial para ser juez. | Se usa entre quienes quieren ser jueces. Ejemplo (FICTICIO): «Luis postuló al programa de formación este año». |
 | **quedar firme** | Ya no poder recurrirse la sentencia. | Se usa para sentencias ejecutoriadas. |
 | **revisar la carpeta** | Estudiar el expediente de la causa. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Revisé la carpeta antes de la audiencia». |
 | **sacar copias** | Obtener copias de las piezas del expediente. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Fui a sacar copias». |
