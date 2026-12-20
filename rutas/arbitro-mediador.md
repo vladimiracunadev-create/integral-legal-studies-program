@@ -3,9 +3,9 @@
 
 # 🤝 Árbitro y mediador
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -76,10 +76,10 @@ El programa **no** te da práctica con partes reales en conflicto, ni la acredit
    Clases clave: [1025 · Cláusulas de resolución de conflictos y arbitraje comercial](../curriculum/modulos/modulo-48.md), [1026 · Operaciones de M&A: etapas y estructuración](../curriculum/modulos/modulo-48.md)
 5. 📚 [**Módulo 71 — Comercio internacional, inversión y arbitraje internacional**](../curriculum/modulos/modulo-71.md) (clases 1469–1487). Aporta el arbitraje internacional, el reconocimiento de laudos y su anulación.
    Clases clave: [1477 · Arbitraje comercial internacional: convenio arbitral](../curriculum/modulos/modulo-71.md), [1479 · Convención de Nueva York sobre reconocimiento de laudos](../curriculum/modulos/modulo-71.md), [1480 · Cumplimiento y anulación de laudos arbitrales](../curriculum/modulos/modulo-71.md)
-6. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1572–1595). Oratoria y negociación: conducir audiencias y conversar con las partes.
+6. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1572–1594). Oratoria y negociación: conducir audiencias y conversar con las partes.
    Clases clave: [1574 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [1582 · Negociación y conversación con la contraparte](../curriculum/modulos/modulo-74.md)
-7. 📚 [**Módulo 77 — Ética y deontología profesional**](../curriculum/modulos/modulo-77.md) (clases 1649–1665). Independencia, confidencialidad y conflictos de interés son la base de tu credibilidad.
-   Clases clave: [1652 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-77.md), [1653 · Conflictos de interés](../curriculum/modulos/modulo-77.md), [1658 · Dilemas éticos de la práctica y toma de decisiones](../curriculum/modulos/modulo-77.md)
+7. 📚 [**Módulo 77 — Ética y deontología profesional**](../curriculum/modulos/modulo-77.md) (clases 1648–1664). Independencia, confidencialidad y conflictos de interés son la base de tu credibilidad.
+   Clases clave: [1651 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-77.md), [1652 · Conflictos de interés](../curriculum/modulos/modulo-77.md), [1657 · Dilemas éticos de la práctica y toma de decisiones](../curriculum/modulos/modulo-77.md)
 
 ### Ampliación
 

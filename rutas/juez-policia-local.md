@@ -64,8 +64,8 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [1228 · Ley General de Urbanismo y Construcciones y su ordenanza](../curriculum/modulos/modulo-59.md), [1230 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-59.md), [1236 · Copropiedad inmobiliaria: régimen de condominios y administración](../curriculum/modulos/modulo-59.md)
 7. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1550–1571). Escritura de sentencias: claridad, motivación y lenguaje llano.
    Clases clave: [1550 · Claridad, precisión y concisión en el lenguaje jurídico](../curriculum/modulos/modulo-73.md), [1557 · Redacción de sentencias y motivación de las decisiones](../curriculum/modulos/modulo-73.md), [1561 · Plain language y lenguaje claro en documentos públicos](../curriculum/modulos/modulo-73.md)
-8. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1596–1623). Es tu método de decisión: valoración, estándar y sesgos al apreciar la prueba.
-   Clases clave: [1599 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1600 · Estándares de prueba en materia civil y penal](../curriculum/modulos/modulo-75.md), [1610 · Sesgos cognitivos y errores en la valoración de la prueba](../curriculum/modulos/modulo-75.md)
+8. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1595–1622). Es tu método de decisión: valoración, estándar y sesgos al apreciar la prueba.
+   Clases clave: [1598 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1599 · Estándares de prueba en materia civil y penal](../curriculum/modulos/modulo-75.md), [1609 · Sesgos cognitivos y errores en la valoración de la prueba](../curriculum/modulos/modulo-75.md)
 
 ### Ampliación
 

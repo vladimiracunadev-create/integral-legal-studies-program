@@ -3,9 +3,9 @@
 
 # 📕 Glosario jurídico
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -13583,6 +13583,12 @@ Iniciativa legislativa, por mensaje del Presidente o por moción de parlamentari
 
 - **Se estudia en:** [08](../curriculum/modulos/modulo-08.md)
 
+### prueba audiovisual
+
+Prueba consistente en imágenes, fotografías, videos o grabaciones. Para que tenga valor conviene poder acreditar su origen, su integridad y su cadena de custodia, y puede ser cuestionada por edición o manipulación.
+
+- **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
+
 ### prueba confesional
 
 Medio de prueba en que una parte responde bajo juramento preguntas formuladas por la contraria.
@@ -13668,12 +13674,6 @@ Peritaje basado en marcadores genéticos que permite establecer o descartar el v
 Prueba que consiste en la declaración de personas que han presenciado hechos y que deben ser examinadas y tachadas conforme a la ley.
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
-
-### prueba visual
-
-Prueba consistente en imágenes, fotografías o videos. Para que tenga valor conviene poder acreditar su origen, su integridad y su cadena de custodia, y puede ser cuestionada por edición o manipulación.
-
-- **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
 
 ### psicología del testimonio
 

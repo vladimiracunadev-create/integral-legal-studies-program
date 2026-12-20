@@ -67,7 +67,7 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [1079 · Hecho gravado, obligación tributaria y sujetos](../curriculum/modulos/modulo-51.md), [1080 · Interpretación y elusión tributaria](../curriculum/modulos/modulo-51.md), [1097 · Infracciones y delitos tributarios](../curriculum/modulos/modulo-51.md)
 9. 📚 [**Módulo 52 — Litigación tributaria y aduanera**](../curriculum/modulos/modulo-52.md) (clases 1103–1117). Es el módulo propio de litigación tributaria y aduanera: reclamaciones, prueba y recursos.
    Clases clave: [1104 · Procedimiento general de reclamaciones tributarias](../curriculum/modulos/modulo-52.md), [1105 · Tribunales Tributarios y Aduaneros: competencia](../curriculum/modulos/modulo-52.md), [1106 · Prueba y sentencia en materia tributaria](../curriculum/modulos/modulo-52.md)
-10. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1572–1595). Entrena alegatos, interrogatorios y manejo oral de la audiencia.
+10. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1572–1594). Entrena alegatos, interrogatorios y manejo oral de la audiencia.
    Clases clave: [1574 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [1575 · Técnica del alegato de apertura](../curriculum/modulos/modulo-74.md), [1580 · Técnica del alegato de clausura](../curriculum/modulos/modulo-74.md)
 
 ### Ampliación

@@ -3,9 +3,9 @@
 
 # Módulo 42 · Ciberdelitos, OSINT y forensia digital
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -54,8 +54,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0891 | Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO) | contenido | planificada |
 | 0892 | Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores | contenido | planificada |
 | 0893 | Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua | contenido | planificada |
-| 0894 | Software de análisis en las investigaciones: análisis de vínculos y cruce de datos, y sus límites legales | contenido | planificada |
-| 0895 | Fraude con tarjetas y transferencias electrónicas: modalidades, investigación y reclamo de la víctima | contenido | planificada |
+| 0894 | Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos | contenido | planificada |
+| 0895 | Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático | contenido | planificada |
 | 0896 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 0897 | Evaluación aplicada | cierre | planificada |
 | 0898 | Integración y control de vigencia | cierre | planificada |

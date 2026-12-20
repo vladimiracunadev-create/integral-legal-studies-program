@@ -19,7 +19,7 @@
  },
  {
   "termino": "levantamiento de la reserva bancaria",
-  "simple": "Autorización, normalmente dada por un juez, para que un banco entregue datos protegidos de cuentas en una investigación.",
+  "simple": "Autorización de la autoridad competente, por ejemplo un juez, para que un banco entregue datos protegidos de cuentas en una investigación.",
   "tecnica": "Resolución que permite acceder a información bancaria protegida en una investigación. Quién la ordena y bajo qué requisitos: a verificar en la norma vigente.",
   "modulos": [
    41,
@@ -36,9 +36,9 @@
   ]
  },
  {
-  "termino": "prueba visual",
-  "simple": "Imágenes o videos que se presentan para acreditar un hecho, como una cámara de vigilancia.",
-  "tecnica": "Prueba consistente en imágenes, fotografías o videos. Para que tenga valor conviene poder acreditar su origen, su integridad y su cadena de custodia, y puede ser cuestionada por edición o manipulación.",
+  "termino": "prueba audiovisual",
+  "simple": "Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.",
+  "tecnica": "Prueba consistente en imágenes, fotografías, videos o grabaciones. Para que tenga valor conviene poder acreditar su origen, su integridad y su cadena de custodia, y puede ser cuestionada por edición o manipulación.",
   "modulos": [
    37,
    42

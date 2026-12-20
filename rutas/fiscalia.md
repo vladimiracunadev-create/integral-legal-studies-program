@@ -3,9 +3,9 @@
 
 # 🏛️ Fiscalía
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -92,8 +92,8 @@ Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/
    Clases clave: [0841 · Concepto y bien jurídico del derecho penal económico](../curriculum/modulos/modulo-41.md), [0852 · Corrupción pública y privada](../curriculum/modulos/modulo-41.md), [0859 · Programas de cumplimiento y compliance](../curriculum/modulos/modulo-41.md)
 12. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 875–898). Entrenas la investigación de ciberdelitos y el manejo de la evidencia digital admisible.
    Clases clave: [0876 · Normativa chilena sobre delitos informáticos](../curriculum/modulos/modulo-42.md), [0883 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0884 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-42.md)
-13. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1596–1623). Estrategia probatoria: qué probar, con qué y cómo se valora.
-   Clases clave: [1599 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1605 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1608 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md), [1611 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-75.md)
+13. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1595–1622). Estrategia probatoria: qué probar, con qué y cómo se valora.
+   Clases clave: [1598 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1604 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1607 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md), [1610 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-75.md)
 
 ### Ampliación
 

@@ -3,9 +3,9 @@
 
 # 🏦 Financiero y fintech
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -77,8 +77,8 @@ Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [
    Clases clave: [1155 · Póliza, riesgo asegurable y declaración del riesgo](../curriculum/modulos/modulo-55.md), [1157 · Obligaciones del asegurado y del asegurador](../curriculum/modulos/modulo-55.md), [1160 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md)
 4. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 1166–1186). Dos controles que atraviesan todo producto financiero: el mercado y el cliente.
    Clases clave: [1167 · Mercado relevante y poder de mercado](../curriculum/modulos/modulo-56.md), [1168 · Colusión y carteles](../curriculum/modulos/modulo-56.md), [1175 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md), [1179 · Acciones colectivas y comercio electrónico](../curriculum/modulos/modulo-56.md)
-5. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1718–1750). Porque el producto financiero actual es software: datos, incidentes y criptoactivos.
-   Clases clave: [1729 · Protección de datos personales y privacidad en el estudio jurídico](../curriculum/modulos/modulo-80.md), [1731 · Delitos informáticos y respuesta a incidentes](../curriculum/modulos/modulo-80.md), [1736 · Criptoactivos y activos digitales ante el Derecho](../curriculum/modulos/modulo-80.md)
+5. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1717–1749). Porque el producto financiero actual es software: datos, incidentes y criptoactivos.
+   Clases clave: [1728 · Protección de datos personales y privacidad en el estudio jurídico](../curriculum/modulos/modulo-80.md), [1730 · Delitos informáticos y respuesta a incidentes](../curriculum/modulos/modulo-80.md), [1735 · Criptoactivos y activos digitales ante el Derecho](../curriculum/modulos/modulo-80.md)
 
 ### Ampliación
 

@@ -3,9 +3,9 @@
 
 # 🧭 Rutas de aprendizaje
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -19,9 +19,9 @@
 | Ruta | Módulos | Clases |
 |---|:-:|:-:|
 | 🧱 [Fundamentos](../rutas/fundamentos.md) | 8 | 122 |
-| ⚔️ [Litigación](../rutas/litigacion.md) | 14 | 343 |
+| ⚔️ [Litigación](../rutas/litigacion.md) | 14 | 342 |
 | 🏛️ [Fiscalía](../rutas/fiscalia.md) | 15 | 347 |
-| 🛡️ [Defensa penal](../rutas/defensa-penal.md) | 10 | 242 |
+| 🛡️ [Defensa penal](../rutas/defensa-penal.md) | 10 | 241 |
 | ⚖️ [Judicatura](../rutas/judicatura.md) | 18 | 429 |
 | 📘 [Civil](../rutas/civil.md) | 9 | 227 |
 | 👪 [Familia](../rutas/familia.md) | 10 | 238 |
@@ -40,7 +40,7 @@
 | 🖋️ [Notarial y registral](../rutas/notarial.md) | 8 | 162 |
 | 💻 [LegalTech e IA](../rutas/legaltech.md) | 5 | 111 |
 | 🗂️ [Gestión judicial y de estudios](../rutas/gestion-judicial.md) | 5 | 127 |
-| 🤝 [Árbitro y mediador](../rutas/arbitro-mediador.md) | 7 | 182 |
+| 🤝 [Árbitro y mediador](../rutas/arbitro-mediador.md) | 7 | 181 |
 | 🔍 [Perito judicial](../rutas/perito.md) | 7 | 154 |
 | 🚓 [Policía y análisis de investigación](../rutas/policia-investigativa.md) | 6 | 130 |
 | 📜 [Asesor legislativo](../rutas/asesor-legislativo.md) | 8 | 147 |
@@ -54,17 +54,17 @@
 | 📊 [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) | 7 | 136 |
 | 🚨 [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md) | 6 | 106 |
 | 🏘️ [Abogado municipal](../rutas/abogado-municipal.md) | 6 | 120 |
-| 🏛️ [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) | 10 | 227 |
+| 🏛️ [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) | 10 | 226 |
 | 🧒 [Defensor de la niñez](../rutas/defensor-ninez.md) | 7 | 149 |
 | 🚦 [Juez de policía local](../rutas/juez-policia-local.md) | 8 | 185 |
 | 📋 [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) | 7 | 172 |
 | 🏢 [Abogado interno de empresa](../rutas/abogado-in-house.md) | 9 | 223 |
-| ✊ [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md) | 9 | 205 |
+| ✊ [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md) | 9 | 204 |
 | 🧳 [Abogado migratorio](../rutas/abogado-migratorio.md) | 5 | 110 |
 | 🕊️ [Abogado de víctimas y querellante](../rutas/abogado-de-victimas.md) | 6 | 133 |
 | ⚓ [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) | 6 | 150 |
 | 🔎 [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) | 6 | 118 |
-| 🗣️ [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) | 6 | 152 |
+| 🗣️ [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) | 6 | 151 |
 
 ## 🧱 Fundamentos
 

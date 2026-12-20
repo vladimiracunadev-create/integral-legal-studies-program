@@ -3,9 +3,9 @@
 
 # 🧓 Previsión social y pensiones
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -73,8 +73,8 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [0974 · Sistema de pensiones: capitalización individual y pilar solidario](../curriculum/modulos/modulo-46.md), [0975 · Seguro de cesantía](../curriculum/modulos/modulo-46.md), [0976 · Salud y licencias médicas](../curriculum/modulos/modulo-46.md), [0977 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-46.md)
 4. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1268–1285). Cubre personas mayores, discapacidad y su protección jurídica.
    Clases clave: [1275 · Protección jurídica de las personas mayores](../curriculum/modulos/modulo-61.md), [1276 · Maltrato, cuidados y mandato de salvaguarda en la vejez](../curriculum/modulos/modulo-61.md), [1273 · Ley de inclusión social de personas con discapacidad y capacidad jurídica](../curriculum/modulos/modulo-61.md)
-5. 📚 [**Módulo 87 — Previsión social y sistema de pensiones**](../curriculum/modulos/modulo-87.md) (clases 1873–1889). Es el módulo propio del rol: pensiones, fiscalización y litigación previsional.
-   Clases clave: [1875 · Sistema de capitalización individual y administradoras de fondos](../curriculum/modulos/modulo-87.md), [1877 · Pensión de vejez: requisitos, modalidades y retiro programado](../curriculum/modulos/modulo-87.md), [1878 · Pensión de invalidez y evaluación de la capacidad de trabajo](../curriculum/modulos/modulo-87.md), [1884 · Reclamaciones previsionales y litigación ante tribunales](../curriculum/modulos/modulo-87.md)
+5. 📚 [**Módulo 87 — Previsión social y sistema de pensiones**](../curriculum/modulos/modulo-87.md) (clases 1872–1888). Es el módulo propio del rol: pensiones, fiscalización y litigación previsional.
+   Clases clave: [1874 · Sistema de capitalización individual y administradoras de fondos](../curriculum/modulos/modulo-87.md), [1876 · Pensión de vejez: requisitos, modalidades y retiro programado](../curriculum/modulos/modulo-87.md), [1877 · Pensión de invalidez y evaluación de la capacidad de trabajo](../curriculum/modulos/modulo-87.md), [1883 · Reclamaciones previsionales y litigación ante tribunales](../curriculum/modulos/modulo-87.md)
 
 ### Ampliación
 

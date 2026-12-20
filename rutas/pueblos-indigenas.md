@@ -3,9 +3,9 @@
 
 # 🪶 Pueblos indígenas y derechos de grupos
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -77,8 +77,8 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [1361 · Concepto y fundamentos de los derechos humanos](../curriculum/modulos/modulo-66.md), [1365 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-66.md), [1372 · Empresas y derechos humanos: principios rectores y debida diligencia](../curriculum/modulos/modulo-66.md)
 6. 📚 [**Módulo 67 — Derechos humanos: sistema interamericano**](../curriculum/modulos/modulo-67.md) (clases 1380–1398). Reúne la jurisprudencia y los mecanismos del sistema interamericano.
    Clases clave: [1391 · Control de convencionalidad](../curriculum/modulos/modulo-67.md), [1390 · Reparaciones integrales y garantías de no repetición](../curriculum/modulos/modulo-67.md), [1389 · Procedimiento contencioso ante la Corte](../curriculum/modulos/modulo-67.md)
-7. 📚 [**Módulo 85 — Pueblos indígenas y derecho**](../curriculum/modulos/modulo-85.md) (clases 1840–1855). Es el módulo propio del rol: consulta, tierras, derecho propio y peritajes culturales.
-   Clases clave: [1841 · Convenio 169 de la OIT y su aplicación interna](../curriculum/modulos/modulo-85.md), [1847 · Consulta previa libre e informada: contenido y procedimiento](../curriculum/modulos/modulo-85.md), [1848 · Derecho propio y costumbre indígena como fuente](../curriculum/modulos/modulo-85.md), [1851 · Peritajes culturales e informes antropológicos en juicio](../curriculum/modulos/modulo-85.md)
+7. 📚 [**Módulo 85 — Pueblos indígenas y derecho**](../curriculum/modulos/modulo-85.md) (clases 1839–1854). Es el módulo propio del rol: consulta, tierras, derecho propio y peritajes culturales.
+   Clases clave: [1840 · Convenio 169 de la OIT y su aplicación interna](../curriculum/modulos/modulo-85.md), [1846 · Consulta previa libre e informada: contenido y procedimiento](../curriculum/modulos/modulo-85.md), [1847 · Derecho propio y costumbre indígena como fuente](../curriculum/modulos/modulo-85.md), [1850 · Peritajes culturales e informes antropológicos en juicio](../curriculum/modulos/modulo-85.md)
 
 ### Ampliación
 

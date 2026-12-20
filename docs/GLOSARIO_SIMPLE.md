@@ -3,9 +3,9 @@
 
 # 📘 Glosario simple
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -1671,7 +1671,7 @@
 - **lesiones graves:** Lesiones de mayor entidad, que dejan secuelas o incapacidad prolongada. · *Módulos:* [32](../curriculum/modulos/modulo-32.md), [38](../curriculum/modulos/modulo-38.md)
 - **letra de cambio:** Documento en que alguien ordena a otro pagar una suma a un tercero en una fecha. · *Módulos:* [54](../curriculum/modulos/modulo-54.md)
 - **levantamiento de evidencia:** Retiro cuidadoso de un rastro del lugar para llevarlo a análisis. · *Módulos:* [37](../curriculum/modulos/modulo-37.md)
-- **levantamiento de la reserva bancaria:** Autorización, normalmente dada por un juez, para que un banco entregue datos protegidos de cuentas en una investigación. · *Módulos:* [41](../curriculum/modulos/modulo-41.md), [54](../curriculum/modulos/modulo-54.md)
+- **levantamiento de la reserva bancaria:** Autorización de la autoridad competente, por ejemplo un juez, para que un banco entregue datos protegidos de cuentas en una investigación. · *Módulos:* [41](../curriculum/modulos/modulo-41.md), [54](../curriculum/modulos/modulo-54.md)
 - **levantamiento del cadáver:** Retiro oficial del cuerpo desde el lugar del hallazgo. · *Módulos:* [37](../curriculum/modulos/modulo-37.md), [38](../curriculum/modulos/modulo-38.md)
 - **lex artis:** Reglas y buenas prácticas de una profesión, como la medicina. · *Módulos:* [60](../curriculum/modulos/modulo-60.md)
 - **lex fori:** La ley del país donde se tramita el juicio. · *Módulos:* [69](../curriculum/modulos/modulo-69.md)
@@ -2289,6 +2289,7 @@
 - **proyecto de acuerdo:** Una petición de la Cámara al Presidente, que no obliga pero expresa su postura. · *Módulos:* [12](../curriculum/modulos/modulo-12.md)
 - **proyecto de contrato colectivo:** Propuesta que presenta el sindicato al empleador para negociar. · *Módulos:* [45](../curriculum/modulos/modulo-45.md)
 - **proyecto de ley:** Propuesta de ley que se discute en el Congreso antes de ser aprobada. · *Módulos:* [08](../curriculum/modulos/modulo-08.md)
+- **prueba audiovisual:** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad. · *Módulos:* [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
 - **prueba confesional:** Declaración de la parte sobre hechos que la perjudican. · *Módulos:* [46](../curriculum/modulos/modulo-46.md)
 - **prueba de ADN:** Examen del material genético para comparar muestras e identificar personas. · *Módulos:* [93](../curriculum/modulos/modulo-93.md)
 - **prueba de referencia:** Es cuando un testigo cuenta lo que otra persona le dijo, en vez de lo que él mismo vio o escuchó. · *Módulos:* [34](../curriculum/modulos/modulo-34.md)
@@ -2303,7 +2304,6 @@
 - **prueba pericial:** Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina. · *Módulos:* [75](../curriculum/modulos/modulo-75.md), [93](../curriculum/modulos/modulo-93.md)
 - **prueba pericial biológica:** Examen de ADN usado para saber si hay parentesco. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
 - **prueba testimonial:** Prueba por declaración de testigos. · *Módulos:* [26](../curriculum/modulos/modulo-26.md)
-- **prueba visual:** Imágenes o videos que se presentan para acreditar un hecho, como una cámara de vigilancia. · *Módulos:* [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
 - **psicología del testimonio:** Estudio de cómo las personas recuerdan y relatan lo que vieron. · *Módulos:* [39](../curriculum/modulos/modulo-39.md)
 - **publicación de la ley:** Dar a conocer la ley en el Diario Oficial para que rija. · *Módulos:* [08](../curriculum/modulos/modulo-08.md)
 - **publicidad engañosa:** Es un anuncio que induce a error sobre las características o el precio de un producto. · *Módulos:* [63](../curriculum/modulos/modulo-63.md)

@@ -64,10 +64,10 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [1403 · Convención de Viena sobre el Derecho de los Tratados](../curriculum/modulos/modulo-68.md), [1408 · Rango de los tratados en el ordenamiento interno chileno](../curriculum/modulos/modulo-68.md), [1409 · Responsabilidad internacional del Estado](../curriculum/modulos/modulo-68.md)
 7. 📚 [**Módulo 70 — Derecho penal internacional y derecho humanitario**](../curriculum/modulos/modulo-70.md) (clases 1447–1468). Aborda crímenes internacionales, derecho humanitario y justicia transicional.
    Clases clave: [1448 · Estatuto de Roma y la Corte Penal Internacional](../curriculum/modulos/modulo-70.md), [1449 · Genocidio y crímenes de lesa humanidad](../curriculum/modulos/modulo-70.md), [1460 · Justicia transicional y memoria en Chile](../curriculum/modulos/modulo-70.md)
-8. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1572–1595). Prepara alegatos, examen de testigos y técnicas orales.
+8. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1572–1594). Prepara alegatos, examen de testigos y técnicas orales.
    Clases clave: [1574 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [1576 · Examen directo del testigo](../curriculum/modulos/modulo-74.md), [1581 · Alegatos ante tribunales superiores y vista de la causa](../curriculum/modulos/modulo-74.md)
-9. 📚 [**Módulo 82 — Clínica jurídica y expedientes integrales**](../curriculum/modulos/modulo-82.md) (clases 1764–1802). Ofrece la clínica de interés público y el trabajo con comunidades.
-   Clases clave: [1764 · Metodología de la clínica jurídica](../curriculum/modulos/modulo-82.md), [1772 · Simulación de audiencia](../curriculum/modulos/modulo-82.md), [1776 · Clínica de interés público: litigio estratégico y trabajo con comunidades](../curriculum/modulos/modulo-82.md)
+9. 📚 [**Módulo 82 — Clínica jurídica y expedientes integrales**](../curriculum/modulos/modulo-82.md) (clases 1763–1801). Ofrece la clínica de interés público y el trabajo con comunidades.
+   Clases clave: [1763 · Metodología de la clínica jurídica](../curriculum/modulos/modulo-82.md), [1771 · Simulación de audiencia](../curriculum/modulos/modulo-82.md), [1775 · Clínica de interés público: litigio estratégico y trabajo con comunidades](../curriculum/modulos/modulo-82.md)
 
 ### Ampliación
 

@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# 📋 Índice de las 2.016 clases
+# 📋 Índice de las 2.015 clases
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -146,16 +146,16 @@ _Destrezas, ética, gestión, tecnología y casos integrados que convierten el c
 | # | Módulo | Clases | Desde–hasta | Rutas |
 |:-:|---|:-:|:-:|---|
 | 73 | [Escritura jurídica y técnica legislativa](modulos/modulo-73.md) | 22 | 1550–1571 | [Litigación](../rutas/litigacion.md), [Judicatura](../rutas/judicatura.md), [Académico](../rutas/academico.md), [Asesor legislativo](../rutas/asesor-legislativo.md), [Juez de policía local](../rutas/juez-policia-local.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
-| 74 | [Oratoria, alegatos e interrogatorios](modulos/modulo-74.md) | 24 | 1572–1595 | [Litigación](../rutas/litigacion.md), [Defensa penal](../rutas/defensa-penal.md), [Árbitro y mediador](../rutas/arbitro-mediador.md), [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md), [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
-| 75 | [Teoría y estrategia de la prueba](modulos/modulo-75.md) | 28 | 1596–1623 | [Litigación](../rutas/litigacion.md), [Fiscalía](../rutas/fiscalia.md), [Defensa penal](../rutas/defensa-penal.md), [Judicatura](../rutas/judicatura.md), [Criminalística y forense](../rutas/criminalistica.md), [Perito judicial](../rutas/perito.md), [Juez de policía local](../rutas/juez-policia-local.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
-| 76 | [Profesiones jurídicas y auxiliares de la justicia](modulos/modulo-76.md) | 25 | 1624–1648 | [Judicatura](../rutas/judicatura.md), [Notarial y registral](../rutas/notarial.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md) |
-| 77 | [Ética y deontología profesional](modulos/modulo-77.md) | 17 | 1649–1665 | [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Árbitro y mediador](../rutas/arbitro-mediador.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
-| 78 | [Gestión de estudio, clientes y legal operations](modulos/modulo-78.md) | 36 | 1666–1701 | [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
-| 79 | [Administración de tribunales, diseño de cortes y Oficina Judicial Virtual](modulos/modulo-79.md) | 16 | 1702–1717 | [Judicatura](../rutas/judicatura.md), [LegalTech e IA](../rutas/legaltech.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md) |
-| 80 | [LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](modulos/modulo-80.md) | 33 | 1718–1750 | [Compliance y derecho penal económico](../rutas/compliance.md), [Propiedad intelectual](../rutas/propiedad-intelectual.md), [Financiero y fintech](../rutas/financiero.md), [LegalTech e IA](../rutas/legaltech.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
-| 81 | [Casos históricos, errores judiciales y crisis](modulos/modulo-81.md) | 13 | 1751–1763 | [Judicatura](../rutas/judicatura.md), [Académico](../rutas/academico.md) |
-| 82 | [Clínica jurídica y expedientes integrales](modulos/modulo-82.md) | 39 | 1764–1802 | [Litigación](../rutas/litigacion.md), [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md) |
-| 83 | [Proyecto final: juicio, recursos, ejecución y actualización](modulos/modulo-83.md) | 19 | 1803–1821 | [Litigación](../rutas/litigacion.md) |
+| 74 | [Oratoria, alegatos e interrogatorios](modulos/modulo-74.md) | 23 | 1572–1594 | [Litigación](../rutas/litigacion.md), [Defensa penal](../rutas/defensa-penal.md), [Árbitro y mediador](../rutas/arbitro-mediador.md), [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md), [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
+| 75 | [Teoría y estrategia de la prueba](modulos/modulo-75.md) | 28 | 1595–1622 | [Litigación](../rutas/litigacion.md), [Fiscalía](../rutas/fiscalia.md), [Defensa penal](../rutas/defensa-penal.md), [Judicatura](../rutas/judicatura.md), [Criminalística y forense](../rutas/criminalistica.md), [Perito judicial](../rutas/perito.md), [Juez de policía local](../rutas/juez-policia-local.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
+| 76 | [Profesiones jurídicas y auxiliares de la justicia](modulos/modulo-76.md) | 25 | 1623–1647 | [Judicatura](../rutas/judicatura.md), [Notarial y registral](../rutas/notarial.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md) |
+| 77 | [Ética y deontología profesional](modulos/modulo-77.md) | 17 | 1648–1664 | [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Árbitro y mediador](../rutas/arbitro-mediador.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
+| 78 | [Gestión de estudio, clientes y legal operations](modulos/modulo-78.md) | 36 | 1665–1700 | [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
+| 79 | [Administración de tribunales, diseño de cortes y Oficina Judicial Virtual](modulos/modulo-79.md) | 16 | 1701–1716 | [Judicatura](../rutas/judicatura.md), [LegalTech e IA](../rutas/legaltech.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md) |
+| 80 | [LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](modulos/modulo-80.md) | 33 | 1717–1749 | [Compliance y derecho penal económico](../rutas/compliance.md), [Propiedad intelectual](../rutas/propiedad-intelectual.md), [Financiero y fintech](../rutas/financiero.md), [LegalTech e IA](../rutas/legaltech.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
+| 81 | [Casos históricos, errores judiciales y crisis](modulos/modulo-81.md) | 13 | 1750–1762 | [Judicatura](../rutas/judicatura.md), [Académico](../rutas/academico.md) |
+| 82 | [Clínica jurídica y expedientes integrales](modulos/modulo-82.md) | 39 | 1763–1801 | [Litigación](../rutas/litigacion.md), [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md) |
+| 83 | [Proyecto final: juicio, recursos, ejecución y actualización](modulos/modulo-83.md) | 19 | 1802–1820 | [Litigación](../rutas/litigacion.md) |
 
 ## Bloque I · Materias especiales y transversales
 
@@ -163,18 +163,18 @@ _Materias de especialización y enfoques transversales que complementan el núcl
 
 | # | Módulo | Clases | Desde–hasta | Rutas |
 |:-:|---|:-:|:-:|---|
-| 84 | [Derecho electoral, partidos políticos y participación ciudadana](modulos/modulo-84.md) | 18 | 1822–1839 | [Asesor legislativo](../rutas/asesor-legislativo.md), [Derecho electoral y político](../rutas/electoral-politico.md) |
-| 85 | [Pueblos indígenas y derecho](modulos/modulo-85.md) | 16 | 1840–1855 | [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md) |
-| 86 | [Género, no discriminación y violencia contra las mujeres](modulos/modulo-86.md) | 17 | 1856–1872 | [Judicatura](../rutas/judicatura.md), [Familia](../rutas/familia.md), [Género y no discriminación](../rutas/genero-no-discriminacion.md), [Abogado de víctimas y querellante](../rutas/abogado-de-victimas.md) |
-| 87 | [Previsión social y sistema de pensiones](modulos/modulo-87.md) | 17 | 1873–1889 | [Laboral](../rutas/laboral.md), [Previsión social y pensiones](../rutas/previsional.md) |
-| 88 | [Fundaciones, corporaciones y organizaciones sin fines de lucro](modulos/modulo-88.md) | 13 | 1890–1902 | [Organizaciones sin fines de lucro](../rutas/tercer-sector.md) |
-| 89 | [Defensa nacional, derecho militar y justicia militar](modulos/modulo-89.md) | 14 | 1903–1916 | [Defensa nacional y justicia militar](../rutas/justicia-militar-defensa.md) |
-| 90 | [Pesca, acuicultura, recursos forestales y del mar](modulos/modulo-90.md) | 15 | 1917–1931 | [Ambiental](../rutas/ambiental.md), [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) |
-| 91 | [Análisis económico del Derecho y políticas públicas](modulos/modulo-91.md) | 15 | 1932–1946 | [Asesor legislativo](../rutas/asesor-legislativo.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
-| 92 | [Sociología jurídica y ciencias sociales del Derecho](modulos/modulo-92.md) | 14 | 1947–1960 | [Académico](../rutas/academico.md), [Derecho electoral y político](../rutas/electoral-politico.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
-| 93 | [Estadística, probabilidad y razonamiento cuantitativo en la prueba](modulos/modulo-93.md) | 16 | 1961–1976 | [Judicatura](../rutas/judicatura.md), [Criminalística y forense](../rutas/criminalistica.md), [Perito judicial](../rutas/perito.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
-| 94 | [Emergencias, catástrofes y protección civil](modulos/modulo-94.md) | 14 | 1977–1990 | [Ambiental](../rutas/ambiental.md), [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md) |
-| 95 | [Persuasión, retórica y comunicación jurídica](modulos/modulo-95.md) | 26 | 1991–2016 | [Litigación](../rutas/litigacion.md), [Judicatura](../rutas/judicatura.md), [Abogado interno de empresa](../rutas/abogado-in-house.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
+| 84 | [Derecho electoral, partidos políticos y participación ciudadana](modulos/modulo-84.md) | 18 | 1821–1838 | [Asesor legislativo](../rutas/asesor-legislativo.md), [Derecho electoral y político](../rutas/electoral-politico.md) |
+| 85 | [Pueblos indígenas y derecho](modulos/modulo-85.md) | 16 | 1839–1854 | [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md) |
+| 86 | [Género, no discriminación y violencia contra las mujeres](modulos/modulo-86.md) | 17 | 1855–1871 | [Judicatura](../rutas/judicatura.md), [Familia](../rutas/familia.md), [Género y no discriminación](../rutas/genero-no-discriminacion.md), [Abogado de víctimas y querellante](../rutas/abogado-de-victimas.md) |
+| 87 | [Previsión social y sistema de pensiones](modulos/modulo-87.md) | 17 | 1872–1888 | [Laboral](../rutas/laboral.md), [Previsión social y pensiones](../rutas/previsional.md) |
+| 88 | [Fundaciones, corporaciones y organizaciones sin fines de lucro](modulos/modulo-88.md) | 13 | 1889–1901 | [Organizaciones sin fines de lucro](../rutas/tercer-sector.md) |
+| 89 | [Defensa nacional, derecho militar y justicia militar](modulos/modulo-89.md) | 14 | 1902–1915 | [Defensa nacional y justicia militar](../rutas/justicia-militar-defensa.md) |
+| 90 | [Pesca, acuicultura, recursos forestales y del mar](modulos/modulo-90.md) | 15 | 1916–1930 | [Ambiental](../rutas/ambiental.md), [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) |
+| 91 | [Análisis económico del Derecho y políticas públicas](modulos/modulo-91.md) | 15 | 1931–1945 | [Asesor legislativo](../rutas/asesor-legislativo.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
+| 92 | [Sociología jurídica y ciencias sociales del Derecho](modulos/modulo-92.md) | 14 | 1946–1959 | [Académico](../rutas/academico.md), [Derecho electoral y político](../rutas/electoral-politico.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
+| 93 | [Estadística, probabilidad y razonamiento cuantitativo en la prueba](modulos/modulo-93.md) | 16 | 1960–1975 | [Judicatura](../rutas/judicatura.md), [Criminalística y forense](../rutas/criminalistica.md), [Perito judicial](../rutas/perito.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
+| 94 | [Emergencias, catástrofes y protección civil](modulos/modulo-94.md) | 14 | 1976–1989 | [Ambiental](../rutas/ambiental.md), [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md) |
+| 95 | [Persuasión, retórica y comunicación jurídica](modulos/modulo-95.md) | 26 | 1990–2015 | [Litigación](../rutas/litigacion.md), [Judicatura](../rutas/judicatura.md), [Abogado interno de empresa](../rutas/abogado-in-house.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
 
 <!-- pie:inicio -->
 ---

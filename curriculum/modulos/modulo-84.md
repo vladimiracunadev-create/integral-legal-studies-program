@@ -3,9 +3,9 @@
 
 # Módulo 84 · Derecho electoral, partidos políticos y participación ciudadana
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 84](../../assets/modulos/modulo-84.svg)
 
-**Bloque I · Materias especiales y transversales** · 18 clases (15 de contenido y 3 de cierre) · Clases 1822–1839 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 18 clases (15 de contenido y 3 de cierre) · Clases 1821–1838 · Jurisdicción principal: Chile
 
 [← Módulo 83](modulo-83.md) · [Módulo 85 →](modulo-85.md)
 
@@ -35,29 +35,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1822 | Sufragio, padrón y principios del derecho electoral | contenido | planificada |
-| 1823 | Sistemas electorales y fórmulas de conversión de votos en escaños | contenido | planificada |
-| 1824 | Inscripción automática y voto obligatorio en el sistema chileno | contenido | planificada |
-| 1825 | Servicio Electoral y administración de los procesos electorales | contenido | planificada |
-| 1826 | Tribunal Calificador de Elecciones y tribunales electorales regionales | contenido | planificada |
-| 1827 | Reclamaciones, calificación y escrutinio de elecciones | contenido | planificada |
-| 1828 | Constitución, democracia interna y disolución de partidos políticos | contenido | planificada |
-| 1829 | Financiamiento público y privado de la política | contenido | planificada |
-| 1830 | Control del gasto electoral y rendición de cuentas | contenido | planificada |
-| 1831 | Propaganda electoral y franja televisiva | contenido | planificada |
-| 1832 | Plebiscitos, consultas y mecanismos de democracia directa | contenido | planificada |
-| 1833 | Delitos electorales, cohecho político y transparencia de campañas | contenido | planificada |
-| 1834 | Audiencias y alegatos ante la justicia electoral | contenido | planificada |
-| 1835 | Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad | contenido | planificada |
-| 1836 | Financiamiento irregular de campañas y vínculos entre política y corrupción | contenido | planificada |
-| 1837 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1838 | Evaluación aplicada | cierre | planificada |
-| 1839 | Integración y control de vigencia | cierre | planificada |
+| 1821 | Sufragio, padrón y principios del derecho electoral | contenido | planificada |
+| 1822 | Sistemas electorales y fórmulas de conversión de votos en escaños | contenido | planificada |
+| 1823 | Inscripción automática y voto obligatorio en el sistema chileno | contenido | planificada |
+| 1824 | Servicio Electoral y administración de los procesos electorales | contenido | planificada |
+| 1825 | Tribunal Calificador de Elecciones y tribunales electorales regionales | contenido | planificada |
+| 1826 | Reclamaciones, calificación y escrutinio de elecciones | contenido | planificada |
+| 1827 | Constitución, democracia interna y disolución de partidos políticos | contenido | planificada |
+| 1828 | Financiamiento público y privado de la política | contenido | planificada |
+| 1829 | Control del gasto electoral y rendición de cuentas | contenido | planificada |
+| 1830 | Propaganda electoral y franja televisiva | contenido | planificada |
+| 1831 | Plebiscitos, consultas y mecanismos de democracia directa | contenido | planificada |
+| 1832 | Delitos electorales, cohecho político y transparencia de campañas | contenido | planificada |
+| 1833 | Audiencias y alegatos ante la justicia electoral | contenido | planificada |
+| 1834 | Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad | contenido | planificada |
+| 1835 | Financiamiento irregular de campañas y vínculos entre política y corrupción | contenido | planificada |
+| 1836 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1837 | Evaluación aplicada | cierre | planificada |
+| 1838 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1837. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1838, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1836. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1837, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

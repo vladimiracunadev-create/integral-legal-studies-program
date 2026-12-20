@@ -3,9 +3,9 @@
 
 # Módulo 81 · Casos históricos, errores judiciales y crisis
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 81](../../assets/modulos/modulo-81.svg)
 
-**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 1751–1763 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 1750–1762 · Jurisdicción principal: Chile
 
 [← Módulo 80](modulo-80.md) · [Módulo 82 →](modulo-82.md)
 
@@ -35,24 +35,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1751 | Método de estudio de casos y su uso crítico | contenido | planificada |
-| 1752 | Causas de los errores judiciales | contenido | planificada |
-| 1753 | Condenas erróneas y revisión de sentencias | contenido | planificada |
-| 1754 | Reconocimiento de testigos y confesiones falsas | contenido | planificada |
-| 1755 | Prueba pericial defectuosa y ciencia dudosa | contenido | planificada |
-| 1756 | Juicios históricos y su impacto institucional | contenido | planificada |
-| 1757 | Crisis de confianza en el sistema judicial | contenido | planificada |
-| 1758 | Reformas procesales motivadas por casos emblemáticos | contenido | planificada |
-| 1759 | Responsabilidad del Estado por error judicial | contenido | planificada |
-| 1760 | Lecciones de prevención y buenas prácticas | contenido | planificada |
-| 1761 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1762 | Evaluación aplicada | cierre | planificada |
-| 1763 | Integración y control de vigencia | cierre | planificada |
+| 1750 | Método de estudio de casos y su uso crítico | contenido | planificada |
+| 1751 | Causas de los errores judiciales | contenido | planificada |
+| 1752 | Condenas erróneas y revisión de sentencias | contenido | planificada |
+| 1753 | Reconocimiento de testigos y confesiones falsas | contenido | planificada |
+| 1754 | Prueba pericial defectuosa y ciencia dudosa | contenido | planificada |
+| 1755 | Juicios históricos y su impacto institucional | contenido | planificada |
+| 1756 | Crisis de confianza en el sistema judicial | contenido | planificada |
+| 1757 | Reformas procesales motivadas por casos emblemáticos | contenido | planificada |
+| 1758 | Responsabilidad del Estado por error judicial | contenido | planificada |
+| 1759 | Lecciones de prevención y buenas prácticas | contenido | planificada |
+| 1760 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1761 | Evaluación aplicada | cierre | planificada |
+| 1762 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1761. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1762, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1760. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1761, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

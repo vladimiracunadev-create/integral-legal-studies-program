@@ -5,9 +5,9 @@
 ![Portada del programa: módulos, clases, rutas y laboratorios](assets/portada.svg)
 
 <!-- cifras:inicio -->
-## **2.016 clases · 95 módulos · 9 bloques**
+## **2.015 clases · 95 módulos · 9 bloques**
 
-[![Clases](https://img.shields.io/badge/clases-2.016%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-2.015%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
 <!-- cifras:fin -->
 
 **Programa integral de Derecho, justicia y práctica jurídica, con Chile como jurisdicción principal.**
@@ -160,7 +160,7 @@ flowchart LR
 | 71 | [Comercio internacional, inversión y arbitraje internacional](curriculum/modulos/modulo-71.md) | G | 19 | 0/19 en redacción o más |
 | 72 | [Derecho comparado: civil law y common law](curriculum/modulos/modulo-72.md) | G | 62 | 0/62 en redacción o más |
 | 73 | [Escritura jurídica y técnica legislativa](curriculum/modulos/modulo-73.md) | H | 22 | 0/22 en redacción o más |
-| 74 | [Oratoria, alegatos e interrogatorios](curriculum/modulos/modulo-74.md) | H | 24 | 0/24 en redacción o más |
+| 74 | [Oratoria, alegatos e interrogatorios](curriculum/modulos/modulo-74.md) | H | 23 | 0/23 en redacción o más |
 | 75 | [Teoría y estrategia de la prueba](curriculum/modulos/modulo-75.md) | H | 28 | 0/28 en redacción o más |
 | 76 | [Profesiones jurídicas y auxiliares de la justicia](curriculum/modulos/modulo-76.md) | H | 25 | 0/25 en redacción o más |
 | 77 | [Ética y deontología profesional](curriculum/modulos/modulo-77.md) | H | 17 | 0/17 en redacción o más |

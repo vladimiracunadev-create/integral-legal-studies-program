@@ -892,8 +892,8 @@ clase,modulo,bloque,modulo_titulo,tema,tipo
 891,42,D,"Ciberdelitos, OSINT y forensia digital",Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO),contenido
 892,42,D,"Ciberdelitos, OSINT y forensia digital",Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores,contenido
 893,42,D,"Ciberdelitos, OSINT y forensia digital",Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua,contenido
-894,42,D,"Ciberdelitos, OSINT y forensia digital","Software de análisis en las investigaciones: análisis de vínculos y cruce de datos, y sus límites legales",contenido
-895,42,D,"Ciberdelitos, OSINT y forensia digital","Fraude con tarjetas y transferencias electrónicas: modalidades, investigación y reclamo de la víctima",contenido
+894,42,D,"Ciberdelitos, OSINT y forensia digital","Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos",contenido
+895,42,D,"Ciberdelitos, OSINT y forensia digital","Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático",contenido
 896,42,D,"Ciberdelitos, OSINT y forensia digital","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
 897,42,D,"Ciberdelitos, OSINT y forensia digital",Evaluación aplicada,cierre
 898,42,D,"Ciberdelitos, OSINT y forensia digital",Integración y control de vigencia,cierre
@@ -1588,430 +1588,429 @@ clase,modulo,bloque,modulo_titulo,tema,tipo
 1587,74,H,"Oratoria, alegatos e interrogatorios","Preparación de peritos: informe, exposición y contraexamen",contenido
 1588,74,H,"Oratoria, alegatos e interrogatorios",Taller de interrogatorio directo y contrainterrogatorio con retroalimentación,contenido
 1589,74,H,"Oratoria, alegatos e interrogatorios",Ensayo de alegatos de apertura y de clausura con retroalimentación,contenido
-1590,74,H,"Oratoria, alegatos e interrogatorios","Uso del espacio y del cuerpo en el juicio oral: ubicación, desplazamiento y postura frente al tribunal",contenido
-1591,74,H,"Oratoria, alegatos e interrogatorios","Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones",contenido
-1592,74,H,"Oratoria, alegatos e interrogatorios","Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica",contenido
-1593,74,H,"Oratoria, alegatos e interrogatorios","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1594,74,H,"Oratoria, alegatos e interrogatorios",Evaluación aplicada,cierre
-1595,74,H,"Oratoria, alegatos e interrogatorios",Integración y control de vigencia,cierre
-1596,75,H,Teoría y estrategia de la prueba,Concepto y función de la prueba en el proceso,contenido
-1597,75,H,Teoría y estrategia de la prueba,Objeto de la prueba y hechos controvertidos,contenido
-1598,75,H,Teoría y estrategia de la prueba,Carga de la prueba y su distribución,contenido
-1599,75,H,Teoría y estrategia de la prueba,"Sistemas de valoración: prueba legal, libre y sana crítica",contenido
-1600,75,H,Teoría y estrategia de la prueba,Estándares de prueba en materia civil y penal,contenido
-1601,75,H,Teoría y estrategia de la prueba,"Presunciones, indicios y prueba indirecta",contenido
-1602,75,H,Teoría y estrategia de la prueba,Prueba documental e instrumentos públicos y privados,contenido
-1603,75,H,Teoría y estrategia de la prueba,Prueba testimonial y psicología del testimonio,contenido
-1604,75,H,Teoría y estrategia de la prueba,Confesión y declaración de parte,contenido
-1605,75,H,Teoría y estrategia de la prueba,Prueba pericial y valoración de informes técnicos,contenido
-1606,75,H,Teoría y estrategia de la prueba,Inspección personal del tribunal y otros medios,contenido
-1607,75,H,Teoría y estrategia de la prueba,Prueba ilícita y exclusión de prueba,contenido
-1608,75,H,Teoría y estrategia de la prueba,Cadena de custodia y conservación de la evidencia,contenido
-1609,75,H,Teoría y estrategia de la prueba,Prueba electrónica y su incorporación al proceso,contenido
-1610,75,H,Teoría y estrategia de la prueba,Sesgos cognitivos y errores en la valoración de la prueba,contenido
-1611,75,H,Teoría y estrategia de la prueba,Diseño de una estrategia probatoria a partir de la teoría del caso,contenido
-1612,75,H,Teoría y estrategia de la prueba,"Consulta con peritos: selección, encargo, comunicaciones y límites",contenido
-1613,75,H,Teoría y estrategia de la prueba,Revisión crítica de informes periciales y de evidencia forense,contenido
-1614,75,H,Teoría y estrategia de la prueba,Declaraciones juradas y declaraciones escritas como material probatorio,contenido
-1615,75,H,Teoría y estrategia de la prueba,"Exhibición de documentos, oficios y citación de terceros en el proceso chileno",contenido
-1616,75,H,Teoría y estrategia de la prueba,Preservación de evidencia y deber de conservación en litigios,contenido
-1617,75,H,Teoría y estrategia de la prueba,"Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial",contenido
-1618,75,H,Teoría y estrategia de la prueba,"Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad",contenido
-1619,75,H,Teoría y estrategia de la prueba,Líneas de tiempo y mapas de actores en la preparación del caso,contenido
-1620,75,H,Teoría y estrategia de la prueba,"Careo, reconstitución de hechos y diligencias de contrastación de versiones",contenido
-1621,75,H,Teoría y estrategia de la prueba,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1622,75,H,Teoría y estrategia de la prueba,Evaluación aplicada,cierre
-1623,75,H,Teoría y estrategia de la prueba,Integración y control de vigencia,cierre
-1624,76,H,Profesiones jurídicas y auxiliares de la justicia,"La abogacía: acceso, título y habilitación",contenido
-1625,76,H,Profesiones jurídicas y auxiliares de la justicia,Colegiatura y Colegio de Abogados en Chile,contenido
-1626,76,H,Profesiones jurídicas y auxiliares de la justicia,Jueces y carrera judicial,contenido
-1627,76,H,Profesiones jurídicas y auxiliares de la justicia,Fiscales y Ministerio Público,contenido
-1628,76,H,Profesiones jurídicas y auxiliares de la justicia,Defensoría Penal Pública y asistencia jurídica gratuita,contenido
-1629,76,H,Profesiones jurídicas y auxiliares de la justicia,"Corporaciones de asistencia judicial, pro bono y acceso a la justicia",contenido
-1630,76,H,Profesiones jurídicas y auxiliares de la justicia,"Notarios, conservadores y archiveros judiciales",contenido
-1631,76,H,Profesiones jurídicas y auxiliares de la justicia,Receptores judiciales y funcionarios de tribunales,contenido
-1632,76,H,Profesiones jurídicas y auxiliares de la justicia,Procuradores del número y relatores,contenido
-1633,76,H,Profesiones jurídicas y auxiliares de la justicia,"Peritos, mediadores y árbitros",contenido
-1634,76,H,Profesiones jurídicas y auxiliares de la justicia,"Abogados internos, asesores y otras carreras jurídicas",contenido
-1635,76,H,Profesiones jurídicas y auxiliares de la justicia,Enseñanza del Derecho y formación jurídica continua,contenido
-1636,76,H,Profesiones jurídicas y auxiliares de la justicia,Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema,contenido
-1637,76,H,Profesiones jurídicas y auxiliares de la justicia,"Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos",contenido
-1638,76,H,Profesiones jurídicas y auxiliares de la justicia,Mapa de los actores del sistema de justicia: funciones y límites,contenido
-1639,76,H,Profesiones jurídicas y auxiliares de la justicia,Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función,contenido
-1640,76,H,Profesiones jurídicas y auxiliares de la justicia,"Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia",contenido
-1641,76,H,Profesiones jurídicas y auxiliares de la justicia,Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo,contenido
-1642,76,H,Profesiones jurídicas y auxiliares de la justicia,Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros,contenido
-1643,76,H,Profesiones jurídicas y auxiliares de la justicia,"Nombramiento, calificación y remoción de jueces y fiscales",contenido
-1644,76,H,Profesiones jurídicas y auxiliares de la justicia,Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos,contenido
-1645,76,H,Profesiones jurídicas y auxiliares de la justicia,Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona,contenido
-1646,76,H,Profesiones jurídicas y auxiliares de la justicia,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1647,76,H,Profesiones jurídicas y auxiliares de la justicia,Evaluación aplicada,cierre
-1648,76,H,Profesiones jurídicas y auxiliares de la justicia,Integración y control de vigencia,cierre
-1649,77,H,Ética y deontología profesional,Fundamentos filosóficos de la ética profesional,contenido
-1650,77,H,Ética y deontología profesional,Código de Ética profesional del Colegio de Abogados,contenido
-1651,77,H,Ética y deontología profesional,"Probidad, lealtad y veracidad ante el tribunal",contenido
-1652,77,H,Ética y deontología profesional,Secreto profesional y confidencialidad,contenido
-1653,77,H,Ética y deontología profesional,Conflictos de interés,contenido
-1654,77,H,Ética y deontología profesional,"Honorarios, transparencia y relación con el cliente",contenido
-1655,77,H,Ética y deontología profesional,Publicidad y captación de clientela,contenido
-1656,77,H,Ética y deontología profesional,Responsabilidad disciplinaria y control ético,contenido
-1657,77,H,Ética y deontología profesional,Responsabilidad civil y penal del abogado,contenido
-1658,77,H,Ética y deontología profesional,Dilemas éticos de la práctica y toma de decisiones,contenido
-1659,77,H,Ética y deontología profesional,Ética del uso de inteligencia artificial en la práctica jurídica,contenido
-1660,77,H,Ética y deontología profesional,Comité de ética profesional y régimen disciplinario interno del estudio,contenido
-1661,77,H,Ética y deontología profesional,Secreto profesional y deber de revelar: cuándo callar y cuándo informar,contenido
-1662,77,H,Ética y deontología profesional,Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar,contenido
-1663,77,H,Ética y deontología profesional,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1664,77,H,Ética y deontología profesional,Evaluación aplicada,cierre
-1665,77,H,Ética y deontología profesional,Integración y control de vigencia,cierre
-1666,78,H,"Gestión de estudio, clientes y legal operations",Modelos de organización de un estudio jurídico,contenido
-1667,78,H,"Gestión de estudio, clientes y legal operations","Captación, entrevista inicial y relación con el cliente",contenido
-1668,78,H,"Gestión de estudio, clientes y legal operations",Cartas de encargo y definición del alcance del servicio,contenido
-1669,78,H,"Gestión de estudio, clientes y legal operations",Fijación de honorarios y modelos de cobro,contenido
-1670,78,H,"Gestión de estudio, clientes y legal operations","Gestión de plazos, agenda y vencimientos",contenido
-1671,78,H,"Gestión de estudio, clientes y legal operations",Gestión de casos y expedientes,contenido
-1672,78,H,"Gestión de estudio, clientes y legal operations",Control de conflictos y gestión de riesgos del estudio,contenido
-1673,78,H,"Gestión de estudio, clientes y legal operations",Gestión del conocimiento y plantillas,contenido
-1674,78,H,"Gestión de estudio, clientes y legal operations",Indicadores de desempeño y rentabilidad,contenido
-1675,78,H,"Gestión de estudio, clientes y legal operations",Legal operations en el departamento jurídico de una empresa,contenido
-1676,78,H,"Gestión de estudio, clientes y legal operations",Contratación y supervisión de abogados externos,contenido
-1677,78,H,"Gestión de estudio, clientes y legal operations",Marketing jurídico responsable y reputación profesional,contenido
-1678,78,H,"Gestión de estudio, clientes y legal operations","Consulta jurídica inicial: preparación, estructura y cierre",contenido
-1679,78,H,"Gestión de estudio, clientes y legal operations",Reunión de admisión del caso y apertura del expediente del cliente,contenido
-1680,78,H,"Gestión de estudio, clientes y legal operations","Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos",contenido
-1681,78,H,"Gestión de estudio, clientes y legal operations","Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo",contenido
-1682,78,H,"Gestión de estudio, clientes y legal operations",Matriz de riesgos jurídicos y reunión de evaluación con el cliente,contenido
-1683,78,H,"Gestión de estudio, clientes y legal operations",Presupuesto y control de costos de un litigio,contenido
-1684,78,H,"Gestión de estudio, clientes y legal operations","Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso",contenido
-1685,78,H,"Gestión de estudio, clientes y legal operations",Reuniones de socios y gobierno interno del estudio jurídico,contenido
-1686,78,H,"Gestión de estudio, clientes y legal operations",Comité de admisión de clientes y de conflictos de interés del estudio,contenido
-1687,78,H,"Gestión de estudio, clientes y legal operations","Asignación de casos, coordinación y supervisión de equipos jurídicos",contenido
-1688,78,H,"Gestión de estudio, clientes y legal operations","Evaluación del desempeño, carrera y promoción de socios",contenido
-1689,78,H,"Gestión de estudio, clientes y legal operations","Facturación, cobranza y distribución de ingresos en el estudio",contenido
-1690,78,H,"Gestión de estudio, clientes y legal operations",Planificación estratégica y captación de clientes del estudio,contenido
-1691,78,H,"Gestión de estudio, clientes y legal operations","Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión",contenido
-1692,78,H,"Gestión de estudio, clientes y legal operations",Cierre del caso: informe final y devolución de documentos,contenido
-1693,78,H,"Gestión de estudio, clientes y legal operations",Evaluación retrospectiva del desempeño y lecciones aprendidas,contenido
-1694,78,H,"Gestión de estudio, clientes y legal operations","Archivo, custodia y conservación del expediente y de la documentación del cliente",contenido
-1695,78,H,"Gestión de estudio, clientes y legal operations",Informes periódicos al cliente y bitácora de actuaciones,contenido
-1696,78,H,"Gestión de estudio, clientes y legal operations","Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad",contenido
-1697,78,H,"Gestión de estudio, clientes y legal operations","Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente",contenido
-1698,78,H,"Gestión de estudio, clientes y legal operations","Reuniones con el cliente: espacio, privacidad y confidencialidad, presenciales y remotas",contenido
-1699,78,H,"Gestión de estudio, clientes y legal operations","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1700,78,H,"Gestión de estudio, clientes y legal operations",Evaluación aplicada,cierre
-1701,78,H,"Gestión de estudio, clientes y legal operations",Integración y control de vigencia,cierre
-1702,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Organización y administración de los tribunales en Chile,contenido
-1703,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Corporación Administrativa del Poder Judicial,contenido
-1704,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Gestión de causas y flujo de trabajo del tribunal,contenido
-1705,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Estadísticas judiciales y medición del desempeño,contenido
-1706,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Diseño y arquitectura de salas y edificios judiciales,contenido
-1707,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Acceso a la justicia y accesibilidad física,contenido
-1708,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Tramitación electrónica de causas,contenido
-1709,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Oficina Judicial Virtual y sus funcionalidades,contenido
-1710,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Notificación electrónica y firma electrónica en el proceso,contenido
-1711,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Audiencias remotas y justicia digital,contenido
-1712,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Tribunales especiales y jurisdicciones no ordinarias: mapa procesal,contenido
-1713,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual","Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal",contenido
-1714,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual","Declaración de testigos y peritos a distancia: identidad, incomunicación y exhibición",contenido
-1715,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1716,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Evaluación aplicada,cierre
-1717,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Integración y control de vigencia,cierre
-1718,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Panorama del LegalTech y su ecosistema,contenido
-1719,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Automatización de documentos y flujos de trabajo,contenido
-1720,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Bases de datos jurídicas y búsqueda de información legal,contenido
-1721,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Analítica de datos y jurisprudencia cuantitativa,contenido
-1722,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Fundamentos de la inteligencia artificial aplicada al Derecho,contenido
-1723,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Modelos de lenguaje en el trabajo jurídico,contenido
-1724,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Alucinaciones de la IA y citas inexistentes,contenido
-1725,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Verificación humana y responsabilidad por el uso de IA,contenido
-1726,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Sesgos algorítmicos y decisiones automatizadas,contenido
-1727,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Regulación de la inteligencia artificial en perspectiva comparada,contenido
-1728,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Flujos transfronterizos de datos y estándares globales de privacidad,contenido
-1729,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Protección de datos personales y privacidad en el estudio jurídico,contenido
-1730,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Ciberseguridad y protección de la información del cliente,contenido
-1731,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Delitos informáticos y respuesta a incidentes,contenido
-1732,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Evidencia digital y su preservación,contenido
-1733,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Deepfakes y pruebas manipuladas,contenido
-1734,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Peritaje informático y autenticidad de documentos digitales,contenido
-1735,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Blockchain, contratos inteligentes y su valor jurídico",contenido
-1736,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Criptoactivos y activos digitales ante el Derecho,contenido
-1737,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Comité de protección de datos y de ciberseguridad en la empresa,contenido
-1738,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Innovación y LegalTech: comités de tecnología y adopción en el estudio,contenido
-1739,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Seguridad y confidencialidad de la información: políticas y comités del estudio,contenido
-1740,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites",contenido
-1741,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Tipología de errores de la inteligencia artificial en el trabajo jurídico,contenido
-1742,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción",contenido
-1743,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial,contenido
-1744,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido",contenido
-1745,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Taller de detección de errores en textos jurídicos ficticios generados por IA,contenido
-1746,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial,contenido
-1747,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas,contenido
-1748,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1749,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Evaluación aplicada,cierre
-1750,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Integración y control de vigencia,cierre
-1751,81,H,"Casos históricos, errores judiciales y crisis",Método de estudio de casos y su uso crítico,contenido
-1752,81,H,"Casos históricos, errores judiciales y crisis",Causas de los errores judiciales,contenido
-1753,81,H,"Casos históricos, errores judiciales y crisis",Condenas erróneas y revisión de sentencias,contenido
-1754,81,H,"Casos históricos, errores judiciales y crisis",Reconocimiento de testigos y confesiones falsas,contenido
-1755,81,H,"Casos históricos, errores judiciales y crisis",Prueba pericial defectuosa y ciencia dudosa,contenido
-1756,81,H,"Casos históricos, errores judiciales y crisis",Juicios históricos y su impacto institucional,contenido
-1757,81,H,"Casos históricos, errores judiciales y crisis",Crisis de confianza en el sistema judicial,contenido
-1758,81,H,"Casos históricos, errores judiciales y crisis",Reformas procesales motivadas por casos emblemáticos,contenido
-1759,81,H,"Casos históricos, errores judiciales y crisis",Responsabilidad del Estado por error judicial,contenido
-1760,81,H,"Casos históricos, errores judiciales y crisis",Lecciones de prevención y buenas prácticas,contenido
-1761,81,H,"Casos históricos, errores judiciales y crisis","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1762,81,H,"Casos históricos, errores judiciales y crisis",Evaluación aplicada,cierre
-1763,81,H,"Casos históricos, errores judiciales y crisis",Integración y control de vigencia,cierre
-1764,82,H,Clínica jurídica y expedientes integrales,Metodología de la clínica jurídica,contenido
-1765,82,H,Clínica jurídica y expedientes integrales,Entrevista al cliente y levantamiento de hechos,contenido
-1766,82,H,Clínica jurídica y expedientes integrales,Análisis del caso y calificación jurídica,contenido
-1767,82,H,Clínica jurídica y expedientes integrales,Investigación de normas y jurisprudencia aplicable,contenido
-1768,82,H,Clínica jurídica y expedientes integrales,Diseño de la estrategia procesal,contenido
-1769,82,H,Clínica jurídica y expedientes integrales,Elaboración del expediente ficticio,contenido
-1770,82,H,Clínica jurídica y expedientes integrales,Redacción de la demanda o acusación del caso,contenido
-1771,82,H,Clínica jurídica y expedientes integrales,Gestión de la prueba del caso,contenido
-1772,82,H,Clínica jurídica y expedientes integrales,Simulación de audiencia,contenido
-1773,82,H,Clínica jurídica y expedientes integrales,Negociación y salida alternativa del conflicto,contenido
-1774,82,H,Clínica jurídica y expedientes integrales,Informe al cliente y evaluación de riesgos,contenido
-1775,82,H,Clínica jurídica y expedientes integrales,Reflexión crítica sobre el desempeño,contenido
-1776,82,H,Clínica jurídica y expedientes integrales,Clínica de interés público: litigio estratégico y trabajo con comunidades,contenido
-1777,82,H,Clínica jurídica y expedientes integrales,Investigación de hechos: plan de trabajo y reunión de fact-finding,contenido
-1778,82,H,Clínica jurídica y expedientes integrales,"Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos",contenido
-1779,82,H,Clínica jurídica y expedientes integrales,"Revisión documental sistemática: índices, cronologías y hallazgos",contenido
-1780,82,H,Clínica jurídica y expedientes integrales,Simulación de conferencia previa y de deposición,contenido
-1781,82,H,Clínica jurídica y expedientes integrales,"Juicio simulado completo (mock trial): diseño, roles y evaluación",contenido
-1782,82,H,Clínica jurídica y expedientes integrales,Diseño de casos simulados de complejidad progresiva y rotación de roles,contenido
-1783,82,H,Clínica jurídica y expedientes integrales,Tribunal simulado de argumentación (moot court): escrito y alegato oral,contenido
-1784,82,H,Clínica jurídica y expedientes integrales,"Deposición simulada: preparación, examen y objeciones",contenido
-1785,82,H,Clínica jurídica y expedientes integrales,"Simulaciones de negociación, mediación y arbitraje con roles",contenido
-1786,82,H,Clínica jurídica y expedientes integrales,Audiencias simuladas progresivas: de la audiencia simple al juicio completo,contenido
-1787,82,H,Clínica jurídica y expedientes integrales,Revisión crítica por equipo contrario (red team) del caso,contenido
-1788,82,H,Clínica jurídica y expedientes integrales,"Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación",contenido
-1789,82,H,Clínica jurídica y expedientes integrales,"Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo",contenido
-1790,82,H,Clínica jurídica y expedientes integrales,Estrategia de defensa y de acusación: decisiones clave y límites legítimos,contenido
-1791,82,H,Clínica jurídica y expedientes integrales,Evaluación de la fortaleza del caso y análisis de riesgos procesales,contenido
-1792,82,H,Clínica jurídica y expedientes integrales,Revisión de precedentes y de escritos antes de su presentación,contenido
-1793,82,H,Clínica jurídica y expedientes integrales,Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso,contenido
-1794,82,H,Clínica jurídica y expedientes integrales,Matrices y árboles de decisión y análisis de costos y beneficios en la litigación,contenido
-1795,82,H,Clínica jurídica y expedientes integrales,"Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire",contenido
-1796,82,H,Clínica jurídica y expedientes integrales,Simulación de audiencias penales chilenas: control de detención y formalización,contenido
-1797,82,H,Clínica jurídica y expedientes integrales,"Simulación de audiencia laboral: preparatoria, conciliación y juicio",contenido
-1798,82,H,Clínica jurídica y expedientes integrales,Simulación de comparendo civil: conciliación y prueba testimonial,contenido
-1799,82,H,Clínica jurídica y expedientes integrales,Simulación de audiencia de familia: alimentos y cuidado personal,contenido
-1800,82,H,Clínica jurídica y expedientes integrales,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1801,82,H,Clínica jurídica y expedientes integrales,Evaluación aplicada,cierre
-1802,82,H,Clínica jurídica y expedientes integrales,Integración y control de vigencia,cierre
-1803,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Definición del caso y plan de trabajo del proyecto,contenido
-1804,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Fase de discusión y prueba,contenido
-1805,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Sentencia y análisis de su motivación,contenido
-1806,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Recursos procedentes y fundamentación,contenido
-1807,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Cumplimiento de la sentencia y ejecución,contenido
-1808,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Análisis ético y de gestión del caso,contenido
-1809,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Informe de actualización normativa y jurisprudencial,contenido
-1810,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Verificación de fuentes y declaración del uso de IA,contenido
-1811,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Presentación oral del proyecto,contenido
-1812,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Evaluación de pares y plan de mejora profesional,contenido
-1813,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Portafolio profesional y planificación de la carrera jurídica,contenido
-1814,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Revisión de la sentencia y decisión de recurrir con el cliente,contenido
-1815,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Transacción y acuerdos posteriores a la sentencia,contenido
-1816,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Plan de ejecución: investigación de bienes y reunión de estrategia de cobro,contenido
-1817,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Revisión de cumplimiento de sentencias y acuerdos,contenido
-1818,83,H,"Proyecto final: juicio, recursos, ejecución y actualización","Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables",contenido
-1819,83,H,"Proyecto final: juicio, recursos, ejecución y actualización","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1820,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Evaluación aplicada,cierre
-1821,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Integración y control de vigencia,cierre
-1822,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Sufragio, padrón y principios del derecho electoral",contenido
-1823,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Sistemas electorales y fórmulas de conversión de votos en escaños,contenido
-1824,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Inscripción automática y voto obligatorio en el sistema chileno,contenido
-1825,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Servicio Electoral y administración de los procesos electorales,contenido
-1826,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Tribunal Calificador de Elecciones y tribunales electorales regionales,contenido
-1827,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Reclamaciones, calificación y escrutinio de elecciones",contenido
-1828,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Constitución, democracia interna y disolución de partidos políticos",contenido
-1829,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Financiamiento público y privado de la política,contenido
-1830,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Control del gasto electoral y rendición de cuentas,contenido
-1831,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Propaganda electoral y franja televisiva,contenido
-1832,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Plebiscitos, consultas y mecanismos de democracia directa",contenido
-1833,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Delitos electorales, cohecho político y transparencia de campañas",contenido
-1834,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Audiencias y alegatos ante la justicia electoral,contenido
-1835,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad,contenido
-1836,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Financiamiento irregular de campañas y vínculos entre política y corrupción,contenido
-1837,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1838,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Evaluación aplicada,cierre
-1839,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Integración y control de vigencia,cierre
-1840,85,I,Pueblos indígenas y derecho,Reconocimiento constitucional y legal de los pueblos originarios,contenido
-1841,85,I,Pueblos indígenas y derecho,Convenio 169 de la OIT y su aplicación interna,contenido
-1842,85,I,Pueblos indígenas y derecho,Declaración de la ONU sobre derechos de los pueblos indígenas,contenido
-1843,85,I,Pueblos indígenas y derecho,Jurisprudencia interamericana sobre pueblos indígenas y tribales,contenido
-1844,85,I,Pueblos indígenas y derecho,Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena,contenido
-1845,85,I,Pueblos indígenas y derecho,"Tierras indígenas, comunidades y su protección registral",contenido
-1846,85,I,Pueblos indígenas y derecho,Aguas indígenas y territorios en el derecho chileno,contenido
-1847,85,I,Pueblos indígenas y derecho,Consulta previa libre e informada: contenido y procedimiento,contenido
-1848,85,I,Pueblos indígenas y derecho,Derecho propio y costumbre indígena como fuente,contenido
-1849,85,I,Pueblos indígenas y derecho,Pluralismo jurídico y jurisdicción indígena comparada,contenido
-1850,85,I,Pueblos indígenas y derecho,Interculturalidad en justicia penal y familiar indígena,contenido
-1851,85,I,Pueblos indígenas y derecho,Peritajes culturales e informes antropológicos en juicio,contenido
-1852,85,I,Pueblos indígenas y derecho,Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui,contenido
-1853,85,I,Pueblos indígenas y derecho,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1854,85,I,Pueblos indígenas y derecho,Evaluación aplicada,cierre
-1855,85,I,Pueblos indígenas y derecho,Integración y control de vigencia,cierre
-1856,86,I,"Género, no discriminación y violencia contra las mujeres","Igualdad formal, sustantiva y no discriminación",contenido
-1857,86,I,"Género, no discriminación y violencia contra las mujeres",Categorías sospechosas y discriminación indirecta,contenido
-1858,86,I,"Género, no discriminación y violencia contra las mujeres","Sexo, género y construcción jurídica de la diferencia",contenido
-1859,86,I,"Género, no discriminación y violencia contra las mujeres",Perspectiva de género en el razonamiento judicial,contenido
-1860,86,I,"Género, no discriminación y violencia contra las mujeres",Estereotipos de género y sesgos en la decisión judicial,contenido
-1861,86,I,"Género, no discriminación y violencia contra las mujeres",Convención sobre eliminación de la discriminación contra la mujer,contenido
-1862,86,I,"Género, no discriminación y violencia contra las mujeres",Convención de Belém do Pará y debida diligencia reforzada,contenido
-1863,86,I,"Género, no discriminación y violencia contra las mujeres",Violencia de género: tipos y ámbitos de manifestación,contenido
-1864,86,I,"Género, no discriminación y violencia contra las mujeres",Violencia en el ámbito de la pareja y medidas de protección,contenido
-1865,86,I,"Género, no discriminación y violencia contra las mujeres",Femicidio y tratamiento penal de la violencia sexual,contenido
-1866,86,I,"Género, no discriminación y violencia contra las mujeres",Acoso sexual y acoso laboral en el trabajo,contenido
-1867,86,I,"Género, no discriminación y violencia contra las mujeres",Derechos sexuales y reproductivos en el derecho chileno,contenido
-1868,86,I,"Género, no discriminación y violencia contra las mujeres","Diversidad sexual, identidad de género y reconocimiento legal",contenido
-1869,86,I,"Género, no discriminación y violencia contra las mujeres",Institucionalidad de género y políticas públicas de igualdad,contenido
-1870,86,I,"Género, no discriminación y violencia contra las mujeres","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1871,86,I,"Género, no discriminación y violencia contra las mujeres",Evaluación aplicada,cierre
-1872,86,I,"Género, no discriminación y violencia contra las mujeres",Integración y control de vigencia,cierre
-1873,87,I,Previsión social y sistema de pensiones,Principios y fuentes del derecho de la seguridad social,contenido
-1874,87,I,Previsión social y sistema de pensiones,Evolución histórica de la previsión en Chile,contenido
-1875,87,I,Previsión social y sistema de pensiones,Sistema de capitalización individual y administradoras de fondos,contenido
-1876,87,I,Previsión social y sistema de pensiones,Superintendencia de Pensiones y órganos de fiscalización,contenido
-1877,87,I,Previsión social y sistema de pensiones,"Pensión de vejez: requisitos, modalidades y retiro programado",contenido
-1878,87,I,Previsión social y sistema de pensiones,Pensión de invalidez y evaluación de la capacidad de trabajo,contenido
-1879,87,I,Previsión social y sistema de pensiones,Pensiones de sobrevivencia y beneficiarios,contenido
-1880,87,I,Previsión social y sistema de pensiones,Pilar solidario y pensión garantizada universal,contenido
-1881,87,I,Previsión social y sistema de pensiones,"Salud previsional: Fonasa, isapres y garantías explícitas",contenido
-1882,87,I,Previsión social y sistema de pensiones,Seguro de cesantía y fondo solidario,contenido
-1883,87,I,Previsión social y sistema de pensiones,Régimen previsional de accidentes del trabajo y enfermedades profesionales,contenido
-1884,87,I,Previsión social y sistema de pensiones,Reclamaciones previsionales y litigación ante tribunales,contenido
-1885,87,I,Previsión social y sistema de pensiones,Cajas de compensación y crédito social: régimen y fiscalización,contenido
-1886,87,I,Previsión social y sistema de pensiones,"Asignación familiar y subsidio familiar: beneficiarios, requisitos, pago y reclamación",contenido
-1887,87,I,Previsión social y sistema de pensiones,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1888,87,I,Previsión social y sistema de pensiones,Evaluación aplicada,cierre
-1889,87,I,Previsión social y sistema de pensiones,Integración y control de vigencia,cierre
-1890,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Personas jurídicas sin fines de lucro: concepto y clasificación,contenido
-1891,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Constitución, estatutos y otorgamiento de personalidad jurídica",contenido
-1892,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Registro nacional de personas jurídicas sin fines de lucro,contenido
-1893,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Gobierno interno: asambleas, directorio y responsabilidad de directores",contenido
-1894,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Fundaciones: patrimonio afecto a un fin,contenido
-1895,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Organizaciones comunitarias, juntas de vecinos y asociaciones",contenido
-1896,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Donaciones, beneficios tributarios y fines de interés público",contenido
-1897,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Fiscalización, disolución y destino de los bienes",contenido
-1898,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Voluntariado y trabajo en organizaciones sociales,contenido
-1899,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Cumplimiento, transparencia y prevención de lavado en el tercer sector",contenido
-1900,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1901,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Evaluación aplicada,cierre
-1902,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Integración y control de vigencia,cierre
-1903,89,I,"Defensa nacional, derecho militar y justicia militar",Defensa nacional y Fuerzas Armadas en la Constitución,contenido
-1904,89,I,"Defensa nacional, derecho militar y justicia militar",Subordinación al poder civil y control civil de la defensa,contenido
-1905,89,I,"Defensa nacional, derecho militar y justicia militar",Estados de excepción constitucional y empleo de las Fuerzas Armadas,contenido
-1906,89,I,"Defensa nacional, derecho militar y justicia militar",Jurisdicción militar: competencia y límites,contenido
-1907,89,I,"Defensa nacional, derecho militar y justicia militar",Estándares interamericanos sobre justicia militar y civiles,contenido
-1908,89,I,"Defensa nacional, derecho militar y justicia militar",Delitos militares y Código de Justicia Militar,contenido
-1909,89,I,"Defensa nacional, derecho militar y justicia militar",Derecho de los conflictos armados aplicado a las fuerzas chilenas,contenido
-1910,89,I,"Defensa nacional, derecho militar y justicia militar","Carrera militar, disciplina y régimen sancionatorio interno",contenido
-1911,89,I,"Defensa nacional, derecho militar y justicia militar",Derechos fundamentales del personal uniformado,contenido
-1912,89,I,"Defensa nacional, derecho militar y justicia militar","Seguridad pública, orden público y uso de la fuerza",contenido
-1913,89,I,"Defensa nacional, derecho militar y justicia militar",Audiencias y diligencias ante la justicia militar y la Corte Marcial,contenido
-1914,89,I,"Defensa nacional, derecho militar y justicia militar","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1915,89,I,"Defensa nacional, derecho militar y justicia militar",Evaluación aplicada,cierre
-1916,89,I,"Defensa nacional, derecho militar y justicia militar",Integración y control de vigencia,cierre
-1917,90,I,"Pesca, acuicultura, recursos forestales y del mar",Convención sobre el Derecho del Mar y zonas marítimas,contenido
-1918,90,I,"Pesca, acuicultura, recursos forestales y del mar",Dominio y uso de los recursos hidrobiológicos,contenido
-1919,90,I,"Pesca, acuicultura, recursos forestales y del mar",Autoridad pesquera y Subsecretaría de Pesca y Acuicultura,contenido
-1920,90,I,"Pesca, acuicultura, recursos forestales y del mar","Pesca industrial, cuotas y límites de captura",contenido
-1921,90,I,"Pesca, acuicultura, recursos forestales y del mar",Pesca artesanal y áreas de manejo,contenido
-1922,90,I,"Pesca, acuicultura, recursos forestales y del mar",Acuicultura y concesiones acuícolas,contenido
-1923,90,I,"Pesca, acuicultura, recursos forestales y del mar","Fiscalización pesquera, infracciones y delitos",contenido
-1924,90,I,"Pesca, acuicultura, recursos forestales y del mar",Concesiones marítimas y borde costero,contenido
-1925,90,I,"Pesca, acuicultura, recursos forestales y del mar",Espacios costeros marinos de pueblos originarios,contenido
-1926,90,I,"Pesca, acuicultura, recursos forestales y del mar",Régimen forestal y manejo de bosque nativo,contenido
-1927,90,I,"Pesca, acuicultura, recursos forestales y del mar","Áreas protegidas, conservación y biodiversidad marina",contenido
-1928,90,I,"Pesca, acuicultura, recursos forestales y del mar",Pesca ilegal y cooperación internacional,contenido
-1929,90,I,"Pesca, acuicultura, recursos forestales y del mar","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1930,90,I,"Pesca, acuicultura, recursos forestales y del mar",Evaluación aplicada,cierre
-1931,90,I,"Pesca, acuicultura, recursos forestales y del mar",Integración y control de vigencia,cierre
-1932,91,I,Análisis económico del Derecho y políticas públicas,Fundamentos del análisis económico del Derecho,contenido
-1933,91,I,Análisis económico del Derecho y políticas públicas,"Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks",contenido
-1934,91,I,Análisis económico del Derecho y políticas públicas,Costos de transacción y teorema de Coase,contenido
-1935,91,I,Análisis económico del Derecho y políticas públicas,"Incentivos, riesgo moral y selección adversa",contenido
-1936,91,I,Análisis económico del Derecho y políticas públicas,Externalidades y bienes públicos,contenido
-1937,91,I,Análisis económico del Derecho y políticas públicas,Derechos de propiedad y su asignación eficiente,contenido
-1938,91,I,Análisis económico del Derecho y políticas públicas,Análisis económico de contratos y responsabilidad civil,contenido
-1939,91,I,Análisis económico del Derecho y políticas públicas,Análisis económico del delito y la disuasión,contenido
-1940,91,I,Análisis económico del Derecho y políticas públicas,Análisis costo-beneficio de normas y proyectos,contenido
-1941,91,I,Análisis económico del Derecho y políticas públicas,Evaluación de impacto regulatorio y mejora regulatoria,contenido
-1942,91,I,Análisis económico del Derecho y políticas públicas,Diseño de políticas públicas y litigio estratégico,contenido
-1943,91,I,Análisis económico del Derecho y políticas públicas,Límites éticos y críticas al análisis económico,contenido
-1944,91,I,Análisis económico del Derecho y políticas públicas,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1945,91,I,Análisis económico del Derecho y políticas públicas,Evaluación aplicada,cierre
-1946,91,I,Análisis económico del Derecho y políticas públicas,Integración y control de vigencia,cierre
-1947,92,I,Sociología jurídica y ciencias sociales del Derecho,Derecho y sociedad: clásicos de la sociología jurídica,contenido
-1948,92,I,Sociología jurídica y ciencias sociales del Derecho,Eficacia social de la norma y brecha entre ley y práctica,contenido
-1949,92,I,Sociología jurídica y ciencias sociales del Derecho,"Control social, conflicto y derecho",contenido
-1950,92,I,Sociología jurídica y ciencias sociales del Derecho,Acceso a la justicia y barreras sociales,contenido
-1951,92,I,Sociología jurídica y ciencias sociales del Derecho,Cultura jurídica interna y externa,contenido
-1952,92,I,Sociología jurídica y ciencias sociales del Derecho,Sociología de las profesiones jurídicas,contenido
-1953,92,I,Sociología jurídica y ciencias sociales del Derecho,Movimientos sociales y uso estratégico del Derecho,contenido
-1954,92,I,Sociología jurídica y ciencias sociales del Derecho,Métodos cualitativos de investigación jurídica empírica,contenido
-1955,92,I,Sociología jurídica y ciencias sociales del Derecho,"Encuestas, entrevistas y trabajo de campo en tribunales",contenido
-1956,92,I,Sociología jurídica y ciencias sociales del Derecho,Jurimetría y estudio cuantitativo de la jurisprudencia,contenido
-1957,92,I,Sociología jurídica y ciencias sociales del Derecho,Captura del Estado y clientelismo: enfoques sociológicos,contenido
-1958,92,I,Sociología jurídica y ciencias sociales del Derecho,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1959,92,I,Sociología jurídica y ciencias sociales del Derecho,Evaluación aplicada,cierre
-1960,92,I,Sociología jurídica y ciencias sociales del Derecho,Integración y control de vigencia,cierre
-1961,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba","Probabilidad básica: eventos, espacio muestral y reglas",contenido
-1962,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Probabilidad condicional e independencia,contenido
-1963,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Teorema de Bayes aplicado a la prueba,contenido
-1964,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Tasas base y errores de interpretación,contenido
-1965,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Falacia del fiscal y falacia de la defensa,contenido
-1966,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Otras falacias probabilísticas en el razonamiento judicial,contenido
-1967,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Evidencia de ADN y probabilidad de coincidencia,contenido
-1968,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba","Estadística forense: huellas, balística y cotejos",contenido
-1969,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Valor probatorio de las pruebas científicas,contenido
-1970,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba","Estudios, muestreo y sesgos de selección",contenido
-1971,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba","Correlación, causalidad y variables de confusión",contenido
-1972,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Visualización crítica de datos y gráficos engañosos,contenido
-1973,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Estadísticas oficiales y datos judiciales abiertos,contenido
-1974,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1975,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Evaluación aplicada,cierre
-1976,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Integración y control de vigencia,cierre
-1977,94,I,"Emergencias, catástrofes y protección civil",Sistema nacional de protección civil y gestión del riesgo,contenido
-1978,94,I,"Emergencias, catástrofes y protección civil",Servicio nacional de prevención y respuesta ante desastres,contenido
-1979,94,I,"Emergencias, catástrofes y protección civil",Zona de catástrofe y atribuciones extraordinarias,contenido
-1980,94,I,"Emergencias, catástrofes y protección civil",Estado de excepción por catástrofe y sus límites,contenido
-1981,94,I,"Emergencias, catástrofes y protección civil",Responsabilidad del Estado por omisión en emergencias,contenido
-1982,94,I,"Emergencias, catástrofes y protección civil",Responsabilidad de privados en incendios y desastres,contenido
-1983,94,I,"Emergencias, catástrofes y protección civil",Seguros catastróficos y mecanismos de reparación,contenido
-1984,94,I,"Emergencias, catástrofes y protección civil","Reconstrucción, propiedad y ordenamiento territorial",contenido
-1985,94,I,"Emergencias, catástrofes y protección civil","Cambio climático, adaptación y litigio climático",contenido
-1986,94,I,"Emergencias, catástrofes y protección civil","Desplazamiento, migración climática y protección internacional",contenido
-1987,94,I,"Emergencias, catástrofes y protección civil","Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad",contenido
-1988,94,I,"Emergencias, catástrofes y protección civil","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-1989,94,I,"Emergencias, catástrofes y protección civil",Evaluación aplicada,cierre
-1990,94,I,"Emergencias, catástrofes y protección civil",Integración y control de vigencia,cierre
-1991,95,I,"Persuasión, retórica y comunicación jurídica",Retórica clásica y su vigencia en el Derecho,contenido
-1992,95,I,"Persuasión, retórica y comunicación jurídica","Ethos, pathos y logos en el discurso jurídico",contenido
-1993,95,I,"Persuasión, retórica y comunicación jurídica","Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente",contenido
-1994,95,I,"Persuasión, retórica y comunicación jurídica","Narrativa del caso: hechos, personajes y coherencia",contenido
-1995,95,I,"Persuasión, retórica y comunicación jurídica",Estructura persuasiva del escrito y del alegato,contenido
-1996,95,I,"Persuasión, retórica y comunicación jurídica","Persuasión escrita: claridad, énfasis y economía del lenguaje",contenido
-1997,95,I,"Persuasión, retórica y comunicación jurídica","Presencia bajo presión: nervios, tiempo e imprevistos en audiencia",contenido
-1998,95,I,"Persuasión, retórica y comunicación jurídica","Entrevista inicial con el cliente: escucha, preguntas y expectativas",contenido
-1999,95,I,"Persuasión, retórica y comunicación jurídica",Explicar riesgos y alternativas al cliente en lenguaje claro,contenido
-2000,95,I,"Persuasión, retórica y comunicación jurídica","Negociación avanzada: intereses, alternativas y concesiones",contenido
-2001,95,I,"Persuasión, retórica y comunicación jurídica",Negociar con asimetría de poder y con partes difíciles,contenido
-2002,95,I,"Persuasión, retórica y comunicación jurídica",Comunicación pública y medios: hablar de un caso sin comprometerlo,contenido
-2003,95,I,"Persuasión, retórica y comunicación jurídica","Escalar un caso: recursos, instancias superiores y litigio estratégico",contenido
-2004,95,I,"Persuasión, retórica y comunicación jurídica","Incidencia, campañas y trabajo con comunidades y legisladores",contenido
-2005,95,I,"Persuasión, retórica y comunicación jurídica",Sesgos cognitivos y emociones de quien decide,contenido
-2006,95,I,"Persuasión, retórica y comunicación jurídica","Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal",contenido
-2007,95,I,"Persuasión, retórica y comunicación jurídica",Grupos focales jurídicos y pruebas de mensaje con público lego,contenido
-2008,95,I,"Persuasión, retórica y comunicación jurídica",Lluvia de ideas jurídica y planificación de escenarios,contenido
-2009,95,I,"Persuasión, retórica y comunicación jurídica",Revisión de los argumentos de la contraparte y de las vulnerabilidades propias,contenido
-2010,95,I,"Persuasión, retórica y comunicación jurídica",Preparación de argumentos y respuesta a escenarios inesperados,contenido
-2011,95,I,"Persuasión, retórica y comunicación jurídica",Gestión de crisis reputacional y comunicación corporativa,contenido
-2012,95,I,"Persuasión, retórica y comunicación jurídica","Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no",contenido
-2013,95,I,"Persuasión, retórica y comunicación jurídica",Redes sociales y causas en curso: conducta del abogado y del cliente,contenido
-2014,95,I,"Persuasión, retórica y comunicación jurídica","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
-2015,95,I,"Persuasión, retórica y comunicación jurídica",Evaluación aplicada,cierre
-2016,95,I,"Persuasión, retórica y comunicación jurídica",Integración y control de vigencia,cierre
+1590,74,H,"Oratoria, alegatos e interrogatorios","Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones",contenido
+1591,74,H,"Oratoria, alegatos e interrogatorios","Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica",contenido
+1592,74,H,"Oratoria, alegatos e interrogatorios","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1593,74,H,"Oratoria, alegatos e interrogatorios",Evaluación aplicada,cierre
+1594,74,H,"Oratoria, alegatos e interrogatorios",Integración y control de vigencia,cierre
+1595,75,H,Teoría y estrategia de la prueba,Concepto y función de la prueba en el proceso,contenido
+1596,75,H,Teoría y estrategia de la prueba,Objeto de la prueba y hechos controvertidos,contenido
+1597,75,H,Teoría y estrategia de la prueba,Carga de la prueba y su distribución,contenido
+1598,75,H,Teoría y estrategia de la prueba,"Sistemas de valoración: prueba legal, libre y sana crítica",contenido
+1599,75,H,Teoría y estrategia de la prueba,Estándares de prueba en materia civil y penal,contenido
+1600,75,H,Teoría y estrategia de la prueba,"Presunciones, indicios y prueba indirecta",contenido
+1601,75,H,Teoría y estrategia de la prueba,Prueba documental e instrumentos públicos y privados,contenido
+1602,75,H,Teoría y estrategia de la prueba,Prueba testimonial y psicología del testimonio,contenido
+1603,75,H,Teoría y estrategia de la prueba,Confesión y declaración de parte,contenido
+1604,75,H,Teoría y estrategia de la prueba,Prueba pericial y valoración de informes técnicos,contenido
+1605,75,H,Teoría y estrategia de la prueba,Inspección personal del tribunal y otros medios,contenido
+1606,75,H,Teoría y estrategia de la prueba,Prueba ilícita y exclusión de prueba,contenido
+1607,75,H,Teoría y estrategia de la prueba,Cadena de custodia y conservación de la evidencia,contenido
+1608,75,H,Teoría y estrategia de la prueba,Prueba electrónica y su incorporación al proceso,contenido
+1609,75,H,Teoría y estrategia de la prueba,Sesgos cognitivos y errores en la valoración de la prueba,contenido
+1610,75,H,Teoría y estrategia de la prueba,Diseño de una estrategia probatoria a partir de la teoría del caso,contenido
+1611,75,H,Teoría y estrategia de la prueba,"Consulta con peritos: selección, encargo, comunicaciones y límites",contenido
+1612,75,H,Teoría y estrategia de la prueba,Revisión crítica de informes periciales y de evidencia forense,contenido
+1613,75,H,Teoría y estrategia de la prueba,Declaraciones juradas y declaraciones escritas como material probatorio,contenido
+1614,75,H,Teoría y estrategia de la prueba,"Exhibición de documentos, oficios y citación de terceros en el proceso chileno",contenido
+1615,75,H,Teoría y estrategia de la prueba,Preservación de evidencia y deber de conservación en litigios,contenido
+1616,75,H,Teoría y estrategia de la prueba,"Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial",contenido
+1617,75,H,Teoría y estrategia de la prueba,"Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad",contenido
+1618,75,H,Teoría y estrategia de la prueba,Líneas de tiempo y mapas de actores en la preparación del caso,contenido
+1619,75,H,Teoría y estrategia de la prueba,"Careo, reconstitución de hechos y diligencias de contrastación de versiones",contenido
+1620,75,H,Teoría y estrategia de la prueba,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1621,75,H,Teoría y estrategia de la prueba,Evaluación aplicada,cierre
+1622,75,H,Teoría y estrategia de la prueba,Integración y control de vigencia,cierre
+1623,76,H,Profesiones jurídicas y auxiliares de la justicia,"La abogacía: acceso, título y habilitación",contenido
+1624,76,H,Profesiones jurídicas y auxiliares de la justicia,Colegiatura y Colegio de Abogados en Chile,contenido
+1625,76,H,Profesiones jurídicas y auxiliares de la justicia,Jueces y carrera judicial,contenido
+1626,76,H,Profesiones jurídicas y auxiliares de la justicia,Fiscales y Ministerio Público,contenido
+1627,76,H,Profesiones jurídicas y auxiliares de la justicia,Defensoría Penal Pública y asistencia jurídica gratuita,contenido
+1628,76,H,Profesiones jurídicas y auxiliares de la justicia,"Corporaciones de asistencia judicial, pro bono y acceso a la justicia",contenido
+1629,76,H,Profesiones jurídicas y auxiliares de la justicia,"Notarios, conservadores y archiveros judiciales",contenido
+1630,76,H,Profesiones jurídicas y auxiliares de la justicia,Receptores judiciales y funcionarios de tribunales,contenido
+1631,76,H,Profesiones jurídicas y auxiliares de la justicia,Procuradores del número y relatores,contenido
+1632,76,H,Profesiones jurídicas y auxiliares de la justicia,"Peritos, mediadores y árbitros",contenido
+1633,76,H,Profesiones jurídicas y auxiliares de la justicia,"Abogados internos, asesores y otras carreras jurídicas",contenido
+1634,76,H,Profesiones jurídicas y auxiliares de la justicia,Enseñanza del Derecho y formación jurídica continua,contenido
+1635,76,H,Profesiones jurídicas y auxiliares de la justicia,Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema,contenido
+1636,76,H,Profesiones jurídicas y auxiliares de la justicia,"Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos",contenido
+1637,76,H,Profesiones jurídicas y auxiliares de la justicia,Mapa de los actores del sistema de justicia: funciones y límites,contenido
+1638,76,H,Profesiones jurídicas y auxiliares de la justicia,Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función,contenido
+1639,76,H,Profesiones jurídicas y auxiliares de la justicia,"Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia",contenido
+1640,76,H,Profesiones jurídicas y auxiliares de la justicia,Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo,contenido
+1641,76,H,Profesiones jurídicas y auxiliares de la justicia,Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros,contenido
+1642,76,H,Profesiones jurídicas y auxiliares de la justicia,"Nombramiento, calificación y remoción de jueces y fiscales",contenido
+1643,76,H,Profesiones jurídicas y auxiliares de la justicia,Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos,contenido
+1644,76,H,Profesiones jurídicas y auxiliares de la justicia,Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona,contenido
+1645,76,H,Profesiones jurídicas y auxiliares de la justicia,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1646,76,H,Profesiones jurídicas y auxiliares de la justicia,Evaluación aplicada,cierre
+1647,76,H,Profesiones jurídicas y auxiliares de la justicia,Integración y control de vigencia,cierre
+1648,77,H,Ética y deontología profesional,Fundamentos filosóficos de la ética profesional,contenido
+1649,77,H,Ética y deontología profesional,Código de Ética profesional del Colegio de Abogados,contenido
+1650,77,H,Ética y deontología profesional,"Probidad, lealtad y veracidad ante el tribunal",contenido
+1651,77,H,Ética y deontología profesional,Secreto profesional y confidencialidad,contenido
+1652,77,H,Ética y deontología profesional,Conflictos de interés,contenido
+1653,77,H,Ética y deontología profesional,"Honorarios, transparencia y relación con el cliente",contenido
+1654,77,H,Ética y deontología profesional,Publicidad y captación de clientela,contenido
+1655,77,H,Ética y deontología profesional,Responsabilidad disciplinaria y control ético,contenido
+1656,77,H,Ética y deontología profesional,Responsabilidad civil y penal del abogado,contenido
+1657,77,H,Ética y deontología profesional,Dilemas éticos de la práctica y toma de decisiones,contenido
+1658,77,H,Ética y deontología profesional,Ética del uso de inteligencia artificial en la práctica jurídica,contenido
+1659,77,H,Ética y deontología profesional,Comité de ética profesional y régimen disciplinario interno del estudio,contenido
+1660,77,H,Ética y deontología profesional,Secreto profesional y deber de revelar: cuándo callar y cuándo informar,contenido
+1661,77,H,Ética y deontología profesional,Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar,contenido
+1662,77,H,Ética y deontología profesional,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1663,77,H,Ética y deontología profesional,Evaluación aplicada,cierre
+1664,77,H,Ética y deontología profesional,Integración y control de vigencia,cierre
+1665,78,H,"Gestión de estudio, clientes y legal operations",Modelos de organización de un estudio jurídico,contenido
+1666,78,H,"Gestión de estudio, clientes y legal operations","Captación, entrevista inicial y relación con el cliente",contenido
+1667,78,H,"Gestión de estudio, clientes y legal operations",Cartas de encargo y definición del alcance del servicio,contenido
+1668,78,H,"Gestión de estudio, clientes y legal operations",Fijación de honorarios y modelos de cobro,contenido
+1669,78,H,"Gestión de estudio, clientes y legal operations","Gestión de plazos, agenda y vencimientos",contenido
+1670,78,H,"Gestión de estudio, clientes y legal operations",Gestión de casos y expedientes,contenido
+1671,78,H,"Gestión de estudio, clientes y legal operations",Control de conflictos y gestión de riesgos del estudio,contenido
+1672,78,H,"Gestión de estudio, clientes y legal operations",Gestión del conocimiento y plantillas,contenido
+1673,78,H,"Gestión de estudio, clientes y legal operations",Indicadores de desempeño y rentabilidad,contenido
+1674,78,H,"Gestión de estudio, clientes y legal operations",Legal operations en el departamento jurídico de una empresa,contenido
+1675,78,H,"Gestión de estudio, clientes y legal operations",Contratación y supervisión de abogados externos,contenido
+1676,78,H,"Gestión de estudio, clientes y legal operations",Marketing jurídico responsable y reputación profesional,contenido
+1677,78,H,"Gestión de estudio, clientes y legal operations","Consulta jurídica inicial: preparación, estructura y cierre",contenido
+1678,78,H,"Gestión de estudio, clientes y legal operations",Reunión de admisión del caso y apertura del expediente del cliente,contenido
+1679,78,H,"Gestión de estudio, clientes y legal operations","Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos",contenido
+1680,78,H,"Gestión de estudio, clientes y legal operations","Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo",contenido
+1681,78,H,"Gestión de estudio, clientes y legal operations",Matriz de riesgos jurídicos y reunión de evaluación con el cliente,contenido
+1682,78,H,"Gestión de estudio, clientes y legal operations",Presupuesto y control de costos de un litigio,contenido
+1683,78,H,"Gestión de estudio, clientes y legal operations","Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso",contenido
+1684,78,H,"Gestión de estudio, clientes y legal operations",Reuniones de socios y gobierno interno del estudio jurídico,contenido
+1685,78,H,"Gestión de estudio, clientes y legal operations",Comité de admisión de clientes y de conflictos de interés del estudio,contenido
+1686,78,H,"Gestión de estudio, clientes y legal operations","Asignación de casos, coordinación y supervisión de equipos jurídicos",contenido
+1687,78,H,"Gestión de estudio, clientes y legal operations","Evaluación del desempeño, carrera y promoción de socios",contenido
+1688,78,H,"Gestión de estudio, clientes y legal operations","Facturación, cobranza y distribución de ingresos en el estudio",contenido
+1689,78,H,"Gestión de estudio, clientes y legal operations",Planificación estratégica y captación de clientes del estudio,contenido
+1690,78,H,"Gestión de estudio, clientes y legal operations","Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión",contenido
+1691,78,H,"Gestión de estudio, clientes y legal operations",Cierre del caso: informe final y devolución de documentos,contenido
+1692,78,H,"Gestión de estudio, clientes y legal operations",Evaluación retrospectiva del desempeño y lecciones aprendidas,contenido
+1693,78,H,"Gestión de estudio, clientes y legal operations","Archivo, custodia y conservación del expediente y de la documentación del cliente",contenido
+1694,78,H,"Gestión de estudio, clientes y legal operations",Informes periódicos al cliente y bitácora de actuaciones,contenido
+1695,78,H,"Gestión de estudio, clientes y legal operations","Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad",contenido
+1696,78,H,"Gestión de estudio, clientes y legal operations","Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente",contenido
+1697,78,H,"Gestión de estudio, clientes y legal operations","Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad",contenido
+1698,78,H,"Gestión de estudio, clientes y legal operations","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1699,78,H,"Gestión de estudio, clientes y legal operations",Evaluación aplicada,cierre
+1700,78,H,"Gestión de estudio, clientes y legal operations",Integración y control de vigencia,cierre
+1701,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Organización y administración de los tribunales en Chile,contenido
+1702,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Corporación Administrativa del Poder Judicial,contenido
+1703,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Gestión de causas y flujo de trabajo del tribunal,contenido
+1704,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Estadísticas judiciales y medición del desempeño,contenido
+1705,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Diseño y arquitectura de salas y edificios judiciales,contenido
+1706,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Acceso a la justicia y accesibilidad física,contenido
+1707,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Tramitación electrónica de causas,contenido
+1708,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Oficina Judicial Virtual y sus funcionalidades,contenido
+1709,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Notificación electrónica y firma electrónica en el proceso,contenido
+1710,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Audiencias remotas y justicia digital,contenido
+1711,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Tribunales especiales y jurisdicciones no ordinarias: mapa procesal,contenido
+1712,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual","Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal",contenido
+1713,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual","Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba",contenido
+1714,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1715,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Evaluación aplicada,cierre
+1716,79,H,"Administración de tribunales, diseño de cortes y Oficina Judicial Virtual",Integración y control de vigencia,cierre
+1717,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Panorama del LegalTech y su ecosistema,contenido
+1718,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Automatización de documentos y flujos de trabajo,contenido
+1719,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Bases de datos jurídicas y búsqueda de información legal,contenido
+1720,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Analítica de datos y jurisprudencia cuantitativa,contenido
+1721,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Fundamentos de la inteligencia artificial aplicada al Derecho,contenido
+1722,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Modelos de lenguaje en el trabajo jurídico,contenido
+1723,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Alucinaciones de la IA y citas inexistentes,contenido
+1724,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Verificación humana y responsabilidad por el uso de IA,contenido
+1725,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Sesgos algorítmicos y decisiones automatizadas,contenido
+1726,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Regulación de la inteligencia artificial en perspectiva comparada,contenido
+1727,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Flujos transfronterizos de datos y estándares globales de privacidad,contenido
+1728,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Protección de datos personales y privacidad en el estudio jurídico,contenido
+1729,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Ciberseguridad y protección de la información del cliente,contenido
+1730,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Delitos informáticos y respuesta a incidentes,contenido
+1731,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Evidencia digital y su preservación,contenido
+1732,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Deepfakes y pruebas manipuladas,contenido
+1733,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Peritaje informático y autenticidad de documentos digitales,contenido
+1734,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Blockchain, contratos inteligentes y su valor jurídico",contenido
+1735,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Criptoactivos y activos digitales ante el Derecho,contenido
+1736,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Comité de protección de datos y de ciberseguridad en la empresa,contenido
+1737,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Innovación y LegalTech: comités de tecnología y adopción en el estudio,contenido
+1738,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Seguridad y confidencialidad de la información: políticas y comités del estudio,contenido
+1739,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites",contenido
+1740,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Tipología de errores de la inteligencia artificial en el trabajo jurídico,contenido
+1741,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción",contenido
+1742,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial,contenido
+1743,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido",contenido
+1744,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Taller de detección de errores en textos jurídicos ficticios generados por IA,contenido
+1745,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial,contenido
+1746,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas,contenido
+1747,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1748,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Evaluación aplicada,cierre
+1749,80,H,"LegalTech, datos, ciberseguridad e inteligencia artificial jurídica",Integración y control de vigencia,cierre
+1750,81,H,"Casos históricos, errores judiciales y crisis",Método de estudio de casos y su uso crítico,contenido
+1751,81,H,"Casos históricos, errores judiciales y crisis",Causas de los errores judiciales,contenido
+1752,81,H,"Casos históricos, errores judiciales y crisis",Condenas erróneas y revisión de sentencias,contenido
+1753,81,H,"Casos históricos, errores judiciales y crisis",Reconocimiento de testigos y confesiones falsas,contenido
+1754,81,H,"Casos históricos, errores judiciales y crisis",Prueba pericial defectuosa y ciencia dudosa,contenido
+1755,81,H,"Casos históricos, errores judiciales y crisis",Juicios históricos y su impacto institucional,contenido
+1756,81,H,"Casos históricos, errores judiciales y crisis",Crisis de confianza en el sistema judicial,contenido
+1757,81,H,"Casos históricos, errores judiciales y crisis",Reformas procesales motivadas por casos emblemáticos,contenido
+1758,81,H,"Casos históricos, errores judiciales y crisis",Responsabilidad del Estado por error judicial,contenido
+1759,81,H,"Casos históricos, errores judiciales y crisis",Lecciones de prevención y buenas prácticas,contenido
+1760,81,H,"Casos históricos, errores judiciales y crisis","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1761,81,H,"Casos históricos, errores judiciales y crisis",Evaluación aplicada,cierre
+1762,81,H,"Casos históricos, errores judiciales y crisis",Integración y control de vigencia,cierre
+1763,82,H,Clínica jurídica y expedientes integrales,Metodología de la clínica jurídica,contenido
+1764,82,H,Clínica jurídica y expedientes integrales,Entrevista al cliente y levantamiento de hechos,contenido
+1765,82,H,Clínica jurídica y expedientes integrales,Análisis del caso y calificación jurídica,contenido
+1766,82,H,Clínica jurídica y expedientes integrales,Investigación de normas y jurisprudencia aplicable,contenido
+1767,82,H,Clínica jurídica y expedientes integrales,Diseño de la estrategia procesal,contenido
+1768,82,H,Clínica jurídica y expedientes integrales,Elaboración del expediente ficticio,contenido
+1769,82,H,Clínica jurídica y expedientes integrales,Redacción de la demanda o acusación del caso,contenido
+1770,82,H,Clínica jurídica y expedientes integrales,Gestión de la prueba del caso,contenido
+1771,82,H,Clínica jurídica y expedientes integrales,Simulación de audiencia,contenido
+1772,82,H,Clínica jurídica y expedientes integrales,Negociación y salida alternativa del conflicto,contenido
+1773,82,H,Clínica jurídica y expedientes integrales,Informe al cliente y evaluación de riesgos,contenido
+1774,82,H,Clínica jurídica y expedientes integrales,Reflexión crítica sobre el desempeño,contenido
+1775,82,H,Clínica jurídica y expedientes integrales,Clínica de interés público: litigio estratégico y trabajo con comunidades,contenido
+1776,82,H,Clínica jurídica y expedientes integrales,Investigación de hechos: plan de trabajo y reunión de fact-finding,contenido
+1777,82,H,Clínica jurídica y expedientes integrales,"Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos",contenido
+1778,82,H,Clínica jurídica y expedientes integrales,"Revisión documental sistemática: índices, cronologías y hallazgos",contenido
+1779,82,H,Clínica jurídica y expedientes integrales,Simulación de conferencia previa y de deposición,contenido
+1780,82,H,Clínica jurídica y expedientes integrales,"Juicio simulado completo (mock trial): diseño, roles y evaluación",contenido
+1781,82,H,Clínica jurídica y expedientes integrales,Diseño de casos simulados de complejidad progresiva y rotación de roles,contenido
+1782,82,H,Clínica jurídica y expedientes integrales,Tribunal simulado de argumentación (moot court): escrito y alegato oral,contenido
+1783,82,H,Clínica jurídica y expedientes integrales,"Deposición simulada: preparación, examen y objeciones",contenido
+1784,82,H,Clínica jurídica y expedientes integrales,"Simulaciones de negociación, mediación y arbitraje con roles",contenido
+1785,82,H,Clínica jurídica y expedientes integrales,Audiencias simuladas progresivas: de la audiencia simple al juicio completo,contenido
+1786,82,H,Clínica jurídica y expedientes integrales,Revisión crítica por equipo contrario (red team) del caso,contenido
+1787,82,H,Clínica jurídica y expedientes integrales,"Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación",contenido
+1788,82,H,Clínica jurídica y expedientes integrales,"Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo",contenido
+1789,82,H,Clínica jurídica y expedientes integrales,Estrategia de defensa y de acusación: decisiones clave y límites legítimos,contenido
+1790,82,H,Clínica jurídica y expedientes integrales,Evaluación de la fortaleza del caso y análisis de riesgos procesales,contenido
+1791,82,H,Clínica jurídica y expedientes integrales,Revisión de precedentes y de escritos antes de su presentación,contenido
+1792,82,H,Clínica jurídica y expedientes integrales,Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso,contenido
+1793,82,H,Clínica jurídica y expedientes integrales,Matrices y árboles de decisión y análisis de costos y beneficios en la litigación,contenido
+1794,82,H,Clínica jurídica y expedientes integrales,"Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire",contenido
+1795,82,H,Clínica jurídica y expedientes integrales,Simulación de audiencias penales chilenas: control de detención y formalización,contenido
+1796,82,H,Clínica jurídica y expedientes integrales,"Simulación de audiencia laboral: preparatoria, conciliación y juicio",contenido
+1797,82,H,Clínica jurídica y expedientes integrales,Simulación de comparendo civil: conciliación y prueba testimonial,contenido
+1798,82,H,Clínica jurídica y expedientes integrales,Simulación de audiencia de familia: alimentos y cuidado personal,contenido
+1799,82,H,Clínica jurídica y expedientes integrales,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1800,82,H,Clínica jurídica y expedientes integrales,Evaluación aplicada,cierre
+1801,82,H,Clínica jurídica y expedientes integrales,Integración y control de vigencia,cierre
+1802,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Definición del caso y plan de trabajo del proyecto,contenido
+1803,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Fase de discusión y prueba,contenido
+1804,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Sentencia y análisis de su motivación,contenido
+1805,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Recursos procedentes y fundamentación,contenido
+1806,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Cumplimiento de la sentencia y ejecución,contenido
+1807,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Análisis ético y de gestión del caso,contenido
+1808,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Informe de actualización normativa y jurisprudencial,contenido
+1809,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Verificación de fuentes y declaración del uso de IA,contenido
+1810,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Presentación oral del proyecto,contenido
+1811,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Evaluación de pares y plan de mejora profesional,contenido
+1812,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Portafolio profesional y planificación de la carrera jurídica,contenido
+1813,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Revisión de la sentencia y decisión de recurrir con el cliente,contenido
+1814,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Transacción y acuerdos posteriores a la sentencia,contenido
+1815,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Plan de ejecución: investigación de bienes y reunión de estrategia de cobro,contenido
+1816,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Revisión de cumplimiento de sentencias y acuerdos,contenido
+1817,83,H,"Proyecto final: juicio, recursos, ejecución y actualización","Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables",contenido
+1818,83,H,"Proyecto final: juicio, recursos, ejecución y actualización","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1819,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Evaluación aplicada,cierre
+1820,83,H,"Proyecto final: juicio, recursos, ejecución y actualización",Integración y control de vigencia,cierre
+1821,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Sufragio, padrón y principios del derecho electoral",contenido
+1822,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Sistemas electorales y fórmulas de conversión de votos en escaños,contenido
+1823,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Inscripción automática y voto obligatorio en el sistema chileno,contenido
+1824,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Servicio Electoral y administración de los procesos electorales,contenido
+1825,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Tribunal Calificador de Elecciones y tribunales electorales regionales,contenido
+1826,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Reclamaciones, calificación y escrutinio de elecciones",contenido
+1827,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Constitución, democracia interna y disolución de partidos políticos",contenido
+1828,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Financiamiento público y privado de la política,contenido
+1829,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Control del gasto electoral y rendición de cuentas,contenido
+1830,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Propaganda electoral y franja televisiva,contenido
+1831,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Plebiscitos, consultas y mecanismos de democracia directa",contenido
+1832,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Delitos electorales, cohecho político y transparencia de campañas",contenido
+1833,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Audiencias y alegatos ante la justicia electoral,contenido
+1834,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad,contenido
+1835,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Financiamiento irregular de campañas y vínculos entre política y corrupción,contenido
+1836,84,I,"Derecho electoral, partidos políticos y participación ciudadana","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1837,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Evaluación aplicada,cierre
+1838,84,I,"Derecho electoral, partidos políticos y participación ciudadana",Integración y control de vigencia,cierre
+1839,85,I,Pueblos indígenas y derecho,Reconocimiento constitucional y legal de los pueblos originarios,contenido
+1840,85,I,Pueblos indígenas y derecho,Convenio 169 de la OIT y su aplicación interna,contenido
+1841,85,I,Pueblos indígenas y derecho,Declaración de la ONU sobre derechos de los pueblos indígenas,contenido
+1842,85,I,Pueblos indígenas y derecho,Jurisprudencia interamericana sobre pueblos indígenas y tribales,contenido
+1843,85,I,Pueblos indígenas y derecho,Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena,contenido
+1844,85,I,Pueblos indígenas y derecho,"Tierras indígenas, comunidades y su protección registral",contenido
+1845,85,I,Pueblos indígenas y derecho,Aguas indígenas y territorios en el derecho chileno,contenido
+1846,85,I,Pueblos indígenas y derecho,Consulta previa libre e informada: contenido y procedimiento,contenido
+1847,85,I,Pueblos indígenas y derecho,Derecho propio y costumbre indígena como fuente,contenido
+1848,85,I,Pueblos indígenas y derecho,Pluralismo jurídico y jurisdicción indígena comparada,contenido
+1849,85,I,Pueblos indígenas y derecho,Interculturalidad en justicia penal y familiar indígena,contenido
+1850,85,I,Pueblos indígenas y derecho,Peritajes culturales e informes antropológicos en juicio,contenido
+1851,85,I,Pueblos indígenas y derecho,Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui,contenido
+1852,85,I,Pueblos indígenas y derecho,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1853,85,I,Pueblos indígenas y derecho,Evaluación aplicada,cierre
+1854,85,I,Pueblos indígenas y derecho,Integración y control de vigencia,cierre
+1855,86,I,"Género, no discriminación y violencia contra las mujeres","Igualdad formal, sustantiva y no discriminación",contenido
+1856,86,I,"Género, no discriminación y violencia contra las mujeres",Categorías sospechosas y discriminación indirecta,contenido
+1857,86,I,"Género, no discriminación y violencia contra las mujeres","Sexo, género y construcción jurídica de la diferencia",contenido
+1858,86,I,"Género, no discriminación y violencia contra las mujeres",Perspectiva de género en el razonamiento judicial,contenido
+1859,86,I,"Género, no discriminación y violencia contra las mujeres",Estereotipos de género y sesgos en la decisión judicial,contenido
+1860,86,I,"Género, no discriminación y violencia contra las mujeres",Convención sobre eliminación de la discriminación contra la mujer,contenido
+1861,86,I,"Género, no discriminación y violencia contra las mujeres",Convención de Belém do Pará y debida diligencia reforzada,contenido
+1862,86,I,"Género, no discriminación y violencia contra las mujeres",Violencia de género: tipos y ámbitos de manifestación,contenido
+1863,86,I,"Género, no discriminación y violencia contra las mujeres",Violencia en el ámbito de la pareja y medidas de protección,contenido
+1864,86,I,"Género, no discriminación y violencia contra las mujeres",Femicidio y tratamiento penal de la violencia sexual,contenido
+1865,86,I,"Género, no discriminación y violencia contra las mujeres",Acoso sexual y acoso laboral en el trabajo,contenido
+1866,86,I,"Género, no discriminación y violencia contra las mujeres",Derechos sexuales y reproductivos en el derecho chileno,contenido
+1867,86,I,"Género, no discriminación y violencia contra las mujeres","Diversidad sexual, identidad de género y reconocimiento legal",contenido
+1868,86,I,"Género, no discriminación y violencia contra las mujeres",Institucionalidad de género y políticas públicas de igualdad,contenido
+1869,86,I,"Género, no discriminación y violencia contra las mujeres","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1870,86,I,"Género, no discriminación y violencia contra las mujeres",Evaluación aplicada,cierre
+1871,86,I,"Género, no discriminación y violencia contra las mujeres",Integración y control de vigencia,cierre
+1872,87,I,Previsión social y sistema de pensiones,Principios y fuentes del derecho de la seguridad social,contenido
+1873,87,I,Previsión social y sistema de pensiones,Evolución histórica de la previsión en Chile,contenido
+1874,87,I,Previsión social y sistema de pensiones,Sistema de capitalización individual y administradoras de fondos,contenido
+1875,87,I,Previsión social y sistema de pensiones,Superintendencia de Pensiones y órganos de fiscalización,contenido
+1876,87,I,Previsión social y sistema de pensiones,"Pensión de vejez: requisitos, modalidades y retiro programado",contenido
+1877,87,I,Previsión social y sistema de pensiones,Pensión de invalidez y evaluación de la capacidad de trabajo,contenido
+1878,87,I,Previsión social y sistema de pensiones,Pensiones de sobrevivencia y beneficiarios,contenido
+1879,87,I,Previsión social y sistema de pensiones,Pilar solidario y pensión garantizada universal,contenido
+1880,87,I,Previsión social y sistema de pensiones,"Salud previsional: Fonasa, isapres y garantías explícitas",contenido
+1881,87,I,Previsión social y sistema de pensiones,Seguro de cesantía y fondo solidario,contenido
+1882,87,I,Previsión social y sistema de pensiones,Régimen previsional de accidentes del trabajo y enfermedades profesionales,contenido
+1883,87,I,Previsión social y sistema de pensiones,Reclamaciones previsionales y litigación ante tribunales,contenido
+1884,87,I,Previsión social y sistema de pensiones,Cajas de compensación y crédito social: régimen y fiscalización,contenido
+1885,87,I,Previsión social y sistema de pensiones,"Asignación familiar y subsidio familiar: beneficiarios, requisitos, pago y reclamación",contenido
+1886,87,I,Previsión social y sistema de pensiones,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1887,87,I,Previsión social y sistema de pensiones,Evaluación aplicada,cierre
+1888,87,I,Previsión social y sistema de pensiones,Integración y control de vigencia,cierre
+1889,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Personas jurídicas sin fines de lucro: concepto y clasificación,contenido
+1890,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Constitución, estatutos y otorgamiento de personalidad jurídica",contenido
+1891,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Registro nacional de personas jurídicas sin fines de lucro,contenido
+1892,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Gobierno interno: asambleas, directorio y responsabilidad de directores",contenido
+1893,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Fundaciones: patrimonio afecto a un fin,contenido
+1894,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Organizaciones comunitarias, juntas de vecinos y asociaciones",contenido
+1895,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Donaciones, beneficios tributarios y fines de interés público",contenido
+1896,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Fiscalización, disolución y destino de los bienes",contenido
+1897,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Voluntariado y trabajo en organizaciones sociales,contenido
+1898,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Cumplimiento, transparencia y prevención de lavado en el tercer sector",contenido
+1899,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1900,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Evaluación aplicada,cierre
+1901,88,I,"Fundaciones, corporaciones y organizaciones sin fines de lucro",Integración y control de vigencia,cierre
+1902,89,I,"Defensa nacional, derecho militar y justicia militar",Defensa nacional y Fuerzas Armadas en la Constitución,contenido
+1903,89,I,"Defensa nacional, derecho militar y justicia militar",Subordinación al poder civil y control civil de la defensa,contenido
+1904,89,I,"Defensa nacional, derecho militar y justicia militar",Estados de excepción constitucional y empleo de las Fuerzas Armadas,contenido
+1905,89,I,"Defensa nacional, derecho militar y justicia militar",Jurisdicción militar: competencia y límites,contenido
+1906,89,I,"Defensa nacional, derecho militar y justicia militar",Estándares interamericanos sobre justicia militar y civiles,contenido
+1907,89,I,"Defensa nacional, derecho militar y justicia militar",Delitos militares y Código de Justicia Militar,contenido
+1908,89,I,"Defensa nacional, derecho militar y justicia militar",Derecho de los conflictos armados aplicado a las fuerzas chilenas,contenido
+1909,89,I,"Defensa nacional, derecho militar y justicia militar","Carrera militar, disciplina y régimen sancionatorio interno",contenido
+1910,89,I,"Defensa nacional, derecho militar y justicia militar",Derechos fundamentales del personal uniformado,contenido
+1911,89,I,"Defensa nacional, derecho militar y justicia militar","Seguridad pública, orden público y uso de la fuerza",contenido
+1912,89,I,"Defensa nacional, derecho militar y justicia militar",Audiencias y diligencias ante la justicia militar y la Corte Marcial,contenido
+1913,89,I,"Defensa nacional, derecho militar y justicia militar","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1914,89,I,"Defensa nacional, derecho militar y justicia militar",Evaluación aplicada,cierre
+1915,89,I,"Defensa nacional, derecho militar y justicia militar",Integración y control de vigencia,cierre
+1916,90,I,"Pesca, acuicultura, recursos forestales y del mar",Convención sobre el Derecho del Mar y zonas marítimas,contenido
+1917,90,I,"Pesca, acuicultura, recursos forestales y del mar",Dominio y uso de los recursos hidrobiológicos,contenido
+1918,90,I,"Pesca, acuicultura, recursos forestales y del mar",Autoridad pesquera y Subsecretaría de Pesca y Acuicultura,contenido
+1919,90,I,"Pesca, acuicultura, recursos forestales y del mar","Pesca industrial, cuotas y límites de captura",contenido
+1920,90,I,"Pesca, acuicultura, recursos forestales y del mar",Pesca artesanal y áreas de manejo,contenido
+1921,90,I,"Pesca, acuicultura, recursos forestales y del mar",Acuicultura y concesiones acuícolas,contenido
+1922,90,I,"Pesca, acuicultura, recursos forestales y del mar","Fiscalización pesquera, infracciones y delitos",contenido
+1923,90,I,"Pesca, acuicultura, recursos forestales y del mar",Concesiones marítimas y borde costero,contenido
+1924,90,I,"Pesca, acuicultura, recursos forestales y del mar",Espacios costeros marinos de pueblos originarios,contenido
+1925,90,I,"Pesca, acuicultura, recursos forestales y del mar",Régimen forestal y manejo de bosque nativo,contenido
+1926,90,I,"Pesca, acuicultura, recursos forestales y del mar","Áreas protegidas, conservación y biodiversidad marina",contenido
+1927,90,I,"Pesca, acuicultura, recursos forestales y del mar",Pesca ilegal y cooperación internacional,contenido
+1928,90,I,"Pesca, acuicultura, recursos forestales y del mar","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1929,90,I,"Pesca, acuicultura, recursos forestales y del mar",Evaluación aplicada,cierre
+1930,90,I,"Pesca, acuicultura, recursos forestales y del mar",Integración y control de vigencia,cierre
+1931,91,I,Análisis económico del Derecho y políticas públicas,Fundamentos del análisis económico del Derecho,contenido
+1932,91,I,Análisis económico del Derecho y políticas públicas,"Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks",contenido
+1933,91,I,Análisis económico del Derecho y políticas públicas,Costos de transacción y teorema de Coase,contenido
+1934,91,I,Análisis económico del Derecho y políticas públicas,"Incentivos, riesgo moral y selección adversa",contenido
+1935,91,I,Análisis económico del Derecho y políticas públicas,Externalidades y bienes públicos,contenido
+1936,91,I,Análisis económico del Derecho y políticas públicas,Derechos de propiedad y su asignación eficiente,contenido
+1937,91,I,Análisis económico del Derecho y políticas públicas,Análisis económico de contratos y responsabilidad civil,contenido
+1938,91,I,Análisis económico del Derecho y políticas públicas,Análisis económico del delito y la disuasión,contenido
+1939,91,I,Análisis económico del Derecho y políticas públicas,Análisis costo-beneficio de normas y proyectos,contenido
+1940,91,I,Análisis económico del Derecho y políticas públicas,Evaluación de impacto regulatorio y mejora regulatoria,contenido
+1941,91,I,Análisis económico del Derecho y políticas públicas,Diseño de políticas públicas y litigio estratégico,contenido
+1942,91,I,Análisis económico del Derecho y políticas públicas,Límites éticos y críticas al análisis económico,contenido
+1943,91,I,Análisis económico del Derecho y políticas públicas,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1944,91,I,Análisis económico del Derecho y políticas públicas,Evaluación aplicada,cierre
+1945,91,I,Análisis económico del Derecho y políticas públicas,Integración y control de vigencia,cierre
+1946,92,I,Sociología jurídica y ciencias sociales del Derecho,Derecho y sociedad: clásicos de la sociología jurídica,contenido
+1947,92,I,Sociología jurídica y ciencias sociales del Derecho,Eficacia social de la norma y brecha entre ley y práctica,contenido
+1948,92,I,Sociología jurídica y ciencias sociales del Derecho,"Control social, conflicto y derecho",contenido
+1949,92,I,Sociología jurídica y ciencias sociales del Derecho,Acceso a la justicia y barreras sociales,contenido
+1950,92,I,Sociología jurídica y ciencias sociales del Derecho,Cultura jurídica interna y externa,contenido
+1951,92,I,Sociología jurídica y ciencias sociales del Derecho,Sociología de las profesiones jurídicas,contenido
+1952,92,I,Sociología jurídica y ciencias sociales del Derecho,Movimientos sociales y uso estratégico del Derecho,contenido
+1953,92,I,Sociología jurídica y ciencias sociales del Derecho,Métodos cualitativos de investigación jurídica empírica,contenido
+1954,92,I,Sociología jurídica y ciencias sociales del Derecho,"Encuestas, entrevistas y trabajo de campo en tribunales",contenido
+1955,92,I,Sociología jurídica y ciencias sociales del Derecho,Jurimetría y estudio cuantitativo de la jurisprudencia,contenido
+1956,92,I,Sociología jurídica y ciencias sociales del Derecho,Captura del Estado y clientelismo: enfoques sociológicos,contenido
+1957,92,I,Sociología jurídica y ciencias sociales del Derecho,"Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1958,92,I,Sociología jurídica y ciencias sociales del Derecho,Evaluación aplicada,cierre
+1959,92,I,Sociología jurídica y ciencias sociales del Derecho,Integración y control de vigencia,cierre
+1960,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba","Probabilidad básica: eventos, espacio muestral y reglas",contenido
+1961,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Probabilidad condicional e independencia,contenido
+1962,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Teorema de Bayes aplicado a la prueba,contenido
+1963,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Tasas base y errores de interpretación,contenido
+1964,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Falacia del fiscal y falacia de la defensa,contenido
+1965,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Otras falacias probabilísticas en el razonamiento judicial,contenido
+1966,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Evidencia de ADN y probabilidad de coincidencia,contenido
+1967,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba","Estadística forense: huellas, balística y cotejos",contenido
+1968,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Valor probatorio de las pruebas científicas,contenido
+1969,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba","Estudios, muestreo y sesgos de selección",contenido
+1970,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba","Correlación, causalidad y variables de confusión",contenido
+1971,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Visualización crítica de datos y gráficos engañosos,contenido
+1972,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Estadísticas oficiales y datos judiciales abiertos,contenido
+1973,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1974,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Evaluación aplicada,cierre
+1975,93,I,"Estadística, probabilidad y razonamiento cuantitativo en la prueba",Integración y control de vigencia,cierre
+1976,94,I,"Emergencias, catástrofes y protección civil",Sistema nacional de protección civil y gestión del riesgo,contenido
+1977,94,I,"Emergencias, catástrofes y protección civil",Servicio nacional de prevención y respuesta ante desastres,contenido
+1978,94,I,"Emergencias, catástrofes y protección civil",Zona de catástrofe y atribuciones extraordinarias,contenido
+1979,94,I,"Emergencias, catástrofes y protección civil",Estado de excepción por catástrofe y sus límites,contenido
+1980,94,I,"Emergencias, catástrofes y protección civil",Responsabilidad del Estado por omisión en emergencias,contenido
+1981,94,I,"Emergencias, catástrofes y protección civil",Responsabilidad de privados en incendios y desastres,contenido
+1982,94,I,"Emergencias, catástrofes y protección civil",Seguros catastróficos y mecanismos de reparación,contenido
+1983,94,I,"Emergencias, catástrofes y protección civil","Reconstrucción, propiedad y ordenamiento territorial",contenido
+1984,94,I,"Emergencias, catástrofes y protección civil","Cambio climático, adaptación y litigio climático",contenido
+1985,94,I,"Emergencias, catástrofes y protección civil","Desplazamiento, migración climática y protección internacional",contenido
+1986,94,I,"Emergencias, catástrofes y protección civil","Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad",contenido
+1987,94,I,"Emergencias, catástrofes y protección civil","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+1988,94,I,"Emergencias, catástrofes y protección civil",Evaluación aplicada,cierre
+1989,94,I,"Emergencias, catástrofes y protección civil",Integración y control de vigencia,cierre
+1990,95,I,"Persuasión, retórica y comunicación jurídica",Retórica clásica y su vigencia en el Derecho,contenido
+1991,95,I,"Persuasión, retórica y comunicación jurídica","Ethos, pathos y logos en el discurso jurídico",contenido
+1992,95,I,"Persuasión, retórica y comunicación jurídica","Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente",contenido
+1993,95,I,"Persuasión, retórica y comunicación jurídica","Narrativa del caso: hechos, personajes y coherencia",contenido
+1994,95,I,"Persuasión, retórica y comunicación jurídica",Estructura persuasiva del escrito y del alegato,contenido
+1995,95,I,"Persuasión, retórica y comunicación jurídica","Persuasión escrita: claridad, énfasis y economía del lenguaje",contenido
+1996,95,I,"Persuasión, retórica y comunicación jurídica","Presencia bajo presión: nervios, tiempo e imprevistos en audiencia",contenido
+1997,95,I,"Persuasión, retórica y comunicación jurídica","Entrevista inicial con el cliente: escucha, preguntas y expectativas",contenido
+1998,95,I,"Persuasión, retórica y comunicación jurídica",Explicar riesgos y alternativas al cliente en lenguaje claro,contenido
+1999,95,I,"Persuasión, retórica y comunicación jurídica","Negociación avanzada: intereses, alternativas y concesiones",contenido
+2000,95,I,"Persuasión, retórica y comunicación jurídica",Negociar con asimetría de poder y con partes difíciles,contenido
+2001,95,I,"Persuasión, retórica y comunicación jurídica",Comunicación pública y medios: hablar de un caso sin comprometerlo,contenido
+2002,95,I,"Persuasión, retórica y comunicación jurídica","Escalar un caso: recursos, instancias superiores y litigio estratégico",contenido
+2003,95,I,"Persuasión, retórica y comunicación jurídica","Incidencia, campañas y trabajo con comunidades y legisladores",contenido
+2004,95,I,"Persuasión, retórica y comunicación jurídica",Sesgos cognitivos y emociones de quien decide,contenido
+2005,95,I,"Persuasión, retórica y comunicación jurídica","Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal",contenido
+2006,95,I,"Persuasión, retórica y comunicación jurídica",Grupos focales jurídicos y pruebas de mensaje con público lego,contenido
+2007,95,I,"Persuasión, retórica y comunicación jurídica",Lluvia de ideas jurídica y planificación de escenarios,contenido
+2008,95,I,"Persuasión, retórica y comunicación jurídica",Revisión de los argumentos de la contraparte y de las vulnerabilidades propias,contenido
+2009,95,I,"Persuasión, retórica y comunicación jurídica",Preparación de argumentos y respuesta a escenarios inesperados,contenido
+2010,95,I,"Persuasión, retórica y comunicación jurídica",Gestión de crisis reputacional y comunicación corporativa,contenido
+2011,95,I,"Persuasión, retórica y comunicación jurídica","Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no",contenido
+2012,95,I,"Persuasión, retórica y comunicación jurídica",Redes sociales y causas en curso: conducta del abogado y del cliente,contenido
+2013,95,I,"Persuasión, retórica y comunicación jurídica","Laboratorio adversarial: errores, sesgos y trampas de IA",cierre
+2014,95,I,"Persuasión, retórica y comunicación jurídica",Evaluación aplicada,cierre
+2015,95,I,"Persuasión, retórica y comunicación jurídica",Integración y control de vigencia,cierre

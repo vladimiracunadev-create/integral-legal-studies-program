@@ -3,9 +3,9 @@
 
 # Módulo 74 · Oratoria, alegatos e interrogatorios
 
-**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 74](../../assets/modulos/modulo-74.svg)
 
-**Bloque H · Práctica profesional** · 24 clases (21 de contenido y 3 de cierre) · Clases 1572–1595 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 23 clases (20 de contenido y 3 de cierre) · Clases 1572–1594 · Jurisdicción principal: Chile
 
 [← Módulo 73](modulo-73.md) · [Módulo 75 →](modulo-75.md)
 
@@ -52,17 +52,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1587 | Preparación de peritos: informe, exposición y contraexamen | contenido | planificada |
 | 1588 | Taller de interrogatorio directo y contrainterrogatorio con retroalimentación | contenido | planificada |
 | 1589 | Ensayo de alegatos de apertura y de clausura con retroalimentación | contenido | planificada |
-| 1590 | Uso del espacio y del cuerpo en el juicio oral: ubicación, desplazamiento y postura frente al tribunal | contenido | planificada |
-| 1591 | Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones | contenido | planificada |
-| 1592 | Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica | contenido | planificada |
-| 1593 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1594 | Evaluación aplicada | cierre | planificada |
-| 1595 | Integración y control de vigencia | cierre | planificada |
+| 1590 | Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones | contenido | planificada |
+| 1591 | Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica | contenido | planificada |
+| 1592 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1593 | Evaluación aplicada | cierre | planificada |
+| 1594 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1593. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1594, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1592. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1593, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

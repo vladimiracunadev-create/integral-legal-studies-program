@@ -59,8 +59,8 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [1333 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo](../curriculum/modulos/modulo-64.md), [1334 · Contrato de fletamento, conocimiento de embarque y avería gruesa](../curriculum/modulos/modulo-64.md), [1335 · Abordaje, salvamento y contaminación marina](../curriculum/modulos/modulo-64.md)
 5. 📚 [**Módulo 65 — Deporte, alimentos, agricultura y turismo**](../curriculum/modulos/modulo-65.md) (clases 1344–1360). Cubre el campo agrícola y alimentario cercano a pesca y turismo costero.
    Clases clave: [1348 · Reglamento Sanitario de los Alimentos y fiscalización](../curriculum/modulos/modulo-65.md), [1350 · Servicio Agrícola y Ganadero y sanidad vegetal y animal](../curriculum/modulos/modulo-65.md), [1352 · Turismo: Servicio Nacional de Turismo y prestadores de servicios](../curriculum/modulos/modulo-65.md)
-6. 📚 [**Módulo 90 — Pesca, acuicultura, recursos forestales y del mar**](../curriculum/modulos/modulo-90.md) (clases 1917–1931). Es el módulo propio del rol: recursos hidrobiológicos, cuotas, acuicultura, borde costero y fiscalización.
-   Clases clave: [1918 · Dominio y uso de los recursos hidrobiológicos](../curriculum/modulos/modulo-90.md), [1920 · Pesca industrial, cuotas y límites de captura](../curriculum/modulos/modulo-90.md), [1922 · Acuicultura y concesiones acuícolas](../curriculum/modulos/modulo-90.md), [1923 · Fiscalización pesquera, infracciones y delitos](../curriculum/modulos/modulo-90.md)
+6. 📚 [**Módulo 90 — Pesca, acuicultura, recursos forestales y del mar**](../curriculum/modulos/modulo-90.md) (clases 1916–1930). Es el módulo propio del rol: recursos hidrobiológicos, cuotas, acuicultura, borde costero y fiscalización.
+   Clases clave: [1917 · Dominio y uso de los recursos hidrobiológicos](../curriculum/modulos/modulo-90.md), [1919 · Pesca industrial, cuotas y límites de captura](../curriculum/modulos/modulo-90.md), [1921 · Acuicultura y concesiones acuícolas](../curriculum/modulos/modulo-90.md), [1922 · Fiscalización pesquera, infracciones y delitos](../curriculum/modulos/modulo-90.md)
 
 ### Ampliación
 
