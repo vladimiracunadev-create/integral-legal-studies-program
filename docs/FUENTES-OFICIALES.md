@@ -114,7 +114,7 @@ Directorio de dónde verificar. Se cita la fuente oficial, no una copia. **Regis
 **Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
 
 **[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
-**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Reuniones](../docs/GESTION_DE_REUNIONES.md)** · **[Roadmap](../ROADMAP.md)** ·
 **[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
 **[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
 

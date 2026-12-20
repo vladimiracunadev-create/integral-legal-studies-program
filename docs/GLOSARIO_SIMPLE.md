@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**2.827 términos** explicados sin tecnicismos, para quien empieza o necesita entender una palabra del Derecho sin leer un tratado. Cada término remite a los módulos donde se estudia. Para la definición técnica, ver el [glosario jurídico](GLOSARIO_JURIDICO.md); para las expresiones del foro, el [vocabulario forense](VOCABULARIO_FORENSE.md).
+**2.842 términos** explicados sin tecnicismos, para quien empieza o necesita entender una palabra del Derecho sin leer un tratado. Cada término remite a los módulos donde se estudia. Para la definición técnica, ver el [glosario jurídico](GLOSARIO_JURIDICO.md); para las expresiones del foro, el [vocabulario forense](VOCABULARIO_FORENSE.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -137,6 +137,7 @@
 - **afiliado:** Persona inscrita en el sistema de pensiones o de salud. · *Módulos:* [46](../curriculum/modulos/modulo-46.md)
 - **afinidad:** Parentesco que une a una persona con la familia de su cónyuge. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
 - **agencia de viajes:** Empresa que organiza y vende viajes. · *Módulos:* [65](../curriculum/modulos/modulo-65.md)
+- **agencia oficiosa:** Cuando alguien administra los asuntos de otra persona sin que se lo hayan pedido, para evitarle un perjuicio. · *Módulos:* [18](../curriculum/modulos/modulo-18.md), [20](../curriculum/modulos/modulo-20.md)
 - **agenda de vencimientos:** Calendario de fechas límite de los casos. · *Módulos:* [78](../curriculum/modulos/modulo-78.md)
 - **agente encubierto:** Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar. · *Módulos:* [36](../curriculum/modulos/modulo-36.md), [40](../curriculum/modulos/modulo-40.md)
 - **agotamiento de los recursos internos:** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional. · *Módulos:* [66](../curriculum/modulos/modulo-66.md), [67](../curriculum/modulos/modulo-67.md), [68](../curriculum/modulos/modulo-68.md)
@@ -295,6 +296,7 @@
 - **aval:** Garantía personal que una persona da para responder del pago de un pagaré o letra. · *Módulos:* [54](../curriculum/modulos/modulo-54.md)
 - **avaluación del daño:** Es calcular cuánto vale el daño para fijar la indemnización. · *Módulos:* [21](../curriculum/modulos/modulo-21.md)
 - **avalúo fiscal:** Valor que el Estado le asigna a una propiedad para calcular los impuestos que debe pagar. · *Módulos:* [51](../curriculum/modulos/modulo-51.md)
+- **avenimiento:** Acuerdo al que llegan las partes para terminar un conflicto, que el tribunal aprueba. · *Módulos:* [24](../curriculum/modulos/modulo-24.md), [28](../curriculum/modulos/modulo-28.md)
 - **avería gruesa:** Es cuando se sacrifica parte de la carga o del barco para salvar la expedición, y todos comparten la pérdida. · *Módulos:* [64](../curriculum/modulos/modulo-64.md)
 
 ## B
@@ -651,6 +653,7 @@
 - **contrato de hospedaje:** Es el acuerdo para alojarse en un hotel u otro lugar a cambio de un pago. · *Módulos:* [65](../curriculum/modulos/modulo-65.md)
 - **contrato de obra:** Es el contrato en que alguien se obliga a hacer una obra a cambio de un precio. · *Módulos:* [20](../curriculum/modulos/modulo-20.md)
 - **contrato de opción minero:** Acuerdo por el cual una persona se reserva el derecho de comprar una concesión minera dentro de un plazo. · *Módulos:* [58](../curriculum/modulos/modulo-58.md)
+- **contrato de promesa:** Un acuerdo previo en que las partes se comprometen a firmar más adelante el contrato definitivo. · *Módulos:* [20](../curriculum/modulos/modulo-20.md)
 - **contrato de seguro:** Acuerdo donde, a cambio de una prima, una aseguradora asume un riesgo. · *Módulos:* [55](../curriculum/modulos/modulo-55.md)
 - **contrato de sociedad:** Acuerdo entre dos o más personas para aportar bienes o trabajo y repartirse las ganancias. · *Módulos:* [47](../curriculum/modulos/modulo-47.md)
 - **contrato de suministro:** Acuerdo para entregar bienes de manera periódica. · *Módulos:* [48](../curriculum/modulos/modulo-48.md)
@@ -1289,6 +1292,7 @@
 - **fiscalía militar:** Órgano que investiga delitos militares. · *Módulos:* [89](../curriculum/modulos/modulo-89.md)
 - **Fiscalía Nacional Económica:** Organismo que investiga y acusa atentados contra la libre competencia. · *Módulos:* [56](../curriculum/modulos/modulo-56.md)
 - **fiscalía regional:** Es la oficina de la fiscalía que dirige las investigaciones en una región. · *Módulos:* [35](../curriculum/modulos/modulo-35.md)
+- **fiscalización:** Control que hace la autoridad para comprobar que se cumple la ley. · *Módulos:* [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md)
 - **flagrancia:** Es la situación en que el delito se está cometiendo o acaba de cometerse y se sorprende a quien lo hace. · *Módulos:* [33](../curriculum/modulos/modulo-33.md), [36](../curriculum/modulos/modulo-36.md)
 - **flujo de caja descontado:** Método para valorar un negocio sumando el valor actual de lo que se espera que genere. · *Módulos:* [53](../curriculum/modulos/modulo-53.md)
 - **flujo de efectivo:** Registro de cuánto dinero entró y salió de una empresa en un período. · *Módulos:* [53](../curriculum/modulos/modulo-53.md)
@@ -1427,6 +1431,7 @@
 - **impúber:** Es un niño menor de cierta edad, que la ley considera sin capacidad para actuar solo. · *Módulos:* [17](../curriculum/modulos/modulo-17.md), [18](../curriculum/modulos/modulo-18.md)
 - **impuesto:** Pago al Estado que no da nada a cambio en forma directa; sirve para financiar el gasto de todos. · *Módulos:* [51](../curriculum/modulos/modulo-51.md)
 - **impuesto a la herencia:** Impuesto que se paga al recibir bienes de una persona fallecida. · *Módulos:* [25](../curriculum/modulos/modulo-25.md), [51](../curriculum/modulos/modulo-51.md)
+- **impuesto a la renta:** Impuesto que se paga por las ganancias o ingresos que se obtienen en un año. · *Módulos:* [51](../curriculum/modulos/modulo-51.md)
 - **impuesto a las donaciones:** Impuesto por recibir bienes en vida como regalo de otra persona. · *Módulos:* [51](../curriculum/modulos/modulo-51.md)
 - **impuesto adicional:** Impuesto que paga quien no vive ni tiene domicilio en Chile por rentas obtenidas en el país. · *Módulos:* [51](../curriculum/modulos/modulo-51.md), [52](../curriculum/modulos/modulo-52.md)
 - **impuesto al valor agregado:** Impuesto que se cobra en cada venta, sobre el valor que se agrega. · *Módulos:* [51](../curriculum/modulos/modulo-51.md)
@@ -1610,6 +1615,7 @@
 - **jurisprudencia:** Lo que los tribunales han resuelto antes y que sirve para entender cómo se aplica una regla. · *Módulos:* [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md)
 - **jurisprudencia (civil law):** El conjunto de fallos de los tribunales que ayudan a interpretar la ley. · *Módulos:* [72](../curriculum/modulos/modulo-72.md)
 - **jurisprudencia y doctrina (fuentes auxiliares):** Fallos y opiniones de expertos que ayudan a determinar qué dice el derecho internacional. · *Módulos:* [68](../curriculum/modulos/modulo-68.md)
+- **jus cogens:** Normas internacionales tan importantes que ningún país puede dejarlas de lado, ni siquiera por un tratado. · *Módulos:* [68](../curriculum/modulos/modulo-68.md)
 - **justicia:** Dar a cada uno lo que le corresponde; valor que se espera del Derecho. · *Módulos:* [03](../curriculum/modulos/modulo-03.md)
 - **justicia ambiental:** Idea de que los beneficios y los daños ambientales deben repartirse de manera justa entre las personas. · *Módulos:* [57](../curriculum/modulos/modulo-57.md)
 - **justicia militar:** El sistema de tribunales y reglas especial para delitos propios de las Fuerzas Armadas. · *Módulos:* [89](../curriculum/modulos/modulo-89.md)
@@ -1757,10 +1763,12 @@
 - **medida cautelar real:** Es la medida que protege bienes, como prohibir vender una propiedad, mientras dura el juicio. · *Módulos:* [33](../curriculum/modulos/modulo-33.md)
 - **medida de protección:** Decisión del juez para resguardar a un niño en riesgo. · *Módulos:* [24](../curriculum/modulos/modulo-24.md)
 - **medida prejudicial:** Medida que se pide antes de demandar. · *Módulos:* [26](../curriculum/modulos/modulo-26.md)
+- **medidas cautelares personales:** Medidas que limitan la libertad de una persona investigada mientras dura el proceso penal, como la prisión preventiva o el arresto domiciliario. · *Módulos:* [33](../curriculum/modulos/modulo-33.md)
 - **medidas de mitigación, reparación y compensación:** Acciones que el proyecto debe hacer para reducir, arreglar o compensar el daño ambiental que causará. · *Módulos:* [57](../curriculum/modulos/modulo-57.md)
 - **medidas de protección a testigos:** Resguardos para que quien declara no sea dañado. · *Módulos:* [40](../curriculum/modulos/modulo-40.md)
 - **medidas de salvaguardia:** Restricciones temporales a las importaciones cuando un aumento súbito daña a la industria local. · *Módulos:* [71](../curriculum/modulos/modulo-71.md)
 - **medidas de satisfacción:** Reparaciones no económicas que reconocen el daño, como disculpas públicas o recordatorios. · *Módulos:* [67](../curriculum/modulos/modulo-67.md), [70](../curriculum/modulos/modulo-70.md)
+- **medidas prejudiciales:** Pasos que se piden antes de demandar para asegurar pruebas o bienes, como pedir que alguien declare o que un documento se exhiba. · *Módulos:* [26](../curriculum/modulos/modulo-26.md), [27](../curriculum/modulos/modulo-27.md)
 - **medidas provisionales:** Órdenes urgentes de la Corte Interamericana para evitar un daño grave e irreparable a personas. · *Módulos:* [67](../curriculum/modulos/modulo-67.md)
 - **mediería:** Contrato en que dueño y trabajador de un campo reparten lo producido. · *Módulos:* [65](../curriculum/modulos/modulo-65.md)
 - **medio ambiente libre de contaminación:** Es el derecho de toda persona a vivir en un entorno limpio, que la Constitución protege. · *Módulos:* [57](../curriculum/modulos/modulo-57.md)
@@ -1873,6 +1881,7 @@
 - **nulidad de derecho público:** Acción para declarar que un acto del Estado es nulo por vulnerar la Constitución o la ley. · *Módulos:* [13](../curriculum/modulos/modulo-13.md)
 - **nulidad de los tratados:** Causas que dejan sin valor a un tratado, como el engaño o la fuerza. · *Módulos:* [68](../curriculum/modulos/modulo-68.md)
 - **nulidad de marca:** Anulación de un registro que no debió concederse. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
+- **nulidad de matrimonio:** Declarar que un matrimonio nunca fue válido. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
 - **nulidad del despido:** Sanción que obliga a pagar sueldos si no se pagaron las cotizaciones al despedir. · *Módulos:* [44](../curriculum/modulos/modulo-44.md), [46](../curriculum/modulos/modulo-46.md)
 - **nulidad matrimonial:** Declaración de que un matrimonio nunca fue válido. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
 - **nulidad procesal:** Declaración de que un acto del juicio es inválido por vicios de forma. · *Módulos:* [26](../curriculum/modulos/modulo-26.md)
@@ -1989,6 +1998,7 @@
 - **pago:** Es cumplir con lo que se debe, entregando o haciendo lo pactado. · *Módulos:* [19](../curriculum/modulos/modulo-19.md)
 - **pago de las deudas hereditarias:** Quién y cómo se pagan las deudas del difunto. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)
 - **pago de lo no debido:** Es pagar algo por error que en realidad no se debía y poder pedir su devolución. · *Módulos:* [19](../curriculum/modulos/modulo-19.md)
+- **pago por consignación:** Pagar una deuda depositándola en el tribunal cuando el acreedor no quiere o no puede recibirla. · *Módulos:* [19](../curriculum/modulos/modulo-19.md)
 - **pago por subrogación:** Es cuando un tercero paga la deuda y pasa a ocupar el lugar del acreedor. · *Módulos:* [19](../curriculum/modulos/modulo-19.md)
 - **pago provisional mensual:** Anticipo mensual de impuestos que las empresas pagan antes de la declaración anual. · *Módulos:* [51](../curriculum/modulos/modulo-51.md)
 - **paquete turístico:** Conjunto de servicios de viaje vendidos juntos. · *Módulos:* [65](../curriculum/modulos/modulo-65.md)
@@ -2052,6 +2062,7 @@
 - **permiso de edificación:** Es la autorización de la municipalidad para construir. · *Módulos:* [59](../curriculum/modulos/modulo-59.md)
 - **permiso laboral:** Autorización para ausentarse del trabajo por un motivo legal, como nacimiento o fallecimiento. · *Módulos:* [44](../curriculum/modulos/modulo-44.md)
 - **permiso postnatal parental:** Tiempo adicional de descanso tras el parto, que puede usar la madre o el padre. · *Módulos:* [44](../curriculum/modulos/modulo-44.md)
+- **permuta:** Intercambio de una cosa por otra, sin dinero. · *Módulos:* [20](../curriculum/modulos/modulo-20.md)
 - **peroración:** Cierre de un discurso que resume y apela a la decisión. · *Módulos:* [95](../curriculum/modulos/modulo-95.md)
 - **persona:** Es todo ser capaz de tener derechos y deberes: las personas naturales y las organizaciones reconocidas por la ley. · *Módulos:* [17](../curriculum/modulos/modulo-17.md)
 - **persona deudora:** Persona natural en situación de sobreendeudamiento. · *Módulos:* [50](../curriculum/modulos/modulo-50.md)
@@ -2224,6 +2235,7 @@
 - **procedimiento simplificado:** Es una forma rápida de juzgar delitos menores y faltas. · *Módulos:* [33](../curriculum/modulos/modulo-33.md)
 - **procedimiento sumario:** Tramitación más rápida de ciertos juicios civiles. · *Módulos:* [27](../curriculum/modulos/modulo-27.md)
 - **procedimientos especiales:** Expertos de la ONU encargados de vigilar un tema o un país de derechos humanos y de informar sobre él. · *Módulos:* [66](../curriculum/modulos/modulo-66.md)
+- **procurador:** Persona que representa a otra ante un tribunal. · *Módulos:* [76](../curriculum/modulos/modulo-76.md)
 - **profesiones jurídicas:** Oficios del Derecho como la abogacía, la judicatura y el notariado. · *Módulos:* [92](../curriculum/modulos/modulo-92.md)
 - **programa de cumplimiento:** Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción. · *Módulos:* [57](../curriculum/modulos/modulo-57.md)
 - **progresividad y no regresividad:** Los derechos deben ir mejorando con el tiempo, y el Estado no puede quitar sin buenas razones lo que ya se logró. · *Módulos:* [66](../curriculum/modulos/modulo-66.md)
@@ -2318,6 +2330,7 @@
 - **reconocimiento constitucional de pueblos indígenas:** Mención en la Constitución de que existen y tienen derechos. · *Módulos:* [85](../curriculum/modulos/modulo-85.md)
 - **reconocimiento de Estados y gobiernos:** Cuando un país acepta que otro es un Estado o que cierto gobierno lo representa. · *Módulos:* [68](../curriculum/modulos/modulo-68.md)
 - **reconocimiento de hijo:** Acto por el cual un padre o madre declara que alguien es su hijo. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
+- **reconocimiento de paternidad:** Declarar voluntariamente que se es madre o padre de un hijo. · *Módulos:* [23](../curriculum/modulos/modulo-23.md), [24](../curriculum/modulos/modulo-24.md)
 - **reconocimiento de personas:** Cuando un testigo señala a alguien como autor, por ejemplo en una rueda. · *Módulos:* [75](../curriculum/modulos/modulo-75.md), [81](../curriculum/modulos/modulo-81.md)
 - **reconocimiento oficial:** Autorización del Estado para que un colegio entregue títulos válidos. · *Módulos:* [61](../curriculum/modulos/modulo-61.md)
 - **reconstrucción:** Reparación y levantamiento de lo destruido por un desastre. · *Módulos:* [94](../curriculum/modulos/modulo-94.md)
@@ -2358,6 +2371,7 @@
 - **refutación:** Mostrar con razones que un argumento es incorrecto. · *Módulos:* [04](../curriculum/modulos/modulo-04.md), [95](../curriculum/modulos/modulo-95.md)
 - **refutación de argumentos:** Responder punto por punto a lo que sostiene la parte contraria. · *Módulos:* [95](../curriculum/modulos/modulo-95.md)
 - **regalía minera:** Pago adicional que una empresa minera hace al Estado por explotar recursos que pertenecen a todos. · *Módulos:* [58](../curriculum/modulos/modulo-58.md)
+- **régimen de bienes en el matrimonio:** Reglas sobre quién es dueño de qué y quién administra los bienes durante el matrimonio. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
 - **régimen de renta atribuida:** Forma de tributar en que los dueños pagan impuesto por las utilidades de la empresa, se retiren o no. · *Módulos:* [51](../curriculum/modulos/modulo-51.md)
 - **régimen matrimonial:** Reglas sobre cómo se manejan los bienes de un matrimonio. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
 - **régimen penitenciario:** Reglas de vida y trato en las cárceles. · *Módulos:* [43](../curriculum/modulos/modulo-43.md)
@@ -2847,6 +2861,7 @@
 
 ## V
 
+- **vacaciones:** Descanso pagado al que tiene derecho quien trabaja después de un tiempo de trabajo. · *Módulos:* [44](../curriculum/modulos/modulo-44.md)
 - **vacancia legal:** Plazo entre la publicación de una ley y el momento en que empieza a regir. · *Módulos:* [08](../curriculum/modulos/modulo-08.md)
 - **vaguedad:** Falta de límites claros en una palabra, que deja dudosos algunos casos. · *Módulos:* [05](../curriculum/modulos/modulo-05.md)
 - **validez de la norma:** Que la norma fue creada por quien podía y por el procedimiento correcto. · *Módulos:* [01](../curriculum/modulos/modulo-01.md), [03](../curriculum/modulos/modulo-03.md)
@@ -2921,7 +2936,7 @@
 **Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
 
 **[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
-**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Reuniones](../docs/GESTION_DE_REUNIONES.md)** · **[Roadmap](../ROADMAP.md)** ·
 **[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
 **[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
 

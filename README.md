@@ -27,7 +27,8 @@ Fuente oficial y vigencia verificadas, jurisdicción siempre explícita, y la IA
 [🧭 Rutas por rol](rutas/README.md) ·
 [🎓 Guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.md) ·
 [🧑‍🏫 Guía del formador](docs/GUIA_DEL_FORMADOR.md) ·
-[📖 Glosario](docs/GLOSARIO.md) ·
+[📖 Glosarios](docs/GLOSARIO.md) ·
+[🤝 Gestión de reuniones](docs/GESTION_DE_REUNIONES.md) ·
 [🏛️ Fuentes oficiales](docs/FUENTES-OFICIALES.md) ·
 [🧪 Laboratorios](labs/LABORATORIOS.md) ·
 [🗂️ Casos](cases/CASOS_Y_CARPETAS.md) ·

@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**2.827 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
+**2.842 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -715,6 +715,12 @@ Parentesco que existe entre una persona que está o ha estado casada y los consa
 Empresa que intermedia o vende servicios turísticos al público. Responde frente al consumidor por los servicios que organiza o vende, conforme a la ley de protección de los derechos del consumidor y al contrato.
 
 - **Se estudia en:** [65](../curriculum/modulos/modulo-65.md)
+
+### agencia oficiosa
+
+Cuasicontrato por el cual una persona administra sin mandato los negocios de otra, que por ausencia u otra causa no puede hacerlo, con obligaciones de diligencia y rendición de cuentas.
+
+- **Se estudia en:** [18](../curriculum/modulos/modulo-18.md), [20](../curriculum/modulos/modulo-20.md)
 
 ### agenda de vencimientos
 
@@ -1673,6 +1679,12 @@ Valor de un inmueble determinado administrativamente por el Servicio de Impuesto
 
 - **No confundir con:** No es el valor comercial ni el precio de venta.
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
+
+### avenimiento
+
+Acuerdo entre las partes que pone término a un conflicto o regula sus efectos, y que el tribunal aprueba y reviste de eficacia. Se usa sobre todo en materias de familia, donde el tribunal verifica que respete los derechos de los involucrados.
+
+- **Se estudia en:** [24](../curriculum/modulos/modulo-24.md), [28](../curriculum/modulos/modulo-28.md)
 
 ### avería gruesa
 
@@ -3810,6 +3822,12 @@ Contrato por el cual una parte se obliga a ejecutar una obra material a cambio d
 Contrato por el cual el dueño de una concesión se obliga a venderla en términos pactados si el optante manifiesta su voluntad dentro del plazo convenido.
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
+
+### contrato de promesa
+
+Convención por la cual las partes se obligan a celebrar en el futuro un contrato determinado, siempre que reúna los requisitos que la ley exige para que sea válida. Genera la obligación de hacer de celebrar el contrato prometido.
+
+- **Se estudia en:** [20](../curriculum/modulos/modulo-20.md)
 
 ### contrato de seguro
 
@@ -7648,6 +7666,12 @@ Unidad regional del Ministerio Público dirigida por un fiscal regional, que org
 
 - **Se estudia en:** [35](../curriculum/modulos/modulo-35.md)
 
+### fiscalización
+
+Actividad de los órganos de la Administración para inspeccionar, vigilar y verificar el cumplimiento de la normativa por los particulares, que puede dar origen a procedimientos sancionatorios.
+
+- **Se estudia en:** [13](../curriculum/modulos/modulo-13.md), [14](../curriculum/modulos/modulo-14.md)
+
 ### flagrancia
 
 Estado en que se descubre a una persona cometiendo un delito o inmediatamente después, o con objetos o señales que lo vinculan al hecho. Habilita ciertas actuaciones policiales, como la detención sin orden judicial.
@@ -8437,6 +8461,12 @@ Especie de tributo cuyo hecho gravado es independiente de toda actividad estatal
 Tributo que grava las asignaciones por causa de muerte, calculado sobre el valor de la masa hereditaria según reglas de la ley sobre impuesto a las herencias, asignaciones y donaciones. Los montos y tramos deben consultarse en la norma vigente.
 
 - **Se estudia en:** [25](../curriculum/modulos/modulo-25.md), [51](../curriculum/modulos/modulo-51.md)
+
+### impuesto a la renta
+
+Tributo que grava las rentas obtenidas por las personas, naturales o jurídicas, en un período, con distintos regímenes y tasas según el contribuyente y el tipo de renta. Su detalle vigente debe verificarse en la norma tributaria.
+
+- **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
 
 ### impuesto a las donaciones
 
@@ -9533,6 +9563,12 @@ Medios auxiliares para determinar las reglas del derecho internacional: las deci
 
 - **Se estudia en:** [68](../curriculum/modulos/modulo-68.md)
 
+### jus cogens
+
+Normas imperativas del derecho internacional general, aceptadas por la comunidad internacional como inderogables, que solo pueden modificarse por otra norma de la misma naturaleza y que anulan los tratados que las contradigan.
+
+- **Se estudia en:** [68](../curriculum/modulos/modulo-68.md)
+
 ### justicia
 
 Valor y criterio de evaluación de las normas y decisiones, vinculado a dar a cada uno lo suyo y a la igualdad. Se distingue entre justicia conmutativa, distributiva y legal, entre otras.
@@ -10395,6 +10431,12 @@ Gestión que se solicita antes de la demanda para preparar el juicio, asegurar p
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
 
+### medidas cautelares personales
+
+Restricciones a la libertad personal que el juez de garantía puede decretar durante el proceso penal para asegurar los fines del procedimiento, de menor a mayor intensidad. Exigen resolución judicial fundada y son siempre excepcionales y revisables.
+
+- **Se estudia en:** [33](../curriculum/modulos/modulo-33.md)
+
 ### medidas de mitigación, reparación y compensación
 
 Conjunto de medidas que el titular propone para hacerse cargo de los efectos adversos significativos: mitigar los reduce o minimiza, reparar restablece el componente afectado y compensar produce un efecto positivo alternativo equivalente.
@@ -10419,6 +10461,12 @@ Medidas de emergencia y temporales que restringen importaciones cuando su aument
 Modalidad de reparación integral que busca reconocer la dignidad de las víctimas y restablecer su memoria, mediante actos públicos, publicación de la sentencia, monumentos o conmemoraciones.
 
 - **Se estudia en:** [67](../curriculum/modulos/modulo-67.md), [70](../curriculum/modulos/modulo-70.md)
+
+### medidas prejudiciales
+
+Medidas que se solicitan al tribunal antes de iniciar el juicio para preparar la demanda o asegurar su resultado, por ejemplo la exhibición de documentos o la declaración jurada de una persona. Pueden ser preparatorias, probatorias o precautorias.
+
+- **Se estudia en:** [26](../curriculum/modulos/modulo-26.md), [27](../curriculum/modulos/modulo-27.md)
 
 ### medidas provisionales
 
@@ -11092,6 +11140,12 @@ Acción para dejar sin efecto el registro de una marca que infringía una prohib
 
 - **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
 
+### nulidad de matrimonio
+
+Declaración judicial de que un matrimonio es inválido por faltar un requisito de existencia o validez que la ley exige. Se distingue del divorcio, que pone fin a un matrimonio válido.
+
+- **Se estudia en:** [23](../curriculum/modulos/modulo-23.md)
+
 ### nulidad del despido
 
 Sanción por la cual el empleador que despide sin tener al día las cotizaciones previsionales debe seguir pagando remuneraciones hasta la convalidación del despido, con límites legales.
@@ -11762,6 +11816,12 @@ Cuasicontrato por el cual quien recibe un pago indebido queda obligado a restitu
 
 - **Se estudia en:** [19](../curriculum/modulos/modulo-19.md)
 
+### pago por consignación
+
+Modo de pagar una obligación mediante el depósito de lo debido a disposición del acreedor, tras una oferta de pago previa, cuando este se niega a recibirlo o no puede hacerlo, con las formalidades que la ley exige.
+
+- **Se estudia en:** [19](../curriculum/modulos/modulo-19.md)
+
 ### pago por subrogación
 
 Modo de extinción de la obligación frente al acreedor primitivo y su traspaso a quien paga, que adquiere sus derechos.
@@ -12140,6 +12200,12 @@ Derecho del trabajador a ausentarse con goce de remuneración en casos previstos
 Período de permiso posterior al descanso postnatal, con subsidio, que puede ejercerse total o parcialmente por madre o padre según la regulación vigente.
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
+
+### permuta
+
+Contrato en que las partes se obligan a dar una especie o cuerpo cierto por otra. Se rige, en lo pertinente, por las reglas de la compraventa.
+
+- **Se estudia en:** [20](../curriculum/modulos/modulo-20.md)
 
 ### peroración
 
@@ -13192,6 +13258,12 @@ Mecanismos del Consejo de Derechos Humanos, ejercidos por relatores o grupos de 
 
 - **Se estudia en:** [66](../curriculum/modulos/modulo-66.md)
 
+### procurador
+
+Persona habilitada para representar a una parte en un proceso, actuando en su nombre y bajo el poder o mandato que esta le confiere. Se distingue del abogado patrocinante, que asesora y defiende.
+
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
+
 ### profesiones jurídicas
 
 Ocupaciones especializadas en el ejercicio del Derecho, objeto de estudio de la sociología de las profesiones.
@@ -13733,6 +13805,12 @@ Acto voluntario, personalísimo y solemne por el cual una persona declara que es
 
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md)
 
+### reconocimiento de paternidad
+
+Acto por el cual una persona reconoce voluntariamente un vínculo de filiación respecto de un hijo, con las formalidades que la ley exige, y que produce los efectos propios de la filiación.
+
+- **Se estudia en:** [23](../curriculum/modulos/modulo-23.md), [24](../curriculum/modulos/modulo-24.md)
+
 ### reconocimiento de personas
 
 Diligencia en que un testigo o víctima identifica a una persona. Su fiabilidad se ve afectada por memoria y sugestión.
@@ -13977,6 +14055,12 @@ Parte del discurso en que se rebaten los argumentos contrarios.
 Prestación patrimonial asociada a la explotación de recursos mineros; su diseño y régimen en Chile son materia de legislación específica. PENDIENTE DE VERIFICAR la normativa vigente.
 
 - **Se estudia en:** [58](../curriculum/modulos/modulo-58.md)
+
+### régimen de bienes en el matrimonio
+
+Conjunto de reglas que determinan la titularidad, la administración y la liquidación de los bienes de los cónyuges. Según la ley chilena puede ser la sociedad conyugal, la separación de bienes o la participación en los gananciales, y se elige o pacta en la forma que la ley permite.
+
+- **Se estudia en:** [23](../curriculum/modulos/modulo-23.md)
 
 ### régimen de renta atribuida
 
@@ -16883,6 +16967,12 @@ Fin de interés general que el legislador declara para justificar medidas como l
 
 ## V
 
+### vacaciones
+
+Derecho del trabajador a un período anual de descanso remunerado, que se origina tras cumplir el tiempo de servicio que la ley señala. Su duración y reglas especiales deben verificarse en la norma laboral vigente.
+
+- **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
+
 ### vacancia legal
 
 Período entre la publicación y la entrada en vigencia de una norma, cuando la propia ley así lo establece.
@@ -17273,7 +17363,7 @@ Zona geográfica en que una o más normas de calidad ambiental se encuentran sob
 **Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
 
 **[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
-**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Reuniones](../docs/GESTION_DE_REUNIONES.md)** · **[Roadmap](../ROADMAP.md)** ·
 **[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
 **[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
 

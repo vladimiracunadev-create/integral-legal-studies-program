@@ -1,0 +1,127 @@
+[
+ {
+  "termino": "medidas prejudiciales",
+  "simple": "Pasos que se piden antes de demandar para asegurar pruebas o bienes, como pedir que alguien declare o que un documento se exhiba.",
+  "tecnica": "Medidas que se solicitan al tribunal antes de iniciar el juicio para preparar la demanda o asegurar su resultado, por ejemplo la exhibición de documentos o la declaración jurada de una persona. Pueden ser preparatorias, probatorias o precautorias.",
+  "modulos": [
+   26,
+   27
+  ]
+ },
+ {
+  "termino": "avenimiento",
+  "simple": "Acuerdo al que llegan las partes para terminar un conflicto, que el tribunal aprueba.",
+  "tecnica": "Acuerdo entre las partes que pone término a un conflicto o regula sus efectos, y que el tribunal aprueba y reviste de eficacia. Se usa sobre todo en materias de familia, donde el tribunal verifica que respete los derechos de los involucrados.",
+  "modulos": [
+   24,
+   28
+  ]
+ },
+ {
+  "termino": "medidas cautelares personales",
+  "simple": "Medidas que limitan la libertad de una persona investigada mientras dura el proceso penal, como la prisión preventiva o el arresto domiciliario.",
+  "tecnica": "Restricciones a la libertad personal que el juez de garantía puede decretar durante el proceso penal para asegurar los fines del procedimiento, de menor a mayor intensidad. Exigen resolución judicial fundada y son siempre excepcionales y revisables.",
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "termino": "nulidad de matrimonio",
+  "simple": "Declarar que un matrimonio nunca fue válido.",
+  "tecnica": "Declaración judicial de que un matrimonio es inválido por faltar un requisito de existencia o validez que la ley exige. Se distingue del divorcio, que pone fin a un matrimonio válido.",
+  "modulos": [
+   23
+  ]
+ },
+ {
+  "termino": "régimen de bienes en el matrimonio",
+  "simple": "Reglas sobre quién es dueño de qué y quién administra los bienes durante el matrimonio.",
+  "tecnica": "Conjunto de reglas que determinan la titularidad, la administración y la liquidación de los bienes de los cónyuges. Según la ley chilena puede ser la sociedad conyugal, la separación de bienes o la participación en los gananciales, y se elige o pacta en la forma que la ley permite.",
+  "modulos": [
+   23
+  ]
+ },
+ {
+  "termino": "reconocimiento de paternidad",
+  "simple": "Declarar voluntariamente que se es madre o padre de un hijo.",
+  "tecnica": "Acto por el cual una persona reconoce voluntariamente un vínculo de filiación respecto de un hijo, con las formalidades que la ley exige, y que produce los efectos propios de la filiación.",
+  "modulos": [
+   23,
+   24
+  ]
+ },
+ {
+  "termino": "permuta",
+  "simple": "Intercambio de una cosa por otra, sin dinero.",
+  "tecnica": "Contrato en que las partes se obligan a dar una especie o cuerpo cierto por otra. Se rige, en lo pertinente, por las reglas de la compraventa.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "contrato de promesa",
+  "simple": "Un acuerdo previo en que las partes se comprometen a firmar más adelante el contrato definitivo.",
+  "tecnica": "Convención por la cual las partes se obligan a celebrar en el futuro un contrato determinado, siempre que reúna los requisitos que la ley exige para que sea válida. Genera la obligación de hacer de celebrar el contrato prometido.",
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "termino": "agencia oficiosa",
+  "simple": "Cuando alguien administra los asuntos de otra persona sin que se lo hayan pedido, para evitarle un perjuicio.",
+  "tecnica": "Cuasicontrato por el cual una persona administra sin mandato los negocios de otra, que por ausencia u otra causa no puede hacerlo, con obligaciones de diligencia y rendición de cuentas.",
+  "modulos": [
+   18,
+   20
+  ]
+ },
+ {
+  "termino": "pago por consignación",
+  "simple": "Pagar una deuda depositándola en el tribunal cuando el acreedor no quiere o no puede recibirla.",
+  "tecnica": "Modo de pagar una obligación mediante el depósito de lo debido a disposición del acreedor, tras una oferta de pago previa, cuando este se niega a recibirlo o no puede hacerlo, con las formalidades que la ley exige.",
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "termino": "vacaciones",
+  "simple": "Descanso pagado al que tiene derecho quien trabaja después de un tiempo de trabajo.",
+  "tecnica": "Derecho del trabajador a un período anual de descanso remunerado, que se origina tras cumplir el tiempo de servicio que la ley señala. Su duración y reglas especiales deben verificarse en la norma laboral vigente.",
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "termino": "impuesto a la renta",
+  "simple": "Impuesto que se paga por las ganancias o ingresos que se obtienen en un año.",
+  "tecnica": "Tributo que grava las rentas obtenidas por las personas, naturales o jurídicas, en un período, con distintos regímenes y tasas según el contribuyente y el tipo de renta. Su detalle vigente debe verificarse en la norma tributaria.",
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "termino": "fiscalización",
+  "simple": "Control que hace la autoridad para comprobar que se cumple la ley.",
+  "tecnica": "Actividad de los órganos de la Administración para inspeccionar, vigilar y verificar el cumplimiento de la normativa por los particulares, que puede dar origen a procedimientos sancionatorios.",
+  "modulos": [
+   13,
+   14
+  ]
+ },
+ {
+  "termino": "jus cogens",
+  "simple": "Normas internacionales tan importantes que ningún país puede dejarlas de lado, ni siquiera por un tratado.",
+  "tecnica": "Normas imperativas del derecho internacional general, aceptadas por la comunidad internacional como inderogables, que solo pueden modificarse por otra norma de la misma naturaleza y que anulan los tratados que las contradigan.",
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "termino": "procurador",
+  "simple": "Persona que representa a otra ante un tribunal.",
+  "tecnica": "Persona habilitada para representar a una parte en un proceso, actuando en su nombre y bajo el poder o mandato que esta le confiere. Se distingue del abogado patrocinante, que asesora y defiende.",
+  "modulos": [
+   76
+  ]
+ }
+]

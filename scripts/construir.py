@@ -55,7 +55,7 @@ def pie(rel: str) -> str:
     u = c.REPO
     lema = "**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**"
     nav = (f"**[Inicio]({sube}README.md)** · **[Índice]({sube}curriculum/INDEX.md)** · **[Rutas por rol]({sube}rutas/README.md)** ·\n"
-           f"**[Glosario]({sube}docs/GLOSARIO.md)** · **[Fuentes]({sube}docs/FUENTES-OFICIALES.md)** · **[Roadmap]({sube}ROADMAP.md)** ·\n"
+           f"**[Glosario]({sube}docs/GLOSARIO.md)** · **[Fuentes]({sube}docs/FUENTES-OFICIALES.md)** · **[Reuniones]({sube}docs/GESTION_DE_REUNIONES.md)** · **[Roadmap]({sube}ROADMAP.md)** ·\n"
            f"**[Cambios]({sube}CHANGELOG.md)** · **[Contribuir]({sube}CONTRIBUTING.md)** · **[Seguridad]({sube}SECURITY.md)** ·\n"
            f"**[Soporte]({sube}SUPPORT.md)** · **[Licencias]({sube}LICENSING_AUDIT.md)**")
     cierre = ""

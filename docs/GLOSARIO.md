@@ -18,8 +18,8 @@ Tres documentos para tres necesidades. **Elige según lo que buscas:**
 
 | Documento | Para quién | Qué contiene | Entradas |
 |---|---|---|:-:|
-| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 2.827 |
-| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones frecuentes y módulos | 2.827 |
+| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 2.842 |
+| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones frecuentes y módulos | 2.842 |
 | 🗣️ [Vocabulario forense](VOCABULARIO_FORENSE.md) | Quien lee expedientes o asiste a audiencias | Latinismos, fórmulas, expresiones de audiencia, jerga y siglas | 411 |
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
@@ -38,7 +38,7 @@ Para añadir un término: agrégalo en el archivo de su materia con definición 
 **Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
 
 **[Inicio](../README.md)** · **[Índice](../curriculum/INDEX.md)** · **[Rutas por rol](../rutas/README.md)** ·
-**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Roadmap](../ROADMAP.md)** ·
+**[Glosario](../docs/GLOSARIO.md)** · **[Fuentes](../docs/FUENTES-OFICIALES.md)** · **[Reuniones](../docs/GESTION_DE_REUNIONES.md)** · **[Roadmap](../ROADMAP.md)** ·
 **[Cambios](../CHANGELOG.md)** · **[Contribuir](../CONTRIBUTING.md)** · **[Seguridad](../SECURITY.md)** ·
 **[Soporte](../SUPPORT.md)** · **[Licencias](../LICENSING_AUDIT.md)**
 
