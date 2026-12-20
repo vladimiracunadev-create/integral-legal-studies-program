@@ -3,9 +3,9 @@
 
 # 📖 Documentación
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -15,7 +15,7 @@
 <!-- cabecera:fin -->
 
 ## Para empezar
-[Empieza aquí](EMPIEZA-AQUI.md) · [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md) · [Guía del formador](GUIA_DEL_FORMADOR.md) · [Preguntas frecuentes](PREGUNTAS_FRECUENTES.md) · [Glosarios](GLOSARIO.md) · [Gestión de reuniones](GESTION_DE_REUNIONES.md) · [Catálogo de actuaciones](CATALOGO_ACTUACIONES.md) · [Auditoría LeyChile](AUDITORIA_LEYCHILE.md) · [Carreras jurídicas](CARRERAS_JURIDICAS.md)
+[Empieza aquí](EMPIEZA-AQUI.md) · [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md) · [Guía del formador](GUIA_DEL_FORMADOR.md) · [Preguntas frecuentes](PREGUNTAS_FRECUENTES.md) · [Glosarios](GLOSARIO.md) · [Gestión de reuniones](GESTION_DE_REUNIONES.md) · [Catálogo de actuaciones](CATALOGO_ACTUACIONES.md) · [Auditoría LeyChile](AUDITORIA_LEYCHILE.md) · [Carreras jurídicas](CARRERAS_JURIDICAS.md) · [Espacios y lenguaje en audiencias](ESPACIOS_Y_LENGUAJE_EN_AUDIENCIAS.md)
 
 ## El programa
 [Programa en una página](PROGRAMA.md) · [Alcance](ALCANCE.md) · [Pilares](PILARES.md) · [Rutas por rol](../rutas/README.md) · [Resumen de rutas](RUTAS_DE_APRENDIZAJE.md) · [Competencias](COMPETENCIAS.md) · [Matriz de cobertura](MATRIZ_COBERTURA.md)

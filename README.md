@@ -5,9 +5,9 @@
 ![Portada del programa: módulos, clases, rutas y laboratorios](assets/portada.svg)
 
 <!-- cifras:inicio -->
-## **2.005 clases · 95 módulos · 9 bloques**
+## **2.017 clases · 95 módulos · 9 bloques**
 
-[![Clases](https://img.shields.io/badge/clases-2.005%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-2.017%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
 <!-- cifras:fin -->
 
 **Programa integral de Derecho, justicia y práctica jurídica, con Chile como jurisdicción principal.**
@@ -122,13 +122,13 @@ flowchart LR
 | 33 | [Proceso penal: etapas y garantías](curriculum/modulos/modulo-33.md) | D | 35 | 0/35 en redacción o más |
 | 34 | [Litigación penal y juicio oral](curriculum/modulos/modulo-34.md) | D | 20 | 0/20 en redacción o más |
 | 35 | [Ministerio Público, defensa, querellante y víctima](curriculum/modulos/modulo-35.md) | D | 18 | 0/18 en redacción o más |
-| 36 | [Policías e investigación criminal](curriculum/modulos/modulo-36.md) | D | 18 | 0/18 en redacción o más |
-| 37 | [Criminalística y cadena de custodia](curriculum/modulos/modulo-37.md) | D | 17 | 0/17 en redacción o más |
+| 36 | [Policías e investigación criminal](curriculum/modulos/modulo-36.md) | D | 19 | 0/19 en redacción o más |
+| 37 | [Criminalística y cadena de custodia](curriculum/modulos/modulo-37.md) | D | 18 | 0/18 en redacción o más |
 | 38 | [Medicina legal y ciencias forenses](curriculum/modulos/modulo-38.md) | D | 18 | 0/18 en redacción o más |
 | 39 | [Psicología jurídica, victimología y criminología](curriculum/modulos/modulo-39.md) | D | 18 | 0/18 en redacción o más |
 | 40 | [Crimen organizado y delitos complejos](curriculum/modulos/modulo-40.md) | D | 16 | 0/16 en redacción o más |
-| 41 | [Delitos económicos, corrupción, lavado de activos y compliance](curriculum/modulos/modulo-41.md) | D | 33 | 0/33 en redacción o más |
-| 42 | [Ciberdelitos, OSINT y forensia digital](curriculum/modulos/modulo-42.md) | D | 22 | 0/22 en redacción o más |
+| 41 | [Delitos económicos, corrupción, lavado de activos y compliance](curriculum/modulos/modulo-41.md) | D | 34 | 0/34 en redacción o más |
+| 42 | [Ciberdelitos, OSINT y forensia digital](curriculum/modulos/modulo-42.md) | D | 25 | 0/25 en redacción o más |
 | 43 | [Responsabilidad penal adolescente y ejecución de penas](curriculum/modulos/modulo-43.md) | D | 17 | 0/17 en redacción o más |
 | 44 | [Derecho del trabajo individual](curriculum/modulos/modulo-44.md) | E | 32 | 0/32 en redacción o más |
 | 45 | [Derecho colectivo del trabajo](curriculum/modulos/modulo-45.md) | E | 17 | 0/17 en redacción o más |
@@ -160,15 +160,15 @@ flowchart LR
 | 71 | [Comercio internacional, inversión y arbitraje internacional](curriculum/modulos/modulo-71.md) | G | 19 | 0/19 en redacción o más |
 | 72 | [Derecho comparado: civil law y common law](curriculum/modulos/modulo-72.md) | G | 62 | 0/62 en redacción o más |
 | 73 | [Escritura jurídica y técnica legislativa](curriculum/modulos/modulo-73.md) | H | 22 | 0/22 en redacción o más |
-| 74 | [Oratoria, alegatos e interrogatorios](curriculum/modulos/modulo-74.md) | H | 21 | 0/21 en redacción o más |
+| 74 | [Oratoria, alegatos e interrogatorios](curriculum/modulos/modulo-74.md) | H | 24 | 0/24 en redacción o más |
 | 75 | [Teoría y estrategia de la prueba](curriculum/modulos/modulo-75.md) | H | 28 | 0/28 en redacción o más |
 | 76 | [Profesiones jurídicas y auxiliares de la justicia](curriculum/modulos/modulo-76.md) | H | 25 | 0/25 en redacción o más |
 | 77 | [Ética y deontología profesional](curriculum/modulos/modulo-77.md) | H | 17 | 0/17 en redacción o más |
 | 78 | [Gestión de estudio, clientes y legal operations](curriculum/modulos/modulo-78.md) | H | 35 | 0/35 en redacción o más |
-| 79 | [Administración de tribunales, diseño de cortes y Oficina Judicial Virtual](curriculum/modulos/modulo-79.md) | H | 14 | 0/14 en redacción o más |
+| 79 | [Administración de tribunales, diseño de cortes y Oficina Judicial Virtual](curriculum/modulos/modulo-79.md) | H | 16 | 0/16 en redacción o más |
 | 80 | [LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](curriculum/modulos/modulo-80.md) | H | 33 | 0/33 en redacción o más |
 | 81 | [Casos históricos, errores judiciales y crisis](curriculum/modulos/modulo-81.md) | H | 13 | 0/13 en redacción o más |
-| 82 | [Clínica jurídica y expedientes integrales](curriculum/modulos/modulo-82.md) | H | 39 | 0/39 en redacción o más |
+| 82 | [Clínica jurídica y expedientes integrales](curriculum/modulos/modulo-82.md) | H | 40 | 0/40 en redacción o más |
 | 83 | [Proyecto final: juicio, recursos, ejecución y actualización](curriculum/modulos/modulo-83.md) | H | 19 | 0/19 en redacción o más |
 | 84 | [Derecho electoral, partidos políticos y participación ciudadana](curriculum/modulos/modulo-84.md) | I | 18 | 0/18 en redacción o más |
 | 85 | [Pueblos indígenas y derecho](curriculum/modulos/modulo-85.md) | I | 16 | 0/16 en redacción o más |
@@ -292,6 +292,7 @@ El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.
 | 🗂️ [Casos y carpetas](cases/CASOS_Y_CARPETAS.md) | Reales documentados, ficticios y casos maestros que se reabren desde cada rol |
 | 💯 [Rúbrica de 100 puntos](assessments/RUBRICA.md) | Inventar autoridad o no verificar vigencia obliga a rehacer |
 | 📚 [Catálogo de actuaciones](docs/CATALOGO_ACTUACIONES.md) | 418 reuniones, audiencias y diligencias (Chile, EE. UU. y comparado), con su ubicación en el temario · [trazabilidad](docs/MATRIZ_TRAZABILIDAD.md) · [derecho comparado](docs/MATRIZ_COMPARADA.md) · [ciclo de un caso](docs/CICLO_DE_VIDA_DEL_CASO.md) · [glosario bilingüe](docs/GLOSARIO_BILINGUE.md) · [biblioteca documental](docs/BIBLIOTECA_DOCUMENTAL.md) · [casos y simulaciones](docs/CASOS_Y_SIMULACIONES.md) · [análisis audiovisual](docs/ANALISIS_AUDIOVISUAL.md) · [auditoría contra LeyChile](docs/AUDITORIA_LEYCHILE.md) |
+| 🗣️ [Espacios y lenguaje en audiencias](docs/ESPACIOS_Y_LENGUAJE_EN_AUDIENCIAS.md) | Cómo usar el espacio, la voz y las palabras en reuniones, audiencias, juicios, interrogatorios y actuaciones remotas; reglas concretas, `PENDIENTE DE VERIFICAR` |
 | 🧭 [Carreras jurídicas](docs/CARRERAS_JURIDICAS.md) | Cómo llegar a ser abogado y a los cargos del Poder Judicial, con requisitos verificados en el Código Orgánico de Tribunales; el resto, `PENDIENTE DE VERIFICAR` |
 | 🤝 [Gestión de reuniones](docs/GESTION_DE_REUNIONES.md) | Tipos de reuniones del abogado (cliente, contraparte, peritos, testigos, equipo, previas a audiencia), con agenda, preparación, acta y seguimiento |
 | 📖 [Tres glosarios](docs/GLOSARIO.md) | [Simple](docs/GLOSARIO_SIMPLE.md) para empezar, [jurídico](docs/GLOSARIO_JURIDICO.md) para profesionales y [vocabulario forense](docs/VOCABULARIO_FORENSE.md) con latinismos, fórmulas y siglas del foro |

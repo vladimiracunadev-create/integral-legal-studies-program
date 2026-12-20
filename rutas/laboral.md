@@ -3,9 +3,9 @@
 
 # 👷 Laboral
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -62,16 +62,16 @@ El programa te da la estructura y los casos ficticios. **No** te da experiencia 
 
 Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
-1. 📚 [**Módulo 44 — Derecho del trabajo individual**](../curriculum/modulos/modulo-44.md) (clases 911–942). Es el núcleo individual: subordinación, contratos, subcontratación y despido.
-   Clases clave: [0914 · Subordinación, dependencia y primacía de la realidad](../curriculum/modulos/modulo-44.md), [0927 · Subcontratación, suministro de trabajadores y responsabilidad del mandante](../curriculum/modulos/modulo-44.md), [0933 · Despido injustificado, indemnizaciones y tutela laboral](../curriculum/modulos/modulo-44.md)
-1. 📚 [**Módulo 45 — Derecho colectivo del trabajo**](../curriculum/modulos/modulo-45.md) (clases 943–959). Derechos colectivos y estándares de la OIT.
-   Clases clave: [0943 · Libertad sindical y estándares de la OIT](../curriculum/modulos/modulo-45.md), [0945 · Fuero sindical y protección de dirigentes](../curriculum/modulos/modulo-45.md), [0947 · Negociación colectiva: titulares y procedimiento reglado](../curriculum/modulos/modulo-45.md)
-1. 📚 [**Módulo 46 — Proceso laboral, seguridad social y riesgos del trabajo**](../curriculum/modulos/modulo-46.md) (clases 960–985). Proceso laboral, cobranza y seguridad social: cómo se hace efectivo el derecho.
-   Clases clave: [0962 · Procedimiento monitorio](../curriculum/modulos/modulo-46.md), [0964 · Prueba en el proceso laboral](../curriculum/modulos/modulo-46.md), [0972 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-46.md)
-1. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1263–1280). Discapacidad, personas mayores y migración: grupos con protección especial en el trabajo.
-   Clases clave: [1267 · Convención sobre los Derechos de las Personas con Discapacidad](../curriculum/modulos/modulo-61.md), [1269 · Accesibilidad universal y no discriminación](../curriculum/modulos/modulo-61.md), [1271 · Maltrato, cuidados y mandato de salvaguarda en la vejez](../curriculum/modulos/modulo-61.md)
-1. 📚 [**Módulo 87 — Previsión social y sistema de pensiones**](../curriculum/modulos/modulo-87.md) (clases 1862–1878). Cubre pensiones, salud previsional, cesantía y reclamaciones previsionales que acompañan la relación laboral.
-   Clases clave: [1864 · Sistema de capitalización individual y administradoras de fondos](../curriculum/modulos/modulo-87.md), [1866 · Pensión de vejez: requisitos, modalidades y retiro programado](../curriculum/modulos/modulo-87.md), [1873 · Reclamaciones previsionales y litigación ante tribunales](../curriculum/modulos/modulo-87.md)
+1. 📚 [**Módulo 44 — Derecho del trabajo individual**](../curriculum/modulos/modulo-44.md) (clases 917–948). Es el núcleo individual: subordinación, contratos, subcontratación y despido.
+   Clases clave: [0920 · Subordinación, dependencia y primacía de la realidad](../curriculum/modulos/modulo-44.md), [0933 · Subcontratación, suministro de trabajadores y responsabilidad del mandante](../curriculum/modulos/modulo-44.md), [0939 · Despido injustificado, indemnizaciones y tutela laboral](../curriculum/modulos/modulo-44.md)
+1. 📚 [**Módulo 45 — Derecho colectivo del trabajo**](../curriculum/modulos/modulo-45.md) (clases 949–965). Derechos colectivos y estándares de la OIT.
+   Clases clave: [0949 · Libertad sindical y estándares de la OIT](../curriculum/modulos/modulo-45.md), [0951 · Fuero sindical y protección de dirigentes](../curriculum/modulos/modulo-45.md), [0953 · Negociación colectiva: titulares y procedimiento reglado](../curriculum/modulos/modulo-45.md)
+1. 📚 [**Módulo 46 — Proceso laboral, seguridad social y riesgos del trabajo**](../curriculum/modulos/modulo-46.md) (clases 966–991). Proceso laboral, cobranza y seguridad social: cómo se hace efectivo el derecho.
+   Clases clave: [0968 · Procedimiento monitorio](../curriculum/modulos/modulo-46.md), [0970 · Prueba en el proceso laboral](../curriculum/modulos/modulo-46.md), [0978 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-46.md)
+1. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1269–1286). Discapacidad, personas mayores y migración: grupos con protección especial en el trabajo.
+   Clases clave: [1273 · Convención sobre los Derechos de las Personas con Discapacidad](../curriculum/modulos/modulo-61.md), [1275 · Accesibilidad universal y no discriminación](../curriculum/modulos/modulo-61.md), [1277 · Maltrato, cuidados y mandato de salvaguarda en la vejez](../curriculum/modulos/modulo-61.md)
+1. 📚 [**Módulo 87 — Previsión social y sistema de pensiones**](../curriculum/modulos/modulo-87.md) (clases 1874–1890). Cubre pensiones, salud previsional, cesantía y reclamaciones previsionales que acompañan la relación laboral.
+   Clases clave: [1876 · Sistema de capitalización individual y administradoras de fondos](../curriculum/modulos/modulo-87.md), [1878 · Pensión de vejez: requisitos, modalidades y retiro programado](../curriculum/modulos/modulo-87.md), [1885 · Reclamaciones previsionales y litigación ante tribunales](../curriculum/modulos/modulo-87.md)
 
 ### Ampliación
 

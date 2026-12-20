@@ -3,9 +3,9 @@
 
 # Módulo 86 · Género, no discriminación y violencia contra las mujeres
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 86](../../assets/modulos/modulo-86.svg)
 
-**Bloque I · Materias especiales y transversales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1845–1861 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1857–1873 · Jurisdicción principal: Chile
 
 [← Módulo 85](modulo-85.md) · [Módulo 87 →](modulo-87.md)
 
@@ -36,28 +36,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1845 | Igualdad formal, sustantiva y no discriminación | contenido | planificada |
-| 1846 | Categorías sospechosas y discriminación indirecta | contenido | planificada |
-| 1847 | Sexo, género y construcción jurídica de la diferencia | contenido | planificada |
-| 1848 | Perspectiva de género en el razonamiento judicial | contenido | planificada |
-| 1849 | Estereotipos de género y sesgos en la decisión judicial | contenido | planificada |
-| 1850 | Convención sobre eliminación de la discriminación contra la mujer | contenido | planificada |
-| 1851 | Convención de Belém do Pará y debida diligencia reforzada | contenido | planificada |
-| 1852 | Violencia de género: tipos y ámbitos de manifestación | contenido | planificada |
-| 1853 | Violencia en el ámbito de la pareja y medidas de protección | contenido | planificada |
-| 1854 | Femicidio y tratamiento penal de la violencia sexual | contenido | planificada |
-| 1855 | Acoso sexual y acoso laboral en el trabajo | contenido | planificada |
-| 1856 | Derechos sexuales y reproductivos en el derecho chileno | contenido | planificada |
-| 1857 | Diversidad sexual, identidad de género y reconocimiento legal | contenido | planificada |
-| 1858 | Institucionalidad de género y políticas públicas de igualdad | contenido | planificada |
-| 1859 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1860 | Evaluación aplicada | cierre | planificada |
-| 1861 | Integración y control de vigencia | cierre | planificada |
+| 1857 | Igualdad formal, sustantiva y no discriminación | contenido | planificada |
+| 1858 | Categorías sospechosas y discriminación indirecta | contenido | planificada |
+| 1859 | Sexo, género y construcción jurídica de la diferencia | contenido | planificada |
+| 1860 | Perspectiva de género en el razonamiento judicial | contenido | planificada |
+| 1861 | Estereotipos de género y sesgos en la decisión judicial | contenido | planificada |
+| 1862 | Convención sobre eliminación de la discriminación contra la mujer | contenido | planificada |
+| 1863 | Convención de Belém do Pará y debida diligencia reforzada | contenido | planificada |
+| 1864 | Violencia de género: tipos y ámbitos de manifestación | contenido | planificada |
+| 1865 | Violencia en el ámbito de la pareja y medidas de protección | contenido | planificada |
+| 1866 | Femicidio y tratamiento penal de la violencia sexual | contenido | planificada |
+| 1867 | Acoso sexual y acoso laboral en el trabajo | contenido | planificada |
+| 1868 | Derechos sexuales y reproductivos en el derecho chileno | contenido | planificada |
+| 1869 | Diversidad sexual, identidad de género y reconocimiento legal | contenido | planificada |
+| 1870 | Institucionalidad de género y políticas públicas de igualdad | contenido | planificada |
+| 1871 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1872 | Evaluación aplicada | cierre | planificada |
+| 1873 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1859. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1860, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1871. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1872, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

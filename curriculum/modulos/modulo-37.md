@@ -3,9 +3,9 @@
 
 # Módulo 37 · Criminalística y cadena de custodia
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 37](../../assets/modulos/modulo-37.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0770–0786 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0771–0788 · Jurisdicción principal: Chile
 
 [← Módulo 36](modulo-36.md) · [Módulo 38 →](modulo-38.md)
 
@@ -34,28 +34,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0770 | Fundamentos de la criminalística y principio de intercambio | contenido | planificada |
-| 0771 | Protocolo de actuación en el sitio del suceso | contenido | planificada |
-| 0772 | Protección y aislamiento de la escena | contenido | planificada |
-| 0773 | Observación, fijación fotográfica y planimétrica | contenido | planificada |
-| 0774 | Búsqueda, levantamiento y embalaje de evidencias | contenido | planificada |
-| 0775 | Cadena de custodia y su documentación | contenido | planificada |
-| 0776 | Dactiloscopía y huellas dactilares | contenido | planificada |
-| 0777 | Balística forense | contenido | planificada |
-| 0778 | Documentos dubitados y grafotecnia | contenido | planificada |
-| 0779 | Huellas de calzado y marcas de herramientas | contenido | planificada |
-| 0780 | Fibras, pelos y evidencias traza | contenido | planificada |
-| 0781 | Incendios y explosiones: investigación de origen | contenido | planificada |
-| 0782 | Accidentes de tránsito y reconstrucción | contenido | planificada |
-| 0783 | Informe pericial y valor probatorio de la evidencia | contenido | planificada |
-| 0784 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0785 | Evaluación aplicada | cierre | planificada |
-| 0786 | Integración y control de vigencia | cierre | planificada |
+| 0771 | Fundamentos de la criminalística y principio de intercambio | contenido | planificada |
+| 0772 | Protocolo de actuación en el sitio del suceso | contenido | planificada |
+| 0773 | Protección y aislamiento de la escena | contenido | planificada |
+| 0774 | Observación, fijación fotográfica y planimétrica | contenido | planificada |
+| 0775 | Búsqueda, levantamiento y embalaje de evidencias | contenido | planificada |
+| 0776 | Cadena de custodia y su documentación | contenido | planificada |
+| 0777 | Dactiloscopía y huellas dactilares | contenido | planificada |
+| 0778 | Balística forense | contenido | planificada |
+| 0779 | Documentos dubitados y grafotecnia | contenido | planificada |
+| 0780 | Huellas de calzado y marcas de herramientas | contenido | planificada |
+| 0781 | Fibras, pelos y evidencias traza | contenido | planificada |
+| 0782 | Incendios y explosiones: investigación de origen | contenido | planificada |
+| 0783 | Accidentes de tránsito y reconstrucción | contenido | planificada |
+| 0784 | Informe pericial y valor probatorio de la evidencia | contenido | planificada |
+| 0785 | Prueba visual: obtención, autenticación y análisis de imágenes y videos, metadatos y cadena de custodia | contenido | planificada |
+| 0786 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0787 | Evaluación aplicada | cierre | planificada |
+| 0788 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0784. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0785, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0786. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0787, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

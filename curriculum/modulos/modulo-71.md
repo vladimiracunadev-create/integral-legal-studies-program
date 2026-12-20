@@ -3,9 +3,9 @@
 
 # Módulo 71 · Comercio internacional, inversión y arbitraje internacional
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 71](../../assets/modulos/modulo-71.svg)
 
-**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1464–1482 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1470–1488 · Jurisdicción principal: Chile
 
 [← Módulo 70](modulo-70.md) · [Módulo 72 →](modulo-72.md)
 
@@ -36,30 +36,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1464 | Organización Mundial del Comercio y sus acuerdos | contenido | planificada |
-| 1465 | Tratados de libre comercio de Chile: panorama general | contenido | planificada |
-| 1466 | Aranceles, origen de las mercancías y aduanas | contenido | planificada |
-| 1467 | Contratos internacionales de compraventa de mercaderías | contenido | planificada |
-| 1468 | Incoterms y transporte internacional | contenido | planificada |
-| 1469 | Medios de pago y garantías en operaciones internacionales | contenido | planificada |
-| 1470 | Protección de la inversión extranjera y tratados de inversión | contenido | planificada |
-| 1471 | Solución de controversias entre inversionista y Estado | contenido | planificada |
-| 1472 | Arbitraje comercial internacional: convenio arbitral | contenido | planificada |
-| 1473 | Ley chilena de arbitraje comercial internacional: marco general | contenido | planificada |
-| 1474 | Convención de Nueva York sobre reconocimiento de laudos | contenido | planificada |
-| 1475 | Cumplimiento y anulación de laudos arbitrales | contenido | planificada |
-| 1476 | Responsabilidad social, sostenibilidad y cadenas de suministro internacionales | contenido | planificada |
-| 1477 | Negociación internacional y gestión de controversias entre partes de distintos países | contenido | planificada |
-| 1478 | Arbitraje nacional e internacional: instituciones, reglas y comparación | contenido | planificada |
-| 1479 | Zonas francas y otros regímenes aduaneros especiales: beneficios, control y deberes de los usuarios | contenido | planificada |
-| 1480 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1481 | Evaluación aplicada | cierre | planificada |
-| 1482 | Integración y control de vigencia | cierre | planificada |
+| 1470 | Organización Mundial del Comercio y sus acuerdos | contenido | planificada |
+| 1471 | Tratados de libre comercio de Chile: panorama general | contenido | planificada |
+| 1472 | Aranceles, origen de las mercancías y aduanas | contenido | planificada |
+| 1473 | Contratos internacionales de compraventa de mercaderías | contenido | planificada |
+| 1474 | Incoterms y transporte internacional | contenido | planificada |
+| 1475 | Medios de pago y garantías en operaciones internacionales | contenido | planificada |
+| 1476 | Protección de la inversión extranjera y tratados de inversión | contenido | planificada |
+| 1477 | Solución de controversias entre inversionista y Estado | contenido | planificada |
+| 1478 | Arbitraje comercial internacional: convenio arbitral | contenido | planificada |
+| 1479 | Ley chilena de arbitraje comercial internacional: marco general | contenido | planificada |
+| 1480 | Convención de Nueva York sobre reconocimiento de laudos | contenido | planificada |
+| 1481 | Cumplimiento y anulación de laudos arbitrales | contenido | planificada |
+| 1482 | Responsabilidad social, sostenibilidad y cadenas de suministro internacionales | contenido | planificada |
+| 1483 | Negociación internacional y gestión de controversias entre partes de distintos países | contenido | planificada |
+| 1484 | Arbitraje nacional e internacional: instituciones, reglas y comparación | contenido | planificada |
+| 1485 | Zonas francas y otros regímenes aduaneros especiales: beneficios, control y deberes de los usuarios | contenido | planificada |
+| 1486 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1487 | Evaluación aplicada | cierre | planificada |
+| 1488 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1480. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1481, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1486. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1487, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

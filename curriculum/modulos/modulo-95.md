@@ -3,9 +3,9 @@
 
 # Módulo 95 · Persuasión, retórica y comunicación jurídica
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 95](../../assets/modulos/modulo-95.svg)
 
-**Bloque I · Materias especiales y transversales** · 26 clases (23 de contenido y 3 de cierre) · Clases 1980–2005 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 26 clases (23 de contenido y 3 de cierre) · Clases 1992–2017 · Jurisdicción principal: Chile
 
 [← Módulo 94](modulo-94.md)  
 
@@ -37,37 +37,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1980 | Retórica clásica y su vigencia en el Derecho | contenido | planificada |
-| 1981 | Ethos, pathos y logos en el discurso jurídico | contenido | planificada |
-| 1982 | Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente | contenido | planificada |
-| 1983 | Narrativa del caso: hechos, personajes y coherencia | contenido | planificada |
-| 1984 | Estructura persuasiva del escrito y del alegato | contenido | planificada |
-| 1985 | Persuasión escrita: claridad, énfasis y economía del lenguaje | contenido | planificada |
-| 1986 | Presencia bajo presión: nervios, tiempo e imprevistos en audiencia | contenido | planificada |
-| 1987 | Entrevista inicial con el cliente: escucha, preguntas y expectativas | contenido | planificada |
-| 1988 | Explicar riesgos y alternativas al cliente en lenguaje claro | contenido | planificada |
-| 1989 | Negociación avanzada: intereses, alternativas y concesiones | contenido | planificada |
-| 1990 | Negociar con asimetría de poder y con partes difíciles | contenido | planificada |
-| 1991 | Comunicación pública y medios: hablar de un caso sin comprometerlo | contenido | planificada |
-| 1992 | Escalar un caso: recursos, instancias superiores y litigio estratégico | contenido | planificada |
-| 1993 | Incidencia, campañas y trabajo con comunidades y legisladores | contenido | planificada |
-| 1994 | Sesgos cognitivos y emociones de quien decide | contenido | planificada |
-| 1995 | Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal | contenido | planificada |
-| 1996 | Grupos focales jurídicos y pruebas de mensaje con público lego | contenido | planificada |
-| 1997 | Lluvia de ideas jurídica y planificación de escenarios | contenido | planificada |
-| 1998 | Revisión de los argumentos de la contraparte y de las vulnerabilidades propias | contenido | planificada |
-| 1999 | Preparación de argumentos y respuesta a escenarios inesperados | contenido | planificada |
-| 2000 | Gestión de crisis reputacional y comunicación corporativa | contenido | planificada |
-| 2001 | Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no | contenido | planificada |
-| 2002 | Redes sociales y causas en curso: conducta del abogado y del cliente | contenido | planificada |
-| 2003 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 2004 | Evaluación aplicada | cierre | planificada |
-| 2005 | Integración y control de vigencia | cierre | planificada |
+| 1992 | Retórica clásica y su vigencia en el Derecho | contenido | planificada |
+| 1993 | Ethos, pathos y logos en el discurso jurídico | contenido | planificada |
+| 1994 | Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente | contenido | planificada |
+| 1995 | Narrativa del caso: hechos, personajes y coherencia | contenido | planificada |
+| 1996 | Estructura persuasiva del escrito y del alegato | contenido | planificada |
+| 1997 | Persuasión escrita: claridad, énfasis y economía del lenguaje | contenido | planificada |
+| 1998 | Presencia bajo presión: nervios, tiempo e imprevistos en audiencia | contenido | planificada |
+| 1999 | Entrevista inicial con el cliente: escucha, preguntas y expectativas | contenido | planificada |
+| 2000 | Explicar riesgos y alternativas al cliente en lenguaje claro | contenido | planificada |
+| 2001 | Negociación avanzada: intereses, alternativas y concesiones | contenido | planificada |
+| 2002 | Negociar con asimetría de poder y con partes difíciles | contenido | planificada |
+| 2003 | Comunicación pública y medios: hablar de un caso sin comprometerlo | contenido | planificada |
+| 2004 | Escalar un caso: recursos, instancias superiores y litigio estratégico | contenido | planificada |
+| 2005 | Incidencia, campañas y trabajo con comunidades y legisladores | contenido | planificada |
+| 2006 | Sesgos cognitivos y emociones de quien decide | contenido | planificada |
+| 2007 | Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal | contenido | planificada |
+| 2008 | Grupos focales jurídicos y pruebas de mensaje con público lego | contenido | planificada |
+| 2009 | Lluvia de ideas jurídica y planificación de escenarios | contenido | planificada |
+| 2010 | Revisión de los argumentos de la contraparte y de las vulnerabilidades propias | contenido | planificada |
+| 2011 | Preparación de argumentos y respuesta a escenarios inesperados | contenido | planificada |
+| 2012 | Gestión de crisis reputacional y comunicación corporativa | contenido | planificada |
+| 2013 | Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no | contenido | planificada |
+| 2014 | Redes sociales y causas en curso: conducta del abogado y del cliente | contenido | planificada |
+| 2015 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 2016 | Evaluación aplicada | cierre | planificada |
+| 2017 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 2003. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 2004, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 2015. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 2016, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

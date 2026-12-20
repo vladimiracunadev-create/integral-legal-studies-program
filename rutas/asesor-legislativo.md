@@ -3,9 +3,9 @@
 
 # 📜 Asesor legislativo
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -77,12 +77,12 @@ El programa **no** te da experiencia en el Congreso real, ni contactos, ni la se
    Clases clave: [0183 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [0209 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [0212 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md)
 5. 📚 [**Módulo 16 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-16.md) (clases 269–282). Transparencia, datos personales y gobierno abierto: lo que toda ley moderna debe considerar.
    Clases clave: [0269 · Principio de transparencia y publicidad](../curriculum/modulos/modulo-16.md), [0273 · Derecho a la protección de datos personales](../curriculum/modulos/modulo-16.md), [0276 · Gobierno abierto y datos abiertos](../curriculum/modulos/modulo-16.md)
-6. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1545–1566). Técnica legislativa: estructura del proyecto, definiciones, remisiones y revisión de calidad.
-   Clases clave: [1557 · Técnica legislativa: estructura de un proyecto de ley](../curriculum/modulos/modulo-73.md), [1558 · Definiciones, remisiones y coherencia normativa en la redacción de leyes](../curriculum/modulos/modulo-73.md), [1559 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-73.md)
-7. 📚 [**Módulo 84 — Derecho electoral, partidos políticos y participación ciudadana**](../curriculum/modulos/modulo-84.md) (clases 1811–1828). Ordena las reglas electorales y de financiamiento de la política, base de muchas reformas.
-   Clases clave: [1815 · Tribunal Calificador de Elecciones y tribunales electorales regionales](../curriculum/modulos/modulo-84.md), [1816 · Reclamaciones, calificación y escrutinio de elecciones](../curriculum/modulos/modulo-84.md), [1818 · Financiamiento público y privado de la política](../curriculum/modulos/modulo-84.md)
-8. 📚 [**Módulo 91 — Análisis económico del Derecho y políticas públicas**](../curriculum/modulos/modulo-91.md) (clases 1921–1935). Entrega herramientas de análisis costo-beneficio y evaluación de impacto regulatorio para diseñar normas.
-   Clases clave: [1921 · Fundamentos del análisis económico del Derecho](../curriculum/modulos/modulo-91.md), [1929 · Análisis costo-beneficio de normas y proyectos](../curriculum/modulos/modulo-91.md), [1930 · Evaluación de impacto regulatorio y mejora regulatoria](../curriculum/modulos/modulo-91.md)
+6. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1551–1572). Técnica legislativa: estructura del proyecto, definiciones, remisiones y revisión de calidad.
+   Clases clave: [1563 · Técnica legislativa: estructura de un proyecto de ley](../curriculum/modulos/modulo-73.md), [1564 · Definiciones, remisiones y coherencia normativa en la redacción de leyes](../curriculum/modulos/modulo-73.md), [1565 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-73.md)
+7. 📚 [**Módulo 84 — Derecho electoral, partidos políticos y participación ciudadana**](../curriculum/modulos/modulo-84.md) (clases 1823–1840). Ordena las reglas electorales y de financiamiento de la política, base de muchas reformas.
+   Clases clave: [1827 · Tribunal Calificador de Elecciones y tribunales electorales regionales](../curriculum/modulos/modulo-84.md), [1828 · Reclamaciones, calificación y escrutinio de elecciones](../curriculum/modulos/modulo-84.md), [1830 · Financiamiento público y privado de la política](../curriculum/modulos/modulo-84.md)
+8. 📚 [**Módulo 91 — Análisis económico del Derecho y políticas públicas**](../curriculum/modulos/modulo-91.md) (clases 1933–1947). Entrega herramientas de análisis costo-beneficio y evaluación de impacto regulatorio para diseñar normas.
+   Clases clave: [1933 · Fundamentos del análisis económico del Derecho](../curriculum/modulos/modulo-91.md), [1941 · Análisis costo-beneficio de normas y proyectos](../curriculum/modulos/modulo-91.md), [1942 · Evaluación de impacto regulatorio y mejora regulatoria](../curriculum/modulos/modulo-91.md)
 
 ### Ampliación
 

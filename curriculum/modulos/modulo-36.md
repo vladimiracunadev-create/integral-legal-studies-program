@@ -3,9 +3,9 @@
 
 # Módulo 36 · Policías e investigación criminal
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 36](../../assets/modulos/modulo-36.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0752–0769 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 19 clases (16 de contenido y 3 de cierre) · Clases 0752–0770 · Jurisdicción principal: Chile
 
 [← Módulo 35](modulo-35.md) · [Módulo 37 →](modulo-37.md)
 
@@ -49,14 +49,15 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0764 | Responsabilidad de las policías: uso de la fuerza, control interno y control externo | contenido | planificada |
 | 0765 | Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación | contenido | planificada |
 | 0766 | Tortura y apremios ilegítimos: tipificación, investigación y prueba | contenido | planificada |
-| 0767 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0768 | Evaluación aplicada | cierre | planificada |
-| 0769 | Integración y control de vigencia | cierre | planificada |
+| 0767 | Espacio de entrevista e interrogatorio: condiciones de la sala, registro audiovisual y presencia del defensor | contenido | planificada |
+| 0768 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0769 | Evaluación aplicada | cierre | planificada |
+| 0770 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0767. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0768, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0768. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0769, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

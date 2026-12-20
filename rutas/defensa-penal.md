@@ -3,9 +3,9 @@
 
 # 🛡️ Defensa penal
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -78,14 +78,14 @@ Todo recorrido parte de la base común: los módulos [01](../curriculum/modulos/
    Clases clave: [0716 · Examen directo de testigos](../curriculum/modulos/modulo-34.md), [0718 · Objeciones y control de la prueba](../curriculum/modulos/modulo-34.md), [0722 · Valoración de la prueba y sana crítica](../curriculum/modulos/modulo-34.md), [0726 · Recursos: nulidad penal y apelación](../curriculum/modulos/modulo-34.md)
 6. 📚 [**Módulo 35 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-35.md) (clases 734–751). Define tu rol frente al fiscal, el querellante y la víctima.
    Clases clave: [0738 · Derecho a la defensa y asistencia letrada](../curriculum/modulos/modulo-35.md), [0740 · Querellante y su intervención en el proceso](../curriculum/modulos/modulo-35.md), [0744 · Reparación a la víctima y acción civil](../curriculum/modulos/modulo-35.md)
-7. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 805–822). Ayuda a entender peritajes psicológicos, credibilidad de relatos y declaración de menores.
-   Clases clave: [0813 · Peritajes psicológicos y psiquiátricos forenses](../curriculum/modulos/modulo-39.md), [0815 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [0817 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
-8. 📚 [**Módulo 43 — Responsabilidad penal adolescente y ejecución de penas**](../curriculum/modulos/modulo-43.md) (clases 894–910). Cubre responsabilidad penal adolescente, derechos de personas privadas de libertad y ejecución de penas.
-   Clases clave: [0894 · Sistema de responsabilidad penal adolescente: principios](../curriculum/modulos/modulo-43.md), [0898 · Derechos de las personas privadas de libertad](../curriculum/modulos/modulo-43.md), [0900 · Cumplimiento de penas sustitutivas y su control](../curriculum/modulos/modulo-43.md), [0902 · Indultos y eliminación de antecedentes](../curriculum/modulos/modulo-43.md)
-9. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1567–1587). Oratoria, objeciones y alegato.
-   Clases clave: [1569 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [1573 · Objeciones durante el interrogatorio](../curriculum/modulos/modulo-74.md), [1575 · Técnica del alegato de clausura](../curriculum/modulos/modulo-74.md), [1577 · Negociación y conversación con la contraparte](../curriculum/modulos/modulo-74.md)
-10. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1588–1615). Para atacar la prueba de cargo y construir la propia.
-   Clases clave: [1591 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1597 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1600 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md), [1603 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-75.md)
+7. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 807–824). Ayuda a entender peritajes psicológicos, credibilidad de relatos y declaración de menores.
+   Clases clave: [0815 · Peritajes psicológicos y psiquiátricos forenses](../curriculum/modulos/modulo-39.md), [0817 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [0819 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
+8. 📚 [**Módulo 43 — Responsabilidad penal adolescente y ejecución de penas**](../curriculum/modulos/modulo-43.md) (clases 900–916). Cubre responsabilidad penal adolescente, derechos de personas privadas de libertad y ejecución de penas.
+   Clases clave: [0900 · Sistema de responsabilidad penal adolescente: principios](../curriculum/modulos/modulo-43.md), [0904 · Derechos de las personas privadas de libertad](../curriculum/modulos/modulo-43.md), [0906 · Cumplimiento de penas sustitutivas y su control](../curriculum/modulos/modulo-43.md), [0908 · Indultos y eliminación de antecedentes](../curriculum/modulos/modulo-43.md)
+9. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1573–1596). Oratoria, objeciones y alegato.
+   Clases clave: [1575 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [1579 · Objeciones durante el interrogatorio](../curriculum/modulos/modulo-74.md), [1581 · Técnica del alegato de clausura](../curriculum/modulos/modulo-74.md), [1583 · Negociación y conversación con la contraparte](../curriculum/modulos/modulo-74.md)
+10. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1597–1624). Para atacar la prueba de cargo y construir la propia.
+   Clases clave: [1600 · Sistemas de valoración: prueba legal, libre y sana crítica](../curriculum/modulos/modulo-75.md), [1606 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1609 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md), [1612 · Diseño de una estrategia probatoria a partir de la teoría del caso](../curriculum/modulos/modulo-75.md)
 
 ### Ampliación
 

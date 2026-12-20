@@ -3,9 +3,9 @@
 
 # Módulo 65 · Deporte, alimentos, agricultura y turismo
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 65](../../assets/modulos/modulo-65.svg)
 
-**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1339–1355 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1345–1361 · Jurisdicción principal: Chile
 
 [← Módulo 64](modulo-64.md) · [Módulo 66 →](modulo-66.md)
 
@@ -36,28 +36,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1339 | Ley del Deporte e institucionalidad deportiva | contenido | planificada |
-| 1340 | Contrato de trabajo del deportista profesional | contenido | planificada |
-| 1341 | Violencia en los estadios y régimen disciplinario deportivo | contenido | planificada |
-| 1342 | Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte | contenido | planificada |
-| 1343 | Reglamento Sanitario de los Alimentos y fiscalización | contenido | planificada |
-| 1344 | Etiquetado de alimentos y protección del consumidor | contenido | planificada |
-| 1345 | Servicio Agrícola y Ganadero y sanidad vegetal y animal | contenido | planificada |
-| 1346 | Contratos agrarios y tenencia de tierras rurales | contenido | planificada |
-| 1347 | Turismo: Servicio Nacional de Turismo y prestadores de servicios | contenido | planificada |
-| 1348 | Contrato de hospedaje y paquetes turísticos | contenido | planificada |
-| 1349 | Derecho agrario: propiedad rural, riego y uso del suelo rural | contenido | planificada |
-| 1350 | Reforma agraria, regularización de tierras y propiedad rural en la historia chilena | contenido | planificada |
-| 1351 | Riego y aguas de uso agrícola | contenido | planificada |
-| 1352 | Institucionalidad cultural y fomento de las artes: financiamiento y concursos | contenido | planificada |
-| 1353 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1354 | Evaluación aplicada | cierre | planificada |
-| 1355 | Integración y control de vigencia | cierre | planificada |
+| 1345 | Ley del Deporte e institucionalidad deportiva | contenido | planificada |
+| 1346 | Contrato de trabajo del deportista profesional | contenido | planificada |
+| 1347 | Violencia en los estadios y régimen disciplinario deportivo | contenido | planificada |
+| 1348 | Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte | contenido | planificada |
+| 1349 | Reglamento Sanitario de los Alimentos y fiscalización | contenido | planificada |
+| 1350 | Etiquetado de alimentos y protección del consumidor | contenido | planificada |
+| 1351 | Servicio Agrícola y Ganadero y sanidad vegetal y animal | contenido | planificada |
+| 1352 | Contratos agrarios y tenencia de tierras rurales | contenido | planificada |
+| 1353 | Turismo: Servicio Nacional de Turismo y prestadores de servicios | contenido | planificada |
+| 1354 | Contrato de hospedaje y paquetes turísticos | contenido | planificada |
+| 1355 | Derecho agrario: propiedad rural, riego y uso del suelo rural | contenido | planificada |
+| 1356 | Reforma agraria, regularización de tierras y propiedad rural en la historia chilena | contenido | planificada |
+| 1357 | Riego y aguas de uso agrícola | contenido | planificada |
+| 1358 | Institucionalidad cultural y fomento de las artes: financiamiento y concursos | contenido | planificada |
+| 1359 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1360 | Evaluación aplicada | cierre | planificada |
+| 1361 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1353. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1354, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1359. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1360, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

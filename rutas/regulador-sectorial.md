@@ -3,9 +3,9 @@
 
 # 🔎 Abogado de superintendencias y reguladores
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -69,14 +69,14 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [0209 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [0210 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0212 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0221 · Servicios públicos regulados: tarifas, concesionarias y derechos del usuario](../curriculum/modulos/modulo-13.md)
 2. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 228–246). Es el módulo propio del rol: potestad sancionadora, garantías y órganos fiscalizadores.
    Clases clave: [0228 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-14.md), [0230 · Tipicidad y legalidad de las infracciones](../curriculum/modulos/modulo-14.md), [0231 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md), [0232 · Superintendencias y órganos fiscalizadores](../curriculum/modulos/modulo-14.md)
-3. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 1128–1148). Ubica a los reguladores del sistema financiero y sus facultades.
-   Clases clave: [1128 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-54.md), [1140 · Comisión para el Mercado Financiero: facultades sancionatorias](../curriculum/modulos/modulo-54.md), [1141 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-54.md)
-4. 📚 [**Módulo 55 — Seguros**](../curriculum/modulos/modulo-55.md) (clases 1149–1160). Explica el contrato de seguro y la supervisión del sector.
-   Clases clave: [1149 · Contrato de seguro: elementos y clasificación](../curriculum/modulos/modulo-55.md), [1155 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md), [1156 · Corredores, liquidadores y supervisión de aseguradoras](../curriculum/modulos/modulo-55.md)
-5. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 1161–1181). Cubre competencia y consumo: dos formas de regular mercados.
-   Clases clave: [1161 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-56.md), [1167 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia](../curriculum/modulos/modulo-56.md), [1170 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md), [1173 · Servicio Nacional del Consumidor y procedimientos de defensa](../curriculum/modulos/modulo-56.md)
-6. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 1182–1202). Muestra un sistema completo de evaluación, fiscalización y sanción.
-   Clases clave: [1185 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia](../curriculum/modulos/modulo-57.md), [1192 · Fiscalización y sanción por la Superintendencia del Medio Ambiente](../curriculum/modulos/modulo-57.md), [1193 · Programas de cumplimiento y autodenuncia](../curriculum/modulos/modulo-57.md)
+3. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 1134–1154). Ubica a los reguladores del sistema financiero y sus facultades.
+   Clases clave: [1134 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-54.md), [1146 · Comisión para el Mercado Financiero: facultades sancionatorias](../curriculum/modulos/modulo-54.md), [1147 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-54.md)
+4. 📚 [**Módulo 55 — Seguros**](../curriculum/modulos/modulo-55.md) (clases 1155–1166). Explica el contrato de seguro y la supervisión del sector.
+   Clases clave: [1155 · Contrato de seguro: elementos y clasificación](../curriculum/modulos/modulo-55.md), [1161 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md), [1162 · Corredores, liquidadores y supervisión de aseguradoras](../curriculum/modulos/modulo-55.md)
+5. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 1167–1187). Cubre competencia y consumo: dos formas de regular mercados.
+   Clases clave: [1167 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-56.md), [1173 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia](../curriculum/modulos/modulo-56.md), [1176 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md), [1179 · Servicio Nacional del Consumidor y procedimientos de defensa](../curriculum/modulos/modulo-56.md)
+6. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 1188–1208). Muestra un sistema completo de evaluación, fiscalización y sanción.
+   Clases clave: [1191 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia](../curriculum/modulos/modulo-57.md), [1198 · Fiscalización y sanción por la Superintendencia del Medio Ambiente](../curriculum/modulos/modulo-57.md), [1199 · Programas de cumplimiento y autodenuncia](../curriculum/modulos/modulo-57.md)
 
 ### Ampliación
 

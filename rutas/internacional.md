@@ -3,9 +3,9 @@
 
 # 🌎 Internacional y derechos humanos
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,20 +65,20 @@ El programa **no** te da práctica ante órganos internacionales, ni dominio de 
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 66 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-66.md) (clases 1356–1374). Es la puerta de entrada a los comités, observaciones generales y procedimientos universales que Chile reconoce.
-   Clases clave: [1358 · Pacto Internacional de Derechos Civiles y Políticos](../curriculum/modulos/modulo-66.md), [1363 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-66.md), [1368 · Incorporación de tratados de derechos humanos en Chile](../curriculum/modulos/modulo-66.md)
-2. 📚 [**Módulo 67 — Derechos humanos: sistema interamericano**](../curriculum/modulos/modulo-67.md) (clases 1375–1393). Cubre la ruta regional: petición, medidas cautelares, Corte y control de convencionalidad.
-   Clases clave: [1377 · Convención Americana sobre Derechos Humanos: estructura y derechos](../curriculum/modulos/modulo-67.md), [1380 · Procedimiento de petición individual ante la Comisión](../curriculum/modulos/modulo-67.md), [1386 · Control de convencionalidad](../curriculum/modulos/modulo-67.md)
-3. 📚 [**Módulo 68 — Derecho internacional público y tratados**](../curriculum/modulos/modulo-68.md) (clases 1394–1418). Te da las reglas de los tratados y la responsabilidad del Estado, base de todo lo demás.
-   Clases clave: [1398 · Convención de Viena sobre el Derecho de los Tratados](../curriculum/modulos/modulo-68.md), [1402 · Procedimiento de aprobación y ratificación de tratados en Chile](../curriculum/modulos/modulo-68.md), [1404 · Responsabilidad internacional del Estado](../curriculum/modulos/modulo-68.md)
-4. 📚 [**Módulo 69 — Derecho internacional privado y cooperación judicial**](../curriculum/modulos/modulo-69.md) (clases 1419–1441). Resuelve los casos con elemento extranjero: ley aplicable, exhortos y exequátur.
-   Clases clave: [1420 · Conflictos de leyes y puntos de conexión](../curriculum/modulos/modulo-69.md), [1424 · Exhorto internacional y cartas rogatorias](../curriculum/modulos/modulo-69.md), [1427 · Reconocimiento y ejecución de sentencias extranjeras (exequátur)](../curriculum/modulos/modulo-69.md)
-5. 📚 [**Módulo 70 — Derecho penal internacional y derecho humanitario**](../curriculum/modulos/modulo-70.md) (clases 1442–1463). Marco de los crímenes internacionales y del derecho humanitario, y su recepción en Chile.
-   Clases clave: [1443 · Estatuto de Roma y la Corte Penal Internacional](../curriculum/modulos/modulo-70.md), [1447 · Principio de complementariedad y jurisdicción universal](../curriculum/modulos/modulo-70.md), [1454 · Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general](../curriculum/modulos/modulo-70.md)
-6. 📚 [**Módulo 71 — Comercio internacional, inversión y arbitraje internacional**](../curriculum/modulos/modulo-71.md) (clases 1464–1482). Conecta tratados con operaciones reales: comercio, inversión y laudos.
-   Clases clave: [1470 · Protección de la inversión extranjera y tratados de inversión](../curriculum/modulos/modulo-71.md), [1472 · Arbitraje comercial internacional: convenio arbitral](../curriculum/modulos/modulo-71.md), [1474 · Convención de Nueva York sobre reconocimiento de laudos](../curriculum/modulos/modulo-71.md)
-7. 📚 [**Módulo 72 — Derecho comparado: civil law y common law**](../curriculum/modulos/modulo-72.md) (clases 1483–1544). Enseña a comparar sistemas con método y a usar derecho extranjero sin forzarlo.
-   Clases clave: [1483 · Objeto y método del derecho comparado](../curriculum/modulos/modulo-72.md), [1489 · Precedente y jurisprudencia en civil law y common law](../curriculum/modulos/modulo-72.md), [1494 · Uso responsable del derecho extranjero en argumentación jurídica](../curriculum/modulos/modulo-72.md)
+1. 📚 [**Módulo 66 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-66.md) (clases 1362–1380). Es la puerta de entrada a los comités, observaciones generales y procedimientos universales que Chile reconoce.
+   Clases clave: [1364 · Pacto Internacional de Derechos Civiles y Políticos](../curriculum/modulos/modulo-66.md), [1369 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-66.md), [1374 · Incorporación de tratados de derechos humanos en Chile](../curriculum/modulos/modulo-66.md)
+2. 📚 [**Módulo 67 — Derechos humanos: sistema interamericano**](../curriculum/modulos/modulo-67.md) (clases 1381–1399). Cubre la ruta regional: petición, medidas cautelares, Corte y control de convencionalidad.
+   Clases clave: [1383 · Convención Americana sobre Derechos Humanos: estructura y derechos](../curriculum/modulos/modulo-67.md), [1386 · Procedimiento de petición individual ante la Comisión](../curriculum/modulos/modulo-67.md), [1392 · Control de convencionalidad](../curriculum/modulos/modulo-67.md)
+3. 📚 [**Módulo 68 — Derecho internacional público y tratados**](../curriculum/modulos/modulo-68.md) (clases 1400–1424). Te da las reglas de los tratados y la responsabilidad del Estado, base de todo lo demás.
+   Clases clave: [1404 · Convención de Viena sobre el Derecho de los Tratados](../curriculum/modulos/modulo-68.md), [1408 · Procedimiento de aprobación y ratificación de tratados en Chile](../curriculum/modulos/modulo-68.md), [1410 · Responsabilidad internacional del Estado](../curriculum/modulos/modulo-68.md)
+4. 📚 [**Módulo 69 — Derecho internacional privado y cooperación judicial**](../curriculum/modulos/modulo-69.md) (clases 1425–1447). Resuelve los casos con elemento extranjero: ley aplicable, exhortos y exequátur.
+   Clases clave: [1426 · Conflictos de leyes y puntos de conexión](../curriculum/modulos/modulo-69.md), [1430 · Exhorto internacional y cartas rogatorias](../curriculum/modulos/modulo-69.md), [1433 · Reconocimiento y ejecución de sentencias extranjeras (exequátur)](../curriculum/modulos/modulo-69.md)
+5. 📚 [**Módulo 70 — Derecho penal internacional y derecho humanitario**](../curriculum/modulos/modulo-70.md) (clases 1448–1469). Marco de los crímenes internacionales y del derecho humanitario, y su recepción en Chile.
+   Clases clave: [1449 · Estatuto de Roma y la Corte Penal Internacional](../curriculum/modulos/modulo-70.md), [1453 · Principio de complementariedad y jurisdicción universal](../curriculum/modulos/modulo-70.md), [1460 · Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general](../curriculum/modulos/modulo-70.md)
+6. 📚 [**Módulo 71 — Comercio internacional, inversión y arbitraje internacional**](../curriculum/modulos/modulo-71.md) (clases 1470–1488). Conecta tratados con operaciones reales: comercio, inversión y laudos.
+   Clases clave: [1476 · Protección de la inversión extranjera y tratados de inversión](../curriculum/modulos/modulo-71.md), [1478 · Arbitraje comercial internacional: convenio arbitral](../curriculum/modulos/modulo-71.md), [1480 · Convención de Nueva York sobre reconocimiento de laudos](../curriculum/modulos/modulo-71.md)
+7. 📚 [**Módulo 72 — Derecho comparado: civil law y common law**](../curriculum/modulos/modulo-72.md) (clases 1489–1550). Enseña a comparar sistemas con método y a usar derecho extranjero sin forzarlo.
+   Clases clave: [1489 · Objeto y método del derecho comparado](../curriculum/modulos/modulo-72.md), [1495 · Precedente y jurisprudencia en civil law y common law](../curriculum/modulos/modulo-72.md), [1500 · Uso responsable del derecho extranjero en argumentación jurídica](../curriculum/modulos/modulo-72.md)
 
 ### Ampliación
 

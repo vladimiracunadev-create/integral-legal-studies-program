@@ -3,9 +3,9 @@
 
 # Bloque D · Penal, investigación y ciencias forenses
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -194,6 +194,7 @@ Prerrequisitos: 33
 - Responsabilidad de las policías: uso de la fuerza, control interno y control externo
 - Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación
 - Tortura y apremios ilegítimos: tipificación, investigación y prueba
+- Espacio de entrevista e interrogatorio: condiciones de la sala, registro audiovisual y presencia del defensor
 
 ## 37 · Criminalística y cadena de custodia
 Objetivo: Aplicar los principios de la criminalística en la escena del delito y asegurar la integridad de la evidencia.
@@ -212,6 +213,7 @@ Prerrequisitos: 36
 - Incendios y explosiones: investigación de origen
 - Accidentes de tránsito y reconstrucción
 - Informe pericial y valor probatorio de la evidencia
+- Prueba visual: obtención, autenticación y análisis de imágenes y videos, metadatos y cadena de custodia
 
 ## 38 · Medicina legal y ciencias forenses
 Objetivo: Comprender el aporte de la medicina legal y las ciencias forenses a la prueba pericial.
@@ -301,6 +303,7 @@ Prerrequisitos: 30, 32, 33
 - Riesgos de corrupción en el sistema de justicia y las policías: prevención y controles
 - Recuperación de activos, decomiso y cooperación en casos de corrupción
 - Leyes anticorrupción con efecto extraterritorial: Estados Unidos y Reino Unido frente al cohecho de funcionario extranjero
+- Datos bancarios en la investigación: reserva bancaria, levantamiento judicial y rastreo de fondos
 
 ## 42 · Ciberdelitos, OSINT y forensia digital
 Objetivo: Abordar la criminalidad informática y las técnicas de investigación y prueba digital.
@@ -324,6 +327,9 @@ Prerrequisitos: 33, 37
 - Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)
 - Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores
 - Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua
+- Software de análisis en las investigaciones: análisis de vínculos, cruce de datos y gestión de casos, y sus límites legales
+- Fraude con tarjetas y banca en línea: modalidades, investigación y reclamo de la víctima
+- Usurpación de identidad: modalidades, investigación, prueba y reparación de la víctima
 
 ## 43 · Responsabilidad penal adolescente y ejecución de penas
 Objetivo: Conocer el sistema penal juvenil y el régimen de cumplimiento y control de las penas.

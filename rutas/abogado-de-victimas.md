@@ -3,9 +3,9 @@
 
 # 🕊️ Abogado de víctimas y querellante
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -73,10 +73,10 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [0685 · Inicio del procedimiento: denuncia y querella](../curriculum/modulos/modulo-33.md), [0688 · Formalización de la investigación](../curriculum/modulos/modulo-33.md), [0696 · Salidas alternativas: suspensión condicional del procedimiento](../curriculum/modulos/modulo-33.md), [0697 · Acuerdos reparatorios](../curriculum/modulos/modulo-33.md)
 4. 📚 [**Módulo 35 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-35.md) (clases 734–751). Es el módulo propio del rol: querellante, derechos de la víctima y reparación.
    Clases clave: [0740 · Querellante y su intervención en el proceso](../curriculum/modulos/modulo-35.md), [0741 · Derechos de la víctima en el proceso penal](../curriculum/modulos/modulo-35.md), [0743 · Medidas de protección de víctimas y testigos](../curriculum/modulos/modulo-35.md), [0744 · Reparación a la víctima y acción civil](../curriculum/modulos/modulo-35.md)
-5. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 805–822). Explica cómo se vive el delito y por qué el proceso puede dañar de nuevo.
-   Clases clave: [0810 · Victimología y tipologías de víctimas](../curriculum/modulos/modulo-39.md), [0811 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0815 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md)
-6. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1845–1861). Aporta la perspectiva de género y la debida diligencia reforzada.
-   Clases clave: [1849 · Estereotipos de género y sesgos en la decisión judicial](../curriculum/modulos/modulo-86.md), [1851 · Convención de Belém do Pará y debida diligencia reforzada](../curriculum/modulos/modulo-86.md), [1853 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-86.md)
+5. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 807–824). Explica cómo se vive el delito y por qué el proceso puede dañar de nuevo.
+   Clases clave: [0812 · Victimología y tipologías de víctimas](../curriculum/modulos/modulo-39.md), [0813 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0817 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md)
+6. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1857–1873). Aporta la perspectiva de género y la debida diligencia reforzada.
+   Clases clave: [1861 · Estereotipos de género y sesgos en la decisión judicial](../curriculum/modulos/modulo-86.md), [1863 · Convención de Belém do Pará y debida diligencia reforzada](../curriculum/modulos/modulo-86.md), [1865 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-86.md)
 
 ### Ampliación
 

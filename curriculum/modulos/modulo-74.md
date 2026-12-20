@@ -3,9 +3,9 @@
 
 # Módulo 74 · Oratoria, alegatos e interrogatorios
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 74](../../assets/modulos/modulo-74.svg)
 
-**Bloque H · Práctica profesional** · 21 clases (18 de contenido y 3 de cierre) · Clases 1567–1587 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 24 clases (21 de contenido y 3 de cierre) · Clases 1573–1596 · Jurisdicción principal: Chile
 
 [← Módulo 73](modulo-73.md) · [Módulo 75 →](modulo-75.md)
 
@@ -34,32 +34,35 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1567 | Fundamentos de la oratoria forense | contenido | planificada |
-| 1568 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
-| 1569 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
-| 1570 | Técnica del alegato de apertura | contenido | planificada |
-| 1571 | Examen directo del testigo | contenido | planificada |
-| 1572 | Contraexamen y técnicas de confrontación | contenido | planificada |
-| 1573 | Objeciones durante el interrogatorio | contenido | planificada |
-| 1574 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
-| 1575 | Técnica del alegato de clausura | contenido | planificada |
-| 1576 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
-| 1577 | Negociación y conversación con la contraparte | contenido | planificada |
-| 1578 | Mediación comunitaria y facilitación de conflictos vecinales | contenido | planificada |
-| 1579 | Intervención en audiencias telemáticas | contenido | planificada |
-| 1580 | Deposición en la práctica: preparación del deponente y defensa de la deposición | contenido | planificada |
-| 1581 | Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones | contenido | planificada |
-| 1582 | Preparación de peritos: informe, exposición y contraexamen | contenido | planificada |
-| 1583 | Taller de interrogatorio directo y contrainterrogatorio con retroalimentación | contenido | planificada |
-| 1584 | Ensayo de alegatos de apertura y de clausura con retroalimentación | contenido | planificada |
-| 1585 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1586 | Evaluación aplicada | cierre | planificada |
-| 1587 | Integración y control de vigencia | cierre | planificada |
+| 1573 | Fundamentos de la oratoria forense | contenido | planificada |
+| 1574 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
+| 1575 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
+| 1576 | Técnica del alegato de apertura | contenido | planificada |
+| 1577 | Examen directo del testigo | contenido | planificada |
+| 1578 | Contraexamen y técnicas de confrontación | contenido | planificada |
+| 1579 | Objeciones durante el interrogatorio | contenido | planificada |
+| 1580 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
+| 1581 | Técnica del alegato de clausura | contenido | planificada |
+| 1582 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
+| 1583 | Negociación y conversación con la contraparte | contenido | planificada |
+| 1584 | Mediación comunitaria y facilitación de conflictos vecinales | contenido | planificada |
+| 1585 | Intervención en audiencias telemáticas | contenido | planificada |
+| 1586 | Deposición en la práctica: preparación del deponente y defensa de la deposición | contenido | planificada |
+| 1587 | Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones | contenido | planificada |
+| 1588 | Preparación de peritos: informe, exposición y contraexamen | contenido | planificada |
+| 1589 | Taller de interrogatorio directo y contrainterrogatorio con retroalimentación | contenido | planificada |
+| 1590 | Ensayo de alegatos de apertura y de clausura con retroalimentación | contenido | planificada |
+| 1591 | Uso del espacio y del cuerpo en el juicio oral: ubicación, desplazamiento y manejo de la prueba exhibida | contenido | planificada |
+| 1592 | Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones | contenido | planificada |
+| 1593 | Lenguaje claro en la sala: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica | contenido | planificada |
+| 1594 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1595 | Evaluación aplicada | cierre | planificada |
+| 1596 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1585. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1586, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1594. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1595, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

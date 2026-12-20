@@ -3,9 +3,9 @@
 
 # 🩺 Sanitario
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,12 +67,12 @@ El programa **no** te da formación clínica, trato con pacientes y familias en 
 
 Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
 
-1. 📚 [**Módulo 38 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-38.md) (clases 787–804). Para entender cómo se prueba una causa de muerte o una lesión y cómo se cuestiona una pericia.
-   Clases clave: [0787 · Servicio Médico Legal: organización y funciones](../curriculum/modulos/modulo-38.md), [0790 · Causas y mecanismos de muerte](../curriculum/modulos/modulo-38.md), [0791 · Lesionología y mecanismos de lesión](../curriculum/modulos/modulo-38.md)
-2. 📚 [**Módulo 60 — Salud, farmacia, bioética y responsabilidad médica**](../curriculum/modulos/modulo-60.md) (clases 1240–1262). Es el centro del rol: sistema de salud, derechos del paciente y responsabilidad.
-   Clases clave: [1244 · Ley de derechos y deberes de las personas en atención de salud](../curriculum/modulos/modulo-60.md), [1245 · Consentimiento informado y ficha clínica](../curriculum/modulos/modulo-60.md), [1246 · Responsabilidad civil médica y falta de servicio sanitario](../curriculum/modulos/modulo-60.md), [1253 · Bioética: inicio y final de la vida en el debate jurídico](../curriculum/modulos/modulo-60.md)
-3. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1263–1280). Para trabajar con grupos que requieren protección reforzada y su acceso a cuidados.
-   Clases clave: [1268 · Ley de inclusión social de personas con discapacidad y capacidad jurídica](../curriculum/modulos/modulo-61.md), [1270 · Protección jurídica de las personas mayores](../curriculum/modulos/modulo-61.md), [1274 · Derechos de personas migrantes y debido proceso en procedimientos migratorios](../curriculum/modulos/modulo-61.md)
+1. 📚 [**Módulo 38 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-38.md) (clases 789–806). Para entender cómo se prueba una causa de muerte o una lesión y cómo se cuestiona una pericia.
+   Clases clave: [0789 · Servicio Médico Legal: organización y funciones](../curriculum/modulos/modulo-38.md), [0792 · Causas y mecanismos de muerte](../curriculum/modulos/modulo-38.md), [0793 · Lesionología y mecanismos de lesión](../curriculum/modulos/modulo-38.md)
+2. 📚 [**Módulo 60 — Salud, farmacia, bioética y responsabilidad médica**](../curriculum/modulos/modulo-60.md) (clases 1246–1268). Es el centro del rol: sistema de salud, derechos del paciente y responsabilidad.
+   Clases clave: [1250 · Ley de derechos y deberes de las personas en atención de salud](../curriculum/modulos/modulo-60.md), [1251 · Consentimiento informado y ficha clínica](../curriculum/modulos/modulo-60.md), [1252 · Responsabilidad civil médica y falta de servicio sanitario](../curriculum/modulos/modulo-60.md), [1259 · Bioética: inicio y final de la vida en el debate jurídico](../curriculum/modulos/modulo-60.md)
+3. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1269–1286). Para trabajar con grupos que requieren protección reforzada y su acceso a cuidados.
+   Clases clave: [1274 · Ley de inclusión social de personas con discapacidad y capacidad jurídica](../curriculum/modulos/modulo-61.md), [1276 · Protección jurídica de las personas mayores](../curriculum/modulos/modulo-61.md), [1280 · Derechos de personas migrantes y debido proceso en procedimientos migratorios](../curriculum/modulos/modulo-61.md)
 
 ### Ampliación
 

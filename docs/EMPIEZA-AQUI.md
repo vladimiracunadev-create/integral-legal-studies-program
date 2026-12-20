@@ -3,9 +3,9 @@
 
 # 👋 Empieza aquí
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -29,6 +29,7 @@ No tienes que hacer todas las clases. Elige la frase que más se parece a ti y s
 | 📖 Una palabra que no entiendo | Una explicación en lenguaje cotidiano, la definición técnica o el significado de una expresión del foro | [Glosario simple](GLOSARIO_SIMPLE.md) · [Glosario jurídico](GLOSARIO_JURIDICO.md) · [Vocabulario forense](VOCABULARIO_FORENSE.md) |
 | 🗣️ Convencer, negociar y hablar en audiencia | Retórica, narrativa del caso y límites éticos | [Comunicación y persuasión](../rutas/comunicacion-persuasion.md) · [módulo 95](../curriculum/modulos/modulo-95.md) |
 | 🤝 Organizar mi práctica y mis reuniones | Reuniones con clientes, contraparte, peritos y equipo | [Gestión de reuniones](GESTION_DE_REUNIONES.md) · [Acta de reunión](../templates/ACTA_DE_REUNION.md) |
+| 🗣️ Usar bien el espacio y el lenguaje en una audiencia, interrogatorio o reunión | Criterios de preparación, sala, lenguaje claro y actuaciones remotas | [Espacios y lenguaje](ESPACIOS_Y_LENGUAJE_EN_AUDIENCIAS.md) |
 | 🧭 Saber cómo llegar a ser abogado, juez o notario | Requisitos y vías de acceso a cada cargo, con lo verificado y lo pendiente | [Carreras jurídicas](CARRERAS_JURIDICAS.md) |
 | 🏛️ Conocer reuniones y audiencias | Qué es cada audiencia, en Chile y en EE. UU., y dónde se estudia | [Catálogo de actuaciones](CATALOGO_ACTUACIONES.md) · [Ciclo de un caso](CICLO_DE_VIDA_DEL_CASO.md) |
 | 🧭 No sé | Ver el mapa completo | [Índice de módulos](../curriculum/INDEX.md) |

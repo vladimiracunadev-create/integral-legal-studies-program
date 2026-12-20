@@ -3,9 +3,9 @@
 
 # 🔎 Auditoría de cobertura contra LeyChile
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -53,7 +53,7 @@ Cruce entre el temario del programa y las dos clasificaciones oficiales de la **
 | COVID-19, alertas sanitarias y estados de excepción | 94, 60 |
 | Mujer, género y diversidad sexual | 86 |
 | Protección a la maternidad | 44 |
-| Prestaciones familiares y subsidios | 59, 87 |
+| Prestaciones familiares y subsidios | 87 (los subsidios habitacionales están en el 59) |
 | Regionalización y zonas extremas | 12 |
 | Antártica chilena | 68 |
 | Transformación digital del Estado (gobierno digital, IA, datos, firma electrónica, ciberseguridad) | 16, 29, 42, 80 |
@@ -104,8 +104,8 @@ Materias oficiales que no tenían ninguna clase o solo una mención lateral y qu
 | 71 | Zonas francas y otros regímenes aduaneros especiales |
 | 76 | Trayectorias profesionales del abogado; comparación de los sistemas de ingreso a los cargos de la justicia |
 | 78 | Empleabilidad del abogado; puesta en marcha de un estudio propio |
-| 57, 32 | Protección y tenencia responsable de animales; maltrato y crueldad contra animales |
-| 87 | Prestaciones familiares y subsidios monetarios del Estado |
+| 57, 32 | Tenencia responsable de mascotas y animales de compañía; maltrato y crueldad contra animales |
+| 87 | Asignación familiar y subsidio familiar |
 | 85 | Rapa Nui |
 | 87 | Cajas de compensación y crédito social |
 
@@ -114,7 +114,7 @@ Materias oficiales que no tenían ninguna clase o solo una mención lateral y qu
 - **Leyes fuera de esas clasificaciones:** hay normas que no están agrupadas por tema en Ley Chile.
 - **Profundidad:** que haya una clase no significa que cubra la materia. Los textos aún no están escritos.
 - **Reformas en curso:** las materias en reforma (pensiones, aguas, procesal civil, tributario, entre otras) se tratan en general y con `PENDIENTE DE VERIFICAR`.
-- **Brechas confirmadas en una segunda pasada** y cerradas: protección y tenencia de animales (módulos 57 y 32) y prestaciones familiares y subsidios (módulo 87). El estatuto de las empresas de menor tamaño ya estaba cubierto en el módulo 47.
+- **Brechas confirmadas en una segunda pasada** y cerradas: tenencia de animales y maltrato animal (módulos 57 y 32) y asignación y subsidio familiar (módulo 87). El estatuto de las empresas de menor tamaño ya estaba cubierto en el módulo 47.
 - **Materias de la clasificación sin cruzar fila por fila:** libre competencia y consumidor, propiedad intelectual, telecomunicaciones, deporte, turismo y agricultura, seguros, mercado de valores, Registro Civil, fundaciones y voluntariado. Existen en el temario; falta el cruce explícito.
 - **Otras fuentes de contraste:** mallas curriculares universitarias, programa de formación de la Academia Judicial y temarios de concursos públicos; aún no se han leído.
 

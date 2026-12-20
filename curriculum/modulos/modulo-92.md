@@ -3,9 +3,9 @@
 
 # Módulo 92 · Sociología jurídica y ciencias sociales del Derecho
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 92](../../assets/modulos/modulo-92.svg)
 
-**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1936–1949 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1948–1961 · Jurisdicción principal: Chile
 
 [← Módulo 91](modulo-91.md) · [Módulo 93 →](modulo-93.md)
 
@@ -35,25 +35,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1936 | Derecho y sociedad: clásicos de la sociología jurídica | contenido | planificada |
-| 1937 | Eficacia social de la norma y brecha entre ley y práctica | contenido | planificada |
-| 1938 | Control social, conflicto y derecho | contenido | planificada |
-| 1939 | Acceso a la justicia y barreras sociales | contenido | planificada |
-| 1940 | Cultura jurídica interna y externa | contenido | planificada |
-| 1941 | Sociología de las profesiones jurídicas | contenido | planificada |
-| 1942 | Movimientos sociales y uso estratégico del Derecho | contenido | planificada |
-| 1943 | Métodos cualitativos de investigación jurídica empírica | contenido | planificada |
-| 1944 | Encuestas, entrevistas y trabajo de campo en tribunales | contenido | planificada |
-| 1945 | Jurimetría y estudio cuantitativo de la jurisprudencia | contenido | planificada |
-| 1946 | Captura del Estado y clientelismo: enfoques sociológicos | contenido | planificada |
-| 1947 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1948 | Evaluación aplicada | cierre | planificada |
-| 1949 | Integración y control de vigencia | cierre | planificada |
+| 1948 | Derecho y sociedad: clásicos de la sociología jurídica | contenido | planificada |
+| 1949 | Eficacia social de la norma y brecha entre ley y práctica | contenido | planificada |
+| 1950 | Control social, conflicto y derecho | contenido | planificada |
+| 1951 | Acceso a la justicia y barreras sociales | contenido | planificada |
+| 1952 | Cultura jurídica interna y externa | contenido | planificada |
+| 1953 | Sociología de las profesiones jurídicas | contenido | planificada |
+| 1954 | Movimientos sociales y uso estratégico del Derecho | contenido | planificada |
+| 1955 | Métodos cualitativos de investigación jurídica empírica | contenido | planificada |
+| 1956 | Encuestas, entrevistas y trabajo de campo en tribunales | contenido | planificada |
+| 1957 | Jurimetría y estudio cuantitativo de la jurisprudencia | contenido | planificada |
+| 1958 | Captura del Estado y clientelismo: enfoques sociológicos | contenido | planificada |
+| 1959 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1960 | Evaluación aplicada | cierre | planificada |
+| 1961 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1947. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1948, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1959. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1960, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

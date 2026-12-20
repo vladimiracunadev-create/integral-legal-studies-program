@@ -3,9 +3,9 @@
 
 # 🔍 Perito judicial
 
-**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -69,18 +69,18 @@ El programa **no** te forma en tu especialidad técnica (medicina, contabilidad,
 
 1. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 679–713). Debes saber en qué etapa y con qué garantías se produce y se discute tu informe.
    Clases clave: [0680 · Principios del sistema acusatorio](../curriculum/modulos/modulo-33.md), [0702 · Exclusión de prueba y prueba ilícita](../curriculum/modulos/modulo-33.md), [0686 · Investigación formalizada y desformalizada](../curriculum/modulos/modulo-33.md)
-2. 📚 [**Módulo 37 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-37.md) (clases 770–786). Es tu módulo técnico base: escena, evidencia, cadena de custodia e informe pericial.
-   Clases clave: [0771 · Protocolo de actuación en el sitio del suceso](../curriculum/modulos/modulo-37.md), [0775 · Cadena de custodia y su documentación](../curriculum/modulos/modulo-37.md), [0783 · Informe pericial y valor probatorio de la evidencia](../curriculum/modulos/modulo-37.md)
-3. 📚 [**Módulo 38 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-38.md) (clases 787–804). Para pericias médico-legales: autopsia, lesiones, toxicología, genética y documentación de tortura.
-   Clases clave: [0789 · Autopsia médico legal y su protocolo](../curriculum/modulos/modulo-38.md), [0791 · Lesionología y mecanismos de lesión](../curriculum/modulos/modulo-38.md), [0793 · Toxicología forense](../curriculum/modulos/modulo-38.md), [0800 · Protocolo de Estambul y documentación de la tortura](../curriculum/modulos/modulo-38.md)
-4. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 872–893). Para pericias digitales: evidencia digital, adquisición, preservación y análisis.
-   Clases clave: [0880 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0881 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-42.md), [0882 · Análisis forense de dispositivos móviles y redes](../curriculum/modulos/modulo-42.md)
-5. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 1113–1127). Para pericias contables y económicas: cálculo de daños, informe y detección de fraudes.
-   Clases clave: [1121 · Cálculo de daños y lucro cesante](../curriculum/modulos/modulo-53.md), [1122 · Peritaje contable y económico en juicio](../curriculum/modulos/modulo-53.md), [1123 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md)
-6. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1588–1615). Cómo se valora tu informe y cómo se diseña una estrategia probatoria alrededor de él.
-   Clases clave: [1597 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1600 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md), [1602 · Sesgos cognitivos y errores en la valoración de la prueba](../curriculum/modulos/modulo-75.md)
-7. 📚 [**Módulo 93 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-93.md) (clases 1950–1965). Permite interpretar prueba estadística y científica y comunicar su alcance sin caer en falacias.
-   Clases clave: [1952 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-93.md), [1954 · Falacia del fiscal y falacia de la defensa](../curriculum/modulos/modulo-93.md), [1956 · Evidencia de ADN y probabilidad de coincidencia](../curriculum/modulos/modulo-93.md)
+2. 📚 [**Módulo 37 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-37.md) (clases 771–788). Es tu módulo técnico base: escena, evidencia, cadena de custodia e informe pericial.
+   Clases clave: [0772 · Protocolo de actuación en el sitio del suceso](../curriculum/modulos/modulo-37.md), [0776 · Cadena de custodia y su documentación](../curriculum/modulos/modulo-37.md), [0784 · Informe pericial y valor probatorio de la evidencia](../curriculum/modulos/modulo-37.md)
+3. 📚 [**Módulo 38 — Medicina legal y ciencias forenses**](../curriculum/modulos/modulo-38.md) (clases 789–806). Para pericias médico-legales: autopsia, lesiones, toxicología, genética y documentación de tortura.
+   Clases clave: [0791 · Autopsia médico legal y su protocolo](../curriculum/modulos/modulo-38.md), [0793 · Lesionología y mecanismos de lesión](../curriculum/modulos/modulo-38.md), [0795 · Toxicología forense](../curriculum/modulos/modulo-38.md), [0802 · Protocolo de Estambul y documentación de la tortura](../curriculum/modulos/modulo-38.md)
+4. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 875–899). Para pericias digitales: evidencia digital, adquisición, preservación y análisis.
+   Clases clave: [0883 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0884 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-42.md), [0885 · Análisis forense de dispositivos móviles y redes](../curriculum/modulos/modulo-42.md)
+5. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 1119–1133). Para pericias contables y económicas: cálculo de daños, informe y detección de fraudes.
+   Clases clave: [1127 · Cálculo de daños y lucro cesante](../curriculum/modulos/modulo-53.md), [1128 · Peritaje contable y económico en juicio](../curriculum/modulos/modulo-53.md), [1129 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md)
+6. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1597–1624). Cómo se valora tu informe y cómo se diseña una estrategia probatoria alrededor de él.
+   Clases clave: [1606 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1609 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md), [1611 · Sesgos cognitivos y errores en la valoración de la prueba](../curriculum/modulos/modulo-75.md)
+7. 📚 [**Módulo 93 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-93.md) (clases 1962–1977). Permite interpretar prueba estadística y científica y comunicar su alcance sin caer en falacias.
+   Clases clave: [1964 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-93.md), [1966 · Falacia del fiscal y falacia de la defensa](../curriculum/modulos/modulo-93.md), [1968 · Evidencia de ADN y probabilidad de coincidencia](../curriculum/modulos/modulo-93.md)
 
 ### Ampliación
 
