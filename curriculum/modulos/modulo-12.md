@@ -3,9 +3,9 @@
 
 # Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -54,7 +54,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0197 | Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades | contenido | planificada |
 | 0198 | Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional | contenido | planificada |
 | 0199 | Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor | contenido | planificada |
-| 0200 | Regímenes territoriales especiales: zonas extremas, territorio insular y zonas rezagadas | contenido | planificada |
+| 0200 | Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas | contenido | planificada |
 | 0201 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 0202 | Evaluación aplicada | cierre | planificada |
 | 0203 | Integración y control de vigencia | cierre | planificada |

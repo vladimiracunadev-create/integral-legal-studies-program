@@ -3,9 +3,9 @@
 
 # Módulo 40 · Crimen organizado y delitos complejos
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -47,7 +47,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0831 | Decomiso de bienes y recuperación de activos | contenido | planificada |
 | 0832 | Cooperación penal internacional y asistencia mutua | contenido | planificada |
 | 0833 | Convenciones internacionales contra la delincuencia organizada | contenido | planificada |
-| 0834 | Cooperación policial internacional: Interpol, redes de contacto y canales formales e informales | contenido | planificada |
+| 0834 | Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua | contenido | planificada |
 | 0835 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 0836 | Evaluación aplicada | cierre | planificada |
 | 0837 | Integración y control de vigencia | cierre | planificada |

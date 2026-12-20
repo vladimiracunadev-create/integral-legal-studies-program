@@ -3,9 +3,9 @@
 
 # 📕 Glosario jurídico
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -864,7 +864,7 @@ Reconocimiento parcial o total de hechos o pretensiones por parte del Estado dem
 
 ### alta dirección pública
 
-Sistema de selección de directivos públicos por concurso con perfiles definidos. Se aplica por remisión a algunos cargos judiciales como notarios y conservadores.
+Sistema de selección de directivos públicos por concurso, con perfiles definidos y evaluaciones estandarizadas. Se aplica por remisión a notarios, conservadores y archiveros; los concursos los convoca la Dirección Nacional del Servicio Civil.
 
 - **Se estudia en:** [13](../curriculum/modulos/modulo-13.md), [76](../curriculum/modulos/modulo-76.md)
 
@@ -2530,7 +2530,7 @@ Convención de Naciones Unidas sobre eliminación de toda forma de discriminaci�
 
 ### cementerio
 
-Establecimiento de sepultación sujeto a reglas sanitarias y de funcionamiento. Es tema de derecho funerario.
+Establecimiento de sepultación sujeto a reglas sanitarias y de funcionamiento. Qué otras autoridades intervienen, como la municipal: a verificar.
 
 - **Se estudia en:** [60](../curriculum/modulos/modulo-60.md)
 
@@ -6710,9 +6710,9 @@ Error sobre la sustancia o calidad esencial del objeto, que vicia el consentimie
 
 ### escalafón judicial
 
-Ordenamiento de los cargos judiciales en series y categorías (primario, secundario, de empleados). Determina quién puede postular a cada cargo y cómo se arman las ternas de nombramiento.
+Ordenamiento de los funcionarios judiciales en tres ramas: el escalafón primario (jueces, ministros, relatores y secretarios, por categorías), el secundario (por series, como notarios, conservadores, procuradores del número y receptores) y el del personal de empleados. Dentro de cada categoría se ordena por antigüedad; los cargos del primario se proveen por ternas.
 
-- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [76](../curriculum/modulos/modulo-76.md)
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
 ### escena del crimen
 
@@ -7462,9 +7462,9 @@ Resultado de una prueba que indica positivo para una condición ausente. Su frec
 
 ### falsos amigos
 
-Términos de apariencia similar entre dos idiomas con significado distinto, muy frecuentes en inglés jurídico. Ej.: «actual» no significa «actual» en español.
+Términos de apariencia similar entre dos idiomas con significado distinto, frecuentes en el inglés jurídico. Ej.: el inglés «actual» significa «real o efectivo», no «de ahora»; y «actually» significa «en realidad», no «actualmente».
 
-- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md), [73](../curriculum/modulos/modulo-73.md)
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md), [72](../curriculum/modulos/modulo-72.md)
 
 ### falta de servicio
 
@@ -9009,7 +9009,7 @@ Anotación en los registros del Conservador de Bienes Raíces que sirve de tradi
 
 Tránsito de la formación al ejercicio: estudios, empresa, sector público o práctica independiente.
 
-- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md), [78](../curriculum/modulos/modulo-78.md)
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
 ### insinuación de donación
 
@@ -9200,7 +9200,7 @@ Mecanismo de fiscalización de la Cámara de Diputados por el cual se cita a un 
 
 ### Interpol
 
-Organización de cooperación policial internacional. Funciona con canales formales e informales entre policías; no sustituye a la cooperación judicial.
+Organización internacional de cooperación entre policías; no tiene agentes propios con poder de detener en Chile, lo que corresponde a las policías nacionales. Opera por canales formales e informales y no sustituye la cooperación judicial.
 
 - **Se estudia en:** [40](../curriculum/modulos/modulo-40.md)
 
@@ -10050,7 +10050,7 @@ Documento médico que autoriza ausentarse del trabajo y da derecho a subsidio po
 
 Grado académico otorgado por una universidad; es requisito previo al título de abogado, que otorga la Corte Suprema. El grado no habilita por sí solo para ejercer.
 
-- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md), [76](../curriculum/modulos/modulo-76.md)
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
 ### licitación privada
 
@@ -10152,9 +10152,9 @@ Capacidad de una entidad para cumplir sus obligaciones de corto plazo con sus ac
 
 ### lista de méritos
 
-Resultado de la calificación periódica de los funcionarios judiciales. Estar en ella es condición habitual para postular a un cargo superior.
+Resultado de la calificación anual de los funcionarios judiciales. Figurar en ella se exige para integrar ciertas ternas de nombramiento y para algunos casos de retiro o ingreso como abogado integrante. Su alcance exacto en cada cargo: a verificar.
 
-- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [76](../curriculum/modulos/modulo-76.md)
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
 ### lista electoral
 
@@ -12772,9 +12772,9 @@ Actuación de empleador o trabajadores que entorpece la negociación colectiva o
 
 ### práctica profesional
 
-Práctica de duración legal fijada, cumplida en las corporaciones de asistencia judicial; la ley fija excepciones para ciertos funcionarios judiciales.
+Práctica de seis meses cumplida en las corporaciones de asistencia judicial, acreditada por su director general. Un reglamento fija requisitos, forma y condiciones. La ley la da por cumplida a ciertos funcionarios judiciales tras años de servicio en las primeras categorías del escalafón de empleados.
 
-- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md), [78](../curriculum/modulos/modulo-78.md)
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
 ### precario
 
@@ -13338,7 +13338,7 @@ Persona habilitada para representar a una parte en un proceso, actuando en su no
 
 ### procurador del número
 
-Auxiliar de la administración de justicia con requisitos de edad y aptitud propios. No es lo mismo que el abogado ni que el receptor.
+Oficial de la administración de justicia, de la cuarta serie del escalafón secundario. Exige ejercer el derecho de sufragio, acreditar aptitud y tener al menos veinticinco años. No es abogado ni receptor. Cuánto se usa hoy: a verificar.
 
 - **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
@@ -13356,9 +13356,9 @@ Instrumento por el cual el infractor, ante un procedimiento sancionatorio ambien
 
 ### programa de formación judicial
 
-Programa de la Academia Judicial para postulantes al escalafón primario; aprobarlo es requisito para ser juez de letras.
+Programa de la Academia Judicial para postulantes al escalafón primario. Por regla general es requisito para ser juez de letras y para figurar en ternas de juez o secretario de juzgado de letras siendo abogado ajeno al Poder Judicial. Hay una excepción si el concurso queda sin postulantes que lo hayan aprobado.
 
-- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [76](../curriculum/modulos/modulo-76.md)
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
 ### progresividad y no regresividad
 
@@ -13574,9 +13574,9 @@ Medios de prueba basados en soportes o registros electrónicos, cuya autenticida
 
 ### prueba habilitante
 
-Evaluación previa a un concurso que verifica conocimientos mínimos. Sus bases y temario las publica la institución convocante y cambian cada año.
+Evaluación previa a un concurso de la institución convocante. La Defensoría Penal Pública publica una con temario y pauta. Requisitos, efectos y periodicidad: a verificar en las bases vigentes.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [76](../curriculum/modulos/modulo-76.md)
+- **Se estudia en:** [76](../curriculum/modulos/modulo-76.md)
 
 ### prueba ilícita
 
@@ -13737,9 +13737,9 @@ Software malicioso que cifra información y exige un rescate, base de extorsión
 
 ### Rapa Nui
 
-Territorio insular con régimen especial y derechos reconocidos al pueblo rapanui.
+Isla de Pascua, territorio insular con régimen especial, y pueblo rapanui, con derechos reconocidos por la legislación indígena. Contenido exacto del estatuto: a verificar.
 
-- **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [85](../curriculum/modulos/modulo-85.md)
+- **Se estudia en:** [85](../curriculum/modulos/modulo-85.md)
 
 ### ratificación
 

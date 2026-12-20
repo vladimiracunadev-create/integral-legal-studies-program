@@ -3,9 +3,9 @@
 
 # 👪 Familia
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -80,8 +80,8 @@ Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/mod
    Clases clave: [0810 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0814 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md), [0816 · Violencia intrafamiliar y violencia de género](../curriculum/modulos/modulo-39.md)
 1. 📚 [**Módulo 43 — Responsabilidad penal adolescente y ejecución de penas**](../curriculum/modulos/modulo-43.md) (clases 893–909). Cubre la responsabilidad penal adolescente y la ejecución de penas, vinculada a la justicia de menores.
    Clases clave: [0893 · Sistema de responsabilidad penal adolescente: principios](../curriculum/modulos/modulo-43.md), [0894 · Procedimiento aplicable a adolescentes infractores](../curriculum/modulos/modulo-43.md), [0895 · Sanciones y medidas en el régimen penal adolescente](../curriculum/modulos/modulo-43.md)
-1. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1844–1860). Aporta perspectiva de género, violencia de pareja y medidas de protección, centrales en causas de familia.
-   Clases clave: [1847 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-86.md), [1852 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-86.md), [1853 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-86.md)
+1. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1843–1859). Aporta perspectiva de género, violencia de pareja y medidas de protección, centrales en causas de familia.
+   Clases clave: [1846 · Perspectiva de género en el razonamiento judicial](../curriculum/modulos/modulo-86.md), [1851 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-86.md), [1852 · Femicidio y tratamiento penal de la violencia sexual](../curriculum/modulos/modulo-86.md)
 
 ### Ampliación
 

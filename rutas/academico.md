@@ -3,9 +3,9 @@
 
 # 🎓 Académico
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -82,10 +82,10 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [1481 · Objeto y método del derecho comparado](../curriculum/modulos/modulo-72.md), [1487 · Precedente y jurisprudencia en civil law y common law](../curriculum/modulos/modulo-72.md), [1492 · Uso responsable del derecho extranjero en argumentación jurídica](../curriculum/modulos/modulo-72.md)
 8. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1543–1564). Lleva el método a la escritura: informes, dictámenes y técnica legislativa.
    Clases clave: [1545 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-73.md), [1551 · Redacción de dictámenes y memorandos jurídicos](../curriculum/modulos/modulo-73.md), [1557 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-73.md)
-9. 📚 [**Módulo 81 — Casos históricos, errores judiciales y crisis**](../curriculum/modulos/modulo-81.md) (clases 1739–1751). Ofrece casos históricos para el estudio crítico de errores y crisis del sistema judicial.
-   Clases clave: [1741 · Condenas erróneas y revisión de sentencias](../curriculum/modulos/modulo-81.md), [1742 · Reconocimiento de testigos y confesiones falsas](../curriculum/modulos/modulo-81.md), [1748 · Lecciones de prevención y buenas prácticas](../curriculum/modulos/modulo-81.md)
-10. 📚 [**Módulo 92 — Sociología jurídica y ciencias sociales del Derecho**](../curriculum/modulos/modulo-92.md) (clases 1934–1947). Aporta métodos empíricos y jurimetría para investigar cómo opera el Derecho.
-   Clases clave: [1935 · Eficacia social de la norma y brecha entre ley y práctica](../curriculum/modulos/modulo-92.md), [1941 · Métodos cualitativos de investigación jurídica empírica](../curriculum/modulos/modulo-92.md), [1943 · Jurimetría y estudio cuantitativo de la jurisprudencia](../curriculum/modulos/modulo-92.md)
+9. 📚 [**Módulo 81 — Casos históricos, errores judiciales y crisis**](../curriculum/modulos/modulo-81.md) (clases 1738–1750). Ofrece casos históricos para el estudio crítico de errores y crisis del sistema judicial.
+   Clases clave: [1740 · Condenas erróneas y revisión de sentencias](../curriculum/modulos/modulo-81.md), [1741 · Reconocimiento de testigos y confesiones falsas](../curriculum/modulos/modulo-81.md), [1747 · Lecciones de prevención y buenas prácticas](../curriculum/modulos/modulo-81.md)
+10. 📚 [**Módulo 92 — Sociología jurídica y ciencias sociales del Derecho**](../curriculum/modulos/modulo-92.md) (clases 1933–1946). Aporta métodos empíricos y jurimetría para investigar cómo opera el Derecho.
+   Clases clave: [1934 · Eficacia social de la norma y brecha entre ley y práctica](../curriculum/modulos/modulo-92.md), [1940 · Métodos cualitativos de investigación jurídica empírica](../curriculum/modulos/modulo-92.md), [1942 · Jurimetría y estudio cuantitativo de la jurisprudencia](../curriculum/modulos/modulo-92.md)
 
 ### Ampliación
 

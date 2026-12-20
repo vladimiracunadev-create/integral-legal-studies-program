@@ -3,9 +3,9 @@
 
 # 🗣️ Vocabulario forense
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -23,8 +23,8 @@
 | latinismo | 98 |
 | fórmula de escrito | 52 |
 | expresión de audiencia | 48 |
-| resolución o trámite | 56 |
-| actor del proceso | 38 |
+| resolución o trámite | 57 |
+| actor del proceso | 37 |
 | tipo de audiencia | 37 |
 | jerga | 36 |
 | sigla | 30 |
@@ -271,6 +271,7 @@
 | **excepción perentoria** | Defensa que ataca el fondo de la pretensión, buscando extinguir el derecho reclamado. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se opuso la excepción perentoria de pago». |
 | **exequátur** | Procedimiento para dar valor en Chile a una sentencia extranjera. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se tramitó el exequátur del fallo extranjero». |
 | **exhorto** | Comunicación de un tribunal a otro, de otra jurisdicción, para que realice una diligencia. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se libró exhorto para notificar en otra ciudad». |
+| **juramento de abogado** | Acto en que el postulante promete ejercer la profesión con lealtad y honradez ante la Corte Suprema, antes de recibir el título. | Se usa al hablar de cómo se obtiene el título. Ejemplo (FICTICIO): «María prestó juramento y la Corte Suprema la declaró abogada». |
 | **liquidación del crédito** | Cálculo de lo adeudado, con intereses y costas, para continuar la ejecución. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se practicó la liquidación del crédito». |
 | **llamamiento a conciliación** | Actuación en que el juez invita a las partes a acordar antes de continuar con el pleito. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez efectuó el llamamiento a conciliación y las partes lo rechazaron». |
 | **mandamiento de ejecución y embargo** | Resolución inicial del juicio ejecutivo que ordena requerir de pago y embargar bienes. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se despachó mandamiento de ejecución y embargo». |
@@ -329,7 +330,6 @@
 | **juez de garantía** | Juez que vigila los derechos de los intervinientes durante la investigación penal. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez de garantía rechazó la cautelar». |
 | **juez de letras** | Juez que conoce asuntos civiles y otras materias en primera instancia. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez de letras citó a audiencia». |
 | **juez del trabajo** | Juez especializado en conflictos laborales. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El juez del trabajo dispuso audiencia preparatoria». |
-| **juramento de abogado** | Acto en que el postulante promete ejercer la profesión con lealtad y honradez ante la Corte Suprema, antes de recibir el título. | Se usa al hablar de cómo se obtiene el título. Ejemplo (FICTICIO): «María prestó juramento y la Corte Suprema la declaró abogada». |
 | **legatario** | Persona a quien se deja un bien determinado en un testamento. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El legatario recibió el vehículo». |
 | **mediador** | Tercero neutral que ayuda a las partes a negociar un acuerdo. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «La mediadora facilitó el diálogo». |
 | **ministro de corte** | Juez integrante de una corte de apelaciones o de la Corte Suprema. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El ministro redactor preparó el fallo». |

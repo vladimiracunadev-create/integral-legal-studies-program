@@ -3,9 +3,9 @@
 
 # Módulo 83 · Proyecto final: juicio, recursos, ejecución y actualización
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 83](../../assets/modulos/modulo-83.svg)
 
-**Bloque H · Práctica profesional** · 19 clases (16 de contenido y 3 de cierre) · Clases 1791–1809 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 19 clases (16 de contenido y 3 de cierre) · Clases 1790–1808 · Jurisdicción principal: Chile
 
 [← Módulo 82](modulo-82.md) · [Módulo 84 →](modulo-84.md)
 
@@ -34,30 +34,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1791 | Definición del caso y plan de trabajo del proyecto | contenido | planificada |
-| 1792 | Fase de discusión y prueba | contenido | planificada |
-| 1793 | Sentencia y análisis de su motivación | contenido | planificada |
-| 1794 | Recursos procedentes y fundamentación | contenido | planificada |
-| 1795 | Cumplimiento de la sentencia y ejecución | contenido | planificada |
-| 1796 | Análisis ético y de gestión del caso | contenido | planificada |
-| 1797 | Informe de actualización normativa y jurisprudencial | contenido | planificada |
-| 1798 | Verificación de fuentes y declaración del uso de IA | contenido | planificada |
-| 1799 | Presentación oral del proyecto | contenido | planificada |
-| 1800 | Evaluación de pares y plan de mejora profesional | contenido | planificada |
-| 1801 | Portafolio profesional y planificación de la carrera jurídica | contenido | planificada |
-| 1802 | Revisión de la sentencia y decisión de recurrir con el cliente | contenido | planificada |
-| 1803 | Transacción y acuerdos posteriores a la sentencia | contenido | planificada |
-| 1804 | Plan de ejecución: investigación de bienes y reunión de estrategia de cobro | contenido | planificada |
-| 1805 | Revisión de cumplimiento de sentencias y acuerdos | contenido | planificada |
-| 1806 | Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables | contenido | planificada |
-| 1807 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1808 | Evaluación aplicada | cierre | planificada |
-| 1809 | Integración y control de vigencia | cierre | planificada |
+| 1790 | Definición del caso y plan de trabajo del proyecto | contenido | planificada |
+| 1791 | Fase de discusión y prueba | contenido | planificada |
+| 1792 | Sentencia y análisis de su motivación | contenido | planificada |
+| 1793 | Recursos procedentes y fundamentación | contenido | planificada |
+| 1794 | Cumplimiento de la sentencia y ejecución | contenido | planificada |
+| 1795 | Análisis ético y de gestión del caso | contenido | planificada |
+| 1796 | Informe de actualización normativa y jurisprudencial | contenido | planificada |
+| 1797 | Verificación de fuentes y declaración del uso de IA | contenido | planificada |
+| 1798 | Presentación oral del proyecto | contenido | planificada |
+| 1799 | Evaluación de pares y plan de mejora profesional | contenido | planificada |
+| 1800 | Portafolio profesional y planificación de la carrera jurídica | contenido | planificada |
+| 1801 | Revisión de la sentencia y decisión de recurrir con el cliente | contenido | planificada |
+| 1802 | Transacción y acuerdos posteriores a la sentencia | contenido | planificada |
+| 1803 | Plan de ejecución: investigación de bienes y reunión de estrategia de cobro | contenido | planificada |
+| 1804 | Revisión de cumplimiento de sentencias y acuerdos | contenido | planificada |
+| 1805 | Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables | contenido | planificada |
+| 1806 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1807 | Evaluación aplicada | cierre | planificada |
+| 1808 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1807. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1808, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1806. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1807, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -1,26 +1,24 @@
 [
  {
   "termino": "escalafón judicial",
-  "simple": "Lista ordenada de los cargos del Poder Judicial, por categorías, según la que se asciende.",
-  "tecnica": "Ordenamiento de los cargos judiciales en series y categorías (primario, secundario, de empleados). Determina quién puede postular a cada cargo y cómo se arman las ternas de nombramiento.",
+  "simple": "Lista ordenada de los cargos y funcionarios del Poder Judicial, por categorías, en la que se asciende.",
+  "tecnica": "Ordenamiento de los funcionarios judiciales en tres ramas: el escalafón primario (jueces, ministros, relatores y secretarios, por categorías), el secundario (por series, como notarios, conservadores, procuradores del número y receptores) y el del personal de empleados. Dentro de cada categoría se ordena por antigüedad; los cargos del primario se proveen por ternas.",
   "modulos": [
-   76,
-   12
+   76
   ]
  },
  {
   "termino": "lista de méritos",
-  "simple": "Ranking de calificaciones que dice qué funcionarios pueden ser considerados para ascender.",
-  "tecnica": "Resultado de la calificación periódica de los funcionarios judiciales. Estar en ella es condición habitual para postular a un cargo superior.",
+  "simple": "Lista de funcionarios judiciales bien calificados, que sirve para ser considerados al nombrar o ascender a un cargo.",
+  "tecnica": "Resultado de la calificación anual de los funcionarios judiciales. Figurar en ella se exige para integrar ciertas ternas de nombramiento y para algunos casos de retiro o ingreso como abogado integrante. Su alcance exacto en cada cargo: a verificar.",
   "modulos": [
-   76,
-   12
+   76
   ]
  },
  {
   "termino": "procurador del número",
-  "simple": "Auxiliar de la justicia que representa a las partes en algunos trámites judiciales.",
-  "tecnica": "Auxiliar de la administración de justicia con requisitos de edad y aptitud propios. No es lo mismo que el abogado ni que el receptor.",
+  "simple": "Oficial auxiliar de la justicia cuya función legal es representar a las partes en juicio. No es lo mismo que un abogado.",
+  "tecnica": "Oficial de la administración de justicia, de la cuarta serie del escalafón secundario. Exige ejercer el derecho de sufragio, acreditar aptitud y tener al menos veinticinco años. No es abogado ni receptor. Cuánto se usa hoy: a verificar.",
   "modulos": [
    76
   ]
@@ -30,8 +28,7 @@
   "simple": "Grado universitario en Derecho que se exige antes de pedir el título de abogado.",
   "tecnica": "Grado académico otorgado por una universidad; es requisito previo al título de abogado, que otorga la Corte Suprema. El grado no habilita por sí solo para ejercer.",
   "modulos": [
-   76,
-   5
+   76
   ]
  },
  {
@@ -45,16 +42,15 @@
  {
   "termino": "práctica profesional",
   "simple": "Período de trabajo supervisado que se debe cumplir antes de recibir el título de abogado.",
-  "tecnica": "Práctica de duración legal fijada, cumplida en las corporaciones de asistencia judicial; la ley fija excepciones para ciertos funcionarios judiciales.",
+  "tecnica": "Práctica de seis meses cumplida en las corporaciones de asistencia judicial, acreditada por su director general. Un reglamento fija requisitos, forma y condiciones. La ley la da por cumplida a ciertos funcionarios judiciales tras años de servicio en las primeras categorías del escalafón de empleados.",
   "modulos": [
-   76,
-   78
+   76
   ]
  },
  {
   "termino": "alta dirección pública",
   "simple": "Sistema de concursos para nombrar a jefes y directivos del Estado según perfiles y evaluaciones.",
-  "tecnica": "Sistema de selección de directivos públicos por concurso con perfiles definidos. Se aplica por remisión a algunos cargos judiciales como notarios y conservadores.",
+  "tecnica": "Sistema de selección de directivos públicos por concurso, con perfiles definidos y evaluaciones estandarizadas. Se aplica por remisión a notarios, conservadores y archiveros; los concursos los convoca la Dirección Nacional del Servicio Civil.",
   "modulos": [
    76,
    13
@@ -62,20 +58,18 @@
  },
  {
   "termino": "prueba habilitante",
-  "simple": "Examen que se rinde para poder postular a ciertos cargos, por ejemplo defensor penal.",
-  "tecnica": "Evaluación previa a un concurso que verifica conocimientos mínimos. Sus bases y temario las publica la institución convocante y cambian cada año.",
+  "simple": "Examen previo que algunas instituciones piden dentro de sus concursos; la Defensoría Penal Pública publica uno.",
+  "tecnica": "Evaluación previa a un concurso de la institución convocante. La Defensoría Penal Pública publica una con temario y pauta. Requisitos, efectos y periodicidad: a verificar en las bases vigentes.",
   "modulos": [
-   76,
-   34
+   76
   ]
  },
  {
   "termino": "programa de formación judicial",
-  "simple": "Curso que hay que aprobar para poder ser juez.",
-  "tecnica": "Programa de la Academia Judicial para postulantes al escalafón primario; aprobarlo es requisito para ser juez de letras.",
+  "simple": "Curso de la Academia Judicial que por regla general hay que aprobar para ser juez de letras.",
+  "tecnica": "Programa de la Academia Judicial para postulantes al escalafón primario. Por regla general es requisito para ser juez de letras y para figurar en ternas de juez o secretario de juzgado de letras siendo abogado ajeno al Poder Judicial. Hay una excepción si el concurso queda sin postulantes que lo hayan aprobado.",
   "modulos": [
-   76,
-   12
+   76
   ]
  },
  {
@@ -88,8 +82,8 @@
  },
  {
   "termino": "cementerio",
-  "simple": "Lugar autorizado para sepultar cadáveres, regulado por la autoridad sanitaria.",
-  "tecnica": "Establecimiento de sepultación sujeto a reglas sanitarias y de funcionamiento. Es tema de derecho funerario.",
+  "simple": "Lugar autorizado para sepultar cadáveres, sujeto a normas sanitarias.",
+  "tecnica": "Establecimiento de sepultación sujeto a reglas sanitarias y de funcionamiento. Qué otras autoridades intervienen, como la municipal: a verificar.",
   "modulos": [
    60
   ]
@@ -104,17 +98,16 @@
  },
  {
   "termino": "Rapa Nui",
-  "simple": "Isla con un régimen legal propio para su territorio y su pueblo originario.",
-  "tecnica": "Territorio insular con régimen especial y derechos reconocidos al pueblo rapanui.",
+  "simple": "Nombre de la Isla de Pascua y de su pueblo originario, con un régimen legal especial para su territorio.",
+  "tecnica": "Isla de Pascua, territorio insular con régimen especial, y pueblo rapanui, con derechos reconocidos por la legislación indígena. Contenido exacto del estatuto: a verificar.",
   "modulos": [
-   85,
-   12
+   85
   ]
  },
  {
   "termino": "Interpol",
-  "simple": "Organización internacional que ayuda a las policías de distintos países a intercambiar información sobre delitos.",
-  "tecnica": "Organización de cooperación policial internacional. Funciona con canales formales e informales entre policías; no sustituye a la cooperación judicial.",
+  "simple": "Organización internacional que permite a las policías de distintos países intercambiar información sobre delitos.",
+  "tecnica": "Organización internacional de cooperación entre policías; no tiene agentes propios con poder de detener en Chile, lo que corresponde a las policías nacionales. Opera por canales formales e informales y no sustituye la cooperación judicial.",
   "modulos": [
    40
   ]
@@ -122,10 +115,10 @@
  {
   "termino": "falsos amigos",
   "simple": "Palabras de otro idioma que se parecen a una española pero significan otra cosa.",
-  "tecnica": "Términos de apariencia similar entre dos idiomas con significado distinto, muy frecuentes en inglés jurídico. Ej.: «actual» no significa «actual» en español.",
+  "tecnica": "Términos de apariencia similar entre dos idiomas con significado distinto, frecuentes en el inglés jurídico. Ej.: el inglés «actual» significa «real o efectivo», no «de ahora»; y «actually» significa «en realidad», no «actualmente».",
   "modulos": [
    5,
-   73
+   72
   ]
  },
  {
@@ -150,8 +143,7 @@
   "simple": "Forma en que un abogado consigue su primer trabajo o clientes.",
   "tecnica": "Tránsito de la formación al ejercicio: estudios, empresa, sector público o práctica independiente.",
   "modulos": [
-   76,
-   78
+   76
   ]
  }
 ]

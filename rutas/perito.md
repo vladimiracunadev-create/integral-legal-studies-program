@@ -3,9 +3,9 @@
 
 # 🔍 Perito judicial
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -75,12 +75,12 @@ El programa **no** te forma en tu especialidad técnica (medicina, contabilidad,
    Clases clave: [0788 · Autopsia médico legal y su protocolo](../curriculum/modulos/modulo-38.md), [0790 · Lesionología y mecanismos de lesión](../curriculum/modulos/modulo-38.md), [0792 · Toxicología forense](../curriculum/modulos/modulo-38.md), [0799 · Protocolo de Estambul y documentación de la tortura](../curriculum/modulos/modulo-38.md)
 4. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 871–892). Para pericias digitales: evidencia digital, adquisición, preservación y análisis.
    Clases clave: [0879 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0880 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-42.md), [0881 · Análisis forense de dispositivos móviles y redes](../curriculum/modulos/modulo-42.md)
-5. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 1111–1125). Para pericias contables y económicas: cálculo de daños, informe y detección de fraudes.
-   Clases clave: [1119 · Cálculo de daños y lucro cesante](../curriculum/modulos/modulo-53.md), [1120 · Peritaje contable y económico en juicio](../curriculum/modulos/modulo-53.md), [1121 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md)
+5. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 1112–1126). Para pericias contables y económicas: cálculo de daños, informe y detección de fraudes.
+   Clases clave: [1120 · Cálculo de daños y lucro cesante](../curriculum/modulos/modulo-53.md), [1121 · Peritaje contable y económico en juicio](../curriculum/modulos/modulo-53.md), [1122 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md)
 6. 📚 [**Módulo 75 — Teoría y estrategia de la prueba**](../curriculum/modulos/modulo-75.md) (clases 1586–1613). Cómo se valora tu informe y cómo se diseña una estrategia probatoria alrededor de él.
    Clases clave: [1595 · Prueba pericial y valoración de informes técnicos](../curriculum/modulos/modulo-75.md), [1598 · Cadena de custodia y conservación de la evidencia](../curriculum/modulos/modulo-75.md), [1600 · Sesgos cognitivos y errores en la valoración de la prueba](../curriculum/modulos/modulo-75.md)
-7. 📚 [**Módulo 93 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-93.md) (clases 1948–1963). Permite interpretar prueba estadística y científica y comunicar su alcance sin caer en falacias.
-   Clases clave: [1950 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-93.md), [1952 · Falacia del fiscal y falacia de la defensa](../curriculum/modulos/modulo-93.md), [1954 · Evidencia de ADN y probabilidad de coincidencia](../curriculum/modulos/modulo-93.md)
+7. 📚 [**Módulo 93 — Estadística, probabilidad y razonamiento cuantitativo en la prueba**](../curriculum/modulos/modulo-93.md) (clases 1947–1962). Permite interpretar prueba estadística y científica y comunicar su alcance sin caer en falacias.
+   Clases clave: [1949 · Teorema de Bayes aplicado a la prueba](../curriculum/modulos/modulo-93.md), [1951 · Falacia del fiscal y falacia de la defensa](../curriculum/modulos/modulo-93.md), [1953 · Evidencia de ADN y probabilidad de coincidencia](../curriculum/modulos/modulo-93.md)
 
 ### Ampliación
 

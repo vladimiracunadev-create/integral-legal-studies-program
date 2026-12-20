@@ -1,11 +1,11 @@
 <!-- cabecera:inicio -->
 <div align="center">
 
-# 📋 Índice de las 2.003 clases
+# 📋 Índice de las 2.002 clases
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -95,19 +95,19 @@ _Relaciones laborales, organización de la empresa, financiamiento, tributación
 
 | # | Módulo | Clases | Desde–hasta | Rutas |
 |:-:|---|:-:|:-:|---|
-| 44 | [Derecho del trabajo individual](modulos/modulo-44.md) | 31 | 910–940 | [Judicatura](../rutas/judicatura.md), [Laboral](../rutas/laboral.md), [Género y no discriminación](../rutas/genero-no-discriminacion.md), [Previsión social y pensiones](../rutas/previsional.md), [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) |
-| 45 | [Derecho colectivo del trabajo](modulos/modulo-45.md) | 17 | 941–957 | [Laboral](../rutas/laboral.md), [Previsión social y pensiones](../rutas/previsional.md), [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) |
-| 46 | [Proceso laboral, seguridad social y riesgos del trabajo](modulos/modulo-46.md) | 26 | 958–983 | [Laboral](../rutas/laboral.md), [Previsión social y pensiones](../rutas/previsional.md), [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) |
-| 47 | [Sociedades y gobierno corporativo](modulos/modulo-47.md) | 26 | 984–1009 | [Corporativo y M&A](../rutas/corporativo.md), [Organizaciones sin fines de lucro](../rutas/tercer-sector.md), [Abogado interno de empresa](../rutas/abogado-in-house.md), [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) |
-| 48 | [Contratos comerciales y fusiones y adquisiciones](modulos/modulo-48.md) | 29 | 1010–1038 | [Corporativo y M&A](../rutas/corporativo.md), [Árbitro y mediador](../rutas/arbitro-mediador.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
-| 49 | [Startups, venture capital y emprendimiento](modulos/modulo-49.md) | 11 | 1039–1049 | [Corporativo y M&A](../rutas/corporativo.md) |
-| 50 | [Insolvencia, reorganización y cobranza](modulos/modulo-50.md) | 20 | 1050–1069 | [Corporativo y M&A](../rutas/corporativo.md), [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md), [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) |
-| 51 | [Derecho tributario](modulos/modulo-51.md) | 26 | 1070–1095 | [Tributario](../rutas/tributario.md), [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) |
-| 52 | [Litigación tributaria y aduanera](modulos/modulo-52.md) | 15 | 1096–1110 | [Tributario](../rutas/tributario.md), [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) |
-| 53 | [Contabilidad, finanzas y peritaje económico](modulos/modulo-53.md) | 15 | 1111–1125 | [Corporativo y M&A](../rutas/corporativo.md), [Compliance y derecho penal económico](../rutas/compliance.md), [Tributario](../rutas/tributario.md), [Perito judicial](../rutas/perito.md), [Abogado interno de empresa](../rutas/abogado-in-house.md), [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) |
-| 54 | [Banca, mercado de valores y fintech](modulos/modulo-54.md) | 21 | 1126–1146 | [Corporativo y M&A](../rutas/corporativo.md), [Compliance y derecho penal económico](../rutas/compliance.md), [Financiero y fintech](../rutas/financiero.md), [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) |
-| 55 | [Seguros](modulos/modulo-55.md) | 12 | 1147–1158 | [Financiero y fintech](../rutas/financiero.md), [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md), [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) |
-| 56 | [Libre competencia y protección del consumidor](modulos/modulo-56.md) | 21 | 1159–1179 | [Corporativo y M&A](../rutas/corporativo.md), [Financiero y fintech](../rutas/financiero.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md), [Juez de policía local](../rutas/juez-policia-local.md), [Abogado interno de empresa](../rutas/abogado-in-house.md), [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) |
+| 44 | [Derecho del trabajo individual](modulos/modulo-44.md) | 32 | 910–941 | [Judicatura](../rutas/judicatura.md), [Laboral](../rutas/laboral.md), [Género y no discriminación](../rutas/genero-no-discriminacion.md), [Previsión social y pensiones](../rutas/previsional.md), [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) |
+| 45 | [Derecho colectivo del trabajo](modulos/modulo-45.md) | 17 | 942–958 | [Laboral](../rutas/laboral.md), [Previsión social y pensiones](../rutas/previsional.md), [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) |
+| 46 | [Proceso laboral, seguridad social y riesgos del trabajo](modulos/modulo-46.md) | 26 | 959–984 | [Laboral](../rutas/laboral.md), [Previsión social y pensiones](../rutas/previsional.md), [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) |
+| 47 | [Sociedades y gobierno corporativo](modulos/modulo-47.md) | 26 | 985–1010 | [Corporativo y M&A](../rutas/corporativo.md), [Organizaciones sin fines de lucro](../rutas/tercer-sector.md), [Abogado interno de empresa](../rutas/abogado-in-house.md), [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) |
+| 48 | [Contratos comerciales y fusiones y adquisiciones](modulos/modulo-48.md) | 29 | 1011–1039 | [Corporativo y M&A](../rutas/corporativo.md), [Árbitro y mediador](../rutas/arbitro-mediador.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
+| 49 | [Startups, venture capital y emprendimiento](modulos/modulo-49.md) | 11 | 1040–1050 | [Corporativo y M&A](../rutas/corporativo.md) |
+| 50 | [Insolvencia, reorganización y cobranza](modulos/modulo-50.md) | 20 | 1051–1070 | [Corporativo y M&A](../rutas/corporativo.md), [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md), [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) |
+| 51 | [Derecho tributario](modulos/modulo-51.md) | 26 | 1071–1096 | [Tributario](../rutas/tributario.md), [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) |
+| 52 | [Litigación tributaria y aduanera](modulos/modulo-52.md) | 15 | 1097–1111 | [Tributario](../rutas/tributario.md), [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) |
+| 53 | [Contabilidad, finanzas y peritaje económico](modulos/modulo-53.md) | 15 | 1112–1126 | [Corporativo y M&A](../rutas/corporativo.md), [Compliance y derecho penal económico](../rutas/compliance.md), [Tributario](../rutas/tributario.md), [Perito judicial](../rutas/perito.md), [Abogado interno de empresa](../rutas/abogado-in-house.md), [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) |
+| 54 | [Banca, mercado de valores y fintech](modulos/modulo-54.md) | 21 | 1127–1147 | [Corporativo y M&A](../rutas/corporativo.md), [Compliance y derecho penal económico](../rutas/compliance.md), [Financiero y fintech](../rutas/financiero.md), [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) |
+| 55 | [Seguros](modulos/modulo-55.md) | 12 | 1148–1159 | [Financiero y fintech](../rutas/financiero.md), [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md), [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) |
+| 56 | [Libre competencia y protección del consumidor](modulos/modulo-56.md) | 21 | 1160–1180 | [Corporativo y M&A](../rutas/corporativo.md), [Financiero y fintech](../rutas/financiero.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md), [Juez de policía local](../rutas/juez-policia-local.md), [Abogado interno de empresa](../rutas/abogado-in-house.md), [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) |
 
 ## Bloque F · Sectores regulados y especiales
 
@@ -115,15 +115,15 @@ _Regímenes jurídicos sectoriales de Chile donde la regulación técnica, la fi
 
 | # | Módulo | Clases | Desde–hasta | Rutas |
 |:-:|---|:-:|:-:|---|
-| 57 | [Derecho ambiental](modulos/modulo-57.md) | 20 | 1180–1199 | [Ambiental](../rutas/ambiental.md), [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md), [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md), [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) |
-| 58 | [Aguas, minería y energía](modulos/modulo-58.md) | 20 | 1200–1219 | [Ambiental](../rutas/ambiental.md), [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md), [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) |
-| 59 | [Urbanismo, construcción e inmobiliario](modulos/modulo-59.md) | 16 | 1220–1235 | [Ambiental](../rutas/ambiental.md), [Notarial y registral](../rutas/notarial.md), [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md), [Abogado municipal](../rutas/abogado-municipal.md), [Juez de policía local](../rutas/juez-policia-local.md) |
-| 60 | [Salud, farmacia, bioética y responsabilidad médica](modulos/modulo-60.md) | 23 | 1236–1258 | [Sanitario](../rutas/sanitario.md) |
-| 61 | [Educación, discapacidad, personas mayores y migración](modulos/modulo-61.md) | 18 | 1259–1276 | [Laboral](../rutas/laboral.md), [Sanitario](../rutas/sanitario.md), [Previsión social y pensiones](../rutas/previsional.md), [Defensor de la niñez](../rutas/defensor-ninez.md), [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md), [Abogado migratorio](../rutas/abogado-migratorio.md) |
-| 62 | [Propiedad intelectual e industrial](modulos/modulo-62.md) | 20 | 1277–1296 | [Propiedad intelectual](../rutas/propiedad-intelectual.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
-| 63 | [Telecomunicaciones, medios, publicidad y plataformas](modulos/modulo-63.md) | 27 | 1297–1323 | [Propiedad intelectual](../rutas/propiedad-intelectual.md), [LegalTech e IA](../rutas/legaltech.md) |
-| 64 | [Transporte, marítimo, aeronáutico y espacial](modulos/modulo-64.md) | 14 | 1324–1337 | [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) |
-| 65 | [Deporte, alimentos, agricultura y turismo](modulos/modulo-65.md) | 16 | 1338–1353 | [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) |
+| 57 | [Derecho ambiental](modulos/modulo-57.md) | 20 | 1181–1200 | [Ambiental](../rutas/ambiental.md), [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md), [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md), [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) |
+| 58 | [Aguas, minería y energía](modulos/modulo-58.md) | 20 | 1201–1220 | [Ambiental](../rutas/ambiental.md), [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md), [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) |
+| 59 | [Urbanismo, construcción e inmobiliario](modulos/modulo-59.md) | 17 | 1221–1237 | [Ambiental](../rutas/ambiental.md), [Notarial y registral](../rutas/notarial.md), [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md), [Abogado municipal](../rutas/abogado-municipal.md), [Juez de policía local](../rutas/juez-policia-local.md) |
+| 60 | [Salud, farmacia, bioética y responsabilidad médica](modulos/modulo-60.md) | 23 | 1238–1260 | [Sanitario](../rutas/sanitario.md) |
+| 61 | [Educación, discapacidad, personas mayores y migración](modulos/modulo-61.md) | 18 | 1261–1278 | [Laboral](../rutas/laboral.md), [Sanitario](../rutas/sanitario.md), [Previsión social y pensiones](../rutas/previsional.md), [Defensor de la niñez](../rutas/defensor-ninez.md), [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md), [Abogado migratorio](../rutas/abogado-migratorio.md) |
+| 62 | [Propiedad intelectual e industrial](modulos/modulo-62.md) | 20 | 1279–1298 | [Propiedad intelectual](../rutas/propiedad-intelectual.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
+| 63 | [Telecomunicaciones, medios, publicidad y plataformas](modulos/modulo-63.md) | 24 | 1299–1322 | [Propiedad intelectual](../rutas/propiedad-intelectual.md), [LegalTech e IA](../rutas/legaltech.md) |
+| 64 | [Transporte, marítimo, aeronáutico y espacial](modulos/modulo-64.md) | 14 | 1323–1336 | [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) |
+| 65 | [Deporte, alimentos, agricultura y turismo](modulos/modulo-65.md) | 17 | 1337–1353 | [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) |
 
 ## Bloque G · Internacional y comparado
 
@@ -148,14 +148,14 @@ _Destrezas, ética, gestión, tecnología y casos integrados que convierten el c
 | 73 | [Escritura jurídica y técnica legislativa](modulos/modulo-73.md) | 22 | 1543–1564 | [Litigación](../rutas/litigacion.md), [Judicatura](../rutas/judicatura.md), [Académico](../rutas/academico.md), [Asesor legislativo](../rutas/asesor-legislativo.md), [Juez de policía local](../rutas/juez-policia-local.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
 | 74 | [Oratoria, alegatos e interrogatorios](modulos/modulo-74.md) | 21 | 1565–1585 | [Litigación](../rutas/litigacion.md), [Defensa penal](../rutas/defensa-penal.md), [Árbitro y mediador](../rutas/arbitro-mediador.md), [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md), [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
 | 75 | [Teoría y estrategia de la prueba](modulos/modulo-75.md) | 28 | 1586–1613 | [Litigación](../rutas/litigacion.md), [Fiscalía](../rutas/fiscalia.md), [Defensa penal](../rutas/defensa-penal.md), [Judicatura](../rutas/judicatura.md), [Criminalística y forense](../rutas/criminalistica.md), [Perito judicial](../rutas/perito.md), [Juez de policía local](../rutas/juez-policia-local.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
-| 76 | [Profesiones jurídicas y auxiliares de la justicia](modulos/modulo-76.md) | 26 | 1614–1639 | [Judicatura](../rutas/judicatura.md), [Notarial y registral](../rutas/notarial.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md) |
-| 77 | [Ética y deontología profesional](modulos/modulo-77.md) | 17 | 1640–1656 | [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Árbitro y mediador](../rutas/arbitro-mediador.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
-| 78 | [Gestión de estudio, clientes y legal operations](modulos/modulo-78.md) | 35 | 1657–1691 | [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
-| 79 | [Administración de tribunales, diseño de cortes y Oficina Judicial Virtual](modulos/modulo-79.md) | 14 | 1692–1705 | [Judicatura](../rutas/judicatura.md), [LegalTech e IA](../rutas/legaltech.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md) |
-| 80 | [LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](modulos/modulo-80.md) | 33 | 1706–1738 | [Compliance y derecho penal económico](../rutas/compliance.md), [Propiedad intelectual](../rutas/propiedad-intelectual.md), [Financiero y fintech](../rutas/financiero.md), [LegalTech e IA](../rutas/legaltech.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
-| 81 | [Casos históricos, errores judiciales y crisis](modulos/modulo-81.md) | 13 | 1739–1751 | [Judicatura](../rutas/judicatura.md), [Académico](../rutas/academico.md) |
-| 82 | [Clínica jurídica y expedientes integrales](modulos/modulo-82.md) | 39 | 1752–1790 | [Litigación](../rutas/litigacion.md), [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md) |
-| 83 | [Proyecto final: juicio, recursos, ejecución y actualización](modulos/modulo-83.md) | 19 | 1791–1809 | [Litigación](../rutas/litigacion.md) |
+| 76 | [Profesiones jurídicas y auxiliares de la justicia](modulos/modulo-76.md) | 25 | 1614–1638 | [Judicatura](../rutas/judicatura.md), [Notarial y registral](../rutas/notarial.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md) |
+| 77 | [Ética y deontología profesional](modulos/modulo-77.md) | 17 | 1639–1655 | [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Árbitro y mediador](../rutas/arbitro-mediador.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
+| 78 | [Gestión de estudio, clientes y legal operations](modulos/modulo-78.md) | 35 | 1656–1690 | [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
+| 79 | [Administración de tribunales, diseño de cortes y Oficina Judicial Virtual](modulos/modulo-79.md) | 14 | 1691–1704 | [Judicatura](../rutas/judicatura.md), [LegalTech e IA](../rutas/legaltech.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md) |
+| 80 | [LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](modulos/modulo-80.md) | 33 | 1705–1737 | [Compliance y derecho penal económico](../rutas/compliance.md), [Propiedad intelectual](../rutas/propiedad-intelectual.md), [Financiero y fintech](../rutas/financiero.md), [LegalTech e IA](../rutas/legaltech.md), [Gestión judicial y de estudios](../rutas/gestion-judicial.md), [Abogado interno de empresa](../rutas/abogado-in-house.md) |
+| 81 | [Casos históricos, errores judiciales y crisis](modulos/modulo-81.md) | 13 | 1738–1750 | [Judicatura](../rutas/judicatura.md), [Académico](../rutas/academico.md) |
+| 82 | [Clínica jurídica y expedientes integrales](modulos/modulo-82.md) | 39 | 1751–1789 | [Litigación](../rutas/litigacion.md), [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md) |
+| 83 | [Proyecto final: juicio, recursos, ejecución y actualización](modulos/modulo-83.md) | 19 | 1790–1808 | [Litigación](../rutas/litigacion.md) |
 
 ## Bloque I · Materias especiales y transversales
 
@@ -163,18 +163,18 @@ _Materias de especialización y enfoques transversales que complementan el núcl
 
 | # | Módulo | Clases | Desde–hasta | Rutas |
 |:-:|---|:-:|:-:|---|
-| 84 | [Derecho electoral, partidos políticos y participación ciudadana](modulos/modulo-84.md) | 18 | 1810–1827 | [Asesor legislativo](../rutas/asesor-legislativo.md), [Derecho electoral y político](../rutas/electoral-politico.md) |
-| 85 | [Pueblos indígenas y derecho](modulos/modulo-85.md) | 16 | 1828–1843 | [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md) |
-| 86 | [Género, no discriminación y violencia contra las mujeres](modulos/modulo-86.md) | 17 | 1844–1860 | [Judicatura](../rutas/judicatura.md), [Familia](../rutas/familia.md), [Género y no discriminación](../rutas/genero-no-discriminacion.md), [Abogado de víctimas y querellante](../rutas/abogado-de-victimas.md) |
-| 87 | [Previsión social y sistema de pensiones](modulos/modulo-87.md) | 16 | 1861–1876 | [Laboral](../rutas/laboral.md), [Previsión social y pensiones](../rutas/previsional.md) |
-| 88 | [Fundaciones, corporaciones y organizaciones sin fines de lucro](modulos/modulo-88.md) | 13 | 1877–1889 | [Organizaciones sin fines de lucro](../rutas/tercer-sector.md) |
-| 89 | [Defensa nacional, derecho militar y justicia militar](modulos/modulo-89.md) | 14 | 1890–1903 | [Defensa nacional y justicia militar](../rutas/justicia-militar-defensa.md) |
-| 90 | [Pesca, acuicultura, recursos forestales y del mar](modulos/modulo-90.md) | 15 | 1904–1918 | [Ambiental](../rutas/ambiental.md), [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) |
-| 91 | [Análisis económico del Derecho y políticas públicas](modulos/modulo-91.md) | 15 | 1919–1933 | [Asesor legislativo](../rutas/asesor-legislativo.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
-| 92 | [Sociología jurídica y ciencias sociales del Derecho](modulos/modulo-92.md) | 14 | 1934–1947 | [Académico](../rutas/academico.md), [Derecho electoral y político](../rutas/electoral-politico.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
-| 93 | [Estadística, probabilidad y razonamiento cuantitativo en la prueba](modulos/modulo-93.md) | 16 | 1948–1963 | [Judicatura](../rutas/judicatura.md), [Criminalística y forense](../rutas/criminalistica.md), [Perito judicial](../rutas/perito.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
-| 94 | [Emergencias, catástrofes y protección civil](modulos/modulo-94.md) | 14 | 1964–1977 | [Ambiental](../rutas/ambiental.md), [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md) |
-| 95 | [Persuasión, retórica y comunicación jurídica](modulos/modulo-95.md) | 26 | 1978–2003 | [Litigación](../rutas/litigacion.md), [Judicatura](../rutas/judicatura.md), [Abogado interno de empresa](../rutas/abogado-in-house.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
+| 84 | [Derecho electoral, partidos políticos y participación ciudadana](modulos/modulo-84.md) | 18 | 1809–1826 | [Asesor legislativo](../rutas/asesor-legislativo.md), [Derecho electoral y político](../rutas/electoral-politico.md) |
+| 85 | [Pueblos indígenas y derecho](modulos/modulo-85.md) | 16 | 1827–1842 | [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md) |
+| 86 | [Género, no discriminación y violencia contra las mujeres](modulos/modulo-86.md) | 17 | 1843–1859 | [Judicatura](../rutas/judicatura.md), [Familia](../rutas/familia.md), [Género y no discriminación](../rutas/genero-no-discriminacion.md), [Abogado de víctimas y querellante](../rutas/abogado-de-victimas.md) |
+| 87 | [Previsión social y sistema de pensiones](modulos/modulo-87.md) | 16 | 1860–1875 | [Laboral](../rutas/laboral.md), [Previsión social y pensiones](../rutas/previsional.md) |
+| 88 | [Fundaciones, corporaciones y organizaciones sin fines de lucro](modulos/modulo-88.md) | 13 | 1876–1888 | [Organizaciones sin fines de lucro](../rutas/tercer-sector.md) |
+| 89 | [Defensa nacional, derecho militar y justicia militar](modulos/modulo-89.md) | 14 | 1889–1902 | [Defensa nacional y justicia militar](../rutas/justicia-militar-defensa.md) |
+| 90 | [Pesca, acuicultura, recursos forestales y del mar](modulos/modulo-90.md) | 15 | 1903–1917 | [Ambiental](../rutas/ambiental.md), [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) |
+| 91 | [Análisis económico del Derecho y políticas públicas](modulos/modulo-91.md) | 15 | 1918–1932 | [Asesor legislativo](../rutas/asesor-legislativo.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
+| 92 | [Sociología jurídica y ciencias sociales del Derecho](modulos/modulo-92.md) | 14 | 1933–1946 | [Académico](../rutas/academico.md), [Derecho electoral y político](../rutas/electoral-politico.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
+| 93 | [Estadística, probabilidad y razonamiento cuantitativo en la prueba](modulos/modulo-93.md) | 16 | 1947–1962 | [Judicatura](../rutas/judicatura.md), [Criminalística y forense](../rutas/criminalistica.md), [Perito judicial](../rutas/perito.md), [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) |
+| 94 | [Emergencias, catástrofes y protección civil](modulos/modulo-94.md) | 14 | 1963–1976 | [Ambiental](../rutas/ambiental.md), [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md) |
+| 95 | [Persuasión, retórica y comunicación jurídica](modulos/modulo-95.md) | 26 | 1977–2002 | [Litigación](../rutas/litigacion.md), [Judicatura](../rutas/judicatura.md), [Abogado interno de empresa](../rutas/abogado-in-house.md), [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) |
 
 <!-- pie:inicio -->
 ---

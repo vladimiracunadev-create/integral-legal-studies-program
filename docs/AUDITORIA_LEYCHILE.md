@@ -3,9 +3,9 @@
 
 # 🔎 Auditoría de cobertura contra LeyChile
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -29,18 +29,18 @@ Cruce entre el temario del programa y las dos clasificaciones oficiales de la **
 
 | Código | Módulos donde se estudia |
 |---|---|
-| Código Civil | 17–22, 25 |
+| Código Civil | 17–23, 25 |
 | Código Penal | 30–32 |
 | Código del Trabajo | 44–46 |
-| Código de Comercio | 47–48 |
+| Código de Comercio | 47–48, 55, 64 |
 | Código Tributario | 51–52 |
 | Código de Procedimiento Civil | 26–27 |
-| Código Procesal Penal | 33–34 |
-| Código Orgánico de Tribunales | 12, 26, 29, 76 |
-| Código de Aguas | 58 |
+| Código Procesal Penal | 33–36 |
+| Código Orgánico de Tribunales | 12, 26, 29, 35, 76, 79 |
+| Código de Aguas | 58, 65, 85 |
 | Código de Minería | 58 |
 | Código Aeronáutico | 64 |
-| Código Sanitario | 60 (agregado tras esta auditoría) |
+| Código Sanitario | 60, 65 |
 | Código de Justicia Militar | 89 |
 | Código de Derecho Internacional Privado (Bustamante) | 69 |
 | Código de Procedimiento Penal (derogado) | Cobertura mínima: es un código derogado; solo aparece como contexto histórico de la reforma procesal penal (verificar) |
@@ -52,19 +52,19 @@ Cruce entre el temario del programa y las dos clasificaciones oficiales de la **
 | Incendios y emergencias de la naturaleza | 94, 90 |
 | COVID-19, alertas sanitarias y estados de excepción | 94, 60 |
 | Mujer, género y diversidad sexual | 86 |
-| Protección a la maternidad | 44, 87 |
+| Protección a la maternidad | 44 |
 | Regionalización y zonas extremas | 12 |
 | Antártica chilena | 68 |
 | Transformación digital del Estado (gobierno digital, IA, datos, firma electrónica, ciberseguridad) | 16, 29, 42, 80 |
-| Actividad financiera (valores, seguros, crédito, banca) | 50, 54, 55 |
+| Actividad financiera (valores, seguros, crédito, banca) | 54, 55 |
 | Adulto mayor | 61 |
 | Bomberos | 94 |
-| Cultura (artistas, fomento, patrimonio, audiovisual) | 62, 63 (agregado tras esta auditoría) |
+| Cultura (artistas, fomento, patrimonio, audiovisual) | 44, 59, 62, 63, 65 |
 | Delincuencia (régimen penitenciario, armas, reforma procesal penal) | 32, 33, 36, 43 |
 | Discapacidad y accesibilidad universal | 61 |
 | Educación (superior, escolar, técnico-profesional, especial) | 61 |
 | Elecciones y financiamiento electoral | 84 |
-| Empresas y PYMES | 47, 49 |
+| Empresas y PYMES | 47, 49 (sin clase específica sobre el estatuto de la empresa de menor tamaño: brecha por confirmar) |
 | Energía (nuclear, renovable, institucionalidad) | 58 |
 | Extranjeros en Chile | 61 |
 | Familia (matrimonio, mediación, justicia de familia, VIF, adopción, alimentos) | 23, 24, 28 |
@@ -72,9 +72,9 @@ Cruce entre el temario del programa y las dos clasificaciones oficiales de la **
 | Gobierno y Estado (probidad, municipalidades, acceso a la información, empresas del Estado) | 13, 14, 15, 16 |
 | Aduanas | 41, 52, 71 |
 | Impuestos | 51 |
-| Infancia | 24, 43, 67 |
+| Infancia | 24, 43, 66 |
 | Legislación laboral y seguridad social | 44, 45, 46, 87 |
-| Medio ambiente (residuos, bosques, borde costero, animales, cambio climático) | 57, 90 |
+| Medio ambiente (residuos, bosques, borde costero, animales, cambio climático) | 57, 90 (sin clase específica sobre protección y tenencia de animales: brecha por confirmar) |
 | Pesca y acuicultura | 90 |
 | Pueblos originarios (consulta previa, CONADI, Rapa Nui) | 85 |
 | Salud (mediación, GES, trasplantes, medicamentos, tabaco y adicciones) | 28, 60 |
@@ -87,22 +87,22 @@ Cruce entre el temario del programa y las dos clasificaciones oficiales de la **
 
 ## Brechas encontradas y cerradas
 
-Materias oficiales que no tenían ninguna clase o solo una mención lateral y que se agregaron a módulos existentes (sin crear módulos ni bloques):
+Materias oficiales que no tenían ninguna clase o solo una mención lateral y que se agregaron a módulos existentes (sin crear módulos ni bloques). Tras una revisión independiente se reubicaron las clases de cultura y se precisaron los títulos:
 
 | Módulo | Materia agregada |
 |---|---|
 | 5, 73 | Inglés jurídico: lectura y escritura |
-| 12 | Regímenes territoriales especiales: zonas extremas, territorio insular y zonas rezagadas |
-| 16 | Gobierno digital y transformación digital del Estado |
+| 12 | Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas |
+| 16 | Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico |
 | 40 | Cooperación policial internacional: Interpol y canales informales |
 | 58 | Energía nuclear |
 | 60 | Código Sanitario y sumario sanitario; emergencias y alertas sanitarias; tabaco, alcohol y adicciones; medicinas complementarias; cementerios y servicios funerarios |
 | 61 | Educación parvularia, técnico-profesional y especial; financiamiento de la educación |
-| 63 | Patrimonio cultural y monumentos; fomento de las artes; actividad audiovisual; artistas y trabajadores de la cultura |
+| 59, 63, 65, 44 | Patrimonio cultural y Monumentos Nacionales (59); actividad audiovisual (63); institucionalidad cultural y fomento de las artes (65); trabajadores de las artes y la cultura (44) |
 | 64 | Régimen portuario |
-| 71 | Zonas francas y regímenes especiales de comercio |
-| 76 | Mapa de las carreras jurídicas; ingreso a judicatura, fiscalía, defensoría, notarías y conservadurías; inserción laboral del abogado |
-| 78 | Currículum y marca profesional; abrir un estudio propio |
+| 71 | Zonas francas y otros regímenes aduaneros especiales |
+| 76 | Trayectorias profesionales del abogado; comparación de los sistemas de ingreso a los cargos de la justicia |
+| 78 | Empleabilidad del abogado; puesta en marcha de un estudio propio |
 | 85 | Rapa Nui |
 | 87 | Cajas de compensación y crédito social |
 
@@ -111,6 +111,8 @@ Materias oficiales que no tenían ninguna clase o solo una mención lateral y qu
 - **Leyes fuera de esas clasificaciones:** hay normas que no están agrupadas por tema en Ley Chile.
 - **Profundidad:** que haya una clase no significa que cubra la materia. Los textos aún no están escritos.
 - **Reformas en curso:** las materias en reforma (pensiones, aguas, procesal civil, tributario, entre otras) se tratan en general y con `PENDIENTE DE VERIFICAR`.
+- **Posibles brechas por confirmar:** estatuto de la empresa de menor tamaño, protección y tenencia de animales, subsidios y asignaciones familiares.
+- **Materias de la clasificación sin cruzar fila por fila:** libre competencia y consumidor, propiedad intelectual, telecomunicaciones, deporte, turismo y agricultura, seguros, mercado de valores, Registro Civil, fundaciones y voluntariado. Existen en el temario; falta el cruce explícito.
 - **Otras fuentes de contraste:** mallas curriculares universitarias, programa de formación de la Academia Judicial y temarios de concursos públicos; aún no se han leído.
 
 Ver también: [Matriz de cobertura](MATRIZ_COBERTURA.md) · [Fuentes oficiales](FUENTES-OFICIALES.md) · [Programa](PROGRAMA.md)

@@ -60,8 +60,8 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [0249 · Licitación pública y trato directo](../curriculum/modulos/modulo-15.md), [0253 · Municipalidades: organización y atribuciones](../curriculum/modulos/modulo-15.md), [0255 · Reclamo de ilegalidad municipal y control de los actos del municipio](../curriculum/modulos/modulo-15.md), [0258 · Principio de probidad administrativa](../curriculum/modulos/modulo-15.md)
 5. 📚 [**Módulo 16 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-16.md) (clases 269–282). Regula la transparencia que debe cumplir el municipio y la protección de datos.
    Clases clave: [0270 · Transparencia activa y pasiva](../curriculum/modulos/modulo-16.md), [0272 · Causales de reserva y secreto](../curriculum/modulos/modulo-16.md), [0274 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-16.md)
-6. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 1220–1235). Cubre permisos de edificación, planificación comunal y Dirección de Obras Municipales.
-   Clases clave: [1221 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [1222 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-59.md), [1227 · Loteo, subdivisión y urbanización](../curriculum/modulos/modulo-59.md)
+6. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 1221–1237). Cubre permisos de edificación, planificación comunal y Dirección de Obras Municipales.
+   Clases clave: [1222 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [1223 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales](../curriculum/modulos/modulo-59.md), [1228 · Loteo, subdivisión y urbanización](../curriculum/modulos/modulo-59.md)
 
 ### Ampliación
 

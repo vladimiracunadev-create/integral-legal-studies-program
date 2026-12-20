@@ -3,9 +3,9 @@
 
 # 🗳️ Derecho electoral y político
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -73,10 +73,10 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [0174 · Partidos políticos y responsabilidad constitucional](../curriculum/modulos/modulo-11.md), [0175 · Efectos de las sentencias constitucionales](../curriculum/modulos/modulo-11.md), [0166 · Modelos de control de constitucionalidad](../curriculum/modulos/modulo-11.md)
 4. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 180–203). Ordena el Congreso, el Ejecutivo y el proceso legislativo donde se juega lo político.
    Clases clave: [0184 · Composición y funcionamiento del Congreso Nacional](../curriculum/modulos/modulo-12.md), [0189 · Iniciativa, tramitación y urgencias legislativas](../curriculum/modulos/modulo-12.md), [0192 · Acusación constitucional](../curriculum/modulos/modulo-12.md)
-5. 📚 [**Módulo 84 — Derecho electoral, partidos políticos y participación ciudadana**](../curriculum/modulos/modulo-84.md) (clases 1810–1827). Es el módulo propio del rol: sufragio, partidos, financiamiento y justicia electoral.
-   Clases clave: [1810 · Sufragio, padrón y principios del derecho electoral](../curriculum/modulos/modulo-84.md), [1814 · Tribunal Calificador de Elecciones y tribunales electorales regionales](../curriculum/modulos/modulo-84.md), [1817 · Financiamiento público y privado de la política](../curriculum/modulos/modulo-84.md), [1821 · Delitos electorales, cohecho político y transparencia de campañas](../curriculum/modulos/modulo-84.md)
-6. 📚 [**Módulo 92 — Sociología jurídica y ciencias sociales del Derecho**](../curriculum/modulos/modulo-92.md) (clases 1934–1947). Da método empírico para entender eficacia, acceso y participación.
-   Clases clave: [1935 · Eficacia social de la norma y brecha entre ley y práctica](../curriculum/modulos/modulo-92.md), [1937 · Acceso a la justicia y barreras sociales](../curriculum/modulos/modulo-92.md), [1940 · Movimientos sociales y uso estratégico del Derecho](../curriculum/modulos/modulo-92.md)
+5. 📚 [**Módulo 84 — Derecho electoral, partidos políticos y participación ciudadana**](../curriculum/modulos/modulo-84.md) (clases 1809–1826). Es el módulo propio del rol: sufragio, partidos, financiamiento y justicia electoral.
+   Clases clave: [1809 · Sufragio, padrón y principios del derecho electoral](../curriculum/modulos/modulo-84.md), [1813 · Tribunal Calificador de Elecciones y tribunales electorales regionales](../curriculum/modulos/modulo-84.md), [1816 · Financiamiento público y privado de la política](../curriculum/modulos/modulo-84.md), [1820 · Delitos electorales, cohecho político y transparencia de campañas](../curriculum/modulos/modulo-84.md)
+6. 📚 [**Módulo 92 — Sociología jurídica y ciencias sociales del Derecho**](../curriculum/modulos/modulo-92.md) (clases 1933–1946). Da método empírico para entender eficacia, acceso y participación.
+   Clases clave: [1934 · Eficacia social de la norma y brecha entre ley y práctica](../curriculum/modulos/modulo-92.md), [1936 · Acceso a la justicia y barreras sociales](../curriculum/modulos/modulo-92.md), [1939 · Movimientos sociales y uso estratégico del Derecho](../curriculum/modulos/modulo-92.md)
 
 ### Ampliación
 

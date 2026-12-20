@@ -3,9 +3,9 @@
 
 # Módulo 55 · Seguros
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 55](../../assets/modulos/modulo-55.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 12 clases (9 de contenido y 3 de cierre) · Clases 1147–1158 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 12 clases (9 de contenido y 3 de cierre) · Clases 1148–1159 · Jurisdicción principal: Chile
 
 [← Módulo 54](modulo-54.md) · [Módulo 56 →](modulo-56.md)
 
@@ -35,23 +35,23 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1147 | Contrato de seguro: elementos y clasificación | contenido | planificada |
-| 1148 | Póliza, riesgo asegurable y declaración del riesgo | contenido | planificada |
-| 1149 | Interés asegurable y prima | contenido | planificada |
-| 1150 | Obligaciones del asegurado y del asegurador | contenido | planificada |
-| 1151 | Seguros de daños y seguros de personas | contenido | planificada |
-| 1152 | Seguro de responsabilidad civil | contenido | planificada |
-| 1153 | Siniestro, liquidación y pago de indemnización | contenido | planificada |
-| 1154 | Corredores, liquidadores y supervisión de aseguradoras | contenido | planificada |
-| 1155 | Seguros obligatorios y liquidadores de siniestros | contenido | planificada |
-| 1156 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1157 | Evaluación aplicada | cierre | planificada |
-| 1158 | Integración y control de vigencia | cierre | planificada |
+| 1148 | Contrato de seguro: elementos y clasificación | contenido | planificada |
+| 1149 | Póliza, riesgo asegurable y declaración del riesgo | contenido | planificada |
+| 1150 | Interés asegurable y prima | contenido | planificada |
+| 1151 | Obligaciones del asegurado y del asegurador | contenido | planificada |
+| 1152 | Seguros de daños y seguros de personas | contenido | planificada |
+| 1153 | Seguro de responsabilidad civil | contenido | planificada |
+| 1154 | Siniestro, liquidación y pago de indemnización | contenido | planificada |
+| 1155 | Corredores, liquidadores y supervisión de aseguradoras | contenido | planificada |
+| 1156 | Seguros obligatorios y liquidadores de siniestros | contenido | planificada |
+| 1157 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1158 | Evaluación aplicada | cierre | planificada |
+| 1159 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1156. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1157, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1157. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1158, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

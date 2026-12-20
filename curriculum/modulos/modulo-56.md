@@ -3,9 +3,9 @@
 
 # Módulo 56 · Libre competencia y protección del consumidor
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 56](../../assets/modulos/modulo-56.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 1159–1179 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 1160–1180 · Jurisdicción principal: Chile
 
 [← Módulo 55](modulo-55.md) · [Módulo 57 →](modulo-57.md)
 
@@ -35,32 +35,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1159 | Libre competencia: bien jurídico y principios | contenido | planificada |
-| 1160 | Mercado relevante y poder de mercado | contenido | planificada |
-| 1161 | Colusión y carteles | contenido | planificada |
-| 1162 | Abuso de posición dominante | contenido | planificada |
-| 1163 | Prácticas verticales y restricciones | contenido | planificada |
-| 1164 | Control de operaciones de concentración | contenido | planificada |
-| 1165 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
-| 1166 | Delitos y sanciones por colusión | contenido | planificada |
-| 1167 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
-| 1168 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
-| 1169 | Publicidad engañosa y deberes de información | contenido | planificada |
-| 1170 | Garantía legal y derecho de retracto | contenido | planificada |
-| 1171 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
-| 1172 | Acciones colectivas y comercio electrónico | contenido | planificada |
-| 1173 | Protección de datos del consumidor y tratamiento comercial | contenido | planificada |
-| 1174 | Procedimiento de consumo ante los juzgados de policía local | contenido | planificada |
-| 1175 | Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia | contenido | planificada |
-| 1176 | Declaraciones y delación compensada ante la Fiscalía Nacional Económica | contenido | planificada |
-| 1177 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1178 | Evaluación aplicada | cierre | planificada |
-| 1179 | Integración y control de vigencia | cierre | planificada |
+| 1160 | Libre competencia: bien jurídico y principios | contenido | planificada |
+| 1161 | Mercado relevante y poder de mercado | contenido | planificada |
+| 1162 | Colusión y carteles | contenido | planificada |
+| 1163 | Abuso de posición dominante | contenido | planificada |
+| 1164 | Prácticas verticales y restricciones | contenido | planificada |
+| 1165 | Control de operaciones de concentración | contenido | planificada |
+| 1166 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 1167 | Delitos y sanciones por colusión | contenido | planificada |
+| 1168 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
+| 1169 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
+| 1170 | Publicidad engañosa y deberes de información | contenido | planificada |
+| 1171 | Garantía legal y derecho de retracto | contenido | planificada |
+| 1172 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
+| 1173 | Acciones colectivas y comercio electrónico | contenido | planificada |
+| 1174 | Protección de datos del consumidor y tratamiento comercial | contenido | planificada |
+| 1175 | Procedimiento de consumo ante los juzgados de policía local | contenido | planificada |
+| 1176 | Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 1177 | Declaraciones y delación compensada ante la Fiscalía Nacional Económica | contenido | planificada |
+| 1178 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1179 | Evaluación aplicada | cierre | planificada |
+| 1180 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1177. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1178, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1178. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1179, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

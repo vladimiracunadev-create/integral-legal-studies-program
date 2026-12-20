@@ -66,8 +66,8 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [1441 · Estatuto de Roma y la Corte Penal Internacional](../curriculum/modulos/modulo-70.md), [1442 · Genocidio y crímenes de lesa humanidad](../curriculum/modulos/modulo-70.md), [1453 · Justicia transicional y memoria en Chile](../curriculum/modulos/modulo-70.md)
 8. 📚 [**Módulo 74 — Oratoria, alegatos e interrogatorios**](../curriculum/modulos/modulo-74.md) (clases 1565–1585). Prepara alegatos, examen de testigos y técnicas orales.
    Clases clave: [1567 · Preparación de la audiencia y teoría del caso oral](../curriculum/modulos/modulo-74.md), [1569 · Examen directo del testigo](../curriculum/modulos/modulo-74.md), [1574 · Alegatos ante tribunales superiores y vista de la causa](../curriculum/modulos/modulo-74.md)
-9. 📚 [**Módulo 82 — Clínica jurídica y expedientes integrales**](../curriculum/modulos/modulo-82.md) (clases 1752–1790). Ofrece la clínica de interés público y el trabajo con comunidades.
-   Clases clave: [1752 · Metodología de la clínica jurídica](../curriculum/modulos/modulo-82.md), [1760 · Simulación de audiencia](../curriculum/modulos/modulo-82.md), [1764 · Clínica de interés público: litigio estratégico y trabajo con comunidades](../curriculum/modulos/modulo-82.md)
+9. 📚 [**Módulo 82 — Clínica jurídica y expedientes integrales**](../curriculum/modulos/modulo-82.md) (clases 1751–1789). Ofrece la clínica de interés público y el trabajo con comunidades.
+   Clases clave: [1751 · Metodología de la clínica jurídica](../curriculum/modulos/modulo-82.md), [1759 · Simulación de audiencia](../curriculum/modulos/modulo-82.md), [1763 · Clínica de interés público: litigio estratégico y trabajo con comunidades](../curriculum/modulos/modulo-82.md)
 
 ### Ampliación
 

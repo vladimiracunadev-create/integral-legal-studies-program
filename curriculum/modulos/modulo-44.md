@@ -3,9 +3,9 @@
 
 # Módulo 44 · Derecho del trabajo individual
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 44](../../assets/modulos/modulo-44.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 31 clases (28 de contenido y 3 de cierre) · Clases 0910–0940 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 32 clases (29 de contenido y 3 de cierre) · Clases 0910–0941 · Jurisdicción principal: Chile
 
 [← Módulo 43](modulo-43.md) · [Módulo 45 →](modulo-45.md)
 
@@ -63,14 +63,15 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0935 | Negociación de desvinculaciones: reunión, finiquito e indemnizaciones | contenido | planificada |
 | 0936 | Investigación interna en la empresa: entrevistas, medidas de resguardo e informe | contenido | planificada |
 | 0937 | Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución | contenido | planificada |
-| 0938 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0939 | Evaluación aplicada | cierre | planificada |
-| 0940 | Integración y control de vigencia | cierre | planificada |
+| 0938 | Trabajadores de las artes y la cultura: régimen laboral y previsional | contenido | planificada |
+| 0939 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0940 | Evaluación aplicada | cierre | planificada |
+| 0941 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0938. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0939, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0939. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0940, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

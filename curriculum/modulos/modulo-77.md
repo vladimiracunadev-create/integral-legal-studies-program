@@ -3,9 +3,9 @@
 
 # Módulo 77 · Ética y deontología profesional
 
-**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 77](../../assets/modulos/modulo-77.svg)
 
-**Bloque H · Práctica profesional** · 17 clases (14 de contenido y 3 de cierre) · Clases 1640–1656 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 17 clases (14 de contenido y 3 de cierre) · Clases 1639–1655 · Jurisdicción principal: Chile
 
 [← Módulo 76](modulo-76.md) · [Módulo 78 →](modulo-78.md)
 
@@ -34,28 +34,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1640 | Fundamentos filosóficos de la ética profesional | contenido | planificada |
-| 1641 | Código de Ética profesional del Colegio de Abogados | contenido | planificada |
-| 1642 | Probidad, lealtad y veracidad ante el tribunal | contenido | planificada |
-| 1643 | Secreto profesional y confidencialidad | contenido | planificada |
-| 1644 | Conflictos de interés | contenido | planificada |
-| 1645 | Honorarios, transparencia y relación con el cliente | contenido | planificada |
-| 1646 | Publicidad y captación de clientela | contenido | planificada |
-| 1647 | Responsabilidad disciplinaria y control ético | contenido | planificada |
-| 1648 | Responsabilidad civil y penal del abogado | contenido | planificada |
-| 1649 | Dilemas éticos de la práctica y toma de decisiones | contenido | planificada |
-| 1650 | Ética del uso de inteligencia artificial en la práctica jurídica | contenido | planificada |
-| 1651 | Comité de ética profesional y régimen disciplinario interno del estudio | contenido | planificada |
-| 1652 | Secreto profesional y deber de revelar: cuándo callar y cuándo informar | contenido | planificada |
-| 1653 | Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar | contenido | planificada |
-| 1654 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1655 | Evaluación aplicada | cierre | planificada |
-| 1656 | Integración y control de vigencia | cierre | planificada |
+| 1639 | Fundamentos filosóficos de la ética profesional | contenido | planificada |
+| 1640 | Código de Ética profesional del Colegio de Abogados | contenido | planificada |
+| 1641 | Probidad, lealtad y veracidad ante el tribunal | contenido | planificada |
+| 1642 | Secreto profesional y confidencialidad | contenido | planificada |
+| 1643 | Conflictos de interés | contenido | planificada |
+| 1644 | Honorarios, transparencia y relación con el cliente | contenido | planificada |
+| 1645 | Publicidad y captación de clientela | contenido | planificada |
+| 1646 | Responsabilidad disciplinaria y control ético | contenido | planificada |
+| 1647 | Responsabilidad civil y penal del abogado | contenido | planificada |
+| 1648 | Dilemas éticos de la práctica y toma de decisiones | contenido | planificada |
+| 1649 | Ética del uso de inteligencia artificial en la práctica jurídica | contenido | planificada |
+| 1650 | Comité de ética profesional y régimen disciplinario interno del estudio | contenido | planificada |
+| 1651 | Secreto profesional y deber de revelar: cuándo callar y cuándo informar | contenido | planificada |
+| 1652 | Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar | contenido | planificada |
+| 1653 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1654 | Evaluación aplicada | cierre | planificada |
+| 1655 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1654. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1655, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1653. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1654, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
