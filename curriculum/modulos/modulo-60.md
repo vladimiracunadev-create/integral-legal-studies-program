@@ -3,9 +3,9 @@
 
 # Módulo 60 · Salud, farmacia, bioética y responsabilidad médica
 
-**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 60](../../assets/modulos/modulo-60.svg)
 
-**Bloque F · Sectores regulados y especiales** · 23 clases (20 de contenido y 3 de cierre) · Clases 1238–1260 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 23 clases (20 de contenido y 3 de cierre) · Clases 1240–1262 · Jurisdicción principal: Chile
 
 [← Módulo 59](modulo-59.md) · [Módulo 61 →](modulo-61.md)
 
@@ -36,34 +36,34 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1238 | Derecho a la salud en la Constitución y sistema público y privado | contenido | planificada |
-| 1239 | Ministerio de Salud, Superintendencia de Salud y Fonasa | contenido | planificada |
-| 1240 | Isapres y contrato de salud previsional | contenido | planificada |
-| 1241 | Garantías explícitas en salud y protección financiera | contenido | planificada |
-| 1242 | Ley de derechos y deberes de las personas en atención de salud | contenido | planificada |
-| 1243 | Consentimiento informado y ficha clínica | contenido | planificada |
-| 1244 | Responsabilidad civil médica y falta de servicio sanitario | contenido | planificada |
-| 1245 | Responsabilidad penal y ética profesional en salud | contenido | planificada |
-| 1246 | Medicamentos, registro sanitario y fármacovigilancia | contenido | planificada |
-| 1247 | Farmacias y regulación de la venta de medicamentos | contenido | planificada |
-| 1248 | Investigación científica con seres humanos y comités de ética | contenido | planificada |
-| 1249 | Donación y trasplante de órganos | contenido | planificada |
-| 1250 | Salud mental e internación involuntaria | contenido | planificada |
-| 1251 | Bioética: inicio y final de la vida en el debate jurídico | contenido | planificada |
-| 1252 | Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias | contenido | planificada |
-| 1253 | Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario | contenido | planificada |
-| 1254 | Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción | contenido | planificada |
-| 1255 | Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones | contenido | planificada |
-| 1256 | Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad | contenido | planificada |
-| 1257 | Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos | contenido | planificada |
-| 1258 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1259 | Evaluación aplicada | cierre | planificada |
-| 1260 | Integración y control de vigencia | cierre | planificada |
+| 1240 | Derecho a la salud en la Constitución y sistema público y privado | contenido | planificada |
+| 1241 | Ministerio de Salud, Superintendencia de Salud y Fonasa | contenido | planificada |
+| 1242 | Isapres y contrato de salud previsional | contenido | planificada |
+| 1243 | Garantías explícitas en salud y protección financiera | contenido | planificada |
+| 1244 | Ley de derechos y deberes de las personas en atención de salud | contenido | planificada |
+| 1245 | Consentimiento informado y ficha clínica | contenido | planificada |
+| 1246 | Responsabilidad civil médica y falta de servicio sanitario | contenido | planificada |
+| 1247 | Responsabilidad penal y ética profesional en salud | contenido | planificada |
+| 1248 | Medicamentos, registro sanitario y fármacovigilancia | contenido | planificada |
+| 1249 | Farmacias y regulación de la venta de medicamentos | contenido | planificada |
+| 1250 | Investigación científica con seres humanos y comités de ética | contenido | planificada |
+| 1251 | Donación y trasplante de órganos | contenido | planificada |
+| 1252 | Salud mental e internación involuntaria | contenido | planificada |
+| 1253 | Bioética: inicio y final de la vida en el debate jurídico | contenido | planificada |
+| 1254 | Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias | contenido | planificada |
+| 1255 | Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario | contenido | planificada |
+| 1256 | Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción | contenido | planificada |
+| 1257 | Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones | contenido | planificada |
+| 1258 | Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad | contenido | planificada |
+| 1259 | Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos | contenido | planificada |
+| 1260 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1261 | Evaluación aplicada | cierre | planificada |
+| 1262 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1258. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1259, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1260. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1261, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

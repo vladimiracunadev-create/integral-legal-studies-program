@@ -5,9 +5,9 @@
 ![Portada del programa: módulos, clases, rutas y laboratorios](assets/portada.svg)
 
 <!-- cifras:inicio -->
-## **2.002 clases · 95 módulos · 9 bloques**
+## **2.005 clases · 95 módulos · 9 bloques**
 
-[![Clases](https://img.shields.io/badge/clases-2.002%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-2.005%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
 <!-- cifras:fin -->
 
 **Programa integral de Derecho, justicia y práctica jurídica, con Chile como jurisdicción principal.**
@@ -118,7 +118,7 @@ flowchart LR
 | 29 | [Función notarial, registral y fe pública](curriculum/modulos/modulo-29.md) | C | 18 | 0/18 en redacción o más |
 | 30 | [Ley penal y teoría del delito](curriculum/modulos/modulo-30.md) | D | 29 | 0/29 en redacción o más |
 | 31 | [Penas y consecuencias jurídicas del delito](curriculum/modulos/modulo-31.md) | D | 13 | 0/13 en redacción o más |
-| 32 | [Derecho penal especial](curriculum/modulos/modulo-32.md) | D | 39 | 0/39 en redacción o más |
+| 32 | [Derecho penal especial](curriculum/modulos/modulo-32.md) | D | 40 | 0/40 en redacción o más |
 | 33 | [Proceso penal: etapas y garantías](curriculum/modulos/modulo-33.md) | D | 35 | 0/35 en redacción o más |
 | 34 | [Litigación penal y juicio oral](curriculum/modulos/modulo-34.md) | D | 20 | 0/20 en redacción o más |
 | 35 | [Ministerio Público, defensa, querellante y víctima](curriculum/modulos/modulo-35.md) | D | 18 | 0/18 en redacción o más |
@@ -143,7 +143,7 @@ flowchart LR
 | 54 | [Banca, mercado de valores y fintech](curriculum/modulos/modulo-54.md) | E | 21 | 0/21 en redacción o más |
 | 55 | [Seguros](curriculum/modulos/modulo-55.md) | E | 12 | 0/12 en redacción o más |
 | 56 | [Libre competencia y protección del consumidor](curriculum/modulos/modulo-56.md) | E | 21 | 0/21 en redacción o más |
-| 57 | [Derecho ambiental](curriculum/modulos/modulo-57.md) | F | 20 | 0/20 en redacción o más |
+| 57 | [Derecho ambiental](curriculum/modulos/modulo-57.md) | F | 21 | 0/21 en redacción o más |
 | 58 | [Aguas, minería y energía](curriculum/modulos/modulo-58.md) | F | 20 | 0/20 en redacción o más |
 | 59 | [Urbanismo, construcción e inmobiliario](curriculum/modulos/modulo-59.md) | F | 17 | 0/17 en redacción o más |
 | 60 | [Salud, farmacia, bioética y responsabilidad médica](curriculum/modulos/modulo-60.md) | F | 23 | 0/23 en redacción o más |
@@ -173,7 +173,7 @@ flowchart LR
 | 84 | [Derecho electoral, partidos políticos y participación ciudadana](curriculum/modulos/modulo-84.md) | I | 18 | 0/18 en redacción o más |
 | 85 | [Pueblos indígenas y derecho](curriculum/modulos/modulo-85.md) | I | 16 | 0/16 en redacción o más |
 | 86 | [Género, no discriminación y violencia contra las mujeres](curriculum/modulos/modulo-86.md) | I | 17 | 0/17 en redacción o más |
-| 87 | [Previsión social y sistema de pensiones](curriculum/modulos/modulo-87.md) | I | 16 | 0/16 en redacción o más |
+| 87 | [Previsión social y sistema de pensiones](curriculum/modulos/modulo-87.md) | I | 17 | 0/17 en redacción o más |
 | 88 | [Fundaciones, corporaciones y organizaciones sin fines de lucro](curriculum/modulos/modulo-88.md) | I | 13 | 0/13 en redacción o más |
 | 89 | [Defensa nacional, derecho militar y justicia militar](curriculum/modulos/modulo-89.md) | I | 14 | 0/14 en redacción o más |
 | 90 | [Pesca, acuicultura, recursos forestales y del mar](curriculum/modulos/modulo-90.md) | I | 15 | 0/15 en redacción o más |

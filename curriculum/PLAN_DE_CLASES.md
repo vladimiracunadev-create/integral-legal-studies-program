@@ -1,4 +1,4 @@
-# Plan de clases (2.002 clases en 95 módulos)
+# Plan de clases (2.005 clases en 95 módulos)
 
 Generado desde [`temario/`](temario/). Para editar el temario, cambia los archivos de `temario/` y ejecuta `python run.py construir`.
 
@@ -771,1523 +771,1526 @@ Generado desde [`temario/`](temario/). Para editar el temario, cambia los archiv
 - **Clase 0672:** Prevaricación y abusos de empleados públicos contra particulares: figuras y límites
 - **Clase 0673:** Denuncia calumniosa, simulación de delito y quebrantamiento de condena y de medidas cautelares
 - **Clase 0674:** Obstrucción y amenazas a testigos, peritos e intervinientes en el proceso penal
-- **Clase 0675:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0676:** Evaluación aplicada
-- **Clase 0677:** Integración y control de vigencia
+- **Clase 0675:** Maltrato y crueldad contra animales: tipo penal, denuncia y prueba
+- **Clase 0676:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0677:** Evaluación aplicada
+- **Clase 0678:** Integración y control de vigencia
 
 ## 33. Proceso penal: etapas y garantías
 
-- **Clase 0678:** Evolución del proceso penal chileno y la reforma procesal
-- **Clase 0679:** Principios del sistema acusatorio
-- **Clase 0680:** Debido proceso y presunción de inocencia
-- **Clase 0681:** Competencia penal y jueces de garantía
-- **Clase 0682:** Sujetos procesales y sus roles
-- **Clase 0683:** Acción penal pública, privada y mixta
-- **Clase 0684:** Inicio del procedimiento: denuncia y querella
-- **Clase 0685:** Investigación formalizada y desformalizada
-- **Clase 0686:** Principio de oportunidad y facultad de no investigar
-- **Clase 0687:** Formalización de la investigación
-- **Clase 0688:** Medidas cautelares personales
-- **Clase 0689:** Medidas cautelares personales distintas de la prisión preventiva
-- **Clase 0690:** Prisión preventiva y sus requisitos
-- **Clase 0691:** Audiencia de revisión, sustitución y apelación de cautelares
-- **Clase 0692:** Medidas cautelares reales
-- **Clase 0693:** Detención y control de detención
-- **Clase 0694:** Acción de amparo ante el juez de garantía
-- **Clase 0695:** Salidas alternativas: suspensión condicional del procedimiento
-- **Clase 0696:** Acuerdos reparatorios
-- **Clase 0697:** Salidas alternativas: condiciones, incumplimiento y revocación
-- **Clase 0698:** Cierre de la investigación y decisiones del fiscal
-- **Clase 0699:** Sobreseimiento y su impugnación
-- **Clase 0700:** Acusación y audiencia de preparación del juicio oral
-- **Clase 0701:** Exclusión de prueba y prueba ilícita
-- **Clase 0702:** Audiencia de juicio oral: desarrollo y reglas de dirección
-- **Clase 0703:** Procedimiento simplificado y monitorio
-- **Clase 0704:** Juzgados de policía local y justicia vecinal
-- **Clase 0705:** Procedimiento abreviado
-- **Clase 0706:** Procedimiento por delito de acción penal privada
-- **Clase 0707:** Mapa de las audiencias del proceso penal chileno y su secuencia
-- **Clase 0708:** Audiencia de debate sobre exclusión de prueba y convenciones probatorias
-- **Clase 0709:** Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral
-- **Clase 0710:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0711:** Evaluación aplicada
-- **Clase 0712:** Integración y control de vigencia
+- **Clase 0679:** Evolución del proceso penal chileno y la reforma procesal
+- **Clase 0680:** Principios del sistema acusatorio
+- **Clase 0681:** Debido proceso y presunción de inocencia
+- **Clase 0682:** Competencia penal y jueces de garantía
+- **Clase 0683:** Sujetos procesales y sus roles
+- **Clase 0684:** Acción penal pública, privada y mixta
+- **Clase 0685:** Inicio del procedimiento: denuncia y querella
+- **Clase 0686:** Investigación formalizada y desformalizada
+- **Clase 0687:** Principio de oportunidad y facultad de no investigar
+- **Clase 0688:** Formalización de la investigación
+- **Clase 0689:** Medidas cautelares personales
+- **Clase 0690:** Medidas cautelares personales distintas de la prisión preventiva
+- **Clase 0691:** Prisión preventiva y sus requisitos
+- **Clase 0692:** Audiencia de revisión, sustitución y apelación de cautelares
+- **Clase 0693:** Medidas cautelares reales
+- **Clase 0694:** Detención y control de detención
+- **Clase 0695:** Acción de amparo ante el juez de garantía
+- **Clase 0696:** Salidas alternativas: suspensión condicional del procedimiento
+- **Clase 0697:** Acuerdos reparatorios
+- **Clase 0698:** Salidas alternativas: condiciones, incumplimiento y revocación
+- **Clase 0699:** Cierre de la investigación y decisiones del fiscal
+- **Clase 0700:** Sobreseimiento y su impugnación
+- **Clase 0701:** Acusación y audiencia de preparación del juicio oral
+- **Clase 0702:** Exclusión de prueba y prueba ilícita
+- **Clase 0703:** Audiencia de juicio oral: desarrollo y reglas de dirección
+- **Clase 0704:** Procedimiento simplificado y monitorio
+- **Clase 0705:** Juzgados de policía local y justicia vecinal
+- **Clase 0706:** Procedimiento abreviado
+- **Clase 0707:** Procedimiento por delito de acción penal privada
+- **Clase 0708:** Mapa de las audiencias del proceso penal chileno y su secuencia
+- **Clase 0709:** Audiencia de debate sobre exclusión de prueba y convenciones probatorias
+- **Clase 0710:** Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral
+- **Clase 0711:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0712:** Evaluación aplicada
+- **Clase 0713:** Integración y control de vigencia
 
 ## 34. Litigación penal y juicio oral
 
-- **Clase 0713:** Teoría del caso y estrategia de litigación
-- **Clase 0714:** Alegato de apertura: teoría del caso en juicio penal
-- **Clase 0715:** Examen directo de testigos
-- **Clase 0716:** Contraexamen y técnicas de refutación
-- **Clase 0717:** Objeciones y control de la prueba
-- **Clase 0718:** Incorporación de prueba documental y material
-- **Clase 0719:** Declaración de peritos y su examen
-- **Clase 0720:** Prueba de referencia y testigo de oídas
-- **Clase 0721:** Valoración de la prueba y sana crítica
-- **Clase 0722:** Estándar de convicción más allá de toda duda razonable
-- **Clase 0723:** Alegato de clausura: valoración de la prueba en juicio penal
-- **Clase 0724:** Veredicto, sentencia y determinación de pena
-- **Clase 0725:** Recursos: nulidad penal y apelación
-- **Clase 0726:** Recurso de nulidad penal: causales y requisitos de procedencia
-- **Clase 0727:** Tramitación del recurso de nulidad y recursos extraordinarios en lo penal
-- **Clase 0728:** Ética de la litigación penal
-- **Clase 0729:** Sentencia penal: fundamentación, condena y absolución
-- **Clase 0730:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0731:** Evaluación aplicada
-- **Clase 0732:** Integración y control de vigencia
+- **Clase 0714:** Teoría del caso y estrategia de litigación
+- **Clase 0715:** Alegato de apertura: teoría del caso en juicio penal
+- **Clase 0716:** Examen directo de testigos
+- **Clase 0717:** Contraexamen y técnicas de refutación
+- **Clase 0718:** Objeciones y control de la prueba
+- **Clase 0719:** Incorporación de prueba documental y material
+- **Clase 0720:** Declaración de peritos y su examen
+- **Clase 0721:** Prueba de referencia y testigo de oídas
+- **Clase 0722:** Valoración de la prueba y sana crítica
+- **Clase 0723:** Estándar de convicción más allá de toda duda razonable
+- **Clase 0724:** Alegato de clausura: valoración de la prueba en juicio penal
+- **Clase 0725:** Veredicto, sentencia y determinación de pena
+- **Clase 0726:** Recursos: nulidad penal y apelación
+- **Clase 0727:** Recurso de nulidad penal: causales y requisitos de procedencia
+- **Clase 0728:** Tramitación del recurso de nulidad y recursos extraordinarios en lo penal
+- **Clase 0729:** Ética de la litigación penal
+- **Clase 0730:** Sentencia penal: fundamentación, condena y absolución
+- **Clase 0731:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0732:** Evaluación aplicada
+- **Clase 0733:** Integración y control de vigencia
 
 ## 35. Ministerio Público, defensa, querellante y víctima
 
-- **Clase 0733:** Organización y autonomía del Ministerio Público
-- **Clase 0734:** Rol del fiscal y principio de objetividad
-- **Clase 0735:** Persecución penal y política de persecución
-- **Clase 0736:** Defensoría Penal Pública y defensa técnica
-- **Clase 0737:** Derecho a la defensa y asistencia letrada
-- **Clase 0738:** Defensa privada y deberes del abogado defensor
-- **Clase 0739:** Querellante y su intervención en el proceso
-- **Clase 0740:** Derechos de la víctima en el proceso penal
-- **Clase 0741:** Unidades de atención a víctimas y testigos
-- **Clase 0742:** Medidas de protección de víctimas y testigos
-- **Clase 0743:** Reparación a la víctima y acción civil
-- **Clase 0744:** Control disciplinario y responsabilidad de los intervinientes
-- **Clase 0745:** Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas
-- **Clase 0746:** Filtraciones y deberes éticos de fiscales y defensores frente a la prensa
-- **Clase 0747:** Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones
-- **Clase 0748:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0749:** Evaluación aplicada
-- **Clase 0750:** Integración y control de vigencia
+- **Clase 0734:** Organización y autonomía del Ministerio Público
+- **Clase 0735:** Rol del fiscal y principio de objetividad
+- **Clase 0736:** Persecución penal y política de persecución
+- **Clase 0737:** Defensoría Penal Pública y defensa técnica
+- **Clase 0738:** Derecho a la defensa y asistencia letrada
+- **Clase 0739:** Defensa privada y deberes del abogado defensor
+- **Clase 0740:** Querellante y su intervención en el proceso
+- **Clase 0741:** Derechos de la víctima en el proceso penal
+- **Clase 0742:** Unidades de atención a víctimas y testigos
+- **Clase 0743:** Medidas de protección de víctimas y testigos
+- **Clase 0744:** Reparación a la víctima y acción civil
+- **Clase 0745:** Control disciplinario y responsabilidad de los intervinientes
+- **Clase 0746:** Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas
+- **Clase 0747:** Filtraciones y deberes éticos de fiscales y defensores frente a la prensa
+- **Clase 0748:** Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones
+- **Clase 0749:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0750:** Evaluación aplicada
+- **Clase 0751:** Integración y control de vigencia
 
 ## 36. Policías e investigación criminal
 
-- **Clase 0751:** Carabineros y Policía de Investigaciones: organización y funciones
-- **Clase 0752:** Control de identidad y sus límites
-- **Clase 0753:** Actuaciones policiales autónomas y bajo instrucción
-- **Clase 0754:** Registro, incautación e instrucciones generales
-- **Clase 0755:** Entrada y registro en lugares cerrados
-- **Clase 0756:** Interceptación de comunicaciones y autorización judicial
-- **Clase 0757:** Agente encubierto y entrega vigilada
-- **Clase 0758:** Informantes y fuentes de información
-- **Clase 0759:** Técnicas de entrevista e interrogatorio
-- **Clase 0760:** Análisis criminal y hipótesis de investigación
-- **Clase 0761:** Planificación de la investigación y coordinación con el fiscal
-- **Clase 0762:** Control de legalidad de las diligencias policiales
-- **Clase 0763:** Responsabilidad de las policías: uso de la fuerza, control interno y control externo
-- **Clase 0764:** Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación
-- **Clase 0765:** Tortura y apremios ilegítimos: tipificación, investigación y prueba
-- **Clase 0766:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0767:** Evaluación aplicada
-- **Clase 0768:** Integración y control de vigencia
+- **Clase 0752:** Carabineros y Policía de Investigaciones: organización y funciones
+- **Clase 0753:** Control de identidad y sus límites
+- **Clase 0754:** Actuaciones policiales autónomas y bajo instrucción
+- **Clase 0755:** Registro, incautación e instrucciones generales
+- **Clase 0756:** Entrada y registro en lugares cerrados
+- **Clase 0757:** Interceptación de comunicaciones y autorización judicial
+- **Clase 0758:** Agente encubierto y entrega vigilada
+- **Clase 0759:** Informantes y fuentes de información
+- **Clase 0760:** Técnicas de entrevista e interrogatorio
+- **Clase 0761:** Análisis criminal y hipótesis de investigación
+- **Clase 0762:** Planificación de la investigación y coordinación con el fiscal
+- **Clase 0763:** Control de legalidad de las diligencias policiales
+- **Clase 0764:** Responsabilidad de las policías: uso de la fuerza, control interno y control externo
+- **Clase 0765:** Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación
+- **Clase 0766:** Tortura y apremios ilegítimos: tipificación, investigación y prueba
+- **Clase 0767:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0768:** Evaluación aplicada
+- **Clase 0769:** Integración y control de vigencia
 
 ## 37. Criminalística y cadena de custodia
 
-- **Clase 0769:** Fundamentos de la criminalística y principio de intercambio
-- **Clase 0770:** Protocolo de actuación en el sitio del suceso
-- **Clase 0771:** Protección y aislamiento de la escena
-- **Clase 0772:** Observación, fijación fotográfica y planimétrica
-- **Clase 0773:** Búsqueda, levantamiento y embalaje de evidencias
-- **Clase 0774:** Cadena de custodia y su documentación
-- **Clase 0775:** Dactiloscopía y huellas dactilares
-- **Clase 0776:** Balística forense
-- **Clase 0777:** Documentos dubitados y grafotecnia
-- **Clase 0778:** Huellas de calzado y marcas de herramientas
-- **Clase 0779:** Fibras, pelos y evidencias traza
-- **Clase 0780:** Incendios y explosiones: investigación de origen
-- **Clase 0781:** Accidentes de tránsito y reconstrucción
-- **Clase 0782:** Informe pericial y valor probatorio de la evidencia
-- **Clase 0783:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0784:** Evaluación aplicada
-- **Clase 0785:** Integración y control de vigencia
+- **Clase 0770:** Fundamentos de la criminalística y principio de intercambio
+- **Clase 0771:** Protocolo de actuación en el sitio del suceso
+- **Clase 0772:** Protección y aislamiento de la escena
+- **Clase 0773:** Observación, fijación fotográfica y planimétrica
+- **Clase 0774:** Búsqueda, levantamiento y embalaje de evidencias
+- **Clase 0775:** Cadena de custodia y su documentación
+- **Clase 0776:** Dactiloscopía y huellas dactilares
+- **Clase 0777:** Balística forense
+- **Clase 0778:** Documentos dubitados y grafotecnia
+- **Clase 0779:** Huellas de calzado y marcas de herramientas
+- **Clase 0780:** Fibras, pelos y evidencias traza
+- **Clase 0781:** Incendios y explosiones: investigación de origen
+- **Clase 0782:** Accidentes de tránsito y reconstrucción
+- **Clase 0783:** Informe pericial y valor probatorio de la evidencia
+- **Clase 0784:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0785:** Evaluación aplicada
+- **Clase 0786:** Integración y control de vigencia
 
 ## 38. Medicina legal y ciencias forenses
 
-- **Clase 0786:** Servicio Médico Legal: organización y funciones
-- **Clase 0787:** Tanatología: diagnóstico de muerte y fenómenos cadavéricos
-- **Clase 0788:** Autopsia médico legal y su protocolo
-- **Clase 0789:** Causas y mecanismos de muerte
-- **Clase 0790:** Lesionología y mecanismos de lesión
-- **Clase 0791:** Asfixias y muertes violentas
-- **Clase 0792:** Toxicología forense
-- **Clase 0793:** Genética forense y perfiles de ADN
-- **Clase 0794:** Bases de datos genéticas y su regulación
-- **Clase 0795:** Antropología forense e identificación de restos
-- **Clase 0796:** Odontología forense
-- **Clase 0797:** Peritaje sexológico y examen de víctimas de delitos sexuales
-- **Clase 0798:** Peritaje de lesiones y examen de detenidos
-- **Clase 0799:** Protocolo de Estambul y documentación de la tortura
-- **Clase 0800:** Investigación médico-legal de la muerte y comparación con el coroner y el inquest
-- **Clase 0801:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0802:** Evaluación aplicada
-- **Clase 0803:** Integración y control de vigencia
+- **Clase 0787:** Servicio Médico Legal: organización y funciones
+- **Clase 0788:** Tanatología: diagnóstico de muerte y fenómenos cadavéricos
+- **Clase 0789:** Autopsia médico legal y su protocolo
+- **Clase 0790:** Causas y mecanismos de muerte
+- **Clase 0791:** Lesionología y mecanismos de lesión
+- **Clase 0792:** Asfixias y muertes violentas
+- **Clase 0793:** Toxicología forense
+- **Clase 0794:** Genética forense y perfiles de ADN
+- **Clase 0795:** Bases de datos genéticas y su regulación
+- **Clase 0796:** Antropología forense e identificación de restos
+- **Clase 0797:** Odontología forense
+- **Clase 0798:** Peritaje sexológico y examen de víctimas de delitos sexuales
+- **Clase 0799:** Peritaje de lesiones y examen de detenidos
+- **Clase 0800:** Protocolo de Estambul y documentación de la tortura
+- **Clase 0801:** Investigación médico-legal de la muerte y comparación con el coroner y el inquest
+- **Clase 0802:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0803:** Evaluación aplicada
+- **Clase 0804:** Integración y control de vigencia
 
 ## 39. Psicología jurídica, victimología y criminología
 
-- **Clase 0804:** Criminología: objeto, método y escuelas
-- **Clase 0805:** Teorías explicativas del delito
-- **Clase 0806:** Criminología crítica y política criminal
-- **Clase 0807:** Estadística criminal y cifra negra
-- **Clase 0808:** Prevención del delito y seguridad ciudadana
-- **Clase 0809:** Victimología y tipologías de víctimas
-- **Clase 0810:** Victimización secundaria
-- **Clase 0811:** Psicología del testimonio y memoria
-- **Clase 0812:** Peritajes psicológicos y psiquiátricos forenses
-- **Clase 0813:** Imputabilidad y salud mental en el proceso penal
-- **Clase 0814:** Credibilidad del relato y declaración de menores
-- **Clase 0815:** Perfilación criminal y sus límites
-- **Clase 0816:** Violencia intrafamiliar y violencia de género
-- **Clase 0817:** Reinserción social y desistimiento delictivo
-- **Clase 0818:** Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal
-- **Clase 0819:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0820:** Evaluación aplicada
-- **Clase 0821:** Integración y control de vigencia
+- **Clase 0805:** Criminología: objeto, método y escuelas
+- **Clase 0806:** Teorías explicativas del delito
+- **Clase 0807:** Criminología crítica y política criminal
+- **Clase 0808:** Estadística criminal y cifra negra
+- **Clase 0809:** Prevención del delito y seguridad ciudadana
+- **Clase 0810:** Victimología y tipologías de víctimas
+- **Clase 0811:** Victimización secundaria
+- **Clase 0812:** Psicología del testimonio y memoria
+- **Clase 0813:** Peritajes psicológicos y psiquiátricos forenses
+- **Clase 0814:** Imputabilidad y salud mental en el proceso penal
+- **Clase 0815:** Credibilidad del relato y declaración de menores
+- **Clase 0816:** Perfilación criminal y sus límites
+- **Clase 0817:** Violencia intrafamiliar y violencia de género
+- **Clase 0818:** Reinserción social y desistimiento delictivo
+- **Clase 0819:** Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal
+- **Clase 0820:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0821:** Evaluación aplicada
+- **Clase 0822:** Integración y control de vigencia
 
 ## 40. Crimen organizado y delitos complejos
 
-- **Clase 0822:** Concepto y características del crimen organizado
-- **Clase 0823:** Asociación ilícita y organizaciones criminales
-- **Clase 0824:** Tráfico ilícito de estupefacientes y sustancias psicotrópicas
-- **Clase 0825:** Tráfico de migrantes y trata de personas
-- **Clase 0826:** Tráfico de armas y delitos conexos
-- **Clase 0827:** Terrorismo y su tratamiento penal
-- **Clase 0828:** Técnicas especiales de investigación
-- **Clase 0829:** Colaboración eficaz y delación compensada
-- **Clase 0830:** Protección de testigos y personas en riesgo
-- **Clase 0831:** Decomiso de bienes y recuperación de activos
-- **Clase 0832:** Cooperación penal internacional y asistencia mutua
-- **Clase 0833:** Convenciones internacionales contra la delincuencia organizada
-- **Clase 0834:** Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua
-- **Clase 0835:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0836:** Evaluación aplicada
-- **Clase 0837:** Integración y control de vigencia
+- **Clase 0823:** Concepto y características del crimen organizado
+- **Clase 0824:** Asociación ilícita y organizaciones criminales
+- **Clase 0825:** Tráfico ilícito de estupefacientes y sustancias psicotrópicas
+- **Clase 0826:** Tráfico de migrantes y trata de personas
+- **Clase 0827:** Tráfico de armas y delitos conexos
+- **Clase 0828:** Terrorismo y su tratamiento penal
+- **Clase 0829:** Técnicas especiales de investigación
+- **Clase 0830:** Colaboración eficaz y delación compensada
+- **Clase 0831:** Protección de testigos y personas en riesgo
+- **Clase 0832:** Decomiso de bienes y recuperación de activos
+- **Clase 0833:** Cooperación penal internacional y asistencia mutua
+- **Clase 0834:** Convenciones internacionales contra la delincuencia organizada
+- **Clase 0835:** Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua
+- **Clase 0836:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0837:** Evaluación aplicada
+- **Clase 0838:** Integración y control de vigencia
 
 ## 41. Delitos económicos, corrupción, lavado de activos y compliance
 
-- **Clase 0838:** Concepto y bien jurídico del derecho penal económico
-- **Clase 0839:** Régimen de delitos económicos en Chile
-- **Clase 0840:** Delitos de la ley de sociedades anónimas y mercado de valores
-- **Clase 0841:** Delitos bancarios y de la intermediación financiera
-- **Clase 0842:** Delitos tributarios
-- **Clase 0843:** Delitos ambientales: tipos penales y daño al ecosistema
-- **Clase 0844:** Delitos aduaneros y contrabando
-- **Clase 0845:** Delitos contra la libre competencia
-- **Clase 0846:** Delitos concursales y de insolvencia
-- **Clase 0847:** Delitos contra la propiedad intelectual e industrial
-- **Clase 0848:** Delitos ambientales
-- **Clase 0849:** Corrupción pública y privada
-- **Clase 0850:** Cohecho a funcionario público nacional y extranjero
-- **Clase 0851:** Lavado de activos: tipo penal y etapas
-- **Clase 0852:** Financiamiento del terrorismo
-- **Clase 0853:** Unidad de Análisis Financiero y reportes de operaciones
-- **Clase 0854:** Responsabilidad penal de la persona jurídica y modelo de prevención
-- **Clase 0855:** Derecho penal de la empresa: posiciones de garante y delegación de funciones
-- **Clase 0856:** Programas de cumplimiento y compliance
-- **Clase 0857:** Canal de denuncias y protección del denunciante
-- **Clase 0858:** Investigación interna y debida diligencia
-- **Clase 0859:** Comités de cumplimiento y de ética: sesiones, actas y seguimiento
-- **Clase 0860:** Auditoría jurídica y revisión de cumplimiento
-- **Clase 0861:** Prevención de delitos corporativos y de lavado de activos en la práctica del comité
-- **Clase 0862:** Estatuto de protección de denunciantes en el sector público y privado: alcances y límites
-- **Clase 0863:** Convenciones anticorrupción de Naciones Unidas, la OEA y la OCDE y su implementación en Chile
-- **Clase 0864:** Programa anticorrupción dentro del modelo de prevención: diseño, evaluación y reportes
-- **Clase 0865:** Riesgos de corrupción en el sistema de justicia y las policías: prevención y controles
-- **Clase 0866:** Recuperación de activos, decomiso y cooperación en casos de corrupción
-- **Clase 0867:** Leyes anticorrupción con efecto extraterritorial: Estados Unidos y Reino Unido frente al cohecho de funcionario extranjero
-- **Clase 0868:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0869:** Evaluación aplicada
-- **Clase 0870:** Integración y control de vigencia
+- **Clase 0839:** Concepto y bien jurídico del derecho penal económico
+- **Clase 0840:** Régimen de delitos económicos en Chile
+- **Clase 0841:** Delitos de la ley de sociedades anónimas y mercado de valores
+- **Clase 0842:** Delitos bancarios y de la intermediación financiera
+- **Clase 0843:** Delitos tributarios
+- **Clase 0844:** Delitos ambientales: tipos penales y daño al ecosistema
+- **Clase 0845:** Delitos aduaneros y contrabando
+- **Clase 0846:** Delitos contra la libre competencia
+- **Clase 0847:** Delitos concursales y de insolvencia
+- **Clase 0848:** Delitos contra la propiedad intelectual e industrial
+- **Clase 0849:** Delitos ambientales
+- **Clase 0850:** Corrupción pública y privada
+- **Clase 0851:** Cohecho a funcionario público nacional y extranjero
+- **Clase 0852:** Lavado de activos: tipo penal y etapas
+- **Clase 0853:** Financiamiento del terrorismo
+- **Clase 0854:** Unidad de Análisis Financiero y reportes de operaciones
+- **Clase 0855:** Responsabilidad penal de la persona jurídica y modelo de prevención
+- **Clase 0856:** Derecho penal de la empresa: posiciones de garante y delegación de funciones
+- **Clase 0857:** Programas de cumplimiento y compliance
+- **Clase 0858:** Canal de denuncias y protección del denunciante
+- **Clase 0859:** Investigación interna y debida diligencia
+- **Clase 0860:** Comités de cumplimiento y de ética: sesiones, actas y seguimiento
+- **Clase 0861:** Auditoría jurídica y revisión de cumplimiento
+- **Clase 0862:** Prevención de delitos corporativos y de lavado de activos en la práctica del comité
+- **Clase 0863:** Estatuto de protección de denunciantes en el sector público y privado: alcances y límites
+- **Clase 0864:** Convenciones anticorrupción de Naciones Unidas, la OEA y la OCDE y su implementación en Chile
+- **Clase 0865:** Programa anticorrupción dentro del modelo de prevención: diseño, evaluación y reportes
+- **Clase 0866:** Riesgos de corrupción en el sistema de justicia y las policías: prevención y controles
+- **Clase 0867:** Recuperación de activos, decomiso y cooperación en casos de corrupción
+- **Clase 0868:** Leyes anticorrupción con efecto extraterritorial: Estados Unidos y Reino Unido frente al cohecho de funcionario extranjero
+- **Clase 0869:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0870:** Evaluación aplicada
+- **Clase 0871:** Integración y control de vigencia
 
 ## 42. Ciberdelitos, OSINT y forensia digital
 
-- **Clase 0871:** Delincuencia informática: concepto y clasificación
-- **Clase 0872:** Normativa chilena sobre delitos informáticos
-- **Clase 0873:** Acceso ilícito y sabotaje informático
-- **Clase 0874:** Fraude informático y suplantación de identidad
-- **Clase 0875:** Interceptación y espionaje informático
-- **Clase 0876:** Ransomware y extorsión digital
-- **Clase 0877:** Delitos sexuales en línea y material de explotación sexual infantil
-- **Clase 0878:** Convenio de Budapest sobre ciberdelincuencia
-- **Clase 0879:** Evidencia digital y su admisibilidad
-- **Clase 0880:** Forensia digital: adquisición y preservación
-- **Clase 0881:** Análisis forense de dispositivos móviles y redes
-- **Clase 0882:** OSINT: fuentes abiertas y metodología
-- **Clase 0883:** Ética, límites y legalidad de la investigación en fuentes abiertas
-- **Clase 0884:** Protección de datos personales en la investigación penal
-- **Clase 0885:** Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude)
-- **Clase 0886:** Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea
-- **Clase 0887:** Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)
-- **Clase 0888:** Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores
-- **Clase 0889:** Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua
-- **Clase 0890:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0891:** Evaluación aplicada
-- **Clase 0892:** Integración y control de vigencia
+- **Clase 0872:** Delincuencia informática: concepto y clasificación
+- **Clase 0873:** Normativa chilena sobre delitos informáticos
+- **Clase 0874:** Acceso ilícito y sabotaje informático
+- **Clase 0875:** Fraude informático y suplantación de identidad
+- **Clase 0876:** Interceptación y espionaje informático
+- **Clase 0877:** Ransomware y extorsión digital
+- **Clase 0878:** Delitos sexuales en línea y material de explotación sexual infantil
+- **Clase 0879:** Convenio de Budapest sobre ciberdelincuencia
+- **Clase 0880:** Evidencia digital y su admisibilidad
+- **Clase 0881:** Forensia digital: adquisición y preservación
+- **Clase 0882:** Análisis forense de dispositivos móviles y redes
+- **Clase 0883:** OSINT: fuentes abiertas y metodología
+- **Clase 0884:** Ética, límites y legalidad de la investigación en fuentes abiertas
+- **Clase 0885:** Protección de datos personales en la investigación penal
+- **Clase 0886:** Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude)
+- **Clase 0887:** Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea
+- **Clase 0888:** Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)
+- **Clase 0889:** Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores
+- **Clase 0890:** Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua
+- **Clase 0891:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0892:** Evaluación aplicada
+- **Clase 0893:** Integración y control de vigencia
 
 ## 43. Responsabilidad penal adolescente y ejecución de penas
 
-- **Clase 0893:** Sistema de responsabilidad penal adolescente: principios
-- **Clase 0894:** Procedimiento aplicable a adolescentes infractores
-- **Clase 0895:** Sanciones y medidas en el régimen penal adolescente
-- **Clase 0896:** Sistema penitenciario y Gendarmería de Chile
-- **Clase 0897:** Derechos de las personas privadas de libertad
-- **Clase 0898:** Libertad condicional y beneficios penitenciarios
-- **Clase 0899:** Cumplimiento de penas sustitutivas y su control
-- **Clase 0900:** Juez de garantía y control de la ejecución
-- **Clase 0901:** Indultos y eliminación de antecedentes
-- **Clase 0902:** Estándares internacionales sobre privación de libertad
-- **Clase 0903:** Seguridad privada y vigilancia: régimen jurídico
-- **Clase 0904:** Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena
-- **Clase 0905:** Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión
-- **Clase 0906:** Tribunales de tratamiento de drogas y tribunales de resolución de problemas
-- **Clase 0907:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0908:** Evaluación aplicada
-- **Clase 0909:** Integración y control de vigencia
+- **Clase 0894:** Sistema de responsabilidad penal adolescente: principios
+- **Clase 0895:** Procedimiento aplicable a adolescentes infractores
+- **Clase 0896:** Sanciones y medidas en el régimen penal adolescente
+- **Clase 0897:** Sistema penitenciario y Gendarmería de Chile
+- **Clase 0898:** Derechos de las personas privadas de libertad
+- **Clase 0899:** Libertad condicional y beneficios penitenciarios
+- **Clase 0900:** Cumplimiento de penas sustitutivas y su control
+- **Clase 0901:** Juez de garantía y control de la ejecución
+- **Clase 0902:** Indultos y eliminación de antecedentes
+- **Clase 0903:** Estándares internacionales sobre privación de libertad
+- **Clase 0904:** Seguridad privada y vigilancia: régimen jurídico
+- **Clase 0905:** Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena
+- **Clase 0906:** Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión
+- **Clase 0907:** Tribunales de tratamiento de drogas y tribunales de resolución de problemas
+- **Clase 0908:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0909:** Evaluación aplicada
+- **Clase 0910:** Integración y control de vigencia
 
 ## 44. Derecho del trabajo individual
 
-- **Clase 0910:** Principios del derecho del trabajo y fuentes laborales
-- **Clase 0911:** Código del Trabajo: ámbito de aplicación y exclusiones
-- **Clase 0912:** Concepto de trabajador y empleador
-- **Clase 0913:** Subordinación, dependencia y primacía de la realidad
-- **Clase 0914:** Trabajadores a honorarios y presunción de laboralidad
-- **Clase 0915:** Trabajo en plataformas digitales de servicios
-- **Clase 0916:** Teletrabajo y trabajo a distancia: derechos y desconexión
-- **Clase 0917:** Contrato de trabajo: formación, contenido y escrituración
-- **Clase 0918:** Modalidades contractuales: plazo fijo, indefinido y por obra o faena
-- **Clase 0919:** Contratos especiales: trabajadores agrícolas, de casa particular y artistas
-- **Clase 0920:** Trabajo de niños, niñas y adolescentes y personas con discapacidad
-- **Clase 0921:** Jornada de trabajo, descansos y horas extraordinarias
-- **Clase 0922:** Sistemas excepcionales de jornada y trabajo por turnos
-- **Clase 0923:** Remuneraciones: concepto, protección y descuentos
-- **Clase 0924:** Gratificaciones, feriado anual y permisos
-- **Clase 0925:** Protección de la maternidad y la parentalidad
-- **Clase 0926:** Subcontratación, suministro de trabajadores y responsabilidad del mandante
-- **Clase 0927:** Responsabilidad solidaria y subsidiaria del mandante: casos de litigio
-- **Clase 0928:** Derechos fundamentales del trabajador en la empresa
-- **Clase 0929:** Ley Karin: acoso laboral, sexual y violencia en el trabajo
-- **Clase 0930:** Terminación del contrato: causales y finiquito
-- **Clase 0931:** Despido por necesidades de la empresa y autodespido
-- **Clase 0932:** Despido injustificado, indemnizaciones y tutela laboral
-- **Clase 0933:** Investigación de acoso laboral: plan, entrevistas e informe
-- **Clase 0934:** Reunión de desvinculación laboral: preparación, comunicación y finiquito
-- **Clase 0935:** Negociación de desvinculaciones: reunión, finiquito e indemnizaciones
-- **Clase 0936:** Investigación interna en la empresa: entrevistas, medidas de resguardo e informe
-- **Clase 0937:** Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución
-- **Clase 0938:** Trabajadores de las artes y la cultura: régimen laboral y previsional
-- **Clase 0939:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0940:** Evaluación aplicada
-- **Clase 0941:** Integración y control de vigencia
+- **Clase 0911:** Principios del derecho del trabajo y fuentes laborales
+- **Clase 0912:** Código del Trabajo: ámbito de aplicación y exclusiones
+- **Clase 0913:** Concepto de trabajador y empleador
+- **Clase 0914:** Subordinación, dependencia y primacía de la realidad
+- **Clase 0915:** Trabajadores a honorarios y presunción de laboralidad
+- **Clase 0916:** Trabajo en plataformas digitales de servicios
+- **Clase 0917:** Teletrabajo y trabajo a distancia: derechos y desconexión
+- **Clase 0918:** Contrato de trabajo: formación, contenido y escrituración
+- **Clase 0919:** Modalidades contractuales: plazo fijo, indefinido y por obra o faena
+- **Clase 0920:** Contratos especiales: trabajadores agrícolas, de casa particular y artistas
+- **Clase 0921:** Trabajo de niños, niñas y adolescentes y personas con discapacidad
+- **Clase 0922:** Jornada de trabajo, descansos y horas extraordinarias
+- **Clase 0923:** Sistemas excepcionales de jornada y trabajo por turnos
+- **Clase 0924:** Remuneraciones: concepto, protección y descuentos
+- **Clase 0925:** Gratificaciones, feriado anual y permisos
+- **Clase 0926:** Protección de la maternidad y la parentalidad
+- **Clase 0927:** Subcontratación, suministro de trabajadores y responsabilidad del mandante
+- **Clase 0928:** Responsabilidad solidaria y subsidiaria del mandante: casos de litigio
+- **Clase 0929:** Derechos fundamentales del trabajador en la empresa
+- **Clase 0930:** Ley Karin: acoso laboral, sexual y violencia en el trabajo
+- **Clase 0931:** Terminación del contrato: causales y finiquito
+- **Clase 0932:** Despido por necesidades de la empresa y autodespido
+- **Clase 0933:** Despido injustificado, indemnizaciones y tutela laboral
+- **Clase 0934:** Investigación de acoso laboral: plan, entrevistas e informe
+- **Clase 0935:** Reunión de desvinculación laboral: preparación, comunicación y finiquito
+- **Clase 0936:** Negociación de desvinculaciones: reunión, finiquito e indemnizaciones
+- **Clase 0937:** Investigación interna en la empresa: entrevistas, medidas de resguardo e informe
+- **Clase 0938:** Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución
+- **Clase 0939:** Trabajadores de las artes y la cultura: régimen laboral y previsional
+- **Clase 0940:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0941:** Evaluación aplicada
+- **Clase 0942:** Integración y control de vigencia
 
 ## 45. Derecho colectivo del trabajo
 
-- **Clase 0942:** Libertad sindical y estándares de la OIT
-- **Clase 0943:** Organizaciones sindicales: constitución y tipos
-- **Clase 0944:** Fuero sindical y protección de dirigentes
-- **Clase 0945:** Prácticas antisindicales y desleales
-- **Clase 0946:** Negociación colectiva: titulares y procedimiento reglado
-- **Clase 0947:** Instrumento colectivo: contenido y efectos
-- **Clase 0948:** Servicios mínimos y equipos de emergencia
-- **Clase 0949:** Huelga: concepto, efectos y reemplazo
-- **Clase 0950:** Negociación colectiva en el sector público y sus límites
-- **Clase 0951:** Derecho colectivo comparado y diálogo social
-- **Clase 0952:** Mediación y conciliación en conflictos laborales
-- **Clase 0953:** Negociación con organizaciones sindicales: preparación, mesa y acuerdos
-- **Clase 0954:** Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo
-- **Clase 0955:** Asambleas y reuniones sindicales: convocatoria, quórum y acta
-- **Clase 0956:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0957:** Evaluación aplicada
-- **Clase 0958:** Integración y control de vigencia
+- **Clase 0943:** Libertad sindical y estándares de la OIT
+- **Clase 0944:** Organizaciones sindicales: constitución y tipos
+- **Clase 0945:** Fuero sindical y protección de dirigentes
+- **Clase 0946:** Prácticas antisindicales y desleales
+- **Clase 0947:** Negociación colectiva: titulares y procedimiento reglado
+- **Clase 0948:** Instrumento colectivo: contenido y efectos
+- **Clase 0949:** Servicios mínimos y equipos de emergencia
+- **Clase 0950:** Huelga: concepto, efectos y reemplazo
+- **Clase 0951:** Negociación colectiva en el sector público y sus límites
+- **Clase 0952:** Derecho colectivo comparado y diálogo social
+- **Clase 0953:** Mediación y conciliación en conflictos laborales
+- **Clase 0954:** Negociación con organizaciones sindicales: preparación, mesa y acuerdos
+- **Clase 0955:** Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo
+- **Clase 0956:** Asambleas y reuniones sindicales: convocatoria, quórum y acta
+- **Clase 0957:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0958:** Evaluación aplicada
+- **Clase 0959:** Integración y control de vigencia
 
 ## 46. Proceso laboral, seguridad social y riesgos del trabajo
 
-- **Clase 0959:** Justicia laboral: tribunales y principios del proceso
-- **Clase 0960:** Procedimiento de aplicación general
-- **Clase 0961:** Procedimiento monitorio
-- **Clase 0962:** Procedimiento de tutela de derechos fundamentales
-- **Clase 0963:** Prueba en el proceso laboral
-- **Clase 0964:** Recursos en materia laboral
-- **Clase 0965:** Cobranza laboral y previsional
-- **Clase 0966:** Dirección del Trabajo: fiscalización y multas administrativas
-- **Clase 0967:** Principios y estructura de la seguridad social
-- **Clase 0968:** Sistema de pensiones: capitalización individual y pilar solidario
-- **Clase 0969:** Seguro de cesantía
-- **Clase 0970:** Salud y licencias médicas
-- **Clase 0971:** Accidentes del trabajo y enfermedades profesionales
-- **Clase 0972:** Prevención de riesgos y responsabilidad civil del empleador
-- **Clase 0973:** Recurso de unificación de jurisprudencia laboral
-- **Clase 0974:** Audiencias preparatoria y de juicio en el procedimiento laboral
-- **Clase 0975:** Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio
-- **Clase 0976:** Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba
-- **Clase 0977:** Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta
-- **Clase 0978:** Fiscalización laboral: visita inspectiva, descargos y reconsideración
-- **Clase 0979:** Reuniones y diligencias tras un accidente del trabajo
-- **Clase 0980:** Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza
-- **Clase 0981:** Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares
-- **Clase 0982:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 0983:** Evaluación aplicada
-- **Clase 0984:** Integración y control de vigencia
+- **Clase 0960:** Justicia laboral: tribunales y principios del proceso
+- **Clase 0961:** Procedimiento de aplicación general
+- **Clase 0962:** Procedimiento monitorio
+- **Clase 0963:** Procedimiento de tutela de derechos fundamentales
+- **Clase 0964:** Prueba en el proceso laboral
+- **Clase 0965:** Recursos en materia laboral
+- **Clase 0966:** Cobranza laboral y previsional
+- **Clase 0967:** Dirección del Trabajo: fiscalización y multas administrativas
+- **Clase 0968:** Principios y estructura de la seguridad social
+- **Clase 0969:** Sistema de pensiones: capitalización individual y pilar solidario
+- **Clase 0970:** Seguro de cesantía
+- **Clase 0971:** Salud y licencias médicas
+- **Clase 0972:** Accidentes del trabajo y enfermedades profesionales
+- **Clase 0973:** Prevención de riesgos y responsabilidad civil del empleador
+- **Clase 0974:** Recurso de unificación de jurisprudencia laboral
+- **Clase 0975:** Audiencias preparatoria y de juicio en el procedimiento laboral
+- **Clase 0976:** Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio
+- **Clase 0977:** Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba
+- **Clase 0978:** Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta
+- **Clase 0979:** Fiscalización laboral: visita inspectiva, descargos y reconsideración
+- **Clase 0980:** Reuniones y diligencias tras un accidente del trabajo
+- **Clase 0981:** Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza
+- **Clase 0982:** Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares
+- **Clase 0983:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 0984:** Evaluación aplicada
+- **Clase 0985:** Integración y control de vigencia
 
 ## 47. Sociedades y gobierno corporativo
 
-- **Clase 0985:** Contrato de sociedad y personalidad jurídica
-- **Clase 0986:** Clasificación de las sociedades y sus elementos
-- **Clase 0987:** Sociedad colectiva y sociedad en comandita
-- **Clase 0988:** Sociedad de responsabilidad limitada
-- **Clase 0989:** Sociedad por acciones
-- **Clase 0990:** Empresa individual de responsabilidad limitada y empresas de menor tamaño
-- **Clase 0991:** Sociedad anónima: constitución y capital
-- **Clase 0992:** Sociedades anónimas abiertas y cerradas
-- **Clase 0993:** Acciones, series y derechos de los accionistas
-- **Clase 0994:** Junta de accionistas y quórum
-- **Clase 0995:** Directorio: deberes, responsabilidad y comités
-- **Clase 0996:** Gerencia y administración de la sociedad
-- **Clase 0997:** Derechos de minorías y derecho a retiro
-- **Clase 0998:** Transformación, fusión y división de sociedades
-- **Clase 0999:** Disolución y liquidación societaria
-- **Clase 1000:** Cooperativas y otras organizaciones de la economía social
-- **Clase 1001:** Grupos empresariales y sociedades relacionadas
-- **Clase 1002:** Empresa familiar: protocolo, sucesión y gobierno
-- **Clase 1003:** Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica
-- **Clase 1004:** Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta
-- **Clase 1005:** Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento
-- **Clase 1006:** Conflictos societarios y de administración: vías de solución
-- **Clase 1007:** Constitución de sociedades y entrada y salida de socios: negociación y acuerdos
-- **Clase 1008:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1009:** Evaluación aplicada
-- **Clase 1010:** Integración y control de vigencia
+- **Clase 0986:** Contrato de sociedad y personalidad jurídica
+- **Clase 0987:** Clasificación de las sociedades y sus elementos
+- **Clase 0988:** Sociedad colectiva y sociedad en comandita
+- **Clase 0989:** Sociedad de responsabilidad limitada
+- **Clase 0990:** Sociedad por acciones
+- **Clase 0991:** Empresa individual de responsabilidad limitada y empresas de menor tamaño
+- **Clase 0992:** Sociedad anónima: constitución y capital
+- **Clase 0993:** Sociedades anónimas abiertas y cerradas
+- **Clase 0994:** Acciones, series y derechos de los accionistas
+- **Clase 0995:** Junta de accionistas y quórum
+- **Clase 0996:** Directorio: deberes, responsabilidad y comités
+- **Clase 0997:** Gerencia y administración de la sociedad
+- **Clase 0998:** Derechos de minorías y derecho a retiro
+- **Clase 0999:** Transformación, fusión y división de sociedades
+- **Clase 1000:** Disolución y liquidación societaria
+- **Clase 1001:** Cooperativas y otras organizaciones de la economía social
+- **Clase 1002:** Grupos empresariales y sociedades relacionadas
+- **Clase 1003:** Empresa familiar: protocolo, sucesión y gobierno
+- **Clase 1004:** Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica
+- **Clase 1005:** Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta
+- **Clase 1006:** Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento
+- **Clase 1007:** Conflictos societarios y de administración: vías de solución
+- **Clase 1008:** Constitución de sociedades y entrada y salida de socios: negociación y acuerdos
+- **Clase 1009:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1010:** Evaluación aplicada
+- **Clase 1011:** Integración y control de vigencia
 
 ## 48. Contratos comerciales y fusiones y adquisiciones
 
-- **Clase 1011:** Teoría general del contrato mercantil
-- **Clase 1012:** Compraventa mercantil y suministro
-- **Clase 1013:** Mandato y comisión mercantil
-- **Clase 1014:** Agencia, distribución y franquicia
-- **Clase 1015:** Contratos de transporte y logística
-- **Clase 1016:** Leasing, arrendamiento y contratos de colaboración
-- **Clase 1017:** Cuentas en participación y joint ventures
-- **Clase 1018:** Garantías mercantiles y prendas sin desplazamiento
-- **Clase 1019:** Cláusulas de resolución de conflictos y arbitraje comercial
-- **Clase 1020:** Operaciones de M&A: etapas y estructuración
-- **Clase 1021:** Cartas de intención y acuerdos de confidencialidad
-- **Clase 1022:** Due diligence legal
-- **Clase 1023:** Contrato de compraventa de acciones o de activos
-- **Clase 1024:** Declaraciones, garantías e indemnizaciones
-- **Clase 1025:** Ofertas públicas de adquisición de acciones
-- **Clase 1026:** Integración posterior y cierre de la operación
-- **Clase 1027:** Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos
-- **Clase 1028:** Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards
-- **Clase 1029:** Negociación contractual: borradores, cláusulas críticas y cierre
-- **Clase 1030:** Negociación contractual comercial: preparación, mesa y cierre
-- **Clase 1031:** Revisión contractual y matriz de riesgos del contrato
-- **Clase 1032:** Reuniones de M&A: term sheet, negociación y cierre
-- **Clase 1033:** Franquicias, distribución, licencias y transferencia tecnológica: negociación
-- **Clase 1034:** Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras
-- **Clase 1035:** Licitaciones privadas y procesos competitivos de contratación
-- **Clase 1036:** Contratación comercial nacional e internacional: negociación con proveedores y clientes
-- **Clase 1037:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1038:** Evaluación aplicada
-- **Clase 1039:** Integración y control de vigencia
+- **Clase 1012:** Teoría general del contrato mercantil
+- **Clase 1013:** Compraventa mercantil y suministro
+- **Clase 1014:** Mandato y comisión mercantil
+- **Clase 1015:** Agencia, distribución y franquicia
+- **Clase 1016:** Contratos de transporte y logística
+- **Clase 1017:** Leasing, arrendamiento y contratos de colaboración
+- **Clase 1018:** Cuentas en participación y joint ventures
+- **Clase 1019:** Garantías mercantiles y prendas sin desplazamiento
+- **Clase 1020:** Cláusulas de resolución de conflictos y arbitraje comercial
+- **Clase 1021:** Operaciones de M&A: etapas y estructuración
+- **Clase 1022:** Cartas de intención y acuerdos de confidencialidad
+- **Clase 1023:** Due diligence legal
+- **Clase 1024:** Contrato de compraventa de acciones o de activos
+- **Clase 1025:** Declaraciones, garantías e indemnizaciones
+- **Clase 1026:** Ofertas públicas de adquisición de acciones
+- **Clase 1027:** Integración posterior y cierre de la operación
+- **Clase 1028:** Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos
+- **Clase 1029:** Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards
+- **Clase 1030:** Negociación contractual: borradores, cláusulas críticas y cierre
+- **Clase 1031:** Negociación contractual comercial: preparación, mesa y cierre
+- **Clase 1032:** Revisión contractual y matriz de riesgos del contrato
+- **Clase 1033:** Reuniones de M&A: term sheet, negociación y cierre
+- **Clase 1034:** Franquicias, distribución, licencias y transferencia tecnológica: negociación
+- **Clase 1035:** Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras
+- **Clase 1036:** Licitaciones privadas y procesos competitivos de contratación
+- **Clase 1037:** Contratación comercial nacional e internacional: negociación con proveedores y clientes
+- **Clase 1038:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1039:** Evaluación aplicada
+- **Clase 1040:** Integración y control de vigencia
 
 ## 49. Startups, venture capital y emprendimiento
 
-- **Clase 1040:** Elección de vehículo jurídico para emprender
-- **Clase 1041:** Pacto de socios y fundadores
-- **Clase 1042:** Propiedad intelectual y cesión de activos al emprendimiento
-- **Clase 1043:** Rondas de financiamiento y capital de riesgo
-- **Clase 1044:** Instrumentos de inversión: convertibles y acciones preferentes
-- **Clase 1045:** Planes de opciones y compensación a equipos
-- **Clase 1046:** Valorización y cláusulas de protección del inversionista
-- **Clase 1047:** Salidas del emprendimiento y financiamiento colectivo
-- **Clase 1048:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1049:** Evaluación aplicada
-- **Clase 1050:** Integración y control de vigencia
+- **Clase 1041:** Elección de vehículo jurídico para emprender
+- **Clase 1042:** Pacto de socios y fundadores
+- **Clase 1043:** Propiedad intelectual y cesión de activos al emprendimiento
+- **Clase 1044:** Rondas de financiamiento y capital de riesgo
+- **Clase 1045:** Instrumentos de inversión: convertibles y acciones preferentes
+- **Clase 1046:** Planes de opciones y compensación a equipos
+- **Clase 1047:** Valorización y cláusulas de protección del inversionista
+- **Clase 1048:** Salidas del emprendimiento y financiamiento colectivo
+- **Clase 1049:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1050:** Evaluación aplicada
+- **Clase 1051:** Integración y control de vigencia
 
 ## 50. Insolvencia, reorganización y cobranza
 
-- **Clase 1051:** Derecho de prenda general y preferencias de créditos
-- **Clase 1052:** Cobranza extrajudicial y prescripción de deudas
-- **Clase 1053:** Juicio ejecutivo y cumplimiento de títulos
-- **Clase 1054:** Embargo, remate y tercerías
-- **Clase 1055:** Ley de reorganización y liquidación de empresas y personas
-- **Clase 1056:** Procedimiento concursal de reorganización de la empresa deudora
-- **Clase 1057:** Acuerdo de reorganización judicial y extrajudicial
-- **Clase 1058:** Procedimiento concursal de liquidación de la empresa deudora
-- **Clase 1059:** Verificación de créditos y junta de acreedores
-- **Clase 1060:** Realización de bienes y pago a los acreedores
-- **Clase 1061:** Acciones revocatorias y responsabilidad concursal
-- **Clase 1062:** Procedimientos para personas deudoras
-- **Clase 1063:** Delitos concursales
-- **Clase 1064:** Insolvencia transfronteriza y derecho comparado
-- **Clase 1065:** Reuniones de acreedores y negociación de acuerdos de reorganización
-- **Clase 1066:** Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores
-- **Clase 1067:** Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores
-- **Clase 1068:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1069:** Evaluación aplicada
-- **Clase 1070:** Integración y control de vigencia
+- **Clase 1052:** Derecho de prenda general y preferencias de créditos
+- **Clase 1053:** Cobranza extrajudicial y prescripción de deudas
+- **Clase 1054:** Juicio ejecutivo y cumplimiento de títulos
+- **Clase 1055:** Embargo, remate y tercerías
+- **Clase 1056:** Ley de reorganización y liquidación de empresas y personas
+- **Clase 1057:** Procedimiento concursal de reorganización de la empresa deudora
+- **Clase 1058:** Acuerdo de reorganización judicial y extrajudicial
+- **Clase 1059:** Procedimiento concursal de liquidación de la empresa deudora
+- **Clase 1060:** Verificación de créditos y junta de acreedores
+- **Clase 1061:** Realización de bienes y pago a los acreedores
+- **Clase 1062:** Acciones revocatorias y responsabilidad concursal
+- **Clase 1063:** Procedimientos para personas deudoras
+- **Clase 1064:** Delitos concursales
+- **Clase 1065:** Insolvencia transfronteriza y derecho comparado
+- **Clase 1066:** Reuniones de acreedores y negociación de acuerdos de reorganización
+- **Clase 1067:** Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores
+- **Clase 1068:** Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores
+- **Clase 1069:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1070:** Evaluación aplicada
+- **Clase 1071:** Integración y control de vigencia
 
 ## 51. Derecho tributario
 
-- **Clase 1071:** Principios constitucionales de la tributación
-- **Clase 1072:** Potestad tributaria y fuentes del derecho tributario
-- **Clase 1073:** Hecho gravado, obligación tributaria y sujetos
-- **Clase 1074:** Interpretación y elusión tributaria
-- **Clase 1075:** Norma general antielusión
-- **Clase 1076:** Código Tributario: deberes formales del contribuyente
-- **Clase 1077:** Servicio de Impuestos Internos: organización y facultades
-- **Clase 1078:** Impuesto a la renta: conceptos de renta y de ingreso
-- **Clase 1079:** Rentas del capital y primera categoría
-- **Clase 1080:** Rentas del trabajo y segunda categoría
-- **Clase 1081:** Impuestos finales: global complementario y adicional
-- **Clase 1082:** Regímenes de tributación de la empresa
-- **Clase 1083:** Impuesto al valor agregado: hecho gravado y crédito fiscal
-- **Clase 1084:** Exportaciones y régimen de IVA
-- **Clase 1085:** Impuestos a las herencias y donaciones
-- **Clase 1086:** Impuestos específicos y contribuciones de bienes raíces
-- **Clase 1087:** Tributación municipal: patentes y derechos
-- **Clase 1088:** Tributación internacional y convenios para evitar la doble imposición
-- **Clase 1089:** Precios de transferencia
-- **Clase 1090:** Tributación internacional: residencia, fuente y establecimiento permanente
-- **Clase 1091:** Infracciones y delitos tributarios
-- **Clase 1092:** Planificación tributaria lícita y cumplimiento
-- **Clase 1093:** Impuesto de timbres y estampillas y operaciones de crédito de dinero
-- **Clase 1094:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1095:** Evaluación aplicada
-- **Clase 1096:** Integración y control de vigencia
+- **Clase 1072:** Principios constitucionales de la tributación
+- **Clase 1073:** Potestad tributaria y fuentes del derecho tributario
+- **Clase 1074:** Hecho gravado, obligación tributaria y sujetos
+- **Clase 1075:** Interpretación y elusión tributaria
+- **Clase 1076:** Norma general antielusión
+- **Clase 1077:** Código Tributario: deberes formales del contribuyente
+- **Clase 1078:** Servicio de Impuestos Internos: organización y facultades
+- **Clase 1079:** Impuesto a la renta: conceptos de renta y de ingreso
+- **Clase 1080:** Rentas del capital y primera categoría
+- **Clase 1081:** Rentas del trabajo y segunda categoría
+- **Clase 1082:** Impuestos finales: global complementario y adicional
+- **Clase 1083:** Regímenes de tributación de la empresa
+- **Clase 1084:** Impuesto al valor agregado: hecho gravado y crédito fiscal
+- **Clase 1085:** Exportaciones y régimen de IVA
+- **Clase 1086:** Impuestos a las herencias y donaciones
+- **Clase 1087:** Impuestos específicos y contribuciones de bienes raíces
+- **Clase 1088:** Tributación municipal: patentes y derechos
+- **Clase 1089:** Tributación internacional y convenios para evitar la doble imposición
+- **Clase 1090:** Precios de transferencia
+- **Clase 1091:** Tributación internacional: residencia, fuente y establecimiento permanente
+- **Clase 1092:** Infracciones y delitos tributarios
+- **Clase 1093:** Planificación tributaria lícita y cumplimiento
+- **Clase 1094:** Impuesto de timbres y estampillas y operaciones de crédito de dinero
+- **Clase 1095:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1096:** Evaluación aplicada
+- **Clase 1097:** Integración y control de vigencia
 
 ## 52. Litigación tributaria y aduanera
 
-- **Clase 1097:** Fiscalización y proceso de auditoría tributaria
-- **Clase 1098:** Procedimiento general de reclamaciones tributarias
-- **Clase 1099:** Tribunales Tributarios y Aduaneros: competencia
-- **Clase 1100:** Prueba y sentencia en materia tributaria
-- **Clase 1101:** Recursos contra resoluciones tributarias
-- **Clase 1102:** Procedimiento de cobro ejecutivo de obligaciones tributarias
-- **Clase 1103:** Derecho aduanero: potestad y régimen de importación
-- **Clase 1104:** Valoración, clasificación y origen de las mercancías
-- **Clase 1105:** Infracciones aduaneras y procedimiento
-- **Clase 1106:** Defensa del contribuyente y acciones constitucionales
-- **Clase 1107:** Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista
-- **Clase 1108:** Diligencias probatorias y de fiscalización en materia tributaria y aduanera
-- **Clase 1109:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1110:** Evaluación aplicada
-- **Clase 1111:** Integración y control de vigencia
+- **Clase 1098:** Fiscalización y proceso de auditoría tributaria
+- **Clase 1099:** Procedimiento general de reclamaciones tributarias
+- **Clase 1100:** Tribunales Tributarios y Aduaneros: competencia
+- **Clase 1101:** Prueba y sentencia en materia tributaria
+- **Clase 1102:** Recursos contra resoluciones tributarias
+- **Clase 1103:** Procedimiento de cobro ejecutivo de obligaciones tributarias
+- **Clase 1104:** Derecho aduanero: potestad y régimen de importación
+- **Clase 1105:** Valoración, clasificación y origen de las mercancías
+- **Clase 1106:** Infracciones aduaneras y procedimiento
+- **Clase 1107:** Defensa del contribuyente y acciones constitucionales
+- **Clase 1108:** Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista
+- **Clase 1109:** Diligencias probatorias y de fiscalización en materia tributaria y aduanera
+- **Clase 1110:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1111:** Evaluación aplicada
+- **Clase 1112:** Integración y control de vigencia
 
 ## 53. Contabilidad, finanzas y peritaje económico
 
-- **Clase 1112:** Principios contables y normas de información financiera
-- **Clase 1113:** Balance general y estado de resultados
-- **Clase 1114:** Flujo de efectivo y patrimonio
-- **Clase 1115:** Análisis de estados financieros e indicadores
-- **Clase 1116:** Auditoría externa y control interno
-- **Clase 1117:** Valor del dinero en el tiempo
-- **Clase 1118:** Valoración de empresas y de activos
-- **Clase 1119:** Costo de capital y estructura de financiamiento
-- **Clase 1120:** Cálculo de daños y lucro cesante
-- **Clase 1121:** Peritaje contable y económico en juicio
-- **Clase 1122:** Informe pericial: contenido y valoración probatoria
-- **Clase 1123:** Detección de fraudes y análisis forense financiero
-- **Clase 1124:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1125:** Evaluación aplicada
-- **Clase 1126:** Integración y control de vigencia
+- **Clase 1113:** Principios contables y normas de información financiera
+- **Clase 1114:** Balance general y estado de resultados
+- **Clase 1115:** Flujo de efectivo y patrimonio
+- **Clase 1116:** Análisis de estados financieros e indicadores
+- **Clase 1117:** Auditoría externa y control interno
+- **Clase 1118:** Valor del dinero en el tiempo
+- **Clase 1119:** Valoración de empresas y de activos
+- **Clase 1120:** Costo de capital y estructura de financiamiento
+- **Clase 1121:** Cálculo de daños y lucro cesante
+- **Clase 1122:** Peritaje contable y económico en juicio
+- **Clase 1123:** Informe pericial: contenido y valoración probatoria
+- **Clase 1124:** Detección de fraudes y análisis forense financiero
+- **Clase 1125:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1126:** Evaluación aplicada
+- **Clase 1127:** Integración y control de vigencia
 
 ## 54. Banca, mercado de valores y fintech
 
-- **Clase 1127:** Sistema financiero chileno y sus reguladores
-- **Clase 1128:** Ley General de Bancos y supervisión bancaria
-- **Clase 1129:** Operaciones de crédito de dinero y contratos bancarios
-- **Clase 1130:** Tarjetas de crédito, factoring y créditos al consumo
-- **Clase 1131:** Cuenta corriente, cheques y medios de pago
-- **Clase 1132:** Títulos de crédito: letra de cambio, pagaré y factura
-- **Clase 1133:** Garantías bancarias y financiamiento estructurado
-- **Clase 1134:** Mercado de valores: oferta pública y emisores
-- **Clase 1135:** Intermediarios de valores y bolsas
-- **Clase 1136:** Fondos de inversión y administración de fondos
-- **Clase 1137:** Mercado de capitales: emisión de acciones, bonos y securitización
-- **Clase 1138:** Información privilegiada y manipulación de mercado
-- **Clase 1139:** Comisión para el Mercado Financiero: facultades sancionatorias
-- **Clase 1140:** Prevención de lavado de activos y financiamiento del terrorismo
-- **Clase 1141:** Ley Fintec y servicios financieros tecnológicos
-- **Clase 1142:** Criptoactivos y regulación comparada
-- **Clase 1143:** Protección de datos y finanzas abiertas
-- **Clase 1144:** Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información
-- **Clase 1145:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1146:** Evaluación aplicada
-- **Clase 1147:** Integración y control de vigencia
+- **Clase 1128:** Sistema financiero chileno y sus reguladores
+- **Clase 1129:** Ley General de Bancos y supervisión bancaria
+- **Clase 1130:** Operaciones de crédito de dinero y contratos bancarios
+- **Clase 1131:** Tarjetas de crédito, factoring y créditos al consumo
+- **Clase 1132:** Cuenta corriente, cheques y medios de pago
+- **Clase 1133:** Títulos de crédito: letra de cambio, pagaré y factura
+- **Clase 1134:** Garantías bancarias y financiamiento estructurado
+- **Clase 1135:** Mercado de valores: oferta pública y emisores
+- **Clase 1136:** Intermediarios de valores y bolsas
+- **Clase 1137:** Fondos de inversión y administración de fondos
+- **Clase 1138:** Mercado de capitales: emisión de acciones, bonos y securitización
+- **Clase 1139:** Información privilegiada y manipulación de mercado
+- **Clase 1140:** Comisión para el Mercado Financiero: facultades sancionatorias
+- **Clase 1141:** Prevención de lavado de activos y financiamiento del terrorismo
+- **Clase 1142:** Ley Fintec y servicios financieros tecnológicos
+- **Clase 1143:** Criptoactivos y regulación comparada
+- **Clase 1144:** Protección de datos y finanzas abiertas
+- **Clase 1145:** Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información
+- **Clase 1146:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1147:** Evaluación aplicada
+- **Clase 1148:** Integración y control de vigencia
 
 ## 55. Seguros
 
-- **Clase 1148:** Contrato de seguro: elementos y clasificación
-- **Clase 1149:** Póliza, riesgo asegurable y declaración del riesgo
-- **Clase 1150:** Interés asegurable y prima
-- **Clase 1151:** Obligaciones del asegurado y del asegurador
-- **Clase 1152:** Seguros de daños y seguros de personas
-- **Clase 1153:** Seguro de responsabilidad civil
-- **Clase 1154:** Siniestro, liquidación y pago de indemnización
-- **Clase 1155:** Corredores, liquidadores y supervisión de aseguradoras
-- **Clase 1156:** Seguros obligatorios y liquidadores de siniestros
-- **Clase 1157:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1158:** Evaluación aplicada
-- **Clase 1159:** Integración y control de vigencia
+- **Clase 1149:** Contrato de seguro: elementos y clasificación
+- **Clase 1150:** Póliza, riesgo asegurable y declaración del riesgo
+- **Clase 1151:** Interés asegurable y prima
+- **Clase 1152:** Obligaciones del asegurado y del asegurador
+- **Clase 1153:** Seguros de daños y seguros de personas
+- **Clase 1154:** Seguro de responsabilidad civil
+- **Clase 1155:** Siniestro, liquidación y pago de indemnización
+- **Clase 1156:** Corredores, liquidadores y supervisión de aseguradoras
+- **Clase 1157:** Seguros obligatorios y liquidadores de siniestros
+- **Clase 1158:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1159:** Evaluación aplicada
+- **Clase 1160:** Integración y control de vigencia
 
 ## 56. Libre competencia y protección del consumidor
 
-- **Clase 1160:** Libre competencia: bien jurídico y principios
-- **Clase 1161:** Mercado relevante y poder de mercado
-- **Clase 1162:** Colusión y carteles
-- **Clase 1163:** Abuso de posición dominante
-- **Clase 1164:** Prácticas verticales y restricciones
-- **Clase 1165:** Control de operaciones de concentración
-- **Clase 1166:** Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia
-- **Clase 1167:** Delitos y sanciones por colusión
-- **Clase 1168:** Ley de Protección de los Derechos del Consumidor: ámbito y derechos
-- **Clase 1169:** Contratos de adhesión y cláusulas abusivas
-- **Clase 1170:** Publicidad engañosa y deberes de información
-- **Clase 1171:** Garantía legal y derecho de retracto
-- **Clase 1172:** Servicio Nacional del Consumidor y procedimientos de defensa
-- **Clase 1173:** Acciones colectivas y comercio electrónico
-- **Clase 1174:** Protección de datos del consumidor y tratamiento comercial
-- **Clase 1175:** Procedimiento de consumo ante los juzgados de policía local
-- **Clase 1176:** Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia
-- **Clase 1177:** Declaraciones y delación compensada ante la Fiscalía Nacional Económica
-- **Clase 1178:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1179:** Evaluación aplicada
-- **Clase 1180:** Integración y control de vigencia
+- **Clase 1161:** Libre competencia: bien jurídico y principios
+- **Clase 1162:** Mercado relevante y poder de mercado
+- **Clase 1163:** Colusión y carteles
+- **Clase 1164:** Abuso de posición dominante
+- **Clase 1165:** Prácticas verticales y restricciones
+- **Clase 1166:** Control de operaciones de concentración
+- **Clase 1167:** Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia
+- **Clase 1168:** Delitos y sanciones por colusión
+- **Clase 1169:** Ley de Protección de los Derechos del Consumidor: ámbito y derechos
+- **Clase 1170:** Contratos de adhesión y cláusulas abusivas
+- **Clase 1171:** Publicidad engañosa y deberes de información
+- **Clase 1172:** Garantía legal y derecho de retracto
+- **Clase 1173:** Servicio Nacional del Consumidor y procedimientos de defensa
+- **Clase 1174:** Acciones colectivas y comercio electrónico
+- **Clase 1175:** Protección de datos del consumidor y tratamiento comercial
+- **Clase 1176:** Procedimiento de consumo ante los juzgados de policía local
+- **Clase 1177:** Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia
+- **Clase 1178:** Declaraciones y delación compensada ante la Fiscalía Nacional Económica
+- **Clase 1179:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1180:** Evaluación aplicada
+- **Clase 1181:** Integración y control de vigencia
 
 ## 57. Derecho ambiental
 
-- **Clase 1181:** Constitución y derecho a vivir en un medio ambiente libre de contaminación
-- **Clase 1182:** Principios del derecho ambiental: prevención, precaución y contaminador pagador
-- **Clase 1183:** Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos
-- **Clase 1184:** Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia
-- **Clase 1185:** Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos
-- **Clase 1186:** Declaración y Estudio de Impacto Ambiental: contenido y diferencias
-- **Clase 1187:** Participación ciudadana y consulta indígena en la evaluación ambiental
-- **Clase 1188:** Resolución de calificación ambiental y sus recursos administrativos
-- **Clase 1189:** Normas de calidad y de emisión
-- **Clase 1190:** Planes de prevención y de descontaminación
-- **Clase 1191:** Fiscalización y sanción por la Superintendencia del Medio Ambiente
-- **Clase 1192:** Programas de cumplimiento y autodenuncia
-- **Clase 1193:** Responsabilidad por daño ambiental y acción de reparación
-- **Clase 1194:** Tribunales Ambientales: competencia y procedimientos
-- **Clase 1195:** Protección de la biodiversidad, áreas protegidas y recursos forestales
-- **Clase 1196:** Cambio climático, residuos y responsabilidad extendida del productor
-- **Clase 1197:** Audiencias, alegatos y conciliación ante los Tribunales Ambientales
-- **Clase 1198:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1199:** Evaluación aplicada
-- **Clase 1200:** Integración y control de vigencia
+- **Clase 1182:** Constitución y derecho a vivir en un medio ambiente libre de contaminación
+- **Clase 1183:** Principios del derecho ambiental: prevención, precaución y contaminador pagador
+- **Clase 1184:** Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos
+- **Clase 1185:** Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia
+- **Clase 1186:** Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos
+- **Clase 1187:** Declaración y Estudio de Impacto Ambiental: contenido y diferencias
+- **Clase 1188:** Participación ciudadana y consulta indígena en la evaluación ambiental
+- **Clase 1189:** Resolución de calificación ambiental y sus recursos administrativos
+- **Clase 1190:** Normas de calidad y de emisión
+- **Clase 1191:** Planes de prevención y de descontaminación
+- **Clase 1192:** Fiscalización y sanción por la Superintendencia del Medio Ambiente
+- **Clase 1193:** Programas de cumplimiento y autodenuncia
+- **Clase 1194:** Responsabilidad por daño ambiental y acción de reparación
+- **Clase 1195:** Tribunales Ambientales: competencia y procedimientos
+- **Clase 1196:** Protección de la biodiversidad, áreas protegidas y recursos forestales
+- **Clase 1197:** Cambio climático, residuos y responsabilidad extendida del productor
+- **Clase 1198:** Audiencias, alegatos y conciliación ante los Tribunales Ambientales
+- **Clase 1199:** Protección y tenencia responsable de animales: deberes del tenedor, sanciones administrativas y responsabilidad civil
+- **Clase 1200:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1201:** Evaluación aplicada
+- **Clase 1202:** Integración y control de vigencia
 
 ## 58. Aguas, minería y energía
 
-- **Clase 1201:** Bienes nacionales de uso público y dominio del Estado sobre recursos naturales
-- **Clase 1202:** Código de Aguas: dominio público y derechos de aprovechamiento
-- **Clase 1203:** Constitución, tramitación y regularización de derechos de aguas
-- **Clase 1204:** Organizaciones de usuarios y Dirección General de Aguas
-- **Clase 1205:** Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso
-- **Clase 1206:** Servicios sanitarios: agua potable y alcantarillado regulados
-- **Clase 1207:** Concesión minera: constitución de la pertenencia y amparo
-- **Clase 1208:** Código de Minería y dominio minero
-- **Clase 1209:** Exploración y explotación minera y contratos mineros
-- **Clase 1210:** Pequeña minería y seguridad minera
-- **Clase 1211:** Cierre de faenas mineras y pasivos ambientales
-- **Clase 1212:** Litio y minerales estratégicos en la discusión regulatoria
-- **Clase 1213:** Régimen eléctrico: generación, transmisión y distribución
-- **Clase 1214:** Hidrocarburos: exploración, combustibles y distribución
-- **Clase 1215:** Coordinador Eléctrico Nacional y Comisión Nacional de Energía
-- **Clase 1216:** Energías renovables, servidumbres eléctricas y contratos de suministro
-- **Clase 1217:** Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes
-- **Clase 1218:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1219:** Evaluación aplicada
-- **Clase 1220:** Integración y control de vigencia
+- **Clase 1203:** Bienes nacionales de uso público y dominio del Estado sobre recursos naturales
+- **Clase 1204:** Código de Aguas: dominio público y derechos de aprovechamiento
+- **Clase 1205:** Constitución, tramitación y regularización de derechos de aguas
+- **Clase 1206:** Organizaciones de usuarios y Dirección General de Aguas
+- **Clase 1207:** Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso
+- **Clase 1208:** Servicios sanitarios: agua potable y alcantarillado regulados
+- **Clase 1209:** Concesión minera: constitución de la pertenencia y amparo
+- **Clase 1210:** Código de Minería y dominio minero
+- **Clase 1211:** Exploración y explotación minera y contratos mineros
+- **Clase 1212:** Pequeña minería y seguridad minera
+- **Clase 1213:** Cierre de faenas mineras y pasivos ambientales
+- **Clase 1214:** Litio y minerales estratégicos en la discusión regulatoria
+- **Clase 1215:** Régimen eléctrico: generación, transmisión y distribución
+- **Clase 1216:** Hidrocarburos: exploración, combustibles y distribución
+- **Clase 1217:** Coordinador Eléctrico Nacional y Comisión Nacional de Energía
+- **Clase 1218:** Energías renovables, servidumbres eléctricas y contratos de suministro
+- **Clase 1219:** Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes
+- **Clase 1220:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1221:** Evaluación aplicada
+- **Clase 1222:** Integración y control de vigencia
 
 ## 59. Urbanismo, construcción e inmobiliario
 
-- **Clase 1221:** Ley General de Urbanismo y Construcciones y su ordenanza
-- **Clase 1222:** Instrumentos de planificación territorial: regional, intercomunal y comunal
-- **Clase 1223:** Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales
-- **Clase 1224:** Responsabilidad de propietario, constructor, arquitecto y revisor
-- **Clase 1225:** Contrato de construcción: suma alzada y precios unitarios
-- **Clase 1226:** Garantías y responsabilidad por vicios de construcción
-- **Clase 1227:** Promesa de compraventa y compraventa de inmuebles nuevos
-- **Clase 1228:** Loteo, subdivisión y urbanización
-- **Clase 1229:** Copropiedad inmobiliaria: régimen de condominios y administración
-- **Clase 1230:** Propiedad horizontal: asamblea, gastos comunes y litigios
-- **Clase 1231:** Arrendamiento de inmuebles urbanos
-- **Clase 1232:** Expropiación y servidumbres de utilidad pública
-- **Clase 1233:** Vivienda social, subsidios y políticas habitacionales
-- **Clase 1234:** Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización
-- **Clase 1235:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1236:** Evaluación aplicada
-- **Clase 1237:** Integración y control de vigencia
+- **Clase 1223:** Ley General de Urbanismo y Construcciones y su ordenanza
+- **Clase 1224:** Instrumentos de planificación territorial: regional, intercomunal y comunal
+- **Clase 1225:** Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales
+- **Clase 1226:** Responsabilidad de propietario, constructor, arquitecto y revisor
+- **Clase 1227:** Contrato de construcción: suma alzada y precios unitarios
+- **Clase 1228:** Garantías y responsabilidad por vicios de construcción
+- **Clase 1229:** Promesa de compraventa y compraventa de inmuebles nuevos
+- **Clase 1230:** Loteo, subdivisión y urbanización
+- **Clase 1231:** Copropiedad inmobiliaria: régimen de condominios y administración
+- **Clase 1232:** Propiedad horizontal: asamblea, gastos comunes y litigios
+- **Clase 1233:** Arrendamiento de inmuebles urbanos
+- **Clase 1234:** Expropiación y servidumbres de utilidad pública
+- **Clase 1235:** Vivienda social, subsidios y políticas habitacionales
+- **Clase 1236:** Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización
+- **Clase 1237:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1238:** Evaluación aplicada
+- **Clase 1239:** Integración y control de vigencia
 
 ## 60. Salud, farmacia, bioética y responsabilidad médica
 
-- **Clase 1238:** Derecho a la salud en la Constitución y sistema público y privado
-- **Clase 1239:** Ministerio de Salud, Superintendencia de Salud y Fonasa
-- **Clase 1240:** Isapres y contrato de salud previsional
-- **Clase 1241:** Garantías explícitas en salud y protección financiera
-- **Clase 1242:** Ley de derechos y deberes de las personas en atención de salud
-- **Clase 1243:** Consentimiento informado y ficha clínica
-- **Clase 1244:** Responsabilidad civil médica y falta de servicio sanitario
-- **Clase 1245:** Responsabilidad penal y ética profesional en salud
-- **Clase 1246:** Medicamentos, registro sanitario y fármacovigilancia
-- **Clase 1247:** Farmacias y regulación de la venta de medicamentos
-- **Clase 1248:** Investigación científica con seres humanos y comités de ética
-- **Clase 1249:** Donación y trasplante de órganos
-- **Clase 1250:** Salud mental e internación involuntaria
-- **Clase 1251:** Bioética: inicio y final de la vida en el debate jurídico
-- **Clase 1252:** Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias
-- **Clase 1253:** Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario
-- **Clase 1254:** Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción
-- **Clase 1255:** Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones
-- **Clase 1256:** Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad
-- **Clase 1257:** Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos
-- **Clase 1258:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1259:** Evaluación aplicada
-- **Clase 1260:** Integración y control de vigencia
+- **Clase 1240:** Derecho a la salud en la Constitución y sistema público y privado
+- **Clase 1241:** Ministerio de Salud, Superintendencia de Salud y Fonasa
+- **Clase 1242:** Isapres y contrato de salud previsional
+- **Clase 1243:** Garantías explícitas en salud y protección financiera
+- **Clase 1244:** Ley de derechos y deberes de las personas en atención de salud
+- **Clase 1245:** Consentimiento informado y ficha clínica
+- **Clase 1246:** Responsabilidad civil médica y falta de servicio sanitario
+- **Clase 1247:** Responsabilidad penal y ética profesional en salud
+- **Clase 1248:** Medicamentos, registro sanitario y fármacovigilancia
+- **Clase 1249:** Farmacias y regulación de la venta de medicamentos
+- **Clase 1250:** Investigación científica con seres humanos y comités de ética
+- **Clase 1251:** Donación y trasplante de órganos
+- **Clase 1252:** Salud mental e internación involuntaria
+- **Clase 1253:** Bioética: inicio y final de la vida en el debate jurídico
+- **Clase 1254:** Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias
+- **Clase 1255:** Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario
+- **Clase 1256:** Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción
+- **Clase 1257:** Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones
+- **Clase 1258:** Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad
+- **Clase 1259:** Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos
+- **Clase 1260:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1261:** Evaluación aplicada
+- **Clase 1262:** Integración y control de vigencia
 
 ## 61. Educación, discapacidad, personas mayores y migración
 
-- **Clase 1261:** Derecho a la educación y libertad de enseñanza
-- **Clase 1262:** Ley General de Educación y sistema de aseguramiento de la calidad
-- **Clase 1263:** Educación superior: acreditación, Superintendencia y financiamiento estudiantil
-- **Clase 1264:** Convivencia escolar, inclusión y derechos de estudiantes
-- **Clase 1265:** Convención sobre los Derechos de las Personas con Discapacidad
-- **Clase 1266:** Ley de inclusión social de personas con discapacidad y capacidad jurídica
-- **Clase 1267:** Accesibilidad universal y no discriminación
-- **Clase 1268:** Protección jurídica de las personas mayores
-- **Clase 1269:** Maltrato, cuidados y mandato de salvaguarda en la vejez
-- **Clase 1270:** Ley de migración y extranjería: ingreso, residencia y expulsión
-- **Clase 1271:** Refugio y protección complementaria
-- **Clase 1272:** Derechos de personas migrantes y debido proceso en procedimientos migratorios
-- **Clase 1273:** Audiencias y procedimientos migratorios: expulsión, reclamo y comparación con el immigration court
-- **Clase 1274:** Modalidades del sistema escolar: educación parvularia, técnico-profesional y especial
-- **Clase 1275:** Financiamiento de la educación escolar y superior: subvención, gratuidad y créditos
-- **Clase 1276:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1277:** Evaluación aplicada
-- **Clase 1278:** Integración y control de vigencia
+- **Clase 1263:** Derecho a la educación y libertad de enseñanza
+- **Clase 1264:** Ley General de Educación y sistema de aseguramiento de la calidad
+- **Clase 1265:** Educación superior: acreditación, Superintendencia y financiamiento estudiantil
+- **Clase 1266:** Convivencia escolar, inclusión y derechos de estudiantes
+- **Clase 1267:** Convención sobre los Derechos de las Personas con Discapacidad
+- **Clase 1268:** Ley de inclusión social de personas con discapacidad y capacidad jurídica
+- **Clase 1269:** Accesibilidad universal y no discriminación
+- **Clase 1270:** Protección jurídica de las personas mayores
+- **Clase 1271:** Maltrato, cuidados y mandato de salvaguarda en la vejez
+- **Clase 1272:** Ley de migración y extranjería: ingreso, residencia y expulsión
+- **Clase 1273:** Refugio y protección complementaria
+- **Clase 1274:** Derechos de personas migrantes y debido proceso en procedimientos migratorios
+- **Clase 1275:** Audiencias y procedimientos migratorios: expulsión, reclamo y comparación con el immigration court
+- **Clase 1276:** Modalidades del sistema escolar: educación parvularia, técnico-profesional y especial
+- **Clase 1277:** Financiamiento de la educación escolar y superior: subvención, gratuidad y créditos
+- **Clase 1278:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1279:** Evaluación aplicada
+- **Clase 1280:** Integración y control de vigencia
 
 ## 62. Propiedad intelectual e industrial
 
-- **Clase 1279:** Fundamentos de la propiedad intelectual e industrial
-- **Clase 1280:** Ley de propiedad intelectual: obra y autoría
-- **Clase 1281:** Derechos patrimoniales y morales del autor
-- **Clase 1282:** Limitaciones y excepciones al derecho de autor
-- **Clase 1283:** Gestión colectiva y contratos de cesión y licencia
-- **Clase 1284:** Derechos conexos de artistas, productores y organismos de radiodifusión
-- **Clase 1285:** Software, bases de datos y licencias abiertas
-- **Clase 1286:** Ley de propiedad industrial y el INAPI
-- **Clase 1287:** Marcas: registro, oposición y uso
-- **Clase 1288:** Marcas notorias y conflictos entre signos
-- **Clase 1289:** Patentes de invención: requisitos y procedimiento
-- **Clase 1290:** Modelos de utilidad, diseños industriales y secretos comerciales
-- **Clase 1291:** Indicaciones geográficas y denominaciones de origen
-- **Clase 1292:** Obtenciones vegetales y conocimientos tradicionales
-- **Clase 1293:** Infracciones, medidas cautelares y acciones civiles y penales
-- **Clase 1294:** Tratados internacionales y comparación con otros sistemas
-- **Clase 1295:** Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento
-- **Clase 1296:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1297:** Evaluación aplicada
-- **Clase 1298:** Integración y control de vigencia
+- **Clase 1281:** Fundamentos de la propiedad intelectual e industrial
+- **Clase 1282:** Ley de propiedad intelectual: obra y autoría
+- **Clase 1283:** Derechos patrimoniales y morales del autor
+- **Clase 1284:** Limitaciones y excepciones al derecho de autor
+- **Clase 1285:** Gestión colectiva y contratos de cesión y licencia
+- **Clase 1286:** Derechos conexos de artistas, productores y organismos de radiodifusión
+- **Clase 1287:** Software, bases de datos y licencias abiertas
+- **Clase 1288:** Ley de propiedad industrial y el INAPI
+- **Clase 1289:** Marcas: registro, oposición y uso
+- **Clase 1290:** Marcas notorias y conflictos entre signos
+- **Clase 1291:** Patentes de invención: requisitos y procedimiento
+- **Clase 1292:** Modelos de utilidad, diseños industriales y secretos comerciales
+- **Clase 1293:** Indicaciones geográficas y denominaciones de origen
+- **Clase 1294:** Obtenciones vegetales y conocimientos tradicionales
+- **Clase 1295:** Infracciones, medidas cautelares y acciones civiles y penales
+- **Clase 1296:** Tratados internacionales y comparación con otros sistemas
+- **Clase 1297:** Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento
+- **Clase 1298:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1299:** Evaluación aplicada
+- **Clase 1300:** Integración y control de vigencia
 
 ## 63. Telecomunicaciones, medios, publicidad y plataformas
 
-- **Clase 1299:** Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones
-- **Clase 1300:** Concesiones, permisos y espectro radioeléctrico
-- **Clase 1301:** Derechos del usuario de servicios de telecomunicaciones
-- **Clase 1302:** Neutralidad de red y libre competencia en el sector
-- **Clase 1303:** Libertad de expresión, prensa y derecho a la información
-- **Clase 1304:** Consejo Nacional de Televisión y regulación de contenidos
-- **Clase 1305:** Publicidad: límites, publicidad engañosa y autorregulación
-- **Clase 1306:** Derecho a la honra, rectificación y responsabilidad de medios
-- **Clase 1307:** Comercio electrónico y contratación a distancia
-- **Clase 1308:** Responsabilidad de plataformas e intermediarios digitales
-- **Clase 1309:** Moderación de contenidos y remoción por infracción de derechos
-- **Clase 1310:** Inteligencia artificial y regulación de servicios digitales: comparación internacional
-- **Clase 1311:** Cobertura de audiencias, grabación y acceso de la prensa a los tribunales
-- **Clase 1312:** Reserva de la investigación y relación con la prensa en el proceso penal
-- **Clase 1313:** Derechos de víctimas, imputados y menores frente a la exposición mediática
-- **Clase 1314:** Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos
-- **Clase 1315:** Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales
-- **Clase 1316:** Secreto de las fuentes periodísticas: alcance y límites
-- **Clase 1317:** Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación
-- **Clase 1318:** Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP)
-- **Clase 1319:** Actividad audiovisual y cinematográfica: fomento, calificación y exhibición
-- **Clase 1320:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1321:** Evaluación aplicada
-- **Clase 1322:** Integración y control de vigencia
+- **Clase 1301:** Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones
+- **Clase 1302:** Concesiones, permisos y espectro radioeléctrico
+- **Clase 1303:** Derechos del usuario de servicios de telecomunicaciones
+- **Clase 1304:** Neutralidad de red y libre competencia en el sector
+- **Clase 1305:** Libertad de expresión, prensa y derecho a la información
+- **Clase 1306:** Consejo Nacional de Televisión y regulación de contenidos
+- **Clase 1307:** Publicidad: límites, publicidad engañosa y autorregulación
+- **Clase 1308:** Derecho a la honra, rectificación y responsabilidad de medios
+- **Clase 1309:** Comercio electrónico y contratación a distancia
+- **Clase 1310:** Responsabilidad de plataformas e intermediarios digitales
+- **Clase 1311:** Moderación de contenidos y remoción por infracción de derechos
+- **Clase 1312:** Inteligencia artificial y regulación de servicios digitales: comparación internacional
+- **Clase 1313:** Cobertura de audiencias, grabación y acceso de la prensa a los tribunales
+- **Clase 1314:** Reserva de la investigación y relación con la prensa en el proceso penal
+- **Clase 1315:** Derechos de víctimas, imputados y menores frente a la exposición mediática
+- **Clase 1316:** Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos
+- **Clase 1317:** Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales
+- **Clase 1318:** Secreto de las fuentes periodísticas: alcance y límites
+- **Clase 1319:** Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación
+- **Clase 1320:** Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP)
+- **Clase 1321:** Actividad audiovisual y cinematográfica: fomento, calificación y exhibición
+- **Clase 1322:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1323:** Evaluación aplicada
+- **Clase 1324:** Integración y control de vigencia
 
 ## 64. Transporte, marítimo, aeronáutico y espacial
 
-- **Clase 1323:** Contrato de transporte terrestre de personas y mercaderías
-- **Clase 1324:** Ley de Tránsito, licencias y responsabilidad por accidentes
-- **Clase 1325:** Transporte público y regulación de servicios
-- **Clase 1326:** Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo
-- **Clase 1327:** Contrato de fletamento, conocimiento de embarque y avería gruesa
-- **Clase 1328:** Abordaje, salvamento y contaminación marina
-- **Clase 1329:** Código Aeronáutico y Dirección General de Aeronáutica Civil
-- **Clase 1330:** Transporte aéreo: Convenio de Montreal y derechos del pasajero
-- **Clase 1331:** Seguros del transporte y responsabilidad del porteador
-- **Clase 1332:** Derecho espacial: tratados y responsabilidad internacional
-- **Clase 1333:** Régimen portuario: puertos, empresas portuarias y concesiones
-- **Clase 1334:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1335:** Evaluación aplicada
-- **Clase 1336:** Integración y control de vigencia
+- **Clase 1325:** Contrato de transporte terrestre de personas y mercaderías
+- **Clase 1326:** Ley de Tránsito, licencias y responsabilidad por accidentes
+- **Clase 1327:** Transporte público y regulación de servicios
+- **Clase 1328:** Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo
+- **Clase 1329:** Contrato de fletamento, conocimiento de embarque y avería gruesa
+- **Clase 1330:** Abordaje, salvamento y contaminación marina
+- **Clase 1331:** Código Aeronáutico y Dirección General de Aeronáutica Civil
+- **Clase 1332:** Transporte aéreo: Convenio de Montreal y derechos del pasajero
+- **Clase 1333:** Seguros del transporte y responsabilidad del porteador
+- **Clase 1334:** Derecho espacial: tratados y responsabilidad internacional
+- **Clase 1335:** Régimen portuario: puertos, empresas portuarias y concesiones
+- **Clase 1336:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1337:** Evaluación aplicada
+- **Clase 1338:** Integración y control de vigencia
 
 ## 65. Deporte, alimentos, agricultura y turismo
 
-- **Clase 1337:** Ley del Deporte e institucionalidad deportiva
-- **Clase 1338:** Contrato de trabajo del deportista profesional
-- **Clase 1339:** Violencia en los estadios y régimen disciplinario deportivo
-- **Clase 1340:** Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte
-- **Clase 1341:** Reglamento Sanitario de los Alimentos y fiscalización
-- **Clase 1342:** Etiquetado de alimentos y protección del consumidor
-- **Clase 1343:** Servicio Agrícola y Ganadero y sanidad vegetal y animal
-- **Clase 1344:** Contratos agrarios y tenencia de tierras rurales
-- **Clase 1345:** Turismo: Servicio Nacional de Turismo y prestadores de servicios
-- **Clase 1346:** Contrato de hospedaje y paquetes turísticos
-- **Clase 1347:** Derecho agrario: propiedad rural, riego y uso del suelo rural
-- **Clase 1348:** Reforma agraria, regularización de tierras y propiedad rural en la historia chilena
-- **Clase 1349:** Riego y aguas de uso agrícola
-- **Clase 1350:** Institucionalidad cultural y fomento de las artes: financiamiento y concursos
-- **Clase 1351:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1352:** Evaluación aplicada
-- **Clase 1353:** Integración y control de vigencia
+- **Clase 1339:** Ley del Deporte e institucionalidad deportiva
+- **Clase 1340:** Contrato de trabajo del deportista profesional
+- **Clase 1341:** Violencia en los estadios y régimen disciplinario deportivo
+- **Clase 1342:** Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte
+- **Clase 1343:** Reglamento Sanitario de los Alimentos y fiscalización
+- **Clase 1344:** Etiquetado de alimentos y protección del consumidor
+- **Clase 1345:** Servicio Agrícola y Ganadero y sanidad vegetal y animal
+- **Clase 1346:** Contratos agrarios y tenencia de tierras rurales
+- **Clase 1347:** Turismo: Servicio Nacional de Turismo y prestadores de servicios
+- **Clase 1348:** Contrato de hospedaje y paquetes turísticos
+- **Clase 1349:** Derecho agrario: propiedad rural, riego y uso del suelo rural
+- **Clase 1350:** Reforma agraria, regularización de tierras y propiedad rural en la historia chilena
+- **Clase 1351:** Riego y aguas de uso agrícola
+- **Clase 1352:** Institucionalidad cultural y fomento de las artes: financiamiento y concursos
+- **Clase 1353:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1354:** Evaluación aplicada
+- **Clase 1355:** Integración y control de vigencia
 
 ## 66. Derechos humanos: sistema universal
 
-- **Clase 1354:** Concepto y fundamentos de los derechos humanos
-- **Clase 1355:** Origen histórico y la Declaración Universal de Derechos Humanos
-- **Clase 1356:** Pacto Internacional de Derechos Civiles y Políticos
-- **Clase 1357:** Pacto Internacional de Derechos Económicos, Sociales y Culturales
-- **Clase 1358:** Convenciones temáticas: tortura, discriminación racial, mujer, niñez
-- **Clase 1359:** Protección internacional de personas migrantes, refugiadas y apátridas
-- **Clase 1360:** Convención sobre los Derechos de las Personas con Discapacidad: sistema universal
-- **Clase 1361:** Comités de tratados y observaciones generales
-- **Clase 1362:** Comunicaciones individuales ante los comités
-- **Clase 1363:** Consejo de Derechos Humanos y examen periódico universal
-- **Clase 1364:** Procedimientos especiales y relatores temáticos
-- **Clase 1365:** Empresas y derechos humanos: principios rectores y debida diligencia
-- **Clase 1366:** Incorporación de tratados de derechos humanos en Chile
-- **Clase 1367:** Informes periódicos de Chile y recomendaciones de los órganos
-- **Clase 1368:** Litigación estratégica de derechos humanos y causas de interés público
-- **Clase 1369:** Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias
-- **Clase 1370:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1371:** Evaluación aplicada
-- **Clase 1372:** Integración y control de vigencia
+- **Clase 1356:** Concepto y fundamentos de los derechos humanos
+- **Clase 1357:** Origen histórico y la Declaración Universal de Derechos Humanos
+- **Clase 1358:** Pacto Internacional de Derechos Civiles y Políticos
+- **Clase 1359:** Pacto Internacional de Derechos Económicos, Sociales y Culturales
+- **Clase 1360:** Convenciones temáticas: tortura, discriminación racial, mujer, niñez
+- **Clase 1361:** Protección internacional de personas migrantes, refugiadas y apátridas
+- **Clase 1362:** Convención sobre los Derechos de las Personas con Discapacidad: sistema universal
+- **Clase 1363:** Comités de tratados y observaciones generales
+- **Clase 1364:** Comunicaciones individuales ante los comités
+- **Clase 1365:** Consejo de Derechos Humanos y examen periódico universal
+- **Clase 1366:** Procedimientos especiales y relatores temáticos
+- **Clase 1367:** Empresas y derechos humanos: principios rectores y debida diligencia
+- **Clase 1368:** Incorporación de tratados de derechos humanos en Chile
+- **Clase 1369:** Informes periódicos de Chile y recomendaciones de los órganos
+- **Clase 1370:** Litigación estratégica de derechos humanos y causas de interés público
+- **Clase 1371:** Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias
+- **Clase 1372:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1373:** Evaluación aplicada
+- **Clase 1374:** Integración y control de vigencia
 
 ## 67. Derechos humanos: sistema interamericano
 
-- **Clase 1373:** Organización de los Estados Americanos y su sistema de protección
-- **Clase 1374:** Declaración Americana de los Derechos y Deberes del Hombre
-- **Clase 1375:** Convención Americana sobre Derechos Humanos: estructura y derechos
-- **Clase 1376:** Obligaciones de respeto y garantía
-- **Clase 1377:** Comisión Interamericana de Derechos Humanos y sus funciones
-- **Clase 1378:** Procedimiento de petición individual ante la Comisión
-- **Clase 1379:** Medidas cautelares y soluciones amistosas
-- **Clase 1380:** Corte Interamericana de Derechos Humanos: composición y competencia
-- **Clase 1381:** Opiniones consultivas de la Corte Interamericana
-- **Clase 1382:** Procedimiento contencioso ante la Corte
-- **Clase 1383:** Reparaciones integrales y garantías de no repetición
-- **Clase 1384:** Control de convencionalidad
-- **Clase 1385:** Supervisión de cumplimiento de sentencias
-- **Clase 1386:** Cumplimiento de decisiones interamericanas por el Estado de Chile
-- **Clase 1387:** Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano
-- **Clase 1388:** Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato
-- **Clase 1389:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1390:** Evaluación aplicada
-- **Clase 1391:** Integración y control de vigencia
+- **Clase 1375:** Organización de los Estados Americanos y su sistema de protección
+- **Clase 1376:** Declaración Americana de los Derechos y Deberes del Hombre
+- **Clase 1377:** Convención Americana sobre Derechos Humanos: estructura y derechos
+- **Clase 1378:** Obligaciones de respeto y garantía
+- **Clase 1379:** Comisión Interamericana de Derechos Humanos y sus funciones
+- **Clase 1380:** Procedimiento de petición individual ante la Comisión
+- **Clase 1381:** Medidas cautelares y soluciones amistosas
+- **Clase 1382:** Corte Interamericana de Derechos Humanos: composición y competencia
+- **Clase 1383:** Opiniones consultivas de la Corte Interamericana
+- **Clase 1384:** Procedimiento contencioso ante la Corte
+- **Clase 1385:** Reparaciones integrales y garantías de no repetición
+- **Clase 1386:** Control de convencionalidad
+- **Clase 1387:** Supervisión de cumplimiento de sentencias
+- **Clase 1388:** Cumplimiento de decisiones interamericanas por el Estado de Chile
+- **Clase 1389:** Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano
+- **Clase 1390:** Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato
+- **Clase 1391:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1392:** Evaluación aplicada
+- **Clase 1393:** Integración y control de vigencia
 
 ## 68. Derecho internacional público y tratados
 
-- **Clase 1392:** Concepto y evolución del derecho internacional público
-- **Clase 1393:** Fuentes: tratado, costumbre y principios generales
-- **Clase 1394:** Jerarquía de normas y normas imperativas de derecho internacional
-- **Clase 1395:** Sujetos del derecho internacional: Estados y organizaciones
-- **Clase 1396:** Convención de Viena sobre el Derecho de los Tratados
-- **Clase 1397:** Celebración, reservas y entrada en vigor de tratados
-- **Clase 1398:** Interpretación y terminación de tratados
-- **Clase 1399:** Soft law, resoluciones y fuentes no vinculantes en la práctica
-- **Clase 1400:** Procedimiento de aprobación y ratificación de tratados en Chile
-- **Clase 1401:** Rango de los tratados en el ordenamiento interno chileno
-- **Clase 1402:** Responsabilidad internacional del Estado
-- **Clase 1403:** Inmunidades de jurisdicción y de ejecución de Estados y agentes
-- **Clase 1404:** Solución pacífica de controversias internacionales
-- **Clase 1405:** Corte Internacional de Justicia y tribunales internacionales
-- **Clase 1406:** Territorio, mar y espacios internacionales
-- **Clase 1407:** Derecho del mar: zonas marítimas, delimitación y recursos
-- **Clase 1408:** Derecho internacional del medio ambiente y cambio climático
-- **Clase 1409:** Antártica y espacios polares en el derecho internacional
-- **Clase 1410:** Organizaciones internacionales y Naciones Unidas
-- **Clase 1411:** Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR
-- **Clase 1412:** Organismos internacionales especializados y funcionariado internacional
-- **Clase 1413:** Audiencias orales ante tribunales internacionales: fase escrita y fase oral
-- **Clase 1414:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1415:** Evaluación aplicada
-- **Clase 1416:** Integración y control de vigencia
+- **Clase 1394:** Concepto y evolución del derecho internacional público
+- **Clase 1395:** Fuentes: tratado, costumbre y principios generales
+- **Clase 1396:** Jerarquía de normas y normas imperativas de derecho internacional
+- **Clase 1397:** Sujetos del derecho internacional: Estados y organizaciones
+- **Clase 1398:** Convención de Viena sobre el Derecho de los Tratados
+- **Clase 1399:** Celebración, reservas y entrada en vigor de tratados
+- **Clase 1400:** Interpretación y terminación de tratados
+- **Clase 1401:** Soft law, resoluciones y fuentes no vinculantes en la práctica
+- **Clase 1402:** Procedimiento de aprobación y ratificación de tratados en Chile
+- **Clase 1403:** Rango de los tratados en el ordenamiento interno chileno
+- **Clase 1404:** Responsabilidad internacional del Estado
+- **Clase 1405:** Inmunidades de jurisdicción y de ejecución de Estados y agentes
+- **Clase 1406:** Solución pacífica de controversias internacionales
+- **Clase 1407:** Corte Internacional de Justicia y tribunales internacionales
+- **Clase 1408:** Territorio, mar y espacios internacionales
+- **Clase 1409:** Derecho del mar: zonas marítimas, delimitación y recursos
+- **Clase 1410:** Derecho internacional del medio ambiente y cambio climático
+- **Clase 1411:** Antártica y espacios polares en el derecho internacional
+- **Clase 1412:** Organizaciones internacionales y Naciones Unidas
+- **Clase 1413:** Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR
+- **Clase 1414:** Organismos internacionales especializados y funcionariado internacional
+- **Clase 1415:** Audiencias orales ante tribunales internacionales: fase escrita y fase oral
+- **Clase 1416:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1417:** Evaluación aplicada
+- **Clase 1418:** Integración y control de vigencia
 
 ## 69. Derecho internacional privado y cooperación judicial
 
-- **Clase 1417:** Objeto y método del derecho internacional privado
-- **Clase 1418:** Conflictos de leyes y puntos de conexión
-- **Clase 1419:** Código de Bustamante y su aplicación en Chile
-- **Clase 1420:** Jurisdicción internacional y competencia de tribunales chilenos
-- **Clase 1421:** Prueba y aplicación del derecho extranjero
-- **Clase 1422:** Exhorto internacional y cartas rogatorias
-- **Clase 1423:** Notificación y obtención de pruebas en el extranjero
-- **Clase 1424:** Transferencia internacional de datos personales y jurisdicción digital
-- **Clase 1425:** Reconocimiento y ejecución de sentencias extranjeras (exequátur)
-- **Clase 1426:** Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros
-- **Clase 1427:** Apostilla y legalización de documentos públicos
-- **Clase 1428:** Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección
-- **Clase 1429:** Sustracción internacional de menores y cooperación familiar
-- **Clase 1430:** Alimentos, adopción y matrimonio con elemento extranjero
-- **Clase 1431:** Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo
-- **Clase 1432:** Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia
-- **Clase 1433:** Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros
-- **Clase 1434:** Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada
-- **Clase 1435:** Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile
-- **Clase 1436:** Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero
-- **Clase 1437:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1438:** Evaluación aplicada
-- **Clase 1439:** Integración y control de vigencia
+- **Clase 1419:** Objeto y método del derecho internacional privado
+- **Clase 1420:** Conflictos de leyes y puntos de conexión
+- **Clase 1421:** Código de Bustamante y su aplicación en Chile
+- **Clase 1422:** Jurisdicción internacional y competencia de tribunales chilenos
+- **Clase 1423:** Prueba y aplicación del derecho extranjero
+- **Clase 1424:** Exhorto internacional y cartas rogatorias
+- **Clase 1425:** Notificación y obtención de pruebas en el extranjero
+- **Clase 1426:** Transferencia internacional de datos personales y jurisdicción digital
+- **Clase 1427:** Reconocimiento y ejecución de sentencias extranjeras (exequátur)
+- **Clase 1428:** Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros
+- **Clase 1429:** Apostilla y legalización de documentos públicos
+- **Clase 1430:** Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección
+- **Clase 1431:** Sustracción internacional de menores y cooperación familiar
+- **Clase 1432:** Alimentos, adopción y matrimonio con elemento extranjero
+- **Clase 1433:** Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo
+- **Clase 1434:** Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia
+- **Clase 1435:** Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros
+- **Clase 1436:** Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada
+- **Clase 1437:** Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile
+- **Clase 1438:** Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero
+- **Clase 1439:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1440:** Evaluación aplicada
+- **Clase 1441:** Integración y control de vigencia
 
 ## 70. Derecho penal internacional y derecho humanitario
 
-- **Clase 1440:** Origen del derecho penal internacional y tribunales ad hoc
-- **Clase 1441:** Estatuto de Roma y la Corte Penal Internacional
-- **Clase 1442:** Genocidio y crímenes de lesa humanidad
-- **Clase 1443:** Crímenes de guerra y crimen de agresión
-- **Clase 1444:** Responsabilidad penal individual y del superior
-- **Clase 1445:** Principio de complementariedad y jurisdicción universal
-- **Clase 1446:** Cooperación con la Corte Penal Internacional y entrega de personas
-- **Clase 1447:** Extradición, asistencia penal mutua y cooperación penal transnacional
-- **Clase 1448:** Convenios de Ginebra y protocolos adicionales
-- **Clase 1449:** Principios del derecho internacional humanitario
-- **Clase 1450:** Protección de civiles, heridos y prisioneros de guerra
-- **Clase 1451:** Sanciones internacionales, terrorismo y financiamiento transfronterizo
-- **Clase 1452:** Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general
-- **Clase 1453:** Justicia transicional y memoria en Chile
-- **Clase 1454:** Verdad, reparación y garantías de no repetición: comisiones y programas
-- **Clase 1455:** Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones
-- **Clase 1456:** Procedimiento de extradición: audiencia, decisión y entrega
-- **Clase 1457:** Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción
-- **Clase 1458:** Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad)
-- **Clase 1459:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1460:** Evaluación aplicada
-- **Clase 1461:** Integración y control de vigencia
+- **Clase 1442:** Origen del derecho penal internacional y tribunales ad hoc
+- **Clase 1443:** Estatuto de Roma y la Corte Penal Internacional
+- **Clase 1444:** Genocidio y crímenes de lesa humanidad
+- **Clase 1445:** Crímenes de guerra y crimen de agresión
+- **Clase 1446:** Responsabilidad penal individual y del superior
+- **Clase 1447:** Principio de complementariedad y jurisdicción universal
+- **Clase 1448:** Cooperación con la Corte Penal Internacional y entrega de personas
+- **Clase 1449:** Extradición, asistencia penal mutua y cooperación penal transnacional
+- **Clase 1450:** Convenios de Ginebra y protocolos adicionales
+- **Clase 1451:** Principios del derecho internacional humanitario
+- **Clase 1452:** Protección de civiles, heridos y prisioneros de guerra
+- **Clase 1453:** Sanciones internacionales, terrorismo y financiamiento transfronterizo
+- **Clase 1454:** Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general
+- **Clase 1455:** Justicia transicional y memoria en Chile
+- **Clase 1456:** Verdad, reparación y garantías de no repetición: comisiones y programas
+- **Clase 1457:** Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones
+- **Clase 1458:** Procedimiento de extradición: audiencia, decisión y entrega
+- **Clase 1459:** Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción
+- **Clase 1460:** Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad)
+- **Clase 1461:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1462:** Evaluación aplicada
+- **Clase 1463:** Integración y control de vigencia
 
 ## 71. Comercio internacional, inversión y arbitraje internacional
 
-- **Clase 1462:** Organización Mundial del Comercio y sus acuerdos
-- **Clase 1463:** Tratados de libre comercio de Chile: panorama general
-- **Clase 1464:** Aranceles, origen de las mercancías y aduanas
-- **Clase 1465:** Contratos internacionales de compraventa de mercaderías
-- **Clase 1466:** Incoterms y transporte internacional
-- **Clase 1467:** Medios de pago y garantías en operaciones internacionales
-- **Clase 1468:** Protección de la inversión extranjera y tratados de inversión
-- **Clase 1469:** Solución de controversias entre inversionista y Estado
-- **Clase 1470:** Arbitraje comercial internacional: convenio arbitral
-- **Clase 1471:** Ley chilena de arbitraje comercial internacional: marco general
-- **Clase 1472:** Convención de Nueva York sobre reconocimiento de laudos
-- **Clase 1473:** Cumplimiento y anulación de laudos arbitrales
-- **Clase 1474:** Responsabilidad social, sostenibilidad y cadenas de suministro internacionales
-- **Clase 1475:** Negociación internacional y gestión de controversias entre partes de distintos países
-- **Clase 1476:** Arbitraje nacional e internacional: instituciones, reglas y comparación
-- **Clase 1477:** Zonas francas y otros regímenes aduaneros especiales: beneficios, control y deberes de los usuarios
-- **Clase 1478:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1479:** Evaluación aplicada
-- **Clase 1480:** Integración y control de vigencia
+- **Clase 1464:** Organización Mundial del Comercio y sus acuerdos
+- **Clase 1465:** Tratados de libre comercio de Chile: panorama general
+- **Clase 1466:** Aranceles, origen de las mercancías y aduanas
+- **Clase 1467:** Contratos internacionales de compraventa de mercaderías
+- **Clase 1468:** Incoterms y transporte internacional
+- **Clase 1469:** Medios de pago y garantías en operaciones internacionales
+- **Clase 1470:** Protección de la inversión extranjera y tratados de inversión
+- **Clase 1471:** Solución de controversias entre inversionista y Estado
+- **Clase 1472:** Arbitraje comercial internacional: convenio arbitral
+- **Clase 1473:** Ley chilena de arbitraje comercial internacional: marco general
+- **Clase 1474:** Convención de Nueva York sobre reconocimiento de laudos
+- **Clase 1475:** Cumplimiento y anulación de laudos arbitrales
+- **Clase 1476:** Responsabilidad social, sostenibilidad y cadenas de suministro internacionales
+- **Clase 1477:** Negociación internacional y gestión de controversias entre partes de distintos países
+- **Clase 1478:** Arbitraje nacional e internacional: instituciones, reglas y comparación
+- **Clase 1479:** Zonas francas y otros regímenes aduaneros especiales: beneficios, control y deberes de los usuarios
+- **Clase 1480:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1481:** Evaluación aplicada
+- **Clase 1482:** Integración y control de vigencia
 
 ## 72. Derecho comparado: civil law y common law
 
-- **Clase 1481:** Objeto y método del derecho comparado
-- **Clase 1482:** Familias jurídicas y sus clasificaciones
-- **Clase 1483:** Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada
-- **Clase 1484:** Tradición romano-germánica y codificación
-- **Clase 1485:** Influencia del Código Civil francés y del derecho español en Chile
-- **Clase 1486:** Tradición del common law y su evolución histórica
-- **Clase 1487:** Precedente y jurisprudencia en civil law y common law
-- **Clase 1488:** Fuentes del derecho en ambos sistemas
-- **Clase 1489:** Procesos y roles del juez: sistema inquisitivo y adversarial
-- **Clase 1490:** Convergencias contemporáneas entre sistemas
-- **Clase 1491:** Derecho comparado latinoamericano y circulación de modelos jurídicos
-- **Clase 1492:** Uso responsable del derecho extranjero en argumentación jurídica
-- **Clase 1493:** Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status
-- **Clase 1494:** Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento
-- **Clase 1495:** Final pretrial conference y orden previa al juicio en Estados Unidos
-- **Clase 1496:** Case management y litigación compleja en tribunales estadounidenses
-- **Clase 1497:** Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada
-- **Clase 1498:** Meet and confer y conferencias de descubrimiento en Estados Unidos
-- **Clase 1499:** Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas
-- **Clase 1500:** E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos
-- **Clase 1501:** Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings
-- **Clase 1502:** Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing
-- **Clase 1503:** Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction
-- **Clase 1504:** Mociones in limine y audiencias Daubert
-- **Clase 1505:** Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada
-- **Clase 1506:** Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria
-- **Clase 1507:** Privilegio abogado-cliente, work product y protección de información confidencial en el discovery
-- **Clase 1508:** Inspección de bienes y lugares en el discovery estadounidense
-- **Clase 1509:** Legal hold y litigation hold: deber de preservación en Estados Unidos
-- **Clase 1510:** Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión
-- **Clase 1511:** Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos
-- **Clase 1512:** Subpoenas y citaciones a terceros en el discovery estadounidense
-- **Clase 1513:** Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena
-- **Clase 1514:** Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas
-- **Clase 1515:** Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines
-- **Clase 1516:** Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense
-- **Clase 1517:** Proceso penal estadounidense: panorama federal y estatal y fases del caso
-- **Clase 1518:** Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas
-- **Clase 1519:** Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense
-- **Clase 1520:** Gran jurado en Estados Unidos: función, secreto y acusación formal
-- **Clase 1521:** Fianza y detención previa al juicio en Estados Unidos
-- **Clase 1522:** Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos
-- **Clase 1523:** Selección del jurado y juicio por jurado o ante juez en Estados Unidos
-- **Clase 1524:** Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos
-- **Clase 1525:** Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos
-- **Clase 1526:** Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment
-- **Clase 1527:** Apelación y alegato oral en tribunales federales y de Nueva York
-- **Clase 1528:** Audiencias de supervisión y confirmación en el Congreso de EE. UU.
-- **Clase 1529:** Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges
-- **Clase 1530:** Juicios de menor cuantía y small claims: comparación con la justicia de policía local
-- **Clase 1531:** Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias
-- **Clase 1532:** Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense
-- **Clase 1533:** Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte
-- **Clase 1534:** Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes
-- **Clase 1535:** Organización judicial y competencia en Alemania: jurisdicciones especializadas
-- **Clase 1536:** Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial
-- **Clase 1537:** Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional
-- **Clase 1538:** Tribunal de Justicia de la Unión Europea: competencia y acceso
-- **Clase 1539:** Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido
-- **Clase 1540:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1541:** Evaluación aplicada
-- **Clase 1542:** Integración y control de vigencia
+- **Clase 1483:** Objeto y método del derecho comparado
+- **Clase 1484:** Familias jurídicas y sus clasificaciones
+- **Clase 1485:** Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada
+- **Clase 1486:** Tradición romano-germánica y codificación
+- **Clase 1487:** Influencia del Código Civil francés y del derecho español en Chile
+- **Clase 1488:** Tradición del common law y su evolución histórica
+- **Clase 1489:** Precedente y jurisprudencia en civil law y common law
+- **Clase 1490:** Fuentes del derecho en ambos sistemas
+- **Clase 1491:** Procesos y roles del juez: sistema inquisitivo y adversarial
+- **Clase 1492:** Convergencias contemporáneas entre sistemas
+- **Clase 1493:** Derecho comparado latinoamericano y circulación de modelos jurídicos
+- **Clase 1494:** Uso responsable del derecho extranjero en argumentación jurídica
+- **Clase 1495:** Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status
+- **Clase 1496:** Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento
+- **Clase 1497:** Final pretrial conference y orden previa al juicio en Estados Unidos
+- **Clase 1498:** Case management y litigación compleja en tribunales estadounidenses
+- **Clase 1499:** Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada
+- **Clase 1500:** Meet and confer y conferencias de descubrimiento en Estados Unidos
+- **Clase 1501:** Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas
+- **Clase 1502:** E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos
+- **Clase 1503:** Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings
+- **Clase 1504:** Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing
+- **Clase 1505:** Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction
+- **Clase 1506:** Mociones in limine y audiencias Daubert
+- **Clase 1507:** Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada
+- **Clase 1508:** Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria
+- **Clase 1509:** Privilegio abogado-cliente, work product y protección de información confidencial en el discovery
+- **Clase 1510:** Inspección de bienes y lugares en el discovery estadounidense
+- **Clase 1511:** Legal hold y litigation hold: deber de preservación en Estados Unidos
+- **Clase 1512:** Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión
+- **Clase 1513:** Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos
+- **Clase 1514:** Subpoenas y citaciones a terceros en el discovery estadounidense
+- **Clase 1515:** Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena
+- **Clase 1516:** Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas
+- **Clase 1517:** Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines
+- **Clase 1518:** Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense
+- **Clase 1519:** Proceso penal estadounidense: panorama federal y estatal y fases del caso
+- **Clase 1520:** Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas
+- **Clase 1521:** Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense
+- **Clase 1522:** Gran jurado en Estados Unidos: función, secreto y acusación formal
+- **Clase 1523:** Fianza y detención previa al juicio en Estados Unidos
+- **Clase 1524:** Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos
+- **Clase 1525:** Selección del jurado y juicio por jurado o ante juez en Estados Unidos
+- **Clase 1526:** Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos
+- **Clase 1527:** Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos
+- **Clase 1528:** Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment
+- **Clase 1529:** Apelación y alegato oral en tribunales federales y de Nueva York
+- **Clase 1530:** Audiencias de supervisión y confirmación en el Congreso de EE. UU.
+- **Clase 1531:** Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges
+- **Clase 1532:** Juicios de menor cuantía y small claims: comparación con la justicia de policía local
+- **Clase 1533:** Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias
+- **Clase 1534:** Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense
+- **Clase 1535:** Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte
+- **Clase 1536:** Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes
+- **Clase 1537:** Organización judicial y competencia en Alemania: jurisdicciones especializadas
+- **Clase 1538:** Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial
+- **Clase 1539:** Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional
+- **Clase 1540:** Tribunal de Justicia de la Unión Europea: competencia y acceso
+- **Clase 1541:** Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido
+- **Clase 1542:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1543:** Evaluación aplicada
+- **Clase 1544:** Integración y control de vigencia
 
 ## 73. Escritura jurídica y técnica legislativa
 
-- **Clase 1543:** Claridad, precisión y concisión en el lenguaje jurídico
-- **Clase 1544:** Errores frecuentes de redacción y vicios del lenguaje forense
-- **Clase 1545:** Estructura lógica de un texto jurídico
-- **Clase 1546:** Citación de normas, jurisprudencia y doctrina
-- **Clase 1547:** Redacción de demandas y contestaciones
-- **Clase 1548:** Redacción de escritos de trámite y presentaciones breves
-- **Clase 1549:** Redacción de recursos y fundamentación de agravios
-- **Clase 1550:** Redacción de sentencias y motivación de las decisiones
-- **Clase 1551:** Redacción de dictámenes y memorandos jurídicos
-- **Clase 1552:** Redacción de contratos y cláusulas
-- **Clase 1553:** Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo
-- **Clase 1554:** Plain language y lenguaje claro en documentos públicos
-- **Clase 1555:** Técnica legislativa: estructura de un proyecto de ley
-- **Clase 1556:** Definiciones, remisiones y coherencia normativa en la redacción de leyes
-- **Clase 1557:** Revisión, edición y control de calidad de textos jurídicos
-- **Clase 1558:** Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades
-- **Clase 1559:** Modelos y formularios jurídicos: uso, adaptación y límites
-- **Clase 1560:** Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria
-- **Clase 1561:** Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros
-- **Clase 1562:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1563:** Evaluación aplicada
-- **Clase 1564:** Integración y control de vigencia
+- **Clase 1545:** Claridad, precisión y concisión en el lenguaje jurídico
+- **Clase 1546:** Errores frecuentes de redacción y vicios del lenguaje forense
+- **Clase 1547:** Estructura lógica de un texto jurídico
+- **Clase 1548:** Citación de normas, jurisprudencia y doctrina
+- **Clase 1549:** Redacción de demandas y contestaciones
+- **Clase 1550:** Redacción de escritos de trámite y presentaciones breves
+- **Clase 1551:** Redacción de recursos y fundamentación de agravios
+- **Clase 1552:** Redacción de sentencias y motivación de las decisiones
+- **Clase 1553:** Redacción de dictámenes y memorandos jurídicos
+- **Clase 1554:** Redacción de contratos y cláusulas
+- **Clase 1555:** Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo
+- **Clase 1556:** Plain language y lenguaje claro en documentos públicos
+- **Clase 1557:** Técnica legislativa: estructura de un proyecto de ley
+- **Clase 1558:** Definiciones, remisiones y coherencia normativa en la redacción de leyes
+- **Clase 1559:** Revisión, edición y control de calidad de textos jurídicos
+- **Clase 1560:** Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades
+- **Clase 1561:** Modelos y formularios jurídicos: uso, adaptación y límites
+- **Clase 1562:** Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria
+- **Clase 1563:** Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros
+- **Clase 1564:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1565:** Evaluación aplicada
+- **Clase 1566:** Integración y control de vigencia
 
 ## 74. Oratoria, alegatos e interrogatorios
 
-- **Clase 1565:** Fundamentos de la oratoria forense
-- **Clase 1566:** Voz, lenguaje corporal y presencia en la audiencia
-- **Clase 1567:** Preparación de la audiencia y teoría del caso oral
-- **Clase 1568:** Técnica del alegato de apertura
-- **Clase 1569:** Examen directo del testigo
-- **Clase 1570:** Contraexamen y técnicas de confrontación
-- **Clase 1571:** Objeciones durante el interrogatorio
-- **Clase 1572:** Interrogatorio de peritos y contraexamen pericial
-- **Clase 1573:** Técnica del alegato de clausura
-- **Clase 1574:** Alegatos ante tribunales superiores y vista de la causa
-- **Clase 1575:** Negociación y conversación con la contraparte
-- **Clase 1576:** Mediación comunitaria y facilitación de conflictos vecinales
-- **Clase 1577:** Intervención en audiencias telemáticas
-- **Clase 1578:** Deposición en la práctica: preparación del deponente y defensa de la deposición
-- **Clase 1579:** Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones
-- **Clase 1580:** Preparación de peritos: informe, exposición y contraexamen
-- **Clase 1581:** Taller de interrogatorio directo y contrainterrogatorio con retroalimentación
-- **Clase 1582:** Ensayo de alegatos de apertura y de clausura con retroalimentación
-- **Clase 1583:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1584:** Evaluación aplicada
-- **Clase 1585:** Integración y control de vigencia
+- **Clase 1567:** Fundamentos de la oratoria forense
+- **Clase 1568:** Voz, lenguaje corporal y presencia en la audiencia
+- **Clase 1569:** Preparación de la audiencia y teoría del caso oral
+- **Clase 1570:** Técnica del alegato de apertura
+- **Clase 1571:** Examen directo del testigo
+- **Clase 1572:** Contraexamen y técnicas de confrontación
+- **Clase 1573:** Objeciones durante el interrogatorio
+- **Clase 1574:** Interrogatorio de peritos y contraexamen pericial
+- **Clase 1575:** Técnica del alegato de clausura
+- **Clase 1576:** Alegatos ante tribunales superiores y vista de la causa
+- **Clase 1577:** Negociación y conversación con la contraparte
+- **Clase 1578:** Mediación comunitaria y facilitación de conflictos vecinales
+- **Clase 1579:** Intervención en audiencias telemáticas
+- **Clase 1580:** Deposición en la práctica: preparación del deponente y defensa de la deposición
+- **Clase 1581:** Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones
+- **Clase 1582:** Preparación de peritos: informe, exposición y contraexamen
+- **Clase 1583:** Taller de interrogatorio directo y contrainterrogatorio con retroalimentación
+- **Clase 1584:** Ensayo de alegatos de apertura y de clausura con retroalimentación
+- **Clase 1585:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1586:** Evaluación aplicada
+- **Clase 1587:** Integración y control de vigencia
 
 ## 75. Teoría y estrategia de la prueba
 
-- **Clase 1586:** Concepto y función de la prueba en el proceso
-- **Clase 1587:** Objeto de la prueba y hechos controvertidos
-- **Clase 1588:** Carga de la prueba y su distribución
-- **Clase 1589:** Sistemas de valoración: prueba legal, libre y sana crítica
-- **Clase 1590:** Estándares de prueba en materia civil y penal
-- **Clase 1591:** Presunciones, indicios y prueba indirecta
-- **Clase 1592:** Prueba documental e instrumentos públicos y privados
-- **Clase 1593:** Prueba testimonial y psicología del testimonio
-- **Clase 1594:** Confesión y declaración de parte
-- **Clase 1595:** Prueba pericial y valoración de informes técnicos
-- **Clase 1596:** Inspección personal del tribunal y otros medios
-- **Clase 1597:** Prueba ilícita y exclusión de prueba
-- **Clase 1598:** Cadena de custodia y conservación de la evidencia
-- **Clase 1599:** Prueba electrónica y su incorporación al proceso
-- **Clase 1600:** Sesgos cognitivos y errores en la valoración de la prueba
-- **Clase 1601:** Diseño de una estrategia probatoria a partir de la teoría del caso
-- **Clase 1602:** Consulta con peritos: selección, encargo, comunicaciones y límites
-- **Clase 1603:** Revisión crítica de informes periciales y de evidencia forense
-- **Clase 1604:** Declaraciones juradas y declaraciones escritas como material probatorio
-- **Clase 1605:** Exhibición de documentos, oficios y citación de terceros en el proceso chileno
-- **Clase 1606:** Preservación de evidencia y deber de conservación en litigios
-- **Clase 1607:** Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial
-- **Clase 1608:** Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad
-- **Clase 1609:** Líneas de tiempo y mapas de actores en la preparación del caso
-- **Clase 1610:** Careo, reconstitución de hechos y diligencias de contrastación de versiones
-- **Clase 1611:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1612:** Evaluación aplicada
-- **Clase 1613:** Integración y control de vigencia
+- **Clase 1588:** Concepto y función de la prueba en el proceso
+- **Clase 1589:** Objeto de la prueba y hechos controvertidos
+- **Clase 1590:** Carga de la prueba y su distribución
+- **Clase 1591:** Sistemas de valoración: prueba legal, libre y sana crítica
+- **Clase 1592:** Estándares de prueba en materia civil y penal
+- **Clase 1593:** Presunciones, indicios y prueba indirecta
+- **Clase 1594:** Prueba documental e instrumentos públicos y privados
+- **Clase 1595:** Prueba testimonial y psicología del testimonio
+- **Clase 1596:** Confesión y declaración de parte
+- **Clase 1597:** Prueba pericial y valoración de informes técnicos
+- **Clase 1598:** Inspección personal del tribunal y otros medios
+- **Clase 1599:** Prueba ilícita y exclusión de prueba
+- **Clase 1600:** Cadena de custodia y conservación de la evidencia
+- **Clase 1601:** Prueba electrónica y su incorporación al proceso
+- **Clase 1602:** Sesgos cognitivos y errores en la valoración de la prueba
+- **Clase 1603:** Diseño de una estrategia probatoria a partir de la teoría del caso
+- **Clase 1604:** Consulta con peritos: selección, encargo, comunicaciones y límites
+- **Clase 1605:** Revisión crítica de informes periciales y de evidencia forense
+- **Clase 1606:** Declaraciones juradas y declaraciones escritas como material probatorio
+- **Clase 1607:** Exhibición de documentos, oficios y citación de terceros en el proceso chileno
+- **Clase 1608:** Preservación de evidencia y deber de conservación en litigios
+- **Clase 1609:** Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial
+- **Clase 1610:** Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad
+- **Clase 1611:** Líneas de tiempo y mapas de actores en la preparación del caso
+- **Clase 1612:** Careo, reconstitución de hechos y diligencias de contrastación de versiones
+- **Clase 1613:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1614:** Evaluación aplicada
+- **Clase 1615:** Integración y control de vigencia
 
 ## 76. Profesiones jurídicas y auxiliares de la justicia
 
-- **Clase 1614:** La abogacía: acceso, título y habilitación
-- **Clase 1615:** Colegiatura y Colegio de Abogados en Chile
-- **Clase 1616:** Jueces y carrera judicial
-- **Clase 1617:** Fiscales y Ministerio Público
-- **Clase 1618:** Defensoría Penal Pública y asistencia jurídica gratuita
-- **Clase 1619:** Corporaciones de asistencia judicial, pro bono y acceso a la justicia
-- **Clase 1620:** Notarios, conservadores y archiveros judiciales
-- **Clase 1621:** Receptores judiciales y funcionarios de tribunales
-- **Clase 1622:** Procuradores del número y relatores
-- **Clase 1623:** Peritos, mediadores y árbitros
-- **Clase 1624:** Abogados internos, asesores y otras carreras jurídicas
-- **Clase 1625:** Enseñanza del Derecho y formación jurídica continua
-- **Clase 1626:** Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema
-- **Clase 1627:** Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos
-- **Clase 1628:** Mapa de los actores del sistema de justicia: funciones y límites
-- **Clase 1629:** Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función
-- **Clase 1630:** Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia
-- **Clase 1631:** Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo
-- **Clase 1632:** Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros
-- **Clase 1633:** Nombramiento, calificación y remoción de jueces y fiscales
-- **Clase 1634:** Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos
-- **Clase 1635:** Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona
-- **Clase 1636:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1637:** Evaluación aplicada
-- **Clase 1638:** Integración y control de vigencia
+- **Clase 1616:** La abogacía: acceso, título y habilitación
+- **Clase 1617:** Colegiatura y Colegio de Abogados en Chile
+- **Clase 1618:** Jueces y carrera judicial
+- **Clase 1619:** Fiscales y Ministerio Público
+- **Clase 1620:** Defensoría Penal Pública y asistencia jurídica gratuita
+- **Clase 1621:** Corporaciones de asistencia judicial, pro bono y acceso a la justicia
+- **Clase 1622:** Notarios, conservadores y archiveros judiciales
+- **Clase 1623:** Receptores judiciales y funcionarios de tribunales
+- **Clase 1624:** Procuradores del número y relatores
+- **Clase 1625:** Peritos, mediadores y árbitros
+- **Clase 1626:** Abogados internos, asesores y otras carreras jurídicas
+- **Clase 1627:** Enseñanza del Derecho y formación jurídica continua
+- **Clase 1628:** Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema
+- **Clase 1629:** Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos
+- **Clase 1630:** Mapa de los actores del sistema de justicia: funciones y límites
+- **Clase 1631:** Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función
+- **Clase 1632:** Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia
+- **Clase 1633:** Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo
+- **Clase 1634:** Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros
+- **Clase 1635:** Nombramiento, calificación y remoción de jueces y fiscales
+- **Clase 1636:** Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos
+- **Clase 1637:** Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona
+- **Clase 1638:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1639:** Evaluación aplicada
+- **Clase 1640:** Integración y control de vigencia
 
 ## 77. Ética y deontología profesional
 
-- **Clase 1639:** Fundamentos filosóficos de la ética profesional
-- **Clase 1640:** Código de Ética profesional del Colegio de Abogados
-- **Clase 1641:** Probidad, lealtad y veracidad ante el tribunal
-- **Clase 1642:** Secreto profesional y confidencialidad
-- **Clase 1643:** Conflictos de interés
-- **Clase 1644:** Honorarios, transparencia y relación con el cliente
-- **Clase 1645:** Publicidad y captación de clientela
-- **Clase 1646:** Responsabilidad disciplinaria y control ético
-- **Clase 1647:** Responsabilidad civil y penal del abogado
-- **Clase 1648:** Dilemas éticos de la práctica y toma de decisiones
-- **Clase 1649:** Ética del uso de inteligencia artificial en la práctica jurídica
-- **Clase 1650:** Comité de ética profesional y régimen disciplinario interno del estudio
-- **Clase 1651:** Secreto profesional y deber de revelar: cuándo callar y cuándo informar
-- **Clase 1652:** Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar
-- **Clase 1653:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1654:** Evaluación aplicada
-- **Clase 1655:** Integración y control de vigencia
+- **Clase 1641:** Fundamentos filosóficos de la ética profesional
+- **Clase 1642:** Código de Ética profesional del Colegio de Abogados
+- **Clase 1643:** Probidad, lealtad y veracidad ante el tribunal
+- **Clase 1644:** Secreto profesional y confidencialidad
+- **Clase 1645:** Conflictos de interés
+- **Clase 1646:** Honorarios, transparencia y relación con el cliente
+- **Clase 1647:** Publicidad y captación de clientela
+- **Clase 1648:** Responsabilidad disciplinaria y control ético
+- **Clase 1649:** Responsabilidad civil y penal del abogado
+- **Clase 1650:** Dilemas éticos de la práctica y toma de decisiones
+- **Clase 1651:** Ética del uso de inteligencia artificial en la práctica jurídica
+- **Clase 1652:** Comité de ética profesional y régimen disciplinario interno del estudio
+- **Clase 1653:** Secreto profesional y deber de revelar: cuándo callar y cuándo informar
+- **Clase 1654:** Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar
+- **Clase 1655:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1656:** Evaluación aplicada
+- **Clase 1657:** Integración y control de vigencia
 
 ## 78. Gestión de estudio, clientes y legal operations
 
-- **Clase 1656:** Modelos de organización de un estudio jurídico
-- **Clase 1657:** Captación, entrevista inicial y relación con el cliente
-- **Clase 1658:** Cartas de encargo y definición del alcance del servicio
-- **Clase 1659:** Fijación de honorarios y modelos de cobro
-- **Clase 1660:** Gestión de plazos, agenda y vencimientos
-- **Clase 1661:** Gestión de casos y expedientes
-- **Clase 1662:** Control de conflictos y gestión de riesgos del estudio
-- **Clase 1663:** Gestión del conocimiento y plantillas
-- **Clase 1664:** Indicadores de desempeño y rentabilidad
-- **Clase 1665:** Legal operations en el departamento jurídico de una empresa
-- **Clase 1666:** Contratación y supervisión de abogados externos
-- **Clase 1667:** Marketing jurídico responsable y reputación profesional
-- **Clase 1668:** Consulta jurídica inicial: preparación, estructura y cierre
-- **Clase 1669:** Reunión de admisión del caso y apertura del expediente del cliente
-- **Clase 1670:** Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos
-- **Clase 1671:** Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo
-- **Clase 1672:** Matriz de riesgos jurídicos y reunión de evaluación con el cliente
-- **Clase 1673:** Presupuesto y control de costos de un litigio
-- **Clase 1674:** Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso
-- **Clase 1675:** Reuniones de socios y gobierno interno del estudio jurídico
-- **Clase 1676:** Comité de admisión de clientes y de conflictos de interés del estudio
-- **Clase 1677:** Asignación de casos, coordinación y supervisión de equipos jurídicos
-- **Clase 1678:** Evaluación del desempeño, carrera y promoción de socios
-- **Clase 1679:** Facturación, cobranza y distribución de ingresos en el estudio
-- **Clase 1680:** Planificación estratégica y captación de clientes del estudio
-- **Clase 1681:** Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión
-- **Clase 1682:** Cierre del caso: informe final y devolución de documentos
-- **Clase 1683:** Evaluación retrospectiva del desempeño y lecciones aprendidas
-- **Clase 1684:** Archivo, custodia y conservación del expediente y de la documentación del cliente
-- **Clase 1685:** Informes periódicos al cliente y bitácora de actuaciones
-- **Clase 1686:** Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad
-- **Clase 1687:** Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente
-- **Clase 1688:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1689:** Evaluación aplicada
-- **Clase 1690:** Integración y control de vigencia
+- **Clase 1658:** Modelos de organización de un estudio jurídico
+- **Clase 1659:** Captación, entrevista inicial y relación con el cliente
+- **Clase 1660:** Cartas de encargo y definición del alcance del servicio
+- **Clase 1661:** Fijación de honorarios y modelos de cobro
+- **Clase 1662:** Gestión de plazos, agenda y vencimientos
+- **Clase 1663:** Gestión de casos y expedientes
+- **Clase 1664:** Control de conflictos y gestión de riesgos del estudio
+- **Clase 1665:** Gestión del conocimiento y plantillas
+- **Clase 1666:** Indicadores de desempeño y rentabilidad
+- **Clase 1667:** Legal operations en el departamento jurídico de una empresa
+- **Clase 1668:** Contratación y supervisión de abogados externos
+- **Clase 1669:** Marketing jurídico responsable y reputación profesional
+- **Clase 1670:** Consulta jurídica inicial: preparación, estructura y cierre
+- **Clase 1671:** Reunión de admisión del caso y apertura del expediente del cliente
+- **Clase 1672:** Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos
+- **Clase 1673:** Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo
+- **Clase 1674:** Matriz de riesgos jurídicos y reunión de evaluación con el cliente
+- **Clase 1675:** Presupuesto y control de costos de un litigio
+- **Clase 1676:** Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso
+- **Clase 1677:** Reuniones de socios y gobierno interno del estudio jurídico
+- **Clase 1678:** Comité de admisión de clientes y de conflictos de interés del estudio
+- **Clase 1679:** Asignación de casos, coordinación y supervisión de equipos jurídicos
+- **Clase 1680:** Evaluación del desempeño, carrera y promoción de socios
+- **Clase 1681:** Facturación, cobranza y distribución de ingresos en el estudio
+- **Clase 1682:** Planificación estratégica y captación de clientes del estudio
+- **Clase 1683:** Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión
+- **Clase 1684:** Cierre del caso: informe final y devolución de documentos
+- **Clase 1685:** Evaluación retrospectiva del desempeño y lecciones aprendidas
+- **Clase 1686:** Archivo, custodia y conservación del expediente y de la documentación del cliente
+- **Clase 1687:** Informes periódicos al cliente y bitácora de actuaciones
+- **Clase 1688:** Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad
+- **Clase 1689:** Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente
+- **Clase 1690:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1691:** Evaluación aplicada
+- **Clase 1692:** Integración y control de vigencia
 
 ## 79. Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
 
-- **Clase 1691:** Organización y administración de los tribunales en Chile
-- **Clase 1692:** Corporación Administrativa del Poder Judicial
-- **Clase 1693:** Gestión de causas y flujo de trabajo del tribunal
-- **Clase 1694:** Estadísticas judiciales y medición del desempeño
-- **Clase 1695:** Diseño y arquitectura de salas y edificios judiciales
-- **Clase 1696:** Acceso a la justicia y accesibilidad física
-- **Clase 1697:** Tramitación electrónica de causas
-- **Clase 1698:** Oficina Judicial Virtual y sus funcionalidades
-- **Clase 1699:** Notificación electrónica y firma electrónica en el proceso
-- **Clase 1700:** Audiencias remotas y justicia digital
-- **Clase 1701:** Tribunales especiales y jurisdicciones no ordinarias: mapa procesal
-- **Clase 1702:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1703:** Evaluación aplicada
-- **Clase 1704:** Integración y control de vigencia
+- **Clase 1693:** Organización y administración de los tribunales en Chile
+- **Clase 1694:** Corporación Administrativa del Poder Judicial
+- **Clase 1695:** Gestión de causas y flujo de trabajo del tribunal
+- **Clase 1696:** Estadísticas judiciales y medición del desempeño
+- **Clase 1697:** Diseño y arquitectura de salas y edificios judiciales
+- **Clase 1698:** Acceso a la justicia y accesibilidad física
+- **Clase 1699:** Tramitación electrónica de causas
+- **Clase 1700:** Oficina Judicial Virtual y sus funcionalidades
+- **Clase 1701:** Notificación electrónica y firma electrónica en el proceso
+- **Clase 1702:** Audiencias remotas y justicia digital
+- **Clase 1703:** Tribunales especiales y jurisdicciones no ordinarias: mapa procesal
+- **Clase 1704:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1705:** Evaluación aplicada
+- **Clase 1706:** Integración y control de vigencia
 
 ## 80. LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
 
-- **Clase 1705:** Panorama del LegalTech y su ecosistema
-- **Clase 1706:** Automatización de documentos y flujos de trabajo
-- **Clase 1707:** Bases de datos jurídicas y búsqueda de información legal
-- **Clase 1708:** Analítica de datos y jurisprudencia cuantitativa
-- **Clase 1709:** Fundamentos de la inteligencia artificial aplicada al Derecho
-- **Clase 1710:** Modelos de lenguaje en el trabajo jurídico
-- **Clase 1711:** Alucinaciones de la IA y citas inexistentes
-- **Clase 1712:** Verificación humana y responsabilidad por el uso de IA
-- **Clase 1713:** Sesgos algorítmicos y decisiones automatizadas
-- **Clase 1714:** Regulación de la inteligencia artificial en perspectiva comparada
-- **Clase 1715:** Flujos transfronterizos de datos y estándares globales de privacidad
-- **Clase 1716:** Protección de datos personales y privacidad en el estudio jurídico
-- **Clase 1717:** Ciberseguridad y protección de la información del cliente
-- **Clase 1718:** Delitos informáticos y respuesta a incidentes
-- **Clase 1719:** Evidencia digital y su preservación
-- **Clase 1720:** Deepfakes y pruebas manipuladas
-- **Clase 1721:** Peritaje informático y autenticidad de documentos digitales
-- **Clase 1722:** Blockchain, contratos inteligentes y su valor jurídico
-- **Clase 1723:** Criptoactivos y activos digitales ante el Derecho
-- **Clase 1724:** Comité de protección de datos y de ciberseguridad en la empresa
-- **Clase 1725:** Innovación y LegalTech: comités de tecnología y adopción en el estudio
-- **Clase 1726:** Seguridad y confidencialidad de la información: políticas y comités del estudio
-- **Clase 1727:** Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites
-- **Clase 1728:** Tipología de errores de la inteligencia artificial en el trabajo jurídico
-- **Clase 1729:** Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción
-- **Clase 1730:** Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial
-- **Clase 1731:** Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido
-- **Clase 1732:** Taller de detección de errores en textos jurídicos ficticios generados por IA
-- **Clase 1733:** Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial
-- **Clase 1734:** Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas
-- **Clase 1735:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1736:** Evaluación aplicada
-- **Clase 1737:** Integración y control de vigencia
+- **Clase 1707:** Panorama del LegalTech y su ecosistema
+- **Clase 1708:** Automatización de documentos y flujos de trabajo
+- **Clase 1709:** Bases de datos jurídicas y búsqueda de información legal
+- **Clase 1710:** Analítica de datos y jurisprudencia cuantitativa
+- **Clase 1711:** Fundamentos de la inteligencia artificial aplicada al Derecho
+- **Clase 1712:** Modelos de lenguaje en el trabajo jurídico
+- **Clase 1713:** Alucinaciones de la IA y citas inexistentes
+- **Clase 1714:** Verificación humana y responsabilidad por el uso de IA
+- **Clase 1715:** Sesgos algorítmicos y decisiones automatizadas
+- **Clase 1716:** Regulación de la inteligencia artificial en perspectiva comparada
+- **Clase 1717:** Flujos transfronterizos de datos y estándares globales de privacidad
+- **Clase 1718:** Protección de datos personales y privacidad en el estudio jurídico
+- **Clase 1719:** Ciberseguridad y protección de la información del cliente
+- **Clase 1720:** Delitos informáticos y respuesta a incidentes
+- **Clase 1721:** Evidencia digital y su preservación
+- **Clase 1722:** Deepfakes y pruebas manipuladas
+- **Clase 1723:** Peritaje informático y autenticidad de documentos digitales
+- **Clase 1724:** Blockchain, contratos inteligentes y su valor jurídico
+- **Clase 1725:** Criptoactivos y activos digitales ante el Derecho
+- **Clase 1726:** Comité de protección de datos y de ciberseguridad en la empresa
+- **Clase 1727:** Innovación y LegalTech: comités de tecnología y adopción en el estudio
+- **Clase 1728:** Seguridad y confidencialidad de la información: políticas y comités del estudio
+- **Clase 1729:** Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites
+- **Clase 1730:** Tipología de errores de la inteligencia artificial en el trabajo jurídico
+- **Clase 1731:** Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción
+- **Clase 1732:** Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial
+- **Clase 1733:** Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido
+- **Clase 1734:** Taller de detección de errores en textos jurídicos ficticios generados por IA
+- **Clase 1735:** Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial
+- **Clase 1736:** Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas
+- **Clase 1737:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1738:** Evaluación aplicada
+- **Clase 1739:** Integración y control de vigencia
 
 ## 81. Casos históricos, errores judiciales y crisis
 
-- **Clase 1738:** Método de estudio de casos y su uso crítico
-- **Clase 1739:** Causas de los errores judiciales
-- **Clase 1740:** Condenas erróneas y revisión de sentencias
-- **Clase 1741:** Reconocimiento de testigos y confesiones falsas
-- **Clase 1742:** Prueba pericial defectuosa y ciencia dudosa
-- **Clase 1743:** Juicios históricos y su impacto institucional
-- **Clase 1744:** Crisis de confianza en el sistema judicial
-- **Clase 1745:** Reformas procesales motivadas por casos emblemáticos
-- **Clase 1746:** Responsabilidad del Estado por error judicial
-- **Clase 1747:** Lecciones de prevención y buenas prácticas
-- **Clase 1748:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1749:** Evaluación aplicada
-- **Clase 1750:** Integración y control de vigencia
+- **Clase 1740:** Método de estudio de casos y su uso crítico
+- **Clase 1741:** Causas de los errores judiciales
+- **Clase 1742:** Condenas erróneas y revisión de sentencias
+- **Clase 1743:** Reconocimiento de testigos y confesiones falsas
+- **Clase 1744:** Prueba pericial defectuosa y ciencia dudosa
+- **Clase 1745:** Juicios históricos y su impacto institucional
+- **Clase 1746:** Crisis de confianza en el sistema judicial
+- **Clase 1747:** Reformas procesales motivadas por casos emblemáticos
+- **Clase 1748:** Responsabilidad del Estado por error judicial
+- **Clase 1749:** Lecciones de prevención y buenas prácticas
+- **Clase 1750:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1751:** Evaluación aplicada
+- **Clase 1752:** Integración y control de vigencia
 
 ## 82. Clínica jurídica y expedientes integrales
 
-- **Clase 1751:** Metodología de la clínica jurídica
-- **Clase 1752:** Entrevista al cliente y levantamiento de hechos
-- **Clase 1753:** Análisis del caso y calificación jurídica
-- **Clase 1754:** Investigación de normas y jurisprudencia aplicable
-- **Clase 1755:** Diseño de la estrategia procesal
-- **Clase 1756:** Elaboración del expediente ficticio
-- **Clase 1757:** Redacción de la demanda o acusación del caso
-- **Clase 1758:** Gestión de la prueba del caso
-- **Clase 1759:** Simulación de audiencia
-- **Clase 1760:** Negociación y salida alternativa del conflicto
-- **Clase 1761:** Informe al cliente y evaluación de riesgos
-- **Clase 1762:** Reflexión crítica sobre el desempeño
-- **Clase 1763:** Clínica de interés público: litigio estratégico y trabajo con comunidades
-- **Clase 1764:** Investigación de hechos: plan de trabajo y reunión de fact-finding
-- **Clase 1765:** Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos
-- **Clase 1766:** Revisión documental sistemática: índices, cronologías y hallazgos
-- **Clase 1767:** Simulación de conferencia previa y de deposición
-- **Clase 1768:** Juicio simulado completo (mock trial): diseño, roles y evaluación
-- **Clase 1769:** Diseño de casos simulados de complejidad progresiva y rotación de roles
-- **Clase 1770:** Tribunal simulado de argumentación (moot court): escrito y alegato oral
-- **Clase 1771:** Deposición simulada: preparación, examen y objeciones
-- **Clase 1772:** Simulaciones de negociación, mediación y arbitraje con roles
-- **Clase 1773:** Audiencias simuladas progresivas: de la audiencia simple al juicio completo
-- **Clase 1774:** Revisión crítica por equipo contrario (red team) del caso
-- **Clase 1775:** Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación
-- **Clase 1776:** Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo
-- **Clase 1777:** Estrategia de defensa y de acusación: decisiones clave y límites legítimos
-- **Clase 1778:** Evaluación de la fortaleza del caso y análisis de riesgos procesales
-- **Clase 1779:** Revisión de precedentes y de escritos antes de su presentación
-- **Clase 1780:** Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso
-- **Clase 1781:** Matrices y árboles de decisión y análisis de costos y beneficios en la litigación
-- **Clase 1782:** Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire
-- **Clase 1783:** Simulación de audiencias penales chilenas: control de detención y formalización
-- **Clase 1784:** Simulación de audiencia laboral: preparatoria, conciliación y juicio
-- **Clase 1785:** Simulación de comparendo civil: conciliación y prueba testimonial
-- **Clase 1786:** Simulación de audiencia de familia: alimentos y cuidado personal
-- **Clase 1787:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1788:** Evaluación aplicada
-- **Clase 1789:** Integración y control de vigencia
+- **Clase 1753:** Metodología de la clínica jurídica
+- **Clase 1754:** Entrevista al cliente y levantamiento de hechos
+- **Clase 1755:** Análisis del caso y calificación jurídica
+- **Clase 1756:** Investigación de normas y jurisprudencia aplicable
+- **Clase 1757:** Diseño de la estrategia procesal
+- **Clase 1758:** Elaboración del expediente ficticio
+- **Clase 1759:** Redacción de la demanda o acusación del caso
+- **Clase 1760:** Gestión de la prueba del caso
+- **Clase 1761:** Simulación de audiencia
+- **Clase 1762:** Negociación y salida alternativa del conflicto
+- **Clase 1763:** Informe al cliente y evaluación de riesgos
+- **Clase 1764:** Reflexión crítica sobre el desempeño
+- **Clase 1765:** Clínica de interés público: litigio estratégico y trabajo con comunidades
+- **Clase 1766:** Investigación de hechos: plan de trabajo y reunión de fact-finding
+- **Clase 1767:** Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos
+- **Clase 1768:** Revisión documental sistemática: índices, cronologías y hallazgos
+- **Clase 1769:** Simulación de conferencia previa y de deposición
+- **Clase 1770:** Juicio simulado completo (mock trial): diseño, roles y evaluación
+- **Clase 1771:** Diseño de casos simulados de complejidad progresiva y rotación de roles
+- **Clase 1772:** Tribunal simulado de argumentación (moot court): escrito y alegato oral
+- **Clase 1773:** Deposición simulada: preparación, examen y objeciones
+- **Clase 1774:** Simulaciones de negociación, mediación y arbitraje con roles
+- **Clase 1775:** Audiencias simuladas progresivas: de la audiencia simple al juicio completo
+- **Clase 1776:** Revisión crítica por equipo contrario (red team) del caso
+- **Clase 1777:** Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación
+- **Clase 1778:** Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo
+- **Clase 1779:** Estrategia de defensa y de acusación: decisiones clave y límites legítimos
+- **Clase 1780:** Evaluación de la fortaleza del caso y análisis de riesgos procesales
+- **Clase 1781:** Revisión de precedentes y de escritos antes de su presentación
+- **Clase 1782:** Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso
+- **Clase 1783:** Matrices y árboles de decisión y análisis de costos y beneficios en la litigación
+- **Clase 1784:** Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire
+- **Clase 1785:** Simulación de audiencias penales chilenas: control de detención y formalización
+- **Clase 1786:** Simulación de audiencia laboral: preparatoria, conciliación y juicio
+- **Clase 1787:** Simulación de comparendo civil: conciliación y prueba testimonial
+- **Clase 1788:** Simulación de audiencia de familia: alimentos y cuidado personal
+- **Clase 1789:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1790:** Evaluación aplicada
+- **Clase 1791:** Integración y control de vigencia
 
 ## 83. Proyecto final: juicio, recursos, ejecución y actualización
 
-- **Clase 1790:** Definición del caso y plan de trabajo del proyecto
-- **Clase 1791:** Fase de discusión y prueba
-- **Clase 1792:** Sentencia y análisis de su motivación
-- **Clase 1793:** Recursos procedentes y fundamentación
-- **Clase 1794:** Cumplimiento de la sentencia y ejecución
-- **Clase 1795:** Análisis ético y de gestión del caso
-- **Clase 1796:** Informe de actualización normativa y jurisprudencial
-- **Clase 1797:** Verificación de fuentes y declaración del uso de IA
-- **Clase 1798:** Presentación oral del proyecto
-- **Clase 1799:** Evaluación de pares y plan de mejora profesional
-- **Clase 1800:** Portafolio profesional y planificación de la carrera jurídica
-- **Clase 1801:** Revisión de la sentencia y decisión de recurrir con el cliente
-- **Clase 1802:** Transacción y acuerdos posteriores a la sentencia
-- **Clase 1803:** Plan de ejecución: investigación de bienes y reunión de estrategia de cobro
-- **Clase 1804:** Revisión de cumplimiento de sentencias y acuerdos
-- **Clase 1805:** Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables
-- **Clase 1806:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1807:** Evaluación aplicada
-- **Clase 1808:** Integración y control de vigencia
+- **Clase 1792:** Definición del caso y plan de trabajo del proyecto
+- **Clase 1793:** Fase de discusión y prueba
+- **Clase 1794:** Sentencia y análisis de su motivación
+- **Clase 1795:** Recursos procedentes y fundamentación
+- **Clase 1796:** Cumplimiento de la sentencia y ejecución
+- **Clase 1797:** Análisis ético y de gestión del caso
+- **Clase 1798:** Informe de actualización normativa y jurisprudencial
+- **Clase 1799:** Verificación de fuentes y declaración del uso de IA
+- **Clase 1800:** Presentación oral del proyecto
+- **Clase 1801:** Evaluación de pares y plan de mejora profesional
+- **Clase 1802:** Portafolio profesional y planificación de la carrera jurídica
+- **Clase 1803:** Revisión de la sentencia y decisión de recurrir con el cliente
+- **Clase 1804:** Transacción y acuerdos posteriores a la sentencia
+- **Clase 1805:** Plan de ejecución: investigación de bienes y reunión de estrategia de cobro
+- **Clase 1806:** Revisión de cumplimiento de sentencias y acuerdos
+- **Clase 1807:** Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables
+- **Clase 1808:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1809:** Evaluación aplicada
+- **Clase 1810:** Integración y control de vigencia
 
 ## 84. Derecho electoral, partidos políticos y participación ciudadana
 
-- **Clase 1809:** Sufragio, padrón y principios del derecho electoral
-- **Clase 1810:** Sistemas electorales y fórmulas de conversión de votos en escaños
-- **Clase 1811:** Inscripción automática y voto obligatorio en el sistema chileno
-- **Clase 1812:** Servicio Electoral y administración de los procesos electorales
-- **Clase 1813:** Tribunal Calificador de Elecciones y tribunales electorales regionales
-- **Clase 1814:** Reclamaciones, calificación y escrutinio de elecciones
-- **Clase 1815:** Constitución, democracia interna y disolución de partidos políticos
-- **Clase 1816:** Financiamiento público y privado de la política
-- **Clase 1817:** Control del gasto electoral y rendición de cuentas
-- **Clase 1818:** Propaganda electoral y franja televisiva
-- **Clase 1819:** Plebiscitos, consultas y mecanismos de democracia directa
-- **Clase 1820:** Delitos electorales, cohecho político y transparencia de campañas
-- **Clase 1821:** Audiencias y alegatos ante la justicia electoral
-- **Clase 1822:** Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad
-- **Clase 1823:** Financiamiento irregular de campañas y vínculos entre política y corrupción
-- **Clase 1824:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1825:** Evaluación aplicada
-- **Clase 1826:** Integración y control de vigencia
+- **Clase 1811:** Sufragio, padrón y principios del derecho electoral
+- **Clase 1812:** Sistemas electorales y fórmulas de conversión de votos en escaños
+- **Clase 1813:** Inscripción automática y voto obligatorio en el sistema chileno
+- **Clase 1814:** Servicio Electoral y administración de los procesos electorales
+- **Clase 1815:** Tribunal Calificador de Elecciones y tribunales electorales regionales
+- **Clase 1816:** Reclamaciones, calificación y escrutinio de elecciones
+- **Clase 1817:** Constitución, democracia interna y disolución de partidos políticos
+- **Clase 1818:** Financiamiento público y privado de la política
+- **Clase 1819:** Control del gasto electoral y rendición de cuentas
+- **Clase 1820:** Propaganda electoral y franja televisiva
+- **Clase 1821:** Plebiscitos, consultas y mecanismos de democracia directa
+- **Clase 1822:** Delitos electorales, cohecho político y transparencia de campañas
+- **Clase 1823:** Audiencias y alegatos ante la justicia electoral
+- **Clase 1824:** Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad
+- **Clase 1825:** Financiamiento irregular de campañas y vínculos entre política y corrupción
+- **Clase 1826:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1827:** Evaluación aplicada
+- **Clase 1828:** Integración y control de vigencia
 
 ## 85. Pueblos indígenas y derecho
 
-- **Clase 1827:** Reconocimiento constitucional y legal de los pueblos originarios
-- **Clase 1828:** Convenio 169 de la OIT y su aplicación interna
-- **Clase 1829:** Declaración de la ONU sobre derechos de los pueblos indígenas
-- **Clase 1830:** Jurisprudencia interamericana sobre pueblos indígenas y tribales
-- **Clase 1831:** Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena
-- **Clase 1832:** Tierras indígenas, comunidades y su protección registral
-- **Clase 1833:** Aguas indígenas y territorios en el derecho chileno
-- **Clase 1834:** Consulta previa libre e informada: contenido y procedimiento
-- **Clase 1835:** Derecho propio y costumbre indígena como fuente
-- **Clase 1836:** Pluralismo jurídico y jurisdicción indígena comparada
-- **Clase 1837:** Interculturalidad en justicia penal y familiar indígena
-- **Clase 1838:** Peritajes culturales e informes antropológicos en juicio
-- **Clase 1839:** Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui
-- **Clase 1840:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1841:** Evaluación aplicada
-- **Clase 1842:** Integración y control de vigencia
+- **Clase 1829:** Reconocimiento constitucional y legal de los pueblos originarios
+- **Clase 1830:** Convenio 169 de la OIT y su aplicación interna
+- **Clase 1831:** Declaración de la ONU sobre derechos de los pueblos indígenas
+- **Clase 1832:** Jurisprudencia interamericana sobre pueblos indígenas y tribales
+- **Clase 1833:** Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena
+- **Clase 1834:** Tierras indígenas, comunidades y su protección registral
+- **Clase 1835:** Aguas indígenas y territorios en el derecho chileno
+- **Clase 1836:** Consulta previa libre e informada: contenido y procedimiento
+- **Clase 1837:** Derecho propio y costumbre indígena como fuente
+- **Clase 1838:** Pluralismo jurídico y jurisdicción indígena comparada
+- **Clase 1839:** Interculturalidad en justicia penal y familiar indígena
+- **Clase 1840:** Peritajes culturales e informes antropológicos en juicio
+- **Clase 1841:** Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui
+- **Clase 1842:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1843:** Evaluación aplicada
+- **Clase 1844:** Integración y control de vigencia
 
 ## 86. Género, no discriminación y violencia contra las mujeres
 
-- **Clase 1843:** Igualdad formal, sustantiva y no discriminación
-- **Clase 1844:** Categorías sospechosas y discriminación indirecta
-- **Clase 1845:** Sexo, género y construcción jurídica de la diferencia
-- **Clase 1846:** Perspectiva de género en el razonamiento judicial
-- **Clase 1847:** Estereotipos de género y sesgos en la decisión judicial
-- **Clase 1848:** Convención sobre eliminación de la discriminación contra la mujer
-- **Clase 1849:** Convención de Belém do Pará y debida diligencia reforzada
-- **Clase 1850:** Violencia de género: tipos y ámbitos de manifestación
-- **Clase 1851:** Violencia en el ámbito de la pareja y medidas de protección
-- **Clase 1852:** Femicidio y tratamiento penal de la violencia sexual
-- **Clase 1853:** Acoso sexual y acoso laboral en el trabajo
-- **Clase 1854:** Derechos sexuales y reproductivos en el derecho chileno
-- **Clase 1855:** Diversidad sexual, identidad de género y reconocimiento legal
-- **Clase 1856:** Institucionalidad de género y políticas públicas de igualdad
-- **Clase 1857:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1858:** Evaluación aplicada
-- **Clase 1859:** Integración y control de vigencia
+- **Clase 1845:** Igualdad formal, sustantiva y no discriminación
+- **Clase 1846:** Categorías sospechosas y discriminación indirecta
+- **Clase 1847:** Sexo, género y construcción jurídica de la diferencia
+- **Clase 1848:** Perspectiva de género en el razonamiento judicial
+- **Clase 1849:** Estereotipos de género y sesgos en la decisión judicial
+- **Clase 1850:** Convención sobre eliminación de la discriminación contra la mujer
+- **Clase 1851:** Convención de Belém do Pará y debida diligencia reforzada
+- **Clase 1852:** Violencia de género: tipos y ámbitos de manifestación
+- **Clase 1853:** Violencia en el ámbito de la pareja y medidas de protección
+- **Clase 1854:** Femicidio y tratamiento penal de la violencia sexual
+- **Clase 1855:** Acoso sexual y acoso laboral en el trabajo
+- **Clase 1856:** Derechos sexuales y reproductivos en el derecho chileno
+- **Clase 1857:** Diversidad sexual, identidad de género y reconocimiento legal
+- **Clase 1858:** Institucionalidad de género y políticas públicas de igualdad
+- **Clase 1859:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1860:** Evaluación aplicada
+- **Clase 1861:** Integración y control de vigencia
 
 ## 87. Previsión social y sistema de pensiones
 
-- **Clase 1860:** Principios y fuentes del derecho de la seguridad social
-- **Clase 1861:** Evolución histórica de la previsión en Chile
-- **Clase 1862:** Sistema de capitalización individual y administradoras de fondos
-- **Clase 1863:** Superintendencia de Pensiones y órganos de fiscalización
-- **Clase 1864:** Pensión de vejez: requisitos, modalidades y retiro programado
-- **Clase 1865:** Pensión de invalidez y evaluación de la capacidad de trabajo
-- **Clase 1866:** Pensiones de sobrevivencia y beneficiarios
-- **Clase 1867:** Pilar solidario y pensión garantizada universal
-- **Clase 1868:** Salud previsional: Fonasa, isapres y garantías explícitas
-- **Clase 1869:** Seguro de cesantía y fondo solidario
-- **Clase 1870:** Régimen previsional de accidentes del trabajo y enfermedades profesionales
-- **Clase 1871:** Reclamaciones previsionales y litigación ante tribunales
-- **Clase 1872:** Cajas de compensación y crédito social: régimen y fiscalización
-- **Clase 1873:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1874:** Evaluación aplicada
-- **Clase 1875:** Integración y control de vigencia
+- **Clase 1862:** Principios y fuentes del derecho de la seguridad social
+- **Clase 1863:** Evolución histórica de la previsión en Chile
+- **Clase 1864:** Sistema de capitalización individual y administradoras de fondos
+- **Clase 1865:** Superintendencia de Pensiones y órganos de fiscalización
+- **Clase 1866:** Pensión de vejez: requisitos, modalidades y retiro programado
+- **Clase 1867:** Pensión de invalidez y evaluación de la capacidad de trabajo
+- **Clase 1868:** Pensiones de sobrevivencia y beneficiarios
+- **Clase 1869:** Pilar solidario y pensión garantizada universal
+- **Clase 1870:** Salud previsional: Fonasa, isapres y garantías explícitas
+- **Clase 1871:** Seguro de cesantía y fondo solidario
+- **Clase 1872:** Régimen previsional de accidentes del trabajo y enfermedades profesionales
+- **Clase 1873:** Reclamaciones previsionales y litigación ante tribunales
+- **Clase 1874:** Cajas de compensación y crédito social: régimen y fiscalización
+- **Clase 1875:** Prestaciones familiares y subsidios monetarios del Estado: asignaciones, requisitos y reclamación
+- **Clase 1876:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1877:** Evaluación aplicada
+- **Clase 1878:** Integración y control de vigencia
 
 ## 88. Fundaciones, corporaciones y organizaciones sin fines de lucro
 
-- **Clase 1876:** Personas jurídicas sin fines de lucro: concepto y clasificación
-- **Clase 1877:** Constitución, estatutos y otorgamiento de personalidad jurídica
-- **Clase 1878:** Registro nacional de personas jurídicas sin fines de lucro
-- **Clase 1879:** Gobierno interno: asambleas, directorio y responsabilidad de directores
-- **Clase 1880:** Fundaciones: patrimonio afecto a un fin
-- **Clase 1881:** Organizaciones comunitarias, juntas de vecinos y asociaciones
-- **Clase 1882:** Donaciones, beneficios tributarios y fines de interés público
-- **Clase 1883:** Fiscalización, disolución y destino de los bienes
-- **Clase 1884:** Voluntariado y trabajo en organizaciones sociales
-- **Clase 1885:** Cumplimiento, transparencia y prevención de lavado en el tercer sector
-- **Clase 1886:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1887:** Evaluación aplicada
-- **Clase 1888:** Integración y control de vigencia
+- **Clase 1879:** Personas jurídicas sin fines de lucro: concepto y clasificación
+- **Clase 1880:** Constitución, estatutos y otorgamiento de personalidad jurídica
+- **Clase 1881:** Registro nacional de personas jurídicas sin fines de lucro
+- **Clase 1882:** Gobierno interno: asambleas, directorio y responsabilidad de directores
+- **Clase 1883:** Fundaciones: patrimonio afecto a un fin
+- **Clase 1884:** Organizaciones comunitarias, juntas de vecinos y asociaciones
+- **Clase 1885:** Donaciones, beneficios tributarios y fines de interés público
+- **Clase 1886:** Fiscalización, disolución y destino de los bienes
+- **Clase 1887:** Voluntariado y trabajo en organizaciones sociales
+- **Clase 1888:** Cumplimiento, transparencia y prevención de lavado en el tercer sector
+- **Clase 1889:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1890:** Evaluación aplicada
+- **Clase 1891:** Integración y control de vigencia
 
 ## 89. Defensa nacional, derecho militar y justicia militar
 
-- **Clase 1889:** Defensa nacional y Fuerzas Armadas en la Constitución
-- **Clase 1890:** Subordinación al poder civil y control civil de la defensa
-- **Clase 1891:** Estados de excepción constitucional y empleo de las Fuerzas Armadas
-- **Clase 1892:** Jurisdicción militar: competencia y límites
-- **Clase 1893:** Estándares interamericanos sobre justicia militar y civiles
-- **Clase 1894:** Delitos militares y Código de Justicia Militar
-- **Clase 1895:** Derecho de los conflictos armados aplicado a las fuerzas chilenas
-- **Clase 1896:** Carrera militar, disciplina y régimen sancionatorio interno
-- **Clase 1897:** Derechos fundamentales del personal uniformado
-- **Clase 1898:** Seguridad pública, orden público y uso de la fuerza
-- **Clase 1899:** Audiencias y diligencias ante la justicia militar y la Corte Marcial
-- **Clase 1900:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1901:** Evaluación aplicada
-- **Clase 1902:** Integración y control de vigencia
+- **Clase 1892:** Defensa nacional y Fuerzas Armadas en la Constitución
+- **Clase 1893:** Subordinación al poder civil y control civil de la defensa
+- **Clase 1894:** Estados de excepción constitucional y empleo de las Fuerzas Armadas
+- **Clase 1895:** Jurisdicción militar: competencia y límites
+- **Clase 1896:** Estándares interamericanos sobre justicia militar y civiles
+- **Clase 1897:** Delitos militares y Código de Justicia Militar
+- **Clase 1898:** Derecho de los conflictos armados aplicado a las fuerzas chilenas
+- **Clase 1899:** Carrera militar, disciplina y régimen sancionatorio interno
+- **Clase 1900:** Derechos fundamentales del personal uniformado
+- **Clase 1901:** Seguridad pública, orden público y uso de la fuerza
+- **Clase 1902:** Audiencias y diligencias ante la justicia militar y la Corte Marcial
+- **Clase 1903:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1904:** Evaluación aplicada
+- **Clase 1905:** Integración y control de vigencia
 
 ## 90. Pesca, acuicultura, recursos forestales y del mar
 
-- **Clase 1903:** Convención sobre el Derecho del Mar y zonas marítimas
-- **Clase 1904:** Dominio y uso de los recursos hidrobiológicos
-- **Clase 1905:** Autoridad pesquera y Subsecretaría de Pesca y Acuicultura
-- **Clase 1906:** Pesca industrial, cuotas y límites de captura
-- **Clase 1907:** Pesca artesanal y áreas de manejo
-- **Clase 1908:** Acuicultura y concesiones acuícolas
-- **Clase 1909:** Fiscalización pesquera, infracciones y delitos
-- **Clase 1910:** Concesiones marítimas y borde costero
-- **Clase 1911:** Espacios costeros marinos de pueblos originarios
-- **Clase 1912:** Régimen forestal y manejo de bosque nativo
-- **Clase 1913:** Áreas protegidas, conservación y biodiversidad marina
-- **Clase 1914:** Pesca ilegal y cooperación internacional
-- **Clase 1915:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1916:** Evaluación aplicada
-- **Clase 1917:** Integración y control de vigencia
+- **Clase 1906:** Convención sobre el Derecho del Mar y zonas marítimas
+- **Clase 1907:** Dominio y uso de los recursos hidrobiológicos
+- **Clase 1908:** Autoridad pesquera y Subsecretaría de Pesca y Acuicultura
+- **Clase 1909:** Pesca industrial, cuotas y límites de captura
+- **Clase 1910:** Pesca artesanal y áreas de manejo
+- **Clase 1911:** Acuicultura y concesiones acuícolas
+- **Clase 1912:** Fiscalización pesquera, infracciones y delitos
+- **Clase 1913:** Concesiones marítimas y borde costero
+- **Clase 1914:** Espacios costeros marinos de pueblos originarios
+- **Clase 1915:** Régimen forestal y manejo de bosque nativo
+- **Clase 1916:** Áreas protegidas, conservación y biodiversidad marina
+- **Clase 1917:** Pesca ilegal y cooperación internacional
+- **Clase 1918:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1919:** Evaluación aplicada
+- **Clase 1920:** Integración y control de vigencia
 
 ## 91. Análisis económico del Derecho y políticas públicas
 
-- **Clase 1918:** Fundamentos del análisis económico del Derecho
-- **Clase 1919:** Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks
-- **Clase 1920:** Costos de transacción y teorema de Coase
-- **Clase 1921:** Incentivos, riesgo moral y selección adversa
-- **Clase 1922:** Externalidades y bienes públicos
-- **Clase 1923:** Derechos de propiedad y su asignación eficiente
-- **Clase 1924:** Análisis económico de contratos y responsabilidad civil
-- **Clase 1925:** Análisis económico del delito y la disuasión
-- **Clase 1926:** Análisis costo-beneficio de normas y proyectos
-- **Clase 1927:** Evaluación de impacto regulatorio y mejora regulatoria
-- **Clase 1928:** Diseño de políticas públicas y litigio estratégico
-- **Clase 1929:** Límites éticos y críticas al análisis económico
-- **Clase 1930:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1931:** Evaluación aplicada
-- **Clase 1932:** Integración y control de vigencia
+- **Clase 1921:** Fundamentos del análisis económico del Derecho
+- **Clase 1922:** Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks
+- **Clase 1923:** Costos de transacción y teorema de Coase
+- **Clase 1924:** Incentivos, riesgo moral y selección adversa
+- **Clase 1925:** Externalidades y bienes públicos
+- **Clase 1926:** Derechos de propiedad y su asignación eficiente
+- **Clase 1927:** Análisis económico de contratos y responsabilidad civil
+- **Clase 1928:** Análisis económico del delito y la disuasión
+- **Clase 1929:** Análisis costo-beneficio de normas y proyectos
+- **Clase 1930:** Evaluación de impacto regulatorio y mejora regulatoria
+- **Clase 1931:** Diseño de políticas públicas y litigio estratégico
+- **Clase 1932:** Límites éticos y críticas al análisis económico
+- **Clase 1933:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1934:** Evaluación aplicada
+- **Clase 1935:** Integración y control de vigencia
 
 ## 92. Sociología jurídica y ciencias sociales del Derecho
 
-- **Clase 1933:** Derecho y sociedad: clásicos de la sociología jurídica
-- **Clase 1934:** Eficacia social de la norma y brecha entre ley y práctica
-- **Clase 1935:** Control social, conflicto y derecho
-- **Clase 1936:** Acceso a la justicia y barreras sociales
-- **Clase 1937:** Cultura jurídica interna y externa
-- **Clase 1938:** Sociología de las profesiones jurídicas
-- **Clase 1939:** Movimientos sociales y uso estratégico del Derecho
-- **Clase 1940:** Métodos cualitativos de investigación jurídica empírica
-- **Clase 1941:** Encuestas, entrevistas y trabajo de campo en tribunales
-- **Clase 1942:** Jurimetría y estudio cuantitativo de la jurisprudencia
-- **Clase 1943:** Captura del Estado y clientelismo: enfoques sociológicos
-- **Clase 1944:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1945:** Evaluación aplicada
-- **Clase 1946:** Integración y control de vigencia
+- **Clase 1936:** Derecho y sociedad: clásicos de la sociología jurídica
+- **Clase 1937:** Eficacia social de la norma y brecha entre ley y práctica
+- **Clase 1938:** Control social, conflicto y derecho
+- **Clase 1939:** Acceso a la justicia y barreras sociales
+- **Clase 1940:** Cultura jurídica interna y externa
+- **Clase 1941:** Sociología de las profesiones jurídicas
+- **Clase 1942:** Movimientos sociales y uso estratégico del Derecho
+- **Clase 1943:** Métodos cualitativos de investigación jurídica empírica
+- **Clase 1944:** Encuestas, entrevistas y trabajo de campo en tribunales
+- **Clase 1945:** Jurimetría y estudio cuantitativo de la jurisprudencia
+- **Clase 1946:** Captura del Estado y clientelismo: enfoques sociológicos
+- **Clase 1947:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1948:** Evaluación aplicada
+- **Clase 1949:** Integración y control de vigencia
 
 ## 93. Estadística, probabilidad y razonamiento cuantitativo en la prueba
 
-- **Clase 1947:** Probabilidad básica: eventos, espacio muestral y reglas
-- **Clase 1948:** Probabilidad condicional e independencia
-- **Clase 1949:** Teorema de Bayes aplicado a la prueba
-- **Clase 1950:** Tasas base y errores de interpretación
-- **Clase 1951:** Falacia del fiscal y falacia de la defensa
-- **Clase 1952:** Otras falacias probabilísticas en el razonamiento judicial
-- **Clase 1953:** Evidencia de ADN y probabilidad de coincidencia
-- **Clase 1954:** Estadística forense: huellas, balística y cotejos
-- **Clase 1955:** Valor probatorio de las pruebas científicas
-- **Clase 1956:** Estudios, muestreo y sesgos de selección
-- **Clase 1957:** Correlación, causalidad y variables de confusión
-- **Clase 1958:** Visualización crítica de datos y gráficos engañosos
-- **Clase 1959:** Estadísticas oficiales y datos judiciales abiertos
-- **Clase 1960:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1961:** Evaluación aplicada
-- **Clase 1962:** Integración y control de vigencia
+- **Clase 1950:** Probabilidad básica: eventos, espacio muestral y reglas
+- **Clase 1951:** Probabilidad condicional e independencia
+- **Clase 1952:** Teorema de Bayes aplicado a la prueba
+- **Clase 1953:** Tasas base y errores de interpretación
+- **Clase 1954:** Falacia del fiscal y falacia de la defensa
+- **Clase 1955:** Otras falacias probabilísticas en el razonamiento judicial
+- **Clase 1956:** Evidencia de ADN y probabilidad de coincidencia
+- **Clase 1957:** Estadística forense: huellas, balística y cotejos
+- **Clase 1958:** Valor probatorio de las pruebas científicas
+- **Clase 1959:** Estudios, muestreo y sesgos de selección
+- **Clase 1960:** Correlación, causalidad y variables de confusión
+- **Clase 1961:** Visualización crítica de datos y gráficos engañosos
+- **Clase 1962:** Estadísticas oficiales y datos judiciales abiertos
+- **Clase 1963:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1964:** Evaluación aplicada
+- **Clase 1965:** Integración y control de vigencia
 
 ## 94. Emergencias, catástrofes y protección civil
 
-- **Clase 1963:** Sistema nacional de protección civil y gestión del riesgo
-- **Clase 1964:** Servicio nacional de prevención y respuesta ante desastres
-- **Clase 1965:** Zona de catástrofe y atribuciones extraordinarias
-- **Clase 1966:** Estado de excepción por catástrofe y sus límites
-- **Clase 1967:** Responsabilidad del Estado por omisión en emergencias
-- **Clase 1968:** Responsabilidad de privados en incendios y desastres
-- **Clase 1969:** Seguros catastróficos y mecanismos de reparación
-- **Clase 1970:** Reconstrucción, propiedad y ordenamiento territorial
-- **Clase 1971:** Cambio climático, adaptación y litigio climático
-- **Clase 1972:** Desplazamiento, migración climática y protección internacional
-- **Clase 1973:** Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad
-- **Clase 1974:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 1975:** Evaluación aplicada
-- **Clase 1976:** Integración y control de vigencia
+- **Clase 1966:** Sistema nacional de protección civil y gestión del riesgo
+- **Clase 1967:** Servicio nacional de prevención y respuesta ante desastres
+- **Clase 1968:** Zona de catástrofe y atribuciones extraordinarias
+- **Clase 1969:** Estado de excepción por catástrofe y sus límites
+- **Clase 1970:** Responsabilidad del Estado por omisión en emergencias
+- **Clase 1971:** Responsabilidad de privados en incendios y desastres
+- **Clase 1972:** Seguros catastróficos y mecanismos de reparación
+- **Clase 1973:** Reconstrucción, propiedad y ordenamiento territorial
+- **Clase 1974:** Cambio climático, adaptación y litigio climático
+- **Clase 1975:** Desplazamiento, migración climática y protección internacional
+- **Clase 1976:** Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad
+- **Clase 1977:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 1978:** Evaluación aplicada
+- **Clase 1979:** Integración y control de vigencia
 
 ## 95. Persuasión, retórica y comunicación jurídica
 
-- **Clase 1977:** Retórica clásica y su vigencia en el Derecho
-- **Clase 1978:** Ethos, pathos y logos en el discurso jurídico
-- **Clase 1979:** Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente
-- **Clase 1980:** Narrativa del caso: hechos, personajes y coherencia
-- **Clase 1981:** Estructura persuasiva del escrito y del alegato
-- **Clase 1982:** Persuasión escrita: claridad, énfasis y economía del lenguaje
-- **Clase 1983:** Presencia bajo presión: nervios, tiempo e imprevistos en audiencia
-- **Clase 1984:** Entrevista inicial con el cliente: escucha, preguntas y expectativas
-- **Clase 1985:** Explicar riesgos y alternativas al cliente en lenguaje claro
-- **Clase 1986:** Negociación avanzada: intereses, alternativas y concesiones
-- **Clase 1987:** Negociar con asimetría de poder y con partes difíciles
-- **Clase 1988:** Comunicación pública y medios: hablar de un caso sin comprometerlo
-- **Clase 1989:** Escalar un caso: recursos, instancias superiores y litigio estratégico
-- **Clase 1990:** Incidencia, campañas y trabajo con comunidades y legisladores
-- **Clase 1991:** Sesgos cognitivos y emociones de quien decide
-- **Clase 1992:** Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal
-- **Clase 1993:** Grupos focales jurídicos y pruebas de mensaje con público lego
-- **Clase 1994:** Lluvia de ideas jurídica y planificación de escenarios
-- **Clase 1995:** Revisión de los argumentos de la contraparte y de las vulnerabilidades propias
-- **Clase 1996:** Preparación de argumentos y respuesta a escenarios inesperados
-- **Clase 1997:** Gestión de crisis reputacional y comunicación corporativa
-- **Clase 1998:** Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no
-- **Clase 1999:** Redes sociales y causas en curso: conducta del abogado y del cliente
-- **Clase 2000:** Laboratorio adversarial: errores, sesgos y trampas de IA
-- **Clase 2001:** Evaluación aplicada
-- **Clase 2002:** Integración y control de vigencia
+- **Clase 1980:** Retórica clásica y su vigencia en el Derecho
+- **Clase 1981:** Ethos, pathos y logos en el discurso jurídico
+- **Clase 1982:** Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente
+- **Clase 1983:** Narrativa del caso: hechos, personajes y coherencia
+- **Clase 1984:** Estructura persuasiva del escrito y del alegato
+- **Clase 1985:** Persuasión escrita: claridad, énfasis y economía del lenguaje
+- **Clase 1986:** Presencia bajo presión: nervios, tiempo e imprevistos en audiencia
+- **Clase 1987:** Entrevista inicial con el cliente: escucha, preguntas y expectativas
+- **Clase 1988:** Explicar riesgos y alternativas al cliente en lenguaje claro
+- **Clase 1989:** Negociación avanzada: intereses, alternativas y concesiones
+- **Clase 1990:** Negociar con asimetría de poder y con partes difíciles
+- **Clase 1991:** Comunicación pública y medios: hablar de un caso sin comprometerlo
+- **Clase 1992:** Escalar un caso: recursos, instancias superiores y litigio estratégico
+- **Clase 1993:** Incidencia, campañas y trabajo con comunidades y legisladores
+- **Clase 1994:** Sesgos cognitivos y emociones de quien decide
+- **Clase 1995:** Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal
+- **Clase 1996:** Grupos focales jurídicos y pruebas de mensaje con público lego
+- **Clase 1997:** Lluvia de ideas jurídica y planificación de escenarios
+- **Clase 1998:** Revisión de los argumentos de la contraparte y de las vulnerabilidades propias
+- **Clase 1999:** Preparación de argumentos y respuesta a escenarios inesperados
+- **Clase 2000:** Gestión de crisis reputacional y comunicación corporativa
+- **Clase 2001:** Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no
+- **Clase 2002:** Redes sociales y causas en curso: conducta del abogado y del cliente
+- **Clase 2003:** Laboratorio adversarial: errores, sesgos y trampas de IA
+- **Clase 2004:** Evaluación aplicada
+- **Clase 2005:** Integración y control de vigencia
 
 <!-- pie:inicio -->
 ---

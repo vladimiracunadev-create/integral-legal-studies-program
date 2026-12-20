@@ -3,9 +3,9 @@
 
 # Módulo 93 · Estadística, probabilidad y razonamiento cuantitativo en la prueba
 
-**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 93](../../assets/modulos/modulo-93.svg)
 
-**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1947–1962 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1950–1965 · Jurisdicción principal: Chile
 
 [← Módulo 92](modulo-92.md) · [Módulo 94 →](modulo-94.md)
 
@@ -34,27 +34,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1947 | Probabilidad básica: eventos, espacio muestral y reglas | contenido | planificada |
-| 1948 | Probabilidad condicional e independencia | contenido | planificada |
-| 1949 | Teorema de Bayes aplicado a la prueba | contenido | planificada |
-| 1950 | Tasas base y errores de interpretación | contenido | planificada |
-| 1951 | Falacia del fiscal y falacia de la defensa | contenido | planificada |
-| 1952 | Otras falacias probabilísticas en el razonamiento judicial | contenido | planificada |
-| 1953 | Evidencia de ADN y probabilidad de coincidencia | contenido | planificada |
-| 1954 | Estadística forense: huellas, balística y cotejos | contenido | planificada |
-| 1955 | Valor probatorio de las pruebas científicas | contenido | planificada |
-| 1956 | Estudios, muestreo y sesgos de selección | contenido | planificada |
-| 1957 | Correlación, causalidad y variables de confusión | contenido | planificada |
-| 1958 | Visualización crítica de datos y gráficos engañosos | contenido | planificada |
-| 1959 | Estadísticas oficiales y datos judiciales abiertos | contenido | planificada |
-| 1960 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1961 | Evaluación aplicada | cierre | planificada |
-| 1962 | Integración y control de vigencia | cierre | planificada |
+| 1950 | Probabilidad básica: eventos, espacio muestral y reglas | contenido | planificada |
+| 1951 | Probabilidad condicional e independencia | contenido | planificada |
+| 1952 | Teorema de Bayes aplicado a la prueba | contenido | planificada |
+| 1953 | Tasas base y errores de interpretación | contenido | planificada |
+| 1954 | Falacia del fiscal y falacia de la defensa | contenido | planificada |
+| 1955 | Otras falacias probabilísticas en el razonamiento judicial | contenido | planificada |
+| 1956 | Evidencia de ADN y probabilidad de coincidencia | contenido | planificada |
+| 1957 | Estadística forense: huellas, balística y cotejos | contenido | planificada |
+| 1958 | Valor probatorio de las pruebas científicas | contenido | planificada |
+| 1959 | Estudios, muestreo y sesgos de selección | contenido | planificada |
+| 1960 | Correlación, causalidad y variables de confusión | contenido | planificada |
+| 1961 | Visualización crítica de datos y gráficos engañosos | contenido | planificada |
+| 1962 | Estadísticas oficiales y datos judiciales abiertos | contenido | planificada |
+| 1963 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1964 | Evaluación aplicada | cierre | planificada |
+| 1965 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1960. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1961, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1963. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1964, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

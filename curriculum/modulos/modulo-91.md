@@ -3,9 +3,9 @@
 
 # Módulo 91 · Análisis económico del Derecho y políticas públicas
 
-**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 91](../../assets/modulos/modulo-91.svg)
 
-**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1918–1932 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1921–1935 · Jurisdicción principal: Chile
 
 [← Módulo 90](modulo-90.md) · [Módulo 92 →](modulo-92.md)
 
@@ -35,26 +35,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1918 | Fundamentos del análisis económico del Derecho | contenido | planificada |
-| 1919 | Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks | contenido | planificada |
-| 1920 | Costos de transacción y teorema de Coase | contenido | planificada |
-| 1921 | Incentivos, riesgo moral y selección adversa | contenido | planificada |
-| 1922 | Externalidades y bienes públicos | contenido | planificada |
-| 1923 | Derechos de propiedad y su asignación eficiente | contenido | planificada |
-| 1924 | Análisis económico de contratos y responsabilidad civil | contenido | planificada |
-| 1925 | Análisis económico del delito y la disuasión | contenido | planificada |
-| 1926 | Análisis costo-beneficio de normas y proyectos | contenido | planificada |
-| 1927 | Evaluación de impacto regulatorio y mejora regulatoria | contenido | planificada |
-| 1928 | Diseño de políticas públicas y litigio estratégico | contenido | planificada |
-| 1929 | Límites éticos y críticas al análisis económico | contenido | planificada |
-| 1930 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1931 | Evaluación aplicada | cierre | planificada |
-| 1932 | Integración y control de vigencia | cierre | planificada |
+| 1921 | Fundamentos del análisis económico del Derecho | contenido | planificada |
+| 1922 | Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks | contenido | planificada |
+| 1923 | Costos de transacción y teorema de Coase | contenido | planificada |
+| 1924 | Incentivos, riesgo moral y selección adversa | contenido | planificada |
+| 1925 | Externalidades y bienes públicos | contenido | planificada |
+| 1926 | Derechos de propiedad y su asignación eficiente | contenido | planificada |
+| 1927 | Análisis económico de contratos y responsabilidad civil | contenido | planificada |
+| 1928 | Análisis económico del delito y la disuasión | contenido | planificada |
+| 1929 | Análisis costo-beneficio de normas y proyectos | contenido | planificada |
+| 1930 | Evaluación de impacto regulatorio y mejora regulatoria | contenido | planificada |
+| 1931 | Diseño de políticas públicas y litigio estratégico | contenido | planificada |
+| 1932 | Límites éticos y críticas al análisis económico | contenido | planificada |
+| 1933 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1934 | Evaluación aplicada | cierre | planificada |
+| 1935 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1930. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1931, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1933. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1934, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

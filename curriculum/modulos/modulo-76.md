@@ -3,9 +3,9 @@
 
 # Módulo 76 · Profesiones jurídicas y auxiliares de la justicia
 
-**Integral Legal Studies Program · 95 módulos · 2.002 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.005 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.002-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.005-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 76](../../assets/modulos/modulo-76.svg)
 
-**Bloque H · Práctica profesional** · 25 clases (22 de contenido y 3 de cierre) · Clases 1614–1638 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 25 clases (22 de contenido y 3 de cierre) · Clases 1616–1640 · Jurisdicción principal: Chile
 
 [← Módulo 75](modulo-75.md) · [Módulo 77 →](modulo-77.md)
 
@@ -34,36 +34,36 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1614 | La abogacía: acceso, título y habilitación | contenido | planificada |
-| 1615 | Colegiatura y Colegio de Abogados en Chile | contenido | planificada |
-| 1616 | Jueces y carrera judicial | contenido | planificada |
-| 1617 | Fiscales y Ministerio Público | contenido | planificada |
-| 1618 | Defensoría Penal Pública y asistencia jurídica gratuita | contenido | planificada |
-| 1619 | Corporaciones de asistencia judicial, pro bono y acceso a la justicia | contenido | planificada |
-| 1620 | Notarios, conservadores y archiveros judiciales | contenido | planificada |
-| 1621 | Receptores judiciales y funcionarios de tribunales | contenido | planificada |
-| 1622 | Procuradores del número y relatores | contenido | planificada |
-| 1623 | Peritos, mediadores y árbitros | contenido | planificada |
-| 1624 | Abogados internos, asesores y otras carreras jurídicas | contenido | planificada |
-| 1625 | Enseñanza del Derecho y formación jurídica continua | contenido | planificada |
-| 1626 | Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema | contenido | planificada |
-| 1627 | Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos | contenido | planificada |
-| 1628 | Mapa de los actores del sistema de justicia: funciones y límites | contenido | planificada |
-| 1629 | Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función | contenido | planificada |
-| 1630 | Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia | contenido | planificada |
-| 1631 | Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo | contenido | planificada |
-| 1632 | Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros | contenido | planificada |
-| 1633 | Nombramiento, calificación y remoción de jueces y fiscales | contenido | planificada |
-| 1634 | Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos | contenido | planificada |
-| 1635 | Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona | contenido | planificada |
-| 1636 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1637 | Evaluación aplicada | cierre | planificada |
-| 1638 | Integración y control de vigencia | cierre | planificada |
+| 1616 | La abogacía: acceso, título y habilitación | contenido | planificada |
+| 1617 | Colegiatura y Colegio de Abogados en Chile | contenido | planificada |
+| 1618 | Jueces y carrera judicial | contenido | planificada |
+| 1619 | Fiscales y Ministerio Público | contenido | planificada |
+| 1620 | Defensoría Penal Pública y asistencia jurídica gratuita | contenido | planificada |
+| 1621 | Corporaciones de asistencia judicial, pro bono y acceso a la justicia | contenido | planificada |
+| 1622 | Notarios, conservadores y archiveros judiciales | contenido | planificada |
+| 1623 | Receptores judiciales y funcionarios de tribunales | contenido | planificada |
+| 1624 | Procuradores del número y relatores | contenido | planificada |
+| 1625 | Peritos, mediadores y árbitros | contenido | planificada |
+| 1626 | Abogados internos, asesores y otras carreras jurídicas | contenido | planificada |
+| 1627 | Enseñanza del Derecho y formación jurídica continua | contenido | planificada |
+| 1628 | Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema | contenido | planificada |
+| 1629 | Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos | contenido | planificada |
+| 1630 | Mapa de los actores del sistema de justicia: funciones y límites | contenido | planificada |
+| 1631 | Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función | contenido | planificada |
+| 1632 | Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia | contenido | planificada |
+| 1633 | Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo | contenido | planificada |
+| 1634 | Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros | contenido | planificada |
+| 1635 | Nombramiento, calificación y remoción de jueces y fiscales | contenido | planificada |
+| 1636 | Trayectorias profesionales del abogado: del egreso a la especialización y a los primeros empleos | contenido | planificada |
+| 1637 | Comparación de los sistemas de ingreso a los cargos de la justicia: qué se exige y cómo se selecciona | contenido | planificada |
+| 1638 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1639 | Evaluación aplicada | cierre | planificada |
+| 1640 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1636. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1637, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1638. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1639, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
