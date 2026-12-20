@@ -3,9 +3,9 @@
 
 # Módulo 29 · Función notarial, registral y fe pública
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 29](../../assets/modulos/modulo-29.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 0576–0593 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 0579–0596 · Jurisdicción principal: Chile
 
 [← Módulo 28](modulo-28.md) · [Módulo 30 →](modulo-30.md)
 
@@ -35,29 +35,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0576 | Fe pública y su fundamento | contenido | planificada |
-| 0577 | El Código Orgánico de Tribunales y los auxiliares de la administración de justicia | contenido | planificada |
-| 0578 | Notarios: nombramiento y funciones | contenido | planificada |
-| 0579 | Escrituras públicas e instrumentos privados autorizados | contenido | planificada |
-| 0580 | Protocolización y firma electrónica | contenido | planificada |
-| 0581 | Conservadores de Bienes Raíces | contenido | planificada |
-| 0582 | Registro de propiedad, hipotecas y prohibiciones | contenido | planificada |
-| 0583 | Registro de comercio y otros registros públicos | contenido | planificada |
-| 0584 | Registro Civil: inscripciones de nacimiento, matrimonio y defunción | contenido | planificada |
-| 0585 | Archivero judicial y funcionarios auxiliares | contenido | planificada |
-| 0586 | Responsabilidad y fiscalización de la función notarial | contenido | planificada |
-| 0587 | Firma electrónica avanzada, certificación y documento electrónico | contenido | planificada |
-| 0588 | Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible | contenido | planificada |
-| 0589 | Poderes y mandatos notariales: otorgamiento, alcance y revocación | contenido | planificada |
-| 0590 | Legalización, apostilla y documentos destinados al extranjero | contenido | planificada |
-| 0591 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0592 | Evaluación aplicada | cierre | planificada |
-| 0593 | Integración y control de vigencia | cierre | planificada |
+| 0579 | Fe pública y su fundamento | contenido | planificada |
+| 0580 | El Código Orgánico de Tribunales y los auxiliares de la administración de justicia | contenido | planificada |
+| 0581 | Notarios: nombramiento y funciones | contenido | planificada |
+| 0582 | Escrituras públicas e instrumentos privados autorizados | contenido | planificada |
+| 0583 | Protocolización y firma electrónica | contenido | planificada |
+| 0584 | Conservadores de Bienes Raíces | contenido | planificada |
+| 0585 | Registro de propiedad, hipotecas y prohibiciones | contenido | planificada |
+| 0586 | Registro de comercio y otros registros públicos | contenido | planificada |
+| 0587 | Registro Civil: inscripciones de nacimiento, matrimonio y defunción | contenido | planificada |
+| 0588 | Archivero judicial y funcionarios auxiliares | contenido | planificada |
+| 0589 | Responsabilidad y fiscalización de la función notarial | contenido | planificada |
+| 0590 | Firma electrónica avanzada, certificación y documento electrónico | contenido | planificada |
+| 0591 | Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible | contenido | planificada |
+| 0592 | Poderes y mandatos notariales: otorgamiento, alcance y revocación | contenido | planificada |
+| 0593 | Legalización, apostilla y documentos destinados al extranjero | contenido | planificada |
+| 0594 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0595 | Evaluación aplicada | cierre | planificada |
+| 0596 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0591. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0592, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0594. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0595, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 15 · Contratación pública, municipalidades, probidad y Contraloría
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 15](../../assets/modulos/modulo-15.svg)
 
-**Bloque B · Derecho público** · 22 clases (19 de contenido y 3 de cierre) · Clases 0245–0266 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 22 clases (19 de contenido y 3 de cierre) · Clases 0247–0268 · Jurisdicción principal: Chile
 
 [← Módulo 14](modulo-14.md) · [Módulo 16 →](modulo-16.md)
 
@@ -34,33 +34,33 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0245 | Principios de la contratación pública | contenido | planificada |
-| 0246 | Sistema de compras públicas y su portal | contenido | planificada |
-| 0247 | Licitación pública y trato directo | contenido | planificada |
-| 0248 | Tribunal de Contratación Pública e impugnación de licitaciones | contenido | planificada |
-| 0249 | Ejecución y término de contratos administrativos | contenido | planificada |
-| 0250 | Contrato de obra pública y concesiones | contenido | planificada |
-| 0251 | Municipalidades: organización y atribuciones | contenido | planificada |
-| 0252 | Alcalde y concejo municipal | contenido | planificada |
-| 0253 | Reclamo de ilegalidad municipal y control de los actos del municipio | contenido | planificada |
-| 0254 | Finanzas y patrimonio municipal | contenido | planificada |
-| 0255 | Patentes, derechos y permisos municipales | contenido | planificada |
-| 0256 | Principio de probidad administrativa | contenido | planificada |
-| 0257 | Inhabilidades e incompatibilidades | contenido | planificada |
-| 0258 | Conflictos de intereses y declaraciones de patrimonio | contenido | planificada |
-| 0259 | Contraloría General de la República | contenido | planificada |
-| 0260 | Toma de razón y dictámenes | contenido | planificada |
-| 0261 | Juicio de cuentas y responsabilidad por la gestión de fondos | contenido | planificada |
-| 0262 | Cabildos, audiencias públicas y sesiones del concejo municipal | contenido | planificada |
-| 0263 | Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control | contenido | planificada |
-| 0264 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0265 | Evaluación aplicada | cierre | planificada |
-| 0266 | Integración y control de vigencia | cierre | planificada |
+| 0247 | Principios de la contratación pública | contenido | planificada |
+| 0248 | Sistema de compras públicas y su portal | contenido | planificada |
+| 0249 | Licitación pública y trato directo | contenido | planificada |
+| 0250 | Tribunal de Contratación Pública e impugnación de licitaciones | contenido | planificada |
+| 0251 | Ejecución y término de contratos administrativos | contenido | planificada |
+| 0252 | Contrato de obra pública y concesiones | contenido | planificada |
+| 0253 | Municipalidades: organización y atribuciones | contenido | planificada |
+| 0254 | Alcalde y concejo municipal | contenido | planificada |
+| 0255 | Reclamo de ilegalidad municipal y control de los actos del municipio | contenido | planificada |
+| 0256 | Finanzas y patrimonio municipal | contenido | planificada |
+| 0257 | Patentes, derechos y permisos municipales | contenido | planificada |
+| 0258 | Principio de probidad administrativa | contenido | planificada |
+| 0259 | Inhabilidades e incompatibilidades | contenido | planificada |
+| 0260 | Conflictos de intereses y declaraciones de patrimonio | contenido | planificada |
+| 0261 | Contraloría General de la República | contenido | planificada |
+| 0262 | Toma de razón y dictámenes | contenido | planificada |
+| 0263 | Juicio de cuentas y responsabilidad por la gestión de fondos | contenido | planificada |
+| 0264 | Cabildos, audiencias públicas y sesiones del concejo municipal | contenido | planificada |
+| 0265 | Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control | contenido | planificada |
+| 0266 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0267 | Evaluación aplicada | cierre | planificada |
+| 0268 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0264. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0265, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0266. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0267, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

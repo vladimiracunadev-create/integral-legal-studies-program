@@ -3,9 +3,9 @@
 
 # Módulo 06 · Lectura jurídica, memoria y estudio
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 06](../../assets/modulos/modulo-06.svg)
 
-**Bloque A · Fundamentos y método** · 14 clases (11 de contenido y 3 de cierre) · Clases 0080–0093 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 14 clases (11 de contenido y 3 de cierre) · Clases 0081–0094 · Jurisdicción principal: Chile
 
 [← Módulo 05](modulo-05.md) · [Módulo 07 →](modulo-07.md)
 
@@ -34,25 +34,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0080 | Cómo se estructura un texto jurídico: ley, sentencia y manual | contenido | planificada |
-| 0081 | Lectura profunda de una norma | contenido | planificada |
-| 0082 | Lectura de una sentencia: hechos, cuestión y decisión | contenido | planificada |
-| 0083 | Lectura acelerada con control de comprensión | contenido | planificada |
-| 0084 | Anotación activa y subrayado útil | contenido | planificada |
-| 0085 | Mapas conceptuales y esquemas de instituciones | contenido | planificada |
-| 0086 | Notas de estudio y fichas jurídicas | contenido | planificada |
-| 0087 | Estudio espaciado y repaso activo | contenido | planificada |
-| 0088 | Técnicas de memoria aplicadas a normas y conceptos | contenido | planificada |
-| 0089 | Planificación del estudio y preparación de evaluaciones | contenido | planificada |
-| 0090 | Preparación del examen de grado, la memoria y los concursos de ingreso | contenido | planificada |
-| 0091 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0092 | Evaluación aplicada | cierre | planificada |
-| 0093 | Integración y control de vigencia | cierre | planificada |
+| 0081 | Cómo se estructura un texto jurídico: ley, sentencia y manual | contenido | planificada |
+| 0082 | Lectura profunda de una norma | contenido | planificada |
+| 0083 | Lectura de una sentencia: hechos, cuestión y decisión | contenido | planificada |
+| 0084 | Lectura acelerada con control de comprensión | contenido | planificada |
+| 0085 | Anotación activa y subrayado útil | contenido | planificada |
+| 0086 | Mapas conceptuales y esquemas de instituciones | contenido | planificada |
+| 0087 | Notas de estudio y fichas jurídicas | contenido | planificada |
+| 0088 | Estudio espaciado y repaso activo | contenido | planificada |
+| 0089 | Técnicas de memoria aplicadas a normas y conceptos | contenido | planificada |
+| 0090 | Planificación del estudio y preparación de evaluaciones | contenido | planificada |
+| 0091 | Preparación del examen de grado, la memoria y los concursos de ingreso | contenido | planificada |
+| 0092 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0093 | Evaluación aplicada | cierre | planificada |
+| 0094 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0091. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0092, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0092. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0093, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # ⚓ Liquidador, veedor y asesor concursal
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,18 +65,18 @@ El programa **no** te habilita para ejercer ningún cargo concursal ni sustituye
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 19 — Obligaciones**](../curriculum/modulos/modulo-19.md) (clases 317–343). Es la base de todo crédito: cumplimiento, garantías y derechos del acreedor.
-   Clases clave: [0335 · Cumplimiento forzado y derechos del acreedor](../curriculum/modulos/modulo-19.md), [0339 · Garantías y prelación de créditos](../curriculum/modulos/modulo-19.md), [0340 · Acción oblicua, acción pauliana y medidas conservativas del acreedor](../curriculum/modulos/modulo-19.md)
-2. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 478–509). Da el lenguaje procesal: partes, plazos, prueba y sentencia.
-   Clases clave: [0483 · Las partes y el patrocinio](../curriculum/modulos/modulo-26.md), [0486 · Actos procesales, plazos y notificaciones](../curriculum/modulos/modulo-26.md), [0492 · Prueba: carga y medios de prueba](../curriculum/modulos/modulo-26.md)
-3. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 510–539). Cubre la ejecución, el embargo y los recursos que luego se ven en un concurso.
-   Clases clave: [0522 · Juicio ejecutivo: título ejecutivo y requerimiento](../curriculum/modulos/modulo-27.md), [0525 · Embargo y bienes inembargables](../curriculum/modulos/modulo-27.md), [0527 · Tercerías](../curriculum/modulos/modulo-27.md)
-4. 📚 [**Módulo 47 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-47.md) (clases 980–1005). Explica la empresa que cae en insolvencia: administración, responsabilidad y disolución.
-   Clases clave: [0990 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-47.md), [0994 · Disolución y liquidación societaria](../curriculum/modulos/modulo-47.md), [0998 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-47.md)
-5. 📚 [**Módulo 50 — Insolvencia, reorganización y cobranza**](../curriculum/modulos/modulo-50.md) (clases 1046–1065). Es el módulo propio del rol: reorganización, liquidación y verificación de créditos.
-   Clases clave: [1046 · Derecho de prenda general y preferencias de créditos](../curriculum/modulos/modulo-50.md), [1051 · Procedimiento concursal de reorganización de la empresa deudora](../curriculum/modulos/modulo-50.md), [1053 · Procedimiento concursal de liquidación de la empresa deudora](../curriculum/modulos/modulo-50.md), [1054 · Verificación de créditos y junta de acreedores](../curriculum/modulos/modulo-50.md)
-6. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 1107–1121). Aporta los números: estados financieros, valoración y peritaje.
-   Clases clave: [1108 · Balance general y estado de resultados](../curriculum/modulos/modulo-53.md), [1110 · Análisis de estados financieros e indicadores](../curriculum/modulos/modulo-53.md), [1113 · Valoración de empresas y de activos](../curriculum/modulos/modulo-53.md)
+1. 📚 [**Módulo 19 — Obligaciones**](../curriculum/modulos/modulo-19.md) (clases 320–346). Es la base de todo crédito: cumplimiento, garantías y derechos del acreedor.
+   Clases clave: [0338 · Cumplimiento forzado y derechos del acreedor](../curriculum/modulos/modulo-19.md), [0342 · Garantías y prelación de créditos](../curriculum/modulos/modulo-19.md), [0343 · Acción oblicua, acción pauliana y medidas conservativas del acreedor](../curriculum/modulos/modulo-19.md)
+2. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 481–512). Da el lenguaje procesal: partes, plazos, prueba y sentencia.
+   Clases clave: [0486 · Las partes y el patrocinio](../curriculum/modulos/modulo-26.md), [0489 · Actos procesales, plazos y notificaciones](../curriculum/modulos/modulo-26.md), [0495 · Prueba: carga y medios de prueba](../curriculum/modulos/modulo-26.md)
+3. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 513–542). Cubre la ejecución, el embargo y los recursos que luego se ven en un concurso.
+   Clases clave: [0525 · Juicio ejecutivo: título ejecutivo y requerimiento](../curriculum/modulos/modulo-27.md), [0528 · Embargo y bienes inembargables](../curriculum/modulos/modulo-27.md), [0530 · Tercerías](../curriculum/modulos/modulo-27.md)
+4. 📚 [**Módulo 47 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-47.md) (clases 984–1009). Explica la empresa que cae en insolvencia: administración, responsabilidad y disolución.
+   Clases clave: [0994 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-47.md), [0998 · Disolución y liquidación societaria](../curriculum/modulos/modulo-47.md), [1002 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-47.md)
+5. 📚 [**Módulo 50 — Insolvencia, reorganización y cobranza**](../curriculum/modulos/modulo-50.md) (clases 1050–1069). Es el módulo propio del rol: reorganización, liquidación y verificación de créditos.
+   Clases clave: [1050 · Derecho de prenda general y preferencias de créditos](../curriculum/modulos/modulo-50.md), [1055 · Procedimiento concursal de reorganización de la empresa deudora](../curriculum/modulos/modulo-50.md), [1057 · Procedimiento concursal de liquidación de la empresa deudora](../curriculum/modulos/modulo-50.md), [1058 · Verificación de créditos y junta de acreedores](../curriculum/modulos/modulo-50.md)
+6. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 1111–1125). Aporta los números: estados financieros, valoración y peritaje.
+   Clases clave: [1112 · Balance general y estado de resultados](../curriculum/modulos/modulo-53.md), [1114 · Análisis de estados financieros e indicadores](../curriculum/modulos/modulo-53.md), [1117 · Valoración de empresas y de activos](../curriculum/modulos/modulo-53.md)
 
 ### Ampliación
 

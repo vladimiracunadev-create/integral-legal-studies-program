@@ -3,9 +3,9 @@
 
 # Bloque H · Práctica profesional
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -36,6 +36,7 @@ Prerrequisitos: ninguno
 - Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades
 - Modelos y formularios jurídicos: uso, adaptación y límites
 - Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria
+- Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros
 
 ## 74 · Oratoria, alegatos e interrogatorios
 Objetivo: desarrollar la expresión oral jurídica para alegar, interrogar y persuadir ante un tribunal.
@@ -111,6 +112,9 @@ Prerrequisitos: ninguno
 - Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo
 - Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros
 - Nombramiento, calificación y remoción de jueces y fiscales
+- Mapa de las carreras jurídicas: del egreso universitario al ejercicio
+- Cómo se ingresa a la judicatura, la fiscalía, la defensoría, las notarías y las conservadurías: concursos y requisitos
+- Inserción laboral del abogado: especialidades, tipos de empleo y primer trabajo
 
 ## 77 · Ética y deontología profesional
 Objetivo: aplicar los principios éticos y las normas de conducta que rigen el ejercicio de la profesión jurídica.
@@ -163,6 +167,8 @@ Prerrequisitos: 77
 - Evaluación retrospectiva del desempeño y lecciones aprendidas
 - Archivo, custodia y conservación del expediente y de la documentación del cliente
 - Informes periódicos al cliente y bitácora de actuaciones
+- Currículum, entrevista de trabajo y marca profesional del abogado
+- Abrir un estudio propio: planificación, captación de clientes y primeros pasos
 
 ## 79 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
 Objetivo: entender cómo se organiza, administra y digitaliza el funcionamiento de los tribunales.

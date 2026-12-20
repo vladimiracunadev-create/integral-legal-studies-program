@@ -3,9 +3,9 @@
 
 # 🧮 Auditoría de cobertura
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -73,6 +73,8 @@ Se revisaron **13 familias** del conocimiento jurídico y su ubicación en el te
 ## Auditoría de vacíos
 
 Tras el diseño inicial se hicieron dos rondas de auditoría independiente (una por bloques y otra con otra lupa) que buscaron materias ausentes, módulos desbalanceados, roles sin ruta y prerrequisitos dudosos. Resultado: un bloque I de materias especiales y transversales, clases insertadas en módulos existentes (penal, procesal, internacional, práctica y otros), rutas por rol adicionales y correcciones de redacción. Las cifras vigentes están en el [índice](../curriculum/INDEX.md) y en el [README](../README.md). **Sigue pendiente la revisión por personas expertas de cada área.**
+
+Auditoría contra las clasificaciones oficiales de Ley Chile: [AUDITORIA_LEYCHILE.md](AUDITORIA_LEYCHILE.md).
 
 ## Temas transversales pedidos expresamente
 

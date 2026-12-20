@@ -3,9 +3,9 @@
 
 # Módulo 17 · Personas y bienes
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 17](../../assets/modulos/modulo-17.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 0280–0298 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 0283–0301 · Jurisdicción principal: Chile
 
 [← Módulo 16](modulo-16.md) · [Módulo 18 →](modulo-18.md)
 
@@ -35,30 +35,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0280 | El Código Civil chileno: estructura y principios | contenido | planificada |
-| 0281 | Concepto de persona y personalidad jurídica | contenido | planificada |
-| 0282 | Comienzo de la existencia de la persona natural | contenido | planificada |
-| 0283 | Fin de la existencia: muerte natural y muerte presunta | contenido | planificada |
-| 0284 | Atributos de la personalidad: nombre y estado civil | contenido | planificada |
-| 0285 | Cambio de nombre y rectificación de partidas del Registro Civil | contenido | planificada |
-| 0286 | Atributos de la personalidad: domicilio y nacionalidad | contenido | planificada |
-| 0287 | Capacidad de goce y capacidad de ejercicio | contenido | planificada |
-| 0288 | Incapacidades absolutas y relativas | contenido | planificada |
-| 0289 | Personas jurídicas: concepto, clases y constitución | contenido | planificada |
-| 0290 | Corporaciones y fundaciones | contenido | planificada |
-| 0291 | Concepto y clasificación de los bienes | contenido | planificada |
-| 0292 | Bienes corporales e incorporales, muebles e inmuebles | contenido | planificada |
-| 0293 | Bienes nacionales de uso público y bienes fiscales | contenido | planificada |
-| 0294 | El patrimonio y sus características | contenido | planificada |
-| 0295 | Derechos de la personalidad: honor, imagen e intimidad | contenido | planificada |
-| 0296 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0297 | Evaluación aplicada | cierre | planificada |
-| 0298 | Integración y control de vigencia | cierre | planificada |
+| 0283 | El Código Civil chileno: estructura y principios | contenido | planificada |
+| 0284 | Concepto de persona y personalidad jurídica | contenido | planificada |
+| 0285 | Comienzo de la existencia de la persona natural | contenido | planificada |
+| 0286 | Fin de la existencia: muerte natural y muerte presunta | contenido | planificada |
+| 0287 | Atributos de la personalidad: nombre y estado civil | contenido | planificada |
+| 0288 | Cambio de nombre y rectificación de partidas del Registro Civil | contenido | planificada |
+| 0289 | Atributos de la personalidad: domicilio y nacionalidad | contenido | planificada |
+| 0290 | Capacidad de goce y capacidad de ejercicio | contenido | planificada |
+| 0291 | Incapacidades absolutas y relativas | contenido | planificada |
+| 0292 | Personas jurídicas: concepto, clases y constitución | contenido | planificada |
+| 0293 | Corporaciones y fundaciones | contenido | planificada |
+| 0294 | Concepto y clasificación de los bienes | contenido | planificada |
+| 0295 | Bienes corporales e incorporales, muebles e inmuebles | contenido | planificada |
+| 0296 | Bienes nacionales de uso público y bienes fiscales | contenido | planificada |
+| 0297 | El patrimonio y sus características | contenido | planificada |
+| 0298 | Derechos de la personalidad: honor, imagen e intimidad | contenido | planificada |
+| 0299 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0300 | Evaluación aplicada | cierre | planificada |
+| 0301 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0296. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0297, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0299. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0300, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

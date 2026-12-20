@@ -3,9 +3,9 @@
 
 # Módulo 74 · Oratoria, alegatos e interrogatorios
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 74](../../assets/modulos/modulo-74.svg)
 
-**Bloque H · Práctica profesional** · 21 clases (18 de contenido y 3 de cierre) · Clases 1546–1566 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 21 clases (18 de contenido y 3 de cierre) · Clases 1565–1585 · Jurisdicción principal: Chile
 
 [← Módulo 73](modulo-73.md) · [Módulo 75 →](modulo-75.md)
 
@@ -34,32 +34,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1546 | Fundamentos de la oratoria forense | contenido | planificada |
-| 1547 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
-| 1548 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
-| 1549 | Técnica del alegato de apertura | contenido | planificada |
-| 1550 | Examen directo del testigo | contenido | planificada |
-| 1551 | Contraexamen y técnicas de confrontación | contenido | planificada |
-| 1552 | Objeciones durante el interrogatorio | contenido | planificada |
-| 1553 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
-| 1554 | Técnica del alegato de clausura | contenido | planificada |
-| 1555 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
-| 1556 | Negociación y conversación con la contraparte | contenido | planificada |
-| 1557 | Mediación comunitaria y facilitación de conflictos vecinales | contenido | planificada |
-| 1558 | Intervención en audiencias telemáticas | contenido | planificada |
-| 1559 | Deposición en la práctica: preparación del deponente y defensa de la deposición | contenido | planificada |
-| 1560 | Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones | contenido | planificada |
-| 1561 | Preparación de peritos: informe, exposición y contraexamen | contenido | planificada |
-| 1562 | Taller de interrogatorio directo y contrainterrogatorio con retroalimentación | contenido | planificada |
-| 1563 | Ensayo de alegatos de apertura y de clausura con retroalimentación | contenido | planificada |
-| 1564 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1565 | Evaluación aplicada | cierre | planificada |
-| 1566 | Integración y control de vigencia | cierre | planificada |
+| 1565 | Fundamentos de la oratoria forense | contenido | planificada |
+| 1566 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
+| 1567 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
+| 1568 | Técnica del alegato de apertura | contenido | planificada |
+| 1569 | Examen directo del testigo | contenido | planificada |
+| 1570 | Contraexamen y técnicas de confrontación | contenido | planificada |
+| 1571 | Objeciones durante el interrogatorio | contenido | planificada |
+| 1572 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
+| 1573 | Técnica del alegato de clausura | contenido | planificada |
+| 1574 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
+| 1575 | Negociación y conversación con la contraparte | contenido | planificada |
+| 1576 | Mediación comunitaria y facilitación de conflictos vecinales | contenido | planificada |
+| 1577 | Intervención en audiencias telemáticas | contenido | planificada |
+| 1578 | Deposición en la práctica: preparación del deponente y defensa de la deposición | contenido | planificada |
+| 1579 | Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones | contenido | planificada |
+| 1580 | Preparación de peritos: informe, exposición y contraexamen | contenido | planificada |
+| 1581 | Taller de interrogatorio directo y contrainterrogatorio con retroalimentación | contenido | planificada |
+| 1582 | Ensayo de alegatos de apertura y de clausura con retroalimentación | contenido | planificada |
+| 1583 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1584 | Evaluación aplicada | cierre | planificada |
+| 1585 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1564. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1565, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1583. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1584, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

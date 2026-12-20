@@ -3,9 +3,9 @@
 
 # Módulo 47 · Sociedades y gobierno corporativo
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 47](../../assets/modulos/modulo-47.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 0980–1005 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 0984–1009 · Jurisdicción principal: Chile
 
 [← Módulo 46](modulo-46.md) · [Módulo 48 →](modulo-48.md)
 
@@ -35,37 +35,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0980 | Contrato de sociedad y personalidad jurídica | contenido | planificada |
-| 0981 | Clasificación de las sociedades y sus elementos | contenido | planificada |
-| 0982 | Sociedad colectiva y sociedad en comandita | contenido | planificada |
-| 0983 | Sociedad de responsabilidad limitada | contenido | planificada |
-| 0984 | Sociedad por acciones | contenido | planificada |
-| 0985 | Empresa individual de responsabilidad limitada y empresas de menor tamaño | contenido | planificada |
-| 0986 | Sociedad anónima: constitución y capital | contenido | planificada |
-| 0987 | Sociedades anónimas abiertas y cerradas | contenido | planificada |
-| 0988 | Acciones, series y derechos de los accionistas | contenido | planificada |
-| 0989 | Junta de accionistas y quórum | contenido | planificada |
-| 0990 | Directorio: deberes, responsabilidad y comités | contenido | planificada |
-| 0991 | Gerencia y administración de la sociedad | contenido | planificada |
-| 0992 | Derechos de minorías y derecho a retiro | contenido | planificada |
-| 0993 | Transformación, fusión y división de sociedades | contenido | planificada |
-| 0994 | Disolución y liquidación societaria | contenido | planificada |
-| 0995 | Cooperativas y otras organizaciones de la economía social | contenido | planificada |
-| 0996 | Grupos empresariales y sociedades relacionadas | contenido | planificada |
-| 0997 | Empresa familiar: protocolo, sucesión y gobierno | contenido | planificada |
-| 0998 | Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica | contenido | planificada |
-| 0999 | Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta | contenido | planificada |
-| 1000 | Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento | contenido | planificada |
-| 1001 | Conflictos societarios y de administración: vías de solución | contenido | planificada |
-| 1002 | Constitución de sociedades y entrada y salida de socios: negociación y acuerdos | contenido | planificada |
-| 1003 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1004 | Evaluación aplicada | cierre | planificada |
-| 1005 | Integración y control de vigencia | cierre | planificada |
+| 0984 | Contrato de sociedad y personalidad jurídica | contenido | planificada |
+| 0985 | Clasificación de las sociedades y sus elementos | contenido | planificada |
+| 0986 | Sociedad colectiva y sociedad en comandita | contenido | planificada |
+| 0987 | Sociedad de responsabilidad limitada | contenido | planificada |
+| 0988 | Sociedad por acciones | contenido | planificada |
+| 0989 | Empresa individual de responsabilidad limitada y empresas de menor tamaño | contenido | planificada |
+| 0990 | Sociedad anónima: constitución y capital | contenido | planificada |
+| 0991 | Sociedades anónimas abiertas y cerradas | contenido | planificada |
+| 0992 | Acciones, series y derechos de los accionistas | contenido | planificada |
+| 0993 | Junta de accionistas y quórum | contenido | planificada |
+| 0994 | Directorio: deberes, responsabilidad y comités | contenido | planificada |
+| 0995 | Gerencia y administración de la sociedad | contenido | planificada |
+| 0996 | Derechos de minorías y derecho a retiro | contenido | planificada |
+| 0997 | Transformación, fusión y división de sociedades | contenido | planificada |
+| 0998 | Disolución y liquidación societaria | contenido | planificada |
+| 0999 | Cooperativas y otras organizaciones de la economía social | contenido | planificada |
+| 1000 | Grupos empresariales y sociedades relacionadas | contenido | planificada |
+| 1001 | Empresa familiar: protocolo, sucesión y gobierno | contenido | planificada |
+| 1002 | Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica | contenido | planificada |
+| 1003 | Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta | contenido | planificada |
+| 1004 | Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento | contenido | planificada |
+| 1005 | Conflictos societarios y de administración: vías de solución | contenido | planificada |
+| 1006 | Constitución de sociedades y entrada y salida de socios: negociación y acuerdos | contenido | planificada |
+| 1007 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1008 | Evaluación aplicada | cierre | planificada |
+| 1009 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1003. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1004, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1007. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1008, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

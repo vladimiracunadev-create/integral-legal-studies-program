@@ -3,9 +3,9 @@
 
 # Módulo 44 · Derecho del trabajo individual
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 44](../../assets/modulos/modulo-44.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 31 clases (28 de contenido y 3 de cierre) · Clases 0906–0936 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 31 clases (28 de contenido y 3 de cierre) · Clases 0910–0940 · Jurisdicción principal: Chile
 
 [← Módulo 43](modulo-43.md) · [Módulo 45 →](modulo-45.md)
 
@@ -35,42 +35,42 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0906 | Principios del derecho del trabajo y fuentes laborales | contenido | planificada |
-| 0907 | Código del Trabajo: ámbito de aplicación y exclusiones | contenido | planificada |
-| 0908 | Concepto de trabajador y empleador | contenido | planificada |
-| 0909 | Subordinación, dependencia y primacía de la realidad | contenido | planificada |
-| 0910 | Trabajadores a honorarios y presunción de laboralidad | contenido | planificada |
-| 0911 | Trabajo en plataformas digitales de servicios | contenido | planificada |
-| 0912 | Teletrabajo y trabajo a distancia: derechos y desconexión | contenido | planificada |
-| 0913 | Contrato de trabajo: formación, contenido y escrituración | contenido | planificada |
-| 0914 | Modalidades contractuales: plazo fijo, indefinido y por obra o faena | contenido | planificada |
-| 0915 | Contratos especiales: trabajadores agrícolas, de casa particular y artistas | contenido | planificada |
-| 0916 | Trabajo de niños, niñas y adolescentes y personas con discapacidad | contenido | planificada |
-| 0917 | Jornada de trabajo, descansos y horas extraordinarias | contenido | planificada |
-| 0918 | Sistemas excepcionales de jornada y trabajo por turnos | contenido | planificada |
-| 0919 | Remuneraciones: concepto, protección y descuentos | contenido | planificada |
-| 0920 | Gratificaciones, feriado anual y permisos | contenido | planificada |
-| 0921 | Protección de la maternidad y la parentalidad | contenido | planificada |
-| 0922 | Subcontratación, suministro de trabajadores y responsabilidad del mandante | contenido | planificada |
-| 0923 | Responsabilidad solidaria y subsidiaria del mandante: casos de litigio | contenido | planificada |
-| 0924 | Derechos fundamentales del trabajador en la empresa | contenido | planificada |
-| 0925 | Ley Karin: acoso laboral, sexual y violencia en el trabajo | contenido | planificada |
-| 0926 | Terminación del contrato: causales y finiquito | contenido | planificada |
-| 0927 | Despido por necesidades de la empresa y autodespido | contenido | planificada |
-| 0928 | Despido injustificado, indemnizaciones y tutela laboral | contenido | planificada |
-| 0929 | Investigación de acoso laboral: plan, entrevistas e informe | contenido | planificada |
-| 0930 | Reunión de desvinculación laboral: preparación, comunicación y finiquito | contenido | planificada |
-| 0931 | Negociación de desvinculaciones: reunión, finiquito e indemnizaciones | contenido | planificada |
-| 0932 | Investigación interna en la empresa: entrevistas, medidas de resguardo e informe | contenido | planificada |
-| 0933 | Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución | contenido | planificada |
-| 0934 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0935 | Evaluación aplicada | cierre | planificada |
-| 0936 | Integración y control de vigencia | cierre | planificada |
+| 0910 | Principios del derecho del trabajo y fuentes laborales | contenido | planificada |
+| 0911 | Código del Trabajo: ámbito de aplicación y exclusiones | contenido | planificada |
+| 0912 | Concepto de trabajador y empleador | contenido | planificada |
+| 0913 | Subordinación, dependencia y primacía de la realidad | contenido | planificada |
+| 0914 | Trabajadores a honorarios y presunción de laboralidad | contenido | planificada |
+| 0915 | Trabajo en plataformas digitales de servicios | contenido | planificada |
+| 0916 | Teletrabajo y trabajo a distancia: derechos y desconexión | contenido | planificada |
+| 0917 | Contrato de trabajo: formación, contenido y escrituración | contenido | planificada |
+| 0918 | Modalidades contractuales: plazo fijo, indefinido y por obra o faena | contenido | planificada |
+| 0919 | Contratos especiales: trabajadores agrícolas, de casa particular y artistas | contenido | planificada |
+| 0920 | Trabajo de niños, niñas y adolescentes y personas con discapacidad | contenido | planificada |
+| 0921 | Jornada de trabajo, descansos y horas extraordinarias | contenido | planificada |
+| 0922 | Sistemas excepcionales de jornada y trabajo por turnos | contenido | planificada |
+| 0923 | Remuneraciones: concepto, protección y descuentos | contenido | planificada |
+| 0924 | Gratificaciones, feriado anual y permisos | contenido | planificada |
+| 0925 | Protección de la maternidad y la parentalidad | contenido | planificada |
+| 0926 | Subcontratación, suministro de trabajadores y responsabilidad del mandante | contenido | planificada |
+| 0927 | Responsabilidad solidaria y subsidiaria del mandante: casos de litigio | contenido | planificada |
+| 0928 | Derechos fundamentales del trabajador en la empresa | contenido | planificada |
+| 0929 | Ley Karin: acoso laboral, sexual y violencia en el trabajo | contenido | planificada |
+| 0930 | Terminación del contrato: causales y finiquito | contenido | planificada |
+| 0931 | Despido por necesidades de la empresa y autodespido | contenido | planificada |
+| 0932 | Despido injustificado, indemnizaciones y tutela laboral | contenido | planificada |
+| 0933 | Investigación de acoso laboral: plan, entrevistas e informe | contenido | planificada |
+| 0934 | Reunión de desvinculación laboral: preparación, comunicación y finiquito | contenido | planificada |
+| 0935 | Negociación de desvinculaciones: reunión, finiquito e indemnizaciones | contenido | planificada |
+| 0936 | Investigación interna en la empresa: entrevistas, medidas de resguardo e informe | contenido | planificada |
+| 0937 | Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución | contenido | planificada |
+| 0938 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0939 | Evaluación aplicada | cierre | planificada |
+| 0940 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0934. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0935, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0938. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0939, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 62 · Propiedad intelectual e industrial
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 62](../../assets/modulos/modulo-62.svg)
 
-**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1265–1284 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1277–1296 · Jurisdicción principal: Chile
 
 [← Módulo 61](modulo-61.md) · [Módulo 63 →](modulo-63.md)
 
@@ -37,31 +37,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1265 | Fundamentos de la propiedad intelectual e industrial | contenido | planificada |
-| 1266 | Ley de propiedad intelectual: obra y autoría | contenido | planificada |
-| 1267 | Derechos patrimoniales y morales del autor | contenido | planificada |
-| 1268 | Limitaciones y excepciones al derecho de autor | contenido | planificada |
-| 1269 | Gestión colectiva y contratos de cesión y licencia | contenido | planificada |
-| 1270 | Derechos conexos de artistas, productores y organismos de radiodifusión | contenido | planificada |
-| 1271 | Software, bases de datos y licencias abiertas | contenido | planificada |
-| 1272 | Ley de propiedad industrial y el INAPI | contenido | planificada |
-| 1273 | Marcas: registro, oposición y uso | contenido | planificada |
-| 1274 | Marcas notorias y conflictos entre signos | contenido | planificada |
-| 1275 | Patentes de invención: requisitos y procedimiento | contenido | planificada |
-| 1276 | Modelos de utilidad, diseños industriales y secretos comerciales | contenido | planificada |
-| 1277 | Indicaciones geográficas y denominaciones de origen | contenido | planificada |
-| 1278 | Obtenciones vegetales y conocimientos tradicionales | contenido | planificada |
-| 1279 | Infracciones, medidas cautelares y acciones civiles y penales | contenido | planificada |
-| 1280 | Tratados internacionales y comparación con otros sistemas | contenido | planificada |
-| 1281 | Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento | contenido | planificada |
-| 1282 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1283 | Evaluación aplicada | cierre | planificada |
-| 1284 | Integración y control de vigencia | cierre | planificada |
+| 1277 | Fundamentos de la propiedad intelectual e industrial | contenido | planificada |
+| 1278 | Ley de propiedad intelectual: obra y autoría | contenido | planificada |
+| 1279 | Derechos patrimoniales y morales del autor | contenido | planificada |
+| 1280 | Limitaciones y excepciones al derecho de autor | contenido | planificada |
+| 1281 | Gestión colectiva y contratos de cesión y licencia | contenido | planificada |
+| 1282 | Derechos conexos de artistas, productores y organismos de radiodifusión | contenido | planificada |
+| 1283 | Software, bases de datos y licencias abiertas | contenido | planificada |
+| 1284 | Ley de propiedad industrial y el INAPI | contenido | planificada |
+| 1285 | Marcas: registro, oposición y uso | contenido | planificada |
+| 1286 | Marcas notorias y conflictos entre signos | contenido | planificada |
+| 1287 | Patentes de invención: requisitos y procedimiento | contenido | planificada |
+| 1288 | Modelos de utilidad, diseños industriales y secretos comerciales | contenido | planificada |
+| 1289 | Indicaciones geográficas y denominaciones de origen | contenido | planificada |
+| 1290 | Obtenciones vegetales y conocimientos tradicionales | contenido | planificada |
+| 1291 | Infracciones, medidas cautelares y acciones civiles y penales | contenido | planificada |
+| 1292 | Tratados internacionales y comparación con otros sistemas | contenido | planificada |
+| 1293 | Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento | contenido | planificada |
+| 1294 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1295 | Evaluación aplicada | cierre | planificada |
+| 1296 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1282. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1283, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1294. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1295, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

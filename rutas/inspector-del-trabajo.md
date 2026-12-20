@@ -50,20 +50,20 @@ El programa **no** te habilita como funcionario de la Dirección del Trabajo. Te
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 202–225). Es la base de tu actuar público: acto administrativo, procedimiento y control.
-   Clases clave: [0208 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0210 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0213 · Recursos administrativos](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 226–244). Explica la potestad sancionadora y las garantías del fiscalizado.
-   Clases clave: [0226 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-14.md), [0229 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md), [0230 · Superintendencias y órganos fiscalizadores](../curriculum/modulos/modulo-14.md)
-3. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 540–575). Es tu método de conciliación: negociación, mediación y reglas básicas.
-   Clases clave: [0541 · Negociación colaborativa](../curriculum/modulos/modulo-28.md), [0542 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0544 · Mediación: principios y rol del mediador](../curriculum/modulos/modulo-28.md)
-4. 📚 [**Módulo 44 — Derecho del trabajo individual**](../curriculum/modulos/modulo-44.md) (clases 906–936). Es el núcleo sustantivo: contrato, jornada, remuneraciones y término.
-   Clases clave: [0909 · Subordinación, dependencia y primacía de la realidad](../curriculum/modulos/modulo-44.md), [0917 · Jornada de trabajo, descansos y horas extraordinarias](../curriculum/modulos/modulo-44.md), [0926 · Terminación del contrato: causales y finiquito](../curriculum/modulos/modulo-44.md)
-5. 📚 [**Módulo 45 — Derecho colectivo del trabajo**](../curriculum/modulos/modulo-45.md) (clases 937–953). Ordena sindicatos, negociación colectiva, huelga y prácticas antisindicales.
-   Clases clave: [0939 · Fuero sindical y protección de dirigentes](../curriculum/modulos/modulo-45.md), [0940 · Prácticas antisindicales y desleales](../curriculum/modulos/modulo-45.md), [0941 · Negociación colectiva: titulares y procedimiento reglado](../curriculum/modulos/modulo-45.md)
-6. 📚 [**Módulo 46 — Proceso laboral, seguridad social y riesgos del trabajo**](../curriculum/modulos/modulo-46.md) (clases 954–979). Aborda justicia laboral, la Dirección del Trabajo y la seguridad social.
-   Clases clave: [0955 · Procedimiento de aplicación general](../curriculum/modulos/modulo-46.md), [0961 · Dirección del Trabajo: fiscalización y multas administrativas](../curriculum/modulos/modulo-46.md), [0966 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-46.md)
-7. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1249–1264). Cubre trabajo de personas con discapacidad, mayores y migrantes, con enfoque de derechos.
-   Clases clave: [1253 · Convención sobre los Derechos de las Personas con Discapacidad](../curriculum/modulos/modulo-61.md), [1255 · Accesibilidad universal y no discriminación](../curriculum/modulos/modulo-61.md), [1258 · Ley de migración y extranjería: ingreso, residencia y expulsión](../curriculum/modulos/modulo-61.md)
+1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 204–227). Es la base de tu actuar público: acto administrativo, procedimiento y control.
+   Clases clave: [0210 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0212 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0215 · Recursos administrativos](../curriculum/modulos/modulo-13.md)
+2. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 228–246). Explica la potestad sancionadora y las garantías del fiscalizado.
+   Clases clave: [0228 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-14.md), [0231 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md), [0232 · Superintendencias y órganos fiscalizadores](../curriculum/modulos/modulo-14.md)
+3. 📚 [**Módulo 28 — Medios alternativos: negociación, mediación y arbitraje**](../curriculum/modulos/modulo-28.md) (clases 543–578). Es tu método de conciliación: negociación, mediación y reglas básicas.
+   Clases clave: [0544 · Negociación colaborativa](../curriculum/modulos/modulo-28.md), [0545 · Conciliación judicial](../curriculum/modulos/modulo-28.md), [0547 · Mediación: principios y rol del mediador](../curriculum/modulos/modulo-28.md)
+4. 📚 [**Módulo 44 — Derecho del trabajo individual**](../curriculum/modulos/modulo-44.md) (clases 910–940). Es el núcleo sustantivo: contrato, jornada, remuneraciones y término.
+   Clases clave: [0913 · Subordinación, dependencia y primacía de la realidad](../curriculum/modulos/modulo-44.md), [0921 · Jornada de trabajo, descansos y horas extraordinarias](../curriculum/modulos/modulo-44.md), [0930 · Terminación del contrato: causales y finiquito](../curriculum/modulos/modulo-44.md)
+5. 📚 [**Módulo 45 — Derecho colectivo del trabajo**](../curriculum/modulos/modulo-45.md) (clases 941–957). Ordena sindicatos, negociación colectiva, huelga y prácticas antisindicales.
+   Clases clave: [0943 · Fuero sindical y protección de dirigentes](../curriculum/modulos/modulo-45.md), [0944 · Prácticas antisindicales y desleales](../curriculum/modulos/modulo-45.md), [0945 · Negociación colectiva: titulares y procedimiento reglado](../curriculum/modulos/modulo-45.md)
+6. 📚 [**Módulo 46 — Proceso laboral, seguridad social y riesgos del trabajo**](../curriculum/modulos/modulo-46.md) (clases 958–983). Aborda justicia laboral, la Dirección del Trabajo y la seguridad social.
+   Clases clave: [0959 · Procedimiento de aplicación general](../curriculum/modulos/modulo-46.md), [0965 · Dirección del Trabajo: fiscalización y multas administrativas](../curriculum/modulos/modulo-46.md), [0970 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-46.md)
+7. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1259–1276). Cubre trabajo de personas con discapacidad, mayores y migrantes, con enfoque de derechos.
+   Clases clave: [1263 · Convención sobre los Derechos de las Personas con Discapacidad](../curriculum/modulos/modulo-61.md), [1265 · Accesibilidad universal y no discriminación](../curriculum/modulos/modulo-61.md), [1268 · Ley de migración y extranjería: ingreso, residencia y expulsión](../curriculum/modulos/modulo-61.md)
 
 ### Ampliación
 

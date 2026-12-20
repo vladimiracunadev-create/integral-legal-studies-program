@@ -5,9 +5,9 @@
 ![Portada del programa: módulos, clases, rutas y laboratorios](assets/portada.svg)
 
 <!-- cifras:inicio -->
-## **1.977 clases · 95 módulos · 9 bloques**
+## **2.003 clases · 95 módulos · 9 bloques**
 
-[![Clases](https://img.shields.io/badge/clases-1.977%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-2.003%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
 <!-- cifras:fin -->
 
 **Programa integral de Derecho, justicia y práctica jurídica, con Chile como jurisdicción principal.**
@@ -91,18 +91,18 @@ flowchart LR
 | 02 | [Historia del Derecho](curriculum/modulos/modulo-02.md) | A | 13 | 0/13 en redacción o más |
 | 03 | [Filosofía y teoría del Derecho](curriculum/modulos/modulo-03.md) | A | 15 | 0/15 en redacción o más |
 | 04 | [Lógica, argumentación y falacias](curriculum/modulos/modulo-04.md) | A | 16 | 0/16 en redacción o más |
-| 05 | [Lenguaje jurídico, semántica y latín](curriculum/modulos/modulo-05.md) | A | 11 | 0/11 en redacción o más |
+| 05 | [Lenguaje jurídico, semántica y latín](curriculum/modulos/modulo-05.md) | A | 12 | 0/12 en redacción o más |
 | 06 | [Lectura jurídica, memoria y estudio](curriculum/modulos/modulo-06.md) | A | 14 | 0/14 en redacción o más |
 | 07 | [Investigación jurídica, doctrina y citación](curriculum/modulos/modulo-07.md) | A | 15 | 0/15 en redacción o más |
 | 08 | [Fuentes chilenas, vigencia e historia de la ley](curriculum/modulos/modulo-08.md) | A | 13 | 0/13 en redacción o más |
 | 09 | [Teoría de la Constitución y bases de la institucionalidad](curriculum/modulos/modulo-09.md) | B | 17 | 0/17 en redacción o más |
 | 10 | [Derechos fundamentales y garantías constitucionales](curriculum/modulos/modulo-10.md) | B | 26 | 0/26 en redacción o más |
 | 11 | [Justicia constitucional y Tribunal Constitucional](curriculum/modulos/modulo-11.md) | B | 14 | 0/14 en redacción o más |
-| 12 | [Orgánica del Estado: poderes, Congreso y proceso legislativo](curriculum/modulos/modulo-12.md) | B | 23 | 0/23 en redacción o más |
+| 12 | [Orgánica del Estado: poderes, Congreso y proceso legislativo](curriculum/modulos/modulo-12.md) | B | 24 | 0/24 en redacción o más |
 | 13 | [Derecho administrativo general](curriculum/modulos/modulo-13.md) | B | 24 | 0/24 en redacción o más |
 | 14 | [Derecho administrativo sancionador y responsabilidad del Estado](curriculum/modulos/modulo-14.md) | B | 19 | 0/19 en redacción o más |
 | 15 | [Contratación pública, municipalidades, probidad y Contraloría](curriculum/modulos/modulo-15.md) | B | 22 | 0/22 en redacción o más |
-| 16 | [Transparencia, datos personales y gobierno abierto](curriculum/modulos/modulo-16.md) | B | 13 | 0/13 en redacción o más |
+| 16 | [Transparencia, datos personales y gobierno abierto](curriculum/modulos/modulo-16.md) | B | 14 | 0/14 en redacción o más |
 | 17 | [Personas y bienes](curriculum/modulos/modulo-17.md) | C | 19 | 0/19 en redacción o más |
 | 18 | [Acto jurídico](curriculum/modulos/modulo-18.md) | C | 18 | 0/18 en redacción o más |
 | 19 | [Obligaciones](curriculum/modulos/modulo-19.md) | C | 27 | 0/27 en redacción o más |
@@ -126,7 +126,7 @@ flowchart LR
 | 37 | [Criminalística y cadena de custodia](curriculum/modulos/modulo-37.md) | D | 17 | 0/17 en redacción o más |
 | 38 | [Medicina legal y ciencias forenses](curriculum/modulos/modulo-38.md) | D | 18 | 0/18 en redacción o más |
 | 39 | [Psicología jurídica, victimología y criminología](curriculum/modulos/modulo-39.md) | D | 18 | 0/18 en redacción o más |
-| 40 | [Crimen organizado y delitos complejos](curriculum/modulos/modulo-40.md) | D | 15 | 0/15 en redacción o más |
+| 40 | [Crimen organizado y delitos complejos](curriculum/modulos/modulo-40.md) | D | 16 | 0/16 en redacción o más |
 | 41 | [Delitos económicos, corrupción, lavado de activos y compliance](curriculum/modulos/modulo-41.md) | D | 33 | 0/33 en redacción o más |
 | 42 | [Ciberdelitos, OSINT y forensia digital](curriculum/modulos/modulo-42.md) | D | 22 | 0/22 en redacción o más |
 | 43 | [Responsabilidad penal adolescente y ejecución de penas](curriculum/modulos/modulo-43.md) | D | 17 | 0/17 en redacción o más |
@@ -144,36 +144,36 @@ flowchart LR
 | 55 | [Seguros](curriculum/modulos/modulo-55.md) | E | 12 | 0/12 en redacción o más |
 | 56 | [Libre competencia y protección del consumidor](curriculum/modulos/modulo-56.md) | E | 21 | 0/21 en redacción o más |
 | 57 | [Derecho ambiental](curriculum/modulos/modulo-57.md) | F | 20 | 0/20 en redacción o más |
-| 58 | [Aguas, minería y energía](curriculum/modulos/modulo-58.md) | F | 19 | 0/19 en redacción o más |
+| 58 | [Aguas, minería y energía](curriculum/modulos/modulo-58.md) | F | 20 | 0/20 en redacción o más |
 | 59 | [Urbanismo, construcción e inmobiliario](curriculum/modulos/modulo-59.md) | F | 16 | 0/16 en redacción o más |
-| 60 | [Salud, farmacia, bioética y responsabilidad médica](curriculum/modulos/modulo-60.md) | F | 18 | 0/18 en redacción o más |
-| 61 | [Educación, discapacidad, personas mayores y migración](curriculum/modulos/modulo-61.md) | F | 16 | 0/16 en redacción o más |
+| 60 | [Salud, farmacia, bioética y responsabilidad médica](curriculum/modulos/modulo-60.md) | F | 23 | 0/23 en redacción o más |
+| 61 | [Educación, discapacidad, personas mayores y migración](curriculum/modulos/modulo-61.md) | F | 18 | 0/18 en redacción o más |
 | 62 | [Propiedad intelectual e industrial](curriculum/modulos/modulo-62.md) | F | 20 | 0/20 en redacción o más |
-| 63 | [Telecomunicaciones, medios, publicidad y plataformas](curriculum/modulos/modulo-63.md) | F | 23 | 0/23 en redacción o más |
-| 64 | [Transporte, marítimo, aeronáutico y espacial](curriculum/modulos/modulo-64.md) | F | 13 | 0/13 en redacción o más |
+| 63 | [Telecomunicaciones, medios, publicidad y plataformas](curriculum/modulos/modulo-63.md) | F | 27 | 0/27 en redacción o más |
+| 64 | [Transporte, marítimo, aeronáutico y espacial](curriculum/modulos/modulo-64.md) | F | 14 | 0/14 en redacción o más |
 | 65 | [Deporte, alimentos, agricultura y turismo](curriculum/modulos/modulo-65.md) | F | 16 | 0/16 en redacción o más |
 | 66 | [Derechos humanos: sistema universal](curriculum/modulos/modulo-66.md) | G | 19 | 0/19 en redacción o más |
 | 67 | [Derechos humanos: sistema interamericano](curriculum/modulos/modulo-67.md) | G | 19 | 0/19 en redacción o más |
 | 68 | [Derecho internacional público y tratados](curriculum/modulos/modulo-68.md) | G | 25 | 0/25 en redacción o más |
 | 69 | [Derecho internacional privado y cooperación judicial](curriculum/modulos/modulo-69.md) | G | 23 | 0/23 en redacción o más |
 | 70 | [Derecho penal internacional y derecho humanitario](curriculum/modulos/modulo-70.md) | G | 22 | 0/22 en redacción o más |
-| 71 | [Comercio internacional, inversión y arbitraje internacional](curriculum/modulos/modulo-71.md) | G | 18 | 0/18 en redacción o más |
+| 71 | [Comercio internacional, inversión y arbitraje internacional](curriculum/modulos/modulo-71.md) | G | 19 | 0/19 en redacción o más |
 | 72 | [Derecho comparado: civil law y common law](curriculum/modulos/modulo-72.md) | G | 62 | 0/62 en redacción o más |
-| 73 | [Escritura jurídica y técnica legislativa](curriculum/modulos/modulo-73.md) | H | 21 | 0/21 en redacción o más |
+| 73 | [Escritura jurídica y técnica legislativa](curriculum/modulos/modulo-73.md) | H | 22 | 0/22 en redacción o más |
 | 74 | [Oratoria, alegatos e interrogatorios](curriculum/modulos/modulo-74.md) | H | 21 | 0/21 en redacción o más |
 | 75 | [Teoría y estrategia de la prueba](curriculum/modulos/modulo-75.md) | H | 28 | 0/28 en redacción o más |
-| 76 | [Profesiones jurídicas y auxiliares de la justicia](curriculum/modulos/modulo-76.md) | H | 23 | 0/23 en redacción o más |
+| 76 | [Profesiones jurídicas y auxiliares de la justicia](curriculum/modulos/modulo-76.md) | H | 26 | 0/26 en redacción o más |
 | 77 | [Ética y deontología profesional](curriculum/modulos/modulo-77.md) | H | 17 | 0/17 en redacción o más |
-| 78 | [Gestión de estudio, clientes y legal operations](curriculum/modulos/modulo-78.md) | H | 33 | 0/33 en redacción o más |
+| 78 | [Gestión de estudio, clientes y legal operations](curriculum/modulos/modulo-78.md) | H | 35 | 0/35 en redacción o más |
 | 79 | [Administración de tribunales, diseño de cortes y Oficina Judicial Virtual](curriculum/modulos/modulo-79.md) | H | 14 | 0/14 en redacción o más |
 | 80 | [LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](curriculum/modulos/modulo-80.md) | H | 33 | 0/33 en redacción o más |
 | 81 | [Casos históricos, errores judiciales y crisis](curriculum/modulos/modulo-81.md) | H | 13 | 0/13 en redacción o más |
 | 82 | [Clínica jurídica y expedientes integrales](curriculum/modulos/modulo-82.md) | H | 39 | 0/39 en redacción o más |
 | 83 | [Proyecto final: juicio, recursos, ejecución y actualización](curriculum/modulos/modulo-83.md) | H | 19 | 0/19 en redacción o más |
 | 84 | [Derecho electoral, partidos políticos y participación ciudadana](curriculum/modulos/modulo-84.md) | I | 18 | 0/18 en redacción o más |
-| 85 | [Pueblos indígenas y derecho](curriculum/modulos/modulo-85.md) | I | 15 | 0/15 en redacción o más |
+| 85 | [Pueblos indígenas y derecho](curriculum/modulos/modulo-85.md) | I | 16 | 0/16 en redacción o más |
 | 86 | [Género, no discriminación y violencia contra las mujeres](curriculum/modulos/modulo-86.md) | I | 17 | 0/17 en redacción o más |
-| 87 | [Previsión social y sistema de pensiones](curriculum/modulos/modulo-87.md) | I | 15 | 0/15 en redacción o más |
+| 87 | [Previsión social y sistema de pensiones](curriculum/modulos/modulo-87.md) | I | 16 | 0/16 en redacción o más |
 | 88 | [Fundaciones, corporaciones y organizaciones sin fines de lucro](curriculum/modulos/modulo-88.md) | I | 13 | 0/13 en redacción o más |
 | 89 | [Defensa nacional, derecho militar y justicia militar](curriculum/modulos/modulo-89.md) | I | 14 | 0/14 en redacción o más |
 | 90 | [Pesca, acuicultura, recursos forestales y del mar](curriculum/modulos/modulo-90.md) | I | 15 | 0/15 en redacción o más |

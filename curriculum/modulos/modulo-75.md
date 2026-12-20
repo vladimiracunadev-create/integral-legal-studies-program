@@ -3,9 +3,9 @@
 
 # Módulo 75 · Teoría y estrategia de la prueba
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 75](../../assets/modulos/modulo-75.svg)
 
-**Bloque H · Práctica profesional** · 28 clases (25 de contenido y 3 de cierre) · Clases 1567–1594 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 28 clases (25 de contenido y 3 de cierre) · Clases 1586–1613 · Jurisdicción principal: Chile
 
 [← Módulo 74](modulo-74.md) · [Módulo 76 →](modulo-76.md)
 
@@ -35,39 +35,39 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1567 | Concepto y función de la prueba en el proceso | contenido | planificada |
-| 1568 | Objeto de la prueba y hechos controvertidos | contenido | planificada |
-| 1569 | Carga de la prueba y su distribución | contenido | planificada |
-| 1570 | Sistemas de valoración: prueba legal, libre y sana crítica | contenido | planificada |
-| 1571 | Estándares de prueba en materia civil y penal | contenido | planificada |
-| 1572 | Presunciones, indicios y prueba indirecta | contenido | planificada |
-| 1573 | Prueba documental e instrumentos públicos y privados | contenido | planificada |
-| 1574 | Prueba testimonial y psicología del testimonio | contenido | planificada |
-| 1575 | Confesión y declaración de parte | contenido | planificada |
-| 1576 | Prueba pericial y valoración de informes técnicos | contenido | planificada |
-| 1577 | Inspección personal del tribunal y otros medios | contenido | planificada |
-| 1578 | Prueba ilícita y exclusión de prueba | contenido | planificada |
-| 1579 | Cadena de custodia y conservación de la evidencia | contenido | planificada |
-| 1580 | Prueba electrónica y su incorporación al proceso | contenido | planificada |
-| 1581 | Sesgos cognitivos y errores en la valoración de la prueba | contenido | planificada |
-| 1582 | Diseño de una estrategia probatoria a partir de la teoría del caso | contenido | planificada |
-| 1583 | Consulta con peritos: selección, encargo, comunicaciones y límites | contenido | planificada |
-| 1584 | Revisión crítica de informes periciales y de evidencia forense | contenido | planificada |
-| 1585 | Declaraciones juradas y declaraciones escritas como material probatorio | contenido | planificada |
-| 1586 | Exhibición de documentos, oficios y citación de terceros en el proceso chileno | contenido | planificada |
-| 1587 | Preservación de evidencia y deber de conservación en litigios | contenido | planificada |
-| 1588 | Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial | contenido | planificada |
-| 1589 | Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad | contenido | planificada |
-| 1590 | Líneas de tiempo y mapas de actores en la preparación del caso | contenido | planificada |
-| 1591 | Careo, reconstitución de hechos y diligencias de contrastación de versiones | contenido | planificada |
-| 1592 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1593 | Evaluación aplicada | cierre | planificada |
-| 1594 | Integración y control de vigencia | cierre | planificada |
+| 1586 | Concepto y función de la prueba en el proceso | contenido | planificada |
+| 1587 | Objeto de la prueba y hechos controvertidos | contenido | planificada |
+| 1588 | Carga de la prueba y su distribución | contenido | planificada |
+| 1589 | Sistemas de valoración: prueba legal, libre y sana crítica | contenido | planificada |
+| 1590 | Estándares de prueba en materia civil y penal | contenido | planificada |
+| 1591 | Presunciones, indicios y prueba indirecta | contenido | planificada |
+| 1592 | Prueba documental e instrumentos públicos y privados | contenido | planificada |
+| 1593 | Prueba testimonial y psicología del testimonio | contenido | planificada |
+| 1594 | Confesión y declaración de parte | contenido | planificada |
+| 1595 | Prueba pericial y valoración de informes técnicos | contenido | planificada |
+| 1596 | Inspección personal del tribunal y otros medios | contenido | planificada |
+| 1597 | Prueba ilícita y exclusión de prueba | contenido | planificada |
+| 1598 | Cadena de custodia y conservación de la evidencia | contenido | planificada |
+| 1599 | Prueba electrónica y su incorporación al proceso | contenido | planificada |
+| 1600 | Sesgos cognitivos y errores en la valoración de la prueba | contenido | planificada |
+| 1601 | Diseño de una estrategia probatoria a partir de la teoría del caso | contenido | planificada |
+| 1602 | Consulta con peritos: selección, encargo, comunicaciones y límites | contenido | planificada |
+| 1603 | Revisión crítica de informes periciales y de evidencia forense | contenido | planificada |
+| 1604 | Declaraciones juradas y declaraciones escritas como material probatorio | contenido | planificada |
+| 1605 | Exhibición de documentos, oficios y citación de terceros en el proceso chileno | contenido | planificada |
+| 1606 | Preservación de evidencia y deber de conservación en litigios | contenido | planificada |
+| 1607 | Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial | contenido | planificada |
+| 1608 | Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad | contenido | planificada |
+| 1609 | Líneas de tiempo y mapas de actores en la preparación del caso | contenido | planificada |
+| 1610 | Careo, reconstitución de hechos y diligencias de contrastación de versiones | contenido | planificada |
+| 1611 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1612 | Evaluación aplicada | cierre | planificada |
+| 1613 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1592. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1593, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1611. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1612, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

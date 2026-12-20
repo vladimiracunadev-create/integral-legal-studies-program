@@ -3,9 +3,9 @@
 
 # Módulo 51 · Derecho tributario
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 51](../../assets/modulos/modulo-51.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 1066–1091 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 1070–1095 · Jurisdicción principal: Chile
 
 [← Módulo 50](modulo-50.md) · [Módulo 52 →](modulo-52.md)
 
@@ -35,37 +35,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1066 | Principios constitucionales de la tributación | contenido | planificada |
-| 1067 | Potestad tributaria y fuentes del derecho tributario | contenido | planificada |
-| 1068 | Hecho gravado, obligación tributaria y sujetos | contenido | planificada |
-| 1069 | Interpretación y elusión tributaria | contenido | planificada |
-| 1070 | Norma general antielusión | contenido | planificada |
-| 1071 | Código Tributario: deberes formales del contribuyente | contenido | planificada |
-| 1072 | Servicio de Impuestos Internos: organización y facultades | contenido | planificada |
-| 1073 | Impuesto a la renta: conceptos de renta y de ingreso | contenido | planificada |
-| 1074 | Rentas del capital y primera categoría | contenido | planificada |
-| 1075 | Rentas del trabajo y segunda categoría | contenido | planificada |
-| 1076 | Impuestos finales: global complementario y adicional | contenido | planificada |
-| 1077 | Regímenes de tributación de la empresa | contenido | planificada |
-| 1078 | Impuesto al valor agregado: hecho gravado y crédito fiscal | contenido | planificada |
-| 1079 | Exportaciones y régimen de IVA | contenido | planificada |
-| 1080 | Impuestos a las herencias y donaciones | contenido | planificada |
-| 1081 | Impuestos específicos y contribuciones de bienes raíces | contenido | planificada |
-| 1082 | Tributación municipal: patentes y derechos | contenido | planificada |
-| 1083 | Tributación internacional y convenios para evitar la doble imposición | contenido | planificada |
-| 1084 | Precios de transferencia | contenido | planificada |
-| 1085 | Tributación internacional: residencia, fuente y establecimiento permanente | contenido | planificada |
-| 1086 | Infracciones y delitos tributarios | contenido | planificada |
-| 1087 | Planificación tributaria lícita y cumplimiento | contenido | planificada |
-| 1088 | Impuesto de timbres y estampillas y operaciones de crédito de dinero | contenido | planificada |
-| 1089 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1090 | Evaluación aplicada | cierre | planificada |
-| 1091 | Integración y control de vigencia | cierre | planificada |
+| 1070 | Principios constitucionales de la tributación | contenido | planificada |
+| 1071 | Potestad tributaria y fuentes del derecho tributario | contenido | planificada |
+| 1072 | Hecho gravado, obligación tributaria y sujetos | contenido | planificada |
+| 1073 | Interpretación y elusión tributaria | contenido | planificada |
+| 1074 | Norma general antielusión | contenido | planificada |
+| 1075 | Código Tributario: deberes formales del contribuyente | contenido | planificada |
+| 1076 | Servicio de Impuestos Internos: organización y facultades | contenido | planificada |
+| 1077 | Impuesto a la renta: conceptos de renta y de ingreso | contenido | planificada |
+| 1078 | Rentas del capital y primera categoría | contenido | planificada |
+| 1079 | Rentas del trabajo y segunda categoría | contenido | planificada |
+| 1080 | Impuestos finales: global complementario y adicional | contenido | planificada |
+| 1081 | Regímenes de tributación de la empresa | contenido | planificada |
+| 1082 | Impuesto al valor agregado: hecho gravado y crédito fiscal | contenido | planificada |
+| 1083 | Exportaciones y régimen de IVA | contenido | planificada |
+| 1084 | Impuestos a las herencias y donaciones | contenido | planificada |
+| 1085 | Impuestos específicos y contribuciones de bienes raíces | contenido | planificada |
+| 1086 | Tributación municipal: patentes y derechos | contenido | planificada |
+| 1087 | Tributación internacional y convenios para evitar la doble imposición | contenido | planificada |
+| 1088 | Precios de transferencia | contenido | planificada |
+| 1089 | Tributación internacional: residencia, fuente y establecimiento permanente | contenido | planificada |
+| 1090 | Infracciones y delitos tributarios | contenido | planificada |
+| 1091 | Planificación tributaria lícita y cumplimiento | contenido | planificada |
+| 1092 | Impuesto de timbres y estampillas y operaciones de crédito de dinero | contenido | planificada |
+| 1093 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1094 | Evaluación aplicada | cierre | planificada |
+| 1095 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1089. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1090, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1093. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1094, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

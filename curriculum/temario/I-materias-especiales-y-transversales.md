@@ -3,9 +3,9 @@
 
 # Bloque I · Materias especiales y transversales
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -49,6 +49,7 @@ Prerrequisitos: 09, 10, 66
 - Pluralismo jurídico y jurisdicción indígena comparada
 - Interculturalidad en justicia penal y familiar indígena
 - Peritajes culturales e informes antropológicos en juicio
+- Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui
 
 ## 86 · Género, no discriminación y violencia contra las mujeres
 Objetivo: aplicar la igualdad, la no discriminación y el enfoque de género al análisis jurídico y a la solución de casos.
@@ -83,6 +84,7 @@ Prerrequisitos: 09, 44
 - Seguro de cesantía y fondo solidario
 - Régimen previsional de accidentes del trabajo y enfermedades profesionales
 - Reclamaciones previsionales y litigación ante tribunales
+- Cajas de compensación y crédito social: régimen y fiscalización
 
 ## 88 · Fundaciones, corporaciones y organizaciones sin fines de lucro
 Objetivo: conocer el régimen de las personas jurídicas sin fines de lucro y su gestión jurídica.

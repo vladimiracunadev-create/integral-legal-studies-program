@@ -3,9 +3,9 @@
 
 # Bloque F · Sectores regulados y especiales
 
-**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.003 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.003-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -55,6 +55,7 @@ Prerrequisitos: 13, 14, 57
 - Hidrocarburos: exploración, combustibles y distribución
 - Coordinador Eléctrico Nacional y Comisión Nacional de Energía
 - Energías renovables, servidumbres eléctricas y contratos de suministro
+- Energía nuclear: régimen jurídico, seguridad y autoridad reguladora
 
 ## 59 · Urbanismo, construcción e inmobiliario
 Objetivo: manejar el marco normativo de uso del suelo, edificación y negocios inmobiliarios, incluyendo la protección de compradores.
@@ -91,6 +92,11 @@ Prerrequisitos: 13, 14, 30
 - Salud mental e internación involuntaria
 - Bioética: inicio y final de la vida en el debate jurídico
 - Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias
+- Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario
+- Emergencias y alertas sanitarias: medidas de la autoridad, cuarentenas y control judicial
+- Regulación del tabaco, del alcohol y de las adicciones
+- Medicinas complementarias y terapias alternativas: regulación
+- Muerte, cadáver, cementerios y servicios funerarios: régimen jurídico
 
 ## 61 · Educación, discapacidad, personas mayores y migración
 Objetivo: estudiar la protección jurídica de grupos que requieren regulación especial y de la movilidad humana.
@@ -108,6 +114,8 @@ Prerrequisitos: 13, 14, 15
 - Refugio y protección complementaria
 - Derechos de personas migrantes y debido proceso en procedimientos migratorios
 - Audiencias y procedimientos migratorios: expulsión, reclamo y comparación con el immigration court
+- Educación parvularia, técnico-profesional y educación especial: regulación y fiscalización
+- Financiamiento de la educación: subvención escolar, gratuidad y crédito estudiantil
 
 ## 62 · Propiedad intelectual e industrial
 Objetivo: dominar los regímenes de derecho de autor, marcas, patentes y otras creaciones, con sus procedimientos y su protección.
@@ -153,6 +161,10 @@ Prerrequisitos: 13, 14, 20
 - Secreto de las fuentes periodísticas: alcance y límites
 - Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación
 - Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP)
+- Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización
+- Institucionalidad cultural y fomento de las artes: financiamiento y concursos
+- Actividad audiovisual y cinematográfica: régimen legal
+- Artistas y trabajadores de la cultura: derechos laborales y previsionales
 
 ## 64 · Transporte, marítimo, aeronáutico y espacial
 Objetivo: conocer los regímenes del transporte terrestre, marítimo, aéreo y espacial y sus reglas de responsabilidad.
@@ -167,6 +179,7 @@ Prerrequisitos: 13, 14, 21
 - Transporte aéreo: Convenio de Montreal y derechos del pasajero
 - Seguros del transporte y responsabilidad del porteador
 - Derecho espacial: tratados y responsabilidad internacional
+- Régimen portuario: puertos, empresas portuarias y concesiones
 
 ## 65 · Deporte, alimentos, agricultura y turismo
 Objetivo: analizar regulaciones sectoriales de actividades económicas y sociales con normativa propia.
