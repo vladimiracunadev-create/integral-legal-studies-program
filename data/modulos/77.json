@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo trata de las reglas morales y profesionales que guían a quien ejerce el Derecho. Parte por la pregunta de por qué existe una ética profesional, con sus fundamentos filosóficos, y avanza al Código de Ética del Colegio de Abogados, la probidad, la lealtad y la veracidad ante el tribunal. Se detiene en dos deberes que definen la profesión: el secreto profesional y la gestión de conflictos de interés.\n\nLuego aborda temas prácticos: honorarios y transparencia, publicidad y captación de clientela, responsabilidad disciplinaria, civil y penal del abogado, y dilemas éticos de la práctica. Una parte actual estudia la ética del uso de inteligencia artificial: qué debe declararse, cómo se verifica una cita y qué sanciones pueden surgir por presentar contenido generado sin control. También se estudia el comité de ética y el régimen disciplinario interno de un estudio y el delicado límite entre el deber de callar y el deber de informar.\n\nEl módulo no se limita a enumerar reglas: enseña a tomar decisiones ante situaciones ambiguas, con un método de análisis (hechos, deberes en tensión, alternativas, consecuencias, consulta). Quien lo termina sabe qué hacer cuando un cliente pide algo dudoso, cuando hay un conflicto de intereses o cuando una herramienta de IA arroja una cita que no existe.",
+ "por_que_aqui": "Este módulo sigue al de profesiones jurídicas, que mostró quiénes son los actores, y precede al de gestión del estudio, que organiza el trabajo diario. Va aquí porque cada decisión de gestión, desde cobrar hasta aceptar un cliente, tiene una dimensión ética.\n\nDa por sabidos los roles de jueces, fiscales, defensores y auxiliares, y los principios generales de responsabilidad civil y penal. Se conecta con el bloque penal por los deberes de la defensa y con el de LegalTech por la ética del uso de IA.\n\nHabilita los módulos de clínica jurídica y de proyecto final, donde los dilemas éticos forman parte de la evaluación, y los de persuasión y comunicación, que ponen el límite de la manipulación. Es un módulo que atraviesa toda la práctica, por eso su lugar es temprano en el bloque.",
+ "antes_de_empezar": "No se necesita formación filosófica. Basta con la disposición a discutir casos incómodos y a aceptar que dos deberes valiosos pueden chocar. Se espera haber visto cómo funciona un estudio y cómo se relaciona un abogado con su cliente.\n\nHábitos propios: ante un dilema, escribe qué deberes están en tensión (por ejemplo, confidencialidad y protección de terceros), qué opciones tienes y a quién puedes consultar. Nunca decidas solo un dilema grave si hay un comité o un colega de confianza.\n\nSe citan los códigos y las reglas por su nombre; el contenido exacto de deberes, sanciones y procedimientos se verifica en la fuente oficial al desarrollar la clase. Los casos son FICTICIOS y sin datos personales.",
+ "conceptos_clave": [
+  {
+   "titulo": "Secreto profesional",
+   "texto": "El abogado debe guardar reserva de lo que su cliente le confía. Funciona como la confianza entre paciente y médico: sin ella nadie hablaría con franqueza."
+  },
+  {
+   "titulo": "Conflicto de interés",
+   "texto": "Surge cuando el abogado tiene intereses o deberes que chocan con los de su cliente. Ejemplo FICTICIO: representar a dos socios cuyos intereses se oponen."
+  },
+  {
+   "titulo": "Lealtad y veracidad",
+   "texto": "El abogado es leal al cliente, pero no puede mentir al tribunal ni presentar pruebas falsas. La lealtad tiene límites."
+  },
+  {
+   "titulo": "Control ético",
+   "texto": "Son los mecanismos disciplinarios del gremio y de los tribunales para sancionar faltas, sin perjuicio de la responsabilidad civil o penal."
+  },
+  {
+   "titulo": "Ética de la inteligencia artificial",
+   "texto": "Usar IA no exime de responsabilidad. El abogado debe verificar toda cita, proteger los datos del cliente y declarar su uso cuando corresponda."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que el secreto profesional es absoluto.",
+   "correccion": "Tiene excepciones y límites que la clase analiza, y se verifican en la fuente oficial."
+  },
+  {
+   "error": "Pensar que cobrar sin contrato escrito no genera problemas.",
+   "correccion": "La transparencia en honorarios evita conflictos y es un deber ético."
+  },
+  {
+   "error": "Captar clientes con promesas de resultado.",
+   "correccion": "La publicidad debe ser veraz y no puede prometer lo que no depende del abogado."
+  },
+  {
+   "error": "Presentar una cita generada por IA sin verificarla.",
+   "correccion": "Se comprueba en la fuente oficial; presentar citas inexistentes acarrea sanciones."
+  },
+  {
+   "error": "Ignorar un conflicto de interés porque el cliente no se queja.",
+   "correccion": "El conflicto debe evaluarse antes de aceptar el encargo y, si procede, informarse y manejarse."
+  },
+  {
+   "error": "Resolver solo un dilema grave.",
+   "correccion": "Se recomienda consultar con el comité ético del estudio o con el gremio."
+  }
+ ],
+ "al_terminar": [
+  "explicarás por qué existe una ética profesional y cómo se justifica",
+  "aplicarás los deberes de probidad, lealtad y veracidad a casos prácticos",
+  "distinguirás el secreto profesional de la obligación de informar en casos excepcionales",
+  "detectarás un conflicto de interés y propondrás cómo manejarlo",
+  "explicarás el régimen disciplinario, civil y penal de la abogacía",
+  "usarás herramientas de IA con verificación y trazabilidad",
+  "analizarás un dilema ético con un método ordenado"
+ ],
+ "como_estudiar": "Estudia en tres movimientos: fundamentos y código, deberes concretos (secreto, conflictos, honorarios, publicidad) y responsabilidad. Después de cada clase, resuelve un dilema FICTICIO con el método de análisis del módulo.\n\nEn el laboratorio adversarial toma una respuesta de IA sobre un deber ético y contrástala con la fuente oficial del gremio. La evaluación aplicada plantea un dilema con secreto profesional y riesgo para un tercero; defiende tu decisión por escrito. Mantén una lista de situaciones que te generaron duda y revísala al terminar.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Deberes de los abogados ante los tribunales",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Regulación de la profesión",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Normas vigentes sobre ejercicio profesional",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Probidad en la función pública",
+   "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Transparencia y acceso a la información",
+   "url": "https://www.consejotransparencia.cl"
+  }
+ ]
+}

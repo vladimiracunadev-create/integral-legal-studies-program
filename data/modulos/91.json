@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo enseña a pensar las normas con herramientas de la economía. No sustituye al Derecho, pero ayuda a responder una pregunta práctica: ¿qué conductas provocará esta regla y a qué costo? Parte por los fundamentos del análisis económico del Derecho y por los criterios de eficiencia, el óptimo de Pareto y el criterio de Kaldor-Hicks.\n\nSe estudian después los conceptos centrales: costos de transacción y teorema de Coase, incentivos, riesgo moral y selección adversa, externalidades y bienes públicos, y derechos de propiedad y su asignación. Se aplican al contrato y a la responsabilidad civil, y al delito y la disuasión. La parte final trata de herramientas de política pública: análisis costo-beneficio, evaluación de impacto regulatorio y mejora regulatoria, y diseño de políticas públicas y litigio estratégico.\n\nEl módulo termina con una clase sobre límites éticos y críticas, porque la eficiencia no es el único valor del Derecho. Se usan ejemplos FICTICIOS con números sencillos y ningún dato real. Quien lo estudia aprende a leer una norma con ojos de diseñador: qué problema quiere resolver, qué incentivos crea y qué efectos no previstos puede tener.",
+ "por_que_aqui": "Este módulo viene después de pesca y recursos del mar, que ofrece buenos ejemplos de bienes comunes y de incentivos, y antes de sociología jurídica, con la que dialoga: una mira costos y beneficios, la otra mira prácticas sociales reales. Retoma los módulos de contratos, responsabilidad civil y derecho penal.\n\nDa por sabidos los conceptos básicos de contrato, responsabilidad y sanción. No exige saber economía; se explican los términos con ejemplos.\n\nHabilita el módulo de estadística y razonamiento cuantitativo, que da herramientas para medir efectos, y el de persuasión, donde los argumentos económicos se usan ante autoridades. También ayuda a entender el diseño de regulación en los sectores vistos en el bloque anterior.",
+ "antes_de_empezar": "Se requiere solo aritmética básica. Los ejemplos usan cifras redondas para ver la lógica, no para predecir. Conviene tener curiosidad por preguntas como: ¿por qué se multa a quien contamina, y cuánto debe ser la multa para que no convenga contaminar?\n\nHábitos propios: ante cada norma, escribe el problema que resuelve, quién gana, quién pierde y qué cambia en los incentivos. Pregunta siempre qué evidencia hay de que la norma funciona; no basta que suene razonable.\n\nSi se mencionan normas o políticas chilenas reales, sus datos se verifican en la fuente oficial al desarrollar la clase. Este módulo no presenta cifras oficiales como hechos.",
+ "conceptos_clave": [
+  {
+   "titulo": "Costos de transacción",
+   "texto": "Son los costos de negociar, redactar y vigilar un acuerdo. Si son muy altos, los acuerdos beneficiosos no se hacen; las reglas legales pueden bajarlos."
+  },
+  {
+   "titulo": "Externalidad",
+   "texto": "Es un efecto de una actividad sobre terceros que no se paga. Ejemplo FICTICIO: una fábrica que contamina un río que usan los vecinos."
+  },
+  {
+   "titulo": "Riesgo moral",
+   "texto": "Es el cambio de conducta de quien se siente cubierto: si un seguro paga todo, hay menos cuidado."
+  },
+  {
+   "titulo": "Disuasión",
+   "texto": "Es el efecto de una sanción que desalienta una conducta por su costo esperado, que depende de la probabilidad de ser sancionado y de la gravedad."
+  },
+  {
+   "titulo": "Criterio de Kaldor-Hicks",
+   "texto": "Una medida es eficiente si quienes ganan podrían compensar a quienes pierden, aunque no lo hagan. Es una herramienta de análisis, con críticas."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que eficiente es lo mismo que justo.",
+   "correccion": "La eficiencia es un criterio; la justicia incluye otros valores."
+  },
+  {
+   "error": "Aplicar el análisis económico sin evidencia.",
+   "correccion": "Los modelos se contrastan con datos y con la realidad de las instituciones."
+  },
+  {
+   "error": "Suponer que más sanción siempre reduce el delito.",
+   "correccion": "Importan la probabilidad de detección y otros factores."
+  },
+  {
+   "error": "Ignorar a quienes pierden con una norma.",
+   "correccion": "El análisis costo-beneficio debe identificar costos distribuidos."
+  },
+  {
+   "error": "Confundir mejora regulatoria con desregulación.",
+   "correccion": "Se trata de regular mejor, con evidencia y evaluación."
+  },
+  {
+   "error": "Citar teoremas como si fueran leyes de la naturaleza.",
+   "correccion": "El teorema de Coase tiene supuestos, que la clase detalla."
+  }
+ ],
+ "al_terminar": [
+  "explicarás qué es el análisis económico del Derecho y para qué sirve",
+  "distinguirás los criterios de eficiencia",
+  "aplicarás costos de transacción y teorema de Coase a un caso",
+  "identificarás incentivos, riesgo moral y selección adversa",
+  "analizarás una norma con costo-beneficio y evaluación de impacto",
+  "evaluarás un diseño de política pública",
+  "reconocerás los límites éticos del análisis económico"
+ ],
+ "como_estudiar": "Estudia con ejercicios numéricos simples. Para cada concepto, inventa un ejemplo FICTICIO con dos o tres actores y resuelve quién gana y quién pierde. Luego aplica los conceptos a una norma imaginaria.\n\nEn el laboratorio adversarial toma un argumento económico de IA y busca el supuesto oculto. La evaluación aplicada pide hacer un análisis costo-beneficio de una regla y discutir objeciones. Termina con una lista de preguntas para evaluar cualquier regulación.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Textos de normas y análisis legislativo",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Estadísticas",
+   "descripcion": "Datos oficiales para evaluar políticas",
+   "url": "https://www.ine.gob.cl"
+  },
+  {
+   "nombre": "Fiscalía Nacional Económica",
+   "descripcion": "Competencia y regulación económica",
+   "url": "https://www.fne.gob.cl"
+  },
+  {
+   "nombre": "Tribunal de Defensa de la Libre Competencia",
+   "descripcion": "Aplicación de criterios económicos",
+   "url": "https://www.tdlc.cl"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Control de la Administración",
+   "url": "https://www.contraloria.cl"
+  }
+ ]
+}

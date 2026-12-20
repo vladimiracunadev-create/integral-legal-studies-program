@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo aplica la teoría del delito a los delitos concretos que más aparecen en la práctica. Recorre los bienes jurídicos protegidos por orden: la vida (homicidios, infanticidio, aborto), la integridad corporal (lesiones), la libertad (amenazas, coacciones, secuestro), la libertad e indemnidad sexual, el honor, y la propiedad (robo, hurto, estafa, daños, receptación, abigeato).\n\nLuego pasa a los delitos contra la fe pública y el orden público, los delitos de funcionarios (cohecho, tráfico de influencias, negociación incompatible, enriquecimiento ilícito), los de tránsito y conducción bajo la influencia del alcohol, y los que afectan la seguridad del Estado y el terrorismo. Cierra con delitos contra la administración de justicia, como el falso testimonio, la denuncia calumniosa y el quebrantamiento de condena, y con el maltrato a animales.\n\nEl módulo enseña a identificar, para cada delito, el bien jurídico, el verbo rector, los elementos del tipo, las formas agravadas o atenuadas y las diferencias con delitos parecidos. Los casos son FICTICIOS. Las penas y artículos exactos se verifican en la fuente oficial vigente.",
+ "por_que_aqui": "Requiere los dos módulos anteriores del bloque penal: Ley penal y teoría del delito (las categorías de análisis) y Penas y consecuencias jurídicas (qué ocurre tras la condena). Aquí se usan ambos.\n\nPrepara Procesal penal y Litigación penal, donde se debe probar cada elemento del tipo, y los módulos de delitos económicos, de la empresa y de funcionarios públicos, que profundizan algunos de los delitos aquí presentados. Por eso se ubica al cierre del tramo de fundamentos penales y antes de la investigación y el proceso.",
+ "antes_de_empezar": "Es un módulo extenso, con muchos delitos. No intentes memorizarlos todos de una vez: estudia por familias de bienes jurídicos y compara los parecidos (robo y hurto, estafa y fraude, lesiones y homicidio frustrado).\n\nMantén un tono sobrio. Algunos temas (delitos sexuales, violencia, aborto) son sensibles y se tratan con rigor técnico y respeto. Los ejemplos son FICTICIOS y sin detalles gráficos. Las descripciones típicas y las penas se verifican en la fuente oficial con fecha de consulta, nunca de memoria.",
+ "conceptos_clave": [
+  {
+   "titulo": "Bien jurídico",
+   "texto": "Es el interés que la ley penal protege: la vida, la libertad, la propiedad, la fe pública. Conocerlo ayuda a entender para qué existe cada delito y cómo interpretarlo."
+  },
+  {
+   "titulo": "Tipo penal y verbo rector",
+   "texto": "El tipo describe la conducta prohibida y el verbo rector (matar, apropiarse, falsificar) identifica la acción central. Como la receta FICTICIA de un delito: sin sus ingredientes, no hay tipicidad."
+  },
+  {
+   "titulo": "Delitos parecidos",
+   "texto": "Muchos delitos se distinguen por detalles: el modo, el lugar o la finalidad. Compararlos evita confusiones, por ejemplo entre robo y hurto o entre estafa y apropiación indebida."
+  },
+  {
+   "titulo": "Delitos de funcionarios",
+   "texto": "Son los cometidos por quienes ejercen una función pública o contra la administración. Protegen la probidad y la confianza en el Estado."
+  },
+  {
+   "titulo": "Delitos contra la administración de justicia",
+   "texto": "Protegen el funcionamiento del sistema: falso testimonio, denuncia calumniosa y quebrantamiento. Su sanción busca preservar la verdad en el proceso."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Estudiar delitos como una lista aislada",
+   "correccion": "Se entienden mejor agrupándolos por bien jurídico y comparándolos."
+  },
+  {
+   "error": "Confundir robo con hurto",
+   "correccion": "Se diferencian por el medio empleado y otros elementos del tipo."
+  },
+  {
+   "error": "Dar por cierta una pena de memoria",
+   "correccion": "Las penas se verifican en la fuente oficial vigente."
+  },
+  {
+   "error": "Ignorar las agravantes especiales",
+   "correccion": "Muchos delitos las tienen y cambian la pena."
+  },
+  {
+   "error": "Creer que cualquier engaño es estafa",
+   "correccion": "Se requieren los elementos del tipo, no basta con una mentira."
+  },
+  {
+   "error": "Tratar con ligereza los temas sensibles",
+   "correccion": "Se aborda con rigor y sin detalles gráficos, con casos FICTICIOS."
+  }
+ ],
+ "al_terminar": [
+  "Identificarás el bien jurídico y los elementos de cada delito estudiado.",
+  "Distinguirás delitos parecidos por sus elementos diferenciadores.",
+  "Analizarás un caso ficticio y elegirás la figura penal aplicable.",
+  "Reconocerás delitos contra la libertad, la propiedad y la fe pública.",
+  "Comprenderás los delitos de funcionarios y contra la administración de justicia.",
+  "Explicarás las agravantes y atenuantes específicas de ciertos delitos.",
+  "Sabrás dónde verificar el texto vigente de cada delito."
+ ],
+ "como_estudiar": "Arma fichas de delito con cinco campos: bien jurídico, verbo rector, elementos, diferencia con el más parecido y agravantes. Hazlas por familias: vida, integridad, libertad, sexualidad, honor, propiedad, fe pública, funcionarios y administración de justicia.\n\nResuelve casos FICTICIOS breves de calificación: «¿robo o hurto?», «¿estafa o incumplimiento de contrato?», «¿lesiones o amenazas?». Usa el laboratorio para esos ejercicios y la evaluación de cierre para comprobar que distingues los delitos. Para el texto vigente, consulta la fuente oficial y anota la fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Penal y leyes penales especiales con texto actualizado.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Ministerio Público · Fiscalía de Chile",
+   "descripcion": "Persecución penal y estadística oficial.",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Sentencias y tribunales penales.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa penal y garantías.",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Peritajes médico-legales ligados a ciertos delitos.",
+   "url": "https://www.sml.gob.cl"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "El módulo estudia recursos naturales que tienen valor económico y que el Estado regula con cuidado: el agua, los minerales y la energía. Comienza con la idea de bienes nacionales de uso público y el dominio del Estado sobre los recursos. Luego estudia el agua: dominio público, derechos de aprovechamiento, su constitución, tramitación y regularización, las organizaciones de usuarios, la Dirección General de Aguas, los conflictos por extracción y caudales ecológicos, y los servicios sanitarios.\n\nLa segunda parte aborda la minería: concesión minera, pertenencia, amparo, dominio minero, exploración y explotación, contratos mineros, pequeña minería y seguridad, cierre de faenas y pasivos ambientales, y el debate regulatorio sobre litio y minerales estratégicos.\n\nLa tercera parte trata de energía: régimen eléctrico con generación, transmisión y distribución; hidrocarburos; el Coordinador Eléctrico Nacional y la Comisión Nacional de Energía; energías renovables, servidumbres y contratos de suministro; y energía nuclear con su régimen de seguridad radiológica.\n\nEn todos los casos hay una pregunta común: quién es dueño, quién puede usar y bajo qué condiciones. Se responde con ejemplos FICTICIOS de un proyecto agrícola, minero o solar.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Derecho ambiental. Se ubica después del marco ambiental porque cada actividad que aquí se estudia, como explotar una mina o instalar una central, debe pasar por los controles ambientales. Las concesiones y permisos son actos administrativos, por eso se parte desde la base administrativa.\n\nEs complemento de Urbanismo, construcción e inmobiliario, que regula el territorio; de Pesca, acuicultura, recursos forestales y del mar, que trata otros recursos; y de Pueblos indígenas y derecho, porque muchos proyectos afectan tierras y aguas indígenas. También se conecta con Derecho tributario por regalías y patentes, y con Libre competencia por el mercado eléctrico.\n\nEn la ruta de infraestructura y recursos naturales, es el módulo que une propiedad, concesión y regulación.",
+ "antes_de_empezar": "Hay que tener claro qué es un bien de dominio público y qué es una concesión. No se necesitan conocimientos de hidrología, geología ni ingeniería eléctrica. Se explican los términos con analogías, como pensar en un derecho de agua como una cuota sobre un río compartido.\n\nHábito útil: ante cada recurso, responde quién es el dueño, quién otorga derechos, cómo se pierden y quién fiscaliza. El régimen de aguas y de minería ha tenido reformas, por lo que cada regla concreta se verifica en la norma vigente. Los casos son FICTICIOS.",
+ "conceptos_clave": [
+  {
+   "titulo": "Dominio público y derecho de aprovechamiento",
+   "texto": "El agua es un bien nacional de uso público, pero una persona puede tener un derecho para usarla. Se parece a una licencia sobre un recurso común: no se es dueño del río, sino de un derecho de uso."
+  },
+  {
+   "titulo": "Concesión minera",
+   "texto": "El Estado conserva el dominio de los minerales, pero otorga a particulares el derecho exclusivo de explorarlos o explotarlos. Para mantenerlo existen obligaciones, como el pago de patentes."
+  },
+  {
+   "titulo": "Cierre de faenas y pasivos ambientales",
+   "texto": "Una mina debe prever su cierre. Los pasivos son daños que quedan después de la actividad; planificar su manejo evita que los pague la comunidad."
+  },
+  {
+   "titulo": "Sistema eléctrico",
+   "texto": "Se divide en generar, transportar y distribuir electricidad, cada etapa con reglas propias. Coordinar el sistema permite que el suministro llegue sin cortes."
+  },
+  {
+   "titulo": "Servidumbres",
+   "texto": "Son derechos para pasar líneas, cañerías o caminos por terrenos ajenos. Permiten que los proyectos se conecten, pero exigen compensación y procedimiento."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que tener un derecho de agua es ser dueño del agua.",
+   "correccion": "Se tiene un derecho de uso en las condiciones del título."
+  },
+  {
+   "error": "Pensar que una concesión minera es propiedad plena del mineral.",
+   "correccion": "Es un derecho con su régimen propio, y el dominio del Estado persiste."
+  },
+  {
+   "error": "Suponer que un proyecto energético no pasa por evaluación ambiental.",
+   "correccion": "Puede requerirla según sus características."
+  },
+  {
+   "error": "Confundir regulación sanitaria con derechos de agua.",
+   "correccion": "Los servicios sanitarios son una concesión de servicio público distinta."
+  },
+  {
+   "error": "Creer que el litio está regulado como cualquier mineral.",
+   "correccion": "Hay un debate regulatorio y regímenes especiales; se verifica en la fuente."
+  },
+  {
+   "error": "Olvidar los pasivos al cierre.",
+   "correccion": "La responsabilidad no termina con el cese de la actividad."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar el dominio del Estado sobre los recursos naturales y la categoría de bienes nacionales de uso público.",
+  "Podrás describir cómo se constituye y regulariza un derecho de aguas y cómo se organiza su gestión.",
+  "Podrás analizar un conflicto FICTICIO por extracción y caudal ecológico.",
+  "Podrás explicar la concesión minera y sus obligaciones.",
+  "Podrás reconocer las responsabilidades de cierre de faenas.",
+  "Podrás describir el régimen eléctrico y los roles de sus organismos.",
+  "Podrás distinguir los regímenes de hidrocarburos, energías renovables y energía nuclear."
+ ],
+ "como_estudiar": "Estudia por recurso: agua, minería, energía. Para cada uno, completa una ficha con dominio, título, organismo, obligaciones y causas de término. Con un caso FICTICIO de un proyecto minero con uso de agua y energía, une las fichas y detecta conflictos.\n\nEn el laboratorio adversarial busca errores como confundir dominio con derecho de uso o citar reformas sin comprobarlas. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada requisito.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Servicio de Evaluación Ambiental",
+   "descripcion": "Evaluación de proyectos mineros, energéticos y de uso de agua.",
+   "url": "https://www.sea.gob.cl"
+  },
+  {
+   "nombre": "Superintendencia del Medio Ambiente",
+   "descripcion": "Fiscalización ambiental de actividades extractivas.",
+   "url": "https://portal.sma.gob.cl"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Control de actos de la autoridad en materia de recursos.",
+   "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  }
+ ]
+}

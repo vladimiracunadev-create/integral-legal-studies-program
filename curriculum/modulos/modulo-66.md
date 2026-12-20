@@ -24,6 +24,123 @@
 
 comprender los órganos y mecanismos de la Organización de las Naciones Unidas y su efecto en el ordenamiento chileno.
 
+## 📖 De qué trata
+
+Recorre el sistema de protección de derechos humanos de las Naciones Unidas: sus principales tratados, los comités que los vigilan, los mecanismos de denuncia y la forma en que Chile los incorpora y rinde cuentas. Sirve para saber a qué órgano acudir y con qué efecto, y cómo se usa este sistema en causas de interés público.
+
+Este módulo explica cómo el mundo protege los derechos humanos a través de las Naciones Unidas. Parte por la pregunta más básica, qué son los derechos humanos y por qué se dicen universales, y avanza hacia las herramientas concretas: los grandes pactos, las convenciones sobre temas específicos, los comités que vigilan su cumplimiento y los caminos que tiene una persona para denunciar una violación.
+
+Primero se estudia el origen histórico, desde la Declaración Universal posterior a la Segunda Guerra Mundial, y los dos pactos que la desarrollaron: uno de derechos civiles y políticos y otro de derechos económicos, sociales y culturales. Luego se comparan las convenciones sobre tortura, discriminación racial, mujer, niñez, migrantes, refugiados, apátridas y personas con discapacidad. La segunda parte pasa a los mecanismos: los comités de tratados, sus observaciones generales, las comunicaciones individuales, el Consejo de Derechos Humanos con su examen periódico universal, y los relatores especiales.
+
+La tercera parte baja a la práctica chilena: cómo se incorporan los tratados al Derecho interno, cómo lee un abogado los informes periódicos de Chile y las recomendaciones recibidas, qué dicen los principios sobre empresas y derechos humanos y cómo funciona la litigación estratégica de interés público. Una clase final compara con el sistema europeo y otros regionales. Quien termina sabe a qué órgano acudir, con qué efecto y con qué límites, sin confundir una recomendación con una sentencia.
+
+![Recorrido de las clases del módulo 66](../../assets/modulos/modulo-66-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo inaugura el bloque internacional y comparado. Antes que el sistema interamericano, que se estudia en el módulo siguiente, conviene conocer el sistema universal, porque es el marco general en el que los regionales se ubican y del que toman muchos conceptos. Aquí se aprende el vocabulario común: tratado, comité, observación general, examen periódico, dictamen.
+
+Da por sabidas las nociones de Derecho constitucional sobre derechos fundamentales y la idea de jerarquía de normas. No supone haber estudiado Derecho internacional público, aunque el módulo sobre derecho internacional público y tratados, que viene después, profundiza lo que aquí solo se usa: cómo se celebra, se interpreta y se termina un tratado.
+
+Habilita tres cosas: leer con criterio el sistema interamericano, entender cómo Chile responde ante organismos internacionales, y preparar causas de interés público en las que se combinan vías internas e internacionales. Por eso va primero: sin el mapa universal, los sistemas regionales parecen piezas sueltas.
+
+## 🧰 Antes de empezar
+
+Conviene saber qué es un derecho fundamental y cómo se protege dentro de un país, por ejemplo mediante acciones constitucionales. No se necesita dominar historia ni inglés, aunque muchos documentos de la ONU están también en español en sus sitios oficiales.
+
+El hábito más útil en este módulo es distinguir con cuidado el tipo de acto internacional que se está leyendo: un tratado obliga, una observación general interpreta, una recomendación orienta, un dictamen individual tiene un valor propio que se discute. Anota siempre de qué clase de documento se trata antes de citarlo.
+
+Otro hábito: nunca atribuyas a un tratado lo que no dice. Cada vez que una clase mencione una regla de incorporación en Chile o el estado de ratificación de un tratado, se verifica en la fuente oficial al desarrollar la clase, con fecha de consulta.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1361 · Concepto y fundamentos de los derechos humanos** — Explica en lenguaje simple qué son los derechos humanos, en qué se fundan y por qué se dicen universales. Sirve de base para todo el módulo.
+- **1362 · Origen histórico y la Declaración Universal de Derechos Humanos** — Cuenta cómo surgió el sistema de derechos humanos tras la Segunda Guerra Mundial y qué significó la Declaración Universal, para entender su valor y sus límites.
+- **1363 · Pacto Internacional de Derechos Civiles y Políticos** — Explica qué derechos de libertad y participación protege este pacto y cómo se vigila su cumplimiento. Sirve para identificar qué derecho se invoca en un caso.
+- **1364 · Pacto Internacional de Derechos Económicos, Sociales y Culturales** — Describe los derechos a la salud, la educación, el trabajo y la vivienda en este pacto y su cumplimiento progresivo. Enseña a distinguir obligaciones inmediatas de graduales.
+- **1365 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez** — Compara las convenciones especializadas contra la tortura, la discriminación racial, la discriminación de la mujer y por los derechos de la niñez. Sirve para elegir el tratado que corresponde.
+- **1366 · Protección internacional de personas migrantes, refugiadas y apátridas** — Explica qué protección internacional tienen quienes migran, piden refugio o carecen de nacionalidad, y cómo se diferencian esas categorías. Es base para casos con personas extranjeras.
+- **1367 · Convención sobre los Derechos de las Personas con Discapacidad: sistema universal** — Presenta cómo este tratado cambió la forma de entender la discapacidad, pasando de la caridad a los derechos, y qué ajustes exige a los Estados.
+- **1368 · Comités de tratados y observaciones generales** — Explica qué son los comités que vigilan cada tratado y qué valor tienen sus observaciones generales, que interpretan los derechos. Sirve para citarlas con prudencia.
+- **1369 · Comunicaciones individuales ante los comités** — Enseña cómo una persona puede denunciar ante un comité la violación de un derecho, qué requisitos exige y qué efecto tiene su dictamen.
+- **1370 · Consejo de Derechos Humanos y examen periódico universal** — Describe el Consejo de Derechos Humanos y el examen periódico, en que cada Estado es revisado por los demás. Sirve para entender la presión política internacional.
+- **1371 · Procedimientos especiales y relatores temáticos** — Explica quiénes son los relatores y los expertos independientes, qué informes producen y cómo se usan para documentar problemas de derechos humanos.
+- **1372 · Empresas y derechos humanos: principios rectores y debida diligencia** — Presenta los estándares que piden a las empresas respetar los derechos humanos y hacer una evaluación de riesgos. Enseña a distinguir deberes de las empresas de deberes del Estado.
+- **1373 · Incorporación de tratados de derechos humanos en Chile** — Explica por qué y cómo los tratados de derechos humanos se incorporan al Derecho chileno y qué dice la Constitución sobre ellos. Se verifica en la fuente oficial al desarrollar la clase.
+- **1374 · Informes periódicos de Chile y recomendaciones de los órganos** — Enseña a leer los informes que Chile presenta y las recomendaciones que recibe de los órganos internacionales, y cómo se usan en la práctica profesional.
+- **1375 · Litigación estratégica de derechos humanos y causas de interés público** — Explica qué es litigar estratégicamente para cambiar una situación general y no solo un caso, y cómo se eligen casos, aliados y vías. Incluye límites éticos.
+- **1376 · Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias** — Compara con el sistema europeo y otros sistemas regionales, y enseña cómo se prepara un caso y una audiencia ante un tribunal regional de derechos humanos.
+- **1377 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1378 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1379 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Universalidad
+
+Los derechos humanos se atribuyen a toda persona por ser persona, no por pertenecer a un país. Es como la regla de que a todo paciente se le debe atender con dignidad sin importar de dónde venga: la regla no depende de la nacionalidad.
+
+### Obligaciones inmediatas y progresivas
+
+Algunos derechos exigen cumplimiento inmediato, como no torturar; otros, como la vivienda, se logran de modo gradual con el máximo de recursos disponibles. Distinguirlos evita decir que el Estado 'incumplió' por no haber logrado todo de golpe.
+
+### Comités y observaciones generales
+
+Cada gran tratado tiene un comité de personas expertas que vigila su cumplimiento y publica interpretaciones. Su peso es persuasivo e interpretativo; se citan con prudencia, indicando qué comité y qué documento.
+
+### Comunicación individual
+
+Es la denuncia de una persona ante un comité por una violación, tras agotar los recursos internos, cuando el Estado aceptó ese mecanismo. Ejemplo FICTICIO: una persona sin respuesta de los tribunales de su país acude al comité del tratado correspondiente.
+
+### Examen periódico universal
+
+Es una revisión en que los Estados evalúan entre sí la situación de derechos humanos de cada país. Funciona como una auditoría entre pares: produce recomendaciones, no sentencias.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Tratar toda recomendación internacional como si fuera una sentencia obligatoria. | Se distingue entre tratado, dictamen, observación general y recomendación; cada uno tiene un valor distinto y se cita como tal. |
+| Creer que todos los derechos humanos se exigen igual y al mismo tiempo. | Hay obligaciones inmediatas y obligaciones de cumplimiento progresivo; hay que identificar cuál es la que se invoca. |
+| Confundir el sistema universal con el interamericano. | Son sistemas distintos, con órganos distintos; el universal es de la ONU y el interamericano de la OEA, y se estudia en otro módulo. |
+| Olvidar el agotamiento de los recursos internos. | Para acudir a un comité se exigen requisitos, entre ellos haber intentado las vías internas; la clase enseña a revisarlos antes. |
+| Afirmar que Chile obedece un tratado sin revisar cómo se incorporó. | Se verifica el procedimiento de incorporación y la vigencia en la fuente oficial al desarrollar la clase. |
+| Usar la litigación estratégica como si fuera cualquier demanda. | Busca cambiar una situación general; exige elegir bien el caso, los aliados y respetar los límites éticos y los intereses de la persona afectada. |
+
+## ✅ Al terminar podrás
+
+- explicarás qué son los derechos humanos y por qué se dicen universales
+- distinguirás los dos grandes pactos y las convenciones temáticas, y elegirás el tratado aplicable a un caso
+- diferenciarás el valor de un tratado, una observación general, un dictamen y una recomendación
+- describirás cómo una persona presenta una comunicación individual ante un comité y qué efecto tiene
+- leerás los informes de Chile y las recomendaciones recibidas con sentido crítico
+- explicarás cómo se incorporan los tratados de derechos humanos al Derecho chileno
+- reconocerás los límites y las posibilidades de la litigación estratégica de interés público
+
+## 📚 Cómo estudiar el módulo
+
+Haz el módulo en tres vueltas. Primera: fundamentos, historia y pactos, con un cuadro que compare derechos civiles y derechos sociales. Segunda: convenciones temáticas, comités y mecanismos de denuncia, con una tabla que diga quién vigila qué y qué efecto tiene su decisión. Tercera: Chile, empresas, litigación estratégica y sistemas regionales.
+
+Para cada clase redacta un caso FICTICIO de cinco líneas y decide qué tratado y qué órgano corresponden. En el laboratorio adversarial pide a una IA que cite una observación general y comprueba si existe en el sitio oficial; si no aparece, descártala. La evaluación aplicada propone una situación con migrantes o con una empresa: justifica la vía elegida. Cierra con la lista de documentos que debes revisar por vigencia.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Tratados, comités, examen periódico y relatores |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Estado de los tratados ratificados por Chile |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes y seguimiento de recomendaciones en Chile |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto de la Constitución y de los tratados vigentes |
+| [Organización de los Estados Americanos](https://www.oas.org) | Contraste con el sistema regional |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

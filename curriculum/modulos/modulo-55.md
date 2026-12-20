@@ -24,6 +24,115 @@
 
 Analizar el contrato de seguro, su regulación y los conflictos que genera.
 
+## 📖 De qué trata
+
+Presenta el seguro como contrato que traslada un riesgo: elementos, póliza, interés, prima, deberes de las partes, tipos de seguros, siniestro e indemnización, y el papel de los intermediarios y de los supervisores.
+
+El seguro es un contrato muy cotidiano y a la vez muy técnico: se paga una prima para que, si ocurre un riesgo, otra persona compense el daño. Este módulo parte por sus elementos y su clasificación y sigue con la póliza, el riesgo asegurable y la declaración del riesgo, el interés asegurable y la prima. Explica las obligaciones del asegurado, como informar con veracidad y evitar agravar el riesgo, y las del asegurador, como pagar cuando corresponde.
+
+La segunda parte distingue los grandes grupos: seguros de daños, donde se indemniza una pérdida, y seguros de personas, donde se paga una suma por un hecho como el fallecimiento o una enfermedad. Se detiene en el seguro de responsabilidad civil, que protege al asegurado cuando causa daño a un tercero.
+
+La tercera parte sigue el siniestro: aviso, liquidación y pago de la indemnización, con la figura de los liquidadores. También presenta a corredores, liquidadores y la supervisión de las aseguradoras, y los seguros obligatorios.
+
+Todo se ilustra con casos FICTICIOS cotidianos: un incendio en una tienda, un accidente de un vehículo, un reclamo por cobertura. Quien lo estudia aprende a leer una póliza con atención a exclusiones y a defender tanto a quien asegura como a quien reclama.
+
+![Recorrido de las clases del módulo 55](../../assets/modulos/modulo-55-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+El módulo requiere Obligaciones y Contratos civiles. Un seguro es un contrato con reglas especiales, y para entenderlas hace falta conocer la buena fe, el riesgo, la prestación y el incumplimiento. Por eso viene después de esos módulos.
+
+Se conecta con Responsabilidad civil contractual y extracontractual, porque el seguro de responsabilidad cubre lo que esa responsabilidad genera; con Banca, mercado de valores y fintech, que comparte regulación del sector; con Transporte, marítimo, aeronáutico y espacial, por los seguros del transporte; y con Salud y con Derecho del trabajo, por los seguros de personas y los de accidentes. También se vincula con Libre competencia y protección del consumidor.
+
+En la ruta de derecho de empresa y consumo, es el módulo que enseña a ver el riesgo como objeto de contrato.
+
+## 🧰 Antes de empezar
+
+Basta con entender qué es un contrato y una obligación. No se necesitan cálculos actuariales. Conviene traer una póliza FICTICIA o un modelo y leerlo con lápiz: marca qué cubre, qué excluye, qué debe declarar quien asegura y qué plazos tiene.
+
+Hábito útil: ante cada caso pregunta si el riesgo estaba cubierto, si se informó bien y si el siniestro fue avisado a tiempo. Los plazos y las reglas concretas se verifican en la norma vigente y en la Comisión para el Mercado Financiero, que supervisa a las aseguradoras.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1154 · Contrato de seguro: elementos y clasificación** — Explica qué es un seguro, qué elementos lo componen y cómo se clasifican.
+- **1155 · Póliza, riesgo asegurable y declaración del riesgo** — Describe qué contiene la póliza, qué riesgos se aseguran y por qué importa declararlos bien.
+- **1156 · Interés asegurable y prima** — Explica por qué quien contrata un seguro debe tener un interés en el bien o la persona asegurada y qué es la prima.
+- **1157 · Obligaciones del asegurado y del asegurador** — Describe los deberes de cada parte, como informar, pagar y cumplir.
+- **1158 · Seguros de daños y seguros de personas** — Distingue los seguros que cubren bienes de los que cubren personas.
+- **1159 · Seguro de responsabilidad civil** — Explica cómo un seguro puede cubrir los daños que el asegurado cause a terceros y qué límites y exclusiones suelen existir.
+- **1160 · Siniestro, liquidación y pago de indemnización** — Enseña cómo se avisa un siniestro, cómo se liquida y cómo se paga.
+- **1161 · Corredores, liquidadores y supervisión de aseguradoras** — Presenta el papel de corredores y liquidadores y de la autoridad que vigila a las aseguradoras.
+- **1162 · Seguros obligatorios y liquidadores de siniestros** — Explica qué seguros son obligatorios, quiénes los exigen y cómo se liquidan los siniestros.
+- **1163 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1164 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1165 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Riesgo y prima
+
+El riesgo es un evento futuro e incierto; la prima es el precio de cubrirlo. Es como un fondo común: muchas personas pagan un poco para que unas pocas, afectadas por el evento, sean compensadas.
+
+### Declaración del riesgo
+
+Quien contrata debe informar con veracidad lo que influye en el riesgo. Ocultar un dato relevante, como una enfermedad previa, puede afectar la cobertura.
+
+### Interés asegurable
+
+Solo puede asegurarse lo que se tiene interés legítimo en proteger. Nadie puede asegurar un bien ajeno sin relación, porque se convertiría en una apuesta.
+
+### Indemnización
+
+En seguros de daños, la indemnización no puede enriquecer al asegurado: cubre la pérdida real hasta el límite del seguro. En seguros de personas, la lógica es distinta.
+
+### Siniestro y liquidación
+
+Ocurrido el evento, se avisa, se investiga, se liquida y se paga. Los liquidadores evalúan el daño con reglas y criterios técnicos; su informe puede discutirse.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que toda póliza cubre todo. | Cada póliza define cobertura y exclusiones; se lee antes de contratar. |
+| Pensar que no declarar un detalle nunca importa. | La omisión o falsedad puede afectar la cobertura según su relevancia. |
+| Confundir seguro de daños con seguro de personas. | La indemnización y el interés asegurable funcionan de modo distinto. |
+| Asumir que el liquidador decide por sí solo el pago. | Emite un informe; hay vías para objetarlo. |
+| Creer que los seguros obligatorios son iguales a los voluntarios. | Tienen regulación y cobertura propias. |
+| Dejar pasar los plazos de aviso. | Avisar tarde puede traer consecuencias; se verifica el plazo aplicable. |
+
+## ✅ Al terminar podrás
+
+- Podrás explicar los elementos del contrato de seguro y clasificar los seguros.
+- Podrás leer una póliza FICTICIA e identificar cobertura, exclusiones y deberes.
+- Podrás explicar la declaración del riesgo y el interés asegurable.
+- Podrás distinguir seguros de daños y de personas.
+- Podrás describir el seguro de responsabilidad civil y su relación con la responsabilidad del asegurado.
+- Podrás seguir el proceso de un siniestro hasta el pago.
+- Podrás reconocer el papel de corredores, liquidadores y supervisores.
+
+## 📚 Cómo estudiar el módulo
+
+Estudia primero el contrato y sus elementos, luego los tipos de seguros y al final el siniestro y los intermediarios. Con una póliza FICTICIA, subraya en tres colores: cobertura, exclusión y obligación. Después reconstruye un siniestro simple desde el aviso hasta el pago.
+
+En el laboratorio adversarial, busca errores como no revisar exclusiones o confundir tipos de seguro, y desconfía de las respuestas de IA sobre cobertura. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial las reglas y los plazos.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Supervisión de aseguradoras y corredores, y normas del sector. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Reclamos y derechos del consumidor de seguros. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 19 · Obligaciones](modulo-19.md)

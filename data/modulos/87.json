@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo explica cómo una sociedad protege a las personas frente a la vejez, la enfermedad, la invalidez, la muerte y la cesantía. Parte por los principios y fuentes de la seguridad social y por la evolución histórica de la previsión en Chile, para entender por qué el sistema es como es. Luego presenta el sistema de capitalización individual, las administradoras de fondos y la Superintendencia de Pensiones y los órganos de fiscalización.\n\nSe estudian las prestaciones una por una: pensión de vejez con sus requisitos y modalidades, pensión de invalidez y evaluación de la capacidad de trabajo, pensiones de sobrevivencia y beneficiarios, y el pilar solidario con la pensión garantizada universal. A ellas se suman la salud previsional (Fonasa, isapres y garantías explícitas), el seguro de cesantía y su fondo solidario, y el régimen de accidentes del trabajo y enfermedades profesionales.\n\nEl módulo cierra con las vías de reclamación y litigación ante tribunales, las cajas de compensación y el crédito social, y las asignaciones y subsidios familiares. Se explican las reglas con ejemplos FICTICIOS y se remite a la fuente oficial para montos, porcentajes y requisitos, que cambian con las reformas. Quien lo termina puede orientar a una persona sobre qué beneficio le corresponde y ante quién reclamar.",
+ "por_que_aqui": "Este módulo sigue a los de género e indígenas, y retoma el derecho laboral del bloque de empresa y trabajo, porque la previsión nace de la relación laboral y de las cotizaciones. También se apoya en el derecho de la salud y en el derecho administrativo, por la fiscalización de superintendencias.\n\nDa por sabidos el contrato de trabajo, el concepto de cotización y la organización de la Administración. No exige conocimientos de cálculo actuarial.\n\nHabilita los módulos de análisis económico del Derecho, que estudia incentivos y diseño de sistemas, y de sociología jurídica, que mira las brechas entre norma y práctica. Su lugar se explica porque las brechas de género y de informalidad laboral tienen efecto directo en las pensiones, y conviene haberlas visto antes.",
+ "antes_de_empezar": "Es útil saber qué es una cotización y tener una idea de cómo se calcula una remuneración. No se necesitan matemáticas avanzadas. Se usan ejemplos FICTICIOS con cifras redondas, y se aclara que los valores reales cambian y se consultan siempre en la fuente oficial.\n\nHábitos propios: antes de afirmar un requisito o un monto, anota la fecha de consulta y el organismo que lo informa; separa lo que la ley garantiza de lo que depende de los ahorros individuales; y no prometas montos a nadie.\n\nNo se citan números de leyes, porcentajes ni plazos de memoria. La IA nunca es fuente; todo dato se contrasta con el sitio de la superintendencia, del ente previsional o del Congreso.",
+ "conceptos_clave": [
+  {
+   "titulo": "Capitalización individual",
+   "texto": "Cada persona ahorra en su cuenta y su pensión depende de lo acumulado y de su rentabilidad. Es como una alcancía personal, a diferencia de un fondo común."
+  },
+  {
+   "titulo": "Pilar solidario",
+   "texto": "Es el apoyo del Estado a quienes no alcanzan una pensión suficiente. Complementa el ahorro individual."
+  },
+  {
+   "titulo": "Pensión de invalidez",
+   "texto": "Se otorga cuando una comisión médica evalúa una pérdida de capacidad de trabajo. Ejemplo FICTICIO: una trabajadora sufre una enfermedad que reduce su capacidad y solicita evaluación."
+  },
+  {
+   "titulo": "Beneficiarios de sobrevivencia",
+   "texto": "Son las personas que reciben pensión cuando fallece quien cotizaba, por ejemplo el cónyuge o los hijos, según los requisitos legales."
+  },
+  {
+   "titulo": "Seguro de cesantía",
+   "texto": "Es una protección económica temporal por pérdida del empleo, con una cuenta individual y un fondo solidario."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que las pensiones dependen solo del Estado.",
+   "correccion": "En el sistema chileno se combinan ahorro individual y apoyo solidario."
+  },
+  {
+   "error": "Confundir salud previsional con seguro de accidentes del trabajo.",
+   "correccion": "Tienen financiamiento, prestaciones y órganos distintos."
+  },
+  {
+   "error": "Pensar que cualquier reclamo previsional va directo a un tribunal.",
+   "correccion": "Hay etapas administrativas previas, que se verifican en la fuente."
+  },
+  {
+   "error": "Prometer un monto de pensión.",
+   "correccion": "Depende de variables como ahorro, rentabilidad y expectativa de vida; se simula y no se promete."
+  },
+  {
+   "error": "Ignorar a los beneficiarios de pensión de sobrevivencia.",
+   "correccion": "Hay reglas específicas por tipo de beneficiario y requisitos."
+  },
+  {
+   "error": "Usar cifras antiguas.",
+   "correccion": "Los montos y requisitos se actualizan; se consulta la fuente con fecha."
+  }
+ ],
+ "al_terminar": [
+  "explicarás los principios de la seguridad social",
+  "describirás la evolución del sistema previsional chileno",
+  "distinguirás las pensiones de vejez, invalidez y sobrevivencia",
+  "identificarás el papel del pilar solidario",
+  "explicarás cómo funcionan la salud previsional y el seguro de cesantía",
+  "reconocerás el régimen de accidentes del trabajo y enfermedades profesionales",
+  "guiarás un reclamo previsional ante los organismos competentes"
+ ],
+ "como_estudiar": "Sigue el ciclo de vida de una persona FICTICIA: empieza a trabajar, cotiza, se enferma, pierde su empleo, se accidenta, se jubila, fallece. En cada etapa identifica qué prestación se activa y qué organismo la administra. Eso entrega un panorama ordenado.\n\nLuego estudia las instituciones y las reclamaciones. En el laboratorio adversarial detecta errores de una IA sobre requisitos y montos y verifícalos en la fuente. La evaluación aplicada pide orientar a una persona con trayectoria laboral discontinua. Cierra con la lista de datos que debes revisar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Superintendencia de Pensiones",
+   "descripcion": "Fiscalización del sistema de pensiones",
+   "url": "https://www.spensiones.cl"
+  },
+  {
+   "nombre": "Superintendencia de Seguridad Social",
+   "descripcion": "Accidentes del trabajo y seguridad social",
+   "url": "https://www.suseso.cl"
+  },
+  {
+   "nombre": "Superintendencia de Salud",
+   "descripcion": "Salud previsional, Fonasa e isapres",
+   "url": "https://www.supersalud.gob.cl"
+  },
+  {
+   "nombre": "Dirección del Trabajo",
+   "descripcion": "Relaciones laborales y cotizaciones",
+   "url": "https://www.dt.gob.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto vigente de normas previsionales",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

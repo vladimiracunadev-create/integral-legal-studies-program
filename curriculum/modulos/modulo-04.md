@@ -24,6 +24,116 @@
 
 construir y evaluar razonamientos jurídicos con rigor lógico y argumentativo.
 
+## 📖 De qué trata
+
+Este módulo enseña a razonar con claridad en Derecho. Parte de las proposiciones y los enunciados normativos, sigue con el razonamiento deductivo e inductivo y el silogismo jurídico, y estudia los conflictos entre normas y los criterios para resolverlos. Luego revisa los argumentos jurídicos clásicos, la justificación de una decisión, las falacias y la refutación. Sirve para escribir y hablar con orden, y para detectar errores propios y ajenos.
+
+Este módulo enseña a razonar con orden. Un buen abogado no solo conoce normas: sabe construir un argumento que se sostenga y detectar uno que no. El módulo parte de lo más pequeño, qué es una proposición, un término y un enunciado normativo, y de la diferencia entre decir cómo son las cosas y decir cómo deben ser.
+
+Luego presenta la herramienta central de la aplicación del Derecho: el silogismo jurídico y la subsunción, es decir, comprobar que un hecho concreto cabe en el supuesto de una norma. Con eso se abordan los choques entre normas (antinomias) y los criterios con que se resuelven, y se revisan los argumentos habituales del discurso jurídico: de autoridad, sistemático, teleológico y otros.
+
+La segunda parte se dedica a la estructura de un argumento (premisas, conclusión, apoyo) y a las falacias propias del discurso jurídico y forense, esos errores que suenan convincentes pero no prueban nada. El módulo termina con un problema real de la práctica: cómo argumentar cuando la ley calla. Sirve a quien redacta escritos, litiga, asesora o estudia, porque convierte la intuición en método.
+
+![Recorrido de las clases del módulo 04](../../assets/modulos/modulo-04-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Se ubica tras la Introducción al Derecho, de la que toma la idea de norma, supuesto de hecho y consecuencia, y la de interpretación. También se beneficia de lo visto en Filosofía y teoría del Derecho, pero no lo exige para empezar.
+
+Prepara de forma directa los módulos de Lenguaje jurídico, de Investigación jurídica y, más adelante, todas las áreas procesales y de práctica, donde se redactan escritos y se sostienen alegatos. Está antes de las materias sustantivas porque razonar bien es una destreza transversal: se aplica igual en civil, penal o administrativo, y conviene adquirirla antes de que los casos se vuelvan complejos.
+
+## 🧰 Antes de empezar
+
+No se necesita matemática ni lógica formal previa. Se necesita paciencia para descomponer frases en partes y escribir cada paso en lugar de saltar a la conclusión. Practica con textos que no son jurídicos: una nota de opinión, una publicidad, una discusión cotidiana. Es más fácil detectar una falacia ajena que la propia.
+
+Un hábito útil: cada vez que leas un argumento, subraya la conclusión y pregunta «¿qué premisas la sostienen y son verdaderas?». Ten presente que una conclusión puede ser cierta con un mal argumento, y que un argumento correcto puede partir de premisas falsas. Las citas de normas o fallos usadas como ejemplo se verifican en fuente oficial al desarrollar cada clase.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0053 · Proposiciones, términos y enunciados normativos** — Distingue proposiciones verdaderas o falsas de enunciados que mandan o prohíben, y enseña a identificar el tipo de frase que se tiene delante. Sirve para no mezclar descripción y mandato.
+- **0054 · Razonamiento deductivo e inductivo** — Compara el razonamiento que va de lo general a lo particular con el que generaliza desde casos. Enseña a saber qué grado de seguridad ofrece cada uno.
+- **0055 · El silogismo jurídico y la subsunción** — Explica cómo se aplica una norma general a un caso concreto con la forma de un silogismo y cuáles son sus límites. Se practica con ejemplos FICTICIOS.
+- **0056 · Lógica de las normas y conflictos normativos** — Presenta la lógica de los mandatos, permisos y prohibiciones y cómo se detectan contradicciones entre normas. Sirve como base para el módulo de antinomias.
+- **0057 · Criterios de resolución de antinomias** — Explica los criterios clásicos para elegir qué norma aplicar cuando dos chocan: jerarquía, especialidad y temporalidad. Enseña a usarlos en un orden razonado.
+- **0058 · Argumentos jurídicos clásicos: analogía, a contrario y a fortiori** — Enseña tres argumentos tradicionales de razonamiento jurídico, cuándo sirven y cuándo no. Sirve para entender cómo se justifica una solución cuando no hay norma expresa.
+- **0059 · Argumento de autoridad, sistemático y teleológico** — Explica los argumentos que se apoyan en una autoridad, en el conjunto del sistema o en la finalidad de la norma. Enseña a distinguir si el apoyo es sólido o solo aparente.
+- **0060 · Justificación interna y externa de la decisión** — Distingue entre que la conclusión se siga de las premisas y que las premisas sean aceptables. Sirve para revisar sentencias y escritos con criterio.
+- **0061 · Estructura de un argumento: premisas, conclusión y supuestos** — Enseña a dibujar la estructura de un argumento y a sacar a la luz los supuestos que no se dicen. Es la base para analizar textos y preparar un escrito.
+- **0062 · Falacias formales y falacias informales frecuentes** — Presenta falacias frecuentes y cómo reconocerlas, con ejemplos FICTICIOS de la vida cotidiana. Sirve para detectar razonamientos que parecen válidos y no lo son.
+- **0063 · Falacias propias del discurso jurídico y forense** — Muestra errores de razonamiento típicos de escritos, alegatos y debates, como apelar a la compasión o desviar el tema. Sirve para evitar caer en ellos y para señalarlos con respeto.
+- **0064 · Contraargumentación y refutación en el debate jurídico** — Enseña a responder a un argumento ajeno atacando sus premisas o sus pasos y no a la persona. Sirve para preparar un debate o un escrito de réplica.
+- **0065 · Argumentar ante una laguna: construir la regla aplicable y justificarla** — Enseña qué hacer cuando no hay norma aplicable: proponer una regla, apoyarla en las fuentes disponibles y justificarla con claridad. Se verifica el texto oficial de las normas consultadas.
+- **0066 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0067 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0068 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Silogismo jurídico y subsunción
+
+Es el razonamiento básico de aplicación: la norma general es la premisa mayor, el hecho concreto la menor y la consecuencia la conclusión. Ejemplo FICTICIO: «quien estaciona en zona prohibida paga multa; Ana estacionó allí; Ana paga multa». La clave está en comprobar que el hecho realmente cabe en el supuesto.
+
+### Antinomia
+
+Aparece cuando dos normas ordenan cosas incompatibles para el mismo caso. Se resuelve con criterios como jerarquía, especialidad y temporalidad. Como dos carteles contradictorios en la misma puerta: hay que decidir cuál manda.
+
+### Estructura de un argumento
+
+Un argumento tiene premisas, una conclusión y a veces un respaldo o una objeción anticipada. Separar cada pieza permite revisarlas una por una y ver dónde falla.
+
+### Falacia
+
+Es un razonamiento que parece válido pero no lo es. Por ejemplo, atacar a la persona en vez de su argumento, o decir que algo es cierto porque «siempre se ha hecho así». En el foro abundan porque persuaden aunque no prueben.
+
+### Argumentar ante una laguna
+
+Cuando no hay norma expresa, se justifica una solución con analogía, principios generales o el sentido del sistema. Lo importante es explicar por qué ese camino es legítimo y no arbitrario.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Confundir verdad con validez | Un argumento es válido si la conclusión se sigue de las premisas; que las premisas sean verdaderas es otra revisión. |
+| Aplicar el silogismo sin revisar el hecho | La subsunción exige probar que el hecho existió y encaja en el supuesto. Sin eso, la conclusión queda en el aire. |
+| Resolver una antinomia por gusto | Hay criterios ordenados: jerarquía, especialidad y temporalidad. Elegir sin explicar el criterio es arbitrario. |
+| Creer que el argumento de autoridad siempre es falaz | Invocar una fuente respetable es válido si es pertinente y verificable. Es falaz cuando reemplaza las razones. |
+| Atacar a la persona en vez de la tesis | Desacreditar a quien argumenta no refuta su argumento. Hay que responder a las razones. |
+| Usar la analogía sin límite | No toda materia la admite; en algunas ramas está restringida. Antes hay que comprobar que procede. |
+
+## ✅ Al terminar podrás
+
+- Distinguirás enunciados descriptivos de normativos y los reconocerás en una norma.
+- Armarás un silogismo jurídico completo a partir de un caso ficticio.
+- Resolverás una antinomia aplicando el criterio adecuado y justificándolo.
+- Reconocerás argumentos de autoridad, sistemático y teleológico en un texto.
+- Descompondrás un argumento en premisas y conclusión y evaluarás cada una.
+- Detectarás al menos diez falacias forenses y propondrás cómo responderlas.
+- Construirás un argumento razonado ante una laguna.
+
+## 📚 Cómo estudiar el módulo
+
+Sigue el orden de las clases, que va de lo pequeño a lo complejo. Después de cada clase escribe tres ejemplos propios: uno jurídico FICTICIO, uno cotidiano y uno tomado de una columna de opinión.
+
+Reserva una sesión completa para falacias: lleva un cuaderno de «falacias vistas» con la frase original, el tipo de falacia y una respuesta correcta. En el laboratorio practica el análisis de argumentos breves, marcando premisas y conclusión; en la evaluación de cierre comprueba que puedes explicar sin apuntes el silogismo, las antinomias y el protocolo ante una laguna. Si un ejemplo menciona una norma real, consúltala en la Biblioteca del Congreso y anota la fecha.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto oficial de normas para comprobar supuestos y consecuencias. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias y decisiones como ejemplo de razonamiento aplicado. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Razonamiento sobre antinomias y supremacía de la Constitución. |
+| [Senado de la República](https://www.senado.cl) | Información del proceso legislativo y sus fundamentos. |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Biblioteca con recursos de apoyo para el estudio. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque A](../bloques/A/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

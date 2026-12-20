@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import comun as c
 import glosarios  # noqa: E402
 import catalogo  # noqa: E402
+import bloques  # noqa: E402
 
 R = c.RAIZ
 INI, FIN = "<!-- cabecera:inicio -->", "<!-- cabecera:fin -->"
@@ -227,6 +228,7 @@ def modulo(n, area, clases, mods, estados, rm):
         previos = "\n".join(f"- [Módulo {x:02d} · {mods[x - 1][1]}](modulo-{x:02d}.md)" for x in m["prereqs"])
     else:
         previos = "Ninguno."
+    explic = bloques.texto_modulo(n, clases)
     return f"""# Módulo {n:02d} · {area}
 
 ![Módulo {n:02d}](../../assets/modulos/modulo-{n:02d}.svg)
@@ -239,6 +241,7 @@ def modulo(n, area, clases, mods, estados, rm):
 
 {m['objetivo']}
 
+{explic}
 ## 🧩 Prerrequisitos
 
 {previos}
@@ -361,6 +364,11 @@ def main(revisar=False):
         escribir(R / "docs" / "MATRIZ_TRAZABILIDAD.md", catalogo.trazabilidad_md(regs) + catalogo.requisitos_md())
         escribir(R / "docs" / "GLOSARIO_BILINGUE.md", catalogo.bilingue_md(regs))
         escribir(R / "data" / "catalogo" / "catalogo.csv", catalogo.csv_texto(regs))
+    for ruta, texto in bloques.paginas(filas).items():
+        escribir(ruta, texto)
+    for ruta, texto in {**bloques.figuras(filas), **bloques.figuras_modulos(filas)}.items():
+        escribir(ruta, texto)
+    reemplazar_bloque(R / "README.md", "bloques", bloques.tabla_readme(filas, c.leer_temario()[1]))
     terminos, vocab = glosarios.cargar()
     escribir(R / "docs" / "GLOSARIO.md", glosarios.indice_md(terminos, vocab))
     escribir(R / "docs" / "GLOSARIO_SIMPLE.md", glosarios.simple_md(terminos))

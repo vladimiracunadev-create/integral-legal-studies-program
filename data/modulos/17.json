@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo abre el Derecho civil con dos preguntas básicas: quién es sujeto de derechos y qué cosas pueden ser objeto de ellos. Parte con el Código Civil chileno, su estructura y su espíritu, y con el comienzo de la existencia de la persona natural, desde la concepción hasta la muerte, incluyendo las reglas especiales sobre las personas por nacer.\n\nDespués recorre los atributos de la personalidad: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio, y la distinción entre capacidad de goce y de ejercicio, con sus incapacidades absolutas y relativas. Una sección se dedica a las personas jurídicas, en particular corporaciones y fundaciones y su régimen de constitución y funcionamiento.\n\nLa segunda parte trata de los bienes: corporales e incorporales, muebles e inmuebles, y las demás clasificaciones, y del patrimonio con sus características. Es el módulo que da el vocabulario al resto del Derecho privado: casi todo contrato, herencia o juicio civil supone saber de quién se habla y sobre qué cosa recae.",
+ "por_que_aqui": "Es el primer módulo del bloque de Derecho privado y se apoya en Introducción al Derecho (fuentes y jerarquía) e Historia del Derecho (tradición romano-civil y codificación). Allí se explica de dónde viene el Código Civil, aquí se empieza a usarlo.\n\nHabilita casi todo lo que sigue: Acto jurídico, Obligaciones, Contratos, Derechos reales, Familia y Sucesiones suponen que ya sabes qué es una persona, una incapacidad, un bien y un patrimonio. Por eso es el primero del bloque, antes de las demás materias civiles.",
+ "antes_de_empezar": "No necesitas experiencia previa. Conviene tener a mano una copia actualizada del Código Civil en la fuente oficial, para ver su orden y estilo, aunque no se te pedirá memorizar artículos. Aprende a leer el índice como un mapa.\n\nHaz el hábito de separar tres cosas que se confunden: la persona (quién), el bien (sobre qué) y el patrimonio (el conjunto). Los ejemplos son FICTICIOS y las normas se verifican en la fuente oficial vigente con fecha de consulta, en lugar de repetirlas de memoria.",
+ "conceptos_clave": [
+  {
+   "titulo": "Persona natural y persona jurídica",
+   "texto": "La natural es el ser humano; la jurídica es una organización a la que el Derecho reconoce como sujeto propio, como una fundación o una corporación. Una asociación FICTICIA de vecinos puede tener derechos y deudas distintas de las de sus miembros."
+  },
+  {
+   "titulo": "Capacidad de goce y de ejercicio",
+   "texto": "La primera es poder ser titular de derechos; la segunda, poder ejercerlos por sí mismo. Un niño tiene capacidad de goce pero necesita un representante para ejercer ciertos actos."
+  },
+  {
+   "titulo": "Atributos de la personalidad",
+   "texto": "Son rasgos jurídicos inseparables de la persona: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio. Permiten identificarla e imputarle derechos y deberes."
+  },
+  {
+   "titulo": "Clasificación de los bienes",
+   "texto": "Se agrupan en corporales e incorporales, muebles e inmuebles y otras categorías. La clasificación importa porque cada tipo tiene reglas distintas de transferencia, prueba y protección."
+  },
+  {
+   "titulo": "Patrimonio",
+   "texto": "Es el conjunto de derechos y obligaciones apreciables en dinero de una persona. Funciona como una bolsa que responde por sus deudas."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir capacidad con personalidad",
+   "correccion": "Toda persona tiene personalidad; la capacidad de ejercicio puede estar limitada."
+  },
+  {
+   "error": "Pensar que un incapaz no puede tener derechos",
+   "correccion": "Los tiene, pero actúa mediante representante o autorización según el caso."
+  },
+  {
+   "error": "Creer que las personas jurídicas son lo mismo que sus miembros",
+   "correccion": "Tienen patrimonio y responsabilidad propios."
+  },
+  {
+   "error": "Clasificar bienes solo por su apariencia",
+   "correccion": "La clasificación depende de la naturaleza y de la ley, no solo de si algo se ve o se toca."
+  },
+  {
+   "error": "Confundir patrimonio con bienes",
+   "correccion": "El patrimonio incluye también las deudas y obligaciones."
+  },
+  {
+   "error": "Citar un artículo del Código sin revisar su versión actual",
+   "correccion": "Se verifica en la fuente oficial con fecha de consulta."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás la estructura y finalidad del Código Civil chileno.",
+  "Determinarás cuándo empieza y termina la existencia de la persona natural.",
+  "Distinguirás atributos de la personalidad y capacidad de goce y de ejercicio.",
+  "Clasificarás un caso de incapacidad como absoluta o relativa.",
+  "Explicarás qué son las corporaciones y fundaciones y cómo se constituyen.",
+  "Clasificarás bienes y aplicarás la noción de patrimonio a un caso ficticio."
+ ],
+ "como_estudiar": "Haz un cuadro con las clases de incapacidad y quién actúa por cada incapaz. Luego arma un segundo cuadro con la clasificación de bienes y un ejemplo FICTICIO de cada tipo (un reloj, una deuda por cobrar, un terreno).\n\nResuelve ejercicios cortos: «Una niña inventada hereda un bien; ¿quién la representa?», «Una fundación imaginaria compra un inmueble; ¿qué se necesita?». En el laboratorio repetirás estos casos con corrección guiada, y la evaluación de cierre comprobará que distingues persona, bien y patrimonio. Para cualquier cita de norma, usa la Biblioteca del Congreso y anota la fecha.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Civil y normas conexas con texto actualizado.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Servicio de Registro Civil e Identificación",
+   "descripcion": "Registro de estado civil e inscripción de personas.",
+   "url": "https://www.registrocivil.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Información institucional sobre personas jurídicas sin fines de lucro.",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Aplicación judicial de las reglas civiles.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de normas civiles.",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo explica cómo el Derecho trata la igualdad entre mujeres y hombres, la no discriminación y la violencia de género. Parte por los conceptos de igualdad formal y sustantiva, las categorías sospechosas y la discriminación indirecta, y por la distinción entre sexo y género y cómo el Derecho construye la diferencia. Sigue con la perspectiva de género en el razonamiento judicial y con los estereotipos y sesgos que pueden afectar las decisiones.\n\nSe estudian los dos grandes tratados: la convención sobre eliminación de la discriminación contra la mujer y la Convención de Belém do Pará, con su idea de debida diligencia reforzada. Luego se recorre la violencia de género: sus tipos y ámbitos, la violencia en la pareja y las medidas de protección, el femicidio, el tratamiento penal de la violencia sexual y el acoso sexual y laboral. Aparecen los derechos sexuales y reproductivos y la diversidad sexual, la identidad de género y el reconocimiento legal.\n\nEl módulo cierra con la institucionalidad de género y las políticas públicas de igualdad. Se enseña con lenguaje preciso y respetuoso, con casos FICTICIOS, sin datos personales, y con la regla de verificar todo dato legal en la fuente oficial al desarrollar cada clase.",
+ "por_que_aqui": "Este módulo sigue a los de derecho electoral y de pueblos indígenas, y comparte con ellos la preocupación por la igualdad y la participación. Retoma los tratados de derechos humanos universal e interamericano, que ya dieron los estándares sobre discriminación de la mujer y violencia, y los aplica a Chile.\n\nDa por sabidos los derechos fundamentales, el principio de igualdad y las nociones de responsabilidad penal y civil. No exige formación en estudios de género.\n\nHabilita los módulos de previsión social, donde reaparecen las brechas de género en pensiones, y de sociología jurídica, que analiza la eficacia social de las normas. También conecta con ética y con persuasión, por el cuidado en el trato con víctimas y el lenguaje claro.",
+ "antes_de_empezar": "Conviene llegar con apertura y con un manejo cuidadoso del lenguaje. Algunos temas, como la violencia sexual o el femicidio, son duros; se tratan con rigor técnico y respeto, sin detalles gráficos ni casos reales.\n\nHábitos propios: distinguir siempre el hecho de la categoría jurídica; no atribuir a una persona una intención sin prueba; y usar el lenguaje que respeta la dignidad de las víctimas y de las personas con identidades diversas. Los ejemplos son FICTICIOS.\n\nLas reglas sobre medidas de protección, tipos penales y reconocimiento legal se verifican en la fuente oficial al desarrollar la clase. No se mencionan números de normas.",
+ "conceptos_clave": [
+  {
+   "titulo": "Igualdad sustantiva",
+   "texto": "No basta tratar a todos igual; a veces hay que tratar de modo distinto para corregir desventajas. Es como dar una rampa a quien no puede subir escaleras."
+  },
+  {
+   "titulo": "Categoría sospechosa",
+   "texto": "Es un criterio como el sexo o el origen que, si se usa para distinguir, exige una justificación muy fuerte. Ejemplo FICTICIO: una oferta de trabajo que pide un sexo sin motivo objetivo."
+  },
+  {
+   "titulo": "Discriminación indirecta",
+   "texto": "Ocurre cuando una regla neutral perjudica a un grupo sin razón. Se detecta por sus efectos."
+  },
+  {
+   "titulo": "Debida diligencia reforzada",
+   "texto": "El Estado debe prevenir, investigar y sancionar la violencia contra la mujer con especial cuidado."
+  },
+  {
+   "titulo": "Perspectiva de género",
+   "texto": "Es el método de analizar un caso preguntándose si hay estereotipos o desigualdades que afectan a las personas involucradas."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir igualdad con trato idéntico.",
+   "correccion": "La igualdad sustantiva puede exigir medidas distintas."
+  },
+  {
+   "error": "Creer que la violencia de género es solo física.",
+   "correccion": "Hay violencia psicológica, económica, sexual y simbólica, en distintos ámbitos."
+  },
+  {
+   "error": "Pensar que la perspectiva de género favorece a una parte.",
+   "correccion": "Es un método de análisis que busca decidir sin estereotipos."
+  },
+  {
+   "error": "Mezclar acoso sexual con acoso laboral.",
+   "correccion": "Tienen elementos y consecuencias propios, aunque a veces se superponen."
+  },
+  {
+   "error": "Ignorar las medidas de protección en la violencia de pareja.",
+   "correccion": "Son herramientas urgentes con requisitos y procedimiento propios."
+  },
+  {
+   "error": "Usar lenguaje inexacto sobre identidad de género.",
+   "correccion": "Se usan los términos jurídicos y respetuosos que la norma y la doctrina emplean."
+  }
+ ],
+ "al_terminar": [
+  "distinguirás igualdad formal y sustantiva y reconocerás discriminaciones directas e indirectas",
+  "aplicarás la perspectiva de género a un caso FICTICIO",
+  "explicarás los tratados sobre discriminación y violencia contra la mujer",
+  "identificarás los tipos de violencia de género y los ámbitos en que ocurren",
+  "describirás las medidas de protección y el tratamiento penal de ciertas conductas",
+  "explicarás el marco sobre acoso, derechos reproductivos y diversidad sexual",
+  "reconocerás la institucionalidad y las políticas de igualdad"
+ ],
+ "como_estudiar": "Estudia en tres tramos: conceptos y sesgos, tratados y estándares, y violencia con sus respuestas jurídicas. En cada tramo, resuelve un caso FICTICIO preguntándote: ¿qué estereotipo puede aparecer, qué norma aplica y qué fuente verifico?\n\nEn el laboratorio adversarial revisa una argumentación de IA sobre discriminación y busca generalizaciones y errores. La evaluación aplicada pide analizar un caso de violencia en la pareja con medidas de protección. Al cierre, anota las normas que debes verificar por vigencia, sobre todo las que se reforman con frecuencia.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto vigente de normas sobre igualdad y violencia",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
+   "descripcion": "Convención sobre discriminación de la mujer y comité",
+   "url": "https://www.ohchr.org"
+  },
+  {
+   "nombre": "Organización de los Estados Americanos",
+   "descripcion": "Convención de Belém do Pará y su seguimiento",
+   "url": "https://www.oas.org"
+  },
+  {
+   "nombre": "Ministerio Público",
+   "descripcion": "Atención a víctimas y persecución penal",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Informes sobre derechos de las mujeres",
+   "url": "https://www.indh.cl"
+  }
+ ]
+}

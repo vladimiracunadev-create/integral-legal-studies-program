@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo es el cierre del programa: un proyecto que integra todo lo aprendido. Se lleva un caso FICTICIO completo, desde la definición del caso y el plan de trabajo hasta la discusión y la prueba, la sentencia y el análisis de su motivación, los recursos, el cumplimiento y la ejecución.\n\nSe agregan las dimensiones profesionales: análisis ético y de gestión del caso, informe de actualización normativa y jurisprudencial, verificación de fuentes con declaración del uso de IA, presentación oral del proyecto, evaluación de pares y plan de mejora. Algunas clases miran la etapa posterior a la sentencia: decidir con el cliente si se recurre, transacciones y acuerdos posteriores, plan de ejecución con investigación de bienes y control del cumplimiento de sentencias y acuerdos con hitos y recordatorios.\n\nEl módulo termina con el portafolio profesional y la planificación de la carrera jurídica. A diferencia de los demás, aquí el producto es un trabajo propio y verificable. La meta es demostrar, con un proyecto ordenado, que se sabe plantear un caso, sostenerlo con fuentes, defenderlo en audiencia, revisar su resultado y cuidar el cumplimiento.",
+ "por_que_aqui": "Es el último módulo del bloque de práctica profesional, que viene del de clínica jurídica y de todos los anteriores. Si la clínica enseña las partes, el proyecto final exige armarlas en un solo producto coherente y evaluable.\n\nDa por sabido todo el recorrido: escritura, oratoria, prueba, ética, gestión, tecnología y simulaciones. Cada decisión del proyecto debe poder justificarse con lo aprendido.\n\nHabilita el paso a las materias especiales y transversales del bloque siguiente, que se estudian con la mentalidad de aplicar y de verificar. Para quien ya terminó el programa, es también el punto de partida de una práctica de actualización permanente.",
+ "antes_de_empezar": "Antes de empezar, reúne el portafolio de los módulos anteriores: escritos, fichas, rúbricas y evaluaciones. Sirven como insumo. No se necesita tema nuevo; se necesita orden.\n\nHábitos propios: poner fechas intermedias de entrega, verificar cada cita al escribirla, no al final, y registrar el uso de IA desde el primer día. Pide a un compañero que revise tu proyecto con una lista de control antes de entregarlo.\n\nTodo el caso es FICTICIO y sin datos personales. Las normas citadas se verifican en la fuente oficial, con fecha de consulta, y las que no se puedan verificar se marcan como PENDIENTE DE VERIFICAR.",
+ "conceptos_clave": [
+  {
+   "titulo": "Plan de trabajo",
+   "texto": "Es el calendario con hitos y responsables del proyecto. Evita dejar todo para el final."
+  },
+  {
+   "titulo": "Motivación de la sentencia",
+   "texto": "Es el razonamiento por el cual el tribunal decide. Analizarla permite fundar un recurso con precisión."
+  },
+  {
+   "titulo": "Ejecución de la sentencia",
+   "texto": "Es la etapa en que se hace cumplir lo ordenado. Ejemplo FICTICIO: se ubican bienes del deudor y se solicitan medidas para pagar la condena."
+  },
+  {
+   "titulo": "Informe de actualización",
+   "texto": "Es el documento que revisa qué cambió en normas y jurisprudencia desde el inicio del caso y qué efecto tiene en la estrategia."
+  },
+  {
+   "titulo": "Portafolio profesional",
+   "texto": "Es el conjunto de trabajos que muestran tu competencia. Se acompaña de una reflexión sobre tus fortalezas y tu plan de mejora."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Armar el proyecto con casos reales.",
+   "correccion": "Se usa un caso FICTICIO; los datos personales y expedientes reales están excluidos."
+  },
+  {
+   "error": "Dejar la verificación de fuentes para el final.",
+   "correccion": "Se verifica cada cita al incorporarla y se anota la fecha de consulta."
+  },
+  {
+   "error": "Presentar un recurso sin analizar la motivación de la sentencia.",
+   "correccion": "El recurso se funda en los puntos concretos de la motivación."
+  },
+  {
+   "error": "Olvidar la ejecución.",
+   "correccion": "Ganar no basta si no se cumple; se planifica la ejecución desde temprano."
+  },
+  {
+   "error": "No declarar el uso de IA.",
+   "correccion": "El uso de IA se declara y se documenta; la IA no es fuente."
+  },
+  {
+   "error": "Ignorar la evaluación de pares.",
+   "correccion": "La retroalimentación mejora el producto y forma criterio."
+  }
+ ],
+ "al_terminar": [
+  "definirás un caso FICTICIO completo con plan de trabajo",
+  "desarrollarás la discusión y la prueba con coherencia",
+  "analizarás una sentencia y fundarás un recurso",
+  "planificarás la ejecución y el control del cumplimiento",
+  "actualizarás normas y jurisprudencia con fuentes verificadas",
+  "presentarás el proyecto oralmente y recibirás evaluación de pares",
+  "construirás un portafolio y un plan de carrera"
+ ],
+ "como_estudiar": "Divide el proyecto en seis entregas: definición y plan, discusión y prueba, sentencia, recursos, ejecución y cierre profesional. Cada una con fecha propia. Usa las rúbricas de la clínica para autoevaluarte antes de cada entrega.\n\nEn el laboratorio adversarial, somete el proyecto completo a una revisión crítica, buscando citas dudosas, saltos lógicos y errores de plazo. La evaluación aplicada es la presentación oral. Reserva tiempo para la actualización normativa y la declaración de uso de IA; son requisitos del proyecto.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Sentencias y plataformas de tramitación",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Actualización normativa",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación de normas nuevas",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas de justicia y ejecución",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Criterios sobre actuación pública",
+   "url": "https://www.contraloria.cl"
+  }
+ ]
+}

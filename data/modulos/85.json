@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo estudia cómo el Derecho reconoce y protege a los pueblos indígenas. Parte por el reconocimiento constitucional y legal de los pueblos originarios, el convenio de la Organización Internacional del Trabajo sobre pueblos indígenas, la declaración de las Naciones Unidas y la jurisprudencia interamericana, que dan el marco de derechos.\n\nLuego baja a la institucionalidad en Chile, con la Corporación Nacional de Desarrollo Indígena, las tierras indígenas, las comunidades y su protección registral, y las aguas y territorios. Se detiene en un derecho central: la consulta previa, libre e informada, con su contenido y procedimiento. Se estudian el derecho propio y la costumbre indígena como fuente, el pluralismo jurídico y la jurisdicción indígena en perspectiva comparada, la interculturalidad en la justicia penal y de familia y los peritajes culturales e informes antropológicos.\n\nUna clase final trata el régimen jurídico especial de Rapa Nui y los derechos del pueblo rapanui. El objetivo es entender que no se trata solo de un grupo con derechos individuales, sino de pueblos con derechos colectivos sobre su cultura, su territorio y su forma de decidir. Se evita el lenguaje condescendiente y se cita siempre fuente oficial.",
+ "por_que_aqui": "Este módulo viene después del de derecho electoral, del que retoma la participación política, y entronca con los módulos de derechos humanos del sistema universal y del interamericano, que dieron los estándares sobre pueblos indígenas. Es un caso en que los tratados internacionales cambian la práctica interna.\n\nDa por sabidos los principios constitucionales, la propiedad, la organización del Estado y las nociones de debido proceso. No exige conocimientos de antropología.\n\nHabilita el estudio de módulos vecinos como el de pesca y recursos del mar, por los espacios costeros marinos de pueblos originarios, el de género y no discriminación, y el de sociología jurídica. Se coloca aquí para que las ideas de interculturalidad y de derechos colectivos se vean con herramientas ya adquiridas.",
+ "antes_de_empezar": "Conviene tener una idea de qué son los derechos colectivos frente a los individuales, y del funcionamiento de un registro de propiedad. No se necesita conocer culturas particulares; el módulo trabaja con ejemplos FICTICIOS y remite a las fuentes oficiales.\n\nHábitos propios: no generalizar sobre «los indígenas» como si fueran uno; cada pueblo tiene historia, lengua e instituciones propias. Usa las denominaciones oficiales y respeta las formas en que cada pueblo se nombra.\n\nTodo dato sobre reconocimiento, tierras, aguas o consulta se verifica en la fuente oficial al desarrollar la clase. No se cita norma por número ni se afirman hechos que no se puedan comprobar.",
+ "conceptos_clave": [
+  {
+   "titulo": "Derechos colectivos",
+   "texto": "Son derechos que pertenecen al pueblo como grupo, por ejemplo sobre su cultura o su territorio. No se reducen a la suma de derechos individuales."
+  },
+  {
+   "titulo": "Consulta previa, libre e informada",
+   "texto": "Es el deber del Estado de consultar a los pueblos antes de adoptar medidas que los afecten directamente. Ejemplo FICTICIO: antes de un proyecto en un territorio, se abre un proceso de diálogo de buena fe."
+  },
+  {
+   "titulo": "Pluralismo jurídico",
+   "texto": "Es la coexistencia de más de un orden normativo en un territorio, por ejemplo el derecho estatal y el derecho propio de un pueblo."
+  },
+  {
+   "titulo": "Peritaje cultural",
+   "texto": "Es un informe que explica al tribunal prácticas y significados de una cultura para entender una conducta o un conflicto."
+  },
+  {
+   "titulo": "Régimen especial de Rapa Nui",
+   "texto": "Es un estatuto propio para el territorio y el pueblo rapanui, con reglas particulares sobre tierras, migración y gobierno."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Tratar a los pueblos indígenas como un solo grupo homogéneo.",
+   "correccion": "Cada pueblo tiene instituciones y derechos propios."
+  },
+  {
+   "error": "Creer que la consulta es solo informar.",
+   "correccion": "Debe ser de buena fe, con la finalidad de llegar a acuerdo o consentimiento, según el caso."
+  },
+  {
+   "error": "Pensar que la costumbre indígena siempre prevalece sobre la ley estatal.",
+   "correccion": "Se estudia en qué casos se reconoce y con qué límites."
+  },
+  {
+   "error": "Confundir la protección registral con la propiedad común.",
+   "correccion": "Hay reglas especiales de inscripción y de uso de tierras indígenas."
+  },
+  {
+   "error": "Aplicar normas de derecho penal sin considerar la interculturalidad.",
+   "correccion": "Se evalúan aspectos culturales y peritajes."
+  },
+  {
+   "error": "Citar jurisprudencia interamericana sin comprobar el caso.",
+   "correccion": "Se identifica el caso en la fuente oficial de la Corte."
+  }
+ ],
+ "al_terminar": [
+  "explicarás cómo se reconocen los pueblos originarios en el Derecho chileno",
+  "aplicarás los estándares del convenio de la Organización Internacional del Trabajo y de la declaración de la ONU",
+  "distinguirás tierras, aguas y territorios en el régimen indígena",
+  "describirás el procedimiento de consulta previa y sus requisitos",
+  "reconocerás el valor del derecho propio y de los peritajes culturales",
+  "entenderás el régimen especial de Rapa Nui",
+  "argumentarás con respeto y con fuentes verificadas"
+ ],
+ "como_estudiar": "Empieza por el marco nacional e internacional, sigue con tierras y aguas, y luego con consulta, derecho propio y justicia intercultural. Arma un mapa conceptual que relacione derechos colectivos, instituciones y procedimientos.\n\nEn un caso FICTICIO de conflicto por tierras, escribe una lista de preguntas para saber qué normas y qué fuentes consultar. En el laboratorio adversarial revisa una respuesta de IA sobre la consulta previa y contrástala con la fuente. La evaluación aplicada pide diseñar un esquema de consulta respetuoso. Al cierre, anota qué normas debes verificar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Corporación Nacional de Desarrollo Indígena",
+   "descripcion": "Institucionalidad, tierras y aguas indígenas",
+   "url": "https://www.conadi.gob.cl"
+  },
+  {
+   "nombre": "Corte Interamericana de Derechos Humanos",
+   "descripcion": "Jurisprudencia sobre pueblos indígenas",
+   "url": "https://www.corteidh.or.cr"
+  },
+  {
+   "nombre": "Organización Internacional del Trabajo",
+   "descripcion": "Normas internacionales sobre pueblos indígenas",
+   "url": "https://normlex.ilo.org"
+  },
+  {
+   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
+   "descripcion": "Declaración de la ONU y mecanismos",
+   "url": "https://www.ohchr.org"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Textos vigentes de normas sobre pueblos indígenas",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

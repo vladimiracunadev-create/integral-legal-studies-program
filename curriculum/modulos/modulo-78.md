@@ -24,6 +24,140 @@
 
 organizar un estudio jurídico o un departamento legal con criterios de gestión, eficiencia y servicio.
 
+## 📖 De qué trata
+
+Enseña a organizar un estudio jurídico y la relación con el cliente: captación, entrevista, encargo, honorarios, plazos, riesgos, conocimiento y tecnología. Cubre las reuniones clave, el cierre del caso y el desarrollo profesional.
+
+Este módulo trata al estudio jurídico como una organización que hay que dirigir bien, además de saber Derecho. Recorre el ciclo completo de un cliente: la captación y la consulta inicial, la entrevista, la evaluación preliminar del caso, el control de conflictos, la carta de encargo, el presupuesto y los honorarios, la ejecución del trabajo, los informes periódicos y el cierre con la devolución de documentos.
+
+En paralelo estudia el funcionamiento interno: modelos de organización, gestión de plazos y agenda, gestión de casos y expedientes, gestión del conocimiento y plantillas, indicadores de desempeño y rentabilidad. Se agregan las reuniones y comités que ordenan las decisiones del estudio: admisión de clientes, conflictos, reuniones de socios, asignación y supervisión de equipos, evaluación y promoción, facturación y distribución de ingresos, planificación estratégica.
+
+También cubre la mirada desde la empresa: legal operations, contratación y supervisión de abogados externos y marketing jurídico responsable. Termina con temas de trayectoria: empleabilidad, puesta en marcha de un estudio propio, archivo y custodia del expediente y lugar y medios de las reuniones con el cliente. El resultado es una comprensión práctica de cómo un estudio protege a sus clientes y a sí mismo y de cómo se mide su trabajo.
+
+![Recorrido de las clases del módulo 78](../../assets/modulos/modulo-78-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo sigue a la ética profesional porque casi cada tema de gestión toca un deber ético: el cobro de honorarios, el secreto, los conflictos de interés, la captación de clientes. Viene después del mapa de profesiones, que mostró con quién se trabaja, y antes del módulo de tribunales, que describe el otro lado, el funcionamiento interno de la justicia.
+
+Da por sabido lo visto en escritura, oratoria, prueba y ética, y las nociones de contrato de servicios. No exige conocimientos contables, aunque se explican las ideas básicas de costos e ingresos.
+
+Habilita los módulos de clínica jurídica y de proyecto final, donde se gestionan casos simulados con plazos, presupuestos y reportes, y conecta con LegalTech, que aporta herramientas para agenda, expedientes y conocimiento. También entrega las bases para quien piensa trabajar en la empresa o abrir su propio estudio.
+
+## 🧰 Antes de empezar
+
+Es útil haber leído un contrato de prestación de servicios y haber visto una agenda de plazos. No se necesita experiencia en gestión. Se trabaja con casos FICTICIOS y modelos que se adaptan.
+
+Hábitos propios del módulo: documentar cada decisión relevante (aceptación del caso, alcance, cambios de estrategia), mirar los plazos como riesgo central y calcular siempre el costo total de un encargo antes de comprometerse. Una carta de encargo clara previene la mayoría de los conflictos con clientes.
+
+Si se citan reglas sobre honorarios, publicidad o conservación de documentos, su contenido y vigencia se verifican en la fuente oficial al desarrollar la clase. Los datos del cliente y del caso nunca se comparten sin autorización.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1665 · Modelos de organización de un estudio jurídico** — Compara formas de organizarse, como estudio individual, sociedad de socios o departamento interno.
+- **1666 · Captación, entrevista inicial y relación con el cliente** — Explica cómo recibir a un cliente, escuchar su problema y comenzar una relación profesional ordenada.
+- **1667 · Cartas de encargo y definición del alcance del servicio** — Enseña a definir por escrito qué se hará y qué no, y a evitar malentendidos.
+- **1668 · Fijación de honorarios y modelos de cobro** — Presenta las formas de cobrar y cómo informarlas con transparencia.
+- **1669 · Gestión de plazos, agenda y vencimientos** — Explica cómo llevar el control de plazos y evitar vencimientos.
+- **1670 · Gestión de casos y expedientes** — Enseña cómo mantener ordenados los antecedentes y el avance de cada caso.
+- **1671 · Control de conflictos y gestión de riesgos del estudio** — Describe cómo identificar conflictos y prevenir riesgos en el trabajo del estudio.
+- **1672 · Gestión del conocimiento y plantillas** — Explica cómo guardar y reutilizar el aprendizaje del estudio de manera organizada.
+- **1673 · Indicadores de desempeño y rentabilidad** — Enseña qué medir en un estudio y cómo interpretar esos indicadores sin perder el foco ético.
+- **1674 · Legal operations en el departamento jurídico de una empresa** — Describe las funciones del área jurídica interna de una empresa y su relación con los abogados externos.
+- **1675 · Contratación y supervisión de abogados externos** — Explica cómo elegir, instruir y supervisar a abogados externos.
+- **1676 · Marketing jurídico responsable y reputación profesional** — Presenta cómo promover el trabajo sin infringir las reglas de publicidad.
+- **1677 · Consulta jurídica inicial: preparación, estructura y cierre** — Enseña a preparar la primera reunión, ordenar la información y cerrar con acuerdos claros.
+- **1678 · Reunión de admisión del caso y apertura del expediente del cliente** — Describe qué se hace al aceptar un caso: documentos, datos y apertura del expediente.
+- **1679 · Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos** — Explica cómo estimar con honestidad las posibilidades del caso y los riesgos.
+- **1680 · Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo** — Enseña cómo verificar conflictos antes de aceptar un caso y cómo se documentan las decisiones.
+- **1681 · Matriz de riesgos jurídicos y reunión de evaluación con el cliente** — Presenta cómo ordenar los riesgos de un asunto y conversarlos con el cliente.
+- **1682 · Presupuesto y control de costos de un litigio** — Explica cómo calcular y controlar los costos de un litigio y comunicarlos.
+- **1683 · Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso** — Describe cómo trabajar con peritos y otros asesores sin perder el control del caso.
+- **1684 · Reuniones de socios y gobierno interno del estudio jurídico** — Presenta cómo se toman decisiones en un estudio y cómo se resuelven los desacuerdos entre socios.
+- **1685 · Comité de admisión de clientes y de conflictos de interés del estudio** — Explica cómo un comité revisa si se acepta un cliente y evalúa los conflictos.
+- **1686 · Asignación de casos, coordinación y supervisión de equipos jurídicos** — Enseña cómo repartir el trabajo y supervisar para mantener la calidad.
+- **1687 · Evaluación del desempeño, carrera y promoción de socios** — Describe criterios de evaluación y desarrollo de la carrera dentro de un estudio.
+- **1688 · Facturación, cobranza y distribución de ingresos en el estudio** — Presenta cómo se cobran los servicios y cómo se reparten los ingresos.
+- **1689 · Planificación estratégica y captación de clientes del estudio** — Explica cómo planificar el crecimiento del estudio y buscar nuevos clientes dentro de las reglas.
+- **1690 · Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión** — Compara modelos de estudios según su tamaño y alcance y sus formas de gestión.
+- **1691 · Cierre del caso: informe final y devolución de documentos** — Enseña cómo cerrar un caso con un informe y la devolución de documentos.
+- **1692 · Evaluación retrospectiva del desempeño y lecciones aprendidas** — Describe cómo revisar un caso concluido para aprender de aciertos y errores.
+- **1693 · Archivo, custodia y conservación del expediente y de la documentación del cliente** — Explica cómo guardar y proteger documentos del cliente y por cuánto tiempo conservarlos.
+- **1694 · Informes periódicos al cliente y bitácora de actuaciones** — Enseña cómo informar al cliente de forma regular y registrar las actuaciones.
+- **1695 · Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad** — Presenta cómo preparar un currículum y una entrevista respetando las reglas sobre publicidad profesional.
+- **1696 · Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente** — Explica cómo iniciar una práctica propia, qué forma de organización elegir y qué obligaciones tributarias y de seguridad social existen. Se verifican en las fuentes oficiales.
+- **1697 · Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad** — Enseña cómo elegir el lugar y el medio de una reunión con el cliente protegiendo la privacidad, incluidas las videoconferencias y las visitas a personas privadas de libertad.
+- **1698 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1699 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1700 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Carta de encargo
+
+Es el documento que fija qué se hará, qué no, por cuánto y con qué responsabilidades. Es como el plano antes de construir: evita sorpresas.
+
+### Control de conflictos
+
+Es revisar, antes de aceptar un caso, si hay intereses incompatibles con otros clientes. Se registra la verificación y se decide aceptar, pedir dispensa o rechazar.
+
+### Gestión de plazos
+
+Un plazo perdido puede extinguir un derecho. Se registra cada vencimiento con alertas y se asigna un responsable.
+
+### Matriz de riesgos
+
+Es una tabla que lista riesgos jurídicos, su probabilidad, su impacto y las medidas. Ejemplo FICTICIO: una empresa evalúa qué pasa si no renueva una licencia a tiempo.
+
+### Legal operations
+
+Es la gestión del departamento jurídico de una empresa como un servicio: procesos, tecnología, presupuesto y proveedores externos.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Aceptar un caso sin revisar conflictos. | El control previo evita tener que renunciar a medio proceso. |
+| Fijar honorarios sin explicar el alcance. | La carta de encargo debe decir qué incluye y qué queda fuera. |
+| Confiar en la memoria para los plazos. | Se usa un sistema de agenda con alertas y doble control. |
+| Medir el estudio solo por ingresos. | Se agregan indicadores de calidad, satisfacción del cliente y carga de trabajo. |
+| Guardar documentos del cliente sin criterio. | Se aplican reglas de archivo, custodia y devolución verificadas en la fuente. |
+| Prometer resultados en el marketing. | La publicidad debe ser veraz y respetar las reglas éticas. |
+
+## ✅ Al terminar podrás
+
+- organizarás el ciclo completo de atención de un cliente
+- redactarás una carta de encargo con alcance claro
+- verificarás conflictos de interés antes de aceptar un caso
+- construirás un sistema de plazos y agenda
+- elaborarás un presupuesto y un control de costos de un litigio
+- interpretarás indicadores de desempeño de un estudio
+- planificarás el cierre y archivo de un caso
+
+## 📚 Cómo estudiar el módulo
+
+Sigue el recorrido del cliente: consulta, evaluación, conflictos, encargo, presupuesto, trabajo, informes y cierre. En cada etapa, redacta o ajusta una plantilla simple (formulario de consulta, carta de encargo, lista de control).
+
+Luego estudia la gestión interna: plazos, expedientes, conocimiento, indicadores y comités. En el laboratorio adversarial revisa una carta de encargo generada por IA y busca vacíos. En la evaluación aplicada se simula la admisión de un caso FICTICIO con evaluación de riesgo y presupuesto. Termina con un plan de mejora para un estudio imaginario.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Regulación de la profesión y servicios jurídicos |
+| [Poder Judicial](https://www.pjud.cl) | Plazos y tramitación electrónica |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Tributación de la actividad profesional |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Información al consumidor de servicios |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas vigentes sobre contratos y servicios |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 77 · Ética y deontología profesional](modulo-77.md)

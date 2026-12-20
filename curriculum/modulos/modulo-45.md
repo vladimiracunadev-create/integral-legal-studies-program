@@ -24,6 +24,120 @@
 
 Analizar la organización sindical, la negociación colectiva y la huelga en el sistema chileno.
 
+## 📖 De qué trata
+
+Estudia el trabajo en conjunto: sindicatos, negociación colectiva y huelga. Explica cómo se forman las organizaciones, qué protección tienen sus dirigentes, cómo se negocia un contrato colectivo y cómo se resuelven los conflictos mediante la mediación y la conciliación.
+
+Si el módulo anterior mira a una persona que trabaja, este mira a las personas que se organizan para trabajar mejor. Empieza por la libertad sindical y los estándares de la Organización Internacional del Trabajo, que son el piso común de todo sistema. Luego recorre las organizaciones sindicales: cómo se constituyen, qué tipos existen, cómo funcionan sus asambleas y qué protección tienen sus dirigentes mediante el fuero. Se explican también las prácticas antisindicales y desleales, que son las conductas con que se debilita a un sindicato.
+
+La segunda parte estudia la negociación colectiva: quiénes pueden negociar, cómo es el procedimiento reglado, qué contenido tiene un instrumento colectivo y qué efectos produce. Se incluyen los servicios mínimos y equipos de emergencia, y la huelga, con su concepto, efectos y reemplazo.
+
+La tercera parte trata de cómo se resuelven los conflictos: mediación y conciliación, negociación con organizaciones sindicales y reuniones de negociación, desde la preparación hasta el cierre del instrumento. Se agrega el sector público y sus límites, y una mirada comparada del diálogo social.
+
+Con ejemplos FICTICIOS de empresas y sindicatos, el módulo enseña a preparar una mesa, entender las posiciones de ambas partes y redactar acuerdos que se puedan cumplir.
+
+![Recorrido de las clases del módulo 45](../../assets/modulos/modulo-45-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+El módulo viene después de Derecho del trabajo individual porque el derecho colectivo parte de lo que el contrato individual no puede resolver solo: la desigualdad de poder entre trabajador y empleador. Presupone ideas de contrato, jornada y remuneración y de término de la relación, que se usan como contenido de la negociación.
+
+Habilita a Proceso laboral, seguridad social y riesgos del trabajo, donde se tramitan prácticas antisindicales y tutela. Se conecta con Medios alternativos: negociación, mediación y arbitraje, que ofrece herramientas generales que aquí se aplican al conflicto laboral. También se vincula con Previsión social y con Derecho de la empresa, porque lo que se negocia afecta costos y organización.
+
+En la ruta de quienes asesoran a empresas o a sindicatos, es el módulo que une derecho y práctica de la negociación.
+
+## 🧰 Antes de empezar
+
+No se requiere haber participado en un sindicato ni haber negociado. Sí conviene tener claro el contrato individual y la noción de orden público laboral. Un hábito útil es leer cada situación desde ambas partes: qué quiere el sindicato, qué quiere la empresa y qué permite la ley.
+
+Los plazos, quórums y porcentajes exactos se verifican siempre en la norma vigente y en la Dirección del Trabajo. En el módulo se enseña la lógica, no se transcriben cifras. Los casos son FICTICIOS, sin datos personales.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0948 · Libertad sindical y estándares de la OIT** — Explica qué es la libertad sindical y qué estándares internacionales la respaldan. Sirve para entender la base de este módulo.
+- **0949 · Organizaciones sindicales: constitución y tipos** — Describe cómo se constituyen los sindicatos, qué tipos hay y qué funciones cumplen.
+- **0950 · Fuero sindical y protección de dirigentes** — Explica por qué ciertos dirigentes y trabajadores están protegidos frente al despido y cuáles son sus límites.
+- **0951 · Prácticas antisindicales y desleales** — Enseña cuáles conductas del empleador o de otros atentan contra la libertad sindical y cómo se denuncian.
+- **0952 · Negociación colectiva: titulares y procedimiento reglado** — Presenta las reglas de la negociación colectiva reglada, quiénes pueden negociar y cuáles son las etapas.
+- **0953 · Instrumento colectivo: contenido y efectos** — Explica qué contiene un contrato o convenio colectivo, a quiénes alcanza y cuánto dura.
+- **0954 · Servicios mínimos y equipos de emergencia** — Describe qué son los servicios mínimos durante una huelga y por qué existen.
+- **0955 · Huelga: concepto, efectos y reemplazo** — Explica qué es la huelga, qué efectos tiene sobre los contratos y qué reglas existen sobre el reemplazo de trabajadores. Se verifica la norma vigente.
+- **0956 · Negociación colectiva en el sector público y sus límites** — Enseña las particularidades y las restricciones de la negociación en el sector público.
+- **0957 · Derecho colectivo comparado y diálogo social** — Presenta cómo otros países organizan el diálogo entre trabajadores, empleadores y Estado.
+- **0958 · Mediación y conciliación en conflictos laborales** — Describe las vías de acuerdo previas al conflicto abierto y el papel de quien media.
+- **0959 · Negociación con organizaciones sindicales: preparación, mesa y acuerdos** — Enseña a preparar una negociación con sindicatos: objetivos, información, mesa y acuerdos.
+- **0960 · Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo** — Prepara las reuniones de la negociación, el orden de las propuestas y el cierre del instrumento colectivo.
+- **0961 · Asambleas y reuniones sindicales: convocatoria, quórum y acta** — Explica cómo se convoca una asamblea, qué quórum se requiere y cómo se levanta el acta.
+- **0962 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0963 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0964 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Libertad sindical
+
+Es el derecho a organizarse sin permiso previo y sin represalias. Se parece al derecho de reunión, pero aplicado al mundo del trabajo: nadie debería temer perder su empleo por formar un sindicato.
+
+### Fuero y práctica antisindical
+
+El fuero protege a ciertos dirigentes frente al despido; la práctica antisindical sanciona conductas que dañan la organización. En un caso FICTICIO, trasladar sin razón a quien preside el sindicato podría examinarse bajo estas figuras.
+
+### Negociación colectiva reglada
+
+Es un procedimiento con etapas, plazos y documentos, que busca un instrumento colectivo. Sirve como mapa: si una parte se salta una etapa, el resultado puede ser impugnado.
+
+### Huelga y servicios mínimos
+
+La huelga es un derecho con efectos sobre el contrato y con reglas, como los servicios mínimos para proteger bienes y servicios esenciales. Se explica con ejemplos de empresas FICTICIAS que operan servicios críticos.
+
+### Diálogo social
+
+Es la participación organizada de trabajadores, empleadores y Estado para decidir políticas laborales. Ofrece una alternativa a la confrontación: se discute en mesas formales antes del conflicto.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que negociar colectivamente solo significa pedir aumentos. | También se negocian condiciones, beneficios, jornada y procedimientos. |
+| Pensar que el fuero protege a cualquier trabajador de cualquier despido. | Protege a las personas que la norma indica y dentro de ciertas condiciones. |
+| Confundir mediación con conciliación. | En la mediación una persona facilita el acuerdo; en la conciliación puede proponer bases. Ambas son voluntarias. |
+| Suponer que el empleador puede reemplazar a huelguistas sin límite. | Existen reglas sobre reemplazo y sus consecuencias. |
+| Asumir que el sector público negocia igual que el privado. | Tiene límites propios, porque se vincula con presupuesto y funciones públicas. |
+| Ignorar el acta de una asamblea. | La convocatoria, el quórum y el acta determinan la validez de lo que se decida. |
+
+## ✅ Al terminar podrás
+
+- Podrás explicar la libertad sindical y los estándares de la OIT.
+- Podrás describir cómo se constituye un sindicato y qué protección tienen sus dirigentes.
+- Podrás reconocer prácticas antisindicales y desleales en casos FICTICIOS.
+- Podrás seguir el procedimiento de negociación colectiva reglada y el contenido del instrumento colectivo.
+- Podrás explicar la huelga, los servicios mínimos y las reglas de reemplazo.
+- Podrás distinguir mediación y conciliación y preparar una mesa de negociación.
+- Podrás redactar el acta de una asamblea con convocatoria y quórum.
+
+## 📚 Cómo estudiar el módulo
+
+Estudia primero sindicatos, luego negociación, huelga y por último solución de conflictos. Para cada tema, arma una tabla «actor, derecho, límite, vía de reclamo». Cuando llegues a las clases de reuniones, practica con un caso FICTICIO: prepara posiciones de la empresa y del sindicato, y escribe un acta de acuerdos.
+
+Usa el laboratorio adversarial para detectar sesgos al representar a cada parte y errores de una IA al resumir procedimientos. Resuelve la evaluación aplicada y la integración. Verifica en la fuente oficial cada quórum, plazo o porcentaje antes de usarlo.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Dirección del Trabajo](https://www.dt.gob.cl) | Registro de organizaciones sindicales, dictámenes y mediación. |
+| [Organización Internacional del Trabajo: NORMLEX](https://normlex.ilo.org) | Convenios y comentarios sobre libertad sindical y negociación colectiva. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 44 · Derecho del trabajo individual](modulo-44.md)

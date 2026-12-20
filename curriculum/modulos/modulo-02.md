@@ -24,6 +24,112 @@
 
 reconocer las tradiciones históricas que dieron forma al Derecho chileno actual.
 
+## 📖 De qué trata
+
+Este módulo cuenta de dónde viene el Derecho chileno. Parte en Roma, sigue con el derecho común y el canónico, pasa por el derecho castellano e indiano y llega a la codificación, con el Código Civil francés como modelo y la obra de Andrés Bello en Chile. Termina con la historia constitucional chilena. Sirve para entender por qué las instituciones actuales tienen la forma que tienen y para leer los textos antiguos con más facilidad.
+
+Este módulo cuenta de dónde viene el Derecho chileno. Nadie inventó de la nada los contratos, los códigos o la idea de que la ley se escribe y se publica: son el resultado de siglos de tradiciones que se fueron heredando. El recorrido empieza en el Derecho romano, con sus categorías de personas, cosas y acciones, y sigue con la compilación de Justiniano y la forma en que Europa la redescubrió y la comentó en la Edad Media.
+
+Luego muestra otras dos corrientes que moldearon el derecho privado: el derecho canónico, que influyó en el matrimonio, la prueba y el procedimiento, y el derecho castellano e indiano, que es la herencia directa que llegó a América. Con ese fondo se entiende el gran giro del siglo XIX: el movimiento codificador, que reunió las reglas dispersas en códigos ordenados, con el Código Civil francés como modelo y su recepción en Chile.
+
+La parte final se acerca a nuestro país: la historia constitucional de Chile, desde las primeras cartas hasta las discusiones recientes. El módulo no pide memorizar fechas sueltas, sino entender causas y consecuencias: por qué existen ciertas instituciones, por qué se organizan como se organizan y qué se discutía en cada época. Le sirve a quien quiere leer una norma actual sabiendo qué problema histórico intentó resolver.
+
+![Recorrido de las clases del módulo 02](../../assets/modulos/modulo-02-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Viene justo después de la Introducción al Derecho porque necesita el vocabulario básico: fuentes, ley, código, jerarquía. Con eso en mente, la historia deja de ser una lista de nombres y se convierte en la explicación de por qué esas piezas existen.
+
+Habilita varios módulos posteriores. El de Filosofía y teoría del Derecho retoma las grandes escuelas de pensamiento con el contexto histórico ya conocido. El de Teoría de la Constitución y bases de la institucionalidad usa la historia constitucional como telón de fondo, y los módulos de Personas y bienes, Acto jurídico y Derechos reales entienden mejor su origen romano y codificador. Por eso se coloca temprano en el bloque, antes de cualquier materia vigente.
+
+## 🧰 Antes de empezar
+
+No necesitas saber historia general ni latín. Sí ayuda tener claro qué es un código, una ley y una Constitución, que se ven en el primer módulo. Lo que sí vale la pena es leer con una pregunta en mente: ¿qué problema práctico resolvía esta institución cuando apareció?
+
+Evita el vicio de memorizar siglos y nombres sin conectarlos. Arma una línea de tiempo propia y, junto a cada hito, anota en una frase qué cambió en la forma de hacer Derecho. Las fechas, textos y autores concretos se verifican en fuentes oficiales o académicas al desarrollar cada clase; este módulo no sustituye esa verificación.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0025 · El Derecho romano: periodos y fuentes principales** — Recorre los periodos del Derecho romano y sus fuentes principales. Sirve para entender de dónde vienen muchos conceptos y términos latinos que se siguen usando.
+- **0026 · Personas, cosas y acciones en el Derecho romano** — Explica la división romana entre personas, cosas y acciones, que sigue influyendo en la forma de ordenar los códigos civiles. Se usan ejemplos FICTICIOS sencillos.
+- **0027 · El Corpus Iuris Civilis y su recepción posterior** — Presenta la gran compilación del emperador Justiniano y cómo fue redescubierta y estudiada siglos después. Sirve para ver cómo un texto antiguo moldeó el derecho europeo.
+- **0028 · El derecho común: glosadores y comentaristas** — Explica cómo glosadores y comentaristas estudiaron los textos romanos y formaron un derecho común en Europa. Sirve para entender el método de comentar textos legales.
+- **0029 · El derecho canónico y su influencia en el Derecho privado** — Muestra cómo el derecho de la Iglesia influyó en materias como el matrimonio, la prueba o la buena fe. Sirve para ver raíces de instituciones civiles actuales.
+- **0030 · El derecho castellano y el derecho indiano** — Describe el derecho vigente en España y el que se dictó para América, que rigió en Chile hasta la codificación. Sirve para entender el punto de partida de la república.
+- **0031 · El movimiento codificador y el Código Civil francés** — Explica por qué en la época moderna se buscó reunir las leyes en códigos ordenados y qué rasgos tiene el Código Civil francés. Es la base de la tradición continental.
+- **0032 · Andrés Bello y la codificación civil chilena** — Explica cómo Andrés Bello preparó el Código Civil chileno, qué fuentes tuvo en cuenta y por qué su obra duró tanto. La cronología se verifica en fuentes oficiales.
+- **0033 · Historia constitucional de Chile: de la Independencia a 1925** — Recorre las etapas constitucionales de Chile desde la Independencia hasta 1925, con sus ensayos y cambios. Enseña a leer cada texto en su contexto histórico.
+- **0034 · Constitución de 1925, Constitución de 1980 y debates de reforma** — Compara los rasgos generales de las Constituciones de 1925 y 1980 y los debates de reforma posteriores. Se apoya en fuentes oficiales y distingue hechos de opiniones.
+- **0035 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0036 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0037 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Recepción del Derecho romano
+
+Los textos romanos no se aplicaron tal cual en la Europa medieval: fueron estudiados, comentados y adaptados. Piensa en una receta antigua que cada generación reescribe con ingredientes del lugar. Así llegaron a nuestro Derecho civil las ideas de persona, propiedad, contrato y obligación.
+
+### Derecho canónico
+
+Es el orden jurídico de la Iglesia, que durante siglos regló materias como el matrimonio y desarrolló técnicas de procedimiento y prueba. Dejó huella en la forma de entender la buena fe y las formalidades de ciertos actos.
+
+### Codificación
+
+Consiste en reunir en un solo cuerpo, ordenado por materias, las reglas de una rama. Imagina pasar de cajones llenos de papeles sueltos a un manual con índice. Su valor es la certeza: cualquiera puede saber qué regla rige.
+
+### Constitucionalismo chileno
+
+Es la sucesión de cartas fundamentales con las que el país organizó el poder y reconoció derechos. Cada texto responde a una época con sus tensiones; leerlos en secuencia muestra qué discusiones se repiten y cuáles se resolvieron.
+
+### Tradición continental
+
+Es la familia jurídica en que se ubica Chile: se apoya en leyes y códigos escritos más que en precedentes. Entenderla explica por qué en Chile la ley ocupa el lugar que ocupa.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Tratar la historia como adorno | La historia explica instituciones vigentes. Sin ella, muchas reglas parecen arbitrarias. |
+| Creer que el Derecho romano es el Derecho actual | Es un antecedente. Lo vigente se verifica en el texto actualizado de la norma, no en los textos antiguos. |
+| Atribuir todo al Código francés | El modelo francés influyó, pero la codificación chilena combinó fuentes romanas, castellanas y de otros códigos con decisiones propias. |
+| Memorizar fechas sin causa | Una fecha sin el problema que la originó no sirve. Para cada hito anota qué cambió y por qué. |
+| Pensar que las constituciones son piezas aisladas | Cada una dialoga con las anteriores. Compáralas por temas (poder, derechos, territorio), no solo por orden cronológico. |
+| Dar por cierto cualquier dato histórico | Si no hay fuente verificable, la clase debe decir PENDIENTE DE VERIFICAR en lugar de afirmarlo. |
+
+## ✅ Al terminar podrás
+
+- Explicarás cómo el Derecho romano llegó a influir en el Derecho civil chileno.
+- Distinguirás el aporte del derecho canónico y del derecho castellano e indiano.
+- Describirás qué es la codificación y por qué se difundió en el siglo XIX.
+- Reconstruirás una línea de tiempo de la historia constitucional de Chile con sus etapas.
+- Relacionarás una institución vigente con su origen histórico.
+- Evaluarás la fiabilidad de una fuente histórica y dirás cuándo falta verificación.
+
+## 📚 Cómo estudiar el módulo
+
+Estudia el módulo en tres tramos: Roma y su recepción, el derecho canónico y castellano junto con la codificación, y por último la historia constitucional chilena. En cada tramo construye una línea de tiempo propia con no más de diez hitos, cada uno con una frase de causa y otra de consecuencia.
+
+Haz un ejercicio de enlace: elige una institución vigente (por ejemplo, el contrato de compraventa, el matrimonio o la propiedad) y rastrea de qué tradición viene. Usa el laboratorio para ordenar hitos y asociarlos a su problema original, y la evaluación de cierre para comprobar que puedes explicar el recorrido sin apuntes. Para cualquier texto histórico o constitucional, recurre a la Biblioteca del Congreso y al Senado como fuentes oficiales, y anota la fecha de consulta.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Archivo y biblioteca con textos históricos y constitucionales de Chile. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Textos de normas con versiones y su historia legislativa. |
+| [Senado de la República](https://www.senado.cl) | Información institucional sobre el Congreso y su historia. |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Información institucional y de historia parlamentaria. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Historia y organización de los tribunales de justicia. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque A](../bloques/A/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

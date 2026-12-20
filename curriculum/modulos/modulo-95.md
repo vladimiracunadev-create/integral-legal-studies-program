@@ -24,6 +24,130 @@
 
 aprender a convencer con método, claridad y límites éticos: retórica, narrativa del caso, negociación, comunicación con el cliente y con el público, y cómo llevar un caso a instancias superiores.
 
+## 📖 De qué trata
+
+Este módulo enseña a comunicar con eficacia y ética. Parte de la retórica clásica y de la manera de persuadir según el auditorio, y sigue con la narrativa del caso, el escrito y el alegato, el manejo de nervios y la relación con el cliente. Incluye negociación avanzada, comunicación pública, litigio estratégico, sesgos cognitivos, límites éticos y herramientas de preparación como los grupos focales. Termina con la gestión de crisis y la vocería institucional. Sirve para transformar un buen análisis en un mensaje claro.
+
+Este módulo cierra el programa con el arte de convencer sin engañar. Parte por la retórica clásica y su vigencia en el Derecho y por los tres modos de persuasión: ethos, pathos y logos. Estudia al auditorio y el contexto: no se persuade igual a un juez, a un tribunal oral o a la contraparte. Sigue con la narrativa del caso, la estructura persuasiva de un escrito y de un alegato, y la persuasión escrita.
+
+Luego abarca la presencia bajo presión, la entrevista inicial y la explicación de riesgos al cliente, la negociación avanzada y la negociación con asimetría de poder. Aparecen la comunicación pública y los medios, el escalamiento de un caso, la incidencia y el trabajo con comunidades y legisladores, los sesgos y emociones de quien decide y los límites éticos de la persuasión.
+
+Una serie práctica incluye grupos focales jurídicos, lluvia de ideas y planificación de escenarios, revisión de las vulnerabilidades propias, respuesta a imprevistos, gestión de crisis reputacional, vocería institucional y conducta en redes sociales. El módulo une todo el programa: se persuade mejor cuando se tiene razón, se conocen los hechos y se respetan límites éticos.
+
+![Recorrido de las clases del módulo 95](../../assets/modulos/modulo-95-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Es el último módulo del programa. Sintetiza escritura, oratoria, prueba, ética y gestión en una competencia común: comunicar. Viene después de todos porque persuadir sin contenido es manipular, y el contenido se adquiere en los módulos anteriores.
+
+Da por sabidos los deberes de veracidad y probidad, la teoría del caso y las técnicas de redacción y de audiencia. Se apoya en estadística y sociología para entender al auditorio, y en emergencias para la comunicación en crisis.
+
+No habilita un módulo siguiente, sino la práctica. Es un buen punto para volver al principio de la ruta con otra mirada: cómo se vería cada materia estudiada si hubiera que explicarla a un cliente, a un tribunal o a la prensa.
+
+## 🧰 Antes de empezar
+
+Conviene llegar con los hábitos de los módulos de escritura y oratoria. No hace falta carisma natural: se enseña técnica. Se trabaja con casos FICTICIOS y ejercicios por parejas.
+
+Hábitos propios: antes de persuadir, define qué quieres que la audiencia piense, sienta o haga; investiga quién es y qué le importa; y revisa que tu mensaje sea veraz. Pregunta: ¿diría esto si estuviera frente a la otra parte y al tribunal?
+
+La regla ética es central: la persuasión legítima apela a razones y emociones verdaderas; la manipulación engaña o explota debilidades. Las reglas sobre publicidad, secreto y declaraciones públicas se verifican en la fuente oficial al desarrollar la clase.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1990 · Retórica clásica y su vigencia en el Derecho** — Presenta las ideas de la retórica antigua y su uso actual. Sirve para estructurar un discurso desde cero.
+- **1991 · Ethos, pathos y logos en el discurso jurídico** — Explica los tres modos clásicos de persuadir: credibilidad, emoción y razón. Se analizan con ejemplos FICTICIOS.
+- **1992 · Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente** — Enseña a adaptar un mensaje a quien lo escucha. Sirve para no decir lo mismo a un juez y a un cliente.
+- **1993 · Narrativa del caso: hechos, personajes y coherencia** — Explica cómo ordenar los hechos para que el relato sea claro y creíble. Se practica con un caso FICTICIO.
+- **1994 · Estructura persuasiva del escrito y del alegato** — Presenta la estructura de un escrito y de un alegato, de la apertura al petitorio. Sirve para dar orden y fuerza a la presentación.
+- **1995 · Persuasión escrita: claridad, énfasis y economía del lenguaje** — Enseña a escribir con frases breves, énfasis bien puesto y sin relleno. Se practica con la reescritura de un párrafo FICTICIO.
+- **1996 · Presencia bajo presión: nervios, tiempo e imprevistos en audiencia** — Presenta técnicas para respirar, ordenar ideas y adaptarse si algo sale mal. Sirve para audiencias reales con mayor calma.
+- **1997 · Entrevista inicial con el cliente: escucha, preguntas y expectativas** — Enseña a escuchar, preguntar y fijar expectativas realistas en la primera reunión. Se practica con simulaciones FICTICIAS.
+- **1998 · Explicar riesgos y alternativas al cliente en lenguaje claro** — Explica cómo exponer riesgos y opciones sin tecnicismos y sin prometer resultados. Sirve para que el cliente decida informado.
+- **1999 · Negociación avanzada: intereses, alternativas y concesiones** — Presenta cómo preparar una negociación identificando intereses y alternativas. Sirve para negociar sin perder de vista el objetivo.
+- **2000 · Negociar con asimetría de poder y con partes difíciles** — Enseña estrategias cuando una parte tiene más poder o actúa con dureza. Se estudian límites éticos y legales.
+- **2001 · Comunicación pública y medios: hablar de un caso sin comprometerlo** — Explica cómo informar sobre un caso sin afectar a las partes ni el proceso. Sirve para evitar errores frente a la prensa.
+- **2002 · Escalar un caso: recursos, instancias superiores y litigio estratégico** — Presenta las opciones de recurrir a instancias superiores y la lógica del litigio estratégico. Se verifican las reglas procesales en la fuente oficial.
+- **2003 · Incidencia, campañas y trabajo con comunidades y legisladores** — Explica cómo se trabaja con comunidades y legisladores para impulsar cambios. Se enfatiza el respeto y la transparencia.
+- **2004 · Sesgos cognitivos y emociones de quien decide** — Presenta sesgos frecuentes y cómo influyen en quien decide. Sirve para anticipar objeciones y cuidar el propio juicio.
+- **2005 · Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal** — Explica por qué no se puede engañar al tribunal ni manipular al cliente y dónde está la frontera. Se verifican los deberes en la fuente oficial.
+- **2006 · Grupos focales jurídicos y pruebas de mensaje con público lego** — Enseña a probar un mensaje con personas legas antes de usarlo. Se advierte sobre la confidencialidad de los casos.
+- **2007 · Lluvia de ideas jurídica y planificación de escenarios** — Presenta técnicas para generar ideas y anticipar escenarios posibles. Sirve para preparar un caso sin quedarse en una sola línea.
+- **2008 · Revisión de los argumentos de la contraparte y de las vulnerabilidades propias** — Enseña a revisar el planteamiento ajeno y el propio para hallar vacíos. Sirve para llegar mejor preparado a una audiencia.
+- **2009 · Preparación de argumentos y respuesta a escenarios inesperados** — Explica cómo preparar respuestas y cómo reaccionar a un giro inesperado. Se practica con simulaciones FICTICIAS.
+- **2010 · Gestión de crisis reputacional y comunicación corporativa** — Presenta cómo responder ante un hecho que daña la imagen de una organización. Se destaca la coordinación con asesores jurídicos y la veracidad.
+- **2011 · Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no** — Explica qué información pueden entregar los voceros de estas instituciones y qué debe quedar reservada. Se verifican las reglas en la fuente oficial.
+- **2012 · Redes sociales y causas en curso: conducta del abogado y del cliente** — Presenta la prudencia al hablar de causas en redes sociales y los riesgos para el cliente y el proceso. Se analizan ejemplos FICTICIOS.
+- **2013 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **2014 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **2015 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Ethos, pathos y logos
+
+Son tres modos de persuadir: credibilidad de quien habla, emoción del auditorio y razonamiento lógico. Un buen alegato combina los tres.
+
+### Narrativa del caso
+
+Es contar los hechos como una historia coherente, con personajes y secuencia, sin exagerar. Ejemplo FICTICIO: un contrato incumplido relatado en orden cronológico claro.
+
+### Negociación por intereses
+
+Se busca lo que las partes necesitan y no solo lo que piden, y se evalúan alternativas si no hay acuerdo.
+
+### Asimetría de poder
+
+Ocurre cuando una parte tiene más recursos o información. Exige estrategias para equilibrar sin recurrir a engaños.
+
+### Límite ético
+
+Persuadir es legítimo; manipular, mentir o presionar indebidamente no lo es. La veracidad y el respeto al otro son el límite.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que persuadir es manipular. | Persuadir con razones verdaderas es parte legítima de la profesión. |
+| Hablar de un caso en medios sin pensar en el proceso. | Se evalúan el secreto, la presunción de inocencia y el efecto en el cliente. |
+| Negociar sin conocer la alternativa. | Se define el mejor y el peor resultado fuera de la mesa. |
+| Usar emociones sin base en los hechos. | Las emociones se apoyan en hechos verdaderos. |
+| Responder a una crisis con improvisación. | Se preparan escenarios, mensajes y responsables. |
+| Publicar sobre una causa en redes sin criterio. | La conducta en redes tiene límites éticos y de reserva. |
+
+## ✅ Al terminar podrás
+
+- estructurarás un mensaje persuasivo según el auditorio
+- construirás una narrativa de caso coherente y veraz
+- explicarás riesgos y alternativas al cliente con claridad
+- negociarás con método, incluso con asimetría de poder
+- comunicarás con medios sin comprometer el caso
+- reconocerás sesgos y emociones de quien decide
+- aplicarás límites éticos a la persuasión
+
+## 📚 Cómo estudiar el módulo
+
+Haz el módulo en tres vueltas: mensaje, audiencias y situaciones difíciles. Para cada vuelta, graba o escribe un ejercicio de cinco minutos y evalúalo con una pauta de claridad, veracidad y respeto. Ensaya con compañeros y pide retroalimentación.
+
+En el laboratorio adversarial somete un discurso generado por IA a una revisión crítica: busca exageraciones y datos sin fuente. La evaluación aplicada pide preparar una intervención ante un tribunal y una comunicación pública sobre el mismo caso. Cierra revisando tu propio portafolio y planificando cómo seguir aprendiendo.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Poder Judicial](https://www.pjud.cl) | Comunicación institucional y audiencias |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Vocería y comunicación de la persecución penal |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Comunicación de la defensa |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a la información en la comunicación pública |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Participación y trabajo con legisladores |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 04 · Lógica, argumentación y falacias](modulo-04.md)

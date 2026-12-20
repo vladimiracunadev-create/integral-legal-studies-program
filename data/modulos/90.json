@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo explica las reglas sobre los recursos del mar y de los bosques. Parte por la Convención sobre el Derecho del Mar y sus zonas marítimas, y por el dominio y uso de los recursos hidrobiológicos. Presenta la autoridad pesquera y la Subsecretaría de Pesca y Acuicultura, y las formas de pesca: industrial, con cuotas y límites de captura, y artesanal, con áreas de manejo.\n\nSe estudian la acuicultura y las concesiones acuícolas, la fiscalización pesquera, las infracciones y los delitos, las concesiones marítimas y el borde costero, y los espacios costeros marinos de pueblos originarios. En la segunda parte se pasa a los bosques: el régimen forestal y el manejo del bosque nativo, y las áreas protegidas, la conservación y la biodiversidad marina. Cierra con la pesca ilegal y la cooperación internacional.\n\nEl módulo ordena una materia con muchos actores, desde pescadores artesanales hasta empresas salmoneras, comunidades y Estado. El objetivo es identificar quién tiene derecho a qué recurso, bajo qué título, con qué límites y ante qué autoridad se reclama. Se enseña con casos FICTICIOS y se remite a fuentes oficiales para cuotas, zonas y requisitos.",
+ "por_que_aqui": "Este módulo sigue al de defensa nacional, porque la autoridad marítima y el control del borde costero tienen vínculos con él, y retoma el derecho del mar visto en derecho internacional público. También se conecta con el módulo de pueblos indígenas, por los espacios costeros marinos de pueblos originarios.\n\nDa por sabidos los conceptos de propiedad, bienes nacionales y concesión administrativa, y las nociones de derecho ambiental. No exige conocimientos de biología marina.\n\nHabilita el módulo de emergencias y catástrofes, por temas de cambio climático y gestión del riesgo en el litoral, y el de análisis económico del Derecho, por los incentivos que generan las cuotas y las concesiones. Es un buen ejemplo de cómo un recurso común se administra con reglas.",
+ "antes_de_empezar": "Se necesita una idea de lo que es una concesión y de lo que son los bienes nacionales de uso público. Se explica cada término técnico, como cuota, área de manejo o concesión acuícola, con un ejemplo FICTICIO.\n\nHábitos propios: ante cada situación, pregunta primero qué recurso es, quién puede aprovecharlo y bajo qué título, y qué autoridad lo fiscaliza. Pregunta también si el área está protegida o es de uso de una comunidad.\n\nLas cuotas, vedas, zonas y requisitos se actualizan; se verifican en la fuente oficial al desarrollar la clase, con fecha de consulta. No se citan números de leyes.",
+ "conceptos_clave": [
+  {
+   "titulo": "Zonas marítimas",
+   "texto": "Son franjas del mar con derechos distintos para el Estado costero. Cuanto más lejos de la costa, menos amplios son sus poderes."
+  },
+  {
+   "titulo": "Cuota de captura",
+   "texto": "Es el límite de pesca permitido para cuidar el recurso. Ejemplo FICTICIO: se fija un máximo anual para una especie y se reparte entre quienes la pescan."
+  },
+  {
+   "titulo": "Área de manejo",
+   "texto": "Es un sector en que organizaciones de pescadores artesanales administran un recurso con un plan de manejo."
+  },
+  {
+   "titulo": "Concesión acuícola",
+   "texto": "Es un título para usar un sector del mar o de aguas para cultivo, con obligaciones ambientales y sanitarias."
+  },
+  {
+   "titulo": "Pesca ilegal",
+   "texto": "Es pescar sin autorización, fuera de cuota o en zonas vedadas. Requiere cooperación internacional porque cruza fronteras."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que el mar es de libre uso para pescar.",
+   "correccion": "Hay títulos, cuotas, vedas y autoridades que regulan la actividad."
+  },
+  {
+   "error": "Confundir pesca artesanal con industrial.",
+   "correccion": "Tienen regímenes, límites y derechos distintos."
+  },
+  {
+   "error": "Pensar que una concesión da propiedad del mar.",
+   "correccion": "Es un título de uso temporal con obligaciones."
+  },
+  {
+   "error": "Ignorar los derechos de comunidades en el borde costero.",
+   "correccion": "Existen espacios costeros marinos de pueblos originarios con régimen propio."
+  },
+  {
+   "error": "Pasar por alto la protección de bosque nativo.",
+   "correccion": "El manejo forestal requiere planes y autorizaciones."
+  },
+  {
+   "error": "Usar cuotas o zonas antiguas.",
+   "correccion": "Se consultan las vigentes en la fuente oficial."
+  }
+ ],
+ "al_terminar": [
+  "explicarás las zonas marítimas y el dominio de los recursos",
+  "distinguirás pesca industrial y artesanal",
+  "describirás el régimen de cuotas y áreas de manejo",
+  "explicarás cómo se obtiene y regula una concesión acuícola",
+  "reconocerás infracciones y delitos pesqueros",
+  "explicarás el manejo forestal y la protección del bosque nativo",
+  "identificarás las áreas protegidas y la cooperación contra la pesca ilegal"
+ ],
+ "como_estudiar": "Haz el módulo en dos partes: mar y bosque. En el mar, dibuja un mapa de zonas y asigna a cada una quién puede qué. En el bosque, arma un cuadro con tipos de intervención y sus requisitos.\n\nUsa casos FICTICIOS de fiscalización: una embarcación fuera de cuota, un cultivo sin autorización. En el laboratorio adversarial verifica en la fuente oficial cualquier cuota o zona que una IA cite. La evaluación aplicada pide resolver un conflicto entre una concesión acuícola y una comunidad costera. Al final lista las reglas que debes revisar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Subsecretaría de Pesca y Acuicultura",
+   "descripcion": "Regulación de pesca y acuicultura",
+   "url": "https://www.subpesca.cl"
+  },
+  {
+   "nombre": "Servicio Nacional de Pesca y Acuicultura",
+   "descripcion": "Fiscalización y sanidad",
+   "url": "https://www.sernapesca.cl"
+  },
+  {
+   "nombre": "Servicio de Evaluación Ambiental",
+   "descripcion": "Evaluación de proyectos con efecto ambiental",
+   "url": "https://www.sea.gob.cl"
+  },
+  {
+   "nombre": "Ministerio de Defensa Nacional",
+   "descripcion": "Autoridad marítima y borde costero",
+   "url": "https://www.defensa.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto vigente de normas pesqueras y forestales",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

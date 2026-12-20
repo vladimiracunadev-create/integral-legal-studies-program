@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo trata al estudio jurídico como una organización que hay que dirigir bien, además de saber Derecho. Recorre el ciclo completo de un cliente: la captación y la consulta inicial, la entrevista, la evaluación preliminar del caso, el control de conflictos, la carta de encargo, el presupuesto y los honorarios, la ejecución del trabajo, los informes periódicos y el cierre con la devolución de documentos.\n\nEn paralelo estudia el funcionamiento interno: modelos de organización, gestión de plazos y agenda, gestión de casos y expedientes, gestión del conocimiento y plantillas, indicadores de desempeño y rentabilidad. Se agregan las reuniones y comités que ordenan las decisiones del estudio: admisión de clientes, conflictos, reuniones de socios, asignación y supervisión de equipos, evaluación y promoción, facturación y distribución de ingresos, planificación estratégica.\n\nTambién cubre la mirada desde la empresa: legal operations, contratación y supervisión de abogados externos y marketing jurídico responsable. Termina con temas de trayectoria: empleabilidad, puesta en marcha de un estudio propio, archivo y custodia del expediente y lugar y medios de las reuniones con el cliente. El resultado es una comprensión práctica de cómo un estudio protege a sus clientes y a sí mismo y de cómo se mide su trabajo.",
+ "por_que_aqui": "Este módulo sigue a la ética profesional porque casi cada tema de gestión toca un deber ético: el cobro de honorarios, el secreto, los conflictos de interés, la captación de clientes. Viene después del mapa de profesiones, que mostró con quién se trabaja, y antes del módulo de tribunales, que describe el otro lado, el funcionamiento interno de la justicia.\n\nDa por sabido lo visto en escritura, oratoria, prueba y ética, y las nociones de contrato de servicios. No exige conocimientos contables, aunque se explican las ideas básicas de costos e ingresos.\n\nHabilita los módulos de clínica jurídica y de proyecto final, donde se gestionan casos simulados con plazos, presupuestos y reportes, y conecta con LegalTech, que aporta herramientas para agenda, expedientes y conocimiento. También entrega las bases para quien piensa trabajar en la empresa o abrir su propio estudio.",
+ "antes_de_empezar": "Es útil haber leído un contrato de prestación de servicios y haber visto una agenda de plazos. No se necesita experiencia en gestión. Se trabaja con casos FICTICIOS y modelos que se adaptan.\n\nHábitos propios del módulo: documentar cada decisión relevante (aceptación del caso, alcance, cambios de estrategia), mirar los plazos como riesgo central y calcular siempre el costo total de un encargo antes de comprometerse. Una carta de encargo clara previene la mayoría de los conflictos con clientes.\n\nSi se citan reglas sobre honorarios, publicidad o conservación de documentos, su contenido y vigencia se verifican en la fuente oficial al desarrollar la clase. Los datos del cliente y del caso nunca se comparten sin autorización.",
+ "conceptos_clave": [
+  {
+   "titulo": "Carta de encargo",
+   "texto": "Es el documento que fija qué se hará, qué no, por cuánto y con qué responsabilidades. Es como el plano antes de construir: evita sorpresas."
+  },
+  {
+   "titulo": "Control de conflictos",
+   "texto": "Es revisar, antes de aceptar un caso, si hay intereses incompatibles con otros clientes. Se registra la verificación y se decide aceptar, pedir dispensa o rechazar."
+  },
+  {
+   "titulo": "Gestión de plazos",
+   "texto": "Un plazo perdido puede extinguir un derecho. Se registra cada vencimiento con alertas y se asigna un responsable."
+  },
+  {
+   "titulo": "Matriz de riesgos",
+   "texto": "Es una tabla que lista riesgos jurídicos, su probabilidad, su impacto y las medidas. Ejemplo FICTICIO: una empresa evalúa qué pasa si no renueva una licencia a tiempo."
+  },
+  {
+   "titulo": "Legal operations",
+   "texto": "Es la gestión del departamento jurídico de una empresa como un servicio: procesos, tecnología, presupuesto y proveedores externos."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Aceptar un caso sin revisar conflictos.",
+   "correccion": "El control previo evita tener que renunciar a medio proceso."
+  },
+  {
+   "error": "Fijar honorarios sin explicar el alcance.",
+   "correccion": "La carta de encargo debe decir qué incluye y qué queda fuera."
+  },
+  {
+   "error": "Confiar en la memoria para los plazos.",
+   "correccion": "Se usa un sistema de agenda con alertas y doble control."
+  },
+  {
+   "error": "Medir el estudio solo por ingresos.",
+   "correccion": "Se agregan indicadores de calidad, satisfacción del cliente y carga de trabajo."
+  },
+  {
+   "error": "Guardar documentos del cliente sin criterio.",
+   "correccion": "Se aplican reglas de archivo, custodia y devolución verificadas en la fuente."
+  },
+  {
+   "error": "Prometer resultados en el marketing.",
+   "correccion": "La publicidad debe ser veraz y respetar las reglas éticas."
+  }
+ ],
+ "al_terminar": [
+  "organizarás el ciclo completo de atención de un cliente",
+  "redactarás una carta de encargo con alcance claro",
+  "verificarás conflictos de interés antes de aceptar un caso",
+  "construirás un sistema de plazos y agenda",
+  "elaborarás un presupuesto y un control de costos de un litigio",
+  "interpretarás indicadores de desempeño de un estudio",
+  "planificarás el cierre y archivo de un caso"
+ ],
+ "como_estudiar": "Sigue el recorrido del cliente: consulta, evaluación, conflictos, encargo, presupuesto, trabajo, informes y cierre. En cada etapa, redacta o ajusta una plantilla simple (formulario de consulta, carta de encargo, lista de control).\n\nLuego estudia la gestión interna: plazos, expedientes, conocimiento, indicadores y comités. En el laboratorio adversarial revisa una carta de encargo generada por IA y busca vacíos. En la evaluación aplicada se simula la admisión de un caso FICTICIO con evaluación de riesgo y presupuesto. Termina con un plan de mejora para un estudio imaginario.",
+ "fuentes": [
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Regulación de la profesión y servicios jurídicos",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Plazos y tramitación electrónica",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Tributación de la actividad profesional",
+   "url": "https://www.sii.cl"
+  },
+  {
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Información al consumidor de servicios",
+   "url": "https://www.sernac.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Normas vigentes sobre contratos y servicios",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

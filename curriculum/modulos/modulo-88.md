@@ -24,6 +24,117 @@
 
 conocer el régimen de las personas jurídicas sin fines de lucro y su gestión jurídica.
 
+## 📖 De qué trata
+
+Este módulo estudia las organizaciones que no buscan repartir ganancias: corporaciones, fundaciones, juntas de vecinos y otras. Explica cómo se constituyen, se registran y se gobiernan, cómo se financian y qué beneficios pueden recibir, y cómo se fiscalizan y se disuelven. Termina con el voluntariado y con las obligaciones de transparencia y prevención de lavado de activos. Sirve para asesorar a organizaciones sociales con seguridad.
+
+Este módulo trata de las organizaciones que existen para un fin social y no para repartir utilidades: fundaciones, corporaciones, juntas de vecinos y asociaciones. Parte por el concepto y la clasificación de las personas jurídicas sin fines de lucro y por su constitución: estatutos, otorgamiento de personalidad jurídica e inscripción en el registro nacional de personas jurídicas sin fines de lucro.
+
+Se estudia luego su vida interna: asambleas, directorio y responsabilidad de directores. Las fundaciones se ven como patrimonio afecto a un fin, mientras las organizaciones comunitarias, juntas de vecinos y asociaciones se explican con su lógica participativa. Se explican las donaciones, los beneficios tributarios y los fines de interés público, el voluntariado y el trabajo en organizaciones sociales, y la fiscalización, la disolución y el destino de los bienes.
+
+El módulo cierra con el cumplimiento, la transparencia y la prevención de lavado de activos en el tercer sector. El objetivo es que quien asesora a una organización social sepa qué debe escribir en sus estatutos, cómo deben decidir sus órganos, qué obligaciones de transparencia tiene y qué riesgos corre si maneja mal el dinero de donantes.
+
+![Recorrido de las clases del módulo 88](../../assets/modulos/modulo-88-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo sigue al de previsión social y tiene un punto de contacto claro: ambos tratan de cómo la sociedad organiza el bienestar, uno desde el Estado y otro desde la sociedad civil. Retoma el derecho civil de personas jurídicas, el derecho tributario básico y los deberes de probidad.
+
+Da por sabidos los conceptos de persona jurídica, patrimonio y contrato, y las bases de transparencia y probidad. No exige conocimientos de contabilidad.
+
+Habilita el estudio de módulos vecinos del bloque, como el de defensa nacional y el de pesca, donde también aparecen organizaciones y concesiones, y se apoya en los conocimientos de ética y gestión para entender la gobernanza. Es útil para quien trabajará en una ONG, en una fundación o en una asesoría a comunidades.
+
+## 🧰 Antes de empezar
+
+Se necesita saber qué es una persona jurídica y qué es un estatuto. No se requiere experiencia en el sector social. Los ejemplos son FICTICIOS: una fundación de apoyo a la lectura, una junta de vecinos que organiza un fondo de emergencia, una asociación deportiva.
+
+Hábitos propios: separa siempre el patrimonio de la organización del de sus integrantes, deja por escrito las decisiones importantes y guarda los respaldos de ingresos y gastos. La transparencia protege a la organización y a sus donantes.
+
+Los requisitos exactos de constitución, registro, beneficios tributarios y plazos se verifican en la fuente oficial al desarrollar la clase. No se citan números de leyes.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1889 · Personas jurídicas sin fines de lucro: concepto y clasificación** — Distingue las clases de personas jurídicas sin fines de lucro y sus rasgos comunes. Sirve para elegir la figura que mejor calza con un proyecto.
+- **1890 · Constitución, estatutos y otorgamiento de personalidad jurídica** — Explica cómo se redactan los estatutos y cómo se obtiene personalidad jurídica. Los requisitos y plazos se verifican en la fuente oficial.
+- **1891 · Registro nacional de personas jurídicas sin fines de lucro** — Describe para qué sirve el registro y qué datos contiene. Sirve para comprobar la existencia y el estado de una organización.
+- **1892 · Gobierno interno: asambleas, directorio y responsabilidad de directores** — Explica cómo se toman las decisiones internas y qué responsabilidad tienen quienes dirigen. Se usan ejemplos FICTICIOS.
+- **1893 · Fundaciones: patrimonio afecto a un fin** — Presenta la fundación como un patrimonio destinado a un fin y cómo se administra. Sirve para distinguirla de la corporación.
+- **1894 · Organizaciones comunitarias, juntas de vecinos y asociaciones** — Describe estas organizaciones y su regulación propia. Sirve para asesorar a organizaciones de base en su vida diaria.
+- **1895 · Donaciones, beneficios tributarios y fines de interés público** — Explica cómo se financian estas organizaciones y qué beneficios existen para quienes aportan. Los detalles tributarios se verifican en la fuente oficial.
+- **1896 · Fiscalización, disolución y destino de los bienes** — Describe quién controla a las organizaciones, cuándo se disuelven y qué ocurre con sus bienes. Sirve para planificar con anticipación.
+- **1897 · Voluntariado y trabajo en organizaciones sociales** — Explica el régimen del trabajo voluntario y sus diferencias con el trabajo remunerado. Sirve para evitar confusiones y conflictos.
+- **1898 · Cumplimiento, transparencia y prevención de lavado en el tercer sector** — Presenta las obligaciones de información y de prevención de lavado de activos. Se explican las buenas prácticas para organizaciones pequeñas.
+- **1899 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1900 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1901 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Fundación
+
+Es un patrimonio destinado a un fin de interés general. Ejemplo FICTICIO: una fundación que financia becas con los bienes que sus fundadores le entregaron.
+
+### Corporación
+
+Es una agrupación de personas con un fin común sin ánimo de lucro, que toma decisiones por sus miembros en asamblea.
+
+### Estatutos
+
+Son las reglas internas de la organización: fines, órganos, atribuciones, reformas y disolución. Son su documento básico.
+
+### Responsabilidad de directores
+
+Quienes dirigen la organización deben actuar con diligencia y lealtad; pueden responder si causan daño por negligencia o conflicto de interés.
+
+### Prevención de lavado de activos
+
+Las organizaciones deben cuidar que el dinero recibido no provenga de actividades ilícitas, con registros y debida diligencia.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que 'sin fines de lucro' significa 'sin ingresos'. | Pueden generar ingresos y pagar remuneraciones; no pueden repartir utilidades. |
+| Usar los fondos de la fundación para fines distintos del estatuto. | El patrimonio afecto a un fin debe destinarse a él. |
+| Pensar que las juntas de vecinos y las fundaciones se rigen por las mismas reglas. | Tienen estatutos, órganos y fiscalización distintos. |
+| Olvidar las obligaciones de transparencia. | Hay deberes de información sobre finanzas y registros que la clase explica. |
+| Suponer que toda donación da beneficio tributario. | Los beneficios dependen de requisitos que se verifican en la fuente. |
+| Descuidar el destino de los bienes al disolver. | El estatuto y la ley fijan qué se hace con el patrimonio. |
+
+## ✅ Al terminar podrás
+
+- distinguirás fundaciones, corporaciones y organizaciones comunitarias
+- redactarás las cláusulas esenciales de un estatuto
+- explicarás cómo se obtiene y se mantiene la personalidad jurídica
+- describirás el gobierno interno y la responsabilidad de directores
+- identificarás las reglas de donaciones y beneficios tributarios
+- reconocerás las obligaciones de fiscalización y transparencia
+- prevendrás riesgos de lavado de activos en una organización social
+
+## 📚 Cómo estudiar el módulo
+
+Sigue el ciclo de vida de una organización FICTICIA: idea, estatuto, constitución, gobierno, financiamiento, fiscalización y disolución. Para cada etapa, redacta una página con los pasos y los documentos necesarios. Comparar una fundación con una junta de vecinos te ayuda a ver las diferencias.
+
+En el laboratorio adversarial revisa un estatuto generado por IA y busca vacíos. La evaluación aplicada pide diseñar el gobierno y la política de transparencia de una organización. Al cierre, anota qué requisitos debes verificar por vigencia.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Registro de personas jurídicas sin fines de lucro |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Tributación y beneficios por donaciones |
+| [Unidad de Análisis Financiero](https://www.uaf.cl) | Prevención de lavado de activos |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia y acceso a la información |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas sobre personas jurídicas |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-12.md)

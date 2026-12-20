@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo explica cómo el Derecho protege el medio ambiente y cómo decide qué proyectos pueden construirse. Parte por la Constitución y el derecho a vivir en un medio ambiente libre de contaminación, y por los principios que guían la materia: prevención, precaución y quien contamina paga. Luego presenta la ley de bases del medio ambiente y la institucionalidad: el Ministerio, el Servicio de Evaluación Ambiental y la Superintendencia del Medio Ambiente.\n\nLa segunda parte sigue la vida de un proyecto. Un proyecto FICTICIO, como una planta industrial, ingresa al Sistema de Evaluación de Impacto Ambiental con una declaración o un estudio, pasa por participación ciudadana y, si corresponde, consulta indígena, y termina con una resolución de calificación ambiental y sus recursos. Se suman las normas de calidad y de emisión y los planes de prevención y de descontaminación.\n\nLa tercera parte trata de control y reparación: fiscalización y sanción, programas de cumplimiento, autodenuncia, responsabilidad por daño ambiental y acción de reparación, y los Tribunales Ambientales con sus audiencias y alegatos. Se amplía a biodiversidad, áreas protegidas, recursos forestales, cambio climático, residuos y responsabilidad extendida del productor, y a deberes sobre mascotas y animales de compañía.\n\nEl lector aprende a seguir un proyecto de principio a fin y a distinguir qué autoridad decide cada cosa.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y responsabilidad del Estado, y Contratación pública, municipalidades, probidad y Contraloría. El Derecho ambiental es en buena parte derecho administrativo: permisos, fiscalización, sanciones y recursos contra actos de la autoridad. Sin esa base, la evaluación ambiental parece un trámite aislado.\n\nEs la puerta del Bloque F. De él dependen Aguas, minería y energía, que opera bajo el marco ambiental, y Urbanismo, construcción e inmobiliario, que comparte la lógica de permisos y planificación territorial. También se conecta con Pueblos indígenas y derecho, por la consulta indígena; con Pesca, acuicultura, recursos forestales y del mar; y con Emergencias, catástrofes y protección civil, por la gestión del riesgo.\n\nEn la ruta de derecho público y sectorial, es el módulo que fija el vocabulario para todo lo que sigue.",
+ "antes_de_empezar": "Conviene recordar cómo se estructuran los actos administrativos y qué es un recurso administrativo. No se necesita formación científica: los conceptos técnicos, como contaminante o emisión, se explican al paso. Es útil dibujar la línea de tiempo de un proyecto con cada organismo que interviene.\n\nHábito recomendado: ante cada instrumento, anota quién lo dicta, a quién obliga y quién fiscaliza. Las normas y los umbrales concretos se verifican en los sitios oficiales del Servicio de Evaluación Ambiental y de la Superintendencia del Medio Ambiente. Los casos son FICTICIOS, sin datos de proyectos reales.",
+ "conceptos_clave": [
+  {
+   "titulo": "Principios ambientales",
+   "texto": "Prevención actúa cuando el riesgo es conocido; precaución, cuando hay duda científica seria sobre un daño grave; contaminador pagador, cuando alguien debe asumir el costo del daño que causa. Son como tres lámparas que se encienden según lo que se sabe del riesgo."
+  },
+  {
+   "titulo": "Evaluación de impacto ambiental",
+   "texto": "Es el procedimiento que revisa un proyecto antes de que se ejecute. Una declaración basta si no hay efectos significativos; si los hay, se exige un estudio más profundo con medidas de mitigación, reparación o compensación."
+  },
+  {
+   "titulo": "Participación ciudadana y consulta indígena",
+   "texto": "Las comunidades pueden opinar y las observaciones deben ser consideradas. La consulta indígena es un proceso especial cuando un proyecto afecta directamente a pueblos indígenas."
+  },
+  {
+   "titulo": "Fiscalización y programa de cumplimiento",
+   "texto": "La Superintendencia vigila el cumplimiento de las condiciones. Ante una infracción, una empresa FICTICIA puede proponer un programa de cumplimiento para corregir el problema en lugar de enfrentar de inmediato una sanción."
+  },
+  {
+   "titulo": "Daño ambiental",
+   "texto": "Es la pérdida o disminución significativa del medio ambiente. Quien lo causa por culpa o dolo debe repararlo. Los Tribunales Ambientales conocen estas demandas y otras reclamaciones contra actos de la autoridad."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que todo proyecto necesita un estudio de impacto ambiental.",
+   "correccion": "Solo ciertos proyectos ingresan al sistema y la vía depende de sus efectos."
+  },
+  {
+   "error": "Pensar que la Superintendencia aprueba los proyectos.",
+   "correccion": "La aprobación corresponde a la autoridad de evaluación; la Superintendencia fiscaliza y sanciona."
+  },
+  {
+   "error": "Confundir daño ambiental con cualquier contaminación.",
+   "correccion": "El daño ambiental tiene un concepto legal específico."
+  },
+  {
+   "error": "Suponer que la participación ciudadana es solo informativa.",
+   "correccion": "Debe responderse y puede influir en la resolución."
+  },
+  {
+   "error": "Olvidar la dimensión climática y de residuos.",
+   "correccion": "El Derecho ambiental incluye cambio climático y responsabilidad extendida del productor."
+  },
+  {
+   "error": "Pensar que las mascotas están fuera del Derecho.",
+   "correccion": "Los deberes del tenedor y la responsabilidad por el daño del animal están regulados."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar el derecho a un medio ambiente libre de contaminación y los principios ambientales.",
+  "Podrás identificar los organismos ambientales y qué decide cada uno.",
+  "Podrás seguir un proyecto FICTICIO por el Sistema de Evaluación de Impacto Ambiental.",
+  "Podrás explicar el rol de la participación ciudadana y de la consulta indígena.",
+  "Podrás distinguir normas de calidad, normas de emisión y planes de descontaminación.",
+  "Podrás describir fiscalización, programa de cumplimiento y sanciones.",
+  "Podrás explicar la acción de reparación del daño ambiental y la competencia de los Tribunales Ambientales."
+ ],
+ "como_estudiar": "Estudia por etapas: marco y principios, evaluación de proyectos, normas e instrumentos, fiscalización y responsabilidad, tribunales. Para cada etapa arma un diagrama de «quién, qué decide, qué recurso existe». Con un caso FICTICIO de una planta, recorre todo el camino, desde la declaración de impacto hasta una eventual demanda.\n\nEn el laboratorio adversarial busca errores como atribuir un acto al organismo equivocado, y desconfía de resúmenes de IA sobre umbrales. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada umbral y plazo.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Servicio de Evaluación Ambiental",
+   "descripcion": "Sistema de evaluación y guías de procedimiento.",
+   "url": "https://www.sea.gob.cl"
+  },
+  {
+   "nombre": "Superintendencia del Medio Ambiente",
+   "descripcion": "Fiscalización, sanciones y programas de cumplimiento.",
+   "url": "https://portal.sma.gob.cl"
+  },
+  {
+   "nombre": "Consejo de Defensa del Estado",
+   "descripcion": "Acción por daño ambiental en representación del Estado.",
+   "url": "https://www.cde.cl"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Control de legalidad de actos administrativos.",
+   "url": "https://www.contraloria.cl"
+  }
+ ]
+}

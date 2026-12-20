@@ -24,6 +24,143 @@
 
 resolver casos completos simulados que integran investigación, escritura, prueba y litigación.
 
+## 📖 De qué trata
+
+Es el taller del programa: se practica con casos ficticios y roles. Recorre la entrevista al cliente, el análisis, la estrategia, la redacción, la prueba, la simulación de audiencias, la negociación y la evaluación, incluyendo juicios simulados completos y audiencias de distintos sistemas.
+
+Este módulo es el taller práctico del programa. Se aprende haciendo: tomar un caso desde la entrevista inicial hasta el informe final, con todas las etapas de por medio. Parte por la metodología de la clínica jurídica y sigue la secuencia natural de un expediente: entrevista al cliente, análisis y calificación jurídica, investigación de normas y jurisprudencia, estrategia procesal, expediente ficticio, redacción de la demanda o acusación, gestión de la prueba, simulación de audiencia, negociación y salida alternativa, informe al cliente y reflexión sobre el desempeño.
+
+A ello se agregan clases de simulaciones: juicio simulado completo, tribunal simulado de argumentación, deposiciones, negociación, mediación y arbitraje con roles, audiencias progresivas, revisión por un equipo contrario y evaluación con rúbricas. Hay simulaciones específicas de audiencias penales (chilenas y estadounidenses), laborales, civiles y de familia, y clases de estrategia: fortaleza del caso, riesgos, defensa y acusación, reuniones de crisis y árboles de decisión.
+
+La clínica de interés público añade litigio estratégico y trabajo con comunidades. Todo ocurre con casos FICTICIOS y sin datos personales. Quien lo termina ha pasado por el ciclo completo varias veces y puede llevar un caso con orden, evaluar sus riesgos y presentar sus decisiones con claridad.
+
+![Recorrido de las clases del módulo 82](../../assets/modulos/modulo-82-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Es el módulo de síntesis práctica del bloque. Viene después de escritura, oratoria, prueba, profesiones, ética, gestión, tribunales, tecnología y casos históricos, y los usa todos a la vez. Por eso va al final: sin esas piezas, la simulación sería solo un juego de roles.
+
+Da por sabidos los procesos civil, penal, laboral y de familia, y las técnicas de redacción y de interrogatorio. Se apoya en lo comparado: algunas simulaciones usan audiencias estadounidenses para contrastar con las chilenas.
+
+Habilita el proyecto final, donde se llevará un caso completo con juicio, recursos y ejecución, y prepara al lector para los módulos de materias especiales, que se estudian con esa mentalidad práctica. En este lugar de la ruta, el estudiante deja de aprender reglas aisladas y empieza a usarlas.
+
+## 🧰 Antes de empezar
+
+Se espera haber leído los módulos previos del bloque de práctica, o al menos manejar sus ideas centrales. No se requiere experiencia real. Las simulaciones se hacen con roles rotativos, para que todos pasen por defensa, acusación, juez y observador.
+
+Hábitos propios: documentar cada actuación en un expediente ficticio, escribir objetivos antes de cada simulación y pedir retroalimentación concreta. Se aprende más de lo que sale mal que de lo que sale bien, así que se anotan los errores sin ocultarlos.
+
+Ningún caso usa personas ni expedientes reales; todos son FICTICIOS. Las reglas procesales de cada audiencia se verifican en la fuente oficial al desarrollar la clase.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1763 · Metodología de la clínica jurídica** — Explica cómo funciona una clínica jurídica y qué se aprende al trabajar con casos simulados.
+- **1764 · Entrevista al cliente y levantamiento de hechos** — Enseña a conversar con un cliente ficticio, ordenar los hechos y detectar lo importante.
+- **1765 · Análisis del caso y calificación jurídica** — Explica cómo transformar hechos en categorías jurídicas y escoger una calificación adecuada.
+- **1766 · Investigación de normas y jurisprudencia aplicable** — Enseña a buscar normas y sentencias en fuentes oficiales y a registrar lo hallado.
+- **1767 · Diseño de la estrategia procesal** — Muestra cómo fijar objetivos, elegir vías y planificar las etapas del caso.
+- **1768 · Elaboración del expediente ficticio** — Enseña a armar un expediente simulado completo con sus documentos.
+- **1769 · Redacción de la demanda o acusación del caso** — Guía la redacción del escrito inicial con base en los hechos y la norma.
+- **1770 · Gestión de la prueba del caso** — Enseña a seleccionar, ordenar y presentar las pruebas de un caso simulado.
+- **1771 · Simulación de audiencia** — Propone un ensayo de audiencia con roles y retroalimentación.
+- **1772 · Negociación y salida alternativa del conflicto** — Explica cómo buscar un acuerdo o una salida distinta al juicio y cómo documentarla.
+- **1773 · Informe al cliente y evaluación de riesgos** — Enseña cómo informar al cliente sobre opciones, probabilidades y riesgos.
+- **1774 · Reflexión crítica sobre el desempeño** — Guía un ejercicio de autoevaluación para identificar logros y mejoras.
+- **1775 · Clínica de interés público: litigio estratégico y trabajo con comunidades** — Presenta cómo se trabaja con comunidades y casos de impacto colectivo, con respeto y límites.
+- **1776 · Investigación de hechos: plan de trabajo y reunión de fact-finding** — Enseña cómo planificar la búsqueda de hechos y conducir una reunión para reunirlos.
+- **1777 · Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos** — Explica cómo contactar y entrevistar a testigos dentro de los límites éticos y cómo registrar lo dicho.
+- **1778 · Revisión documental sistemática: índices, cronologías y hallazgos** — Enseña a ordenar documentos con índices, cronologías y conclusiones.
+- **1779 · Simulación de conferencia previa y de deposición** — Propone una práctica de reuniones previas y declaraciones fuera de la sala con roles.
+- **1780 · Juicio simulado completo (mock trial): diseño, roles y evaluación** — Guía el diseño, la ejecución y la evaluación de un juicio simulado de principio a fin.
+- **1781 · Diseño de casos simulados de complejidad progresiva y rotación de roles** — Explica cómo construir casos de dificultad creciente y cómo rotar los roles.
+- **1782 · Tribunal simulado de argumentación (moot court): escrito y alegato oral** — Enseña a preparar un escrito y a presentar un alegato en un torneo simulado.
+- **1783 · Deposición simulada: preparación, examen y objeciones** — Propone una práctica de declaración simulada con preparación, preguntas y objeciones.
+- **1784 · Simulaciones de negociación, mediación y arbitraje con roles** — Guía ejercicios de negociación, mediación y arbitraje con roles diferenciados.
+- **1785 · Audiencias simuladas progresivas: de la audiencia simple al juicio completo** — Presenta una secuencia de audiencias simuladas desde las más simples a las más complejas.
+- **1786 · Revisión crítica por equipo contrario (red team) del caso** — Explica cómo un equipo revisa críticamente el caso desde el punto de vista contrario.
+- **1787 · Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación** — Enseña cómo evaluar una simulación con rúbricas, observadores y retroalimentación útil.
+- **1788 · Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo** — Guía reuniones para fijar objetivos, teoría del caso y plan de trabajo.
+- **1789 · Estrategia de defensa y de acusación: decisiones clave y límites legítimos** — Presenta decisiones estratégicas de defensa y acusación y sus límites éticos.
+- **1790 · Evaluación de la fortaleza del caso y análisis de riesgos procesales** — Enseña a estimar las fortalezas del caso y los riesgos de proceso.
+- **1791 · Revisión de precedentes y de escritos antes de su presentación** — Explica cómo revisar escritos y antecedentes antes de presentarlos.
+- **1792 · Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso** — Propone una reunión de decisión con un cliente ficticio ante una situación jurídica grave.
+- **1793 · Matrices y árboles de decisión y análisis de costos y beneficios en la litigación** — Presenta herramientas gráficas para comparar opciones y calcular costos y beneficios.
+- **1794 · Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire** — Propone una práctica comparada de audiencias penales estadounidenses con roles y objetivos.
+- **1795 · Simulación de audiencias penales chilenas: control de detención y formalización** — Propone una práctica de audiencias penales chilenas, centrada en control de detención y formalización.
+- **1796 · Simulación de audiencia laboral: preparatoria, conciliación y juicio** — Propone una práctica de audiencia laboral con sus etapas principales.
+- **1797 · Simulación de comparendo civil: conciliación y prueba testimonial** — Propone una práctica de audiencia civil con conciliación y prueba de testigos.
+- **1798 · Simulación de audiencia de familia: alimentos y cuidado personal** — Propone una práctica de audiencia de familia sobre alimentos y cuidado personal con casos ficticios.
+- **1799 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1800 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1801 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Clínica jurídica
+
+Es un espacio de aprendizaje en que se trabaja sobre casos con supervisión. Es como el internado de un estudiante de medicina: se aplica lo aprendido con guía.
+
+### Expediente ficticio
+
+Es el conjunto ordenado de escritos, pruebas y resoluciones de un caso inventado. Permite practicar sin dañar a nadie.
+
+### Rúbrica
+
+Es una tabla que describe qué se espera en cada nivel de desempeño. Hace objetiva la evaluación de una simulación.
+
+### Revisión del equipo contrario
+
+Un grupo ataca el caso para encontrar sus debilidades antes del juicio. Ejemplo FICTICIO: el equipo contrario muestra que una prueba clave depende de un solo testigo.
+
+### Árbol de decisión
+
+Es un esquema que muestra opciones, probabilidades y costos. Ayuda a decidir si conviene conciliar, litigar o recurrir.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Tomar la simulación como un ejercicio de actuación. | Se evalúa el razonamiento y la técnica, no el dramatismo. |
+| Saltarse la entrevista y empezar por la demanda. | Sin hechos bien levantados, la calificación jurídica será débil. |
+| Preparar solo el escrito y no la prueba. | El caso se gana con prueba pertinente y bien incorporada. |
+| Negociar sin conocer la mejor y la peor alternativa. | Se estima el resultado probable en juicio antes de negociar. |
+| Ignorar los comentarios de los observadores. | La retroalimentación es la parte central del aprendizaje. |
+| Usar un caso real como material de práctica. | Se trabaja solo con casos FICTICIOS y sin datos personales. |
+
+## ✅ Al terminar podrás
+
+- conducirás una entrevista y levantarás los hechos de un caso
+- calificarás jurídicamente un conflicto y elegirás la vía procesal
+- armarás un expediente ficticio con escritos y prueba
+- participarás en una audiencia simulada con rol claro
+- evaluarás riesgos y propondrás una salida negociada
+- presentarás un informe al cliente con lenguaje claro
+- reflexionarás sobre tu desempeño con criterios objetivos
+
+## 📚 Cómo estudiar el módulo
+
+Avanza por rondas. En la primera, un caso simple de principio a fin. En la segunda, un caso más complejo con audiencia. En la tercera, una simulación de juicio con roles rotativos. Después de cada ronda, completa la rúbrica y escribe tres mejoras concretas.
+
+Usa el laboratorio adversarial para someter tu caso al equipo contrario y a una IA que intente refutarlo, verificando sus citas en la fuente. La evaluación aplicada es un mini proyecto con entrevista, escrito y simulación. Guarda todo en un portafolio, que será base del proyecto final.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Poder Judicial](https://www.pjud.cl) | Modelos de audiencias y estadísticas |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Práctica de defensa y audiencias penales |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Práctica de acusación e investigación |
+| [Dirección del Trabajo](https://www.dt.gob.cl) | Procedimientos laborales previos y conciliación |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos vigentes de normas procesales |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 73 · Escritura jurídica y técnica legislativa](modulo-73.md)

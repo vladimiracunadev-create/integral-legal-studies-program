@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo trata del idioma del Derecho. Un contrato, una sentencia o una ley son textos, y los textos jurídicos tienen sus propias reglas de precisión: palabras que significan algo distinto de lo que dicen en la calle, frases largas con muchas condiciones y expresiones en latín que se heredaron y siguen en uso. Aprender ese lenguaje es el primer paso para leer y escribir con seguridad.\n\nEl módulo explica las características del lenguaje jurídico, sus defectos más comunes y cómo escribir con claridad sin perder rigor. Revisa las definiciones legales y los términos técnicos, y la diferencia entre el sentido natural de una palabra y su sentido técnico. Después dedica un tramo amplio a los brocardos y a las expresiones latinas de uso corriente, tanto las generales como las propias del Derecho civil.\n\nTermina con una introducción al inglés jurídico, útil para leer contratos internacionales y fuentes comparadas. El objetivo no es memorizar frases de adorno, sino entender su sentido, saber cuándo usarlas y cuándo es mejor una expresión simple. Le sirve a quien se enfrenta a textos jurídicos con miedo a no entenderlos o a escribir de forma confusa.",
+ "por_que_aqui": "Se coloca después de Introducción al Derecho porque se apoya en sus conceptos y en la idea de que la norma se expresa en un texto. Todavía no hay materias específicas, y por eso es buen momento para detenerse en el lenguaje.\n\nEs la base de varios módulos siguientes. Lectura jurídica, memoria y estudio asume que ya sabes qué es un término técnico; Investigación jurídica, doctrina y citación requiere precisión al nombrar y definir; y toda la práctica profesional, desde redactar un escrito hasta un contrato, depende de escribir con exactitud. Por eso se ubica en el bloque de fundamentos y no más adelante.",
+ "antes_de_empezar": "No necesitas saber latín ni inglés avanzado. Basta con leer en español con atención y estar dispuesto a consultar un diccionario jurídico. Ten a mano el diccionario de la lengua española y un glosario de términos legales de una fuente confiable.\n\nCuida el hábito de no «traducir» una expresión latina por lo que crees que significa: comprueba su sentido y su uso real. Evita llenar tus textos de latinismos para impresionar; la meta es la claridad. Cuando una clase cite una definición legal, el texto exacto se consulta en la fuente oficial con fecha de consulta.",
+ "conceptos_clave": [
+  {
+   "titulo": "Término técnico",
+   "texto": "Es una palabra con un significado preciso dentro del Derecho, a veces distinto del uso común. Por ejemplo, «dominio» no es lo mismo que «tener algo en la mano»: es el derecho de propiedad. Usar el término correcto evita malentendidos."
+  },
+  {
+   "titulo": "Definición legal",
+   "texto": "Es la explicación que la propia ley da de una palabra para que se entienda igual en todo el texto. Piensa en el glosario al inicio de un manual FICTICIO: dentro de ese manual, la palabra significa lo que él dice."
+  },
+  {
+   "titulo": "Brocardo",
+   "texto": "Es una máxima breve, muchas veces en latín, que resume un principio. Sirve como atajo mental, pero nunca reemplaza el análisis de la norma aplicable."
+  },
+  {
+   "titulo": "Claridad y precisión",
+   "texto": "Escribir bien en Derecho es decir exactamente lo necesario, con frases bien ordenadas, sin ambigüedad. Una coma mal puesta puede cambiar un derecho."
+  },
+  {
+   "titulo": "Inglés jurídico",
+   "texto": "Es el vocabulario inglés usado en contratos y documentos internacionales. Conviene saber que algunas palabras no tienen equivalente exacto en español porque nacen de otro sistema jurídico."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Usar latinismos para sonar más serio",
+   "correccion": "El latín debe aclarar, no adornar. Si una frase simple dice lo mismo, prefiérela."
+  },
+  {
+   "error": "Dar a una palabra su sentido de la calle",
+   "correccion": "Muchos términos tienen sentido técnico. Verifica en la definición legal o en el diccionario especializado."
+  },
+  {
+   "error": "Memorizar brocardos como si fueran leyes",
+   "correccion": "Son orientaciones. La solución de un caso se justifica con la norma vigente, no con una máxima."
+  },
+  {
+   "error": "Redactar frases larguísimas",
+   "correccion": "Dividir en frases cortas, con sujeto y verbo claros, no resta seriedad y evita ambigüedades."
+  },
+  {
+   "error": "Traducir palabra por palabra del inglés",
+   "correccion": "Algunos términos nacen de otro sistema y no tienen equivalente exacto. Se explica el concepto y luego se elige la mejor traducción."
+  },
+  {
+   "error": "Citar una definición sin revisar la fuente",
+   "correccion": "Una definición legal puede cambiar. Se consulta el texto actualizado y se anota la fecha."
+  }
+ ],
+ "al_terminar": [
+  "Reconocerás las características del lenguaje jurídico y sus vicios más comunes.",
+  "Distinguirás el sentido técnico del sentido natural de una palabra.",
+  "Usarás una definición legal citando bien su fuente.",
+  "Explicarás el sentido de los brocardos y expresiones latinas de uso corriente.",
+  "Reescribirás un párrafo confuso en un texto claro y preciso.",
+  "Leerás términos básicos de inglés jurídico en un documento sencillo."
+ ],
+ "como_estudiar": "Divide el estudio en tres sesiones: lenguaje y definiciones, latín, e inglés. En la primera, toma un párrafo FICTICIO enredado y reescríbelo en frases cortas; compáralo con una versión de un compañero. En la segunda, arma tarjetas con cada expresión latina, su sentido y un ejemplo propio, y repásalas con espaciado de días. En la tercera, lee un contrato sencillo FICTICIO en inglés y subraya los términos que no tienen equivalente exacto.\n\nUsa el laboratorio para ejercicios de reemplazo (frase confusa a frase clara) y la evaluación de cierre para comprobar que explicas con tus palabras los términos y latinismos. Para definiciones oficiales, consulta la Biblioteca del Congreso y el Poder Judicial y anota la fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Definiciones legales y texto oficial de las normas.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Recursos de consulta de la biblioteca del Congreso para el estudio de términos.",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Uso del lenguaje jurídico en resoluciones y comunicados judiciales.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
+   "descripcion": "Ejemplos de textos jurídicos internacionales y su vocabulario.",
+   "url": "https://www.ohchr.org"
+  },
+  {
+   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
+   "descripcion": "Material internacional útil para el inglés jurídico comercial.",
+   "url": "https://uncitral.un.org"
+  }
+ ]
+}

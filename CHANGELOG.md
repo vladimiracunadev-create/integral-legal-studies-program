@@ -21,6 +21,7 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 ## [0.2.0] — 2026-12-18
 
 ### Agregado
+- **Guía navegable de los 9 bloques y de los 95 módulos:** cada bloque (`curriculum/bloques/<A–I>/README.md`, más de 56.000 caracteres) explica de qué trata, por qué está en ese lugar de la ruta, qué enseña cada clase, conceptos clave, errores frecuentes, qué podrás hacer al terminar, cómo estudiarlo y fuentes oficiales, con dos figuras SVG por bloque. Cada módulo suma ahora el mismo estándar (más de 13.000 caracteres) con figura de recorrido (`assets/modulos/modulo-NN-recorrido.svg`). Texto en `data/bloques/` y `data/modulos/`, página generada por `scripts/bloques.py` y comprobada por `validar.py` (mínimo 5.000 caracteres, descripción de cada clase, sin números de ley ni de artículo). Enlazado desde el README. Texto escrito con apoyo de IA y **sin revisión de una persona experta**; las clases siguen planificadas.
 - **Gobernanza y licencias:** `LICENSE` (MIT), `LICENSE-CONTENT.md` (CC BY-NC-SA 4.0), `DATA_LICENSES.md`, `ASSET_LICENSES.md`, `THIRD_PARTY_NOTICES.md`, `TRADEMARKS.md`, `LICENSING_AUDIT.md`, `NOTICE`, `CITATION.cff`.
 - **Comunidad:** `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SECURITY_AND_ETHICS.md`, `SUPPORT.md`, `AGENTS.md`, plantillas de issues y de pull request.
 - **Guías:** `docs/` con empieza aquí, guía del estudiante y del formador, método, competencias, ética, preguntas frecuentes, arquitectura, alcance, validación, pruebas y fuentes oficiales.

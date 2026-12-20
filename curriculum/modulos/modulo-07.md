@@ -24,6 +24,114 @@
 
 investigar, contrastar y citar fuentes jurídicas con método y honestidad intelectual.
 
+## 📖 De qué trata
+
+Este módulo introduce el trabajo de investigar en Derecho. Enseña a formular un problema, buscar doctrina, evaluar la calidad de una fuente, usar el derecho comparado y estudiar la jurisprudencia. Luego ayuda a construir un marco normativo y a redactar un informe, y revisa la citación, el plagio y el uso responsable de la inteligencia artificial. Sirve para escribir trabajos serios, trazables y honestos.
+
+Este módulo enseña a investigar en Derecho: encontrar lo que dicen las fuentes, ordenarlo y presentarlo con honestidad. Parte por distinguir qué es la investigación jurídica y sus tipos: dogmática, que analiza normas y doctrina; empírica, que observa cómo funciona el Derecho en la práctica; y comparada, que contrasta soluciones de distintos países.
+
+Luego recorre las herramientas: cómo buscar doctrina en bibliotecas y bases académicas, cómo usar el derecho comparado como método y no como mero adorno, y cómo construir un marco normativo y doctrinal que sostenga una tesis, una memoria o un informe. Una parte importante se dedica a citar: cómo referenciar normas, sentencias y doctrina de manera que otra persona pueda verificarlas.
+
+El módulo termina con la ética de la investigación: qué es plagio, cómo atribuir ideas ajenas y por qué la IA nunca puede ser una fuente. Sirve a quien redacta una memoria, un informe de práctica, un artículo o un dictamen, y a quien simplemente quiere dejar de dar vueltas ante la pregunta «¿por dónde empiezo?».
+
+![Recorrido de las clases del módulo 07](../../assets/modulos/modulo-07-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Requiere lo visto en Introducción al Derecho, Lenguaje jurídico y Lectura jurídica, memoria y estudio. Sin saber qué es una fuente, sin manejar el vocabulario y sin leer con método, investigar se vuelve acumular papeles.
+
+Habilita directamente a Fuentes chilenas, vigencia e historia de la ley, que baja a la práctica concreta de las bases oficiales, y a los módulos de práctica profesional y de materias especiales, donde casi cada trabajo exige un marco fundado y citado. Por eso se coloca al final del tramo metodológico del bloque, después de adquirir lenguaje y lectura.
+
+## 🧰 Antes de empezar
+
+Antes de empezar, define una pregunta que quieras responder, aunque sea sencilla: sin pregunta, la investigación no tiene rumbo. No necesitas acceso a bases de pago; las fuentes oficiales y las bibliotecas universitarias bastan para el módulo.
+
+Adopta desde el comienzo el hábito de registrar, junto a cada dato, de dónde salió y cuándo lo consultaste. Es más fácil hacerlo al instante que reconstruirlo meses después. Recuerda la regla del programa: nada se afirma sin fuente verificable, y lo que no pueda comprobarse se marca como PENDIENTE DE VERIFICAR.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0095 · Qué es la investigación jurídica y sus tipos** — Presenta qué significa investigar en Derecho y distingue entre investigación teórica, normativa y empírica. Sirve para elegir el tipo de trabajo que se necesita.
+- **0096 · Formulación del problema y de la pregunta de investigación** — Enseña a pasar de un tema amplio a una pregunta concreta que se pueda responder. Sirve para que el trabajo tenga foco y un camino claro.
+- **0097 · Búsqueda de doctrina: libros, revistas y tesis** — Explica cómo buscar libros, artículos y tesis en bibliotecas y repositorios y cómo anotar lo encontrado. Sirve para armar una bibliografía ordenada.
+- **0098 · Evaluación de la calidad de una fuente** — Enseña a juzgar una fuente por su autor, su fecha, su método y su revisión. Sirve para distinguir material confiable de uno dudoso.
+- **0099 · Derecho comparado como método de investigación** — Introduce la comparación con otros ordenamientos como método y sus precauciones. Sirve para entender mejor una institución propia mirando cómo otros la resuelven.
+- **0100 · Jurisprudencia como objeto de análisis** — Enseña a leer sentencias como material de estudio: patrones, criterios y cambios. Se citan siempre con tribunal, rol y fecha, verificados en la fuente oficial.
+- **0101 · Construcción de un marco normativo y doctrinal** — Enseña a reunir las normas y los autores que rodean un problema y a ordenarlos. Sirve para tener una base sólida antes de escribir.
+- **0102 · Redacción de un informe o memoria jurídica** — Muestra la estructura de un informe o memoria: problema, método, análisis y conclusiones. Sirve para organizar un trabajo largo en partes manejables.
+- **0103 · Citación de normas, sentencias y doctrina** — Enseña a citar con precisión leyes, fallos y obras. Sirve para que otra persona pueda ubicar lo mismo que tú encontraste.
+- **0104 · Sistemas y estilos de citación académica** — Compara estilos de citación y cómo mantener el mismo en todo el trabajo. Sirve para evitar mezclas e inconsistencias.
+- **0105 · Plagio, atribución y ética de la investigación** — Explica qué es el plagio, cómo atribuir ideas ajenas y por qué importa la honestidad intelectual. Sirve para evitar problemas académicos y éticos.
+- **0106 · Uso responsable de la inteligencia artificial en la investigación** — Explica en qué sirven y en qué no las herramientas de IA al investigar. Nunca son fuente; todo se verifica en el texto oficial y se declara su uso.
+- **0107 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0108 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0109 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Pregunta de investigación
+
+Es la duda concreta que guía todo el trabajo. «¿Cómo se regula X?» es más útil que «Quiero estudiar X». Una buena pregunta delimita materia, época y jurisdicción.
+
+### Marco normativo y doctrinal
+
+Es el conjunto ordenado de normas y de literatura especializada sobre el que se apoya un trabajo. Funciona como los cimientos de una casa FICTICIA: si están mal, todo lo que se construya encima se tambalea.
+
+### Derecho comparado como método
+
+Consiste en contrastar soluciones de distintos ordenamientos para entender mejor la propia. Exige comparar funciones, no solo nombres, y no copiar una institución sin ver su contexto.
+
+### Citación verificable
+
+Citar bien es dar los datos suficientes para que otro encuentre la misma fuente: norma con su vigencia, sentencia con tribunal, rol y fecha, doctrina con autor y edición.
+
+### Atribución y plagio
+
+Usar ideas o palabras ajenas sin decirlo es plagio, aunque se parafraseen. Atribuir bien es parte de la honestidad y de la calidad del trabajo.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Empezar a buscar sin pregunta | Se acumulan datos sin dirección. Formula primero una pregunta acotada. |
+| Citar solo lo que respalda mi tesis | La investigación seria incluye las posturas contrarias y explica por qué se descartan. |
+| Copiar un artículo de Wikipedia como fuente | No es fuente jurídica. Sirve como orientación inicial, pero se verifica en la fuente oficial o académica. |
+| Comparar países sin contexto | Una regla extranjera cumple una función dentro de su sistema. Compararla sola engaña. |
+| Parafrasear sin citar | Es plagio igualmente. Toda idea ajena se atribuye. |
+| Usar la IA como fuente | La IA nunca es fuente. Si se usó como apoyo, debe declararse y todo dato se verifica en fuente oficial. |
+
+## ✅ Al terminar podrás
+
+- Formularás una pregunta de investigación jurídica acotada.
+- Distinguirás la investigación dogmática, empírica y comparada y elegirás la adecuada.
+- Buscarás doctrina en fuentes confiables y registrarás cada hallazgo.
+- Construirás un marco normativo y doctrinal ordenado.
+- Citarás normas, sentencias y doctrina de modo que otro pueda verificarlas.
+- Reconocerás el plagio y aplicarás reglas claras de atribución y de uso de la IA.
+
+## 📚 Cómo estudiar el módulo
+
+Trabaja con un mini proyecto durante todo el módulo: elige un tema sencillo y FICTICIO (por ejemplo, cómo se regula en abstracto una actividad cotidiana) y avanza por etapas: pregunta, búsqueda, marco, citas y cierre. Al final de cada clase actualiza una ficha de fuentes con autor, título, fecha y fecha de consulta.
+
+Usa el laboratorio para ejercitar la construcción de citas a partir de datos dados y la evaluación de cierre para comprobar que sabes distinguir tipos de investigación y reconocer plagio. Para las normas, parte siempre de la Biblioteca del Congreso; para sentencias, del Poder Judicial; y deja registrado el día en que consultaste.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas oficiales con texto actualizado e historia. |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Catálogo y recursos de biblioteca para buscar doctrina. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Jurisprudencia oficial y publicaciones del Poder Judicial. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Jurisprudencia constitucional para citar y contrastar. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Fuentes internacionales útiles para el derecho comparado. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque A](../bloques/A/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

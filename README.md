@@ -84,6 +84,24 @@ flowchart LR
     H --> I["🟢 I · Materias especiales y transversales"]
 ```
 
+### 📘 Guía navegable de cada bloque
+
+<!-- bloques:inicio -->
+| Bloque | Módulos | Clases | Guía navegable |
+|:-:|---|:-:|---|
+| **A** · Fundamentos y método | 01–08 | 122 | [📘 Bloque A](curriculum/bloques/A/README.md) |
+| **B** · Derecho público | 09–16 | 160 | [📘 Bloque B](curriculum/bloques/B/README.md) |
+| **C** · Derecho privado y procesal civil | 17–29 | 314 | [📘 Bloque C](curriculum/bloques/C/README.md) |
+| **D** · Penal, investigación y ciencias forenses | 30–43 | 319 | [📘 Bloque D](curriculum/bloques/D/README.md) |
+| **E** · Laboral, empresa y finanzas | 44–56 | 271 | [📘 Bloque E](curriculum/bloques/E/README.md) |
+| **F** · Sectores regulados y especiales | 57–65 | 174 | [📘 Bloque F](curriculum/bloques/F/README.md) |
+| **G** · Internacional y comparado | 66–72 | 189 | [📘 Bloque G](curriculum/bloques/G/README.md) |
+| **H** · Práctica profesional | 73–83 | 271 | [📘 Bloque H](curriculum/bloques/H/README.md) |
+| **I** · Materias especiales y transversales | 84–95 | 195 | [📘 Bloque I](curriculum/bloques/I/README.md) |
+<!-- bloques:fin -->
+
+### Los 95 módulos
+
 <!-- modulos:inicio -->
 | # | Módulo | Bloque | Clases | Cobertura |
 |:-:|---|:-:|:-:|---|

@@ -24,6 +24,121 @@
 
 aplicar la igualdad, la no discriminación y el enfoque de género al análisis jurídico y a la solución de casos.
 
+## 📖 De qué trata
+
+Este módulo trata de la igualdad y la no discriminación, con énfasis en la violencia contra las mujeres. Parte de las ideas de igualdad y categorías sospechosas, sigue con la perspectiva de género y los estereotipos en la decisión judicial, revisa los tratados internacionales relevantes y recorre los tipos de violencia, el acoso, los derechos sexuales y reproductivos y la diversidad sexual. Termina con la institucionalidad de género. Sirve para analizar casos con rigor y sin prejuicios.
+
+Este módulo explica cómo el Derecho trata la igualdad entre mujeres y hombres, la no discriminación y la violencia de género. Parte por los conceptos de igualdad formal y sustantiva, las categorías sospechosas y la discriminación indirecta, y por la distinción entre sexo y género y cómo el Derecho construye la diferencia. Sigue con la perspectiva de género en el razonamiento judicial y con los estereotipos y sesgos que pueden afectar las decisiones.
+
+Se estudian los dos grandes tratados: la convención sobre eliminación de la discriminación contra la mujer y la Convención de Belém do Pará, con su idea de debida diligencia reforzada. Luego se recorre la violencia de género: sus tipos y ámbitos, la violencia en la pareja y las medidas de protección, el femicidio, el tratamiento penal de la violencia sexual y el acoso sexual y laboral. Aparecen los derechos sexuales y reproductivos y la diversidad sexual, la identidad de género y el reconocimiento legal.
+
+El módulo cierra con la institucionalidad de género y las políticas públicas de igualdad. Se enseña con lenguaje preciso y respetuoso, con casos FICTICIOS, sin datos personales, y con la regla de verificar todo dato legal en la fuente oficial al desarrollar cada clase.
+
+![Recorrido de las clases del módulo 86](../../assets/modulos/modulo-86-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo sigue a los de derecho electoral y de pueblos indígenas, y comparte con ellos la preocupación por la igualdad y la participación. Retoma los tratados de derechos humanos universal e interamericano, que ya dieron los estándares sobre discriminación de la mujer y violencia, y los aplica a Chile.
+
+Da por sabidos los derechos fundamentales, el principio de igualdad y las nociones de responsabilidad penal y civil. No exige formación en estudios de género.
+
+Habilita los módulos de previsión social, donde reaparecen las brechas de género en pensiones, y de sociología jurídica, que analiza la eficacia social de las normas. También conecta con ética y con persuasión, por el cuidado en el trato con víctimas y el lenguaje claro.
+
+## 🧰 Antes de empezar
+
+Conviene llegar con apertura y con un manejo cuidadoso del lenguaje. Algunos temas, como la violencia sexual o el femicidio, son duros; se tratan con rigor técnico y respeto, sin detalles gráficos ni casos reales.
+
+Hábitos propios: distinguir siempre el hecho de la categoría jurídica; no atribuir a una persona una intención sin prueba; y usar el lenguaje que respeta la dignidad de las víctimas y de las personas con identidades diversas. Los ejemplos son FICTICIOS.
+
+Las reglas sobre medidas de protección, tipos penales y reconocimiento legal se verifican en la fuente oficial al desarrollar la clase. No se mencionan números de normas.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1855 · Igualdad formal, sustantiva y no discriminación** — Distingue la igualdad ante la ley de la igualdad real y explica qué es discriminar. Sirve para reconocer cuándo una diferencia de trato es justificada.
+- **1856 · Categorías sospechosas y discriminación indirecta** — Explica qué rasgos obligan a un examen más estricto y qué es la discriminación que no se nota en el texto de la norma. Se ven ejemplos FICTICIOS.
+- **1857 · Sexo, género y construcción jurídica de la diferencia** — Aclara los términos sexo y género y cómo los usa el Derecho. Sirve para leer normas y sentencias con un vocabulario preciso.
+- **1858 · Perspectiva de género en el razonamiento judicial** — Enseña a revisar un caso preguntando si hay desigualdades o prejuicios que afectan los hechos o la decisión. Se practica con casos FICTICIOS.
+- **1859 · Estereotipos de género y sesgos en la decisión judicial** — Explica qué es un estereotipo, cómo sesga una decisión y cómo detectarlo en una resolución. Sirve para escribir y argumentar con más cuidado.
+- **1860 · Convención sobre eliminación de la discriminación contra la mujer** — Presenta este tratado internacional y sus obligaciones para los Estados. Sirve para entender la base de muchas políticas de igualdad.
+- **1861 · Convención de Belém do Pará y debida diligencia reforzada** — Explica este tratado regional y qué significa actuar con debida diligencia reforzada frente a la violencia. Se verifica el texto en la fuente oficial.
+- **1862 · Violencia de género: tipos y ámbitos de manifestación** — Distingue las formas de violencia de género y los ámbitos donde se manifiestan. Sirve para identificar el problema jurídico de cada caso.
+- **1863 · Violencia en el ámbito de la pareja y medidas de protección** — Explica qué medidas protegen a una persona en riesgo dentro de una relación de pareja y cómo se tramitan. Los plazos se verifican en la fuente oficial.
+- **1864 · Femicidio y tratamiento penal de la violencia sexual** — Presenta cómo el Derecho penal trata estas conductas y qué principios guían su aplicación. Se estudian los tipos penales sin referir casos reales.
+- **1865 · Acoso sexual y acoso laboral en el trabajo** — Distingue estas conductas, sus consecuencias y los deberes del empleador. Se analizan ejemplos FICTICIOS y las vías de reclamo.
+- **1866 · Derechos sexuales y reproductivos en el derecho chileno** — Explica el marco jurídico vigente sobre estos derechos y los debates asociados. Se contrasta con fuentes oficiales y se evita tomar partido.
+- **1867 · Diversidad sexual, identidad de género y reconocimiento legal** — Describe cómo reconoce el Derecho la diversidad sexual y de identidad de género y qué trámites existen. Los requisitos se verifican en la fuente oficial.
+- **1868 · Institucionalidad de género y políticas públicas de igualdad** — Presenta los órganos y programas que impulsan la igualdad y cómo se evalúan. Sirve para saber a qué institución acudir.
+- **1869 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1870 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1871 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Igualdad sustantiva
+
+No basta tratar a todos igual; a veces hay que tratar de modo distinto para corregir desventajas. Es como dar una rampa a quien no puede subir escaleras.
+
+### Categoría sospechosa
+
+Es un criterio como el sexo o el origen que, si se usa para distinguir, exige una justificación muy fuerte. Ejemplo FICTICIO: una oferta de trabajo que pide un sexo sin motivo objetivo.
+
+### Discriminación indirecta
+
+Ocurre cuando una regla neutral perjudica a un grupo sin razón. Se detecta por sus efectos.
+
+### Debida diligencia reforzada
+
+El Estado debe prevenir, investigar y sancionar la violencia contra la mujer con especial cuidado.
+
+### Perspectiva de género
+
+Es el método de analizar un caso preguntándose si hay estereotipos o desigualdades que afectan a las personas involucradas.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Confundir igualdad con trato idéntico. | La igualdad sustantiva puede exigir medidas distintas. |
+| Creer que la violencia de género es solo física. | Hay violencia psicológica, económica, sexual y simbólica, en distintos ámbitos. |
+| Pensar que la perspectiva de género favorece a una parte. | Es un método de análisis que busca decidir sin estereotipos. |
+| Mezclar acoso sexual con acoso laboral. | Tienen elementos y consecuencias propios, aunque a veces se superponen. |
+| Ignorar las medidas de protección en la violencia de pareja. | Son herramientas urgentes con requisitos y procedimiento propios. |
+| Usar lenguaje inexacto sobre identidad de género. | Se usan los términos jurídicos y respetuosos que la norma y la doctrina emplean. |
+
+## ✅ Al terminar podrás
+
+- distinguirás igualdad formal y sustantiva y reconocerás discriminaciones directas e indirectas
+- aplicarás la perspectiva de género a un caso FICTICIO
+- explicarás los tratados sobre discriminación y violencia contra la mujer
+- identificarás los tipos de violencia de género y los ámbitos en que ocurren
+- describirás las medidas de protección y el tratamiento penal de ciertas conductas
+- explicarás el marco sobre acoso, derechos reproductivos y diversidad sexual
+- reconocerás la institucionalidad y las políticas de igualdad
+
+## 📚 Cómo estudiar el módulo
+
+Estudia en tres tramos: conceptos y sesgos, tratados y estándares, y violencia con sus respuestas jurídicas. En cada tramo, resuelve un caso FICTICIO preguntándote: ¿qué estereotipo puede aparecer, qué norma aplica y qué fuente verifico?
+
+En el laboratorio adversarial revisa una argumentación de IA sobre discriminación y busca generalizaciones y errores. La evaluación aplicada pide analizar un caso de violencia en la pareja con medidas de protección. Al cierre, anota las normas que debes verificar por vigencia, sobre todo las que se reforman con frecuencia.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas sobre igualdad y violencia |
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Convención sobre discriminación de la mujer y comité |
+| [Organización de los Estados Americanos](https://www.oas.org) | Convención de Belém do Pará y su seguimiento |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Atención a víctimas y persecución penal |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes sobre derechos de las mujeres |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)

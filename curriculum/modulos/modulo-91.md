@@ -24,6 +24,119 @@
 
 usar herramientas económicas para evaluar normas, diseñar políticas y reconocer los límites del análisis.
 
+## 📖 De qué trata
+
+Este módulo presenta la economía como herramienta para analizar normas. Explica ideas básicas como eficiencia, costos de transacción, incentivos, externalidades y derechos de propiedad, y las aplica a contratos, responsabilidad civil y delito. Luego enseña a hacer análisis costo-beneficio, evaluar regulaciones y diseñar políticas públicas, y termina con las críticas y los límites éticos. Sirve para argumentar con datos y comprender el efecto de las normas.
+
+Este módulo enseña a pensar las normas con herramientas de la economía. No sustituye al Derecho, pero ayuda a responder una pregunta práctica: ¿qué conductas provocará esta regla y a qué costo? Parte por los fundamentos del análisis económico del Derecho y por los criterios de eficiencia, el óptimo de Pareto y el criterio de Kaldor-Hicks.
+
+Se estudian después los conceptos centrales: costos de transacción y teorema de Coase, incentivos, riesgo moral y selección adversa, externalidades y bienes públicos, y derechos de propiedad y su asignación. Se aplican al contrato y a la responsabilidad civil, y al delito y la disuasión. La parte final trata de herramientas de política pública: análisis costo-beneficio, evaluación de impacto regulatorio y mejora regulatoria, y diseño de políticas públicas y litigio estratégico.
+
+El módulo termina con una clase sobre límites éticos y críticas, porque la eficiencia no es el único valor del Derecho. Se usan ejemplos FICTICIOS con números sencillos y ningún dato real. Quien lo estudia aprende a leer una norma con ojos de diseñador: qué problema quiere resolver, qué incentivos crea y qué efectos no previstos puede tener.
+
+![Recorrido de las clases del módulo 91](../../assets/modulos/modulo-91-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo viene después de pesca y recursos del mar, que ofrece buenos ejemplos de bienes comunes y de incentivos, y antes de sociología jurídica, con la que dialoga: una mira costos y beneficios, la otra mira prácticas sociales reales. Retoma los módulos de contratos, responsabilidad civil y derecho penal.
+
+Da por sabidos los conceptos básicos de contrato, responsabilidad y sanción. No exige saber economía; se explican los términos con ejemplos.
+
+Habilita el módulo de estadística y razonamiento cuantitativo, que da herramientas para medir efectos, y el de persuasión, donde los argumentos económicos se usan ante autoridades. También ayuda a entender el diseño de regulación en los sectores vistos en el bloque anterior.
+
+## 🧰 Antes de empezar
+
+Se requiere solo aritmética básica. Los ejemplos usan cifras redondas para ver la lógica, no para predecir. Conviene tener curiosidad por preguntas como: ¿por qué se multa a quien contamina, y cuánto debe ser la multa para que no convenga contaminar?
+
+Hábitos propios: ante cada norma, escribe el problema que resuelve, quién gana, quién pierde y qué cambia en los incentivos. Pregunta siempre qué evidencia hay de que la norma funciona; no basta que suene razonable.
+
+Si se mencionan normas o políticas chilenas reales, sus datos se verifican en la fuente oficial al desarrollar la clase. Este módulo no presenta cifras oficiales como hechos.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1931 · Fundamentos del análisis económico del Derecho** — Presenta qué estudia esta disciplina y cómo se puede usar para entender normas. Sirve como introducción al método.
+- **1932 · Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks** — Explica estas ideas con ejemplos FICTICIOS sencillos. Sirve para comparar el efecto de dos reglas posibles.
+- **1933 · Costos de transacción y teorema de Coase** — Explica por qué cuesta ponerse de acuerdo y cómo las reglas pueden reducir esos costos. Sirve para entender el diseño de muchas normas.
+- **1934 · Incentivos, riesgo moral y selección adversa** — Presenta cómo la información desigual y los incentivos afectan las decisiones. Sirve para ver por qué se regulan seguros, contratos y mercados.
+- **1935 · Externalidades y bienes públicos** — Explica cuándo una actividad afecta a terceros y qué hace el Derecho al respecto. Sirve para entender la regulación ambiental y de bienes comunes.
+- **1936 · Derechos de propiedad y su asignación eficiente** — Explica cómo se reparten los derechos sobre bienes y qué efecto tiene en su uso. Sirve para analizar la propiedad desde otro ángulo.
+- **1937 · Análisis económico de contratos y responsabilidad civil** — Examina cómo se pueden evaluar reglas de contratos y de responsabilidad por sus efectos. Sirve para argumentar sobre qué regla es mejor.
+- **1938 · Análisis económico del delito y la disuasión** — Presenta cómo se explican las penas como incentivos y cuáles son sus límites. Se contrasta con otras teorías de la pena.
+- **1939 · Análisis costo-beneficio de normas y proyectos** — Enseña a comparar costos y beneficios de una norma o proyecto con un método ordenado. Se practica con un caso FICTICIO.
+- **1940 · Evaluación de impacto regulatorio y mejora regulatoria** — Explica cómo se evalúa el efecto de una regulación antes y después de dictarla. Sirve para entender la mejora regulatoria.
+- **1941 · Diseño de políticas públicas y litigio estratégico** — Enseña cómo se plantea un problema público, qué opciones hay y cómo litigar para cambiar una práctica. Se practica con ejemplos FICTICIOS.
+- **1942 · Límites éticos y críticas al análisis económico** — Presenta las críticas a este enfoque y los dilemas éticos que plantea. Sirve para usarlo con cuidado y sin dogmatismo.
+- **1943 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1944 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1945 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Costos de transacción
+
+Son los costos de negociar, redactar y vigilar un acuerdo. Si son muy altos, los acuerdos beneficiosos no se hacen; las reglas legales pueden bajarlos.
+
+### Externalidad
+
+Es un efecto de una actividad sobre terceros que no se paga. Ejemplo FICTICIO: una fábrica que contamina un río que usan los vecinos.
+
+### Riesgo moral
+
+Es el cambio de conducta de quien se siente cubierto: si un seguro paga todo, hay menos cuidado.
+
+### Disuasión
+
+Es el efecto de una sanción que desalienta una conducta por su costo esperado, que depende de la probabilidad de ser sancionado y de la gravedad.
+
+### Criterio de Kaldor-Hicks
+
+Una medida es eficiente si quienes ganan podrían compensar a quienes pierden, aunque no lo hagan. Es una herramienta de análisis, con críticas.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que eficiente es lo mismo que justo. | La eficiencia es un criterio; la justicia incluye otros valores. |
+| Aplicar el análisis económico sin evidencia. | Los modelos se contrastan con datos y con la realidad de las instituciones. |
+| Suponer que más sanción siempre reduce el delito. | Importan la probabilidad de detección y otros factores. |
+| Ignorar a quienes pierden con una norma. | El análisis costo-beneficio debe identificar costos distribuidos. |
+| Confundir mejora regulatoria con desregulación. | Se trata de regular mejor, con evidencia y evaluación. |
+| Citar teoremas como si fueran leyes de la naturaleza. | El teorema de Coase tiene supuestos, que la clase detalla. |
+
+## ✅ Al terminar podrás
+
+- explicarás qué es el análisis económico del Derecho y para qué sirve
+- distinguirás los criterios de eficiencia
+- aplicarás costos de transacción y teorema de Coase a un caso
+- identificarás incentivos, riesgo moral y selección adversa
+- analizarás una norma con costo-beneficio y evaluación de impacto
+- evaluarás un diseño de política pública
+- reconocerás los límites éticos del análisis económico
+
+## 📚 Cómo estudiar el módulo
+
+Estudia con ejercicios numéricos simples. Para cada concepto, inventa un ejemplo FICTICIO con dos o tres actores y resuelve quién gana y quién pierde. Luego aplica los conceptos a una norma imaginaria.
+
+En el laboratorio adversarial toma un argumento económico de IA y busca el supuesto oculto. La evaluación aplicada pide hacer un análisis costo-beneficio de una regla y discutir objeciones. Termina con una lista de preguntas para evaluar cualquier regulación.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos de normas y análisis legislativo |
+| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Datos oficiales para evaluar políticas |
+| [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Competencia y regulación económica |
+| [Tribunal de Defensa de la Libre Competencia](https://www.tdlc.cl) | Aplicación de criterios económicos |
+| [Contraloría General de la República](https://www.contraloria.cl) | Control de la Administración |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo](modulo-12.md)

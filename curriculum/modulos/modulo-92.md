@@ -24,6 +24,118 @@
 
 comprender el Derecho como fenómeno social y aplicar métodos empíricos a su estudio.
 
+## 📖 De qué trata
+
+Este módulo observa el Derecho desde la sociedad. Presenta a los autores clásicos de la sociología jurídica, la brecha entre ley y práctica, el control social, el acceso a la justicia y la cultura jurídica. Luego revisa las profesiones jurídicas, los movimientos sociales y el uso estratégico del Derecho, y enseña métodos para investigar: encuestas, entrevistas, trabajo de campo y estudio cuantitativo de sentencias. Sirve para estudiar cómo funciona el Derecho en la realidad.
+
+Este módulo mira el Derecho como un hecho social. Parte por los clásicos de la sociología jurídica y por una pregunta: ¿se cumple realmente lo que dice la norma? Estudia la eficacia social de la norma y la brecha entre ley y práctica, el control social, el conflicto y el Derecho, el acceso a la justicia y sus barreras, y la cultura jurídica interna y externa.
+
+Luego examina a las profesiones jurídicas desde la sociología, los movimientos sociales y el uso estratégico del Derecho. Se explican métodos de investigación empírica: cualitativos, encuestas, entrevistas y trabajo de campo en tribunales, y la jurimetría o estudio cuantitativo de la jurisprudencia. Cierra con una clase sobre captura del Estado y clientelismo.
+
+El módulo enseña a no creer que una norma funciona solo porque existe. Una ley puede ser clara y no aplicarse por falta de recursos, desconfianza o costumbre. Con ejemplos FICTICIOS se aprende a diseñar una pequeña investigación, a formular preguntas y a leer críticamente un estudio. Quien lo termina entiende mejor por qué las personas acuden, o no, a los tribunales, y cómo se puede medir el funcionamiento real de la justicia.
+
+![Recorrido de las clases del módulo 92](../../assets/modulos/modulo-92-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo sigue al de análisis económico del Derecho, y ambos se complementan: uno asume que las personas responden a incentivos, el otro observa cómo se comportan en realidad. Retoma lo visto en administración de tribunales y en profesiones jurídicas, porque las estadísticas judiciales y los roles profesionales son su materia prima.
+
+Da por sabidos los conceptos de norma, proceso y acceso a la justicia. No exige formación en ciencias sociales.
+
+Habilita el módulo de estadística y razonamiento cuantitativo, con el que comparte métodos, y el de persuasión y comunicación jurídica, porque entender al auditorio y a la sociedad mejora la argumentación. También da base crítica para las clínicas y el litigio de interés público.
+
+## 🧰 Antes de empezar
+
+Conviene tener curiosidad por la diferencia entre lo que dicen las normas y lo que ocurre. No se necesita conocimiento estadístico previo; se explican las ideas básicas. Se trabaja con ejemplos FICTICIOS: una encuesta inventada, una entrevista imaginaria, una tabla de datos simulada.
+
+Hábitos propios: distinguir entre lo que se observa, lo que se interpreta y lo que se desea; registrar cómo se obtuvieron los datos; y desconfiar de conclusiones sin muestra o sin método. Una buena pregunta de investigación es corta y se puede responder con evidencia.
+
+Si se citan datos reales, se verifican en la fuente oficial. La IA no es fuente de datos.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1946 · Derecho y sociedad: clásicos de la sociología jurídica** — Presenta las ideas de autores clásicos sobre la relación entre Derecho y sociedad. Sirve para tener un marco para leer fenómenos jurídicos.
+- **1947 · Eficacia social de la norma y brecha entre ley y práctica** — Explica por qué una norma puede existir y no cumplirse y cómo estudiarlo. Se usan ejemplos FICTICIOS.
+- **1948 · Control social, conflicto y derecho** — Examina cómo el Derecho organiza el orden social y qué papel tiene en los conflictos. Sirve para pensar más allá de la letra de la norma.
+- **1949 · Acceso a la justicia y barreras sociales** — Identifica obstáculos económicos, geográficos y culturales para acudir a la justicia. Sirve para pensar soluciones desde la práctica.
+- **1950 · Cultura jurídica interna y externa** — Distingue la cultura de quienes trabajan en el sistema de la de quienes lo usan. Sirve para explicar diferencias de percepción.
+- **1951 · Sociología de las profesiones jurídicas** — Presenta cómo se organizan las profesiones jurídicas y cómo cambian. Sirve para pensar el propio oficio con mirada crítica.
+- **1952 · Movimientos sociales y uso estratégico del Derecho** — Explica cómo los grupos sociales usan el Derecho para lograr cambios. Se evita tomar partido y se analizan estrategias.
+- **1953 · Métodos cualitativos de investigación jurídica empírica** — Introduce entrevistas, observación y análisis de documentos. Sirve para investigar sin cifras.
+- **1954 · Encuestas, entrevistas y trabajo de campo en tribunales** — Enseña a diseñar una encuesta o una entrevista y a cuidar la ética y la reserva. Se practica con un ejemplo FICTICIO.
+- **1955 · Jurimetría y estudio cuantitativo de la jurisprudencia** — Explica cómo analizar muchas sentencias con herramientas estadísticas y qué precauciones tomar. Se citan fuentes oficiales.
+- **1956 · Captura del Estado y clientelismo: enfoques sociológicos** — Presenta cómo el poder económico o político puede condicionar decisiones públicas y cómo se estudia. Se analiza en abstracto, sin casos reales.
+- **1957 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1958 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1959 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Eficacia social de la norma
+
+Es el grado en que una norma se cumple en la práctica. Ejemplo FICTICIO: una ley que exige entregar información, pero nadie la solicita por desconocimiento.
+
+### Brecha entre ley y práctica
+
+Es la distancia entre el texto y lo que ocurre. Se mide y se explica con factores como recursos, cultura y poder.
+
+### Acceso a la justicia
+
+Incluye barreras económicas, geográficas, culturales y de información que impiden usar el sistema.
+
+### Cultura jurídica
+
+Son las ideas y actitudes sobre el Derecho: interna (de los profesionales) y externa (de la ciudadanía).
+
+### Jurimetría
+
+Es el estudio cuantitativo de decisiones judiciales para detectar patrones, con cuidado por sus límites y sesgos.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Suponer que una ley cumplida en el papel se cumple en la realidad. | Se mide la práctica, no solo el texto. |
+| Generalizar a partir de dos entrevistas. | Se explica el alcance de la muestra y el método. |
+| Confundir correlación con causalidad. | Dos fenómenos pueden ocurrir juntos sin que uno cause al otro. |
+| Pensar que el acceso a la justicia es solo cuestión de dinero. | También influyen el lenguaje, la distancia, la confianza y la información. |
+| Usar datos sin conocer cómo se recogieron. | Se revisa la fuente y sus límites. |
+| Creer que la sociología jurídica critica al Derecho por principio. | Busca entenderlo y mejorarlo con evidencia. |
+
+## ✅ Al terminar podrás
+
+- explicarás qué estudia la sociología jurídica
+- distinguirás eficacia, validez y legitimidad de una norma
+- identificarás barreras de acceso a la justicia
+- reconocerás rasgos de la cultura jurídica
+- diseñarás una pregunta de investigación empírica sencilla
+- leerás de forma crítica un estudio con encuestas o jurimetría
+- analizarás el uso estratégico del Derecho por movimientos sociales
+
+## 📚 Cómo estudiar el módulo
+
+Avanza de la teoría al método. Primero, clásicos y conceptos; luego, acceso a la justicia y profesiones; finalmente, métodos. Con cada método, diseña un mini estudio FICTICIO: pregunta, muestra, instrumento y límites.
+
+En el laboratorio adversarial toma un informe generado por IA con 'datos' y comprueba si las cifras existen en una fuente. La evaluación aplicada pide proponer un diseño de investigación sobre acceso a la justicia en un tribunal imaginario. Anota al cierre las fuentes oficiales de datos judiciales que usarías.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Poder Judicial](https://www.pjud.cl) | Estadísticas e información judicial |
+| [Instituto Nacional de Estadísticas](https://www.ine.gob.cl) | Datos oficiales y métodos |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas de acceso a la justicia |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a información pública |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos normativos y estudios legislativos |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

@@ -24,6 +24,111 @@
 
 leer y redactar con precisión el lenguaje técnico del Derecho.
 
+## 📖 De qué trata
+
+Este módulo trata del lenguaje, la herramienta principal de quien trabaja con Derecho. Estudia los rasgos del lenguaje jurídico, las ambigüedades y la vaguedad, las definiciones legales y la redacción clara y precisa. Incluye los brocardos y locuciones latinas de uso corriente, el lenguaje claro aplicado a documentos y una introducción al inglés jurídico. Sirve para leer con exactitud, escribir mejor y no usar expresiones sin entenderlas.
+
+Este módulo trata del idioma del Derecho. Un contrato, una sentencia o una ley son textos, y los textos jurídicos tienen sus propias reglas de precisión: palabras que significan algo distinto de lo que dicen en la calle, frases largas con muchas condiciones y expresiones en latín que se heredaron y siguen en uso. Aprender ese lenguaje es el primer paso para leer y escribir con seguridad.
+
+El módulo explica las características del lenguaje jurídico, sus defectos más comunes y cómo escribir con claridad sin perder rigor. Revisa las definiciones legales y los términos técnicos, y la diferencia entre el sentido natural de una palabra y su sentido técnico. Después dedica un tramo amplio a los brocardos y a las expresiones latinas de uso corriente, tanto las generales como las propias del Derecho civil.
+
+Termina con una introducción al inglés jurídico, útil para leer contratos internacionales y fuentes comparadas. El objetivo no es memorizar frases de adorno, sino entender su sentido, saber cuándo usarlas y cuándo es mejor una expresión simple. Le sirve a quien se enfrenta a textos jurídicos con miedo a no entenderlos o a escribir de forma confusa.
+
+![Recorrido de las clases del módulo 05](../../assets/modulos/modulo-05-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Se coloca después de Introducción al Derecho porque se apoya en sus conceptos y en la idea de que la norma se expresa en un texto. Todavía no hay materias específicas, y por eso es buen momento para detenerse en el lenguaje.
+
+Es la base de varios módulos siguientes. Lectura jurídica, memoria y estudio asume que ya sabes qué es un término técnico; Investigación jurídica, doctrina y citación requiere precisión al nombrar y definir; y toda la práctica profesional, desde redactar un escrito hasta un contrato, depende de escribir con exactitud. Por eso se ubica en el bloque de fundamentos y no más adelante.
+
+## 🧰 Antes de empezar
+
+No necesitas saber latín ni inglés avanzado. Basta con leer en español con atención y estar dispuesto a consultar un diccionario jurídico. Ten a mano el diccionario de la lengua española y un glosario de términos legales de una fuente confiable.
+
+Cuida el hábito de no «traducir» una expresión latina por lo que crees que significa: comprueba su sentido y su uso real. Evita llenar tus textos de latinismos para impresionar; la meta es la claridad. Cuando una clase cite una definición legal, el texto exacto se consulta en la fuente oficial con fecha de consulta.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0069 · Características del lenguaje jurídico** — Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.
+- **0070 · Ambigüedad, vaguedad y textura abierta** — Explica por qué las palabras de la ley pueden tener más de un sentido o límites borrosos. Enseña a detectar el problema y a explicarlo antes de interpretarlo.
+- **0071 · Definiciones legales y términos técnicos** — Enseña a diferenciar una definición que da la propia norma de una palabra usada en su sentido corriente. Sirve para no atribuir a un término un significado que no tiene.
+- **0072 · Claridad y precisión en la redacción jurídica** — Presenta criterios para redactar sin ambigüedades: frases breves, términos consistentes y orden lógico. Se practica con la corrección de textos FICTICIOS.
+- **0073 · Brocardos y máximas latinas de uso corriente** — Explica máximas latinas de uso corriente con su sentido actual y su origen. Sirve para reconocerlas en textos y evitar usarlas fuera de lugar.
+- **0074 · Locuciones latinas procesales** — Presenta expresiones latinas del lenguaje procesal y su significado práctico. Sirve para leer resoluciones y escritos sin perder el hilo.
+- **0075 · Expresiones latinas de uso en el Derecho civil** — Explica expresiones latinas propias del Derecho civil y cuándo se usan. Sirve para entender los manuales y comentarios de contratos y obligaciones.
+- **0076 · Lenguaje claro y su aplicación a documentos jurídicos** — Enseña a transformar un documento oscuro en uno comprensible para cualquier persona, sin perder precisión jurídica. Se practica con ejemplos FICTICIOS.
+- **0077 · Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico** — Introduce el vocabulario jurídico básico en inglés y los falsos amigos que confunden a quien lee en español. Sirve para leer fuentes extranjeras con cuidado.
+- **0078 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0079 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0080 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Término técnico
+
+Es una palabra con un significado preciso dentro del Derecho, a veces distinto del uso común. Por ejemplo, «dominio» no es lo mismo que «tener algo en la mano»: es el derecho de propiedad. Usar el término correcto evita malentendidos.
+
+### Definición legal
+
+Es la explicación que la propia ley da de una palabra para que se entienda igual en todo el texto. Piensa en el glosario al inicio de un manual FICTICIO: dentro de ese manual, la palabra significa lo que él dice.
+
+### Brocardo
+
+Es una máxima breve, muchas veces en latín, que resume un principio. Sirve como atajo mental, pero nunca reemplaza el análisis de la norma aplicable.
+
+### Claridad y precisión
+
+Escribir bien en Derecho es decir exactamente lo necesario, con frases bien ordenadas, sin ambigüedad. Una coma mal puesta puede cambiar un derecho.
+
+### Inglés jurídico
+
+Es el vocabulario inglés usado en contratos y documentos internacionales. Conviene saber que algunas palabras no tienen equivalente exacto en español porque nacen de otro sistema jurídico.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Usar latinismos para sonar más serio | El latín debe aclarar, no adornar. Si una frase simple dice lo mismo, prefiérela. |
+| Dar a una palabra su sentido de la calle | Muchos términos tienen sentido técnico. Verifica en la definición legal o en el diccionario especializado. |
+| Memorizar brocardos como si fueran leyes | Son orientaciones. La solución de un caso se justifica con la norma vigente, no con una máxima. |
+| Redactar frases larguísimas | Dividir en frases cortas, con sujeto y verbo claros, no resta seriedad y evita ambigüedades. |
+| Traducir palabra por palabra del inglés | Algunos términos nacen de otro sistema y no tienen equivalente exacto. Se explica el concepto y luego se elige la mejor traducción. |
+| Citar una definición sin revisar la fuente | Una definición legal puede cambiar. Se consulta el texto actualizado y se anota la fecha. |
+
+## ✅ Al terminar podrás
+
+- Reconocerás las características del lenguaje jurídico y sus vicios más comunes.
+- Distinguirás el sentido técnico del sentido natural de una palabra.
+- Usarás una definición legal citando bien su fuente.
+- Explicarás el sentido de los brocardos y expresiones latinas de uso corriente.
+- Reescribirás un párrafo confuso en un texto claro y preciso.
+- Leerás términos básicos de inglés jurídico en un documento sencillo.
+
+## 📚 Cómo estudiar el módulo
+
+Divide el estudio en tres sesiones: lenguaje y definiciones, latín, e inglés. En la primera, toma un párrafo FICTICIO enredado y reescríbelo en frases cortas; compáralo con una versión de un compañero. En la segunda, arma tarjetas con cada expresión latina, su sentido y un ejemplo propio, y repásalas con espaciado de días. En la tercera, lee un contrato sencillo FICTICIO en inglés y subraya los términos que no tienen equivalente exacto.
+
+Usa el laboratorio para ejercicios de reemplazo (frase confusa a frase clara) y la evaluación de cierre para comprobar que explicas con tus palabras los términos y latinismos. Para definiciones oficiales, consulta la Biblioteca del Congreso y el Poder Judicial y anota la fecha de consulta.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Definiciones legales y texto oficial de las normas. |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Recursos de consulta de la biblioteca del Congreso para el estudio de términos. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Uso del lenguaje jurídico en resoluciones y comunicados judiciales. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Ejemplos de textos jurídicos internacionales y su vocabulario. |
+| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Material internacional útil para el inglés jurídico comercial. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque A](../bloques/A/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "El módulo estudia cómo se regulan los canales por los que circulan la voz, la imagen y los datos, y qué límites tienen los contenidos. La primera parte trata de telecomunicaciones: la ley general, la Subsecretaría, las concesiones, permisos y espectro radioeléctrico, los derechos de los usuarios, la neutralidad de red y la libre competencia en el sector.\n\nLa segunda parte entra a la libertad de expresión y los medios: prensa, derecho a la información, regulación de contenidos y rol del Consejo Nacional de Televisión, publicidad con sus límites y su autorregulación, derecho a la honra, rectificación y responsabilidad de los medios. Se agregan la actividad audiovisual y cinematográfica con su fomento y calificación.\n\nLa tercera parte lleva a lo digital: comercio electrónico y contratación a distancia, responsabilidad de plataformas e intermediarios, moderación de contenidos y remoción por infracción de derechos, y regulación de servicios digitales e inteligencia artificial desde una mirada comparada. Se suma un bloque sobre prensa y proceso penal: acceso a tribunales, reserva de la investigación, secreto de las fuentes, juicios paralelos, protección de periodistas y vías judiciales urgentes contra contenido en línea.\n\nLos casos son FICTICIOS, como un medio que publica un rumor o una plataforma que no remueve una imagen.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Las concesiones y la regulación sectorial son derecho administrativo, y el comercio electrónico y la contratación a distancia se apoyan en la teoría del contrato.\n\nSe conecta con Derechos fundamentales y garantías constitucionales, que fundamentan la libertad de expresión y la honra; con Libre competencia y protección del consumidor, por la neutralidad y los derechos del usuario; con Transparencia, datos personales y gobierno abierto y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica; con Ciberdelitos, OSINT y forensia digital, por la responsabilidad en línea; y con Proceso penal, por la relación entre prensa y reserva de la investigación. También con Propiedad intelectual e industrial, por el contenido.\n\nEn la ruta de derecho de medios y plataformas, es el módulo que equilibra expresión, reputación, mercado y derechos de las personas.",
+ "antes_de_empezar": "No se necesitan conocimientos técnicos de redes. Sí conviene tener claro el significado de la libertad de expresión como derecho que tiene límites. Es útil seguir un caso FICTICIO de una publicación polémica y preguntarse qué derechos chocan.\n\nHábito útil: ante cada conflicto, identifica quién habla, quién es afectado, qué canal se usa y qué vía urgente existe. Las normas de plataformas e inteligencia artificial son cambiantes y se comparan entre países; se verifica cada regla en la fuente oficial. El módulo no ofrece asesoría sobre un caso real.",
+ "conceptos_clave": [
+  {
+   "titulo": "Espectro radioeléctrico",
+   "texto": "Es un recurso limitado por el que viajan señales de radio, televisión y datos. El Estado reparte su uso mediante concesiones y permisos para evitar interferencias."
+  },
+  {
+   "titulo": "Neutralidad de red",
+   "texto": "Los proveedores de internet no deberían favorecer ni bloquear contenidos de forma arbitraria. Se compara con una carretera que no distingue entre autos."
+  },
+  {
+   "titulo": "Libertad de expresión y honra",
+   "texto": "Ambas protegen bienes valiosos y pueden chocar. Se resuelve ponderando el interés público de la información, su veracidad y el daño a la persona."
+  },
+  {
+   "titulo": "Juicios paralelos",
+   "texto": "Son la cobertura mediática que condena antes del tribunal. Pueden dañar la presunción de inocencia, y el Derecho busca equilibrar información y garantías."
+  },
+  {
+   "titulo": "Responsabilidad de plataformas",
+   "texto": "Las plataformas alojan contenido de terceros. Se discute cuándo deben removerlo, cómo se notifica y qué responsabilidad tienen si no actúan."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que la libertad de expresión no tiene límites.",
+   "correccion": "Tiene límites como la honra y la protección de derechos; se ponderan en cada caso."
+  },
+  {
+   "error": "Pensar que una plataforma nunca es responsable de lo que publican sus usuarios.",
+   "correccion": "Puede serlo según cómo actúe frente a avisos y según la regulación."
+  },
+  {
+   "error": "Confundir rectificación con indemnización.",
+   "correccion": "La rectificación corrige la información; la indemnización compensa un daño."
+  },
+  {
+   "error": "Suponer que la prensa puede acceder a toda la investigación penal.",
+   "correccion": "Existe reserva de la investigación y protección de víctimas, que se equilibran con la información."
+  },
+  {
+   "error": "Creer que el secreto de las fuentes es absoluto.",
+   "correccion": "Tiene alcance y límites, que se verifican en la norma."
+  },
+  {
+   "error": "Citar una regulación extranjera de IA como si rigiera en Chile.",
+   "correccion": "Se presenta como comparación, salvo que la fuente indique otra cosa."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar cómo se regulan concesiones, espectro y derechos de usuarios de telecomunicaciones.",
+  "Podrás explicar la neutralidad de red y su relación con la competencia.",
+  "Podrás ponderar libertad de expresión y honra en un caso FICTICIO.",
+  "Podrás explicar límites de la publicidad y mecanismos de autorregulación.",
+  "Podrás describir la responsabilidad de plataformas y la moderación de contenidos.",
+  "Podrás elegir una vía judicial urgente frente a contenido íntimo o difamatorio en línea.",
+  "Podrás analizar la relación entre prensa y proceso penal, incluido el secreto de las fuentes y los juicios paralelos."
+ ],
+ "como_estudiar": "Recorre el módulo en tres partes: canales, contenidos y plataformas. Para cada conflicto, elabora una ficha con derechos en juego, vía de reclamo y organismo. Con un caso FICTICIO de una nota periodística sobre una causa penal, discute cómo equilibrar información, honra y reserva.\n\nEn el laboratorio adversarial busca errores como asumir que una regla extranjera rige en Chile, y revisa lo que una IA resume sobre responsabilidad de plataformas. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada regla.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Proyectos de ley y debates sobre medios, plataformas e inteligencia artificial.",
+   "url": "https://www.camara.cl"
+  },
+  {
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Comercio electrónico y derechos de usuarios.",
+   "url": "https://www.sernac.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Datos personales y acceso a la información.",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  }
+ ]
+}

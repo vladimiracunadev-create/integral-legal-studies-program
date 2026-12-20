@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo explica cómo se organiza el poder por medio del voto. Parte por el sufragio, el padrón y los principios del derecho electoral, y sigue con los sistemas electorales, o fórmulas que convierten votos en escaños. Para Chile se estudia la inscripción automática y el voto obligatorio, la administración de los procesos por el Servicio Electoral y la justicia electoral: el Tribunal Calificador de Elecciones y los tribunales electorales regionales.\n\nSe revisan después las reclamaciones, la calificación y el escrutinio, y el mundo de los partidos políticos: su constitución, su democracia interna y la disolución. Una parte importante trata del dinero en la política: financiamiento público y privado, control del gasto electoral, rendición de cuentas y propaganda, con la franja televisiva. Se agregan los plebiscitos, consultas y otros mecanismos de democracia directa.\n\nLa última parte estudia el lado sancionador y práctico: delitos electorales, cohecho político, transparencia de campañas, intervencionismo electoral, financiamiento irregular y los vínculos entre política y corrupción, junto con las audiencias y alegatos ante la justicia electoral. Quien lo termina sabe quién organiza una elección, cómo se reclama un resultado y qué conductas son infracciones o delitos.",
+ "por_que_aqui": "Este módulo abre el bloque de materias especiales y transversales. Retoma lo visto en derecho constitucional y administrativo sobre el Estado, los derechos políticos y la organización del poder, y lo especializa en la mecánica de elecciones y partidos. Viene después de la práctica profesional porque aplica sus habilidades: reclamar, alegar y probar ante tribunales especiales.\n\nDa por sabidos los principios del Derecho constitucional, la separación de poderes y el procedimiento administrativo. No exige conocimientos de ciencia política.\n\nHabilita el estudio de otros módulos del bloque con un punto de contacto, como el de sociología jurídica, que analiza la participación y los movimientos sociales, y el de pueblos indígenas, donde se vuelven a ver derechos de participación. También prepara para entender los temas de transparencia y probidad que cruzan todo el sector público.",
+ "antes_de_empezar": "Basta con conocer el funcionamiento general del Estado chileno y la idea de que votar es un derecho político. No se necesita militancia ni opinión política: el módulo estudia las reglas, no a los partidos concretos.\n\nHábitos propios: separar siempre la norma electoral de la opinión sobre ella; revisar la fecha de cada proceso o reforma; y comprobar cualquier dato de resultados o de gasto en la fuente oficial del organismo electoral. Los casos de estudio son FICTICIOS, con partidos y candidatos inventados.\n\nLos plazos de reclamación, las reglas de financiamiento y los umbrales cambian con las reformas; se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas.",
+ "conceptos_clave": [
+  {
+   "titulo": "Sistema electoral",
+   "texto": "Es la fórmula que convierte votos en cargos. Ejemplo FICTICIO: con la misma cantidad de votos, dos fórmulas distintas pueden dar un número diferente de escaños a un partido."
+  },
+  {
+   "titulo": "Voto obligatorio e inscripción automática",
+   "texto": "Hoy los electores quedan inscritos automáticamente y votar es un deber con ciertas excepciones. Se estudia cómo se verifica en la fuente."
+  },
+  {
+   "titulo": "Justicia electoral",
+   "texto": "Son los tribunales que resuelven reclamaciones y califican elecciones, separados de los tribunales comunes."
+  },
+  {
+   "titulo": "Control del gasto electoral",
+   "texto": "Es la vigilancia de cuánto se gasta en campaña y quién financia. Busca igualdad entre candidatos y transparencia."
+  },
+  {
+   "titulo": "Democracia directa",
+   "texto": "Son mecanismos en que la ciudadanía decide o se pronuncia, como plebiscitos y consultas. Complementan, no reemplazan, la representación."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir el Servicio Electoral con el Tribunal Calificador de Elecciones.",
+   "correccion": "El primero administra los procesos; el segundo resuelve reclamaciones y califica elecciones."
+  },
+  {
+   "error": "Pensar que todo reclamo electoral va a los tribunales comunes.",
+   "correccion": "Hay tribunales y procedimientos especiales con plazos propios."
+  },
+  {
+   "error": "Creer que financiar una campaña es un asunto privado.",
+   "correccion": "Está regulado por límites, transparencia y rendición de cuentas."
+  },
+  {
+   "error": "Mezclar propaganda con intervencionismo.",
+   "correccion": "La propaganda es regulada; el intervencionismo es uso indebido de un cargo para influir en una elección."
+  },
+  {
+   "error": "Entender el plebiscito como una elección más.",
+   "correccion": "Tiene reglas, objeto y efectos distintos."
+  },
+  {
+   "error": "Citar resultados electorales de memoria.",
+   "correccion": "Se verifican en la fuente oficial con fecha de consulta."
+  }
+ ],
+ "al_terminar": [
+  "explicarás cómo se organiza el sufragio y el padrón",
+  "compararás sistemas electorales y su efecto en la representación",
+  "distinguirás la función del Servicio Electoral y de la justicia electoral",
+  "explicarás las reglas de partidos políticos y su democracia interna",
+  "analizarás las reglas de financiamiento y control del gasto",
+  "identificarás los delitos e infracciones electorales",
+  "prepararás una reclamación o un alegato ante la justicia electoral"
+ ],
+ "como_estudiar": "Estudia primero el voto y los sistemas, luego las instituciones (Servicio Electoral y tribunales), después partidos y financiamiento, y por último delitos, sanciones y audiencias. Haz un diagrama del ciclo de una elección, desde la convocatoria hasta la calificación.\n\nEjercicio útil: aplica dos fórmulas electorales a una elección FICTICIA y compara los resultados. En el laboratorio adversarial verifica una afirmación de IA sobre el sistema vigente en la fuente oficial. La evaluación aplicada pide redactar un esquema de reclamación. Cierra anotando las reglas que debes revisar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Servicio Electoral de Chile",
+   "descripcion": "Padrón, procesos y financiamiento electoral",
+   "url": "https://www.servel.cl"
+  },
+  {
+   "nombre": "Tribunal Calificador de Elecciones",
+   "descripcion": "Calificación y reclamaciones",
+   "url": "https://www.tricel.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto vigente de normas electorales",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Proyectos y debate legislativo",
+   "url": "https://www.camara.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Transparencia en la gestión pública",
+   "url": "https://www.consejotransparencia.cl"
+  }
+ ]
+}

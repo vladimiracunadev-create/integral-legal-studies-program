@@ -24,6 +24,120 @@
 
 entender cómo se organiza, administra y digitaliza el funcionamiento de los tribunales.
 
+## 📖 De qué trata
+
+Explica cómo funcionan los tribunales como organizaciones: administración, gestión de causas, estadísticas, diseño de salas, accesibilidad, tramitación electrónica, Oficina Judicial Virtual y audiencias remotas.
+
+Este módulo mira la justicia desde adentro: cómo se organiza y se administra un tribunal, cómo se diseña el espacio en que ocurre una audiencia y cómo la tecnología cambia el modo de litigar. Parte por la organización y administración de los tribunales en Chile y por la Corporación Administrativa del Poder Judicial, y sigue con la gestión de causas, los flujos de trabajo y las estadísticas judiciales.
+
+Luego se ocupa del espacio físico: diseño y arquitectura de salas y edificios judiciales, acceso a la justicia y accesibilidad. Una clase propia enseña el protocolo y la conducta en la sala: dónde se ubica cada interviniente, cómo se dirige uno al tribunal y qué se espera de cada uno. A continuación se aborda el mundo digital: tramitación electrónica, Oficina Judicial Virtual con sus funciones, notificación y firma electrónica, audiencias remotas y declaración a distancia de testigos y peritos.
+
+El módulo incluye además un mapa de tribunales especiales y jurisdicciones no ordinarias. El resultado es un conocimiento práctico: saber en qué orden se mueve una causa, cómo usar la plataforma electrónica sin cometer errores de forma y cómo comportarse en una audiencia presencial o remota.
+
+![Recorrido de las clases del módulo 79](../../assets/modulos/modulo-79-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo sigue al de gestión del estudio, que mira la organización del abogado, y se sitúa antes de LegalTech, que analiza tecnologías como la inteligencia artificial. Es el eslabón entre ambos: cuenta cómo el sistema de justicia adopta la tecnología en su gestión diaria.
+
+Da por sabidas las nociones de organización del Poder Judicial (módulo de profesiones jurídicas) y de proceso civil y penal. No exige conocimientos de informática.
+
+Habilita los módulos de tecnología, de casos históricos y errores judiciales, que miran el funcionamiento del sistema con ojo crítico, y los módulos de clínica jurídica, donde se simulan audiencias en sala y de manera remota. Se estudia aquí porque conocer el funcionamiento interno de un tribunal mejora la práctica de cualquier materia.
+
+## 🧰 Antes de empezar
+
+Conviene haber asistido a una audiencia o haber visto una sesión pública, para tener una idea del espacio y los roles. No se necesita saber de arquitectura ni de sistemas; se explican con lenguaje simple.
+
+Hábitos propios: revisa siempre el estado de tu causa en la plataforma electrónica antes y después de una actuación, guarda constancia de cada notificación y de cada presentación, y prueba tu equipo antes de una audiencia remota. Los errores de forma pueden costar un plazo.
+
+Las reglas concretas sobre notificación electrónica, firma y audiencias remotas se verifican en la fuente oficial del Poder Judicial al desarrollar cada clase. No se citan números de normas.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1701 · Organización y administración de los tribunales en Chile** — Describe cómo se organizan y administran los tribunales y quién toma las decisiones de gestión.
+- **1702 · Corporación Administrativa del Poder Judicial** — Explica qué hace el organismo administrativo del Poder Judicial y cómo se relaciona con los jueces.
+- **1703 · Gestión de causas y flujo de trabajo del tribunal** — Presenta cómo se ordena el trabajo de un tribunal, desde el ingreso de una causa hasta su término.
+- **1704 · Estadísticas judiciales y medición del desempeño** — Explica cómo se miden los resultados de la justicia y qué cuidados hay al interpretar las cifras.
+- **1705 · Diseño y arquitectura de salas y edificios judiciales** — Describe cómo el diseño de una sala influye en el desarrollo y en la dignidad de las audiencias.
+- **1706 · Acceso a la justicia y accesibilidad física** — Explica qué se necesita para que las personas con distintas necesidades puedan usar la justicia.
+- **1707 · Tramitación electrónica de causas** — Describe cómo se llevan las causas en formato electrónico y qué cambia para el trabajo del abogado.
+- **1708 · Oficina Judicial Virtual y sus funcionalidades** — Enseña qué se puede hacer en la plataforma y cómo se organiza una presentación electrónica. Se verifica en la fuente oficial.
+- **1709 · Notificación electrónica y firma electrónica en el proceso** — Explica cómo funcionan la notificación y la firma electrónicas y qué efectos tienen.
+- **1710 · Audiencias remotas y justicia digital** — Presenta cómo se realizan audiencias por videoconferencia y qué garantías deben resguardarse.
+- **1711 · Tribunales especiales y jurisdicciones no ordinarias: mapa procesal** — Ofrece un mapa de los tribunales especiales y de los procedimientos que siguen.
+- **1712 · Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal** — Explica cómo se ubican las personas, cómo se tratan entre sí y qué conducta se espera en una audiencia.
+- **1713 · Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba** — Describe cómo se declara a distancia, cómo se asegura la identidad y la ausencia de influencias y cómo se exhibe la prueba.
+- **1714 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1715 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1716 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Corporación Administrativa del Poder Judicial
+
+Es el organismo que gestiona recursos, infraestructura y administración de los tribunales, para que los jueces se concentren en juzgar.
+
+### Tramitación electrónica
+
+Es llevar la causa en soporte digital: presentaciones, resoluciones y notificaciones. Reduce papel y tiempos, pero exige cuidar firmas y plazos.
+
+### Oficina Judicial Virtual
+
+Es la plataforma en que abogados y partes consultan y presentan escritos. Ejemplo FICTICIO: un abogado ingresa un escrito y revisa el comprobante de recepción.
+
+### Accesibilidad
+
+Es que cualquier persona pueda llegar, entender y participar en el proceso, con rampas, intérpretes, lenguaje claro y otros apoyos.
+
+### Audiencia remota
+
+Es la audiencia hecha por videoconferencia. Plantea desafíos de identidad, prueba, publicidad y garantías.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que la gestión del tribunal no afecta el derecho de defensa. | Un mal flujo de trabajo o una plataforma inaccesible pueden vulnerar garantías. |
+| Presentar un escrito sin revisar el comprobante electrónico. | Se verifica la recepción y se guarda constancia. |
+| Confundir notificación electrónica con aviso informal. | Tiene reglas y efectos propios que se verifican en la fuente. |
+| Pensar que una audiencia remota es menos formal. | Se mantienen las reglas de conducta, identificación y orden. |
+| Ignorar la accesibilidad al diseñar o evaluar una sala. | Es parte del acceso a la justicia, no un lujo. |
+| Usar estadísticas judiciales sin entender sus límites. | Se revisa qué mide cada indicador y cómo se construyó. |
+
+## ✅ Al terminar podrás
+
+- explicarás cómo se organizan y administran los tribunales
+- interpretarás estadísticas judiciales con cuidado
+- describirás el flujo de una causa desde su ingreso hasta su cierre
+- usarás la plataforma electrónica con método y con constancias
+- aplicarás protocolo y conducta en una sala de audiencias
+- prepararás una audiencia remota o una declaración a distancia
+- reconocerás los tribunales especiales dentro del mapa procesal
+
+## 📚 Cómo estudiar el módulo
+
+Estudia primero la organización, luego la gestión de causas, después el diseño de salas y la accesibilidad, y por último lo electrónico. Dibuja un esquema de sala con los lugares de cada interviniente y otro del recorrido de una causa.
+
+Para lo electrónico, haz una lista de verificación personal: qué revisar antes de presentar, qué guardar, qué confirmar. En el laboratorio adversarial detecta errores en una descripción de la plataforma hecha por IA. En la evaluación aplicada se prepara una audiencia remota FICTICIA. Cierra con la lista de reglas que debes revisar por vigencia.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Poder Judicial](https://www.pjud.cl) | Organización, estadísticas y servicios en línea |
+| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Plataforma de tramitación electrónica |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas de modernización de la justicia |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas sobre tramitación electrónica |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Audiencias y acceso a la justicia |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 76 · Profesiones jurídicas y auxiliares de la justicia](modulo-76.md)

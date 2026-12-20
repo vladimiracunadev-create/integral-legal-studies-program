@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo explica cómo el mundo protege los derechos humanos a través de las Naciones Unidas. Parte por la pregunta más básica, qué son los derechos humanos y por qué se dicen universales, y avanza hacia las herramientas concretas: los grandes pactos, las convenciones sobre temas específicos, los comités que vigilan su cumplimiento y los caminos que tiene una persona para denunciar una violación.\n\nPrimero se estudia el origen histórico, desde la Declaración Universal posterior a la Segunda Guerra Mundial, y los dos pactos que la desarrollaron: uno de derechos civiles y políticos y otro de derechos económicos, sociales y culturales. Luego se comparan las convenciones sobre tortura, discriminación racial, mujer, niñez, migrantes, refugiados, apátridas y personas con discapacidad. La segunda parte pasa a los mecanismos: los comités de tratados, sus observaciones generales, las comunicaciones individuales, el Consejo de Derechos Humanos con su examen periódico universal, y los relatores especiales.\n\nLa tercera parte baja a la práctica chilena: cómo se incorporan los tratados al Derecho interno, cómo lee un abogado los informes periódicos de Chile y las recomendaciones recibidas, qué dicen los principios sobre empresas y derechos humanos y cómo funciona la litigación estratégica de interés público. Una clase final compara con el sistema europeo y otros regionales. Quien termina sabe a qué órgano acudir, con qué efecto y con qué límites, sin confundir una recomendación con una sentencia.",
+ "por_que_aqui": "Este módulo inaugura el bloque internacional y comparado. Antes que el sistema interamericano, que se estudia en el módulo siguiente, conviene conocer el sistema universal, porque es el marco general en el que los regionales se ubican y del que toman muchos conceptos. Aquí se aprende el vocabulario común: tratado, comité, observación general, examen periódico, dictamen.\n\nDa por sabidas las nociones de Derecho constitucional sobre derechos fundamentales y la idea de jerarquía de normas. No supone haber estudiado Derecho internacional público, aunque el módulo sobre derecho internacional público y tratados, que viene después, profundiza lo que aquí solo se usa: cómo se celebra, se interpreta y se termina un tratado.\n\nHabilita tres cosas: leer con criterio el sistema interamericano, entender cómo Chile responde ante organismos internacionales, y preparar causas de interés público en las que se combinan vías internas e internacionales. Por eso va primero: sin el mapa universal, los sistemas regionales parecen piezas sueltas.",
+ "antes_de_empezar": "Conviene saber qué es un derecho fundamental y cómo se protege dentro de un país, por ejemplo mediante acciones constitucionales. No se necesita dominar historia ni inglés, aunque muchos documentos de la ONU están también en español en sus sitios oficiales.\n\nEl hábito más útil en este módulo es distinguir con cuidado el tipo de acto internacional que se está leyendo: un tratado obliga, una observación general interpreta, una recomendación orienta, un dictamen individual tiene un valor propio que se discute. Anota siempre de qué clase de documento se trata antes de citarlo.\n\nOtro hábito: nunca atribuyas a un tratado lo que no dice. Cada vez que una clase mencione una regla de incorporación en Chile o el estado de ratificación de un tratado, se verifica en la fuente oficial al desarrollar la clase, con fecha de consulta.",
+ "conceptos_clave": [
+  {
+   "titulo": "Universalidad",
+   "texto": "Los derechos humanos se atribuyen a toda persona por ser persona, no por pertenecer a un país. Es como la regla de que a todo paciente se le debe atender con dignidad sin importar de dónde venga: la regla no depende de la nacionalidad."
+  },
+  {
+   "titulo": "Obligaciones inmediatas y progresivas",
+   "texto": "Algunos derechos exigen cumplimiento inmediato, como no torturar; otros, como la vivienda, se logran de modo gradual con el máximo de recursos disponibles. Distinguirlos evita decir que el Estado 'incumplió' por no haber logrado todo de golpe."
+  },
+  {
+   "titulo": "Comités y observaciones generales",
+   "texto": "Cada gran tratado tiene un comité de personas expertas que vigila su cumplimiento y publica interpretaciones. Su peso es persuasivo e interpretativo; se citan con prudencia, indicando qué comité y qué documento."
+  },
+  {
+   "titulo": "Comunicación individual",
+   "texto": "Es la denuncia de una persona ante un comité por una violación, tras agotar los recursos internos, cuando el Estado aceptó ese mecanismo. Ejemplo FICTICIO: una persona sin respuesta de los tribunales de su país acude al comité del tratado correspondiente."
+  },
+  {
+   "titulo": "Examen periódico universal",
+   "texto": "Es una revisión en que los Estados evalúan entre sí la situación de derechos humanos de cada país. Funciona como una auditoría entre pares: produce recomendaciones, no sentencias."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Tratar toda recomendación internacional como si fuera una sentencia obligatoria.",
+   "correccion": "Se distingue entre tratado, dictamen, observación general y recomendación; cada uno tiene un valor distinto y se cita como tal."
+  },
+  {
+   "error": "Creer que todos los derechos humanos se exigen igual y al mismo tiempo.",
+   "correccion": "Hay obligaciones inmediatas y obligaciones de cumplimiento progresivo; hay que identificar cuál es la que se invoca."
+  },
+  {
+   "error": "Confundir el sistema universal con el interamericano.",
+   "correccion": "Son sistemas distintos, con órganos distintos; el universal es de la ONU y el interamericano de la OEA, y se estudia en otro módulo."
+  },
+  {
+   "error": "Olvidar el agotamiento de los recursos internos.",
+   "correccion": "Para acudir a un comité se exigen requisitos, entre ellos haber intentado las vías internas; la clase enseña a revisarlos antes."
+  },
+  {
+   "error": "Afirmar que Chile obedece un tratado sin revisar cómo se incorporó.",
+   "correccion": "Se verifica el procedimiento de incorporación y la vigencia en la fuente oficial al desarrollar la clase."
+  },
+  {
+   "error": "Usar la litigación estratégica como si fuera cualquier demanda.",
+   "correccion": "Busca cambiar una situación general; exige elegir bien el caso, los aliados y respetar los límites éticos y los intereses de la persona afectada."
+  }
+ ],
+ "al_terminar": [
+  "explicarás qué son los derechos humanos y por qué se dicen universales",
+  "distinguirás los dos grandes pactos y las convenciones temáticas, y elegirás el tratado aplicable a un caso",
+  "diferenciarás el valor de un tratado, una observación general, un dictamen y una recomendación",
+  "describirás cómo una persona presenta una comunicación individual ante un comité y qué efecto tiene",
+  "leerás los informes de Chile y las recomendaciones recibidas con sentido crítico",
+  "explicarás cómo se incorporan los tratados de derechos humanos al Derecho chileno",
+  "reconocerás los límites y las posibilidades de la litigación estratégica de interés público"
+ ],
+ "como_estudiar": "Haz el módulo en tres vueltas. Primera: fundamentos, historia y pactos, con un cuadro que compare derechos civiles y derechos sociales. Segunda: convenciones temáticas, comités y mecanismos de denuncia, con una tabla que diga quién vigila qué y qué efecto tiene su decisión. Tercera: Chile, empresas, litigación estratégica y sistemas regionales.\n\nPara cada clase redacta un caso FICTICIO de cinco líneas y decide qué tratado y qué órgano corresponden. En el laboratorio adversarial pide a una IA que cite una observación general y comprueba si existe en el sitio oficial; si no aparece, descártala. La evaluación aplicada propone una situación con migrantes o con una empresa: justifica la vía elegida. Cierra con la lista de documentos que debes revisar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
+   "descripcion": "Tratados, comités, examen periódico y relatores",
+   "url": "https://www.ohchr.org"
+  },
+  {
+   "nombre": "Ministerio de Relaciones Exteriores",
+   "descripcion": "Estado de los tratados ratificados por Chile",
+   "url": "https://www.minrel.gob.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Informes y seguimiento de recomendaciones en Chile",
+   "url": "https://www.indh.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto de la Constitución y de los tratados vigentes",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Organización de los Estados Americanos",
+   "descripcion": "Contraste con el sistema regional",
+   "url": "https://www.oas.org"
+  }
+ ]
+}

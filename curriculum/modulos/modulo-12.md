@@ -24,6 +24,124 @@
 
 entender la organización de los poderes del Estado y el proceso de formación de la ley.
 
+## 📖 De qué trata
+
+Describe cómo se organiza el poder del Estado: Presidente, ministros, Congreso, Poder Judicial y órganos autónomos, y cómo se crea una ley. Incluye los controles políticos como la fiscalización y la acusación constitucional. Sirve para ubicar quién decide qué y cómo se controla a quien decide.
+
+Este módulo explica cómo está organizado el poder del Estado chileno y cómo se hace una ley. Empieza con la separación de funciones y los órganos del Estado: quién gobierna, quién legisla y quién juzga. Sigue con el Presidente, los ministros de Estado y el gabinete, y con el Congreso Nacional: su composición, su funcionamiento y las atribuciones exclusivas de la Cámara de Diputadas y Diputados y del Senado.
+
+Luego se detiene en las materias de ley y la jerarquía de las leyes, el proceso legislativo paso a paso y la Ley de Presupuestos con la administración financiera del Estado. Después revisa mecanismos de control político y de responsabilidad: la acusación constitucional, el juicio político y la responsabilidad de ministros y de los magistrados.
+
+También recorre el gobierno y la administración regional y los regímenes territoriales especiales. Es un módulo amplio que sirve para entender quién puede hacer qué, con qué límites y cómo se responde por los abusos. Todo se explica con ejemplos FICTICIOS y remite a la fuente oficial para los textos vigentes.
+
+![Recorrido de las clases del módulo 12](../../assets/modulos/modulo-12-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Se apoya en Teoría de la Constitución, de donde viene la idea de órganos y competencias. Conviene haber estudiado Derechos fundamentales y Justicia constitucional, que muestran los límites a estos poderes.
+
+Habilita Derecho administrativo general, que parte de la organización del Ejecutivo y de la idea de legalidad, y los módulos de contratación pública, municipalidades y control, donde se aplican las reglas presupuestarias y de responsabilidad. También sirve para quienes trabajan en políticas públicas, asesoría legislativa o litigación contra el Estado.
+
+## 🧰 Antes de empezar
+
+No se necesita experiencia política. Se requiere distinguir lo jurídico (competencias, procedimientos, límites) de lo político (opiniones, estrategias). El módulo se enfoca en lo primero y describe las instituciones tal como la ley las organiza.
+
+Ten un esquema simple a mano con los tres poderes y sus relaciones. Cuando se mencionen procedimientos de acusación, de tramitación de leyes o regímenes territoriales, el texto exacto y los plazos se verifican en la fuente oficial al desarrollar cada clase.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0180 · Separación de funciones y órganos del Estado** — Explica cómo se reparten las funciones de gobernar, legislar y juzgar y qué es un órgano del Estado.
+- **0181 · Presidente de la República: elección y atribuciones** — Estudia cómo se elige al Presidente y cuáles son sus atribuciones como jefe de Estado y de Gobierno.
+- **0182 · Ministros de Estado y gabinete** — Explica qué son los ministros, cómo se organiza el gabinete y qué responsabilidades asumen.
+- **0183 · Potestad reglamentaria y decretos** — Enseña la potestad reglamentaria y cómo se dictan decretos, con la diferencia entre ley y reglamento.
+- **0184 · Composición y funcionamiento del Congreso Nacional** — Describe cómo se compone el Congreso Nacional y cómo funcionan sus dos cámaras, comisiones y sesiones.
+- **0185 · Estatuto parlamentario: inviolabilidad y fuero** — Estudia las garantías parlamentarias como la inviolabilidad y el fuero, y por qué existen y qué límites tienen.
+- **0186 · Atribuciones exclusivas de la Cámara y del Senado** — Compara las atribuciones exclusivas de la Cámara de Diputadas y Diputados y las del Senado.
+- **0187 · Fiscalización parlamentaria y comisiones investigadoras** — Explica la fiscalización parlamentaria y el funcionamiento de las comisiones investigadoras, y qué pueden y qué no pueden hacer.
+- **0188 · Materias de ley y jerarquía de las leyes** — Enseña qué materias deben regularse por ley y cómo se ordenan los distintos tipos de leyes por jerarquía.
+- **0189 · Iniciativa, tramitación y urgencias legislativas** — Recorre el camino de un proyecto: quién puede presentarlo, cómo se tramita y qué significan las urgencias.
+- **0190 · Ley de Presupuestos y administración financiera del Estado** — Explica cómo se prepara y aprueba la ley de presupuestos y cómo se administran los recursos del Estado.
+- **0191 · Veto y promulgación de la ley** — Estudia el veto presidencial y la promulgación, y cómo termina el camino de una ley.
+- **0192 · Acusación constitucional** — Explica la acusación constitucional, a quién se dirige, qué trámite sigue y qué consecuencias puede tener.
+- **0193 · Poder Judicial y órganos autónomos del Estado** — Presenta el Poder Judicial y los órganos autónomos del Estado, y explica por qué se les protege de la influencia política.
+- **0194 · Gobierno y administración regional** — Describe el gobierno y la administración regional, y cómo se reparten las tareas entre las autoridades regionales.
+- **0195 · Audiencias en comisiones legislativas: exposición de expertos y comparecencias** — Enseña a exponer ante comisiones legislativas y a comparecer ante ellas, con cuidado en el lenguaje y en el uso de las fuentes.
+- **0196 · Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción** — Compara las vías de remoción de magistrados, incluida la acusación constitucional, y las garantías de la independencia judicial.
+- **0197 · Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades** — Explica qué es el abuso de atribuciones, qué controles existen y qué responsabilidades puede acarrear para autoridades.
+- **0198 · Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional** — Compara modelos de juicio político con la acusación constitucional chilena para entender semejanzas y diferencias.
+- **0199 · Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor** — Estudia el rol del Senado en los nombramientos de alto nivel y cómo ese control equilibra el poder del Presidente.
+- **0200 · Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas** — Revisa los regímenes especiales para zonas extremas, insulares y rezagadas y por qué se justifica un trato territorial distinto.
+- **0201 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0202 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0203 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Separación de funciones
+
+El poder se reparte entre quienes hacen las leyes, las aplican y resuelven conflictos para evitar abusos. Es como una casa FICTICIA donde quien cocina, quien sirve y quien revisa la cuenta no es la misma persona.
+
+### Proceso legislativo
+
+Es el camino que sigue un proyecto desde su ingreso hasta su publicación: iniciativa, discusión en cada cámara, votación, eventual veto y promulgación. Conocer sus etapas permite ubicar dónde incide cada actor.
+
+### Materias de ley
+
+No todo se regula por ley: la Constitución reserva ciertos temas a la ley y deja otros a la potestad reglamentaria. Saber qué va dónde evita invadir competencias.
+
+### Ley de Presupuestos
+
+Es la ley que fija los ingresos y gastos públicos de cada año. Muestra cómo se financia el Estado y limita lo que cada organismo puede gastar.
+
+### Control político y responsabilidad
+
+Son los instrumentos con que un poder fiscaliza a otro: acusación constitucional, juicio político, interpelaciones, entre otros. Se diferencian de la responsabilidad penal o civil, que se tramita en tribunales.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Confundir ley con decreto | La ley la dicta el legislador por un procedimiento propio; el decreto lo dicta el Ejecutivo. Tienen rangos distintos. |
+| Pensar que el Congreso solo hace leyes | También fiscaliza y ejerce otras funciones, como las atribuciones exclusivas de cada cámara. |
+| Mezclar responsabilidad política con penal | Son sistemas distintos con consecuencias, órganos y procedimientos diferentes. |
+| Creer que el presupuesto es un trámite menor | Condiciona qué programas pueden funcionar; su discusión es central. |
+| Olvidar el nivel regional | El Estado se organiza también en regiones y territorios con reglas especiales. |
+| Describir etapas sin verificar la norma | Los trámites y plazos se verifican en la fuente oficial vigente. |
+
+## ✅ Al terminar podrás
+
+- Explicarás la separación de funciones y los órganos del Estado chileno.
+- Describirás la composición y atribuciones del Congreso y de cada cámara.
+- Recorrerás las etapas del proceso legislativo con un ejemplo ficticio.
+- Distinguirás materias de ley y de reglamento.
+- Comprenderás la Ley de Presupuestos y la administración financiera.
+- Diferenciarás acusación constitucional, juicio político y responsabilidad de los magistrados.
+- Ubicarás el gobierno regional y los regímenes territoriales especiales.
+
+## 📚 Cómo estudiar el módulo
+
+Empieza con un dibujo del Estado a mano: tres poderes, órganos principales y flechas de control. Luego avanza por las clases agregando detalles. Para el proceso legislativo, sigue en la fuente oficial un proyecto cualquiera ya tramitado y marca cada etapa con su fecha; con eso verás el recorrido real sin repetir casos concretos.
+
+Haz un ejercicio de competencias con casos FICTICIOS: «¿Esto lo regula la ley o un reglamento?», «¿Quién puede iniciar este proyecto?». Usa el laboratorio para estos casos y la evaluación de cierre para comprobar que distingues los mecanismos de responsabilidad. Verifica siempre en la fuente oficial los textos y la fecha de consulta.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Senado de la República](https://www.senado.cl) | Funcionamiento, comisiones y tramitación en el Senado. |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Funcionamiento y tramitación en la Cámara de Diputadas y Diputados. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Textos oficiales y proceso legislativo con su historia. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Control de legalidad y fiscalización de la administración. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Control de constitucionalidad en el proceso legislativo. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque B](../bloques/B/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)

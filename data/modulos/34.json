@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Aquí el proceso penal deja de ser un mapa y se convierte en oficio. El módulo enseña a litigar: a preparar un caso con una teoría clara, a presentarla en el alegato de apertura, a producir prueba con examen directo, a someter la del adversario con contraexamen y a controlar todo con objeciones. Cada técnica se explica con un ejemplo FICTICIO corto, para ver qué pregunta sirve y cuál perjudica.\n\nLa segunda parte trata de la prueba como material de convicción: documentos y objetos, peritos, testigos de oídas y valoración con sana crítica. Se explica por qué el tribunal debe superar el estándar de la duda razonable para condenar y cómo se argumenta en el alegato de clausura que la prueba alcanzó, o no, ese estándar.\n\nLa tercera parte sigue lo que ocurre después: veredicto, sentencia, determinación de pena, recurso de nulidad, apelación y recursos extraordinarios. Se estudia cómo se fundamenta una sentencia que condena y una que absuelve, y qué errores son reclamables.\n\nEl módulo cierra con la ética de la litigación: lo que un abogado no puede hacer aunque ayude a ganar. Quien lo estudia sale con una mirada práctica de la audiencia y con una disciplina de trabajo: investigar, ordenar, anticipar y respetar límites.",
+ "por_que_aqui": "Este módulo depende de Proceso penal: etapas y garantías. Sin saber en qué audiencia se está y qué se puede pedir en ella, las técnicas de litigación se quedan en frases sueltas. Por eso ocupa el segundo lugar de la secuencia procesal, justo cuando ya se conoce el mapa y falta aprender a moverse dentro de él.\n\nHabilita el estudio de Ministerio Público, defensa, querellante y víctima, donde se ve cómo cada interviniente usa estas destrezas desde su rol. También se conecta con Criminalística, Medicina legal y Ciberdelitos, porque el examen de peritos y la prueba digital solo se entienden si se conoce cómo nace la evidencia.\n\nEn la ruta práctica es el módulo central para quien aspira a trabajar en tribunales, fiscalía o defensa: reúne la técnica que luego se refina con casos reales de la profesión, siempre con casos FICTICIOS en este programa.",
+ "antes_de_empezar": "No hace falta experiencia en tribunales ni una voz de orador. Sí conviene tener a mano el mapa de audiencias del módulo anterior y haber entendido qué es la prueba ilícita y cuándo se discute. Tampoco se necesita saber de psicología del testimonio, que se verá en otro módulo del bloque.\n\nLos hábitos que más ayudan son tres. Escribir cada pregunta de práctica en forma breve y abierta o cerrada según el objetivo. Grabarte, aunque sea en audio, leyendo un alegato FICTICIO, para escuchar el ritmo. Y leer sentencias solo desde sitios oficiales, anotando siempre tribunal, rol y fecha; no se cita un fallo sin esos tres datos.",
+ "conceptos_clave": [
+  {
+   "titulo": "Teoría del caso",
+   "texto": "Es la historia corta, coherente y apoyada en prueba que cada parte propone al tribunal. Como un mapa que se dibuja antes de empezar el viaje: si no sabes adónde vas, tus preguntas serán un paseo. En un caso FICTICIO de hurto, la teoría de la defensa podría ser que la persona imputada estaba en otro lugar; todo examen se mide contra esa idea."
+  },
+  {
+   "titulo": "Examen directo y contraexamen",
+   "texto": "En el directo, el abogado ayuda a su testigo a contar su relato, con preguntas abiertas y sin sugerir respuestas. En el contraexamen, en cambio, se controla al testigo con preguntas cerradas para exhibir contradicciones o límites de su conocimiento. Son dos herramientas con objetivos opuestos."
+  },
+  {
+   "titulo": "Objeción",
+   "texto": "Es el reclamo oportuno ante una pregunta o actuación que infringe una regla probatoria. No sirve para interrumpir por capricho: debe indicarse el motivo y hacerse a tiempo. Por ejemplo, una pregunta que sugiere la respuesta a un testigo propio puede objetarse."
+  },
+  {
+   "titulo": "Sana crítica y duda razonable",
+   "texto": "El tribunal valora la prueba con sana crítica: lógica, máximas de la experiencia y conocimientos científicamente afianzados. Y para condenar debe llegar a una convicción más allá de toda duda razonable. Si queda una duda fundada, corresponde absolver."
+  },
+  {
+   "titulo": "Recurso de nulidad",
+   "texto": "Es un recurso excepcional para anular un juicio o una sentencia por vicios de procedimiento o errores de derecho señalados como causales. No es una segunda instancia donde se vuelve a valorar toda la prueba; por eso la técnica de redacción del recurso importa."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Preguntar al testigo propio con preguntas sugestivas.",
+   "correccion": "Se pregunta abierto para que el testigo cuente su relato; las preguntas cerradas están reservadas, en general, para el contraexamen."
+  },
+  {
+   "error": "Preparar el caso solo con la prueba favorable.",
+   "correccion": "Una buena teoría del caso anticipa la prueba del adversario y las preguntas difíciles; ignorarlas debilita el alegato."
+  },
+  {
+   "error": "Usar el alegato de clausura para volver a contar la historia entera.",
+   "correccion": "Se vincula la prueba rendida con los elementos del caso y se argumenta sobre valoración y duda; no se repite el relato."
+  },
+  {
+   "error": "Pensar que el recurso de nulidad permite revisar toda la prueba otra vez.",
+   "correccion": "Solo procede por causales específicas; los fundamentos deben ajustarse a ellas."
+  },
+  {
+   "error": "Citar sentencias sin tribunal, rol y fecha, o sacadas de resúmenes de IA.",
+   "correccion": "Toda sentencia se cita con esos datos, tomada de una fuente oficial; la IA nunca es fuente."
+  },
+  {
+   "error": "Creer que la ética de la litigación es un tema opcional.",
+   "correccion": "Es una condición de ejercicio: define qué puede decirse al tribunal, cómo se trata a un testigo y qué se hace con una prueba falsa."
+  }
+ ],
+ "al_terminar": [
+  "Podrás armar una teoría del caso breve y sostenerla con hechos, prueba y derecho para un caso FICTICIO.",
+  "Podrás redactar un alegato de apertura y uno de clausura con estructura clara.",
+  "Podrás formular un examen directo y un contraexamen con preguntas adecuadas a cada objetivo.",
+  "Podrás reconocer cuándo corresponde objetar y cómo fundamentarlo.",
+  "Podrás explicar cómo se incorpora y se valora la prueba documental, pericial y de referencia.",
+  "Podrás distinguir el recurso de nulidad de la apelación y esbozar sus causales y requisitos.",
+  "Podrás identificar los límites éticos de la litigación frente a un testigo, un perito o un juez."
+ ],
+ "como_estudiar": "Estudia en el orden del módulo y practica en voz alta. Después de cada clase de técnica, escribe cinco preguntas FICTICIAS para un testigo y evalúalas: ¿es abierta o cerrada?, ¿busca un hecho o una opinión?, ¿cabe una objeción? Al llegar a los alegatos, redacta uno de apertura y uno de clausura para el mismo caso y compáralos para ver qué cambió entre ambos.\n\nEl laboratorio adversarial sirve para buscar trampas y sesgos, entre ellos errores que una IA puede cometer al sugerir preguntas o resumir sentencias. Luego resuelve la evaluación aplicada y la integración final. Antes de cerrar, verifica en la fuente oficial cada regla de procedimiento que hayas citado.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Material sobre defensa y litigación en el sistema acusatorio.",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Ministerio Público: Fiscalía de Chile",
+   "descripcion": "Perspectiva de la persecución penal y de la litigación del fiscal.",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Corte Interamericana de Derechos Humanos",
+   "descripcion": "Estándares sobre debido proceso y presunción de inocencia.",
+   "url": "https://www.corteidh.or.cr"
+  }
+ ]
+}

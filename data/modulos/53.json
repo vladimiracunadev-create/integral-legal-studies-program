@@ -1,0 +1,85 @@
+{
+ "de_que_trata": "Este módulo enseña el idioma de los números, pensado para quienes vienen del Derecho. La primera parte presenta la contabilidad desde cero: qué principios la rigen, cómo se lee un balance general, qué muestra un estado de resultados, qué cuenta el flujo de efectivo y cómo se compone el patrimonio. Sigue el análisis de estados financieros con indicadores, y la auditoría externa y el control interno, que son las formas de comprobar que esos estados dicen la verdad.\n\nLa segunda parte trae las herramientas de la economía financiera: valor del dinero en el tiempo, valoración de empresas y activos, costo de capital y estructura de financiamiento. Son ideas que se usan a diario en negociaciones, en litigios y en operaciones de compra y venta.\n\nLa tercera parte lleva todo a la práctica pericial: cálculo de daños y lucro cesante, peritaje contable y económico, contenido y valoración de un informe pericial y detección de fraudes mediante análisis forense financiero.\n\nTodo se enseña con ejemplos FICTICIOS pequeños: una panadería, una consultora, un taller. La meta no es calcular como un contador, sino entender qué dice un informe, qué preguntas hacerle a un perito y cómo detectar un supuesto débil.",
+ "por_que_aqui": "El módulo tiene un solo prerrequisito, Sociedades y gobierno corporativo, porque los estados financieros son los documentos de una sociedad y su lectura exige saber qué es el capital, una utilidad o un dividendo. Es el puente entre el Derecho de empresa y los módulos que usan números.\n\nSe conecta con Derecho tributario, que parte de la renta y los ingresos; con Litigación tributaria y aduanera, donde la prueba es muchas veces contable; con Banca, mercado de valores y fintech, por el análisis de riesgo; con Insolvencia, reorganización y cobranza, por la lectura de la situación del deudor; y con Delitos económicos, por el fraude. También sirve al módulo de Estadística, probabilidad y razonamiento cuantitativo en la prueba y al de Teoría y estrategia de la prueba.\n\nEn la ruta de peritajes y litigios complejos, es el módulo que da las herramientas para leer y discutir informes económicos.",
+ "antes_de_empezar": "No se necesita saber matemática avanzada: bastan las cuatro operaciones y porcentajes. Se recomienda tener una calculadora a mano. Si los números te intimidan, avanza lento y repite cada ejemplo FICTICIO cambiando una cifra.\n\nHábito útil: al ver cualquier cifra pregunta qué mide, de qué período es y quién la preparó. Las normas contables y de auditoría se consultan en las fuentes oficiales; el módulo explica su lógica, no entrega fórmulas para cualquier caso. Una IA puede equivocarse al calcular: siempre se recalcula.",
+ "conceptos_clave": [
+  {
+   "titulo": "Balance y estado de resultados",
+   "texto": "El balance es una foto de lo que la empresa tiene y debe en un día; el estado de resultados es una película de lo que ganó o perdió en un período. Juntos muestran si una empresa FICTICIA es sólida y si es rentable."
+  },
+  {
+   "titulo": "Flujo de efectivo",
+   "texto": "Una empresa puede tener utilidades y no tener dinero para pagar. El flujo de efectivo muestra la caja real, y por eso es clave para ver si podrá cumplir sus obligaciones."
+  },
+  {
+   "titulo": "Valor del dinero en el tiempo",
+   "texto": "Un peso hoy vale más que uno mañana, porque puede invertirse. Este principio sirve para valorar empresas, calcular indemnizaciones y comparar ofertas con pagos en cuotas."
+  },
+  {
+   "titulo": "Lucro cesante y daño emergente",
+   "texto": "El daño emergente es lo que se perdió; el lucro cesante es lo que se dejó de ganar. Calcular el segundo exige un supuesto razonable y evidencia, no solo una cifra."
+  },
+  {
+   "titulo": "Informe pericial",
+   "texto": "Un buen informe explica método, supuestos, datos y límites. Debe poder ser examinado y discutido. Un informe FICTICIO que oculta sus supuestos es fácil de cuestionar."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que utilidad significa dinero disponible.",
+   "correccion": "La utilidad es contable; el dinero disponible se ve en el flujo de efectivo."
+  },
+  {
+   "error": "Usar un indicador aislado para concluir.",
+   "correccion": "Los indicadores se leen en conjunto y comparados en el tiempo o con otras empresas."
+  },
+  {
+   "error": "Pensar que auditoría garantiza que no hay fraude.",
+   "correccion": "Reduce el riesgo, pero no lo elimina."
+  },
+  {
+   "error": "Calcular daños sin explicar supuestos.",
+   "correccion": "El tribunal valora el razonamiento, no solo el resultado."
+  },
+  {
+   "error": "Confiar ciegamente en números de una IA.",
+   "correccion": "Siempre se recalculan con datos verificables."
+  },
+  {
+   "error": "Olvidar la tasa de descuento al valorar.",
+   "correccion": "Cambiarla altera mucho el resultado; debe justificarse."
+  }
+ ],
+ "al_terminar": [
+  "Podrás leer un balance y un estado de resultados FICTICIOS y explicar qué muestran.",
+  "Podrás interpretar el flujo de efectivo y el patrimonio.",
+  "Podrás calcular y comentar indicadores financieros básicos.",
+  "Podrás explicar el rol de la auditoría externa y del control interno.",
+  "Podrás aplicar el valor del dinero en el tiempo a un caso simple.",
+  "Podrás cuestionar un cálculo de daños y lucro cesante con preguntas precisas.",
+  "Podrás detectar señales de alerta de fraude financiero en un caso FICTICIO."
+ ],
+ "como_estudiar": "Estudia en el orden del módulo y resuelve a mano un ejemplo después de cada clase: arma un balance de una empresa FICTICIA, calcula dos indicadores y compáralos entre dos años. Para valoración y daños, repite los cálculos cambiando un supuesto y mira cómo varía el resultado.\n\nEn el laboratorio adversarial practica con un informe FICTICIO con errores de supuestos o de cálculo, y recuerda que la IA nunca es fuente. Resuelve la evaluación aplicada y la integración, y verifica normas contables y de auditoría en las fuentes oficiales.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Comisión para el Mercado Financiero",
+   "descripcion": "Información financiera de emisores y normas aplicables.",
+   "url": "https://www.cmfchile.cl"
+  },
+  {
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Registros y documentos contables con efectos tributarios.",
+   "url": "https://www.sii.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  }
+ ]
+}

@@ -24,6 +24,118 @@
 
 analizar el marco jurídico de la gestión del riesgo, la respuesta a catástrofes y la reparación posterior.
 
+## 📖 De qué trata
+
+Este módulo trata de cómo el Derecho enfrenta las emergencias y los desastres. Presenta el sistema de protección civil y el servicio encargado de la gestión del riesgo, las zonas de catástrofe y los estados de excepción, y las responsabilidades del Estado y de privados. Revisa los seguros, la reconstrucción, el cambio climático y la migración climática, y termina con el régimen de los bomberos. Sirve para actuar con claridad antes, durante y después de una emergencia.
+
+Este módulo estudia cómo el Derecho enfrenta los desastres. Parte por el sistema nacional de protección civil y la gestión del riesgo, y por el servicio nacional de prevención y respuesta ante desastres. Explica qué es una zona de catástrofe, qué atribuciones extraordinarias permite y cuáles son los límites del estado de excepción por catástrofe.
+
+Se estudian después las responsabilidades: la del Estado por omisión en emergencias y la de los privados en incendios y desastres. Siguen los mecanismos de reparación: seguros catastróficos, reconstrucción, propiedad y ordenamiento territorial. Una parte aborda el cambio climático: adaptación, litigio climático, desplazamiento, migración climática y protección internacional. La última clase trata del Cuerpo de Bomberos: su naturaleza jurídica, el voluntariado y su responsabilidad.
+
+El módulo enseña a pensar en tres tiempos: antes (prevención y planificación), durante (respuesta y atribuciones extraordinarias) y después (reparación y reconstrucción). Con casos FICTICIOS se practica la pregunta central: quién debía hacer qué, con qué poderes y con qué límites. Quien lo termina entiende cómo se protegen los derechos de las personas cuando todo parece urgente.
+
+![Recorrido de las clases del módulo 94](../../assets/modulos/modulo-94-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo sigue al de estadística, porque la gestión del riesgo es en buena parte una cuestión de probabilidades, y retoma el derecho de defensa y estados de excepción, y el de pesca y recursos, por los efectos de desastres en el litoral. Usa responsabilidad civil y del Estado, seguros y derecho administrativo.
+
+Da por sabidos los conceptos de responsabilidad extracontractual, estado de excepción y propiedad. No exige conocimientos técnicos de ingeniería o geología.
+
+Habilita el módulo final de persuasión y comunicación, que trata de la comunicación en crisis, y conecta con derechos humanos por el desplazamiento climático. Cierra el bloque porque exige combinar casi todas las ramas: administrativo, civil, penal, seguros, territorial e internacional.
+
+## 🧰 Antes de empezar
+
+Conviene recordar cómo se prueba la responsabilidad del Estado y cuáles son los requisitos de un estado de excepción. No se necesitan conocimientos científicos. Se trabaja con escenarios FICTICIOS: un incendio forestal, un sismo, un aluvión.
+
+Hábitos propios: para cada emergencia, haz tres columnas, antes, durante y después, y anota las obligaciones de cada actor. Distingue siempre entre la autoridad que declara, la que coordina y la que ejecuta.
+
+Las atribuciones concretas, los plazos y las reglas de seguros y reconstrucción se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas ni cifras de desastres reales.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1976 · Sistema nacional de protección civil y gestión del riesgo** — Explica cómo se organiza el país para prevenir y enfrentar desastres. Sirve para ubicar funciones y coordinaciones.
+- **1977 · Servicio nacional de prevención y respuesta ante desastres** — Describe las funciones del servicio y cómo se relaciona con otros organismos. Los detalles se verifican en la fuente oficial.
+- **1978 · Zona de catástrofe y atribuciones extraordinarias** — Explica qué cambia cuando se declara una zona de catástrofe y qué atribuciones se otorgan. Los alcances exactos se verifican en la fuente oficial.
+- **1979 · Estado de excepción por catástrofe y sus límites** — Presenta los límites constitucionales y el control de estas medidas. Sirve para evaluar si una restricción de derechos fue proporcional.
+- **1980 · Responsabilidad del Estado por omisión en emergencias** — Explica cuándo puede responder el Estado por no actuar ante un riesgo. Se estudia con ejemplos FICTICIOS y criterios generales.
+- **1981 · Responsabilidad de privados en incendios y desastres** — Analiza cuándo particulares pueden responder por daños en estos eventos. Se estudian requisitos y prueba.
+- **1982 · Seguros catastróficos y mecanismos de reparación** — Presenta qué cubren los seguros ante desastres y qué otros mecanismos existen. Sirve para orientar a personas afectadas.
+- **1983 · Reconstrucción, propiedad y ordenamiento territorial** — Explica cómo se maneja la propiedad y el territorio tras un desastre y qué reglas se aplican. Se verifican en la fuente oficial.
+- **1984 · Cambio climático, adaptación y litigio climático** — Presenta el cambio climático como problema jurídico y las vías de litigio. Se citan solo fuentes oficiales.
+- **1985 · Desplazamiento, migración climática y protección internacional** — Explica la situación de personas que se desplazan por causas climáticas y qué protección existe. Se analiza el vacío de los tratados.
+- **1986 · Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad** — Describe el estatuto de los bomberos, su carácter voluntario y qué responsabilidades se les atribuyen. Se verifica en la fuente oficial.
+- **1987 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1988 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1989 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Gestión del riesgo
+
+Es el conjunto de acciones para reducir la probabilidad y el efecto de un desastre. Es como el mantenimiento de un puente: se hace antes de que falle.
+
+### Zona de catástrofe
+
+Es un territorio declarado en situación de desastre, con reglas especiales para actuar rápido.
+
+### Responsabilidad por omisión
+
+El Estado puede responder si no hizo lo que debía para prevenir o responder. Ejemplo FICTICIO: una alerta que no se emite a tiempo pese a datos disponibles.
+
+### Seguro catastrófico
+
+Es la cobertura frente a eventos como sismos o inundaciones, que reparte el riesgo entre muchas personas.
+
+### Litigio climático
+
+Son causas que usan el Derecho para exigir acciones frente al cambio climático, contra Estados o empresas.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Pensar que en una catástrofe el Estado puede todo. | Las atribuciones extraordinarias tienen requisitos, control y límites. |
+| Creer que la responsabilidad del Estado es automática. | Se exige un análisis de la falta de servicio y su relación con el daño. |
+| Ignorar a los privados. | Empresas y particulares también responden por incendios y daños. |
+| Confundir bomberos voluntarios con servicio público estatal. | Su naturaleza jurídica es particular; la clase la explica. |
+| Considerar la reconstrucción solo como obra física. | Involucra propiedad, ordenamiento y participación de las personas afectadas. |
+| Hablar de migración climática sin distinguir las categorías. | La protección internacional depende de reglas que se verifican en la fuente. |
+
+## ✅ Al terminar podrás
+
+- describirás el sistema de protección civil y la gestión del riesgo
+- explicarás qué permite y qué limita una zona de catástrofe
+- distinguirás la responsabilidad del Estado y de los privados
+- entenderás los seguros catastróficos y la reparación
+- describirás reglas de reconstrucción y ordenamiento territorial
+- explicarás el litigio climático y la protección ante el desplazamiento
+- reconocerás el estatus jurídico del Cuerpo de Bomberos
+
+## 📚 Cómo estudiar el módulo
+
+Estudia en tres tiempos: prevención, respuesta y reparación. Para cada tiempo, arma una tabla con actores, obligaciones y controles. Aplica la tabla a un caso FICTICIO de incendio forestal.
+
+En el laboratorio adversarial verifica en la fuente oficial lo que una IA dice sobre atribuciones de emergencia. La evaluación aplicada pide analizar la responsabilidad en una emergencia con varios actores. Cierra anotando las normas que debes revisar por vigencia.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Servicio Nacional de Prevención y Respuesta ante Desastres](https://www.senapred.cl) | Sistema de gestión del riesgo |
+| [Contraloría General de la República](https://www.contraloria.cl) | Control de actos en emergencia |
+| [Consejo de Defensa del Estado](https://www.cde.cl) | Defensa de intereses del Estado en juicios |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas de emergencia |
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Derechos humanos y cambio climático |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)

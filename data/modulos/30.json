@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo es la base de todo el Derecho penal. Parte con la función y los fines del derecho penal y con el principio de legalidad y sus garantías: no hay delito ni pena sin ley previa, escrita y estricta. Se estudian la ley penal en el tiempo y en el espacio, la extradición y los límites a la facultad de castigar.\n\nEl núcleo es la teoría del delito: el concepto analítico de delito y las escuelas dogmáticas, y luego cada categoría por separado: la conducta o acción, la tipicidad (con dolo, culpa y error de tipo), la antijuridicidad y sus causas de justificación (legítima defensa, estado de necesidad), y la culpabilidad con su imputabilidad y el error de prohibición.\n\nSe agregan temas que completan la figura: el iter criminis (de la preparación a la consumación), la autoría y participación, el concurso de delitos y de leyes, y los delitos de omisión, de peligro y de resultado. Es un módulo de lógica ordenada: sirve para analizar cualquier hecho y decidir si hay delito y quién responde. Todos los casos son FICTICIOS.",
+ "por_que_aqui": "No tiene prerrequisitos formales, aunque se beneficia de lo visto en Introducción al Derecho (legalidad, interpretación, fuentes) y en Lógica y argumentación. Abre un bloque distinto, el de Derecho penal, investigación y forense.\n\nEs el cimiento de Penas y consecuencias jurídicas del delito, de Derecho penal especial (donde se aplican las categorías a delitos concretos) y de los módulos de procesal penal, litigación y delitos económicos. Por eso se estudia primero, antes de ver cualquier delito o proceso.",
+ "antes_de_empezar": "No requiere conocimientos previos de Derecho penal. Sí exige una mente ordenada: cada categoría tiene sus preguntas, y se responde en orden. Conviene tener una plantilla de análisis a mano y completarla en cada ejercicio.\n\nLos casos son FICTICIOS y no describen hechos reales. Se tratan con la serenidad que exige la materia, evitando detalles sensacionalistas. Cuando un tema depende de una regla concreta, el texto vigente se verifica en la fuente oficial al desarrollar cada clase.",
+ "conceptos_clave": [
+  {
+   "titulo": "Principio de legalidad",
+   "texto": "No hay delito ni pena sin ley previa, escrita y estricta. Es una garantía frente al poder del Estado: nadie puede ser castigado por algo que no estaba claramente descrito antes."
+  },
+  {
+   "titulo": "Estructura del delito",
+   "texto": "Un hecho es delito si es típico (encaja en la descripción legal), antijurídico (no está justificado) y culpable (se puede reprochar a su autor). Es como pasar por tres puertas sucesivas."
+  },
+  {
+   "titulo": "Dolo y culpa",
+   "texto": "En el dolo hay conocimiento y voluntad de realizar el hecho; en la culpa hay infracción a un deber de cuidado. Cambian el análisis y suelen cambiar la pena."
+  },
+  {
+   "titulo": "Causas de justificación y de exculpación",
+   "texto": "Las primeras (como la legítima defensa) hacen lícito el hecho; las segundas permiten no reprochar al autor. Se distinguen por su fundamento y consecuencias."
+  },
+  {
+   "titulo": "Iter criminis",
+   "texto": "Es el camino del delito: idea, preparación, tentativa y consumación. Permite saber desde cuándo hay responsabilidad y con qué grado."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que todo hecho dañino es delito",
+   "correccion": "Solo lo son los hechos que la ley tipifica."
+  },
+  {
+   "error": "Confundir dolo con motivo",
+   "correccion": "El dolo es conocimiento y voluntad del hecho; el motivo es la razón personal."
+  },
+  {
+   "error": "Pensar que la legítima defensa es libre",
+   "correccion": "Tiene requisitos estrictos y proporcionalidad."
+  },
+  {
+   "error": "Ignorar el error",
+   "correccion": "El error de tipo y de prohibición tienen efectos distintos."
+  },
+  {
+   "error": "Confundir autor con partícipe",
+   "correccion": "Hay reglas diferentes para autoría, coautoría, inducción y cooperación."
+  },
+  {
+   "error": "Aplicar una ley penal posterior sin analizar la retroactividad",
+   "correccion": "Hay reglas sobre aplicación temporal que deben revisarse en la norma vigente."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás la función del Derecho penal y el principio de legalidad.",
+  "Aplicarás la ley penal en el tiempo y en el espacio.",
+  "Analizarás un caso ficticio en tipicidad, antijuridicidad y culpabilidad.",
+  "Distinguirás dolo, culpa y las clases de error.",
+  "Identificarás causas de justificación y exculpación.",
+  "Distinguirás tentativa y consumación, y autoría y participación.",
+  "Resolverás concursos de delitos y de leyes."
+ ],
+ "como_estudiar": "Crea una plantilla de análisis de siete preguntas: ¿hay acción?, ¿es típica?, ¿hay dolo o culpa?, ¿es antijurídica?, ¿es culpable?, ¿en qué etapa?, ¿quién responde? Aplícala en cada caso FICTICIO. Con la repetición, el análisis se vuelve natural.\n\nAlterna sesiones teóricas con casos breves: una riña inventada, un accidente imaginario, una amenaza ficticia. Usa el laboratorio para ejercicios guiados y la evaluación de cierre para comprobar que sigues el orden del análisis. Para normas y artículos, consulta la fuente oficial con fecha de consulta; no cites de memoria.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Penal y leyes penales con texto actualizado.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales y sentencias penales.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio Público · Fiscalía de Chile",
+   "descripcion": "Persecución penal y organización del Ministerio Público.",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa penal y garantías.",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Política penal e información institucional.",
+   "url": "https://www.minjusticia.gob.cl"
+  }
+ ]
+}

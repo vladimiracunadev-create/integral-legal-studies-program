@@ -24,6 +24,126 @@
 
 redactar textos jurídicos claros, precisos y bien estructurados, desde un escrito judicial hasta un proyecto de ley.
 
+## 📖 De qué trata
+
+Enseña a escribir como se escribe en el Derecho: con claridad, orden y fundamentos. Recorre la técnica general, los distintos escritos judiciales, los contratos, los dictámenes, la redacción de leyes, la edición y el control de calidad, y el lenguaje claro.
+
+Este módulo enseña a escribir como lo hacen los buenos profesionales del Derecho: con claridad, precisión y orden. Parte por las bases de la escritura jurídica, sus errores frecuentes y la estructura lógica de un texto, y sigue con la forma correcta de citar normas, sentencias y doctrina.
+
+Luego recorre los escritos que un abogado redacta día a día: demandas y contestaciones, escritos de trámite, recursos con su fundamentación, dictámenes y memorandos, y contratos y cláusulas. Se explica cómo se escribe una sentencia y cómo se motiva una decisión, aunque quien aprende sea abogado y no juez, porque entender la motivación mejora cualquier alegato. Se enseña lenguaje claro para documentos públicos, la técnica legislativa de un proyecto de ley y la edición y el control de calidad de un texto antes de firmarlo.
+
+Hay clases prácticas sobre listas de verificación, uso de modelos y formularios, qué hacer cuando la norma es oscura o incompleta y cómo escribir en inglés jurídico. Quien termina el módulo debería poder redactar un escrito comprensible para un juez ocupado y un contrato comprensible para un cliente sin formación jurídica, y revisar su propio trabajo con método.
+
+![Recorrido de las clases del módulo 73](../../assets/modulos/modulo-73-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Es el primer módulo del bloque de práctica profesional. Después de estudiar las materias, aquí se aprende a ponerlas por escrito. Antes de él, el bloque de comparado mostró que cada sistema tiene sus formas; aquí se aprenden las nuestras.
+
+Da por sabidas las nociones básicas de proceso civil, de contratos y de fuentes del Derecho, porque se redacta sobre esas materias. No exige conocimientos de lingüística.
+
+Habilita los módulos siguientes de práctica: la oratoria, que lleva a la voz lo que aquí se escribe, la prueba, que exige escritos bien fundados, y la ética y la gestión del estudio, que usan modelos y listas de control. También sirve para los módulos de clínica jurídica y proyecto final, donde se redactarán demandas, recursos y dictámenes completos.
+
+## 🧰 Antes de empezar
+
+Conviene tener a mano un escrito jurídico cualquiera, por ejemplo una demanda ficticia, y leerlo como lector, no como autor. Pregúntate qué entiendes y qué no. No se necesita talento literario; se necesita disciplina y revisión.
+
+Hábitos de estudio propios: escribir primero la idea en una oración, luego el esqueleto del texto y por último el desarrollo; leer en voz alta cada párrafo; y revisar una vez más buscando solo errores de citas. Nunca se copia una cláusula o un modelo sin entender para qué sirve cada parte.
+
+Si se trabaja con una herramienta de IA para redactar, se declara su uso y se verifica cada cita y cada norma en la fuente oficial. La IA nunca es fuente.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1550 · Claridad, precisión y concisión en el lenguaje jurídico** — Explica por qué la claridad, la precisión y la brevedad son virtudes y cómo se logran con frases cortas y palabras exactas.
+- **1551 · Errores frecuentes de redacción y vicios del lenguaje forense** — Presenta los vicios más comunes del estilo forense, como el exceso de fórmulas, y enseña a corregirlos.
+- **1552 · Estructura lógica de un texto jurídico** — Enseña a ordenar un texto con introducción, desarrollo y conclusión, y a encadenar argumentos de manera lógica.
+- **1553 · Citación de normas, jurisprudencia y doctrina** — Explica cómo citar normas, sentencias y libros para que el lector los encuentre, siempre desde la fuente oficial.
+- **1554 · Redacción de demandas y contestaciones** — Enseña la estructura de los escritos con que se inicia y se responde un juicio, con casos ficticios.
+- **1555 · Redacción de escritos de trámite y presentaciones breves** — Describe cómo redactar presentaciones breves durante el juicio y qué debe contener cada una.
+- **1556 · Redacción de recursos y fundamentación de agravios** — Explica cómo se redacta un recurso y cómo se identifican y fundamentan los errores que se reclaman.
+- **1557 · Redacción de sentencias y motivación de las decisiones** — Enseña cómo se estructura una decisión judicial y qué significa motivarla de modo comprensible.
+- **1558 · Redacción de dictámenes y memorandos jurídicos** — Explica cómo se redacta una opinión jurídica para un cliente o un superior y cuál es su estructura.
+- **1559 · Redacción de contratos y cláusulas** — Enseña a redactar un contrato con partes, objeto, obligaciones y cláusulas de término.
+- **1560 · Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo** — Profundiza en cómo definir términos, ordenar un contrato y reconocer las cláusulas que concentran el riesgo.
+- **1561 · Plain language y lenguaje claro en documentos públicos** — Presenta el lenguaje claro como derecho de la ciudadanía y enseña a aplicarlo en documentos públicos.
+- **1562 · Técnica legislativa: estructura de un proyecto de ley** — Explica cómo se organiza un proyecto de ley y cuáles son sus partes principales.
+- **1563 · Definiciones, remisiones y coherencia normativa en la redacción de leyes** — Enseña a definir términos, usar remisiones y mantener la coherencia entre las normas de un texto.
+- **1564 · Revisión, edición y control de calidad de textos jurídicos** — Presenta un método de revisión por etapas: fondo, estructura, estilo y verificación de citas.
+- **1565 · Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades** — Ofrece una lista de comprobación antes de firmar o presentar un documento, que incluye fechas, firmas y autorizaciones.
+- **1566 · Modelos y formularios jurídicos: uso, adaptación y límites** — Explica cómo usar modelos sin copiarlos a ciegas y cuáles son sus límites.
+- **1567 · Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria** — Enseña cómo trabajar un texto cuando la norma es incompleta, ambigua o contradictoria, y a explicar la elección de interpretación.
+- **1568 · Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros** — Presenta fórmulas y cuidados para comunicarse por escrito en inglés jurídico con colegas y clientes extranjeros.
+- **1569 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1570 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1571 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Claridad y concisión
+
+Un texto claro es el que se entiende a la primera lectura. Ejemplo FICTICIO: reemplazar una frase de sesenta palabras por tres frases cortas con el mismo contenido.
+
+### Estructura lógica
+
+Todo escrito jurídico responde a un orden: hechos, derecho, petición. Es como el plano de una casa: sin él, los muros no se sostienen.
+
+### Citación
+
+Citar es decir de dónde viene cada afirmación. Una cita incompleta o inventada resta credibilidad y puede ser falta ética.
+
+### Motivación
+
+Explicar por qué se decide o se pide algo. Una decisión sin motivación no se puede revisar, y un alegato sin motivación no convence.
+
+### Técnica legislativa
+
+Es el conjunto de reglas para redactar normas: definiciones, remisiones y coherencia. Sirve a quien redacta una ley y a quien debe interpretarla.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Escribir largo para parecer técnico. | La brevedad y la precisión son signos de dominio; se elimina lo que no aporta. |
+| Mezclar hechos y argumentos jurídicos. | Se separan en secciones para que el lector distinga lo que ocurrió de lo que se concluye. |
+| Copiar un modelo sin adaptarlo. | Un formulario es un punto de partida; hay que ajustarlo al caso y a la norma vigente. |
+| Citar de memoria. | Toda cita se verifica en la fuente oficial y se anota la fecha de consulta. |
+| Usar latinismos y fórmulas sin necesidad. | El lenguaje claro permite que el ciudadano entienda; se usa lo técnico solo cuando aporta precisión. |
+| Entregar el texto sin revisión. | La lista de control previa a firmar o presentar evita errores de plazo, competencia y firma. |
+
+## ✅ Al terminar podrás
+
+- redactarás una demanda y una contestación con estructura clara
+- fundamentarás un recurso identificando el agravio
+- escribirás un dictamen o memorando con conclusión útil
+- redactarás cláusulas contractuales claras y completas
+- aplicarás lenguaje claro en documentos dirigidos a ciudadanos
+- revisarás un texto con una lista de control antes de presentarlo
+- resolverás una redacción cuando la norma es oscura o incompleta
+
+## 📚 Cómo estudiar el módulo
+
+Sigue el orden de los escritos: lenguaje y estructura, luego escritos judiciales, después dictámenes y contratos, y al final técnica legislativa y edición. Cada semana redacta un texto breve sobre un caso FICTICIO y pide a un compañero que lo lea y diga qué entendió.
+
+Usa la lista de control del módulo en cada ejercicio. En el laboratorio adversarial toma un escrito generado por IA y busca citas dudosas, frases vagas y errores de estructura. La evaluación aplicada pide redactar un escrito completo con fuentes verificadas. Guarda tus borradores para compararlos con la versión final y medir tu progreso.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos vigentes y técnica legislativa |
+| [Poder Judicial](https://www.pjud.cl) | Modelos de actuaciones y sentencias públicas |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Proyectos de ley y su estructura |
+| [Senado](https://www.senado.cl) | Proceso legislativo y textos en tramitación |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Forma de publicación de las normas |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 Ninguno.

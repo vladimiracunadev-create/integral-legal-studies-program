@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "El módulo trata de los lugares donde vivimos y de cómo se construyen, se compran, se administran y se arriendan. Parte por la ley general de urbanismo y construcciones y su ordenanza, y por los instrumentos de planificación territorial: regional, intercomunal y comunal. Sigue con los permisos de edificación, la recepción final y la responsabilidad de la Dirección de Obras Municipales y de los distintos profesionales.\n\nLa segunda parte estudia el contrato de construcción, a suma alzada y a precios unitarios, y las garantías y responsabilidades por vicios. Luego pasa a los negocios inmobiliarios: promesa de compraventa, compraventa de inmuebles nuevos, loteo, subdivisión y urbanización.\n\nLa tercera parte se ocupa de vivir en comunidad y de los derechos sobre el espacio: copropiedad inmobiliaria, condominios, propiedad horizontal, asamblea, gastos comunes y litigios; arrendamiento de inmuebles urbanos; expropiación y servidumbres de utilidad pública; vivienda social y subsidios; y patrimonio cultural, con la protección de Monumentos Nacionales.\n\nSe trabaja con casos FICTICIOS, como un edificio con una falla, un loteo sin urbanizar o un conflicto en una asamblea, para que cada regla tenga una cara concreta.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. Los permisos municipales y la planificación son derecho administrativo, y la compraventa, el arriendo y la construcción son contratos con reglas propias. Por eso viene después de ambos.\n\nSe conecta con Derecho ambiental, porque los grandes proyectos urbanos pueden requerir evaluación; con Derechos reales, posesión y propiedad, por la copropiedad y el dominio; con Responsabilidad civil contractual y extracontractual, por los vicios de construcción; con Derecho tributario, por contribuciones; y con Seguros, por las garantías de obra. También dialoga con Derecho de familia y Sucesiones, ya que la vivienda es un patrimonio familiar clave.\n\nEn la ruta de derecho inmobiliario y de políticas de vivienda, es el módulo que une territorio, construcción y mercado.",
+ "antes_de_empezar": "Es útil recordar qué es un contrato de compraventa y qué es una responsabilidad por daños. No hace falta saber de arquitectura. Conviene hacer un croquis simple de un terreno FICTICIO con un edificio para visualizar la relación entre planificación, permiso y recepción.\n\nHábito útil: ante cada documento, como un permiso o un contrato de construcción, anota quién lo emite, quién responde y cuánto dura la responsabilidad. Los plazos de garantía y los requisitos de permisos se verifican en la norma vigente y en el sitio de la municipalidad o del ministerio correspondiente.",
+ "conceptos_clave": [
+  {
+   "titulo": "Planificación territorial",
+   "texto": "Es el mapa de reglas que dice qué se puede construir y dónde. Se parece a un plano de ciudad con colores: cada zona admite ciertos usos."
+  },
+  {
+   "titulo": "Permiso y recepción",
+   "texto": "El permiso autoriza construir; la recepción final certifica que lo construido cumple. Habitar o vender sin recepción puede traer problemas."
+  },
+  {
+   "titulo": "Suma alzada y precios unitarios",
+   "texto": "En la suma alzada, el constructor cobra un precio total fijo por la obra; en precios unitarios, se paga por cantidad de trabajo realizado. Cambia quién asume el riesgo de mayores costos."
+  },
+  {
+   "titulo": "Responsabilidad por vicios",
+   "texto": "Los defectos de construcción pueden dar lugar a reclamos contra distintos profesionales, dentro de plazos que se verifican. La asignación de responsabilidad depende de quién tuvo la función que falló."
+  },
+  {
+   "titulo": "Copropiedad y comunidad",
+   "texto": "En un condominio, cada persona tiene un espacio propio y comparte espacios comunes. La asamblea decide los asuntos comunes, y los gastos comunes financian su mantención."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que el permiso de edificación basta para vender o habitar.",
+   "correccion": "Se requiere recepción final de las obras."
+  },
+  {
+   "error": "Confundir promesa de compraventa con compraventa.",
+   "correccion": "La promesa obliga a celebrar el contrato futuro; la compraventa transfiere el derecho."
+  },
+  {
+   "error": "Pensar que la responsabilidad de todos los profesionales es la misma.",
+   "correccion": "Depende de su rol: propietario, constructor, arquitecto o revisor."
+  },
+  {
+   "error": "Suponer que la asamblea puede decidir cualquier cosa.",
+   "correccion": "Debe respetar la ley, el reglamento y los quórums."
+  },
+  {
+   "error": "Creer que la vivienda social queda fuera del Derecho común.",
+   "correccion": "Se rige por reglas especiales además del régimen general."
+  },
+  {
+   "error": "Ignorar la protección del patrimonio cultural.",
+   "correccion": "Declarar un bien como monumento impone limitaciones y deberes."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar cómo se relacionan planificación territorial, permiso y recepción de obras.",
+  "Podrás reconocer la responsabilidad de propietario, constructor, arquitecto y revisor.",
+  "Podrás comparar contrato a suma alzada y a precios unitarios.",
+  "Podrás explicar la promesa y la compraventa de inmuebles nuevos.",
+  "Podrás describir el régimen de condominios y la función de la asamblea.",
+  "Podrás aplicar las reglas del arrendamiento urbano a un caso FICTICIO.",
+  "Podrás explicar la expropiación, las servidumbres y la protección del patrimonio."
+ ],
+ "como_estudiar": "Sigue la vida de un edificio FICTICIO: terreno, planificación, permiso, construcción, recepción, venta, vida en comunidad y mejoras. En cada etapa, anota quién interviene y qué responsabilidades surgen. Haz un cuadro de plazos de garantía marcándolos como pendientes de verificación.\n\nEn el laboratorio adversarial busca errores como confundir etapas del proceso o asignar responsabilidad a la persona equivocada, y desconfía de resúmenes de IA sobre plazos. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada regla.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Dictámenes sobre urbanismo y municipalidades.",
+   "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Servicio de Evaluación Ambiental",
+   "descripcion": "Proyectos inmobiliarios con evaluación ambiental.",
+   "url": "https://www.sea.gob.cl"
+  },
+  {
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Derechos de quienes compran vivienda.",
+   "url": "https://www.sernac.cl"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "El Derecho de la salud responde a una pregunta clara: qué puede esperar una persona del sistema de salud y qué puede exigir cuando algo sale mal. El módulo parte del derecho a la salud en la Constitución y de cómo conviven el sistema público y el privado. Estudia al Ministerio de Salud, la Superintendencia, el Fondo Nacional de Salud, las instituciones de salud previsional y el contrato de salud, las garantías explícitas y la protección financiera.\n\nLa segunda parte trata de la relación entre pacientes y profesionales: derechos y deberes de las personas en atención de salud, consentimiento informado, ficha clínica, responsabilidad civil médica y falta de servicio sanitario, y responsabilidad penal y ética.\n\nLa tercera parte abre áreas especializadas: medicamentos, registro sanitario, farmacovigilancia y farmacias; investigación con seres humanos y comités de ética; donación y trasplante; salud mental e internación involuntaria; bioética del inicio y del final de la vida. Se suman el Código Sanitario, el sumario sanitario, las emergencias y cuarentenas, la regulación del tabaco y del alcohol, las medicinas complementarias y el régimen de cadáveres y cementerios.\n\nSe trabaja con casos FICTICIOS, como un procedimiento sin consentimiento o una reacción adversa a un fármaco.",
+ "por_que_aqui": "El módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Ley penal y teoría del delito. Lo primero porque el sistema de salud es una organización pública con atribuciones y sanciones; lo segundo, por la responsabilidad penal en salud. La responsabilidad civil se apoya en el módulo de Responsabilidad civil.\n\nSe conecta con Medicina legal y ciencias forenses, que comparte la mirada médico-jurídica; con Seguros, por los seguros de salud y de responsabilidad; con Educación, discapacidad, personas mayores y migración, por la protección de grupos; con Derecho de familia, por decisiones sobre menores; y con Derechos humanos, por el derecho a la salud y la bioética. También con Emergencias, catástrofes y protección civil.\n\nEn la ruta de derecho sanitario y de derechos de pacientes, es el módulo que une derecho público, responsabilidad y ética.",
+ "antes_de_empezar": "No se requiere formación en salud. Se explican los términos con ejemplos cotidianos. Es importante abordar con respeto los temas sensibles, como el final de la vida, la salud mental y los cadáveres. Si algo es difícil, avanza con pausas.\n\nHábito útil: ante cada caso FICTICIO, identifica el derecho en juego, quién responde y qué vía de reclamo existe. Las normas sanitarias se actualizan; cada regla concreta se verifica en la norma vigente y en el sitio del Ministerio de Salud y de la Superintendencia de Salud.",
+ "conceptos_clave": [
+  {
+   "titulo": "Derecho a la salud y acceso",
+   "texto": "No es lo mismo tener derecho a la salud que recibir cualquier prestación. El sistema reconoce garantías explícitas para ciertos problemas de salud, con acceso, oportunidad, calidad y protección financiera."
+  },
+  {
+   "titulo": "Consentimiento informado",
+   "texto": "La persona decide sobre su cuerpo con información suficiente. Para un procedimiento FICTICIO, el equipo debe explicar riesgos, alternativas y beneficios; firmar un papel sin explicar no basta."
+  },
+  {
+   "titulo": "Falta de servicio y responsabilidad médica",
+   "texto": "Cuando el daño ocurre en un servicio público, se habla de falta de servicio; en un servicio privado, de responsabilidad civil por culpa. Las vías y los plazos difieren."
+  },
+  {
+   "titulo": "Farmacovigilancia",
+   "texto": "Es el seguimiento de los efectos de los medicamentos una vez en el mercado. Permite detectar reacciones adversas que no se vieron en los ensayos."
+  },
+  {
+   "titulo": "Autoridad sanitaria",
+   "texto": "Puede fiscalizar, sancionar y, en una emergencia, ordenar medidas como cuarentenas. Sus facultades son distintas de las de un estado de excepción y se controlan judicialmente."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que el consentimiento informado es solo una firma.",
+   "correccion": "Es un proceso de información y decisión; el documento es su constancia."
+  },
+  {
+   "error": "Pensar que toda complicación médica es mala praxis.",
+   "correccion": "Hay riesgos propios del tratamiento; la responsabilidad requiere falta de diligencia."
+  },
+  {
+   "error": "Confundir isapre con Fonasa.",
+   "correccion": "Son sistemas distintos con reglas de contrato, financiamiento y garantías diferentes."
+  },
+  {
+   "error": "Creer que las medicinas complementarias no tienen regulación.",
+   "correccion": "Hay reglas sobre quién las ejerce y sobre su publicidad."
+  },
+  {
+   "error": "Suponer que una internación involuntaria es una decisión libre del hospital.",
+   "correccion": "Requiere control y garantías."
+  },
+  {
+   "error": "Olvidar el derecho a acceder a la ficha clínica.",
+   "correccion": "Tiene reglas de acceso y de reserva."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar el derecho a la salud y cómo se organizan el sistema público y el privado.",
+  "Podrás distinguir las funciones del Ministerio, la Superintendencia y Fonasa.",
+  "Podrás explicar los derechos del paciente, el consentimiento informado y la ficha clínica.",
+  "Podrás distinguir responsabilidad civil médica y falta de servicio sanitario.",
+  "Podrás reconocer la regulación de medicamentos, farmacias e investigación con personas.",
+  "Podrás describir los marcos de trasplantes, salud mental y debates de bioética.",
+  "Podrás explicar las atribuciones de la autoridad sanitaria en fiscalización y emergencias."
+ ],
+ "como_estudiar": "Estudia primero el sistema, luego la relación con pacientes, después las áreas especiales y por último la autoridad sanitaria. Para cada tema, arma una ficha con derecho, deber, responsable y vía de reclamo. Con un caso FICTICIO de una atención con daño, recorre las posibles responsabilidades.\n\nEn el laboratorio adversarial busca errores como confundir regímenes y no verificar plazos, y desconfía de las respuestas de IA sobre bioética y tratamientos. Resuelve la evaluación aplicada y la integración, verificando en la fuente oficial cada regla.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Superintendencia de Salud",
+   "descripcion": "Contratos de salud, garantías y reclamos.",
+   "url": "https://www.supersalud.gob.cl"
+  },
+  {
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Peritajes en responsabilidad médica y salud mental.",
+   "url": "https://www.sml.gob.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Derecho a la salud y estándares de derechos humanos.",
+   "url": "https://www.indh.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  }
+ ]
+}

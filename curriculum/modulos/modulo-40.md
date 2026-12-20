@@ -24,6 +24,120 @@
 
 Analizar las estructuras criminales y los instrumentos jurídicos para su persecución.
 
+## 📖 De qué trata
+
+Estudia el crimen organizado y los delitos complejos: asociaciones criminales, tráficos, terrorismo, técnicas especiales de investigación, colaboración eficaz, protección de testigos, decomiso y cooperación internacional. Sirve para entender cómo se investigan y sancionan estructuras criminales.
+
+El crimen organizado plantea un problema para el Derecho: los delitos ya no son hechos aislados, sino parte de estructuras que se mueven entre países, ocultan dinero y reclutan personas. Este módulo empieza por el concepto y las características de esas organizaciones, y por la asociación ilícita y su tratamiento penal. Luego recorre los fenómenos más importantes: tráfico de estupefacientes, tráfico de migrantes y trata de personas, tráfico de armas, y terrorismo.
+
+La segunda parte muestra los instrumentos para enfrentarlos. Las técnicas especiales de investigación, la colaboración eficaz o delación compensada, la protección de testigos y personas en riesgo y el decomiso de bienes buscan desarticular estructuras y cortar su financiamiento. Cada herramienta se estudia con sus ventajas y sus riesgos para los derechos de las personas investigadas.
+
+La tercera parte sube al ámbito internacional: cooperación penal y asistencia mutua, convenciones internacionales y cooperación policial a través de Interpol y redes de enlace, que se diferencia de la asistencia judicial formal. Todo con ejemplos FICTICIOS.
+
+Quien estudia el módulo aprende a mirar un caso complejo como una red de delitos, personas, bienes y fronteras, y a elegir la herramienta jurídica adecuada para cada parte.
+
+![Recorrido de las clases del módulo 40](../../assets/modulos/modulo-40-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo viene después de Proceso penal y de Policías e investigación criminal, porque las técnicas especiales solo se entienden sabiendo el control judicial de las diligencias y las reglas de prueba. Por eso tiene esos dos prerrequisitos y es de los módulos avanzados del bloque de penal.
+
+Se conecta con Derecho penal especial, que ofrece los tipos básicos de droga y armas; con Delitos económicos, corrupción, lavado de activos y compliance, que sigue el dinero de la criminalidad organizada; y con Ciberdelitos, OSINT y forensia digital, que añade la dimensión digital. También prepara la cooperación internacional del bloque de derecho internacional.
+
+En la ruta de persecución de delitos complejos, es el módulo que une lo penal, lo procesal y lo internacional.
+
+## 🧰 Antes de empezar
+
+Conviene dominar el esquema del proceso penal, las medidas cautelares y la noción de prueba ilícita, porque en este tema son centrales. No se necesitan conocimientos policiales ni de inteligencia.
+
+Hábito recomendado: para cada figura (colaboración eficaz, decomiso, protección de testigos) anota qué problema resuelve, qué derecho tensiona y quién la controla. Cuando una clase hable de convenciones internacionales, ubícalas por su nombre oficial en el sitio del organismo correspondiente; no se trabaja con números de normas en este material.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0825 · Concepto y características del crimen organizado** — Define el crimen organizado y sus características. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
+- **0826 · Asociación ilícita y organizaciones criminales** — Estudia la asociación ilícita y las organizaciones criminales.
+- **0827 · Tráfico ilícito de estupefacientes y sustancias psicotrópicas** — Explica el tráfico ilícito de estupefacientes y sustancias psicotrópicas desde su tipificación y sanción.
+- **0828 · Tráfico de migrantes y trata de personas** — Distingue el tráfico de migrantes y la trata de personas. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
+- **0829 · Tráfico de armas y delitos conexos** — Estudia el tráfico de armas y los delitos conexos. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
+- **0830 · Terrorismo y su tratamiento penal** — Explica el terrorismo y su tratamiento penal. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
+- **0831 · Técnicas especiales de investigación** — Presenta las técnicas especiales de investigación y sus controles.
+- **0832 · Colaboración eficaz y delación compensada** — Explica la colaboración eficaz y la delación compensada. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
+- **0833 · Protección de testigos y personas en riesgo** — Estudia la protección de testigos y de personas en riesgo. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
+- **0834 · Decomiso de bienes y recuperación de activos** — Explica el decomiso de bienes y la recuperación de activos. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
+- **0835 · Cooperación penal internacional y asistencia mutua** — Presenta la cooperación penal internacional y la asistencia mutua.
+- **0836 · Convenciones internacionales contra la delincuencia organizada** — Estudia las convenciones internacionales contra la delincuencia organizada.
+- **0837 · Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua** — Explica la cooperación policial internacional, como Interpol, y su diferencia con la asistencia judicial mutua.
+- **0838 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0839 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0840 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Estructura y no solo hecho
+
+La organización criminal se analiza por su estructura: roles, financiamiento, continuidad. Es como estudiar una empresa ilegal: no basta mirar una venta, hay que mirar la cadena de suministro y las cuentas.
+
+### Técnicas especiales de investigación
+
+Son medidas excepcionales, como la vigilancia, la infiltración o la entrega vigilada, que se justifican por la gravedad del delito y el riesgo de que los métodos comunes fracasen. Exigen control y proporcionalidad.
+
+### Colaboración eficaz
+
+Una persona imputada entrega información relevante a cambio de beneficios penales. Su valor depende de que la información sea verificable y de que el beneficio se otorgue con reglas claras. Plantea tensiones: puede esclarecer casos, pero también incentivar relatos interesados.
+
+### Decomiso y recuperación de activos
+
+Busca privar a la organización de los bienes obtenidos del delito. Se acompaña de medidas para detectar, inmovilizar y devolver activos, a veces entre países.
+
+### Cooperación internacional
+
+Los delitos cruzan fronteras y la investigación también. Existe la asistencia judicial formal, a través de autoridades y tratados, y la cooperación policial, más ágil pero con menos valor probatorio directo.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Confundir asociación ilícita con cualquier delito cometido entre varias personas. | Exige una organización con cierta permanencia y finalidad delictiva. |
+| Pensar que la colaboración eficaz equivale a un indulto. | Los beneficios dependen de la utilidad y la veracidad de la información. |
+| Mezclar tráfico de migrantes con trata de personas. | Son figuras distintas: la trata implica explotación; el tráfico, el traslado ilegal; se distingue en cada caso. |
+| Suponer que Interpol puede detener personas por sí misma. | Es una red de cooperación; las detenciones las realizan las policías nacionales según su derecho. |
+| Creer que el decomiso es siempre una pena. | Puede ser consecuencia accesoria de la condena y tiene reglas propias que se verifican en la fuente. |
+| Aplicar una técnica especial sin autorización cuando se requiere. | Puede anular la diligencia y la prueba obtenida. |
+
+## ✅ Al terminar podrás
+
+- Podrás describir las características del crimen organizado y distinguir la asociación ilícita de otras formas de intervención.
+- Podrás diferenciar tráfico de drogas, de migrantes, de armas y trata de personas.
+- Podrás explicar qué es el terrorismo desde la perspectiva penal y qué debates plantea.
+- Podrás comparar las técnicas especiales de investigación y sus controles.
+- Podrás explicar la colaboración eficaz y los riesgos de incentivos mal diseñados.
+- Podrás explicar el decomiso y la recuperación de activos.
+- Podrás distinguir asistencia judicial formal y cooperación policial internacional.
+
+## 📚 Cómo estudiar el módulo
+
+Estudia en tres tandas: tipos de criminalidad, herramientas de persecución y cooperación internacional. Elabora una matriz con las columnas problema, herramienta, riesgo para derechos y control. Al terminar, aplica la matriz a un caso FICTICIO de red de tráfico con movimientos de dinero.
+
+Usa el laboratorio adversarial para detectar errores y sesgos, como atribuir pertenencia a una organización por apariencias, y revisa lo que una IA diga sobre convenciones internacionales: se verifica en el sitio oficial del organismo. Luego haz la evaluación aplicada y la integración.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Unidades especializadas en crimen organizado y cooperación internacional. |
+| [Corte Penal Internacional](https://www.icc-cpi.int) | Referencia sobre justicia penal internacional. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares de derechos humanos en la persecución penal. |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados y cooperación internacional del Estado de Chile. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 33 · Proceso penal: etapas y garantías](modulo-33.md)

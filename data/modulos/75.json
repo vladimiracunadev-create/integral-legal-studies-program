@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo explica qué es la prueba, para qué sirve y cómo se maneja bien. Empieza por el concepto y la función de la prueba, el objeto de la prueba y los hechos controvertidos, la carga de la prueba y su distribución. Luego explica cómo valoran los jueces: prueba legal, libre y sana crítica, y qué estándares de prueba se exigen en materia civil y penal.\n\nSe recorren los medios de prueba uno a uno: presunciones e indicios, documentos públicos y privados, testigos y psicología del testimonio, confesión y declaración de parte, peritos y valoración de informes técnicos, inspección personal del tribunal y otros medios. Aparecen luego los límites: prueba ilícita y su exclusión, cadena de custodia, prueba electrónica y su incorporación. Una parte del módulo entra en el terreno del razonamiento: sesgos cognitivos, errores de valoración y construcción de una estrategia probatoria desde la teoría del caso.\n\nLa parte práctica incluye consulta con peritos, revisión crítica de informes, declaraciones escritas, exhibición de documentos, preservación de evidencia, impugnación de pruebas, gestión de evidencia física y electrónica, líneas de tiempo, mapas de actores, careos y reconstitución de hechos. El resultado es un modo ordenado de pensar un caso a partir de lo que se puede probar.",
+ "por_que_aqui": "Este módulo sigue a la oratoria porque lo que se dice en audiencia se apoya en la prueba. Viene antes de la ética, la gestión y las clínicas, que usan la prueba como material de trabajo. Es una pieza central del bloque de práctica profesional.\n\nDa por sabidas las nociones de proceso civil y penal, de derechos fundamentales y de debido proceso. Retoma, en clave práctica, lo visto sobre prueba en los módulos procesales y en el de derecho penal. No exige conocimientos científicos; el módulo explica qué debe preguntar un abogado a un perito.\n\nHabilita el módulo de estadística y razonamiento cuantitativo, donde la prueba científica y las probabilidades se estudian con detalle, y el de LegalTech, donde se analiza la evidencia digital y los deepfakes. También sostiene el módulo de casos históricos y errores judiciales, que muestra qué ocurre cuando la prueba se maneja mal.",
+ "antes_de_empezar": "Conviene recordar qué diferencia hay entre un hecho y una opinión, y entre un documento público y uno privado. No hace falta saber ciencia forense: el módulo enseña a leer un informe pericial con preguntas simples.\n\nHábitos propios: ante cada caso, escribe tres listas, hechos que se alegan, hechos que se pueden probar y medios con que se probarán. Revisa siempre quién tiene la carga de probar cada hecho. Y desconfía de las certezas: busca qué evidencia contradice tu hipótesis.\n\nSi usas IA para ordenar una cronología, verifica cada fecha contra el documento original. La IA no es fuente de prueba. Todos los casos son FICTICIOS y sin datos personales.",
+ "conceptos_clave": [
+  {
+   "titulo": "Carga de la prueba",
+   "texto": "Quien afirma un hecho debe probarlo, salvo reglas especiales. Es como en un partido: quien quiere anotar debe mover el balón; el otro equipo no tiene que demostrar que no lo hizo."
+  },
+  {
+   "titulo": "Sana crítica",
+   "texto": "El juez valora la prueba con lógica, experiencia y conocimientos científicos, explicando por qué. Se opone a la prueba legal tasada, donde la ley fija el valor."
+  },
+  {
+   "titulo": "Estándar de prueba",
+   "texto": "Es el grado de convicción exigido: no es lo mismo en un juicio civil que en uno penal. Ejemplo FICTICIO: para condenar penalmente se exige más certeza que para fijar una indemnización civil."
+  },
+  {
+   "titulo": "Cadena de custodia",
+   "texto": "Es el registro de quién tuvo una evidencia y qué hizo con ella, desde que se halla hasta el juicio. Si se rompe, se duda de su autenticidad."
+  },
+  {
+   "titulo": "Prueba ilícita",
+   "texto": "Es la obtenida con violación de derechos fundamentales; puede ser excluida del proceso. Protege las garantías y la confianza en el sistema."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir los hechos con las conclusiones.",
+   "correccion": "Se separa lo que ocurrió de lo que se infiere; cada inferencia necesita fundamento."
+  },
+  {
+   "error": "Creer que más prueba siempre es mejor.",
+   "correccion": "La prueba debe ser pertinente y útil; acumular medios débiles resta fuerza."
+  },
+  {
+   "error": "Aceptar un informe pericial sin revisarlo.",
+   "correccion": "Se evalúan método, supuestos, límites de error y formación del perito."
+  },
+  {
+   "error": "Pensar que un testigo seguro es un testigo veraz.",
+   "correccion": "La confianza no garantiza exactitud; la psicología del testimonio explica los fallos de memoria."
+  },
+  {
+   "error": "Descuidar la preservación de evidencia digital.",
+   "correccion": "Los datos electrónicos se alteran con facilidad; se preservan con procedimientos y registro."
+  },
+  {
+   "error": "Dejar la estrategia probatoria para el final.",
+   "correccion": "Se diseña desde la teoría del caso, antes de que los plazos aprieten."
+  }
+ ],
+ "al_terminar": [
+  "identificarás los hechos que hay que probar y quién debe probarlos",
+  "distinguirás los sistemas de valoración de la prueba",
+  "explicarás el estándar de prueba civil y penal",
+  "evaluarás un medio de prueba (documento, testigo, peritaje) con criterios claros",
+  "reconocerás la prueba ilícita y la importancia de la cadena de custodia",
+  "identificarás sesgos que distorsionan la valoración",
+  "diseñarás una estrategia probatoria con línea de tiempo y mapa de actores"
+ ],
+ "como_estudiar": "Haz el módulo con un caso FICTICIO único que vas completando. En la primera parte define hechos y carga de la prueba; en la segunda elige los medios; en la tercera revisa límites (ilicitud, custodia, electrónica); en la cuarta, estrategia y gestión.\n\nConstruye una línea de tiempo con fuentes y un mapa de actores con vínculos. En el laboratorio adversarial detecta en una respuesta de IA afirmaciones sobre hechos sin respaldo. La evaluación aplicada exige un plan probatorio con medios, impugnaciones previstas y riesgos. Al cierre, lista los conceptos que debas verificar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Normas de funcionamiento y jurisprudencia",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio Público",
+   "descripcion": "Cadena de custodia y prueba en la investigación",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Peritajes médicos y forenses",
+   "url": "https://www.sml.gob.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa y prueba en el proceso penal",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto vigente de las reglas de prueba",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

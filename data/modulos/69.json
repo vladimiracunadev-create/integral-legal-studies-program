@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo trata de los casos entre particulares que tocan más de un país: un contrato firmado en el extranjero, una herencia con bienes en dos Estados, una sentencia dictada fuera que se quiere cumplir en Chile. Se llama derecho internacional privado y su pregunta central es doble: qué tribunal es competente y qué ley debe aplicarse.\n\nSe parte por el objeto y método de la materia, los conflictos de leyes y los puntos de conexión, que son los hilos que unen un caso con un país, como el domicilio o el lugar del contrato. Se estudia el Código de Bustamante y su aplicación en Chile, la jurisdicción internacional de los tribunales chilenos y la prueba del derecho extranjero. Enseguida se abordan las herramientas de cooperación: exhortos y cartas rogatorias, notificaciones y obtención de pruebas en el extranjero, el Convenio de La Haya, la apostilla y la legalización de documentos, y la traducción oficial.\n\nLa parte aplicada incluye el reconocimiento y ejecución de sentencias extranjeras (exequátur), la insolvencia transfronteriza, los contratos internacionales con sus cláusulas de ley y jurisdicción, la familia con elemento extranjero (sustracción de menores, alimentos, adopción, matrimonio), la transferencia internacional de datos y la litispendencia entre países. Termina con una guía de decisión para resolver, paso a paso, jurisdicción y ley aplicable.",
+ "por_que_aqui": "Viene justo después del derecho internacional público, que trata las relaciones entre Estados; aquí se estudian las relaciones entre personas con elementos extranjeros. Se apoya en lo aprendido sobre tratados y su rango en el ordenamiento chileno, porque muchas reglas de cooperación judicial vienen de convenios internacionales.\n\nDa por sabidas las nociones de competencia judicial, de proceso civil y de contrato y familia del Derecho privado. No exige dominar idiomas, aunque ayuda saber que el derecho extranjero se prueba y que los documentos pueden requerir traducción oficial.\n\nHabilita el módulo de comercio, inversión y arbitraje internacional, que usa la ley aplicable y el reconocimiento de laudos, y el módulo de práctica sobre prueba, donde reaparecen la prueba en el extranjero y la apostilla. Se estudia ahora porque su guía de decisión sirve como método para casos mixtos de cualquier rama.",
+ "antes_de_empezar": "Conviene recordar qué es un contrato, qué significa que un tribunal sea competente y cómo se notifica una demanda. No se necesita conocer otro sistema jurídico; el módulo explica cómo se prueba y se aplica el derecho extranjero.\n\nHábito clave: ante cada caso con elemento extranjero, escribe primero los hechos y sus conexiones con cada país, y recién después pregunta por tribunal y ley. Es la guía de decisión que se enseña en la clase final.\n\nOtro hábito: verificar para cada país si es parte del convenio que se invoca. Cuando una clase use un convenio, su vigencia para Chile y para el otro Estado se verifica en la fuente oficial al desarrollarla, con fecha de consulta.",
+ "conceptos_clave": [
+  {
+   "titulo": "Punto de conexión",
+   "texto": "Es el dato que vincula un caso con un país, como el domicilio, el lugar de celebración del contrato o la nacionalidad. Es como el hilo que indica de qué ovillo tirar para saber qué ley aplicar."
+  },
+  {
+   "titulo": "Exequátur",
+   "texto": "Es el procedimiento para que una sentencia extranjera tenga efectos en Chile. El tribunal chileno no vuelve a juzgar el fondo, revisa requisitos como el respeto del debido proceso y el orden público."
+  },
+  {
+   "titulo": "Apostilla",
+   "texto": "Es un sello simplificado que certifica un documento público para usarlo en otro país parte del convenio. Reemplaza la cadena larga de legalizaciones."
+  },
+  {
+   "titulo": "Litispendencia internacional",
+   "texto": "Ocurre cuando el mismo conflicto se está juzgando en dos países a la vez. Ejemplo FICTICIO: una pareja tramita el mismo divorcio en Chile y en otro país; hay que decidir cuál tribunal sigue."
+  },
+  {
+   "titulo": "Orden público internacional",
+   "texto": "Es el límite que impide aplicar una ley extranjera o reconocer una sentencia si choca con principios básicos del país. Es la válvula de seguridad del sistema."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Aplicar siempre la ley chilena por estar en un tribunal chileno.",
+   "correccion": "Las normas de conflicto pueden mandar aplicar ley extranjera; se prueba su contenido."
+  },
+  {
+   "error": "Confundir competencia del tribunal con ley aplicable.",
+   "correccion": "Son dos preguntas separadas: qué juez resuelve y con qué ley."
+  },
+  {
+   "error": "Pedir exequátur esperando que se revise el fondo del caso.",
+   "correccion": "Solo se controlan requisitos formales y de orden público, no se rejuzga."
+  },
+  {
+   "error": "Usar un documento extranjero sin apostilla o traducción cuando se exigen.",
+   "correccion": "Se verifica si el país es parte del convenio y si hace falta traducción oficial."
+  },
+  {
+   "error": "Dar por válida cualquier cláusula de jurisdicción en un contrato internacional.",
+   "correccion": "Las cláusulas tienen límites; la clase explica cuándo se respetan y cuándo no."
+  },
+  {
+   "error": "Olvidar el interés del niño en la sustracción internacional de menores.",
+   "correccion": "El principio rector es la protección del menor y su pronta restitución con las excepciones previstas."
+  }
+ ],
+ "al_terminar": [
+  "distinguirás las preguntas de jurisdicción y de ley aplicable en un caso con elemento extranjero",
+  "identificarás puntos de conexión y los usarás para elegir ley",
+  "explicarás cómo se prueba el derecho extranjero ante un tribunal chileno",
+  "describirás el camino de un exhorto o carta rogatoria y de la obtención de pruebas en el extranjero",
+  "explicarás qué revisa un tribunal chileno en un exequátur",
+  "prepararás la documentación con apostilla y traducción oficial cuando corresponda",
+  "seguirás una guía de decisión paso a paso para un caso mixto"
+ ],
+ "como_estudiar": "Parte por la guía de decisión de la clase 'Guía de decisión: jurisdicción y ley aplicable' como esquema y vuelve a ella en cada clase. Estudia primero la teoría de conflictos, luego la cooperación (exhortos, pruebas, apostilla), después reconocimiento de sentencias, y por último los contratos, la familia y la insolvencia.\n\nPara cada bloque crea una situación FICTICIA con dos países y resuélvela con los pasos de la guía. En el laboratorio adversarial pide a una IA que indique la ley aplicable a un contrato y compárala con el método del módulo; busca el error. En la evaluación aplicada se resuelve un caso de exequátur con familia. Al final, lista los convenios que debes verificar por vigencia y por países parte.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto de la normativa interna y de los tratados vigentes",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Tribunales competentes y procedimiento de exequátur",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio de Relaciones Exteriores",
+   "descripcion": "Autoridad central y apostilla",
+   "url": "https://www.minrel.gob.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Cooperación judicial internacional",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Registro Civil",
+   "descripcion": "Documentos públicos y su legalización",
+   "url": "https://www.registrocivil.cl"
+  }
+ ]
+}

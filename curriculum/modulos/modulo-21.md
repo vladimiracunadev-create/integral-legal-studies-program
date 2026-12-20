@@ -24,6 +24,114 @@
 
 Distinguir y aplicar los estatutos de responsabilidad civil y sus reglas de indemnización.
 
+## 📖 De qué trata
+
+Este módulo explica cuándo y cómo una persona debe reparar un daño. Presenta los fundamentos de la responsabilidad civil, distingue la contractual de la extracontractual y estudia sus elementos: hecho, culpa o dolo, daño y causalidad. Revisa la responsabilidad por el hecho de otros, de las cosas, de los animales y de los productos, las causales de exoneración y las acciones de indemnización. Sirve para evaluar si hay derecho a reclamar y cuánto.
+
+Este módulo estudia cuándo una persona debe reparar el daño que causó. Parte con los fundamentos de la responsabilidad civil y distingue dos grandes vías: la contractual, que nace del incumplimiento de un contrato, y la extracontractual, que nace de un daño causado fuera de cualquier contrato, por ejemplo en un accidente.
+
+Para cada vía se estudian los elementos que deben concurrir: la conducta (incumplimiento, culpa o dolo), el daño y la relación de causalidad que une ambos. Se revisan las distintas clases de daño (patrimonial y moral), la forma de probarlos y cómo se calcula la indemnización, y se analizan supuestos especiales como la responsabilidad por el hecho de las cosas, de los animales y por el hecho ajeno.
+
+El módulo termina con las causales de exoneración y eximentes: fuerza mayor, hecho de un tercero, culpa de la víctima y otras. Le sirve a quien debe responder por un daño, a quien lo sufrió y a quien asesora a cualquiera de ellos, y conecta con casi todas las ramas, pues el deber de reparar aparece en todos lados.
+
+![Recorrido de las clases del módulo 21](../../assets/modulos/modulo-21-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Requiere Acto jurídico, Obligaciones y Contratos civiles. La responsabilidad contractual presupone un contrato y su incumplimiento, y la indemnización de perjuicios ya se introdujo en Obligaciones. Aquí se profundiza y se separa la vía extracontractual.
+
+Prepara Derecho de seguros, responsabilidad médica, de consumo, ambiental y laboral, donde el deber de reparar se especializa. También es la base para el módulo procesal civil, porque la acción indemnizatoria es una de las más comunes. Por eso va al final del tramo de teoría civil.
+
+## 🧰 Antes de empezar
+
+No se necesita conocer fallos. Se parte de ejemplos sencillos: un choque entre autos, una tubería rota que mojó el departamento vecino, un servicio mal prestado. Para cada ejemplo ficticio, pregunta quién causó el daño, qué daño hubo y cómo se conectan.
+
+Ten claro que no todo daño da derecho a indemnización: es necesario probar los elementos. Las normas, los plazos de prescripción y los criterios de cálculo se verifican en la fuente oficial al desarrollar cada clase, y los casos son siempre FICTICIOS.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0377 · Fundamentos de la responsabilidad civil** — Explica por qué el Derecho exige reparar ciertos daños y cuáles son sus funciones. Sirve para entender las dos grandes vías de responsabilidad.
+- **0378 · Responsabilidad contractual: requisitos** — Presenta los requisitos para responder por incumplir un contrato. Se contrasta con la responsabilidad fuera de él.
+- **0379 · Incumplimiento, culpa y dolo contractual** — Explica cuándo el incumplimiento es imputable al deudor y qué grados de cuidado se exigen. Se ven ejemplos FICTICIOS.
+- **0380 · Responsabilidad extracontractual: delito y cuasidelito civil** — Presenta la responsabilidad por daños sin relación contractual, cuando hay intención o descuido. Sirve para analizar accidentes y daños entre desconocidos.
+- **0381 · Elementos: hecho, culpa o dolo, daño y causalidad** — Explica cada elemento y cómo se prueba. Se aplica a un caso FICTICIO paso a paso.
+- **0382 · El daño: patrimonial y moral** — Distingue el daño económico del que afecta bienes personales y cómo se acredita cada uno. Se estudia la reparación con criterios verificables.
+- **0383 · Relación de causalidad** — Explica cómo se vincula el hecho con el daño y qué pasa con las causas múltiples. Sirve para decidir qué daños se atribuyen a quién.
+- **0384 · Responsabilidad por el hecho ajeno** — Presenta cuándo se responde por quienes están bajo cuidado o dependencia. Se estudian ejemplos FICTICIOS de padres, empleadores y establecimientos.
+- **0385 · Responsabilidad por el hecho de las cosas y de los animales** — Explica quién responde cuando una cosa o un animal causan daños y por qué. Se ven ejemplos FICTICIOS de caídas y mascotas.
+- **0386 · Responsabilidad por daños en materia de consumo y productos** — Presenta cuándo los fabricantes y proveedores responden por daños y el papel del régimen de consumo. Se verifica la regulación vigente en la fuente oficial.
+- **0387 · Causales de exoneración y eximentes** — Explica qué circunstancias liberan o reducen la responsabilidad y cómo se alegan. Sirve para preparar defensas.
+- **0388 · Acción indemnizatoria, prescripción y avaluación del daño** — Enseña cómo se reclama, en qué plazo prescribe y cómo se cuantifica el daño. Los plazos se verifican en la fuente oficial.
+- **0389 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0390 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0391 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Responsabilidad contractual y extracontractual
+
+La contractual nace de un contrato incumplido; la extracontractual, de un daño causado sin contrato previo. Los requisitos y plazos pueden diferir.
+
+### Culpa y dolo
+
+La culpa es descuido o falta de diligencia; el dolo es la intención de dañar. Cambian la extensión de la indemnización y la forma de analizar el caso.
+
+### Daño
+
+Es el menoscabo sufrido en el patrimonio o en la persona. Puede ser material o moral y debe probarse. Sin daño no hay indemnización.
+
+### Relación de causalidad
+
+Es el vínculo entre la conducta y el daño. No basta con que haya ocurrido algo malo después de un hecho: el hecho debe ser causa del daño.
+
+### Eximentes
+
+Son circunstancias que liberan de responsabilidad, como la fuerza mayor o el hecho de un tercero. Es como un paraguas FICTICIO: no impide que llueva, pero evita mojarse en ciertos casos.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que todo daño se indemniza | Se exige probar conducta, daño y causalidad. |
+| Mezclar la vía contractual y la extracontractual | Tienen requisitos distintos y, en general, no se eligen libremente. |
+| Pensar que el daño moral no necesita prueba | Debe fundamentarse, aunque su prueba tiene particularidades. |
+| Ignorar la causa | Si la causa del daño es otra, la responsabilidad se descarta o se reduce. |
+| Olvidar la culpa de la víctima | Puede reducir la indemnización. |
+| Citar plazos sin verificar | Los plazos de prescripción se verifican en fuente oficial. |
+
+## ✅ Al terminar podrás
+
+- Distinguirás responsabilidad contractual y extracontractual.
+- Analizarás los elementos de la responsabilidad en un caso ficticio.
+- Explicarás qué son culpa, dolo y causalidad.
+- Identificarás clases de daño y su prueba.
+- Reconocerás supuestos especiales: cosas, animales y hecho ajeno.
+- Aplicarás eximentes y causales de exoneración.
+
+## 📚 Cómo estudiar el módulo
+
+Estudia con un mismo caso FICTICIO que evoluciona: una persona inventada deja un objeto mal asegurado y alguien resulta dañado. Cada clase agrega una dimensión: ¿hay contrato? ¿hay culpa? ¿hay daño? ¿hay causa? ¿hay eximentes?
+
+Arma una plantilla de análisis con cinco preguntas (conducta, daño, causalidad, eximentes, prescripción) y úsala en cada ejercicio. Practica con el laboratorio y comprueba con la evaluación de cierre que distingues ambos regímenes. Verifica normas y plazos en fuente oficial, con fecha de consulta.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y leyes especiales sobre reparación de daños. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Aplicación judicial de la responsabilidad. |
+| [Consejo de Defensa del Estado](https://www.cde.cl) | Defensa del Estado en demandas por daños. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Reparación de daños en relaciones de consumo. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre justicia civil. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 18 · Acto jurídico](modulo-18.md)

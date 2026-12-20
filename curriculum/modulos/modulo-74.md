@@ -24,6 +24,127 @@
 
 desarrollar la expresión oral jurídica para alegar, interrogar y persuadir ante un tribunal.
 
+## 📖 De qué trata
+
+Enseña a hablar en el ámbito jurídico: voz y presencia, preparación de una audiencia, alegatos de apertura y clausura, interrogatorios de testigos y peritos, objeciones, negociación y audiencias a distancia. Incluye talleres con retroalimentación.
+
+Este módulo enseña a hablar en una audiencia: cómo preparar la presentación, cómo usar la voz y el cuerpo, y cómo hacer preguntas a testigos y peritos sin perder el control del relato. Parte por los fundamentos de la oratoria forense y por la preparación de la audiencia a partir de una teoría del caso oral, y sigue con el alegato de apertura y el de clausura.
+
+La parte técnica se ocupa del interrogatorio: el examen directo, el contraexamen y sus técnicas de confrontación, las objeciones y el interrogatorio de peritos. A eso se suman los alegatos ante tribunales superiores, la intervención en audiencias telemáticas, la negociación con la contraparte y la mediación comunitaria. Hay clases sobre deposiciones, preparación legítima de testigos y de peritos, uso de ayudas visuales y exhibición de prueba, talleres de interrogatorio con retroalimentación y ensayos de alegatos.
+
+Una clase especial trata el lenguaje claro oral: cómo explicar una actuación a una víctima, a un imputado o a un testigo sin jerga. El resultado esperado es una persona capaz de preparar una intervención de cinco minutos y una de treinta, conducir un examen con preguntas bien formuladas y reaccionar con calma ante una objeción, siempre dentro de los límites éticos de la profesión.
+
+![Recorrido de las clases del módulo 74](../../assets/modulos/modulo-74-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo sigue a la escritura jurídica: lo que allí se aprende por escrito, aquí se lleva a la voz. Un buen alegato tiene la misma estructura que un buen escrito, pero con otro ritmo, otro cuidado del tiempo y otra relación con el público.
+
+Da por sabidas las nociones de proceso, prueba testimonial y teoría del caso, que se tratan en los módulos procesales. No exige haber hablado antes en público; el módulo parte de lo básico. Se conecta con el siguiente módulo, sobre teoría y estrategia de la prueba, porque el interrogatorio es la forma de producir y controlar prueba oral.
+
+Habilita los módulos de ética, que fijan los límites de la preparación de testigos, y los de clínica jurídica, donde se simulan audiencias completas. También prepara para el módulo final de persuasión y retórica, que profundiza el estudio del auditorio, la narrativa y la presencia bajo presión.
+
+## 🧰 Antes de empezar
+
+Conviene haber visto cómo se desarrolla una audiencia en Chile, aunque sea en una grabación pública o en un ejercicio de simulación, y tener claro qué es un testigo, un perito y una objeción. No se necesita voz especial ni experiencia en teatro.
+
+Hábitos propios: practicar en voz alta, grabar tus intervenciones y verlas con ojo crítico, medir el tiempo con reloj y escribir las preguntas de un examen antes de hacerlas. Nunca improvises una pregunta de contraexamen sin saber la respuesta probable.
+
+Advertencia ética: preparar a un testigo es explicarle el procedimiento y ayudarlo a recordar, no ponerle palabras en la boca. La clase sobre preparación legítima de testigos fija ese límite. Los casos usados en el módulo son FICTICIOS.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1572 · Fundamentos de la oratoria forense** — Explica qué es la oratoria forense y qué la diferencia de un discurso común.
+- **1573 · Voz, lenguaje corporal y presencia en la audiencia** — Enseña a cuidar la voz, la postura y la mirada para transmitir seguridad y respeto.
+- **1574 · Preparación de la audiencia y teoría del caso oral** — Muestra cómo se prepara una audiencia a partir de una historia coherente y una lista de objetivos.
+- **1575 · Técnica del alegato de apertura** — Enseña cómo abrir un juicio presentando la historia, qué prometer y qué evitar.
+- **1576 · Examen directo del testigo** — Explica cómo hacer preguntas abiertas y claras para que el testigo cuente su relato.
+- **1577 · Contraexamen y técnicas de confrontación** — Presenta cómo cuestionar un testimonio de forma respetuosa y eficaz, sin acosar al testigo.
+- **1578 · Objeciones durante el interrogatorio** — Explica qué son las objeciones, cuándo proceden y cómo se formulan con brevedad.
+- **1579 · Interrogatorio de peritos y contraexamen pericial** — Enseña cómo preguntar a un perito y cómo cuestionar su informe de manera técnica.
+- **1580 · Técnica del alegato de clausura** — Explica cómo cerrar el juicio resumiendo la prueba y vinculándola con la norma.
+- **1581 · Alegatos ante tribunales superiores y vista de la causa** — Enseña cómo se alega ante una corte y cómo se prepara un alegato breve y preciso.
+- **1582 · Negociación y conversación con la contraparte** — Presenta cómo conversar y negociar con la contraparte de forma honesta y eficaz.
+- **1583 · Mediación comunitaria y facilitación de conflictos vecinales** — Describe cómo facilitar el diálogo en conflictos entre vecinos sin imponer soluciones.
+- **1584 · Intervención en audiencias telemáticas** — Enseña buenas prácticas en audiencias por videoconferencia, desde la conexión hasta la presentación de documentos.
+- **1585 · Deposición en la práctica: preparación del deponente y defensa de la deposición** — Describe cómo se prepara a una persona para declarar fuera del tribunal y cómo se la defiende en esa instancia.
+- **1586 · Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones** — Explica qué es legítimo al preparar un testigo y qué sería inducir o fabricar una declaración.
+- **1587 · Preparación de peritos: informe, exposición y contraexamen** — Enseña cómo preparar a un perito para exponer su informe y responder preguntas desafiantes.
+- **1588 · Taller de interrogatorio directo y contrainterrogatorio con retroalimentación** — Propone ejercicios guiados de preguntas a un testigo, con retroalimentación sobre qué mejorar.
+- **1589 · Ensayo de alegatos de apertura y de clausura con retroalimentación** — Propone ensayos de alegatos con observación de claridad, estructura y tiempo.
+- **1590 · Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones** — Enseña a usar imágenes, planos y documentos en la audiencia y cómo se incorporan y se objetan.
+- **1591 · Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica** — Enseña cómo explicar actuaciones a personas sin formación jurídica con palabras sencillas y trato respetuoso.
+- **1592 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1593 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1594 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Teoría del caso oral
+
+Es el relato breve y coherente que sostiene tu posición, expresado de modo que un juez lo recuerde. Es la columna vertebral de todo el alegato.
+
+### Examen directo
+
+Se interroga al propio testigo con preguntas abiertas para que cuente su historia. Ejemplo FICTICIO: '¿Qué hizo usted esa mañana?' en lugar de 'Usted salió a las ocho, ¿cierto?'.
+
+### Contraexamen
+
+Se interroga al testigo de la contraparte con preguntas cerradas y breves para controlar la respuesta y mostrar contradicciones. Requiere preparación, no improvisación.
+
+### Objeción
+
+Es la intervención para impedir una pregunta o una respuesta indebida, por ejemplo sugerente o impertinente. Se hace de modo breve y fundado.
+
+### Lenguaje claro oral
+
+Es explicar lo que ocurre en la audiencia sin jerga. Una persona que no entiende no puede ejercer sus derechos.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Leer el alegato en vez de exponerlo. | Se prepara un guion con ideas ordenadas y se practica hasta poder mirar al tribunal. |
+| Hacer preguntas largas y con varias ideas. | Una pregunta, una idea; así la respuesta es clara y el registro también. |
+| Pelear con el testigo en el contraexamen. | Se controla con preguntas cerradas y se deja la confrontación para el alegato de cierre. |
+| Objetar por reflejo. | Se objeta cuando hay fundamento y relevancia, no para interrumpir. |
+| Ensayar con un testigo hasta darle las respuestas. | La preparación legítima respeta la verdad y la libertad del testigo. |
+| Olvidar la cámara en una audiencia telemática. | Se cuida el encuadre, el sonido y el orden de los documentos, y se prueba la plataforma antes. |
+
+## ✅ Al terminar podrás
+
+- prepararás una audiencia con una teoría del caso oral
+- construirás un alegato de apertura y uno de clausura
+- conducirás un examen directo con preguntas abiertas
+- aplicarás técnicas básicas de contraexamen
+- formularás objeciones fundadas y responderás a las que te hagan
+- prepararás a un testigo o perito dentro de los límites éticos
+- explicarás una actuación judicial en lenguaje claro a una persona sin formación jurídica
+
+## 📚 Cómo estudiar el módulo
+
+Avanza en tres fases. Primera: voz, presencia y teoría del caso. Segunda: interrogatorios (directo, contraexamen, peritos, objeciones). Tercera: alegatos, audiencias telemáticas, negociación y lenguaje claro.
+
+En cada fase, graba un ejercicio de cinco minutos y evalúalo con una pauta de tres preguntas: ¿se entiende?, ¿tiene orden?, ¿respeta el tiempo? En los talleres de interrogatorio pide retroalimentación a un compañero. En el laboratorio adversarial revisa el guion de un alegato generado por IA y busca afirmaciones sin sustento. La evaluación aplicada pide ejecutar un examen y un contraexamen sobre un caso FICTICIO. Repite el ejercicio hasta poder hacerlo sin leer.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Poder Judicial](https://www.pjud.cl) | Audiencias, normas de funcionamiento y salas |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Práctica de la defensa penal y litigación |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Práctica de la acusación y organización de fiscalías |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de las reglas procesales |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Mediación y acceso a la justicia |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 73 · Escritura jurídica y técnica legislativa](modulo-73.md)

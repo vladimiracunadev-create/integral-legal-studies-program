@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo recorre los derechos fundamentales: qué son, quién los tiene, frente a quién se hacen valer y cómo se protegen. Comienza con la teoría general (naturaleza, titularidad, eficacia horizontal entre particulares y límites), y luego revisa uno por uno los derechos y libertades centrales: la igualdad y la no discriminación, la libertad personal y la seguridad individual, la vida privada, la honra y la inviolabilidad del hogar, y la libertad de expresión y de información.\n\nSigue con la libertad de enseñanza, el derecho a la educación, la propiedad y la expropiación, y el derecho a un medio ambiente libre de contaminación. Para cada uno, el módulo muestra el contenido básico, sus límites habituales y la forma de reclamarlos.\n\nLa última parte se ocupa de las garantías: el recurso de protección, el amparo constitucional y el amparo económico, y la tutela judicial efectiva como derecho en sí. Es un módulo central, pensado para quien necesita saber si un derecho fue vulnerado y por qué vía exigir su respeto. Se trabaja con ejemplos FICTICIOS, sin casos ni datos reales.",
+ "por_que_aqui": "Depende de Teoría de la Constitución y bases de la institucionalidad: los derechos fundamentales cuelgan de la supremacía y de la dignidad que allí se explican. Antes de estudiar cómo se tutelan, conviene entender qué lugar ocupa la Constitución en el ordenamiento.\n\nPrepara el módulo siguiente, Justicia constitucional y Tribunal Constitucional, que explica los mecanismos de control, y tiene vínculos fuertes con Derecho administrativo (límites a la actuación del Estado), Procesal penal y casi todas las ramas, donde los derechos fundamentales aparecen como límite o como fundamento. Por eso es el segundo módulo del bloque de derecho público.",
+ "antes_de_empezar": "No se requiere haber leído jurisprudencia. Sí conviene familiaridad con el vocabulario básico de la Constitución y una actitud de equilibrio: casi todo derecho se ejerce con otros derechos que también merecen protección, y aprender a ponderar es parte de la tarea.\n\nCuando una clase mencione una garantía concreta, el plazo, el tribunal competente y el texto exacto se verifican en la fuente oficial al desarrollarla. Evita memorizar listas sin ejemplos; construye para cada derecho un caso FICTICIO con una vulneración y su vía de reclamo.",
+ "conceptos_clave": [
+  {
+   "titulo": "Eficacia horizontal",
+   "texto": "Los derechos fundamentales no solo valen frente al Estado, también pueden exigirse en ciertas relaciones entre particulares. Piensa en una empresa FICTICIA que revisa los mensajes privados de un trabajador: entra en juego su vida privada."
+  },
+  {
+   "titulo": "Ponderación",
+   "texto": "Cuando dos derechos chocan, no se elimina uno: se pesan según las circunstancias. La libertad de expresión puede convivir con el derecho a la honra, y el caso concreto marca el equilibrio."
+  },
+  {
+   "titulo": "Contenido esencial y límites",
+   "texto": "Todo derecho tiene un núcleo que no puede vaciarse y zonas que admiten limitación por ley. Limitar no es lo mismo que suprimir."
+  },
+  {
+   "titulo": "Garantías constitucionales",
+   "texto": "Son las vías para hacer efectivos los derechos: el recurso de protección, el amparo y otras acciones. Un derecho sin garantía es una promesa sin herramienta."
+  },
+  {
+   "titulo": "Tutela judicial efectiva",
+   "texto": "Es el derecho a acudir a un tribunal, ser oído con garantías y obtener una respuesta fundada. Es la puerta de entrada a los demás derechos."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que un derecho es absoluto",
+   "correccion": "Casi todos admiten límites razonables fijados por ley. Lo prohibido es vaciarlos."
+  },
+  {
+   "error": "Pensar que solo obligan al Estado",
+   "correccion": "Pueden exigirse también en ciertas relaciones entre privados, según el caso."
+  },
+  {
+   "error": "Usar el recurso de protección para cualquier conflicto",
+   "correccion": "Tiene un ámbito acotado de derechos y plazos propios, que se verifican en la fuente oficial."
+  },
+  {
+   "error": "Confundir libertad de expresión con ausencia de responsabilidad",
+   "correccion": "Se puede responder después por los abusos, según la ley."
+  },
+  {
+   "error": "Suponer que la igualdad exige tratar todo igual",
+   "correccion": "Exige no discriminar de forma arbitraria; a veces requiere trato diferenciado."
+  },
+  {
+   "error": "Estudiar los derechos como lista aislada",
+   "correccion": "Se entienden mejor comparando cómo chocan y cómo se ponderan."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás qué son los derechos fundamentales, su titularidad y su eficacia horizontal.",
+  "Distinguirás núcleo esencial, limitación y suspensión de un derecho.",
+  "Identificarás qué derecho está en juego en un caso ficticio.",
+  "Ponderarás dos derechos en conflicto con argumentos ordenados.",
+  "Elegirás la acción constitucional adecuada para tutelar un derecho.",
+  "Reconocerás el alcance de la tutela judicial efectiva y del acceso a la justicia."
+ ],
+ "como_estudiar": "Estudia primero la teoría general y luego cada derecho con una ficha de cuatro campos: contenido, límites, quién puede reclamar y por qué vía. Después, resuelve casos FICTICIOS breves: un medio de comunicación inventado, una escuela imaginaria, un vecino con una obra molesta. Para cada uno nombra el derecho en juego y la vía de reclamo.\n\nReserva una sesión final para ponderación: elige dos derechos que chocan (por ejemplo, expresión y honra) y construye un argumento para cada lado antes de decidir. Utiliza el laboratorio para esos ejercicios y la evaluación de cierre para comprobar que puedes explicar las garantías. Los textos y plazos se verifican en la fuente oficial con fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Texto constitucional vigente y normas sobre garantías.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Tribunal Constitucional de Chile",
+   "descripcion": "Jurisprudencia constitucional sobre derechos fundamentales.",
+   "url": "https://www.tcchile.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Información sobre la tramitación de acciones constitucionales.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Informes y recursos sobre derechos humanos en Chile.",
+   "url": "https://www.indh.cl"
+  },
+  {
+   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
+   "descripcion": "Estándares internacionales sobre derechos humanos.",
+   "url": "https://www.ohchr.org"
+  }
+ ]
+}

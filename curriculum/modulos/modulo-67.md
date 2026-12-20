@@ -24,6 +24,123 @@
 
 dominar el funcionamiento de la Comisión y la Corte Interamericanas y el cumplimiento de sus decisiones en Chile.
 
+## 📖 De qué trata
+
+Estudia el sistema interamericano de derechos humanos, el más cercano para Chile: la Organización de los Estados Americanos, la Convención Americana, la Comisión y la Corte. Enseña cómo se presenta una petición, qué reparaciones ordena la Corte y cómo se cumplen sus decisiones.
+
+Este módulo enseña a usar el sistema interamericano de derechos humanos, el que más cerca queda de la práctica en Chile. Se parte de la Organización de los Estados Americanos y de la Declaración Americana, se estudia la Convención Americana con sus derechos y con las obligaciones de respetar y garantizar, y luego se recorren los dos órganos del sistema: la Comisión Interamericana y la Corte Interamericana.
+
+La parte central sigue el camino de un caso. Primero la petición individual ante la Comisión, con sus requisitos, las medidas cautelares y las soluciones amistosas. Después, si el caso llega a la Corte, el procedimiento contencioso, la fase de reparaciones integrales y las garantías de no repetición. Aparecen además las opiniones consultivas, el control de convencionalidad, que obliga a los jueces internos a mirar la Convención, y la supervisión del cumplimiento de las sentencias.
+
+La última parte baja a lo práctico: cómo ha cumplido el Estado de Chile las decisiones interamericanas, qué dice el sistema sobre el derecho a un medio ambiente sano y la emergencia climática, y cómo se preparan las audiencias ante la Comisión y la Corte. Quien lo termina entiende en qué momento conviene acudir al sistema, qué puede esperar y cuánto tarda, y sabe que sus decisiones se citan con la identificación exacta del órgano y del documento.
+
+![Recorrido de las clases del módulo 67](../../assets/modulos/modulo-67-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo sigue al de derechos humanos en el sistema universal y lo usa como base. Allí se aprendieron las ideas de tratado, comité y dictamen; aquí se ve un sistema regional que, a diferencia del universal, tiene un tribunal propio cuyas sentencias obligan al Estado condenado. Esa diferencia explica por qué se estudia con más detalle.
+
+Da por sabido el concepto de derechos humanos, la distinción entre obligaciones inmediatas y progresivas y las bases del Derecho constitucional chileno. Habilita el módulo de derecho internacional público, donde se profundiza la responsabilidad internacional del Estado, y los módulos de práctica que enseñan a litigar y a argumentar con jurisprudencia.
+
+Está antes de los módulos más técnicos del bloque porque el control de convencionalidad y las reparaciones son conceptos que los jueces y abogados chilenos ya usan a diario. Verlos pronto permite reconocerlos cuando aparezcan en otras materias, como el derecho penal internacional o el de pueblos indígenas.
+
+## 🧰 Antes de empezar
+
+Se requiere saber qué es un derecho fundamental y tener una idea de cómo funciona un proceso judicial en Chile. No hace falta haber leído sentencias internacionales; el módulo enseña a leerlas con una pauta: hechos, derechos alegados, razonamiento de la Corte, orden de reparación.
+
+Hábito propio de este módulo: distinguir siempre entre Comisión y Corte. Muchas personas dicen 'la Corte Interamericana' para todo, y eso lleva a errores sobre quién decide qué. Anota, además, la etapa del caso: petición, admisibilidad, fondo, sumisión a la Corte, reparaciones, supervisión.
+
+No se citan aquí artículos ni sentencias concretas desde la memoria. Cada vez que una clase use un caso real o una cifra, se verifica en el sitio oficial de la Corte o de la Comisión al desarrollar la clase.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1380 · Organización de los Estados Americanos y su sistema de protección** — Explica qué es la organización regional y cómo se organiza su sistema de protección de derechos. Sirve para ubicar a la Comisión y a la Corte dentro de ella.
+- **1381 · Declaración Americana de los Derechos y Deberes del Hombre** — Presenta este texto previo a la Convención, qué derechos reconoce y cuál es su valor actual. Enseña cuándo se invoca.
+- **1382 · Convención Americana sobre Derechos Humanos: estructura y derechos** — Explica cómo está ordenado el tratado principal del sistema, qué derechos reconoce y cómo se leen sus partes. Verifica el texto en la fuente oficial.
+- **1383 · Obligaciones de respeto y garantía** — Enseña qué significan los deberes de respetar y de garantizar los derechos, y por qué el Estado puede responder incluso por actos de particulares en ciertos casos.
+- **1384 · Comisión Interamericana de Derechos Humanos y sus funciones** — Describe las funciones de la Comisión, como recibir peticiones, hacer visitas y preparar informes. Sirve para saber cuándo se acude a ella.
+- **1385 · Procedimiento de petición individual ante la Comisión** — Explica los requisitos y las etapas de una petición, como agotar los recursos internos y respetar los plazos. Se verifican las reglas vigentes en la fuente oficial.
+- **1386 · Medidas cautelares y soluciones amistosas** — Distingue las medidas cautelares, que buscan evitar un daño grave e irreparable, de las soluciones amistosas, que buscan un acuerdo con el Estado.
+- **1387 · Corte Interamericana de Derechos Humanos: composición y competencia** — Explica cómo está formada la Corte, quién puede acudir a ella y qué casos puede conocer. Sirve para entender su alcance.
+- **1388 · Opiniones consultivas de la Corte Interamericana** — Enseña qué son las opiniones consultivas, quién puede pedirlas y cómo orientan la interpretación de los tratados sin ser un caso contra un Estado.
+- **1389 · Procedimiento contencioso ante la Corte** — Describe las etapas del caso ante la Corte, desde la presentación hasta la sentencia, para saber qué se hace en cada fase.
+- **1390 · Reparaciones integrales y garantías de no repetición** — Explica qué incluyen las reparaciones: indemnización, rehabilitación, satisfacción y medidas para que el hecho no se repita. Muestra cómo se diseñan con la víctima.
+- **1391 · Control de convencionalidad** — Explica qué es revisar las normas internas a la luz de la Convención y qué deben hacer jueces y autoridades. Sirve para argumentar en la práctica.
+- **1392 · Supervisión de cumplimiento de sentencias** — Enseña cómo la Corte vigila que sus sentencias se cumplan y qué ocurre cuando un Estado no cumple.
+- **1393 · Cumplimiento de decisiones interamericanas por el Estado de Chile** — Describe cómo Chile ha de cumplir lo que decida el sistema interamericano y qué órganos internos intervienen. Se verifica en las fuentes oficiales.
+- **1394 · Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano** — Explica el derecho a un ambiente sano y su relación con el cambio climático en este sistema, y por qué es un tema creciente.
+- **1395 · Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato** — Enseña a preparar una audiencia ante la Comisión o la Corte: teoría del caso, orden de la exposición, pruebas y alegato. Usa casos ficticios.
+- **1396 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1397 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1398 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Respeto y garantía
+
+Respetar es no violar el derecho; garantizar es organizar el Estado para que el derecho pueda ejercerse y se investiguen las violaciones. Es como un edificio: no basta no dañarlo, hay que mantenerlo seguro.
+
+### Control de convencionalidad
+
+Los jueces nacionales deben mirar la Convención y la interpretación de la Corte al aplicar el Derecho interno. Ejemplo FICTICIO: un juez revisa si una norma local se ajusta al estándar interamericano antes de aplicarla.
+
+### Reparación integral
+
+No es solo una indemnización: incluye restitución, rehabilitación, satisfacción y garantías de no repetición, como cambios de práctica o de ley. Busca arreglar el daño y evitar que se repita.
+
+### Medidas cautelares
+
+Son órdenes urgentes de la Comisión para evitar un daño grave e irreparable mientras se estudia un caso. Funcionan como un freno de emergencia, no como una decisión de fondo.
+
+### Supervisión de cumplimiento
+
+Después de la sentencia, la Corte revisa si el Estado cumplió cada medida ordenada. El caso no termina con el fallo, sino cuando se cumple.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Llamar 'Corte' a todo el sistema. | La Comisión recibe peticiones y decide su admisibilidad; la Corte juzga solo los casos que le son sometidos. |
+| Pensar que cualquier persona puede demandar directamente ante la Corte. | La petición individual va a la Comisión; el acceso a la Corte sigue otro camino y requisitos distintos. |
+| Creer que reparar es solo pagar dinero. | Las reparaciones integrales incluyen medidas no económicas y garantías de no repetición. |
+| Dar por cumplida una sentencia porque se pagó la indemnización. | La supervisión mira todas las medidas ordenadas, y no se cierra hasta que el órgano lo declara. |
+| Citar una opinión consultiva como si fuera sentencia de un caso. | Las opiniones consultivas interpretan la Convención en abstracto; tienen valor interpretativo, no resuelven una controversia. |
+| Preparar una audiencia sin plan de prueba ni de tiempos. | La clase de audiencias enseña a organizar exposición, testigos y peritos dentro del tiempo fijado por el órgano. |
+
+## ✅ Al terminar podrás
+
+- explicarás cómo se organiza el sistema interamericano y qué diferencia a la Comisión de la Corte
+- describirás las etapas de un caso desde la petición individual hasta la supervisión de cumplimiento
+- distinguirás medidas cautelares, soluciones amistosas, opiniones consultivas y casos contenciosos
+- explicarás las obligaciones de respeto y garantía con ejemplos
+- aplicarás la idea de control de convencionalidad a un caso FICTICIO
+- leerás una sentencia interamericana siguiendo hechos, razonamiento y reparaciones
+- prepararás un esquema de intervención para una audiencia ante la Comisión o la Corte
+
+## 📚 Cómo estudiar el módulo
+
+Sigue el orden natural de un caso: primero el marco (Organización, Declaración, Convención), luego la Comisión, después la Corte y por último el cumplimiento. Dibuja una línea de tiempo con las etapas y marca en cada una quién actúa y qué resultado puede haber.
+
+Elige un caso FICTICIO, por ejemplo la desaparición de una persona sin investigación seria, y arma un borrador de petición con hechos, derechos invocados y agotamiento de recursos. En el laboratorio adversarial contrasta lo que una IA diga de una sentencia con el texto oficial en el sitio de la Corte. En la evaluación aplicada decide si corresponde pedir medidas cautelares y por qué. Termina anotando qué datos del módulo debes volver a verificar.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Sentencias, opiniones consultivas y supervisión |
+| [Organización de los Estados Americanos](https://www.oas.org) | Comisión Interamericana y textos del sistema |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Estado de los tratados y actuación del Estado de Chile |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Seguimiento de estándares interamericanos en Chile |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Constitución y normas internas relacionadas |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 66 · Derechos humanos: sistema universal](modulo-66.md)

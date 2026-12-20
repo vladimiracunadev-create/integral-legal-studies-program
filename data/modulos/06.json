@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo trata de cómo estudiar Derecho sin ahogarse. Quien empieza se encuentra con textos largos, densos y llenos de referencias, y no siempre sabe por dónde atacarlos. Aquí se enseña a leerlos con método: cómo se estructura un texto jurídico, qué buscar en cada parte y cómo reconocer lo esencial de lo accesorio.\n\nUna clase se dedica especialmente a leer una sentencia, ese texto que cuenta un conflicto, lo que pidió cada parte y cómo lo resolvió el tribunal. Luego se pasa a técnicas de estudio: anotar de forma activa, subrayar con criterio, tomar notas, armar fichas jurídicas y usar técnicas de memoria aplicadas a normas y conceptos, siempre con comprensión previa.\n\nEl módulo cierra mirando adelante: cómo preparar el examen de grado, la memoria y los concursos de ingreso, que exigen organizar un estudio largo. Le sirve a estudiantes de pregrado, personas que se preparan para un concurso y profesionales que retoman el estudio. No promete atajos, pero sí un método que ahorra tiempo y reduce el estrés.",
+ "por_que_aqui": "Viene después de Introducción al Derecho, porque necesitas saber qué es una norma y una sentencia para leerlas con provecho. Se apoya también en el módulo de Lenguaje jurídico: la lectura se facilita cuando ya manejas los términos básicos.\n\nHabilita a Investigación jurídica, doctrina y citación, que exige leer mucho y bien, y a todas las materias posteriores, donde la cantidad de lectura aumenta. Está pronto en el bloque porque las técnicas de estudio rinden más cuanto antes se adquieren; aprenderlas en el módulo 6 evita acumular malos hábitos durante años.",
+ "antes_de_empezar": "No se necesita ninguna técnica previa; basta tener un cuaderno o archivo digital y un lugar tranquilo. Lo más importante es la regularidad: sesiones cortas y frecuentes rinden más que maratones la víspera.\n\nPrepárate para probar métodos y quedarte con los que te sirvan; no todas las técnicas funcionan igual para todos. Evita copiar texto sin procesarlo: lo que no puedes explicar con tus palabras aún no lo sabes. Cuando uses una sentencia o norma de ejemplo, la clase se apoya en casos FICTICIOS y remite a la fuente oficial para los textos reales.",
+ "conceptos_clave": [
+  {
+   "titulo": "Lectura por capas",
+   "texto": "Se lee primero el texto completo de forma rápida para captar el tema, luego con más detalle para entender cada parte y al final se revisa lo marcado. Es como mirar un edificio desde la calle antes de recorrer cada piso."
+  },
+  {
+   "titulo": "Anatomía de una sentencia",
+   "texto": "Una sentencia suele tener una parte expositiva (qué ocurrió y qué se pide), una considerativa (los razonamientos) y una resolutiva (lo que se decide). Leerla así ayuda a no perderse."
+  },
+  {
+   "titulo": "Anotación activa",
+   "texto": "Consiste en dialogar con el texto: poner preguntas al margen, resumir cada párrafo en una línea y marcar solo lo esencial. Subrayarlo todo equivale a no subrayar nada."
+  },
+  {
+   "titulo": "Ficha jurídica",
+   "texto": "Es una tarjeta con el concepto, su fuente, un ejemplo y una duda. Sirve para repasar y para armar luego tu propio mapa de la materia."
+  },
+  {
+   "titulo": "Repaso espaciado",
+   "texto": "Memorizar mejor no es repetir más horas seguidas, sino repasar en intervalos crecientes. Así las normas y conceptos se fijan con comprensión."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Subrayar todo el texto",
+   "correccion": "Lo importante se pierde. Subraya solo ideas centrales y escribe al margen con tus palabras."
+  },
+  {
+   "error": "Leer una sentencia solo por la decisión",
+   "correccion": "La decisión sin los razonamientos no enseña. Lo valioso está en cómo se llegó a ella."
+  },
+  {
+   "error": "Memorizar sin entender",
+   "correccion": "Lo que se memoriza sin comprender se olvida pronto y no sirve para aplicar. Primero comprende, luego fija."
+  },
+  {
+   "error": "Dejar todo para la víspera",
+   "correccion": "El estudio concentrado rinde poco. Planifica repasos distribuidos desde el comienzo."
+  },
+  {
+   "error": "Copiar apuntes ajenos sin revisarlos",
+   "correccion": "Pueden tener errores. Hay que contrastarlos con la fuente oficial."
+  },
+  {
+   "error": "Preparar el examen de grado al final",
+   "correccion": "Empieza antes: ordena temas, simula preguntas y revisa tus puntos débiles con tiempo."
+  }
+ ],
+ "al_terminar": [
+  "Identificarás las partes de un texto jurídico y de una sentencia y qué buscar en cada una.",
+  "Aplicarás la lectura por capas a un texto largo.",
+  "Tomarás notas y fichas propias que sirvan para repasar.",
+  "Usarás técnicas de memoria sin dejar de comprender.",
+  "Armarás un plan de estudio con repasos espaciados.",
+  "Prepararás un cronograma realista para el examen de grado, la memoria o un concurso."
+ ],
+ "como_estudiar": "Aplica cada técnica a un material real: lee con el método de capas una sentencia FICTICIA breve que te entregue el laboratorio, anota con preguntas al margen y arma tres fichas. Al día siguiente repasa solo con las fichas; a los tres días, de nuevo; a la semana, otra vez. Registra qué recordaste y qué no.\n\nEn la última parte del módulo diseña tu propio cronograma hacia el examen de grado o la memoria, con metas semanales. Usa la evaluación de cierre para comprobar que puedes explicar cada técnica y cuándo conviene. Si trabajas con textos oficiales, descárgalos de la Biblioteca del Congreso o del Poder Judicial y anota la fecha de consulta en cada ficha.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Texto oficial de normas para practicar la lectura jurídica.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Sentencias y comunicados para practicar la lectura de fallos.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Oficina Judicial Virtual",
+   "descripcion": "Consulta de causas, útil para entender la estructura de las resoluciones.",
+   "url": "https://oficinajudicialvirtual.pjud.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Recursos bibliográficos para el estudio.",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Senado de la República",
+   "descripcion": "Información oficial sobre el proceso legislativo, útil para ubicar el contexto de las normas.",
+   "url": "https://www.senado.cl"
+  }
+ ]
+}

@@ -24,6 +24,117 @@
 
 Analizar los requisitos, vicios, efectos y extinción del acto jurídico.
 
+## 📖 De qué trata
+
+Este módulo estudia el acto jurídico, que es el modo en que las personas crean, cambian o terminan derechos con su voluntad. Explica su clasificación, sus requisitos de existencia y validez, los vicios del consentimiento, el objeto y la causa, las solemnidades y las modalidades. Revisa la representación, las sanciones de ineficacia, la interpretación y los principios de buena fe, abuso del derecho y fraude a la ley. Sirve para saber cuándo un acto vale y cuándo puede caerse.
+
+Este módulo estudia la unidad de construcción del Derecho privado: el acto jurídico. Es la manifestación de voluntad dirigida a producir efectos jurídicos, como firmar un contrato, otorgar un testamento o aceptar una herencia. Parte con el hecho jurídico y el acto jurídico, y con su clasificación (unilateral y bilateral, gratuito y oneroso, entre otras).
+
+Luego se recorren los requisitos de existencia y de validez: voluntad, objeto, causa, capacidad y, cuando corresponde, formalidades. Una parte extensa se dedica a los vicios del consentimiento (error, fuerza y dolo), a las solemnidades y a la representación, es decir, actuar en nombre de otro.
+
+La parte final explica qué ocurre cuando falla algo: nulidad, inoponibilidad y otras sanciones de ineficacia, y cierra con los principios generales que gobiernan los actos jurídicos. Es un módulo de teoría con mucha práctica: casi todo contrato o negocio se analiza con estas piezas.
+
+![Recorrido de las clases del módulo 18](../../assets/modulos/modulo-18-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Depende de Personas y bienes: se necesita saber quién puede celebrar un acto y qué cosas pueden ser su objeto. Apoya también lo visto en Introducción al Derecho sobre norma y relación jurídica.
+
+Habilita Obligaciones, Contratos civiles y Responsabilidad civil, porque cada contrato es un acto jurídico y su validez se examina con estas reglas. También se vincula con Familia, Sucesiones y Derecho notarial, donde las solemnidades son centrales. Por eso es el segundo módulo del bloque de Derecho privado.
+
+## 🧰 Antes de empezar
+
+No requiere conocimientos previos de contratos. Sí conviene tener a mano ejemplos de la vida diaria: comprar algo, arrendar, firmar una autorización. Practica separar el acto (la voluntad manifestada) de su consecuencia (el efecto jurídico).
+
+Presta atención a las palabras exactas: «existencia» y «validez» no son lo mismo, y de esa diferencia depende todo el módulo. Las referencias a normas se verifican en la fuente oficial vigente, y los ejemplos son siempre FICTICIOS.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0302 · Hecho jurídico y acto jurídico: concepto y clasificación** — Distingue los hechos que producen efectos jurídicos de los actos hechos con intención de producirlos. Sirve para fijar el vocabulario del módulo.
+- **0303 · Clasificación de los actos jurídicos** — Presenta las grandes formas de clasificar los actos: unilaterales y bilaterales, onerosos y gratuitos, entre vivos y por causa de muerte, entre otras. Se usan ejemplos FICTICIOS.
+- **0304 · Requisitos de existencia y de validez** — Explica qué se necesita para que un acto nazca y qué para que sea válido. Sirve como guía para analizar cualquier acto.
+- **0305 · La voluntad y la manifestación de voluntad** — Explica cómo se forma y se manifiesta la voluntad y cuándo el silencio vale como declaración. Sirve para reconocer cuándo hay consentimiento.
+- **0306 · El error como vicio del consentimiento** — Explica cuándo una equivocación afecta la validez del acto y qué tipos de error existen. Se ve con un ejemplo FICTICIO de compra.
+- **0307 · La fuerza como vicio del consentimiento** — Explica cuándo una presión ilegítima invalida un acto y qué requisitos tiene. Se compara con otras formas de presión permitidas.
+- **0308 · El dolo como vicio del consentimiento** — Explica cuándo un engaño intencionado afecta la validez del acto y qué efectos produce. Se distingue del simple exagerar las bondades de algo.
+- **0309 · Objeto lícito y causa lícita** — Explica qué cosas pueden ser objeto de un acto y cuándo la causa es contraria a las normas. Sirve para identificar actos prohibidos.
+- **0310 · Solemnidades y formalidades** — Distingue las exigencias de forma que son requisito de validez de las que sirven solo de prueba. Se verifica en la fuente oficial qué actos exigen escritura.
+- **0311 · Modalidades: condición, plazo y modo** — Presenta las tres modalidades y cómo cambian los efectos del acto. Se ilustra con ejemplos FICTICIOS de compra con fecha o con condición.
+- **0312 · Representación en los actos jurídicos** — Explica cómo una persona puede actuar por otra y cuáles son los efectos. Sirve para entender mandatos, poderes y representantes legales.
+- **0313 · Ineficacia: nulidad absoluta y relativa** — Presenta estas dos sanciones por defectos de validez, quién puede pedirlas y qué efectos tienen. Los plazos se verifican en la fuente oficial.
+- **0314 · Inoponibilidad y otras sanciones de ineficacia** — Explica estas otras sanciones cuando un acto no produce efectos frente a terceros. Sirve para completar el mapa de la ineficacia.
+- **0315 · Interpretación del acto jurídico** — Enseña cómo se determina el sentido de lo que las partes quisieron. Se aplican criterios de lectura con ejemplos FICTICIOS.
+- **0316 · Principios generales: buena fe, abuso del derecho y fraude a la ley** — Presenta los principios que moderan el ejercicio de derechos y evitan conductas desleales. Se analiza cómo se invocan en casos concretos.
+- **0317 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0318 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0319 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Requisitos de existencia y de validez
+
+La existencia es lo mínimo para que el acto exista (voluntad, objeto, causa, y a veces solemnidades). La validez exige que esos elementos estén sanos. Como una casa FICTICIA: puede existir una construcción mal hecha y no ser habitable.
+
+### Vicios del consentimiento
+
+Son defectos de la voluntad: error, fuerza y dolo. La voluntad existe, pero está afectada, y por eso el acto puede anularse.
+
+### Solemnidades
+
+Son formalidades exigidas por la ley para ciertos actos, sin las cuales el acto no existe o es nulo. Como firmar ante un funcionario o escriturar.
+
+### Representación
+
+Es actuar en nombre de otro de modo que los efectos recaigan en el representado. Puede ser legal (por ley), voluntaria (por mandato) o judicial.
+
+### Ineficacia
+
+Es el género de situaciones en que un acto no produce sus efectos: nulidad, inoponibilidad, resolución y otras. Cada una se diferencia por su causa y su remedio.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Confundir nulidad con inexistencia | Son sanciones distintas, con requisitos y efectos propios. |
+| Pensar que cualquier error anula el acto | Solo ciertos errores, con ciertas características, son vicio del consentimiento. |
+| Creer que el dolo es siempre delito | Como vicio civil tiene un alcance propio, distinto del penal. |
+| Olvidar el consentimiento del representado | El representante actúa dentro de los límites de su poder. |
+| Confundir inoponibilidad con nulidad | El acto inoponible es válido entre las partes, pero no afecta a terceros. |
+| Usar un ejemplo real sin fuente | Los ejemplos del módulo son FICTICIOS; las normas se verifican en fuente oficial. |
+
+## ✅ Al terminar podrás
+
+- Explicarás qué es un acto jurídico y lo diferenciarás de un hecho jurídico.
+- Aplicarás los requisitos de existencia y de validez a un caso ficticio.
+- Reconocerás error, fuerza y dolo y sus consecuencias.
+- Distinguirás solemnidades y formalidades.
+- Explicarás cómo funciona la representación.
+- Comparará nulidad, inoponibilidad y otras sanciones de ineficacia.
+
+## 📚 Cómo estudiar el módulo
+
+Arma una tabla con una fila por requisito y tres columnas: qué es, qué pasa si falta y un ejemplo FICTICIO. Luego resuelve ejercicios cortos: «Un contrato firmado bajo amenaza, ¿es válido?», «Un acto sin la solemnidad exigida, ¿existe?». Para cada uno, explica la sanción y por qué.
+
+Dedica una sesión a las sanciones de ineficacia con un diagrama de decisión: ¿falta un requisito? ¿hay vicio? ¿hay terceros afectados? Usa el laboratorio para casos guiados y la evaluación de cierre para comprobar que distingues cada sanción. Verifica las normas en fuente oficial con fecha de consulta.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y reglas sobre actos jurídicos con texto actualizado. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Aplicación judicial de nulidad y vicios del consentimiento. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre registros y formalidades. |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de cambios normativos. |
+| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registros relacionados con ciertos actos solemnes. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque C](../bloques/C/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 17 · Personas y bienes](modulo-17.md)

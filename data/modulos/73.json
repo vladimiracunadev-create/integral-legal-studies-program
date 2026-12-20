@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo enseña a escribir como lo hacen los buenos profesionales del Derecho: con claridad, precisión y orden. Parte por las bases de la escritura jurídica, sus errores frecuentes y la estructura lógica de un texto, y sigue con la forma correcta de citar normas, sentencias y doctrina.\n\nLuego recorre los escritos que un abogado redacta día a día: demandas y contestaciones, escritos de trámite, recursos con su fundamentación, dictámenes y memorandos, y contratos y cláusulas. Se explica cómo se escribe una sentencia y cómo se motiva una decisión, aunque quien aprende sea abogado y no juez, porque entender la motivación mejora cualquier alegato. Se enseña lenguaje claro para documentos públicos, la técnica legislativa de un proyecto de ley y la edición y el control de calidad de un texto antes de firmarlo.\n\nHay clases prácticas sobre listas de verificación, uso de modelos y formularios, qué hacer cuando la norma es oscura o incompleta y cómo escribir en inglés jurídico. Quien termina el módulo debería poder redactar un escrito comprensible para un juez ocupado y un contrato comprensible para un cliente sin formación jurídica, y revisar su propio trabajo con método.",
+ "por_que_aqui": "Es el primer módulo del bloque de práctica profesional. Después de estudiar las materias, aquí se aprende a ponerlas por escrito. Antes de él, el bloque de comparado mostró que cada sistema tiene sus formas; aquí se aprenden las nuestras.\n\nDa por sabidas las nociones básicas de proceso civil, de contratos y de fuentes del Derecho, porque se redacta sobre esas materias. No exige conocimientos de lingüística.\n\nHabilita los módulos siguientes de práctica: la oratoria, que lleva a la voz lo que aquí se escribe, la prueba, que exige escritos bien fundados, y la ética y la gestión del estudio, que usan modelos y listas de control. También sirve para los módulos de clínica jurídica y proyecto final, donde se redactarán demandas, recursos y dictámenes completos.",
+ "antes_de_empezar": "Conviene tener a mano un escrito jurídico cualquiera, por ejemplo una demanda ficticia, y leerlo como lector, no como autor. Pregúntate qué entiendes y qué no. No se necesita talento literario; se necesita disciplina y revisión.\n\nHábitos de estudio propios: escribir primero la idea en una oración, luego el esqueleto del texto y por último el desarrollo; leer en voz alta cada párrafo; y revisar una vez más buscando solo errores de citas. Nunca se copia una cláusula o un modelo sin entender para qué sirve cada parte.\n\nSi se trabaja con una herramienta de IA para redactar, se declara su uso y se verifica cada cita y cada norma en la fuente oficial. La IA nunca es fuente.",
+ "conceptos_clave": [
+  {
+   "titulo": "Claridad y concisión",
+   "texto": "Un texto claro es el que se entiende a la primera lectura. Ejemplo FICTICIO: reemplazar una frase de sesenta palabras por tres frases cortas con el mismo contenido."
+  },
+  {
+   "titulo": "Estructura lógica",
+   "texto": "Todo escrito jurídico responde a un orden: hechos, derecho, petición. Es como el plano de una casa: sin él, los muros no se sostienen."
+  },
+  {
+   "titulo": "Citación",
+   "texto": "Citar es decir de dónde viene cada afirmación. Una cita incompleta o inventada resta credibilidad y puede ser falta ética."
+  },
+  {
+   "titulo": "Motivación",
+   "texto": "Explicar por qué se decide o se pide algo. Una decisión sin motivación no se puede revisar, y un alegato sin motivación no convence."
+  },
+  {
+   "titulo": "Técnica legislativa",
+   "texto": "Es el conjunto de reglas para redactar normas: definiciones, remisiones y coherencia. Sirve a quien redacta una ley y a quien debe interpretarla."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Escribir largo para parecer técnico.",
+   "correccion": "La brevedad y la precisión son signos de dominio; se elimina lo que no aporta."
+  },
+  {
+   "error": "Mezclar hechos y argumentos jurídicos.",
+   "correccion": "Se separan en secciones para que el lector distinga lo que ocurrió de lo que se concluye."
+  },
+  {
+   "error": "Copiar un modelo sin adaptarlo.",
+   "correccion": "Un formulario es un punto de partida; hay que ajustarlo al caso y a la norma vigente."
+  },
+  {
+   "error": "Citar de memoria.",
+   "correccion": "Toda cita se verifica en la fuente oficial y se anota la fecha de consulta."
+  },
+  {
+   "error": "Usar latinismos y fórmulas sin necesidad.",
+   "correccion": "El lenguaje claro permite que el ciudadano entienda; se usa lo técnico solo cuando aporta precisión."
+  },
+  {
+   "error": "Entregar el texto sin revisión.",
+   "correccion": "La lista de control previa a firmar o presentar evita errores de plazo, competencia y firma."
+  }
+ ],
+ "al_terminar": [
+  "redactarás una demanda y una contestación con estructura clara",
+  "fundamentarás un recurso identificando el agravio",
+  "escribirás un dictamen o memorando con conclusión útil",
+  "redactarás cláusulas contractuales claras y completas",
+  "aplicarás lenguaje claro en documentos dirigidos a ciudadanos",
+  "revisarás un texto con una lista de control antes de presentarlo",
+  "resolverás una redacción cuando la norma es oscura o incompleta"
+ ],
+ "como_estudiar": "Sigue el orden de los escritos: lenguaje y estructura, luego escritos judiciales, después dictámenes y contratos, y al final técnica legislativa y edición. Cada semana redacta un texto breve sobre un caso FICTICIO y pide a un compañero que lo lea y diga qué entendió.\n\nUsa la lista de control del módulo en cada ejercicio. En el laboratorio adversarial toma un escrito generado por IA y busca citas dudosas, frases vagas y errores de estructura. La evaluación aplicada pide redactar un escrito completo con fuentes verificadas. Guarda tus borradores para compararlos con la versión final y medir tu progreso.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Textos vigentes y técnica legislativa",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Modelos de actuaciones y sentencias públicas",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Proyectos de ley y su estructura",
+   "url": "https://www.camara.cl"
+  },
+  {
+   "nombre": "Senado",
+   "descripcion": "Proceso legislativo y textos en tramitación",
+   "url": "https://www.senado.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Forma de publicación de las normas",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  }
+ ]
+}

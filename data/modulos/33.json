@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo recorre el proceso penal chileno como un camino con estaciones. Parte con una pregunta de historia: por qué el país cambió un sistema escrito y reservado por uno acusatorio, con audiencias orales y públicas, y qué ganó la persona imputada con ese cambio. Desde ahí presenta los principios del sistema acusatorio, el debido proceso, la presunción de inocencia, la competencia del juez de garantía y los sujetos que intervienen, para que el lector sepa quién es quién antes de seguir el expediente.\n\nLa segunda parte sigue el orden real de un caso FICTICIO. Se inicia con una denuncia o una querella, se investiga, se formaliza, se discuten medidas cautelares como la prisión preventiva y sus alternativas, se controla la detención y se ofrecen salidas como la suspensión condicional o los acuerdos reparatorios. Luego viene el cierre de la investigación, la acusación, la preparación del juicio oral, la exclusión de prueba ilícita y el juicio mismo.\n\nLa tercera parte muestra que no todo caso termina en un juicio oral largo: el procedimiento simplificado, el monitorio, el abreviado, el de acción penal privada y la justicia de policía local y vecinal son carriles distintos, cada uno con su propio ritmo. El módulo cierra con un mapa de todas las audiencias y su secuencia, para ubicar en qué etapa está un caso y qué garantías protegen a cada persona en ese momento.\n\nPara quien estudia, el provecho es doble. Puede leer una causa penal sin perderse y puede detectar dónde una actuación se aparta del camino previsto. Las clases están planificadas: explican y comparan, y cada regla concreta se verifica en la fuente oficial al desarrollar la clase.",
+ "por_que_aqui": "Este módulo es la puerta del proceso penal. Presupone lo que enseña el módulo Ley penal y teoría del delito: sin saber qué es un delito y qué garantías limitan al Estado, las etapas del proceso se memorizan sin entenderse. Por eso queda justo después de los módulos de derecho penal sustantivo y de los delitos en particular, y antes de todo lo que es práctica procesal.\n\nHabilita a los módulos siguientes del bloque. Litigación penal y juicio oral toma las audiencias que aquí se describen y enseña a intervenir en ellas. Ministerio Público, defensa, querellante y víctima profundiza a los sujetos que aquí solo se presentan. Policías e investigación criminal explica cómo se produce la prueba que luego se discute en la audiencia de exclusión. Crimen organizado, ciberdelitos y ejecución de penas también parten de las etapas que este módulo ordena.\n\nEn la ruta, es el módulo donde las garantías del bloque de derecho público se vuelven procedimiento concreto: derecho a defensa, plazo razonable, juez imparcial y control judicial de la libertad.",
+ "antes_de_empezar": "Conviene llegar con claridad sobre tres ideas del módulo anterior de teoría del delito: tipicidad, culpabilidad y la diferencia entre delito y pena. No se necesita saber litigar ni haber pisado un tribunal, y tampoco hace falta memorizar plazos: en este módulo se aprende el orden de las etapas y la lógica de cada una.\n\nUn hábito útil es dibujar la línea del tiempo de un caso FICTICIO a medida que avanzas: denuncia, investigación, formalización, cautelares, cierre, acusación, juicio. Cada vez que aparezca una audiencia nueva, ubícala en esa línea y anota quién pide qué y quién decide. Cuando una clase dependa de una regla exacta de plazo o de requisito, anótala como pendiente y verifícala en la fuente oficial antes de usarla.",
+ "conceptos_clave": [
+  {
+   "titulo": "Garantía frente al poder de persecución",
+   "texto": "Imagina que el Estado es un árbitro con linterna: puede iluminar a una persona sospechosa, pero solo si un juez independiente lo autoriza y solo hasta donde sea necesario. El debido proceso y la presunción de inocencia son las reglas de esa linterna. En un caso FICTICIO, una fiscal pide ingresar a una bodega: sin control del juez de garantía, la diligencia puede terminar anulada."
+  },
+  {
+   "titulo": "Etapas con un juez que controla",
+   "texto": "El proceso se divide en investigación, etapa intermedia y juicio oral, y cada una tiene un juez distinto o una función distinta. El juez de garantía cuida los derechos mientras se investiga; el tribunal de juicio oral decide si hay condena. Separar roles evita que quien conoció todos los antecedentes de la investigación sea también quien decide la culpabilidad."
+  },
+  {
+   "titulo": "Medidas cautelares: excepción y no castigo",
+   "texto": "Una medida cautelar no es una pena anticipada. La prisión preventiva busca asegurar que el proceso pueda seguir, y por eso exige fundamentos y revisión periódica. Piensa en una persona FICTICIA imputada por un robo: el juez evalúa primero medidas menos gravosas, como firma periódica o arresto domiciliario, antes de pensar en la cárcel."
+  },
+  {
+   "titulo": "Salidas alternativas y procedimientos especiales",
+   "texto": "No todo caso necesita un juicio largo. Una suspensión condicional con condiciones, un acuerdo reparatorio entre víctima e imputado o un procedimiento abreviado son caminos más cortos que exigen consentimiento informado y control del juez. Lo importante es entender qué se cede y qué se gana en cada uno."
+  },
+  {
+   "titulo": "Prueba ilícita",
+   "texto": "La prueba obtenida con vulneración de garantías puede quedar excluida en la audiencia de preparación del juicio. Es la forma en que el proceso castiga el atajo: una evidencia FICTICIA hallada tras un registro sin autorización no sirve de base para condenar, aunque parezca contundente."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que formalizar es lo mismo que acusar o condenar.",
+   "correccion": "La formalización solo comunica al imputado que se investiga un hecho; la acusación llega al cerrar la investigación y la condena solo al final del juicio."
+  },
+  {
+   "error": "Pensar que la prisión preventiva es una pena adelantada.",
+   "correccion": "Es una medida cautelar excepcional, con requisitos propios y revisión; la pena solo la impone la sentencia."
+  },
+  {
+   "error": "Tratar a todas las audiencias como si fueran el juicio oral.",
+   "correccion": "Cada audiencia tiene un objetivo acotado: control de detención, formalización, cautelares, preparación del juicio. Confundirlas lleva a pedir en una lo que solo corresponde en otra."
+  },
+  {
+   "error": "Suponer que una salida alternativa borra la responsabilidad de modo automático.",
+   "correccion": "Exige condiciones, plazo y cumplimiento; si se incumple, puede revocarse y el caso continúa."
+  },
+  {
+   "error": "Dar por sabido el plazo o el requisito exacto de una medida.",
+   "correccion": "Los plazos y requisitos se verifican siempre en la norma vigente; este módulo enseña la lógica, no reemplaza la fuente oficial."
+  },
+  {
+   "error": "Pensar que la víctima no interviene en nada si no se querella.",
+   "correccion": "La víctima tiene derechos propios aunque no sea querellante; se estudian en el módulo de intervinientes."
+  }
+ ],
+ "al_terminar": [
+  "Podrás ordenar las etapas del proceso penal desde la denuncia hasta la sentencia y ubicar en cuál está un caso FICTICIO.",
+  "Podrás explicar qué protegen el debido proceso y la presunción de inocencia en cada audiencia.",
+  "Podrás distinguir las medidas cautelares personales y reales y explicar por qué la prisión preventiva es excepcional.",
+  "Podrás comparar suspensión condicional, acuerdo reparatorio y procedimiento abreviado y decir qué exige cada uno.",
+  "Podrás explicar cuándo y por qué se excluye una prueba ilícita.",
+  "Podrás elegir el procedimiento adecuado: ordinario, simplificado, monitorio, abreviado, de acción privada o de policía local.",
+  "Podrás leer el mapa de audiencias y decir qué se resuelve en cada una."
+ ],
+ "como_estudiar": "Haz el módulo en tres vueltas. La primera, hasta la formalización, para tener el esqueleto del caso. La segunda, medidas cautelares, detención y salidas alternativas, que es donde más se discute la libertad de las personas. La tercera, acusación, exclusión de prueba, juicio y procedimientos especiales. Al terminar cada vuelta, redacta en media página la historia de un caso FICTICIO que recorra esas estaciones.\n\nUsa el laboratorio adversarial para buscar errores típicos, como confundir audiencias o dar por cierto un plazo que no verificaste, y cuida los sesgos de cualquier herramienta de IA: la IA nunca es fuente. Luego resuelve la evaluación aplicada y la integración de cierre, y revisa con la fuente oficial todo lo que hayas dejado marcado como pendiente de verificar.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio Público: Fiscalía de Chile",
+   "descripcion": "Organización de la persecución penal y sus unidades.",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa técnica y materiales sobre el sistema acusatorio.",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas del sistema de justicia penal.",
+   "url": "https://www.minjusticia.gob.cl"
+  }
+ ]
+}

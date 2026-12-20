@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo presenta a las personas y las instituciones que hacen funcionar la justicia. Parte por la abogacía: cómo se accede al título y a la habilitación, qué papel cumple el Colegio de Abogados y qué carreras puede seguir un abogado. Luego presenta a quienes deciden y acusan: jueces y su carrera judicial, fiscales y Ministerio Público, y a quienes defienden y dan asistencia: Defensoría Penal Pública, corporaciones de asistencia judicial, pro bono y acceso a la justicia.\n\nSe estudian después los auxiliares de la administración de justicia: notarios, conservadores, archiveros judiciales, receptores, procuradores del número, relatores, peritos, mediadores y árbitros. Cada figura se explica con su función, sus límites y sus responsabilidades. Se incluye una mirada a las Cortes de Apelaciones y a la Corte Suprema, y a la gestión de fiscalías, defensorías y organismos públicos.\n\nLa parte final combina el mapa con preguntas de fondo: cómo responden jueces, fiscales y auxiliares por su actuación, cómo se fiscaliza y se rinde cuentas, cómo se nombran, califican y remueven, cómo se ejerce la abogacía fuera de Chile y cómo se comparan los sistemas de ingreso a cargos. Quien lo termina puede explicar quién hace qué en un juicio y a quién acudir ante un problema, y planear su propia trayectoria profesional.",
+ "por_que_aqui": "Este módulo viene después de la oratoria y de la prueba, que mostraron qué hace el abogado en la audiencia, y antes de la ética y la gestión del estudio. Da el mapa de actores que dichos módulos suponen: la ética se refiere a deberes de abogados, jueces y auxiliares, y la gestión del estudio necesita saber con quién se interactúa.\n\nDa por sabidas las nociones básicas de organización del Estado y del Poder Judicial, vistas en el bloque de derecho público, y de proceso civil y penal. No exige conocimientos de gestión pública.\n\nHabilita los módulos de administración de tribunales y de LegalTech, que describen cómo funciona el tribunal por dentro y cómo cambia con la tecnología, y los módulos de sociología jurídica y de casos históricos, que analizan a las profesiones y al sistema con mirada crítica. Conocer los roles evita errores prácticos, como dirigir un escrito a la persona equivocada.",
+ "antes_de_empezar": "Basta con haber seguido un proceso, aunque sea de manera simulada, y conocer la diferencia entre tribunal, fiscalía y defensoría. No hace falta memorizar leyes orgánicas; se explican las funciones por su nombre y se remite a la fuente oficial para los requisitos exactos.\n\nHábitos propios: al estudiar un cargo, responde cinco preguntas: quién lo nombra, qué hace, qué no puede hacer, cómo responde por sus actos y quién lo fiscaliza. Dibuja el cuadro de una página para cada figura.\n\nLos requisitos de acceso, plazos de carrera, calificaciones y causales de remoción cambian con las reformas; se verifican en la fuente oficial al desarrollar la clase. Nada se cita de memoria.",
+ "conceptos_clave": [
+  {
+   "titulo": "Habilitación profesional",
+   "texto": "Para ejercer la abogacía hace falta título y cumplir los requisitos que la ley establece. Es como la licencia de conducir: no basta saber, hay que estar autorizado."
+  },
+  {
+   "titulo": "Carrera judicial",
+   "texto": "Es el camino de ingreso, ascenso, calificación y remoción de los jueces. Su diseño busca independencia e imparcialidad."
+  },
+  {
+   "titulo": "Auxiliares de la administración de justicia",
+   "texto": "Son personas que ayudan al tribunal sin ser jueces, como receptores, notarios o archiveros. Ejemplo FICTICIO: un receptor notifica una demanda y deja constancia."
+  },
+  {
+   "titulo": "Asistencia jurídica gratuita",
+   "texto": "Son servicios, públicos o privados, que dan orientación y defensa a quienes no pueden pagarlas. Se relacionan con el acceso a la justicia."
+  },
+  {
+   "titulo": "Rendición de cuentas",
+   "texto": "Es el conjunto de controles para que quienes ejercen funciones judiciales respondan por su actuación, mediante visitas, calificaciones y responsabilidad civil, penal o disciplinaria."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir al fiscal con el juez.",
+   "correccion": "El fiscal investiga y acusa; el juez decide. Sus funciones son distintas y separadas."
+  },
+  {
+   "error": "Pensar que el Colegio de Abogados otorga el título.",
+   "correccion": "El título se obtiene por vías legales; el Colegio tiene funciones gremiales y éticas, según la norma vigente."
+  },
+  {
+   "error": "Creer que los auxiliares son personal administrativo sin responsabilidad.",
+   "correccion": "Tienen deberes propios y responden civil, penal y disciplinariamente."
+  },
+  {
+   "error": "Suponer que un juez no responde nunca por sus decisiones.",
+   "correccion": "Existen responsabilidades específicas, con requisitos exigentes, que la clase explica."
+  },
+  {
+   "error": "Mezclar los sistemas de ingreso a cargos de distintos países.",
+   "correccion": "Cada sistema tiene sus propias reglas; se compara con cuidado."
+  },
+  {
+   "error": "Olvidar que la defensa pública y la asistencia judicial son servicios distintos.",
+   "correccion": "Tienen origen, organización y público distintos."
+  }
+ ],
+ "al_terminar": [
+  "identificarás las principales profesiones jurídicas y sus funciones",
+  "distinguirás la tarea de jueces, fiscales y defensores",
+  "reconocerás a los auxiliares de la justicia y sus responsabilidades",
+  "explicarás cómo se organizan las Cortes de Apelaciones y la Corte Suprema en términos generales",
+  "describirás los mecanismos de control y rendición de cuentas del sistema",
+  "compararás sistemas de ingreso a la judicatura y la abogacía",
+  "planificarás una trayectoria profesional con información precisa"
+ ],
+ "como_estudiar": "Empieza por la abogacía, sigue con jueces, fiscales y defensores, y luego recorre los auxiliares. Para cada figura haz una ficha con cinco preguntas: nombramiento, función, límites, responsabilidad y fiscalización. Al final tendrás un cuadro comparativo del sistema.\n\nResuelve ejercicios con casos FICTICIOS: a quién acudir ante un notario que se niega a otorgar una escritura, o ante un receptor que no notificó. En el laboratorio adversarial busca errores de una respuesta de IA sobre requisitos de acceso a un cargo y verifícalos en la fuente. En la evaluación aplicada, ubica a cada actor en el recorrido de un caso. Cierra con las normas orgánicas que debes revisar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Organización de tribunales y carrera judicial",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio Público",
+   "descripcion": "Fiscalía y su organización",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa penal pública",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Asistencia jurídica, notarios y conservadores",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Normas orgánicas vigentes",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

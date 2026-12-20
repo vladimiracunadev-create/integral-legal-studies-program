@@ -1,0 +1,95 @@
+{
+ "de_que_trata": "Este módulo estudia los delitos que se cometen desde la empresa y el dinero, y los sistemas con que las organizaciones intentan prevenirlos. Empieza por el concepto de derecho penal económico y su bien jurídico, y por el régimen de delitos económicos en Chile. Recorre luego los delitos por sector: sociedades anónimas y mercado de valores, bancarios, tributarios, ambientales, aduaneros, contra la libre competencia, concursales y contra la propiedad intelectual e industrial.\n\nLa segunda parte trata de corrupción: pública y privada, cohecho nacional y extranjero, convenciones anticorrupción de las organizaciones internacionales y leyes con efecto extraterritorial. Sigue con el lavado de activos y el financiamiento del terrorismo, y con el rol de la Unidad de Análisis Financiero y de los reportes de operaciones, además de los datos bancarios en la investigación.\n\nLa tercera parte es el corazón del compliance: responsabilidad penal de la persona jurídica, modelo de prevención, posiciones de garante, programas de cumplimiento, canal de denuncias, protección de denunciantes, investigación interna, comités y auditoría jurídica. Se explica cómo se diseña, se evalúa y se reporta un programa, siempre con empresas FICTICIAS.\n\nEl módulo sirve a quien quiere asesorar a una empresa para que no delinca, o investigar a una que sí lo hizo.",
+ "por_que_aqui": "Este es de los módulos más exigentes de penal por sus tres prerrequisitos: Ley penal y teoría del delito, Derecho penal especial y Proceso penal. Se necesita la teoría para entender la responsabilidad de las personas jurídicas, los delitos en particular para reconocer las figuras de cohecho o fraude y el proceso para seguir cómo se investigan.\n\nSe conecta con módulos del bloque laboral y de empresa: Sociedades y gobierno corporativo, Banca y mercado de valores, Derecho tributario y Libre competencia, porque cada delito económico se apoya en una regulación sectorial. También enlaza con Crimen organizado, pues el lavado de activos es el puente entre ambos mundos, y con el bloque de práctica profesional, donde se aplica el diseño de programas de cumplimiento.\n\nEn la ruta de compliance es el módulo central: reúne la dogmática penal y la gestión práctica de riesgos.",
+ "antes_de_empezar": "Es útil conocer qué es una sociedad y qué es un directorio, aunque se explica al paso. No hace falta experiencia en auditoría. Sí conviene tener claro el concepto de tipicidad y de dolo, porque se usan al hablar de responsabilidad de quienes dirigen.\n\nUn hábito recomendado: cada vez que veas un delito económico, pregunta qué regulación sectorial lo explica, quién fiscaliza y qué sanción administrativa podría coexistir con la penal. Verifica en la fuente oficial los alcances de los modelos de prevención y de las leyes extraterritoriales; no se citan números aquí.",
+ "conceptos_clave": [
+  {
+   "titulo": "Bien jurídico colectivo",
+   "texto": "Muchos delitos económicos protegen algo difuso, como la confianza en el mercado o la libre competencia, y no a una persona concreta. Como una cañería de agua: si alguien la perfora, el daño llega a todo el edificio."
+  },
+  {
+   "titulo": "Responsabilidad de la persona jurídica",
+   "texto": "Una empresa puede responder penalmente cuando un delito se comete en su beneficio y no tomó medidas adecuadas de prevención. El modelo de prevención es entonces su defensa. Una empresa FICTICIA sin canal de denuncias ni capacitación pierde esa defensa."
+  },
+  {
+   "titulo": "Posición de garante",
+   "texto": "Quien dirige tiene deberes de vigilancia sobre riesgos de su organización. Delegar funciones no elimina la responsabilidad por supervisar, aunque la reparte."
+  },
+  {
+   "titulo": "Lavado de activos",
+   "texto": "Consiste en dar apariencia legal a dinero de origen ilícito, en etapas que van desde introducirlo al sistema hasta integrarlo en la economía. La Unidad de Análisis Financiero recibe reportes de operaciones sospechosas para detectar patrones."
+  },
+  {
+   "titulo": "Canal de denuncias y protección del denunciante",
+   "texto": "Un canal sirve solo si es confiable: acceso fácil, reserva, investigación imparcial y protección ante represalias. Sin ellas, nadie denuncia."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que tener un manual de compliance basta para eximir a la empresa.",
+   "correccion": "Debe estar implementado, supervisado y adaptado a los riesgos reales."
+  },
+  {
+   "error": "Suponer que el compliance es solo para empresas grandes.",
+   "correccion": "El alcance y la forma varían, pero toda organización tiene riesgos."
+  },
+  {
+   "error": "Confundir cohecho con soborno entre privados.",
+   "correccion": "Son figuras distintas según el sujeto y el bien protegido."
+  },
+  {
+   "error": "Pensar que reportar una operación sospechosa es acusar a alguien.",
+   "correccion": "Es un aviso para análisis; no implica un juicio de culpabilidad."
+  },
+  {
+   "error": "Usar una investigación interna sin garantías mínimas.",
+   "correccion": "Debe resguardar derechos de las personas investigadas, reserva y trazabilidad."
+  },
+  {
+   "error": "Dar por vigente una norma extranjera sin revisarla.",
+   "correccion": "Las leyes con efecto extraterritorial se verifican en la fuente oficial del país correspondiente."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar el bien jurídico y la lógica del derecho penal económico.",
+  "Podrás reconocer los principales delitos económicos por sector con ejemplos FICTICIOS.",
+  "Podrás describir las etapas del lavado de activos y el rol de la Unidad de Análisis Financiero.",
+  "Podrás explicar la responsabilidad penal de la persona jurídica y el modelo de prevención.",
+  "Podrás diseñar y evaluar un programa de cumplimiento con canal de denuncias.",
+  "Podrás planificar una investigación interna respetando garantías.",
+  "Podrás reconocer riesgos de corrupción y las convenciones anticorrupción relevantes."
+ ],
+ "como_estudiar": "Divide el estudio en cuatro zonas: delitos por sector, corrupción, lavado de activos y compliance. En cada zona crea un cuadro de «riesgo, tipo penal, control preventivo». Al llegar a compliance, diseña un mini-programa para una empresa FICTICIA con política, canal de denuncias, capacitación y revisión.\n\nEl laboratorio adversarial sirve para detectar atajos y sesgos, incluida la confianza ciega en un modelo de IA al redactar políticas. Luego realiza la evaluación aplicada y la integración. Verifica en la fuente oficial los textos de los modelos de prevención y de las convenciones.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Comisión para el Mercado Financiero",
+   "descripcion": "Regulación del mercado de valores y unidad de análisis de supervisión financiera.",
+   "url": "https://www.cmfchile.cl"
+  },
+  {
+   "nombre": "Fiscalía Nacional Económica",
+   "descripcion": "Libre competencia y colusión.",
+   "url": "https://www.fne.gob.cl"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Probidad y control del gasto público.",
+   "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Delitos y obligaciones tributarias.",
+   "url": "https://www.sii.cl"
+  },
+  {
+   "nombre": "Ministerio Público: Fiscalía de Chile",
+   "descripcion": "Persecución de delitos económicos y de corrupción.",
+   "url": "https://www.fiscaliadechile.cl"
+  }
+ ]
+}

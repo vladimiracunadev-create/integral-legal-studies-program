@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo es el taller práctico del programa. Se aprende haciendo: tomar un caso desde la entrevista inicial hasta el informe final, con todas las etapas de por medio. Parte por la metodología de la clínica jurídica y sigue la secuencia natural de un expediente: entrevista al cliente, análisis y calificación jurídica, investigación de normas y jurisprudencia, estrategia procesal, expediente ficticio, redacción de la demanda o acusación, gestión de la prueba, simulación de audiencia, negociación y salida alternativa, informe al cliente y reflexión sobre el desempeño.\n\nA ello se agregan clases de simulaciones: juicio simulado completo, tribunal simulado de argumentación, deposiciones, negociación, mediación y arbitraje con roles, audiencias progresivas, revisión por un equipo contrario y evaluación con rúbricas. Hay simulaciones específicas de audiencias penales (chilenas y estadounidenses), laborales, civiles y de familia, y clases de estrategia: fortaleza del caso, riesgos, defensa y acusación, reuniones de crisis y árboles de decisión.\n\nLa clínica de interés público añade litigio estratégico y trabajo con comunidades. Todo ocurre con casos FICTICIOS y sin datos personales. Quien lo termina ha pasado por el ciclo completo varias veces y puede llevar un caso con orden, evaluar sus riesgos y presentar sus decisiones con claridad.",
+ "por_que_aqui": "Es el módulo de síntesis práctica del bloque. Viene después de escritura, oratoria, prueba, profesiones, ética, gestión, tribunales, tecnología y casos históricos, y los usa todos a la vez. Por eso va al final: sin esas piezas, la simulación sería solo un juego de roles.\n\nDa por sabidos los procesos civil, penal, laboral y de familia, y las técnicas de redacción y de interrogatorio. Se apoya en lo comparado: algunas simulaciones usan audiencias estadounidenses para contrastar con las chilenas.\n\nHabilita el proyecto final, donde se llevará un caso completo con juicio, recursos y ejecución, y prepara al lector para los módulos de materias especiales, que se estudian con esa mentalidad práctica. En este lugar de la ruta, el estudiante deja de aprender reglas aisladas y empieza a usarlas.",
+ "antes_de_empezar": "Se espera haber leído los módulos previos del bloque de práctica, o al menos manejar sus ideas centrales. No se requiere experiencia real. Las simulaciones se hacen con roles rotativos, para que todos pasen por defensa, acusación, juez y observador.\n\nHábitos propios: documentar cada actuación en un expediente ficticio, escribir objetivos antes de cada simulación y pedir retroalimentación concreta. Se aprende más de lo que sale mal que de lo que sale bien, así que se anotan los errores sin ocultarlos.\n\nNingún caso usa personas ni expedientes reales; todos son FICTICIOS. Las reglas procesales de cada audiencia se verifican en la fuente oficial al desarrollar la clase.",
+ "conceptos_clave": [
+  {
+   "titulo": "Clínica jurídica",
+   "texto": "Es un espacio de aprendizaje en que se trabaja sobre casos con supervisión. Es como el internado de un estudiante de medicina: se aplica lo aprendido con guía."
+  },
+  {
+   "titulo": "Expediente ficticio",
+   "texto": "Es el conjunto ordenado de escritos, pruebas y resoluciones de un caso inventado. Permite practicar sin dañar a nadie."
+  },
+  {
+   "titulo": "Rúbrica",
+   "texto": "Es una tabla que describe qué se espera en cada nivel de desempeño. Hace objetiva la evaluación de una simulación."
+  },
+  {
+   "titulo": "Revisión del equipo contrario",
+   "texto": "Un grupo ataca el caso para encontrar sus debilidades antes del juicio. Ejemplo FICTICIO: el equipo contrario muestra que una prueba clave depende de un solo testigo."
+  },
+  {
+   "titulo": "Árbol de decisión",
+   "texto": "Es un esquema que muestra opciones, probabilidades y costos. Ayuda a decidir si conviene conciliar, litigar o recurrir."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Tomar la simulación como un ejercicio de actuación.",
+   "correccion": "Se evalúa el razonamiento y la técnica, no el dramatismo."
+  },
+  {
+   "error": "Saltarse la entrevista y empezar por la demanda.",
+   "correccion": "Sin hechos bien levantados, la calificación jurídica será débil."
+  },
+  {
+   "error": "Preparar solo el escrito y no la prueba.",
+   "correccion": "El caso se gana con prueba pertinente y bien incorporada."
+  },
+  {
+   "error": "Negociar sin conocer la mejor y la peor alternativa.",
+   "correccion": "Se estima el resultado probable en juicio antes de negociar."
+  },
+  {
+   "error": "Ignorar los comentarios de los observadores.",
+   "correccion": "La retroalimentación es la parte central del aprendizaje."
+  },
+  {
+   "error": "Usar un caso real como material de práctica.",
+   "correccion": "Se trabaja solo con casos FICTICIOS y sin datos personales."
+  }
+ ],
+ "al_terminar": [
+  "conducirás una entrevista y levantarás los hechos de un caso",
+  "calificarás jurídicamente un conflicto y elegirás la vía procesal",
+  "armarás un expediente ficticio con escritos y prueba",
+  "participarás en una audiencia simulada con rol claro",
+  "evaluarás riesgos y propondrás una salida negociada",
+  "presentarás un informe al cliente con lenguaje claro",
+  "reflexionarás sobre tu desempeño con criterios objetivos"
+ ],
+ "como_estudiar": "Avanza por rondas. En la primera, un caso simple de principio a fin. En la segunda, un caso más complejo con audiencia. En la tercera, una simulación de juicio con roles rotativos. Después de cada ronda, completa la rúbrica y escribe tres mejoras concretas.\n\nUsa el laboratorio adversarial para someter tu caso al equipo contrario y a una IA que intente refutarlo, verificando sus citas en la fuente. La evaluación aplicada es un mini proyecto con entrevista, escrito y simulación. Guarda todo en un portafolio, que será base del proyecto final.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Modelos de audiencias y estadísticas",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Práctica de defensa y audiencias penales",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Ministerio Público",
+   "descripcion": "Práctica de acusación e investigación",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Dirección del Trabajo",
+   "descripcion": "Procedimientos laborales previos y conciliación",
+   "url": "https://www.dt.gob.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Textos vigentes de normas procesales",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

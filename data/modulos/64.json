@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "El módulo recorre los medios por los que se mueven las personas y las cosas: tierra, mar, aire y espacio. Parte con el transporte terrestre: contrato de transporte de personas y mercaderías, ley de tránsito, licencias, responsabilidad por accidentes y regulación del transporte público.\n\nLa segunda parte entra al derecho marítimo: nave, armador y la Dirección General del Territorio Marítimo y Marina Mercante; contrato de fletamento, conocimiento de embarque, avería gruesa, abordaje, salvamento y contaminación marina; y el régimen portuario con puertos, empresas portuarias y concesiones.\n\nLa tercera parte trata del derecho aeronáutico y del espacial: Código Aeronáutico, Dirección General de Aeronáutica Civil, transporte aéreo, Convenio de Montreal y derechos del pasajero, y tratados y responsabilidad internacional en el espacio. La parte final sobre seguros del transporte y responsabilidad del porteador conecta los modos entre sí.\n\nEl hilo común es la responsabilidad: quién responde cuando la carga se pierde, el pasajero se retrasa o hay un accidente. Se trabaja con casos FICTICIOS: un camión que entrega tarde, un buque con carga dañada, un vuelo cancelado.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Responsabilidad civil contractual y extracontractual. Lo primero, por la intervención de autoridades de tránsito, marítimas y aeronáuticas; lo segundo, porque el centro del transporte es la responsabilidad por daños y pérdidas.\n\nSe conecta con Seguros, que trata los seguros del transporte; con Contratos comerciales y fusiones y adquisiciones, por los contratos de transporte y logística; con Comercio internacional, inversión y arbitraje internacional, por el transporte de mercancías; con Derecho tributario y Litigación tributaria y aduanera, por el régimen aduanero de las cargas; con Derecho ambiental, por contaminación marina; y con Derecho internacional público y tratados, por el derecho espacial.\n\nEn la ruta de logística y comercio ofrece el panorama de reglas de cada modo.",
+ "antes_de_empezar": "No se requiere conocimiento técnico de navegación ni de aviación. Se explican los términos con ejemplos simples. Conviene tener una idea clara de qué es un contrato de transporte: alguien se obliga a trasladar personas o cosas de un lugar a otro por un precio.\n\nHábito útil: para cada modo, completa una ficha con contrato, autoridad, responsabilidad y límite. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.",
+ "conceptos_clave": [
+  {
+   "titulo": "Contrato de transporte",
+   "texto": "Una persona o empresa porteadora se compromete a trasladar algo o a alguien. Responde por pérdida, daño o retraso, con reglas especiales según el modo de transporte."
+  },
+  {
+   "titulo": "Avería gruesa",
+   "texto": "En el mar, a veces se sacrifica parte de la carga para salvar el buque. Los daños se reparten entre los interesados. Es una idea de solidaridad marítima."
+  },
+  {
+   "titulo": "Conocimiento de embarque",
+   "texto": "Es el documento que acredita que una mercadería fue embarcada y permite reclamarla. Funciona a la vez como recibo, contrato y título de la carga."
+  },
+  {
+   "titulo": "Convenio de Montreal",
+   "texto": "Es un tratado internacional sobre el transporte aéreo que regula la responsabilidad de las aerolíneas por pasajeros, equipaje y carga. Un vuelo FICTICIO con equipaje perdido se analiza con sus reglas."
+  },
+  {
+   "titulo": "Derecho espacial",
+   "texto": "Regula la actividad en el espacio mediante tratados. Establece responsabilidad internacional de los Estados por sus actividades y por daños causados por objetos espaciales."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que el porteador responde siempre por todo.",
+   "correccion": "Hay límites y exenciones según el modo y el tratado."
+  },
+  {
+   "error": "Pensar que las reglas del transporte terrestre sirven igual para el aéreo.",
+   "correccion": "Cada modo tiene su régimen."
+  },
+  {
+   "error": "Confundir abordaje con avería gruesa.",
+   "correccion": "El abordaje es una colisión entre naves; la avería gruesa es un sacrificio para salvar la expedición."
+  },
+  {
+   "error": "Suponer que el derecho espacial es solo ciencia ficción.",
+   "correccion": "Es un ámbito real con tratados y responsabilidad internacional."
+  },
+  {
+   "error": "Olvidar el seguro del transporte.",
+   "correccion": "Es clave para cubrir pérdidas y repartir riesgos."
+  },
+  {
+   "error": "Usar un límite de responsabilidad sin verificar su texto vigente.",
+   "correccion": "Se consulta la fuente oficial antes de citarlo."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar el contrato de transporte terrestre y la responsabilidad en accidentes de tránsito.",
+  "Podrás describir el régimen del transporte público y sus autoridades.",
+  "Podrás explicar nave, armador, fletamento, conocimiento de embarque y avería gruesa.",
+  "Podrás distinguir abordaje, salvamento y contaminación marina.",
+  "Podrás explicar los derechos de los pasajeros en el transporte aéreo y el rol del Convenio de Montreal.",
+  "Podrás describir el régimen portuario y sus concesiones.",
+  "Podrás explicar los principios del derecho espacial y la responsabilidad internacional."
+ ],
+ "como_estudiar": "Estudia modo por modo: tierra, mar, aire, espacio. Para cada uno, completa una ficha con contrato, autoridad, responsabilidad, seguro y límites. Con un caso FICTICIO de una mercadería que viaja en camión, buque y avión, detecta qué régimen se aplica en cada tramo.\n\nEn el laboratorio adversarial busca errores como aplicar el régimen equivocado, y desconfía de resúmenes de IA sobre límites de responsabilidad. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada convenio y norma.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Ministerio de Defensa Nacional",
+   "descripcion": "Autoridad marítima y aeronáutica en la estructura del Estado.",
+   "url": "https://www.defensa.cl"
+  },
+  {
+   "nombre": "Servicio Nacional de Aduanas",
+   "descripcion": "Control aduanero de cargas y puertos.",
+   "url": "https://www.aduana.cl"
+  },
+  {
+   "nombre": "Ministerio de Relaciones Exteriores",
+   "descripcion": "Tratados internacionales de transporte y espacio.",
+   "url": "https://www.minrel.gob.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo completa el recorrido del proceso civil con los procedimientos que no siguen el juicio ordinario, las vías para revisar una sentencia y la ejecución forzada. Empieza con el procedimiento sumario y otros procedimientos especiales (incluidos los juzgados de policía local), con los juicios de partición y con asuntos no contenciosos.\n\nLuego se estudian los recursos: apelación, casación en la forma y en el fondo, recurso de hecho y revisión, con sus requisitos, plazos y efectos. Una parte importante se dedica al juicio ejecutivo: título ejecutivo, requerimiento, embargo, excepciones del ejecutado y cumplimiento incidental de la sentencia. Se ve cómo se realizan los bienes embargados, el remate judicial, la tasación y el cobro de costas.\n\nEl módulo enseña qué hacer cuando el deudor no paga y cuál es el camino judicial para exigirlo, y también cómo el deudor puede defenderse. Le sirve a quien asesora acreedores o deudores y a quien litiga en el área civil. Todos los casos son FICTICIOS.",
+ "por_que_aqui": "Continúa directamente a Procesal civil: teoría general y juicio ordinario, de donde toma plazos, notificaciones, prueba y cosa juzgada. Sin eso, la ejecución parece un conjunto de trámites sueltos.\n\nTambién se apoya en Obligaciones, porque el juicio ejecutivo parte de un crédito; en Derechos reales, por el embargo y la realización de bienes; y habilita a Medios alternativos y a las materias de insolvencia y de práctica profesional. Es el cierre del bloque procesal civil y el paso previo a las materias de insolvencia y de práctica.",
+ "antes_de_empezar": "Conviene dominar antes los conceptos de demanda, notificación y prueba. En este módulo los plazos son críticos, y errar uno puede tener consecuencias graves; se verifican siempre en la fuente oficial vigente.\n\nPiensa el módulo como una pregunta práctica: «si alguien no paga lo que debe, ¿qué hago y en qué orden?». Tendrás que mantener una mirada doble: la del acreedor y la del deudor, porque cada trámite tiene su defensa. Los ejemplos son FICTICIOS.",
+ "conceptos_clave": [
+  {
+   "titulo": "Título ejecutivo",
+   "texto": "Es un documento al que la ley da fuerza para exigir el pago sin pasar por un juicio largo. Como un pagaré FICTICIO: si cumple los requisitos, abre la vía rápida."
+  },
+  {
+   "titulo": "Embargo",
+   "texto": "Es la medida por la cual ciertos bienes del deudor quedan afectos al pago de la deuda. No es sinónimo de perder el bien, sino de asegurarlo para su eventual realización."
+  },
+  {
+   "titulo": "Excepciones del ejecutado",
+   "texto": "Son las defensas que el deudor puede oponer en el juicio ejecutivo. Tienen causas y plazos limitados."
+  },
+  {
+   "titulo": "Recursos",
+   "texto": "Son los medios para pedir que se revise una resolución: apelación, casación y otros. Cada uno tiene objetivos, requisitos y plazos propios."
+  },
+  {
+   "titulo": "Remate",
+   "texto": "Es la venta pública y forzada de bienes embargados para pagar la deuda. Tiene reglas de publicidad, postura y adjudicación."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que cualquier papel es título ejecutivo",
+   "correccion": "Solo lo son los que la ley señala y que cumplen requisitos."
+  },
+  {
+   "error": "Apelar fuera de plazo",
+   "correccion": "Los plazos de los recursos son breves y se verifican en la fuente oficial."
+  },
+  {
+   "error": "Confundir casación con apelación",
+   "correccion": "Tienen causales y finalidades distintas."
+  },
+  {
+   "error": "Olvidar las excepciones del deudor",
+   "correccion": "Quien ejecuta debe prever las defensas posibles."
+  },
+  {
+   "error": "Pensar que el embargo extingue la deuda",
+   "correccion": "Solo asegura bienes; la deuda se paga con el producto de su realización."
+  },
+  {
+   "error": "Pensar que el remate es informal",
+   "correccion": "Tiene reglas estrictas de publicidad y de procedimiento."
+  }
+ ],
+ "al_terminar": [
+  "Distinguirás el procedimiento ordinario de los procedimientos especiales.",
+  "Explicarás los recursos principales y su finalidad.",
+  "Seguirás las etapas de un juicio ejecutivo ficticio.",
+  "Reconocerás las excepciones que puede oponer el ejecutado.",
+  "Describirás cómo se embarga y se realiza un bien.",
+  "Entenderás el cumplimiento de sentencias y el cobro de costas."
+ ],
+ "como_estudiar": "Haz dos esquemas: uno de recursos (cuál, contra qué resolución, ante quién, plazo en la fuente oficial) y otro del juicio ejecutivo (título, requerimiento, embargo, excepciones, remate, pago). Hazlos desde el punto de vista del acreedor y luego desde el del deudor.\n\nCon un pagaré FICTICIO, recorre todo el camino de cobro. Luego plantea tres excepciones posibles y analiza cómo se contestarían. Usa el laboratorio para reproducir estos pasos y la evaluación de cierre para comprobar que distingues recursos y etapas. Verifica los textos y los plazos en la fuente oficial, con fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Organización de tribunales civiles y de policía local.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Oficina Judicial Virtual",
+   "descripcion": "Tramitación electrónica de causas.",
+   "url": "https://oficinajudicialvirtual.pjud.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Normas procesales y de ejecución con texto actualizado.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Tesorería General de la República",
+   "descripcion": "Información sobre cobros y gestión de fondos públicos, útil como contraste.",
+   "url": "https://www.tgr.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Información institucional sobre justicia civil.",
+   "url": "https://www.minjusticia.gob.cl"
+  }
+ ]
+}

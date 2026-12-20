@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo lleva el Derecho penal y la prueba al entorno digital. Parte con el concepto y la clasificación de la delincuencia informática, la normativa chilena y los delitos más conocidos: acceso ilícito, sabotaje, fraude informático, suplantación de identidad, interceptación, espionaje, ransomware, extorsión digital y delitos sexuales en línea. Se suman figuras actuales, como los delitos con inteligencia artificial, la difusión no consentida de imágenes íntimas y el hostigamiento en línea.\n\nLa segunda parte se centra en la prueba. Explica qué es evidencia digital, cuándo es admisible, cómo se adquiere y se preserva y qué se analiza en dispositivos móviles y redes. Presenta el OSINT, es decir, investigación en fuentes abiertas, con su metodología y, sobre todo, con sus límites éticos y legales.\n\nLa tercera parte trata de cooperación y garantías: el Convenio de Budapest, la conservación de datos de tráfico, los requerimientos a plataformas extranjeras, las redes de cooperación 24/7, la protección de datos personales y el uso de software de análisis de vínculos. Cierra con el fraude con tarjetas y transferencias, que se distingue del fraude informático.\n\nQuien estudia el módulo aprende a analizar un caso digital FICTICIO sin confundir tecnología con derecho, y sin sacrificar garantías por velocidad.",
+ "por_que_aqui": "El módulo requiere Proceso penal, para saber cómo se autoriza una diligencia, y Criminalística y cadena de custodia, porque la evidencia digital sigue la misma lógica de preservación aunque cambie el soporte. Por eso viene después de ambos y se ubica en la parte final del bloque penal.\n\nSe vincula con Delitos económicos y compliance, donde aparecen fraudes y lavado con medios digitales; con Crimen organizado, por las plataformas y criptoactivos; y con el bloque de protección de datos e inteligencia artificial del programa, donde se profundizan principios generales que aquí se aplican a la investigación penal. También dialoga con Telecomunicaciones, medios y plataformas, que trata la responsabilidad de intermediarios.\n\nEn la ruta de investigación digital, es el módulo que une técnica, ley y ética.",
+ "antes_de_empezar": "No necesitas ser programador. Se explican los conceptos técnicos con ejemplos sencillos, como entender una copia forense como la fotocopia certificada de un documento. Sí se requiere cuidado: no pruebes técnicas de intrusión en sistemas reales ni uses datos de otras personas. Todos los casos son FICTICIOS.\n\nHábito útil: cada vez que una clase proponga una fuente digital, pregúntate si hay una autorización, si se afectó la intimidad y si se puede autenticar. Verifica el alcance de la normativa de datos y de los tratados en las fuentes oficiales.",
+ "conceptos_clave": [
+  {
+   "titulo": "Evidencia digital frágil",
+   "texto": "Los datos digitales se copian y se alteran con facilidad, por eso se preservan con copias verificables y registro de cada paso. Es como un papel que se borra al tocarlo: se trabaja sobre una copia y se guarda el original."
+  },
+  {
+   "titulo": "Autenticidad e integridad",
+   "texto": "Un archivo vale como prueba si se puede demostrar de dónde viene y que no cambió. Los métodos de verificación ayudan a afirmarlo. Una captura de pantalla FICTICIA sin contexto es débil; una copia con registro es más sólida."
+  },
+  {
+   "titulo": "OSINT y límites",
+   "texto": "Recoger información pública no es lo mismo que invadir la intimidad. Que algo sea accesible no significa que su uso sea libre: importan la finalidad, la protección de datos y la legalidad de la fuente."
+  },
+  {
+   "titulo": "Fraude informático y fraude con tarjetas",
+   "texto": "Hackear un sistema y engañar a una persona para que transfiera dinero son hechos distintos, con tipos penales y reclamos diferentes, incluyendo el reclamo ante el emisor de la tarjeta."
+  },
+  {
+   "titulo": "Cooperación internacional digital",
+   "texto": "Los datos están en servidores en otros países. Para obtenerlos se usan convenios, redes de contacto 24/7 y requerimientos a plataformas, con plazos y requisitos que hay que verificar."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que todo lo que se ve en línea puede usarse en un proceso.",
+   "correccion": "Debe obtenerse lícitamente y autenticarse; la finalidad y la protección de datos importan."
+  },
+  {
+   "error": "Pensar que una captura de pantalla es prueba suficiente.",
+   "correccion": "Suele requerir verificación de origen, contexto y, a veces, pericia."
+  },
+  {
+   "error": "Confundir suplantación de identidad con acceso ilícito.",
+   "correccion": "Son conductas distintas con tipos distintos."
+  },
+  {
+   "error": "Suponer que la IA elimina la responsabilidad humana.",
+   "correccion": "La responsabilidad del proveedor y del usuario se analiza con los tipos vigentes."
+  },
+  {
+   "error": "Creer que el software de análisis de vínculos no necesita control.",
+   "correccion": "Su uso implica tratamiento de datos y afecta derechos; requiere control judicial y límites."
+  },
+  {
+   "error": "Considerar que la cooperación informal reemplaza la asistencia mutua.",
+   "correccion": "Puede ser útil como primer paso, pero no siempre vale como prueba."
+  }
+ ],
+ "al_terminar": [
+  "Podrás clasificar un delito informático y asociarlo con una figura penal vigente.",
+  "Podrás explicar cómo se preserva y se autentica una evidencia digital.",
+  "Podrás describir qué se analiza en un dispositivo móvil y en una red.",
+  "Podrás aplicar OSINT con reglas éticas y legales a un caso FICTICIO.",
+  "Podrás explicar cómo funciona el Convenio de Budapest y las redes de cooperación.",
+  "Podrás distinguir fraude informático, fraude con tarjetas y suplantación de identidad.",
+  "Podrás evaluar el uso de software de análisis de vínculos desde la protección de datos."
+ ],
+ "como_estudiar": "Empieza por los tipos penales, sigue con la prueba digital y termina con cooperación y garantías. Después de cada clase, construye una tabla de «qué dato, dónde está, quién lo controla, cómo se obtiene lícitamente». Practica con un caso FICTICIO de ransomware o de suplantación y reconstruye su investigación paso a paso.\n\nEl laboratorio adversarial permite detectar errores de preservación y sesgos al usar IA para resumir hallazgos; recuerda que la IA nunca es fuente. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial los instrumentos internacionales citados.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Ministerio Público: Fiscalía de Chile",
+   "descripcion": "Unidades de cibercrimen y cooperación internacional.",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Protección de datos personales y acceso a información.",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
+   "nombre": "Ministerio de Relaciones Exteriores",
+   "descripcion": "Tratados internacionales y cooperación.",
+   "url": "https://www.minrel.gob.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  }
+ ]
+}

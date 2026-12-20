@@ -24,6 +24,119 @@
 
 dominar el régimen jurídico de los recursos hidrobiológicos, forestales y del espacio marítimo.
 
+## 📖 De qué trata
+
+Este módulo recorre el Derecho del mar, la pesca y los recursos naturales ligados al agua y al bosque. Explica las zonas marítimas, el régimen de recursos hidrobiológicos, la pesca industrial y artesanal, la acuicultura, las concesiones, la fiscalización, los espacios costeros de pueblos originarios y el régimen forestal. Termina con las áreas protegidas y la pesca ilegal. Sirve para asesorar a pescadores, empresas y comunidades.
+
+Este módulo explica las reglas sobre los recursos del mar y de los bosques. Parte por la Convención sobre el Derecho del Mar y sus zonas marítimas, y por el dominio y uso de los recursos hidrobiológicos. Presenta la autoridad pesquera y la Subsecretaría de Pesca y Acuicultura, y las formas de pesca: industrial, con cuotas y límites de captura, y artesanal, con áreas de manejo.
+
+Se estudian la acuicultura y las concesiones acuícolas, la fiscalización pesquera, las infracciones y los delitos, las concesiones marítimas y el borde costero, y los espacios costeros marinos de pueblos originarios. En la segunda parte se pasa a los bosques: el régimen forestal y el manejo del bosque nativo, y las áreas protegidas, la conservación y la biodiversidad marina. Cierra con la pesca ilegal y la cooperación internacional.
+
+El módulo ordena una materia con muchos actores, desde pescadores artesanales hasta empresas salmoneras, comunidades y Estado. El objetivo es identificar quién tiene derecho a qué recurso, bajo qué título, con qué límites y ante qué autoridad se reclama. Se enseña con casos FICTICIOS y se remite a fuentes oficiales para cuotas, zonas y requisitos.
+
+![Recorrido de las clases del módulo 90](../../assets/modulos/modulo-90-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo sigue al de defensa nacional, porque la autoridad marítima y el control del borde costero tienen vínculos con él, y retoma el derecho del mar visto en derecho internacional público. También se conecta con el módulo de pueblos indígenas, por los espacios costeros marinos de pueblos originarios.
+
+Da por sabidos los conceptos de propiedad, bienes nacionales y concesión administrativa, y las nociones de derecho ambiental. No exige conocimientos de biología marina.
+
+Habilita el módulo de emergencias y catástrofes, por temas de cambio climático y gestión del riesgo en el litoral, y el de análisis económico del Derecho, por los incentivos que generan las cuotas y las concesiones. Es un buen ejemplo de cómo un recurso común se administra con reglas.
+
+## 🧰 Antes de empezar
+
+Se necesita una idea de lo que es una concesión y de lo que son los bienes nacionales de uso público. Se explica cada término técnico, como cuota, área de manejo o concesión acuícola, con un ejemplo FICTICIO.
+
+Hábitos propios: ante cada situación, pregunta primero qué recurso es, quién puede aprovecharlo y bajo qué título, y qué autoridad lo fiscaliza. Pregunta también si el área está protegida o es de uso de una comunidad.
+
+Las cuotas, vedas, zonas y requisitos se actualizan; se verifican en la fuente oficial al desarrollar la clase, con fecha de consulta. No se citan números de leyes.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1916 · Convención sobre el Derecho del Mar y zonas marítimas** — Explica cómo se divide el mar en zonas y qué derechos tiene el Estado en cada una. Sirve para ubicar la competencia sobre un hecho en el océano.
+- **1917 · Dominio y uso de los recursos hidrobiológicos** — Presenta quién es dueño de los recursos del mar y cómo se autoriza su uso. Se verifican las reglas en la fuente oficial.
+- **1918 · Autoridad pesquera y Subsecretaría de Pesca y Acuicultura** — Describe las funciones de la autoridad pesquera y cómo se coordina con otros servicios. Sirve para saber ante quién tramitar.
+- **1919 · Pesca industrial, cuotas y límites de captura** — Explica cómo se reparten las capturas y qué controles existen. Los valores vigentes se verifican en la fuente oficial.
+- **1920 · Pesca artesanal y áreas de manejo** — Presenta el régimen de la pesca artesanal y de las áreas donde las organizaciones manejan recursos. Sirve para orientar a caletas FICTICIAS y reales con las fuentes oficiales.
+- **1921 · Acuicultura y concesiones acuícolas** — Explica qué es una concesión acuícola, cómo se solicita y qué obligaciones implica. Los requisitos se verifican en la fuente oficial.
+- **1922 · Fiscalización pesquera, infracciones y delitos** — Distingue infracciones administrativas de delitos y presenta el rol de los fiscalizadores. Sirve para orientar defensas y denuncias.
+- **1923 · Concesiones marítimas y borde costero** — Explica cómo se autoriza el uso de la costa y el mar territorial y por qué hay conflictos de uso. Se ve un ejemplo FICTICIO.
+- **1924 · Espacios costeros marinos de pueblos originarios** — Describe el régimen que protege el uso tradicional del mar por comunidades indígenas. Se verifican los detalles en la fuente oficial.
+- **1925 · Régimen forestal y manejo de bosque nativo** — Presenta el régimen del bosque nativo y cómo se autoriza su manejo. Sirve para entender los deberes de propietarios y empresas.
+- **1926 · Áreas protegidas, conservación y biodiversidad marina** — Explica cómo se protegen áreas naturales y especies marinas y qué instrumentos se usan. Se verifica el estado de cada figura en la fuente oficial.
+- **1927 · Pesca ilegal y cooperación internacional** — Describe la pesca ilegal y cómo cooperan los países para enfrentarla. Sirve para ver cómo el Derecho interno y el internacional se conectan.
+- **1928 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1929 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1930 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Zonas marítimas
+
+Son franjas del mar con derechos distintos para el Estado costero. Cuanto más lejos de la costa, menos amplios son sus poderes.
+
+### Cuota de captura
+
+Es el límite de pesca permitido para cuidar el recurso. Ejemplo FICTICIO: se fija un máximo anual para una especie y se reparte entre quienes la pescan.
+
+### Área de manejo
+
+Es un sector en que organizaciones de pescadores artesanales administran un recurso con un plan de manejo.
+
+### Concesión acuícola
+
+Es un título para usar un sector del mar o de aguas para cultivo, con obligaciones ambientales y sanitarias.
+
+### Pesca ilegal
+
+Es pescar sin autorización, fuera de cuota o en zonas vedadas. Requiere cooperación internacional porque cruza fronteras.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que el mar es de libre uso para pescar. | Hay títulos, cuotas, vedas y autoridades que regulan la actividad. |
+| Confundir pesca artesanal con industrial. | Tienen regímenes, límites y derechos distintos. |
+| Pensar que una concesión da propiedad del mar. | Es un título de uso temporal con obligaciones. |
+| Ignorar los derechos de comunidades en el borde costero. | Existen espacios costeros marinos de pueblos originarios con régimen propio. |
+| Pasar por alto la protección de bosque nativo. | El manejo forestal requiere planes y autorizaciones. |
+| Usar cuotas o zonas antiguas. | Se consultan las vigentes en la fuente oficial. |
+
+## ✅ Al terminar podrás
+
+- explicarás las zonas marítimas y el dominio de los recursos
+- distinguirás pesca industrial y artesanal
+- describirás el régimen de cuotas y áreas de manejo
+- explicarás cómo se obtiene y regula una concesión acuícola
+- reconocerás infracciones y delitos pesqueros
+- explicarás el manejo forestal y la protección del bosque nativo
+- identificarás las áreas protegidas y la cooperación contra la pesca ilegal
+
+## 📚 Cómo estudiar el módulo
+
+Haz el módulo en dos partes: mar y bosque. En el mar, dibuja un mapa de zonas y asigna a cada una quién puede qué. En el bosque, arma un cuadro con tipos de intervención y sus requisitos.
+
+Usa casos FICTICIOS de fiscalización: una embarcación fuera de cuota, un cultivo sin autorización. En el laboratorio adversarial verifica en la fuente oficial cualquier cuota o zona que una IA cite. La evaluación aplicada pide resolver un conflicto entre una concesión acuícola y una comunidad costera. Al final lista las reglas que debes revisar por vigencia.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Subsecretaría de Pesca y Acuicultura](https://www.subpesca.cl) | Regulación de pesca y acuicultura |
+| [Servicio Nacional de Pesca y Acuicultura](https://www.sernapesca.cl) | Fiscalización y sanidad |
+| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Evaluación de proyectos con efecto ambiental |
+| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Autoridad marítima y borde costero |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas pesqueras y forestales |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)

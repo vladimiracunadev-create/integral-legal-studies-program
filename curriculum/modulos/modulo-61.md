@@ -24,6 +24,122 @@
 
 estudiar la protección jurídica de grupos que requieren regulación especial y de la movilidad humana.
 
+## 📖 De qué trata
+
+Reúne la regulación de educación, discapacidad, personas mayores y migración. Explica derechos, instituciones y procedimientos que protegen a estudiantes, personas con discapacidad, adultos mayores y personas migrantes. Sirve para ejercer y defender derechos de grupos que suelen enfrentar más barreras.
+
+Este módulo reúne cuatro áreas donde el Derecho debe cuidar que nadie quede fuera: la educación, las personas con discapacidad, las personas mayores y las personas migrantes. Comienza con el derecho a la educación y la libertad de enseñanza, la ley general y el sistema de aseguramiento de la calidad, la educación superior con su acreditación y financiamiento, la convivencia escolar, la inclusión y los derechos de estudiantes, las distintas modalidades del sistema escolar y el financiamiento.
+
+La segunda parte aborda la discapacidad: la Convención sobre los Derechos de las Personas con Discapacidad, la ley de inclusión y la capacidad jurídica, la accesibilidad universal y la no discriminación. Muestra cómo el enfoque cambió desde el cuidado hacia los derechos y los apoyos.
+
+La tercera parte trata de las personas mayores: su protección jurídica, el maltrato, los cuidados y el mandato de salvaguarda. Y de la migración: ley de migración y extranjería, ingreso, residencia y expulsión, refugio y protección complementaria, derechos de las personas migrantes, debido proceso en procedimientos migratorios y audiencias, con una comparación con el immigration court.
+
+Se usan casos FICTICIOS como un estudiante con una barrera de acceso, una persona mayor con un mandato y una familia que solicita residencia.
+
+![Recorrido de las clases del módulo 61](../../assets/modulos/modulo-61-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Contratación pública, municipalidades, probidad y Contraloría, porque los derechos sociales se ejercen frente a organismos públicos y mediante procedimientos administrativos. Las superintendencias, el servicio de migraciones y los establecimientos educacionales son parte de esa organización.
+
+Se vincula con Derechos fundamentales y garantías constitucionales y con los módulos de Derechos humanos, por los estándares de igualdad y no discriminación. También con Salud, farmacia, bioética y responsabilidad médica; con Género, no discriminación y violencia contra las mujeres; con Infancia, adolescencia y violencia intrafamiliar; y con Pueblos indígenas y derecho. Con Derecho de familia y Sucesiones se cruzan la capacidad jurídica y los cuidados.
+
+En la ruta de derechos sociales y protección de grupos, es el módulo que muestra cómo se traducen los derechos en servicios, apoyos y procedimientos.
+
+## 🧰 Antes de empezar
+
+No se requiere formación en educación ni en trabajo social. Sí se pide un enfoque de derechos: hablar con respeto de las personas, evitar etiquetas y recordar que los apoyos se diseñan junto con quienes los necesitan.
+
+Hábito útil: para cada grupo, pregunta qué barrera enfrenta, qué derecho la contrarresta y qué organismo responde. Las reglas migratorias, de educación superior y de capacidad jurídica cambian con las reformas; se verifican en la norma vigente y en los sitios oficiales de la Superintendencia de Educación y del Servicio Nacional de Migraciones. Los casos son FICTICIOS.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1268 · Derecho a la educación y libertad de enseñanza** — Explica el derecho a la educación y la libertad de enseñanza y cómo se complementan.
+- **1269 · Ley General de Educación y sistema de aseguramiento de la calidad** — Presenta la ley general de educación y el sistema de aseguramiento de la calidad.
+- **1270 · Educación superior: acreditación, Superintendencia y financiamiento estudiantil** — Estudia la acreditación, la Superintendencia y el financiamiento estudiantil en la educación superior.
+- **1271 · Convivencia escolar, inclusión y derechos de estudiantes** — Explica la convivencia escolar, la inclusión y los derechos de las y los estudiantes.
+- **1272 · Convención sobre los Derechos de las Personas con Discapacidad** — Presenta la convención sobre derechos de las personas con discapacidad y su valor en el orden interno.
+- **1273 · Ley de inclusión social de personas con discapacidad y capacidad jurídica** — Explica la ley de inclusión social y la capacidad jurídica de las personas con discapacidad.
+- **1274 · Accesibilidad universal y no discriminación** — Estudia la accesibilidad universal y la no discriminación y qué se puede exigir a instituciones y empresas.
+- **1275 · Protección jurídica de las personas mayores** — Presenta la protección jurídica de las personas mayores y los organismos que intervienen.
+- **1276 · Maltrato, cuidados y mandato de salvaguarda en la vejez** — Estudia el maltrato, los cuidados y el mandato de salvaguarda en la vejez.
+- **1277 · Ley de migración y extranjería: ingreso, residencia y expulsión** — Explica ingreso, residencia y expulsión en la ley de migración y extranjería, verificando los requisitos en la fuente oficial.
+- **1278 · Refugio y protección complementaria** — Presenta el refugio y la protección complementaria y cómo se solicitan.
+- **1279 · Derechos de personas migrantes y debido proceso en procedimientos migratorios** — Analiza los derechos de las personas migrantes y el debido proceso en los procedimientos migratorios.
+- **1280 · Audiencias y procedimientos migratorios: expulsión, reclamo y comparación con el immigration court** — Prepara para audiencias de expulsión y de reclamo migratorio y compara con el immigration court.
+- **1281 · Modalidades del sistema escolar: educación parvularia, técnico-profesional y especial** — Describe las modalidades del sistema escolar: parvularia, técnico-profesional y especial.
+- **1282 · Financiamiento de la educación escolar y superior: subvención, gratuidad y créditos** — Explica cómo se financia la educación escolar y superior, con subvención, gratuidad y créditos.
+- **1283 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1284 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1285 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Derecho a la educación y libertad de enseñanza
+
+Conviven dos ideas: el Estado debe asegurar educación de calidad y las familias y los establecimientos tienen libertad para elegir y ofrecer proyectos educativos. El Derecho busca el equilibrio.
+
+### Modelo social de la discapacidad
+
+La discapacidad no está solo en la persona, sino en las barreras del entorno. Una escalera sin rampa FICTICIA es una barrera: eliminarla garantiza el ejercicio de un derecho.
+
+### Capacidad jurídica y apoyos
+
+Toda persona tiene capacidad para ejercer sus derechos; algunas necesitan apoyos para tomar decisiones. El sistema transita de sustituir la voluntad a acompañarla.
+
+### Mandato de salvaguarda
+
+Es un instrumento para que una persona, mientras tiene plena capacidad, decida quién la representará si algún día no puede decidir sola. Previene abusos y permite planificar los cuidados.
+
+### Debido proceso migratorio
+
+Las personas migrantes tienen derecho a ser oídas, a defenderse y a reclamar decisiones. Una expulsión, por ejemplo, debe respetar garantías y puede ser revisada judicialmente.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que la libertad de enseñanza significa ausencia de regulación. | Los establecimientos están sujetos a estándares de calidad y supervisión. |
+| Pensar que discapacidad equivale a incapacidad jurídica. | La regla es la capacidad, con apoyos cuando se necesitan. |
+| Confundir refugio con visa de residencia común. | Tienen fundamentos y procedimientos distintos. |
+| Suponer que una persona mayor pierde derechos con la edad. | Conserva sus derechos y puede requerir protección ante abusos. |
+| Creer que la expulsión no admite reclamo. | Existen vías de reclamo y garantías de debido proceso. |
+| Olvidar el financiamiento de la educación. | Subvenciones, gratuidad y créditos condicionan el acceso y se regulan. |
+
+## ✅ Al terminar podrás
+
+- Podrás explicar el derecho a la educación y su equilibrio con la libertad de enseñanza.
+- Podrás describir el sistema escolar y de educación superior y los organismos de supervisión.
+- Podrás aplicar el modelo de derechos de la discapacidad y la accesibilidad a un caso FICTICIO.
+- Podrás explicar capacidad jurídica, apoyos y mandato de salvaguarda.
+- Podrás reconocer formas de maltrato hacia personas mayores y los canales de protección.
+- Podrás distinguir residencia, refugio y protección complementaria.
+- Podrás analizar garantías de debido proceso en un procedimiento migratorio.
+
+## 📚 Cómo estudiar el módulo
+
+Estudia por grupo: educación, discapacidad, personas mayores y migración. En cada uno, completa una tabla con barrera, derecho, organismo y vía de reclamo. Con un caso FICTICIO, como una familia migrante con un hijo con discapacidad, une las tablas y descubre dónde se cruzan los regímenes.
+
+En el laboratorio adversarial busca errores como lenguaje estigmatizante o reglas migratorias desactualizadas, y revisa los sesgos de una IA al describir a estos grupos. Resuelve la evaluación aplicada y la integración, verificando en la fuente oficial cada requisito.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Superintendencia de Educación](https://www.supereduc.cl) | Fiscalización y derechos de estudiantes y comunidades escolares. |
+| [Servicio Nacional de Migraciones](https://serviciomigraciones.cl) | Residencia, visas y procedimientos migratorios. |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Derechos de personas con discapacidad, mayores y migrantes. |
+| [Defensoría de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes en la educación. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque F](../bloques/F/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 13 · Derecho administrativo general](modulo-13.md)

@@ -1,0 +1,85 @@
+{
+ "de_que_trata": "Si el módulo anterior mira a una persona que trabaja, este mira a las personas que se organizan para trabajar mejor. Empieza por la libertad sindical y los estándares de la Organización Internacional del Trabajo, que son el piso común de todo sistema. Luego recorre las organizaciones sindicales: cómo se constituyen, qué tipos existen, cómo funcionan sus asambleas y qué protección tienen sus dirigentes mediante el fuero. Se explican también las prácticas antisindicales y desleales, que son las conductas con que se debilita a un sindicato.\n\nLa segunda parte estudia la negociación colectiva: quiénes pueden negociar, cómo es el procedimiento reglado, qué contenido tiene un instrumento colectivo y qué efectos produce. Se incluyen los servicios mínimos y equipos de emergencia, y la huelga, con su concepto, efectos y reemplazo.\n\nLa tercera parte trata de cómo se resuelven los conflictos: mediación y conciliación, negociación con organizaciones sindicales y reuniones de negociación, desde la preparación hasta el cierre del instrumento. Se agrega el sector público y sus límites, y una mirada comparada del diálogo social.\n\nCon ejemplos FICTICIOS de empresas y sindicatos, el módulo enseña a preparar una mesa, entender las posiciones de ambas partes y redactar acuerdos que se puedan cumplir.",
+ "por_que_aqui": "El módulo viene después de Derecho del trabajo individual porque el derecho colectivo parte de lo que el contrato individual no puede resolver solo: la desigualdad de poder entre trabajador y empleador. Presupone ideas de contrato, jornada y remuneración y de término de la relación, que se usan como contenido de la negociación.\n\nHabilita a Proceso laboral, seguridad social y riesgos del trabajo, donde se tramitan prácticas antisindicales y tutela. Se conecta con Medios alternativos: negociación, mediación y arbitraje, que ofrece herramientas generales que aquí se aplican al conflicto laboral. También se vincula con Previsión social y con Derecho de la empresa, porque lo que se negocia afecta costos y organización.\n\nEn la ruta de quienes asesoran a empresas o a sindicatos, es el módulo que une derecho y práctica de la negociación.",
+ "antes_de_empezar": "No se requiere haber participado en un sindicato ni haber negociado. Sí conviene tener claro el contrato individual y la noción de orden público laboral. Un hábito útil es leer cada situación desde ambas partes: qué quiere el sindicato, qué quiere la empresa y qué permite la ley.\n\nLos plazos, quórums y porcentajes exactos se verifican siempre en la norma vigente y en la Dirección del Trabajo. En el módulo se enseña la lógica, no se transcriben cifras. Los casos son FICTICIOS, sin datos personales.",
+ "conceptos_clave": [
+  {
+   "titulo": "Libertad sindical",
+   "texto": "Es el derecho a organizarse sin permiso previo y sin represalias. Se parece al derecho de reunión, pero aplicado al mundo del trabajo: nadie debería temer perder su empleo por formar un sindicato."
+  },
+  {
+   "titulo": "Fuero y práctica antisindical",
+   "texto": "El fuero protege a ciertos dirigentes frente al despido; la práctica antisindical sanciona conductas que dañan la organización. En un caso FICTICIO, trasladar sin razón a quien preside el sindicato podría examinarse bajo estas figuras."
+  },
+  {
+   "titulo": "Negociación colectiva reglada",
+   "texto": "Es un procedimiento con etapas, plazos y documentos, que busca un instrumento colectivo. Sirve como mapa: si una parte se salta una etapa, el resultado puede ser impugnado."
+  },
+  {
+   "titulo": "Huelga y servicios mínimos",
+   "texto": "La huelga es un derecho con efectos sobre el contrato y con reglas, como los servicios mínimos para proteger bienes y servicios esenciales. Se explica con ejemplos de empresas FICTICIAS que operan servicios críticos."
+  },
+  {
+   "titulo": "Diálogo social",
+   "texto": "Es la participación organizada de trabajadores, empleadores y Estado para decidir políticas laborales. Ofrece una alternativa a la confrontación: se discute en mesas formales antes del conflicto."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que negociar colectivamente solo significa pedir aumentos.",
+   "correccion": "También se negocian condiciones, beneficios, jornada y procedimientos."
+  },
+  {
+   "error": "Pensar que el fuero protege a cualquier trabajador de cualquier despido.",
+   "correccion": "Protege a las personas que la norma indica y dentro de ciertas condiciones."
+  },
+  {
+   "error": "Confundir mediación con conciliación.",
+   "correccion": "En la mediación una persona facilita el acuerdo; en la conciliación puede proponer bases. Ambas son voluntarias."
+  },
+  {
+   "error": "Suponer que el empleador puede reemplazar a huelguistas sin límite.",
+   "correccion": "Existen reglas sobre reemplazo y sus consecuencias."
+  },
+  {
+   "error": "Asumir que el sector público negocia igual que el privado.",
+   "correccion": "Tiene límites propios, porque se vincula con presupuesto y funciones públicas."
+  },
+  {
+   "error": "Ignorar el acta de una asamblea.",
+   "correccion": "La convocatoria, el quórum y el acta determinan la validez de lo que se decida."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar la libertad sindical y los estándares de la OIT.",
+  "Podrás describir cómo se constituye un sindicato y qué protección tienen sus dirigentes.",
+  "Podrás reconocer prácticas antisindicales y desleales en casos FICTICIOS.",
+  "Podrás seguir el procedimiento de negociación colectiva reglada y el contenido del instrumento colectivo.",
+  "Podrás explicar la huelga, los servicios mínimos y las reglas de reemplazo.",
+  "Podrás distinguir mediación y conciliación y preparar una mesa de negociación.",
+  "Podrás redactar el acta de una asamblea con convocatoria y quórum."
+ ],
+ "como_estudiar": "Estudia primero sindicatos, luego negociación, huelga y por último solución de conflictos. Para cada tema, arma una tabla «actor, derecho, límite, vía de reclamo». Cuando llegues a las clases de reuniones, practica con un caso FICTICIO: prepara posiciones de la empresa y del sindicato, y escribe un acta de acuerdos.\n\nUsa el laboratorio adversarial para detectar sesgos al representar a cada parte y errores de una IA al resumir procedimientos. Resuelve la evaluación aplicada y la integración. Verifica en la fuente oficial cada quórum, plazo o porcentaje antes de usarlo.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Dirección del Trabajo",
+   "descripcion": "Registro de organizaciones sindicales, dictámenes y mediación.",
+   "url": "https://www.dt.gob.cl"
+  },
+  {
+   "nombre": "Organización Internacional del Trabajo: NORMLEX",
+   "descripcion": "Convenios y comentarios sobre libertad sindical y negociación colectiva.",
+   "url": "https://normlex.ilo.org"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  }
+ ]
+}

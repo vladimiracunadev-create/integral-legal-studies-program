@@ -24,6 +24,118 @@
 
 comprender el marco jurídico de la defensa, la jurisdicción militar y sus límites constitucionales y convencionales.
 
+## 📖 De qué trata
+
+Este módulo trata de la defensa nacional y del Derecho militar. Presenta el papel de las Fuerzas Armadas en la Constitución, la subordinación al poder civil, los estados de excepción y la justicia militar, con los estándares internacionales sobre su competencia. Revisa los delitos militares, el derecho de los conflictos armados, la disciplina, los derechos del personal uniformado y el uso de la fuerza. Sirve para entender un ámbito con reglas propias y límites claros.
+
+Este módulo estudia cómo el Derecho organiza la fuerza armada del Estado y la controla. Parte por la defensa nacional y las Fuerzas Armadas en la Constitución, y por una idea central: la subordinación al poder civil y el control civil de la defensa. Sigue con los estados de excepción constitucional y el empleo de las Fuerzas Armadas en ellos.
+
+Se estudia la jurisdicción militar, su competencia y sus límites, los estándares interamericanos sobre justicia militar y civiles, los delitos militares y el Código de Justicia Militar. Aparece el derecho de los conflictos armados aplicado a las fuerzas chilenas, la carrera militar, la disciplina y el régimen sancionatorio interno, y los derechos fundamentales del personal uniformado. Una clase trata la seguridad pública, el orden público y el uso de la fuerza, y la última, las audiencias y diligencias ante la justicia militar y la Corte Marcial.
+
+Quien termina el módulo entiende que el poder de las armas se ejerce con reglas, quién controla a quién, cuándo puede intervenir la justicia militar y cuándo no, y qué derechos conservan las personas que integran las Fuerzas Armadas. Todo se trata con rigor, sin casos reales y con verificación de fuente oficial.
+
+![Recorrido de las clases del módulo 89](../../assets/modulos/modulo-89-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo sigue al de organizaciones sin fines de lucro dentro del bloque de materias especiales y se apoya en los de derecho internacional público y penal internacional, que dieron el derecho humanitario y los estándares sobre justicia militar. También usa el derecho constitucional sobre estados de excepción y el derecho administrativo sobre organización del Estado.
+
+Da por sabidos el principio de legalidad, el debido proceso y la separación de poderes. No exige conocimientos militares.
+
+Habilita el módulo de emergencias y catástrofes, donde las Fuerzas Armadas intervienen en estados de excepción, y el de pesca y recursos del mar, por el papel de la autoridad marítima. Se estudia aquí por su carácter especial: es un régimen jurídico propio, con tribunales propios, que conviene entender frente al sistema común.
+
+## 🧰 Antes de empezar
+
+Conviene recordar los conceptos de derechos fundamentales y de estado de excepción. No se necesita experiencia militar. Se estudian reglas, no tácticas, y se evita cualquier descripción operativa.
+
+Hábitos propios: distinguir siempre entre defensa nacional, seguridad pública y orden público, porque cada una tiene autoridades y reglas distintas; y comprobar quién tiene competencia para cada decisión. Los casos son FICTICIOS y sin referencias a personas reales.
+
+Los textos y límites de la jurisdicción militar y de los estados de excepción cambian por reformas; se verifican en la fuente oficial al desarrollar la clase. No se citan números de normas ni sentencias de memoria.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1902 · Defensa nacional y Fuerzas Armadas en la Constitución** — Explica qué dice la Constitución sobre la defensa y las Fuerzas Armadas. Sirve para ubicar sus funciones y límites.
+- **1903 · Subordinación al poder civil y control civil de la defensa** — Presenta cómo la autoridad civil conduce la defensa y por qué esto importa para la democracia. Sirve para comprender los controles.
+- **1904 · Estados de excepción constitucional y empleo de las Fuerzas Armadas** — Explica cuándo y cómo se declaran estos estados y qué pueden hacer las fuerzas durante ellos. Los requisitos se verifican en la fuente oficial.
+- **1905 · Jurisdicción militar: competencia y límites** — Describe qué asuntos conoce la justicia militar y cuáles quedan fuera. Sirve para identificar qué tribunal corresponde.
+- **1906 · Estándares interamericanos sobre justicia militar y civiles** — Presenta lo que los tribunales internacionales han dicho sobre juzgar a civiles en la justicia militar. Se citan solo fuentes oficiales.
+- **1907 · Delitos militares y Código de Justicia Militar** — Explica qué conductas se consideran delitos militares y cómo se diferencian de los comunes. Se estudia sin referirse a casos reales.
+- **1908 · Derecho de los conflictos armados aplicado a las fuerzas chilenas** — Presenta las reglas del derecho internacional humanitario y cómo obligan a las fuerzas chilenas. Sirve para entender los límites en un conflicto.
+- **1909 · Carrera militar, disciplina y régimen sancionatorio interno** — Describe cómo se organiza la carrera militar y qué sanciones internas existen. Sirve para entender la disciplina y los recursos del personal.
+- **1910 · Derechos fundamentales del personal uniformado** — Explica qué derechos conserva quien viste uniforme y cuáles se restringen. Sirve para evaluar reclamos y defensas.
+- **1911 · Seguridad pública, orden público y uso de la fuerza** — Distingue la defensa nacional de la seguridad pública y explica los principios de necesidad y proporcionalidad. Se analiza con ejemplos FICTICIOS.
+- **1912 · Audiencias y diligencias ante la justicia militar y la Corte Marcial** — Explica cómo se desarrollan las audiencias en la justicia militar y ante la Corte Marcial. Se practica con un caso FICTICIO.
+- **1913 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1914 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1915 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Control civil
+
+Las Fuerzas Armadas obedecen a la autoridad civil elegida. Es como un tren que sigue las vías que otros trazan: tiene fuerza, pero no decide el rumbo.
+
+### Estado de excepción
+
+Es un régimen temporal que permite limitar ciertos derechos ante situaciones graves, con requisitos, controles y límites.
+
+### Jurisdicción militar
+
+Son los tribunales que juzgan delitos militares. Sus límites respecto a civiles y a violaciones de derechos humanos son un tema central.
+
+### Uso de la fuerza
+
+Es el empleo de medios coercitivos con reglas de necesidad, proporcionalidad y legalidad. Se aplica distinto en seguridad pública y en conflicto armado.
+
+### Derechos del personal uniformado
+
+Quienes integran las Fuerzas Armadas conservan derechos fundamentales, con las restricciones que la disciplina justifica.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Pensar que la justicia militar puede juzgar cualquier delito de un militar. | Sus límites están fijados por la ley y por estándares internacionales. |
+| Confundir defensa nacional con seguridad pública. | Son funciones distintas, con autoridades y reglas propias. |
+| Creer que en estado de excepción todo está permitido. | Hay límites, controles y derechos que no se suspenden. |
+| Suponer que el personal uniformado no tiene derechos. | Tiene derechos con restricciones justificadas. |
+| Aplicar el derecho humanitario a cualquier situación de violencia. | Se aplica a conflictos armados; otras situaciones se rigen por derechos humanos y seguridad pública. |
+| Citar normas militares sin verificar vigencia. | Se consulta la fuente oficial y se anota la fecha. |
+
+## ✅ Al terminar podrás
+
+- explicarás el papel de las Fuerzas Armadas en la Constitución
+- describirás el control civil de la defensa
+- distinguirás los estados de excepción y sus límites
+- delimitarás la competencia de la justicia militar
+- aplicarás estándares interamericanos sobre justicia militar
+- explicarás el régimen disciplinario y los derechos del personal uniformado
+- distinguirás seguridad pública, orden público y uso de la fuerza
+
+## 📚 Cómo estudiar el módulo
+
+Estudia primero el marco constitucional, luego los estados de excepción, después la justicia militar y por último el régimen del personal y el uso de la fuerza. Dibuja un esquema que muestre quién da órdenes a quién y quién controla a quién.
+
+Resuelve casos FICTICIOS de competencia: ¿conoce la justicia militar o la ordinaria? En el laboratorio adversarial revisa una respuesta de IA sobre estándares interamericanos y verifica el caso en la fuente. La evaluación aplicada pide decidir la competencia y fundamentarla. Cierra con la lista de normas y casos a verificar.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Organización de la defensa |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas militares y constitucionales |
+| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Estándares sobre justicia militar |
+| [Poder Judicial](https://www.pjud.cl) | Competencia y funcionamiento de tribunales |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Derechos y uso de la fuerza |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)

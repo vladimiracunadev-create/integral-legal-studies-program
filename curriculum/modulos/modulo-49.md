@@ -24,6 +24,114 @@
 
 Aplicar el derecho societario y contractual a la creación y financiamiento de empresas de base tecnológica.
 
+## 📖 De qué trata
+
+Aplica el Derecho a las empresas en sus primeros años: elegir vehículo, pactar entre fundadores, proteger la propiedad intelectual, levantar capital, remunerar al equipo con opciones y planear una salida.
+
+Este módulo toma el Derecho de empresa y lo pone al servicio de quienes empiezan un proyecto. Una startup tiene problemas jurídicos muy concretos y muy tempranos: qué forma legal elegir, cómo repartirse el control entre fundadores, quién es dueño de lo que se crea, cómo atraer dinero sin perder el rumbo y cómo premiar al equipo. Cada clase responde una de estas preguntas con ejemplos de empresas FICTICIAS.
+
+Se estudia la elección del vehículo jurídico, el pacto de socios y fundadores, la propiedad intelectual y la cesión de activos al emprendimiento. Luego el financiamiento: rondas, capital de riesgo, instrumentos como los convertibles y las acciones preferentes, la valorización y las cláusulas de protección del inversionista. Se agregan planes de opciones y compensación a equipos.
+
+El módulo termina con las salidas: venta de la empresa, fusión, financiamiento colectivo y otras formas de cerrar el ciclo.
+
+Es un módulo breve pero denso. Enseña a pensar en decisiones que parecen pequeñas en el primer año y pesan muchísimo cinco años después, como una cláusula de permanencia, una cesión de propiedad intelectual mal hecha o una ronda con derechos desbalanceados.
+
+![Recorrido de las clases del módulo 49](../../assets/modulos/modulo-49-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este es el módulo más corto del bloque, porque aplica lo ya estudiado. Su único prerrequisito es Sociedades y gobierno corporativo: sin conocer los tipos societarios, el pacto de socios y la emisión de acciones se vuelven abstractos.
+
+Se ubica entre Contratos comerciales y fusiones y adquisiciones, de donde toma la lógica de negociación y de salida, y Contabilidad, finanzas y peritaje económico, que enseña a leer los números que sustentan una valorización. También se relaciona con Propiedad intelectual e industrial, para proteger activos, con Banca, mercado de valores y fintech, por el financiamiento colectivo, y con Derecho del trabajo individual, por la compensación del equipo.
+
+En la ruta de abogacía para emprendedores, es el módulo de síntesis: muestra cómo se combinan muchas áreas en una empresa naciente.
+
+## 🧰 Antes de empezar
+
+No se necesita experiencia emprendiendo ni saber de finanzas avanzadas. Conviene tener claros los conceptos de acción, capital y directorio. Los números de valorización se tratan con ejemplos sencillos.
+
+Hábito útil: ante cada documento, pregunta quién cede control, quién asume riesgo y qué pasa si el proyecto falla o triunfa. Los requisitos de inversión y de oferta de valores se verifican en la fuente oficial, especialmente en la Comisión para el Mercado Financiero. Todos los casos son FICTICIOS.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1046 · Elección de vehículo jurídico para emprender** — Compara las formas jurídicas posibles para un emprendimiento y las consecuencias de elegir una u otra.
+- **1047 · Pacto de socios y fundadores** — Explica qué debe incluir un acuerdo entre fundadores, como roles, aportes y qué ocurre si uno se va.
+- **1048 · Propiedad intelectual y cesión de activos al emprendimiento** — Enseña cómo asegurar que la empresa sea dueña de lo que crea y cómo se ceden derechos de forma válida.
+- **1049 · Rondas de financiamiento y capital de riesgo** — Describe cómo se estructuran las rondas de inversión y qué papel cumplen los inversionistas.
+- **1050 · Instrumentos de inversión: convertibles y acciones preferentes** — Explica estos instrumentos, qué derechos dan y cómo se comparan.
+- **1051 · Planes de opciones y compensación a equipos** — Presenta cómo se ofrece participación a empleados y qué debe cuidarse al diseñar esos planes.
+- **1052 · Valorización y cláusulas de protección del inversionista** — Explica cómo se valora una empresa joven y qué cláusulas buscan proteger al inversionista.
+- **1053 · Salidas del emprendimiento y financiamiento colectivo** — Describe las formas de salir de una inversión y el financiamiento por muchas personas pequeñas.
+- **1054 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1055 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1056 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Elección del vehículo
+
+No todos los emprendimientos necesitan la misma forma. Cambia la responsabilidad, la facilidad para recibir inversión y la simplicidad de la administración. Elegir mal puede obligar a transformarse después.
+
+### Pacto entre fundadores
+
+Es el acuerdo que reparte propiedad, funciones y salida entre quienes crean la empresa. Cláusulas como la adquisición gradual de derechos protegen al proyecto si un fundador se va temprano.
+
+### Titularidad de lo creado
+
+Si un desarrollo FICTICIO fue creado por una persona antes de constituir la sociedad, la empresa solo será dueña si se cede formalmente. Sin cesión, el valor central puede quedar fuera.
+
+### Rondas e instrumentos de inversión
+
+Una ronda es la entrega de capital a cambio de participación o de un instrumento convertible. Cada instrumento reparte distinto el riesgo y el control.
+
+### Opciones para el equipo
+
+Permiten a quienes trabajan en el proyecto adquirir acciones a futuro. Son incentivo y retención, pero tienen reglas contractuales, laborales y tributarias que se verifican.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Pensar que un acuerdo verbal entre amigos fundadores es suficiente. | Sin pacto escrito, los conflictos de salida o de control son difíciles de resolver. |
+| Creer que la empresa es dueña automática de todo lo que sus fundadores crearon. | Se requiere cesión o contrato que lo establezca. |
+| Aceptar cualquier cláusula de inversionista por urgencia de dinero. | Derechos de protección excesivos pueden dañar futuras rondas. |
+| Confundir un instrumento convertible con un préstamo común. | Se convierte en participación bajo ciertas condiciones; su naturaleza jurídica se verifica en el contrato. |
+| Suponer que las opciones no tienen implicancias laborales o tributarias. | Su diseño debe considerar ambos regímenes. |
+| Dejar la salida para después. | Prever cómo se vende o cierra la empresa evita conflictos cuando llega el momento. |
+
+## ✅ Al terminar podrás
+
+- Podrás elegir y justificar el vehículo jurídico de un proyecto FICTICIO.
+- Podrás redactar los puntos esenciales de un pacto de fundadores.
+- Podrás explicar cómo se cede y protege la propiedad intelectual de un emprendimiento.
+- Podrás describir una ronda de financiamiento y comparar convertibles y acciones preferentes.
+- Podrás explicar planes de opciones y sus efectos.
+- Podrás analizar cláusulas de protección del inversionista y su impacto.
+- Podrás describir distintas salidas, incluyendo el financiamiento colectivo.
+
+## 📚 Cómo estudiar el módulo
+
+Haz el recorrido siguiendo la vida de una empresa FICTICIA: nacimiento, pacto, activos, primera inversión, equipo y salida. En cada etapa escribe un documento breve: acta de constitución, esquema de pacto, lista de cesiones, hoja de términos de inversión.
+
+En el laboratorio adversarial detecta errores como cláusulas contradictorias o cesiones faltantes, y cuida los sesgos de una IA que genere plantillas con aire de oficial. Después resuelve la evaluación aplicada y la integración. Verifica los requisitos en la fuente oficial antes de citar una regla.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Oferta de valores y financiamiento colectivo. |
+| [Instituto Nacional de Propiedad Industrial](https://www.inapi.cl) | Registro de marcas y patentes del emprendimiento. |
+| [Servicio de Impuestos Internos](https://www.sii.cl) | Inicio de actividades y tributación de empresas nuevas. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque E](../bloques/E/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 47 · Sociedades y gobierno corporativo](modulo-47.md)

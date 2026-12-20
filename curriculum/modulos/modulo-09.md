@@ -24,6 +24,116 @@
 
 comprender el concepto, la supremacía y la estructura de la Constitución chilena y sus bases institucionales.
 
+## 📖 De qué trata
+
+Recorre qué es una Constitución, quién la crea y la reforma, cómo se interpreta y cuáles son las bases del Estado chileno: dignidad, juridicidad, forma de Estado, soberanía, nacionalidad y ciudadanía. Sirve como cimiento de todo el Derecho público, porque define los principios con que se leerán los demás módulos.
+
+Este módulo explica qué es una Constitución y por qué es la norma que sostiene todas las demás. Parte con el concepto y las clases de Constitución (escrita o no, rígida o flexible, y sus contenidos típicos) y con la idea de supremacía constitucional y fuerza normativa: la Constitución no es una declaración de buenas intenciones, es una norma que obliga.
+
+Después revisa el proceso constituyente reciente y sus lecciones, tratado con cautela y sin tomar partido, para entender qué se discutió y qué dejó como aprendizaje. Con ese contexto se entra a las bases de la institucionalidad: los principios que organizan al Estado de Chile, la dignidad de la persona y el servicio del Estado a ella, la forma de Estado unitario y la descentralización.
+
+El módulo cierra con la nacionalidad y la ciudadanía: cómo se adquiere y se pierde, y qué derechos políticos conlleva. Le sirve a quien quiere comprender el marco general antes de estudiar derechos, tribunales o administración, y a quien debe leer una norma constitucional con rigor, sin confundir lo que dice con lo que se comenta en la prensa.
+
+![Recorrido de las clases del módulo 09](../../assets/modulos/modulo-09-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Se coloca al comienzo del bloque de Derecho público porque casi todo lo que sigue cuelga de este módulo. Necesita lo visto en Introducción al Derecho (fuentes y jerarquía) e Historia del Derecho (historia constitucional) para entender por qué la Constitución ocupa la cima.
+
+Habilita de manera directa a Derechos fundamentales y garantías constitucionales, a Justicia constitucional y Tribunal Constitucional, y a Orgánica del Estado, poderes, Congreso y proceso legislativo. Sin las bases institucionales ni la idea de supremacía, esos módulos serían un catálogo de reglas sin hilo conductor.
+
+## 🧰 Antes de empezar
+
+No se exige conocimiento previo de política. Conviene separar con cuidado el estudio jurídico de las preferencias políticas: el módulo explica cómo funciona la institucionalidad, no qué sería mejor. Cuando se mencione el proceso constituyente reciente, se trata de forma descriptiva y con fuentes oficiales.
+
+Lee las normas constitucionales en su texto vigente y anota la fecha de consulta; el módulo no las cita de memoria. Ten a mano la jerarquía de fuentes del primer módulo y un cuaderno para esquematizar quién hace qué en el Estado.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0123 · Concepto y clases de Constitución** — Define qué es una Constitución y presenta sus clases, como escrita o flexible, para que sepas con qué criterios se la describe y se la compara.
+- **0124 · Poder constituyente originario y derivado** — Enseña la diferencia entre el poder que crea una Constitución y el que la reforma, y por qué ese origen importa para su legitimidad.
+- **0125 · Supremacía constitucional y fuerza normativa** — Explica por qué la Constitución está sobre las demás normas y obliga a jueces y autoridades, y qué significa que tenga fuerza normativa directa.
+- **0126 · Historia constitucional de Chile** — Recorre las principales etapas constitucionales de Chile para entender de dónde viene el texto actual y por qué se discute tanto.
+- **0127 · Proceso constituyente reciente y sus lecciones** — Revisa el proceso constituyente reciente de forma neutral y extrae lecciones sobre cómo se diseña, se debate y se vota una Constitución.
+- **0128 · Interpretación constitucional y sus métodos** — Compara los métodos para interpretar la Constitución y enseña a usarlos al analizar un problema concreto, con ejemplos FICTICIO.
+- **0129 · Bases de la institucionalidad** — Explica las bases de la institucionalidad que fija el texto constitucional, como los principios que ordenan al Estado y sus fines.
+- **0130 · Principio de subsidiariedad y Estado social: modelos y debates** — Presenta de forma neutral los modelos y debates sobre el rol del Estado, entre subsidiariedad y Estado social, para que puedas razonar cada posición.
+- **0131 · Dignidad de la persona y servicio del Estado** — Explica la dignidad de la persona como punto de partida y el mandato de que el Estado esté al servicio de las personas.
+- **0132 · Estado de Derecho y principio de juridicidad** — Enseña que las autoridades deben actuar dentro de su competencia y con las formas legales, y cómo se aplica la juridicidad en casos cotidianos.
+- **0133 · Forma de Estado unitario y descentralización** — Compara el Estado unitario con otras formas, explica la descentralización y muestra cómo se reparte el poder entre lo nacional y lo regional.
+- **0134 · Soberanía, nacionalidad y ciudadanía** — Distingue soberanía, nacionalidad y ciudadanía, que suelen confundirse, y explica quién tiene cada condición y qué derechos conlleva.
+- **0135 · Adquisición y pérdida de la nacionalidad: acción de reclamación** — Enseña cómo se adquiere y se pierde la nacionalidad y cómo funciona la acción para reclamar cuando se la desconoce.
+- **0136 · Reforma constitucional y sus límites** — Explica cómo y por qué se reforma la Constitución y qué límites tiene ese cambio, para distinguir una reforma válida de una que no lo es.
+- **0137 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0138 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0139 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Supremacía constitucional
+
+Significa que ninguna norma, ley o acto del Estado puede contradecir la Constitución. Es como la regla principal de un juego FICTICIO: todas las demás reglas deben ajustarse a ella.
+
+### Fuerza normativa
+
+La Constitución obliga por sí misma, no depende de una ley que la desarrolle. Sus mandatos pueden invocarse y exigirse ante los tribunales según los mecanismos que ella establece.
+
+### Bases de la institucionalidad
+
+Son los principios iniciales del orden estatal: la dignidad de la persona, el servicio del Estado a ella, la familia como núcleo, la soberanía y la legalidad. Funcionan como cimientos para interpretar el resto.
+
+### Estado unitario y descentralización
+
+En un Estado unitario hay un solo centro de poder político, pero puede traspasar funciones a regiones y municipios. Piensa en una empresa FICTICIA con sucursales que deciden ciertas cosas, pero bajo una misma dirección.
+
+### Nacionalidad y ciudadanía
+
+La nacionalidad es el vínculo jurídico con el Estado; la ciudadanía es la capacidad de ejercer derechos políticos. No son lo mismo, y pueden adquirirse y perderse por causas distintas.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Pensar que la Constitución es solo política | Es una norma jurídica con fuerza obligatoria que se aplica en tribunales. |
+| Confundir nacionalidad con ciudadanía | La primera es el vínculo con el Estado; la segunda habilita para votar y ser elegido. Se rigen por reglas distintas. |
+| Creer que Estado unitario es lo mismo que centralismo total | Un Estado unitario puede descentralizar funciones y recursos; lo que mantiene es una sola soberanía. |
+| Opinar sobre el proceso constituyente sin fuentes | Debe estudiarse con documentos oficiales, no con impresiones. |
+| Leer los principios como simples adornos | Las bases de la institucionalidad orientan la interpretación del resto del texto. |
+| Citar un artículo de memoria | Se verifica en la fuente oficial vigente, con fecha de consulta. |
+
+## ✅ Al terminar podrás
+
+- Definirás Constitución y distinguirás sus clases principales.
+- Explicarás la supremacía constitucional y la fuerza normativa con un ejemplo.
+- Describirás con neutralidad el proceso constituyente reciente y qué lecciones dejó.
+- Identificarás las bases de la institucionalidad y su función interpretativa.
+- Distinguirás Estado unitario, descentralización y desconcentración.
+- Diferenciarás nacionalidad y ciudadanía y sus formas de adquisición y pérdida.
+
+## 📚 Cómo estudiar el módulo
+
+Haz un esquema de una página con el Estado de Chile: principios, forma de Estado, poderes y nacionalidad. Complétalo clase por clase. Luego lee, en el texto vigente de la Constitución, el capítulo de bases y el de nacionalidad y ciudadanía; subraya los verbos (obliga, garantiza, reconoce) y anota su significado.
+
+Practica con dos ejercicios FICTICIOS: una ley inventada que contradice una regla básica (¿qué ocurre?) y un caso de nacionalidad de una persona imaginaria. Usa el laboratorio para repetirlos y la evaluación de cierre para comprobar que explicas la supremacía y distingues nacionalidad y ciudadanía. Verifica siempre el texto oficial en la Biblioteca del Congreso.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de la Constitución y de sus reformas. |
+| [Senado de la República](https://www.senado.cl) | Información oficial del Congreso y de los procesos constitucionales. |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Documentos de la Cámara sobre reformas constitucionales. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Jurisprudencia sobre supremacía y fuerza normativa. |
+| [Servicio Electoral](https://www.servel.cl) | Información oficial sobre ciudadanía y derechos políticos. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque B](../bloques/B/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

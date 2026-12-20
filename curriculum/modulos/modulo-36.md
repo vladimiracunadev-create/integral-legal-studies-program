@@ -24,6 +24,123 @@
 
 Conocer las facultades policiales y la metodología de investigación criminal bajo control judicial.
 
+## 📖 De qué trata
+
+Estudia el trabajo de Carabineros y de la Policía de Investigaciones y cómo se conduce una investigación: controles, registros, interceptaciones, técnicas de entrevista y control de legalidad. Incluye responsabilidad policial y derechos humanos. Sirve para distinguir diligencias válidas de las que pueden anularse.
+
+Antes de llegar a un tribunal, casi toda causa penal pasa por manos de la policía. Este módulo estudia a Carabineros y a la Policía de Investigaciones: cómo se organizan, qué pueden hacer por su cuenta y qué solo pueden hacer con instrucciones de la fiscalía o con autorización de un juez. El hilo conductor es simple: cada diligencia tiene un límite, y ese límite protege derechos.
+
+La primera parte recorre las diligencias que se ven en la calle y en los domicilios: control de identidad, registro, incautación, entrada y registro en lugares cerrados. Luego pasa a técnicas más intrusivas, como la interceptación de comunicaciones, el agente encubierto, la entrega vigilada y el uso de informantes, donde la autorización judicial y el control posterior son esenciales.
+
+La segunda parte baja a la metodología de investigación: entrevista e interrogatorio, análisis criminal, hipótesis, planificación y coordinación con el fiscal. Se explica cómo se conduce una investigación sin caer en sesgos de confirmación y cómo se registra lo hecho.
+
+La tercera parte trata de responsabilidad: control de legalidad, uso de la fuerza, control interno y externo, violaciones de derechos humanos, tortura y apremios ilegítimos, y condiciones de la sala de entrevista. Todo con ejemplos FICTICIOS.
+
+![Recorrido de las clases del módulo 36](../../assets/modulos/modulo-36-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+El módulo se ubica después de Proceso penal: etapas y garantías porque presupone el mapa del procedimiento: sin saber qué es el control de detención o la audiencia de exclusión de prueba, no se entiende por qué un registro mal hecho puede costar una causa. Es el primero del bloque dedicado a la investigación.
+
+Habilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas; y a Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital. Se vincula con el módulo de Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.
+
+En la ruta de derechos humanos, sirve como puente entre el estudio de las garantías y el control del uso de la fuerza.
+
+## 🧰 Antes de empezar
+
+Conviene conocer el esquema del proceso penal y tener una idea de la diferencia entre actuaciones autónomas de la policía y actuaciones bajo instrucción. No se requiere formación policial ni conocimientos técnicos de criminalística.
+
+Un hábito útil es leer cada diligencia con tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si no puedes responder las tres, falta información. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0752 · Carabineros y Policía de Investigaciones: organización y funciones** — Presenta la organización y funciones de Carabineros y de la Policía de Investigaciones.
+- **0753 · Control de identidad y sus límites** — Explica el control de identidad y sus límites. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
+- **0754 · Actuaciones policiales autónomas y bajo instrucción** — Distingue las actuaciones policiales autónomas de las realizadas bajo instrucción del fiscal.
+- **0755 · Registro, incautación e instrucciones generales** — Estudia el registro, la incautación y las instrucciones generales.
+- **0756 · Entrada y registro en lugares cerrados** — Explica la entrada y el registro en lugares cerrados y sus requisitos.
+- **0757 · Interceptación de comunicaciones y autorización judicial** — Presenta la interceptación de comunicaciones y por qué exige autorización judicial.
+- **0758 · Agente encubierto y entrega vigilada** — Estudia el agente encubierto y la entrega vigilada y sus controles.
+- **0759 · Informantes y fuentes de información** — Explica el rol de los informantes y las fuentes de información en la investigación.
+- **0760 · Técnicas de entrevista e interrogatorio** — Presenta las técnicas de entrevista e interrogatorio y sus límites legales.
+- **0761 · Análisis criminal y hipótesis de investigación** — Introduce el análisis criminal y la formulación de hipótesis de investigación.
+- **0762 · Planificación de la investigación y coordinación con el fiscal** — Explica la planificación de la investigación y la coordinación con el fiscal.
+- **0763 · Control de legalidad de las diligencias policiales** — Estudia el control de legalidad de las diligencias policiales.
+- **0764 · Responsabilidad de las policías: uso de la fuerza, control interno y control externo** — Analiza la responsabilidad de las policías: uso de la fuerza, control interno y control externo.
+- **0765 · Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación** — Estudia las violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación.
+- **0766 · Tortura y apremios ilegítimos: tipificación, investigación y prueba** — Explica la tortura y los apremios ilegítimos: su tipificación, su investigación y su prueba.
+- **0767 · Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor** — Estudia las condiciones del espacio de entrevista e interrogatorio, el registro de la declaración y la presencia del defensor.
+- **0768 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0769 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0770 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Autónomo, bajo instrucción o con autorización judicial
+
+Las diligencias se ordenan en tres niveles. Algunas la policía puede hacerlas por sí misma, otras requieren instrucción del fiscal y otras exigen la autorización de un juez de garantía. Es como una puerta con tres cerraduras: cuanto más intrusiva la medida, más llaves hacen falta.
+
+### Control de identidad y sus límites
+
+Pedir a una persona que se identifique afecta su libertad personal. Por eso el módulo explica cuándo procede y cuáles son los límites. En un caso FICTICIO, una patrulla que detiene a alguien solo por su aspecto choca con las garantías.
+
+### Técnicas especiales de investigación
+
+Agente encubierto, entrega vigilada, interceptación y uso de informantes sirven para casos graves, pero invaden la intimidad y por eso se someten a control judicial y a reglas estrictas. La regla es excepcionalidad, proporcionalidad y registro.
+
+### Hipótesis y sesgo de confirmación
+
+Una buena investigación formula hipótesis alternativas y busca refutarlas. El sesgo de confirmación ocurre cuando solo se buscan datos que apoyan la primera idea. Analizar un caso FICTICIO con varias hipótesis ayuda a evitarlo.
+
+### Control de legalidad y responsabilidad
+
+Si una diligencia vulnera derechos, el proceso puede excluir la prueba obtenida y el funcionario puede enfrentar responsabilidad administrativa o penal. Entre los casos más graves están la tortura y los apremios ilegítimos, que tienen un tratamiento específico.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que la policía puede registrar cualquier lugar si sospecha de un delito. | Los registros en lugares cerrados exigen reglas específicas y, según el caso, autorización judicial. |
+| Pensar que una confesión obtenida en una sala de interrogatorio siempre vale. | Su valor depende de que se hayan respetado el derecho a defensa, el silencio y las condiciones de la sala. |
+| Confundir informante con agente encubierto. | Son figuras distintas, con regímenes y controles diferentes. |
+| Suponer que la fiscalía no dirige la investigación policial. | La policía actúa bajo la dirección del Ministerio Público, salvo actuaciones autónomas legalmente previstas. |
+| Dar por cierto el contenido de un protocolo policial sin comprobar su fuente. | Los protocolos se citan desde la fuente oficial de la institución, con fecha y vigencia. |
+| Considerar el uso de la fuerza como un tema solo operativo. | Es un tema jurídico y de derechos humanos, con control interno y externo. |
+
+## ✅ Al terminar podrás
+
+- Podrás distinguir las actuaciones policiales autónomas, bajo instrucción y con autorización judicial.
+- Podrás explicar los límites del control de identidad y del registro de lugares cerrados en un caso FICTICIO.
+- Podrás describir las técnicas especiales de investigación y sus controles.
+- Podrás plantear hipótesis alternativas y reconocer el sesgo de confirmación en una investigación.
+- Podrás evaluar si una diligencia policial cumple con el control de legalidad.
+- Podrás identificar los mecanismos de responsabilidad por uso de la fuerza, tortura y apremios ilegítimos.
+- Podrás describir las condiciones adecuadas de una sala de entrevista y el registro de la declaración.
+
+## 📚 Cómo estudiar el módulo
+
+Ordena el estudio así: primero las instituciones, luego las diligencias en la calle y en lugares cerrados, después las técnicas especiales, a continuación la metodología de la investigación y, por último, la responsabilidad. Para cada diligencia, completa una ficha con quién ordena, qué derecho afecta, qué control existe y qué pasa si se hace mal.
+
+Usa el laboratorio adversarial para discutir casos FICTICIOS con diligencias dudosas y revisa los sesgos que aparecen al resumirlas con IA. Resuelve después la evaluación aplicada y la integración. Antes de cerrar, verifica en la fuente oficial las reglas concretas que hayas anotado como pendientes.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Instrucciones y criterios de la fiscalía sobre investigación y coordinación con policías. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes y estándares sobre uso de la fuerza, tortura y derechos de las personas detenidas. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares internacionales sobre tortura y uso de la fuerza. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 33 · Proceso penal: etapas y garantías](modulo-33.md)

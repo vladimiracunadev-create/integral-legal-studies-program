@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo trata de qué hacer cuando un derecho laboral no se respeta y de cómo se protege a quien trabaja frente a riesgos de la vida. La primera parte estudia la justicia laboral: tribunales y principios, el procedimiento de aplicación general, el monitorio, la tutela de derechos fundamentales, la prueba y los recursos, incluido el de unificación de jurisprudencia. Se detiene en las audiencias: preparatoria, de conciliación y de juicio, y en la audiencia única del monitorio.\n\nLa segunda parte baja a la práctica extrajudicial: cobranza laboral y previsional, el rol de la Dirección del Trabajo, la visita inspectiva, los descargos, el comparendo y la mediación en la Inspección del Trabajo, y la tutela en la práctica con indicios y medidas cautelares.\n\nLa tercera parte entra a la seguridad social. Explica sus principios y estructura, el sistema de pensiones, el seguro de cesantía, la salud y las licencias médicas, los accidentes del trabajo y enfermedades profesionales, y la prevención de riesgos con la responsabilidad civil del empleador. La previsión social se profundiza en un módulo posterior.\n\nEl lector aprende a elegir la vía correcta para un problema FICTICIO y a seguir las audiencias paso a paso.",
+ "por_que_aqui": "Este módulo requiere Procesal civil: teoría general y juicio ordinario y Derecho del trabajo individual. Del primero toma la lógica del proceso, de las partes y de los recursos; del segundo, los derechos que se reclaman. Por eso viene después de ambos y antes de la previsión social avanzada.\n\nSe conecta con Derecho colectivo del trabajo, porque las prácticas antisindicales tienen su propio procedimiento; con Previsión social y sistema de pensiones, que desarrolla en profundidad lo que aquí se presenta como panorama; y con Salud, farmacia, bioética y responsabilidad médica, por las licencias y la protección de la salud. También prepara la clínica jurídica y el proyecto final, donde se simulan audiencias laborales.\n\nEn la ruta laboral es el módulo que lleva el derecho al reclamo y a la protección social.",
+ "antes_de_empezar": "Conviene saber qué es una demanda, una contestación y una prueba, de modo general. No se necesitan conocimientos de actuaría ni de medicina laboral. Se aprende el funcionamiento del sistema y las vías de reclamo.\n\nHábito útil: para cada procedimiento, escribe quién lo inicia, ante quién, con qué plazo, qué audiencia sigue y qué recursos proceden; marca como pendiente cualquier plazo exacto y verifícalo en la norma vigente y en el sitio oficial. Los casos son FICTICIOS.",
+ "conceptos_clave": [
+  {
+   "titulo": "Principios del proceso laboral",
+   "texto": "Oralidad, inmediación, concentración, celeridad y apoyo a la parte más débil. Se parece a una conversación guiada por el juez: poco papel y mucho debate en audiencia."
+  },
+  {
+   "titulo": "Procedimiento monitorio y de aplicación general",
+   "texto": "El monitorio es una vía más corta para reclamos de menor cuantía; el general es la vía ordinaria. Elegir mal el procedimiento puede costar tiempo o la causa."
+  },
+  {
+   "titulo": "Tutela de derechos fundamentales",
+   "texto": "Protege los derechos del trabajador dentro de la empresa, como la intimidad o la no discriminación. Basta aportar indicios para que el empleador deba explicar su conducta."
+  },
+  {
+   "titulo": "Seguridad social",
+   "texto": "Es el sistema que protege frente a vejez, enfermedad, cesantía y accidentes. Sus componentes se apoyan en cotizaciones, aportes y en el Estado; un trabajador FICTICIO ve cada uno en su liquidación y en sus beneficios."
+  },
+  {
+   "titulo": "Accidente del trabajo y responsabilidad",
+   "texto": "Un accidente de trabajo activa un seguro y, además, puede generar responsabilidad civil del empleador. Son dos vías distintas que pueden coexistir."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Pensar que toda demanda laboral va por el mismo procedimiento.",
+   "correccion": "Según el tipo de reclamo se elige monitorio, general o tutela."
+  },
+  {
+   "error": "Creer que el comparendo en la Inspección del Trabajo es un juicio.",
+   "correccion": "Es una instancia administrativa de conciliación, con efectos propios."
+  },
+  {
+   "error": "Confundir la licencia médica con el subsidio que la sigue.",
+   "correccion": "La licencia es el reposo autorizado; el subsidio es el pago asociado."
+  },
+  {
+   "error": "Asumir que la cobranza previsional solo es un trámite administrativo.",
+   "correccion": "Tiene fases extrajudiciales y judiciales con audiencias."
+  },
+  {
+   "error": "Suponer que el seguro por accidente excluye cualquier responsabilidad del empleador.",
+   "correccion": "Pueden coexistir según los hechos y la culpa."
+  },
+  {
+   "error": "Olvidar el recurso de unificación de jurisprudencia.",
+   "correccion": "Es un recurso especial que tiene requisitos y finalidad propios."
+  }
+ ],
+ "al_terminar": [
+  "Podrás elegir el procedimiento laboral adecuado para un caso FICTICIO.",
+  "Podrás seguir las audiencias de preparación, conciliación y juicio.",
+  "Podrás explicar la tutela de derechos fundamentales y el valor de los indicios.",
+  "Podrás describir la visita inspectiva, el descargo y el comparendo ante la Inspección.",
+  "Podrás explicar la estructura del sistema de pensiones, del seguro de cesantía y de las licencias.",
+  "Podrás distinguir el seguro de accidentes del trabajo de la responsabilidad civil del empleador.",
+  "Podrás reconocer la función del recurso de unificación de jurisprudencia."
+ ],
+ "como_estudiar": "Divide el estudio en dos partes: reclamo y protección social. En la primera, arma un diagrama de flujo de cada procedimiento con sus audiencias. En la segunda, haz un cuadro comparativo de cada seguro: cobertura, quién cotiza, quién paga y qué reclamo existe.\n\nEn el laboratorio adversarial, revisa errores típicos como elegir mal la vía o mezclar seguros, y comprueba lo que una IA te resume sobre pensiones contra la fuente oficial. Resuelve la evaluación aplicada y la integración, y verifica plazos y montos en el sitio de cada organismo.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Dirección del Trabajo",
+   "descripcion": "Fiscalización, comparendos y mediación laboral.",
+   "url": "https://www.dt.gob.cl"
+  },
+  {
+   "nombre": "Superintendencia de Seguridad Social",
+   "descripcion": "Accidentes del trabajo, licencias y seguro laboral.",
+   "url": "https://www.suseso.cl"
+  },
+  {
+   "nombre": "Superintendencia de Pensiones",
+   "descripcion": "Sistema de pensiones y seguro de cesantía.",
+   "url": "https://www.spensiones.cl"
+  }
+ ]
+}

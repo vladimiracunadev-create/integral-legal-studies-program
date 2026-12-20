@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo enseña a pensar con números cuando se discute la prueba. Parte por la probabilidad básica, con eventos, espacio muestral y reglas, y sigue con la probabilidad condicional y la independencia. El eje es el teorema de Bayes aplicado a la prueba: cómo debe cambiar una creencia cuando aparece nueva evidencia, y por qué las tasas base importan.\n\nA partir de ahí se estudian errores de razonamiento muy frecuentes: la falacia del fiscal y la de la defensa, y otras falacias probabilísticas. Luego se pasa a la prueba científica: evidencia de ADN y probabilidad de coincidencia, estadística forense de huellas, balística y cotejos, y valor probatorio de las pruebas científicas. La última parte trata de leer datos: estudios, muestreo y sesgos de selección, correlación y causalidad, variables de confusión, visualización crítica de gráficos engañosos, estadísticas oficiales y datos judiciales abiertos.\n\nLos ejemplos usan números inventados y casos FICTICIOS. El objetivo no es calcular como estadístico, sino evitar que se confunda una probabilidad con otra, y entender el alcance real de un informe pericial. Quien lo termina puede preguntar al perito lo que importa y detectar un gráfico o una cifra que engañan.",
+ "por_que_aqui": "Este módulo sigue al de sociología jurídica, con el que comparte métodos, y se apoya en el de teoría y estrategia de la prueba, que enseñó qué es una prueba y cómo se valora. Aquí se agrega el lenguaje cuantitativo con que se discuten pericias de ADN, huellas y estadísticas.\n\nDa por sabidas las nociones de prueba pericial, estándar de prueba y sesgos cognitivos. Exige aritmética básica y la voluntad de leer ejemplos con calma.\n\nHabilita el módulo de emergencias y de persuasión, que en parte usan cifras, y sirve de refuerzo a los módulos de casos históricos y de ciencia dudosa. Por su carácter transversal, entrega un conjunto de herramientas que se pueden usar en cualquier materia que se apoye en datos.",
+ "antes_de_empezar": "No se necesita saber estadística. Basta con aritmética y paciencia. Los ejemplos se hacen con tablas de frecuencias, por ejemplo 'de cada mil personas', que es la forma más clara de entender un cálculo probabilístico.\n\nHábitos propios: escribe siempre la pregunta exacta antes de calcular, por ejemplo, '¿cuál es la probabilidad de que sea culpable dado que coincide?' y no '¿cuál es la probabilidad de que coincida?'. Dibuja la tabla de frecuencias. Revisa qué datos faltan.\n\nTodas las cifras de ejemplo son FICTICIAS. Cuando se mencionen estadísticas oficiales reales, se verifican en la fuente. La IA puede equivocarse en cálculos; se verifica a mano.",
+ "conceptos_clave": [
+  {
+   "titulo": "Probabilidad condicional",
+   "texto": "Es la probabilidad de un evento sabiendo que ocurrió otro. Ejemplo FICTICIO: la probabilidad de que una prueba dé positivo si la persona tiene la condición, no es la misma que la de tener la condición si la prueba da positivo."
+  },
+  {
+   "titulo": "Tasa base",
+   "texto": "Es la frecuencia del fenómeno en la población. Ignorarla lleva a sobrestimar la fuerza de un indicio."
+  },
+  {
+   "titulo": "Falacia del fiscal",
+   "texto": "Es confundir la probabilidad de la coincidencia con la probabilidad de culpabilidad. Es un error de lógica que puede distorsionar un juicio."
+  },
+  {
+   "titulo": "Sesgo de selección",
+   "texto": "Ocurre cuando los datos no representan a la población, por cómo se eligieron."
+  },
+  {
+   "titulo": "Variable de confusión",
+   "texto": "Es un factor que afecta a dos fenómenos y crea la apariencia de una relación entre ellos."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir la probabilidad de la evidencia con la probabilidad de la hipótesis.",
+   "correccion": "Son preguntas distintas; el teorema de Bayes las conecta."
+  },
+  {
+   "error": "Olvidar la tasa base.",
+   "correccion": "Una prueba muy precisa en una población con pocos casos igual produce muchos falsos positivos."
+  },
+  {
+   "error": "Interpretar 'una en un millón' como certeza.",
+   "correccion": "Se considera cuántas personas podrían coincidir y cómo se obtuvo la cifra."
+  },
+  {
+   "error": "Concluir causalidad a partir de correlación.",
+   "correccion": "Se buscan variables de confusión y diseños que permitan inferir causa."
+  },
+  {
+   "error": "Aceptar un gráfico sin mirar los ejes.",
+   "correccion": "Un eje truncado o una escala engañosa distorsiona la lectura."
+  },
+  {
+   "error": "Creer que una prueba científica es infalible.",
+   "correccion": "Tienen error, límites y dependen del método y del perito."
+  }
+ ],
+ "al_terminar": [
+  "calcularás probabilidades simples con tablas de frecuencias",
+  "aplicarás el teorema de Bayes a un ejemplo de prueba",
+  "identificarás la falacia del fiscal y la de la defensa",
+  "interpretarás una coincidencia de ADN y sus límites",
+  "evaluarás el valor probatorio de una prueba científica",
+  "reconocerás sesgos de muestreo y de confusión",
+  "leerás gráficos y estadísticas oficiales con ojo crítico"
+ ],
+ "como_estudiar": "Haz el módulo con lápiz y papel. Para cada concepto, resuelve dos ejercicios con tablas de frecuencias naturales, 'sobre mil casos'. Primero entiende con números pequeños y luego pasa a porcentajes.\n\nEn el laboratorio adversarial, pide a una IA un cálculo bayesiano y verifícalo a mano; anota si falla. La evaluación aplicada plantea un caso FICTICIO con ADN y pide al estudiante explicar a un juez qué significa la cifra. Cierra con una lista de preguntas para cualquier perito.",
+ "fuentes": [
+  {
+   "nombre": "Instituto Nacional de Estadísticas",
+   "descripcion": "Estadísticas oficiales y métodos",
+   "url": "https://www.ine.gob.cl"
+  },
+  {
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Peritajes de ADN y ciencias forenses",
+   "url": "https://www.sml.gob.cl"
+  },
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Datos judiciales abiertos",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio Público",
+   "descripcion": "Información de investigación penal",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Textos normativos sobre prueba",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

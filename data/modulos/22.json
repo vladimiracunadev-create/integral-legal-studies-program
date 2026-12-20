@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo estudia la relación más directa entre una persona y una cosa. Parte con la distinción entre derechos reales y personales: unos recaen sobre una cosa y se pueden hacer valer frente a todos, los otros se dirigen contra una persona determinada. Sigue con la posesión: qué es poseer, la diferencia entre posesión regular e irregular y las acciones posesorias que la protegen.\n\nLuego se estudia el derecho de propiedad y sus atributos (usar, gozar y disponer), y las formas de adquirirla: ocupación, accesión, tradición, sucesión y prescripción adquisitiva. Se revisan los otros derechos reales sobre cosa propia o ajena, como la copropiedad o comunidad, las servidumbres, el usufructo y la propiedad fiduciaria.\n\nEl módulo ayuda a responder preguntas muy concretas: ¿quién es dueño?, ¿qué derechos tiene quien arrienda, usa o simplemente ocupa?, ¿qué ocurre si dos personas comparten una cosa? Es útil para quien compra, vende, hereda o tiene conflictos sobre inmuebles.",
+ "por_que_aqui": "Se apoya en Personas y bienes: las categorías de bienes allí vistas se usan aquí a cada paso. Requiere además nociones de Acto jurídico (la tradición es un acto) y de Obligaciones.\n\nHabilita Sucesiones y patrimonio, porque la herencia transmite derechos reales; el Derecho inmobiliario y notarial y registral, donde las inscripciones tienen un papel central; y los módulos de garantías y de procesos de ejecución. Por eso se ubica entre las materias civiles sustantivas, después de la teoría general y antes de las sucesiones.",
+ "antes_de_empezar": "No necesitas ser dueño de un inmueble. Piensa en situaciones sencillas: una casa heredada entre hermanos, un vecino que usa un camino, alguien que lleva años en un terreno. Cada una ilustra un tema del módulo.\n\nCuida el uso de las palabras: propietario, poseedor y mero tenedor no son lo mismo. Las normas y los requisitos exactos (por ejemplo, plazos de prescripción) se verifican en la fuente oficial al desarrollar cada clase. Los ejemplos son FICTICIOS.",
+ "conceptos_clave": [
+  {
+   "titulo": "Derecho real y derecho personal",
+   "texto": "El real se tiene sobre una cosa, como una propiedad; el personal se exige a una persona, como una deuda. El primero se puede oponer a todos; el segundo, solo al deudor."
+  },
+  {
+   "titulo": "Posesión",
+   "texto": "Es tener una cosa con ánimo de señor y dueño. Puede ser regular o irregular según cómo se adquirió, y tiene protección propia mediante acciones posesorias."
+  },
+  {
+   "titulo": "Tradición",
+   "texto": "Es el modo de transferir el dominio tras un título, como una compraventa. En inmuebles se hace mediante inscripción en el registro."
+  },
+  {
+   "titulo": "Prescripción adquisitiva",
+   "texto": "Permite adquirir una cosa por poseerla durante cierto tiempo con ciertos requisitos. Es la forma en que la posesión prolongada se transforma en propiedad."
+  },
+  {
+   "titulo": "Comunidad y servidumbre",
+   "texto": "La comunidad es la propiedad compartida entre varios; la servidumbre es una carga sobre un predio a favor de otro. Piensa en un camino FICTICIO que cruza el terreno de un vecino."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir posesión con tenencia",
+   "correccion": "El mero tenedor reconoce dominio ajeno; el poseedor se comporta como dueño."
+  },
+  {
+   "error": "Creer que la posesión siempre produce propiedad",
+   "correccion": "Se exige tiempo y otros requisitos."
+  },
+  {
+   "error": "Pensar que la compraventa transfiere el dominio por sí sola",
+   "correccion": "Además se necesita tradición."
+  },
+  {
+   "error": "Olvidar la inscripción en inmuebles",
+   "correccion": "En ellos el registro tiene un papel central."
+  },
+  {
+   "error": "Ignorar los derechos de los demás comuneros",
+   "correccion": "En una comunidad hay reglas para el uso y la partición."
+  },
+  {
+   "error": "Afirmar plazos sin fuente",
+   "correccion": "Se verifican en la fuente oficial vigente."
+  }
+ ],
+ "al_terminar": [
+  "Distinguirás derechos reales de derechos personales.",
+  "Diferenciarás posesión regular, irregular y mera tenencia.",
+  "Identificarás las acciones posesorias y cuándo se usan.",
+  "Explicarás los modos de adquirir el dominio.",
+  "Describirás la prescripción adquisitiva y sus requisitos.",
+  "Resolverás un caso de comunidad o servidumbre."
+ ],
+ "como_estudiar": "Empieza con un mapa de relaciones entre personas y cosas: dueño, poseedor, usufructuario, comunero, arrendatario, mero tenedor. Dibuja flechas para mostrar qué derecho tiene cada uno y qué puede oponer.\n\nLuego resuelve casos FICTICIOS: la herencia de una casa entre dos hermanos, un camino que cruza un terreno, un ocupante que cuida un predio por veinte años. Para cada uno determina el derecho real en juego. Usa el laboratorio para ejercicios guiados y la evaluación de cierre para comprobar que distingues las figuras. Consulta las normas en la fuente oficial.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Civil y reglas sobre propiedad con texto actualizado.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Aplicación judicial de acciones posesorias y reales.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Información institucional sobre justicia civil.",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de normas.",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  },
+  {
+   "nombre": "Servicio de Registro Civil e Identificación",
+   "descripcion": "Registros relacionados con el estado civil, útil para herencias y titularidad.",
+   "url": "https://www.registrocivil.cl"
+  }
+ ]
+}

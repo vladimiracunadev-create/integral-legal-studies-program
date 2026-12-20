@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo trata de dos protecciones que cuidan el mercado desde lados distintos. La primera es la libre competencia: que las empresas compitan de manera justa para que los precios sean razonables y haya innovación. Estudia el bien jurídico y los principios, el mercado relevante y el poder de mercado, la colusión y los carteles, el abuso de posición dominante, las prácticas verticales, el control de operaciones de concentración, la Fiscalía Nacional Económica, el Tribunal de Defensa de la Libre Competencia y la delación compensada.\n\nLa segunda es la protección de las personas consumidoras. Estudia el ámbito de la ley, los derechos básicos, los contratos de adhesión, las cláusulas abusivas, la publicidad engañosa, los deberes de información, la garantía legal, el derecho de retracto, el Servicio Nacional del Consumidor, las acciones colectivas, el comercio electrónico, la protección de datos del consumidor y el procedimiento ante los juzgados de policía local.\n\nSe muestra cómo una misma conducta, como un acuerdo de precios, daña a la vez al mercado y a las personas, y cómo cada sistema ofrece vías distintas. Todo con casos FICTICIOS: un acuerdo entre farmacias inventadas, una promoción engañosa, un contrato abusivo.",
+ "por_que_aqui": "El módulo requiere Obligaciones y Derecho tributario. Lo primero, porque el derecho del consumidor modifica reglas de las obligaciones y los contratos; lo segundo, por su lógica de regulación económica y de control estatal. Se estudia después de los módulos de sociedades, contratos comerciales y finanzas, que muestran a las empresas que aquí son reguladas.\n\nCierra el bloque de trabajo, empresa y finanzas, y abre la puerta a los sectores regulados del bloque siguiente: Derecho ambiental, Salud, Telecomunicaciones, Transporte y otros, donde la libre competencia y los derechos del consumidor reaparecen. También se conecta con Delitos económicos, por los delitos de colusión, y con Banca, mercado de valores y fintech, por los créditos de consumo.\n\nEn la ruta empresarial y de política pública, es el módulo que explica los límites jurídicos de la actividad económica.",
+ "antes_de_empezar": "No se requiere formación económica, aunque ayudan nociones de oferta y demanda. Un buen punto de partida es pensar en tu propia experiencia como consumidor: una promoción, una garantía, una compra en línea. Con esa experiencia, los conceptos se vuelven concretos.\n\nHábito útil: para cada conducta, pregunta qué daño produce, a quién, y qué organismo actúa. Los montos de multas, los plazos y las reglas de procedimiento se verifican en la norma vigente y en los sitios de la Fiscalía Nacional Económica y del Servicio Nacional del Consumidor. Los casos son FICTICIOS.",
+ "conceptos_clave": [
+  {
+   "titulo": "Mercado relevante",
+   "texto": "Es el espacio de productos y zonas donde compiten las empresas. Sin definirlo, no se puede decir si una empresa tiene poder. Una panadería FICTICIA de pueblo no compite con una cadena nacional del mismo modo."
+  },
+  {
+   "titulo": "Colusión",
+   "texto": "Es el acuerdo entre competidores para subir precios, repartirse mercado o coordinar ofertas. Se considera especialmente grave porque elimina la competencia que debía existir. La delación compensada incentiva que un participante lo revele."
+  },
+  {
+   "titulo": "Abuso de posición dominante",
+   "texto": "Tener una posición fuerte no es ilícito; abusar de ella, sí. Por ejemplo, cobrar precios predatorios para sacar del mercado a un rival."
+  },
+  {
+   "titulo": "Cláusula abusiva",
+   "texto": "Es una cláusula de un contrato de adhesión que genera un desequilibrio injusto contra el consumidor. Puede quedar sin efecto aunque el consumidor haya firmado."
+  },
+  {
+   "titulo": "Derecho de retracto y garantía legal",
+   "texto": "El retracto permite arrepentirse de ciertas compras a distancia dentro de un plazo; la garantía legal protege frente a productos defectuosos. Ambas tienen condiciones que se verifican en la norma."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que tener mucha participación en un mercado es ilícito.",
+   "correccion": "Lo ilícito es abusar de ella o coordinarse para restringir la competencia."
+  },
+  {
+   "error": "Pensar que la publicidad exagerada siempre es legal.",
+   "correccion": "La publicidad engañosa se sanciona y exige información veraz."
+  },
+  {
+   "error": "Confundir consumidor con cualquier comprador.",
+   "correccion": "La ley tiene un concepto específico de consumidor y proveedor."
+  },
+  {
+   "error": "Asumir que un reclamo se resuelve igual en todos los casos.",
+   "correccion": "Hay reclamos al proveedor, mediaciones, juicio en policía local y acciones colectivas."
+  },
+  {
+   "error": "Creer que la FNE sanciona directamente.",
+   "correccion": "Investiga y acusa; el tribunal especializado decide."
+  },
+  {
+   "error": "Olvidar los datos personales del consumidor.",
+   "correccion": "Su tratamiento comercial tiene reglas y límites."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar el bien jurídico de la libre competencia y definir un mercado relevante simple.",
+  "Podrás distinguir colusión, abuso de posición dominante y prácticas verticales.",
+  "Podrás explicar el control de concentraciones y la función de la FNE y del Tribunal.",
+  "Podrás describir la delación compensada y sus incentivos.",
+  "Podrás identificar derechos del consumidor, cláusulas abusivas y publicidad engañosa.",
+  "Podrás elegir la vía de reclamo de un consumidor: proveedor, SERNAC, policía local o acción colectiva.",
+  "Podrás preparar una audiencia o declaración en estos procedimientos con un caso FICTICIO."
+ ],
+ "como_estudiar": "Estudia primero libre competencia, luego consumo. En cada parte, arma un cuadro de conducta, daño, organismo y vía. Después aplica el cuadro a un caso FICTICIO que mezcle ambos mundos, como un acuerdo de precios en una cadena de farmacias y sus efectos sobre las personas compradoras.\n\nEn el laboratorio adversarial busca errores como confundir tipos de conducta o usar un resumen de IA sin verificar. Resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial montos, plazos y procedimientos.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Fiscalía Nacional Económica",
+   "descripcion": "Casos, guías y criterios de libre competencia.",
+   "url": "https://www.fne.gob.cl"
+  },
+  {
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Derechos del consumidor y procedimientos de reclamo.",
+   "url": "https://www.sernac.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Protección de datos personales en relaciones de consumo.",
+   "url": "https://www.consejotransparencia.cl"
+  }
+ ]
+}

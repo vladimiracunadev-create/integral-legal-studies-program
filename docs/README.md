@@ -23,6 +23,9 @@
 ## Método y calidad
 [Método de investigación y lectura](METODO_INVESTIGACION_Y_LECTURA.md) · [Estándar de clase profunda](ESTANDAR_CLASE_PROFUNDA.md) · [Estándares de evidencia](ESTANDARES_DE_EVIDENCIA.md) · [Validación](VALIDACION.md) · [Pruebas](PRUEBAS.md)
 
+## Guías por bloque y módulo
+[Los 9 bloques, clase por clase](../curriculum/bloques/README.md) · [Índice de módulos](../curriculum/INDEX.md)
+
 ## Fuentes, ética e IA
 [Fuentes oficiales](FUENTES-OFICIALES.md) · [Ética](ETICA.md) · [IA jurídica](IA_JURIDICA.md)
 

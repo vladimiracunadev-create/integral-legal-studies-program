@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo cierra el programa con el arte de convencer sin engañar. Parte por la retórica clásica y su vigencia en el Derecho y por los tres modos de persuasión: ethos, pathos y logos. Estudia al auditorio y el contexto: no se persuade igual a un juez, a un tribunal oral o a la contraparte. Sigue con la narrativa del caso, la estructura persuasiva de un escrito y de un alegato, y la persuasión escrita.\n\nLuego abarca la presencia bajo presión, la entrevista inicial y la explicación de riesgos al cliente, la negociación avanzada y la negociación con asimetría de poder. Aparecen la comunicación pública y los medios, el escalamiento de un caso, la incidencia y el trabajo con comunidades y legisladores, los sesgos y emociones de quien decide y los límites éticos de la persuasión.\n\nUna serie práctica incluye grupos focales jurídicos, lluvia de ideas y planificación de escenarios, revisión de las vulnerabilidades propias, respuesta a imprevistos, gestión de crisis reputacional, vocería institucional y conducta en redes sociales. El módulo une todo el programa: se persuade mejor cuando se tiene razón, se conocen los hechos y se respetan límites éticos.",
+ "por_que_aqui": "Es el último módulo del programa. Sintetiza escritura, oratoria, prueba, ética y gestión en una competencia común: comunicar. Viene después de todos porque persuadir sin contenido es manipular, y el contenido se adquiere en los módulos anteriores.\n\nDa por sabidos los deberes de veracidad y probidad, la teoría del caso y las técnicas de redacción y de audiencia. Se apoya en estadística y sociología para entender al auditorio, y en emergencias para la comunicación en crisis.\n\nNo habilita un módulo siguiente, sino la práctica. Es un buen punto para volver al principio de la ruta con otra mirada: cómo se vería cada materia estudiada si hubiera que explicarla a un cliente, a un tribunal o a la prensa.",
+ "antes_de_empezar": "Conviene llegar con los hábitos de los módulos de escritura y oratoria. No hace falta carisma natural: se enseña técnica. Se trabaja con casos FICTICIOS y ejercicios por parejas.\n\nHábitos propios: antes de persuadir, define qué quieres que la audiencia piense, sienta o haga; investiga quién es y qué le importa; y revisa que tu mensaje sea veraz. Pregunta: ¿diría esto si estuviera frente a la otra parte y al tribunal?\n\nLa regla ética es central: la persuasión legítima apela a razones y emociones verdaderas; la manipulación engaña o explota debilidades. Las reglas sobre publicidad, secreto y declaraciones públicas se verifican en la fuente oficial al desarrollar la clase.",
+ "conceptos_clave": [
+  {
+   "titulo": "Ethos, pathos y logos",
+   "texto": "Son tres modos de persuadir: credibilidad de quien habla, emoción del auditorio y razonamiento lógico. Un buen alegato combina los tres."
+  },
+  {
+   "titulo": "Narrativa del caso",
+   "texto": "Es contar los hechos como una historia coherente, con personajes y secuencia, sin exagerar. Ejemplo FICTICIO: un contrato incumplido relatado en orden cronológico claro."
+  },
+  {
+   "titulo": "Negociación por intereses",
+   "texto": "Se busca lo que las partes necesitan y no solo lo que piden, y se evalúan alternativas si no hay acuerdo."
+  },
+  {
+   "titulo": "Asimetría de poder",
+   "texto": "Ocurre cuando una parte tiene más recursos o información. Exige estrategias para equilibrar sin recurrir a engaños."
+  },
+  {
+   "titulo": "Límite ético",
+   "texto": "Persuadir es legítimo; manipular, mentir o presionar indebidamente no lo es. La veracidad y el respeto al otro son el límite."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que persuadir es manipular.",
+   "correccion": "Persuadir con razones verdaderas es parte legítima de la profesión."
+  },
+  {
+   "error": "Hablar de un caso en medios sin pensar en el proceso.",
+   "correccion": "Se evalúan el secreto, la presunción de inocencia y el efecto en el cliente."
+  },
+  {
+   "error": "Negociar sin conocer la alternativa.",
+   "correccion": "Se define el mejor y el peor resultado fuera de la mesa."
+  },
+  {
+   "error": "Usar emociones sin base en los hechos.",
+   "correccion": "Las emociones se apoyan en hechos verdaderos."
+  },
+  {
+   "error": "Responder a una crisis con improvisación.",
+   "correccion": "Se preparan escenarios, mensajes y responsables."
+  },
+  {
+   "error": "Publicar sobre una causa en redes sin criterio.",
+   "correccion": "La conducta en redes tiene límites éticos y de reserva."
+  }
+ ],
+ "al_terminar": [
+  "estructurarás un mensaje persuasivo según el auditorio",
+  "construirás una narrativa de caso coherente y veraz",
+  "explicarás riesgos y alternativas al cliente con claridad",
+  "negociarás con método, incluso con asimetría de poder",
+  "comunicarás con medios sin comprometer el caso",
+  "reconocerás sesgos y emociones de quien decide",
+  "aplicarás límites éticos a la persuasión"
+ ],
+ "como_estudiar": "Haz el módulo en tres vueltas: mensaje, audiencias y situaciones difíciles. Para cada vuelta, graba o escribe un ejercicio de cinco minutos y evalúalo con una pauta de claridad, veracidad y respeto. Ensaya con compañeros y pide retroalimentación.\n\nEn el laboratorio adversarial somete un discurso generado por IA a una revisión crítica: busca exageraciones y datos sin fuente. La evaluación aplicada pide preparar una intervención ante un tribunal y una comunicación pública sobre el mismo caso. Cierra revisando tu propio portafolio y planificando cómo seguir aprendiendo.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Comunicación institucional y audiencias",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio Público",
+   "descripcion": "Vocería y comunicación de la persecución penal",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Comunicación de la defensa",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Acceso a la información en la comunicación pública",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Participación y trabajo con legisladores",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

@@ -24,6 +24,126 @@
 
 comprender qué es el Derecho, cómo se organiza el ordenamiento chileno y cómo se interpretan y aplican sus normas.
 
+## 📖 De qué trata
+
+Este módulo presenta el Derecho como sistema de reglas: qué es, para qué sirve y en qué se distingue de la moral, la religión y los usos sociales. Recorre las ramas del Derecho, las fuentes formales (Constitución, ley, reglamento, costumbre, jurisprudencia y doctrina) y la jerarquía entre ellas. Después enseña a descomponer una norma, a interpretarla y a aplicarla en el tiempo y en el espacio, y termina con el problema de los vacíos legales. Sirve como mapa general antes de entrar en cualquier materia.
+
+Este módulo es la puerta de entrada a todo el programa. Antes de estudiar contratos, delitos o procesos, hay que saber qué es una regla jurídica, de dónde sale, quién manda más que quién y cómo se lee. El módulo parte de la pregunta más básica, qué es el Derecho y para qué sirve, y lo distingue de otros órdenes que también guían la conducta, como la moral, la religión y los usos sociales.
+
+Después ordena el mapa: derecho público y privado, ramas del Derecho y el sistema chileno dentro de la tradición continental. Con ese mapa en la cabeza se recorren las fuentes formales (Constitución, ley, reglamento, decreto, costumbre, jurisprudencia y doctrina) y la jerarquía que las ordena, incluido el control de la supremacía constitucional.
+
+La segunda mitad enseña la técnica: cómo se descompone una norma en supuesto de hecho y consecuencia, cómo se clasifican las normas, qué significan validez, vigencia y eficacia, y cómo se interpreta y se aplica la ley en el tiempo y en el espacio. El módulo cierra con las lagunas: qué hace quien enfrenta un vacío legal, por qué el juez no puede negarse a resolver y cómo se distingue un vacío de un silencio deliberado del legislador.
+
+Le sirve a quien parte de cero y a quien ya practica pero nunca ordenó sus ideas: es el vocabulario y el método común que usarán los demás módulos.
+
+![Recorrido de las clases del módulo 01](../../assets/modulos/modulo-01-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Es el primer módulo del bloque de fundamentos y no tiene prerrequisitos, porque todo lo demás se apoya en él. Los módulos de Historia del Derecho, Filosofía y teoría del Derecho, y Lógica, argumentación y falacias lo suponen leído: la historia explica de dónde vienen las fuentes que aquí se nombran, la filosofía discute lo que aquí se presenta de forma práctica, y la lógica afina la forma de razonar que aquí se introduce con la subsunción y la interpretación.
+
+También habilita a las ramas sustantivas. Sin distinguir derecho público de privado o sin entender la jerarquía normativa, es difícil situar el módulo de Teoría de la Constitución o el de Personas y bienes. Por eso conviene estudiarlo completo antes de saltar a una materia específica, aunque luego se vuelva a él como consulta.
+
+## 🧰 Antes de empezar
+
+No hace falta saber de Derecho ni haber leído leyes. Basta con curiosidad por entender cómo se resuelven los conflictos entre personas y con el Estado. Tampoco necesitas memorizar listas: el módulo prefiere que entiendas el porqué de cada clasificación.
+
+Conviene tener a mano un cuaderno o archivo donde anotar, con tus palabras, una definición breve por cada concepto nuevo. Acostúmbrate desde ya a distinguir tres cosas que parecen iguales y no lo son: lo que dice una norma, lo que dice un libro sobre la norma y lo que opina quien la comenta. En este módulo las normas se explican por su nombre y función; el texto exacto se consulta siempre en la fuente oficial, con fecha de consulta.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0001 · Qué es el Derecho y para qué sirve** — Presenta el Derecho como un conjunto de reglas que ordenan la convivencia y resuelven conflictos, con ejemplos FICTICIOS de la vida diaria. Sirve para tener una primera definición con la que trabajar.
+- **0002 · Derecho y otros órdenes normativos: moral, religión y usos sociales** — Compara el Derecho con la moral, la religión y los usos sociales: qué tienen en común, en qué se separan y por qué solo el Derecho cuenta con coacción organizada por el Estado.
+- **0003 · Derecho público y derecho privado: criterios de distinción** — Explica los criterios que se usan para distinguir el derecho público del privado, como el interés protegido o la posición de las partes. Sirve para ubicar cada materia del programa.
+- **0004 · Ramas del Derecho y su ubicación en el ordenamiento chileno** — Recorre las principales ramas del Derecho y muestra dónde se ubica cada una en el ordenamiento chileno, para que el resto del programa tenga un esquema de referencia.
+- **0005 · Panorama del sistema jurídico chileno y su tradición continental** — Describe cómo funciona el sistema jurídico chileno y por qué pertenece a la tradición continental, basada en normas escritas y codificadas, frente a otras tradiciones.
+- **0006 · Fuentes formales del Derecho: concepto y clasificación** — Define qué es una fuente formal del Derecho y enseña a clasificarlas. Es la base para saber dónde buscar una regla y cuánto pesa cuando hay varias.
+- **0007 · La Constitución, la ley, el reglamento y el decreto** — Distingue la Constitución, la ley, el reglamento y el decreto: quién los dicta, para qué sirven y cómo se diferencian en alcance. Enseña a no confundirlos al leer o citar.
+- **0008 · Jerarquía normativa y control de la supremacía constitucional** — Explica por qué unas normas valen más que otras y cómo se protege la supremacía de la Constitución. Enseña a ordenar normas en una pirámide y a ver qué pasa si chocan.
+- **0009 · La costumbre, la jurisprudencia y la doctrina como fuentes** — Estudia el papel de la costumbre, la jurisprudencia y la doctrina: cuándo pueden tener efectos jurídicos y cuándo solo orientan. Enseña a no sobrevalorarlas ni ignorarlas.
+- **0010 · La norma jurídica: estructura, supuesto de hecho y consecuencia** — Enseña a descomponer una norma en su supuesto de hecho y su consecuencia, con ejemplos FICTICIOS. Es la herramienta básica para aplicar cualquier regla a un caso.
+- **0011 · Clasificación de las normas: imperativas, prohibitivas, permisivas y supletorias** — Clasifica las normas según su fuerza: las que mandan, las que prohíben, las que permiten y las que operan si las partes nada dicen. Sirve para saber cuándo se puede pactar otra cosa.
+- **0012 · Validez, vigencia y eficacia de la norma** — Distingue tres ideas que suelen confundirse: que una norma sea válida, que esté vigente y que se cumpla en la práctica. Enseña a revisarlas por separado.
+- **0013 · Interpretación de la ley: elementos gramatical, lógico, histórico y sistemático** — Presenta los cuatro elementos clásicos de interpretación de la ley y cómo se combinan ante un texto dudoso. Es una de las destrezas más usadas en todo el programa.
+- **0014 · Aplicación de la ley en el tiempo: irretroactividad y derechos adquiridos** — Explica cómo se aplica la ley a hechos pasados y futuros, y qué significan la irretroactividad y los derechos adquiridos. Sirve para saber qué ley rige una situación antigua.
+- **0015 · Aplicación de la ley en el espacio: territorialidad y extraterritorialidad** — Explica qué leyes rigen dentro del territorio y cuándo una norma puede alcanzar hechos ocurridos fuera. Es base para los temas con elementos extranjeros.
+- **0016 · Integración del Derecho: lagunas, analogía y principios generales** — Enseña qué hacer cuando la ley no regula un caso: analogía, principios generales y otros recursos de integración. Sirve para razonar ante vacíos sin inventar normas.
+- **0017 · Relación jurídica, sujetos, objeto y derecho subjetivo** — Introduce la relación jurídica y sus elementos: sujetos, objeto y derecho subjetivo. Enseña a describir quién puede exigir qué a quién, con ejemplos FICTICIOS.
+- **0018 · Estado de derecho, legalidad y división de poderes** — Explica el Estado de derecho, el principio de legalidad y la división de poderes. Sirve para entender por qué las autoridades solo pueden actuar dentro de lo que las normas permiten.
+- **0019 · Protocolo práctico ante un vacío legal: pasos y orden de las fuentes** — Ofrece una secuencia ordenada de pasos para actuar ante un vacío legal: comprobar el vacío, revisar las fuentes en orden y justificar la solución elegida.
+- **0020 · Inexcusabilidad: el juez no puede dejar de resolver por falta de ley y cómo lo resuelve** — Explica por qué el juez debe resolver aunque no haya ley que regule el caso y qué recursos puede usar. Se verifica en la fuente oficial el texto exacto de la regla.
+- **0021 · Laguna frente a silencio deliberado del legislador: cómo distinguirlas** — Enseña a distinguir una laguna real de un silencio buscado por el legislador, porque en el segundo no corresponde integrar. Usa ejemplos FICTICIOS y criterios de interpretación.
+- **0022 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0023 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0024 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Supuesto de hecho y consecuencia
+
+Toda norma puede leerse como un «si... entonces...». Imagina el reglamento FICTICIO de un club: «si un socio no paga su cuota, entonces pierde el derecho a votar». Separar el supuesto (no pagar) de la consecuencia (perder el voto) es la herramienta básica para aplicar cualquier regla.
+
+### Jerarquía normativa
+
+Las normas no valen todas lo mismo: una norma de rango inferior no puede contradecir a una superior. Piensa en una pirámide con la Constitución arriba y, debajo, la ley, el reglamento y el decreto. Cuando chocan, prevalece la de rango más alto.
+
+### Validez, vigencia y eficacia
+
+Una norma puede ser válida (se dictó bien), estar vigente (rige hoy) y, sin embargo, no ser eficaz (casi nadie la cumple). Como una señal de tránsito FICTICIA bien instalada que todos ignoran: existe, rige, pero no logra su efecto.
+
+### Interpretación de la ley
+
+Leer una norma no es solo leer palabras: se examina su sentido gramatical, su lógica, su historia y su lugar dentro del conjunto. Dos personas pueden leer la misma frase y discrepar; el método ordena cómo justificar cada lectura.
+
+### Laguna jurídica
+
+Hay laguna cuando una situación no tiene regla expresa y debiera tenerla. No es lo mismo que el silencio deliberado del legislador, que decidió no regular. Saber distinguirlas decide si cabe recurrir a la analogía o a los principios generales.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que Derecho y ley son lo mismo | La ley es solo una fuente del Derecho. También integran el ordenamiento la Constitución, los reglamentos, los decretos y, con límites, la costumbre, la jurisprudencia y la doctrina. |
+| Pensar que la moral y el Derecho se confunden | Se cruzan, pero no coinciden: el Derecho puede exigir conductas que la moral no exige y viceversa. La diferencia está en quién sanciona y cómo. |
+| Confundir vigencia con eficacia | Una norma vigente puede no cumplirse. Vigencia es que rige; eficacia es que logra obedecerse y producir su efecto. |
+| Interpretar solo con el sentido literal | El método chileno combina varios elementos: gramatical, lógico, histórico y sistemático. Quedarse en el primero lleva a lecturas pobres o absurdas. |
+| Usar la analogía ante cualquier vacío | Antes hay que comprobar que de verdad existe una laguna y no un silencio deliberado, y que la materia admite analogía. No todas la admiten por igual. |
+| Estudiar el módulo solo con definiciones | Las definiciones sin ejemplos se olvidan. Cada concepto debe probarse con un caso FICTICIO propio. |
+
+## ✅ Al terminar podrás
+
+- Explicarás con tus palabras qué es el Derecho y en qué se diferencia de la moral, la religión y los usos sociales.
+- Ubicarás una norma en la jerarquía normativa chilena y dirás cuál prevalece si dos chocan.
+- Descompondrás una norma en supuesto de hecho y consecuencia y la clasificarás como imperativa, prohibitiva, permisiva o supletoria.
+- Aplicarás los elementos de interpretación a un texto breve y justificarás tu lectura.
+- Resolverás cuándo rige una norma en el tiempo y en el espacio.
+- Seguirás un protocolo ordenado ante un vacío legal y distinguirás laguna de silencio deliberado.
+- Reconocerás los términos básicos para entender los demás módulos del programa.
+
+## 📚 Cómo estudiar el módulo
+
+Recorre las clases en el orden del temario: primero el mapa (qué es el Derecho, ramas, sistema chileno), luego las fuentes y su jerarquía, después la técnica de la norma y la interpretación, y al final las lagunas. Tras cada tramo, escribe un resumen de diez líneas sin mirar el material.
+
+Para ejercitarte, inventa casos FICTICIOS cortos: un reglamento de edificio, una regla de club, una norma de un colegio. Aplícales supuesto y consecuencia, clasifícalos y busca una situación que no prevean para practicar laguna. Usa el laboratorio del módulo para repetir esos pasos con casos guiados y la evaluación de cierre para comprobar que puedes explicar, sin apuntes, la jerarquía y el protocolo ante un vacío. Cuando una clase remita a una norma real, compruébala en la fuente oficial con fecha de consulta; no la des por sabida de memoria.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Consulta oficial de textos legales vigentes y su historia. |
+| [Senado de la República](https://www.senado.cl) | Explicación del proceso por el que se hacen las leyes. |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Información oficial sobre la labor legislativa. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Control de constitucionalidad y jurisprudencia constitucional. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Cómo se aplica el Derecho en los tribunales. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque A](../bloques/A/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 Ninguno.

@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo estudia el derecho de la vida en familia: cómo se forma, qué deberes genera y cómo se reorganiza cuando termina. Parte con los principios y fuentes del Derecho de familia, y recorre el matrimonio, sus requisitos, los derechos y deberes entre cónyuges y los regímenes matrimoniales, con sus capitulaciones y pactos.\n\nLuego se ocupa de la ruptura: separación judicial, nulidad y divorcio con sus causales, la compensación económica y la liquidación y partición de los bienes. Aborda también el acuerdo de unión civil, la filiación y su reclamación o impugnación, la patria potestad, el cuidado personal, la relación directa y regular, los alimentos y las guardas.\n\nLa parte práctica explica el procedimiento ante los tribunales de familia y las audiencias típicas, desde la mediación hasta el juicio, y el cumplimiento de la pensión de alimentos. Es una materia cotidiana y sensible: se aborda con lenguaje claro, respeto y ejemplos FICTICIOS, sin datos de personas ni casos reales.",
+ "por_que_aqui": "Requiere Personas y bienes (estado civil, capacidad) y Acto jurídico (el matrimonio y los pactos son actos jurídicos con formalidades). También se beneficia de lo visto en Obligaciones, porque los alimentos y los regímenes matrimoniales generan deudas y créditos.\n\nHabilita Infancia, adolescencia y violencia intrafamiliar y Sucesiones y patrimonio, pues la herencia depende de los lazos de familia. También se vincula con Mediación y medios alternativos y con Procedimiento de familia en la práctica profesional. Por eso se ubica entre las materias civiles sustantivas más sensibles.",
+ "antes_de_empezar": "No se necesita experiencia previa. Se trata un tema que toca la vida de casi todos, por lo que conviene separar lo personal de lo técnico: este módulo explica reglas, no recomienda decisiones. Evita traer casos reales y trabaja con ejemplos FICTICIOS.\n\nAnota siempre, para cada institución, qué objetivo protege (la familia, los hijos, la parte más débil). Los requisitos, plazos y montos se verifican en la fuente oficial al desarrollar cada clase. Ten presente la importancia del respeto y de la confidencialidad en el estudio de estos casos.",
+ "conceptos_clave": [
+  {
+   "titulo": "Matrimonio y régimen matrimonial",
+   "texto": "El matrimonio es un contrato solemne que genera deberes personales y un régimen de bienes. Existen varios regímenes que organizan quién administra y cómo se reparten los bienes."
+  },
+  {
+   "titulo": "Compensación económica",
+   "texto": "Es una forma de equilibrar la situación cuando un cónyuge se dedicó al cuidado de la familia y su proyecto laboral quedó postergado. Su procedencia y monto se analizan caso a caso."
+  },
+  {
+   "titulo": "Filiación",
+   "texto": "Es el vínculo jurídico entre padres e hijos. Puede determinarse por distintos medios, y existen acciones para reclamarla o impugnarla."
+  },
+  {
+   "titulo": "Cuidado personal y relación directa y regular",
+   "texto": "Se refieren a con quién vive un niño y cómo se mantiene el vínculo con el otro progenitor. Se decide siempre pensando en el interés superior del niño."
+  },
+  {
+   "titulo": "Alimentos",
+   "texto": "Es el deber de proveer lo necesario para la subsistencia a quien tiene derecho. Hay reglas sobre quién debe, quién puede pedir y cómo se hace cumplir."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir separación con divorcio",
+   "correccion": "La separación no disuelve el vínculo matrimonial; el divorcio sí."
+  },
+  {
+   "error": "Pensar que los bienes se reparten siempre por mitades",
+   "correccion": "Depende del régimen matrimonial y de lo pactado."
+  },
+  {
+   "error": "Creer que el interés del niño es una frase vacía",
+   "correccion": "Es un criterio central que guía las decisiones."
+  },
+  {
+   "error": "Olvidar la mediación previa en ciertos casos",
+   "correccion": "Es una etapa obligatoria en varios asuntos."
+  },
+  {
+   "error": "Asumir que una pensión de alimentos es fija",
+   "correccion": "Puede revisarse si cambian las circunstancias."
+  },
+  {
+   "error": "Usar casos reales como ejemplo",
+   "correccion": "El módulo trabaja solo con casos FICTICIOS."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás los principios del Derecho de familia y sus fuentes.",
+  "Describirás los requisitos del matrimonio y los deberes entre cónyuges.",
+  "Distinguirás los regímenes matrimoniales y cómo se liquidan.",
+  "Diferenciarás separación, nulidad y divorcio.",
+  "Explicarás filiación, cuidado personal, relación directa y regular, y alimentos.",
+  "Seguirás el procedimiento ante tribunales de familia y sus audiencias."
+ ],
+ "como_estudiar": "Arma tres bloques de estudio: formación de la familia, ruptura, y relación con los hijos. Para cada uno, crea un caso FICTICIO con personajes inventados y lleva el mismo caso a lo largo de las clases para ver cómo cambian las reglas.\n\nHaz un ejercicio de audiencias: escribe el guion de una audiencia ficticia de divorcio con compensación económica y de una de alimentos. Usa el laboratorio para ensayar estos guiones y la evaluación de cierre para comprobar que distingues los conceptos. Verifica las normas y los requisitos en fuente oficial, con fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Civil y leyes de familia con texto actualizado.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales de familia y orientación sobre audiencias.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Servicio de Registro Civil e Identificación",
+   "descripcion": "Registro del estado civil, matrimonios y filiación.",
+   "url": "https://www.registrocivil.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Servicios de mediación familiar y justicia.",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Defensoría de los Derechos de la Niñez",
+   "descripcion": "Derechos de niños, niñas y adolescentes.",
+   "url": "https://www.defensorianinez.cl"
+  }
+ ]
+}

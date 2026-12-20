@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo mira el delito desde ciencias que no son el Derecho, para entender mejor lo que el Derecho regula. Empieza por la criminología: qué estudia, con qué métodos y cuáles son sus grandes escuelas y teorías, desde las que buscan causas hasta la criminología crítica y la política criminal. Sigue con la estadística criminal y la cifra negra, que recuerda que lo registrado no es todo lo ocurrido, y con la prevención del delito y la seguridad ciudadana.\n\nLa segunda parte se centra en las personas. La victimología estudia a las víctimas y sus tipologías; la victimización secundaria muestra cómo el propio proceso puede dañar. La psicología del testimonio y la memoria explica por qué un relato sincero puede ser inexacto, y los peritajes psicológicos y psiquiátricos muestran qué pueden aportar al juicio, incluida la imputabilidad y la salud mental.\n\nLa tercera parte trata temas aplicados: credibilidad del relato y declaración de menores, perfilación criminal y sus límites, violencia intrafamiliar y de género, reinserción social y desistimiento. Cierra con la justicia restaurativa, que propone encuentros, círculos y mediación como complemento al proceso penal.\n\nEl lector sale con herramientas para discutir con datos y conceptos, no solo con intuiciones.",
+ "por_que_aqui": "El módulo se apoya en Ley penal y teoría del delito: sin saber qué es la imputabilidad o la culpabilidad, el análisis de la salud mental en el proceso no se entiende. Por eso su único prerrequisito es ese módulo y puede estudiarse junto con el módulo de Medicina legal y ciencias forenses, que también trata peritajes.\n\nHabilita a Ministerio Público, defensa, querellante y víctima, donde se aplican los conocimientos sobre victimización; a Responsabilidad penal adolescente y ejecución de penas, donde la reinserción es protagonista; y a Crimen organizado, que usa teorías sobre organizaciones criminales. Complementa a Litigación penal, ya que la psicología del testimonio mejora el examen y el contraexamen.\n\nEn la ruta de política criminal es el módulo que aporta los datos y los conceptos para evaluar leyes y programas.",
+ "antes_de_empezar": "No se necesita formación en psicología ni en estadística. Se explican los conceptos al paso y se trabaja con ejemplos FICTICIOS. Sí conviene estar dispuesto a cuestionar ideas del sentido común sobre quién delinque y por qué.\n\nHábitos útiles: leer cifras con la pregunta «qué mide y qué no mide». Evitar etiquetas sobre personas, porque el módulo advierte contra estereotipos. Anotar siempre la fuente de cualquier dato, preferentemente un organismo oficial como el Instituto Nacional de Estadísticas o el Ministerio Público.",
+ "conceptos_clave": [
+  {
+   "titulo": "Cifra negra",
+   "texto": "Es la parte de los delitos que nunca se denuncia ni se registra. Imagina un iceberg: la estadística oficial muestra la punta. Una cifra baja de denuncias en un barrio FICTICIO puede significar poca delincuencia o poca confianza en denunciar."
+  },
+  {
+   "titulo": "Teorías explicativas",
+   "texto": "Cada escuela propone causas distintas: algo de la persona, del entorno, de las oportunidades o del poder. Ninguna lo explica todo; se usan como lentes que muestran aspectos diferentes de un mismo fenómeno."
+  },
+  {
+   "titulo": "Victimización secundaria",
+   "texto": "Es el daño adicional que una víctima sufre al interactuar con el sistema: repetir su relato, ser cuestionada o esperar sin información. Buenas prácticas buscan reducirla con trato digno y con menos repeticiones."
+  },
+  {
+   "titulo": "Memoria y testimonio",
+   "texto": "Recordar no es reproducir un video: la memoria se reconstruye y puede alterarse con el tiempo o con preguntas sugestivas. Por eso un testigo sincero puede equivocarse, y por eso importa cómo se le entrevista."
+  },
+  {
+   "titulo": "Justicia restaurativa",
+   "texto": "Propone reparar el daño y reconstruir relaciones mediante encuentros voluntarios entre víctima y ofensor. No sustituye automáticamente al proceso penal; exige voluntariedad, seguridad y supervisión."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que la criminología busca justificar el delito.",
+   "correccion": "Busca comprender y orientar políticas; comprender no es excusar."
+  },
+  {
+   "error": "Usar estadísticas sin preguntarse qué se mide.",
+   "correccion": "Hay que distinguir denuncias, detenciones y encuestas de victimización."
+  },
+  {
+   "error": "Tratar un perfil criminal como prueba.",
+   "correccion": "La perfilación orienta hipótesis, pero tiene límites y no prueba autoría."
+  },
+  {
+   "error": "Suponer que un niño o niña miente si su relato cambia.",
+   "correccion": "Los cambios pueden deberse a la memoria, al trauma o a la forma de preguntar; por eso se usan entrevistas especializadas."
+  },
+  {
+   "error": "Pensar que enfermedad mental equivale a inimputabilidad.",
+   "correccion": "Se evalúa caso a caso y con peritajes; el tribunal decide."
+  },
+  {
+   "error": "Considerar la justicia restaurativa como un trámite que se impone.",
+   "correccion": "Requiere voluntad libre y condiciones de seguridad para la víctima."
+  }
+ ],
+ "al_terminar": [
+  "Podrás comparar las principales escuelas y teorías criminológicas con ejemplos FICTICIOS.",
+  "Podrás interpretar estadística criminal y explicar la cifra negra.",
+  "Podrás describir tipologías de víctimas y medidas para reducir la victimización secundaria.",
+  "Podrás explicar cómo funcionan la memoria y el testimonio y qué errores son frecuentes.",
+  "Podrás indicar qué puede y qué no puede aportar un peritaje psicológico o psiquiátrico.",
+  "Podrás reconocer los límites de la perfilación criminal.",
+  "Podrás explicar los fundamentos de la reinserción social y de la justicia restaurativa."
+ ],
+ "como_estudiar": "Divide el estudio en tres bloques: criminología y datos, víctimas y testimonio, y aplicaciones como violencia, reinserción y justicia restaurativa. Tras cada bloque, escribe una página que responda: qué idea cambió mi visión y qué dato necesitaría para sostenerla.\n\nEl laboratorio adversarial sirve para detectar sesgos propios y de una IA, como los estereotipos al describir a quien delinque. Resuelve la evaluación aplicada con un caso FICTICIO que combine víctima, testigo y peritaje, y cierra con la integración. Verifica cada dato estadístico en la fuente oficial.",
+ "fuentes": [
+  {
+   "nombre": "Instituto Nacional de Estadísticas",
+   "descripcion": "Fuentes y metodología de encuestas y registros.",
+   "url": "https://www.ine.gob.cl"
+  },
+  {
+   "nombre": "Ministerio Público: Fiscalía de Chile",
+   "descripcion": "Estadísticas de denuncias y de casos.",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Peritajes psiquiátricos y psicológicos forenses.",
+   "url": "https://www.sml.gob.cl"
+  },
+  {
+   "nombre": "Gendarmería de Chile",
+   "descripcion": "Reinserción social y programas de intervención.",
+   "url": "https://www.gendarmeria.gob.cl"
+  },
+  {
+   "nombre": "Defensoría de la Niñez",
+   "descripcion": "Derechos de niños, niñas y adolescentes y declaración en juicio.",
+   "url": "https://www.defensorianinez.cl"
+  }
+ ]
+}

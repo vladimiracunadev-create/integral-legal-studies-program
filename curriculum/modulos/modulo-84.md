@@ -24,6 +24,122 @@
 
 comprender el sistema electoral chileno, la organización de los partidos y los mecanismos de participación y control de la política.
 
+## 📖 De qué trata
+
+Este módulo explica cómo se organizan las elecciones y la vida política regulada por el Derecho. Parte del sufragio y los sistemas electorales, sigue con los órganos que administran y juzgan las elecciones, y recorre los partidos políticos, el financiamiento de la política, la propaganda y los mecanismos de participación directa. Termina con los delitos electorales y los vínculos entre dinero y política. Sirve para entender las reglas del juego democrático y para actuar en causas electorales.
+
+Este módulo explica cómo se organiza el poder por medio del voto. Parte por el sufragio, el padrón y los principios del derecho electoral, y sigue con los sistemas electorales, o fórmulas que convierten votos en escaños. Para Chile se estudia la inscripción automática y el voto obligatorio, la administración de los procesos por el Servicio Electoral y la justicia electoral: el Tribunal Calificador de Elecciones y los tribunales electorales regionales.
+
+Se revisan después las reclamaciones, la calificación y el escrutinio, y el mundo de los partidos políticos: su constitución, su democracia interna y la disolución. Una parte importante trata del dinero en la política: financiamiento público y privado, control del gasto electoral, rendición de cuentas y propaganda, con la franja televisiva. Se agregan los plebiscitos, consultas y otros mecanismos de democracia directa.
+
+La última parte estudia el lado sancionador y práctico: delitos electorales, cohecho político, transparencia de campañas, intervencionismo electoral, financiamiento irregular y los vínculos entre política y corrupción, junto con las audiencias y alegatos ante la justicia electoral. Quien lo termina sabe quién organiza una elección, cómo se reclama un resultado y qué conductas son infracciones o delitos.
+
+![Recorrido de las clases del módulo 84](../../assets/modulos/modulo-84-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo abre el bloque de materias especiales y transversales. Retoma lo visto en derecho constitucional y administrativo sobre el Estado, los derechos políticos y la organización del poder, y lo especializa en la mecánica de elecciones y partidos. Viene después de la práctica profesional porque aplica sus habilidades: reclamar, alegar y probar ante tribunales especiales.
+
+Da por sabidos los principios del Derecho constitucional, la separación de poderes y el procedimiento administrativo. No exige conocimientos de ciencia política.
+
+Habilita el estudio de otros módulos del bloque con un punto de contacto, como el de sociología jurídica, que analiza la participación y los movimientos sociales, y el de pueblos indígenas, donde se vuelven a ver derechos de participación. También prepara para entender los temas de transparencia y probidad que cruzan todo el sector público.
+
+## 🧰 Antes de empezar
+
+Basta con conocer el funcionamiento general del Estado chileno y la idea de que votar es un derecho político. No se necesita militancia ni opinión política: el módulo estudia las reglas, no a los partidos concretos.
+
+Hábitos propios: separar siempre la norma electoral de la opinión sobre ella; revisar la fecha de cada proceso o reforma; y comprobar cualquier dato de resultados o de gasto en la fuente oficial del organismo electoral. Los casos de estudio son FICTICIOS, con partidos y candidatos inventados.
+
+Los plazos de reclamación, las reglas de financiamiento y los umbrales cambian con las reformas; se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1821 · Sufragio, padrón y principios del derecho electoral** — Explica qué es el sufragio, qué es el padrón y qué principios guían el derecho electoral. Sirve para comprender las bases de cualquier elección.
+- **1822 · Sistemas electorales y fórmulas de conversión de votos en escaños** — Compara las formas de convertir votos en cargos y muestra cómo cambian los resultados con cada fórmula. Se usan ejemplos FICTICIOS con números sencillos.
+- **1823 · Inscripción automática y voto obligatorio en el sistema chileno** — Describe cómo se arma el padrón y qué significa que el voto sea obligatorio. El régimen vigente se verifica en la fuente oficial al desarrollar la clase.
+- **1824 · Servicio Electoral y administración de los procesos electorales** — Presenta el órgano que organiza los procesos electorales y sus funciones principales. Sirve para saber a quién acudir en cada trámite.
+- **1825 · Tribunal Calificador de Elecciones y tribunales electorales regionales** — Explica qué órganos juzgan las elecciones y cómo se reparte su competencia. Sirve para entender dónde se reclama cada tipo de conflicto.
+- **1826 · Reclamaciones, calificación y escrutinio de elecciones** — Enseña las etapas desde el escrutinio hasta la proclamación y cuándo y cómo se puede reclamar. Los plazos se verifican en la fuente oficial.
+- **1827 · Constitución, democracia interna y disolución de partidos políticos** — Explica cómo nace un partido, cómo deben funcionar sus órganos internos y en qué casos puede disolverse. Sirve para entender su estatuto jurídico.
+- **1828 · Financiamiento público y privado de la política** — Distingue las fuentes de dinero de la política y los límites que se imponen. Sirve para ver por qué se regula esta materia con rigor.
+- **1829 · Control del gasto electoral y rendición de cuentas** — Explica cómo se controla el gasto de las campañas y cómo se rinden cuentas. Se muestran las obligaciones de candidatos y administradores electorales.
+- **1830 · Propaganda electoral y franja televisiva** — Presenta las reglas sobre propaganda en distintos medios y cómo se asigna tiempo en televisión. Los detalles se verifican en la fuente oficial.
+- **1831 · Plebiscitos, consultas y mecanismos de democracia directa** — Compara plebiscitos, consultas y otras formas de decisión directa, y cuándo proceden. Sirve para ver cómo se complementa la democracia representativa.
+- **1832 · Delitos electorales, cohecho político y transparencia de campañas** — Explica los delitos vinculados a las elecciones y las reglas de transparencia en las campañas. Se estudian las conductas, sin referir casos reales.
+- **1833 · Audiencias y alegatos ante la justicia electoral** — Enseña cómo se prepara y se desarrolla una audiencia ante un tribunal electoral: orden de los argumentos y uso de la prueba. Se practica con un caso FICTICIO.
+- **1834 · Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad** — Explica por qué se limita que autoridades y funcionarios intervengan en campañas y cómo se relaciona con la probidad. Se usan ejemplos FICTICIOS.
+- **1835 · Financiamiento irregular de campañas y vínculos entre política y corrupción** — Analiza cómo el aporte irregular a campañas puede conectar con corrupción y cómo se previene. Se estudian mecanismos de control, sin casos reales.
+- **1836 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1837 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1838 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Sistema electoral
+
+Es la fórmula que convierte votos en cargos. Ejemplo FICTICIO: con la misma cantidad de votos, dos fórmulas distintas pueden dar un número diferente de escaños a un partido.
+
+### Voto obligatorio e inscripción automática
+
+Hoy los electores quedan inscritos automáticamente y votar es un deber con ciertas excepciones. Se estudia cómo se verifica en la fuente.
+
+### Justicia electoral
+
+Son los tribunales que resuelven reclamaciones y califican elecciones, separados de los tribunales comunes.
+
+### Control del gasto electoral
+
+Es la vigilancia de cuánto se gasta en campaña y quién financia. Busca igualdad entre candidatos y transparencia.
+
+### Democracia directa
+
+Son mecanismos en que la ciudadanía decide o se pronuncia, como plebiscitos y consultas. Complementan, no reemplazan, la representación.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Confundir el Servicio Electoral con el Tribunal Calificador de Elecciones. | El primero administra los procesos; el segundo resuelve reclamaciones y califica elecciones. |
+| Pensar que todo reclamo electoral va a los tribunales comunes. | Hay tribunales y procedimientos especiales con plazos propios. |
+| Creer que financiar una campaña es un asunto privado. | Está regulado por límites, transparencia y rendición de cuentas. |
+| Mezclar propaganda con intervencionismo. | La propaganda es regulada; el intervencionismo es uso indebido de un cargo para influir en una elección. |
+| Entender el plebiscito como una elección más. | Tiene reglas, objeto y efectos distintos. |
+| Citar resultados electorales de memoria. | Se verifican en la fuente oficial con fecha de consulta. |
+
+## ✅ Al terminar podrás
+
+- explicarás cómo se organiza el sufragio y el padrón
+- compararás sistemas electorales y su efecto en la representación
+- distinguirás la función del Servicio Electoral y de la justicia electoral
+- explicarás las reglas de partidos políticos y su democracia interna
+- analizarás las reglas de financiamiento y control del gasto
+- identificarás los delitos e infracciones electorales
+- prepararás una reclamación o un alegato ante la justicia electoral
+
+## 📚 Cómo estudiar el módulo
+
+Estudia primero el voto y los sistemas, luego las instituciones (Servicio Electoral y tribunales), después partidos y financiamiento, y por último delitos, sanciones y audiencias. Haz un diagrama del ciclo de una elección, desde la convocatoria hasta la calificación.
+
+Ejercicio útil: aplica dos fórmulas electorales a una elección FICTICIA y compara los resultados. En el laboratorio adversarial verifica una afirmación de IA sobre el sistema vigente en la fuente oficial. La evaluación aplicada pide redactar un esquema de reclamación. Cierra anotando las reglas que debes revisar por vigencia.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Servicio Electoral de Chile](https://www.servel.cl) | Padrón, procesos y financiamiento electoral |
+| [Tribunal Calificador de Elecciones](https://www.tricel.cl) | Calificación y reclamaciones |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas electorales |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Proyectos y debate legislativo |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia en la gestión pública |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque I](../bloques/I/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 09 · Teoría de la Constitución y bases de la institucionalidad](modulo-09.md)

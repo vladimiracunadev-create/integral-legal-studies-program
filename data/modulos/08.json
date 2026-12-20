@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo es una guía práctica para encontrar el Derecho chileno vigente y comprobar que lo que lees es lo que rige hoy. Se parte de la Biblioteca del Congreso Nacional y de Ley Chile, la base oficial de normas, y de cómo se organiza para buscar por tema, número o fecha.\n\nLuego explica lo que a menudo confunde: el texto actualizado frente al texto original, las versiones sucesivas de una misma norma y por qué siempre hay que anotar la fecha de consulta. Se estudian las disposiciones transitorias y la vigencia diferida, esas reglas que dicen desde cuándo y para quién rige un cambio, y que explican por qué una ley publicada no siempre se aplica de inmediato.\n\nDespués se enseña a leer la historia fidedigna del establecimiento de la ley, es decir, los mensajes, informes y debates que ayudan a interpretarla, y se revisan la Oficina Judicial Virtual y las bases de jurisprudencia oficiales. El módulo le sirve a cualquiera que deba afirmar que una norma «está vigente»: aprende a comprobarlo en vez de suponerlo.",
+ "por_que_aqui": "Viene después de Investigación jurídica, doctrina y citación, porque aplica sus principios a las fuentes chilenas concretas, y de Introducción al Derecho, de donde toma la idea de vigencia. Es el módulo que traduce el método en gestos prácticos: abrir una base, buscar, comparar versiones y citar con fecha.\n\nCierra el bloque de fundamentos y deja lista la mano para los demás: cuando un módulo posterior hable de una norma, sabrás dónde comprobar su texto actual, su historia y sus modificaciones. Por eso se ubica al final del bloque A, antes de entrar a las ramas del Derecho.",
+ "antes_de_empezar": "No hace falta experiencia con bases de datos. Sí conviene tener conexión a internet y la costumbre de abrir la fuente oficial antes de afirmar algo. Ten claro que una página no oficial puede estar desactualizada, y que un resumen no reemplaza el texto.\n\nHabitúate a escribir siempre, junto a una norma, su jurisdicción, su fecha de publicación, su estado de vigencia y la fecha en que la consultaste. Las normas concretas que se mencionen en las clases se verifican en la fuente oficial al desarrollarlas; este módulo no enumera textos, enseña a encontrarlos.",
+ "conceptos_clave": [
+  {
+   "titulo": "Texto actualizado",
+   "texto": "Es la versión de una norma que incorpora todas sus modificaciones hasta una fecha. Es como la última edición de un manual FICTICIO que ya incluye sus fe de erratas y agregados."
+  },
+  {
+   "titulo": "Fecha de consulta",
+   "texto": "Es el día en que verificaste la norma. Como el Derecho cambia, el mismo texto puede ser distinto mañana; anotar la fecha protege tu afirmación."
+  },
+  {
+   "titulo": "Vigencia diferida y normas transitorias",
+   "texto": "Algunas reglas empiezan a regir más tarde o por etapas. Las disposiciones transitorias explican cómo se pasa del régimen antiguo al nuevo. Imagina una nueva norma de un edificio FICTICIO que parte en un año: antes, rige la anterior."
+  },
+  {
+   "titulo": "Historia fidedigna",
+   "texto": "Es el conjunto de documentos del proceso legislativo (mensaje, informes, debates) que sirve para entender qué quiso resolver la ley. Es una ayuda para interpretar, no una fuente que obligue."
+  },
+  {
+   "titulo": "Bases oficiales de jurisprudencia",
+   "texto": "Son los sistemas del Poder Judicial y de otros organismos donde se consultan resoluciones y causas. Se usan para citar con tribunal, rol y fecha."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Fiarse de un resumen o blog",
+   "correccion": "Pueden estar desactualizados o incompletos. Verifica en la base oficial."
+  },
+  {
+   "error": "Citar la norma sin fecha de consulta",
+   "correccion": "Sin fecha no se sabe qué versión se leyó. Siempre se anota."
+  },
+  {
+   "error": "Confundir publicación con entrada en vigencia",
+   "correccion": "Una norma puede publicarse un día y regir otro. Revisa las disposiciones transitorias."
+  },
+  {
+   "error": "Usar el texto original sin ver modificaciones",
+   "correccion": "El original puede estar derogado o cambiado. Usa el texto actualizado."
+  },
+  {
+   "error": "Creer que la historia de la ley obliga",
+   "correccion": "Es un medio de interpretación; lo que obliga es la norma."
+  },
+  {
+   "error": "Dar por sabido un número o artículo de memoria",
+   "correccion": "Se verifica en la fuente oficial al desarrollar la clase."
+  }
+ ],
+ "al_terminar": [
+  "Buscarás una norma en Ley Chile por tema y por fecha.",
+  "Distinguirás texto original, texto actualizado y versiones de una norma.",
+  "Registrarás una norma con jurisdicción, publicación, vigencia y fecha de consulta.",
+  "Entenderás cómo se aplican las disposiciones transitorias y la vigencia diferida.",
+  "Ubicarás la historia fidedigna de una ley y la usarás para interpretar.",
+  "Consultarás jurisprudencia en bases oficiales y la citarás con tribunal, rol y fecha."
+ ],
+ "como_estudiar": "Estudia con la fuente abierta. En cada clase, repite el procedimiento sobre un caso FICTICIO: elige un tema (por ejemplo, una actividad cotidiana), busca qué norma podría aplicarse, verifica su estado y anota la ficha completa. Compara el texto original con el actualizado para ver qué cambió.\n\nHaz un ejercicio especial con vigencia diferida: busca una norma que tenga disposiciones transitorias y explica con tus palabras desde cuándo rige. En el laboratorio verás casos guiados de consulta y en la evaluación de cierre se comprueba que sabes anotar una norma con todos sus datos. Recuerda: nada se afirma sin fuente verificada, y lo dudoso se marca PENDIENTE DE VERIFICAR.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Ley Chile: texto actualizado, versiones e historia de la ley.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de las normas, que fija su fecha de publicación.",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  },
+  {
+   "nombre": "Oficina Judicial Virtual",
+   "descripcion": "Consulta de causas y resoluciones del Poder Judicial.",
+   "url": "https://oficinajudicialvirtual.pjud.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Bases oficiales de jurisprudencia y comunicados.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Tramitación y documentos de los proyectos de ley.",
+   "url": "https://www.camara.cl"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo mira el Derecho como un hecho social. Parte por los clásicos de la sociología jurídica y por una pregunta: ¿se cumple realmente lo que dice la norma? Estudia la eficacia social de la norma y la brecha entre ley y práctica, el control social, el conflicto y el Derecho, el acceso a la justicia y sus barreras, y la cultura jurídica interna y externa.\n\nLuego examina a las profesiones jurídicas desde la sociología, los movimientos sociales y el uso estratégico del Derecho. Se explican métodos de investigación empírica: cualitativos, encuestas, entrevistas y trabajo de campo en tribunales, y la jurimetría o estudio cuantitativo de la jurisprudencia. Cierra con una clase sobre captura del Estado y clientelismo.\n\nEl módulo enseña a no creer que una norma funciona solo porque existe. Una ley puede ser clara y no aplicarse por falta de recursos, desconfianza o costumbre. Con ejemplos FICTICIOS se aprende a diseñar una pequeña investigación, a formular preguntas y a leer críticamente un estudio. Quien lo termina entiende mejor por qué las personas acuden, o no, a los tribunales, y cómo se puede medir el funcionamiento real de la justicia.",
+ "por_que_aqui": "Este módulo sigue al de análisis económico del Derecho, y ambos se complementan: uno asume que las personas responden a incentivos, el otro observa cómo se comportan en realidad. Retoma lo visto en administración de tribunales y en profesiones jurídicas, porque las estadísticas judiciales y los roles profesionales son su materia prima.\n\nDa por sabidos los conceptos de norma, proceso y acceso a la justicia. No exige formación en ciencias sociales.\n\nHabilita el módulo de estadística y razonamiento cuantitativo, con el que comparte métodos, y el de persuasión y comunicación jurídica, porque entender al auditorio y a la sociedad mejora la argumentación. También da base crítica para las clínicas y el litigio de interés público.",
+ "antes_de_empezar": "Conviene tener curiosidad por la diferencia entre lo que dicen las normas y lo que ocurre. No se necesita conocimiento estadístico previo; se explican las ideas básicas. Se trabaja con ejemplos FICTICIOS: una encuesta inventada, una entrevista imaginaria, una tabla de datos simulada.\n\nHábitos propios: distinguir entre lo que se observa, lo que se interpreta y lo que se desea; registrar cómo se obtuvieron los datos; y desconfiar de conclusiones sin muestra o sin método. Una buena pregunta de investigación es corta y se puede responder con evidencia.\n\nSi se citan datos reales, se verifican en la fuente oficial. La IA no es fuente de datos.",
+ "conceptos_clave": [
+  {
+   "titulo": "Eficacia social de la norma",
+   "texto": "Es el grado en que una norma se cumple en la práctica. Ejemplo FICTICIO: una ley que exige entregar información, pero nadie la solicita por desconocimiento."
+  },
+  {
+   "titulo": "Brecha entre ley y práctica",
+   "texto": "Es la distancia entre el texto y lo que ocurre. Se mide y se explica con factores como recursos, cultura y poder."
+  },
+  {
+   "titulo": "Acceso a la justicia",
+   "texto": "Incluye barreras económicas, geográficas, culturales y de información que impiden usar el sistema."
+  },
+  {
+   "titulo": "Cultura jurídica",
+   "texto": "Son las ideas y actitudes sobre el Derecho: interna (de los profesionales) y externa (de la ciudadanía)."
+  },
+  {
+   "titulo": "Jurimetría",
+   "texto": "Es el estudio cuantitativo de decisiones judiciales para detectar patrones, con cuidado por sus límites y sesgos."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Suponer que una ley cumplida en el papel se cumple en la realidad.",
+   "correccion": "Se mide la práctica, no solo el texto."
+  },
+  {
+   "error": "Generalizar a partir de dos entrevistas.",
+   "correccion": "Se explica el alcance de la muestra y el método."
+  },
+  {
+   "error": "Confundir correlación con causalidad.",
+   "correccion": "Dos fenómenos pueden ocurrir juntos sin que uno cause al otro."
+  },
+  {
+   "error": "Pensar que el acceso a la justicia es solo cuestión de dinero.",
+   "correccion": "También influyen el lenguaje, la distancia, la confianza y la información."
+  },
+  {
+   "error": "Usar datos sin conocer cómo se recogieron.",
+   "correccion": "Se revisa la fuente y sus límites."
+  },
+  {
+   "error": "Creer que la sociología jurídica critica al Derecho por principio.",
+   "correccion": "Busca entenderlo y mejorarlo con evidencia."
+  }
+ ],
+ "al_terminar": [
+  "explicarás qué estudia la sociología jurídica",
+  "distinguirás eficacia, validez y legitimidad de una norma",
+  "identificarás barreras de acceso a la justicia",
+  "reconocerás rasgos de la cultura jurídica",
+  "diseñarás una pregunta de investigación empírica sencilla",
+  "leerás de forma crítica un estudio con encuestas o jurimetría",
+  "analizarás el uso estratégico del Derecho por movimientos sociales"
+ ],
+ "como_estudiar": "Avanza de la teoría al método. Primero, clásicos y conceptos; luego, acceso a la justicia y profesiones; finalmente, métodos. Con cada método, diseña un mini estudio FICTICIO: pregunta, muestra, instrumento y límites.\n\nEn el laboratorio adversarial toma un informe generado por IA con 'datos' y comprueba si las cifras existen en una fuente. La evaluación aplicada pide proponer un diseño de investigación sobre acceso a la justicia en un tribunal imaginario. Anota al cierre las fuentes oficiales de datos judiciales que usarías.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Estadísticas e información judicial",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Estadísticas",
+   "descripcion": "Datos oficiales y métodos",
+   "url": "https://www.ine.gob.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas de acceso a la justicia",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Acceso a información pública",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Textos normativos y estudios legislativos",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

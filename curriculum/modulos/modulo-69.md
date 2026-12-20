@@ -24,6 +24,127 @@
 
 resolver conflictos de leyes y de jurisdicción y operar los mecanismos de cooperación judicial desde Chile.
 
+## 📖 De qué trata
+
+Estudia qué ocurre cuando un caso privado tiene elementos extranjeros: qué tribunal es competente, qué ley se aplica, cómo se prueba el derecho de otro país y cómo se cooperan los tribunales. Cubre contratos, familia, datos, insolvencia y documentos.
+
+Este módulo trata de los casos entre particulares que tocan más de un país: un contrato firmado en el extranjero, una herencia con bienes en dos Estados, una sentencia dictada fuera que se quiere cumplir en Chile. Se llama derecho internacional privado y su pregunta central es doble: qué tribunal es competente y qué ley debe aplicarse.
+
+Se parte por el objeto y método de la materia, los conflictos de leyes y los puntos de conexión, que son los hilos que unen un caso con un país, como el domicilio o el lugar del contrato. Se estudia el Código de Bustamante y su aplicación en Chile, la jurisdicción internacional de los tribunales chilenos y la prueba del derecho extranjero. Enseguida se abordan las herramientas de cooperación: exhortos y cartas rogatorias, notificaciones y obtención de pruebas en el extranjero, el Convenio de La Haya, la apostilla y la legalización de documentos, y la traducción oficial.
+
+La parte aplicada incluye el reconocimiento y ejecución de sentencias extranjeras (exequátur), la insolvencia transfronteriza, los contratos internacionales con sus cláusulas de ley y jurisdicción, la familia con elemento extranjero (sustracción de menores, alimentos, adopción, matrimonio), la transferencia internacional de datos y la litispendencia entre países. Termina con una guía de decisión para resolver, paso a paso, jurisdicción y ley aplicable.
+
+![Recorrido de las clases del módulo 69](../../assets/modulos/modulo-69-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Viene justo después del derecho internacional público, que trata las relaciones entre Estados; aquí se estudian las relaciones entre personas con elementos extranjeros. Se apoya en lo aprendido sobre tratados y su rango en el ordenamiento chileno, porque muchas reglas de cooperación judicial vienen de convenios internacionales.
+
+Da por sabidas las nociones de competencia judicial, de proceso civil y de contrato y familia del Derecho privado. No exige dominar idiomas, aunque ayuda saber que el derecho extranjero se prueba y que los documentos pueden requerir traducción oficial.
+
+Habilita el módulo de comercio, inversión y arbitraje internacional, que usa la ley aplicable y el reconocimiento de laudos, y el módulo de práctica sobre prueba, donde reaparecen la prueba en el extranjero y la apostilla. Se estudia ahora porque su guía de decisión sirve como método para casos mixtos de cualquier rama.
+
+## 🧰 Antes de empezar
+
+Conviene recordar qué es un contrato, qué significa que un tribunal sea competente y cómo se notifica una demanda. No se necesita conocer otro sistema jurídico; el módulo explica cómo se prueba y se aplica el derecho extranjero.
+
+Hábito clave: ante cada caso con elemento extranjero, escribe primero los hechos y sus conexiones con cada país, y recién después pregunta por tribunal y ley. Es la guía de decisión que se enseña en la clase final.
+
+Otro hábito: verificar para cada país si es parte del convenio que se invoca. Cuando una clase use un convenio, su vigencia para Chile y para el otro Estado se verifica en la fuente oficial al desarrollarla, con fecha de consulta.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1424 · Objeto y método del derecho internacional privado** — Explica qué problema resuelve esta rama y con qué métodos, y en qué se diferencia del Derecho internacional público.
+- **1425 · Conflictos de leyes y puntos de conexión** — Enseña qué es un conflicto de leyes y cómo los puntos de conexión, como el domicilio o el lugar del contrato, orientan la ley aplicable.
+- **1426 · Código de Bustamante y su aplicación en Chile** — Presenta este tratado regional, su función y su lugar frente a las reglas internas de Chile. Se verifica la fuente oficial para su vigencia y reservas.
+- **1427 · Jurisdicción internacional y competencia de tribunales chilenos** — Explica cuándo un tribunal chileno puede conocer un caso con elementos extranjeros y qué reglas lo permiten o lo limitan.
+- **1428 · Prueba y aplicación del derecho extranjero** — Enseña cómo se alega y se prueba el derecho de otro país en un proceso en Chile y cuál es el papel del tribunal.
+- **1429 · Exhorto internacional y cartas rogatorias** — Explica qué son los exhortos y cartas rogatorias, que permiten que un tribunal pida ayuda a otro país, y cómo se tramitan.
+- **1430 · Notificación y obtención de pruebas en el extranjero** — Describe cómo se notifica a una persona que está en el extranjero y cómo se obtiene prueba allá, y qué plazos y requisitos importan.
+- **1431 · Transferencia internacional de datos personales y jurisdicción digital** — Explica cómo se aplican las reglas de datos cuando se transfieren a otro país y qué tribunal conoce de conflictos en el entorno digital.
+- **1432 · Reconocimiento y ejecución de sentencias extranjeras (exequátur)** — Enseña cuándo una sentencia dictada en otro país puede cumplirse en Chile, qué se exige y cómo se pide. Se verifican las reglas oficiales.
+- **1433 · Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros** — Explica qué ocurre con una empresa deudora que tiene bienes en varios países y cómo se coordinan los procedimientos.
+- **1434 · Apostilla y legalización de documentos públicos** — Describe cómo se da validez a un documento público otorgado en el extranjero y qué simplifica el trámite de apostilla.
+- **1435 · Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección** — Enseña a redactar y negociar cláusulas de ley aplicable y de tribunal competente, y qué límites tiene la autonomía de las partes.
+- **1436 · Sustracción internacional de menores y cooperación familiar** — Explica cómo se protege a un niño trasladado o retenido sin autorización entre países y cómo cooperan las autoridades. Sensibiliza sobre el interés superior del niño.
+- **1437 · Alimentos, adopción y matrimonio con elemento extranjero** — Presenta los problemas de pensiones alimenticias, adopciones y matrimonios cuando hay personas de distintos países.
+- **1438 · Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo** — Compara el mecanismo de cooperación probatoria entre Estados con el sistema estadounidense de descubrimiento y explica sus tensiones.
+- **1439 · Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia** — Enseña paso a paso cómo se tramita en Chile el reconocimiento de una sentencia extranjera y qué se discute en la audiencia.
+- **1440 · Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros** — Ofrece un esquema de decisión para analizar un caso ficticio con elementos extranjeros: primero la jurisdicción y luego la ley aplicable.
+- **1441 · Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada** — Explica qué pasa cuando el mismo asunto se inicia en dos países y cómo el sistema estadounidense usa la idea de foro más conveniente.
+- **1442 · Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile** — Enseña cómo se valora un documento otorgado en el extranjero y cómo se traduce para que sirva ante un tribunal chileno.
+- **1443 · Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero** — Explica quién puede hacer traducciones oficiales y cómo se usan intérpretes en audiencias y trámites, para evitar errores que afecten derechos.
+- **1444 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1445 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1446 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Punto de conexión
+
+Es el dato que vincula un caso con un país, como el domicilio, el lugar de celebración del contrato o la nacionalidad. Es como el hilo que indica de qué ovillo tirar para saber qué ley aplicar.
+
+### Exequátur
+
+Es el procedimiento para que una sentencia extranjera tenga efectos en Chile. El tribunal chileno no vuelve a juzgar el fondo, revisa requisitos como el respeto del debido proceso y el orden público.
+
+### Apostilla
+
+Es un sello simplificado que certifica un documento público para usarlo en otro país parte del convenio. Reemplaza la cadena larga de legalizaciones.
+
+### Litispendencia internacional
+
+Ocurre cuando el mismo conflicto se está juzgando en dos países a la vez. Ejemplo FICTICIO: una pareja tramita el mismo divorcio en Chile y en otro país; hay que decidir cuál tribunal sigue.
+
+### Orden público internacional
+
+Es el límite que impide aplicar una ley extranjera o reconocer una sentencia si choca con principios básicos del país. Es la válvula de seguridad del sistema.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Aplicar siempre la ley chilena por estar en un tribunal chileno. | Las normas de conflicto pueden mandar aplicar ley extranjera; se prueba su contenido. |
+| Confundir competencia del tribunal con ley aplicable. | Son dos preguntas separadas: qué juez resuelve y con qué ley. |
+| Pedir exequátur esperando que se revise el fondo del caso. | Solo se controlan requisitos formales y de orden público, no se rejuzga. |
+| Usar un documento extranjero sin apostilla o traducción cuando se exigen. | Se verifica si el país es parte del convenio y si hace falta traducción oficial. |
+| Dar por válida cualquier cláusula de jurisdicción en un contrato internacional. | Las cláusulas tienen límites; la clase explica cuándo se respetan y cuándo no. |
+| Olvidar el interés del niño en la sustracción internacional de menores. | El principio rector es la protección del menor y su pronta restitución con las excepciones previstas. |
+
+## ✅ Al terminar podrás
+
+- distinguirás las preguntas de jurisdicción y de ley aplicable en un caso con elemento extranjero
+- identificarás puntos de conexión y los usarás para elegir ley
+- explicarás cómo se prueba el derecho extranjero ante un tribunal chileno
+- describirás el camino de un exhorto o carta rogatoria y de la obtención de pruebas en el extranjero
+- explicarás qué revisa un tribunal chileno en un exequátur
+- prepararás la documentación con apostilla y traducción oficial cuando corresponda
+- seguirás una guía de decisión paso a paso para un caso mixto
+
+## 📚 Cómo estudiar el módulo
+
+Parte por la guía de decisión de la clase 'Guía de decisión: jurisdicción y ley aplicable' como esquema y vuelve a ella en cada clase. Estudia primero la teoría de conflictos, luego la cooperación (exhortos, pruebas, apostilla), después reconocimiento de sentencias, y por último los contratos, la familia y la insolvencia.
+
+Para cada bloque crea una situación FICTICIA con dos países y resuélvela con los pasos de la guía. En el laboratorio adversarial pide a una IA que indique la ley aplicable a un contrato y compárala con el método del módulo; busca el error. En la evaluación aplicada se resuelve un caso de exequátur con familia. Al final, lista los convenios que debes verificar por vigencia y por países parte.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto de la normativa interna y de los tratados vigentes |
+| [Poder Judicial](https://www.pjud.cl) | Tribunales competentes y procedimiento de exequátur |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Autoridad central y apostilla |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Cooperación judicial internacional |
+| [Registro Civil](https://www.registrocivil.cl) | Documentos públicos y su legalización |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 03 · Filosofía y teoría del Derecho](modulo-03.md)

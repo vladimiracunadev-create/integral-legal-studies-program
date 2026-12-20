@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo estudia cómo actúa la Administración del Estado y qué reglas la limitan cuando se relaciona con las personas. Empieza con el concepto y las fuentes del Derecho administrativo y con la organización administrativa: ministerios, servicios públicos, descentralización y desconcentración, y la actividad empresarial del Estado.\n\nEl núcleo del módulo es el acto administrativo: qué es, qué elementos tiene, cuándo es válido, y cómo se tramita el procedimiento administrativo general, con sus plazos, notificaciones y recursos internos. Se estudia luego cuándo y cómo la Administración puede dejar sin efecto sus actos, por invalidación o revocación, y de qué manera los tribunales controlan lo que hace, en el llamado contencioso administrativo.\n\nLa segunda mitad cubre la función pública y el estatuto administrativo, los servicios públicos y las concesiones, y la expropiación y las limitaciones por utilidad pública. Cierra con un tema práctico: qué hacer ante un vacío normativo en el derecho público, donde la lógica no es la misma que en el privado. Sirve a quien trabaja con o contra la Administración.",
+ "por_que_aqui": "Requiere Teoría de la Constitución y Orgánica del Estado: sin saber quién tiene qué competencia y con qué límites, el estudio del acto administrativo se queda sin base. La idea de legalidad, fundamental aquí, nace en esos módulos.\n\nHabilita Derecho administrativo sancionador y responsabilidad del Estado, Contratación pública, municipalidades, probidad y Contraloría, y Transparencia, datos personales y gobierno abierto. Es el módulo que todos esos tres necesitan como vocabulario común, y por eso se ubica antes en el bloque de Derecho público.",
+ "antes_de_empezar": "No necesitas haber trabajado en el Estado. Sí te ayudará leer con ojo de ciudadano: cualquier trámite (un permiso, una patente, una beca) es un acto administrativo en potencia. Guarda ejemplos cotidianos para ilustrar cada concepto.\n\nRecuerda que en derecho público la regla de partida es inversa a la de los particulares: la Administración solo puede hacer lo que la ley le autoriza. Los textos exactos, plazos y órganos se verifican en la fuente oficial al desarrollar cada clase, y los ejemplos son FICTICIOS.",
+ "conceptos_clave": [
+  {
+   "titulo": "Principio de legalidad",
+   "texto": "La Administración solo actúa si una norma la habilita y dentro de lo que la norma permite. Es como un funcionario FICTICIO con un manual: lo que el manual no autoriza, no puede hacerlo."
+  },
+  {
+   "titulo": "Acto administrativo",
+   "texto": "Es la decisión formal de un órgano de la Administración que produce efectos jurídicos, como otorgar un permiso o aplicar una sanción. Tiene elementos que deben cumplirse para ser válido."
+  },
+  {
+   "titulo": "Procedimiento administrativo",
+   "texto": "Es la secuencia ordenada de pasos con que la Administración llega a una decisión, con derecho a ser oído, a aportar antecedentes y a recibir una resolución fundada."
+  },
+  {
+   "titulo": "Invalidación y revocación",
+   "texto": "La invalidación deja sin efecto un acto ilegal; la revocación retira uno válido por razones de oportunidad. Se parecen en el resultado, pero se fundan en motivos distintos."
+  },
+  {
+   "titulo": "Contencioso administrativo",
+   "texto": "Es el control judicial de la actuación de la Administración: permite pedir a un tribunal que revise y, si procede, anule un acto o repare un daño."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Aplicar a la Administración la lógica privada",
+   "correccion": "Un particular puede hacer lo no prohibido; la Administración solo lo que se le autoriza."
+  },
+  {
+   "error": "Creer que cualquier decisión estatal es acto administrativo",
+   "correccion": "Hay actos de otra naturaleza; se examina qué órgano actúa y con qué efectos."
+  },
+  {
+   "error": "Confundir invalidación y revocación",
+   "correccion": "La primera corrige una ilegalidad; la segunda retira un acto legal por razones de mérito."
+  },
+  {
+   "error": "Olvidar los recursos internos",
+   "correccion": "Antes o junto a la vía judicial suelen existir reclamaciones administrativas con plazos propios; se verifican en la fuente oficial."
+  },
+  {
+   "error": "Pensar que el silencio de la ley autoriza",
+   "correccion": "En derecho público el silencio no habilita; hay que buscar una norma de competencia."
+  },
+  {
+   "error": "Equiparar servicio público con empresa privada",
+   "correccion": "El servicio público tiene fines, controles y regímenes distintos."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás el principio de legalidad y la distinción entre derecho público y privado en la actuación estatal.",
+  "Describirás la organización administrativa y sus formas de descentralización.",
+  "Identificarás los elementos de un acto administrativo y cuándo es inválido.",
+  "Seguirás un procedimiento administrativo y sus recursos en un caso ficticio.",
+  "Distinguirás invalidación, revocación y los medios de impugnación.",
+  "Reconocerás cuándo procede expropiación o limitación por utilidad pública.",
+  "Aplicarás un criterio ordenado ante un vacío normativo en derecho público."
+ ],
+ "como_estudiar": "Toma un trámite cotidiano FICTICIO (un permiso para instalar un puesto, por ejemplo) y síguelo clase por clase: ¿quién es el órgano? ¿qué acto emite? ¿qué procedimiento se sigue? ¿cómo se impugna? Al finalizar tendrás un mapa del módulo hecho con tu propio caso.\n\nUsa el laboratorio para ejercicios de calificación (¿es acto, es reglamento, es mera comunicación?) y la evaluación de cierre para comprobar que distingues invalidación y revocación y sabes explicar las vías de control. Para consultar normas, parte siempre de la Biblioteca del Congreso y de la Contraloría; anota fecha de consulta y verifica los plazos antes de afirmarlos.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Texto oficial de las normas de organización y procedimiento administrativo.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Dictámenes y control de legalidad de la Administración.",
+   "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Consejo de Defensa del Estado",
+   "descripcion": "Defensa del Estado en juicios y su criterio institucional.",
+   "url": "https://www.cde.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales que controlan la actuación administrativa.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de decretos y resoluciones.",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  }
+ ]
+}

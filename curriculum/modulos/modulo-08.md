@@ -24,6 +24,112 @@
 
 localizar y verificar normas, su vigencia y su historia en fuentes oficiales chilenas.
 
+## 📖 De qué trata
+
+Este módulo enseña a trabajar con las fuentes oficiales chilenas. Presenta la Biblioteca del Congreso Nacional con su base Ley Chile, el Diario Oficial, las versiones y fechas de consulta, y las formas en que una norma cambia o se deroga. Revisa las disposiciones transitorias, los textos refundidos, la historia de la ley y su tramitación, las bases oficiales del Poder Judicial y cierra con una lista de verificación antes de citar. Sirve para no equivocarse con la vigencia.
+
+Este módulo es una guía práctica para encontrar el Derecho chileno vigente y comprobar que lo que lees es lo que rige hoy. Se parte de la Biblioteca del Congreso Nacional y de Ley Chile, la base oficial de normas, y de cómo se organiza para buscar por tema, número o fecha.
+
+Luego explica lo que a menudo confunde: el texto actualizado frente al texto original, las versiones sucesivas de una misma norma y por qué siempre hay que anotar la fecha de consulta. Se estudian las disposiciones transitorias y la vigencia diferida, esas reglas que dicen desde cuándo y para quién rige un cambio, y que explican por qué una ley publicada no siempre se aplica de inmediato.
+
+Después se enseña a leer la historia fidedigna del establecimiento de la ley, es decir, los mensajes, informes y debates que ayudan a interpretarla, y se revisan la Oficina Judicial Virtual y las bases de jurisprudencia oficiales. El módulo le sirve a cualquiera que deba afirmar que una norma «está vigente»: aprende a comprobarlo en vez de suponerlo.
+
+![Recorrido de las clases del módulo 08](../../assets/modulos/modulo-08-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Viene después de Investigación jurídica, doctrina y citación, porque aplica sus principios a las fuentes chilenas concretas, y de Introducción al Derecho, de donde toma la idea de vigencia. Es el módulo que traduce el método en gestos prácticos: abrir una base, buscar, comparar versiones y citar con fecha.
+
+Cierra el bloque de fundamentos y deja lista la mano para los demás: cuando un módulo posterior hable de una norma, sabrás dónde comprobar su texto actual, su historia y sus modificaciones. Por eso se ubica al final del bloque A, antes de entrar a las ramas del Derecho.
+
+## 🧰 Antes de empezar
+
+No hace falta experiencia con bases de datos. Sí conviene tener conexión a internet y la costumbre de abrir la fuente oficial antes de afirmar algo. Ten claro que una página no oficial puede estar desactualizada, y que un resumen no reemplaza el texto.
+
+Habitúate a escribir siempre, junto a una norma, su jurisdicción, su fecha de publicación, su estado de vigencia y la fecha en que la consultaste. Las normas concretas que se mencionen en las clases se verifican en la fuente oficial al desarrollarlas; este módulo no enumera textos, enseña a encontrarlos.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0110 · La Biblioteca del Congreso Nacional y la Ley Chile** — Explica qué ofrece cada servicio y cómo se busca una norma en la base oficial. Sirve para acceder a la fuente y no a una copia.
+- **0111 · El Diario Oficial como medio de publicación** — Explica qué es la publicación oficial y por qué importa la fecha. Sirve para saber desde cuándo una norma existe.
+- **0112 · Texto actualizado, versiones y fecha de consulta** — Enseña a distinguir el texto original del actualizado, a leer las versiones y a anotar la fecha de consulta. Es un hábito básico de todo trabajo serio.
+- **0113 · Modificación, derogación expresa y derogación tácita** — Distingue las formas en que una norma deja de regir total o parcialmente. Sirve para no aplicar reglas que ya no están en vigor.
+- **0114 · Disposiciones transitorias y vigencia diferida** — Explica por qué algunas normas rigen de inmediato y otras se aplican después o por etapas. Sirve para saber qué regla corresponde a una fecha concreta.
+- **0115 · Textos refundidos, coordinados y sistematizados** — Distingue estas tres clases de textos que reúnen normas y cuándo tienen valor oficial. Se verifica en la fuente de cada caso.
+- **0116 · Historia fidedigna del establecimiento de la ley** — Explica qué es y cómo se reúne el material para entender qué quiso hacer el legislador. Sirve para sustentar una interpretación histórica.
+- **0117 · Tramitación legislativa y sus documentos** — Describe las etapas de un proyecto de ley y los documentos que se generan. Sirve para encontrar informes, debates e indicaciones.
+- **0118 · Oficina Judicial Virtual y bases de jurisprudencia oficiales** — Muestra cómo buscar causas y sentencias en las plataformas oficiales y qué se puede ver. Sirve para ubicar jurisprudencia con rol, tribunal y fecha.
+- **0119 · Verificación de una norma antes de citarla** — Entrega una lista de comprobación: fuente, versión, fecha, vigencia y modificaciones. Sirve para cerrar cada trabajo con una verificación ordenada.
+- **0120 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0121 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0122 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Texto actualizado
+
+Es la versión de una norma que incorpora todas sus modificaciones hasta una fecha. Es como la última edición de un manual FICTICIO que ya incluye sus fe de erratas y agregados.
+
+### Fecha de consulta
+
+Es el día en que verificaste la norma. Como el Derecho cambia, el mismo texto puede ser distinto mañana; anotar la fecha protege tu afirmación.
+
+### Vigencia diferida y normas transitorias
+
+Algunas reglas empiezan a regir más tarde o por etapas. Las disposiciones transitorias explican cómo se pasa del régimen antiguo al nuevo. Imagina una nueva norma de un edificio FICTICIO que parte en un año: antes, rige la anterior.
+
+### Historia fidedigna
+
+Es el conjunto de documentos del proceso legislativo (mensaje, informes, debates) que sirve para entender qué quiso resolver la ley. Es una ayuda para interpretar, no una fuente que obligue.
+
+### Bases oficiales de jurisprudencia
+
+Son los sistemas del Poder Judicial y de otros organismos donde se consultan resoluciones y causas. Se usan para citar con tribunal, rol y fecha.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Fiarse de un resumen o blog | Pueden estar desactualizados o incompletos. Verifica en la base oficial. |
+| Citar la norma sin fecha de consulta | Sin fecha no se sabe qué versión se leyó. Siempre se anota. |
+| Confundir publicación con entrada en vigencia | Una norma puede publicarse un día y regir otro. Revisa las disposiciones transitorias. |
+| Usar el texto original sin ver modificaciones | El original puede estar derogado o cambiado. Usa el texto actualizado. |
+| Creer que la historia de la ley obliga | Es un medio de interpretación; lo que obliga es la norma. |
+| Dar por sabido un número o artículo de memoria | Se verifica en la fuente oficial al desarrollar la clase. |
+
+## ✅ Al terminar podrás
+
+- Buscarás una norma en Ley Chile por tema y por fecha.
+- Distinguirás texto original, texto actualizado y versiones de una norma.
+- Registrarás una norma con jurisdicción, publicación, vigencia y fecha de consulta.
+- Entenderás cómo se aplican las disposiciones transitorias y la vigencia diferida.
+- Ubicarás la historia fidedigna de una ley y la usarás para interpretar.
+- Consultarás jurisprudencia en bases oficiales y la citarás con tribunal, rol y fecha.
+
+## 📚 Cómo estudiar el módulo
+
+Estudia con la fuente abierta. En cada clase, repite el procedimiento sobre un caso FICTICIO: elige un tema (por ejemplo, una actividad cotidiana), busca qué norma podría aplicarse, verifica su estado y anota la ficha completa. Compara el texto original con el actualizado para ver qué cambió.
+
+Haz un ejercicio especial con vigencia diferida: busca una norma que tenga disposiciones transitorias y explica con tus palabras desde cuándo rige. En el laboratorio verás casos guiados de consulta y en la evaluación de cierre se comprueba que sabes anotar una norma con todos sus datos. Recuerda: nada se afirma sin fuente verificada, y lo dudoso se marca PENDIENTE DE VERIFICAR.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Ley Chile: texto actualizado, versiones e historia de la ley. |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de las normas, que fija su fecha de publicación. |
+| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Consulta de causas y resoluciones del Poder Judicial. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Bases oficiales de jurisprudencia y comunicados. |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Tramitación y documentos de los proyectos de ley. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque A](../bloques/A/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

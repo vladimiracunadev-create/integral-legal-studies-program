@@ -24,6 +24,113 @@
 
 desarrollar técnicas eficaces de lectura, retención y estudio del material jurídico.
 
+## 📖 De qué trata
+
+Este módulo es de método de estudio. Enseña a leer una ley, una sentencia y un manual, cada uno con su estructura, y a leer con comprensión y a distinta velocidad. Después presenta herramientas de anotación, mapas conceptuales, fichas, repaso espaciado y técnicas de memoria, y termina con la planificación del estudio y la preparación de exámenes, de la memoria de grado y de concursos. Sirve para estudiar menos horas y aprender mejor.
+
+Este módulo trata de cómo estudiar Derecho sin ahogarse. Quien empieza se encuentra con textos largos, densos y llenos de referencias, y no siempre sabe por dónde atacarlos. Aquí se enseña a leerlos con método: cómo se estructura un texto jurídico, qué buscar en cada parte y cómo reconocer lo esencial de lo accesorio.
+
+Una clase se dedica especialmente a leer una sentencia, ese texto que cuenta un conflicto, lo que pidió cada parte y cómo lo resolvió el tribunal. Luego se pasa a técnicas de estudio: anotar de forma activa, subrayar con criterio, tomar notas, armar fichas jurídicas y usar técnicas de memoria aplicadas a normas y conceptos, siempre con comprensión previa.
+
+El módulo cierra mirando adelante: cómo preparar el examen de grado, la memoria y los concursos de ingreso, que exigen organizar un estudio largo. Le sirve a estudiantes de pregrado, personas que se preparan para un concurso y profesionales que retoman el estudio. No promete atajos, pero sí un método que ahorra tiempo y reduce el estrés.
+
+![Recorrido de las clases del módulo 06](../../assets/modulos/modulo-06-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Viene después de Introducción al Derecho, porque necesitas saber qué es una norma y una sentencia para leerlas con provecho. Se apoya también en el módulo de Lenguaje jurídico: la lectura se facilita cuando ya manejas los términos básicos.
+
+Habilita a Investigación jurídica, doctrina y citación, que exige leer mucho y bien, y a todas las materias posteriores, donde la cantidad de lectura aumenta. Está pronto en el bloque porque las técnicas de estudio rinden más cuanto antes se adquieren; aprenderlas en el módulo 6 evita acumular malos hábitos durante años.
+
+## 🧰 Antes de empezar
+
+No se necesita ninguna técnica previa; basta tener un cuaderno o archivo digital y un lugar tranquilo. Lo más importante es la regularidad: sesiones cortas y frecuentes rinden más que maratones la víspera.
+
+Prepárate para probar métodos y quedarte con los que te sirvan; no todas las técnicas funcionan igual para todos. Evita copiar texto sin procesarlo: lo que no puedes explicar con tus palabras aún no lo sabes. Cuando uses una sentencia o norma de ejemplo, la clase se apoya en casos FICTICIOS y remite a la fuente oficial para los textos reales.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0081 · Cómo se estructura un texto jurídico: ley, sentencia y manual** — Explica cómo se organizan una ley, una sentencia y un manual, y qué busca el lector en cada uno. Sirve para no leer los tres de la misma forma.
+- **0082 · Lectura profunda de una norma** — Enseña a leer una norma con calma: identificar sujetos, verbos y condiciones, y releer lo difícil. Se practica con una norma FICTICIA sencilla.
+- **0083 · Lectura de una sentencia: hechos, cuestión y decisión** — Enseña a separar en una sentencia los hechos, la pregunta jurídica y la decisión. Sirve para resumirla sin perder lo esencial.
+- **0084 · Lectura acelerada con control de comprensión** — Presenta técnicas para leer más rápido sin dejar de entender, con preguntas de control. Sirve para repasar textos largos con criterio.
+- **0085 · Anotación activa y subrayado útil** — Enseña a marcar lo importante y a escribir notas al margen que luego sirvan. Sirve para dejar de subrayar todo y empezar a leer con una pregunta en mente.
+- **0086 · Mapas conceptuales y esquemas de instituciones** — Enseña a representar una institución jurídica en un esquema claro, con sus requisitos y efectos. Sirve para estudiar y para explicar a otros.
+- **0087 · Notas de estudio y fichas jurídicas** — Muestra cómo hacer fichas con concepto, ejemplo, fuente y dudas. Sirve para tener un archivo propio y confiable de estudio.
+- **0088 · Estudio espaciado y repaso activo** — Explica por qué repasar a intervalos funciona mejor que repetir de corrido y cómo organizarlo en la semana. Sirve para recordar durante meses y no solo la víspera.
+- **0089 · Técnicas de memoria aplicadas a normas y conceptos** — Presenta técnicas como asociación, historias e imágenes aplicadas a listas de requisitos y conceptos. Se advierte que la memoria no reemplaza la comprensión.
+- **0090 · Planificación del estudio y preparación de evaluaciones** — Enseña a repartir el tiempo, fijar metas semanales y practicar con preguntas de examen. Sirve para llegar con orden y calma a una prueba.
+- **0091 · Preparación del examen de grado, la memoria y los concursos de ingreso** — Orienta sobre cómo prepararse para las instancias finales de la carrera y para concursos de ingreso. Se remite a las bases oficiales de cada proceso, que se verifican al desarrollar la clase.
+- **0092 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0093 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0094 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Lectura por capas
+
+Se lee primero el texto completo de forma rápida para captar el tema, luego con más detalle para entender cada parte y al final se revisa lo marcado. Es como mirar un edificio desde la calle antes de recorrer cada piso.
+
+### Anatomía de una sentencia
+
+Una sentencia suele tener una parte expositiva (qué ocurrió y qué se pide), una considerativa (los razonamientos) y una resolutiva (lo que se decide). Leerla así ayuda a no perderse.
+
+### Anotación activa
+
+Consiste en dialogar con el texto: poner preguntas al margen, resumir cada párrafo en una línea y marcar solo lo esencial. Subrayarlo todo equivale a no subrayar nada.
+
+### Ficha jurídica
+
+Es una tarjeta con el concepto, su fuente, un ejemplo y una duda. Sirve para repasar y para armar luego tu propio mapa de la materia.
+
+### Repaso espaciado
+
+Memorizar mejor no es repetir más horas seguidas, sino repasar en intervalos crecientes. Así las normas y conceptos se fijan con comprensión.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Subrayar todo el texto | Lo importante se pierde. Subraya solo ideas centrales y escribe al margen con tus palabras. |
+| Leer una sentencia solo por la decisión | La decisión sin los razonamientos no enseña. Lo valioso está en cómo se llegó a ella. |
+| Memorizar sin entender | Lo que se memoriza sin comprender se olvida pronto y no sirve para aplicar. Primero comprende, luego fija. |
+| Dejar todo para la víspera | El estudio concentrado rinde poco. Planifica repasos distribuidos desde el comienzo. |
+| Copiar apuntes ajenos sin revisarlos | Pueden tener errores. Hay que contrastarlos con la fuente oficial. |
+| Preparar el examen de grado al final | Empieza antes: ordena temas, simula preguntas y revisa tus puntos débiles con tiempo. |
+
+## ✅ Al terminar podrás
+
+- Identificarás las partes de un texto jurídico y de una sentencia y qué buscar en cada una.
+- Aplicarás la lectura por capas a un texto largo.
+- Tomarás notas y fichas propias que sirvan para repasar.
+- Usarás técnicas de memoria sin dejar de comprender.
+- Armarás un plan de estudio con repasos espaciados.
+- Prepararás un cronograma realista para el examen de grado, la memoria o un concurso.
+
+## 📚 Cómo estudiar el módulo
+
+Aplica cada técnica a un material real: lee con el método de capas una sentencia FICTICIA breve que te entregue el laboratorio, anota con preguntas al margen y arma tres fichas. Al día siguiente repasa solo con las fichas; a los tres días, de nuevo; a la semana, otra vez. Registra qué recordaste y qué no.
+
+En la última parte del módulo diseña tu propio cronograma hacia el examen de grado o la memoria, con metas semanales. Usa la evaluación de cierre para comprobar que puedes explicar cada técnica y cuándo conviene. Si trabajas con textos oficiales, descárgalos de la Biblioteca del Congreso o del Poder Judicial y anota la fecha de consulta en cada ficha.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto oficial de normas para practicar la lectura jurídica. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias y comunicados para practicar la lectura de fallos. |
+| [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Consulta de causas, útil para entender la estructura de las resoluciones. |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Recursos bibliográficos para el estudio. |
+| [Senado de la República](https://www.senado.cl) | Información oficial sobre el proceso legislativo, útil para ubicar el contexto de las normas. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque A](../bloques/A/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

@@ -1,0 +1,468 @@
+{
+ "de_que_trata": "El Bloque D estudia cómo el Derecho responde al delito: qué conductas se castigan, cómo se establece quién las cometió, cómo se investiga y qué consecuencias tiene. Es un bloque largo, porque reúne cuatro mundos que en la práctica trabajan juntos: el Derecho penal (qué es delito y qué pena corresponde), el proceso penal (cómo se llega a una condena o a una absolución), la investigación (policías, criminalística, medicina legal y análisis digital) y las ciencias sociales que ayudan a entenderlo (criminología, psicología jurídica y victimología).\n\nUn ejemplo ficticio ayuda a ver cómo se encadenan. Una noche, Pedro (FICTICIO) es encontrado herido y muere días después. La policía asegura el lugar y recoge evidencias; el Servicio Médico Legal hace la autopsia; el fiscal investiga y puede formalizar a una persona; la defensa cuestiona la prueba; el juez de garantía controla la detención; y, si hay juicio, un tribunal decide si el delito se probó más allá de toda duda razonable. Además, el Derecho penal especial dirá si fue homicidio, lesiones u otro delito, y la teoría del delito dirá si hubo dolo, culpa o una causa que justifique. Cada paso tiene su módulo en este bloque.\n\nEl bloque tiene catorce módulos. Los primeros tres recorren la ley penal y la teoría del delito, las penas y los delitos en particular. Los siguientes tres tratan el proceso: etapas y garantías, litigación y juicio oral, y los intervinientes (fiscalía, defensa, querellante y víctima). Luego vienen las policías y la investigación, la criminalística y la cadena de custodia, la medicina legal, y la psicología jurídica, victimología y criminología. Finalmente aparecen áreas complejas: crimen organizado, delitos económicos y compliance, ciberdelitos y forensia digital, y la responsabilidad penal adolescente con la ejecución de las penas.\n\nUna nota importante de enfoque: el bloque se escribe desde las garantías. La presunción de inocencia, el debido proceso y los derechos de víctimas y de imputados son el hilo central. Los ejemplos son siempre FICTICIO y las clases describen conductas delictivas con fines de estudio jurídico, sin instrucciones para cometerlas.\n\nLas clases están planificadas según el contrato de calidad del programa y se desarrollarán con fuentes oficiales verificadas. Esta página describe lo que se estudiará.",
+ "por_que_aqui": "El Derecho penal y procesal penal se ubica después del Derecho público (Bloque B) porque el proceso penal es, ante todo, el ejercicio del poder más fuerte del Estado, el de castigar, y su límite son las garantías constitucionales: legalidad, debido proceso, libertad personal, presunción de inocencia. Sin haber estudiado esas garantías, es fácil leer las reglas procesales como simples trámites en vez de verlas como protecciones.\n\nTambién se ubica después de los fundamentos y el método (Bloque A), porque exige razonar con precisión: distinguir hechos de calificaciones, aplicar normas a casos, interpretar con cuidado y argumentar con prueba. Y antes de la práctica profesional (Bloque H), porque la litigación y la ética del abogado penalista se aprenden mejor sabiendo ya cómo funciona cada etapa.\n\nEl bloque da por sabido que reconoces las fuentes del Derecho, que entiendes qué es una garantía constitucional, que manejas las nociones básicas de responsabilidad y que sabes buscar una norma en la fuente oficial. No supone formación en ciencias forenses, medicina ni informática: esos temas se explican desde cero, con lenguaje simple y siempre desde la perspectiva jurídica, es decir, qué puede aportar cada prueba y cuáles son sus límites.\n\nHay una razón adicional. Muchos otros bloques conectan con este. La responsabilidad penal de las empresas se vincula con el Derecho de la empresa y del mercado (Bloque E). Los delitos ambientales y de medios se relacionan con los sectores regulados (Bloque F). La cooperación penal internacional y la extradición conversan con el Bloque G. Por eso conviene tener claro este bloque antes de seguir.",
+ "antes_de_empezar": "No necesitas conocimientos previos de criminalística ni de medicina. Sí conviene tener a mano el Código Penal, el Código Procesal Penal y la Constitución en las versiones oficiales de la Biblioteca del Congreso Nacional, y acostumbrarte a anotar siempre la fecha en que consultas cada norma.\n\nDos hábitos son especialmente útiles. El primero es separar siempre tres preguntas: qué conducta se imputa (tipo penal), cómo se prueba (proceso y evidencia) y qué consecuencia tendría (pena o medida). Mezclarlas es la fuente de la mayoría de los errores. El segundo es leer cada regla procesal preguntándote qué derecho protege: la mayor parte de las normas del proceso penal existen para resguardar a las personas.\n\nEl bloque trata temas sensibles: violencia, delitos sexuales, delitos contra niños, tortura, terrorismo. Se estudian con enfoque técnico y respetuoso. Si algún tema te resulta difícil, avanza a tu ritmo; no se te pide familiaridad con detalles gráficos, sino comprensión jurídica. Todos los casos son FICTICIO y sin datos de personas reales.\n\nTampoco se enseña a cometer ni a ocultar delitos. Cuando se estudian figuras como el ocultamiento de pruebas, el fraude informático o las técnicas especiales de investigación, el objetivo es comprender cómo el Derecho las tipifica, las controla y las sanciona.\n\nNo es necesario memorizar penas ni plazos. Cuando una clase dependa de un monto, un plazo o un requisito exacto, se indicará que se verifica en la fuente oficial al desarrollarla. Y recuerda que la IA nunca es fuente: toda afirmación jurídica debe poder rastrearse a una norma, una sentencia o un organismo oficial.",
+ "hilo": "El bloque sigue la ruta de un hecho delictivo desde la norma hasta la ejecución de la pena. Los módulos 30 y 31 explican la ley penal, la teoría del delito y las penas: qué es un delito, cuándo hay responsabilidad y qué consecuencias puede tener. El módulo 32 baja a los delitos concretos, de los que se dedican a la vida y la libertad hasta los patrimoniales, los de la función pública y los que obstaculizan la justicia.\n\nLos módulos 33, 34 y 35 muestran el proceso: etapas, garantías, medidas cautelares, salidas alternativas, juicio oral, litigación, recursos y los roles de fiscal, defensa, querellante y víctima. Aquí se unen las garantías del Bloque B con la técnica propia del proceso penal.\n\nLos módulos 36, 37 y 38 explican cómo se obtiene la prueba: policías e investigación, criminalística y cadena de custodia, y medicina legal. Su lugar es ayudar a entender qué aporta cada pericia y cuándo una prueba puede perder valor por haber sido mal obtenida. El módulo 39 aporta la mirada de las ciencias sociales: criminología, victimología y psicología del testimonio.\n\nLos módulos 40, 41 y 42 abordan fenómenos complejos que combinan varias áreas: crimen organizado, delitos económicos y de corrupción con compliance, y ciberdelitos con evidencia digital. En ellos se retoman la teoría del delito, el proceso y la prueba, pero con estructuras y técnicas más sofisticadas. El módulo 43 cierra con la responsabilidad penal adolescente y la ejecución de las penas, que es donde termina el recorrido de una condena.\n\nHacia otros bloques, hay varios puentes. El Bloque B entrega las garantías y el control del Estado. El Bloque C aporta el proceso civil, que se contrasta con el penal y se cruza con la acción civil en el delito. El Bloque E y el F se relacionan con delitos económicos, ambientales y de medios. El Bloque G se conecta con la cooperación internacional. Y el Bloque H lleva todo a la práctica: entrevistas, estrategia y ética.",
+ "conceptos_clave": [
+  {
+   "titulo": "Principio de legalidad",
+   "texto": "No hay delito ni pena sin una ley previa que los describa. Es como una señal de tránsito: no puedes ser sancionado por pasar una luz roja si la señal no existía cuando lo hiciste. Protege a las personas de castigos sorpresivos."
+  },
+  {
+   "titulo": "Teoría del delito",
+   "texto": "Es el método para analizar si una conducta merece pena, en pasos: hubo una conducta, coincide con lo que describe el tipo penal, es contraria a Derecho y se puede reprochar a la persona. Funciona como una lista de control: si falta un paso, no hay delito."
+  },
+  {
+   "titulo": "Presunción de inocencia y duda razonable",
+   "texto": "Toda persona se considera inocente hasta que una sentencia diga lo contrario, y el tribunal solo puede condenar si el hecho se probó más allá de toda duda razonable. Ejemplo FICTICIO: si dos explicaciones razonables son posibles, la duda favorece a la persona acusada."
+  },
+  {
+   "titulo": "Prueba ilícita y cadena de custodia",
+   "texto": "La prueba obtenida violando garantías puede excluirse del juicio, y toda evidencia debe poder rastrearse desde el lugar donde se encontró hasta el tribunal sin interrupciones. Imagina un recibo de entrega: si falta una firma, se duda de lo que pasó con el paquete."
+  },
+  {
+   "titulo": "Víctima, imputado y fiscal",
+   "texto": "El fiscal investiga y acusa en nombre de la sociedad, la defensa protege al imputado y la víctima tiene derechos propios, como ser protegida y reparada. Son tres roles distintos que conviene no confundir: nadie es juez y parte a la vez."
+  },
+  {
+   "titulo": "Responsabilidad penal de la persona jurídica",
+   "texto": "Una empresa también puede responder penalmente si no tuvo un modelo adecuado para prevenir ciertos delitos. Es como el dueño de un local que responde por no haber instalado las medidas de seguridad exigidas. Se estudia en el módulo sobre compliance."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir detención, formalización y prisión preventiva.",
+   "correccion": "Son medidas distintas: la detención es una privación de libertad inicial, la formalización comunica que se investiga a alguien y la prisión preventiva es una cautelar decidida por el juez con requisitos propios."
+  },
+  {
+   "error": "Creer que si alguien es formalizado ya es culpable.",
+   "correccion": "La formalización es un acto de comunicación en una investigación; solo una sentencia firme puede establecer la culpabilidad."
+  },
+  {
+   "error": "Pensar que toda evidencia obtenida por la policía sirve en juicio.",
+   "correccion": "La evidencia debe obtenerse legalmente y conservarse con cadena de custodia; de lo contrario puede ser excluida o perder valor."
+  },
+  {
+   "error": "Creer que dolo y culpa son lo mismo.",
+   "correccion": "El dolo supone conocer y querer realizar el hecho; la culpa supone infringir un deber de cuidado sin esa intención. La ley castiga las dos de forma distinta."
+  },
+  {
+   "error": "Suponer que la legítima defensa justifica cualquier reacción.",
+   "correccion": "Tiene requisitos, como agresión ilegítima y racionalidad del medio empleado; cada caso se analiza con los requisitos legales verificados en la fuente oficial."
+  },
+  {
+   "error": "Creer que la víctima es parte automática del juicio.",
+   "correccion": "La víctima tiene derechos propios, pero para intervenir como parte debe ejercer la acción correspondiente, como la querella, y cumplir sus requisitos."
+  },
+  {
+   "error": "Confundir el peritaje forense con una verdad infalible.",
+   "correccion": "Las pericias son pruebas que el tribunal valora junto con las demás; tienen límites, márgenes de error y deben explicarse con claridad."
+  },
+  {
+   "error": "Pensar que el derecho penal estudia solo delitos violentos.",
+   "correccion": "Abarca también delitos económicos, de corrupción, informáticos y medioambientales, con reglas y pruebas distintas."
+  }
+ ],
+ "al_terminar": [
+  "aplicarás la teoría del delito paso a paso a un caso FICTICIO y explicarás tu conclusión.",
+  "distinguirás los principales delitos contra las personas, el patrimonio, la función pública y la administración de justicia.",
+  "recorrerás las etapas del proceso penal, desde la denuncia hasta la sentencia, explicando las garantías de cada una.",
+  "describirás cómo se prepara y se desarrolla un juicio oral: alegatos, exámenes de testigos, peritos y valoración de la prueba.",
+  "explicarás qué aportan la criminalística, la medicina legal y la forensia digital, y cuáles son sus límites.",
+  "identificarás los derechos de víctimas e imputados y el rol del fiscal, la defensa y el querellante.",
+  "reconocerás la estructura de los delitos económicos, de corrupción y cibernéticos y el papel del compliance.",
+  "comprenderás cómo se ejecutan las penas y qué reglas especiales rigen para adolescentes y personas privadas de libertad."
+ ],
+ "como_estudiar": "Se recomienda estudiar el bloque en el orden de los módulos. Los módulos 30 y 31 son la base conceptual, y conviene darles más tiempo porque todo lo demás los usa. Un ritmo posible es una o dos semanas por módulo, y un poco más para el 32 (que es largo) y el 33 (el proceso).\n\nPara la parte de Derecho penal (30 a 32), construye para cada delito una ficha de cuatro líneas: bien jurídico protegido, conducta descrita, elementos subjetivos y pena. Después compara delitos parecidos para ver qué los distingue; por ejemplo, el hurto con el robo, o la estafa con la apropiación indebida. No es necesario memorizar penas: basta saber dónde verificarlas.\n\nPara la parte procesal (33 a 35), dibuja una línea de tiempo con las etapas y escribe, debajo de cada una, quién decide, qué derechos están en juego y qué control existe. Practica con casos FICTICIO: elige un delito y recorre el proceso completo respondiendo qué audiencia corresponde, qué debe probar cada parte y cuáles son las posibles salidas.\n\nPara la parte de investigación y ciencias (36 a 39), usa una tabla con tres columnas: qué evidencia o pericia, qué puede demostrar y qué límites tiene. Esa lectura crítica es la que se espera de un abogado frente a un informe técnico.\n\nPara los módulos complejos (40 a 43), repasa primero los conceptos del Bloque B sobre potestad del Estado y garantías, y luego estudia cada fenómeno como una combinación de piezas ya conocidas. Las clases de audiencias y litigación invitan a ensayar en voz alta: hazlo con un compañero, rotando los roles de fiscal, defensa y juez. Cierra el bloque con las clases de cierre de cada módulo, que aplican lo aprendido a casos FICTICIO.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Texto oficial y versiones del Código Penal, el Código Procesal Penal y las leyes especiales.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Ministerio Público (Fiscalía de Chile)",
+   "descripcion": "Organización de la persecución penal, instrucciones y estadísticas oficiales.",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa penal, estándares y estadísticas de defensa.",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Sentencias, tribunales de garantía y de juicio oral, y estadísticas judiciales.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Pericias médico-legales, autopsias, genética y toxicología forense.",
+   "url": "https://www.sml.gob.cl"
+  },
+  {
+   "nombre": "Gendarmería de Chile",
+   "descripcion": "Sistema penitenciario, cumplimiento de penas y reinserción.",
+   "url": "https://www.gendarmeria.gob.cl"
+  },
+  {
+   "nombre": "Registro Civil e Identificación",
+   "descripcion": "Registros oficiales, entre ellos antecedentes y registros penales.",
+   "url": "https://www.registrocivil.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Informes y estándares sobre derechos humanos, privación de libertad y tortura.",
+   "url": "https://www.indh.cl"
+  }
+ ],
+ "modulos": {
+  "30": {
+   "resumen": "Presenta los fundamentos del Derecho penal: su función y límites, el principio de legalidad, la vigencia de la ley penal y la teoría del delito paso a paso, hasta la autoría, la participación y el concurso. Sirve para analizar si una conducta constituye delito y quién responde.",
+   "clases": {
+    "Función y fines del derecho penal": "Explica para qué existe el derecho penal y qué fines persigue, como base para entender sus límites.",
+    "Principios limitadores del ius puniendi": "Presenta los principios que limitan el poder del Estado de castigar, como proporcionalidad y última ratio.",
+    "Principio de legalidad y sus garantías": "Enseña el principio de legalidad y sus garantías: ley previa, escrita y estricta.",
+    "Ley penal en el tiempo y retroactividad favorable": "Explica qué ley se aplica según el momento del hecho y por qué una ley posterior más favorable puede beneficiar a la persona.",
+    "Ley penal en el espacio y extradición": "Estudia dónde se aplica la ley penal y cómo funciona la extradición entre países.",
+    "Interpretación de la ley penal y analogía": "Enseña cómo se interpreta la ley penal y por qué la analogía en perjuicio de la persona está prohibida.",
+    "Concepto analítico de delito y escuelas dogmáticas": "Presenta el concepto analítico de delito y las escuelas dogmáticas, para entender cómo se razona un caso.",
+    "La conducta: acción, omisión y voluntad": "Explica qué es una conducta penalmente relevante: acción, omisión y voluntad.",
+    "Tipicidad: elementos objetivos y subjetivos del tipo": "Estudia la tipicidad y sus elementos objetivos y subjetivos, con ejemplos FICTICIO.",
+    "Causalidad e imputación objetiva": "Enseña cómo se atribuye un resultado a una conducta con la causalidad y la imputación objetiva.",
+    "Dolo: clases y prueba": "Explica el dolo, sus clases y cómo se prueba a partir de los hechos.",
+    "Culpa o imprudencia y cuasidelito": "Estudia la culpa o imprudencia y el cuasidelito y cómo se diferencian del dolo.",
+    "Error de tipo y error de prohibición": "Compara el error de tipo y el error de prohibición y sus efectos sobre la responsabilidad.",
+    "Antijuridicidad y causas de justificación": "Explica la antijuridicidad y las causas de justificación en general.",
+    "Legítima defensa y estado de necesidad": "Estudia la legítima defensa y el estado de necesidad y los requisitos de cada una.",
+    "Cumplimiento de un deber y ejercicio legítimo de un derecho": "Presenta el cumplimiento de un deber y el ejercicio legítimo de un derecho como causas de justificación.",
+    "Culpabilidad e imputabilidad": "Explica la culpabilidad y la imputabilidad, y quién puede ser reprochado penalmente.",
+    "Exigibilidad de otra conducta y causales de exculpación": "Estudia la exigibilidad de otra conducta y las causales de exculpación, con ejemplos FICTICIO.",
+    "Iter criminis: tentativa y delito frustrado": "Explica el iter criminis, la tentativa y el delito frustrado, y en qué momento el derecho penal interviene.",
+    "Desistimiento y actos preparatorios": "Estudia el desistimiento y los actos preparatorios, y cuándo se castigan.",
+    "Autoría, coautoría y autoría mediata": "Distingue autoría, coautoría y autoría mediata y cómo se atribuye la responsabilidad.",
+    "Participación: inducción, cooperación y encubrimiento": "Estudia la participación: inducción, cooperación y encubrimiento y sus diferencias con la autoría.",
+    "Concurso de delitos y concurso aparente de leyes": "Explica el concurso de delitos y el concurso aparente de leyes, para saber cuántas penas corresponden a un hecho.",
+    "Responsabilidad penal de las personas jurídicas": "Presenta la responsabilidad penal de las personas jurídicas y los delitos por los que pueden responder.",
+    "Delitos de omisión, de peligro y de resultado: clasificación": "Clasifica los delitos de omisión, de peligro y de resultado y por qué importa esa clasificación.",
+    "Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía": "Estudia las normas penales en blanco y los límites de las remisiones frente a la prohibición de analogía."
+   }
+  },
+  "31": {
+   "resumen": "Explica qué consecuencias tiene un delito: los fines de la pena, el catálogo de penas, las circunstancias que las modifican, las penas sustitutivas, la extinción de la responsabilidad y la reparación civil. Sirve para entender cómo se llega a una pena concreta y qué alternativas existen.",
+   "clases": {
+    "Teorías de la pena y fines de la sanción": "Compara las teorías de la pena y los fines de la sanción. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Catálogo de penas en el Código Penal chileno": "Presenta el catálogo de penas del Código Penal y cómo se clasifican, verificando los textos en la fuente oficial.",
+    "Penas privativas y restrictivas de libertad": "Explica las penas privativas y restrictivas de libertad y cómo se aplican.",
+    "Penas pecuniarias y multas": "Estudia las penas pecuniarias y las multas y cómo se determinan.",
+    "Penas accesorias e inhabilitaciones": "Presenta las penas accesorias y las inhabilitaciones y sus efectos prácticos.",
+    "Circunstancias atenuantes y agravantes": "Explica las circunstancias atenuantes y agravantes y cómo influyen en la pena.",
+    "Determinación judicial de la pena": "Enseña cómo el tribunal determina la pena concreta, paso a paso.",
+    "Penas sustitutivas a la privación de libertad": "Presenta las penas sustitutivas y cuándo permiten cumplir la condena sin cárcel.",
+    "Extinción de la responsabilidad penal y prescripción": "Estudia la extinción de la responsabilidad y la prescripción de la acción y de la pena.",
+    "Responsabilidad civil derivada del delito y comiso": "Explica la responsabilidad civil derivada del delito y el comiso, y cómo se reclama la reparación."
+   }
+  },
+  "32": {
+   "resumen": "Recorre los delitos en particular: contra la vida, la libertad, la integridad sexual, el honor, el patrimonio, la fe pública, la función pública, la seguridad y la administración de justicia. Sirve para identificar qué figura aplica a un hecho y qué la distingue de otras parecidas.",
+   "clases": {
+    "Delitos contra la vida: homicidio simple y calificado": "Estudia el homicidio simple y calificado y qué circunstancias lo agravan.",
+    "Parricidio y femicidio": "Explica el parricidio y el femicidio y cómo se distinguen de otros delitos contra la vida.",
+    "Infanticidio, aborto y su regulación": "Presenta el infanticidio, el aborto y su regulación, con una mirada técnica y neutral.",
+    "Auxilio al suicidio y homicidio en riña": "Estudia el auxilio al suicidio y el homicidio en riña y sus requisitos.",
+    "Lesiones y su gradación": "Explica los delitos de lesiones y su gradación según la gravedad.",
+    "Delitos contra la libertad: secuestro y sustracción de menores": "Presenta el secuestro y la sustracción de menores como delitos contra la libertad.",
+    "Amenazas y coacciones": "Estudia las amenazas y las coacciones y cómo se diferencian de otros delitos.",
+    "Delitos contra la integridad de niños, niñas y adolescentes": "Explica los delitos contra la integridad de niños, niñas y adolescentes y su protección reforzada.",
+    "Delitos contra la libertad e indemnidad sexual": "Presenta los delitos contra la libertad e indemnidad sexual con un enfoque técnico y respetuoso.",
+    "Violación, abuso sexual y estupro: tipos y prueba": "Estudia violación, abuso sexual y estupro, sus tipos y cómo se prueba, con enfoque jurídico.",
+    "Acoso sexual, exhibicionismo y otros delitos sexuales menores": "Explica el acoso sexual, el exhibicionismo y otros delitos sexuales de menor gravedad.",
+    "Delitos contra la inviolabilidad del domicilio y la intimidad": "Estudia los delitos contra la inviolabilidad del domicilio y la intimidad.",
+    "Delitos contra el honor: injuria y calumnia": "Compara la injuria y la calumnia como delitos contra el honor y su relación con la libertad de expresión.",
+    "Hurto y robo con fuerza": "Distingue el hurto y el robo con fuerza y los elementos que los separan.",
+    "Robo en lugar habitado, no habitado y por sorpresa": "Compara el robo en lugar habitado, en lugar no habitado y por sorpresa.",
+    "Robo con violencia o intimidación": "Explica el robo con violencia o intimidación y por qué se castiga con mayor gravedad.",
+    "Receptación y abigeato": "Estudia la receptación y el abigeato y su lugar entre los delitos patrimoniales.",
+    "Usurpación y delitos contra la propiedad inmueble": "Presenta la usurpación y los delitos contra la propiedad inmueble.",
+    "Estafa y otros engaños": "Explica la estafa y otros engaños y cómo se diferencian del simple incumplimiento de un contrato.",
+    "Apropiación indebida y administración desleal": "Compara la apropiación indebida y la administración desleal.",
+    "Daños e incendio": "Estudia los daños y el incendio y sus formas agravadas. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Delitos de falsedad: falsificación de instrumentos": "Explica los delitos de falsedad y la falsificación de instrumentos.",
+    "Delitos contra la fe pública y el orden público": "Presenta los delitos contra la fe pública y el orden público.",
+    "Delitos de la función pública cometidos por funcionarios": "Estudia los delitos de la función pública cometidos por funcionarios.",
+    "Cohecho y soborno": "Explica el cohecho y el soborno, y cómo se castiga a quien ofrece y a quien recibe.",
+    "Malversación de caudales públicos y fraude al fisco": "Presenta la malversación de caudales públicos y el fraude al fisco.",
+    "Tráfico de influencias, negociación incompatible y enriquecimiento ilícito": "Estudia el tráfico de influencias, la negociación incompatible y el enriquecimiento ilícito.",
+    "Delitos en materia de tráfico de drogas": "Explica los delitos de tráfico de drogas desde el punto de vista jurídico, con su estructura y sus sanciones.",
+    "Delitos de tránsito y conducción bajo la influencia del alcohol": "Presenta los delitos de tránsito y de conducción bajo la influencia del alcohol.",
+    "Control de armas y delitos de porte y tenencia": "Estudia el control de armas y los delitos de porte y tenencia.",
+    "Delitos contra la seguridad del Estado y terrorismo": "Explica los delitos contra la seguridad del Estado y el terrorismo con enfoque jurídico.",
+    "Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento": "Estudia las figuras penales sobre ocultamiento, destrucción y alteración de pruebas, y el encubrimiento, solo desde su sanción.",
+    "Falso testimonio y presentación de documentos o pruebas falsas": "Explica el falso testimonio y la presentación de documentos o pruebas falsas.",
+    "Prevaricación y abusos de empleados públicos contra particulares: figuras y límites": "Estudia la prevaricación y los abusos de empleados públicos contra particulares y sus límites.",
+    "Denuncia calumniosa, simulación de delito y quebrantamiento de condena y de medidas cautelares": "Presenta la denuncia calumniosa, la simulación de delito y el quebrantamiento de condena y de medidas cautelares.",
+    "Obstrucción y amenazas a testigos, peritos e intervinientes en el proceso penal": "Explica la obstrucción y las amenazas a testigos, peritos e intervinientes y cómo se protege el proceso.",
+    "Maltrato y crueldad contra animales: tipo penal, denuncia y prueba": "Estudia el maltrato y la crueldad contra animales, su tipo penal, la denuncia y la prueba."
+   }
+  },
+  "33": {
+   "resumen": "Estudia las etapas del proceso penal, desde la denuncia hasta el juicio oral y los procedimientos especiales. Cubre cautelares, salidas alternativas, prueba ilícita y el mapa de audiencias. Sirve para saber en qué etapa está un caso y qué garantías protegen a cada persona.",
+   "clases": {
+    "Evolución del proceso penal chileno y la reforma procesal": "Recorre la evolución del proceso penal chileno y la reforma procesal que lo transformó.",
+    "Principios del sistema acusatorio": "Presenta los principios del sistema acusatorio y cómo se diferencian del sistema anterior.",
+    "Debido proceso y presunción de inocencia": "Explica el debido proceso y la presunción de inocencia como pilares del proceso penal.",
+    "Competencia penal y jueces de garantía": "Estudia la competencia penal y el rol de los jueces de garantía.",
+    "Sujetos procesales y sus roles": "Presenta los sujetos procesales y sus roles en el proceso penal.",
+    "Acción penal pública, privada y mixta": "Distingue las acciones penales pública, privada y mixta y quién puede ejercerlas.",
+    "Inicio del procedimiento: denuncia y querella": "Explica cómo se inicia el procedimiento con la denuncia y la querella.",
+    "Investigación formalizada y desformalizada": "Compara la investigación formalizada y la desformalizada. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Principio de oportunidad y facultad de no investigar": "Estudia el principio de oportunidad y la facultad de no investigar, con sus controles.",
+    "Formalización de la investigación": "Explica la formalización de la investigación y sus efectos. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Medidas cautelares personales": "Presenta las medidas cautelares personales y sus finalidades.",
+    "Medidas cautelares personales distintas de la prisión preventiva": "Estudia las cautelares personales distintas de la prisión preventiva, como arresto domiciliario y firma periódica.",
+    "Prisión preventiva y sus requisitos": "Explica la prisión preventiva y los requisitos que exige el juez.",
+    "Audiencia de revisión, sustitución y apelación de cautelares": "Estudia la audiencia de revisión, sustitución y apelación de las cautelares.",
+    "Medidas cautelares reales": "Presenta las medidas cautelares reales sobre bienes y su finalidad.",
+    "Detención y control de detención": "Explica la detención y el control de detención, con sus plazos que se verifican en la fuente oficial.",
+    "Acción de amparo ante el juez de garantía": "Estudia la acción de amparo ante el juez de garantía como defensa de la libertad.",
+    "Salidas alternativas: suspensión condicional del procedimiento": "Explica la suspensión condicional del procedimiento como salida alternativa.",
+    "Acuerdos reparatorios": "Presenta los acuerdos reparatorios y cuándo se pueden usar. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Salidas alternativas: condiciones, incumplimiento y revocación": "Estudia las condiciones, el incumplimiento y la revocación de las salidas alternativas.",
+    "Cierre de la investigación y decisiones del fiscal": "Explica el cierre de la investigación y las decisiones que puede tomar el fiscal.",
+    "Sobreseimiento y su impugnación": "Presenta el sobreseimiento y cómo se impugna. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Acusación y audiencia de preparación del juicio oral": "Estudia la acusación y la audiencia de preparación del juicio oral.",
+    "Exclusión de prueba y prueba ilícita": "Explica la exclusión de prueba y la prueba ilícita y cuándo un medio de prueba no puede usarse.",
+    "Audiencia de juicio oral: desarrollo y reglas de dirección": "Describe el desarrollo del juicio oral y las reglas de dirección de la audiencia.",
+    "Procedimiento simplificado y monitorio": "Compara los procedimientos simplificado y monitorio con el juicio ordinario.",
+    "Juzgados de policía local y justicia vecinal": "Presenta los juzgados de policía local y la justicia vecinal.",
+    "Procedimiento abreviado": "Explica el procedimiento abreviado, sus requisitos y sus efectos.",
+    "Procedimiento por delito de acción penal privada": "Estudia el procedimiento por delito de acción penal privada.",
+    "Mapa de las audiencias del proceso penal chileno y su secuencia": "Entrega un mapa de las audiencias del proceso penal y su secuencia temporal.",
+    "Audiencia de debate sobre exclusión de prueba y convenciones probatorias": "Prepara para la audiencia de debate sobre exclusión de prueba y las convenciones probatorias.",
+    "Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral": "Explica la comunicación de la sentencia y la audiencia de determinación de pena en el juicio oral."
+   }
+  },
+  "34": {
+   "resumen": "Enseña la litigación penal: teoría del caso, alegatos, exámenes y contraexámenes, objeciones, prueba pericial, valoración y recursos. Termina con la ética de la litigación. Sirve para desarrollar habilidades prácticas de intervención en audiencias y juicio.",
+   "clases": {
+    "Teoría del caso y estrategia de litigación": "Enseña a construir una teoría del caso y una estrategia de litigación, con un caso FICTICIO.",
+    "Alegato de apertura: teoría del caso en juicio penal": "Explica cómo se prepara y presenta el alegato de apertura con la teoría del caso.",
+    "Examen directo de testigos": "Enseña técnicas para el examen directo de testigos, sin inducir sus respuestas.",
+    "Contraexamen y técnicas de refutación": "Presenta el contraexamen y las técnicas para refutar la versión contraria.",
+    "Objeciones y control de la prueba": "Explica las objeciones y cómo se controla la prueba durante la audiencia.",
+    "Incorporación de prueba documental y material": "Estudia cómo se incorpora al juicio la prueba documental y material.",
+    "Declaración de peritos y su examen": "Enseña cómo se examina a los peritos y cómo se evalúa su declaración.",
+    "Prueba de referencia y testigo de oídas": "Explica la prueba de referencia y el testigo de oídas y sus límites.",
+    "Valoración de la prueba y sana crítica": "Estudia la valoración de la prueba conforme a la sana crítica.",
+    "Estándar de convicción más allá de toda duda razonable": "Explica el estándar de convicción más allá de toda duda razonable.",
+    "Alegato de clausura: valoración de la prueba en juicio penal": "Enseña cómo se construye el alegato de clausura y cómo se valora la prueba.",
+    "Veredicto, sentencia y determinación de pena": "Presenta el veredicto, la sentencia y la determinación de pena.",
+    "Recursos: nulidad penal y apelación": "Estudia los recursos penales: nulidad y apelación. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Recurso de nulidad penal: causales y requisitos de procedencia": "Explica las causales y requisitos de procedencia del recurso de nulidad penal.",
+    "Tramitación del recurso de nulidad y recursos extraordinarios en lo penal": "Describe la tramitación del recurso de nulidad y los recursos extraordinarios en lo penal.",
+    "Ética de la litigación penal": "Revisa la ética de la litigación penal y los límites de la estrategia.",
+    "Sentencia penal: fundamentación, condena y absolución": "Estudia cómo se fundamenta una sentencia penal, tanto la condenatoria como la absolutoria."
+   }
+  },
+  "35": {
+   "resumen": "Explica los roles y derechos de quienes intervienen en el proceso: Ministerio Público, defensa, querellante y víctima, junto con las medidas de protección y los deberes éticos. Sirve para comprender las responsabilidades y límites de cada interviniente.",
+   "clases": {
+    "Organización y autonomía del Ministerio Público": "Explica la organización y autonomía del Ministerio Público. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Rol del fiscal y principio de objetividad": "Presenta el rol del fiscal y el principio de objetividad. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Persecución penal y política de persecución": "Estudia la persecución penal y la política de persecución. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Defensoría Penal Pública y defensa técnica": "Explica la Defensoría Penal Pública y la defensa técnica. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Derecho a la defensa y asistencia letrada": "Presenta el derecho a la defensa y a la asistencia de un abogado.",
+    "Defensa privada y deberes del abogado defensor": "Estudia la defensa privada y los deberes del abogado defensor.",
+    "Querellante y su intervención en el proceso": "Explica el rol del querellante y su intervención en el proceso.",
+    "Derechos de la víctima en el proceso penal": "Presenta los derechos de la víctima en el proceso penal. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Unidades de atención a víctimas y testigos": "Describe las unidades de atención a víctimas y testigos. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Medidas de protección de víctimas y testigos": "Estudia las medidas de protección de víctimas y testigos. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Reparación a la víctima y acción civil": "Explica la reparación a la víctima y la acción civil dentro del proceso penal.",
+    "Control disciplinario y responsabilidad de los intervinientes": "Presenta el control disciplinario y la responsabilidad de los intervinientes.",
+    "Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas": "Estudia la entrevista investigativa videograbada y la declaración de niños, niñas y adolescentes víctimas, para evitar su revictimización.",
+    "Filtraciones y deberes éticos de fiscales y defensores frente a la prensa": "Explica los deberes éticos de fiscales y defensores frente a las filtraciones y la prensa.",
+    "Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones": "Estudia la obligación de denunciar de los funcionarios públicos, su alcance, sanción y excepciones."
+   }
+  },
+  "36": {
+   "resumen": "Estudia el trabajo de Carabineros y de la Policía de Investigaciones y cómo se conduce una investigación: controles, registros, interceptaciones, técnicas de entrevista y control de legalidad. Incluye responsabilidad policial y derechos humanos. Sirve para distinguir diligencias válidas de las que pueden anularse.",
+   "clases": {
+    "Carabineros y Policía de Investigaciones: organización y funciones": "Presenta la organización y funciones de Carabineros y de la Policía de Investigaciones.",
+    "Control de identidad y sus límites": "Explica el control de identidad y sus límites. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Actuaciones policiales autónomas y bajo instrucción": "Distingue las actuaciones policiales autónomas de las realizadas bajo instrucción del fiscal.",
+    "Registro, incautación e instrucciones generales": "Estudia el registro, la incautación y las instrucciones generales.",
+    "Entrada y registro en lugares cerrados": "Explica la entrada y el registro en lugares cerrados y sus requisitos.",
+    "Interceptación de comunicaciones y autorización judicial": "Presenta la interceptación de comunicaciones y por qué exige autorización judicial.",
+    "Agente encubierto y entrega vigilada": "Estudia el agente encubierto y la entrega vigilada y sus controles.",
+    "Informantes y fuentes de información": "Explica el rol de los informantes y las fuentes de información en la investigación.",
+    "Técnicas de entrevista e interrogatorio": "Presenta las técnicas de entrevista e interrogatorio y sus límites legales.",
+    "Análisis criminal y hipótesis de investigación": "Introduce el análisis criminal y la formulación de hipótesis de investigación.",
+    "Planificación de la investigación y coordinación con el fiscal": "Explica la planificación de la investigación y la coordinación con el fiscal.",
+    "Control de legalidad de las diligencias policiales": "Estudia el control de legalidad de las diligencias policiales.",
+    "Responsabilidad de las policías: uso de la fuerza, control interno y control externo": "Analiza la responsabilidad de las policías: uso de la fuerza, control interno y control externo.",
+    "Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación": "Estudia las violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación.",
+    "Tortura y apremios ilegítimos: tipificación, investigación y prueba": "Explica la tortura y los apremios ilegítimos: su tipificación, su investigación y su prueba.",
+    "Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor": "Estudia las condiciones del espacio de entrevista e interrogatorio, el registro de la declaración y la presencia del defensor."
+   }
+  },
+  "37": {
+   "resumen": "Introduce la criminalística: el sitio del suceso, la fijación y levantamiento de evidencias, la cadena de custodia y las principales pericias, como huellas, balística y documentos. Sirve para entender cómo nace una evidencia y qué valor probatorio tiene.",
+   "clases": {
+    "Fundamentos de la criminalística y principio de intercambio": "Presenta los fundamentos de la criminalística y el principio de intercambio.",
+    "Protocolo de actuación en el sitio del suceso": "Explica el protocolo de actuación en el sitio del suceso. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Protección y aislamiento de la escena": "Estudia la protección y el aislamiento de la escena. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Observación, fijación fotográfica y planimétrica": "Enseña la observación, la fijación fotográfica y la planimetría.",
+    "Búsqueda, levantamiento y embalaje de evidencias": "Explica la búsqueda, el levantamiento y el embalaje de evidencias.",
+    "Cadena de custodia y su documentación": "Presenta la cadena de custodia y su documentación. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Dactiloscopía y huellas dactilares": "Explica la dactiloscopía y el valor de las huellas dactilares.",
+    "Balística forense": "Presenta la balística forense y lo que puede y no puede establecer.",
+    "Documentos dubitados y grafotecnia": "Estudia los documentos dubitados y la grafotecnia. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Huellas de calzado y marcas de herramientas": "Explica las huellas de calzado y las marcas de herramientas como evidencia.",
+    "Fibras, pelos y evidencias traza": "Presenta las fibras, pelos y otras evidencias traza. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Incendios y explosiones: investigación de origen": "Estudia la investigación del origen de incendios y explosiones.",
+    "Accidentes de tránsito y reconstrucción": "Explica los accidentes de tránsito y su reconstrucción. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Informe pericial y valor probatorio de la evidencia": "Enseña a leer un informe pericial y a evaluar su valor probatorio.",
+    "Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos": "Estudia cómo se obtiene lícitamente, se autentica y se analiza la prueba audiovisual, como imágenes y videos."
+   }
+  },
+  "38": {
+   "resumen": "Presenta la medicina legal y las ciencias forenses: tanatología, autopsia, lesiones, toxicología, genética, antropología, odontología y peritajes de víctimas y detenidos. Sirve para leer con criterio un informe del Servicio Médico Legal y detectar sus límites.",
+   "clases": {
+    "Servicio Médico Legal: organización y funciones": "Presenta el Servicio Médico Legal, su organización y sus funciones.",
+    "Tanatología: diagnóstico de muerte y fenómenos cadavéricos": "Explica la tanatología, el diagnóstico de muerte y los fenómenos cadavéricos.",
+    "Autopsia médico legal y su protocolo": "Describe la autopsia médico legal y su protocolo. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Causas y mecanismos de muerte": "Estudia las causas y los mecanismos de muerte. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Lesionología y mecanismos de lesión": "Explica la lesionología y los mecanismos de lesión. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Asfixias y muertes violentas": "Presenta las asfixias y las muertes violentas con enfoque médico-legal.",
+    "Toxicología forense": "Estudia la toxicología forense y cómo se interpretan sus resultados.",
+    "Genética forense y perfiles de ADN": "Explica la genética forense y los perfiles de ADN. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Bases de datos genéticas y su regulación": "Presenta las bases de datos genéticas y su regulación. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Antropología forense e identificación de restos": "Estudia la antropología forense y la identificación de restos.",
+    "Odontología forense": "Explica la odontología forense y su uso en la identificación.",
+    "Peritaje sexológico y examen de víctimas de delitos sexuales": "Presenta el peritaje sexológico y el examen de víctimas de delitos sexuales, con enfoque de protección.",
+    "Peritaje de lesiones y examen de detenidos": "Estudia el peritaje de lesiones y el examen de detenidos. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Protocolo de Estambul y documentación de la tortura": "Explica el Protocolo de Estambul y la documentación de la tortura.",
+    "Investigación médico-legal de la muerte y comparación con el coroner y el inquest": "Compara la investigación médico-legal de la muerte con el coroner y el inquest de otros sistemas."
+   }
+  },
+  "39": {
+   "resumen": "Reúne criminología, victimología y psicología jurídica: teorías sobre el delito, prevención, estadística, victimización, memoria y testimonio, peritajes psicológicos y reinserción. Sirve para comprender el delito y a las personas involucradas más allá de la norma.",
+   "clases": {
+    "Criminología: objeto, método y escuelas": "Presenta el objeto, el método y las escuelas de la criminología.",
+    "Teorías explicativas del delito": "Estudia las teorías que explican el delito. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Criminología crítica y política criminal": "Explica la criminología crítica y la política criminal. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Estadística criminal y cifra negra": "Presenta la estadística criminal y la cifra negra del delito.",
+    "Prevención del delito y seguridad ciudadana": "Estudia la prevención del delito y la seguridad ciudadana. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Victimología y tipologías de víctimas": "Explica la victimología y las tipologías de víctimas. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Victimización secundaria": "Estudia la victimización secundaria y cómo evitarla. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Psicología del testimonio y memoria": "Presenta la psicología del testimonio y de la memoria. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Peritajes psicológicos y psiquiátricos forenses": "Explica los peritajes psicológicos y psiquiátricos forenses.",
+    "Imputabilidad y salud mental en el proceso penal": "Estudia la imputabilidad y la salud mental en el proceso penal.",
+    "Credibilidad del relato y declaración de menores": "Explica cómo se evalúa la credibilidad del relato y la declaración de menores.",
+    "Perfilación criminal y sus límites": "Presenta la perfilación criminal y sus límites. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Violencia intrafamiliar y violencia de género": "Estudia la violencia intrafamiliar y la violencia de género desde el derecho penal.",
+    "Reinserción social y desistimiento delictivo": "Explica la reinserción social y el desistimiento delictivo. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal": "Presenta la justicia restaurativa: encuentros entre víctima y ofensor, círculos y mediación penal."
+   }
+  },
+  "40": {
+   "resumen": "Estudia el crimen organizado y los delitos complejos: asociaciones criminales, tráficos, terrorismo, técnicas especiales de investigación, colaboración eficaz, protección de testigos, decomiso y cooperación internacional. Sirve para entender cómo se investigan y sancionan estructuras criminales.",
+   "clases": {
+    "Concepto y características del crimen organizado": "Define el crimen organizado y sus características. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Asociación ilícita y organizaciones criminales": "Estudia la asociación ilícita y las organizaciones criminales.",
+    "Tráfico ilícito de estupefacientes y sustancias psicotrópicas": "Explica el tráfico ilícito de estupefacientes y sustancias psicotrópicas desde su tipificación y sanción.",
+    "Tráfico de migrantes y trata de personas": "Distingue el tráfico de migrantes y la trata de personas. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Tráfico de armas y delitos conexos": "Estudia el tráfico de armas y los delitos conexos. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Terrorismo y su tratamiento penal": "Explica el terrorismo y su tratamiento penal. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Técnicas especiales de investigación": "Presenta las técnicas especiales de investigación y sus controles.",
+    "Colaboración eficaz y delación compensada": "Explica la colaboración eficaz y la delación compensada. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Protección de testigos y personas en riesgo": "Estudia la protección de testigos y de personas en riesgo. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Decomiso de bienes y recuperación de activos": "Explica el decomiso de bienes y la recuperación de activos. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Cooperación penal internacional y asistencia mutua": "Presenta la cooperación penal internacional y la asistencia mutua.",
+    "Convenciones internacionales contra la delincuencia organizada": "Estudia las convenciones internacionales contra la delincuencia organizada.",
+    "Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua": "Explica la cooperación policial internacional, como Interpol, y su diferencia con la asistencia judicial mutua."
+   }
+  },
+  "41": {
+   "resumen": "Cubre los delitos económicos, la corrupción, el lavado de activos y el compliance: tipos penales, responsabilidad de la empresa, programas de cumplimiento, canales de denuncia y cooperación internacional. Sirve para asesorar a empresas y para investigar delitos complejos.",
+   "clases": {
+    "Concepto y bien jurídico del derecho penal económico": "Define el derecho penal económico y el bien jurídico que protege.",
+    "Régimen de delitos económicos en Chile": "Presenta el régimen de delitos económicos en Chile. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Delitos de la ley de sociedades anónimas y mercado de valores": "Estudia los delitos de la ley de sociedades anónimas y del mercado de valores.",
+    "Delitos bancarios y de la intermediación financiera": "Explica los delitos bancarios y de la intermediación financiera.",
+    "Delitos tributarios": "Presenta los delitos tributarios. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Delitos ambientales: tipos penales y daño al ecosistema": "Estudia los delitos ambientales: sus tipos penales y el daño al ecosistema.",
+    "Delitos aduaneros y contrabando": "Explica los delitos aduaneros y el contrabando. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Delitos contra la libre competencia": "Presenta los delitos contra la libre competencia. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Delitos concursales y de insolvencia": "Estudia los delitos concursales y de insolvencia. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Delitos contra la propiedad intelectual e industrial": "Explica los delitos contra la propiedad intelectual e industrial.",
+    "Delitos ambientales": "Presenta los delitos ambientales y su relación con la regulación sectorial.",
+    "Corrupción pública y privada": "Estudia la corrupción pública y privada. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Cohecho a funcionario público nacional y extranjero": "Explica el cohecho a funcionario público nacional y extranjero.",
+    "Lavado de activos: tipo penal y etapas": "Presenta el tipo penal del lavado de activos y sus etapas. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Financiamiento del terrorismo": "Estudia el financiamiento del terrorismo. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Unidad de Análisis Financiero y reportes de operaciones": "Explica la Unidad de Análisis Financiero y los reportes de operaciones.",
+    "Responsabilidad penal de la persona jurídica y modelo de prevención": "Presenta la responsabilidad penal de la persona jurídica y el modelo de prevención.",
+    "Derecho penal de la empresa: posiciones de garante y delegación de funciones": "Estudia el derecho penal de la empresa, las posiciones de garante y la delegación de funciones.",
+    "Programas de cumplimiento y compliance": "Explica los programas de cumplimiento y el compliance. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Canal de denuncias y protección del denunciante": "Estudia el canal de denuncias y la protección del denunciante.",
+    "Investigación interna y debida diligencia": "Presenta la investigación interna y la debida diligencia. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Comités de cumplimiento y de ética: sesiones, actas y seguimiento": "Explica cómo funcionan las sesiones, actas y seguimiento de los comités de cumplimiento y de ética.",
+    "Auditoría jurídica y revisión de cumplimiento": "Presenta la auditoría jurídica y la revisión de cumplimiento.",
+    "Prevención de delitos corporativos y de lavado de activos en la práctica del comité": "Aplica la prevención de delitos corporativos y de lavado de activos en la práctica del comité.",
+    "Estatuto de protección de denunciantes en el sector público y privado: alcances y límites": "Estudia el estatuto de protección de denunciantes en el sector público y privado, con sus alcances y límites.",
+    "Convenciones anticorrupción de Naciones Unidas, la OEA y la OCDE y su implementación en Chile": "Presenta las convenciones anticorrupción de Naciones Unidas, la OEA y la OCDE y su implementación en Chile.",
+    "Programa anticorrupción dentro del modelo de prevención: diseño, evaluación y reportes": "Estudia cómo diseñar, evaluar y reportar un programa anticorrupción dentro del modelo de prevención.",
+    "Riesgos de corrupción en el sistema de justicia y las policías: prevención y controles": "Analiza los riesgos de corrupción en el sistema de justicia y en las policías y los controles.",
+    "Recuperación de activos, decomiso y cooperación en casos de corrupción": "Estudia la recuperación de activos, el decomiso y la cooperación en casos de corrupción.",
+    "Leyes anticorrupción con efecto extraterritorial: Estados Unidos y Reino Unido frente al cohecho de funcionario extranjero": "Compara las leyes anticorrupción con efecto extraterritorial de Estados Unidos y Reino Unido frente al cohecho de funcionarios extranjeros.",
+    "Datos bancarios en la investigación: reserva bancaria, levantamiento judicial y rastreo de fondos": "Explica el uso de datos bancarios en la investigación: reserva bancaria, levantamiento judicial y rastreo de fondos."
+   }
+  },
+  "42": {
+   "resumen": "Estudia los ciberdelitos, la evidencia digital y las fuentes abiertas: tipos penales informáticos, forensia, admisibilidad de la prueba electrónica, cooperación internacional y límites de protección de datos. Sirve para entender cómo se investigan delitos en el entorno digital.",
+   "clases": {
+    "Delincuencia informática: concepto y clasificación": "Define la delincuencia informática y su clasificación. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Normativa chilena sobre delitos informáticos": "Presenta la normativa chilena sobre delitos informáticos. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Acceso ilícito y sabotaje informático": "Estudia el acceso ilícito y el sabotaje informático. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Fraude informático y suplantación de identidad": "Explica el fraude informático y la suplantación de identidad.",
+    "Interceptación y espionaje informático": "Presenta la interceptación y el espionaje informático. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Ransomware y extorsión digital": "Estudia el ransomware y la extorsión digital desde su tipificación y respuesta.",
+    "Delitos sexuales en línea y material de explotación sexual infantil": "Explica los delitos sexuales en línea y el material de explotación sexual infantil, con enfoque de protección.",
+    "Convenio de Budapest sobre ciberdelincuencia": "Presenta el Convenio de Budapest sobre ciberdelincuencia. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Evidencia digital y su admisibilidad": "Estudia la evidencia digital y su admisibilidad. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Forensia digital: adquisición y preservación": "Explica la forensia digital: adquisición y preservación de la evidencia.",
+    "Análisis forense de dispositivos móviles y redes": "Presenta el análisis forense de dispositivos móviles y redes.",
+    "OSINT: fuentes abiertas y metodología": "Introduce el OSINT: las fuentes abiertas y su metodología. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Ética, límites y legalidad de la investigación en fuentes abiertas": "Estudia la ética, los límites y la legalidad de la investigación en fuentes abiertas.",
+    "Protección de datos personales en la investigación penal": "Explica la protección de datos personales en la investigación penal.",
+    "Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude)": "Estudia cómo se aplican los tipos penales vigentes a delitos cometidos con inteligencia artificial, como suplantación, deepfakes y fraude.",
+    "Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea": "Estudia la violencia y el acoso digital, incluida la difusión no consentida de imágenes íntimas y el hostigamiento en línea.",
+    "Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)": "Analiza con un caso FICTICIO la responsabilidad del proveedor y del usuario cuando se usa inteligencia artificial para vulnerar sistemas.",
+    "Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores": "Explica la conservación de datos de tráfico y los requerimientos a plataformas extranjeras para identificar autores.",
+    "Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua": "Presenta la cooperación penal internacional formal e informal para la prueba electrónica, como las redes 24/7 y la asistencia mutua.",
+    "Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos": "Estudia el uso, el control judicial y los límites de los programas de análisis de vínculos y cruce de datos en la investigación penal.",
+    "Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático": "Distingue el fraude con tarjetas y transferencias electrónicas del fraude informático y explica la investigación y el reclamo de la víctima ante el emisor."
+   }
+  },
+  "43": {
+   "resumen": "Recorre la responsabilidad penal adolescente, el sistema penitenciario y la ejecución de las penas: derechos de las personas privadas de libertad, beneficios, control judicial y estándares internacionales. Sirve para conocer cómo se cumplen las condenas y qué garantías subsisten.",
+   "clases": {
+    "Sistema de responsabilidad penal adolescente: principios": "Presenta los principios del sistema de responsabilidad penal adolescente.",
+    "Procedimiento aplicable a adolescentes infractores": "Explica el procedimiento aplicable a adolescentes infractores.",
+    "Sanciones y medidas en el régimen penal adolescente": "Estudia las sanciones y medidas del régimen penal adolescente.",
+    "Sistema penitenciario y Gendarmería de Chile": "Presenta el sistema penitenciario y Gendarmería de Chile. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.",
+    "Derechos de las personas privadas de libertad": "Explica los derechos de las personas privadas de libertad. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.",
+    "Libertad condicional y beneficios penitenciarios": "Estudia la libertad condicional y los beneficios penitenciarios.",
+    "Cumplimiento de penas sustitutivas y su control": "Explica el cumplimiento de las penas sustitutivas y su control.",
+    "Juez de garantía y control de la ejecución": "Presenta el rol del juez de garantía en el control de la ejecución.",
+    "Indultos y eliminación de antecedentes": "Estudia el indulto y la eliminación de antecedentes. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.",
+    "Estándares internacionales sobre privación de libertad": "Explica los estándares internacionales sobre privación de libertad.",
+    "Seguridad privada y vigilancia: régimen jurídico": "Presenta la seguridad privada y la vigilancia y su régimen jurídico.",
+    "Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena": "Prepara para las audiencias de ejecución penal ante el juez de garantía, con incidentes y control de la pena.",
+    "Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión": "Explica las visitas judiciales a establecimientos penitenciarios y el control de las condiciones de reclusión.",
+    "Tribunales de tratamiento de drogas y tribunales de resolución de problemas": "Presenta los tribunales de tratamiento de drogas y los tribunales de resolución de problemas."
+   }
+  }
+ }
+}

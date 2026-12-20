@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo estudia cómo el Derecho enfrenta los desastres. Parte por el sistema nacional de protección civil y la gestión del riesgo, y por el servicio nacional de prevención y respuesta ante desastres. Explica qué es una zona de catástrofe, qué atribuciones extraordinarias permite y cuáles son los límites del estado de excepción por catástrofe.\n\nSe estudian después las responsabilidades: la del Estado por omisión en emergencias y la de los privados en incendios y desastres. Siguen los mecanismos de reparación: seguros catastróficos, reconstrucción, propiedad y ordenamiento territorial. Una parte aborda el cambio climático: adaptación, litigio climático, desplazamiento, migración climática y protección internacional. La última clase trata del Cuerpo de Bomberos: su naturaleza jurídica, el voluntariado y su responsabilidad.\n\nEl módulo enseña a pensar en tres tiempos: antes (prevención y planificación), durante (respuesta y atribuciones extraordinarias) y después (reparación y reconstrucción). Con casos FICTICIOS se practica la pregunta central: quién debía hacer qué, con qué poderes y con qué límites. Quien lo termina entiende cómo se protegen los derechos de las personas cuando todo parece urgente.",
+ "por_que_aqui": "Este módulo sigue al de estadística, porque la gestión del riesgo es en buena parte una cuestión de probabilidades, y retoma el derecho de defensa y estados de excepción, y el de pesca y recursos, por los efectos de desastres en el litoral. Usa responsabilidad civil y del Estado, seguros y derecho administrativo.\n\nDa por sabidos los conceptos de responsabilidad extracontractual, estado de excepción y propiedad. No exige conocimientos técnicos de ingeniería o geología.\n\nHabilita el módulo final de persuasión y comunicación, que trata de la comunicación en crisis, y conecta con derechos humanos por el desplazamiento climático. Cierra el bloque porque exige combinar casi todas las ramas: administrativo, civil, penal, seguros, territorial e internacional.",
+ "antes_de_empezar": "Conviene recordar cómo se prueba la responsabilidad del Estado y cuáles son los requisitos de un estado de excepción. No se necesitan conocimientos científicos. Se trabaja con escenarios FICTICIOS: un incendio forestal, un sismo, un aluvión.\n\nHábitos propios: para cada emergencia, haz tres columnas, antes, durante y después, y anota las obligaciones de cada actor. Distingue siempre entre la autoridad que declara, la que coordina y la que ejecuta.\n\nLas atribuciones concretas, los plazos y las reglas de seguros y reconstrucción se verifican en la fuente oficial al desarrollar cada clase. No se citan números de normas ni cifras de desastres reales.",
+ "conceptos_clave": [
+  {
+   "titulo": "Gestión del riesgo",
+   "texto": "Es el conjunto de acciones para reducir la probabilidad y el efecto de un desastre. Es como el mantenimiento de un puente: se hace antes de que falle."
+  },
+  {
+   "titulo": "Zona de catástrofe",
+   "texto": "Es un territorio declarado en situación de desastre, con reglas especiales para actuar rápido."
+  },
+  {
+   "titulo": "Responsabilidad por omisión",
+   "texto": "El Estado puede responder si no hizo lo que debía para prevenir o responder. Ejemplo FICTICIO: una alerta que no se emite a tiempo pese a datos disponibles."
+  },
+  {
+   "titulo": "Seguro catastrófico",
+   "texto": "Es la cobertura frente a eventos como sismos o inundaciones, que reparte el riesgo entre muchas personas."
+  },
+  {
+   "titulo": "Litigio climático",
+   "texto": "Son causas que usan el Derecho para exigir acciones frente al cambio climático, contra Estados o empresas."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Pensar que en una catástrofe el Estado puede todo.",
+   "correccion": "Las atribuciones extraordinarias tienen requisitos, control y límites."
+  },
+  {
+   "error": "Creer que la responsabilidad del Estado es automática.",
+   "correccion": "Se exige un análisis de la falta de servicio y su relación con el daño."
+  },
+  {
+   "error": "Ignorar a los privados.",
+   "correccion": "Empresas y particulares también responden por incendios y daños."
+  },
+  {
+   "error": "Confundir bomberos voluntarios con servicio público estatal.",
+   "correccion": "Su naturaleza jurídica es particular; la clase la explica."
+  },
+  {
+   "error": "Considerar la reconstrucción solo como obra física.",
+   "correccion": "Involucra propiedad, ordenamiento y participación de las personas afectadas."
+  },
+  {
+   "error": "Hablar de migración climática sin distinguir las categorías.",
+   "correccion": "La protección internacional depende de reglas que se verifican en la fuente."
+  }
+ ],
+ "al_terminar": [
+  "describirás el sistema de protección civil y la gestión del riesgo",
+  "explicarás qué permite y qué limita una zona de catástrofe",
+  "distinguirás la responsabilidad del Estado y de los privados",
+  "entenderás los seguros catastróficos y la reparación",
+  "describirás reglas de reconstrucción y ordenamiento territorial",
+  "explicarás el litigio climático y la protección ante el desplazamiento",
+  "reconocerás el estatus jurídico del Cuerpo de Bomberos"
+ ],
+ "como_estudiar": "Estudia en tres tiempos: prevención, respuesta y reparación. Para cada tiempo, arma una tabla con actores, obligaciones y controles. Aplica la tabla a un caso FICTICIO de incendio forestal.\n\nEn el laboratorio adversarial verifica en la fuente oficial lo que una IA dice sobre atribuciones de emergencia. La evaluación aplicada pide analizar la responsabilidad en una emergencia con varios actores. Cierra anotando las normas que debes revisar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Servicio Nacional de Prevención y Respuesta ante Desastres",
+   "descripcion": "Sistema de gestión del riesgo",
+   "url": "https://www.senapred.cl"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Control de actos en emergencia",
+   "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Consejo de Defensa del Estado",
+   "descripcion": "Defensa de intereses del Estado en juicios",
+   "url": "https://www.cde.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto vigente de normas de emergencia",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos",
+   "descripcion": "Derechos humanos y cambio climático",
+   "url": "https://www.ohchr.org"
+  }
+ ]
+}

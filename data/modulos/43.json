@@ -1,0 +1,95 @@
+{
+ "de_que_trata": "El módulo sigue el recorrido de una condena, y de una responsabilidad penal, hasta que se cumple. Se divide en dos mundos. El primero es la justicia penal de adolescentes: sus principios, el procedimiento aplicable, las sanciones y las medidas, y la finalidad de integración social que la distingue del sistema de adultos. El segundo es la ejecución de las penas: el sistema penitenciario y Gendarmería de Chile, los derechos de las personas privadas de libertad, la libertad condicional, los beneficios y las penas sustitutivas.\n\nLa segunda parte se ocupa del control: el juez de garantía vigila la ejecución, hay audiencias de ejecución penal, se realizan visitas judiciales a establecimientos y existen vías para reclamar condiciones inadecuadas. También se estudian los indultos, la eliminación de antecedentes y los tribunales de tratamiento de drogas y de resolución de problemas, que ofrecen una alternativa ligada a tratamiento.\n\nLa tercera parte incorpora estándares internacionales sobre privación de libertad y un tema vecino: el régimen jurídico de la seguridad privada y la vigilancia.\n\nEl lector aprende que la condena no termina el Derecho: sigue un régimen de derechos, deberes y control. Todo se ilustra con casos FICTICIOS.",
+ "por_que_aqui": "El módulo viene después de Ley penal y teoría del delito, donde se estudian las penas y sus fines, y de Proceso penal, porque la ejecución es la última etapa del camino procesal. Presupone saber qué es una pena sustitutiva y quién es el juez de garantía.\n\nHabilita el estudio de Psicología jurídica, victimología y criminología en su parte de reinserción, y se conecta con el bloque de derechos humanos, porque las condiciones de reclusión son un tema central de ese campo. También dialoga con Infancia, adolescencia y violencia intrafamiliar, en lo relativo a protección de niños, niñas y adolescentes.\n\nEn la ruta de quien trabaja en defensa, Gendarmería o políticas penitenciarias, es el módulo que explica cómo se cumple lo que decidió el tribunal.",
+ "antes_de_empezar": "No se requiere experiencia penitenciaria. Sí conviene tener claro el catálogo de penas y la diferencia entre pena privativa de libertad y pena sustitutiva, estudiada en el módulo de penas. Se recomienda un tono respetuoso: se habla de personas privadas de libertad, no de etiquetas.\n\nHábito útil: al estudiar un beneficio, anota quién lo solicita, quién lo decide, cuáles son los requisitos y cómo se revoca; los detalles se verifican en la fuente oficial. Todos los ejemplos son FICTICIOS.",
+ "conceptos_clave": [
+  {
+   "titulo": "Principio de integración social en adolescentes",
+   "texto": "El sistema de adolescentes busca responsabilizar y reintegrar, con sanciones proporcionales y programas. En un caso FICTICIO, un joven que comete un robo enfrenta una medida con acompañamiento educativo, distinta a la que recibiría un adulto."
+  },
+  {
+   "titulo": "Derechos que subsisten en la prisión",
+   "texto": "Estar privado de libertad no suprime todos los derechos. Salud, comunicación, defensa y trato digno siguen vigentes, y la autoridad debe justificar toda restricción."
+  },
+  {
+   "titulo": "Control judicial de la ejecución",
+   "texto": "El juez de garantía puede revisar incidentes de la ejecución: beneficios, traslados, sanciones disciplinarias. Es una garantía de que la pena se cumple dentro de la ley."
+  },
+  {
+   "titulo": "Pena sustitutiva",
+   "texto": "Es una alternativa a la cárcel, como libertad vigilada o reclusión parcial, sujeta a condiciones. Si se incumple, puede revocarse y se cumple la pena original."
+  },
+  {
+   "titulo": "Tribunales de tratamiento de drogas",
+   "texto": "Combinan supervisión judicial con tratamiento para personas con consumo problemático. El incentivo es completar el programa; el fracaso tiene consecuencias."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Pensar que un adolescente infractor no recibe sanciones.",
+   "correccion": "Recibe sanciones, pero con finalidad educativa y límites específicos."
+  },
+  {
+   "error": "Creer que la libertad condicional se concede automáticamente.",
+   "correccion": "Exige requisitos y una decisión del órgano competente."
+  },
+  {
+   "error": "Suponer que las personas privadas de libertad no tienen derechos.",
+   "correccion": "Conservan todos los derechos no afectados por la condena."
+  },
+  {
+   "error": "Confundir indulto con eliminación de antecedentes.",
+   "correccion": "El indulto afecta la pena; la eliminación de antecedentes afecta los registros."
+  },
+  {
+   "error": "Pensar que la seguridad privada es una policía.",
+   "correccion": "Es un régimen distinto, con límites y fiscalización específicos."
+  },
+  {
+   "error": "Citar estándares internacionales sin verificar su texto.",
+   "correccion": "Se consultan en el sitio oficial del organismo antes de citarlos."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar los principios del sistema penal adolescente y compararlo con el de adultos.",
+  "Podrás describir las sanciones y medidas aplicables a adolescentes.",
+  "Podrás explicar la estructura del sistema penitenciario y los derechos de las personas privadas de libertad.",
+  "Podrás distinguir libertad condicional, beneficios y penas sustitutivas.",
+  "Podrás describir el control judicial de la ejecución y las audiencias ante el juez de garantía.",
+  "Podrás reconocer estándares internacionales sobre privación de libertad.",
+  "Podrás explicar qué son los tribunales de tratamiento de drogas y el régimen de seguridad privada."
+ ],
+ "como_estudiar": "Estudia primero adolescentes, luego el sistema penitenciario y por último el control judicial y los estándares. Con un caso FICTICIO de condena, dibuja la línea de tiempo: sentencia, ingreso, beneficios, incidentes, término. En cada hito anota quién decide y con qué control.\n\nEl laboratorio adversarial invita a revisar sesgos al hablar de reinserción y a verificar lo que una IA diga sobre beneficios. Luego realiza la evaluación aplicada y la integración. Cualquier requisito concreto se verifica en la fuente oficial antes de citarlo.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
+   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Gendarmería de Chile",
+   "descripcion": "Régimen penitenciario y programas de reinserción.",
+   "url": "https://www.gendarmeria.gob.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas penitenciarias y de justicia juvenil.",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa en ejecución de penas y justicia adolescente.",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Visitas y estudios sobre condiciones de reclusión.",
+   "url": "https://www.indh.cl"
+  },
+  {
+   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
+   "descripcion": "Estándares sobre privación de libertad.",
+   "url": "https://www.ohchr.org"
+  }
+ ]
+}

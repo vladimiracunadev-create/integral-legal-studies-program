@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo es el mapa general del Derecho entre Estados. Responde preguntas básicas: quién puede obligarse en el plano internacional, de dónde salen las reglas y qué ocurre cuando un Estado incumple. Se parte por el concepto y la evolución del derecho internacional público, sus fuentes (tratado, costumbre y principios generales), la jerarquía de normas y las normas imperativas que ningún acuerdo puede desplazar.\n\nLa segunda parte se centra en los tratados, que son el instrumento más usado. Se explica la Convención de Viena sobre el Derecho de los Tratados, cómo se celebran, se reservan, entran en vigor, se interpretan y terminan, y qué lugar ocupan las fuentes no vinculantes o soft law. Para Chile se estudia el procedimiento de aprobación y ratificación y el rango del tratado dentro del ordenamiento interno. Se agregan la responsabilidad internacional del Estado, las inmunidades de jurisdicción y de ejecución, la solución pacífica de controversias y el papel de la Corte Internacional de Justicia.\n\nLa tercera parte recorre espacios y temas especiales: territorio, mar y espacios internacionales, derecho del mar con sus zonas y delimitaciones, medio ambiente y cambio climático, Antártica y polos, integración regional (Mercosur, Alianza del Pacífico y Unión Europea) y organismos internacionales y su funcionariado. Cierra con la práctica de audiencias orales ante tribunales internacionales. Es una materia amplia; el módulo la ordena para que cada pieza tenga su lugar y su fuente oficial.",
+ "por_que_aqui": "Este módulo viene después de los dos de derechos humanos, que ya mostraron el funcionamiento de tratados y órganos internacionales en un campo concreto. Aquí se vuelve al tronco común: las reglas generales que sostienen todos esos sistemas. Es como pasar de estudiar dos edificios a estudiar los cimientos que comparten.\n\nDa por sabidos los conceptos de norma, jerarquía y Estado del Derecho constitucional, y la idea de responsabilidad del Derecho civil. No exige conocimientos previos de relaciones internacionales. Habilita los módulos siguientes del bloque: el derecho internacional privado, que se ocupa de casos entre particulares con elementos extranjeros, el derecho penal internacional y el comercio y la inversión internacionales, que usan la teoría de los tratados y de la responsabilidad del Estado.\n\nTambién conecta con el módulo de pesca y recursos del mar del bloque de materias especiales, que retoma el derecho del mar visto aquí, y con el de emergencias y catástrofes, donde reaparece el cambio climático.",
+ "antes_de_empezar": "Es útil saber cómo se aprueba una ley en Chile y qué hace un Presidente de la República en materia de relaciones exteriores, pero el módulo lo recuerda. No hace falta manejar idiomas extranjeros, aunque los textos originales de muchos tratados están en inglés y en francés; se trabajará con traducciones oficiales cuando existan.\n\nHábitos de estudio propios: distinguir siempre entre un tratado vigente para Chile y uno solo firmado o aprobado por otros Estados; anotar para cada tratado la fecha de vigencia y la fecha de consulta; y no confundir una resolución de un organismo internacional, que a menudo es soft law, con una obligación jurídica.\n\nCuando una clase mencione plazos, mayorías o procedimientos internos de aprobación, se verifica en la fuente oficial al desarrollarla. No se cita ningún artículo desde la memoria.",
+ "conceptos_clave": [
+  {
+   "titulo": "Fuentes del derecho internacional",
+   "texto": "Son el tratado, la costumbre y los principios generales. Un tratado es como un contrato entre Estados; la costumbre es una práctica repetida que los Estados sienten como obligatoria; los principios generales rellenan vacíos."
+  },
+  {
+   "titulo": "Norma imperativa",
+   "texto": "Es una regla tan básica que ningún tratado puede pasarla por encima. Ejemplo FICTICIO: dos Estados firman un acuerdo para permitir esclavitud; ese pacto sería inválido por chocar con una norma imperativa."
+  },
+  {
+   "titulo": "Reserva a un tratado",
+   "texto": "Es una declaración con la que un Estado excluye o modifica el efecto de una parte del tratado para sí. Permite sumarse sin aceptar todo, pero tiene límites."
+  },
+  {
+   "titulo": "Responsabilidad internacional del Estado",
+   "texto": "Cuando un Estado incumple una obligación internacional, debe cesar y reparar. Es la versión entre Estados de la responsabilidad civil."
+  },
+  {
+   "titulo": "Inmunidad de jurisdicción",
+   "texto": "Un Estado extranjero no puede ser juzgado sin más ante tribunales de otro Estado; hay excepciones. Se distingue de la inmunidad de ejecución, que protege sus bienes."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Tratar todo documento de la ONU como norma obligatoria.",
+   "correccion": "Muchas resoluciones son soft law: orientan pero no obligan por sí mismas."
+  },
+  {
+   "error": "Pensar que firmar un tratado es lo mismo que quedar obligado.",
+   "correccion": "La firma, la aprobación interna y la ratificación o adhesión son pasos distintos, y la entrada en vigor tiene su propia regla."
+  },
+  {
+   "error": "Suponer que el rango de un tratado en Chile es igual para todos.",
+   "correccion": "El rango interno depende de la materia y de la interpretación; se verifica en la fuente al desarrollar la clase."
+  },
+  {
+   "error": "Confundir inmunidad de jurisdicción con impunidad.",
+   "correccion": "Es una regla de respeto entre Estados con excepciones y mecanismos alternativos de reclamo."
+  },
+  {
+   "error": "Creer que la Corte Internacional de Justicia puede juzgar a cualquier Estado sin su consentimiento.",
+   "correccion": "Su competencia se basa en el consentimiento de los Estados; hay distintas formas de otorgarlo."
+  },
+  {
+   "error": "Mezclar las zonas marítimas.",
+   "correccion": "Mar territorial, zona económica exclusiva y alta mar tienen reglas distintas; la clase las ordena con un esquema."
+  }
+ ],
+ "al_terminar": [
+  "distinguirás tratado, costumbre, principios generales y soft law, y sabrás qué fuerza tiene cada uno",
+  "explicarás el ciclo de vida de un tratado, desde su celebración hasta su terminación",
+  "describirás cómo se aprueba y se ratifica un tratado en Chile y qué lugar ocupa en el ordenamiento",
+  "explicarás cuándo un Estado es responsable internacionalmente y qué debe hacer",
+  "diferenciarás los medios pacíficos de solución de controversias y el papel de la Corte Internacional de Justicia",
+  "ubicarás las zonas del mar y los espacios internacionales en un mapa",
+  "reconocerás la estructura de las audiencias orales ante tribunales internacionales"
+ ],
+ "como_estudiar": "Estudia el módulo como una escalera. Primer peldaño: fuentes y sujetos. Segundo: tratados, con un esquema del ciclo de vida. Tercero: responsabilidad, inmunidades y controversias. Cuarto: espacios, mar, medio ambiente y polos. Quinto: organizaciones y práctica de audiencias.\n\nPara cada peldaño prepara un cuadro de una página. Con el derecho del mar, dibuja un mapa propio de las zonas y explica en voz alta qué puede hacer un Estado costero en cada una. En el laboratorio adversarial revisa una respuesta de IA sobre un tratado y comprueba su texto y su estado de vigencia en la fuente oficial. En la evaluación aplicada se resuelve un caso FICTICIO de controversia entre dos Estados sobre un recurso del mar. Al cerrar, anota los tratados que debes revisar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Naciones Unidas: Corte Internacional de Justicia",
+   "descripcion": "Competencia, procedimiento y decisiones",
+   "url": "https://www.icj-cij.org"
+  },
+  {
+   "nombre": "Ministerio de Relaciones Exteriores",
+   "descripcion": "Tratados de Chile y práctica de la Cancillería",
+   "url": "https://www.minrel.gob.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto de la Constitución y procedimiento de aprobación de tratados",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Organización Mundial del Comercio",
+   "descripcion": "Ejemplo de organismo internacional especializado",
+   "url": "https://www.wto.org"
+  },
+  {
+   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
+   "descripcion": "Textos modelo y cooperación jurídica",
+   "url": "https://uncitral.un.org"
+  }
+ ]
+}

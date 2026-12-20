@@ -1,0 +1,461 @@
+{
+ "de_que_trata": "El bloque C es el corazón del derecho privado y del proceso civil. Reúne las reglas que ordenan la vida de las personas entre sí: quién es persona y qué puede hacer, cómo se compran y se arriendan las cosas, cómo se asumen y se cumplen deudas, cómo se responde por un daño, cómo se adquiere la propiedad, cómo se organiza la familia y qué pasa con los bienes cuando alguien fallece. Además enseña cómo se hace valer un derecho ante un tribunal civil y por qué vías alternativas se pueden resolver los conflictos sin llegar a juicio.\n\nUn ejemplo FICTICIO muestra cómo se conectan las piezas. Marta compra un departamento a Julián. Para entender la operación se necesita saber si ambos tienen capacidad (personas), si el consentimiento fue libre (acto jurídico), qué obligaciones nacen para cada uno (obligaciones y contratos), cómo se transfiere el dominio mediante la inscripción (derechos reales y función registral), qué ocurre si el departamento tiene un defecto oculto (responsabilidad), qué pasa si Marta fallece antes de pagar (sucesiones) y cómo reclamar si Julián no entrega (proceso civil o mediación).\n\nEl bloque tiene trece módulos. Los cinco primeros forman la base: personas y bienes, acto jurídico, obligaciones, contratos civiles y responsabilidad civil. Siguen los derechos reales, la familia, la infancia y violencia intrafamiliar, y las sucesiones. Luego vienen dos módulos de proceso: teoría general con juicio ordinario, y procedimientos especiales, recursos y ejecución. Cierran el bloque los medios alternativos de solución de conflictos y la función notarial y registral.\n\nLas clases están planificadas: esta página describe qué se estudiará en cada una y se desarrollan después con el estándar de clase profunda. Los números de ley, los artículos y los plazos no se afirman aquí; se verifican en la fuente oficial al desarrollar cada clase. Los ejemplos son FICTICIOS y no incluyen datos personales ni expedientes reales.",
+ "por_que_aqui": "El bloque C va después de los fundamentos (bloque A) y del derecho público (bloque B) porque necesita sus herramientas. Del bloque A se usan la jerarquía normativa, la interpretación y la verificación de vigencia. Del bloque B, la idea de Estado de derecho, de tribunales y de derechos constitucionales como el de propiedad, que atraviesan el derecho privado.\n\nEstá antes de las ramas penales, laborales y empresariales porque muchas de ellas son, en el fondo, especializaciones del derecho civil. El contrato de trabajo parte de la idea de contrato; el derecho comercial reutiliza las obligaciones y la responsabilidad; el proceso penal toma conceptos del proceso civil. Quien domina el bloque C encuentra más fácil el resto de las materias.\n\nQué da por sabido: que sepas distinguir una ley de un reglamento, leer un artículo con calma, buscar una norma en la base oficial y anotar la versión y la fecha de consulta. No supone conocimientos previos de derecho civil: las ideas se definen la primera vez que aparecen. Sí conviene tener paciencia: el derecho civil es sistemático y cada módulo se apoya en el anterior, de modo que saltarse el acto jurídico hace más difícil entender los contratos.\n\nTiene también un valor práctico inmediato. Casi todas las situaciones cotidianas con consecuencias jurídicas, como arrendar, comprar, prestar dinero, casarse, heredar o reclamar un daño, se regulan por estas normas. Quien entiende este bloque puede orientar a una persona común en sus primeros pasos y reconocer cuándo necesita acudir a otro especialista.",
+ "antes_de_empezar": "No necesitas haber estudiado Derecho, pero sí haber leído el bloque A o tener dominio equivalente de sus herramientas: saber qué es una fuente del Derecho, cómo se interpreta una norma y cómo se comprueba su vigencia. Si esto te cuesta, vuelve primero a ese bloque.\n\nAlgunos hábitos hacen la diferencia en derecho privado. Primero, trabaja siempre con un ejemplo: antes de aprender qué es un vicio del consentimiento, imagina a una persona FICTICIA que compra algo engañada y pregúntate qué debería pasar. Segundo, distingue los conceptos parecidos: nulidad no es resolución, plazo no es condición, posesión no es dominio. Tercero, anota siempre el requisito, el efecto y la excepción de cada institución en una ficha; son los tres datos que más se preguntan en la práctica.\n\nTen a mano el Código Civil en su texto oficial, y los demás textos que se citen en cada módulo, consultados en la base Ley Chile de la Biblioteca del Congreso Nacional. Anota la versión y la fecha de consulta cada vez. No memorices números de artículos: aprende la estructura y búscalos en la fuente. Esta página no cita números de ley ni de artículo precisamente para recordarlo.\n\nQué NO se necesita: saber contabilidad, dominar el latín ni conocer jurisprudencia. Tampoco es necesario avanzar rápido; el derecho civil se aprende mejor con sesiones cortas y repasos frecuentes. Y una advertencia sobre las herramientas de inteligencia artificial: pueden ayudarte a ordenar ideas, pero nunca son fuente; todo texto legal se comprueba en el original oficial y se declara su uso.",
+ "hilo": "Los trece módulos siguen un orden pensado. Primero van los sujetos y los objetos del Derecho: el módulo 17 explica quiénes son las personas y qué son los bienes. Después, la forma en que las personas crean efectos jurídicos: el módulo 18, sobre el acto jurídico, enseña qué requisitos debe cumplir una declaración de voluntad para valer. A partir de ahí nace el vínculo central del derecho privado, la obligación, que se estudia en el módulo 19; y la fuente más común de obligaciones, el contrato, en el 20.\n\nCuando una obligación no se cumple o se causa un daño, aparece la responsabilidad civil del módulo 21. El módulo 22 cambia de ángulo y estudia el derecho que una persona tiene directamente sobre una cosa, como la propiedad, la posesión o las servidumbres. Los módulos 23 y 24 llevan estas ideas al ámbito de la familia, la infancia y la violencia intrafamiliar, donde las reglas combinan intereses privados con protección especial. El módulo 25 trata de la transmisión del patrimonio cuando una persona muere.\n\nCuando los derechos se discuten, entran en juego los módulos de proceso: el 26 presenta la teoría general y el juicio ordinario, y el 27 los procedimientos especiales, los recursos y la ejecución. El 28 ofrece alternativas al juicio: negociación, mediación y arbitraje. Y el 29 estudia a quienes dan fe y llevan los registros, de los cuales depende la prueba y la seguridad de casi todos los actos anteriores.\n\nHacia afuera, el bloque se conecta con el derecho comercial, laboral, de consumo, penal y de familia especializado, con el procesal penal y con la práctica profesional. Cuando algo en esos bloques parezca confuso, suele ayudar volver a las obligaciones, al contrato o a la responsabilidad, que son las piezas que más se reutilizan.",
+ "conceptos_clave": [
+  {
+   "titulo": "Persona y capacidad",
+   "texto": "Persona es quien puede tener derechos y obligaciones. Capacidad es la aptitud para tenerlos (de goce) y para ejercerlos por sí mismo (de ejercicio). Piensa en una cuenta de ahorro FICTICIA a nombre de un niño: él es titular, pero quien la maneja es su representante."
+  },
+  {
+   "titulo": "Acto jurídico",
+   "texto": "Es una declaración de voluntad hecha para producir efectos jurídicos, como vender, arrendar o testar. Para que valga debe cumplir requisitos, y si no los cumple puede ser anulado. Es como un contrato firmado bajo engaño: existe, pero puede caerse."
+  },
+  {
+   "titulo": "Obligación",
+   "texto": "Es un vínculo por el cual una persona debe dar, hacer o no hacer algo a favor de otra. Una deuda de dinero entre dos vecinos FICTICIOS es un ejemplo: uno es deudor, el otro acreedor, y la ley dice cómo se cumple, cuándo se extingue y qué pasa si no se paga."
+  },
+  {
+   "titulo": "Responsabilidad civil",
+   "texto": "Es el deber de reparar el daño causado, ya sea por incumplir un contrato o por un hecho que daña a otro sin contrato previo. Exige un hecho, un daño y una relación causal entre ambos, y en muchos casos culpa o dolo."
+  },
+  {
+   "titulo": "Derecho real",
+   "texto": "Es el poder directo de una persona sobre una cosa, que se puede hacer valer frente a cualquiera. La propiedad es el ejemplo clásico. A diferencia de un derecho personal, no depende de un deudor determinado, como las llaves de tu casa, que valen frente a todos."
+  },
+  {
+   "titulo": "Debido proceso civil",
+   "texto": "Es la secuencia ordenada de actos con que un tribunal resuelve un conflicto: demanda, contestación, prueba, sentencia y recursos. Es como un juego con reglas claras para que ambas partes sean oídas. Los plazos y requisitos se verifican en la fuente oficial."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir nulidad con resolución de un contrato.",
+   "correccion": "La nulidad sanciona un defecto al nacer el acto; la resolución sanciona un incumplimiento posterior. Revisa en cuál momento ocurrió el problema."
+  },
+  {
+   "error": "Creer que posesión y propiedad son lo mismo.",
+   "correccion": "La posesión es un poder de hecho con ánimo de dueño; la propiedad es el derecho. Una persona puede poseer sin ser dueña, y puede ser dueña sin poseer."
+  },
+  {
+   "error": "Memorizar números de artículos sin entender la institución.",
+   "correccion": "Aprende la estructura, los requisitos y los efectos, y busca el texto exacto en la fuente oficial cuando lo necesites."
+  },
+  {
+   "error": "Aplicar una regla de familia o sucesiones sin comprobar la versión vigente.",
+   "correccion": "Son áreas con reformas frecuentes. Verifica siempre la versión actualizada y anota la fecha de consulta."
+  },
+  {
+   "error": "Confundir las condiciones con los plazos.",
+   "correccion": "El plazo es un hecho futuro cierto; la condición es un hecho futuro incierto. Una fecha de vencimiento es plazo; «si llueve» es condición."
+  },
+  {
+   "error": "Pensar que un juicio es la única vía para resolver un conflicto civil.",
+   "correccion": "Existen negociación, mediación, conciliación y arbitraje. Elegir bien el mecanismo ahorra tiempo y costos."
+  },
+  {
+   "error": "Dar consejos concretos sobre plazos de prescripción sin verificarlos.",
+   "correccion": "Los plazos dependen de cada acción y de las reformas. Se verifican en la fuente oficial y se advierte que dependen del caso."
+  },
+  {
+   "error": "Usar herramientas de inteligencia artificial como fuente de normas o sentencias.",
+   "correccion": "Pueden ayudar a ordenar ideas, pero nunca son fuente. Todo texto legal y toda sentencia se comprueban en el original y se declara el uso."
+  }
+ ],
+ "al_terminar": [
+  "Podrás explicar quiénes son personas, qué es la capacidad y cómo se clasifican los bienes.",
+  "Podrás analizar si un acto jurídico cumple sus requisitos y qué sanción corresponde si no lo hace.",
+  "Podrás describir cómo nacen, se cumplen y se extinguen las obligaciones.",
+  "Podrás reconocer los contratos civiles más comunes y explicar los derechos y deberes de cada parte.",
+  "Podrás distinguir la responsabilidad contractual de la extracontractual y analizar sus elementos.",
+  "Podrás explicar la posesión, la propiedad y los demás derechos reales, y cómo se adquieren y se protegen.",
+  "Podrás orientar un caso básico de familia, infancia o sucesión, señalando el tribunal y el procedimiento general.",
+  "Podrás describir las etapas de un juicio civil y elegir entre juicio, mediación, arbitraje o negociación."
+ ],
+ "como_estudiar": "Una ruta sugerida: avanza por orden, porque cada módulo se apoya en el anterior. Dedica a cada módulo entre una y tres semanas, según su extensión, y no pases al siguiente hasta poder explicar sus ideas centrales con un ejemplo propio.\n\nPara cada clase, usa este ciclo. Primero, lee en esta página qué se estudiará y escribe una pregunta que esperas responder. Segundo, lee el texto de la clase con lápiz y marca requisito, efecto y excepción. Tercero, haz una ficha con el concepto, un ejemplo FICTICIO propio y la fuente oficial donde verificarías el texto. Cuarto, repasa a los tres días y a la semana con tus propias palabras, sin mirar la ficha.\n\nEn los módulos de contrato, obligaciones y responsabilidad, practica con casos cortos: toma una situación cotidiana FICTICIA, identifica qué institución se aplica y escribe en tres líneas la solución y su fundamento. En los módulos de proceso, dibuja una línea de tiempo con las etapas de cada procedimiento y revisa los plazos en la fuente oficial. En familia y sucesiones, usa esquemas de parentesco y de órdenes de sucesión para evitar errores de lectura.\n\nLos módulos de medios alternativos y función notarial se aprenden mejor con simulaciones: ensaya una negociación con un compañero, redacta un acuerdo FICTICIO y revisa qué requisitos formales necesitaría para valer. Cierra cada semana con un resumen de una página: qué aprendí, qué no entiendo, qué debo verificar en la fuente. Y recuerda que las clases están planificadas y se desarrollan progresivamente; esta página te muestra el mapa completo mientras tanto.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Textos oficiales y actualizados de los códigos y leyes, con versiones y fecha de consulta.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales civiles y de familia, estadísticas y acceso a sentencias.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Oficina Judicial Virtual",
+   "descripcion": "Tramitación electrónica de causas y consulta de expedientes.",
+   "url": "https://oficinajudicialvirtual.pjud.cl"
+  },
+  {
+   "nombre": "Servicio de Registro Civil e Identificación",
+   "descripcion": "Registros de nacimiento, matrimonio, defunción y otros estados civiles.",
+   "url": "https://www.registrocivil.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Información sobre mediación, notarías, registros y políticas de justicia.",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Orientación sobre contratos de adhesión y derechos del consumidor.",
+   "url": "https://www.sernac.cl"
+  },
+  {
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Tramitación de proyectos y reformas a los códigos civil y procesal.",
+   "url": "https://www.camara.cl"
+  },
+  {
+   "nombre": "Senado de la República",
+   "descripcion": "Historia legislativa e informes de las reformas del derecho privado.",
+   "url": "https://www.senado.cl"
+  }
+ ],
+ "modulos": {
+  "17": {
+   "resumen": "Este módulo presenta los dos puntos de partida del derecho privado: quién puede tener derechos y sobre qué cosas. Explica el Código Civil, el comienzo y fin de la persona natural, sus atributos (nombre, estado civil, domicilio, nacionalidad), la capacidad y las incapacidades, las personas jurídicas y la clasificación de los bienes, incluido el patrimonio. Termina con los derechos de la personalidad. Sirve de base para todos los módulos siguientes.",
+   "clases": {
+    "El Código Civil chileno: estructura y principios": "Presenta cómo está organizado el Código Civil y qué ideas lo inspiran. Sirve para ubicar rápidamente dónde buscar cada materia.",
+    "Concepto de persona y personalidad jurídica": "Explica qué es una persona para el Derecho y qué significa tener personalidad jurídica. Se contrasta con ejemplos FICTICIOS de personas naturales y jurídicas.",
+    "Comienzo de la existencia de la persona natural": "Explica desde cuándo se considera que una persona existe y qué efectos tiene ese momento. Los detalles se verifican en la fuente oficial al desarrollar la clase.",
+    "Fin de la existencia: muerte natural y muerte presunta": "Distingue la muerte natural de la presunta y explica sus consecuencias. Sirve para entender cuándo se abre una sucesión.",
+    "Atributos de la personalidad: nombre y estado civil": "Explica qué es el nombre y el estado civil y por qué sirven para identificar a una persona. Se muestran ejemplos FICTICIOS.",
+    "Cambio de nombre y rectificación de partidas del Registro Civil": "Enseña cómo se solicita un cambio de nombre o una corrección de una inscripción. Los requisitos y las vías se verifican en la fuente oficial.",
+    "Atributos de la personalidad: domicilio y nacionalidad": "Explica qué es el domicilio y qué es la nacionalidad y para qué sirven jurídicamente. Se verifican las reglas en la fuente oficial.",
+    "Capacidad de goce y capacidad de ejercicio": "Distingue tener un derecho de poder ejercerlo por sí mismo. Sirve para comprender quién puede contratar por sí y quién necesita representante.",
+    "Incapacidades absolutas y relativas": "Explica quiénes no pueden obrar solos o necesitan autorización y cuáles son las consecuencias. Se usan ejemplos FICTICIOS.",
+    "Personas jurídicas: concepto, clases y constitución": "Presenta qué son las personas jurídicas, cómo se clasifican y cómo se constituyen. Sirve para distinguir una empresa de un socio.",
+    "Corporaciones y fundaciones": "Explica estas dos figuras de personas jurídicas sin fines de lucro y sus diferencias. Sirve como base para el bloque de organizaciones.",
+    "Concepto y clasificación de los bienes": "Explica cómo se clasifican las cosas y por qué la clasificación importa para su régimen. Sirve de base para propiedad y contratos.",
+    "Bienes corporales e incorporales, muebles e inmuebles": "Distingue las cosas que se pueden tocar de las que no, y las que se mueven de las que no. Se muestran las consecuencias prácticas con ejemplos FICTICIOS.",
+    "Bienes nacionales de uso público y bienes fiscales": "Explica qué cosas son de uso de todos y cuáles pertenecen al Estado. Sirve para saber qué se puede adquirir y qué no.",
+    "El patrimonio y sus características": "Presenta el patrimonio como conjunto de derechos y obligaciones de una persona y sus rasgos. Sirve para entender cómo responde una persona por sus deudas.",
+    "Derechos de la personalidad: honor, imagen e intimidad": "Presenta los derechos que protegen la dignidad y la vida privada y cómo se reclaman. Se estudia con ejemplos FICTICIOS y se verifica la regulación en la fuente oficial."
+   }
+  },
+  "18": {
+   "resumen": "Este módulo estudia el acto jurídico, que es el modo en que las personas crean, cambian o terminan derechos con su voluntad. Explica su clasificación, sus requisitos de existencia y validez, los vicios del consentimiento, el objeto y la causa, las solemnidades y las modalidades. Revisa la representación, las sanciones de ineficacia, la interpretación y los principios de buena fe, abuso del derecho y fraude a la ley. Sirve para saber cuándo un acto vale y cuándo puede caerse.",
+   "clases": {
+    "Hecho jurídico y acto jurídico: concepto y clasificación": "Distingue los hechos que producen efectos jurídicos de los actos hechos con intención de producirlos. Sirve para fijar el vocabulario del módulo.",
+    "Clasificación de los actos jurídicos": "Presenta las grandes formas de clasificar los actos: unilaterales y bilaterales, onerosos y gratuitos, entre vivos y por causa de muerte, entre otras. Se usan ejemplos FICTICIOS.",
+    "Requisitos de existencia y de validez": "Explica qué se necesita para que un acto nazca y qué para que sea válido. Sirve como guía para analizar cualquier acto.",
+    "La voluntad y la manifestación de voluntad": "Explica cómo se forma y se manifiesta la voluntad y cuándo el silencio vale como declaración. Sirve para reconocer cuándo hay consentimiento.",
+    "El error como vicio del consentimiento": "Explica cuándo una equivocación afecta la validez del acto y qué tipos de error existen. Se ve con un ejemplo FICTICIO de compra.",
+    "La fuerza como vicio del consentimiento": "Explica cuándo una presión ilegítima invalida un acto y qué requisitos tiene. Se compara con otras formas de presión permitidas.",
+    "El dolo como vicio del consentimiento": "Explica cuándo un engaño intencionado afecta la validez del acto y qué efectos produce. Se distingue del simple exagerar las bondades de algo.",
+    "Objeto lícito y causa lícita": "Explica qué cosas pueden ser objeto de un acto y cuándo la causa es contraria a las normas. Sirve para identificar actos prohibidos.",
+    "Solemnidades y formalidades": "Distingue las exigencias de forma que son requisito de validez de las que sirven solo de prueba. Se verifica en la fuente oficial qué actos exigen escritura.",
+    "Modalidades: condición, plazo y modo": "Presenta las tres modalidades y cómo cambian los efectos del acto. Se ilustra con ejemplos FICTICIOS de compra con fecha o con condición.",
+    "Representación en los actos jurídicos": "Explica cómo una persona puede actuar por otra y cuáles son los efectos. Sirve para entender mandatos, poderes y representantes legales.",
+    "Ineficacia: nulidad absoluta y relativa": "Presenta estas dos sanciones por defectos de validez, quién puede pedirlas y qué efectos tienen. Los plazos se verifican en la fuente oficial.",
+    "Inoponibilidad y otras sanciones de ineficacia": "Explica estas otras sanciones cuando un acto no produce efectos frente a terceros. Sirve para completar el mapa de la ineficacia.",
+    "Interpretación del acto jurídico": "Enseña cómo se determina el sentido de lo que las partes quisieron. Se aplican criterios de lectura con ejemplos FICTICIOS.",
+    "Principios generales: buena fe, abuso del derecho y fraude a la ley": "Presenta los principios que moderan el ejercicio de derechos y evitan conductas desleales. Se analiza cómo se invocan en casos concretos."
+   }
+  },
+  "19": {
+   "resumen": "Este módulo estudia las obligaciones, el vínculo por el cual una persona debe algo a otra. Explica sus fuentes y clases (de dar, hacer y no hacer, de especie y de género, condicionales, solidarias, divisibles, alternativas), el pago y los demás modos de extinguirlas, la prescripción y la imposibilidad de cumplimiento. Luego trata el cumplimiento forzado, la mora, la indemnización, la cláusula penal, las garantías y las acciones de protección del acreedor. Sirve como base para contratos y responsabilidad.",
+   "clases": {
+    "Concepto y elementos de la obligación": "Explica qué es una obligación y quiénes intervienen en ella. Se ilustra con una deuda FICTICIA entre dos personas.",
+    "Fuentes de las obligaciones": "Presenta de dónde nacen las obligaciones: contrato, hecho ilícito, ley y otras fuentes. Sirve para clasificar un caso desde el principio.",
+    "Cuasicontratos: gestión de negocios ajenos y pago de lo no debido": "Explica estas figuras en que nace una obligación sin acuerdo previo. Se analizan con ejemplos FICTICIOS de ayuda a un vecino o de pagos hechos por error.",
+    "Obligaciones civiles y naturales": "Distingue la obligación que se puede exigir de la que solo permite retener lo pagado. Se explican las razones de esta diferencia.",
+    "Enriquecimiento sin causa y su acción de restitución": "Explica cuándo una persona debe devolver lo que obtuvo a costa de otra sin una causa que lo justifique. Se aclaran sus requisitos.",
+    "Obligaciones de dar, hacer y no hacer": "Distingue las obligaciones según lo que se debe. Sirve para saber qué se puede exigir y cómo se cumple cada una.",
+    "Obligaciones de especie o cuerpo cierto y de género": "Explica la diferencia entre deber una cosa determinada y deber una cantidad de cosas de cierta clase. Sirve para entender quién soporta el riesgo.",
+    "Obligaciones condicionales, a plazo y modales": "Explica cómo cambian los efectos de una obligación según los hechos futuros o las cargas que la afectan. Se comparan con las modalidades del acto jurídico.",
+    "Obligaciones solidarias": "Explica qué pasa cuando varias personas deben o son acreedoras de lo mismo y cada una puede exigir o ser exigida por el total. Se usan ejemplos FICTICIOS.",
+    "Obligaciones indivisibles y divisibles": "Explica cómo se reparte una deuda entre varios deudores y cuándo no puede dividirse. Sirve para ver quién debe cuánto.",
+    "Obligaciones alternativas y facultativas": "Presenta estas obligaciones con pluralidad de objetos y cómo se escoge qué cumplir. Se contrastan en ejemplos FICTICIOS.",
+    "Cumplimiento voluntario: el pago": "Explica quién debe pagar, quién puede recibir, dónde, cuándo y cómo. Sirve como esquema de la forma normal de extinguir una obligación.",
+    "Prueba de las obligaciones y de su extinción": "Explica quién debe probar qué y con qué medios. Se revisan las reglas de prueba que cada materia exige, verificadas en la fuente oficial.",
+    "Pago con subrogación y pago por consignación": "Presenta estas formas especiales de pago y sus efectos para el deudor y el acreedor. Se ven situaciones FICTICIAS de pago por un tercero o de acreedor que se niega a recibir.",
+    "Dación en pago y novación": "Explica cómo se extingue una deuda con algo distinto de lo pactado o reemplazándola por otra. Sirve para distinguir figuras parecidas.",
+    "Remisión, compensación y confusión": "Explica estas tres formas de extinguir obligaciones sin cumplirlas del todo. Se aclaran los requisitos con ejemplos FICTICIOS.",
+    "Pérdida de la cosa debida e imposibilidad de cumplimiento": "Explica cuándo el deudor queda liberado porque la cosa se destruyó o ya no puede cumplir. Sirve para ver quién soporta el riesgo.",
+    "Prescripción extintiva": "Explica cómo el paso del tiempo y la inactividad del acreedor extinguen la acción. Los plazos se verifican en la fuente oficial.",
+    "Cumplimiento forzado y derechos del acreedor": "Presenta cómo el acreedor puede exigir lo debido y qué opciones tiene. Sirve para ver el vínculo con el proceso.",
+    "Mora del deudor: requisitos y efectos": "Explica desde cuándo se considera retrasado al deudor y qué efectos produce. Sirve para saber cuándo se pueden exigir indemnizaciones.",
+    "Indemnización de perjuicios por incumplimiento": "Explica cuándo y cómo se repara el daño causado por incumplir y qué se incluye. Sirve de base para la responsabilidad contractual.",
+    "Cláusula penal y estipulaciones sobre la indemnización": "Explica cómo las partes pueden fijar de antemano el monto de la indemnización y qué efectos tiene. Se analiza con un ejemplo FICTICIO.",
+    "Garantías y prelación de créditos": "Presenta los medios que aseguran el pago y cómo se ordenan los acreedores. Sirve para entender qué pasa cuando los bienes no alcanzan.",
+    "Acción oblicua, acción pauliana y medidas conservativas del acreedor": "Explica cómo el acreedor puede proteger su crédito cuando el deudor no actúa o disminuye su patrimonio. Se estudian con ejemplos FICTICIOS."
+   }
+  },
+  "20": {
+   "resumen": "Este módulo recorre el contrato, la principal fuente de obligaciones. Explica su concepto, sus clasificaciones, los principios de autonomía y buena fe, la formación del consentimiento, los efectos y la revisión por cambio de circunstancias, y la resolución por incumplimiento. Luego estudia los contratos más usados: compraventa, permuta, arrendamiento, mandato, mutuo, depósito, fianza, prenda, transacción, sociedad, donación y contratos de adhesión. Sirve para analizar y orientar acuerdos del día a día.",
+   "clases": {
+    "Concepto y clasificación de los contratos": "Presenta qué es un contrato y cómo se clasifican. Sirve como mapa para ubicar cada figura posterior.",
+    "Contratos atípicos, mixtos y buena fe contractual": "Explica los contratos no regulados expresamente y los que combinan elementos. Se explica el papel de la buena fe al interpretarlos.",
+    "Principios: autonomía de la voluntad y fuerza obligatoria": "Presenta los principios que guían los contratos y sus límites. Sirve para entender por qué el contrato obliga como ley entre las partes, salvo excepciones.",
+    "Formación del consentimiento: oferta y aceptación": "Explica cómo se perfecciona el acuerdo, y qué papel cumplen la propuesta y la aceptación. Se ven ejemplos FICTICIOS de acuerdos por escrito y por mensajes.",
+    "Responsabilidad precontractual y contratación electrónica": "Explica cuándo se responde por romper una negociación y cómo se contrata por medios electrónicos. Se verifica la regulación vigente en la fuente oficial.",
+    "Efectos del contrato y efecto relativo": "Explica quiénes quedan obligados por un contrato y cómo los terceros pueden verse afectados. Sirve para ver los límites del contrato.",
+    "Imprevisión y revisión del contrato por cambio de circunstancias": "Presenta cuándo puede modificarse un contrato por hechos sobrevenidos. Se analizan las posiciones doctrinarias, citadas desde fuentes verificables.",
+    "Contratos preparatorios: la promesa": "Explica el compromiso previo de celebrar un contrato futuro y sus requisitos. Se ilustra con una promesa FICTICIA de compraventa.",
+    "Resolución por incumplimiento y excepción de contrato no cumplido": "Explica cuándo una parte puede dar por terminado el contrato por incumplimiento ajeno y cuándo puede negarse a cumplir. Sirve para estructurar reclamos.",
+    "Compraventa: elementos y obligaciones de las partes": "Presenta cómo se compra y se vende, qué debe cada parte y cómo se transfiere la propiedad. Se ve un ejemplo FICTICIO de venta de un bien mueble.",
+    "Compraventa: saneamiento y vicios redhibitorios": "Explica cuándo responde el vendedor por defectos o por perder la cosa. Sirve para orientar reclamos por defectos ocultos.",
+    "Pactos accesorios a la compraventa": "Presenta cláusulas que pueden agregarse a la venta y sus efectos. Se analizan con ejemplos FICTICIOS de pactos comunes.",
+    "Lesión enorme y rescisión por lesión": "Explica la desproporción grave de precio y cuáles son sus consecuencias. Los umbrales se verifican en la fuente oficial.",
+    "Permuta y cesión de derechos": "Explica el intercambio de cosas y la transmisión de derechos y sus reglas. Sirve para distinguirlos de la compraventa.",
+    "Arrendamiento de cosas": "Presenta el contrato por el cual se usa una cosa a cambio de renta y las obligaciones de ambas partes. Se estudia con ejemplos FICTICIOS.",
+    "Arrendamiento de predios urbanos: renta, plazo y término": "Explica las reglas especiales sobre renta, duración y término del arrendamiento de inmuebles urbanos. Se verifica la regulación vigente en la fuente oficial.",
+    "Arrendamiento de servicios y contrato de obra": "Presenta el contrato de servicios y el de obra, y cómo se diferencian. Sirve para encuadrar acuerdos con proveedores y contratistas.",
+    "Mandato civil": "Explica cómo una persona encarga a otra gestionar asuntos en su nombre y qué responsabilidades surgen. Se compara con la representación.",
+    "Mutuo y comodato": "Distingue el préstamo de dinero u otras cosas consumibles del préstamo de uso. Se ven consecuencias de cada uno con ejemplos FICTICIOS.",
+    "Depósito y secuestro": "Presenta los contratos en que se guarda algo ajeno y cuándo interviene la justicia. Se explican las obligaciones de custodia.",
+    "Fianza": "Explica cómo una persona garantiza la deuda de otra y qué efectos tiene. Sirve para entender los avales comunes.",
+    "Prenda e hipoteca": "Presenta dos garantías sobre bienes y su diferencia. Se explica cómo se constituyen y qué derechos otorgan al acreedor.",
+    "Contrato de transacción": "Explica cómo las partes terminan o evitan un conflicto con concesiones mutuas. Sirve para entender sus efectos y límites.",
+    "Sociedad civil": "Presenta el contrato por el cual varias personas aportan algo para obtener provecho común. Sirve para distinguirlo de figuras comerciales.",
+    "Renta vitalicia y juegos de azar": "Explica estos contratos aleatorios y las limitaciones que impone el Derecho. Se muestran ejemplos FICTICIOS sencillos.",
+    "Donación entre vivos": "Explica el regalo en vida, sus formalidades y sus reglas de revocación. Los requisitos se verifican en la fuente oficial.",
+    "Contratos de adhesión y protección del consumidor": "Presenta contratos con cláusulas predispuestas y cómo se protege a quien contrata. Se explica el papel del organismo del consumidor y se verifica la regulación en la fuente oficial."
+   }
+  },
+  "21": {
+   "resumen": "Este módulo explica cuándo y cómo una persona debe reparar un daño. Presenta los fundamentos de la responsabilidad civil, distingue la contractual de la extracontractual y estudia sus elementos: hecho, culpa o dolo, daño y causalidad. Revisa la responsabilidad por el hecho de otros, de las cosas, de los animales y de los productos, las causales de exoneración y las acciones de indemnización. Sirve para evaluar si hay derecho a reclamar y cuánto.",
+   "clases": {
+    "Fundamentos de la responsabilidad civil": "Explica por qué el Derecho exige reparar ciertos daños y cuáles son sus funciones. Sirve para entender las dos grandes vías de responsabilidad.",
+    "Responsabilidad contractual: requisitos": "Presenta los requisitos para responder por incumplir un contrato. Se contrasta con la responsabilidad fuera de él.",
+    "Incumplimiento, culpa y dolo contractual": "Explica cuándo el incumplimiento es imputable al deudor y qué grados de cuidado se exigen. Se ven ejemplos FICTICIOS.",
+    "Responsabilidad extracontractual: delito y cuasidelito civil": "Presenta la responsabilidad por daños sin relación contractual, cuando hay intención o descuido. Sirve para analizar accidentes y daños entre desconocidos.",
+    "Elementos: hecho, culpa o dolo, daño y causalidad": "Explica cada elemento y cómo se prueba. Se aplica a un caso FICTICIO paso a paso.",
+    "El daño: patrimonial y moral": "Distingue el daño económico del que afecta bienes personales y cómo se acredita cada uno. Se estudia la reparación con criterios verificables.",
+    "Relación de causalidad": "Explica cómo se vincula el hecho con el daño y qué pasa con las causas múltiples. Sirve para decidir qué daños se atribuyen a quién.",
+    "Responsabilidad por el hecho ajeno": "Presenta cuándo se responde por quienes están bajo cuidado o dependencia. Se estudian ejemplos FICTICIOS de padres, empleadores y establecimientos.",
+    "Responsabilidad por el hecho de las cosas y de los animales": "Explica quién responde cuando una cosa o un animal causan daños y por qué. Se ven ejemplos FICTICIOS de caídas y mascotas.",
+    "Responsabilidad por daños en materia de consumo y productos": "Presenta cuándo los fabricantes y proveedores responden por daños y el papel del régimen de consumo. Se verifica la regulación vigente en la fuente oficial.",
+    "Causales de exoneración y eximentes": "Explica qué circunstancias liberan o reducen la responsabilidad y cómo se alegan. Sirve para preparar defensas.",
+    "Acción indemnizatoria, prescripción y avaluación del daño": "Enseña cómo se reclama, en qué plazo prescribe y cómo se cuantifica el daño. Los plazos se verifican en la fuente oficial."
+   }
+  },
+  "22": {
+   "resumen": "Este módulo estudia el poder de las personas sobre las cosas. Distingue derechos reales y personales, explica la posesión y sus clases, la inscripción conservatoria y las acciones posesorias, y el derecho de propiedad con sus atributos y modos de adquirir. Revisa ocupación, accesión, tradición y prescripción adquisitiva, la acción reivindicatoria, la copropiedad, el usufructo, las servidumbres, las garantías reales y el fideicomiso. Sirve para entender quién es dueño de qué y cómo se protege.",
+   "clases": {
+    "Derechos reales y derechos personales": "Distingue el poder directo sobre una cosa del derecho a exigir algo a otra persona. Sirve para clasificar derechos y entender sus efectos.",
+    "La posesión: concepto, elementos y clases": "Explica qué es poseer, qué se necesita y qué tipos de posesión existen. Se ilustra con ejemplos FICTICIOS de poseedores.",
+    "Posesión regular e irregular": "Distingue la posesión que nace de un título adecuado de la que no. Sirve para entender sus consecuencias en la prescripción.",
+    "La inscripción conservatoria y la posesión inscrita": "Explica el papel del registro de propiedad en la posesión de inmuebles. Los detalles se verifican en la fuente oficial.",
+    "Acciones posesorias": "Presenta las acciones para proteger o recuperar la posesión y sus plazos. Los plazos se verifican en la fuente oficial.",
+    "Precario, denuncia de obra nueva y obra ruinosa": "Explica estas figuras que protegen frente a ocupaciones, obras vecinas y construcciones en riesgo. Se ven ejemplos FICTICIOS entre vecinos.",
+    "El derecho de propiedad y sus atributos": "Explica qué facultades da el dominio y qué límites tiene. Sirve para entender qué puede hacer y qué no un dueño.",
+    "Modos de adquirir el dominio": "Presenta las formas en que se adquiere el dominio y cómo se clasifican. Sirve para ver cuál aplica en cada caso.",
+    "Ocupación y accesión": "Explica cómo se adquieren cosas sin dueño y cómo una cosa se une a otra principal. Se ilustra con ejemplos FICTICIOS.",
+    "Tradición": "Explica cómo se transfiere el dominio tras un contrato. Sirve para distinguir el contrato de la transferencia.",
+    "Prescripción adquisitiva": "Explica cómo se adquiere por el uso continuado y qué requisitos se exigen. Los plazos se verifican en la fuente oficial.",
+    "Acción reivindicatoria y prestaciones mutuas": "Explica cómo el dueño recupera lo que posee otro y qué debe devolverse. Sirve para entender frutos, mejoras y gastos.",
+    "Copropiedad o comunidad": "Presenta cómo se usan y administran bienes entre varios dueños. Se explica cómo se sale de la comunidad.",
+    "Usufructo, uso y habitación": "Presenta estos derechos de goce sobre cosa ajena, sus requisitos y su duración. Se muestran ejemplos FICTICIOS.",
+    "Servidumbres y propiedad fiduciaria": "Explica cargas que benefician a un predio sobre otro y cómo se constituyen. Se verifica la regulación vigente en la fuente oficial.",
+    "Derechos reales de garantía: prenda e hipoteca": "Presenta las garantías sobre bienes y cómo permiten cobrar con preferencia. Sirve para entender la seguridad del crédito.",
+    "Fideicomiso y propiedad fiduciaria": "Explica cómo un bien se entrega con la condición de pasar a otra persona. Sirve para ver cómo se regula este tipo de propiedad."
+   }
+  },
+  "23": {
+   "resumen": "Este módulo recorre el Derecho de familia. Explica sus principios y fuentes, el parentesco, el matrimonio y sus requisitos, los derechos y deberes de los cónyuges y los regímenes de bienes del matrimonio. Revisa las formas de poner fin al vínculo (separación, nulidad y divorcio), la compensación económica, el acuerdo de unión civil, la filiación, la autoridad parental, las guardas y los alimentos. Cierra con el procedimiento ante tribunales de familia y las audiencias. Sirve para orientar y litigar en la materia.",
+   "clases": {
+    "Principios y fuentes del Derecho de familia": "Explica cómo el Derecho entiende la familia y qué principios la guían. Se indican las fuentes que se consultan y verifican en la fuente oficial.",
+    "Parentesco y sus efectos": "Explica el vínculo entre personas por sangre o por afinidad y para qué sirve. Se usan esquemas con ejemplos FICTICIOS.",
+    "Esponsales y requisitos del matrimonio": "Explica el compromiso previo al matrimonio y qué se exige para casarse. Se verifican los requisitos en la fuente oficial.",
+    "Celebración del matrimonio y su prueba": "Explica cómo se celebra el matrimonio y cómo se acredita. Sirve para entender qué documentos se necesitan.",
+    "Derechos y deberes entre los cónyuges": "Presenta los deberes entre cónyuges y qué ocurre si se incumplen. Se ven ejemplos FICTICIOS.",
+    "Régimen de sociedad conyugal": "Explica el régimen en que se forma un patrimonio común administrado por el marido. Se verifican en la fuente oficial los cambios de la materia.",
+    "Patrimonio reservado de la mujer casada en sociedad conyugal": "Explica cómo se protegen los bienes obtenidos por el trabajo de la cónyuge en este régimen. Se contrasta con los demás regímenes.",
+    "Régimen de separación de bienes": "Explica el régimen en que cada cónyuge conserva y administra sus bienes. Se compara con los otros regímenes.",
+    "Capitulaciones y pactos matrimoniales": "Explica los acuerdos que las personas pueden hacer antes o después de casarse sobre sus bienes. Se muestran los requisitos de forma.",
+    "Régimen de participación en los gananciales": "Explica el régimen en que se comparten las ganancias al término. Se ilustra con un cálculo FICTICIO.",
+    "Liquidación y partición de los regímenes matrimoniales": "Presenta cómo se reparten bienes cuando termina el régimen. Se ven pasos y errores comunes.",
+    "Bienes familiares": "Explica cómo se protege la vivienda y los bienes de la familia. Sirve para orientar frente a ventas o embargos.",
+    "Separación judicial": "Explica esta forma de relajar el vínculo sin disolverlo y cuándo procede. Se compara con el divorcio.",
+    "Nulidad del matrimonio": "Explica cuándo y por qué un matrimonio se declara nulo. Se distingue de otras formas de término.",
+    "Divorcio y sus causales": "Presenta las vías para el divorcio y sus requisitos. Se verifican los plazos en la fuente oficial.",
+    "Compensación económica": "Explica cuándo un cónyuge puede reclamar compensación por haber dejado de ganar por cuidar a la familia. Se ilustra con casos FICTICIOS.",
+    "Acuerdo de unión civil": "Presenta esta figura para parejas del mismo o distinto sexo y sus efectos. Se verifican los detalles en la fuente oficial.",
+    "Filiación: determinación y acciones": "Explica cómo se establece el vínculo entre padres e hijos y qué acciones existen. Sirve para entender sus efectos.",
+    "Reclamación e impugnación de filiación: legitimación y plazos": "Explica quién puede reclamar o impugnar la filiación y dentro de qué plazos. Se verifican en la fuente oficial.",
+    "Patria potestad y autoridad parental": "Explica el conjunto de derechos y deberes de los padres sobre los hijos. Se ven los cambios hacia una visión centrada en el niño.",
+    "Guardas: tutelas, curadurías e interdicción por demencia": "Presenta las figuras de protección para quienes no pueden gobernarse a sí mismos. Se estudian sus requisitos y controles.",
+    "Alimentos y cuidado personal": "Explica el deber de alimentar y el derecho de cuidar a los hijos. Se verifican los criterios de fijación en la fuente oficial.",
+    "Cumplimiento de la pensión de alimentos: apremios y retención": "Presenta las vías para obtener el pago de alimentos y las medidas de apremio. Se verifican los efectos vigentes en la fuente oficial.",
+    "Tribunales de familia y procedimiento ordinario": "Explica cómo se organiza el tribunal de familia y cómo es el procedimiento general. Se destaca el rol de las audiencias.",
+    "Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio": "Enseña cómo se prepara y se desarrolla cada una de estas audiencias. Se practica con un caso FICTICIO.",
+    "Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica": "Enseña cómo preparar la prueba y presentar la posición en estas materias. Se usan simulaciones FICTICIAS.",
+    "Audiencias en divorcio, compensación económica y filiación": "Enseña cómo se llevan estas audiencias y qué pruebas son típicas. Se practican con casos FICTICIOS.",
+    "Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento": "Explica qué ocurre cuando una parte no cumple y cómo se pide el apremio. Se practica con un caso FICTICIO."
+   }
+  },
+  "24": {
+   "resumen": "Este módulo trata de la protección de niños, niñas y adolescentes y de la violencia dentro de la familia. Parte de la Convención sobre los Derechos del Niño y del interés superior, recorre el sistema de protección y las medidas judiciales, la adopción, la relación directa y regular y la sustracción internacional. Revisa la responsabilidad penal adolescente, la violencia intrafamiliar, sus delitos y medidas cautelares, y la mediación. Cierra con audiencias y con la escucha del niño. Sirve para actuar con cuidado en materias muy sensibles.",
+   "clases": {
+    "Convención sobre los Derechos del Niño": "Presenta este tratado y sus principios centrales. Sirve para entender la base de las normas nacionales sobre infancia.",
+    "Interés superior del niño y derecho a ser oído": "Explica cómo debe guiar este principio las decisiones que afectan a un niño y cómo se escucha su opinión. Se ve con ejemplos FICTICIOS.",
+    "Sistema de protección de la niñez en Chile": "Describe qué instituciones forman el sistema y cómo se coordinan. Se verifican las funciones en la fuente oficial.",
+    "Medidas de protección judiciales": "Presenta las medidas que un tribunal puede adoptar para proteger a un niño y cómo se revisan. Se verifican los requisitos en la fuente oficial.",
+    "Adopción": "Explica cuándo un niño puede adoptarse y cómo es el procedimiento general. Sirve para ver los pasos y los roles.",
+    "Relación directa y regular con los hijos": "Explica cómo se mantiene el vínculo entre un niño y el padre o madre con quien no vive. Se ven acuerdos y resoluciones.",
+    "Sustracción internacional de menores": "Presenta el traslado ilícito de niños entre países y los mecanismos para restituirlos. Se estudia el tratado aplicable, verificado en la fuente oficial.",
+    "Responsabilidad penal adolescente": "Explica cómo responden penalmente las personas menores de edad y qué sanciones y garantías existen. Se verifica el régimen vigente en la fuente oficial.",
+    "Violencia intrafamiliar: concepto y sujetos": "Presenta qué se entiende por violencia intrafamiliar y quiénes pueden ser sujetos. Sirve para entender sus tipos.",
+    "Procedimiento y medidas cautelares en violencia intrafamiliar": "Explica cómo se tramitan las denuncias y qué medidas protegen a la víctima. Se verifican los plazos en la fuente oficial.",
+    "Delitos de violencia en el ámbito familiar": "Presenta las conductas que pueden constituir delito en el hogar y sus sanciones. Se estudian sin referir casos reales.",
+    "Mediación familiar y derivación a redes de apoyo": "Explica cómo se usa la mediación en familia y cuándo no corresponde. Sirve para entender la derivación a servicios de apoyo.",
+    "Audiencia de medidas de protección y revisión de medidas cautelares en familia": "Enseña cómo se preparan y se realizan estas audiencias. Se practica con un caso FICTICIO.",
+    "Audiencias en los procedimientos de adopción": "Explica el rol de los participantes en estas audiencias y cómo se llevan. Se practica con un caso FICTICIO.",
+    "Audiencias de violencia intrafamiliar: cautelares y juicio": "Enseña cómo se desarrollan estas audiencias y qué se decide en cada una. Se practica con un caso FICTICIO.",
+    "Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso": "Explica cómo se escucha a un niño con respeto y reserva y cuáles son los riesgos de hacerlo mal. Se verifican las reglas en la fuente oficial."
+   }
+  },
+  "25": {
+   "resumen": "Este módulo estudia qué ocurre con el patrimonio de una persona cuando muere. Explica la sucesión por causa de muerte, la apertura y la delación, la capacidad e indignidad para suceder, el testamento y sus solemnidades, las asignaciones, la sucesión sin testamento y las legítimas. Revisa el desheredamiento, la representación, la aceptación y repudiación, la petición de herencia, el beneficio de inventario, la partición y la posesión efectiva. Sirve para orientar a familias y a quienes quieren ordenar su patrimonio.",
+   "clases": {
+    "Concepto de sucesión por causa de muerte": "Explica cómo los bienes de una persona pasan a otras al morir. Sirve para ubicar la materia dentro del derecho civil.",
+    "Apertura de la sucesión y delación de la herencia": "Explica cuándo se abre la sucesión y cuándo se ofrece la herencia a los herederos. Se muestran los efectos con un ejemplo FICTICIO.",
+    "Capacidad e indignidad para suceder": "Explica quiénes pueden heredar y quiénes pierden ese derecho por su conducta. Se verifican las causales en la fuente oficial.",
+    "Sucesión testada: el testamento y sus clases": "Presenta el acto por el cual una persona dispone de sus bienes para después de su muerte y sus tipos. Sirve para entender sus límites.",
+    "Solemnidades de los testamentos": "Explica qué formas se exigen para que un testamento valga y qué sucede si faltan. Se verifican las formalidades en la fuente oficial.",
+    "Asignaciones testamentarias: herencias y legados": "Distingue la herencia del legado y quiénes responden por las deudas. Se ilustra con ejemplos FICTICIOS.",
+    "Asignaciones condicionales y modales": "Explica cómo se pueden sujetar las asignaciones a hechos futuros o cargas. Se compara con las modalidades del acto jurídico.",
+    "Sucesión intestada y órdenes de sucesión": "Presenta cómo se reparte la herencia cuando no hay testamento válido y quiénes la reciben primero. Se muestran esquemas con ejemplos FICTICIOS.",
+    "Legítimas, mejoras y cuarta de libre disposición": "Explica la parte de la herencia que la ley reserva a ciertos herederos y la que puede libremente asignarse. Se ilustra con cálculos FICTICIOS.",
+    "Desheredamiento y acción de reforma del testamento": "Explica cuándo se puede excluir a un heredero y cómo reclamar si se vulneran los derechos de los herederos. Se verifican los plazos en la fuente oficial.",
+    "Derecho de representación y de acrecimiento": "Presenta cómo suceden los descendientes de quien no puede o no quiere heredar. Se usan esquemas FICTICIOS.",
+    "Aceptación y repudiación de la herencia": "Explica cómo se acepta o se rechaza una herencia y qué efectos produce cada decisión. Se verifican los plazos en la fuente oficial.",
+    "Acción de petición de herencia y albaceas": "Presenta cómo el heredero reclama la herencia y el rol de quien ejecuta el testamento. Sirve para entender estas acciones.",
+    "Beneficio de inventario": "Explica cómo limitar la responsabilidad por las deudas del causante. Se compara con aceptar sin esa protección.",
+    "Partición de bienes y comunidad hereditaria": "Explica cómo se divide la herencia entre los herederos y qué reglas se aplican. Se ilustra con ejemplos FICTICIOS.",
+    "Posesión efectiva y pago de las deudas hereditarias": "Presenta el trámite para reconocer a los herederos y cómo se pagan las deudas. Los trámites vigentes se verifican en la fuente oficial."
+   }
+  },
+  "26": {
+   "resumen": "Este módulo enseña cómo se hace valer un derecho ante un tribunal civil. Parte de la jurisdicción, la acción y el proceso, y de la organización y competencia de los tribunales. Sigue con las partes y la representación, los principios del procedimiento, los actos procesales y las etapas del juicio ordinario: demanda, contestación, excepciones, prueba, sentencia y cosa juzgada. Termina con medidas cautelares, audiencias, diligencias y la reforma procesal civil. Sirve para entender y planificar un juicio.",
+   "clases": {
+    "Jurisdicción: concepto, características y límites": "Explica qué es la facultad de resolver conflictos y sus límites. Sirve para distinguir el rol del juez del de otras autoridades.",
+    "Acción, pretensión y proceso": "Distingue el derecho a pedir justicia, lo que se pide y el procedimiento. Se ilustra con una demanda FICTICIA.",
+    "Organización de los tribunales civiles": "Presenta los tribunales que conocen asuntos civiles y cómo se relacionan. Se verifica su estructura en la fuente oficial.",
+    "Competencia absoluta y relativa": "Explica cómo se determina qué tribunal debe conocer un caso. Se verifican los criterios en la fuente oficial.",
+    "Prórroga de competencia e incompetencia": "Explica cuándo las partes pueden acordar el tribunal y qué ocurre si uno no es competente. Se ven ejemplos FICTICIOS.",
+    "Las partes y el patrocinio": "Presenta quiénes intervienen en el proceso y por qué se exige un abogado patrocinante. Se verifican los requisitos en la fuente oficial.",
+    "Capacidad procesal y representación en juicio": "Explica quién puede actuar en juicio y cómo se acredita la representación. Se ilustra con ejemplos FICTICIOS.",
+    "Principios formativos del procedimiento": "Presenta los principios que ordenan el procedimiento y qué consecuencias tienen. Sirve para interpretar las reglas procesales.",
+    "Actos procesales, plazos y notificaciones": "Explica cómo se cuentan los plazos y cómo se avisa a las partes de las resoluciones. Se verifican las reglas vigentes en la fuente oficial.",
+    "Demanda y requisitos": "Explica qué debe contener la demanda y cómo se presenta. Se revisa una demanda FICTICIA.",
+    "Emplazamiento y contestación de la demanda": "Explica cómo se notifica la demanda al demandado y cómo responde. Se muestran los efectos de no contestar.",
+    "Excepciones dilatorias y perentorias": "Distingue estas defensas por su objeto y por el momento en que se plantean. Se ven ejemplos FICTICIOS.",
+    "Incidentes, nulidad procesal y abandono del procedimiento": "Presenta cómo se resuelven cuestiones accesorias, se declaran nulidades y se termina un proceso por inactividad. Se verifican las reglas en la fuente oficial.",
+    "Réplica, dúplica y conciliación": "Explica los escritos que siguen a la contestación y cómo se intenta un acuerdo en el juicio. Sirve para ver las etapas siguientes.",
+    "Prueba: carga y medios de prueba": "Explica quién debe probar qué y con qué medios se puede probar. Se verifica la regulación vigente en la fuente oficial.",
+    "Prueba instrumental, testimonial y confesional": "Presenta estos tres medios de prueba y cómo se practican. Se ven ejemplos FICTICIOS.",
+    "Presunciones, inspección personal e informe de peritos": "Presenta estos otros medios y cómo se valoran. Se verifican las reglas en la fuente oficial.",
+    "Apreciación de la prueba": "Explica cómo el juez evalúa la prueba y qué sistemas existen. Sirve para ver cómo se estructura un argumento sobre los hechos.",
+    "Medidas prejudiciales y cautelares": "Presenta medidas para asegurar un derecho antes o durante el juicio. Se explican sus requisitos y su control.",
+    "La sentencia: requisitos y clases": "Explica el contenido de la sentencia y las formas en que puede terminar el juicio. Se revisa una sentencia FICTICIA.",
+    "Cosa juzgada y costas": "Explica cuándo una sentencia ya no puede discutirse y quién paga los gastos. Se verifican las reglas en la fuente oficial.",
+    "Implicancias y recusaciones de los jueces": "Presenta las causas por las que un juez no puede conocer un caso y cómo se piden. Se ven ejemplos FICTICIOS.",
+    "Acumulación de autos y de acciones": "Explica cómo reunir varios procesos o varias demandas para resolverlos juntos. Se ilustra con casos FICTICIOS.",
+    "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba": "Enseña cómo se preparan y se desarrollan estas actuaciones. Se practica con un caso FICTICIO.",
+    "Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba": "Explica cómo se llevan estas actuaciones y qué consecuencias tienen. Se verifican las reglas en la fuente oficial.",
+    "Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos": "Presenta cómo se practican estas diligencias y qué efectos pueden tener. Se ven ejemplos FICTICIOS.",
+    "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución": "Explica estas actuaciones previas al juicio y qué se exige para pedirlas. Se verifican los requisitos en la fuente oficial.",
+    "Reforma procesal civil y su efecto en las audiencias: estado de la reforma": "Explica el estado de la reforma de la justicia civil y cómo podría cambiar el proceso. Se verifica el estado actual en las fuentes oficiales.",
+    "Lagunas procesales y supletoriedad entre procedimientos": "Explica qué se hace cuando el procedimiento no regula un asunto y qué normas se aplican por supletoriedad. Sirve para razonar con fundamento."
+   }
+  },
+  "27": {
+   "resumen": "Este módulo completa el proceso civil con los procedimientos especiales, los recursos y la ejecución. Explica el procedimiento sumario, los de menor y mínima cuantía, los juzgados de policía local, los especiales de arrendamiento, partición y asuntos no contenciosos. Luego estudia los recursos para revisar resoluciones y el juicio ejecutivo con sus excepciones, el embargo, la realización de bienes, las tercerías y el cumplimiento de sentencias. Sirve para cobrar una deuda o defender a quien es ejecutado.",
+   "clases": {
+    "Procedimiento sumario": "Explica cuándo se usa este procedimiento más breve y cómo se tramita. Se verifican las reglas vigentes en la fuente oficial.",
+    "Procedimiento de menor cuantía y de mínima cuantía": "Presenta los procedimientos para asuntos de menor monto y cómo se diferencian. Se verifican los montos en la fuente oficial.",
+    "Juzgados de policía local: competencia y procedimiento": "Explica qué asuntos conocen estos juzgados y cómo funciona su procedimiento. Se verifican las reglas en la fuente oficial.",
+    "Procedimientos especiales en materia de arrendamiento": "Presenta los procedimientos para reclamar por contratos de arrendamiento. Sirve para saber qué vía usar.",
+    "Juicios de partición": "Explica cómo se dividen los bienes comunes por vía judicial. Se ilustra con una partición FICTICIA.",
+    "Procedimientos no contenciosos o actos judiciales no contenciosos": "Presenta los trámites en que no hay conflicto entre partes y el juez interviene a petición de una persona. Se ven ejemplos FICTICIOS.",
+    "Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda": "Presenta estas figuras especiales y su finalidad. Se verifica su vigencia en la fuente oficial.",
+    "Recurso de reposición": "Explica qué resoluciones puede pedirse reconsiderar al mismo juez y en qué plazo. Se verifican los plazos en la fuente oficial.",
+    "Recurso de apelación": "Explica cómo se pide revisión a un tribunal superior y qué se puede discutir. Se verifican las reglas en la fuente oficial.",
+    "Recurso de casación en la forma": "Presenta los vicios de forma que permiten anular una sentencia. Sirve para entender los límites de este recurso.",
+    "Recurso de casación en el fondo": "Presenta cómo se impugna una sentencia por error de derecho. Se explican su finalidad y sus requisitos.",
+    "Recurso de queja y de revisión": "Explica estos recursos de carácter excepcional y cuándo proceden. Se verifican las reglas en la fuente oficial.",
+    "Juicio ejecutivo: título ejecutivo y requerimiento": "Explica qué es un título que permite cobrar y cómo se inicia el cobro. Se ve un ejemplo FICTICIO.",
+    "Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas": "Presenta trámites previos para preparar un cobro ejecutivo y asegurar bienes. Se verifican los requisitos en la fuente oficial.",
+    "Excepciones del juicio ejecutivo": "Presenta las defensas del deudor y sus plazos. Se verifican las reglas en la fuente oficial.",
+    "Embargo y bienes inembargables": "Explica cómo se afectan bienes del deudor y cuáles no pueden afectarse. Se ven ejemplos FICTICIOS.",
+    "Realización de bienes embargados": "Presenta cómo se venden los bienes embargados para pagar la deuda. Se ven los pasos básicos.",
+    "Tercerías": "Explica cómo un tercero reclama derechos sobre los bienes del juicio. Se verifican los tipos en la fuente oficial.",
+    "Cumplimiento incidental de la sentencia": "Explica cómo se hace cumplir una sentencia civil dentro del mismo proceso. Sirve para ver el paso del fallo a su cumplimiento.",
+    "Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer": "Presenta cómo se exige cumplir obligaciones que no consisten en dinero. Se explican las medidas posibles.",
+    "Recurso de hecho": "Explica este recurso especial para cuando se niega otro recurso. Se verifican las reglas en la fuente oficial.",
+    "Recurso de revisión de sentencias firmes: causales y tramitación": "Explica cuándo se puede pedir revisar una sentencia ya firme y qué causales existen. Se verifican en la fuente oficial.",
+    "Remate judicial: bases, subasta y adjudicación como actuación procesal": "Explica cómo se prepara y se desarrolla una subasta y qué efectos tiene. Se ve un ejemplo FICTICIO.",
+    "Apremios y desacato en la ejecución: comparación con el contempt estadounidense": "Compara cómo se hace cumplir una orden judicial en Chile y en otros sistemas. Se aclara que la comparación no importa reglas ajenas.",
+    "Tasación y cobro de costas procesales": "Explica cómo se determinan y se cobran los gastos del proceso. Se verifican los criterios en la fuente oficial.",
+    "Liquidación de obligaciones, reajustes e intereses en la ejecución": "Explica cómo se calculan las deudas al momento de cobrar. Se hace un cálculo FICTICIO simple.",
+    "Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes": "Presenta las actuaciones concretas de cumplimiento y los roles de quienes intervienen. Se practica con un caso FICTICIO."
+   }
+  },
+  "28": {
+   "resumen": "Este módulo reúne las formas de resolver conflictos sin un juicio ordinario o con ayuda de un tercero. Distingue autocomposición de heterocomposición y estudia negociación, conciliación, mediación y arbitraje, con sus principios, roles y recursos. Revisa mecanismos prejudiciales y extrajudiciales, evaluaciones neutrales, justicia restaurativa, resolución en línea y formas híbridas. Sirve para elegir el mecanismo más adecuado a cada conflicto y acompañar a las partes.",
+   "clases": {
+    "Autocomposición y heterocomposición": "Distingue resolver entre las propias partes de que lo resuelva un tercero. Sirve para ubicar cada mecanismo.",
+    "Negociación colaborativa": "Presenta una forma de negociar que busca beneficio mutuo. Se practica con ejemplos FICTICIOS.",
+    "Conciliación judicial": "Explica cómo funciona la conciliación en el juicio y qué efectos tiene lo acordado. Se verifican las reglas en la fuente oficial.",
+    "Justicia vecinal y solución de conflictos comunitarios": "Presenta cómo se resuelven conflictos entre vecinos con apoyo comunitario. Se verifican los programas vigentes en la fuente oficial.",
+    "Mediación: principios y rol del mediador": "Explica los principios de la mediación y cómo actúa quien media. Sirve para distinguirla de la conciliación y del arbitraje.",
+    "Mediación familiar": "Presenta cómo se desarrolla una mediación familiar y qué se puede acordar. Se verifican las reglas en la fuente oficial.",
+    "Mediación en salud y consumo": "Explica cómo funciona la mediación en estas materias y sus particularidades. Se verifican los sistemas vigentes en la fuente oficial.",
+    "Arbitraje: concepto y clases": "Explica qué es el arbitraje, por qué se elige y sus tipos. Sirve para distinguirlo del juicio ordinario.",
+    "Cláusula compromisoria y compromiso": "Distingue los acuerdos para someter un conflicto a un árbitro, antes o después de surgir. Se ilustran con cláusulas FICTICIAS.",
+    "Árbitro de derecho, arbitrador y mixto": "Presenta las tres clases de árbitro y cómo juzgan. Se explican las consecuencias de cada una.",
+    "Procedimiento arbitral": "Explica cómo se desarrolla el arbitraje y qué reglas rigen sus trámites. Se verifican los reglamentos en la fuente oficial.",
+    "Recursos y cumplimiento del laudo": "Explica cómo se revisa un laudo y cómo se hace cumplir. Se verifican las reglas en la fuente oficial.",
+    "Arbitraje comercial internacional": "Presenta cómo funciona el arbitraje entre partes de distintos países y qué tratados se aplican. Se verifican los textos en las fuentes oficiales.",
+    "Negociación directa y extrajudicial: preparación, fases y cierre": "Enseña cómo se prepara una negociación y cómo se cierra un acuerdo. Se practica con un ejemplo FICTICIO.",
+    "Transacción judicial y extrajudicial: homologación y efectos procesales": "Explica cómo un acuerdo extrajudicial se hace valer y cuándo el tribunal lo aprueba. Se verifican las reglas en la fuente oficial.",
+    "Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo": "Enseña a redactar un requerimiento o una propuesta previa al juicio. Se practica con una carta FICTICIA.",
+    "Mediación prejudicial y mediación privada: modalidades e instituciones": "Presenta las formas de mediación fuera del juicio y las instituciones que la ofrecen. Se verifican los servicios en la fuente oficial.",
+    "Conciliación extrajudicial y conciliación en materias especiales": "Explica cómo se concilian conflictos fuera del juicio y en materias especiales. Se verifican los requisitos en la fuente oficial.",
+    "Mediación comercial y negociación de disputas empresariales": "Explica cómo se aplican estos mecanismos a conflictos entre empresas. Se ven ejemplos FICTICIOS.",
+    "Audiencia arbitral: prueba, alegatos y laudo en la práctica": "Enseña cómo se desarrollan las audiencias de arbitraje y cómo se llega al laudo. Se practica con un caso FICTICIO.",
+    "Conferencia previa al arbitraje y organización del procedimiento arbitral": "Explica cómo se preparan las partes y se organiza el procedimiento antes de partir. Sirve para evitar problemas de forma.",
+    "Evaluación neutral temprana y determinación por experto": "Presenta estas formas de apoyar la solución de un conflicto con una opinión neutral. Se explican sus ventajas y límites.",
+    "Minijuicio extrajudicial (mini-trial) y procesos de información estructurada": "Presenta este mecanismo para exponer la posición de las partes ante personas con poder de decisión. Se verifica su uso en la fuente especializada.",
+    "Reunión privada en la mediación (caucus) y participación de abogados": "Explica el uso de reuniones separadas y el papel de los abogados en una mediación. Se debaten sus ventajas y riesgos.",
+    "Negociación de indemnizaciones y reclamaciones por daños": "Enseña cómo se prepara y se conduce una negociación para reparar daños. Se practica con casos FICTICIOS.",
+    "Justicia restaurativa y conferencia restaurativa": "Presenta el enfoque que repara el daño y la relación y cómo se organiza. Se verifican los programas vigentes en la fuente oficial.",
+    "Negociación asistida y facilitación de conversaciones difíciles": "Enseña a facilitar la comunicación entre partes que no logran hablar. Se practica con simulaciones FICTICIAS.",
+    "Negociación multipartita y construcción de coaliciones": "Explica cómo se negocia con varias partes y cómo se forman alianzas. Se estudian sus riesgos y límites.",
+    "Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución": "Enseña cómo se acuerda y se cumple lo debido después de una sentencia. Se estudian pagos y acuerdos de cumplimiento.",
+    "Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo": "Presenta los distintos mecanismos y criterios para elegir cuál usar. Sirve como guía final del módulo.",
+    "Resolución de conflictos en línea (ODR): plataformas, garantías y límites": "Explica cómo se resuelven conflictos por plataformas digitales y qué garantías deben tener. Se discuten sus límites.",
+    "Mecanismos híbridos: Med-Arb y Arb-Med": "Presenta combinaciones de mediación y arbitraje y cuándo conviene cada una. Se estudian sus riesgos.",
+    "Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente": "Enseña cómo se prepara una mediación familiar desde el lado del abogado y del cliente. Se practica con casos FICTICIOS."
+   }
+  },
+  "29": {
+   "resumen": "Este módulo explica quiénes dan fe pública y llevan los registros de los que depende la seguridad de los actos jurídicos. Parte del fundamento de la fe pública y de los auxiliares de la administración de justicia, y estudia notarios, escrituras públicas e instrumentos privados autorizados, conservadores de bienes raíces, registros y Registro Civil. Revisa la firma electrónica, el valor de los documentos, los poderes notariales y los documentos para el extranjero. Sirve para saber a quién acudir y qué valor tiene cada papel.",
+   "clases": {
+    "Fe pública y su fundamento": "Explica por qué el Derecho da especial valor a ciertos documentos y por qué sirven. Se verifica la regulación en la fuente oficial.",
+    "El Código Orgánico de Tribunales y los auxiliares de la administración de justicia": "Presenta cómo se organiza el sistema de auxiliares y qué hace cada uno. Se verifican los textos en la fuente oficial.",
+    "Notarios: nombramiento y funciones": "Explica cómo se llega a ser notario y qué actos pueden realizar. Se verifican las reglas en la fuente oficial.",
+    "Escrituras públicas e instrumentos privados autorizados": "Distingue estos dos tipos de documento y qué valor probatorio tienen. Se verifican las reglas en la fuente oficial.",
+    "Protocolización y firma electrónica": "Explica estos trámites y qué efecto tienen los documentos firmados electrónicamente. Se verifican las reglas vigentes en la fuente oficial.",
+    "Conservadores de Bienes Raíces": "Presenta el papel del registro de propiedad y cómo se hacen las inscripciones. Se verifican los trámites en la fuente oficial.",
+    "Registro de propiedad, hipotecas y prohibiciones": "Explica los registros que se llevan en el conservador y qué efectos tienen. Sirve para saber qué se puede comprobar con ellos.",
+    "Registro de comercio y otros registros públicos": "Presenta registros que dan publicidad a actos de empresas y otras materias. Se verifican los registros vigentes en la fuente oficial.",
+    "Registro Civil: inscripciones de nacimiento, matrimonio y defunción": "Explica cómo se inscriben los hechos vitales y cómo se obtienen certificados. Se verifican los trámites en la fuente oficial.",
+    "Archivero judicial y funcionarios auxiliares": "Presenta el rol del archivero y de otros funcionarios que asisten a los tribunales. Se verifican las funciones en la fuente oficial.",
+    "Responsabilidad y fiscalización de la función notarial": "Explica cómo se controla a los notarios y cuándo responden por sus actos. Se verifican los órganos competentes en la fuente oficial.",
+    "Firma electrónica avanzada, certificación y documento electrónico": "Presenta los niveles de firma electrónica, su valor y los prestadores de certificación. Se verifican las reglas en la fuente oficial.",
+    "Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible": "Explica qué hace que un documento pruebe su fecha, su origen y sus efectos frente a terceros. Se ilustra con ejemplos FICTICIOS.",
+    "Poderes y mandatos notariales: otorgamiento, alcance y revocación": "Explica cómo se otorga un poder, qué alcance tiene y cómo se revoca. Se muestran ejemplos FICTICIOS.",
+    "Legalización, apostilla y documentos destinados al extranjero": "Explica cómo se prepara un documento para ser usado en otro país. Se verifican los trámites en la fuente oficial."
+   }
+  }
+ }
+}

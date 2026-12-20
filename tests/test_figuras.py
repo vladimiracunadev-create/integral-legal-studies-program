@@ -11,9 +11,16 @@ import comun as c  # noqa: E402
 class TestFiguras(unittest.TestCase):
     def test_svg_bien_formados(self):
         archivos = list((RAIZ / "assets").rglob("*.svg"))
-        self.assertEqual(len(archivos), 3 + len(c.modulos(c.leer_plan())))
+        self.assertEqual(len(archivos), 3 + 2 * len(c.modulos(c.leer_plan())) + 2 * len(c.leer_temario()[0]))
         for a in archivos:
             xml.dom.minidom.parse(str(a))
+
+    def test_recorrido_por_modulo_y_figuras_por_bloque(self):
+        for n, _, _ in c.modulos(c.leer_plan()):
+            self.assertTrue((RAIZ / "assets" / "modulos" / f"modulo-{n:02d}-recorrido.svg").is_file())
+        for b in c.leer_temario()[0]:
+            for s in ("mapa", "clases"):
+                self.assertTrue((RAIZ / "assets" / "bloques" / f"{b['letra']}-{s}.svg").is_file())
 
     def test_una_tarjeta_por_modulo(self):
         for n, _, _ in c.modulos(c.leer_plan()):

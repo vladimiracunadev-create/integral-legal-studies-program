@@ -24,6 +24,129 @@
 
 aplicar las fuentes, sujetos y reglas del derecho internacional y el régimen de tratados en el contexto chileno.
 
+## 📖 De qué trata
+
+Presenta el derecho internacional público: cómo se crean las normas entre Estados, quiénes son sujetos del Derecho internacional, cómo funcionan los tratados, qué es la responsabilidad del Estado y cómo se resuelven las controversias. Incluye el mar, el medio ambiente, las organizaciones internacionales y la práctica ante tribunales.
+
+Este módulo es el mapa general del Derecho entre Estados. Responde preguntas básicas: quién puede obligarse en el plano internacional, de dónde salen las reglas y qué ocurre cuando un Estado incumple. Se parte por el concepto y la evolución del derecho internacional público, sus fuentes (tratado, costumbre y principios generales), la jerarquía de normas y las normas imperativas que ningún acuerdo puede desplazar.
+
+La segunda parte se centra en los tratados, que son el instrumento más usado. Se explica la Convención de Viena sobre el Derecho de los Tratados, cómo se celebran, se reservan, entran en vigor, se interpretan y terminan, y qué lugar ocupan las fuentes no vinculantes o soft law. Para Chile se estudia el procedimiento de aprobación y ratificación y el rango del tratado dentro del ordenamiento interno. Se agregan la responsabilidad internacional del Estado, las inmunidades de jurisdicción y de ejecución, la solución pacífica de controversias y el papel de la Corte Internacional de Justicia.
+
+La tercera parte recorre espacios y temas especiales: territorio, mar y espacios internacionales, derecho del mar con sus zonas y delimitaciones, medio ambiente y cambio climático, Antártica y polos, integración regional (Mercosur, Alianza del Pacífico y Unión Europea) y organismos internacionales y su funcionariado. Cierra con la práctica de audiencias orales ante tribunales internacionales. Es una materia amplia; el módulo la ordena para que cada pieza tenga su lugar y su fuente oficial.
+
+![Recorrido de las clases del módulo 68](../../assets/modulos/modulo-68-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo viene después de los dos de derechos humanos, que ya mostraron el funcionamiento de tratados y órganos internacionales en un campo concreto. Aquí se vuelve al tronco común: las reglas generales que sostienen todos esos sistemas. Es como pasar de estudiar dos edificios a estudiar los cimientos que comparten.
+
+Da por sabidos los conceptos de norma, jerarquía y Estado del Derecho constitucional, y la idea de responsabilidad del Derecho civil. No exige conocimientos previos de relaciones internacionales. Habilita los módulos siguientes del bloque: el derecho internacional privado, que se ocupa de casos entre particulares con elementos extranjeros, el derecho penal internacional y el comercio y la inversión internacionales, que usan la teoría de los tratados y de la responsabilidad del Estado.
+
+También conecta con el módulo de pesca y recursos del mar del bloque de materias especiales, que retoma el derecho del mar visto aquí, y con el de emergencias y catástrofes, donde reaparece el cambio climático.
+
+## 🧰 Antes de empezar
+
+Es útil saber cómo se aprueba una ley en Chile y qué hace un Presidente de la República en materia de relaciones exteriores, pero el módulo lo recuerda. No hace falta manejar idiomas extranjeros, aunque los textos originales de muchos tratados están en inglés y en francés; se trabajará con traducciones oficiales cuando existan.
+
+Hábitos de estudio propios: distinguir siempre entre un tratado vigente para Chile y uno solo firmado o aprobado por otros Estados; anotar para cada tratado la fecha de vigencia y la fecha de consulta; y no confundir una resolución de un organismo internacional, que a menudo es soft law, con una obligación jurídica.
+
+Cuando una clase mencione plazos, mayorías o procedimientos internos de aprobación, se verifica en la fuente oficial al desarrollarla. No se cita ningún artículo desde la memoria.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1399 · Concepto y evolución del derecho internacional público** — Explica qué es el Derecho internacional público, cómo ha evolucionado y en qué se diferencia del Derecho interno. Sirve para fijar las ideas de base.
+- **1400 · Fuentes: tratado, costumbre y principios generales** — Presenta las tres grandes fuentes, qué las distingue y cómo se prueba cada una. Enseña a identificar la fuente adecuada ante un caso.
+- **1401 · Jerarquía de normas y normas imperativas de derecho internacional** — Explica cómo se ordenan las normas internacionales y qué son las normas imperativas que ningún acuerdo puede desconocer.
+- **1402 · Sujetos del derecho internacional: Estados y organizaciones** — Describe quiénes tienen personalidad internacional y qué diferencia a un Estado de una organización. Aclara el lugar de las personas y las empresas.
+- **1403 · Convención de Viena sobre el Derecho de los Tratados** — Enseña la estructura básica de esta convención y las reglas que ordenan cómo se hacen y se aplican los tratados. Se verifica la fuente oficial.
+- **1404 · Celebración, reservas y entrada en vigor de tratados** — Explica cómo se pasa de la negociación a la entrada en vigor, y qué son las reservas, que ajustan el efecto de un tratado para un Estado.
+- **1405 · Interpretación y terminación de tratados** — Enseña las reglas de interpretación de buena fe y las causas por las que un tratado termina o se suspende. Sirve para argumentar el sentido de un texto.
+- **1406 · Soft law, resoluciones y fuentes no vinculantes en la práctica** — Distingue lo que obliga de lo que solo orienta, como resoluciones y declaraciones, y explica por qué influyen en la práctica.
+- **1407 · Procedimiento de aprobación y ratificación de tratados en Chile** — Explica el camino que sigue un tratado en Chile desde su firma hasta su vigencia interna, con las instituciones que intervienen. Se verifica la fuente oficial.
+- **1408 · Rango de los tratados en el ordenamiento interno chileno** — Explica qué lugar ocupan los tratados en la jerarquía normativa chilena y cómo se discute ese rango. Sirve para argumentar con prudencia.
+- **1409 · Responsabilidad internacional del Estado** — Enseña cuándo un hecho se atribuye a un Estado, qué es un hecho ilícito y qué consecuencias tiene, como cesar y reparar.
+- **1410 · Inmunidades de jurisdicción y de ejecución de Estados y agentes** — Explica por qué un Estado y sus agentes pueden no ser juzgados o ejecutados en otro país, y cuáles son las excepciones. Sirve para casos con Estados extranjeros.
+- **1411 · Solución pacífica de controversias internacionales** — Describe los medios pacíficos, como la negociación, la mediación, el arbitraje y la vía judicial, para resolver una controversia entre Estados.
+- **1412 · Corte Internacional de Justicia y tribunales internacionales** — Presenta la principal corte entre Estados y otros tribunales, su competencia y cómo se accede a ellos.
+- **1413 · Territorio, mar y espacios internacionales** — Explica cómo se distribuyen y ejercen las competencias estatales sobre territorio, mar y otros espacios, como el aéreo y el ultraterrestre.
+- **1414 · Derecho del mar: zonas marítimas, delimitación y recursos** — Describe las zonas marítimas, cómo se delimitan entre países y qué derechos tienen los Estados sobre sus recursos. Tiene especial interés para Chile.
+- **1415 · Derecho internacional del medio ambiente y cambio climático** — Presenta los principios y tratados sobre ambiente y clima, y cómo se pasa de compromisos políticos a obligaciones jurídicas.
+- **1416 · Antártica y espacios polares en el derecho internacional** — Explica el régimen especial de la Antártica y de las regiones polares y por qué interesa a Chile. Se verifica el texto oficial de los instrumentos.
+- **1417 · Organizaciones internacionales y Naciones Unidas** — Describe cómo están organizadas las Naciones Unidas y otras organizaciones, y qué tipo de decisiones pueden tomar.
+- **1418 · Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR** — Compara los esquemas de integración de la región, sus objetivos y sus diferencias. Se verifica la situación vigente en la fuente oficial.
+- **1419 · Organismos internacionales especializados y funcionariado internacional** — Explica cómo funcionan los organismos especializados y qué reglas rigen a su personal. Sirve para conocer carreras en el ámbito internacional.
+- **1420 · Audiencias orales ante tribunales internacionales: fase escrita y fase oral** — Enseña a preparar la fase escrita y la oral ante un tribunal internacional, con orden de los argumentos y uso de la prueba. Usa casos ficticios.
+- **1421 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1422 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1423 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Fuentes del derecho internacional
+
+Son el tratado, la costumbre y los principios generales. Un tratado es como un contrato entre Estados; la costumbre es una práctica repetida que los Estados sienten como obligatoria; los principios generales rellenan vacíos.
+
+### Norma imperativa
+
+Es una regla tan básica que ningún tratado puede pasarla por encima. Ejemplo FICTICIO: dos Estados firman un acuerdo para permitir esclavitud; ese pacto sería inválido por chocar con una norma imperativa.
+
+### Reserva a un tratado
+
+Es una declaración con la que un Estado excluye o modifica el efecto de una parte del tratado para sí. Permite sumarse sin aceptar todo, pero tiene límites.
+
+### Responsabilidad internacional del Estado
+
+Cuando un Estado incumple una obligación internacional, debe cesar y reparar. Es la versión entre Estados de la responsabilidad civil.
+
+### Inmunidad de jurisdicción
+
+Un Estado extranjero no puede ser juzgado sin más ante tribunales de otro Estado; hay excepciones. Se distingue de la inmunidad de ejecución, que protege sus bienes.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Tratar todo documento de la ONU como norma obligatoria. | Muchas resoluciones son soft law: orientan pero no obligan por sí mismas. |
+| Pensar que firmar un tratado es lo mismo que quedar obligado. | La firma, la aprobación interna y la ratificación o adhesión son pasos distintos, y la entrada en vigor tiene su propia regla. |
+| Suponer que el rango de un tratado en Chile es igual para todos. | El rango interno depende de la materia y de la interpretación; se verifica en la fuente al desarrollar la clase. |
+| Confundir inmunidad de jurisdicción con impunidad. | Es una regla de respeto entre Estados con excepciones y mecanismos alternativos de reclamo. |
+| Creer que la Corte Internacional de Justicia puede juzgar a cualquier Estado sin su consentimiento. | Su competencia se basa en el consentimiento de los Estados; hay distintas formas de otorgarlo. |
+| Mezclar las zonas marítimas. | Mar territorial, zona económica exclusiva y alta mar tienen reglas distintas; la clase las ordena con un esquema. |
+
+## ✅ Al terminar podrás
+
+- distinguirás tratado, costumbre, principios generales y soft law, y sabrás qué fuerza tiene cada uno
+- explicarás el ciclo de vida de un tratado, desde su celebración hasta su terminación
+- describirás cómo se aprueba y se ratifica un tratado en Chile y qué lugar ocupa en el ordenamiento
+- explicarás cuándo un Estado es responsable internacionalmente y qué debe hacer
+- diferenciarás los medios pacíficos de solución de controversias y el papel de la Corte Internacional de Justicia
+- ubicarás las zonas del mar y los espacios internacionales en un mapa
+- reconocerás la estructura de las audiencias orales ante tribunales internacionales
+
+## 📚 Cómo estudiar el módulo
+
+Estudia el módulo como una escalera. Primer peldaño: fuentes y sujetos. Segundo: tratados, con un esquema del ciclo de vida. Tercero: responsabilidad, inmunidades y controversias. Cuarto: espacios, mar, medio ambiente y polos. Quinto: organizaciones y práctica de audiencias.
+
+Para cada peldaño prepara un cuadro de una página. Con el derecho del mar, dibuja un mapa propio de las zonas y explica en voz alta qué puede hacer un Estado costero en cada una. En el laboratorio adversarial revisa una respuesta de IA sobre un tratado y comprueba su texto y su estado de vigencia en la fuente oficial. En la evaluación aplicada se resuelve un caso FICTICIO de controversia entre dos Estados sobre un recurso del mar. Al cerrar, anota los tratados que debes revisar por vigencia.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Naciones Unidas: Corte Internacional de Justicia](https://www.icj-cij.org) | Competencia, procedimiento y decisiones |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados de Chile y práctica de la Cancillería |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto de la Constitución y procedimiento de aprobación de tratados |
+| [Organización Mundial del Comercio](https://www.wto.org) | Ejemplo de organismo internacional especializado |
+| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Textos modelo y cooperación jurídica |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

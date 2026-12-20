@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo presenta las alternativas al juicio para resolver conflictos: negociar, conciliar, mediar o someterse a un árbitro. Parte con la diferencia entre autocomposición (las partes resuelven) y heterocomposición (un tercero decide), y con las ventajas y límites de cada vía. Estudia la conciliación judicial, la mediación familiar, civil, comercial, en salud y en consumo, y la transacción judicial y extrajudicial.\n\nDespués se estudia el arbitraje: cláusula compromisoria y compromiso, nombramiento del árbitro, procedimiento arbitral, laudo y su eficacia, y el arbitraje comercial internacional. Se revisan herramientas más recientes, como el mini-trial, los procesos de información estructurada y la resolución de conflictos en línea.\n\nUna parte práctica enseña a negociar: preparar una negociación, conducir conversaciones difíciles, negociar indemnizaciones y reclamaciones por daños y cerrar acuerdos posteriores a un juicio. El módulo termina con sesiones de mediación familiar y acuerdo parental. Sirve a quien quiere resolver un conflicto con menos costo y desgaste, y a quien asesora a partes en disputa.",
+ "por_que_aqui": "Requiere Obligaciones (para entender qué se transa) y Procesal civil (para ver qué se evita y qué se mantiene como respaldo). Sin saber cómo funciona un juicio, es difícil apreciar cuándo conviene una salida alternativa.\n\nSe relaciona con Derecho de familia (mediación familiar), con Derecho comercial y con la práctica profesional de litigación y negociación. Es un módulo puente entre el Derecho sustantivo, el procesal y las habilidades de práctica, por eso se ubica al final del bloque de Derecho privado y procesal civil.",
+ "antes_de_empezar": "No necesitas experiencia en conflictos reales. Sí requieres disposición a escuchar al otro y a separar posiciones de intereses. Practica con situaciones cotidianas FICTICIAS: un desacuerdo entre vecinos, un reclamo por un servicio, una repartición de gastos.\n\nTen presente que la mediación y la negociación no son atajos para evitar la ley: los acuerdos deben respetar las normas imperativas y los derechos irrenunciables. Las reglas exactas sobre efectos de acuerdos, mediación obligatoria o arbitraje se verifican en la fuente oficial al desarrollar cada clase.",
+ "conceptos_clave": [
+  {
+   "titulo": "Autocomposición y heterocomposición",
+   "texto": "En la primera, las partes resuelven por sí mismas; en la segunda, un tercero decide. Como arreglar una disputa conversando versus pedir a un juez que la zanje."
+  },
+  {
+   "titulo": "Mediación",
+   "texto": "Un tercero imparcial ayuda a las partes a encontrar su propia solución, sin imponerla. Exige voluntad de dialogar y confidencialidad."
+  },
+  {
+   "titulo": "Arbitraje",
+   "texto": "Las partes entregan a un árbitro la decisión del conflicto, por acuerdo previo. El laudo tiene efecto obligatorio, con las vías de revisión que la ley admita."
+  },
+  {
+   "titulo": "Transacción",
+   "texto": "Es el acuerdo en que las partes ponen fin a un conflicto o evitan uno futuro, haciéndose concesiones recíprocas."
+  },
+  {
+   "titulo": "Negociación basada en intereses",
+   "texto": "Se trabaja sobre lo que las partes realmente necesitan, no solo sobre lo que piden. Permite soluciones que beneficien a ambos."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Pensar que mediar es renunciar a derechos",
+   "correccion": "Se pueden proteger los derechos y aun así acordar de forma flexible."
+  },
+  {
+   "error": "Creer que todo conflicto es mediable",
+   "correccion": "Hay materias en que no procede o requiere condiciones."
+  },
+  {
+   "error": "Confundir mediador con árbitro",
+   "correccion": "El mediador facilita; el árbitro decide."
+  },
+  {
+   "error": "Ignorar la confidencialidad",
+   "correccion": "Es un elemento central de la mediación y debe cuidarse."
+  },
+  {
+   "error": "Negociar sin prepararse",
+   "correccion": "Conviene conocer los intereses, alternativas y límites antes de sentarse."
+  },
+  {
+   "error": "Afirmar los efectos de un acuerdo sin verificar",
+   "correccion": "Se confirman en la fuente oficial."
+  }
+ ],
+ "al_terminar": [
+  "Distinguirás autocomposición y heterocomposición y escogerás la vía adecuada.",
+  "Explicarás la conciliación y la mediación en distintos ámbitos.",
+  "Describirás la cláusula compromisoria y el procedimiento arbitral.",
+  "Entenderás el arbitraje comercial internacional.",
+  "Prepararás una negociación basada en intereses.",
+  "Redactarás un esquema de acuerdo de transacción o mediación."
+ ],
+ "como_estudiar": "Sigue un caso FICTICIO a lo largo del módulo: dos socios inventados disputan una deuda. Primero lo ves en juicio, luego en conciliación, en mediación, en arbitraje y en una negociación directa. Anota ventajas, costos y riesgos de cada vía.\n\nPractica roles con compañeros: uno hace de mediador, otros dos de partes con intereses diferentes. Luego redacta el acuerdo. Usa el laboratorio para guiones y la evaluación de cierre para comprobar que distingues las vías. Verifica normas y reglas de efecto en la fuente oficial, con fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Conciliación y funcionamiento de los tribunales civiles.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Mediación familiar y política de justicia.",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Normas sobre mediación, arbitraje y transacción.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
+   "descripcion": "Material internacional sobre arbitraje comercial.",
+   "url": "https://uncitral.un.org"
+  },
+  {
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Mediación y resolución de conflictos de consumo.",
+   "url": "https://www.sernac.cl"
+  }
+ ]
+}

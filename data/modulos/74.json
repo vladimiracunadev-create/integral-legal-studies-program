@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo enseña a hablar en una audiencia: cómo preparar la presentación, cómo usar la voz y el cuerpo, y cómo hacer preguntas a testigos y peritos sin perder el control del relato. Parte por los fundamentos de la oratoria forense y por la preparación de la audiencia a partir de una teoría del caso oral, y sigue con el alegato de apertura y el de clausura.\n\nLa parte técnica se ocupa del interrogatorio: el examen directo, el contraexamen y sus técnicas de confrontación, las objeciones y el interrogatorio de peritos. A eso se suman los alegatos ante tribunales superiores, la intervención en audiencias telemáticas, la negociación con la contraparte y la mediación comunitaria. Hay clases sobre deposiciones, preparación legítima de testigos y de peritos, uso de ayudas visuales y exhibición de prueba, talleres de interrogatorio con retroalimentación y ensayos de alegatos.\n\nUna clase especial trata el lenguaje claro oral: cómo explicar una actuación a una víctima, a un imputado o a un testigo sin jerga. El resultado esperado es una persona capaz de preparar una intervención de cinco minutos y una de treinta, conducir un examen con preguntas bien formuladas y reaccionar con calma ante una objeción, siempre dentro de los límites éticos de la profesión.",
+ "por_que_aqui": "Este módulo sigue a la escritura jurídica: lo que allí se aprende por escrito, aquí se lleva a la voz. Un buen alegato tiene la misma estructura que un buen escrito, pero con otro ritmo, otro cuidado del tiempo y otra relación con el público.\n\nDa por sabidas las nociones de proceso, prueba testimonial y teoría del caso, que se tratan en los módulos procesales. No exige haber hablado antes en público; el módulo parte de lo básico. Se conecta con el siguiente módulo, sobre teoría y estrategia de la prueba, porque el interrogatorio es la forma de producir y controlar prueba oral.\n\nHabilita los módulos de ética, que fijan los límites de la preparación de testigos, y los de clínica jurídica, donde se simulan audiencias completas. También prepara para el módulo final de persuasión y retórica, que profundiza el estudio del auditorio, la narrativa y la presencia bajo presión.",
+ "antes_de_empezar": "Conviene haber visto cómo se desarrolla una audiencia en Chile, aunque sea en una grabación pública o en un ejercicio de simulación, y tener claro qué es un testigo, un perito y una objeción. No se necesita voz especial ni experiencia en teatro.\n\nHábitos propios: practicar en voz alta, grabar tus intervenciones y verlas con ojo crítico, medir el tiempo con reloj y escribir las preguntas de un examen antes de hacerlas. Nunca improvises una pregunta de contraexamen sin saber la respuesta probable.\n\nAdvertencia ética: preparar a un testigo es explicarle el procedimiento y ayudarlo a recordar, no ponerle palabras en la boca. La clase sobre preparación legítima de testigos fija ese límite. Los casos usados en el módulo son FICTICIOS.",
+ "conceptos_clave": [
+  {
+   "titulo": "Teoría del caso oral",
+   "texto": "Es el relato breve y coherente que sostiene tu posición, expresado de modo que un juez lo recuerde. Es la columna vertebral de todo el alegato."
+  },
+  {
+   "titulo": "Examen directo",
+   "texto": "Se interroga al propio testigo con preguntas abiertas para que cuente su historia. Ejemplo FICTICIO: '¿Qué hizo usted esa mañana?' en lugar de 'Usted salió a las ocho, ¿cierto?'."
+  },
+  {
+   "titulo": "Contraexamen",
+   "texto": "Se interroga al testigo de la contraparte con preguntas cerradas y breves para controlar la respuesta y mostrar contradicciones. Requiere preparación, no improvisación."
+  },
+  {
+   "titulo": "Objeción",
+   "texto": "Es la intervención para impedir una pregunta o una respuesta indebida, por ejemplo sugerente o impertinente. Se hace de modo breve y fundado."
+  },
+  {
+   "titulo": "Lenguaje claro oral",
+   "texto": "Es explicar lo que ocurre en la audiencia sin jerga. Una persona que no entiende no puede ejercer sus derechos."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Leer el alegato en vez de exponerlo.",
+   "correccion": "Se prepara un guion con ideas ordenadas y se practica hasta poder mirar al tribunal."
+  },
+  {
+   "error": "Hacer preguntas largas y con varias ideas.",
+   "correccion": "Una pregunta, una idea; así la respuesta es clara y el registro también."
+  },
+  {
+   "error": "Pelear con el testigo en el contraexamen.",
+   "correccion": "Se controla con preguntas cerradas y se deja la confrontación para el alegato de cierre."
+  },
+  {
+   "error": "Objetar por reflejo.",
+   "correccion": "Se objeta cuando hay fundamento y relevancia, no para interrumpir."
+  },
+  {
+   "error": "Ensayar con un testigo hasta darle las respuestas.",
+   "correccion": "La preparación legítima respeta la verdad y la libertad del testigo."
+  },
+  {
+   "error": "Olvidar la cámara en una audiencia telemática.",
+   "correccion": "Se cuida el encuadre, el sonido y el orden de los documentos, y se prueba la plataforma antes."
+  }
+ ],
+ "al_terminar": [
+  "prepararás una audiencia con una teoría del caso oral",
+  "construirás un alegato de apertura y uno de clausura",
+  "conducirás un examen directo con preguntas abiertas",
+  "aplicarás técnicas básicas de contraexamen",
+  "formularás objeciones fundadas y responderás a las que te hagan",
+  "prepararás a un testigo o perito dentro de los límites éticos",
+  "explicarás una actuación judicial en lenguaje claro a una persona sin formación jurídica"
+ ],
+ "como_estudiar": "Avanza en tres fases. Primera: voz, presencia y teoría del caso. Segunda: interrogatorios (directo, contraexamen, peritos, objeciones). Tercera: alegatos, audiencias telemáticas, negociación y lenguaje claro.\n\nEn cada fase, graba un ejercicio de cinco minutos y evalúalo con una pauta de tres preguntas: ¿se entiende?, ¿tiene orden?, ¿respeta el tiempo? En los talleres de interrogatorio pide retroalimentación a un compañero. En el laboratorio adversarial revisa el guion de un alegato generado por IA y busca afirmaciones sin sustento. La evaluación aplicada pide ejecutar un examen y un contraexamen sobre un caso FICTICIO. Repite el ejercicio hasta poder hacerlo sin leer.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Audiencias, normas de funcionamiento y salas",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Práctica de la defensa penal y litigación",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Ministerio Público",
+   "descripcion": "Práctica de la acusación y organización de fiscalías",
+   "url": "https://www.fiscaliadechile.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Texto vigente de las reglas procesales",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Mediación y acceso a la justicia",
+   "url": "https://www.minjusticia.gob.cl"
+  }
+ ]
+}

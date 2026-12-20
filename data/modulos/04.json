@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo enseña a razonar con orden. Un buen abogado no solo conoce normas: sabe construir un argumento que se sostenga y detectar uno que no. El módulo parte de lo más pequeño, qué es una proposición, un término y un enunciado normativo, y de la diferencia entre decir cómo son las cosas y decir cómo deben ser.\n\nLuego presenta la herramienta central de la aplicación del Derecho: el silogismo jurídico y la subsunción, es decir, comprobar que un hecho concreto cabe en el supuesto de una norma. Con eso se abordan los choques entre normas (antinomias) y los criterios con que se resuelven, y se revisan los argumentos habituales del discurso jurídico: de autoridad, sistemático, teleológico y otros.\n\nLa segunda parte se dedica a la estructura de un argumento (premisas, conclusión, apoyo) y a las falacias propias del discurso jurídico y forense, esos errores que suenan convincentes pero no prueban nada. El módulo termina con un problema real de la práctica: cómo argumentar cuando la ley calla. Sirve a quien redacta escritos, litiga, asesora o estudia, porque convierte la intuición en método.",
+ "por_que_aqui": "Se ubica tras la Introducción al Derecho, de la que toma la idea de norma, supuesto de hecho y consecuencia, y la de interpretación. También se beneficia de lo visto en Filosofía y teoría del Derecho, pero no lo exige para empezar.\n\nPrepara de forma directa los módulos de Lenguaje jurídico, de Investigación jurídica y, más adelante, todas las áreas procesales y de práctica, donde se redactan escritos y se sostienen alegatos. Está antes de las materias sustantivas porque razonar bien es una destreza transversal: se aplica igual en civil, penal o administrativo, y conviene adquirirla antes de que los casos se vuelvan complejos.",
+ "antes_de_empezar": "No se necesita matemática ni lógica formal previa. Se necesita paciencia para descomponer frases en partes y escribir cada paso en lugar de saltar a la conclusión. Practica con textos que no son jurídicos: una nota de opinión, una publicidad, una discusión cotidiana. Es más fácil detectar una falacia ajena que la propia.\n\nUn hábito útil: cada vez que leas un argumento, subraya la conclusión y pregunta «¿qué premisas la sostienen y son verdaderas?». Ten presente que una conclusión puede ser cierta con un mal argumento, y que un argumento correcto puede partir de premisas falsas. Las citas de normas o fallos usadas como ejemplo se verifican en fuente oficial al desarrollar cada clase.",
+ "conceptos_clave": [
+  {
+   "titulo": "Silogismo jurídico y subsunción",
+   "texto": "Es el razonamiento básico de aplicación: la norma general es la premisa mayor, el hecho concreto la menor y la consecuencia la conclusión. Ejemplo FICTICIO: «quien estaciona en zona prohibida paga multa; Ana estacionó allí; Ana paga multa». La clave está en comprobar que el hecho realmente cabe en el supuesto."
+  },
+  {
+   "titulo": "Antinomia",
+   "texto": "Aparece cuando dos normas ordenan cosas incompatibles para el mismo caso. Se resuelve con criterios como jerarquía, especialidad y temporalidad. Como dos carteles contradictorios en la misma puerta: hay que decidir cuál manda."
+  },
+  {
+   "titulo": "Estructura de un argumento",
+   "texto": "Un argumento tiene premisas, una conclusión y a veces un respaldo o una objeción anticipada. Separar cada pieza permite revisarlas una por una y ver dónde falla."
+  },
+  {
+   "titulo": "Falacia",
+   "texto": "Es un razonamiento que parece válido pero no lo es. Por ejemplo, atacar a la persona en vez de su argumento, o decir que algo es cierto porque «siempre se ha hecho así». En el foro abundan porque persuaden aunque no prueben."
+  },
+  {
+   "titulo": "Argumentar ante una laguna",
+   "texto": "Cuando no hay norma expresa, se justifica una solución con analogía, principios generales o el sentido del sistema. Lo importante es explicar por qué ese camino es legítimo y no arbitrario."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir verdad con validez",
+   "correccion": "Un argumento es válido si la conclusión se sigue de las premisas; que las premisas sean verdaderas es otra revisión."
+  },
+  {
+   "error": "Aplicar el silogismo sin revisar el hecho",
+   "correccion": "La subsunción exige probar que el hecho existió y encaja en el supuesto. Sin eso, la conclusión queda en el aire."
+  },
+  {
+   "error": "Resolver una antinomia por gusto",
+   "correccion": "Hay criterios ordenados: jerarquía, especialidad y temporalidad. Elegir sin explicar el criterio es arbitrario."
+  },
+  {
+   "error": "Creer que el argumento de autoridad siempre es falaz",
+   "correccion": "Invocar una fuente respetable es válido si es pertinente y verificable. Es falaz cuando reemplaza las razones."
+  },
+  {
+   "error": "Atacar a la persona en vez de la tesis",
+   "correccion": "Desacreditar a quien argumenta no refuta su argumento. Hay que responder a las razones."
+  },
+  {
+   "error": "Usar la analogía sin límite",
+   "correccion": "No toda materia la admite; en algunas ramas está restringida. Antes hay que comprobar que procede."
+  }
+ ],
+ "al_terminar": [
+  "Distinguirás enunciados descriptivos de normativos y los reconocerás en una norma.",
+  "Armarás un silogismo jurídico completo a partir de un caso ficticio.",
+  "Resolverás una antinomia aplicando el criterio adecuado y justificándolo.",
+  "Reconocerás argumentos de autoridad, sistemático y teleológico en un texto.",
+  "Descompondrás un argumento en premisas y conclusión y evaluarás cada una.",
+  "Detectarás al menos diez falacias forenses y propondrás cómo responderlas.",
+  "Construirás un argumento razonado ante una laguna."
+ ],
+ "como_estudiar": "Sigue el orden de las clases, que va de lo pequeño a lo complejo. Después de cada clase escribe tres ejemplos propios: uno jurídico FICTICIO, uno cotidiano y uno tomado de una columna de opinión.\n\nReserva una sesión completa para falacias: lleva un cuaderno de «falacias vistas» con la frase original, el tipo de falacia y una respuesta correcta. En el laboratorio practica el análisis de argumentos breves, marcando premisas y conclusión; en la evaluación de cierre comprueba que puedes explicar sin apuntes el silogismo, las antinomias y el protocolo ante una laguna. Si un ejemplo menciona una norma real, consúltala en la Biblioteca del Congreso y anota la fecha.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Texto oficial de normas para comprobar supuestos y consecuencias.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Sentencias y decisiones como ejemplo de razonamiento aplicado.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Tribunal Constitucional de Chile",
+   "descripcion": "Razonamiento sobre antinomias y supremacía de la Constitución.",
+   "url": "https://www.tcchile.cl"
+  },
+  {
+   "nombre": "Senado de la República",
+   "descripcion": "Información del proceso legislativo y sus fundamentos.",
+   "url": "https://www.senado.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Biblioteca con recursos de apoyo para el estudio.",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

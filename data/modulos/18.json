@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo estudia la unidad de construcción del Derecho privado: el acto jurídico. Es la manifestación de voluntad dirigida a producir efectos jurídicos, como firmar un contrato, otorgar un testamento o aceptar una herencia. Parte con el hecho jurídico y el acto jurídico, y con su clasificación (unilateral y bilateral, gratuito y oneroso, entre otras).\n\nLuego se recorren los requisitos de existencia y de validez: voluntad, objeto, causa, capacidad y, cuando corresponde, formalidades. Una parte extensa se dedica a los vicios del consentimiento (error, fuerza y dolo), a las solemnidades y a la representación, es decir, actuar en nombre de otro.\n\nLa parte final explica qué ocurre cuando falla algo: nulidad, inoponibilidad y otras sanciones de ineficacia, y cierra con los principios generales que gobiernan los actos jurídicos. Es un módulo de teoría con mucha práctica: casi todo contrato o negocio se analiza con estas piezas.",
+ "por_que_aqui": "Depende de Personas y bienes: se necesita saber quién puede celebrar un acto y qué cosas pueden ser su objeto. Apoya también lo visto en Introducción al Derecho sobre norma y relación jurídica.\n\nHabilita Obligaciones, Contratos civiles y Responsabilidad civil, porque cada contrato es un acto jurídico y su validez se examina con estas reglas. También se vincula con Familia, Sucesiones y Derecho notarial, donde las solemnidades son centrales. Por eso es el segundo módulo del bloque de Derecho privado.",
+ "antes_de_empezar": "No requiere conocimientos previos de contratos. Sí conviene tener a mano ejemplos de la vida diaria: comprar algo, arrendar, firmar una autorización. Practica separar el acto (la voluntad manifestada) de su consecuencia (el efecto jurídico).\n\nPresta atención a las palabras exactas: «existencia» y «validez» no son lo mismo, y de esa diferencia depende todo el módulo. Las referencias a normas se verifican en la fuente oficial vigente, y los ejemplos son siempre FICTICIOS.",
+ "conceptos_clave": [
+  {
+   "titulo": "Requisitos de existencia y de validez",
+   "texto": "La existencia es lo mínimo para que el acto exista (voluntad, objeto, causa, y a veces solemnidades). La validez exige que esos elementos estén sanos. Como una casa FICTICIA: puede existir una construcción mal hecha y no ser habitable."
+  },
+  {
+   "titulo": "Vicios del consentimiento",
+   "texto": "Son defectos de la voluntad: error, fuerza y dolo. La voluntad existe, pero está afectada, y por eso el acto puede anularse."
+  },
+  {
+   "titulo": "Solemnidades",
+   "texto": "Son formalidades exigidas por la ley para ciertos actos, sin las cuales el acto no existe o es nulo. Como firmar ante un funcionario o escriturar."
+  },
+  {
+   "titulo": "Representación",
+   "texto": "Es actuar en nombre de otro de modo que los efectos recaigan en el representado. Puede ser legal (por ley), voluntaria (por mandato) o judicial."
+  },
+  {
+   "titulo": "Ineficacia",
+   "texto": "Es el género de situaciones en que un acto no produce sus efectos: nulidad, inoponibilidad, resolución y otras. Cada una se diferencia por su causa y su remedio."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir nulidad con inexistencia",
+   "correccion": "Son sanciones distintas, con requisitos y efectos propios."
+  },
+  {
+   "error": "Pensar que cualquier error anula el acto",
+   "correccion": "Solo ciertos errores, con ciertas características, son vicio del consentimiento."
+  },
+  {
+   "error": "Creer que el dolo es siempre delito",
+   "correccion": "Como vicio civil tiene un alcance propio, distinto del penal."
+  },
+  {
+   "error": "Olvidar el consentimiento del representado",
+   "correccion": "El representante actúa dentro de los límites de su poder."
+  },
+  {
+   "error": "Confundir inoponibilidad con nulidad",
+   "correccion": "El acto inoponible es válido entre las partes, pero no afecta a terceros."
+  },
+  {
+   "error": "Usar un ejemplo real sin fuente",
+   "correccion": "Los ejemplos del módulo son FICTICIOS; las normas se verifican en fuente oficial."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás qué es un acto jurídico y lo diferenciarás de un hecho jurídico.",
+  "Aplicarás los requisitos de existencia y de validez a un caso ficticio.",
+  "Reconocerás error, fuerza y dolo y sus consecuencias.",
+  "Distinguirás solemnidades y formalidades.",
+  "Explicarás cómo funciona la representación.",
+  "Comparará nulidad, inoponibilidad y otras sanciones de ineficacia."
+ ],
+ "como_estudiar": "Arma una tabla con una fila por requisito y tres columnas: qué es, qué pasa si falta y un ejemplo FICTICIO. Luego resuelve ejercicios cortos: «Un contrato firmado bajo amenaza, ¿es válido?», «Un acto sin la solemnidad exigida, ¿existe?». Para cada uno, explica la sanción y por qué.\n\nDedica una sesión a las sanciones de ineficacia con un diagrama de decisión: ¿falta un requisito? ¿hay vicio? ¿hay terceros afectados? Usa el laboratorio para casos guiados y la evaluación de cierre para comprobar que distingues cada sanción. Verifica las normas en fuente oficial con fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Civil y reglas sobre actos jurídicos con texto actualizado.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Aplicación judicial de nulidad y vicios del consentimiento.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Información institucional sobre registros y formalidades.",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de cambios normativos.",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  },
+  {
+   "nombre": "Servicio de Registro Civil e Identificación",
+   "descripcion": "Registros relacionados con ciertos actos solemnes.",
+   "url": "https://www.registrocivil.cl"
+  }
+ ]
+}

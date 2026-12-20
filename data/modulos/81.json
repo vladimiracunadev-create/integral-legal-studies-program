@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo estudia la justicia desde sus fallas. Enseña un método para analizar casos históricos de manera crítica, sin quedarse en el relato, y se pregunta por qué ocurren los errores judiciales: pruebas defectuosas, reconocimientos equivocados, confesiones falsas, ciencia dudosa, presión pública, mala defensa o sesgos de quienes deciden.\n\nSe revisan los mecanismos que permiten corregir un error, como la revisión de sentencias de condenas erróneas, y la responsabilidad del Estado por error judicial. Se estudian juicios históricos y su impacto institucional, las crisis de confianza que producen y las reformas procesales motivadas por casos emblemáticos. La idea es entender cómo un hecho aislado puede llevar a cambios profundos en las reglas.\n\nEl módulo termina con lecciones de prevención y buenas prácticas, cómo reducir errores con mejores procedimientos de reconocimiento, control de pruebas periciales, defensa efectiva y transparencia. Los casos que se usan son FICTICIOS o descritos de manera general, sin datos personales ni expedientes reales; toda referencia a hechos históricos reales se verifica en fuente oficial. Se busca formar criterio, no escandalizar: aprender de los errores para ejercer con más cuidado.",
+ "por_que_aqui": "Este módulo viene después de prueba, ética y tecnología, porque necesita sus herramientas: para entender un error judicial hay que saber qué es una prueba pericial, cómo se valora un testimonio y qué deberes tiene cada profesional. Es una mirada de síntesis y de crítica dentro del bloque de práctica profesional.\n\nDa por sabidos los conceptos de debido proceso, prueba ilícita, valoración y recursos. No exige conocimientos de historia, aunque las clases dan el contexto necesario.\n\nHabilita los módulos de clínica jurídica y proyecto final, donde se aplican las lecciones de prevención, y el módulo de estadística, que profundiza en los errores de razonamiento sobre probabilidades. También conversa con el de sociología jurídica, que estudia la confianza en las instituciones.",
+ "antes_de_empezar": "Conviene tener ánimo de análisis más que de juicio moral. Estudiar errores no significa buscar culpables, sino identificar factores que se repiten y que pueden evitarse. Se espera una actitud respetuosa hacia las personas afectadas.\n\nHábitos propios: ante cada caso, escribe una línea de tiempo y marca en qué momento pudo corregirse el error; clasifica las causas (prueba, procedimiento, decisión, defensa); y separa hechos comprobados de interpretaciones. Todo caso usado en las clases es FICTICIO o presentado en términos generales.\n\nCuando se mencione una reforma o una cifra, se verifica en la fuente oficial al desarrollar la clase; no se citan datos de memoria.",
+ "conceptos_clave": [
+  {
+   "titulo": "Error judicial",
+   "texto": "Es una decisión que condena o absuelve de modo equivocado por fallas de prueba, de procedimiento o de razonamiento. Ejemplo FICTICIO: se condena a una persona por un reconocimiento hecho en malas condiciones."
+  },
+  {
+   "titulo": "Revisión de sentencias",
+   "texto": "Es el mecanismo excepcional para reabrir una condena cuando aparecen hechos nuevos o se demuestra un error grave."
+  },
+  {
+   "titulo": "Confesión falsa",
+   "texto": "Es una confesión que no refleja los hechos, producto de presión, engaño o vulnerabilidad. Por eso se exigen garantías al tomar declaraciones."
+  },
+  {
+   "titulo": "Ciencia dudosa",
+   "texto": "Son métodos periciales sin base científica sólida que se presentan con falsa certeza. Se combate exigiendo validez y tasas de error."
+  },
+  {
+   "titulo": "Reforma motivada por un caso",
+   "texto": "Una crisis puede llevar a cambiar leyes y prácticas. El análisis pregunta si el cambio corrigió la causa del problema o solo respondió a la presión."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Culpar a una sola persona de un error colectivo.",
+   "correccion": "Los errores suelen tener varias causas encadenadas."
+  },
+  {
+   "error": "Creer que un buen testigo no se equivoca.",
+   "correccion": "El reconocimiento y la memoria son falibles; se exigen procedimientos que reduzcan los errores."
+  },
+  {
+   "error": "Aceptar una pericia por la autoridad del perito.",
+   "correccion": "Se evalúa el método, la validez y el margen de error."
+  },
+  {
+   "error": "Reformar solo por impulso mediático.",
+   "correccion": "Una reforma necesita diagnóstico y evaluación; la clase muestra cómo analizar su efecto."
+  },
+  {
+   "error": "Confundir revisión de sentencia con una tercera instancia.",
+   "correccion": "Es un recurso excepcional con causales específicas, que se verifican en la fuente."
+  },
+  {
+   "error": "Usar casos reales sin verificar fuentes oficiales.",
+   "correccion": "Se trabaja con casos FICTICIOS o con hechos verificables en sitios institucionales."
+  }
+ ],
+ "al_terminar": [
+  "analizarás un caso de error judicial con un método ordenado",
+  "distinguirás las causas principales de un error judicial",
+  "explicarás cómo funciona la revisión de sentencias",
+  "evaluarás críticamente la prueba pericial y los reconocimientos",
+  "reconocerás cómo los casos emblemáticos impulsan reformas",
+  "explicarás la responsabilidad del Estado por error judicial",
+  "propondrás medidas de prevención y buenas prácticas"
+ ],
+ "como_estudiar": "Estudia el método de casos en la primera clase y aplícalo a cada una de las siguientes. Para cada caso FICTICIO haz una ficha: hechos, decisión, error, causas, medidas posibles. Al final del módulo, compara tus fichas para detectar patrones.\n\nEn el laboratorio adversarial toma una narración de IA sobre un caso histórico y verifica cada dato en fuente oficial; verás cuánto se adorna. La evaluación aplicada pide diseñar un procedimiento de prevención para un tipo de error (reconocimiento o pericia). Anota al cierre las fuentes que debas volver a consultar.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Sentencias y organización de la justicia",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa y casos de condenas erróneas",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Servicio Médico Legal",
+   "descripcion": "Pericias médicas y forenses",
+   "url": "https://www.sml.gob.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Garantías de las personas en el proceso",
+   "url": "https://www.indh.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Historia de las reformas procesales",
+   "url": "https://www.bcn.cl"
+  }
+ ]
+}

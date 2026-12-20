@@ -24,6 +24,114 @@
 
 examinar las principales concepciones sobre la naturaleza, validez y justicia del Derecho.
 
+## 📖 De qué trata
+
+Este módulo recorre las grandes respuestas a la pregunta sobre qué es el Derecho y por qué obliga. Estudia el iusnaturalismo, el positivismo, las ideas de Kelsen y de Hart, el realismo jurídico, las teorías de la justicia, el neoconstitucionalismo y las teorías sobre principios y derechos humanos, y termina con las visiones críticas y sociológicas. Sirve para entender por qué dos juristas pueden leer la misma norma de manera distinta.
+
+Este módulo se pregunta por qué obedecemos el Derecho y cuándo una norma es justa o válida. Es el espacio donde se comparan las grandes respuestas que ha dado el pensamiento jurídico. Empieza con el iusnaturalismo, que sostiene que existen principios anteriores a la ley escrita, y con el positivismo, que separa lo que el Derecho es de lo que debería ser.
+
+Sigue con las propuestas más influyentes del siglo XX: la teoría pura de Kelsen y su pirámide de normas, el realismo jurídico, que estudia cómo funciona el Derecho en la práctica, y el neoconstitucionalismo con la discusión de Dworkin sobre reglas y principios. Más adelante revisa las teorías sobre el fundamento de los derechos humanos y la relación entre Derecho y sociedad.
+
+No se trata de elegir una escuela como si fuera un equipo, sino de entender qué pregunta responde cada una y qué consecuencias tiene en un caso concreto. El módulo enseña a leer un fallo o una norma y reconocer, detrás de la argumentación, qué idea del Derecho la sostiene. Le sirve a quien necesita justificar una postura con rigor y detectar los supuestos ocultos en el discurso de otros.
+
+![Recorrido de las clases del módulo 03](../../assets/modulos/modulo-03-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Está después de Introducción al Derecho y de Historia del Derecho porque la filosofía necesita ejemplos concretos y contexto: sería difícil discutir si una ley injusta es Derecho sin saber qué es una ley ni cómo se aplica. La historia, además, da el escenario en que cada escuela nació.
+
+Prepara los módulos siguientes de razonamiento y de derechos. Lógica, argumentación y falacias usa estas ideas para analizar razonamientos; los módulos de Teoría de la Constitución y de Derechos fundamentales retoman la distinción entre reglas y principios y el debate sobre el fundamento de los derechos. Por eso está al comienzo del bloque, pero no en el primer puesto.
+
+## 🧰 Antes de empezar
+
+No se requiere haber leído filosofía. Lo que sí conviene es disposición a discutir ideas abstractas con ejemplos cotidianos. Si una clase te parece difusa, pide un caso FICTICIO: una norma injusta, una regla que nadie cumple, un conflicto entre dos principios.
+
+Cuidado con dos hábitos: citar autores de memoria sin entender qué defendían, y creer que una escuela refuta a las demás. El método consiste en preguntar, para cada teoría, qué problema quiere resolver, qué dice sobre la validez de las normas y qué haría en un caso difícil. Las referencias exactas a obras y autores se verifican en fuentes académicas al desarrollar cada clase.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0038 · Iusnaturalismo clásico y moderno** — Presenta la idea de que existe un orden de justicia anterior a la ley y cómo se ha defendido en sus versiones clásica y moderna. Sirve para entender los debates sobre derechos humanos.
+- **0039 · Positivismo jurídico: origen y tesis centrales** — Explica la tesis de que el Derecho depende de lo que las autoridades disponen, sin referirse a la moral. Sirve para entender por qué se separan «lo que es» y «lo que debería ser».
+- **0040 · Kelsen y la teoría pura del Derecho** — Introduce la idea de un sistema de normas ordenado en niveles que se apoyan unos en otros. Enseña a leer el Derecho como estructura, sin entrar en la política.
+- **0041 · Hart y el concepto de Derecho como reglas** — Presenta la visión del Derecho como combinación de reglas y la práctica de quienes las aplican. Sirve para entender cómo se reconoce qué es Derecho en una sociedad.
+- **0042 · Realismo jurídico y estudio empírico del Derecho** — Muestra cómo el realismo estudia lo que realmente hacen los jueces y los funcionarios. Sirve para ver que el Derecho también se observa en la práctica.
+- **0043 · El problema de la justicia en el Derecho** — Compara algunas concepciones de justicia y su relación con el Derecho. Enseña a identificar qué idea de justicia está detrás de una norma o de una decisión.
+- **0044 · Neoconstitucionalismo y la teoría de Dworkin** — Explica cómo la Constitución pasó a ser fuente directa de principios y cómo Dworkin los distingue de las reglas. Sirve para entender el razonamiento con derechos.
+- **0045 · Principios y reglas: la teoría de Alexy** — Presenta la idea de los principios como mandatos de optimización y la ponderación de derechos. Enseña a explicar por qué un derecho cede ante otro en un caso concreto.
+- **0046 · Teorías del fundamento de los derechos humanos** — Compara las explicaciones sobre por qué existen los derechos humanos: naturaleza, convención, dignidad o consenso. Sirve para entender los debates sobre su fundamento.
+- **0047 · Derecho y poder: perspectivas críticas** — Presenta enfoques críticos que preguntan quién se beneficia del Derecho y cómo se vincula con el poder. Enseña a leer una norma preguntando por sus efectos sociales.
+- **0048 · Derecho y sociedad: enfoque sociológico del Derecho** — Introduce el estudio del Derecho como fenómeno social y su relación con la economía, la cultura y las costumbres. Prepara el trabajo empírico de otros módulos.
+- **0049 · Eficacia, obediencia al Derecho y objeción de conciencia** — Explica por qué se cumple o no se cumple una norma y qué lugar tiene la objeción de conciencia. Se discuten ejemplos FICTICIOS sin tomar partido político.
+- **0050 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0051 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0052 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Iusnaturalismo
+
+Sostiene que hay criterios de justicia anteriores y superiores a la ley escrita. Imagina un reglamento FICTICIO que ordena algo gravemente injusto: para esta corriente, esa injusticia afecta su fuerza como Derecho.
+
+### Positivismo y teoría pura
+
+Separa el Derecho que es del Derecho que debería ser. Una norma vale porque se dictó conforme a otra superior, formando una pirámide. Es como un juego de mesa: las reglas valen porque así se acordaron, sin importar si nos gustan.
+
+### Realismo jurídico
+
+Mira lo que los jueces y las personas realmente hacen. Para esta corriente, el Derecho es en gran parte lo que los tribunales terminan decidiendo, lo que lleva a estudiar la práctica y no solo el texto.
+
+### Reglas y principios
+
+Las reglas se aplican de modo todo o nada; los principios son mandatos que se pesan unos con otros. Piensa en un semáforo (regla) frente a la libertad de expresión (principio) que puede ceder ante el honor en cierto caso.
+
+### Fundamento de los derechos humanos
+
+Plantea por qué las personas tienen derechos: por su dignidad, por un acuerdo social o por su reconocimiento en tratados. La respuesta influye en cómo se protegen y se limitan.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Elegir una escuela como si fuera una opinión definitiva | Cada una responde preguntas distintas. Lo útil es saber qué aporta y qué deja sin responder. |
+| Confundir positivismo con injusticia | Separar Derecho y moral para describirlo no significa aprobar cualquier norma. Es una tesis sobre cómo identificar el Derecho. |
+| Citar nombres sin tesis | Mencionar a un autor no demuestra comprensión. Hay que poder resumir su idea central en una frase. |
+| Creer que la filosofía no sirve en la práctica | Detrás de una sentencia suele haber una teoría implícita sobre interpretar y ponderar. |
+| Mezclar reglas y principios | Se aplican de modo distinto. Un conflicto entre reglas se resuelve declarando una inválida o con una excepción; entre principios, se pondera. |
+| Afirmar contenidos de obras sin fuente | Toda atribución a un autor debe verificarse en una fuente académica; si no, marcar PENDIENTE DE VERIFICAR. |
+
+## ✅ Al terminar podrás
+
+- Compararás iusnaturalismo, positivismo y realismo jurídico con un mismo caso ficticio.
+- Explicarás la idea central de la teoría pura del Derecho y su estructura escalonada.
+- Distinguirás reglas de principios y dirás cómo se resuelve un conflicto en cada caso.
+- Identificarás la teoría implícita detrás de un argumento jurídico.
+- Resumirás las principales teorías sobre el fundamento de los derechos humanos.
+- Relacionarás el Derecho con su contexto social y con la efectividad de las normas.
+
+## 📚 Cómo estudiar el módulo
+
+Haz una tabla con una fila por escuela y cuatro columnas: pregunta que responde, tesis central, qué dice de una ley injusta y crítica principal. Complétala clase por clase, con tus palabras. Después elige un caso FICTICIO (una ordenanza de un municipio inventado que prohíbe algo razonable pero se aplica de forma desigual) y analízalo desde tres escuelas distintas.
+
+Usa el laboratorio para practicar la identificación de la teoría detrás de textos breves, y la evaluación de cierre para comprobar que distingues sin apuntes entre reglas y principios y entre las escuelas. Para el contexto institucional chileno, apóyate en las fuentes oficiales del módulo y deja constancia de la fecha de consulta.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Biblioteca con acervo para consultar obras y materiales de teoría del Derecho. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Ejemplos de razonamiento sobre principios y derechos en decisiones constitucionales. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Textos y recursos sobre fundamento y protección de los derechos humanos. |
+| [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Decisiones interamericanas que muestran el uso de principios. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Ejemplos de aplicación práctica del Derecho en tribunales. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque A](../bloques/A/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

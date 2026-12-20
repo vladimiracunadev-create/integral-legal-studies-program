@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo reúne cuatro piezas que organizan el uso del poder y del dinero público: la contratación pública, las municipalidades, la probidad y la Contraloría. Comienza con los principios de la contratación pública (transparencia, competencia, igualdad de los oferentes), luego estudia la licitación pública y el trato directo como formas de elegir a quien contrata con el Estado, y sigue con la ejecución y el término de los contratos administrativos.\n\nEl tramo municipal explica qué es una municipalidad, qué funciones tiene y cómo se controlan sus actos, incluido el reclamo de ilegalidad municipal, y cómo se otorgan patentes, derechos y permisos locales. A continuación entra en la probidad: inhabilidades e incompatibilidades, nepotismo, y el uso de bienes y recursos públicos con fines particulares.\n\nCierra con el control: la Contraloría General de la República y el juicio de cuentas, es decir, cómo se examina y se responde por la gestión de fondos. Sirve tanto a quien postula como proveedor del Estado, como a quien trabaja en un municipio o servicio y quiere actuar dentro de la ley.",
+ "por_que_aqui": "Requiere Derecho administrativo general, que da el vocabulario de acto, procedimiento y control. También se relaciona con Orgánica del Estado, porque el presupuesto y la hacienda pública son su contexto.\n\nEs el módulo donde se aplica en concreto la idea de legalidad y control, y prepara a quienes seguirán con Transparencia y datos personales, con Derecho penal económico y de funcionarios públicos (delitos de cohecho y fraude), y con las áreas de compliance. Por eso se ubica después de lo administrativo general y antes de los sectores regulados.",
+ "antes_de_empezar": "No necesitas saber de licitaciones. Tampoco es un módulo contable: se enfoca en reglas jurídicas, no en cálculos. Mira con atención los verbos que emplea cada norma (podrá, deberá, no podrá), porque marcan lo obligatorio, lo permitido y lo prohibido.\n\nCuida la ética desde el principio: se estudia la probidad para cumplirla, y los ejemplos son siempre FICTICIOS, sin referencias a casos o personas reales. Los textos exactos, montos y plazos se verifican en la fuente oficial al desarrollar cada clase.",
+ "conceptos_clave": [
+  {
+   "titulo": "Licitación pública",
+   "texto": "Es el procedimiento en que el Estado invita a competir a los interesados y elige la mejor oferta con criterios conocidos de antemano. Imagina un concurso FICTICIO con bases públicas: todos compiten con las mismas reglas."
+  },
+  {
+   "titulo": "Trato directo",
+   "texto": "Es una excepción: el Estado contrata sin licitar, solo en casos que la norma permite y que deben justificarse. No es un atajo para evitar competir."
+  },
+  {
+   "titulo": "Probidad administrativa",
+   "texto": "Es conducir la función pública con honestidad y preferencia por el interés general sobre el particular. Incluye evitar conflictos de interés."
+  },
+  {
+   "titulo": "Municipalidad",
+   "texto": "Es el órgano local que administra la comuna y presta servicios a la comunidad. Tiene funciones propias, patrimonio y controles específicos."
+  },
+  {
+   "titulo": "Contraloría y juicio de cuentas",
+   "texto": "La Contraloría controla la legalidad de los actos y examina la gestión de fondos públicos. El juicio de cuentas busca determinar responsabilidades por pérdidas o mal uso."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Pensar que la licitación es solo papeleo",
+   "correccion": "Es una garantía de igualdad y de buen uso de recursos públicos."
+  },
+  {
+   "error": "Usar el trato directo por comodidad",
+   "correccion": "Solo procede en los casos que la norma autoriza, con fundamento escrito."
+  },
+  {
+   "error": "Creer que el municipio es completamente autónomo",
+   "correccion": "Está sujeto a la ley y al control de la Contraloría y de los tribunales."
+  },
+  {
+   "error": "Confundir probidad con no cometer delitos",
+   "correccion": "La probidad exige más: evitar conflictos de interés y actuar con imparcialidad."
+  },
+  {
+   "error": "Dar por segura la vigencia de un monto o umbral",
+   "correccion": "Los montos y umbrales se verifican en la fuente oficial vigente."
+  },
+  {
+   "error": "Ignorar el plazo del reclamo de ilegalidad",
+   "correccion": "Los plazos son breves y se verifican al preparar el caso."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás los principios de la contratación pública y por qué importan.",
+  "Distinguirás licitación pública, licitación privada y trato directo.",
+  "Seguirás el ciclo de un contrato administrativo desde su adjudicación hasta su término.",
+  "Describirás las funciones de la municipalidad y la vía para reclamar sus actos.",
+  "Reconocerás inhabilidades, incompatibilidades y conflictos de interés en un caso ficticio.",
+  "Explicarás el rol de la Contraloría y del juicio de cuentas."
+ ],
+ "como_estudiar": "Haz un esquema del ciclo de contratación: necesidad, bases, publicación, ofertas, evaluación, adjudicación, contrato, ejecución, término. Luego avanza por las clases agregando a cada etapa los riesgos y los controles.\n\nPara probidad, practica con una lista de situaciones FICTICIAS (un funcionario inventado que contrata a un pariente, otro que usa un vehículo fiscal para un viaje personal) y decide en cada una qué norma se afectaría y qué control actuaría. En el laboratorio verás ejemplos guiados, y la evaluación de cierre comprueba que distingues licitación, trato directo y probidad. Consulta siempre las fuentes oficiales y anota la fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Dictámenes, control y juicio de cuentas.",
+   "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Normas oficiales de contratación y municipalidades.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Tesorería General de la República",
+   "descripcion": "Información oficial sobre tesorería y gestión de fondos.",
+   "url": "https://www.tgr.cl"
+  },
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Transparencia en compras y gestión pública.",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales que conocen reclamos municipales.",
+   "url": "https://www.pjud.cl"
+  }
+ ]
+}

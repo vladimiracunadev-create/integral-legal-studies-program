@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo explica qué ocurre con el patrimonio de una persona cuando muere. Parte con el concepto de sucesión por causa de muerte, la apertura de la sucesión, la delación de las asignaciones y las reglas sobre capacidad e indignidad para suceder. Distingue la sucesión testada, la intestada y la mixta.\n\nLuego se estudian los testamentos: sus clases, solemnidades y formas de revocarlos, junto con las asignaciones condicionales, a plazo y modales. Una parte central trata de las asignaciones forzosas, es decir, lo que la ley protege aunque haya testamento: legítimas, mejoras, cuarta de libre disposición y alimentos, además del derecho de representación y de acrecimiento.\n\nLa parte final aborda la vida posterior a la muerte: la aceptación o repudiación de la herencia, la acción de petición de herencia, los albaceas, la partición de bienes y la comunidad hereditaria, y las donaciones y otras formas de planificar el patrimonio. Le sirve a quien hereda, a quien quiere ordenar su patrimonio y a quien asesora a familias en estos momentos delicados. Los ejemplos son FICTICIOS.",
+ "por_que_aqui": "Requiere Personas y bienes, Obligaciones, Derechos reales y Derecho de familia. Sin saber qué es un patrimonio, cómo se transmiten los derechos reales y quién es pariente de quién, la sucesión resulta incomprensible.\n\nEs la culminación del Derecho civil sustantivo: reúne casi todo lo anterior en una sola institución. Habilita la planificación patrimonial en la práctica profesional, los procedimientos de partición y los trámites notariales y registrales vinculados a herencias. Por eso se ubica al final de las materias civiles sustantivas.",
+ "antes_de_empezar": "No necesitas haber vivido una herencia. Sí ayuda tener claro quién es pariente de quién y qué es un patrimonio. Es útil dibujar un árbol genealógico FICTICIO para cada ejercicio.\n\nCuida el tono: se trata de un tema sensible que involucra duelo y conflictos familiares. Los ejemplos serán inventados y neutros. Las reglas exactas (porcentajes de legítimas, plazos de aceptación, requisitos de testamentos) se verifican en la fuente oficial al desarrollar cada clase, no se afirman de memoria.",
+ "conceptos_clave": [
+  {
+   "titulo": "Apertura y delación",
+   "texto": "La sucesión se abre con la muerte; la delación es el ofrecimiento de la herencia a quienes la ley o el testamento llaman. Es como la llegada de un paquete: puede aceptarse o rechazarse."
+  },
+  {
+   "titulo": "Sucesión testada e intestada",
+   "texto": "En la testada se sigue la voluntad del testador, dentro de ciertos límites. En la intestada, se aplican las reglas legales de parentesco."
+  },
+  {
+   "titulo": "Asignaciones forzosas",
+   "texto": "Son porciones que la ley protege aunque haya testamento, como las legítimas. Limitan la libertad de testar para proteger a ciertos familiares."
+  },
+  {
+   "titulo": "Partición y comunidad hereditaria",
+   "texto": "Mientras no se reparte la herencia, los herederos son comuneros de los bienes. La partición pone fin a esa comunidad y asigna bienes concretos a cada uno."
+  },
+  {
+   "titulo": "Aceptación y repudiación",
+   "texto": "El heredero decide si acepta o no la herencia, con consecuencias sobre las deudas del causante. Es una decisión delicada que debe tomarse con información."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que el testamento permite repartir todo libremente",
+   "correccion": "Existen asignaciones forzosas que limitan esa libertad."
+  },
+  {
+   "error": "Pensar que heredar siempre es beneficioso",
+   "correccion": "La herencia incluye deudas; la aceptación tiene efectos que deben analizarse."
+  },
+  {
+   "error": "Confundir albacea con heredero",
+   "correccion": "El albacea ejecuta la voluntad del testador; no necesariamente hereda."
+  },
+  {
+   "error": "Pensar que la partición es automática",
+   "correccion": "Debe hacerse con ciertas formas y puede ser judicial o extrajudicial."
+  },
+  {
+   "error": "Ignorar los trámites registrales",
+   "correccion": "Los inmuebles heredados requieren inscripciones; se verifican los pasos en fuente oficial."
+  },
+  {
+   "error": "Afirmar porcentajes sin verificar",
+   "correccion": "Se confirman en la fuente oficial vigente."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás la apertura y delación de la sucesión.",
+  "Distinguirás sucesión testada, intestada y mixta.",
+  "Reconocerás las solemnidades de un testamento y sus riesgos.",
+  "Identificarás las asignaciones forzosas y su efecto sobre la libertad de testar.",
+  "Explicarás la aceptación y repudiación de la herencia y su alcance.",
+  "Seguirás el proceso de partición de una herencia ficticia.",
+  "Entenderás acciones como la petición de herencia y el rol del albacea."
+ ],
+ "como_estudiar": "Dibuja un árbol familiar FICTICIO y úsalo en todos los ejercicios: un causante inventado con cónyuge, dos hijos y un hermano. Aplica primero la sucesión intestada, luego agrega un testamento y comprueba qué límites impone la ley.\n\nPractica con un esquema de partición: bienes, deudas, herederos, cuotas, adjudicaciones. Usa el laboratorio para repetirlo y la evaluación de cierre para comprobar que distingues clases de asignaciones y acciones. En cada caso, verifica las normas en la fuente oficial con fecha de consulta; el módulo enseña la lógica, no reemplaza el texto vigente.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Civil y normas sobre sucesión con texto actualizado.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Servicio de Registro Civil e Identificación",
+   "descripcion": "Registro de defunciones y de testamentos en su caso.",
+   "url": "https://www.registrocivil.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales y procedimientos de partición.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Información institucional sobre justicia civil.",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Servicio de Impuestos Internos",
+   "descripcion": "Información oficial sobre impuestos asociados a herencias y donaciones.",
+   "url": "https://www.sii.cl"
+  }
+ ]
+}

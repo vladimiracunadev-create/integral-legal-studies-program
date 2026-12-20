@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo estudia el vínculo entre quien debe algo y quien puede exigirlo. Es una de las materias más importantes del Derecho civil, porque la mayoría de los conflictos privados se reduce a una obligación no cumplida. Comienza con el concepto y los elementos de la obligación, sus fuentes (contrato, cuasicontrato, delito, cuasidelito y ley) y las clasificaciones principales.\n\nRecorre luego las modalidades: obligaciones de especie y de género, solidarias, alternativas y facultativas, con condición, plazo y modo. Después se estudia cómo se prueban las obligaciones y cómo se extinguen: pago, dación en pago, novación, compensación, remisión, prescripción y pérdida de la cosa debida, entre otras.\n\nLa parte final se centra en el incumplimiento: cumplimiento forzado, derechos del acreedor, indemnización de perjuicios, y las garantías y prelación de créditos que protegen al acreedor. Incluye clases sobre cuasicontratos y enriquecimiento sin causa. Le sirve a quien debe pagar, a quien debe cobrar y a quien asesora a cualquiera de los dos.",
+ "por_que_aqui": "Requiere Personas y bienes (quién obliga y qué se debe) y Acto jurídico (la fuente más común de obligaciones). Sin ellos no se puede entender por qué una obligación nace válida o se extingue.\n\nEs el pilar de los módulos siguientes: Contratos civiles aplica las reglas generales a cada contrato; Responsabilidad civil trata de la obligación de indemnizar; Derechos reales y Sucesiones usan nociones de obligaciones; y los módulos procesales de ejecución parten de cómo el acreedor hace valer su crédito. Por eso está en el centro del bloque de Derecho privado.",
+ "antes_de_empezar": "No necesitas haber celebrado contratos. Piensa en obligaciones cotidianas: devolver un préstamo, entregar una mercancía, pagar un servicio. En cada una pregúntate quién es el acreedor, quién el deudor y qué se debe.\n\nCuida el vocabulario: «cumplir», «extinguir» y «incumplir» tienen significados técnicos. Los ejemplos son FICTICIOS y las referencias a normas se verifican en fuente oficial con fecha de consulta; el módulo explica la lógica, no reproduce artículos.",
+ "conceptos_clave": [
+  {
+   "titulo": "Obligación",
+   "texto": "Es un vínculo jurídico por el que una persona debe dar, hacer o no hacer algo a favor de otra. Como una deuda entre vecinos FICTICIOS: uno debe devolver una herramienta, el otro puede exigirla."
+  },
+  {
+   "titulo": "Modalidades",
+   "texto": "Condición, plazo y modo modifican cuándo y cómo nace o se exige una obligación. Una compra con precio a un mes es un ejemplo de plazo."
+  },
+  {
+   "titulo": "Modos de extinguir",
+   "texto": "Son las formas en que termina una obligación: pagarla, reemplazarla, compensarla, perdonarla, que se pierda la cosa o que prescriba. Cada una exige condiciones propias."
+  },
+  {
+   "titulo": "Incumplimiento e indemnización",
+   "texto": "Si el deudor no cumple, el acreedor puede exigir el cumplimiento o la reparación del daño. La indemnización exige acreditar el incumplimiento, el perjuicio y la relación entre ambos."
+  },
+  {
+   "titulo": "Garantías y prelación de créditos",
+   "texto": "Son medios para asegurar el pago y reglas que ordenan quién cobra primero si el patrimonio del deudor no alcanza para todos."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Pensar que toda obligación nace de un contrato",
+   "correccion": "También nacen de cuasicontratos, delitos, cuasidelitos y la ley."
+  },
+  {
+   "error": "Confundir pago con cumplimiento forzado",
+   "correccion": "El pago es el cumplimiento voluntario; el forzado se logra con ayuda de los tribunales."
+  },
+  {
+   "error": "Creer que prescribe cualquier deuda por el solo paso del tiempo",
+   "correccion": "La prescripción debe invocarse y cumplir requisitos."
+  },
+  {
+   "error": "Olvidar la prueba",
+   "correccion": "Quien alega una obligación o su extinción debe probarla."
+  },
+  {
+   "error": "Mezclar solidaridad con garantía",
+   "correccion": "La solidaridad permite exigir toda la deuda a cada deudor; la garantía asegura el pago con otros bienes o personas."
+  },
+  {
+   "error": "Dar por conocidos plazos y montos",
+   "correccion": "Se verifican en la fuente oficial vigente."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás el concepto y los elementos de una obligación.",
+  "Distinguirás obligaciones de especie y de género, solidarias, alternativas y facultativas.",
+  "Identificarás los modos de extinguir obligaciones en un caso ficticio.",
+  "Explicarás cómo se prueban las obligaciones y su extinción.",
+  "Describirás los derechos del acreedor frente al incumplimiento.",
+  "Entenderás la indemnización de perjuicios, las garantías y la prelación de créditos.",
+  "Reconocerás cuasicontratos y el enriquecimiento sin causa."
+ ],
+ "como_estudiar": "Primero domina el lenguaje con un mapa conceptual: fuentes, clasificaciones, modalidades, efectos y extinción. Luego trabaja con una obligación ficticia sencilla (un préstamo de una herramienta) y haz que atraviese todas las situaciones del módulo: que se pierda, que se pague, que se incumpla, que haya varios deudores.\n\nDedica una sesión a la prelación de créditos con un ejercicio FICTICIO: un deudor con cinco acreedores y bienes insuficientes. Usa el laboratorio para repetir los casos y la evaluación de cierre para comprobar que clasificas bien. Consulta la norma vigente en la fuente oficial con fecha de consulta antes de afirmar un plazo o requisito.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Civil y reglas de obligaciones con texto actualizado.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Aplicación judicial del cumplimiento e indemnización.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de reformas.",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  },
+  {
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Contexto de obligaciones en relaciones de consumo.",
+   "url": "https://www.sernac.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Información institucional sobre justicia civil.",
+   "url": "https://www.minjusticia.gob.cl"
+  }
+ ]
+}

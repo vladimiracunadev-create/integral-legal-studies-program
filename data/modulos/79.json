@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo mira la justicia desde adentro: cómo se organiza y se administra un tribunal, cómo se diseña el espacio en que ocurre una audiencia y cómo la tecnología cambia el modo de litigar. Parte por la organización y administración de los tribunales en Chile y por la Corporación Administrativa del Poder Judicial, y sigue con la gestión de causas, los flujos de trabajo y las estadísticas judiciales.\n\nLuego se ocupa del espacio físico: diseño y arquitectura de salas y edificios judiciales, acceso a la justicia y accesibilidad. Una clase propia enseña el protocolo y la conducta en la sala: dónde se ubica cada interviniente, cómo se dirige uno al tribunal y qué se espera de cada uno. A continuación se aborda el mundo digital: tramitación electrónica, Oficina Judicial Virtual con sus funciones, notificación y firma electrónica, audiencias remotas y declaración a distancia de testigos y peritos.\n\nEl módulo incluye además un mapa de tribunales especiales y jurisdicciones no ordinarias. El resultado es un conocimiento práctico: saber en qué orden se mueve una causa, cómo usar la plataforma electrónica sin cometer errores de forma y cómo comportarse en una audiencia presencial o remota.",
+ "por_que_aqui": "Este módulo sigue al de gestión del estudio, que mira la organización del abogado, y se sitúa antes de LegalTech, que analiza tecnologías como la inteligencia artificial. Es el eslabón entre ambos: cuenta cómo el sistema de justicia adopta la tecnología en su gestión diaria.\n\nDa por sabidas las nociones de organización del Poder Judicial (módulo de profesiones jurídicas) y de proceso civil y penal. No exige conocimientos de informática.\n\nHabilita los módulos de tecnología, de casos históricos y errores judiciales, que miran el funcionamiento del sistema con ojo crítico, y los módulos de clínica jurídica, donde se simulan audiencias en sala y de manera remota. Se estudia aquí porque conocer el funcionamiento interno de un tribunal mejora la práctica de cualquier materia.",
+ "antes_de_empezar": "Conviene haber asistido a una audiencia o haber visto una sesión pública, para tener una idea del espacio y los roles. No se necesita saber de arquitectura ni de sistemas; se explican con lenguaje simple.\n\nHábitos propios: revisa siempre el estado de tu causa en la plataforma electrónica antes y después de una actuación, guarda constancia de cada notificación y de cada presentación, y prueba tu equipo antes de una audiencia remota. Los errores de forma pueden costar un plazo.\n\nLas reglas concretas sobre notificación electrónica, firma y audiencias remotas se verifican en la fuente oficial del Poder Judicial al desarrollar cada clase. No se citan números de normas.",
+ "conceptos_clave": [
+  {
+   "titulo": "Corporación Administrativa del Poder Judicial",
+   "texto": "Es el organismo que gestiona recursos, infraestructura y administración de los tribunales, para que los jueces se concentren en juzgar."
+  },
+  {
+   "titulo": "Tramitación electrónica",
+   "texto": "Es llevar la causa en soporte digital: presentaciones, resoluciones y notificaciones. Reduce papel y tiempos, pero exige cuidar firmas y plazos."
+  },
+  {
+   "titulo": "Oficina Judicial Virtual",
+   "texto": "Es la plataforma en que abogados y partes consultan y presentan escritos. Ejemplo FICTICIO: un abogado ingresa un escrito y revisa el comprobante de recepción."
+  },
+  {
+   "titulo": "Accesibilidad",
+   "texto": "Es que cualquier persona pueda llegar, entender y participar en el proceso, con rampas, intérpretes, lenguaje claro y otros apoyos."
+  },
+  {
+   "titulo": "Audiencia remota",
+   "texto": "Es la audiencia hecha por videoconferencia. Plantea desafíos de identidad, prueba, publicidad y garantías."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que la gestión del tribunal no afecta el derecho de defensa.",
+   "correccion": "Un mal flujo de trabajo o una plataforma inaccesible pueden vulnerar garantías."
+  },
+  {
+   "error": "Presentar un escrito sin revisar el comprobante electrónico.",
+   "correccion": "Se verifica la recepción y se guarda constancia."
+  },
+  {
+   "error": "Confundir notificación electrónica con aviso informal.",
+   "correccion": "Tiene reglas y efectos propios que se verifican en la fuente."
+  },
+  {
+   "error": "Pensar que una audiencia remota es menos formal.",
+   "correccion": "Se mantienen las reglas de conducta, identificación y orden."
+  },
+  {
+   "error": "Ignorar la accesibilidad al diseñar o evaluar una sala.",
+   "correccion": "Es parte del acceso a la justicia, no un lujo."
+  },
+  {
+   "error": "Usar estadísticas judiciales sin entender sus límites.",
+   "correccion": "Se revisa qué mide cada indicador y cómo se construyó."
+  }
+ ],
+ "al_terminar": [
+  "explicarás cómo se organizan y administran los tribunales",
+  "interpretarás estadísticas judiciales con cuidado",
+  "describirás el flujo de una causa desde su ingreso hasta su cierre",
+  "usarás la plataforma electrónica con método y con constancias",
+  "aplicarás protocolo y conducta en una sala de audiencias",
+  "prepararás una audiencia remota o una declaración a distancia",
+  "reconocerás los tribunales especiales dentro del mapa procesal"
+ ],
+ "como_estudiar": "Estudia primero la organización, luego la gestión de causas, después el diseño de salas y la accesibilidad, y por último lo electrónico. Dibuja un esquema de sala con los lugares de cada interviniente y otro del recorrido de una causa.\n\nPara lo electrónico, haz una lista de verificación personal: qué revisar antes de presentar, qué guardar, qué confirmar. En el laboratorio adversarial detecta errores en una descripción de la plataforma hecha por IA. En la evaluación aplicada se prepara una audiencia remota FICTICIA. Cierra con la lista de reglas que debes revisar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Organización, estadísticas y servicios en línea",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Oficina Judicial Virtual",
+   "descripcion": "Plataforma de tramitación electrónica",
+   "url": "https://oficinajudicialvirtual.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Políticas de modernización de la justicia",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Normas sobre tramitación electrónica",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Audiencias y acceso a la justicia",
+   "url": "https://www.dpp.cl"
+  }
+ ]
+}

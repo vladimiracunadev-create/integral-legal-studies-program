@@ -1,0 +1,90 @@
+{
+ "de_que_trata": "Este módulo enseña a mirar el Derecho propio desde afuera, comparándolo con el de otros países. Parte por el objeto y el método del derecho comparado, las grandes familias jurídicas y la diferencia entre la tradición romano-germánica, con códigos, y la del common law, con precedentes. Explica la influencia francesa y española en el Derecho chileno, cómo circulan los modelos jurídicos en América Latina y cómo usar con responsabilidad el derecho extranjero en un argumento.\n\nSe compara después el papel del juez y del precedente, las fuentes del derecho en ambos sistemas, el proceso inquisitivo y el adversarial, y las convergencias actuales. El módulo es muy largo porque incluye un estudio detallado del proceso estadounidense: conferencias previas al juicio, descubrimiento de pruebas (discovery y e-discovery), deposiciones, mociones, medidas cautelares, privilegio abogado-cliente, deber de preservación, reglas de evidencia, acuerdos y juicio por jurado, junto con el proceso penal federal y estatal, sus garantías, la fianza, el gran jurado y los recursos.\n\nUna tercera parte compara la organización judicial de otros países: Reino Unido, España, Francia, Alemania, Argentina, Brasil, México, Colombia, Perú, la Unión Europea, Canadá, Australia e India. Se contrastan siempre con Chile, sin presentar como cierto lo que depende de fuentes que se verifican al desarrollar cada clase. El objetivo es poder explicar con claridad qué se parece y qué no, y evitar importar instituciones sin entender su contexto.",
+ "por_que_aqui": "Viene después de los módulos de derecho internacional, que ya mostraron arbitraje, comercio y cooperación judicial entre países, y cierra el bloque internacional y comparado. Prepara para los módulos de práctica profesional, donde el abogado litiga, negocia y redacta, y donde la comparación sirve para entender mejor las reglas propias.\n\nDa por sabidos el proceso civil y penal chilenos, la idea de precedente y de jurisprudencia y la estructura del sistema de tribunales. Sin esa base la comparación no tiene punto de referencia. No exige conocer el inglés jurídico, aunque ayuda leer algunos términos en su idioma original, que el módulo traduce.\n\nHabilita los módulos de escritura, oratoria y prueba: la deposición, la conferencia previa y el discovery son útiles para entender, por contraste, las audiencias preparatorias y la prueba en Chile. También aporta conceptos al módulo de análisis económico del Derecho y al de clínica jurídica y simulaciones.",
+ "antes_de_empezar": "Conviene conocer cómo se desarrollan un juicio civil y un juicio penal en Chile, porque cada institución extranjera se presenta junto a su equivalente chileno. No se necesita haber visto un proceso estadounidense; no se pretende formar abogados de otro país, sino analistas capaces de comparar.\n\nHábito central del módulo: nunca importar una institución sin preguntar por su contexto. Un instituto extranjero cumple una función dentro de un sistema completo; sacado de él, puede no servir. Para cada clase, escribe qué problema resuelve la institución en su país y cómo se resuelve el mismo problema en Chile.\n\nLos datos de cada país, y de cada estado dentro de Estados Unidos, cambian; se verifican en fuente oficial al desarrollar la clase. No se citan reglas, plazos ni nombres de casos de memoria.",
+ "conceptos_clave": [
+  {
+   "titulo": "Familia jurídica",
+   "texto": "Es un grupo de sistemas que comparten origen, método y fuentes, como la romano-germánica o el common law. Sirve para clasificar y para anticipar cómo razona un sistema."
+  },
+  {
+   "titulo": "Precedente",
+   "texto": "En el common law, una decisión anterior de un tribunal superior obliga a los tribunales inferiores en casos parecidos. En Chile la jurisprudencia orienta, pero no tiene ese efecto vinculante general."
+  },
+  {
+   "titulo": "Discovery",
+   "texto": "Es la etapa en que las partes se intercambian información y documentos antes del juicio. Ejemplo FICTICIO: una empresa debe entregar correos relevantes a la otra antes de que el caso se vea ante un jurado."
+  },
+  {
+   "titulo": "Sistema adversarial",
+   "texto": "El juez dirige y decide, pero las partes llevan la prueba y el debate. Se contrapone al modelo en que el juez investiga; hoy ambos modelos se mezclan en muchos países."
+  },
+  {
+   "titulo": "Plea bargaining",
+   "texto": "Es un acuerdo en el proceso penal estadounidense por el que el acusado se declara culpable a cambio de beneficios. Se compara con las salidas alternativas y el procedimiento abreviado chileno."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Pensar que common law significa que no hay leyes escritas.",
+   "correccion": "Existen leyes y códigos; la diferencia está en el peso del precedente y en el método."
+  },
+  {
+   "error": "Creer que los países de civil law no usan jurisprudencia.",
+   "correccion": "La usan, pero con un valor distinto, a menudo persuasivo."
+  },
+  {
+   "error": "Aplicar al proceso chileno una regla estadounidense de prueba.",
+   "correccion": "Cada sistema tiene reglas propias; se compara pero no se mezcla."
+  },
+  {
+   "error": "Hablar de 'el derecho de Estados Unidos' como si fuera uno solo.",
+   "correccion": "Hay un sistema federal y cincuenta estatales con reglas distintas."
+  },
+  {
+   "error": "Citar derecho extranjero sin indicar fuente ni fecha.",
+   "correccion": "Se identifica la norma o decisión, su jurisdicción y la fecha de consulta; la IA no es fuente."
+  },
+  {
+   "error": "Considerar que un sistema es mejor que otro.",
+   "correccion": "Se compara para entender funciones y costos; la valoración requiere criterios claros."
+  }
+ ],
+ "al_terminar": [
+  "explicarás las diferencias esenciales entre civil law y common law",
+  "describirás cómo ha influido la tradición francesa y española en el Derecho chileno",
+  "compararás el rol del juez y el proceso inquisitivo y adversarial",
+  "identificarás las etapas del proceso civil y penal estadounidense y su equivalente chileno",
+  "entenderás cómo se organiza la justicia de otros países en términos generales",
+  "evaluarás con criterio cuándo se puede citar derecho extranjero en un argumento",
+  "evitarás trasplantar instituciones sin considerar su contexto"
+ ],
+ "como_estudiar": "Divide el módulo en cuatro tramos: método y familias, civil law y common law, proceso estadounidense (civil y penal) y organización judicial de otros países. Dentro del tramo estadounidense, estudia primero el proceso civil y luego el penal, y arma un cuadro paralelo con Chile.\n\nUsa fichas con tres columnas: institución, función y equivalente chileno. En el laboratorio adversarial busca errores en una comparación generada por IA, sobre todo generalizaciones de 'Estados Unidos' o de 'Europa'. La evaluación aplicada pide proponer qué institución extranjera podría inspirar una mejora y qué riesgos tendría trasplantarla. Termina anotando qué datos debes verificar por vigencia.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional",
+   "descripcion": "Textos de derecho chileno y comparado",
+   "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Poder Judicial",
+   "descripcion": "Organización judicial y proceso en Chile para comparar",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Naciones Unidas: Corte Internacional de Justicia",
+   "descripcion": "Práctica de tribunales internacionales",
+   "url": "https://www.icj-cij.org"
+  },
+  {
+   "nombre": "Organización de los Estados Americanos",
+   "descripcion": "Circulación de modelos en América Latina",
+   "url": "https://www.oas.org"
+  },
+  {
+   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
+   "descripcion": "Armonización de reglas entre sistemas",
+   "url": "https://uncitral.un.org"
+  }
+ ]
+}

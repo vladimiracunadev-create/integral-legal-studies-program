@@ -24,6 +24,166 @@
 
 comparar tradiciones jurídicas y usar el derecho extranjero como herramienta crítica, sin aplicarlo automáticamente.
 
+## 📖 De qué trata
+
+Compara distintos sistemas jurídicos para entender el propio con distancia. Parte de las familias jurídicas, el civil law y el common law, y recorre en detalle las audiencias, el discovery y el proceso penal de Estados Unidos, así como la organización judicial de varios países. Es un módulo de estudio comparado, no un manual para ejercer fuera de Chile.
+
+Este módulo enseña a mirar el Derecho propio desde afuera, comparándolo con el de otros países. Parte por el objeto y el método del derecho comparado, las grandes familias jurídicas y la diferencia entre la tradición romano-germánica, con códigos, y la del common law, con precedentes. Explica la influencia francesa y española en el Derecho chileno, cómo circulan los modelos jurídicos en América Latina y cómo usar con responsabilidad el derecho extranjero en un argumento.
+
+Se compara después el papel del juez y del precedente, las fuentes del derecho en ambos sistemas, el proceso inquisitivo y el adversarial, y las convergencias actuales. El módulo es muy largo porque incluye un estudio detallado del proceso estadounidense: conferencias previas al juicio, descubrimiento de pruebas (discovery y e-discovery), deposiciones, mociones, medidas cautelares, privilegio abogado-cliente, deber de preservación, reglas de evidencia, acuerdos y juicio por jurado, junto con el proceso penal federal y estatal, sus garantías, la fianza, el gran jurado y los recursos.
+
+Una tercera parte compara la organización judicial de otros países: Reino Unido, España, Francia, Alemania, Argentina, Brasil, México, Colombia, Perú, la Unión Europea, Canadá, Australia e India. Se contrastan siempre con Chile, sin presentar como cierto lo que depende de fuentes que se verifican al desarrollar cada clase. El objetivo es poder explicar con claridad qué se parece y qué no, y evitar importar instituciones sin entender su contexto.
+
+![Recorrido de las clases del módulo 72](../../assets/modulos/modulo-72-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Viene después de los módulos de derecho internacional, que ya mostraron arbitraje, comercio y cooperación judicial entre países, y cierra el bloque internacional y comparado. Prepara para los módulos de práctica profesional, donde el abogado litiga, negocia y redacta, y donde la comparación sirve para entender mejor las reglas propias.
+
+Da por sabidos el proceso civil y penal chilenos, la idea de precedente y de jurisprudencia y la estructura del sistema de tribunales. Sin esa base la comparación no tiene punto de referencia. No exige conocer el inglés jurídico, aunque ayuda leer algunos términos en su idioma original, que el módulo traduce.
+
+Habilita los módulos de escritura, oratoria y prueba: la deposición, la conferencia previa y el discovery son útiles para entender, por contraste, las audiencias preparatorias y la prueba en Chile. También aporta conceptos al módulo de análisis económico del Derecho y al de clínica jurídica y simulaciones.
+
+## 🧰 Antes de empezar
+
+Conviene conocer cómo se desarrollan un juicio civil y un juicio penal en Chile, porque cada institución extranjera se presenta junto a su equivalente chileno. No se necesita haber visto un proceso estadounidense; no se pretende formar abogados de otro país, sino analistas capaces de comparar.
+
+Hábito central del módulo: nunca importar una institución sin preguntar por su contexto. Un instituto extranjero cumple una función dentro de un sistema completo; sacado de él, puede no servir. Para cada clase, escribe qué problema resuelve la institución en su país y cómo se resuelve el mismo problema en Chile.
+
+Los datos de cada país, y de cada estado dentro de Estados Unidos, cambian; se verifican en fuente oficial al desarrollar la clase. No se citan reglas, plazos ni nombres de casos de memoria.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1488 · Objeto y método del derecho comparado** — Explica qué es comparar sistemas jurídicos, para qué sirve y cuáles son los cuidados del método, como evitar traducir mal las instituciones.
+- **1489 · Familias jurídicas y sus clasificaciones** — Presenta las clasificaciones más usadas de familias jurídicas y las críticas que reciben. Enseña a no tomarlas como etiquetas rígidas.
+- **1490 · Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada** — Describe brevemente sistemas basados en religión, costumbre o mezcla y por qué importan en un mundo con migración y comercio.
+- **1491 · Tradición romano-germánica y codificación** — Explica el origen romano y germano del sistema chileno y la importancia de los códigos en la forma de pensar el Derecho.
+- **1492 · Influencia del Código Civil francés y del derecho español en Chile** — Cuenta cómo el Código Civil francés y la tradición española influyeron en el Derecho chileno y qué quedó de esa herencia.
+- **1493 · Tradición del common law y su evolución histórica** — Presenta cómo nació el common law en Inglaterra y por qué el juez tuvo un lugar central en la creación del Derecho.
+- **1494 · Precedente y jurisprudencia en civil law y common law** — Compara cómo se usan las decisiones judiciales anteriores en ambos sistemas y qué significa obligar o solo orientar.
+- **1495 · Fuentes del derecho en ambos sistemas** — Enseña cómo se ordenan las fuentes en cada sistema y qué lugar ocupan la ley, la costumbre y la doctrina.
+- **1496 · Procesos y roles del juez: sistema inquisitivo y adversarial** — Compara el rol del juez en un sistema donde investiga y en uno donde arbitra entre las partes, y sus consecuencias.
+- **1497 · Convergencias contemporáneas entre sistemas** — Explica cómo los sistemas se acercan, con más leyes en el common law y más jurisprudencia en el civil law.
+- **1498 · Derecho comparado latinoamericano y circulación de modelos jurídicos** — Describe cómo los modelos jurídicos viajan entre países de la región y qué se gana y qué se pierde al copiarlos.
+- **1499 · Uso responsable del derecho extranjero en argumentación jurídica** — Enseña a citar y usar el derecho extranjero sin distorsionarlo, indicando sus límites y verificando la fuente.
+- **1500 · Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status** — Explica cómo se organizan las conferencias iniciales y de seguimiento en el proceso civil federal estadounidense y qué se decide en ellas.
+- **1501 · Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento** — Compara las audiencias que preparan el juicio en Europa y Latinoamérica y qué buscan ordenar o depurar antes del debate.
+- **1502 · Final pretrial conference y orden previa al juicio en Estados Unidos** — Explica la conferencia final previa al juicio, qué se define allí y cómo se compara con las etapas finales de un proceso chileno.
+- **1503 · Case management y litigación compleja en tribunales estadounidenses** — Describe cómo el juez dirige activamente casos complejos y qué herramientas usa para controlar tiempos y costos.
+- **1504 · Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada** — Compara cómo los tribunales vigilan el cumplimiento de sus órdenes y qué audiencias se usan para ello.
+- **1505 · Meet and confer y conferencias de descubrimiento en Estados Unidos** — Enseña qué es la conversación previa entre abogados para delimitar el descubrimiento de pruebas y por qué evita conflictos.
+- **1506 · Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas** — Explica qué es el descubrimiento de información entre las partes, qué límites tiene y cómo se compara con el sistema chileno.
+- **1507 · E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos** — Describe el manejo de información digital en juicio, los protocolos de búsqueda y los problemas de costos y privacidad.
+- **1508 · Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings** — Explica cómo se debaten los hechos y la admisibilidad de la prueba antes del juicio en este sistema.
+- **1509 · Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing** — Describe las audiencias en que se discuten mociones, como la de juicio sumario, y qué decide el juez en cada caso.
+- **1510 · Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction** — Explica cómo funcionan las órdenes temporales y las medidas previas, y las compara con las medidas cautelares chilenas.
+- **1511 · Mociones in limine y audiencias Daubert** — Enseña a pedir que se excluyan pruebas o expertos antes del juicio y cómo el juez filtra la prueba científica.
+- **1512 · Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada** — Compara los acuerdos de las partes sobre hechos o trámites y los efectos que tienen en distintos sistemas.
+- **1513 · Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria** — Describe cómo se toman declaraciones de testigos y peritos fuera del tribunal y cómo se compara con la prueba testimonial chilena.
+- **1514 · Privilegio abogado-cliente, work product y protección de información confidencial en el discovery** — Explica qué información queda protegida por la confidencialidad del abogado y del trabajo del abogado y cómo se defiende en el descubrimiento.
+- **1515 · Inspección de bienes y lugares en el discovery estadounidense** — Describe cómo se inspeccionan lugares y objetos en el proceso de este sistema y qué reglas rigen.
+- **1516 · Legal hold y litigation hold: deber de preservación en Estados Unidos** — Explica el deber de conservar información cuando se prevé un litigio y qué ocurre si se destruye, y lo compara con Chile.
+- **1517 · Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión** — Presenta las reglas sobre relevancia, testimonio de oídas y autenticación y por qué se excluyen ciertas pruebas.
+- **1518 · Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos** — Describe herramientas de preguntas escritas y de pedido de documentos y de reconocimiento de hechos, y cómo ayudan a delimitar el conflicto.
+- **1519 · Subpoenas y citaciones a terceros en el discovery estadounidense** — Explica cómo se obliga a terceros a entregar información o declarar y qué límites tienen esas órdenes.
+- **1520 · Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena** — Compara la reunión de acuerdo dirigida por un juez estadounidense con la conciliación judicial en Chile y sus alcances.
+- **1521 · Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas** — Compara la negociación entre fiscalía y acusado en Estados Unidos con el procedimiento abreviado y las salidas alternativas chilenas, y sus garantías.
+- **1522 · Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines** — Explica cómo una oferta formal de pago puede traer consecuencias en costas y qué figuras chilenas se le parecen.
+- **1523 · Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense** — Presenta cómo se ensayan juicios con jurados simulados y la selección simulada de jurados, con sus usos y límites en la preparación.
+- **1524 · Proceso penal estadounidense: panorama federal y estatal y fases del caso** — Da un panorama de los sistemas federal y estatal, las fases de un caso penal y las diferencias con el procedimiento chileno.
+- **1525 · Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas** — Explica las garantías que la Constitución de ese país reconoce a una persona acusada y cómo se comparan con las chilenas.
+- **1526 · Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense** — Describe las primeras actuaciones ante el juez, el control del caso y la lectura de cargos, y su paralelo con el control de detención.
+- **1527 · Gran jurado en Estados Unidos: función, secreto y acusación formal** — Explica qué es este órgano que decide si hay motivo para acusar, por qué funciona en secreto y qué lo diferencia de la formalización chilena.
+- **1528 · Fianza y detención previa al juicio en Estados Unidos** — Describe cómo se decide la libertad o la prisión antes del juicio y se compara con la prisión preventiva en Chile.
+- **1529 · Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos** — Explica cómo se evalúa si una persona entiende el proceso y qué implican los acuerdos de culpabilidad.
+- **1530 · Selección del jurado y juicio por jurado o ante juez en Estados Unidos** — Enseña cómo se elige a las personas del jurado, qué se decide ante jurado o ante juez y cómo se organiza el juicio.
+- **1531 · Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos** — Describe cómo se determina la pena, la reparación y qué ocurre si se incumple la libertad vigilada.
+- **1532 · Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos** — Explica cómo se pide libertad condicional, cómo funciona la apelación y qué es el recurso de habeas corpus después de una condena.
+- **1533 · Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment** — Presenta las mociones para pedir un nuevo juicio o la revisión de lo resuelto y las compara con los recursos chilenos.
+- **1534 · Apelación y alegato oral en tribunales federales y de Nueva York** — Describe cómo se presenta una apelación y cómo es el alegato oral en estos tribunales.
+- **1535 · Audiencias de supervisión y confirmación en el Congreso de EE. UU.** — Explica las audiencias de control y de confirmación del Congreso y cómo se comparan con el control parlamentario chileno.
+- **1536 · Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges** — Describe cómo las agencias resuelven conflictos mediante jueces administrativos y qué recursos hay después.
+- **1537 · Juicios de menor cuantía y small claims: comparación con la justicia de policía local** — Compara cómo se resuelven asuntos de pequeña cuantía en Estados Unidos y en Chile, con especial atención a la justicia de policía local.
+- **1538 · Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias** — Explica cómo funcionan los tribunales administrativos y de primera instancia del Reino Unido y en qué se parecen a los chilenos.
+- **1539 · Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense** — Aclara los conceptos de jurisdicción sobre personas, sobre la materia y el lugar donde se tramita el juicio en Estados Unidos.
+- **1540 · Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte** — Compara cómo se organizan los tribunales en cada parte del Reino Unido y qué competencia tienen.
+- **1541 · Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes** — Describe la organización judicial de España y Francia y cómo trata la jurisdicción administrativa, en comparación con Chile.
+- **1542 · Organización judicial y competencia en Alemania: jurisdicciones especializadas** — Explica cómo se reparten las competencias en los tribunales alemanes y por qué existen jurisdicciones especializadas.
+- **1543 · Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial** — Compara la jurisdicción federal y la estatal o provincial en estos dos países y qué efectos tiene para quien litiga.
+- **1544 · Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional** — Explica cómo estos países protegen derechos mediante acciones como el amparo o la tutela y las compara con la acción chilena.
+- **1545 · Tribunal de Justicia de la Unión Europea: competencia y acceso** — Describe cómo funciona el tribunal de la Unión Europea, qué tipo de causas conoce y quién puede acudir a él.
+- **1546 · Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido** — Compara el uso del precedente en estos países con el de Estados Unidos y el Reino Unido, para ver variaciones dentro del common law.
+- **1547 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1548 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1549 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Familia jurídica
+
+Es un grupo de sistemas que comparten origen, método y fuentes, como la romano-germánica o el common law. Sirve para clasificar y para anticipar cómo razona un sistema.
+
+### Precedente
+
+En el common law, una decisión anterior de un tribunal superior obliga a los tribunales inferiores en casos parecidos. En Chile la jurisprudencia orienta, pero no tiene ese efecto vinculante general.
+
+### Discovery
+
+Es la etapa en que las partes se intercambian información y documentos antes del juicio. Ejemplo FICTICIO: una empresa debe entregar correos relevantes a la otra antes de que el caso se vea ante un jurado.
+
+### Sistema adversarial
+
+El juez dirige y decide, pero las partes llevan la prueba y el debate. Se contrapone al modelo en que el juez investiga; hoy ambos modelos se mezclan en muchos países.
+
+### Plea bargaining
+
+Es un acuerdo en el proceso penal estadounidense por el que el acusado se declara culpable a cambio de beneficios. Se compara con las salidas alternativas y el procedimiento abreviado chileno.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Pensar que common law significa que no hay leyes escritas. | Existen leyes y códigos; la diferencia está en el peso del precedente y en el método. |
+| Creer que los países de civil law no usan jurisprudencia. | La usan, pero con un valor distinto, a menudo persuasivo. |
+| Aplicar al proceso chileno una regla estadounidense de prueba. | Cada sistema tiene reglas propias; se compara pero no se mezcla. |
+| Hablar de 'el derecho de Estados Unidos' como si fuera uno solo. | Hay un sistema federal y cincuenta estatales con reglas distintas. |
+| Citar derecho extranjero sin indicar fuente ni fecha. | Se identifica la norma o decisión, su jurisdicción y la fecha de consulta; la IA no es fuente. |
+| Considerar que un sistema es mejor que otro. | Se compara para entender funciones y costos; la valoración requiere criterios claros. |
+
+## ✅ Al terminar podrás
+
+- explicarás las diferencias esenciales entre civil law y common law
+- describirás cómo ha influido la tradición francesa y española en el Derecho chileno
+- compararás el rol del juez y el proceso inquisitivo y adversarial
+- identificarás las etapas del proceso civil y penal estadounidense y su equivalente chileno
+- entenderás cómo se organiza la justicia de otros países en términos generales
+- evaluarás con criterio cuándo se puede citar derecho extranjero en un argumento
+- evitarás trasplantar instituciones sin considerar su contexto
+
+## 📚 Cómo estudiar el módulo
+
+Divide el módulo en cuatro tramos: método y familias, civil law y common law, proceso estadounidense (civil y penal) y organización judicial de otros países. Dentro del tramo estadounidense, estudia primero el proceso civil y luego el penal, y arma un cuadro paralelo con Chile.
+
+Usa fichas con tres columnas: institución, función y equivalente chileno. En el laboratorio adversarial busca errores en una comparación generada por IA, sobre todo generalizaciones de 'Estados Unidos' o de 'Europa'. La evaluación aplicada pide proponer qué institución extranjera podría inspirar una mejora y qué riesgos tendría trasplantarla. Termina anotando qué datos debes verificar por vigencia.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Textos de derecho chileno y comparado |
+| [Poder Judicial](https://www.pjud.cl) | Organización judicial y proceso en Chile para comparar |
+| [Naciones Unidas: Corte Internacional de Justicia](https://www.icj-cij.org) | Práctica de tribunales internacionales |
+| [Organización de los Estados Americanos](https://www.oas.org) | Circulación de modelos en América Latina |
+| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Armonización de reglas entre sistemas |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 01 · Introducción al Derecho y pensamiento jurídico](modulo-01.md)

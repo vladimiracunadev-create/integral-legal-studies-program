@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo estudia qué ocurre después de declarada la responsabilidad penal: cuál es la consecuencia jurídica de un delito y cómo se determina. Parte con las teorías de la pena y los fines de la sanción: retribución, prevención y reinserción, y qué dicen sobre por qué se castiga.\n\nLuego recorre las clases de penas: privativas y restrictivas de libertad, penas sustitutivas, multas, penas accesorias e inhabilitaciones, y las medidas de seguridad. Se estudia cómo el juez determina la pena concreta a imponer, con circunstancias atenuantes, agravantes y eximentes, y cómo influyen el grado de desarrollo del delito y la participación.\n\nEl módulo cierra con la extinción de la responsabilidad penal: muerte, cumplimiento, amnistía, indulto, prescripción y otros modos, y con las consecuencias civiles del delito. Sirve a quien necesita entender cómo se pasa de una condena a una sanción concreta, y qué opciones existen para cumplirla, modificarla o extinguirla. Los casos son FICTICIOS.",
+ "por_que_aqui": "Requiere Ley penal y teoría del delito: no se puede discutir la pena sin saber qué es delito, qué grado alcanzó y quién respondió. Es la continuación natural del módulo anterior.\n\nPrepara Derecho penal especial (donde cada delito tiene su pena), Procesal penal (porque la pena se discute en el juicio), y los módulos de ejecución penal y criminología. Se ubica en segundo lugar del bloque penal, porque une la teoría general con los delitos concretos y deja lista la mirada sobre las consecuencias que cada figura tendrá.",
+ "antes_de_empezar": "Basta con haber seguido la teoría del delito. Piensa en la pena como una respuesta que debe tener sentido, límites y control; los ejercicios te ayudarán a verla así. Evita la discusión emocional: el análisis jurídico exige distinguir lo que se siente de lo que se justifica.\n\nLas penas concretas, sus rangos y los plazos de prescripción se verifican en la fuente oficial al desarrollar cada clase; en este módulo se explica la lógica de cómo operan. Los casos son FICTICIOS y sin referencia a hechos reales.",
+ "conceptos_clave": [
+  {
+   "titulo": "Fines de la pena",
+   "texto": "Las teorías discuten para qué se castiga: retribuir, prevenir, reinsertar. Cada una responde de modo distinto cuando se debe elegir una pena."
+  },
+  {
+   "titulo": "Pena privativa y sustitutiva",
+   "texto": "La privativa implica privación de libertad; las sustitutivas permiten cumplir de otro modo bajo condiciones. Su elección responde a la gravedad y a las circunstancias."
+  },
+  {
+   "titulo": "Circunstancias modificatorias",
+   "texto": "Son hechos que atenúan, agravan o eximen la responsabilidad y que el juez debe considerar al fijar la pena. Es como ajustar una receta FICTICIA según los ingredientes disponibles."
+  },
+  {
+   "titulo": "Determinación judicial de la pena",
+   "texto": "Es el proceso por el que el juez fija la pena concreta dentro de los márgenes legales. Debe fundamentar cada paso."
+  },
+  {
+   "titulo": "Extinción de la responsabilidad",
+   "texto": "Son las causas por las que la responsabilidad penal termina: cumplimiento, muerte, indulto, prescripción y otras. Cada una tiene requisitos propios."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que la pena es solo castigo",
+   "correccion": "Las teorías incluyen prevención y reinserción."
+  },
+  {
+   "error": "Pensar que prisión es la única pena",
+   "correccion": "Existen penas restrictivas, sustitutivas y multas."
+  },
+  {
+   "error": "Ignorar las atenuantes y agravantes",
+   "correccion": "Cambian la pena concreta; el juez debe analizarlas."
+  },
+  {
+   "error": "Confundir indulto con prescripción",
+   "correccion": "Son modos distintos de extinguir la responsabilidad con efectos diferentes."
+  },
+  {
+   "error": "Olvidar las penas accesorias",
+   "correccion": "Pueden afectar la vida de la persona más allá de la pena principal."
+  },
+  {
+   "error": "Citar rangos de pena de memoria",
+   "correccion": "Se verifican en la fuente oficial vigente."
+  }
+ ],
+ "al_terminar": [
+  "Compararás las teorías de la pena y sus fines.",
+  "Distinguirás penas privativas, restrictivas y sustitutivas.",
+  "Explicarás las penas accesorias e inhabilitaciones.",
+  "Seguirás el proceso de determinación judicial de la pena en un caso ficticio.",
+  "Identificarás circunstancias modificatorias.",
+  "Reconocerás las causas de extinción de la responsabilidad penal."
+ ],
+ "como_estudiar": "Elabora un cuadro de penas con cuatro columnas: tipo, qué restringe, cuándo se usa y qué fin persigue. Luego plantea un caso FICTICIO con un hecho, una persona inventada y circunstancias que cambian; calcula, sin cifras reales, cómo se movería la pena con cada circunstancia.\n\nDedica una sesión a la extinción de la responsabilidad: arma una tabla de causas con ejemplos y límites. Usa el laboratorio para ejercicios de determinación y la evaluación de cierre para comprobar que distingues los conceptos. Verifica en la fuente oficial los textos aplicables, con fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Penal y normas sobre penas con texto actualizado.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Gendarmería de Chile",
+   "descripcion": "Ejecución de penas privativas y alternativas.",
+   "url": "https://www.gendarmeria.gob.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Aplicación judicial de penas.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Defensoría Penal Pública",
+   "descripcion": "Defensa y garantías en la determinación de la pena.",
+   "url": "https://www.dpp.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Política penitenciaria e información institucional.",
+   "url": "https://www.minjusticia.gob.cl"
+  }
+ ]
+}

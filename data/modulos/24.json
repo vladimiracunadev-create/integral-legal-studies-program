@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo se centra en la protección de niños, niñas y adolescentes y en la respuesta del Derecho a la violencia en la familia. Parte con la Convención sobre los Derechos del Niño y con el principio del interés superior, y con el sistema de protección de la niñez en Chile: quién actúa, con qué medidas y cómo se coordinan los organismos.\n\nEstudia luego la adopción, la sustracción internacional de menores y las reglas sobre el cuidado y la participación de los niños en los procesos. Dedica un tramo importante a la violencia intrafamiliar: qué es, qué medidas de protección existen, cómo se tramitan las denuncias y cómo se relaciona con los delitos de violencia en el ámbito familiar.\n\nEl módulo incluye clases prácticas sobre audiencias de medidas de protección, revisión de medidas cautelares y audiencias de violencia intrafamiliar. Es un tema delicado: se aborda con ejemplos FICTICIOS, sin datos personales, y con foco en la protección y en el respeto a la dignidad de las personas.",
+ "por_que_aqui": "Parte de Derecho de familia, de donde toma la filiación, el cuidado personal y la competencia de los tribunales de familia. Sin esas bases, las medidas de protección resultan inexplicables.\n\nSe vincula con Derechos fundamentales (dignidad, integridad), con Derecho penal (delitos en el ámbito familiar) y con Derecho internacional de los derechos humanos, por la Convención. Habilita las rutas de práctica sobre familia, niñez y violencia, y por eso se ubica inmediatamente después de Derecho de familia.",
+ "antes_de_empezar": "Es un módulo que puede resultar emocionalmente difícil. Estudia con calma, haz pausas y no dudes en buscar apoyo si un tema te toca de cerca. Todos los ejemplos son FICTICIOS y no describen casos reales.\n\nTen claro que el módulo explica el sistema de protección, no sustituye la intervención de profesionales. Si alguien está en riesgo real, debe acudir a las instituciones competentes. Los plazos, órganos y procedimientos exactos se verifican en la fuente oficial al desarrollar cada clase.",
+ "conceptos_clave": [
+  {
+   "titulo": "Interés superior del niño",
+   "texto": "Es el criterio que guía las decisiones sobre niños: se busca su bienestar y el ejercicio de sus derechos, tomando en cuenta su opinión según su edad y madurez."
+  },
+  {
+   "titulo": "Sistema de protección",
+   "texto": "Es el conjunto de órganos, programas y medidas que actúan para prevenir y reparar la vulneración de derechos de la niñez. Funciona como una red con varias puertas de entrada."
+  },
+  {
+   "titulo": "Medidas de protección",
+   "texto": "Son decisiones judiciales o administrativas destinadas a resguardar a un niño o a una persona en riesgo. Pueden ser provisorias y deben revisarse periódicamente."
+  },
+  {
+   "titulo": "Violencia intrafamiliar",
+   "texto": "Son los maltratos físicos o psicológicos entre personas ligadas por parentesco o convivencia. Genera medidas de protección y, en ciertos casos, responsabilidad penal."
+  },
+  {
+   "titulo": "Adopción",
+   "texto": "Es una forma de crear un vínculo de filiación con intervención de la autoridad, bajo reglas estrictas centradas en el interés del niño."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Pensar que la violencia intrafamiliar es un asunto privado",
+   "correccion": "Es un problema que el Estado debe prevenir y sancionar."
+  },
+  {
+   "error": "Confundir medida de protección con castigo",
+   "correccion": "Su finalidad es proteger, no sancionar."
+  },
+  {
+   "error": "Creer que escuchar al niño es opcional",
+   "correccion": "Se debe considerar su opinión según su edad y madurez."
+  },
+  {
+   "error": "Mezclar vías civil y penal sin distinguir",
+   "correccion": "Pueden coexistir con objetivos y reglas distintos."
+  },
+  {
+   "error": "Asumir que una medida cautelar es definitiva",
+   "correccion": "Se revisa y puede modificarse."
+  },
+  {
+   "error": "Usar ejemplos reales",
+   "correccion": "El módulo trabaja solo con casos FICTICIOS."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás el principio del interés superior del niño y la Convención.",
+  "Describirás el sistema de protección de la niñez y sus principales actores.",
+  "Distinguirás los tipos de medidas de protección.",
+  "Explicarás los requisitos y efectos de la adopción.",
+  "Reconocerás la violencia intrafamiliar y las vías de protección y sanción.",
+  "Comprenderás cómo se desarrollan las audiencias de protección y de violencia intrafamiliar."
+ ],
+ "como_estudiar": "Haz un mapa de la red de protección con los actores principales y a quién acudir en cada situación. Luego desarrolla un caso FICTICIO: un niño inventado en situación de riesgo. Sigue qué pasos se activan, qué medidas se piden y cómo se revisan.\n\nPara violencia intrafamiliar, compara las vías de protección (medidas en tribunal de familia) y de sanción (delito). En el laboratorio practicarás la preparación de audiencias, y en la evaluación de cierre comprobarás que distingues los conceptos. Si necesitas consultar normas, hazlo en fuente oficial con fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Defensoría de los Derechos de la Niñez",
+   "descripcion": "Función de la defensoría y derechos de la niñez.",
+   "url": "https://www.defensorianinez.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Normas oficiales sobre protección de la niñez y violencia.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales de familia y audiencias.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
+   "descripcion": "Convención sobre los Derechos del Niño y estándares internacionales.",
+   "url": "https://www.ohchr.org"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Servicios y programas de justicia relacionados con familia y niñez.",
+   "url": "https://www.minjusticia.gob.cl"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo recorre los contratos civiles más importantes, uno por uno, después de estudiar la teoría general. Parte con el concepto y la clasificación de los contratos (unilaterales y bilaterales, onerosos y gratuitos, conmutativos y aleatorios, entre otros) y con los principios que los gobiernan: autonomía de la voluntad, fuerza obligatoria y buena fe.\n\nLuego aborda los problemas generales de un contrato: la responsabilidad precontractual y la contratación electrónica, la imprevisión y la revisión por cambio de circunstancias, y la resolución por incumplimiento con la excepción de contrato no cumplido. Después pasa a los contratos en particular: compraventa, lesión enorme, arrendamiento de cosas y de servicios, contrato de obra, mutuo, comodato, fianza, transacción, renta vitalicia y juegos de azar.\n\nTermina con los contratos de adhesión y la protección del consumidor, donde una parte impone las condiciones. Le sirve a quien celebra contratos, los redacta o los revisa, y es de los módulos más útiles en la práctica diaria.",
+ "por_que_aqui": "Requiere Acto jurídico y Obligaciones: el contrato es un acto jurídico que genera obligaciones, y su validez y cumplimiento se analizan con esas reglas. También se apoya en Personas y bienes para saber quién y sobre qué contrata.\n\nHabilita Responsabilidad civil, los módulos de Derecho comercial, laboral y de consumo, y la práctica contractual del bloque de práctica profesional, donde la redacción de cláusulas es una tarea frecuente. Por eso se ubica después de Obligaciones y antes de otras ramas del Derecho privado.",
+ "antes_de_empezar": "No hace falta haber redactado contratos. Piensa en los que ya celebras sin notarlo: pasajes, arriendos, compras, suscripciones. Pregúntate en cada uno quiénes son las partes, qué prometen y qué pasa si alguien incumple.\n\nUn hábito útil: lee cualquier contrato FICTICIO que se te entregue con tres colores, uno para lo que obliga a una parte, otro para lo que obliga a la otra y otro para lo que ocurre ante el incumplimiento. Las normas exactas se verifican en la fuente oficial con fecha de consulta.",
+ "conceptos_clave": [
+  {
+   "titulo": "Fuerza obligatoria y buena fe",
+   "texto": "Lo pactado obliga como una ley para las partes y debe cumplirse e interpretarse de buena fe. Es como la regla de un juego acordada de antemano: nadie puede cambiarla a mitad de partida sin acuerdo."
+  },
+  {
+   "titulo": "Resolución por incumplimiento",
+   "texto": "Permite a una parte pedir que el contrato termine cuando la otra no cumple, con o sin indemnización. La excepción de contrato no cumplido permite no cumplir mientras el otro tampoco lo haga."
+  },
+  {
+   "titulo": "Imprevisión",
+   "texto": "Es la discusión sobre si un contrato puede revisarse cuando cambian gravemente las circunstancias. Es un tema delicado que se estudia con cautela según la doctrina y la ley."
+  },
+  {
+   "titulo": "Compraventa",
+   "texto": "Es el contrato en que uno entrega una cosa y el otro paga un precio. Tiene reglas sobre la cosa, el precio, las obligaciones del vendedor y del comprador y las garantías."
+  },
+  {
+   "titulo": "Contrato de adhesión",
+   "texto": "Es aquel cuyas condiciones fija una parte y la otra solo acepta o rechaza. Por eso el Derecho de consumo agrega controles contra cláusulas abusivas."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Creer que un contrato solo vale si es escrito",
+   "correccion": "Muchos son consensuales; la forma escrita se exige solo en ciertos casos."
+  },
+  {
+   "error": "Pensar que el contrato nunca se puede revisar",
+   "correccion": "Hay mecanismos excepcionales; se estudian con cuidado y fuente oficial."
+  },
+  {
+   "error": "Confundir arrendamiento de cosas con arrendamiento de servicios",
+   "correccion": "Tienen objetos y reglas distintos."
+  },
+  {
+   "error": "Olvidar la obligación de buena fe en la etapa previa",
+   "correccion": "La negociación también puede generar responsabilidad."
+  },
+  {
+   "error": "Ignorar las cláusulas abusivas en contratos de adhesión",
+   "correccion": "Hay controles legales y organismos de consumo."
+  },
+  {
+   "error": "Citar plazos y requisitos de un contrato sin verificar",
+   "correccion": "Se verifican en la fuente oficial."
+  }
+ ],
+ "al_terminar": [
+  "Clasificarás un contrato según sus características.",
+  "Explicarás los principios contractuales y sus límites.",
+  "Analizarás una resolución por incumplimiento en un caso ficticio.",
+  "Distinguirás los principales contratos en particular y sus obligaciones.",
+  "Identificarás cláusulas problemáticas en un contrato de adhesión.",
+  "Redactarás un esquema básico de contrato sencillo."
+ ],
+ "como_estudiar": "Estudia primero la teoría general, luego cada contrato con una ficha estandarizada: concepto, partes, obligaciones de cada una, riesgos y qué ocurre si hay incumplimiento. Usa un contrato FICTICIO (una compraventa de un bien sencillo) y haz que cada clase agregue una dimensión.\n\nPractica con ejercicios de calificación: «¿es mutuo o comodato?», «¿arriendo de obra o de servicios?». Revisa también un contrato de adhesión inventado y marca cláusulas que te parezcan desequilibradas. Usa el laboratorio para estos ejercicios y la evaluación de cierre para comprobar que distingues los contratos. Consulta las normas en la fuente oficial con fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Código Civil y leyes especiales sobre contratos.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Servicio Nacional del Consumidor",
+   "descripcion": "Protección del consumidor y cláusulas abusivas.",
+   "url": "https://www.sernac.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Aplicación judicial de los contratos.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio de Justicia y Derechos Humanos",
+   "descripcion": "Información institucional sobre normas civiles.",
+   "url": "https://www.minjusticia.gob.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de las normas contractuales.",
+   "url": "https://www.diariooficial.interior.gob.cl"
+  }
+ ]
+}

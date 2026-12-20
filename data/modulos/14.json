@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo trata de dos caras de la misma moneda: cómo castiga la Administración y cómo responde el Estado cuando causa daño. Parte con la potestad sancionadora de la Administración y los límites que la rodean: legalidad, tipicidad, proporcionalidad, derecho a defensa y presunción de inocencia, que se trasladan, con matices, desde el Derecho penal.\n\nLuego estudia las superintendencias y los órganos fiscalizadores, que son quienes aplican buena parte de las sanciones administrativas, y cómo se tramitan sus procedimientos. Una parte importante se dedica a las inspecciones, visitas y reuniones de fiscalización, y a las reuniones con organismos reguladores, que se ven desde la práctica y la conducta correcta del fiscalizado.\n\nLa segunda mitad analiza la responsabilidad del Estado: por actividad ilícita, por actividad lícita que produce un sacrificio especial, y la responsabilidad administrativa de los funcionarios. Sirve a quien asesora empresas reguladas, a quien trabaja en un servicio público y a quien reclama un daño causado por el Estado.",
+ "por_que_aqui": "Parte de Derecho administrativo general, del que toma el acto administrativo, el procedimiento y el control judicial. Sin eso no se entiende qué es una sanción administrativa ni cómo se impugna.\n\nEs el paso previo a materias reguladas (sectores financieros, ambiente, consumo, competencia) del bloque de sectores regulados, y se conecta con Derecho penal, de donde provienen los principios que aquí se adaptan. También da herramientas para el módulo de Contratación pública y Contraloría, donde las responsabilidades de funcionarios son frecuentes.",
+ "antes_de_empezar": "No hace falta experiencia en fiscalización. Conviene tener claros dos conceptos de módulos anteriores: legalidad y debido proceso. Piensa en sanciones administrativas como multas, clausuras o amonestaciones, y en cómo se justifican.\n\nPara las clases prácticas sobre inspecciones y reuniones, el módulo enseña conductas ordenadas y respetuosas con la ley, nunca tácticas para ocultar información. Los ejemplos son FICTICIOS, y las normas concretas y los plazos se verifican en fuente oficial al desarrollar cada clase.",
+ "conceptos_clave": [
+  {
+   "titulo": "Potestad sancionadora",
+   "texto": "Es la facultad de la Administración de imponer sanciones por infracciones a normas que fiscaliza. Como un árbitro FICTICIO que sanciona faltas, pero solo las previstas en el reglamento y con derecho a defensa."
+  },
+  {
+   "titulo": "Tipicidad en lo administrativo",
+   "texto": "La conducta sancionable debe estar descrita en la norma con suficiente claridad. Se aplica con más flexibilidad que en lo penal, pero no desaparece."
+  },
+  {
+   "titulo": "Proporcionalidad",
+   "texto": "La sanción debe guardar relación con la gravedad de la infracción y las circunstancias del caso. Una multa desproporcionada puede impugnarse."
+  },
+  {
+   "titulo": "Responsabilidad extracontractual del Estado",
+   "texto": "Es la obligación de reparar daños que causa la actividad del Estado fuera de un contrato. Exige analizar el hecho, el daño y la relación causal con el órgano."
+  },
+  {
+   "titulo": "Sacrificio especial",
+   "texto": "Aun cuando el Estado actúe de forma lícita, puede deber una reparación si un particular soporta una carga que los demás no soportan. Es una idea de igualdad ante las cargas públicas."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Pensar que la sanción administrativa no exige defensa",
+   "correccion": "Se rige por garantías de debido proceso, que se adaptan al ámbito administrativo."
+  },
+  {
+   "error": "Confundir sanción administrativa con pena",
+   "correccion": "Tienen órganos, procedimientos y fines distintos, aunque comparten principios."
+  },
+  {
+   "error": "Creer que el Estado nunca responde si actúa conforme a la ley",
+   "correccion": "Puede deber reparación por sacrificios especiales y por daños de su actividad."
+  },
+  {
+   "error": "Pensar que la responsabilidad del funcionario y la del Estado son lo mismo",
+   "correccion": "Son regímenes distintos que pueden coexistir."
+  },
+  {
+   "error": "Recibir una fiscalización sin preparación",
+   "correccion": "Conviene saber qué se puede pedir, qué debe entregarse y cómo registrar lo que ocurre."
+  },
+  {
+   "error": "Impugnar fuera de plazo",
+   "correccion": "Los plazos son breves; se verifican en la fuente oficial al preparar el caso."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás los límites de la potestad sancionadora de la Administración.",
+  "Analizarás la tipicidad y proporcionalidad de una sanción administrativa ficticia.",
+  "Identificarás las funciones de las superintendencias y órganos fiscalizadores.",
+  "Distinguirás la responsabilidad del Estado por actividad ilícita y por actividad lícita.",
+  "Diferenciarás responsabilidad del Estado y responsabilidad de funcionarios.",
+  "Prepararás con orden una visita de fiscalización o una reunión con un regulador."
+ ],
+ "como_estudiar": "Haz una tabla comparando sanción penal y sanción administrativa en cinco puntos: órgano, principios, procedimiento, finalidad y recursos. Luego trabaja con un caso FICTICIO: una empresa inventada recibe una fiscalización. Escribe qué documentos debe tener ordenados, qué derecho tiene, cómo se levanta un acta y qué recursos hay.\n\nEn el tramo de responsabilidad, analiza dos casos ficticios (uno de daño por falta de servicio y otro de sacrificio especial) con la secuencia hecho-daño-causalidad. En el laboratorio repetirás estos ejercicios; con la evaluación de cierre comprobarás que puedes distinguir ambos tipos de responsabilidad. Verifica las normas en fuente oficial con fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Control de legalidad y responsabilidad administrativa.",
+   "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Consejo de Defensa del Estado",
+   "descripcion": "Representación y defensa del Estado en demandas de responsabilidad.",
+   "url": "https://www.cde.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Normas oficiales sobre procedimiento sancionador.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Tribunales que revisan sanciones y responsabilidad del Estado.",
+   "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Comisión para el Mercado Financiero",
+   "descripcion": "Ejemplo de órgano fiscalizador con procedimiento sancionatorio público.",
+   "url": "https://www.cmfchile.cl"
+  }
+ ]
+}

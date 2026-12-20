@@ -24,6 +24,117 @@
 
 aprender de casos emblemáticos, errores de justicia y crisis institucionales para mejorar la práctica.
 
+## 📖 De qué trata
+
+Usa el estudio crítico de casos para aprender de las fallas de la justicia: causas de errores, condenas erróneas, reconocimientos, pericias dudosas, crisis de confianza y reformas. Se trabaja con método y respeto, sin reproducir datos de personas reales.
+
+Este módulo estudia la justicia desde sus fallas. Enseña un método para analizar casos históricos de manera crítica, sin quedarse en el relato, y se pregunta por qué ocurren los errores judiciales: pruebas defectuosas, reconocimientos equivocados, confesiones falsas, ciencia dudosa, presión pública, mala defensa o sesgos de quienes deciden.
+
+Se revisan los mecanismos que permiten corregir un error, como la revisión de sentencias de condenas erróneas, y la responsabilidad del Estado por error judicial. Se estudian juicios históricos y su impacto institucional, las crisis de confianza que producen y las reformas procesales motivadas por casos emblemáticos. La idea es entender cómo un hecho aislado puede llevar a cambios profundos en las reglas.
+
+El módulo termina con lecciones de prevención y buenas prácticas, cómo reducir errores con mejores procedimientos de reconocimiento, control de pruebas periciales, defensa efectiva y transparencia. Los casos que se usan son FICTICIOS o descritos de manera general, sin datos personales ni expedientes reales; toda referencia a hechos históricos reales se verifica en fuente oficial. Se busca formar criterio, no escandalizar: aprender de los errores para ejercer con más cuidado.
+
+![Recorrido de las clases del módulo 81](../../assets/modulos/modulo-81-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo viene después de prueba, ética y tecnología, porque necesita sus herramientas: para entender un error judicial hay que saber qué es una prueba pericial, cómo se valora un testimonio y qué deberes tiene cada profesional. Es una mirada de síntesis y de crítica dentro del bloque de práctica profesional.
+
+Da por sabidos los conceptos de debido proceso, prueba ilícita, valoración y recursos. No exige conocimientos de historia, aunque las clases dan el contexto necesario.
+
+Habilita los módulos de clínica jurídica y proyecto final, donde se aplican las lecciones de prevención, y el módulo de estadística, que profundiza en los errores de razonamiento sobre probabilidades. También conversa con el de sociología jurídica, que estudia la confianza en las instituciones.
+
+## 🧰 Antes de empezar
+
+Conviene tener ánimo de análisis más que de juicio moral. Estudiar errores no significa buscar culpables, sino identificar factores que se repiten y que pueden evitarse. Se espera una actitud respetuosa hacia las personas afectadas.
+
+Hábitos propios: ante cada caso, escribe una línea de tiempo y marca en qué momento pudo corregirse el error; clasifica las causas (prueba, procedimiento, decisión, defensa); y separa hechos comprobados de interpretaciones. Todo caso usado en las clases es FICTICIO o presentado en términos generales.
+
+Cuando se mencione una reforma o una cifra, se verifica en la fuente oficial al desarrollar la clase; no se citan datos de memoria.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1750 · Método de estudio de casos y su uso crítico** — Explica cómo se estudia un caso de manera crítica y cómo evitar extraer conclusiones apresuradas.
+- **1751 · Causas de los errores judiciales** — Presenta las causas más comunes de los errores judiciales, desde fallas de prueba hasta presiones institucionales.
+- **1752 · Condenas erróneas y revisión de sentencias** — Explica cómo se corrige una condena equivocada y qué vías de revisión existen.
+- **1753 · Reconocimiento de testigos y confesiones falsas** — Describe por qué la memoria falla y por qué se pueden producir confesiones falsas.
+- **1754 · Prueba pericial defectuosa y ciencia dudosa** — Explica cómo una pericia débil puede influir en una decisión y cómo prevenirlo.
+- **1755 · Juicios históricos y su impacto institucional** — Muestra cómo ciertos procesos marcaron a las instituciones y qué enseñan hoy.
+- **1756 · Crisis de confianza en el sistema judicial** — Describe qué ocurre cuando la ciudadanía duda de sus tribunales y cómo se recupera la confianza.
+- **1757 · Reformas procesales motivadas por casos emblemáticos** — Explica cómo hechos que conmovieron a la sociedad dieron lugar a cambios legales.
+- **1758 · Responsabilidad del Estado por error judicial** — Presenta los principios por los cuales el Estado puede tener que reparar un error de la justicia. Se verifican las normas en la fuente oficial.
+- **1759 · Lecciones de prevención y buenas prácticas** — Sintetiza prácticas que reducen el riesgo de errores y mejoran la calidad de la justicia.
+- **1760 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1761 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1762 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Error judicial
+
+Es una decisión que condena o absuelve de modo equivocado por fallas de prueba, de procedimiento o de razonamiento. Ejemplo FICTICIO: se condena a una persona por un reconocimiento hecho en malas condiciones.
+
+### Revisión de sentencias
+
+Es el mecanismo excepcional para reabrir una condena cuando aparecen hechos nuevos o se demuestra un error grave.
+
+### Confesión falsa
+
+Es una confesión que no refleja los hechos, producto de presión, engaño o vulnerabilidad. Por eso se exigen garantías al tomar declaraciones.
+
+### Ciencia dudosa
+
+Son métodos periciales sin base científica sólida que se presentan con falsa certeza. Se combate exigiendo validez y tasas de error.
+
+### Reforma motivada por un caso
+
+Una crisis puede llevar a cambiar leyes y prácticas. El análisis pregunta si el cambio corrigió la causa del problema o solo respondió a la presión.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Culpar a una sola persona de un error colectivo. | Los errores suelen tener varias causas encadenadas. |
+| Creer que un buen testigo no se equivoca. | El reconocimiento y la memoria son falibles; se exigen procedimientos que reduzcan los errores. |
+| Aceptar una pericia por la autoridad del perito. | Se evalúa el método, la validez y el margen de error. |
+| Reformar solo por impulso mediático. | Una reforma necesita diagnóstico y evaluación; la clase muestra cómo analizar su efecto. |
+| Confundir revisión de sentencia con una tercera instancia. | Es un recurso excepcional con causales específicas, que se verifican en la fuente. |
+| Usar casos reales sin verificar fuentes oficiales. | Se trabaja con casos FICTICIOS o con hechos verificables en sitios institucionales. |
+
+## ✅ Al terminar podrás
+
+- analizarás un caso de error judicial con un método ordenado
+- distinguirás las causas principales de un error judicial
+- explicarás cómo funciona la revisión de sentencias
+- evaluarás críticamente la prueba pericial y los reconocimientos
+- reconocerás cómo los casos emblemáticos impulsan reformas
+- explicarás la responsabilidad del Estado por error judicial
+- propondrás medidas de prevención y buenas prácticas
+
+## 📚 Cómo estudiar el módulo
+
+Estudia el método de casos en la primera clase y aplícalo a cada una de las siguientes. Para cada caso FICTICIO haz una ficha: hechos, decisión, error, causas, medidas posibles. Al final del módulo, compara tus fichas para detectar patrones.
+
+En el laboratorio adversarial toma una narración de IA sobre un caso histórico y verifica cada dato en fuente oficial; verás cuánto se adorna. La evaluación aplicada pide diseñar un procedimiento de prevención para un tipo de error (reconocimiento o pericia). Anota al cierre las fuentes que debas volver a consultar.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Poder Judicial](https://www.pjud.cl) | Sentencias y organización de la justicia |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Defensa y casos de condenas erróneas |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Pericias médicas y forenses |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Garantías de las personas en el proceso |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Historia de las reformas procesales |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque H](../bloques/H/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 75 · Teoría y estrategia de la prueba](modulo-75.md)

@@ -18,6 +18,7 @@ No tienes que hacer todas las clases. Elige la frase que más se parece a ti y s
 
 | Si eres… | Y quieres… | Empieza por |
 |---|---|---|
+| 📘 Quien quiere entender cada bloque y cada clase | Qué enseña cada clase, en lenguaje simple | [Guías de los 9 bloques](../curriculum/bloques/README.md) |
 | 🎓 Estudiante de Derecho | Una base sólida y hábitos de estudio | [Ruta Fundamentos](../rutas/fundamentos.md) · [módulo 01](../curriculum/modulos/modulo-01.md) |
 | ⚖️ Abogada o abogado | Ordenar tu método de investigación y escritura | [Módulo 07](../curriculum/modulos/modulo-07.md) · [módulo 73](../curriculum/modulos/modulo-73.md) |
 | 🏛️ Persona que se prepara para fiscalía, defensa o judicatura | Una ruta de práctica penal o de decisión | [Fiscalía](../rutas/fiscalia.md) · [Defensa penal](../rutas/defensa-penal.md) · [Judicatura](../rutas/judicatura.md) |

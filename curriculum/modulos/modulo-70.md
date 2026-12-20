@@ -24,6 +24,126 @@
 
 comprender los crímenes internacionales, la jurisdicción de la Corte Penal Internacional y las reglas del derecho humanitario.
 
+## 📖 De qué trata
+
+Estudia los crímenes que preocupan a toda la humanidad y las reglas que limitan la guerra: Corte Penal Internacional, genocidio, lesa humanidad, crímenes de guerra, extradición, Convenios de Ginebra y justicia transicional en Chile. Sirve para entender cuándo y cómo se persigue a las personas más allá de las fronteras.
+
+Este módulo estudia cómo el Derecho trata los crímenes más graves, los que ofenden a toda la humanidad, y cómo se cooperan los Estados para perseguir delitos que cruzan fronteras. Se parte por el origen del derecho penal internacional, desde los tribunales creados para casos concretos hasta la Corte Penal Internacional y su estatuto, y se revisan los crímenes de su competencia: genocidio, lesa humanidad, guerra y agresión.
+
+Se explica quién responde (la persona, y también el superior que no evitó los hechos), cómo funciona la complementariedad, según la cual la Corte actúa solo si el Estado no quiere o no puede juzgar, y qué es la jurisdicción universal. A continuación se ve la cooperación: la entrega de personas a la Corte, la extradición, la asistencia penal mutua y la concurrencia de jurisdicciones con el principio de no ser juzgado dos veces por lo mismo. Una segunda parte estudia el derecho internacional humanitario: los Convenios de Ginebra, sus principios y la protección de civiles, heridos y prisioneros.
+
+La tercera parte vuelve a Chile: el marco de la ley chilena sobre crímenes de lesa humanidad y genocidio, la justicia transicional, la memoria, la verdad y las reparaciones. Cierra con la práctica de audiencias ante la Corte Penal Internacional, el procedimiento de extradición y un caso FICTICIO sobre admisibilidad. Es una materia sensible: se estudia con rigor, sin casos reales y sin datos personales.
+
+![Recorrido de las clases del módulo 70](../../assets/modulos/modulo-70-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+Este módulo viene después del derecho internacional público, del que toma la idea de Estado, tratado y responsabilidad, y del derecho internacional privado, que le enseñó la cooperación judicial. Aquí la cooperación se vuelve penal: perseguir personas y no solo resolver conflictos civiles.
+
+Da por sabidos los principios del Derecho penal general, como legalidad y culpabilidad, y las garantías del debido proceso, que se estudian en el bloque penal. Se apoya también en los módulos de derechos humanos, porque muchos crímenes aquí tratados son violaciones graves de derechos fundamentales.
+
+Habilita el módulo de comercio y arbitraje, donde reaparecen las sanciones internacionales y el financiamiento transfronterizo, y los módulos de práctica y de materias especiales, como defensa nacional y derecho militar, que usan el derecho humanitario. Está en este punto de la ruta porque exige tanto la teoría general de tratados como la sensibilidad por las garantías de las personas acusadas.
+
+## 🧰 Antes de empezar
+
+Se recomienda haber visto los principios del Derecho penal y el concepto de debido proceso. No se necesita conocimiento militar ni de historia contemporánea; las clases dan el contexto mínimo. Sí conviene preparación emocional, pues se tratan hechos graves; se estudia siempre con lenguaje técnico y respeto a las víctimas.
+
+Hábitos propios del módulo: separar con claridad el delito de la persona que lo comete de la responsabilidad del Estado; distinguir la Corte Penal Internacional de la Corte Internacional de Justicia; y no atribuir a un caso real un hecho que no se pueda verificar en fuente oficial. Los casos son FICTICIOS y sin datos personales.
+
+Cada referencia a la ley chilena sobre estos crímenes se verifica en la fuente oficial al desarrollar la clase; no se cita número alguno de memoria.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **1447 · Origen del derecho penal internacional y tribunales ad hoc** — Cuenta cómo nació la justicia penal internacional y cómo funcionaron los tribunales creados para casos específicos.
+- **1448 · Estatuto de Roma y la Corte Penal Internacional** — Explica cómo está organizada la Corte, qué crímenes juzga y quiénes pueden acudir a ella. Se verifica el texto en la fuente oficial.
+- **1449 · Genocidio y crímenes de lesa humanidad** — Define estos crímenes y explica qué los distingue de un delito común. Sirve para identificar sus elementos.
+- **1450 · Crímenes de guerra y crimen de agresión** — Presenta los crímenes de guerra y el de agresión y la forma en que se definen y se persiguen.
+- **1451 · Responsabilidad penal individual y del superior** — Enseña cómo se atribuye responsabilidad a quien comete, ordena o no impide un crimen, incluyendo a quienes mandan.
+- **1452 · Principio de complementariedad y jurisdicción universal** — Explica que la Corte actúa solo cuando los Estados no investigan de verdad, y qué es la jurisdicción universal.
+- **1453 · Cooperación con la Corte Penal Internacional y entrega de personas** — Describe cómo colaboran los Estados con la Corte para detener y entregar personas, y qué dice Chile al respecto.
+- **1454 · Extradición, asistencia penal mutua y cooperación penal transnacional** — Explica cómo un país pide a otro la entrega de una persona o ayuda en una investigación y qué requisitos se exigen.
+- **1455 · Convenios de Ginebra y protocolos adicionales** — Presenta los tratados básicos que protegen a las personas en la guerra y su estructura general.
+- **1456 · Principios del derecho internacional humanitario** — Explica reglas como distinción, proporcionalidad y necesidad militar, y por qué existen.
+- **1457 · Protección de civiles, heridos y prisioneros de guerra** — Enseña quiénes están protegidos durante un conflicto y qué obligaciones tienen los combatientes.
+- **1458 · Sanciones internacionales, terrorismo y financiamiento transfronterizo** — Explica cómo operan las sanciones y qué reglas buscan frenar el terrorismo y su financiamiento, y qué riesgos existen para los derechos.
+- **1459 · Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general** — Presenta de manera general cómo Chile tipifica y persigue estos crímenes. Se verifica la norma en la fuente oficial.
+- **1460 · Justicia transicional y memoria en Chile** — Explica cómo un país enfrenta un pasado de violaciones graves y cuál es el papel de la memoria. Se trata con respeto y rigor.
+- **1461 · Verdad, reparación y garantías de no repetición: comisiones y programas** — Describe qué son las comisiones de verdad y los programas de reparación y cuál fue su rol en Chile.
+- **1462 · Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones** — Enseña las etapas de confirmación de cargos, juicio y reparaciones en la Corte y cómo se participa como parte o víctima.
+- **1463 · Procedimiento de extradición: audiencia, decisión y entrega** — Explica cómo funciona la audiencia judicial de extradición, qué se discute y cómo se decide la entrega.
+- **1464 · Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción** — Explica qué ocurre cuando dos Estados pueden perseguir el mismo hecho y cómo se evita juzgar a una persona dos veces.
+- **1465 · Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad)** — Propone un caso inventado para analizar si la Corte puede intervenir o si debe perseguir Chile, aplicando la idea de complementariedad.
+- **1466 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **1467 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **1468 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Complementariedad
+
+La Corte Penal Internacional solo actúa cuando el Estado no quiere o no puede investigar. Es como un médico de urgencia: interviene si el servicio local no responde.
+
+### Jurisdicción universal
+
+Permite a un Estado juzgar ciertos crímenes graves sin importar dónde ocurrieron ni la nacionalidad. Se basa en que esos crímenes afectan a todos, y su uso tiene límites y requisitos.
+
+### Responsabilidad del superior
+
+Un jefe puede responder por crímenes de sus subordinados si sabía o debía saber y no los previno ni sancionó. Ejemplo FICTICIO: un comandante que conoce abusos y no hace nada.
+
+### Derecho internacional humanitario
+
+Es el conjunto de reglas para limitar el daño de los conflictos armados: distinguir civiles de combatientes, no atacar a heridos, tratar con humanidad a prisioneros.
+
+### Justicia transicional
+
+Son los mecanismos con que una sociedad enfrenta violaciones masivas del pasado: verdad, justicia, reparación y garantías de no repetición.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Confundir la Corte Penal Internacional con la Corte Internacional de Justicia. | La primera juzga a personas por crímenes; la segunda resuelve controversias entre Estados. |
+| Creer que la Corte Penal Internacional reemplaza a los tribunales nacionales. | Actúa por complementariedad, solo si el Estado no investiga ni juzga de verdad. |
+| Pensar que las reglas de la guerra solo obligan a los ejércitos de los Estados. | El derecho humanitario obliga a todas las partes de un conflicto armado. |
+| Entender la extradición como un trámite automático. | Hay una audiencia, una decisión y requisitos; la clase enseña el procedimiento y sus garantías. |
+| Mezclar verdad histórica con prueba judicial. | Las comisiones de verdad y los tribunales tienen funciones y estándares distintos. |
+| Usar casos reales sin verificar fuentes oficiales. | Aquí se trabaja con casos FICTICIOS y las citas reales se comprueban en el sitio del organismo. |
+
+## ✅ Al terminar podrás
+
+- distinguirás los cuatro crímenes de competencia de la Corte Penal Internacional
+- explicarás la responsabilidad del superior y la complementariedad
+- comprenderás cómo se coopera con la Corte y cómo funciona la extradición
+- aplicarás los principios básicos del derecho humanitario a una situación FICTICIA
+- describirás los mecanismos de justicia transicional en Chile
+- reconocerás las etapas de una audiencia ante la Corte Penal Internacional
+- resolverás un caso sobre admisibilidad con método
+
+## 📚 Cómo estudiar el módulo
+
+Ordena el estudio en cuatro etapas: crímenes y responsabilidad, cooperación y extradición, derecho humanitario, y justicia transicional en Chile. Después de cada etapa, escribe una ficha con el concepto, un ejemplo FICTICIO y el organismo que interviene.
+
+Resuelve el caso FICTICIO de admisibilidad con una tabla de seis columnas: hechos, crimen alegado, Estado competente, investigación local, requisito de gravedad y conclusión. En el laboratorio adversarial detecta errores en una respuesta de IA que confunda los dos tribunales. La evaluación aplicada pide decidir si corresponde extraditar o investigar localmente. Cierra con la lista de convenios y normas que debes verificar por vigencia.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Corte Penal Internacional](https://www.icc-cpi.int) | Estatuto, procedimiento y decisiones |
+| [Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos](https://www.ohchr.org) | Justicia transicional y derecho humanitario |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados y cooperación penal |
+| [Ministerio Público](https://www.fiscaliadechile.cl) | Persecución penal y cooperación internacional |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Memoria, verdad y reparación en Chile |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque G](../bloques/G/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 66 · Derechos humanos: sistema universal](modulo-66.md)

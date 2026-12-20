@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo estudia cómo se controla que las normas y los actos del Estado respeten la Constitución, y cómo funciona el Tribunal Constitucional. Parte con los modelos de control de constitucionalidad: concentrado o difuso, preventivo o posterior, abstracto o concreto. Con ese mapa se entiende por qué existen distintos mecanismos.\n\nLuego recorre las herramientas más importantes: el control preventivo obligatorio de ciertas leyes, la inaplicabilidad por inconstitucionalidad cuando una norma, en un caso concreto, vulneraría la Constitución, y el control de decretos y reglamentos. También se estudia la forma en que el sistema chileno trata a los partidos políticos y la responsabilidad constitucional por ciertas conductas.\n\nEl módulo termina con una clase práctica: alegatos y audiencias de vista ante el Tribunal Constitucional, para ver cómo se presenta un caso ante este tribunal. Le sirve a quien debe entender cuándo y cómo se puede cuestionar una norma por ser contraria a la Constitución, y qué efectos tiene la decisión.",
+ "por_que_aqui": "Se apoya en Teoría de la Constitución (supremacía) y en Derechos fundamentales (qué se protege). Sin esas ideas, el control de constitucionalidad parece un mecanismo técnico sin sentido.\n\nHabilita Orgánica del Estado, porque el proceso legislativo incluye puntos de control, y los módulos de Derecho administrativo, donde los decretos y reglamentos son los actos controlables. También sirve de base para los procesos de litigación, donde puede plantearse una inaplicabilidad. Por eso se ubica en el centro del bloque de Derecho público.",
+ "antes_de_empezar": "No necesitas conocimiento previo de procesos constitucionales, pero sí claridad sobre jerarquía normativa y sobre qué derechos están en juego en un caso. Practica pensar en términos de «norma, caso, tribunal».\n\nCuida el vocabulario: inaplicar no es derogar, y un control preventivo no es lo mismo que uno posterior. Los requisitos, plazos y efectos exactos se verifican en la fuente oficial al desarrollar cada clase; aquí aprenderás la lógica general. Para los ejemplos se usan casos FICTICIOS sin referencias a causas reales.",
+ "conceptos_clave": [
+  {
+   "titulo": "Control de constitucionalidad",
+   "texto": "Es la revisión de que una norma o acto respete la Constitución. Funciona como un inspector que, antes o después, comprueba que la regla inferior encaja con la superior."
+  },
+  {
+   "titulo": "Control preventivo",
+   "texto": "Se hace antes de que la norma entre en vigencia. En ciertos casos es obligatorio y actúa como un filtro previo para la ley que se aprobó."
+  },
+  {
+   "titulo": "Inaplicabilidad por inconstitucionalidad",
+   "texto": "Permite pedir que una norma no se aplique en un caso concreto porque en ese caso produciría un resultado contrario a la Constitución. La norma no desaparece, simplemente no se aplica en ese asunto."
+  },
+  {
+   "titulo": "Control de decretos y reglamentos",
+   "texto": "Examina si las normas dictadas por el Ejecutivo respetan la Constitución y la ley. Es un contrapeso al poder reglamentario."
+  },
+  {
+   "titulo": "Alegato ante el tribunal",
+   "texto": "Es la exposición oral de los argumentos de cada parte. Se prepara con una estructura clara: norma, caso, infracción y petición concreta."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Confundir inaplicar con derogar",
+   "correccion": "La inaplicabilidad vale para un caso; la derogación elimina la norma. Son efectos distintos."
+  },
+  {
+   "error": "Pensar que todo litigante puede ir directo al Tribunal Constitucional",
+   "correccion": "Los accesos están regulados y se verifican en la fuente oficial."
+  },
+  {
+   "error": "Creer que el control preventivo reemplaza al posterior",
+   "correccion": "Son mecanismos distintos y se complementan."
+  },
+  {
+   "error": "Ignorar el contexto del caso concreto",
+   "correccion": "La inaplicabilidad exige mostrar cómo la norma, aplicada al caso, produce el resultado inconstitucional."
+  },
+  {
+   "error": "Preparar el alegato como un discurso general",
+   "correccion": "Debe ser breve, ordenado y con peticiones precisas."
+  },
+  {
+   "error": "Citar sentencias sin tribunal, rol ni fecha",
+   "correccion": "Toda cita debe ser verificable."
+  }
+ ],
+ "al_terminar": [
+  "Distinguirás los principales modelos de control de constitucionalidad.",
+  "Explicarás qué normas pasan por control preventivo y para qué sirve.",
+  "Plantearás, con un caso ficticio, una inaplicabilidad con sus fundamentos.",
+  "Ubicarás el control de decretos y reglamentos dentro del sistema.",
+  "Explicarás cómo se trata la responsabilidad constitucional de partidos y autoridades.",
+  "Prepararás la estructura de un alegato ante un tribunal constitucional."
+ ],
+ "como_estudiar": "Sigue el orden de las clases y elabora una tabla de mecanismos con cinco columnas: quién lo activa, ante quién, cuándo, qué efecto produce y para qué sirve. Complétala con tus palabras; los datos finos se verifican en la fuente oficial.\n\nLuego practica con un caso FICTICIO: imagina una norma municipal inventada que limita un derecho de forma desproporcionada y decide qué mecanismo corresponde. Prepara, para el último tramo, un esquema de alegato de cinco minutos y ensáyalo en voz alta. Usa el laboratorio para repetir estos ejercicios y la evaluación de cierre para comprobar que distingues los mecanismos sin apuntes.",
+ "fuentes": [
+  {
+   "nombre": "Tribunal Constitucional de Chile",
+   "descripcion": "Jurisprudencia, procedimiento y funcionamiento del tribunal.",
+   "url": "https://www.tcchile.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Texto oficial de la Constitución y de las leyes que organizan el control.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Senado de la República",
+   "descripcion": "Proceso legislativo y sus puntos de control.",
+   "url": "https://www.senado.cl"
+  },
+  {
+   "nombre": "Cámara de Diputadas y Diputados",
+   "descripcion": "Documentos de tramitación de proyectos y reformas.",
+   "url": "https://www.camara.cl"
+  },
+  {
+   "nombre": "Poder Judicial de Chile",
+   "descripcion": "Relación entre tribunales ordinarios y control constitucional.",
+   "url": "https://www.pjud.cl"
+  }
+ ]
+}

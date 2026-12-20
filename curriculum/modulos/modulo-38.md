@@ -24,6 +24,122 @@
 
 Comprender el aporte de la medicina legal y las ciencias forenses a la prueba pericial.
 
+## 📖 De qué trata
+
+Presenta la medicina legal y las ciencias forenses: tanatología, autopsia, lesiones, toxicología, genética, antropología, odontología y peritajes de víctimas y detenidos. Sirve para leer con criterio un informe del Servicio Médico Legal y detectar sus límites.
+
+Este módulo muestra cómo la medicina y otras ciencias contribuyen a probar o descartar hechos. Parte por el Servicio Médico Legal: qué hace, cómo se organiza y qué tipos de informes entrega. Luego recorre el trabajo con la muerte: cómo se diagnostica, qué fenómenos aparecen en el cuerpo, cómo es una autopsia y qué distingue causa de mecanismo de muerte. Se suman la lesionología, que estudia lesiones y cómo se producen, y las asfixias y muertes violentas.
+
+La segunda parte trata de ciencias que identifican y comparan: toxicología, genética forense y perfiles de ADN, bases de datos genéticas y su regulación, antropología forense y odontología. Cada una se explica con un caso FICTICIO sencillo que muestra qué pregunta responde y qué no.
+
+La tercera parte se ocupa de personas vivas: peritaje sexológico, examen de víctimas de delitos sexuales, peritaje de lesiones, examen de detenidos, Protocolo de Estambul y documentación de la tortura. Se pone el acento en el trato respetuoso y en el registro riguroso.
+
+El módulo cierra comparando la investigación médico-legal de la muerte en Chile con modelos como el coroner y el inquest, para ver otras formas de organizar la misma función.
+
+![Recorrido de las clases del módulo 38](../../assets/modulos/modulo-38-recorrido.svg)
+
+## 🧭 Por qué está en ese lugar de la ruta
+
+El módulo sigue a Criminalística porque ambos aportan prueba técnica: uno sobre objetos y escenas, este sobre cuerpos y sustancias. Depende de Policías e investigación criminal, que muestra cómo llega un caso al perito. Es útil haber visto el proceso penal para entender cuándo y cómo se incorpora un informe del Servicio Médico Legal.
+
+Habilita a Psicología jurídica, victimología y criminología, donde se examina la experiencia de la víctima y los peritajes psicológicos; a Crimen organizado y delitos complejos, por la identificación de restos y los perfiles genéticos; y a Derecho penal especial, porque la causa de una muerte o la gravedad de una lesión definen qué delito se discute.
+
+En la ruta de derechos humanos, la documentación de tortura y el Protocolo de Estambul son un punto de encuentro entre medicina forense y justicia.
+
+## 🧰 Antes de empezar
+
+Se necesita muy poca biología: se explican los términos al paso. Lo importante es tolerar temas duros, como la muerte y la violencia sexual, con respeto y distancia profesional. Si una clase te resulta difícil, avanza con pausas y vuelve a ella.
+
+Un hábito útil es formular siempre dos preguntas ante un informe: qué dice y qué no puede decir. Anota los límites de cada técnica. No se usan datos reales ni imágenes de personas; los ejemplos son FICTICIOS. Los protocolos concretos se verifican en la fuente oficial al desarrollar cada clase.
+
+## 🔎 Clase por clase
+
+Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+
+- **0789 · Servicio Médico Legal: organización y funciones** — Presenta el Servicio Médico Legal, su organización y sus funciones.
+- **0790 · Tanatología: diagnóstico de muerte y fenómenos cadavéricos** — Explica la tanatología, el diagnóstico de muerte y los fenómenos cadavéricos.
+- **0791 · Autopsia médico legal y su protocolo** — Describe la autopsia médico legal y su protocolo. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
+- **0792 · Causas y mecanismos de muerte** — Estudia las causas y los mecanismos de muerte. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
+- **0793 · Lesionología y mecanismos de lesión** — Explica la lesionología y los mecanismos de lesión. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
+- **0794 · Asfixias y muertes violentas** — Presenta las asfixias y las muertes violentas con enfoque médico-legal.
+- **0795 · Toxicología forense** — Estudia la toxicología forense y cómo se interpretan sus resultados.
+- **0796 · Genética forense y perfiles de ADN** — Explica la genética forense y los perfiles de ADN. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
+- **0797 · Bases de datos genéticas y su regulación** — Presenta las bases de datos genéticas y su regulación. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
+- **0798 · Antropología forense e identificación de restos** — Estudia la antropología forense y la identificación de restos.
+- **0799 · Odontología forense** — Explica la odontología forense y su uso en la identificación.
+- **0800 · Peritaje sexológico y examen de víctimas de delitos sexuales** — Presenta el peritaje sexológico y el examen de víctimas de delitos sexuales, con enfoque de protección.
+- **0801 · Peritaje de lesiones y examen de detenidos** — Estudia el peritaje de lesiones y el examen de detenidos. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
+- **0802 · Protocolo de Estambul y documentación de la tortura** — Explica el Protocolo de Estambul y la documentación de la tortura.
+- **0803 · Investigación médico-legal de la muerte y comparación con el coroner y el inquest** — Compara la investigación médico-legal de la muerte con el coroner y el inquest de otros sistemas.
+- **0804 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
+- **0805 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
+- **0806 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+
+## 💡 Conceptos clave
+
+### Causa y mecanismo de muerte
+
+La causa es la enfermedad o lesión que inicia el proceso; el mecanismo es cómo ese proceso lleva a la muerte. Una herida (causa) puede producir una hemorragia (mecanismo). Distinguirlos evita confundir lo que ocurrió con cómo ocurrió.
+
+### Alcance de la pericia
+
+Una pericia responde preguntas acotadas. Un perfil de ADN puede mostrar compatibilidad con una persona; no dice por sí solo cómo llegó ese material allí. Un informe FICTICIO sobre una lesión puede describir su mecanismo sin determinar quién la causó.
+
+### Base de datos genéticas
+
+Guardan perfiles para comparar y ayudar a identificar. Su uso exige reglas claras sobre quién accede, por cuánto tiempo y con qué fines, porque afectan la privacidad genética. Qué dice la norma vigente se verifica en la fuente oficial.
+
+### Examen de personas vivas
+
+El examen de una víctima o de una persona detenida debe respetar su dignidad y documentar con detalle. Un buen informe describe lesiones, relato y compatibilidad sin emitir juicios fuera de su competencia.
+
+### Protocolo de Estambul
+
+Es un manual internacional para documentar de manera adecuada posibles casos de tortura. Enseña a registrar el relato, el examen físico y psicológico y a evaluar si los hallazgos son consistentes con lo relatado.
+
+## ⚠️ Errores frecuentes y malentendidos
+
+| Error común | Cómo corregirlo |
+|---|---|
+| Creer que la autopsia siempre determina quién causó la muerte. | Determina causas y mecanismos médicos; la autoría se discute con el resto de la prueba. |
+| Interpretar una compatibilidad genética como certeza total. | Se expresa en términos estadísticos y depende de la calidad de la muestra y de la cadena de custodia. |
+| Pensar que el SML y la medicina legal son sinónimos. | El Servicio Médico Legal es una institución; la medicina legal es la disciplina que también practican otros peritos. |
+| Usar lenguaje de culpabilidad en un informe médico. | El informe describe hallazgos y compatibilidad; la valoración jurídica corresponde al tribunal. |
+| Ignorar los límites de un peritaje cuando favorece a nuestra tesis. | Se exponen siempre los límites, porque el contraexamen los encontrará. |
+| Confundir investigación de muerte con atribución de responsabilidad penal. | La primera busca esclarecer qué pasó; la segunda es una decisión posterior del tribunal. |
+
+## ✅ Al terminar podrás
+
+- Podrás explicar qué hace el Servicio Médico Legal y qué tipos de informes entrega.
+- Podrás distinguir causa, mecanismo y manera de muerte en un caso FICTICIO.
+- Podrás describir los pasos y los límites de una autopsia médico legal.
+- Podrás explicar qué aportan toxicología, ADN, antropología y odontología a una investigación.
+- Podrás identificar las condiciones éticas y técnicas del examen de personas vivas.
+- Podrás explicar el Protocolo de Estambul y su uso en la documentación de la tortura.
+- Podrás comparar el sistema chileno de investigación de muertes con el coroner y el inquest.
+
+## 📚 Cómo estudiar el módulo
+
+Estudia primero la institución y la muerte, luego las ciencias de identificación y por último las personas vivas. Después de cada clase, escribe una línea con lo que la pericia puede afirmar y otra con lo que no puede afirmar. Al final, junta esas líneas en un cuadro comparativo.
+
+En el laboratorio adversarial, trabaja con informes FICTICIOS con fallas, como conclusiones sin sustento, y detecta sesgos de una IA al explicarlos. Resuelve la evaluación aplicada y la integración. Verifica protocolos y regulación en la fuente oficial antes de citar.
+
+## 🏛️ Fuentes del módulo
+
+Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar una norma están en [Fuentes oficiales](../../docs/FUENTES-OFICIALES.md).
+
+| Fuente | Para qué sirve |
+|---|---|
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Organización, funciones e informes del organismo. |
+| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Protocolo de Estambul y estándares sobre documentación de la tortura. |
+| [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Relación entre investigación penal y peritajes médico legales. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+
+## 🔗 Dónde encaja
+
+Este módulo pertenece al [bloque D](../bloques/D/README.md), que explica el lugar del bloque en la ruta, los conceptos clave, los errores frecuentes y las fuentes oficiales.
+
 ## 🧩 Prerrequisitos
 
 - [Módulo 36 · Policías e investigación criminal](modulo-36.md)

@@ -1,0 +1,89 @@
+{
+ "de_que_trata": "Este módulo estudia las reglas sobre información: quién puede saber qué del Estado y quién puede saber qué de las personas. Parte con el principio de transparencia y publicidad de los actos de la Administración, con las formas de transparencia activa y de acceso a la información por solicitud, y con sus excepciones. Presenta luego el Consejo para la Transparencia y su rol como garante.\n\nLa segunda mitad se ocupa de los datos personales: qué son, qué derechos tiene su titular (acceso, rectificación, supresión, oposición) y qué deberes tienen quienes tratan datos, incluyendo la agencia especializada y el régimen de sanciones, que se verifica en la fuente oficial al desarrollar la clase. Más adelante revisa el lobby y la gestión de intereses particulares, y el gobierno digital.\n\nEl módulo equilibra dos valores que a veces tiran en sentidos opuestos: la publicidad de lo público y la privacidad de lo personal. Sirve a funcionarios, empresas que tratan datos, periodistas y cualquier persona que quiera pedir o proteger información.",
+ "por_que_aqui": "Requiere Derechos fundamentales (vida privada, libertad de información) y Derecho administrativo general (procedimiento y deber de motivar). Ambos dan el marco constitucional y administrativo en que se inserta la transparencia.\n\nPrepara a los módulos de Derecho digital, de protección de datos en la empresa y de cumplimiento normativo, donde el tratamiento de datos es una obligación diaria. En este tramo del bloque de Derecho público cierra la parte de «relación entre el ciudadano y la información del Estado».",
+ "antes_de_empezar": "No se necesita saber de tecnología, pero sí tener una noción de cómo circulan los datos hoy: formularios, aplicaciones, cámaras, bases de datos. Pregúntate, ante cada ejemplo, quién guarda tus datos y con qué fin.\n\nMantén una distinción desde el comienzo: información pública no es lo mismo que información personal, y ambas pueden coincidir en un mismo documento. Los ejemplos son FICTICIOS y evitan datos reales; los plazos y requisitos se verifican en la fuente oficial al desarrollar cada clase.",
+ "conceptos_clave": [
+  {
+   "titulo": "Transparencia activa",
+   "texto": "Es el deber de los órganos públicos de publicar por iniciativa propia cierta información. Como un cartel FICTICIO en la entrada de una oficina: muestra datos básicos sin que nadie lo pida."
+  },
+  {
+   "titulo": "Derecho de acceso a la información",
+   "texto": "Permite a cualquier persona solicitar información en poder del Estado. La respuesta puede negarse solo por causas fijadas por ley y con fundamento."
+  },
+  {
+   "titulo": "Dato personal",
+   "texto": "Es toda información que identifica o permite identificar a una persona. Su tratamiento exige fundamento legal o consentimiento y respeto de los derechos del titular."
+  },
+  {
+   "titulo": "Derechos del titular",
+   "texto": "Quien es titular de los datos puede acceder a ellos, corregirlos, pedir que se supriman y oponerse a ciertos usos, dentro de los límites de la ley."
+  },
+  {
+   "titulo": "Lobby y gestión de intereses",
+   "texto": "Regula las reuniones de personas con autoridades para influir en decisiones, exigiendo registro y publicidad. Busca que la influencia sea visible."
+  }
+ ],
+ "errores_frecuentes": [
+  {
+   "error": "Pensar que todo lo público es de acceso inmediato",
+   "correccion": "Hay excepciones previstas por la ley, que deben invocarse con fundamento."
+  },
+  {
+   "error": "Creer que los datos personales no son regulables si ya son accesibles",
+   "correccion": "El hecho de que un dato circule no lo hace de libre uso."
+  },
+  {
+   "error": "Confundir privacidad con secreto absoluto",
+   "correccion": "La privacidad admite excepciones por interés general o por ley."
+  },
+  {
+   "error": "Olvidar el consentimiento",
+   "correccion": "Muchos tratamientos requieren una base legal o consentimiento informado."
+  },
+  {
+   "error": "Hacer lobby sin registro",
+   "correccion": "Las reuniones deben registrarse según la norma vigente."
+  },
+  {
+   "error": "Citar el plazo de respuesta de memoria",
+   "correccion": "Se verifica en la fuente oficial vigente."
+  }
+ ],
+ "al_terminar": [
+  "Explicarás el principio de transparencia y sus excepciones.",
+  "Redactarás una solicitud de acceso a la información con elementos mínimos.",
+  "Distinguirás transparencia activa y pasiva.",
+  "Reconocerás datos personales y los derechos de su titular.",
+  "Describirás el papel de la agencia de protección de datos y sus sanciones, según la fuente oficial.",
+  "Entenderás cómo se registra el lobby y qué es el gobierno digital."
+ ],
+ "como_estudiar": "Prepara dos ejercicios paralelos: una solicitud ficticia de información a un organismo imaginario, y una solicitud ficticia de un titular a una empresa para acceder a sus datos. Compara qué cambia entre ambas: destinatario, fundamento, plazos y excepciones.\n\nDespués revisa en la web oficial del Consejo para la Transparencia cómo funcionan los portales de transparencia activa y anota qué categorías de información se publican. Usa el laboratorio para casos de «¿es información pública o dato personal?» y la evaluación de cierre para comprobar que explicas ambos derechos. Verifica las normas con fecha de consulta.",
+ "fuentes": [
+  {
+   "nombre": "Consejo para la Transparencia",
+   "descripcion": "Transparencia activa, solicitudes y amparo del derecho de acceso.",
+   "url": "https://www.consejotransparencia.cl"
+  },
+  {
+   "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
+   "descripcion": "Textos oficiales sobre transparencia y datos personales.",
+   "url": "https://www.bcn.cl/leychile"
+  },
+  {
+   "nombre": "Contraloría General de la República",
+   "descripcion": "Control sobre la actuación pública y acceso a información.",
+   "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Instituto Nacional de Derechos Humanos",
+   "descripcion": "Recursos sobre derechos humanos relacionados con privacidad.",
+   "url": "https://www.indh.cl"
+  },
+  {
+   "nombre": "Senado de la República",
+   "descripcion": "Información institucional sobre proyectos que afectan estas materias.",
+   "url": "https://www.senado.cl"
+  }
+ ]
+}
