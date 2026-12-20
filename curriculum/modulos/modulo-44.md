@@ -18,7 +18,7 @@
 
 **Bloque E · Laboral, empresa y finanzas** · 32 clases (29 de contenido y 3 de cierre) · Clases 0916–0947 · Jurisdicción principal: Chile
 
-[← Módulo 43](modulo-43.md) · [Módulo 45 →](modulo-45.md)
+[← Módulo 43](modulo-43.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 45 →](modulo-45.md)
 
 ## 🎯 Objetivo
 
@@ -32,7 +32,7 @@ El Derecho del trabajo individual estudia la relación entre quien trabaja y qui
 
 La segunda parte recorre la vida del contrato: formación, contenido, escrituración y modalidades de plazo fijo, indefinido o por obra; contratos especiales, trabajo de niños, niñas y adolescentes y de personas con discapacidad; jornada, descansos y horas extraordinarias; remuneraciones, gratificaciones, feriado y permisos; y protección de la maternidad y la parentalidad.
 
-La tercera parte trata de situaciones complejas: subcontratación y responsabilidad del mandante, derechos fundamentales del trabajador, acoso laboral y sexual y violencia en el trabajo, con sus procedimientos de investigación. Cierra con la terminación del contrato: causales, finiquito, despido por necesidades de la empresa, autodespido, despido injustificado y tutela, y con la práctica de la reunión de desvinculación.
+La tercera parte trata de situaciones complejas: subcontratación y responsabilidad del mandante, derechos fundamentales del trabajador, acoso laboral y sexual y violencia en el trabajo, con sus procedimientos de investigación. Cierra con la terminación del contrato: causales, finiquito, despido por necesidades de la empresa (decisión del empleador por razones del funcionamiento de la empresa), autodespido (decisión de la persona trabajadora cuando el empleador incumple gravemente sus obligaciones), despido injustificado y tutela, y con el análisis de cómo se prepara una reunión de desvinculación.
 
 Todo se explica con casos FICTICIOS, para entender cada derecho desde las dos orillas de la relación.
 
@@ -50,44 +50,108 @@ En la ruta laboral es el módulo base: sin él, ninguno de los siguientes se ent
 
 No se necesita experiencia laboral, aunque ayuda haber visto un contrato de trabajo FICTICIO. Conviene recordar que el Derecho laboral tiene normas de orden público, es decir, derechos que no se pueden renunciar por contrato. Eso explica por qué el contenido real de la relación pesa más que el nombre del documento.
 
-Hábito útil: ante cada institución pregunta quién es protegido, qué obligación se impone al empleador y cómo se prueba. Los plazos y montos se verifican siempre en la norma vigente y en la Dirección del Trabajo.
+Para estudiar este módulo, antes de cada tema escribe en una línea qué derecho mínimo de la persona trabajadora está en juego y qué obligación recae sobre el empleador. Los plazos y montos se verifican siempre en la norma vigente y en la Dirección del Trabajo.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0916 · Principios del derecho del trabajo y fuentes laborales** — Explica en qué se basa el Derecho del trabajo, por qué protege a quien trabaja y qué fuentes lo componen.
-- **0917 · Código del Trabajo: ámbito de aplicación y exclusiones** — Delimita a quién se aplica el Código del Trabajo y qué personas o actividades quedan fuera. Se verifica el texto vigente en la fuente oficial.
-- **0918 · Concepto de trabajador y empleador** — Define con ejemplos ficticios quién es trabajador y quién es empleador y cómo se reconocen en los hechos.
-- **0919 · Subordinación, dependencia y primacía de la realidad** — Enseña cómo se identifica una relación laboral por la subordinación y por qué importa más lo que sucede que lo que dice el papel.
-- **0920 · Trabajadores a honorarios y presunción de laboralidad** — Explica cuándo el trabajo a honorarios puede ser en realidad laboral y qué presunciones existen. Se verifica la norma vigente.
-- **0921 · Trabajo en plataformas digitales de servicios** — Presenta los problemas laborales del trabajo en plataformas y cómo se analizan para determinar si hay relación laboral.
-- **0922 · Teletrabajo y trabajo a distancia: derechos y desconexión** — Describe los derechos y deberes en el trabajo a distancia, incluido el derecho a desconectarse, y qué debe pactarse por escrito.
-- **0923 · Contrato de trabajo: formación, contenido y escrituración** — Explica cómo nace el contrato, qué debe contener y por qué se exige escrituración y cuáles son las consecuencias de no hacerlo.
-- **0924 · Modalidades contractuales: plazo fijo, indefinido y por obra o faena** — Compara el contrato a plazo, el indefinido y el de obra o faena y sus efectos en la estabilidad del trabajo.
-- **0925 · Contratos especiales: trabajadores agrícolas, de casa particular y artistas** — Presenta las reglas propias de ciertos oficios, como el agrícola, el de casa particular y el artístico, y por qué se regulan aparte.
-- **0926 · Trabajo de niños, niñas y adolescentes y personas con discapacidad** — Explica las reglas especiales de protección para menores de edad y personas con discapacidad en el trabajo.
-- **0927 · Jornada de trabajo, descansos y horas extraordinarias** — Enseña cómo se organiza la jornada, qué son los descansos y cómo se pagan las horas extras.
-- **0928 · Sistemas excepcionales de jornada y trabajo por turnos** — Describe cómo funcionan jornadas distintas de la común y los turnos, y qué controles se aplican.
-- **0929 · Remuneraciones: concepto, protección y descuentos** — Explica qué es la remuneración, cómo se protege y qué descuentos son válidos. Sirve para revisar una liquidación ficticia.
-- **0930 · Gratificaciones, feriado anual y permisos** — Presenta beneficios como gratificaciones, feriado y permisos y cómo se calculan o se piden, verificando la norma vigente.
-- **0931 · Protección de la maternidad y la parentalidad** — Explica la protección laboral de la madre, el padre y quienes cuidan, como fuero, permisos y beneficios.
-- **0932 · Subcontratación, suministro de trabajadores y responsabilidad del mandante** — Describe cómo funciona la contratación mediante terceros, quién responde ante el trabajador y qué cuidados debe tener la empresa.
-- **0933 · Responsabilidad solidaria y subsidiaria del mandante: casos de litigio** — Estudia, con casos ficticios, cuándo el dueño de la obra responde ante los trabajadores de contratistas y cómo se litiga.
-- **0934 · Derechos fundamentales del trabajador en la empresa** — Explica qué derechos de las personas, como la intimidad y la no discriminación, siguen vigentes dentro de la empresa y cómo se limita el poder del empleador.
-- **0935 · Ley Karin: acoso laboral, sexual y violencia en el trabajo** — Presenta de manera general el marco que previene y sanciona el acoso y la violencia en el trabajo y las obligaciones de la empresa. Se verifica la norma vigente.
-- **0936 · Terminación del contrato: causales y finiquito** — Enseña cuáles son las causas de término del contrato y qué debe contener el finiquito y cómo se firma.
-- **0937 · Despido por necesidades de la empresa y autodespido** — Distingue el despido por necesidades de la empresa y el autodespido, con los requisitos y efectos de cada uno.
-- **0938 · Despido injustificado, indemnizaciones y tutela laboral** — Explica cuándo un despido es injustificado, qué indemnizaciones hay y cuándo procede la tutela de derechos.
-- **0939 · Investigación de acoso laboral: plan, entrevistas e informe** — Enseña cómo se planifica una investigación por acoso, cómo se entrevista con respeto y cómo se redacta el informe.
-- **0940 · Reunión de desvinculación laboral: preparación, comunicación y finiquito** — Prepara la reunión en que se comunica una desvinculación: contenido, tono, documentos y cuidado de los derechos de la persona.
-- **0941 · Negociación de desvinculaciones: reunión, finiquito e indemnizaciones** — Enseña a conducir la negociación de una salida, los límites legales de lo que se puede pactar y el cuidado del consentimiento.
-- **0942 · Investigación interna en la empresa: entrevistas, medidas de resguardo e informe** — Explica cómo se hace una investigación interna: entrevistas, medidas de resguardo, reserva y contenido del informe.
-- **0943 · Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución** — Detalla las etapas del procedimiento para investigar denuncias de acoso: recepción, medidas, entrevistas y resolución.
-- **0944 · Trabajadores de las artes y la cultura: régimen laboral y previsional** — Describe las particularidades del trabajo en artes y cultura, tanto laborales como previsionales. Se verifica la norma vigente.
-- **0945 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0946 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0947 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0916"></a>
+- **0916 · Principios del derecho del trabajo y fuentes laborales** — Explica por qué el Derecho laboral protege a la parte más débil del contrato y qué ideas, como los derechos irrenunciables, lo distinguen del Derecho civil. Sirve para entender el sentido de todas las reglas siguientes.  
+  <sub>[← 0915](modulo-43.md#clase-0915) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0917 →](#clase-0917)</sub>
+<a id="clase-0917"></a>
+- **0917 · Código del Trabajo: ámbito de aplicación y exclusiones** — Delimita a qué personas y actividades se aplica el Código del Trabajo y cuáles quedan bajo otros regímenes. Sirve para saber, ante un caso ficticio, qué estatuto corresponde antes de analizarlo.  
+  <sub>[← 0916](#clase-0916) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0918 →](#clase-0918)</sub>
+<a id="clase-0918"></a>
+- **0918 · Concepto de trabajador y empleador** — Define con ejemplos ficticios quién es trabajador y quién es empleador y cómo se reconocen en los hechos, más allá de lo que digan los papeles.  
+  <sub>[← 0917](#clase-0917) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0919 →](#clase-0919)</sub>
+<a id="clase-0919"></a>
+- **0919 · Subordinación, dependencia y primacía de la realidad** — Enseña los indicios con que se reconoce una relación laboral, como horario, instrucciones y control, y por qué importa más lo que ocurre que lo que dice el contrato.  
+  <sub>[← 0918](#clase-0918) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0920 →](#clase-0920)</sub>
+<a id="clase-0920"></a>
+- **0920 · Trabajadores a honorarios y presunción de laboralidad** — Explica cuándo el trabajo prestado a honorarios puede ser en realidad laboral y qué presunciones ayudan a reconocerlo, con casos ficticios de falsos independientes.  
+  <sub>[← 0919](#clase-0919) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0921 →](#clase-0921)</sub>
+<a id="clase-0921"></a>
+- **0921 · Trabajo en plataformas digitales de servicios** — Presenta los problemas laborales del trabajo por aplicaciones, como la libertad de elegir turnos frente al control por algoritmo, y cómo se analizan para decidir si hay relación laboral.  
+  <sub>[← 0920](#clase-0920) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0922 →](#clase-0922)</sub>
+<a id="clase-0922"></a>
+- **0922 · Teletrabajo y trabajo a distancia: derechos y desconexión** — Describe los derechos y deberes cuando se trabaja fuera de la oficina, incluido el derecho a desconectarse, y qué acuerdos deben constar por escrito.  
+  <sub>[← 0921](#clase-0921) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0923 →](#clase-0923)</sub>
+<a id="clase-0923"></a>
+- **0923 · Contrato de trabajo: formación, contenido y escrituración** — Explica cómo nace el contrato, qué debe contener y por qué se exige escrituración, y qué consecuencias tiene para el empleador no escriturar a tiempo.  
+  <sub>[← 0922](#clase-0922) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0924 →](#clase-0924)</sub>
+<a id="clase-0924"></a>
+- **0924 · Modalidades contractuales: plazo fijo, indefinido y por obra o faena** — Compara el contrato a plazo, el indefinido y el de obra o faena, y muestra cómo cada uno afecta la estabilidad del empleo y el término de la relación.  
+  <sub>[← 0923](#clase-0923) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0925 →](#clase-0925)</sub>
+<a id="clase-0925"></a>
+- **0925 · Contratos especiales: trabajadores agrícolas, de casa particular y artistas** — Muestra por qué ciertos oficios, como el trabajo agrícola, el de casa particular y el artístico, tienen reglas propias y qué las justifica.  
+  <sub>[← 0924](#clase-0924) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0926 →](#clase-0926)</sub>
+<a id="clase-0926"></a>
+- **0926 · Trabajo de niños, niñas y adolescentes y personas con discapacidad** — Explica las reglas especiales de protección para personas menores de edad y para personas con discapacidad en el trabajo, y por qué la ley limita lo que se puede pactar.  
+  <sub>[← 0925](#clase-0925) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0927 →](#clase-0927)</sub>
+<a id="clase-0927"></a>
+- **0927 · Jornada de trabajo, descansos y horas extraordinarias** — Enseña cómo se organiza la jornada ordinaria, qué descansos corresponden y cómo se reconocen y pagan las horas extraordinarias en un caso ficticio.  
+  <sub>[← 0926](#clase-0926) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0928 →](#clase-0928)</sub>
+<a id="clase-0928"></a>
+- **0928 · Sistemas excepcionales de jornada y trabajo por turnos** — Describe las jornadas distintas de la común, como los turnos y los ciclos de trabajo y descanso, y qué controles de autorización y registro se aplican.  
+  <sub>[← 0927](#clase-0927) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0929 →](#clase-0929)</sub>
+<a id="clase-0929"></a>
+- **0929 · Remuneraciones: concepto, protección y descuentos** — Explica qué cuenta como remuneración, cómo la ley la protege y qué descuentos son válidos, para revisar una liquidación de sueldo ficticia.  
+  <sub>[← 0928](#clase-0928) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0930 →](#clase-0930)</sub>
+<a id="clase-0930"></a>
+- **0930 · Gratificaciones, feriado anual y permisos** — Presenta tres beneficios distintos, la gratificación, el feriado anual y los permisos, y qué diferencia a cada uno en origen, cálculo y forma de solicitarlo.  
+  <sub>[← 0929](#clase-0929) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0931 →](#clase-0931)</sub>
+<a id="clase-0931"></a>
+- **0931 · Protección de la maternidad y la parentalidad** — Explica los resguardos laborales ligados a la maternidad, la paternidad y el cuidado, como el fuero, los permisos y los beneficios, y a quiénes alcanzan.  
+  <sub>[← 0930](#clase-0930) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0932 →](#clase-0932)</sub>
+<a id="clase-0932"></a>
+- **0932 · Subcontratación, suministro de trabajadores y responsabilidad del mandante** — Describe cómo funciona la contratación por medio de terceros, cuándo hay subcontratación y cuándo suministro de trabajadores, y qué cuidados debe tener la empresa que encarga la obra.  
+  <sub>[← 0931](#clase-0931) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0933 →](#clase-0933)</sub>
+<a id="clase-0933"></a>
+- **0933 · Responsabilidad solidaria y subsidiaria del mandante: casos de litigio** — Estudia con casos ficticios en qué situaciones el dueño de la obra responde por los trabajadores del contratista, y cómo se plantea y se discute esa responsabilidad en un juicio.  
+  <sub>[← 0932](#clase-0932) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0934 →](#clase-0934)</sub>
+<a id="clase-0934"></a>
+- **0934 · Derechos fundamentales del trabajador en la empresa** — Explica qué derechos de toda persona, como la intimidad, la honra y la no discriminación, siguen vigentes dentro de la empresa y cómo limitan el poder del empleador.  
+  <sub>[← 0933](#clase-0933) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0935 →](#clase-0935)</sub>
+<a id="clase-0935"></a>
+- **0935 · Ley Karin: acoso laboral, sexual y violencia en el trabajo** — Presenta el marco general que previene y sanciona el acoso laboral, el acoso sexual y la violencia en el trabajo, y qué deberes de prevención recaen sobre la empresa.  
+  <sub>[← 0934](#clase-0934) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0936 →](#clase-0936)</sub>
+<a id="clase-0936"></a>
+- **0936 · Terminación del contrato: causales y finiquito** — Enseña cuáles son las causas por las que puede terminar un contrato, cómo debe comunicarse el término y qué contenido y firma exige el finiquito.  
+  <sub>[← 0935](#clase-0935) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0937 →](#clase-0937)</sub>
+<a id="clase-0937"></a>
+- **0937 · Despido por necesidades de la empresa y autodespido** — Distingue dos formas de terminar el contrato que se confunden: el despido por razones de funcionamiento de la empresa, decidido por el empleador, y el autodespido, decidido por la persona trabajadora ante un incumplimiento grave.  
+  <sub>[← 0936](#clase-0936) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0938 →](#clase-0938)</sub>
+<a id="clase-0938"></a>
+- **0938 · Despido injustificado, indemnizaciones y tutela laboral** — Explica cuándo un despido se considera injustificado, qué indemnizaciones se asocian y en qué casos se puede pedir tutela de derechos fundamentales.  
+  <sub>[← 0937](#clase-0937) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0939 →](#clase-0939)</sub>
+<a id="clase-0939"></a>
+- **0939 · Investigación de acoso laboral: plan, entrevistas e informe** — Enseña cómo se planifica una investigación por acoso, cómo se entrevista a las personas con respeto y reserva, y cómo se estructura un informe con fundamentos. El foco es el método de investigación.  
+  <sub>[← 0938](#clase-0938) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0940 →](#clase-0940)</sub>
+<a id="clase-0940"></a>
+- **0940 · Reunión de desvinculación laboral: preparación, comunicación y finiquito** — Prepara la reunión en que se comunica una desvinculación: qué se dice, con qué tono, qué documentos se entregan y cómo se resguardan los derechos de la persona.  
+  <sub>[← 0939](#clase-0939) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0941 →](#clase-0941)</sub>
+<a id="clase-0941"></a>
+- **0941 · Negociación de desvinculaciones: reunión, finiquito e indemnizaciones** — Enseña a conducir una negociación de salida, cuáles son los límites legales de lo que puede pactarse y por qué el consentimiento debe ser libre e informado.  
+  <sub>[← 0940](#clase-0940) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0942 →](#clase-0942)</sub>
+<a id="clase-0942"></a>
+- **0942 · Investigación interna en la empresa: entrevistas, medidas de resguardo e informe** — Explica cómo se hace una investigación interna general, que puede nacer de cualquier irregularidad y no solo de acoso: entrevistas, medidas de resguardo, reserva y contenido del informe.  
+  <sub>[← 0941](#clase-0941) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0943 →](#clase-0943)</sub>
+<a id="clase-0943"></a>
+- **0943 · Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución** — Detalla las etapas que sigue una denuncia de acoso o violencia dentro del procedimiento propio de ese marco: recepción, medidas de resguardo, entrevistas y resolución. Se distingue de la clase de método y de la investigación interna general.  
+  <sub>[← 0942](#clase-0942) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0944 →](#clase-0944)</sub>
+<a id="clase-0944"></a>
+- **0944 · Trabajadores de las artes y la cultura: régimen laboral y previsional** — Describe las particularidades laborales y previsionales de quienes trabajan en las artes y la cultura, como la intermitencia de los encargos, y por qué requieren reglas propias.  
+  <sub>[← 0943](#clase-0943) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0945 →](#clase-0945)</sub>
+<a id="clase-0945"></a>
+- **0945 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0944](#clase-0944) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0946 →](#clase-0946)</sub>
+<a id="clase-0946"></a>
+- **0946 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0945](#clase-0945) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0947 →](#clase-0947)</sub>
+<a id="clase-0947"></a>
+- **0947 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0946](#clase-0946) · [⬆ Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [0948 →](modulo-45.md#clase-0948)</sub>
 
 ## 💡 Conceptos clave
 
@@ -117,7 +181,7 @@ Se regula con deberes de prevención, procedimiento de denuncia e investigación
 |---|---|
 | Creer que si el contrato dice «honorarios» no hay relación laboral. | Se analiza la realidad de la prestación; si hay subordinación, puede haber relación laboral. |
 | Pensar que el finiquito siempre cierra todo reclamo. | Debe cumplir requisitos y reservas; un finiquito mal firmado puede no tener el efecto esperado. |
-| Confundir despido por necesidades de la empresa con falta de pago de desempeño. | Son causales distintas con requisitos y consecuencias propias. |
+| Confundir despido por necesidades de la empresa con despido por bajo desempeño de la persona. | Son figuras distintas, con requisitos y efectos propios: la primera responde a razones del funcionamiento de la empresa y no al rendimiento individual. Los requisitos de cada causal se verifican en la norma vigente. |
 | Suponer que el teletrabajo elimina el derecho a descanso. | Existen reglas de jornada y desconexión que se verifican en la norma. |
 | Creer que el mandante nunca responde por trabajadores de un contratista. | Puede responder solidaria o subsidiariamente según el caso. |
 | Asumir que la investigación de acoso es una formalidad. | Requiere plan, entrevistas, resguardo e informe con fundamentos. |
@@ -136,7 +200,7 @@ Se regula con deberes de prevención, procedimiento de denuncia e investigación
 
 Hazlo en cuatro etapas: quién es trabajador y empleador, vida del contrato, situaciones especiales y término. En cada etapa, elabora una ficha con requisitos, derechos y obligaciones, y una pregunta de caso FICTICIO. Resuelve al menos un caso por etapa antes de seguir.
 
-El laboratorio adversarial ayuda a detectar errores típicos, como aplicar un régimen equivocado o confiar en una IA que simplifica causales de despido. Resuelve luego la evaluación aplicada y la integración. Antes de cerrar, revisa en la Dirección del Trabajo y en la norma vigente cada plazo y monto que hayas usado.
+El laboratorio adversarial de este módulo presenta documentos con fallas escondidas: un contrato a honorarios que oculta subordinación, un finiquito sin reservas, una carta de despido con la causal equivocada. Tu tarea es encontrarlas y explicar por qué fallan. Si una IA te resume causales de término, úsala solo para ordenar ideas y contrasta cada causal con la fuente oficial. Cierra con la evaluación aplicada y la integración, y revisa en la Dirección del Trabajo cada plazo y monto que hayas usado.
 
 ## 🏛️ Fuentes del módulo
 
@@ -144,10 +208,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de los códigos y las leyes laborales con sus modificaciones, para citarlas con jurisdicción, número y fecha de consulta. |
 | [Dirección del Trabajo](https://www.dt.gob.cl) | Dictámenes, orientaciones y fiscalización laboral. |
 | [Organización Internacional del Trabajo: NORMLEX](https://normlex.ilo.org) | Convenios y estándares internacionales del trabajo. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias de los tribunales laborales y de la Corte Suprema para ubicar, con tribunal, rol y fecha, cómo se resuelven casos de honorarios, tutela y despidos. |
 | [Superintendencia de Seguridad Social](https://www.suseso.cl) | Licencias, accidentes y protección social. |
 
 ## 🔗 Dónde encaja

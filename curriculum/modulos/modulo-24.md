@@ -18,7 +18,7 @@
 
 **Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 0443–0461 · Jurisdicción principal: Chile
 
-[← Módulo 23](modulo-23.md) · [Módulo 25 →](modulo-25.md)
+[← Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 25 →](modulo-25.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ Conocer la protección de niños y adolescentes y el tratamiento de la violencia
 
 ## 📖 De qué trata
 
-Este módulo trata de la protección de niños, niñas y adolescentes y de la violencia dentro de la familia. Parte de la Convención sobre los Derechos del Niño y del interés superior, recorre el sistema de protección y las medidas judiciales, la adopción, la relación directa y regular y la sustracción internacional. Revisa la responsabilidad penal adolescente, la violencia intrafamiliar, sus delitos y medidas cautelares, y la mediación. Cierra con audiencias y con la escucha del niño. Sirve para actuar con cuidado en materias muy sensibles.
+Se centra en los niños, niñas y adolescentes y en la violencia dentro de la familia. Combina principios, instituciones de protección y audiencias, con especial cuidado por la materia. Los casos son FICTICIOS y las reglas vigentes se verifican en la fuente oficial.
 
 Este módulo se centra en la protección de niños, niñas y adolescentes y en la respuesta del Derecho a la violencia en la familia. Parte con la Convención sobre los Derechos del Niño y con el principio del interés superior, y con el sistema de protección de la niñez en Chile: quién actúa, con qué medidas y cómo se coordinan los organismos.
 
@@ -52,25 +52,63 @@ Ten claro que el módulo explica el sistema de protección, no sustituye la inte
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0443 · Convención sobre los Derechos del Niño** — Presenta este tratado y sus principios centrales. Sirve para entender la base de las normas nacionales sobre infancia.
-- **0444 · Interés superior del niño y derecho a ser oído** — Explica cómo debe guiar este principio las decisiones que afectan a un niño y cómo se escucha su opinión. Se ve con ejemplos FICTICIOS.
-- **0445 · Sistema de protección de la niñez en Chile** — Describe qué instituciones forman el sistema y cómo se coordinan. Se verifican las funciones en la fuente oficial.
-- **0446 · Medidas de protección judiciales** — Presenta las medidas que un tribunal puede adoptar para proteger a un niño y cómo se revisan. Se verifican los requisitos en la fuente oficial.
-- **0447 · Adopción** — Explica cuándo un niño puede adoptarse y cómo es el procedimiento general. Sirve para ver los pasos y los roles.
-- **0448 · Relación directa y regular con los hijos** — Explica cómo se mantiene el vínculo entre un niño y el padre o madre con quien no vive. Se ven acuerdos y resoluciones.
-- **0449 · Sustracción internacional de menores** — Presenta el traslado ilícito de niños entre países y los mecanismos para restituirlos. Se estudia el tratado aplicable, verificado en la fuente oficial.
-- **0450 · Responsabilidad penal adolescente** — Explica cómo responden penalmente las personas menores de edad y qué sanciones y garantías existen. Se verifica el régimen vigente en la fuente oficial.
-- **0451 · Violencia intrafamiliar: concepto y sujetos** — Presenta qué se entiende por violencia intrafamiliar y quiénes pueden ser sujetos. Sirve para entender sus tipos.
-- **0452 · Procedimiento y medidas cautelares en violencia intrafamiliar** — Explica cómo se tramitan las denuncias y qué medidas protegen a la víctima. Se verifican los plazos en la fuente oficial.
-- **0453 · Delitos de violencia en el ámbito familiar** — Presenta las conductas que pueden constituir delito en el hogar y sus sanciones. Se estudian sin referir casos reales.
-- **0454 · Mediación familiar y derivación a redes de apoyo** — Explica cómo se usa la mediación en familia y cuándo no corresponde. Sirve para entender la derivación a servicios de apoyo.
-- **0455 · Audiencia de medidas de protección y revisión de medidas cautelares en familia** — Enseña cómo se preparan y se realizan estas audiencias. Se practica con un caso FICTICIO.
-- **0456 · Audiencias en los procedimientos de adopción** — Explica el rol de los participantes en estas audiencias y cómo se llevan. Se practica con un caso FICTICIO.
-- **0457 · Audiencias de violencia intrafamiliar: cautelares y juicio** — Enseña cómo se desarrollan estas audiencias y qué se decide en cada una. Se practica con un caso FICTICIO.
-- **0458 · Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso** — Explica cómo se escucha a un niño con respeto y reserva y cuáles son los riesgos de hacerlo mal. Se verifican las reglas en la fuente oficial.
-- **0459 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0460 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0461 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0443"></a>
+- **0443 · Convención sobre los Derechos del Niño** — Presenta este tratado y sus principios centrales. Sirve para entender la base de las normas nacionales sobre infancia.  
+  <sub>[← 0442](modulo-23.md#clase-0442) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0444 →](#clase-0444)</sub>
+<a id="clase-0444"></a>
+- **0444 · Interés superior del niño y derecho a ser oído** — Explica cómo este principio debe orientar toda decisión que afecte a un niño y cómo se escucha su opinión según su edad y madurez, con ejemplos FICTICIOS.  
+  <sub>[← 0443](#clase-0443) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0445 →](#clase-0445)</sub>
+<a id="clase-0445"></a>
+- **0445 · Sistema de protección de la niñez en Chile** — Describe qué instituciones forman el sistema de protección de la niñez y cómo se coordinan; las funciones de cada una se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0444](#clase-0444) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0446 →](#clase-0446)</sub>
+<a id="clase-0446"></a>
+- **0446 · Medidas de protección judiciales** — Presenta las medidas que un tribunal puede adoptar para proteger a un niño y cómo se revisan.  
+  <sub>[← 0445](#clase-0445) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0447 →](#clase-0447)</sub>
+<a id="clase-0447"></a>
+- **0447 · Adopción** — Explica cuándo un niño puede adoptarse y cómo es el procedimiento general. Sirve para ver los pasos y los roles.  
+  <sub>[← 0446](#clase-0446) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0448 →](#clase-0448)</sub>
+<a id="clase-0448"></a>
+- **0448 · Relación directa y regular con los hijos** — Explica cómo se mantiene el vínculo entre un niño y el padre o madre con quien no vive. Se ven acuerdos y resoluciones.  
+  <sub>[← 0447](#clase-0447) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0449 →](#clase-0449)</sub>
+<a id="clase-0449"></a>
+- **0449 · Sustracción internacional de menores** — Presenta el traslado ilícito de niños entre países y los mecanismos para restituirlos.  
+  <sub>[← 0448](#clase-0448) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0450 →](#clase-0450)</sub>
+<a id="clase-0450"></a>
+- **0450 · Responsabilidad penal adolescente** — Explica cómo responden penalmente las personas menores de edad y qué sanciones y garantías existen.  
+  <sub>[← 0449](#clase-0449) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0451 →](#clase-0451)</sub>
+<a id="clase-0451"></a>
+- **0451 · Violencia intrafamiliar: concepto y sujetos** — Presenta qué se entiende por violencia intrafamiliar y quiénes pueden ser sujetos. Sirve para entender sus tipos.  
+  <sub>[← 0450](#clase-0450) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0452 →](#clase-0452)</sub>
+<a id="clase-0452"></a>
+- **0452 · Procedimiento y medidas cautelares en violencia intrafamiliar** — Explica cómo se tramitan las denuncias y qué medidas protegen a la víctima.  
+  <sub>[← 0451](#clase-0451) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0453 →](#clase-0453)</sub>
+<a id="clase-0453"></a>
+- **0453 · Delitos de violencia en el ámbito familiar** — Presenta las conductas que pueden constituir delito en el hogar y sus sanciones. Se estudian sin referir casos reales.  
+  <sub>[← 0452](#clase-0452) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0454 →](#clase-0454)</sub>
+<a id="clase-0454"></a>
+- **0454 · Mediación familiar y derivación a redes de apoyo** — Explica en qué casos la mediación familiar no corresponde, por ejemplo cuando hay violencia, y cómo se deriva a servicios de apoyo. Se distingue de la mediación estudiada en el módulo de mecanismos alternativos.  
+  <sub>[← 0453](#clase-0453) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0455 →](#clase-0455)</sub>
+<a id="clase-0455"></a>
+- **0455 · Audiencia de medidas de protección y revisión de medidas cautelares en familia** — Enseña cómo se prepara la audiencia en que se decide proteger a un niño y cómo se revisa después la medida, con un caso FICTICIO.  
+  <sub>[← 0454](#clase-0454) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0456 →](#clase-0456)</sub>
+<a id="clase-0456"></a>
+- **0456 · Audiencias en los procedimientos de adopción** — Explica el rol de cada participante en las audiencias de adopción y qué se examina en ellas, con un caso FICTICIO.  
+  <sub>[← 0455](#clase-0455) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0457 →](#clase-0457)</sub>
+<a id="clase-0457"></a>
+- **0457 · Audiencias de violencia intrafamiliar: cautelares y juicio** — Enseña qué se decide en la audiencia en que se piden medidas cautelares y en la de juicio por violencia intrafamiliar, con un caso FICTICIO.  
+  <sub>[← 0456](#clase-0456) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0458 →](#clase-0458)</sub>
+<a id="clase-0458"></a>
+- **0458 · Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso** — Explica cómo se escucha a un niño con respeto y reserva y cuáles son los riesgos de hacerlo mal.  
+  <sub>[← 0457](#clase-0457) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0459 →](#clase-0459)</sub>
+<a id="clase-0459"></a>
+- **0459 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0458](#clase-0458) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0460 →](#clase-0460)</sub>
+<a id="clase-0460"></a>
+- **0460 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0459](#clase-0459) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0461 →](#clase-0461)</sub>
+<a id="clase-0461"></a>
+- **0461 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0460](#clase-0460) · [⬆ Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [0462 →](modulo-25.md#clase-0462)</sub>
 
 ## 💡 Conceptos clave
 

@@ -1,6 +1,6 @@
 {
- "de_que_trata": "Este módulo estudia qué ocurre después de declarada la responsabilidad penal: cuál es la consecuencia jurídica de un delito y cómo se determina. Parte con las teorías de la pena y los fines de la sanción: retribución, prevención y reinserción, y qué dicen sobre por qué se castiga.\n\nLuego recorre las clases de penas: privativas y restrictivas de libertad, penas sustitutivas, multas, penas accesorias e inhabilitaciones, y las medidas de seguridad. Se estudia cómo el juez determina la pena concreta a imponer, con circunstancias atenuantes, agravantes y eximentes, y cómo influyen el grado de desarrollo del delito y la participación.\n\nEl módulo cierra con la extinción de la responsabilidad penal: muerte, cumplimiento, amnistía, indulto, prescripción y otros modos, y con las consecuencias civiles del delito. Sirve a quien necesita entender cómo se pasa de una condena a una sanción concreta, y qué opciones existen para cumplirla, modificarla o extinguirla. Los casos son FICTICIOS.",
- "por_que_aqui": "Requiere Ley penal y teoría del delito: no se puede discutir la pena sin saber qué es delito, qué grado alcanzó y quién respondió. Es la continuación natural del módulo anterior.\n\nPrepara Derecho penal especial (donde cada delito tiene su pena), Procesal penal (porque la pena se discute en el juicio), y los módulos de ejecución penal y criminología. Se ubica en segundo lugar del bloque penal, porque une la teoría general con los delitos concretos y deja lista la mirada sobre las consecuencias que cada figura tendrá.",
+ "de_que_trata": "Este módulo estudia qué ocurre después de declarada la responsabilidad penal: cuál es la consecuencia jurídica de un delito y cómo se determina. Parte con las teorías de la pena y los fines de la sanción: retribución, prevención y reinserción, y qué dicen sobre por qué se castiga.\n\nLuego recorre las clases de penas: privativas y restrictivas de libertad, multas, penas accesorias e inhabilitaciones y penas sustitutivas, tal como las ordena el catálogo del Código Penal. Se estudia cómo el juez determina la pena concreta a imponer, con circunstancias atenuantes, agravantes y eximentes, y cómo se conectan esas reglas con lo ya visto sobre grados del delito y participación.\n\nEl módulo cierra con la extinción de la responsabilidad penal: los modos en que termina la responsabilidad penal, con especial atención a la prescripción, y con la responsabilidad civil derivada del delito y el comiso, cuya naturaleza y reglas se verifican en la fuente oficial al desarrollar la clase. Sirve a quien necesita entender cómo se pasa de una condena a una sanción concreta, y qué opciones existen para cumplirla, modificarla o extinguirla. Los casos son FICTICIOS.",
+ "por_que_aqui": "Requiere Ley penal y teoría del delito: no se puede discutir la pena sin saber qué es delito, qué grado alcanzó y quién respondió. Es la continuación natural del módulo anterior.\n\nPrepara Derecho penal especial (donde cada delito tiene su pena), Procesal penal (porque la pena se discute en el juicio), y se prolonga en Responsabilidad penal adolescente y ejecución de penas (cómo se cumple una condena) y en Psicología jurídica, victimología y criminología (qué dicen las ciencias sociales sobre castigar y reinsertar). Se ubica en segundo lugar del bloque penal, porque une la teoría general con los delitos concretos y deja lista la mirada sobre las consecuencias que cada figura tendrá.",
  "antes_de_empezar": "Basta con haber seguido la teoría del delito. Piensa en la pena como una respuesta que debe tener sentido, límites y control; los ejercicios te ayudarán a verla así. Evita la discusión emocional: el análisis jurídico exige distinguir lo que se siente de lo que se justifica.\n\nLas penas concretas, sus rangos y los plazos de prescripción se verifican en la fuente oficial al desarrollar cada clase; en este módulo se explica la lógica de cómo operan. Los casos son FICTICIOS y sin referencia a hechos reales.",
  "conceptos_clave": [
   {
@@ -13,7 +13,7 @@
   },
   {
    "titulo": "Circunstancias modificatorias",
-   "texto": "Son hechos que atenúan, agravan o eximen la responsabilidad y que el juez debe considerar al fijar la pena. Es como ajustar una receta FICTICIA según los ingredientes disponibles."
+   "texto": "Son hechos que atenúan, agravan o eximen la responsabilidad y que el juez debe considerar al fijar la pena. Es como un termostato con ajustes: la misma conducta FICTICIA puede quedar en un punto más bajo o más alto de la escala según las circunstancias probadas."
   },
   {
    "titulo": "Determinación judicial de la pena",
@@ -46,8 +46,8 @@
    "correccion": "Pueden afectar la vida de la persona más allá de la pena principal."
   },
   {
-   "error": "Citar rangos de pena de memoria",
-   "correccion": "Se verifican en la fuente oficial vigente."
+   "error": "Dar por sabido cuánto dura en la práctica una condena cuando hay sustitución o beneficios",
+   "correccion": "La pena impuesta y la forma en que se cumple pueden diferir; se revisan las reglas de las penas sustitutivas y de la extinción en la fuente oficial, sin cifras de memoria."
   }
  ],
  "al_terminar": [
@@ -58,7 +58,7 @@
   "Identificarás circunstancias modificatorias.",
   "Reconocerás las causas de extinción de la responsabilidad penal."
  ],
- "como_estudiar": "Elabora un cuadro de penas con cuatro columnas: tipo, qué restringe, cuándo se usa y qué fin persigue. Luego plantea un caso FICTICIO con un hecho, una persona inventada y circunstancias que cambian; calcula, sin cifras reales, cómo se movería la pena con cada circunstancia.\n\nDedica una sesión a la extinción de la responsabilidad: arma una tabla de causas con ejemplos y límites. Usa el laboratorio para ejercicios de determinación y la evaluación de cierre para comprobar que distingues los conceptos. Verifica en la fuente oficial los textos aplicables, con fecha de consulta.",
+ "como_estudiar": "Elabora un cuadro de penas con cuatro columnas: tipo, qué restringe, cuándo se usa y qué fin persigue. Luego plantea un caso FICTICIO con un hecho, una persona inventada y circunstancias que cambian; calcula, sin cifras reales, cómo se movería la pena con cada circunstancia.\n\nDedica una sesión a la extinción de la responsabilidad: arma una tabla de causas con ejemplos y límites. Usa el laboratorio para ejercicios de determinación y la evaluación de cierre para comprobar que distingues los conceptos. Verifica en la fuente oficial los textos aplicables, con fecha de consulta. Deja el comiso como pendiente en tu tabla hasta revisar en esa fuente qué naturaleza y reglas se le asignan.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
@@ -72,7 +72,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Aplicación judicial de penas.",
+   "descripcion": "Resoluciones que fijan y revisan penas, con tribunal, rol y fecha, para estudiar cómo se fundamenta la determinación.",
    "url": "https://www.pjud.cl"
   },
   {

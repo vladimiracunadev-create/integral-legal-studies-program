@@ -67,18 +67,13 @@
   },
   {
    "nombre": "Biblioteca del Congreso Nacional · Ley Chile",
-   "descripcion": "Textos oficiales sobre transparencia y datos personales.",
+   "descripcion": "Textos oficiales sobre transparencia y datos personales; el organismo competente en protección de datos se verifica en la fuente oficial.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Contraloría General de la República",
-   "descripcion": "Control sobre la actuación pública y acceso a información.",
+   "descripcion": "Fiscalización y dictámenes sobre la actuación de los organismos públicos, contexto del acceso a la información.",
    "url": "https://www.contraloria.cl"
-  },
-  {
-   "nombre": "Instituto Nacional de Derechos Humanos",
-   "descripcion": "Recursos sobre derechos humanos relacionados con privacidad.",
-   "url": "https://www.indh.cl"
   },
   {
    "nombre": "Senado de la República",

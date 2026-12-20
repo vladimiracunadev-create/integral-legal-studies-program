@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 20 clases (17 de contenido y 3 de cierre) · Clases 0714–0733 · Jurisdicción principal: Chile
 
-[← Módulo 33](modulo-33.md) · [Módulo 35 →](modulo-35.md)
+[← Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 35 →](modulo-35.md)
 
 ## 🎯 Objetivo
 
@@ -32,7 +32,7 @@ Aquí el proceso penal deja de ser un mapa y se convierte en oficio. El módulo 
 
 La segunda parte trata de la prueba como material de convicción: documentos y objetos, peritos, testigos de oídas y valoración con sana crítica. Se explica por qué el tribunal debe superar el estándar de la duda razonable para condenar y cómo se argumenta en el alegato de clausura que la prueba alcanzó, o no, ese estándar.
 
-La tercera parte sigue lo que ocurre después: veredicto, sentencia, determinación de pena, recurso de nulidad, apelación y recursos extraordinarios. Se estudia cómo se fundamenta una sentencia que condena y una que absuelve, y qué errores son reclamables.
+La tercera parte sigue lo que ocurre después: veredicto, sentencia, determinación de pena, recurso de nulidad, apelación y recursos extraordinarios. Se estudia cómo se fundamenta una sentencia que condena y una que absuelve, y qué errores son reclamables. Tres clases recorren los recursos con enfoque distinto: una visión general de la nulidad frente a la apelación, las causales y los requisitos del recurso de nulidad, y su tramitación junto con los recursos extraordinarios.
 
 El módulo cierra con la ética de la litigación: lo que un abogado no puede hacer aunque ayude a ganar. Quien lo estudia sale con una mirada práctica de la audiencia y con una disciplina de trabajo: investigar, ordenar, anticipar y respetar límites.
 
@@ -42,9 +42,9 @@ El módulo cierra con la ética de la litigación: lo que un abogado no puede ha
 
 Este módulo depende de Proceso penal: etapas y garantías. Sin saber en qué audiencia se está y qué se puede pedir en ella, las técnicas de litigación se quedan en frases sueltas. Por eso ocupa el segundo lugar de la secuencia procesal, justo cuando ya se conoce el mapa y falta aprender a moverse dentro de él.
 
-Habilita el estudio de Ministerio Público, defensa, querellante y víctima, donde se ve cómo cada interviniente usa estas destrezas desde su rol. También se conecta con Criminalística, Medicina legal y Ciberdelitos, porque el examen de peritos y la prueba digital solo se entienden si se conoce cómo nace la evidencia.
+Dialoga con Ministerio Público, defensa, querellante y víctima, donde se ve cómo cada interviniente usa estas destrezas desde su rol. También se conecta con Criminalística y con Medicina legal, porque el examen de peritos solo se entiende si se conoce cómo nace la evidencia, y con Ciberdelitos, por la prueba digital.
 
-En la ruta práctica es el módulo central para quien aspira a trabajar en tribunales, fiscalía o defensa: reúne la técnica que luego se refina con casos reales de la profesión, siempre con casos FICTICIOS en este programa.
+Es el módulo del bloque donde la teoría se convierte en ejercicio oral: ensayar preguntas, objeciones y alegatos sobre casos FICTICIOS antes de tener que hacerlo ante un tribunal, que es una etapa posterior de formación práctica.
 
 ## 🧰 Antes de empezar
 
@@ -56,26 +56,66 @@ Los hábitos que más ayudan son tres. Escribir cada pregunta de práctica en fo
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0714 · Teoría del caso y estrategia de litigación** — Enseña a construir una teoría del caso y una estrategia de litigación, con un caso FICTICIO.
-- **0715 · Alegato de apertura: teoría del caso en juicio penal** — Explica cómo se prepara y presenta el alegato de apertura con la teoría del caso.
-- **0716 · Examen directo de testigos** — Enseña técnicas para el examen directo de testigos, sin inducir sus respuestas.
-- **0717 · Contraexamen y técnicas de refutación** — Presenta el contraexamen y las técnicas para refutar la versión contraria.
-- **0718 · Objeciones y control de la prueba** — Explica las objeciones y cómo se controla la prueba durante la audiencia.
-- **0719 · Incorporación de prueba documental y material** — Estudia cómo se incorpora al juicio la prueba documental y material.
-- **0720 · Declaración de peritos y su examen** — Enseña cómo se examina a los peritos y cómo se evalúa su declaración.
-- **0721 · Prueba de referencia y testigo de oídas** — Explica la prueba de referencia y el testigo de oídas y sus límites.
-- **0722 · Valoración de la prueba y sana crítica** — Estudia la valoración de la prueba conforme a la sana crítica.
-- **0723 · Estándar de convicción más allá de toda duda razonable** — Explica el estándar de convicción más allá de toda duda razonable.
-- **0724 · Alegato de clausura: valoración de la prueba en juicio penal** — Enseña cómo se construye el alegato de clausura y cómo se valora la prueba.
-- **0725 · Veredicto, sentencia y determinación de pena** — Presenta el veredicto, la sentencia y la determinación de pena.
-- **0726 · Recursos: nulidad penal y apelación** — Estudia los recursos penales: nulidad y apelación. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0727 · Recurso de nulidad penal: causales y requisitos de procedencia** — Explica las causales y requisitos de procedencia del recurso de nulidad penal.
-- **0728 · Tramitación del recurso de nulidad y recursos extraordinarios en lo penal** — Describe la tramitación del recurso de nulidad y los recursos extraordinarios en lo penal.
-- **0729 · Ética de la litigación penal** — Revisa la ética de la litigación penal y los límites de la estrategia.
-- **0730 · Sentencia penal: fundamentación, condena y absolución** — Estudia cómo se fundamenta una sentencia penal, tanto la condenatoria como la absolutoria.
-- **0731 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0732 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0733 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0714"></a>
+- **0714 · Teoría del caso y estrategia de litigación** — Enseña a construir una versión de los hechos que sea coherente con la prueba y con el Derecho, y a ordenar el trabajo para presentarla. Se practica con un caso FICTICIO para que la estrategia nazca de la teoría.  
+  <sub>[← 0713](modulo-33.md#clase-0713) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0715 →](#clase-0715)</sub>
+<a id="clase-0715"></a>
+- **0715 · Alegato de apertura: teoría del caso en juicio penal** — Explica cómo se prepara y se presenta la primera intervención ante el tribunal, que anuncia lo que se probará sin argumentar en exceso. Sirve para que el tribunal entienda la teoría del caso desde el inicio.  
+  <sub>[← 0714](#clase-0714) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0716 →](#clase-0716)</sub>
+<a id="clase-0716"></a>
+- **0716 · Examen directo de testigos** — Enseña a interrogar a los testigos propios con preguntas abiertas que dejen hablar al testigo, sin inducir sus respuestas. Sirve para acreditar los hechos de la teoría del caso de manera creíble.  
+  <sub>[← 0715](#clase-0715) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0717 →](#clase-0717)</sub>
+<a id="clase-0717"></a>
+- **0717 · Contraexamen y técnicas de refutación** — Presenta cómo se interroga al testigo de la otra parte, con preguntas cerradas, para poner a prueba su versión. Sirve para detectar contradicciones y límites de su conocimiento.  
+  <sub>[← 0716](#clase-0716) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0718 →](#clase-0718)</sub>
+<a id="clase-0718"></a>
+- **0718 · Objeciones y control de la prueba** — Explica cuándo y cómo se objeta una pregunta o una prueba, y por qué el tribunal debe resolver. Sirve para impedir que ingrese información que las reglas no permiten.  
+  <sub>[← 0717](#clase-0717) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0719 →](#clase-0719)</sub>
+<a id="clase-0719"></a>
+- **0719 · Incorporación de prueba documental y material** — Estudia cómo se presentan al juicio documentos y objetos para que el tribunal pueda valorarlos y de dónde deben provenir. Sirve para evitar que una prueba valiosa se pierda por una incorporación defectuosa.  
+  <sub>[← 0718](#clase-0718) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0720 →](#clase-0720)</sub>
+<a id="clase-0720"></a>
+- **0720 · Declaración de peritos y su examen** — Enseña cómo se acredita la experiencia de un perito y cómo se pregunta por su método y conclusiones. Sirve para entender un informe técnico y saber qué cuestionar.  
+  <sub>[← 0719](#clase-0719) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0721 →](#clase-0721)</sub>
+<a id="clase-0721"></a>
+- **0721 · Prueba de referencia y testigo de oídas** — Explica por qué lo que alguien oyó contar a otra persona tiene límites como prueba. Sirve para evaluar cuánto peso puede tener un testimonio de segunda mano.  
+  <sub>[← 0720](#clase-0720) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0722 →](#clase-0722)</sub>
+<a id="clase-0722"></a>
+- **0722 · Valoración de la prueba y sana crítica** — Estudia cómo el tribunal razona sobre la prueba sin reglas tasadas, usando lógica, ciencia y experiencia, y por qué debe explicar su razonamiento. Sirve para analizar si una sentencia está bien fundamentada.  
+  <sub>[← 0721](#clase-0721) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0723 →](#clase-0723)</sub>
+<a id="clase-0723"></a>
+- **0723 · Estándar de convicción más allá de toda duda razonable** — Explica qué exige el estándar con que se puede condenar y por qué la duda razonable favorece a la persona acusada. Sirve para distinguir una duda razonable de una simple especulación.  
+  <sub>[← 0722](#clase-0722) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0724 →](#clase-0724)</sub>
+<a id="clase-0724"></a>
+- **0724 · Alegato de clausura: valoración de la prueba en juicio penal** — Enseña cómo se cierra el juicio, uniendo la prueba rendida con la teoría del caso, sin agregar hechos nuevos. Sirve para presentar al tribunal el análisis final de lo ocurrido en la audiencia.  
+  <sub>[← 0723](#clase-0723) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0725 →](#clase-0725)</sub>
+<a id="clase-0725"></a>
+- **0725 · Veredicto, sentencia y determinación de pena** — Presenta cómo el tribunal comunica su decisión, de qué partes se compone la sentencia y cómo se fija la pena si hay condena. Sirve para seguir la secuencia de decisiones al final del juicio.  
+  <sub>[← 0724](#clase-0724) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0726 →](#clase-0726)</sub>
+<a id="clase-0726"></a>
+- **0726 · Recursos: nulidad penal y apelación** — Compara las dos vías de revisión de decisiones penales, la nulidad y la apelación, y para qué decisiones sirve cada una. Sirve para saber a qué tribunal acudir cuando se reclama una resolución.  
+  <sub>[← 0725](#clase-0725) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0727 →](#clase-0727)</sub>
+<a id="clase-0727"></a>
+- **0727 · Recurso de nulidad penal: causales y requisitos de procedencia** — Explica por qué el recurso de nulidad solo procede por ciertas causales y qué debe cumplir el escrito. Sirve para distinguir un vicio grave de un simple desacuerdo con la sentencia.  
+  <sub>[← 0726](#clase-0726) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0728 →](#clase-0728)</sub>
+<a id="clase-0728"></a>
+- **0728 · Tramitación del recurso de nulidad y recursos extraordinarios en lo penal** — Describe cómo avanza el recurso de nulidad ante el tribunal superior y qué otros recursos excepcionales existen. Sirve para conocer los pasos y plazos, que se verifican en la fuente oficial.  
+  <sub>[← 0727](#clase-0727) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0729 →](#clase-0729)</sub>
+<a id="clase-0729"></a>
+- **0729 · Ética de la litigación penal** — Revisa los deberes del abogado en el juicio penal, como no engañar al tribunal ni presentar pruebas falsas, y dónde termina la estrategia legítima. Sirve para actuar con lealtad hacia la persona representada y hacia el sistema.  
+  <sub>[← 0728](#clase-0728) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0730 →](#clase-0730)</sub>
+<a id="clase-0730"></a>
+- **0730 · Sentencia penal: fundamentación, condena y absolución** — Estudia cómo el tribunal expone los hechos que da por probados y las razones de su decisión, tanto al condenar como al absolver. Sirve para leer una sentencia con ojo crítico.  
+  <sub>[← 0729](#clase-0729) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0731 →](#clase-0731)</sub>
+<a id="clase-0731"></a>
+- **0731 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0730](#clase-0730) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0732 →](#clase-0732)</sub>
+<a id="clase-0732"></a>
+- **0732 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0731](#clase-0731) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0733 →](#clase-0733)</sub>
+<a id="clase-0733"></a>
+- **0733 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0732](#clase-0732) · [⬆ Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [0734 →](modulo-35.md#clase-0734)</sub>
 
 ## 💡 Conceptos clave
 
@@ -124,7 +164,7 @@ Es un recurso excepcional para anular un juicio o una sentencia por vicios de pr
 
 Estudia en el orden del módulo y practica en voz alta. Después de cada clase de técnica, escribe cinco preguntas FICTICIAS para un testigo y evalúalas: ¿es abierta o cerrada?, ¿busca un hecho o una opinión?, ¿cabe una objeción? Al llegar a los alegatos, redacta uno de apertura y uno de clausura para el mismo caso y compáralos para ver qué cambió entre ambos.
 
-El laboratorio adversarial sirve para buscar trampas y sesgos, entre ellos errores que una IA puede cometer al sugerir preguntas o resumir sentencias. Luego resuelve la evaluación aplicada y la integración final. Antes de cerrar, verifica en la fuente oficial cada regla de procedimiento que hayas citado.
+En el laboratorio adversarial busca las trampas propias de la litigación: preguntas sugestivas al testigo propio, una objeción sin motivo y un alegato de clausura que repite el relato en lugar de valorar la prueba. Si una IA te propone preguntas o resume una sentencia, trátalo como borrador sin valor de fuente. Después resuelve la evaluación aplicada y la integración, y antes de cerrar verifica en la fuente oficial cada regla de procedimiento que hayas citado, sobre todo las causales del recurso de nulidad.
 
 ## 🏛️ Fuentes del módulo
 
@@ -132,8 +172,8 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre prueba y recursos, con texto vigente, para citar con su publicación y fecha de consulta. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias penales y de recursos de nulidad, para leer fundamentaciones con tribunal, rol y fecha. |
 | [Defensoría Penal Pública](https://www.dpp.cl) | Material sobre defensa y litigación en el sistema acusatorio. |
 | [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Perspectiva de la persecución penal y de la litigación del fiscal. |
 | [Corte Interamericana de Derechos Humanos](https://www.corteidh.or.cr) | Estándares sobre debido proceso y presunción de inocencia. |

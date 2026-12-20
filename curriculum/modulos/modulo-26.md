@@ -18,7 +18,7 @@
 
 **Bloque C · Derecho privado y procesal civil** · 32 clases (29 de contenido y 3 de cierre) · Clases 0481–0512 · Jurisdicción principal: Chile
 
-[← Módulo 25](modulo-25.md) · [Módulo 27 →](modulo-27.md)
+[← Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 27 →](modulo-27.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ Dominar la jurisdicción, la acción y el desarrollo del juicio ordinario civil.
 
 ## 📖 De qué trata
 
-Este módulo enseña cómo se hace valer un derecho ante un tribunal civil. Parte de la jurisdicción, la acción y el proceso, y de la organización y competencia de los tribunales. Sigue con las partes y la representación, los principios del procedimiento, los actos procesales y las etapas del juicio ordinario: demanda, contestación, excepciones, prueba, sentencia y cosa juzgada. Termina con medidas cautelares, audiencias, diligencias y la reforma procesal civil. Sirve para entender y planificar un juicio.
+Muestra cómo se hace valer un derecho ante un tribunal civil, etapa por etapa, desde la demanda hasta la sentencia. Incluye las audiencias, la prueba y el estado de la reforma procesal. Los casos son FICTICIOS y las reglas procesales vigentes se verifican en la fuente oficial.
 
 Este módulo explica cómo funciona un juicio civil de principio a fin. Parte con la teoría general del proceso: jurisdicción, acción, competencia y organización de los tribunales civiles, con la capacidad procesal y la representación en juicio. Sigue con los actos procesales, plazos y notificaciones, que son el pulso de cualquier procedimiento.
 
@@ -52,38 +52,102 @@ Anota siempre en tu esquema los plazos y las notificaciones como parte esencial:
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0481 · Jurisdicción: concepto, características y límites** — Explica qué es la facultad de resolver conflictos y sus límites. Sirve para distinguir el rol del juez del de otras autoridades.
-- **0482 · Acción, pretensión y proceso** — Distingue el derecho a pedir justicia, lo que se pide y el procedimiento. Se ilustra con una demanda FICTICIA.
-- **0483 · Organización de los tribunales civiles** — Presenta los tribunales que conocen asuntos civiles y cómo se relacionan. Se verifica su estructura en la fuente oficial.
-- **0484 · Competencia absoluta y relativa** — Explica cómo se determina qué tribunal debe conocer un caso. Se verifican los criterios en la fuente oficial.
-- **0485 · Prórroga de competencia e incompetencia** — Explica cuándo las partes pueden acordar el tribunal y qué ocurre si uno no es competente. Se ven ejemplos FICTICIOS.
-- **0486 · Las partes y el patrocinio** — Presenta quiénes intervienen en el proceso y por qué se exige un abogado patrocinante. Se verifican los requisitos en la fuente oficial.
-- **0487 · Capacidad procesal y representación en juicio** — Explica quién puede actuar en juicio y cómo se acredita la representación. Se ilustra con ejemplos FICTICIOS.
-- **0488 · Principios formativos del procedimiento** — Presenta los principios que ordenan el procedimiento y qué consecuencias tienen. Sirve para interpretar las reglas procesales.
-- **0489 · Actos procesales, plazos y notificaciones** — Explica cómo se cuentan los plazos y cómo se avisa a las partes de las resoluciones. Se verifican las reglas vigentes en la fuente oficial.
-- **0490 · Demanda y requisitos** — Explica qué debe contener la demanda y cómo se presenta. Se revisa una demanda FICTICIA.
-- **0491 · Emplazamiento y contestación de la demanda** — Explica cómo se notifica la demanda al demandado y cómo responde. Se muestran los efectos de no contestar.
-- **0492 · Excepciones dilatorias y perentorias** — Distingue estas defensas por su objeto y por el momento en que se plantean. Se ven ejemplos FICTICIOS.
-- **0493 · Incidentes, nulidad procesal y abandono del procedimiento** — Presenta cómo se resuelven cuestiones accesorias, se declaran nulidades y se termina un proceso por inactividad. Se verifican las reglas en la fuente oficial.
-- **0494 · Réplica, dúplica y conciliación** — Explica los escritos que siguen a la contestación y cómo se intenta un acuerdo en el juicio. Sirve para ver las etapas siguientes.
-- **0495 · Prueba: carga y medios de prueba** — Explica quién debe probar qué y con qué medios se puede probar. Se verifica la regulación vigente en la fuente oficial.
-- **0496 · Prueba instrumental, testimonial y confesional** — Presenta estos tres medios de prueba y cómo se practican. Se ven ejemplos FICTICIOS.
-- **0497 · Presunciones, inspección personal e informe de peritos** — Presenta estos otros medios y cómo se valoran. Se verifican las reglas en la fuente oficial.
-- **0498 · Apreciación de la prueba** — Explica cómo el juez evalúa la prueba y qué sistemas existen. Sirve para ver cómo se estructura un argumento sobre los hechos.
-- **0499 · Medidas prejudiciales y cautelares** — Presenta medidas para asegurar un derecho antes o durante el juicio. Se explican sus requisitos y su control.
-- **0500 · La sentencia: requisitos y clases** — Explica el contenido de la sentencia y las formas en que puede terminar el juicio. Se revisa una sentencia FICTICIA.
-- **0501 · Cosa juzgada y costas** — Explica cuándo una sentencia ya no puede discutirse y quién paga los gastos. Se verifican las reglas en la fuente oficial.
-- **0502 · Implicancias y recusaciones de los jueces** — Presenta las causas por las que un juez no puede conocer un caso y cómo se piden. Se ven ejemplos FICTICIOS.
-- **0503 · Acumulación de autos y de acciones** — Explica cómo reunir varios procesos o varias demandas para resolverlos juntos. Se ilustra con casos FICTICIOS.
-- **0504 · Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba** — Enseña cómo se preparan y se desarrollan estas actuaciones. Se practica con un caso FICTICIO.
-- **0505 · Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba** — Explica cómo se llevan estas actuaciones y qué consecuencias tienen. Se verifican las reglas en la fuente oficial.
-- **0506 · Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos** — Presenta cómo se practican estas diligencias y qué efectos pueden tener. Se ven ejemplos FICTICIOS.
-- **0507 · Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución** — Explica estas actuaciones previas al juicio y qué se exige para pedirlas. Se verifican los requisitos en la fuente oficial.
-- **0508 · Reforma procesal civil y su efecto en las audiencias: estado de la reforma** — Explica el estado de la reforma de la justicia civil y cómo podría cambiar el proceso. Se verifica el estado actual en las fuentes oficiales.
-- **0509 · Lagunas procesales y supletoriedad entre procedimientos** — Explica qué se hace cuando el procedimiento no regula un asunto y qué normas se aplican por supletoriedad. Sirve para razonar con fundamento.
-- **0510 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0511 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0512 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0481"></a>
+- **0481 · Jurisdicción: concepto, características y límites** — Explica qué es la facultad de resolver conflictos y sus límites. Sirve para distinguir el rol del juez del de otras autoridades.  
+  <sub>[← 0480](modulo-25.md#clase-0480) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0482 →](#clase-0482)</sub>
+<a id="clase-0482"></a>
+- **0482 · Acción, pretensión y proceso** — Distingue el derecho a pedir justicia, lo que se pide y el procedimiento. Se ilustra con una demanda FICTICIA.  
+  <sub>[← 0481](#clase-0481) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0483 →](#clase-0483)</sub>
+<a id="clase-0483"></a>
+- **0483 · Organización de los tribunales civiles** — Presenta los tribunales que conocen asuntos civiles y cómo se relacionan entre sí; su estructura se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0482](#clase-0482) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0484 →](#clase-0484)</sub>
+<a id="clase-0484"></a>
+- **0484 · Competencia absoluta y relativa** — Explica cómo se determina qué tribunal debe conocer un caso, por materia y cuantía (absoluta) y por territorio (relativa); los criterios se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0483](#clase-0483) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0485 →](#clase-0485)</sub>
+<a id="clase-0485"></a>
+- **0485 · Prórroga de competencia e incompetencia** — Explica cuándo las partes pueden acordar el tribunal y qué ocurre si uno no es competente.  
+  <sub>[← 0484](#clase-0484) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0486 →](#clase-0486)</sub>
+<a id="clase-0486"></a>
+- **0486 · Las partes y el patrocinio** — Presenta quiénes intervienen en el proceso y por qué se exige un abogado patrocinante; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0485](#clase-0485) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0487 →](#clase-0487)</sub>
+<a id="clase-0487"></a>
+- **0487 · Capacidad procesal y representación en juicio** — Explica quién puede actuar en juicio por sí y quién necesita representante, y cómo se acredita la representación, con ejemplos FICTICIOS.  
+  <sub>[← 0486](#clase-0486) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0488 →](#clase-0488)</sub>
+<a id="clase-0488"></a>
+- **0488 · Principios formativos del procedimiento** — Presenta los principios que ordenan el procedimiento y qué consecuencias tienen. Sirve para interpretar las reglas procesales.  
+  <sub>[← 0487](#clase-0487) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0489 →](#clase-0489)</sub>
+<a id="clase-0489"></a>
+- **0489 · Actos procesales, plazos y notificaciones** — Explica cómo se cuentan los plazos y cómo se avisa a las partes de las resoluciones.  
+  <sub>[← 0488](#clase-0488) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0490 →](#clase-0490)</sub>
+<a id="clase-0490"></a>
+- **0490 · Demanda y requisitos** — Explica qué debe contener la demanda y cómo se presenta. Se revisa una demanda FICTICIA.  
+  <sub>[← 0489](#clase-0489) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0491 →](#clase-0491)</sub>
+<a id="clase-0491"></a>
+- **0491 · Emplazamiento y contestación de la demanda** — Explica cómo se notifica la demanda al demandado y cómo responde. Se muestran los efectos de no contestar.  
+  <sub>[← 0490](#clase-0490) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0492 →](#clase-0492)</sub>
+<a id="clase-0492"></a>
+- **0492 · Excepciones dilatorias y perentorias** — Distingue estas defensas por su objeto y por el momento en que se plantean.  
+  <sub>[← 0491](#clase-0491) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0493 →](#clase-0493)</sub>
+<a id="clase-0493"></a>
+- **0493 · Incidentes, nulidad procesal y abandono del procedimiento** — Presenta cómo se resuelven cuestiones accesorias, se declaran nulidades y se termina un proceso por inactividad.  
+  <sub>[← 0492](#clase-0492) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0494 →](#clase-0494)</sub>
+<a id="clase-0494"></a>
+- **0494 · Réplica, dúplica y conciliación** — Explica los escritos que siguen a la contestación y cómo se intenta un acuerdo en el juicio. Sirve para ver las etapas siguientes.  
+  <sub>[← 0493](#clase-0493) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0495 →](#clase-0495)</sub>
+<a id="clase-0495"></a>
+- **0495 · Prueba: carga y medios de prueba** — Explica quién debe probar qué (carga de la prueba) y cuáles son los medios de prueba que admite la ley; la regulación vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0494](#clase-0494) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0496 →](#clase-0496)</sub>
+<a id="clase-0496"></a>
+- **0496 · Prueba instrumental, testimonial y confesional** — Presenta estos tres medios de prueba, cómo se ofrecen y cómo se practican, con ejemplos FICTICIOS.  
+  <sub>[← 0495](#clase-0495) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0497 →](#clase-0497)</sub>
+<a id="clase-0497"></a>
+- **0497 · Presunciones, inspección personal e informe de peritos** — Presenta las presunciones, la inspección del tribunal y el informe de peritos, y cómo se valoran como medios de prueba.  
+  <sub>[← 0496](#clase-0496) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0498 →](#clase-0498)</sub>
+<a id="clase-0498"></a>
+- **0498 · Apreciación de la prueba** — Explica cómo el juez evalúa la prueba y qué sistemas existen. Sirve para ver cómo se estructura un argumento sobre los hechos.  
+  <sub>[← 0497](#clase-0497) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0499 →](#clase-0499)</sub>
+<a id="clase-0499"></a>
+- **0499 · Medidas prejudiciales y cautelares** — Presenta medidas para asegurar un derecho antes o durante el juicio. Se explican sus requisitos y su control.  
+  <sub>[← 0498](#clase-0498) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0500 →](#clase-0500)</sub>
+<a id="clase-0500"></a>
+- **0500 · La sentencia: requisitos y clases** — Explica el contenido de la sentencia y las formas en que puede terminar el juicio. Se revisa una sentencia FICTICIA.  
+  <sub>[← 0499](#clase-0499) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0501 →](#clase-0501)</sub>
+<a id="clase-0501"></a>
+- **0501 · Cosa juzgada y costas** — Explica cuándo una sentencia ya no puede discutirse y quién paga los gastos.  
+  <sub>[← 0500](#clase-0500) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0502 →](#clase-0502)</sub>
+<a id="clase-0502"></a>
+- **0502 · Implicancias y recusaciones de los jueces** — Presenta las causas por las que un juez no puede conocer un caso y cómo se piden.  
+  <sub>[← 0501](#clase-0501) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0503 →](#clase-0503)</sub>
+<a id="clase-0503"></a>
+- **0503 · Acumulación de autos y de acciones** — Explica cómo reunir varios procesos o varias demandas para resolverlos juntos.  
+  <sub>[← 0502](#clase-0502) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0504 →](#clase-0504)</sub>
+<a id="clase-0504"></a>
+- **0504 · Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba** — Enseña a preparar y conducir los comparendos en que se intenta la conciliación y se rinde la prueba, con un caso FICTICIO.  
+  <sub>[← 0503](#clase-0503) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0505 →](#clase-0505)</sub>
+<a id="clase-0505"></a>
+- **0505 · Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba** — Compara cómo se ordenan las actuaciones según la etapa (contestación, conciliación y prueba) y qué consecuencias puede tener no comparecer o no probar a tiempo; las reglas exactas se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0504](#clase-0504) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0506 →](#clase-0506)</sub>
+<a id="clase-0506"></a>
+- **0506 · Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos** — Presenta cómo se practican la absolución de posiciones, la declaración de testigos y la exhibición de documentos, y qué efectos pueden tener, con ejemplos FICTICIOS.  
+  <sub>[← 0505](#clase-0505) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0507 →](#clase-0507)</sub>
+<a id="clase-0507"></a>
+- **0507 · Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución** — Explica las actuaciones que se piden antes del juicio, como solicitar una diligencia, citar a la contraparte y rendir caución; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0506](#clase-0506) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0508 →](#clase-0508)</sub>
+<a id="clase-0508"></a>
+- **0508 · Reforma procesal civil y su efecto en las audiencias: estado de la reforma** — Explica el estado de la reforma de la justicia civil y cómo podría cambiar el proceso.  
+  <sub>[← 0507](#clase-0507) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0509 →](#clase-0509)</sub>
+<a id="clase-0509"></a>
+- **0509 · Lagunas procesales y supletoriedad entre procedimientos** — Explica qué se hace cuando el procedimiento no regula un asunto y qué normas se aplican por supletoriedad. Sirve para razonar con fundamento.  
+  <sub>[← 0508](#clase-0508) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0510 →](#clase-0510)</sub>
+<a id="clase-0510"></a>
+- **0510 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0509](#clase-0509) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0511 →](#clase-0511)</sub>
+<a id="clase-0511"></a>
+- **0511 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0510](#clase-0510) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0512 →](#clase-0512)</sub>
+<a id="clase-0512"></a>
+- **0512 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0511](#clase-0511) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0513 →](modulo-27.md#clase-0513)</sub>
 
 ## 💡 Conceptos clave
 
@@ -111,7 +175,7 @@ Es el efecto de una sentencia firme que impide volver a discutir lo mismo entre 
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que el juicio comienza con la audiencia | Empieza con la demanda y la notificación; antes hay requisitos previos. |
+| Creer que el juicio civil comienza con una audiencia | En el procedimiento civil que se estudia aquí se inicia con la demanda escrita y su notificación; antes hay requisitos previos. Si la reforma procesal cambia esto, se verifica en la fuente oficial. |
 | Contar mal los plazos | Hay reglas de cómputo; se verifican en fuente oficial. |
 | Pensar que toda prueba vale igual | Hay medios de prueba con reglas de admisión y valoración. |
 | Ignorar las medidas cautelares | Pueden ser decisivas para asegurar el resultado del juicio. |
@@ -144,7 +208,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Consulta y tramitación de causas civiles. |
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas procesales con texto actualizado. |
 | [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de cambios procesales. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre justicia civil y acceso a la justicia. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Acceso a la justicia y políticas del sector justicia; el estado de la reforma procesal civil se verifica en la fuente oficial. |
 
 ## 🔗 Dónde encaja
 

@@ -1,5 +1,5 @@
 {
- "de_que_trata": "Este módulo completa el recorrido del proceso civil con los procedimientos que no siguen el juicio ordinario, las vías para revisar una sentencia y la ejecución forzada. Empieza con el procedimiento sumario y otros procedimientos especiales (incluidos los juzgados de policía local), con los juicios de partición y con asuntos no contenciosos.\n\nLuego se estudian los recursos: apelación, casación en la forma y en el fondo, recurso de hecho y revisión, con sus requisitos, plazos y efectos. Una parte importante se dedica al juicio ejecutivo: título ejecutivo, requerimiento, embargo, excepciones del ejecutado y cumplimiento incidental de la sentencia. Se ve cómo se realizan los bienes embargados, el remate judicial, la tasación y el cobro de costas.\n\nEl módulo enseña qué hacer cuando el deudor no paga y cuál es el camino judicial para exigirlo, y también cómo el deudor puede defenderse. Le sirve a quien asesora acreedores o deudores y a quien litiga en el área civil. Todos los casos son FICTICIOS.",
+ "de_que_trata": "Este módulo completa el recorrido del proceso civil con los procedimientos que no siguen el juicio ordinario, las vías para revisar una sentencia y la ejecución forzada. Empieza con el procedimiento sumario y otros procedimientos especiales (incluidos los juzgados de policía local), con los juicios de partición y con asuntos no contenciosos.\n\nLuego se estudian los recursos: apelación, casación en la forma y en el fondo, recurso de hecho y revisión, con sus requisitos, plazos y efectos. Una parte importante se dedica al juicio ejecutivo: título ejecutivo, requerimiento, embargo, excepciones del ejecutado y cumplimiento incidental de la sentencia. Se ve cómo se realizan los bienes embargados, el remate judicial, la tasación y el cobro de costas.\n\nEl módulo enseña qué hacer cuando el deudor no paga y cuál es el camino judicial para exigirlo, y también cómo el deudor puede defenderse. Le sirve a quien quiere comprender cómo se cobra una deuda y cómo se defiende quien es ejecutado, y a quien estudia el proceso civil. Todos los casos son FICTICIOS.",
  "por_que_aqui": "Continúa directamente a Procesal civil: teoría general y juicio ordinario, de donde toma plazos, notificaciones, prueba y cosa juzgada. Sin eso, la ejecución parece un conjunto de trámites sueltos.\n\nTambién se apoya en Obligaciones, porque el juicio ejecutivo parte de un crédito; en Derechos reales, por el embargo y la realización de bienes; y habilita a Medios alternativos y a las materias de insolvencia y de práctica profesional. Es el cierre del bloque procesal civil y el paso previo a las materias de insolvencia y de práctica.",
  "antes_de_empezar": "Conviene dominar antes los conceptos de demanda, notificación y prueba. En este módulo los plazos son críticos, y errar uno puede tener consecuencias graves; se verifican siempre en la fuente oficial vigente.\n\nPiensa el módulo como una pregunta práctica: «si alguien no paga lo que debe, ¿qué hago y en qué orden?». Tendrás que mantener una mirada doble: la del acreedor y la del deudor, porque cada trámite tiene su defensa. Los ejemplos son FICTICIOS.",
  "conceptos_clave": [
@@ -76,13 +76,8 @@
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Tesorería General de la República",
-   "descripcion": "Información sobre cobros y gestión de fondos públicos, útil como contraste.",
-   "url": "https://www.tgr.cl"
-  },
-  {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Información institucional sobre justicia civil.",
+   "descripcion": "Políticas del sector justicia; las reglas de ejecución se consultan en Ley Chile.",
    "url": "https://www.minjusticia.gob.cl"
   }
  ]

@@ -1,6 +1,6 @@
 {
  "de_que_trata": "Un proceso penal funciona porque varias personas e instituciones hacen su parte. Este módulo las estudia una por una. Comienza con el Ministerio Público: cómo está organizado, qué significa su autonomía, qué es el principio de objetividad y por qué la fiscalía debe investigar también lo que favorece a la persona imputada. Sigue con la política de persecución penal, que explica cómo se priorizan casos cuando los recursos son limitados.\n\nLuego pasa a la defensa. Explica la Defensoría Penal Pública, la defensa técnica, el derecho a ser asistido por un abogado desde el primer momento y los deberes de quien defiende en forma privada, entre ellos la lealtad con su cliente y la honestidad con el tribunal.\n\nLa tercera parte se dedica a la víctima y al querellante: sus derechos, las unidades que las atienden, las medidas de protección para víctimas y testigos y la reparación, incluida la acción civil. Se incluye la entrevista investigativa videograbada y la declaración de niños, niñas y adolescentes, que exige cuidados particulares.\n\nEl módulo termina con responsabilidad: control disciplinario, filtraciones, trato con la prensa y obligación de denunciar de los funcionarios públicos. Todo se explica con casos FICTICIOS, para que cada rol se entienda desde sus deberes y no solo desde sus poderes.",
- "por_que_aqui": "Este módulo viene después de Proceso penal: etapas y garantías porque aquel presenta a los sujetos de forma breve y este los desarrolla. Si no se conocen las etapas, los roles parecen una lista de cargos; con las etapas claras, se ve que cada interviniente actúa en momentos precisos.\n\nTambién se apoya en Litigación penal y juicio oral: allí se aprende a intervenir en audiencias y aquí a entender desde qué función se interviene y con qué límites. Es el puente hacia Policías e investigación criminal, donde se analiza la relación entre fiscal y policía, y hacia Psicología jurídica, victimología y criminología, que profundiza la experiencia de la víctima.\n\nEn la ruta de quien trabaja en fiscalía, defensa o atención a víctimas, es el módulo que fija los deberes éticos que acompañan toda la práctica posterior.",
+ "por_que_aqui": "Este módulo viene después de Proceso penal: etapas y garantías porque aquel presenta a los sujetos de forma breve y este los desarrolla. Si no se conocen las etapas, los roles parecen una lista de cargos; con las etapas claras, se ve que cada interviniente actúa en momentos precisos.\n\nSe complementa con Litigación penal y juicio oral: allí se aprende a intervenir en audiencias y aquí a entender desde qué función se interviene y con qué límites. Se vincula con Policías e investigación criminal, donde se analiza la relación entre fiscal y policía, y con Psicología jurídica, victimología y criminología, que ofrece otra mirada sobre la experiencia de la víctima.\n\nSu aporte propio es la ética de cada rol: quien termina el módulo sabe qué le está prohibido a un fiscal, a un defensor y a un querellante aunque la estrategia lo tiente, y qué deberes de reserva y de denuncia pesan sobre ellos.",
  "antes_de_empezar": "Se recomienda tener clara la estructura del proceso penal y la diferencia entre investigación, etapa intermedia y juicio. No se necesitan conocimientos de psicología para las clases sobre niños, niñas y adolescentes: se enseña el marco jurídico y los cuidados, no técnicas clínicas.\n\nUn buen hábito es estudiar cada rol con tres preguntas: qué puede hacer, qué debe hacer y qué no puede hacer. Anótalas para cada interviniente en un cuadro. Y al leer sobre prensa y filtraciones, recuerda que los límites éticos se verifican en las normas y códigos vigentes de cada institución.",
  "conceptos_clave": [
   {
@@ -42,8 +42,8 @@
    "correccion": "Se aplican reglas especiales para evitar la victimización secundaria; se estudian en la clase correspondiente."
   },
   {
-   "error": "Dar por cierto el contenido de un deber ético sin ir a la fuente.",
-   "correccion": "Los deberes se verifican en las normas y códigos vigentes; el módulo enseña a ubicarlos."
+   "error": "Citar un deber ético de fiscales o defensores como si fuera el mismo para todos los roles",
+   "correccion": "Cada interviniente tiene deberes distintos (objetividad, lealtad, reserva); se ubican en las normas y códigos vigentes de cada institución al desarrollar la clase."
   },
   {
    "error": "Olvidar que los funcionarios públicos pueden tener obligación de denunciar.",
@@ -59,11 +59,11 @@
   "Podrás reconocer los límites éticos al hablar con la prensa y los mecanismos de control disciplinario.",
   "Podrás ubicar el deber de denuncia de funcionarios públicos y sus excepciones."
  ],
- "como_estudiar": "Sigue el orden: fiscalía, defensa, víctima y querellante, y por último responsabilidad. Para cada rol arma una ficha con tres columnas: facultades, deberes y límites. Contrasta las fichas al terminar el módulo para ver dónde se cruzan los roles, por ejemplo entre fiscal y víctima, o entre defensor y cliente.\n\nEl laboratorio adversarial invita a revisar errores y sesgos, incluidos los de una IA que resume derechos de forma incompleta. Después resuelve la evaluación aplicada con un caso FICTICIO en que varios intervinientes actúan a la vez y cierra con la integración. Marca como pendiente cualquier regla que debas verificar en la fuente oficial.",
+ "como_estudiar": "Sigue el orden: fiscalía, defensa, víctima y querellante, y por último responsabilidad. Para cada rol arma una ficha con tres columnas: facultades, deberes y límites. Contrasta las fichas al terminar el módulo para ver dónde se cruzan los roles, por ejemplo entre fiscal y víctima, o entre defensor y cliente.\n\nEn el laboratorio adversarial revisa un caso FICTICIO donde varios intervinientes actúan a la vez y detecta quién se excede de su rol: un fiscal que filtra a la prensa, un defensor que oculta una prueba falsa, una víctima que cree que debe querellarse para ser protegida. Si una IA te resume derechos de la víctima, comprueba que no omita la diferencia con el querellante. Cierra con la evaluación aplicada y la integración, y marca como pendiente toda regla que debas verificar en la fuente oficial.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Código Procesal Penal y normas orgánicas del Ministerio Público y la Defensoría, con texto vigente y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "descripcion": "Resoluciones que muestran cómo los tribunales resuelven querellas, protección de víctimas y deberes de los intervinientes.",
    "url": "https://www.pjud.cl"
   }
  ]

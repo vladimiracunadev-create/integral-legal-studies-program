@@ -18,7 +18,7 @@
 
 **Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 0283–0301 · Jurisdicción principal: Chile
 
-[← Módulo 16](modulo-16.md) · [Módulo 18 →](modulo-18.md)
+[← Módulo 16](modulo-16.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 18 →](modulo-18.md)
 
 ## 🎯 Objetivo
 
@@ -26,9 +26,9 @@ Comprender la persona natural y jurídica y la clasificación de los bienes en e
 
 ## 📖 De qué trata
 
-Este módulo presenta los dos puntos de partida del derecho privado: quién puede tener derechos y sobre qué cosas. Explica el Código Civil, el comienzo y fin de la persona natural, sus atributos (nombre, estado civil, domicilio, nacionalidad), la capacidad y las incapacidades, las personas jurídicas y la clasificación de los bienes, incluido el patrimonio. Termina con los derechos de la personalidad. Sirve de base para todos los módulos siguientes.
+Entrega el vocabulario básico del Derecho civil: quién es persona, qué capacidad tiene y qué cosas son bienes. Es el punto de partida para todos los módulos civiles siguientes. Los ejemplos son FICTICIOS y la regulación vigente se verifica en la fuente oficial.
 
-Este módulo abre el Derecho civil con dos preguntas básicas: quién es sujeto de derechos y qué cosas pueden ser objeto de ellos. Parte con el Código Civil chileno, su estructura y su espíritu, y con el comienzo de la existencia de la persona natural, desde la concepción hasta la muerte, incluyendo las reglas especiales sobre las personas por nacer.
+Este módulo abre el Derecho civil con dos preguntas básicas: quién es sujeto de derechos y qué cosas pueden ser objeto de ellos. Parte con el Código Civil chileno, su estructura y su espíritu, y con el comienzo de la existencia de la persona natural, desde el nacimiento (existencia legal) hasta la muerte, con las reglas de protección de quien está por nacer.
 
 Después recorre los atributos de la personalidad: nombre, domicilio, estado civil, nacionalidad, capacidad y patrimonio, y la distinción entre capacidad de goce y de ejercicio, con sus incapacidades absolutas y relativas. Una sección se dedica a las personas jurídicas, en particular corporaciones y fundaciones y su régimen de constitución y funcionamiento.
 
@@ -52,25 +52,63 @@ Haz el hábito de separar tres cosas que se confunden: la persona (quién), el b
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0283 · El Código Civil chileno: estructura y principios** — Presenta cómo está organizado el Código Civil y qué ideas lo inspiran. Sirve para ubicar rápidamente dónde buscar cada materia.
-- **0284 · Concepto de persona y personalidad jurídica** — Explica qué es una persona para el Derecho y qué significa tener personalidad jurídica. Se contrasta con ejemplos FICTICIOS de personas naturales y jurídicas.
-- **0285 · Comienzo de la existencia de la persona natural** — Explica desde cuándo se considera que una persona existe y qué efectos tiene ese momento. Los detalles se verifican en la fuente oficial al desarrollar la clase.
-- **0286 · Fin de la existencia: muerte natural y muerte presunta** — Distingue la muerte natural de la presunta y explica sus consecuencias. Sirve para entender cuándo se abre una sucesión.
-- **0287 · Atributos de la personalidad: nombre y estado civil** — Explica qué es el nombre y el estado civil y por qué sirven para identificar a una persona. Se muestran ejemplos FICTICIOS.
-- **0288 · Cambio de nombre y rectificación de partidas del Registro Civil** — Enseña cómo se solicita un cambio de nombre o una corrección de una inscripción. Los requisitos y las vías se verifican en la fuente oficial.
-- **0289 · Atributos de la personalidad: domicilio y nacionalidad** — Explica qué es el domicilio y qué es la nacionalidad y para qué sirven jurídicamente. Se verifican las reglas en la fuente oficial.
-- **0290 · Capacidad de goce y capacidad de ejercicio** — Distingue tener un derecho de poder ejercerlo por sí mismo. Sirve para comprender quién puede contratar por sí y quién necesita representante.
-- **0291 · Incapacidades absolutas y relativas** — Explica quiénes no pueden obrar solos o necesitan autorización y cuáles son las consecuencias. Se usan ejemplos FICTICIOS.
-- **0292 · Personas jurídicas: concepto, clases y constitución** — Presenta qué son las personas jurídicas, cómo se clasifican y cómo se constituyen. Sirve para distinguir una empresa de un socio.
-- **0293 · Corporaciones y fundaciones** — Explica estas dos figuras de personas jurídicas sin fines de lucro y sus diferencias. Sirve como base para el bloque de organizaciones.
-- **0294 · Concepto y clasificación de los bienes** — Explica cómo se clasifican las cosas y por qué la clasificación importa para su régimen. Sirve de base para propiedad y contratos.
-- **0295 · Bienes corporales e incorporales, muebles e inmuebles** — Distingue las cosas que se pueden tocar de las que no, y las que se mueven de las que no. Se muestran las consecuencias prácticas con ejemplos FICTICIOS.
-- **0296 · Bienes nacionales de uso público y bienes fiscales** — Explica qué cosas son de uso de todos y cuáles pertenecen al Estado. Sirve para saber qué se puede adquirir y qué no.
-- **0297 · El patrimonio y sus características** — Presenta el patrimonio como conjunto de derechos y obligaciones de una persona y sus rasgos. Sirve para entender cómo responde una persona por sus deudas.
-- **0298 · Derechos de la personalidad: honor, imagen e intimidad** — Presenta los derechos que protegen la dignidad y la vida privada y cómo se reclaman. Se estudia con ejemplos FICTICIOS y se verifica la regulación en la fuente oficial.
-- **0299 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0300 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0301 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0283"></a>
+- **0283 · El Código Civil chileno: estructura y principios** — Presenta cómo está organizado el Código Civil y qué ideas lo inspiran. Sirve para ubicar rápidamente dónde buscar cada materia.  
+  <sub>[← 0282](modulo-16.md#clase-0282) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0284 →](#clase-0284)</sub>
+<a id="clase-0284"></a>
+- **0284 · Concepto de persona y personalidad jurídica** — Explica qué es una persona para el Derecho y qué significa tener personalidad jurídica. Se contrasta con ejemplos FICTICIOS de personas naturales y jurídicas.  
+  <sub>[← 0283](#clase-0283) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0285 →](#clase-0285)</sub>
+<a id="clase-0285"></a>
+- **0285 · Comienzo de la existencia de la persona natural** — Explica desde cuándo se considera que una persona existe y qué efectos tiene ese momento. Los detalles se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0284](#clase-0284) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0286 →](#clase-0286)</sub>
+<a id="clase-0286"></a>
+- **0286 · Fin de la existencia: muerte natural y muerte presunta** — Distingue la muerte natural de la presunta y explica sus consecuencias. Sirve para entender cuándo se abre una sucesión.  
+  <sub>[← 0285](#clase-0285) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0287 →](#clase-0287)</sub>
+<a id="clase-0287"></a>
+- **0287 · Atributos de la personalidad: nombre y estado civil** — Explica qué es el nombre y el estado civil y por qué sirven para identificar a una persona.  
+  <sub>[← 0286](#clase-0286) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0288 →](#clase-0288)</sub>
+<a id="clase-0288"></a>
+- **0288 · Cambio de nombre y rectificación de partidas del Registro Civil** — Enseña cómo se solicita un cambio de nombre o una corrección de una inscripción. Los requisitos y las vías se verifican en la fuente oficial.  
+  <sub>[← 0287](#clase-0287) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0289 →](#clase-0289)</sub>
+<a id="clase-0289"></a>
+- **0289 · Atributos de la personalidad: domicilio y nacionalidad** — Explica qué es el domicilio y qué es la nacionalidad y para qué sirven jurídicamente.  
+  <sub>[← 0288](#clase-0288) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0290 →](#clase-0290)</sub>
+<a id="clase-0290"></a>
+- **0290 · Capacidad de goce y capacidad de ejercicio** — Distingue tener un derecho de poder ejercerlo por sí mismo. Sirve para comprender quién puede contratar por sí y quién necesita representante.  
+  <sub>[← 0289](#clase-0289) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0291 →](#clase-0291)</sub>
+<a id="clase-0291"></a>
+- **0291 · Incapacidades absolutas y relativas** — Explica quiénes no pueden obrar solos o necesitan autorización y cuáles son las consecuencias.  
+  <sub>[← 0290](#clase-0290) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0292 →](#clase-0292)</sub>
+<a id="clase-0292"></a>
+- **0292 · Personas jurídicas: concepto, clases y constitución** — Presenta qué son las personas jurídicas, cómo se clasifican y cómo se constituyen. Sirve para distinguir una empresa de un socio.  
+  <sub>[← 0291](#clase-0291) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0293 →](#clase-0293)</sub>
+<a id="clase-0293"></a>
+- **0293 · Corporaciones y fundaciones** — Explica estas dos figuras de personas jurídicas sin fines de lucro y sus diferencias. Prepara el estudio de fundaciones, corporaciones y organizaciones sin fines de lucro del módulo sobre ese tema, en el Bloque I.  
+  <sub>[← 0292](#clase-0292) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0294 →](#clase-0294)</sub>
+<a id="clase-0294"></a>
+- **0294 · Concepto y clasificación de los bienes** — Explica cómo se clasifican las cosas y por qué la clasificación importa para su régimen. Sirve de base para propiedad y contratos.  
+  <sub>[← 0293](#clase-0293) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0295 →](#clase-0295)</sub>
+<a id="clase-0295"></a>
+- **0295 · Bienes corporales e incorporales, muebles e inmuebles** — Distingue las cosas que se pueden tocar de las que no, y las que se mueven de las que no.  
+  <sub>[← 0294](#clase-0294) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0296 →](#clase-0296)</sub>
+<a id="clase-0296"></a>
+- **0296 · Bienes nacionales de uso público y bienes fiscales** — Explica qué cosas son de uso de todos y cuáles pertenecen al Estado. Sirve para saber qué se puede adquirir y qué no.  
+  <sub>[← 0295](#clase-0295) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0297 →](#clase-0297)</sub>
+<a id="clase-0297"></a>
+- **0297 · El patrimonio y sus características** — Presenta el patrimonio como conjunto de derechos y obligaciones de una persona y sus rasgos. Sirve para entender cómo responde una persona por sus deudas.  
+  <sub>[← 0296](#clase-0296) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0298 →](#clase-0298)</sub>
+<a id="clase-0298"></a>
+- **0298 · Derechos de la personalidad: honor, imagen e intimidad** — Presenta los derechos que protegen la dignidad y la vida privada y cómo se reclaman.  
+  <sub>[← 0297](#clase-0297) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0299 →](#clase-0299)</sub>
+<a id="clase-0299"></a>
+- **0299 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0298](#clase-0298) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0300 →](#clase-0300)</sub>
+<a id="clase-0300"></a>
+- **0300 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0299](#clase-0299) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0301 →](#clase-0301)</sub>
+<a id="clase-0301"></a>
+- **0301 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0300](#clase-0300) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [0302 →](modulo-18.md#clase-0302)</sub>
 
 ## 💡 Conceptos clave
 
@@ -129,7 +167,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y normas conexas con texto actualizado. |
 | [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registro de estado civil e inscripción de personas. |
 | [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre personas jurídicas sin fines de lucro. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Aplicación judicial de las reglas civiles. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles y sentencias sobre personas, capacidad y bienes. |
 | [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas civiles. |
 
 ## 🔗 Dónde encaja

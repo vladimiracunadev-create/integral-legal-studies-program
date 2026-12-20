@@ -18,7 +18,7 @@
 
 **Bloque A · Fundamentos y método** · 24 clases (21 de contenido y 3 de cierre) · Clases 0001–0024 · Jurisdicción principal: Chile
 
-  [Módulo 02 →](modulo-02.md)
+⛔ primer módulo · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 02 →](modulo-02.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ comprender qué es el Derecho, cómo se organiza el ordenamiento chileno y cómo
 
 ## 📖 De qué trata
 
-Este módulo presenta el Derecho como sistema de reglas: qué es, para qué sirve y en qué se distingue de la moral, la religión y los usos sociales. Recorre las ramas del Derecho, las fuentes formales (Constitución, ley, reglamento, costumbre, jurisprudencia y doctrina) y la jerarquía entre ellas. Después enseña a descomponer una norma, a interpretarla y a aplicarla en el tiempo y en el espacio, y termina con el problema de los vacíos legales. Sirve como mapa general antes de entrar en cualquier materia.
+Primer mapa del programa: qué es el Derecho, de dónde salen sus reglas, cuáles pesan más cuando chocan y cómo se leen, se aplican y se completan cuando falta una. Con este módulo ya puedes ubicar cualquier materia posterior dentro del sistema.
 
 Este módulo es la puerta de entrada a todo el programa. Antes de estudiar contratos, delitos o procesos, hay que saber qué es una regla jurídica, de dónde sale, quién manda más que quién y cómo se lee. El módulo parte de la pregunta más básica, qué es el Derecho y para qué sirve, y lo distingue de otros órdenes que también guían la conducta, como la moral, la religión y los usos sociales.
 
@@ -54,30 +54,78 @@ Conviene tener a mano un cuaderno o archivo donde anotar, con tus palabras, una 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0001 · Qué es el Derecho y para qué sirve** — Presenta el Derecho como un conjunto de reglas que ordenan la convivencia y resuelven conflictos, con ejemplos FICTICIOS de la vida diaria. Sirve para tener una primera definición con la que trabajar.
-- **0002 · Derecho y otros órdenes normativos: moral, religión y usos sociales** — Compara el Derecho con la moral, la religión y los usos sociales: qué tienen en común, en qué se separan y por qué solo el Derecho cuenta con coacción organizada por el Estado.
-- **0003 · Derecho público y derecho privado: criterios de distinción** — Explica los criterios que se usan para distinguir el derecho público del privado, como el interés protegido o la posición de las partes. Sirve para ubicar cada materia del programa.
-- **0004 · Ramas del Derecho y su ubicación en el ordenamiento chileno** — Recorre las principales ramas del Derecho y muestra dónde se ubica cada una en el ordenamiento chileno, para que el resto del programa tenga un esquema de referencia.
-- **0005 · Panorama del sistema jurídico chileno y su tradición continental** — Describe cómo funciona el sistema jurídico chileno y por qué pertenece a la tradición continental, basada en normas escritas y codificadas, frente a otras tradiciones.
-- **0006 · Fuentes formales del Derecho: concepto y clasificación** — Define qué es una fuente formal del Derecho y enseña a clasificarlas. Es la base para saber dónde buscar una regla y cuánto pesa cuando hay varias.
-- **0007 · La Constitución, la ley, el reglamento y el decreto** — Distingue la Constitución, la ley, el reglamento y el decreto: quién los dicta, para qué sirven y cómo se diferencian en alcance. Enseña a no confundirlos al leer o citar.
-- **0008 · Jerarquía normativa y control de la supremacía constitucional** — Explica por qué unas normas valen más que otras y cómo se protege la supremacía de la Constitución. Enseña a ordenar normas en una pirámide y a ver qué pasa si chocan.
-- **0009 · La costumbre, la jurisprudencia y la doctrina como fuentes** — Estudia el papel de la costumbre, la jurisprudencia y la doctrina: cuándo pueden tener efectos jurídicos y cuándo solo orientan. Enseña a no sobrevalorarlas ni ignorarlas.
-- **0010 · La norma jurídica: estructura, supuesto de hecho y consecuencia** — Enseña a descomponer una norma en su supuesto de hecho y su consecuencia, con ejemplos FICTICIOS. Es la herramienta básica para aplicar cualquier regla a un caso.
-- **0011 · Clasificación de las normas: imperativas, prohibitivas, permisivas y supletorias** — Clasifica las normas según su fuerza: las que mandan, las que prohíben, las que permiten y las que operan si las partes nada dicen. Sirve para saber cuándo se puede pactar otra cosa.
-- **0012 · Validez, vigencia y eficacia de la norma** — Distingue tres ideas que suelen confundirse: que una norma sea válida, que esté vigente y que se cumpla en la práctica. Enseña a revisarlas por separado.
-- **0013 · Interpretación de la ley: elementos gramatical, lógico, histórico y sistemático** — Presenta los cuatro elementos clásicos de interpretación de la ley y cómo se combinan ante un texto dudoso. Es una de las destrezas más usadas en todo el programa.
-- **0014 · Aplicación de la ley en el tiempo: irretroactividad y derechos adquiridos** — Explica cómo se aplica la ley a hechos pasados y futuros, y qué significan la irretroactividad y los derechos adquiridos. Sirve para saber qué ley rige una situación antigua.
-- **0015 · Aplicación de la ley en el espacio: territorialidad y extraterritorialidad** — Explica qué leyes rigen dentro del territorio y cuándo una norma puede alcanzar hechos ocurridos fuera. Es base para los temas con elementos extranjeros.
-- **0016 · Integración del Derecho: lagunas, analogía y principios generales** — Enseña qué hacer cuando la ley no regula un caso: analogía, principios generales y otros recursos de integración. Sirve para razonar ante vacíos sin inventar normas.
-- **0017 · Relación jurídica, sujetos, objeto y derecho subjetivo** — Introduce la relación jurídica y sus elementos: sujetos, objeto y derecho subjetivo. Enseña a describir quién puede exigir qué a quién, con ejemplos FICTICIOS.
-- **0018 · Estado de derecho, legalidad y división de poderes** — Explica el Estado de derecho, el principio de legalidad y la división de poderes. Sirve para entender por qué las autoridades solo pueden actuar dentro de lo que las normas permiten.
-- **0019 · Protocolo práctico ante un vacío legal: pasos y orden de las fuentes** — Ofrece una secuencia ordenada de pasos para actuar ante un vacío legal: comprobar el vacío, revisar las fuentes en orden y justificar la solución elegida.
-- **0020 · Inexcusabilidad: el juez no puede dejar de resolver por falta de ley y cómo lo resuelve** — Explica por qué el juez debe resolver aunque no haya ley que regule el caso y qué recursos puede usar. Se verifica en la fuente oficial el texto exacto de la regla.
-- **0021 · Laguna frente a silencio deliberado del legislador: cómo distinguirlas** — Enseña a distinguir una laguna real de un silencio buscado por el legislador, porque en el segundo no corresponde integrar. Usa ejemplos FICTICIOS y criterios de interpretación.
-- **0022 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0023 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0024 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0001"></a>
+- **0001 · Qué es el Derecho y para qué sirve** — Presenta el Derecho como un conjunto de reglas que ordenan la convivencia y resuelven conflictos, con ejemplos FICTICIOS de la vida diaria. Sirve para tener una primera definición con la que trabajar.  
+  <sub>⛔ primera clase · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0002 →](#clase-0002)</sub>
+<a id="clase-0002"></a>
+- **0002 · Derecho y otros órdenes normativos: moral, religión y usos sociales** — Compara el Derecho con la moral, la religión y los usos sociales: qué tienen en común, en qué se separan y por qué solo el Derecho cuenta con coacción organizada por el Estado.  
+  <sub>[← 0001](#clase-0001) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0003 →](#clase-0003)</sub>
+<a id="clase-0003"></a>
+- **0003 · Derecho público y derecho privado: criterios de distinción** — Explica los criterios que se usan para distinguir el derecho público del privado, como el interés protegido o la posición de las partes. Sirve para ubicar cada materia del programa.  
+  <sub>[← 0002](#clase-0002) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0004 →](#clase-0004)</sub>
+<a id="clase-0004"></a>
+- **0004 · Ramas del Derecho y su ubicación en el ordenamiento chileno** — Recorre las principales ramas del Derecho y muestra dónde se ubica cada una en el ordenamiento chileno, para que el resto del programa tenga un esquema de referencia.  
+  <sub>[← 0003](#clase-0003) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0005 →](#clase-0005)</sub>
+<a id="clase-0005"></a>
+- **0005 · Panorama del sistema jurídico chileno y su tradición continental** — Describe cómo funciona el sistema jurídico chileno y por qué pertenece a la tradición continental, basada en normas escritas y codificadas, frente a otras tradiciones.  
+  <sub>[← 0004](#clase-0004) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0006 →](#clase-0006)</sub>
+<a id="clase-0006"></a>
+- **0006 · Fuentes formales del Derecho: concepto y clasificación** — Define qué es una fuente formal del Derecho y enseña a clasificarlas. Es la base para saber dónde buscar una regla y cuánto pesa cuando hay varias.  
+  <sub>[← 0005](#clase-0005) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0007 →](#clase-0007)</sub>
+<a id="clase-0007"></a>
+- **0007 · La Constitución, la ley, el reglamento y el decreto** — Distingue la Constitución, la ley, el reglamento y el decreto: quién los dicta, para qué sirven y cómo se diferencian en alcance. Enseña a no confundirlos al leer o citar.  
+  <sub>[← 0006](#clase-0006) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0008 →](#clase-0008)</sub>
+<a id="clase-0008"></a>
+- **0008 · Jerarquía normativa y control de la supremacía constitucional** — Explica por qué unas normas valen más que otras y cómo se protege la supremacía de la Constitución. Enseña a ordenar normas en una pirámide y a ver qué pasa si chocan.  
+  <sub>[← 0007](#clase-0007) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0009 →](#clase-0009)</sub>
+<a id="clase-0009"></a>
+- **0009 · La costumbre, la jurisprudencia y la doctrina como fuentes** — Estudia el papel de la costumbre, la jurisprudencia y la doctrina: cuándo pueden tener efectos jurídicos y cuándo solo orientan. Enseña a no sobrevalorarlas ni ignorarlas.  
+  <sub>[← 0008](#clase-0008) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0010 →](#clase-0010)</sub>
+<a id="clase-0010"></a>
+- **0010 · La norma jurídica: estructura, supuesto de hecho y consecuencia** — Enseña a descomponer una norma en su supuesto de hecho y su consecuencia, con ejemplos FICTICIOS. Es la herramienta básica para aplicar cualquier regla a un caso.  
+  <sub>[← 0009](#clase-0009) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0011 →](#clase-0011)</sub>
+<a id="clase-0011"></a>
+- **0011 · Clasificación de las normas: imperativas, prohibitivas, permisivas y supletorias** — Clasifica las normas según su fuerza: las que mandan, las que prohíben, las que permiten y las que operan si las partes nada dicen. Sirve para saber cuándo se puede pactar otra cosa.  
+  <sub>[← 0010](#clase-0010) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0012 →](#clase-0012)</sub>
+<a id="clase-0012"></a>
+- **0012 · Validez, vigencia y eficacia de la norma** — Distingue tres ideas que suelen confundirse: que una norma sea válida, que esté vigente y que se cumpla en la práctica. Enseña a revisarlas por separado.  
+  <sub>[← 0011](#clase-0011) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0013 →](#clase-0013)</sub>
+<a id="clase-0013"></a>
+- **0013 · Interpretación de la ley: elementos gramatical, lógico, histórico y sistemático** — Presenta los cuatro elementos clásicos de interpretación de la ley y cómo se combinan ante un texto dudoso. Es una de las destrezas más usadas en todo el programa.  
+  <sub>[← 0012](#clase-0012) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0014 →](#clase-0014)</sub>
+<a id="clase-0014"></a>
+- **0014 · Aplicación de la ley en el tiempo: irretroactividad y derechos adquiridos** — Explica cómo se aplica la ley a hechos pasados y futuros, y qué significan la irretroactividad y los derechos adquiridos. Sirve para saber qué ley rige una situación antigua.  
+  <sub>[← 0013](#clase-0013) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0015 →](#clase-0015)</sub>
+<a id="clase-0015"></a>
+- **0015 · Aplicación de la ley en el espacio: territorialidad y extraterritorialidad** — Explica qué leyes rigen dentro del territorio y cuándo una norma puede alcanzar hechos ocurridos fuera. Es base para los temas con elementos extranjeros.  
+  <sub>[← 0014](#clase-0014) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0016 →](#clase-0016)</sub>
+<a id="clase-0016"></a>
+- **0016 · Integración del Derecho: lagunas, analogía y principios generales** — Enseña qué hacer cuando la ley no regula un caso: analogía, principios generales y otros recursos de integración. Sirve para razonar ante vacíos sin inventar normas.  
+  <sub>[← 0015](#clase-0015) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0017 →](#clase-0017)</sub>
+<a id="clase-0017"></a>
+- **0017 · Relación jurídica, sujetos, objeto y derecho subjetivo** — Introduce la relación jurídica y sus elementos: sujetos, objeto y derecho subjetivo. Enseña a describir quién puede exigir qué a quién, con ejemplos FICTICIOS.  
+  <sub>[← 0016](#clase-0016) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0018 →](#clase-0018)</sub>
+<a id="clase-0018"></a>
+- **0018 · Estado de derecho, legalidad y división de poderes** — Explica el Estado de derecho, el principio de legalidad y la división de poderes. Sirve para entender por qué las autoridades solo pueden actuar dentro de lo que las normas permiten.  
+  <sub>[← 0017](#clase-0017) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0019 →](#clase-0019)</sub>
+<a id="clase-0019"></a>
+- **0019 · Protocolo práctico ante un vacío legal: pasos y orden de las fuentes** — Ofrece una secuencia ordenada de pasos para actuar ante un vacío legal: comprobar el vacío, revisar las fuentes en orden y justificar la solución elegida.  
+  <sub>[← 0018](#clase-0018) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0020 →](#clase-0020)</sub>
+<a id="clase-0020"></a>
+- **0020 · Inexcusabilidad: el juez no puede dejar de resolver por falta de ley y cómo lo resuelve** — Explica por qué el juez debe resolver aunque no haya ley que regule el caso y qué recursos puede usar. Se verifica en la fuente oficial el texto exacto de la regla.  
+  <sub>[← 0019](#clase-0019) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0021 →](#clase-0021)</sub>
+<a id="clase-0021"></a>
+- **0021 · Laguna frente a silencio deliberado del legislador: cómo distinguirlas** — Enseña a distinguir una laguna real de un silencio buscado por el legislador, porque en el segundo caso se discute si corresponde integrar. Usa ejemplos FICTICIOS y criterios de interpretación.  
+  <sub>[← 0020](#clase-0020) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0022 →](#clase-0022)</sub>
+<a id="clase-0022"></a>
+- **0022 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0021](#clase-0021) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0023 →](#clase-0023)</sub>
+<a id="clase-0023"></a>
+- **0023 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0022](#clase-0022) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0024 →](#clase-0024)</sub>
+<a id="clase-0024"></a>
+- **0024 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0023](#clase-0023) · [⬆ Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [0025 →](modulo-02.md#clase-0025)</sub>
 
 ## 💡 Conceptos clave
 

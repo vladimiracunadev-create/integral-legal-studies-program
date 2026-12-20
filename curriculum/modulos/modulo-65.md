@@ -18,7 +18,7 @@
 
 **Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1344–1360 · Jurisdicción principal: Chile
 
-[← Módulo 64](modulo-64.md) · [Módulo 66 →](modulo-66.md)
+[← Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 66 →](modulo-66.md)
 
 ## 🎯 Objetivo
 
@@ -26,23 +26,23 @@ analizar regulaciones sectoriales de actividades económicas y sociales con norm
 
 ## 📖 De qué trata
 
-Reúne el deporte, los alimentos, la agricultura y el turismo. Explica institucionalidad, contratos propios, sanidad y etiquetado, uso de la tierra y derechos del turista. Sirve para asesorar actividades económicas con fuerte regulación sanitaria y territorial.
+Reúne el deporte, los alimentos, la agricultura y el turismo. Explica institucionalidad, contratos propios, sanidad y etiquetado, uso de la tierra y derechos del turista. Sirve para comprender actividades económicas con fuerte regulación sanitaria y territorial. El módulo es el último del bloque y reúne temas vecinos entre sí, incluida la institucionalidad cultural.
 
-Este módulo reúne cuatro sectores que tienen poco en común a primera vista, pero que comparten algo importante: cada uno vive bajo reglas propias, con su propia autoridad y su propio vocabulario. Se estudian el deporte, los alimentos, la agricultura y el turismo, y se aprende a reconocer, en cada uno, quién manda, qué se puede hacer y qué pasa si no se cumple.
+Este módulo reúne cuatro sectores económicos y sociales, más el fomento cultural, que tienen poco en común a primera vista, pero que comparten algo importante: cada uno vive bajo reglas propias, con su propia autoridad y su propio vocabulario. Se estudian el deporte, los alimentos, la agricultura y el turismo, y se aprende a reconocer, en cada uno, quién manda, qué se puede hacer y qué pasa si no se cumple.
 
 El recorrido empieza por el deporte: la institucionalidad deportiva, el contrato de trabajo del deportista profesional, la violencia en los estadios con su régimen disciplinario y el arbitraje deportivo, que se compara con el Tribunal de Arbitraje del Deporte. Sigue con los alimentos, donde se explica el reglamento sanitario, cómo se fiscaliza y qué debe decir una etiqueta para proteger a quien compra. Luego pasa al campo: el Servicio Agrícola y Ganadero, la sanidad vegetal y animal, los contratos agrarios, la tenencia de tierras rurales, el riego y las aguas de uso agrícola, y una mirada histórica a la reforma agraria. Termina con el turismo, el contrato de hospedaje y los paquetes turísticos, y con la institucionalidad cultural y el fomento de las artes.
 
-La idea que ordena todo es sencilla: antes de resolver un caso en un sector regulado, hay que preguntar primero qué organismo vigila la actividad y qué norma especial desplaza o completa a la regla general. Quien termina el módulo sabe orientar a un club, a un productor de alimentos, a un agricultor o a una agencia de viajes sin confundir sus obligaciones con las de otro sector. Las clases están planificadas y cada norma concreta se verificará en la fuente oficial al desarrollarlas.
+La idea que ordena todo es sencilla: antes de resolver un caso en un sector regulado, hay que preguntar primero qué organismo vigila la actividad y qué norma especial desplaza o completa a la regla general. Quien termina el módulo sabe analizar el caso FICTICIO de un club, de un productor de alimentos, de un agricultor o de una agencia de viajes sin confundir sus obligaciones con las de otro sector. El módulo no ofrece asesoría para casos reales. Las clases están planificadas y cada norma concreta se verificará en la fuente oficial al desarrollarlas.
 
 ![Recorrido de las clases del módulo 65](../../assets/modulos/modulo-65-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo abre el bloque de sectores regulados y especiales, después de que la ruta ha recorrido las bases del Derecho privado, el Derecho público y el procesal. Aquí se aplica lo aprendido a actividades concretas: el contrato de trabajo se estudia ahora con las particularidades del deportista, el contrato de compraventa con las exigencias del etiquetado de alimentos, y la propiedad con las reglas especiales de la tierra rural y el agua de riego.
+El módulo es el último del bloque de sectores regulados y especiales. La puerta de ese bloque es Derecho ambiental; este módulo no habilita a otros del bloque, sino que cierra el recorrido aplicando el mismo método a cinco áreas: deporte, alimentos, campo, turismo y cultura.
 
-Da por sabidas las nociones generales de contrato, responsabilidad, derecho del consumidor y organización de la Administración. No exige haber estudiado Derecho agrario ni deportivo antes. Habilita lo que viene después en el bloque: los módulos vecinos sobre otros sectores regulados, donde se repite el mismo método de ubicar al regulador, la norma especial y el régimen de sanciones, y los módulos de recursos naturales y medio ambiente, que se apoyan en lo que aquí se aprende sobre aguas, suelo y sanidad.
+Requiere Derecho administrativo general, Derecho administrativo sancionador y Contratos civiles. De lo primero toma la idea de regulador y de fiscalización; de lo segundo, las sanciones; de lo tercero, el contrato de trabajo, de compraventa, de arrendamiento y de hospedaje que aquí se estudian con particularidades. No exige haber estudiado Derecho agrario ni deportivo antes.
 
-Estar en este lugar de la ruta permite comparar sectores entre sí. Cuando se ve cómo el Servicio Agrícola y Ganadero fiscaliza el campo y cómo la autoridad sanitaria fiscaliza los alimentos, aparece un patrón que ayuda a entender cualquier otro regulador.
+Se conecta con Aguas, minería y energía, porque el riego agrícola depende del derecho de aprovechamiento de aguas; con Derecho ambiental, por el suelo y la sanidad; con Libre competencia y protección del consumidor, por el etiquetado y los paquetes turísticos; y con Salud, farmacia, bioética y responsabilidad médica, por la autoridad sanitaria que también fiscaliza alimentos. Cuando se ve cómo el Servicio Agrícola y Ganadero fiscaliza el campo y cómo la autoridad sanitaria fiscaliza los alimentos, aparece un patrón que sirve para entender cualquier otro regulador.
 
 ## 🧰 Antes de empezar
 
@@ -50,39 +50,73 @@ Conviene llegar con una idea clara de qué es un contrato, qué es una infracci�
 
 No hace falta memorizar nombres de reglamentos ni números de normas. Lo que se pide es el hábito de preguntar tres cosas ante cada situación: quién es la autoridad del sector, qué norma especial se aplica y cuál es la consecuencia de incumplir. Ese hábito sirve en las 14 clases de contenido y en las tres de cierre.
 
-Una regla de estudio propia de este módulo: separar siempre lo que dice la norma de lo que cuenta la práctica del sector. Un club puede acostumbrar pagar de cierta manera, pero lo que vale es el contrato y la ley. Y toda regla sanitaria o agrícola cambia con frecuencia, así que se anota la fecha de consulta de cada fuente.
+Una regla de estudio propia de este módulo: separar siempre lo que dice la norma de lo que cuenta la práctica del sector. Un club puede acostumbrar pagar de cierta manera, pero lo que vale es el contrato y la ley. Y toda regla sanitaria o agrícola cambia con frecuencia, así que se anota la fecha de consulta de cada fuente. El módulo nombra cinco áreas (deporte, alimentos, campo, turismo y cultura) y las tres clases de cierre las cruzan.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1344 · Ley del Deporte e institucionalidad deportiva** — Presenta la ley del deporte y la institucionalidad deportiva.
-- **1345 · Contrato de trabajo del deportista profesional** — Explica el contrato de trabajo del deportista profesional y sus particularidades.
-- **1346 · Violencia en los estadios y régimen disciplinario deportivo** — Estudia la violencia en los estadios y el régimen disciplinario deportivo.
-- **1347 · Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte** — Presenta el arbitraje deportivo y lo compara con el Tribunal de Arbitraje del Deporte.
-- **1348 · Reglamento Sanitario de los Alimentos y fiscalización** — Explica el Reglamento Sanitario de los Alimentos y cómo se fiscaliza.
-- **1349 · Etiquetado de alimentos y protección del consumidor** — Estudia el etiquetado de alimentos y cómo protege al consumidor.
-- **1350 · Servicio Agrícola y Ganadero y sanidad vegetal y animal** — Presenta el Servicio Agrícola y Ganadero y la sanidad vegetal y animal.
-- **1351 · Contratos agrarios y tenencia de tierras rurales** — Explica los contratos agrarios y la tenencia de tierras rurales.
-- **1352 · Turismo: Servicio Nacional de Turismo y prestadores de servicios** — Presenta el turismo, el Servicio Nacional de Turismo y las obligaciones de los prestadores de servicios.
-- **1353 · Contrato de hospedaje y paquetes turísticos** — Explica el contrato de hospedaje y los paquetes turísticos y los derechos del turista.
-- **1354 · Derecho agrario: propiedad rural, riego y uso del suelo rural** — Estudia el derecho agrario: propiedad rural, riego y uso del suelo rural.
-- **1355 · Reforma agraria, regularización de tierras y propiedad rural en la historia chilena** — Recorre la historia de la reforma agraria y la regularización de tierras para entender la propiedad rural actual.
-- **1356 · Riego y aguas de uso agrícola** — Explica el riego y las aguas de uso agrícola y cómo se organizan los regantes.
-- **1357 · Institucionalidad cultural y fomento de las artes: financiamiento y concursos** — Presenta la institucionalidad cultural y el fomento de las artes, con financiamiento y concursos.
-- **1358 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1359 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1360 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1344"></a>
+- **1344 · Ley del Deporte e institucionalidad deportiva** — Presenta la ley que fomenta el deporte y las instituciones que lo organizan, desde el ministerio hasta los clubes y las federaciones.  
+  <sub>[← 1343](modulo-64.md#clase-1343) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1345 →](#clase-1345)</sub>
+<a id="clase-1345"></a>
+- **1345 · Contrato de trabajo del deportista profesional** — Explica por qué el contrato de un deportista profesional tiene reglas propias frente al contrato de trabajo común, como su duración y las cláusulas propias de la actividad.  
+  <sub>[← 1344](#clase-1344) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1346 →](#clase-1346)</sub>
+<a id="clase-1346"></a>
+- **1346 · Violencia en los estadios y régimen disciplinario deportivo** — Estudia cómo se previene y se sanciona la violencia en los estadios y cómo funciona la disciplina interna de clubes y federaciones.  
+  <sub>[← 1345](#clase-1345) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1347 →](#clase-1347)</sub>
+<a id="clase-1347"></a>
+- **1347 · Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte** — Explica cómo resuelven conflictos los árbitros deportivos y lo compara con el tribunal internacional de arbitraje del deporte, rotulando lo extranjero.  
+  <sub>[← 1346](#clase-1346) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1348 →](#clase-1348)</sub>
+<a id="clase-1348"></a>
+- **1348 · Reglamento Sanitario de los Alimentos y fiscalización** — Explica el reglamento que fija las condiciones sanitarias para producir, transportar y vender alimentos, y qué autoridad lo fiscaliza.  
+  <sub>[← 1347](#clase-1347) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1349 →](#clase-1349)</sub>
+<a id="clase-1349"></a>
+- **1349 · Etiquetado de alimentos y protección del consumidor** — Estudia qué información debe llevar un alimento envasado y cómo esa regla protege al consumidor frente a engaños y riesgos.  
+  <sub>[← 1348](#clase-1348) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1350 →](#clase-1350)</sub>
+<a id="clase-1350"></a>
+- **1350 · Servicio Agrícola y Ganadero y sanidad vegetal y animal** — Presenta el servicio público que vigila la sanidad de plantas y animales y controla el ingreso de productos del campo.  
+  <sub>[← 1349](#clase-1349) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1351 →](#clase-1351)</sub>
+<a id="clase-1351"></a>
+- **1351 · Contratos agrarios y tenencia de tierras rurales** — Compara contratos del campo, como el arriendo de predios rurales y la mediería, y explica qué formas existen de tener tierra rural.  
+  <sub>[← 1350](#clase-1350) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1352 →](#clase-1352)</sub>
+<a id="clase-1352"></a>
+- **1352 · Turismo: Servicio Nacional de Turismo y prestadores de servicios** — Presenta el servicio que promueve el turismo y qué deben cumplir quienes prestan servicios turísticos.  
+  <sub>[← 1351](#clase-1351) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1353 →](#clase-1353)</sub>
+<a id="clase-1353"></a>
+- **1353 · Contrato de hospedaje y paquetes turísticos** — Explica el contrato de alojamiento y los paquetes que combinan transporte, hotel y excursiones, y qué derechos tiene el turista si algo no se cumple.  
+  <sub>[← 1352](#clase-1352) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1354 →](#clase-1354)</sub>
+<a id="clase-1354"></a>
+- **1354 · Derecho agrario: propiedad rural, riego y uso del suelo rural** — Se centra en la propiedad y el uso del suelo rural: cómo se divide, cómo se cambia su uso y qué límites tiene. El agua de riego se trata en otra clase del módulo.  
+  <sub>[← 1353](#clase-1353) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1355 →](#clase-1355)</sub>
+<a id="clase-1355"></a>
+- **1355 · Reforma agraria, regularización de tierras y propiedad rural en la historia chilena** — Recorre la historia de la reforma agraria chilena y de la regularización de títulos para entender por qué hoy se discute quién es dueño de ciertos campos.  
+  <sub>[← 1354](#clase-1354) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1356 →](#clase-1356)</sub>
+<a id="clase-1356"></a>
+- **1356 · Riego y aguas de uso agrícola** — Se centra en el agua del campo: cómo se organizan las comunidades de regantes, cómo se reparte el riego y qué conflictos son comunes. Complementa la clase de derecho agrario, que trata la tierra.  
+  <sub>[← 1355](#clase-1355) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1357 →](#clase-1357)</sub>
+<a id="clase-1357"></a>
+- **1357 · Institucionalidad cultural y fomento de las artes: financiamiento y concursos** — Presenta cómo el Estado apoya la cultura con fondos concursables, qué instituciones los administran y cómo se postula. Es un tema vecino a los demás del módulo, que se estudia por su lógica de fomento.  
+  <sub>[← 1356](#clase-1356) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1358 →](#clase-1358)</sub>
+<a id="clase-1358"></a>
+- **1358 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1357](#clase-1357) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1359 →](#clase-1359)</sub>
+<a id="clase-1359"></a>
+- **1359 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1358](#clase-1358) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1360 →](#clase-1360)</sub>
+<a id="clase-1360"></a>
+- **1360 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1359](#clase-1359) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1361 →](modulo-66.md#clase-1361)</sub>
 
 ## 💡 Conceptos clave
 
 ### Regulador sectorial
 
-Es el organismo que vigila una actividad y puede inspeccionar y sancionar. Piensa en el árbitro de un partido: no juega, pero decide si se cumplen las reglas. En este módulo el regulador cambia según el sector, y reconocerlo es el primer paso de todo análisis.
+Es el organismo que vigila una actividad y puede inspeccionar y sancionar. Se parece al inspector que recorre una feria: no vende, pero revisa que se cumplan las reglas. En este módulo el regulador cambia según el sector, y reconocerlo es el primer paso de todo análisis.
 
-### Norma especial frente a norma general
+### Ley especial frente a ley general
 
-Si un reglamento de alimentos dice algo distinto del Código Civil sobre una venta, se aplica primero lo especial. Ejemplo FICTICIO: una panadería no puede alegar que 'las partes pactaron libremente' para saltarse el etiquetado obligatorio.
+Cuando una ley especial de un sector dice algo distinto de la ley general, como el Código Civil sobre la venta, se aplica primero la especial. Un reglamento solo desarrolla y complementa la ley: no puede dejarla sin efecto por ser más específico, por la jerarquía de las normas. Ejemplo FICTICIO: una panadería no puede alegar que las partes pactaron libremente para saltarse el etiquetado obligatorio.
 
 ### Contrato con particularidades
 
@@ -94,7 +128,7 @@ Tanto en alimentos como en el campo, el fin de las reglas es evitar daños a la 
 
 ### Derechos del turista y del consumidor
 
-Quien contrata un paquete turístico o compra un alimento está en posición desigual frente a la empresa. La ley le entrega derechos mínimos que no se pueden renunciar por contrato.
+Quien contrata un paquete turístico o compra un alimento está en posición desigual frente a la empresa. La ley le entrega derechos mínimos; hasta dónde se pueden renunciar o limitar por contrato se verifica en la fuente oficial al desarrollar la clase.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
@@ -103,23 +137,23 @@ Quien contrata un paquete turístico o compra un alimento está en posición des
 | Aplicar solo el Código Civil a un conflicto sectorial. | Primero se busca la norma especial del sector y su regulador; el Código Civil completa lo que esa norma no regula. |
 | Creer que el arbitraje deportivo reemplaza a los tribunales en todo. | El arbitraje deportivo tiene un campo limitado y no todo conflicto es arbitrable; la clase compara con el Tribunal de Arbitraje del Deporte para ver sus límites. |
 | Pensar que la etiqueta de un alimento es solo marketing. | El etiquetado es una exigencia legal para informar y proteger la salud; omitirlo o engañar con él es infracción. |
-| Confundir propiedad rural con derecho de aguas. | La tierra y el agua se regulan por separado: tener un predio no da, por sí solo, derecho a regar con cualquier agua. |
-| Suponer que un paquete turístico se rige solo por el folleto. | El folleto obliga, pero además hay derechos mínimos legales del turista que prevalecen sobre cláusulas abusivas. |
+| Confundir propiedad rural con derecho de aguas. | La tierra y el agua se regulan por separado: el derecho de aprovechamiento de aguas es un derecho real distinto del dominio del predio, y tener un predio no da, por sí solo, derecho a regar con cualquier agua (se verifica en el Código de Aguas). |
+| Suponer que un paquete turístico se rige solo por el folleto. | El folleto obliga, pero además hay derechos mínimos legales del turista que se verifican en la norma vigente. |
 | Citar una norma sanitaria sin revisar su vigencia. | Los reglamentos sectoriales se modifican seguido; se verifica en la fuente oficial y se anota la fecha de consulta. |
 
 ## ✅ Al terminar podrás
 
-- identificarás la autoridad y la norma especial que gobierna cada uno de los cuatro sectores
-- explicarás qué particularidades tiene el contrato de trabajo del deportista profesional
-- distinguirás infracciones disciplinarias deportivas de responsabilidades civiles y penales
-- leerás una etiqueta de alimentos sabiendo qué exige la regulación y qué protege
-- diferenciarás la tenencia de tierra rural, el contrato agrario y el derecho de aprovechamiento de aguas
-- describirás los derechos del turista en un contrato de hospedaje o paquete turístico
-- ubicarás los organismos culturales y los mecanismos de concurso de fomento de las artes
+- Podrás identificar la autoridad y la norma especial que gobierna cada uno de los sectores del módulo.
+- Podrás explicar qué particularidades tiene el contrato de trabajo del deportista profesional.
+- Podrás distinguir infracciones disciplinarias deportivas de responsabilidades civiles y penales.
+- Podrás leer una etiqueta de alimentos sabiendo qué exige la regulación y qué protege.
+- Podrás diferenciar la tenencia de tierra rural, el contrato agrario y el derecho de aprovechamiento de aguas.
+- Podrás describir los derechos del turista en un contrato de hospedaje o paquete turístico.
+- Podrás ubicar los organismos culturales y los mecanismos de concurso de fomento de las artes.
 
 ## 📚 Cómo estudiar el módulo
 
-Estudia en el orden del módulo, un sector a la vez: deporte, alimentos, campo, turismo y cultura. Después de cada sector, escribe una ficha de media página con el regulador, la norma especial, un derecho y una sanción. Eso te deja cuatro fichas comparables al final.
+Estudia en el orden del módulo, un sector a la vez: deporte, alimentos, campo, turismo y cultura. Después de cada sector, escribe una ficha de media página con el regulador, la norma especial, un derecho y una sanción. Eso te deja cinco fichas comparables al final.
 
 Resuelve en cada clase un ejercicio breve con un caso FICTICIO: un club que no paga a un jugador, una conservera con etiquetado incompleto, un arrendatario agrícola, una agencia que cancela un paquete. En el laboratorio adversarial busca los errores de una respuesta de IA sobre el sector y compárala con la fuente oficial; la IA nunca es fuente. La evaluación aplicada pide resolver un caso que cruza dos sectores, por ejemplo un producto agrícola que se vende como alimento. Al cerrar, haz la lista de normas que debes volver a consultar por vigencia.
 
@@ -129,11 +163,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de las normas sectoriales y su historia |
-| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas y reglamentos |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos del consumidor, etiquetado y turismo |
-| [Poder Judicial](https://www.pjud.cl) | Jurisprudencia y organización de los tribunales |
-| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre la actuación de los organismos públicos |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas del deporte, los alimentos, el campo y el turismo y su historia. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas y reglamentos sectoriales, para comprobar su fecha de publicación. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quien compra alimentos o contrata un paquete turístico. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre contratos agrarios, hospedaje y contratos deportivos, ubicadas por tribunal, rol y fecha. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre la actuación de los organismos públicos que fiscalizan estos sectores. |
 
 ## 🔗 Dónde encaja
 

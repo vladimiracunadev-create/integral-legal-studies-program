@@ -1,7 +1,7 @@
 {
- "de_que_trata": "Este módulo trata de las discusiones entre el contribuyente y el Estado. Empieza por la auditoría: cómo se fiscaliza, qué derechos tiene la persona o empresa fiscalizada y cómo se prepara. Sigue con el procedimiento general de reclamaciones, la competencia de los Tribunales Tributarios y Aduaneros, la prueba y la sentencia, los recursos y el cobro ejecutivo de obligaciones tributarias.\n\nLa segunda parte entra al derecho aduanero: potestad aduanera, régimen de importación, valoración, clasificación y origen de las mercancías, infracciones y procedimiento. Se estudia cómo una disputa por el valor o la clasificación de un producto FICTICIO se discute ante la autoridad.\n\nLa tercera parte se dedica a la práctica: audiencias de conciliación, prueba y vista; diligencias probatorias y de fiscalización; acciones constitucionales para defender al contribuyente. El módulo no repite los impuestos, sino que enseña a defender y a atacar decisiones sobre ellos.\n\nEl lector aprende a leer una liquidación, a reclamarla en tiempo y forma y a preparar una audiencia con documentos y peritos.",
- "por_que_aqui": "Este módulo requiere Procesal civil y Derecho tributario. Del primero toma las reglas de proceso, de prueba y de recursos; del segundo, los impuestos que se discuten. Por eso viene después de ambos y cierra el recorrido tributario del bloque.\n\nSe conecta con Contabilidad, finanzas y peritaje económico, que aporta la lectura de balances y los informes periciales útiles en reclamaciones; con Delitos económicos y compliance, por los delitos tributarios y aduaneros; con Comercio internacional, inversión y arbitraje internacional, en el área aduanera; y con Derecho administrativo sancionador, porque las infracciones aduaneras y tributarias son sanciones administrativas.\n\nEn la ruta de abogacía tributaria, es el módulo de litigio: transforma el conocimiento teórico en una defensa con plazos y prueba.",
- "antes_de_empezar": "Conviene recordar los conceptos de demanda, contestación, prueba y recurso del proceso civil. No hace falta conocer aduanas. Tener a mano un ejemplo FICTICIO de liquidación o de infracción ayuda a seguir cada etapa.\n\nHábito útil: lleva un calendario FICTICIO de plazos para cada etapa del reclamo y marca que los plazos reales se verifican en la norma vigente; en materia tributaria un plazo vencido puede cerrar la puerta. Las tasas y criterios se consultan en el sitio del Servicio de Impuestos Internos y de Aduanas.",
+ "de_que_trata": "Este módulo trata de las discusiones entre el contribuyente y el Estado. Empieza por la auditoría: cómo se fiscaliza, qué derechos tiene la persona o empresa fiscalizada y cómo se prepara. Sigue con el procedimiento general de reclamaciones, la competencia de los Tribunales Tributarios y Aduaneros, la prueba y la sentencia, los recursos y el cobro ejecutivo de obligaciones tributarias.\n\nLa segunda parte entra al derecho aduanero: potestad aduanera, régimen de importación, valoración, clasificación y origen de las mercancías, infracciones y procedimiento. Se estudia cómo una disputa por el valor o la clasificación de un producto FICTICIO se discute ante la autoridad.\n\nLa tercera parte se dedica a la práctica: audiencias de conciliación, prueba y vista; diligencias probatorias y de fiscalización; acciones constitucionales para defender al contribuyente. El módulo no repite los impuestos, sino que enseña a analizar y a cuestionar decisiones sobre ellos.\n\nEl lector aprende a leer una liquidación, a reclamarla en tiempo y forma y a preparar una audiencia con documentos y peritos.",
+ "por_que_aqui": "Este módulo requiere Procesal civil y Derecho tributario. Del primero toma las reglas de proceso, de prueba y de recursos; del segundo, los impuestos que se discuten. Por eso viene después de ambos y cierra el recorrido tributario del bloque.\n\nSe conecta con Contabilidad, finanzas y peritaje económico, que aporta la lectura de balances y los informes periciales útiles en reclamaciones; con Delitos económicos y compliance, por los delitos tributarios y aduaneros; con Comercio internacional, inversión y arbitraje internacional, en el área aduanera; y con Derecho administrativo sancionador, porque las infracciones aduaneras y tributarias son sanciones administrativas.\n\nEs el módulo de litigio de la ruta tributaria: transforma el conocimiento teórico en un análisis con plazos y prueba.",
+ "antes_de_empezar": "Conviene recordar los conceptos de demanda, contestación, prueba y recurso del proceso civil. No hace falta conocer aduanas. Tener a mano un ejemplo FICTICIO de liquidación o de infracción ayuda a seguir cada etapa.\n\nUn recurso práctico es llevar un calendario FICTICIO de plazos para cada etapa del reclamo y recordar que los plazos reales se verifican en la norma vigente: en materia tributaria un plazo vencido puede cerrar la puerta. Las tasas y criterios se consultan en el sitio del Servicio de Impuestos Internos y de Aduanas.",
  "conceptos_clave": [
   {
    "titulo": "Fiscalización y derecho a defensa",
@@ -59,11 +59,11 @@
   "Podrás preparar una audiencia de conciliación, prueba y vista.",
   "Podrás identificar cuándo corresponde una acción constitucional."
  ],
- "como_estudiar": "Estudia por línea de tiempo: fiscalización, reclamo, prueba, sentencia, recursos, cobro. Luego haz el mismo recorrido con aduanas. Para cada etapa arma un cuadro de plazos, documentos y riesgos, con el aviso de que los plazos reales se verifican.\n\nEn el laboratorio adversarial, revisa errores típicos como presentar el reclamo fuera de plazo o aportar prueba incompleta, y los resúmenes de IA sobre criterios administrativos. Resuelve la evaluación aplicada y la integración con un caso FICTICIO de importación.",
+ "como_estudiar": "Estudia por línea de tiempo: fiscalización, reclamo, prueba, sentencia, recursos, cobro. Luego haz el mismo recorrido con aduanas. Para cada etapa arma un cuadro de plazos, documentos y riesgos, con el aviso de que los plazos reales se verifican.\n\nEn el laboratorio adversarial analiza expedientes FICTICIOS con errores sembrados: un reclamo fuera de plazo, una prueba incompleta, una infracción aduanera tramitada como si fuera tributaria. Contrasta con la fuente los criterios administrativos que te resuma una IA. Resuelve la evaluación aplicada y la integración con un caso FICTICIO de importación.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente y fecha de publicación de el Código Tributario, la normativa aduanera y las normas de procedimiento, para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
@@ -78,13 +78,18 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "descripcion": "Sentencias que resuelven reclamaciones y recursos tributarios, para ubicar tribunal, rol y fecha de los casos que se estudian.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Consejo de Defensa del Estado",
-   "descripcion": "Representación fiscal en juicios.",
-   "url": "https://www.cde.cl"
+   "nombre": "Tesorería General de la República",
+   "descripcion": "Cobro de deudas tributarias y convenios de pago, para la clase de cobro ejecutivo.",
+   "url": "https://www.tgr.cl"
+  },
+  {
+   "nombre": "Tribunal Constitucional",
+   "descripcion": "Decisiones sobre acciones constitucionales, para la clase de defensa del contribuyente.",
+   "url": "https://www.tcchile.cl"
   }
  ]
 }

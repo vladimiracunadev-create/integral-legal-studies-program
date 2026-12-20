@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 35 clases (32 de contenido y 3 de cierre) · Clases 0679–0713 · Jurisdicción principal: Chile
 
-[← Módulo 32](modulo-32.md) · [Módulo 34 →](modulo-34.md)
+[← Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 34 →](modulo-34.md)
 
 ## 🎯 Objetivo
 
@@ -28,11 +28,11 @@ Dominar las etapas del proceso penal chileno, sus actores y las garantías del d
 
 Estudia las etapas del proceso penal, desde la denuncia hasta el juicio oral y los procedimientos especiales. Cubre cautelares, salidas alternativas, prueba ilícita y el mapa de audiencias. Sirve para saber en qué etapa está un caso y qué garantías protegen a cada persona.
 
-Este módulo recorre el proceso penal chileno como un camino con estaciones. Parte con una pregunta de historia: por qué el país cambió un sistema escrito y reservado por uno acusatorio, con audiencias orales y públicas, y qué ganó la persona imputada con ese cambio. Desde ahí presenta los principios del sistema acusatorio, el debido proceso, la presunción de inocencia, la competencia del juez de garantía y los sujetos que intervienen, para que el lector sepa quién es quién antes de seguir el expediente.
+Este módulo recorre el proceso penal chileno como un camino con estaciones. Parte con una pregunta de historia: por qué el país cambió un sistema escrito y reservado por uno acusatorio, con audiencias orales y públicas, y qué ganó la persona imputada con ese cambio. También distingue las clases de acción penal: pública, privada y la figura «mixta» que menciona el título de la clase, cuya existencia y alcance se confirman en la fuente oficial al desarrollarla. Desde ahí presenta los principios del sistema acusatorio, el debido proceso, la presunción de inocencia, la competencia del juez de garantía y los sujetos que intervienen, para que el lector sepa quién es quién antes de seguir el expediente.
 
 La segunda parte sigue el orden real de un caso FICTICIO. Se inicia con una denuncia o una querella, se investiga, se formaliza, se discuten medidas cautelares como la prisión preventiva y sus alternativas, se controla la detención y se ofrecen salidas como la suspensión condicional o los acuerdos reparatorios. Luego viene el cierre de la investigación, la acusación, la preparación del juicio oral, la exclusión de prueba ilícita y el juicio mismo.
 
-La tercera parte muestra que no todo caso termina en un juicio oral largo: el procedimiento simplificado, el monitorio, el abreviado, el de acción penal privada y la justicia de policía local y vecinal son carriles distintos, cada uno con su propio ritmo. El módulo cierra con un mapa de todas las audiencias y su secuencia, para ubicar en qué etapa está un caso y qué garantías protegen a cada persona en ese momento.
+La tercera parte muestra que no todo caso termina en un juicio oral largo: el procedimiento simplificado, el monitorio, el abreviado, el de acción penal privada y los juzgados de policía local son carriles distintos, cada uno con su propio ritmo. La clase que menciona la justicia vecinal se desarrolla verificando en la fuente oficial qué existe hoy en vigor y qué es todavía proyecto, sin darlo por establecido. El módulo cierra con un mapa de todas las audiencias y su secuencia, para ubicar en qué etapa está un caso y qué garantías protegen a cada persona en ese momento.
 
 Para quien estudia, el provecho es doble. Puede leer una causa penal sin perderse y puede detectar dónde una actuación se aparta del camino previsto. Las clases están planificadas: explican y comparan, y cada regla concreta se verifica en la fuente oficial al desarrollar la clase.
 
@@ -40,11 +40,11 @@ Para quien estudia, el provecho es doble. Puede leer una causa penal sin perders
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-Este módulo es la puerta del proceso penal. Presupone lo que enseña el módulo Ley penal y teoría del delito: sin saber qué es un delito y qué garantías limitan al Estado, las etapas del proceso se memorizan sin entenderse. Por eso queda justo después de los módulos de derecho penal sustantivo y de los delitos en particular, y antes de todo lo que es práctica procesal.
+Este módulo es la puerta del proceso penal y su único prerrequisito es Ley penal y teoría del delito. Sin saber qué es un delito y qué garantías limitan al Estado, las etapas del proceso se memorizan sin entenderse. Por eso queda después de ese módulo y antes de todo lo que es práctica procesal.
 
-Habilita a los módulos siguientes del bloque. Litigación penal y juicio oral toma las audiencias que aquí se describen y enseña a intervenir en ellas. Ministerio Público, defensa, querellante y víctima profundiza a los sujetos que aquí solo se presentan. Policías e investigación criminal explica cómo se produce la prueba que luego se discute en la audiencia de exclusión. Crimen organizado, ciberdelitos y ejecución de penas también parten de las etapas que este módulo ordena.
+Dialoga con los módulos siguientes del bloque. Litigación penal y juicio oral toma las audiencias que aquí se describen y enseña a intervenir en ellas. Ministerio Público, defensa, querellante y víctima profundiza a los sujetos que aquí solo se presentan. Policías e investigación criminal explica cómo se produce la prueba que luego se discute en la audiencia de exclusión. Crimen organizado y Responsabilidad penal adolescente y ejecución de penas también parten de las etapas que este módulo ordena.
 
-En la ruta, es el módulo donde las garantías del bloque de derecho público se vuelven procedimiento concreto: derecho a defensa, plazo razonable, juez imparcial y control judicial de la libertad.
+También es el punto donde las garantías estudiadas en los módulos de derecho público, como el derecho a defensa, el plazo razonable, el juez imparcial y el control judicial de la libertad, se vuelven pasos concretos de un procedimiento.
 
 ## 🧰 Antes de empezar
 
@@ -56,47 +56,117 @@ Un hábito útil es dibujar la línea del tiempo de un caso FICTICIO a medida qu
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0679 · Evolución del proceso penal chileno y la reforma procesal** — Recorre la evolución del proceso penal chileno y la reforma procesal que lo transformó.
-- **0680 · Principios del sistema acusatorio** — Presenta los principios del sistema acusatorio y cómo se diferencian del sistema anterior.
-- **0681 · Debido proceso y presunción de inocencia** — Explica el debido proceso y la presunción de inocencia como pilares del proceso penal.
-- **0682 · Competencia penal y jueces de garantía** — Estudia la competencia penal y el rol de los jueces de garantía.
-- **0683 · Sujetos procesales y sus roles** — Presenta los sujetos procesales y sus roles en el proceso penal.
-- **0684 · Acción penal pública, privada y mixta** — Distingue las acciones penales pública, privada y mixta y quién puede ejercerlas.
-- **0685 · Inicio del procedimiento: denuncia y querella** — Explica cómo se inicia el procedimiento con la denuncia y la querella.
-- **0686 · Investigación formalizada y desformalizada** — Compara la investigación formalizada y la desformalizada. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0687 · Principio de oportunidad y facultad de no investigar** — Estudia el principio de oportunidad y la facultad de no investigar, con sus controles.
-- **0688 · Formalización de la investigación** — Explica la formalización de la investigación y sus efectos. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0689 · Medidas cautelares personales** — Presenta las medidas cautelares personales y sus finalidades.
-- **0690 · Medidas cautelares personales distintas de la prisión preventiva** — Estudia las cautelares personales distintas de la prisión preventiva, como arresto domiciliario y firma periódica.
-- **0691 · Prisión preventiva y sus requisitos** — Explica la prisión preventiva y los requisitos que exige el juez.
-- **0692 · Audiencia de revisión, sustitución y apelación de cautelares** — Estudia la audiencia de revisión, sustitución y apelación de las cautelares.
-- **0693 · Medidas cautelares reales** — Presenta las medidas cautelares reales sobre bienes y su finalidad.
-- **0694 · Detención y control de detención** — Explica la detención y el control de detención, con sus plazos que se verifican en la fuente oficial.
-- **0695 · Acción de amparo ante el juez de garantía** — Estudia la acción de amparo ante el juez de garantía como defensa de la libertad.
-- **0696 · Salidas alternativas: suspensión condicional del procedimiento** — Explica la suspensión condicional del procedimiento como salida alternativa.
-- **0697 · Acuerdos reparatorios** — Presenta los acuerdos reparatorios y cuándo se pueden usar. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0698 · Salidas alternativas: condiciones, incumplimiento y revocación** — Estudia las condiciones, el incumplimiento y la revocación de las salidas alternativas.
-- **0699 · Cierre de la investigación y decisiones del fiscal** — Explica el cierre de la investigación y las decisiones que puede tomar el fiscal.
-- **0700 · Sobreseimiento y su impugnación** — Presenta el sobreseimiento y cómo se impugna. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0701 · Acusación y audiencia de preparación del juicio oral** — Estudia la acusación y la audiencia de preparación del juicio oral.
-- **0702 · Exclusión de prueba y prueba ilícita** — Explica la exclusión de prueba y la prueba ilícita y cuándo un medio de prueba no puede usarse.
-- **0703 · Audiencia de juicio oral: desarrollo y reglas de dirección** — Describe el desarrollo del juicio oral y las reglas de dirección de la audiencia.
-- **0704 · Procedimiento simplificado y monitorio** — Compara los procedimientos simplificado y monitorio con el juicio ordinario.
-- **0705 · Juzgados de policía local y justicia vecinal** — Presenta los juzgados de policía local y la justicia vecinal.
-- **0706 · Procedimiento abreviado** — Explica el procedimiento abreviado, sus requisitos y sus efectos.
-- **0707 · Procedimiento por delito de acción penal privada** — Estudia el procedimiento por delito de acción penal privada.
-- **0708 · Mapa de las audiencias del proceso penal chileno y su secuencia** — Entrega un mapa de las audiencias del proceso penal y su secuencia temporal.
-- **0709 · Audiencia de debate sobre exclusión de prueba y convenciones probatorias** — Prepara para la audiencia de debate sobre exclusión de prueba y las convenciones probatorias.
-- **0710 · Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral** — Explica la comunicación de la sentencia y la audiencia de determinación de pena en el juicio oral.
-- **0711 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0712 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0713 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0679"></a>
+- **0679 · Evolución del proceso penal chileno y la reforma procesal** — Recorre cómo se pasó de un proceso escrito y reservado a uno oral y público, y qué problemas buscó resolver esa reforma. Sirve para entender por qué las reglas actuales son como son.  
+  <sub>[← 0678](modulo-32.md#clase-0678) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0680 →](#clase-0680)</sub>
+<a id="clase-0680"></a>
+- **0680 · Principios del sistema acusatorio** — Presenta las ideas que organizan el proceso penal acusatorio, como separar a quien investiga de quien juzga, la oralidad y la contradicción. Sirve para comprender por qué cada actor tiene un rol distinto.  
+  <sub>[← 0679](#clase-0679) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0681 →](#clase-0681)</sub>
+<a id="clase-0681"></a>
+- **0681 · Debido proceso y presunción de inocencia** — Explica qué protege el debido proceso en el proceso penal y qué significa tratar a una persona como inocente mientras no haya sentencia. Sirve para evaluar si una actuación respeta las garantías.  
+  <sub>[← 0680](#clase-0680) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0682 →](#clase-0682)</sub>
+<a id="clase-0682"></a>
+- **0682 · Competencia penal y jueces de garantía** — Estudia qué tribunales conocen un caso penal y qué hace el juez de garantía, que vela por los derechos de las personas durante la investigación. Sirve para saber ante quién se plantea cada petición.  
+  <sub>[← 0681](#clase-0681) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0683 →](#clase-0683)</sub>
+<a id="clase-0683"></a>
+- **0683 · Sujetos procesales y sus roles** — Presenta quiénes intervienen en el proceso (fiscal, imputado, defensor, víctima, querellante, tribunal) y qué papel cumple cada uno. Sirve para identificar con quién se debe actuar en cada etapa.  
+  <sub>[← 0682](#clase-0682) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0684 →](#clase-0684)</sub>
+<a id="clase-0684"></a>
+- **0684 · Acción penal pública, privada y mixta** — Compara las clases de acción penal según quién puede ejercerla (el Ministerio Público, la víctima o ambos, según el delito) y qué efecto tiene cada una. La denominación exacta, incluida la «mixta» del título, se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0683](#clase-0683) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0685 →](#clase-0685)</sub>
+<a id="clase-0685"></a>
+- **0685 · Inicio del procedimiento: denuncia y querella** — Explica cómo llega un hecho al sistema, por denuncia de cualquier persona o por querella de quien quiere ser parte. Sirve para entender qué cambia entre avisar de un delito y litigar como querellante.  
+  <sub>[← 0684](#clase-0684) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0686 →](#clase-0686)</sub>
+<a id="clase-0686"></a>
+- **0686 · Investigación formalizada y desformalizada** — Compara una investigación que ya se comunicó al imputado con la que todavía se lleva sin comunicarlo, y qué consecuencias tiene para su defensa. Sirve para saber en qué momento se conocen los antecedentes.  
+  <sub>[← 0685](#clase-0685) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0687 →](#clase-0687)</sub>
+<a id="clase-0687"></a>
+- **0687 · Principio de oportunidad y facultad de no investigar** — Estudia cuándo el fiscal puede decidir no seguir una investigación y qué controles existen sobre esa decisión. Sirve para entender por qué no todo hecho denunciado llega a juicio.  
+  <sub>[← 0686](#clase-0686) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0688 →](#clase-0688)</sub>
+<a id="clase-0688"></a>
+- **0688 · Formalización de la investigación** — Explica el acto en que el fiscal comunica al imputado, ante el juez, que lo investiga por un delito, y qué efectos produce. Sirve para distinguir formalizar de acusar y de condenar.  
+  <sub>[← 0687](#clase-0687) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0689 →](#clase-0689)</sub>
+<a id="clase-0689"></a>
+- **0689 · Medidas cautelares personales** — Presenta qué son las medidas que limitan la libertad de la persona durante el proceso, para qué se usan y qué las justifica. Sirve para entender por qué deben ser excepcionales y proporcionales.  
+  <sub>[← 0688](#clase-0688) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0690 →](#clase-0690)</sub>
+<a id="clase-0690"></a>
+- **0690 · Medidas cautelares personales distintas de la prisión preventiva** — Estudia las cautelares menos gravosas que la cárcel, como el arresto domiciliario o la firma periódica. Sirve para ver que la prisión preventiva no es la única opción del tribunal.  
+  <sub>[← 0689](#clase-0689) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0691 →](#clase-0691)</sub>
+<a id="clase-0691"></a>
+- **0691 · Prisión preventiva y sus requisitos** — Explica qué debe demostrar el fiscal para que el juez ordene que una persona espere el juicio en prisión. Sirve para analizar si una petición de prisión preventiva cumple los requisitos.  
+  <sub>[← 0690](#clase-0690) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0692 →](#clase-0692)</sub>
+<a id="clase-0692"></a>
+- **0692 · Audiencia de revisión, sustitución y apelación de cautelares** — Estudia cómo se pide que una cautelar se cambie, termine o se revise cuando cambian las circunstancias, y cómo se reclama una decisión ante un tribunal superior. Sirve para entender que estas decisiones no son definitivas.  
+  <sub>[← 0691](#clase-0691) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0693 →](#clase-0693)</sub>
+<a id="clase-0693"></a>
+- **0693 · Medidas cautelares reales** — Presenta las medidas que recaen sobre bienes, como inmovilizar o asegurar objetos o dinero, para evitar que se pierdan. Sirve para distinguirlas de las medidas que afectan a la persona.  
+  <sub>[← 0692](#clase-0692) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0694 →](#clase-0694)</sub>
+<a id="clase-0694"></a>
+- **0694 · Detención y control de detención** — Explica cuándo se puede detener a una persona y cómo el juez controla que la detención haya sido legal. Sirve para identificar los derechos de quien es detenido; los plazos se verifican en la fuente oficial.  
+  <sub>[← 0693](#clase-0693) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0695 →](#clase-0695)</sub>
+<a id="clase-0695"></a>
+- **0695 · Acción de amparo ante el juez de garantía** — Estudia la acción con que una persona detenida o amenazada en su libertad pide al juez que revise la legalidad de su situación. Sirve para conocer una herramienta rápida de defensa de la libertad.  
+  <sub>[← 0694](#clase-0694) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0696 →](#clase-0696)</sub>
+<a id="clase-0696"></a>
+- **0696 · Salidas alternativas: suspensión condicional del procedimiento** — Explica cómo un caso puede terminar sin juicio cuando la persona cumple condiciones durante un tiempo. Sirve para entender qué gana el imputado y qué se compromete a hacer.  
+  <sub>[← 0695](#clase-0695) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0697 →](#clase-0697)</sub>
+<a id="clase-0697"></a>
+- **0697 · Acuerdos reparatorios** — Presenta los acuerdos entre imputado y víctima para reparar el daño y terminar el caso, y en qué clase de delitos caben. Sirve para entender una salida que depende de la voluntad de la víctima.  
+  <sub>[← 0696](#clase-0696) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0698 →](#clase-0698)</sub>
+<a id="clase-0698"></a>
+- **0698 · Salidas alternativas: condiciones, incumplimiento y revocación** — Estudia qué ocurre si la persona no cumple las condiciones de una salida alternativa y cómo se revoca. Sirve para comprender que estas salidas tienen consecuencias si se incumplen.  
+  <sub>[← 0697](#clase-0697) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0699 →](#clase-0699)</sub>
+<a id="clase-0699"></a>
+- **0699 · Cierre de la investigación y decisiones del fiscal** — Explica qué decisiones puede tomar el fiscal al terminar de investigar: acusar, pedir sobreseimiento o no perseverar. Sirve para ver el punto en que se define si hay juicio.  
+  <sub>[← 0698](#clase-0698) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0700 →](#clase-0700)</sub>
+<a id="clase-0700"></a>
+- **0700 · Sobreseimiento y su impugnación** — Presenta cuándo el tribunal pone fin al proceso sin condena por razones jurídicas y cómo se puede reclamar esa decisión. Sirve para distinguir el sobreseimiento de la absolución.  
+  <sub>[← 0699](#clase-0699) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0701 →](#clase-0701)</sub>
+<a id="clase-0701"></a>
+- **0701 · Acusación y audiencia de preparación del juicio oral** — Estudia el escrito que fija lo que se acusa y la audiencia en que se ordena la prueba que irá a juicio. Sirve para entender por qué el juicio se prepara antes de comenzar.  
+  <sub>[← 0700](#clase-0700) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0702 →](#clase-0702)</sub>
+<a id="clase-0702"></a>
+- **0702 · Exclusión de prueba y prueba ilícita** — Explica cuándo el juez debe dejar fuera una prueba por haberse obtenido con violación de garantías y qué efecto tiene esa exclusión en el caso. Sirve para evaluar la validez de una prueba.  
+  <sub>[← 0701](#clase-0701) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0703 →](#clase-0703)</sub>
+<a id="clase-0703"></a>
+- **0703 · Audiencia de juicio oral: desarrollo y reglas de dirección** — Describe el orden de las actuaciones del juicio oral y cómo el tribunal lo dirige, para que cada parte pueda hablar y probar. Sirve para seguir lo que ocurre en la sala, de la apertura al veredicto.  
+  <sub>[← 0702](#clase-0702) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0704 →](#clase-0704)</sub>
+<a id="clase-0704"></a>
+- **0704 · Procedimiento simplificado y monitorio** — Compara los procedimientos más breves para delitos de menor gravedad, que reducen etapas, con el juicio ordinario. Sirve para saber en qué casos el proceso es más rápido y qué se sacrifica.  
+  <sub>[← 0703](#clase-0703) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0705 →](#clase-0705)</sub>
+<a id="clase-0705"></a>
+- **0705 · Juzgados de policía local y justicia vecinal** — Presenta los juzgados de policía local, que conocen infracciones menores, y deja para verificar en la fuente oficial qué existe hoy como justicia vecinal y si es un procedimiento penal o solo un proyecto. Sirve para no confundir estos tribunales con el proceso penal general.  
+  <sub>[← 0704](#clase-0704) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0706 →](#clase-0706)</sub>
+<a id="clase-0706"></a>
+- **0706 · Procedimiento abreviado** — Explica el procedimiento en que el imputado acepta los hechos y acuerda con el fiscal que se discuta solo la pena, sin juicio oral. Sirve para entender qué renuncia y qué obtiene a cambio.  
+  <sub>[← 0705](#clase-0705) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0707 →](#clase-0707)</sub>
+<a id="clase-0707"></a>
+- **0707 · Procedimiento por delito de acción penal privada** — Estudia el procedimiento de los delitos en que solo la víctima puede acusar, por lo que ella debe llevar el caso sin fiscal. Sirve para ver cómo cambia el rol de las partes.  
+  <sub>[← 0706](#clase-0706) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0708 →](#clase-0708)</sub>
+<a id="clase-0708"></a>
+- **0708 · Mapa de las audiencias del proceso penal chileno y su secuencia** — Entrega una visión ordenada de todas las audiencias del proceso, de la primera a la última, y de cuál sigue a cuál. Sirve para ubicar en qué punto está un caso y qué se discute.  
+  <sub>[← 0707](#clase-0707) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0709 →](#clase-0709)</sub>
+<a id="clase-0709"></a>
+- **0709 · Audiencia de debate sobre exclusión de prueba y convenciones probatorias** — Prepara para la audiencia en que se discute qué pruebas quedan fuera y qué hechos las partes dan por acordados. Sirve para entender cómo se acota el juicio y se ahorra prueba.  
+  <sub>[← 0708](#clase-0708) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0710 →](#clase-0710)</sub>
+<a id="clase-0710"></a>
+- **0710 · Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral** — Explica cómo se comunica la decisión del tribunal y por qué la pena se discute en una audiencia separada. Sirve para seguir el cierre del juicio oral.  
+  <sub>[← 0709](#clase-0709) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0711 →](#clase-0711)</sub>
+<a id="clase-0711"></a>
+- **0711 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0710](#clase-0710) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0712 →](#clase-0712)</sub>
+<a id="clase-0712"></a>
+- **0712 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0711](#clase-0711) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0713 →](#clase-0713)</sub>
+<a id="clase-0713"></a>
+- **0713 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0712](#clase-0712) · [⬆ Módulo 33](modulo-33.md) · [📘 Bloque D](../bloques/D/README.md) · [0714 →](modulo-34.md#clase-0714)</sub>
 
 ## 💡 Conceptos clave
 
 ### Garantía frente al poder de persecución
 
-Imagina que el Estado es un árbitro con linterna: puede iluminar a una persona sospechosa, pero solo si un juez independiente lo autoriza y solo hasta donde sea necesario. El debido proceso y la presunción de inocencia son las reglas de esa linterna. En un caso FICTICIO, una fiscal pide ingresar a una bodega: sin control del juez de garantía, la diligencia puede terminar anulada.
+Imagina que el Estado es un vigilante con linterna: puede iluminar a una persona sospechosa, pero solo si un juez independiente lo autoriza y solo hasta donde sea necesario. El debido proceso y la presunción de inocencia son las reglas de esa linterna. En un caso FICTICIO, una fiscal pide ingresar a una bodega: sin control del juez de garantía, la diligencia puede terminar anulada.
 
 ### Etapas con un juez que controla
 
@@ -122,7 +192,7 @@ La prueba obtenida con vulneración de garantías puede quedar excluida en la au
 | Pensar que la prisión preventiva es una pena adelantada. | Es una medida cautelar excepcional, con requisitos propios y revisión; la pena solo la impone la sentencia. |
 | Tratar a todas las audiencias como si fueran el juicio oral. | Cada audiencia tiene un objetivo acotado: control de detención, formalización, cautelares, preparación del juicio. Confundirlas lleva a pedir en una lo que solo corresponde en otra. |
 | Suponer que una salida alternativa borra la responsabilidad de modo automático. | Exige condiciones, plazo y cumplimiento; si se incumple, puede revocarse y el caso continúa. |
-| Dar por sabido el plazo o el requisito exacto de una medida. | Los plazos y requisitos se verifican siempre en la norma vigente; este módulo enseña la lógica, no reemplaza la fuente oficial. |
+| Memorizar un plazo de una medida o de una salida alternativa sin ubicarla en su etapa | Primero se entiende para qué sirve cada audiencia; el plazo o requisito exacto se verifica después en la norma vigente, con fecha de consulta. |
 | Pensar que la víctima no interviene en nada si no se querella. | La víctima tiene derechos propios aunque no sea querellante; se estudian en el módulo de intervinientes. |
 
 ## ✅ Al terminar podrás
@@ -139,7 +209,7 @@ La prueba obtenida con vulneración de garantías puede quedar excluida en la au
 
 Haz el módulo en tres vueltas. La primera, hasta la formalización, para tener el esqueleto del caso. La segunda, medidas cautelares, detención y salidas alternativas, que es donde más se discute la libertad de las personas. La tercera, acusación, exclusión de prueba, juicio y procedimientos especiales. Al terminar cada vuelta, redacta en media página la historia de un caso FICTICIO que recorra esas estaciones.
 
-Usa el laboratorio adversarial para buscar errores típicos, como confundir audiencias o dar por cierto un plazo que no verificaste, y cuida los sesgos de cualquier herramienta de IA: la IA nunca es fuente. Luego resuelve la evaluación aplicada y la integración de cierre, y revisa con la fuente oficial todo lo que hayas dejado marcado como pendiente de verificar.
+En el laboratorio adversarial busca los errores típicos de este módulo: pedir en una audiencia lo que solo corresponde en otra, tratar una cautelar como pena o dar por terminada la responsabilidad apenas se ofrece una salida alternativa. Si una IA te resume las audiencias, contrasta su orden con el mapa del módulo, porque la IA nunca es fuente. Resuelve después la evaluación aplicada y la integración de cierre, y revisa en la fuente oficial lo que dejaste marcado como pendiente, incluida la clase sobre justicia vecinal.
 
 ## 🏛️ Fuentes del módulo
 
@@ -147,8 +217,8 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre juzgados de policía local, con texto vigente y fecha de publicación, para citarlos con fecha de consulta. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Información de los juzgados de garantía y de las audiencias, y sentencias ubicables por tribunal, rol y fecha. |
 | [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Organización de la persecución penal y sus unidades. |
 | [Defensoría Penal Pública](https://www.dpp.cl) | Defensa técnica y materiales sobre el sistema acusatorio. |
 | [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sistema de justicia penal. |

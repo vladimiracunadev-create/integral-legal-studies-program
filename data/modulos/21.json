@@ -1,5 +1,5 @@
 {
- "de_que_trata": "Este módulo estudia cuándo una persona debe reparar el daño que causó. Parte con los fundamentos de la responsabilidad civil y distingue dos grandes vías: la contractual, que nace del incumplimiento de un contrato, y la extracontractual, que nace de un daño causado fuera de cualquier contrato, por ejemplo en un accidente.\n\nPara cada vía se estudian los elementos que deben concurrir: la conducta (incumplimiento, culpa o dolo), el daño y la relación de causalidad que une ambos. Se revisan las distintas clases de daño (patrimonial y moral), la forma de probarlos y cómo se calcula la indemnización, y se analizan supuestos especiales como la responsabilidad por el hecho de las cosas, de los animales y por el hecho ajeno.\n\nEl módulo termina con las causales de exoneración y eximentes: fuerza mayor, hecho de un tercero, culpa de la víctima y otras. Le sirve a quien debe responder por un daño, a quien lo sufrió y a quien asesora a cualquiera de ellos, y conecta con casi todas las ramas, pues el deber de reparar aparece en todos lados.",
+ "de_que_trata": "Este módulo estudia cuándo una persona debe reparar el daño que causó. Parte con los fundamentos de la responsabilidad civil y distingue dos grandes vías: la contractual, que nace del incumplimiento de un contrato, y la extracontractual, que nace de un daño causado fuera de cualquier contrato, por ejemplo en un accidente.\n\nPara cada vía se estudian los elementos que deben concurrir: la conducta (incumplimiento, culpa o dolo), el daño y la relación de causalidad que une ambos. Se revisan las distintas clases de daño (patrimonial y moral), la forma de probarlos y cómo se calcula la indemnización, y se analizan supuestos especiales como la responsabilidad por el hecho de las cosas, de los animales y por el hecho ajeno.\n\nEl módulo termina con las causales de exoneración y eximentes: fuerza mayor, hecho de un tercero, culpa de la víctima y otras. Le sirve a quien debe responder por un daño, a quien lo sufrió y a quien quiere analizar el caso de cualquiera de ellos, y conecta con casi todas las ramas, pues el deber de reparar aparece en todos lados.",
  "por_que_aqui": "Requiere Acto jurídico, Obligaciones y Contratos civiles. La responsabilidad contractual presupone un contrato y su incumplimiento, y la indemnización de perjuicios ya se introdujo en Obligaciones. Aquí se profundiza y se separa la vía extracontractual.\n\nPrepara Derecho de seguros, responsabilidad médica, de consumo, ambiental y laboral, donde el deber de reparar se especializa. También es la base para el módulo procesal civil, porque la acción indemnizatoria es una de las más comunes. Por eso va al final del tramo de teoría civil.",
  "antes_de_empezar": "No se necesita conocer fallos. Se parte de ejemplos sencillos: un choque entre autos, una tubería rota que mojó el departamento vecino, un servicio mal prestado. Para cada ejemplo ficticio, pregunta quién causó el daño, qué daño hubo y cómo se conectan.\n\nTen claro que no todo daño da derecho a indemnización: es necesario probar los elementos. Las normas, los plazos de prescripción y los criterios de cálculo se verifican en la fuente oficial al desarrollar cada clase, y los casos son siempre FICTICIOS.",
  "conceptos_clave": [
@@ -31,7 +31,7 @@
   },
   {
    "error": "Mezclar la vía contractual y la extracontractual",
-   "correccion": "Tienen requisitos distintos y, en general, no se eligen libremente."
+   "correccion": "Tienen requisitos distintos; si se puede elegir entre ellas o acumularlas es un punto que la doctrina discute y se verifica en la fuente oficial."
   },
   {
    "error": "Pensar que el daño moral no necesita prueba",
@@ -67,7 +67,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Aplicación judicial de la responsabilidad.",
+   "descripcion": "Tribunales civiles y sentencias sobre responsabilidad.",
    "url": "https://www.pjud.cl"
   },
   {
@@ -82,7 +82,7 @@
   },
   {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Información institucional sobre justicia civil.",
+   "descripcion": "Políticas del sector justicia; las reglas de responsabilidad se consultan en Ley Chile.",
    "url": "https://www.minjusticia.gob.cl"
   }
  ]

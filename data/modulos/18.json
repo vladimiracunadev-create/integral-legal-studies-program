@@ -38,7 +38,7 @@
    "correccion": "Como vicio civil tiene un alcance propio, distinto del penal."
   },
   {
-   "error": "Olvidar el consentimiento del representado",
+   "error": "Creer que el representante puede actuar sin límites",
    "correccion": "El representante actúa dentro de los límites de su poder."
   },
   {
@@ -56,7 +56,7 @@
   "Reconocerás error, fuerza y dolo y sus consecuencias.",
   "Distinguirás solemnidades y formalidades.",
   "Explicarás cómo funciona la representación.",
-  "Comparará nulidad, inoponibilidad y otras sanciones de ineficacia."
+  "Compararás nulidad, inoponibilidad y otras sanciones de ineficacia."
  ],
  "como_estudiar": "Arma una tabla con una fila por requisito y tres columnas: qué es, qué pasa si falta y un ejemplo FICTICIO. Luego resuelve ejercicios cortos: «Un contrato firmado bajo amenaza, ¿es válido?», «Un acto sin la solemnidad exigida, ¿existe?». Para cada uno, explica la sanción y por qué.\n\nDedica una sesión a las sanciones de ineficacia con un diagrama de decisión: ¿falta un requisito? ¿hay vicio? ¿hay terceros afectados? Usa el laboratorio para casos guiados y la evaluación de cierre para comprobar que distingues cada sanción. Verifica las normas en fuente oficial con fecha de consulta.",
  "fuentes": [
@@ -72,7 +72,7 @@
   },
   {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Información institucional sobre registros y formalidades.",
+   "descripcion": "Políticas del sector justicia; las formalidades de los actos se consultan en Ley Chile.",
    "url": "https://www.minjusticia.gob.cl"
   },
   {

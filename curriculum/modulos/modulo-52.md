@@ -18,7 +18,7 @@
 
 **Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 1103–1117 · Jurisdicción principal: Chile
 
-[← Módulo 51](modulo-51.md) · [Módulo 53 →](modulo-53.md)
+[← Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 53 →](modulo-53.md)
 
 ## 🎯 Objetivo
 
@@ -32,7 +32,7 @@ Este módulo trata de las discusiones entre el contribuyente y el Estado. Empiez
 
 La segunda parte entra al derecho aduanero: potestad aduanera, régimen de importación, valoración, clasificación y origen de las mercancías, infracciones y procedimiento. Se estudia cómo una disputa por el valor o la clasificación de un producto FICTICIO se discute ante la autoridad.
 
-La tercera parte se dedica a la práctica: audiencias de conciliación, prueba y vista; diligencias probatorias y de fiscalización; acciones constitucionales para defender al contribuyente. El módulo no repite los impuestos, sino que enseña a defender y a atacar decisiones sobre ellos.
+La tercera parte se dedica a la práctica: audiencias de conciliación, prueba y vista; diligencias probatorias y de fiscalización; acciones constitucionales para defender al contribuyente. El módulo no repite los impuestos, sino que enseña a analizar y a cuestionar decisiones sobre ellos.
 
 El lector aprende a leer una liquidación, a reclamarla en tiempo y forma y a preparar una audiencia con documentos y peritos.
 
@@ -44,33 +44,63 @@ Este módulo requiere Procesal civil y Derecho tributario. Del primero toma las 
 
 Se conecta con Contabilidad, finanzas y peritaje económico, que aporta la lectura de balances y los informes periciales útiles en reclamaciones; con Delitos económicos y compliance, por los delitos tributarios y aduaneros; con Comercio internacional, inversión y arbitraje internacional, en el área aduanera; y con Derecho administrativo sancionador, porque las infracciones aduaneras y tributarias son sanciones administrativas.
 
-En la ruta de abogacía tributaria, es el módulo de litigio: transforma el conocimiento teórico en una defensa con plazos y prueba.
+Es el módulo de litigio de la ruta tributaria: transforma el conocimiento teórico en un análisis con plazos y prueba.
 
 ## 🧰 Antes de empezar
 
 Conviene recordar los conceptos de demanda, contestación, prueba y recurso del proceso civil. No hace falta conocer aduanas. Tener a mano un ejemplo FICTICIO de liquidación o de infracción ayuda a seguir cada etapa.
 
-Hábito útil: lleva un calendario FICTICIO de plazos para cada etapa del reclamo y marca que los plazos reales se verifican en la norma vigente; en materia tributaria un plazo vencido puede cerrar la puerta. Las tasas y criterios se consultan en el sitio del Servicio de Impuestos Internos y de Aduanas.
+Un recurso práctico es llevar un calendario FICTICIO de plazos para cada etapa del reclamo y recordar que los plazos reales se verifican en la norma vigente: en materia tributaria un plazo vencido puede cerrar la puerta. Las tasas y criterios se consultan en el sitio del Servicio de Impuestos Internos y de Aduanas.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1103 · Fiscalización y proceso de auditoría tributaria** — Explica cómo se desarrolla una auditoría y qué derechos tiene el contribuyente.
-- **1104 · Procedimiento general de reclamaciones tributarias** — Describe las etapas de la reclamación ante los tribunales tributarios.
-- **1105 · Tribunales Tributarios y Aduaneros: competencia** — Explica qué tribunales conocen los asuntos tributarios y aduaneros y qué competencia tienen.
-- **1106 · Prueba y sentencia en materia tributaria** — Enseña cómo se prueba en este contexto y cómo se estructura la sentencia.
-- **1107 · Recursos contra resoluciones tributarias** — Presenta los recursos disponibles y cuándo procede cada uno.
-- **1108 · Procedimiento de cobro ejecutivo de obligaciones tributarias** — Describe cómo se cobra una deuda tributaria y cómo se puede defender el contribuyente.
-- **1109 · Derecho aduanero: potestad y régimen de importación** — Explica las facultades del servicio de aduanas y el régimen de importación.
-- **1110 · Valoración, clasificación y origen de las mercancías** — Enseña cómo se determinan el valor, la clasificación y el origen de una mercancía.
-- **1111 · Infracciones aduaneras y procedimiento** — Explica qué conductas son infracciones aduaneras y cómo se tramita su sanción.
-- **1112 · Defensa del contribuyente y acciones constitucionales** — Presenta las vías constitucionales y administrativas de defensa de un contribuyente.
-- **1113 · Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista** — Explica qué ocurre en las audiencias, incluida la conciliación y la presentación de la prueba.
-- **1114 · Diligencias probatorias y de fiscalización en materia tributaria y aduanera** — Describe cómo se llevan a cabo las diligencias de prueba y de fiscalización en estos ámbitos.
-- **1115 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1116 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1117 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1103"></a>
+- **1103 · Fiscalización y proceso de auditoría tributaria** — Explica cómo se desarrolla una auditoría, qué antecedentes se piden y qué derechos tiene la persona fiscalizada.  
+  <sub>[← 1102](modulo-51.md#clase-1102) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1104 →](#clase-1104)</sub>
+<a id="clase-1104"></a>
+- **1104 · Procedimiento general de reclamaciones tributarias** — Describe las etapas del reclamo ante los tribunales tributarios, desde la presentación hasta la sentencia.  
+  <sub>[← 1103](#clase-1103) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1105 →](#clase-1105)</sub>
+<a id="clase-1105"></a>
+- **1105 · Tribunales Tributarios y Aduaneros: competencia** — Explica qué tribunales conocen los asuntos tributarios y aduaneros y qué materias son de su competencia.  
+  <sub>[← 1104](#clase-1104) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1106 →](#clase-1106)</sub>
+<a id="clase-1106"></a>
+- **1106 · Prueba y sentencia en materia tributaria** — Enseña cómo se prueba una posición en este ámbito, con documentos y peritajes, y cómo se estructura la sentencia.  
+  <sub>[← 1105](#clase-1105) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1107 →](#clase-1107)</sub>
+<a id="clase-1107"></a>
+- **1107 · Recursos contra resoluciones tributarias** — Presenta los recursos disponibles contra las decisiones en esta materia y cuándo procede cada uno.  
+  <sub>[← 1106](#clase-1106) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1108 →](#clase-1108)</sub>
+<a id="clase-1108"></a>
+- **1108 · Procedimiento de cobro ejecutivo de obligaciones tributarias** — Describe cómo se cobra una deuda tributaria y qué defensas tiene el contribuyente en esa etapa.  
+  <sub>[← 1107](#clase-1107) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1109 →](#clase-1109)</sub>
+<a id="clase-1109"></a>
+- **1109 · Derecho aduanero: potestad y régimen de importación** — Explica las facultades del servicio de aduanas y cómo funciona el régimen de importación de mercancías.  
+  <sub>[← 1108](#clase-1108) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1110 →](#clase-1110)</sub>
+<a id="clase-1110"></a>
+- **1110 · Valoración, clasificación y origen de las mercancías** — Enseña cómo se determinan el valor, la clasificación y el origen de una mercancía y por qué cambian el impuesto a pagar.  
+  <sub>[← 1109](#clase-1109) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1111 →](#clase-1111)</sub>
+<a id="clase-1111"></a>
+- **1111 · Infracciones aduaneras y procedimiento** — Explica qué conductas son infracciones aduaneras y cómo se tramita su sanción, distinta del procedimiento tributario.  
+  <sub>[← 1110](#clase-1110) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1112 →](#clase-1112)</sub>
+<a id="clase-1112"></a>
+- **1112 · Defensa del contribuyente y acciones constitucionales** — Presenta las vías constitucionales y administrativas de defensa de quien enfrenta una decisión tributaria, y sus requisitos propios.  
+  <sub>[← 1111](#clase-1111) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1113 →](#clase-1113)</sub>
+<a id="clase-1113"></a>
+- **1113 · Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista** — Explica qué ocurre en las audiencias, incluidas la conciliación, la presentación de la prueba y la vista de la causa.  
+  <sub>[← 1112](#clase-1112) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1114 →](#clase-1114)</sub>
+<a id="clase-1114"></a>
+- **1114 · Diligencias probatorias y de fiscalización en materia tributaria y aduanera** — Describe cómo se llevan a cabo las diligencias de prueba y de fiscalización cuando se discute un asunto tributario o aduanero.  
+  <sub>[← 1113](#clase-1113) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1115 →](#clase-1115)</sub>
+<a id="clase-1115"></a>
+- **1115 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1114](#clase-1114) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1116 →](#clase-1116)</sub>
+<a id="clase-1116"></a>
+- **1116 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1115](#clase-1115) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1117 →](#clase-1117)</sub>
+<a id="clase-1117"></a>
+- **1117 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1116](#clase-1116) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1118 →](modulo-53.md#clase-1118)</sub>
 
 ## 💡 Conceptos clave
 
@@ -119,7 +149,7 @@ Cuando existe una vulneración clara de derechos, hay acciones constitucionales 
 
 Estudia por línea de tiempo: fiscalización, reclamo, prueba, sentencia, recursos, cobro. Luego haz el mismo recorrido con aduanas. Para cada etapa arma un cuadro de plazos, documentos y riesgos, con el aviso de que los plazos reales se verifican.
 
-En el laboratorio adversarial, revisa errores típicos como presentar el reclamo fuera de plazo o aportar prueba incompleta, y los resúmenes de IA sobre criterios administrativos. Resuelve la evaluación aplicada y la integración con un caso FICTICIO de importación.
+En el laboratorio adversarial analiza expedientes FICTICIOS con errores sembrados: un reclamo fuera de plazo, una prueba incompleta, una infracción aduanera tramitada como si fuera tributaria. Contrasta con la fuente los criterios administrativos que te resuma una IA. Resuelve la evaluación aplicada y la integración con un caso FICTICIO de importación.
 
 ## 🏛️ Fuentes del módulo
 
@@ -127,11 +157,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de el Código Tributario, la normativa aduanera y las normas de procedimiento, para citarlas con jurisdicción, número y fecha de consulta. |
 | [Servicio de Impuestos Internos](https://www.sii.cl) | Circulares, procedimientos de fiscalización y cobro. |
 | [Servicio Nacional de Aduanas](https://www.aduana.cl) | Régimen de importación, valoración y clasificación. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
-| [Consejo de Defensa del Estado](https://www.cde.cl) | Representación fiscal en juicios. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias que resuelven reclamaciones y recursos tributarios, para ubicar tribunal, rol y fecha de los casos que se estudian. |
+| [Tesorería General de la República](https://www.tgr.cl) | Cobro de deudas tributarias y convenios de pago, para la clase de cobro ejecutivo. |
+| [Tribunal Constitucional](https://www.tcchile.cl) | Decisiones sobre acciones constitucionales, para la clase de defensa del contribuyente. |
 
 ## 🔗 Dónde encaja
 

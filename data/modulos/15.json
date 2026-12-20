@@ -71,19 +71,19 @@
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Tesorería General de la República",
-   "descripcion": "Información oficial sobre tesorería y gestión de fondos.",
-   "url": "https://www.tgr.cl"
-  },
-  {
    "nombre": "Consejo para la Transparencia",
-   "descripcion": "Transparencia en compras y gestión pública.",
+   "descripcion": "Transparencia activa y acceso a la información sobre la gestión de los organismos públicos, incluida su contratación; el portal de compras públicas se verifica en la fuente oficial.",
    "url": "https://www.consejotransparencia.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
    "descripcion": "Tribunales que conocen reclamos municipales.",
    "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Diario Oficial",
+   "descripcion": "Publicación oficial de normas y decretos que afectan la contratación y los municipios.",
+   "url": "https://www.diariooficial.interior.gob.cl"
   }
  ]
 }

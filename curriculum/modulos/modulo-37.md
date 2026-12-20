@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0771–0788 · Jurisdicción principal: Chile
 
-[← Módulo 36](modulo-36.md) · [Módulo 38 →](modulo-38.md)
+[← Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 38 →](modulo-38.md)
 
 ## 🎯 Objetivo
 
@@ -42,38 +42,74 @@ No se forma al lector como técnico de laboratorio: se le enseña a leer y cuest
 
 El módulo sigue a Policías e investigación criminal porque la criminalística es el trabajo técnico que respalda esa investigación: quien aprende primero cómo actúa la policía entiende después por qué importa la preservación de la escena. Presupone también el mapa del proceso penal, para saber dónde se discute la admisibilidad de una evidencia.
 
-Habilita a Medicina legal y ciencias forenses, que continúa con la evidencia biológica, y a Ciberdelitos, OSINT y forensia digital, que traslada la lógica de cadena de custodia al ámbito digital. Prepara además la litigación: en Litigación penal y juicio oral se examina a peritos, y para eso hay que saber qué hizo cada uno.
+Dialoga con Medicina legal y ciencias forenses, que continúa con la evidencia biológica, y es base de Ciberdelitos, OSINT y forensia digital, que traslada la lógica de cadena de custodia al ámbito digital. Nutre además la litigación: en Litigación penal y juicio oral se examina a peritos, y para eso hay que saber qué hizo cada uno.
 
-En la ruta de investigación criminal, es el módulo que une técnica y derecho: muestra que una evidencia sin custodia documentada pierde fuerza, aunque sea científicamente sólida.
+El aporte que lo distingue es la mirada de quien lee una pericia sin ser perito: una evidencia sin custodia documentada pierde fuerza aunque sea científicamente sólida, y este módulo enseña a ver ese hueco.
 
 ## 🧰 Antes de empezar
 
 No hace falta formación científica. Basta con curiosidad por los procesos y disposición a trabajar con listas de verificación. Conviene haber estudiado la prueba ilícita en el módulo procesal y tener claro qué es un perito.
 
-Hábito recomendado: para cada tipo de evidencia, escribe cuatro cosas: cómo se encuentra, cómo se protege, qué pericia se solicita y qué puede o no concluir. No inventes protocolos: si una clase cita una guía institucional, ubícala en la fuente oficial del organismo y registra fecha de consulta. Los casos son FICTICIOS y no incluyen datos personales.
+Para cada tipo de evidencia, completa una ficha con cuatro datos: cómo se encuentra, cómo se protege, qué pericia se solicita y qué puede o no concluir. No inventes protocolos: si una clase cita una guía institucional, ubícala en la fuente oficial del organismo y registra fecha de consulta. Los casos son FICTICIOS y no incluyen datos personales.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0771 · Fundamentos de la criminalística y principio de intercambio** — Presenta los fundamentos de la criminalística y el principio de intercambio.
-- **0772 · Protocolo de actuación en el sitio del suceso** — Explica el protocolo de actuación en el sitio del suceso. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0773 · Protección y aislamiento de la escena** — Estudia la protección y el aislamiento de la escena. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0774 · Observación, fijación fotográfica y planimétrica** — Enseña la observación, la fijación fotográfica y la planimetría.
-- **0775 · Búsqueda, levantamiento y embalaje de evidencias** — Explica la búsqueda, el levantamiento y el embalaje de evidencias.
-- **0776 · Cadena de custodia y su documentación** — Presenta la cadena de custodia y su documentación. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0777 · Dactiloscopía y huellas dactilares** — Explica la dactiloscopía y el valor de las huellas dactilares.
-- **0778 · Balística forense** — Presenta la balística forense y lo que puede y no puede establecer.
-- **0779 · Documentos dubitados y grafotecnia** — Estudia los documentos dubitados y la grafotecnia. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0780 · Huellas de calzado y marcas de herramientas** — Explica las huellas de calzado y las marcas de herramientas como evidencia.
-- **0781 · Fibras, pelos y evidencias traza** — Presenta las fibras, pelos y otras evidencias traza. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0782 · Incendios y explosiones: investigación de origen** — Estudia la investigación del origen de incendios y explosiones.
-- **0783 · Accidentes de tránsito y reconstrucción** — Explica los accidentes de tránsito y su reconstrucción. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0784 · Informe pericial y valor probatorio de la evidencia** — Enseña a leer un informe pericial y a evaluar su valor probatorio.
-- **0785 · Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos** — Estudia cómo se obtiene lícitamente, se autentica y se analiza la prueba audiovisual, como imágenes y videos.
-- **0786 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0787 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0788 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0771"></a>
+- **0771 · Fundamentos de la criminalística y principio de intercambio** — Explica la idea de que todo contacto deja rastros y cómo ese principio sostiene el trabajo de la criminalística. Enseña a distinguir entre el rastro, la evidencia y la conclusión que un perito puede sacar de ella.  
+  <sub>[← 0770](modulo-36.md#clase-0770) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0772 →](#clase-0772)</sub>
+<a id="clase-0772"></a>
+- **0772 · Protocolo de actuación en el sitio del suceso** — Enseña la secuencia ordenada con que se llega a un sitio del suceso FICTICIO: quién entra primero, qué se hace antes de tocar nada y cómo se dejan registrados los pasos. Sirve para entender por qué el orden evita perder o contaminar evidencia.  
+  <sub>[← 0771](#clase-0771) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0773 →](#clase-0773)</sub>
+<a id="clase-0773"></a>
+- **0773 · Protección y aislamiento de la escena** — Explica cómo se delimita, se resguarda y se controla el acceso a la escena para que nadie altere lo que hay en ella. Enseña a reconocer los errores típicos, como pisar una huella o mover un objeto, y por qué pueden restar valor a la prueba.  
+  <sub>[← 0772](#clase-0772) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0774 →](#clase-0774)</sub>
+<a id="clase-0774"></a>
+- **0774 · Observación, fijación fotográfica y planimétrica** — Enseña a registrar la escena antes de intervenirla: fotografías generales y de detalle, croquis y planos con medidas. Compara qué aporta cada forma de registro y por qué ninguna reemplaza a las otras.  
+  <sub>[← 0773](#clase-0773) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0775 →](#clase-0775)</sub>
+<a id="clase-0775"></a>
+- **0775 · Búsqueda, levantamiento y embalaje de evidencias** — Explica cómo se decide qué buscar y en qué orden, cómo se levanta cada evidencia con la técnica adecuada y cómo se embala para que llegue intacta al laboratorio. Muestra con un ejemplo FICTICIO cómo un mal embalaje echa a perder un buen hallazgo.  
+  <sub>[← 0774](#clase-0774) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0776 →](#clase-0776)</sub>
+<a id="clase-0776"></a>
+- **0776 · Cadena de custodia y su documentación** — Explica qué es la cadena de custodia, quién interviene en cada eslabón y qué registros prueban que la evidencia es la misma de principio a fin. Enseña a detectar un hueco en la documentación y qué consecuencias puede tener en el juicio.  
+  <sub>[← 0775](#clase-0775) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0777 →](#clase-0777)</sub>
+<a id="clase-0777"></a>
+- **0777 · Dactiloscopía y huellas dactilares** — Explica qué es una huella dactilar, cómo se revela y se compara con otra y qué puede y qué no puede concluir un perito a partir de ella. Enseña a no confundir una coincidencia con la identificación de una persona.  
+  <sub>[← 0776](#clase-0776) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0778 →](#clase-0778)</sub>
+<a id="clase-0778"></a>
+- **0778 · Balística forense** — Explica cómo se relacionan armas, proyectiles y vainillas y qué comparaciones hace el perito. Enseña a distinguir lo que la balística puede establecer, como si un proyectil salió de cierta arma, de lo que no puede, como quién disparó.  
+  <sub>[← 0777](#clase-0777) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0779 →](#clase-0779)</sub>
+<a id="clase-0779"></a>
+- **0779 · Documentos dubitados y grafotecnia** — Enseña a comparar la escritura o la firma dubitada con muestras indubitadas, y a reconocer alteraciones, borrados o agregados en un documento. Aclara las limitaciones de la comparación y por qué una conclusión pericial se expresa con grados de certeza.  
+  <sub>[← 0778](#clase-0778) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0780 →](#clase-0780)</sub>
+<a id="clase-0780"></a>
+- **0780 · Huellas de calzado y marcas de herramientas** — Explica cómo se interpretan las improntas que dejan un zapato o una herramienta sobre una superficie y cómo se comparan con un objeto sospechoso. Enseña a distinguir coincidencia de clase y coincidencia individual.  
+  <sub>[← 0779](#clase-0779) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0781 →](#clase-0781)</sub>
+<a id="clase-0781"></a>
+- **0781 · Fibras, pelos y evidencias traza** — Explica qué son los materiales de transferencia mínima, como fibras, cabellos o fragmentos de vidrio y pintura, y por qué su valor depende de cómo se recogen. Enseña que suelen orientar una investigación más que probar un hecho por sí solos.  
+  <sub>[← 0780](#clase-0780) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0782 →](#clase-0782)</sub>
+<a id="clase-0782"></a>
+- **0782 · Incendios y explosiones: investigación de origen** — Explica cómo se busca el punto de origen de un incendio o una explosión a partir de patrones de daño, restos y testimonios. Enseña a diferenciar una causa accidental de una intencional y por qué esa conclusión exige cautela.  
+  <sub>[← 0781](#clase-0781) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0783 →](#clase-0783)</sub>
+<a id="clase-0783"></a>
+- **0783 · Accidentes de tránsito y reconstrucción** — Enseña cómo se documenta el lugar de un choque o atropello y cómo se estima, a partir de huellas y daños, la dinámica del hecho. Muestra con un caso FICTICIO cómo la reconstrucción orienta la discusión sobre responsabilidades.  
+  <sub>[← 0782](#clase-0782) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0784 →](#clase-0784)</sub>
+<a id="clase-0784"></a>
+- **0784 · Informe pericial y valor probatorio de la evidencia** — Enseña a leer un informe pericial: qué método usó el perito, qué muestras analizó, qué conclusión alcanzó y con qué margen de error. Explica cómo se pondera ese informe frente a otras pruebas y qué preguntas conviene hacerle al perito.  
+  <sub>[← 0783](#clase-0783) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0785 →](#clase-0785)</sub>
+<a id="clase-0785"></a>
+- **0785 · Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos** — Explica cómo se obtiene un video o una imagen sin vulnerar derechos, cómo se prueba que no fue alterado y qué análisis pericial permite aclarar lo que muestra. Enseña a distinguir una grabación auténtica de una editada o fuera de contexto.  
+  <sub>[← 0784](#clase-0784) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0786 →](#clase-0786)</sub>
+<a id="clase-0786"></a>
+- **0786 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0785](#clase-0785) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0787 →](#clase-0787)</sub>
+<a id="clase-0787"></a>
+- **0787 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0786](#clase-0786) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0788 →](#clase-0788)</sub>
+<a id="clase-0788"></a>
+- **0788 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0787](#clase-0787) · [⬆ Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [0789 →](modulo-38.md#clase-0789)</sub>
 
 ## 💡 Conceptos clave
 
@@ -122,7 +158,7 @@ El informe debe explicar método, hallazgos y conclusiones con claridad. El trib
 
 Recorre el módulo como si siguieras una escena de principio a fin. Primero la escena y la custodia, luego las pericias por tipo de evidencia y, al final, el informe y la prueba audiovisual. Elabora una ficha por pericia con cuatro campos: qué evidencia necesita, cómo se toma, qué concluye y qué no puede concluir.
 
-En el laboratorio adversarial practica con casos FICTICIOS que tengan fallas, como una bolsa sin rotular o un acta sin hora, y cuida los errores que una IA puede introducir al describir procedimientos. Luego resuelve la evaluación aplicada y la integración. Verifica en la fuente oficial cualquier protocolo institucional que cites.
+En el laboratorio adversarial trabaja con casos FICTICIOS que tengan fallas: una bolsa sin rotular, un acta sin hora, un video sin origen claro. Para cada uno, anota qué parte de la cadena de custodia se rompe y qué argumentaría la defensa. No tomes conclusiones de balística o grafotecnia de una IA: las conclusiones periciales vienen de peritos. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cualquier protocolo institucional que cites.
 
 ## 🏛️ Fuentes del módulo
 
@@ -130,10 +166,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas sobre prueba pericial y cadena de custodia, con texto vigente y fecha de consulta. |
 | [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Instrucciones y documentos sobre actuación en el sitio del suceso y cadena de custodia. |
 | [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes y estándares técnicos del organismo forense. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias donde se discute la autenticidad o la cadena de custodia de una evidencia, con tribunal, rol y fecha. |
 | [Defensoría Penal Pública](https://www.dpp.cl) | Perspectiva de la defensa frente a la prueba pericial. |
 
 ## 🔗 Dónde encaja

@@ -18,7 +18,7 @@
 
 **Bloque B · Derecho público** · 14 clases (11 de contenido y 3 de cierre) · Clases 0269–0282 · Jurisdicción principal: Chile
 
-[← Módulo 15](modulo-15.md) · [Módulo 17 →](modulo-17.md)
+[← Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 17 →](modulo-17.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ comprender los regímenes de acceso a la información pública y de protección 
 
 ## 📖 De qué trata
 
-Trata el derecho de las personas a conocer lo que hace el Estado y a que se protejan sus datos personales. Incluye transparencia activa y pasiva, causales de reserva, protección de datos, lobby, gobierno abierto y gobierno digital. Sirve para ejercer y también limitar el acceso a la información.
+Trata dos derechos que se tensionan: conocer lo que hace el Estado y proteger los datos de las personas. Enseña a distinguir cuándo corresponde publicar y cuándo reservar. Se estudia con ejemplos FICTICIOS y con el apoyo de la fuente oficial.
 
 Este módulo estudia las reglas sobre información: quién puede saber qué del Estado y quién puede saber qué de las personas. Parte con el principio de transparencia y publicidad de los actos de la Administración, con las formas de transparencia activa y de acceso a la información por solicitud, y con sus excepciones. Presenta luego el Consejo para la Transparencia y su rol como garante.
 
@@ -52,20 +52,48 @@ Mantén una distinción desde el comienzo: información pública no es lo mismo 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0269 · Principio de transparencia y publicidad** — Explica el principio de transparencia y publicidad de los actos del Estado y su fundamento.
-- **0270 · Transparencia activa y pasiva** — Compara la transparencia activa, que publica el órgano, con la pasiva, que responde a solicitudes de las personas.
-- **0271 · Consejo para la Transparencia** — Presenta el Consejo para la Transparencia, sus funciones y cómo se reclama ante él.
-- **0272 · Causales de reserva y secreto** — Estudia las causales de reserva y secreto y cómo se equilibra la publicidad con otros derechos.
-- **0273 · Derecho a la protección de datos personales** — Introduce el derecho a la protección de datos personales y por qué ha ganado importancia.
-- **0274 · Principios y derechos del titular de datos** — Explica los principios y los derechos de quien es titular de sus datos y cómo ejercerlos.
-- **0275 · Agencia de protección de datos y sanciones** — Describe la agencia de protección de datos, sus facultades y el régimen de sanciones, verificando lo vigente en la fuente oficial.
-- **0276 · Gobierno abierto y datos abiertos** — Presenta el gobierno abierto y los datos abiertos, y cómo usarlos para controlar y participar.
-- **0277 · Lobby y gestión de intereses particulares** — Explica el lobby y la gestión de intereses particulares, con sus registros y obligaciones de las autoridades.
-- **0278 · Audiencias públicas y consulta ciudadana en la elaboración de normas** — Enseña la participación en audiencias públicas y consultas ciudadanas durante la creación de normas.
-- **0279 · Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico** — Estudia el gobierno digital, la identidad digital, la interoperabilidad y el procedimiento administrativo electrónico.
-- **0280 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0281 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0282 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0269"></a>
+- **0269 · Principio de transparencia y publicidad** — Explica el principio de transparencia y publicidad de los actos del Estado y su fundamento.  
+  <sub>[← 0268](modulo-15.md#clase-0268) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0270 →](#clase-0270)</sub>
+<a id="clase-0270"></a>
+- **0270 · Transparencia activa y pasiva** — Compara la transparencia activa, que publica el órgano, con la pasiva, que responde a solicitudes de las personas.  
+  <sub>[← 0269](#clase-0269) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0271 →](#clase-0271)</sub>
+<a id="clase-0271"></a>
+- **0271 · Consejo para la Transparencia** — Presenta el Consejo para la Transparencia, sus funciones y cómo se reclama ante él.  
+  <sub>[← 0270](#clase-0270) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0272 →](#clase-0272)</sub>
+<a id="clase-0272"></a>
+- **0272 · Causales de reserva y secreto** — Estudia las causales de reserva y secreto y cómo se equilibra la publicidad con otros derechos.  
+  <sub>[← 0271](#clase-0271) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0273 →](#clase-0273)</sub>
+<a id="clase-0273"></a>
+- **0273 · Derecho a la protección de datos personales** — Introduce el derecho a la protección de datos personales y por qué ha ganado importancia.  
+  <sub>[← 0272](#clase-0272) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0274 →](#clase-0274)</sub>
+<a id="clase-0274"></a>
+- **0274 · Principios y derechos del titular de datos** — Explica los principios y los derechos de quien es titular de sus datos y cómo ejercerlos.  
+  <sub>[← 0273](#clase-0273) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0275 →](#clase-0275)</sub>
+<a id="clase-0275"></a>
+- **0275 · Agencia de protección de datos y sanciones** — Describe la agencia de protección de datos, sus facultades y el régimen de sanciones, verificando lo vigente en la fuente oficial.  
+  <sub>[← 0274](#clase-0274) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0276 →](#clase-0276)</sub>
+<a id="clase-0276"></a>
+- **0276 · Gobierno abierto y datos abiertos** — Presenta el gobierno abierto y los datos abiertos, y cómo usarlos para controlar y participar.  
+  <sub>[← 0275](#clase-0275) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0277 →](#clase-0277)</sub>
+<a id="clase-0277"></a>
+- **0277 · Lobby y gestión de intereses particulares** — Explica el lobby y la gestión de intereses particulares, con sus registros y obligaciones de las autoridades.  
+  <sub>[← 0276](#clase-0276) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0278 →](#clase-0278)</sub>
+<a id="clase-0278"></a>
+- **0278 · Audiencias públicas y consulta ciudadana en la elaboración de normas** — Enseña la participación en audiencias públicas y consultas ciudadanas durante la creación de normas.  
+  <sub>[← 0277](#clase-0277) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0279 →](#clase-0279)</sub>
+<a id="clase-0279"></a>
+- **0279 · Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico** — Estudia el gobierno digital, la identidad digital, la interoperabilidad y el procedimiento administrativo electrónico.  
+  <sub>[← 0278](#clase-0278) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0280 →](#clase-0280)</sub>
+<a id="clase-0280"></a>
+- **0280 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0279](#clase-0279) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0281 →](#clase-0281)</sub>
+<a id="clase-0281"></a>
+- **0281 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0280](#clase-0280) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0282 →](#clase-0282)</sub>
+<a id="clase-0282"></a>
+- **0282 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0281](#clase-0281) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0283 →](modulo-17.md#clase-0283)</sub>
 
 ## 💡 Conceptos clave
 
@@ -122,9 +150,8 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | Fuente | Para qué sirve |
 |---|---|
 | [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia activa, solicitudes y amparo del derecho de acceso. |
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Textos oficiales sobre transparencia y datos personales. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Control sobre la actuación pública y acceso a información. |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Recursos sobre derechos humanos relacionados con privacidad. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Textos oficiales sobre transparencia y datos personales; el organismo competente en protección de datos se verifica en la fuente oficial. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Fiscalización y dictámenes sobre la actuación de los organismos públicos, contexto del acceso a la información. |
 | [Senado de la República](https://www.senado.cl) | Información institucional sobre proyectos que afectan estas materias. |
 
 ## 🔗 Dónde encaja

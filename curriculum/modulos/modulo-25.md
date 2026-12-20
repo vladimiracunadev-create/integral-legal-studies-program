@@ -18,7 +18,7 @@
 
 **Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 0462–0480 · Jurisdicción principal: Chile
 
-[← Módulo 24](modulo-24.md) · [Módulo 26 →](modulo-26.md)
+[← Módulo 24](modulo-24.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 26 →](modulo-26.md)
 
 ## 🎯 Objetivo
 
@@ -26,13 +26,13 @@ Comprender la sucesión por causa de muerte y la transmisión del patrimonio.
 
 ## 📖 De qué trata
 
-Este módulo estudia qué ocurre con el patrimonio de una persona cuando muere. Explica la sucesión por causa de muerte, la apertura y la delación, la capacidad e indignidad para suceder, el testamento y sus solemnidades, las asignaciones, la sucesión sin testamento y las legítimas. Revisa el desheredamiento, la representación, la aceptación y repudiación, la petición de herencia, el beneficio de inventario, la partición y la posesión efectiva. Sirve para orientar a familias y a quienes quieren ordenar su patrimonio.
+Explica qué ocurre con los bienes de una persona al morir: quién hereda, cuánto y por qué vía. Va desde el testamento hasta la partición y la posesión efectiva. Se estudia con familias FICTICIAS y con la fuente oficial como referencia.
 
 Este módulo explica qué ocurre con el patrimonio de una persona cuando muere. Parte con el concepto de sucesión por causa de muerte, la apertura de la sucesión, la delación de las asignaciones y las reglas sobre capacidad e indignidad para suceder. Distingue la sucesión testada, la intestada y la mixta.
 
-Luego se estudian los testamentos: sus clases, solemnidades y formas de revocarlos, junto con las asignaciones condicionales, a plazo y modales. Una parte central trata de las asignaciones forzosas, es decir, lo que la ley protege aunque haya testamento: legítimas, mejoras, cuarta de libre disposición y alimentos, además del derecho de representación y de acrecimiento.
+Luego se estudian los testamentos: sus clases y solemnidades, junto con las asignaciones condicionales, a plazo y modales. Una parte central trata de las asignaciones forzosas, es decir, lo que la ley protege aunque haya testamento: los alimentos forzosos, las legítimas y la cuarta de mejoras, junto con la cuarta de libre disposición, que es la parte de la que el testador dispone libremente, además del derecho de representación y de acrecimiento.
 
-La parte final aborda la vida posterior a la muerte: la aceptación o repudiación de la herencia, la acción de petición de herencia, los albaceas, la partición de bienes y la comunidad hereditaria, y las donaciones y otras formas de planificar el patrimonio. Le sirve a quien hereda, a quien quiere ordenar su patrimonio y a quien asesora a familias en estos momentos delicados. Los ejemplos son FICTICIOS.
+La parte final aborda la vida posterior a la muerte: la aceptación o repudiación de la herencia, la acción de petición de herencia, los albaceas, la partición de bienes y la comunidad hereditaria, y cierra con la posesión efectiva y el pago de las deudas. La donación entre vivos se estudia en el módulo de contratos civiles. Le sirve a quien hereda, a quien quiere ordenar su patrimonio y a quien quiere comprender estos momentos delicados de una familia. Los ejemplos son FICTICIOS.
 
 ![Recorrido de las clases del módulo 25](../../assets/modulos/modulo-25-recorrido.svg)
 
@@ -52,25 +52,63 @@ Cuida el tono: se trata de un tema sensible que involucra duelo y conflictos fam
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0462 · Concepto de sucesión por causa de muerte** — Explica cómo los bienes de una persona pasan a otras al morir. Sirve para ubicar la materia dentro del derecho civil.
-- **0463 · Apertura de la sucesión y delación de la herencia** — Explica cuándo se abre la sucesión y cuándo se ofrece la herencia a los herederos. Se muestran los efectos con un ejemplo FICTICIO.
-- **0464 · Capacidad e indignidad para suceder** — Explica quiénes pueden heredar y quiénes pierden ese derecho por su conducta. Se verifican las causales en la fuente oficial.
-- **0465 · Sucesión testada: el testamento y sus clases** — Presenta el acto por el cual una persona dispone de sus bienes para después de su muerte y sus tipos. Sirve para entender sus límites.
-- **0466 · Solemnidades de los testamentos** — Explica qué formas se exigen para que un testamento valga y qué sucede si faltan. Se verifican las formalidades en la fuente oficial.
-- **0467 · Asignaciones testamentarias: herencias y legados** — Distingue la herencia del legado y quiénes responden por las deudas. Se ilustra con ejemplos FICTICIOS.
-- **0468 · Asignaciones condicionales y modales** — Explica cómo se pueden sujetar las asignaciones a hechos futuros o cargas. Se compara con las modalidades del acto jurídico.
-- **0469 · Sucesión intestada y órdenes de sucesión** — Presenta cómo se reparte la herencia cuando no hay testamento válido y quiénes la reciben primero. Se muestran esquemas con ejemplos FICTICIOS.
-- **0470 · Legítimas, mejoras y cuarta de libre disposición** — Explica la parte de la herencia que la ley reserva a ciertos herederos y la que puede libremente asignarse. Se ilustra con cálculos FICTICIOS.
-- **0471 · Desheredamiento y acción de reforma del testamento** — Explica cuándo se puede excluir a un heredero y cómo reclamar si se vulneran los derechos de los herederos. Se verifican los plazos en la fuente oficial.
-- **0472 · Derecho de representación y de acrecimiento** — Presenta cómo suceden los descendientes de quien no puede o no quiere heredar. Se usan esquemas FICTICIOS.
-- **0473 · Aceptación y repudiación de la herencia** — Explica cómo se acepta o se rechaza una herencia y qué efectos produce cada decisión. Se verifican los plazos en la fuente oficial.
-- **0474 · Acción de petición de herencia y albaceas** — Presenta cómo el heredero reclama la herencia y el rol de quien ejecuta el testamento. Sirve para entender estas acciones.
-- **0475 · Beneficio de inventario** — Explica cómo limitar la responsabilidad por las deudas del causante. Se compara con aceptar sin esa protección.
-- **0476 · Partición de bienes y comunidad hereditaria** — Explica cómo se divide la herencia entre los herederos y qué reglas se aplican. Se ilustra con ejemplos FICTICIOS.
-- **0477 · Posesión efectiva y pago de las deudas hereditarias** — Presenta el trámite para reconocer a los herederos y cómo se pagan las deudas. Los trámites vigentes se verifican en la fuente oficial.
-- **0478 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0479 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0480 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0462"></a>
+- **0462 · Concepto de sucesión por causa de muerte** — Explica cómo los bienes de una persona pasan a otras al morir. Sirve para ubicar la materia dentro del derecho civil.  
+  <sub>[← 0461](modulo-24.md#clase-0461) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0463 →](#clase-0463)</sub>
+<a id="clase-0463"></a>
+- **0463 · Apertura de la sucesión y delación de la herencia** — Explica cuándo se abre la sucesión y cuándo se ofrece la herencia a los herederos.  
+  <sub>[← 0462](#clase-0462) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0464 →](#clase-0464)</sub>
+<a id="clase-0464"></a>
+- **0464 · Capacidad e indignidad para suceder** — Explica quiénes pueden heredar y quiénes pierden ese derecho por su conducta.  
+  <sub>[← 0463](#clase-0463) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0465 →](#clase-0465)</sub>
+<a id="clase-0465"></a>
+- **0465 · Sucesión testada: el testamento y sus clases** — Presenta el acto por el cual una persona dispone de sus bienes para después de su muerte y sus tipos. Sirve para entender sus límites.  
+  <sub>[← 0464](#clase-0464) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0466 →](#clase-0466)</sub>
+<a id="clase-0466"></a>
+- **0466 · Solemnidades de los testamentos** — Explica qué formas se exigen para que un testamento valga y qué sucede si faltan.  
+  <sub>[← 0465](#clase-0465) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0467 →](#clase-0467)</sub>
+<a id="clase-0467"></a>
+- **0467 · Asignaciones testamentarias: herencias y legados** — Distingue la herencia (cuota del patrimonio) del legado (cosa determinada) y explica quiénes responden por las deudas de cada una, con ejemplos FICTICIOS.  
+  <sub>[← 0466](#clase-0466) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0468 →](#clase-0468)</sub>
+<a id="clase-0468"></a>
+- **0468 · Asignaciones condicionales y modales** — Explica cómo se pueden sujetar las asignaciones a hechos futuros o cargas. Se compara con las modalidades del acto jurídico.  
+  <sub>[← 0467](#clase-0467) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0469 →](#clase-0469)</sub>
+<a id="clase-0469"></a>
+- **0469 · Sucesión intestada y órdenes de sucesión** — Presenta cómo se reparte la herencia cuando no hay testamento válido y quiénes la reciben primero.  
+  <sub>[← 0468](#clase-0468) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0470 →](#clase-0470)</sub>
+<a id="clase-0470"></a>
+- **0470 · Legítimas, mejoras y cuarta de libre disposición** — Explica la parte de la herencia que la ley protege (alimentos forzosos, legítimas y cuarta de mejoras) y la que el testador puede asignar libremente (cuarta de libre disposición), con cálculos FICTICIOS.  
+  <sub>[← 0469](#clase-0469) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0471 →](#clase-0471)</sub>
+<a id="clase-0471"></a>
+- **0471 · Desheredamiento y acción de reforma del testamento** — Explica cuándo se puede excluir a un heredero y cómo reclamar si se vulneran los derechos de los herederos.  
+  <sub>[← 0470](#clase-0470) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0472 →](#clase-0472)</sub>
+<a id="clase-0472"></a>
+- **0472 · Derecho de representación y de acrecimiento** — Presenta cómo los descendientes ocupan el lugar de quien no puede heredar, por ejemplo porque murió antes, y qué es el acrecimiento entre coasignatarios; se usan esquemas FICTICIOS y se verifican las reglas en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0471](#clase-0471) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0473 →](#clase-0473)</sub>
+<a id="clase-0473"></a>
+- **0473 · Aceptación y repudiación de la herencia** — Explica cómo se acepta o se rechaza una herencia y qué efectos produce cada decisión.  
+  <sub>[← 0472](#clase-0472) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0474 →](#clase-0474)</sub>
+<a id="clase-0474"></a>
+- **0474 · Acción de petición de herencia y albaceas** — Presenta cómo el heredero reclama la herencia y el rol de quien ejecuta el testamento. Sirve para entender estas acciones.  
+  <sub>[← 0473](#clase-0473) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0475 →](#clase-0475)</sub>
+<a id="clase-0475"></a>
+- **0475 · Beneficio de inventario** — Explica cómo limitar la responsabilidad por las deudas del causante. Se compara con aceptar sin esa protección.  
+  <sub>[← 0474](#clase-0474) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0476 →](#clase-0476)</sub>
+<a id="clase-0476"></a>
+- **0476 · Partición de bienes y comunidad hereditaria** — Explica cómo se divide la herencia entre los herederos y qué reglas se aplican.  
+  <sub>[← 0475](#clase-0475) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0477 →](#clase-0477)</sub>
+<a id="clase-0477"></a>
+- **0477 · Posesión efectiva y pago de las deudas hereditarias** — Presenta el trámite para reconocer a los herederos y cómo se pagan las deudas.  
+  <sub>[← 0476](#clase-0476) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0478 →](#clase-0478)</sub>
+<a id="clase-0478"></a>
+- **0478 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0477](#clase-0477) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0479 →](#clase-0479)</sub>
+<a id="clase-0479"></a>
+- **0479 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0478](#clase-0478) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0480 →](#clase-0480)</sub>
+<a id="clase-0480"></a>
+- **0480 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0479](#clase-0479) · [⬆ Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [0481 →](modulo-26.md#clase-0481)</sub>
 
 ## 💡 Conceptos clave
 
@@ -130,7 +168,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y normas sobre sucesión con texto actualizado. |
 | [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registro de defunciones y de testamentos en su caso. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales y procedimientos de partición. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre justicia civil. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las reglas de sucesión se consultan en Ley Chile. |
 | [Servicio de Impuestos Internos](https://www.sii.cl) | Información oficial sobre impuestos asociados a herencias y donaciones. |
 
 ## 🔗 Dónde encaja

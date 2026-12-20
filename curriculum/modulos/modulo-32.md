@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 40 clases (37 de contenido y 3 de cierre) · Clases 0639–0678 · Jurisdicción principal: Chile
 
-[← Módulo 31](modulo-31.md) · [Módulo 33 →](modulo-33.md)
+[← Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 33 →](modulo-33.md)
 
 ## 🎯 Objetivo
 
@@ -28,7 +28,7 @@ Analizar los tipos penales por bien jurídico protegido, con sus elementos, prob
 
 Recorre los delitos en particular: contra la vida, la libertad, la integridad sexual, el honor, el patrimonio, la fe pública, la función pública, la seguridad y la administración de justicia. Sirve para identificar qué figura aplica a un hecho y qué la distingue de otras parecidas.
 
-Este módulo aplica la teoría del delito a los delitos concretos que más aparecen en la práctica. Recorre los bienes jurídicos protegidos por orden: la vida (homicidios, infanticidio, aborto), la integridad corporal (lesiones), la libertad (amenazas, coacciones, secuestro), la libertad e indemnidad sexual, el honor, y la propiedad (robo, hurto, estafa, daños, receptación, abigeato).
+Este módulo aplica la teoría del delito a los delitos concretos que más aparecen en la práctica. Recorre los bienes jurídicos protegidos por orden: la vida (homicidios, infanticidio, aborto), la integridad corporal (lesiones), la libertad (amenazas, coacciones, secuestro), la libertad e indemnidad sexual, el honor, y la propiedad (robo, hurto, estafa, apropiación indebida, receptación, abigeato). Los daños y el incendio comparten clase, pero protegen intereses distintos: la propiedad ajena, en un caso, y la seguridad de personas y bienes frente al fuego, en el otro; la clase explica cómo separarlos y se verifica en la fuente oficial.
 
 Luego pasa a los delitos contra la fe pública y el orden público, los delitos de funcionarios (cohecho, tráfico de influencias, negociación incompatible, enriquecimiento ilícito), los de tránsito y conducción bajo la influencia del alcohol, y los que afectan la seguridad del Estado y el terrorismo. Cierra con delitos contra la administración de justicia, como el falso testimonio, la denuncia calumniosa y el quebrantamiento de condena, y con el maltrato a animales.
 
@@ -52,46 +52,126 @@ Mantén un tono sobrio. Algunos temas (delitos sexuales, violencia, aborto) son 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0639 · Delitos contra la vida: homicidio simple y calificado** — Estudia el homicidio simple y calificado y qué circunstancias lo agravan.
-- **0640 · Parricidio y femicidio** — Explica el parricidio y el femicidio y cómo se distinguen de otros delitos contra la vida.
-- **0641 · Infanticidio, aborto y su regulación** — Presenta el infanticidio, el aborto y su regulación, con una mirada técnica y neutral.
-- **0642 · Auxilio al suicidio y homicidio en riña** — Estudia el auxilio al suicidio y el homicidio en riña y sus requisitos.
-- **0643 · Lesiones y su gradación** — Explica los delitos de lesiones y su gradación según la gravedad.
-- **0644 · Delitos contra la libertad: secuestro y sustracción de menores** — Presenta el secuestro y la sustracción de menores como delitos contra la libertad.
-- **0645 · Amenazas y coacciones** — Estudia las amenazas y las coacciones y cómo se diferencian de otros delitos.
-- **0646 · Delitos contra la integridad de niños, niñas y adolescentes** — Explica los delitos contra la integridad de niños, niñas y adolescentes y su protección reforzada.
-- **0647 · Delitos contra la libertad e indemnidad sexual** — Presenta los delitos contra la libertad e indemnidad sexual con un enfoque técnico y respetuoso.
-- **0648 · Violación, abuso sexual y estupro: tipos y prueba** — Estudia violación, abuso sexual y estupro, sus tipos y cómo se prueba, con enfoque jurídico.
-- **0649 · Acoso sexual, exhibicionismo y otros delitos sexuales menores** — Explica el acoso sexual, el exhibicionismo y otros delitos sexuales de menor gravedad.
-- **0650 · Delitos contra la inviolabilidad del domicilio y la intimidad** — Estudia los delitos contra la inviolabilidad del domicilio y la intimidad.
-- **0651 · Delitos contra el honor: injuria y calumnia** — Compara la injuria y la calumnia como delitos contra el honor y su relación con la libertad de expresión.
-- **0652 · Hurto y robo con fuerza** — Distingue el hurto y el robo con fuerza y los elementos que los separan.
-- **0653 · Robo en lugar habitado, no habitado y por sorpresa** — Compara el robo en lugar habitado, en lugar no habitado y por sorpresa.
-- **0654 · Robo con violencia o intimidación** — Explica el robo con violencia o intimidación y por qué se castiga con mayor gravedad.
-- **0655 · Receptación y abigeato** — Estudia la receptación y el abigeato y su lugar entre los delitos patrimoniales.
-- **0656 · Usurpación y delitos contra la propiedad inmueble** — Presenta la usurpación y los delitos contra la propiedad inmueble.
-- **0657 · Estafa y otros engaños** — Explica la estafa y otros engaños y cómo se diferencian del simple incumplimiento de un contrato.
-- **0658 · Apropiación indebida y administración desleal** — Compara la apropiación indebida y la administración desleal.
-- **0659 · Daños e incendio** — Estudia los daños y el incendio y sus formas agravadas. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0660 · Delitos de falsedad: falsificación de instrumentos** — Explica los delitos de falsedad y la falsificación de instrumentos.
-- **0661 · Delitos contra la fe pública y el orden público** — Presenta los delitos contra la fe pública y el orden público.
-- **0662 · Delitos de la función pública cometidos por funcionarios** — Estudia los delitos de la función pública cometidos por funcionarios.
-- **0663 · Cohecho y soborno** — Explica el cohecho y el soborno, y cómo se castiga a quien ofrece y a quien recibe.
-- **0664 · Malversación de caudales públicos y fraude al fisco** — Presenta la malversación de caudales públicos y el fraude al fisco.
-- **0665 · Tráfico de influencias, negociación incompatible y enriquecimiento ilícito** — Estudia el tráfico de influencias, la negociación incompatible y el enriquecimiento ilícito.
-- **0666 · Delitos en materia de tráfico de drogas** — Explica los delitos de tráfico de drogas desde el punto de vista jurídico, con su estructura y sus sanciones.
-- **0667 · Delitos de tránsito y conducción bajo la influencia del alcohol** — Presenta los delitos de tránsito y de conducción bajo la influencia del alcohol.
-- **0668 · Control de armas y delitos de porte y tenencia** — Estudia el control de armas y los delitos de porte y tenencia.
-- **0669 · Delitos contra la seguridad del Estado y terrorismo** — Explica los delitos contra la seguridad del Estado y el terrorismo con enfoque jurídico.
-- **0670 · Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento** — Estudia las figuras penales sobre ocultamiento, destrucción y alteración de pruebas, y el encubrimiento, solo desde su sanción.
-- **0671 · Falso testimonio y presentación de documentos o pruebas falsas** — Explica el falso testimonio y la presentación de documentos o pruebas falsas.
-- **0672 · Prevaricación y abusos de empleados públicos contra particulares: figuras y límites** — Estudia la prevaricación y los abusos de empleados públicos contra particulares y sus límites.
-- **0673 · Denuncia calumniosa, simulación de delito y quebrantamiento de condena y de medidas cautelares** — Presenta la denuncia calumniosa, la simulación de delito y el quebrantamiento de condena y de medidas cautelares.
-- **0674 · Obstrucción y amenazas a testigos, peritos e intervinientes en el proceso penal** — Explica la obstrucción y las amenazas a testigos, peritos e intervinientes y cómo se protege el proceso.
-- **0675 · Maltrato y crueldad contra animales: tipo penal, denuncia y prueba** — Estudia el maltrato y la crueldad contra animales, su tipo penal, la denuncia y la prueba.
-- **0676 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0677 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0678 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0639"></a>
+- **0639 · Delitos contra la vida: homicidio simple y calificado** — Estudia el homicidio simple y las formas calificadas, y qué circunstancias hacen más grave quitar la vida a otra persona. Sirve para distinguir el homicidio de otros delitos contra la vida.  
+  <sub>[← 0638](modulo-31.md#clase-0638) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0640 →](#clase-0640)</sub>
+<a id="clase-0640"></a>
+- **0640 · Parricidio y femicidio** — Explica por qué el parricidio y el femicidio se tratan aparte del homicidio, según la relación entre autor y víctima y el contexto. Sirve para identificar los elementos que los diferencian.  
+  <sub>[← 0639](#clase-0639) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0641 →](#clase-0641)</sub>
+<a id="clase-0641"></a>
+- **0641 · Infanticidio, aborto y su regulación** — Presenta con enfoque técnico y neutral cómo el Derecho penal trata el infanticidio y el aborto, y qué debate jurídico rodea esta materia. Sirve para comprender su regulación sin tomar posición ideológica.  
+  <sub>[← 0640](#clase-0640) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0642 →](#clase-0642)</sub>
+<a id="clase-0642"></a>
+- **0642 · Auxilio al suicidio y homicidio en riña** — Estudia dos figuras de muerte con particularidades: ayudar a que otra persona se quite la vida y causar la muerte en una riña. Sirve para ver cómo cambia la responsabilidad cuando intervienen varias personas.  
+  <sub>[← 0641](#clase-0641) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0643 →](#clase-0643)</sub>
+<a id="clase-0643"></a>
+- **0643 · Lesiones y su gradación** — Explica cómo el Derecho gradúa las lesiones según la gravedad del daño y la secuela, y por qué la lesión leve se trata distinto de la grave. Sirve para clasificar un caso de lesiones con un informe médico.  
+  <sub>[← 0642](#clase-0642) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0644 →](#clase-0644)</sub>
+<a id="clase-0644"></a>
+- **0644 · Delitos contra la libertad: secuestro y sustracción de menores** — Presenta los delitos que afectan la libertad de movimiento, como el secuestro y la sustracción de menores, y qué los diferencia de una simple retención. Sirve para identificar cuándo hay privación ilegítima de libertad.  
+  <sub>[← 0643](#clase-0643) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0645 →](#clase-0645)</sub>
+<a id="clase-0645"></a>
+- **0645 · Amenazas y coacciones** — Compara amenazar con un mal y obligar a otro a hacer o no hacer algo, y explica qué hace punible cada conducta. Sirve para separar la discusión acalorada del delito.  
+  <sub>[← 0644](#clase-0644) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0646 →](#clase-0646)</sub>
+<a id="clase-0646"></a>
+- **0646 · Delitos contra la integridad de niños, niñas y adolescentes** — Explica por qué niños, niñas y adolescentes tienen una protección reforzada frente a agresiones y abandonos, y qué conductas la ley sanciona de manera especial. Sirve para reconocer las figuras que los protegen.  
+  <sub>[← 0645](#clase-0645) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0647 →](#clase-0647)</sub>
+<a id="clase-0647"></a>
+- **0647 · Delitos contra la libertad e indemnidad sexual** — Presenta qué se protege con los delitos sexuales, que son la libertad de decidir y la indemnidad de quienes no pueden consentir, con enfoque técnico y respetuoso. Sirve para entender la estructura común antes de ver cada figura.  
+  <sub>[← 0646](#clase-0646) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0648 →](#clase-0648)</sub>
+<a id="clase-0648"></a>
+- **0648 · Violación, abuso sexual y estupro: tipos y prueba** — Estudia violación, abuso sexual y estupro, cómo se diferencian según la edad y la forma de la conducta, y cómo se prueba el hecho, con enfoque estrictamente jurídico. Sirve para entender las dificultades de la prueba en estos delitos.  
+  <sub>[← 0647](#clase-0647) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0649 →](#clase-0649)</sub>
+<a id="clase-0649"></a>
+- **0649 · Acoso sexual, exhibicionismo y otros delitos sexuales menores** — Explica figuras sexuales de menor gravedad, como el acoso, el exhibicionismo y otras conductas, y en qué se diferencian de los delitos mayores. Sirve para ubicar el límite entre una falta, un delito y una infracción laboral.  
+  <sub>[← 0648](#clase-0648) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0650 →](#clase-0650)</sub>
+<a id="clase-0650"></a>
+- **0650 · Delitos contra la inviolabilidad del domicilio y la intimidad** — Estudia las conductas que invaden el hogar o la vida privada, como entrar sin permiso o apropiarse de comunicaciones ajenas. Sirve para entender cómo el Derecho protege el espacio íntimo de las personas.  
+  <sub>[← 0649](#clase-0649) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0651 →](#clase-0651)</sub>
+<a id="clase-0651"></a>
+- **0651 · Delitos contra el honor: injuria y calumnia** — Compara atribuir un hecho falso y delictivo a otra persona con ofenderla en su honra, y explica cómo la libertad de expresión limita estos delitos. Sirve para distinguir crítica legítima de ofensa punible.  
+  <sub>[← 0650](#clase-0650) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0652 →](#clase-0652)</sub>
+<a id="clase-0652"></a>
+- **0652 · Hurto y robo con fuerza** — Distingue tomar una cosa sin fuerza de tomarla venciendo una protección, como una cerradura, y qué elementos separan hurto de robo con fuerza. Sirve para calificar correctamente delitos de apropiación.  
+  <sub>[← 0651](#clase-0651) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0653 →](#clase-0653)</sub>
+<a id="clase-0653"></a>
+- **0653 · Robo en lugar habitado, no habitado y por sorpresa** — Compara cómo cambia el robo según el lugar donde ocurre y la forma de sustracción, y por qué la ley considera más grave entrar a una casa habitada. Sirve para identificar el tipo de robo en un caso FICTICIO.  
+  <sub>[← 0652](#clase-0652) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0654 →](#clase-0654)</sub>
+<a id="clase-0654"></a>
+- **0654 · Robo con violencia o intimidación** — Explica por qué el uso de violencia o intimidación hace del robo un delito más grave y qué distingue ambas formas de presión. Sirve para entender la mayor pena y la protección de las personas, además del patrimonio.  
+  <sub>[← 0653](#clase-0653) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0655 →](#clase-0655)</sub>
+<a id="clase-0655"></a>
+- **0655 · Receptación y abigeato** — Estudia dos delitos con contexto propio: quien recibe o guarda cosas de origen delictivo y quien sustrae ganado. Sirve para ver cómo la ley protege el patrimonio más allá del robo y el hurto.  
+  <sub>[← 0654](#clase-0654) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0656 →](#clase-0656)</sub>
+<a id="clase-0656"></a>
+- **0656 · Usurpación y delitos contra la propiedad inmueble** — Presenta cómo el Derecho penal protege la propiedad de los inmuebles frente a ocupaciones o alteraciones de límites. Sirve para distinguir un conflicto civil de posesión de un delito.  
+  <sub>[← 0655](#clase-0655) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0657 →](#clase-0657)</sub>
+<a id="clase-0657"></a>
+- **0657 · Estafa y otros engaños** — Explica cuándo el engaño que lleva a una persona a entregar bienes es delito, y por qué un simple incumplimiento de un contrato no lo es. Sirve para separar el fraude de la deuda impaga.  
+  <sub>[← 0656](#clase-0656) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0658 →](#clase-0658)</sub>
+<a id="clase-0658"></a>
+- **0658 · Apropiación indebida y administración desleal** — Compara quedarse con lo que se recibió para devolver o administrar con perjudicar el patrimonio ajeno que se tenía a cargo. Sirve para distinguir delitos que parten de una confianza previa.  
+  <sub>[← 0657](#clase-0657) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0659 →](#clase-0659)</sub>
+<a id="clase-0659"></a>
+- **0659 · Daños e incendio** — Distingue destruir o deteriorar bienes ajenos de provocar un incendio, que pone en riesgo a las personas y no solo al patrimonio. La clase explica por qué se estudian juntos y en qué se diferencian sus bienes jurídicos.  
+  <sub>[← 0658](#clase-0658) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0660 →](#clase-0660)</sub>
+<a id="clase-0660"></a>
+- **0660 · Delitos de falsedad: falsificación de instrumentos** — Estudia cómo se sanciona falsificar o usar documentos falsos, y por qué importa tanto la confianza en lo que un documento acredita. Sirve para distinguir instrumentos públicos de privados.  
+  <sub>[← 0659](#clase-0659) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0661 →](#clase-0661)</sub>
+<a id="clase-0661"></a>
+- **0661 · Delitos contra la fe pública y el orden público** — Presenta los delitos que dañan la confianza general en monedas, sellos, documentos y el orden en el espacio público. Sirve para ubicar figuras que no tienen una víctima individual evidente.  
+  <sub>[← 0660](#clase-0660) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0662 →](#clase-0662)</sub>
+<a id="clase-0662"></a>
+- **0662 · Delitos de la función pública cometidos por funcionarios** — Estudia delitos que solo pueden cometer quienes ejercen un cargo público, como abusar del cargo o incumplir deberes funcionarios. Sirve para entender por qué la calidad de funcionario cambia la responsabilidad.  
+  <sub>[← 0661](#clase-0661) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0663 →](#clase-0663)</sub>
+<a id="clase-0663"></a>
+- **0663 · Cohecho y soborno** — Explica el cohecho y el soborno desde ambos lados del acuerdo: el funcionario que recibe y quien ofrece. Sirve para identificar cuándo un beneficio entregado a un funcionario pasa a ser delito.  
+  <sub>[← 0662](#clase-0662) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0664 →](#clase-0664)</sub>
+<a id="clase-0664"></a>
+- **0664 · Malversación de caudales públicos y fraude al fisco** — Presenta cómo se sanciona a quien usa para otros fines el dinero público a su cargo o perjudica al fisco en un acto. Sirve para entender la protección del patrimonio del Estado.  
+  <sub>[← 0663](#clase-0663) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0665 →](#clase-0665)</sub>
+<a id="clase-0665"></a>
+- **0665 · Tráfico de influencias, negociación incompatible y enriquecimiento ilícito** — Estudia tres conductas de la función pública que ponen en riesgo la imparcialidad: usar influencias, favorecer un interés propio en un negocio y aumentar el patrimonio sin explicación. Sirve para distinguir sus elementos con casos FICTICIO.  
+  <sub>[← 0664](#clase-0664) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0666 →](#clase-0666)</sub>
+<a id="clase-0666"></a>
+- **0666 · Delitos en materia de tráfico de drogas** — Explica desde lo jurídico cómo se estructuran los delitos de drogas, qué verbos penales abarcan y cómo se gradúa la sanción. Sirve para entender la regulación sin ninguna orientación operativa.  
+  <sub>[← 0665](#clase-0665) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0667 →](#clase-0667)</sub>
+<a id="clase-0667"></a>
+- **0667 · Delitos de tránsito y conducción bajo la influencia del alcohol** — Presenta los delitos de tránsito, en especial manejar bajo los efectos del alcohol, y cuándo una infracción pasa a ser delito. Sirve para distinguir una falta de un delito con consecuencias penales.  
+  <sub>[← 0666](#clase-0666) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0668 →](#clase-0668)</sub>
+<a id="clase-0668"></a>
+- **0668 · Control de armas y delitos de porte y tenencia** — Estudia cómo se controlan las armas y qué conductas de tener o portar se castigan sin necesidad de dañar a nadie. Sirve para entender los delitos de peligro abstracto como ejemplo de adelantamiento de la protección.  
+  <sub>[← 0667](#clase-0667) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0669 →](#clase-0669)</sub>
+<a id="clase-0669"></a>
+- **0669 · Delitos contra la seguridad del Estado y terrorismo** — Explica con enfoque jurídico qué protegen los delitos contra el orden del Estado y qué caracteriza al terrorismo como figura, sin detallar métodos. Sirve para ver cómo estos tipos se limitan por las garantías del debido proceso.  
+  <sub>[← 0668](#clase-0668) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0670 →](#clase-0670)</sub>
+<a id="clase-0670"></a>
+- **0670 · Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento** — Estudia desde su sanción qué conductas penales se asocian a esconder o alterar pruebas y a ayudar a un autor después del hecho, sin explicar cómo se hacen. Sirve para entender cómo protege el Derecho la investigación.  
+  <sub>[← 0669](#clase-0669) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0671 →](#clase-0671)</sub>
+<a id="clase-0671"></a>
+- **0671 · Falso testimonio y presentación de documentos o pruebas falsas** — Explica cómo se castiga mentir ante un tribunal y presentar documentos o pruebas falsas. Sirve para comprender por qué la verdad procesal está protegida penalmente.  
+  <sub>[← 0670](#clase-0670) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0672 →](#clase-0672)</sub>
+<a id="clase-0672"></a>
+- **0672 · Prevaricación y abusos de empleados públicos contra particulares: figuras y límites** — Estudia los delitos de jueces y funcionarios que tuercen una decisión o abusan de su poder frente a particulares, y los límites de cada figura. Sirve para distinguir una resolución equivocada de una conducta delictiva.  
+  <sub>[← 0671](#clase-0671) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0673 →](#clase-0673)</sub>
+<a id="clase-0673"></a>
+- **0673 · Denuncia calumniosa, simulación de delito y quebrantamiento de condena y de medidas cautelares** — Presenta cuatro delitos contra la administración de justicia: acusar con falsedad, inventar un delito, y no cumplir una condena o una medida cautelar. Sirve para ver cómo se protegen las decisiones del sistema penal.  
+  <sub>[← 0672](#clase-0672) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0674 →](#clase-0674)</sub>
+<a id="clase-0674"></a>
+- **0674 · Obstrucción y amenazas a testigos, peritos e intervinientes en el proceso penal** — Explica cómo se sanciona a quien intimida o presiona a quienes declaran o intervienen en un proceso. Sirve para entender por qué estas conductas se castigan de manera específica además de las medidas de protección.  
+  <sub>[← 0673](#clase-0673) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0675 →](#clase-0675)</sub>
+<a id="clase-0675"></a>
+- **0675 · Maltrato y crueldad contra animales: tipo penal, denuncia y prueba** — Estudia el maltrato y la crueldad hacia animales como delito, cómo se hace una denuncia y qué se necesita para probarlo. Sirve para ver cómo el Derecho ha ampliado la protección más allá de las personas.  
+  <sub>[← 0674](#clase-0674) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0676 →](#clase-0676)</sub>
+<a id="clase-0676"></a>
+- **0676 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0675](#clase-0675) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0677 →](#clase-0677)</sub>
+<a id="clase-0677"></a>
+- **0677 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0676](#clase-0676) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0678 →](#clase-0678)</sub>
+<a id="clase-0678"></a>
+- **0678 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0677](#clase-0677) · [⬆ Módulo 32](modulo-32.md) · [📘 Bloque D](../bloques/D/README.md) · [0679 →](modulo-33.md#clase-0679)</sub>
 
 ## 💡 Conceptos clave
 
@@ -101,7 +181,7 @@ Es el interés que la ley penal protege: la vida, la libertad, la propiedad, la 
 
 ### Tipo penal y verbo rector
 
-El tipo describe la conducta prohibida y el verbo rector (matar, apropiarse, falsificar) identifica la acción central. Como la receta FICTICIA de un delito: sin sus ingredientes, no hay tipicidad.
+El tipo describe la conducta prohibida y el verbo rector (matar, apropiarse, falsificar) identifica la acción central. Es como la ficha de identidad de un delito: si faltan sus rasgos esenciales, la conducta no encaja en ese tipo.
 
 ### Delitos parecidos
 
@@ -121,7 +201,7 @@ Protegen el funcionamiento del sistema: falso testimonio, denuncia calumniosa y 
 |---|---|
 | Estudiar delitos como una lista aislada | Se entienden mejor agrupándolos por bien jurídico y comparándolos. |
 | Confundir robo con hurto | Se diferencian por el medio empleado y otros elementos del tipo. |
-| Dar por cierta una pena de memoria | Las penas se verifican en la fuente oficial vigente. |
+| Elegir el delito por la gravedad del daño y no por los elementos del tipo | Un perjuicio grande no basta: se califica por el verbo rector, el bien jurídico y los demás elementos; y las penas se consultan en la fuente oficial, no se deducen de la intuición. |
 | Ignorar las agravantes especiales | Muchos delitos las tienen y cambian la pena. |
 | Creer que cualquier engaño es estafa | Se requieren los elementos del tipo, no basta con una mentira. |
 | Tratar con ligereza los temas sensibles | Se aborda con rigor y sin detalles gráficos, con casos FICTICIOS. |
@@ -150,7 +230,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 |---|---|
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Penal y leyes penales especiales con texto actualizado. |
 | [Ministerio Público · Fiscalía de Chile](https://www.fiscaliadechile.cl) | Persecución penal y estadística oficial. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias y tribunales penales. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias de tribunales penales, para ver cómo se califican los delitos parecidos, con tribunal, rol y fecha. |
 | [Defensoría Penal Pública](https://www.dpp.cl) | Defensa penal y garantías. |
 | [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médico-legales ligados a ciertos delitos. |
 

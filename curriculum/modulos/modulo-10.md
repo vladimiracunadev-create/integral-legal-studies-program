@@ -18,7 +18,7 @@
 
 **Bloque B · Derecho público** · 26 clases (23 de contenido y 3 de cierre) · Clases 0140–0165 · Jurisdicción principal: Chile
 
-[← Módulo 09](modulo-09.md) · [Módulo 11 →](modulo-11.md)
+[← Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 11 →](modulo-11.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ dominar la teoría de los derechos fundamentales, sus grupos principales y sus m
 
 ## 📖 De qué trata
 
-Estudia los derechos fundamentales: su teoría general, su titularidad, sus límites y cada derecho en particular, desde la vida y la igualdad hasta la propiedad y el medio ambiente. Termina con las acciones para protegerlos, como el recurso de protección y el amparo. Sirve para saber qué derechos tiene una persona y cómo hacerlos valer.
+Estudia los derechos de las personas frente al Estado y frente a otros particulares, y las acciones para protegerlos. Permite identificar cuándo un derecho fue afectado y por qué vía se reclama. Cada derecho se estudia con su contenido, sus límites y su vía de protección, siempre con casos FICTICIOS.
 
 Este módulo recorre los derechos fundamentales: qué son, quién los tiene, frente a quién se hacen valer y cómo se protegen. Comienza con la teoría general (naturaleza, titularidad, eficacia horizontal entre particulares y límites), y luego revisa uno por uno los derechos y libertades centrales: la igualdad y la no discriminación, la libertad personal y la seguridad individual, la vida privada, la honra y la inviolabilidad del hogar, y la libertad de expresión y de información.
 
@@ -52,32 +52,84 @@ Cuando una clase mencione una garantía concreta, el plazo, el tribunal competen
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0140 · Teoría general de los derechos fundamentales** — Presenta qué es un derecho fundamental, cómo se clasifican y cuál es su función, como marco para estudiar los derechos uno por uno.
-- **0141 · Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad** — Explica qué lugar tienen los tratados de derechos humanos en el orden interno y qué es el control de convencionalidad, para aplicar ambas ideas a un caso.
-- **0142 · Titularidad y eficacia horizontal de los derechos** — Enseña quiénes son titulares de los derechos y cómo estos también obligan a particulares, no solo al Estado, con ejemplos FICTICIO.
-- **0143 · Limitaciones, regulación y afectación de derechos** — Explica cómo se pueden regular, limitar o afectar los derechos sin vaciarlos de contenido, y qué criterios sirven para controlar esos límites.
-- **0144 · Igualdad ante la ley y no discriminación** — Estudia la igualdad ante la ley y la prohibición de discriminar, diferenciando trato distinto justificado de discriminación arbitraria.
-- **0145 · Derecho a la vida y a la integridad** — Revisa la protección de la vida y la integridad de las personas y los conflictos que plantea, con el enfoque propio de cada fuente oficial.
-- **0146 · Libertad personal y seguridad individual** — Explica el contenido de la libertad personal y la seguridad individual y sus garantías frente a detenciones y restricciones.
-- **0147 · Debido proceso y garantías penales constitucionales** — Presenta el debido proceso y las garantías penales de rango constitucional, como base para los procesos del Bloque D.
-- **0148 · Vida privada, honra e inviolabilidad del hogar** — Estudia la protección de la vida privada, la honra y el hogar frente a intromisiones del Estado y de particulares.
-- **0149 · Libertad de conciencia y de culto** — Explica la libertad de conciencia y de culto, sus límites y la convivencia entre creencias distintas en un Estado.
-- **0150 · Libertad de expresión y de información** — Compara la libertad de expresión y la de información, sus límites y el equilibrio con otros derechos como la honra.
-- **0151 · Derechos de reunión, asociación y petición** — Enseña los derechos de reunión, asociación y petición, y cómo se ejercen en la práctica dentro de los límites legales.
-- **0152 · Libertad de enseñanza y derecho a la educación** — Estudia la libertad de enseñanza y el derecho a la educación, y cómo se equilibran familias, establecimientos y Estado.
-- **0153 · Derecho a la salud y a la seguridad social** — Explica el derecho a la salud y a la seguridad social, y qué tipo de protección jurídica se puede exigir en cada caso.
-- **0154 · Derecho de propiedad y expropiación** — Estudia el derecho de propiedad y la expropiación, con sus requisitos y garantías, para saber cuándo el Estado puede privar de un bien.
-- **0155 · Libertad económica y orden público económico** — Explica la libertad económica y el orden público económico, y cómo se compatibilizan con la regulación del Estado.
-- **0156 · Derecho a vivir en un medio ambiente libre de contaminación** — Presenta el derecho a vivir en un medio ambiente libre de contaminación y cómo se protege, con vínculo al Bloque F.
-- **0157 · Derechos de los pueblos indígenas** — Revisa los derechos de los pueblos indígenas desde el marco constitucional e internacional, verificando las fuentes oficiales al desarrollar la clase.
-- **0158 · Recurso de protección** — Enseña qué es el recurso de protección, para qué derechos sirve y en qué situaciones puede usarse.
-- **0159 · Procedimiento del recurso de protección: admisibilidad, prueba y sentencia** — Describe las etapas del recurso de protección: admisibilidad, prueba y sentencia, y los errores que llevan a que no prospere.
-- **0160 · Amparo constitucional y acción de amparo económico** — Compara el amparo constitucional con el amparo económico, y explica cuándo corresponde cada uno frente a una privación de libertad o a una actividad empresarial.
-- **0161 · Estados de excepción constitucional** — Explica qué son los estados de excepción, quién los declara y qué derechos pueden restringirse y con qué límites.
-- **0162 · Tutela judicial efectiva y acceso a la justicia como derecho** — Estudia la tutela judicial efectiva y el acceso a la justicia como derecho, y qué obstáculos reales enfrentan las personas.
-- **0163 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0164 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0165 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0140"></a>
+- **0140 · Teoría general de los derechos fundamentales** — Presenta qué es un derecho fundamental, cómo se clasifican y cuál es su función, como marco para estudiar los derechos uno por uno.  
+  <sub>[← 0139](modulo-09.md#clase-0139) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0141 →](#clase-0141)</sub>
+<a id="clase-0141"></a>
+- **0141 · Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad** — Explica qué lugar tienen los tratados de derechos humanos en el orden interno, presenta como tema discutido la idea de bloque de constitucionalidad y explica el control de convencionalidad.  
+  <sub>[← 0140](#clase-0140) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0142 →](#clase-0142)</sub>
+<a id="clase-0142"></a>
+- **0142 · Titularidad y eficacia horizontal de los derechos** — Enseña quiénes son titulares de los derechos y cómo estos también obligan a particulares, no solo al Estado, con ejemplos FICTICIOS.  
+  <sub>[← 0141](#clase-0141) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0143 →](#clase-0143)</sub>
+<a id="clase-0143"></a>
+- **0143 · Limitaciones, regulación y afectación de derechos** — Explica cómo se pueden regular, limitar o afectar los derechos sin vaciarlos de contenido, y qué criterios sirven para controlar esos límites.  
+  <sub>[← 0142](#clase-0142) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0144 →](#clase-0144)</sub>
+<a id="clase-0144"></a>
+- **0144 · Igualdad ante la ley y no discriminación** — Estudia la igualdad ante la ley y la prohibición de discriminar, diferenciando trato distinto justificado de discriminación arbitraria.  
+  <sub>[← 0143](#clase-0143) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0145 →](#clase-0145)</sub>
+<a id="clase-0145"></a>
+- **0145 · Derecho a la vida y a la integridad** — Revisa el alcance de la protección de la vida y de la integridad física y psíquica, los conflictos que plantea y la vía para reclamarla cuando se vulnera; el contenido se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0144](#clase-0144) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0146 →](#clase-0146)</sub>
+<a id="clase-0146"></a>
+- **0146 · Libertad personal y seguridad individual** — Explica el contenido de la libertad personal y la seguridad individual y sus garantías frente a detenciones y restricciones.  
+  <sub>[← 0145](#clase-0145) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0147 →](#clase-0147)</sub>
+<a id="clase-0147"></a>
+- **0147 · Debido proceso y garantías penales constitucionales** — Presenta el debido proceso y las garantías penales de rango constitucional, como base para los procesos del Bloque D.  
+  <sub>[← 0146](#clase-0146) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0148 →](#clase-0148)</sub>
+<a id="clase-0148"></a>
+- **0148 · Vida privada, honra e inviolabilidad del hogar** — Estudia la protección de la vida privada, la honra y el hogar frente a intromisiones del Estado y de particulares.  
+  <sub>[← 0147](#clase-0147) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0149 →](#clase-0149)</sub>
+<a id="clase-0149"></a>
+- **0149 · Libertad de conciencia y de culto** — Explica la libertad de conciencia y de culto, sus límites y la convivencia entre creencias distintas en un Estado.  
+  <sub>[← 0148](#clase-0148) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0150 →](#clase-0150)</sub>
+<a id="clase-0150"></a>
+- **0150 · Libertad de expresión y de información** — Compara la libertad de expresión y la de información, sus límites y el equilibrio con otros derechos como la honra.  
+  <sub>[← 0149](#clase-0149) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0151 →](#clase-0151)</sub>
+<a id="clase-0151"></a>
+- **0151 · Derechos de reunión, asociación y petición** — Enseña los derechos de reunión, asociación y petición, y cómo se ejercen en la práctica dentro de los límites legales.  
+  <sub>[← 0150](#clase-0150) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0152 →](#clase-0152)</sub>
+<a id="clase-0152"></a>
+- **0152 · Libertad de enseñanza y derecho a la educación** — Estudia la libertad de enseñanza y el derecho a la educación, y cómo se equilibran familias, establecimientos y Estado.  
+  <sub>[← 0151](#clase-0151) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0153 →](#clase-0153)</sub>
+<a id="clase-0153"></a>
+- **0153 · Derecho a la salud y a la seguridad social** — Explica el derecho a la salud y a la seguridad social, y qué tipo de protección jurídica se puede exigir en cada caso.  
+  <sub>[← 0152](#clase-0152) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0154 →](#clase-0154)</sub>
+<a id="clase-0154"></a>
+- **0154 · Derecho de propiedad y expropiación** — Estudia el derecho de propiedad y la expropiación, con sus requisitos y garantías, para saber cuándo el Estado puede privar de un bien.  
+  <sub>[← 0153](#clase-0153) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0155 →](#clase-0155)</sub>
+<a id="clase-0155"></a>
+- **0155 · Libertad económica y orden público económico** — Explica la libertad económica y el orden público económico, y cómo se compatibilizan con la regulación del Estado.  
+  <sub>[← 0154](#clase-0154) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0156 →](#clase-0156)</sub>
+<a id="clase-0156"></a>
+- **0156 · Derecho a vivir en un medio ambiente libre de contaminación** — Presenta el derecho a vivir en un medio ambiente libre de contaminación y cómo se protege, con vínculo al Bloque F.  
+  <sub>[← 0155](#clase-0155) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0157 →](#clase-0157)</sub>
+<a id="clase-0157"></a>
+- **0157 · Derechos de los pueblos indígenas** — Revisa los derechos de los pueblos indígenas desde el marco constitucional e internacional, verificando las fuentes oficiales al desarrollar la clase.  
+  <sub>[← 0156](#clase-0156) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0158 →](#clase-0158)</sub>
+<a id="clase-0158"></a>
+- **0158 · Recurso de protección** — Enseña qué es el recurso de protección, para qué derechos sirve y en qué situaciones puede usarse.  
+  <sub>[← 0157](#clase-0157) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0159 →](#clase-0159)</sub>
+<a id="clase-0159"></a>
+- **0159 · Procedimiento del recurso de protección: admisibilidad, prueba y sentencia** — Describe las etapas del recurso de protección: admisibilidad, prueba y sentencia, y los errores que llevan a que no prospere.  
+  <sub>[← 0158](#clase-0158) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0160 →](#clase-0160)</sub>
+<a id="clase-0160"></a>
+- **0160 · Amparo constitucional y acción de amparo económico** — Compara el amparo constitucional con el amparo económico, y explica cuándo corresponde cada uno frente a una privación de libertad o a una actividad empresarial.  
+  <sub>[← 0159](#clase-0159) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0161 →](#clase-0161)</sub>
+<a id="clase-0161"></a>
+- **0161 · Estados de excepción constitucional** — Explica qué son los estados de excepción, quién los declara y qué derechos pueden restringirse y con qué límites.  
+  <sub>[← 0160](#clase-0160) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0162 →](#clase-0162)</sub>
+<a id="clase-0162"></a>
+- **0162 · Tutela judicial efectiva y acceso a la justicia como derecho** — Estudia la tutela judicial efectiva y el acceso a la justicia como derecho, y qué obstáculos reales enfrentan las personas.  
+  <sub>[← 0161](#clase-0161) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0163 →](#clase-0163)</sub>
+<a id="clase-0163"></a>
+- **0163 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0162](#clase-0162) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0164 →](#clase-0164)</sub>
+<a id="clase-0164"></a>
+- **0164 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0163](#clase-0163) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0165 →](#clase-0165)</sub>
+<a id="clase-0165"></a>
+- **0165 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0164](#clase-0164) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [0166 →](modulo-11.md#clase-0166)</sub>
 
 ## 💡 Conceptos clave
 

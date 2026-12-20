@@ -18,7 +18,7 @@
 
 **Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1361–1379 · Jurisdicción principal: Chile
 
-[← Módulo 65](modulo-65.md) · [Módulo 67 →](modulo-67.md)
+[← Módulo 65](modulo-65.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 67 →](modulo-67.md)
 
 ## 🎯 Objetivo
 
@@ -56,25 +56,63 @@ Otro hábito: nunca atribuyas a un tratado lo que no dice. Cada vez que una clas
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1361 · Concepto y fundamentos de los derechos humanos** — Explica en lenguaje simple qué son los derechos humanos, en qué se fundan y por qué se dicen universales. Sirve de base para todo el módulo.
-- **1362 · Origen histórico y la Declaración Universal de Derechos Humanos** — Cuenta cómo surgió el sistema de derechos humanos tras la Segunda Guerra Mundial y qué significó la Declaración Universal, para entender su valor y sus límites.
-- **1363 · Pacto Internacional de Derechos Civiles y Políticos** — Explica qué derechos de libertad y participación protege este pacto y cómo se vigila su cumplimiento. Sirve para identificar qué derecho se invoca en un caso.
-- **1364 · Pacto Internacional de Derechos Económicos, Sociales y Culturales** — Describe los derechos a la salud, la educación, el trabajo y la vivienda en este pacto y su cumplimiento progresivo. Enseña a distinguir obligaciones inmediatas de graduales.
-- **1365 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez** — Compara las convenciones especializadas contra la tortura, la discriminación racial, la discriminación de la mujer y por los derechos de la niñez. Sirve para elegir el tratado que corresponde.
-- **1366 · Protección internacional de personas migrantes, refugiadas y apátridas** — Explica qué protección internacional tienen quienes migran, piden refugio o carecen de nacionalidad, y cómo se diferencian esas categorías. Es base para casos con personas extranjeras.
-- **1367 · Convención sobre los Derechos de las Personas con Discapacidad: sistema universal** — Presenta cómo este tratado cambió la forma de entender la discapacidad, pasando de la caridad a los derechos, y qué ajustes exige a los Estados.
-- **1368 · Comités de tratados y observaciones generales** — Explica qué son los comités que vigilan cada tratado y qué valor tienen sus observaciones generales, que interpretan los derechos. Sirve para citarlas con prudencia.
-- **1369 · Comunicaciones individuales ante los comités** — Enseña cómo una persona puede denunciar ante un comité la violación de un derecho, qué requisitos exige y qué efecto tiene su dictamen.
-- **1370 · Consejo de Derechos Humanos y examen periódico universal** — Describe el Consejo de Derechos Humanos y el examen periódico, en que cada Estado es revisado por los demás. Sirve para entender la presión política internacional.
-- **1371 · Procedimientos especiales y relatores temáticos** — Explica quiénes son los relatores y los expertos independientes, qué informes producen y cómo se usan para documentar problemas de derechos humanos.
-- **1372 · Empresas y derechos humanos: principios rectores y debida diligencia** — Presenta los estándares que piden a las empresas respetar los derechos humanos y hacer una evaluación de riesgos. Enseña a distinguir deberes de las empresas de deberes del Estado.
-- **1373 · Incorporación de tratados de derechos humanos en Chile** — Explica por qué y cómo los tratados de derechos humanos se incorporan al Derecho chileno y qué dice la Constitución sobre ellos. Se verifica en la fuente oficial al desarrollar la clase.
-- **1374 · Informes periódicos de Chile y recomendaciones de los órganos** — Enseña a leer los informes que Chile presenta y las recomendaciones que recibe de los órganos internacionales, y cómo se usan en la práctica profesional.
-- **1375 · Litigación estratégica de derechos humanos y causas de interés público** — Explica qué es litigar estratégicamente para cambiar una situación general y no solo un caso, y cómo se eligen casos, aliados y vías. Incluye límites éticos.
-- **1376 · Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias** — Compara con el sistema europeo y otros sistemas regionales, y enseña cómo se prepara un caso y una audiencia ante un tribunal regional de derechos humanos.
-- **1377 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1378 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1379 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1361"></a>
+- **1361 · Concepto y fundamentos de los derechos humanos** — Explica en lenguaje simple qué son los derechos humanos, en qué se fundan y por qué se dicen universales. Sirve de base para todo el módulo.  
+  <sub>[← 1360](modulo-65.md#clase-1360) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1362 →](#clase-1362)</sub>
+<a id="clase-1362"></a>
+- **1362 · Origen histórico y la Declaración Universal de Derechos Humanos** — Cuenta cómo surgió el sistema de derechos humanos tras la Segunda Guerra Mundial y qué significó la Declaración Universal, para entender su valor y sus límites.  
+  <sub>[← 1361](#clase-1361) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1363 →](#clase-1363)</sub>
+<a id="clase-1363"></a>
+- **1363 · Pacto Internacional de Derechos Civiles y Políticos** — Explica qué derechos de libertad y participación protege este pacto y cómo se vigila su cumplimiento. Sirve para identificar qué derecho se invoca en un caso.  
+  <sub>[← 1362](#clase-1362) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1364 →](#clase-1364)</sub>
+<a id="clase-1364"></a>
+- **1364 · Pacto Internacional de Derechos Económicos, Sociales y Culturales** — Describe los derechos a la salud, la educación, el trabajo y la vivienda en este pacto y su cumplimiento progresivo. Enseña a distinguir obligaciones inmediatas de graduales.  
+  <sub>[← 1363](#clase-1363) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1365 →](#clase-1365)</sub>
+<a id="clase-1365"></a>
+- **1365 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez** — Compara las convenciones especializadas contra la tortura, la discriminación racial, la discriminación de la mujer y por los derechos de la niñez. Sirve para elegir el tratado que corresponde.  
+  <sub>[← 1364](#clase-1364) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1366 →](#clase-1366)</sub>
+<a id="clase-1366"></a>
+- **1366 · Protección internacional de personas migrantes, refugiadas y apátridas** — Explica qué protección internacional tienen quienes migran, piden refugio o carecen de nacionalidad, y cómo se diferencian esas categorías. Es base para casos con personas extranjeras.  
+  <sub>[← 1365](#clase-1365) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1367 →](#clase-1367)</sub>
+<a id="clase-1367"></a>
+- **1367 · Convención sobre los Derechos de las Personas con Discapacidad: sistema universal** — Presenta cómo este tratado cambió la forma de entender la discapacidad, pasando de la caridad a los derechos, y qué ajustes exige a los Estados.  
+  <sub>[← 1366](#clase-1366) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1368 →](#clase-1368)</sub>
+<a id="clase-1368"></a>
+- **1368 · Comités de tratados y observaciones generales** — Explica qué son los comités que vigilan cada tratado y qué valor tienen sus observaciones generales, que interpretan los derechos. Sirve para citarlas con prudencia.  
+  <sub>[← 1367](#clase-1367) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1369 →](#clase-1369)</sub>
+<a id="clase-1369"></a>
+- **1369 · Comunicaciones individuales ante los comités** — Enseña cómo una persona puede denunciar ante un comité la violación de un derecho, qué requisitos exige y qué efecto tiene su dictamen.  
+  <sub>[← 1368](#clase-1368) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1370 →](#clase-1370)</sub>
+<a id="clase-1370"></a>
+- **1370 · Consejo de Derechos Humanos y examen periódico universal** — Describe el Consejo de Derechos Humanos y el examen periódico, en que cada Estado es revisado por los demás. Sirve para entender la presión política internacional.  
+  <sub>[← 1369](#clase-1369) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1371 →](#clase-1371)</sub>
+<a id="clase-1371"></a>
+- **1371 · Procedimientos especiales y relatores temáticos** — Explica quiénes son los relatores y los expertos independientes, qué informes producen y cómo se usan para documentar problemas de derechos humanos.  
+  <sub>[← 1370](#clase-1370) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1372 →](#clase-1372)</sub>
+<a id="clase-1372"></a>
+- **1372 · Empresas y derechos humanos: principios rectores y debida diligencia** — Presenta los estándares que piden a las empresas respetar los derechos humanos y hacer una evaluación de riesgos. Enseña a distinguir deberes de las empresas de deberes del Estado.  
+  <sub>[← 1371](#clase-1371) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1373 →](#clase-1373)</sub>
+<a id="clase-1373"></a>
+- **1373 · Incorporación de tratados de derechos humanos en Chile** — Explica por qué y cómo los tratados de derechos humanos se incorporan al Derecho chileno y qué dice la Constitución sobre ellos. Se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 1372](#clase-1372) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1374 →](#clase-1374)</sub>
+<a id="clase-1374"></a>
+- **1374 · Informes periódicos de Chile y recomendaciones de los órganos** — Enseña a leer los informes que Chile presenta y las recomendaciones que recibe de los órganos internacionales, y cómo se usan en la práctica profesional.  
+  <sub>[← 1373](#clase-1373) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1375 →](#clase-1375)</sub>
+<a id="clase-1375"></a>
+- **1375 · Litigación estratégica de derechos humanos y causas de interés público** — Explica qué es litigar estratégicamente para cambiar una situación general y no solo un caso, y cómo se eligen casos, aliados y vías. Incluye límites éticos.  
+  <sub>[← 1374](#clase-1374) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1376 →](#clase-1376)</sub>
+<a id="clase-1376"></a>
+- **1376 · Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias** — Compara con el sistema europeo y otros sistemas regionales, y enseña cómo se prepara un caso y una audiencia ante un tribunal regional de derechos humanos.  
+  <sub>[← 1375](#clase-1375) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1377 →](#clase-1377)</sub>
+<a id="clase-1377"></a>
+- **1377 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1376](#clase-1376) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1378 →](#clase-1378)</sub>
+<a id="clase-1378"></a>
+- **1378 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1377](#clase-1377) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1379 →](#clase-1379)</sub>
+<a id="clase-1379"></a>
+- **1379 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1378](#clase-1378) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1380 →](modulo-67.md#clase-1380)</sub>
 
 ## 💡 Conceptos clave
 

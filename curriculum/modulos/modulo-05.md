@@ -18,7 +18,7 @@
 
 **Bloque A · Fundamentos y método** · 12 clases (9 de contenido y 3 de cierre) · Clases 0069–0080 · Jurisdicción principal: Chile
 
-[← Módulo 04](modulo-04.md) · [Módulo 06 →](modulo-06.md)
+[← Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 06 →](modulo-06.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ leer y redactar con precisión el lenguaje técnico del Derecho.
 
 ## 📖 De qué trata
 
-Este módulo trata del lenguaje, la herramienta principal de quien trabaja con Derecho. Estudia los rasgos del lenguaje jurídico, las ambigüedades y la vaguedad, las definiciones legales y la redacción clara y precisa. Incluye los brocardos y locuciones latinas de uso corriente, el lenguaje claro aplicado a documentos y una introducción al inglés jurídico. Sirve para leer con exactitud, escribir mejor y no usar expresiones sin entenderlas.
+Se ocupa de las palabras del Derecho: cómo se definen, por qué se vuelven ambiguas y cómo se redacta con precisión y claridad. Incluye latinismos de uso corriente y una introducción al inglés jurídico.
 
 Este módulo trata del idioma del Derecho. Un contrato, una sentencia o una ley son textos, y los textos jurídicos tienen sus propias reglas de precisión: palabras que significan algo distinto de lo que dicen en la calle, frases largas con muchas condiciones y expresiones en latín que se heredaron y siguen en uso. Aprender ese lenguaje es el primer paso para leer y escribir con seguridad.
 
@@ -52,18 +52,42 @@ Cuida el hábito de no «traducir» una expresión latina por lo que crees que s
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0069 · Características del lenguaje jurídico** — Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.
-- **0070 · Ambigüedad, vaguedad y textura abierta** — Explica por qué las palabras de la ley pueden tener más de un sentido o límites borrosos. Enseña a detectar el problema y a explicarlo antes de interpretarlo.
-- **0071 · Definiciones legales y términos técnicos** — Enseña a diferenciar una definición que da la propia norma de una palabra usada en su sentido corriente. Sirve para no atribuir a un término un significado que no tiene.
-- **0072 · Claridad y precisión en la redacción jurídica** — Presenta criterios para redactar sin ambigüedades: frases breves, términos consistentes y orden lógico. Se practica con la corrección de textos FICTICIOS.
-- **0073 · Brocardos y máximas latinas de uso corriente** — Explica máximas latinas de uso corriente con su sentido actual y su origen. Sirve para reconocerlas en textos y evitar usarlas fuera de lugar.
-- **0074 · Locuciones latinas procesales** — Presenta expresiones latinas del lenguaje procesal y su significado práctico. Sirve para leer resoluciones y escritos sin perder el hilo.
-- **0075 · Expresiones latinas de uso en el Derecho civil** — Explica expresiones latinas propias del Derecho civil y cuándo se usan. Sirve para entender los manuales y comentarios de contratos y obligaciones.
-- **0076 · Lenguaje claro y su aplicación a documentos jurídicos** — Enseña a transformar un documento oscuro en uno comprensible para cualquier persona, sin perder precisión jurídica. Se practica con ejemplos FICTICIOS.
-- **0077 · Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico** — Introduce el vocabulario jurídico básico en inglés y los falsos amigos que confunden a quien lee en español. Sirve para leer fuentes extranjeras con cuidado.
-- **0078 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0079 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0080 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0069"></a>
+- **0069 · Características del lenguaje jurídico** — Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.  
+  <sub>[← 0068](modulo-04.md#clase-0068) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0070 →](#clase-0070)</sub>
+<a id="clase-0070"></a>
+- **0070 · Ambigüedad, vaguedad y textura abierta** — Explica por qué las palabras de la ley pueden tener más de un sentido o límites borrosos. Enseña a detectar el problema y a explicarlo antes de interpretarlo.  
+  <sub>[← 0069](#clase-0069) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0071 →](#clase-0071)</sub>
+<a id="clase-0071"></a>
+- **0071 · Definiciones legales y términos técnicos** — Enseña a diferenciar una definición que da la propia norma de una palabra usada en su sentido corriente. Sirve para no atribuir a un término un significado que no tiene.  
+  <sub>[← 0070](#clase-0070) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0072 →](#clase-0072)</sub>
+<a id="clase-0072"></a>
+- **0072 · Claridad y precisión en la redacción jurídica** — Presenta criterios para redactar sin ambigüedades: frases breves, términos consistentes y orden lógico. Se practica con la corrección de textos FICTICIOS.  
+  <sub>[← 0071](#clase-0071) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0073 →](#clase-0073)</sub>
+<a id="clase-0073"></a>
+- **0073 · Brocardos y máximas latinas de uso corriente** — Explica máximas latinas de uso corriente con su sentido actual y su origen. Sirve para reconocerlas en textos y evitar usarlas fuera de lugar.  
+  <sub>[← 0072](#clase-0072) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0074 →](#clase-0074)</sub>
+<a id="clase-0074"></a>
+- **0074 · Locuciones latinas procesales** — Presenta expresiones latinas del lenguaje procesal y su significado práctico. Sirve para leer resoluciones y escritos sin perder el hilo.  
+  <sub>[← 0073](#clase-0073) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0075 →](#clase-0075)</sub>
+<a id="clase-0075"></a>
+- **0075 · Expresiones latinas de uso en el Derecho civil** — Explica expresiones latinas propias del Derecho civil y cuándo se usan. Sirve para entender los manuales y comentarios de contratos y obligaciones.  
+  <sub>[← 0074](#clase-0074) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0076 →](#clase-0076)</sub>
+<a id="clase-0076"></a>
+- **0076 · Lenguaje claro y su aplicación a documentos jurídicos** — Enseña a transformar un documento oscuro en uno comprensible para cualquier persona, sin perder precisión jurídica. Se practica con ejemplos FICTICIOS.  
+  <sub>[← 0075](#clase-0075) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0077 →](#clase-0077)</sub>
+<a id="clase-0077"></a>
+- **0077 · Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico** — Introduce el vocabulario jurídico básico en inglés y los falsos amigos que confunden a quien lee en español. Sirve para leer fuentes extranjeras con cuidado.  
+  <sub>[← 0076](#clase-0076) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0078 →](#clase-0078)</sub>
+<a id="clase-0078"></a>
+- **0078 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0077](#clase-0077) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0079 →](#clase-0079)</sub>
+<a id="clase-0079"></a>
+- **0079 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0078](#clase-0078) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0080 →](#clase-0080)</sub>
+<a id="clase-0080"></a>
+- **0080 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0079](#clase-0079) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0081 →](modulo-06.md#clase-0081)</sub>
 
 ## 💡 Conceptos clave
 
@@ -120,10 +144,9 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | Fuente | Para qué sirve |
 |---|---|
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Definiciones legales y texto oficial de las normas. |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Recursos de consulta de la biblioteca del Congreso para el estudio de términos. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Uso del lenguaje jurídico en resoluciones y comunicados judiciales. |
-| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Ejemplos de textos jurídicos internacionales y su vocabulario. |
-| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Material internacional útil para el inglés jurídico comercial. |
+| [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Sentencias que permiten observar cómo se redacta y se razona en una decisión de alto nivel. |
+| [Senado de la República](https://www.senado.cl) | Informes y debates legislativos, útiles para observar el lenguaje con que se redactan las leyes. |
 
 ## 🔗 Dónde encaja
 

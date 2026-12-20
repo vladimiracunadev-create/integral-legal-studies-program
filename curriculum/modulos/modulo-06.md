@@ -18,7 +18,7 @@
 
 **Bloque A · Fundamentos y método** · 14 clases (11 de contenido y 3 de cierre) · Clases 0081–0094 · Jurisdicción principal: Chile
 
-[← Módulo 05](modulo-05.md) · [Módulo 07 →](modulo-07.md)
+[← Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 07 →](modulo-07.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ desarrollar técnicas eficaces de lectura, retención y estudio del material jur
 
 ## 📖 De qué trata
 
-Este módulo es de método de estudio. Enseña a leer una ley, una sentencia y un manual, cada uno con su estructura, y a leer con comprensión y a distinta velocidad. Después presenta herramientas de anotación, mapas conceptuales, fichas, repaso espaciado y técnicas de memoria, y termina con la planificación del estudio y la preparación de exámenes, de la memoria de grado y de concursos. Sirve para estudiar menos horas y aprender mejor.
+Es el módulo de método de estudio: aprender a leer leyes, sentencias y manuales y a organizar el aprendizaje con fichas, mapas y repaso. Está pensado para que el resto del programa se estudie con orden.
 
 Este módulo trata de cómo estudiar Derecho sin ahogarse. Quien empieza se encuentra con textos largos, densos y llenos de referencias, y no siempre sabe por dónde atacarlos. Aquí se enseña a leerlos con método: cómo se estructura un texto jurídico, qué buscar en cada parte y cómo reconocer lo esencial de lo accesorio.
 
@@ -52,20 +52,48 @@ Prepárate para probar métodos y quedarte con los que te sirvan; no todas las t
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0081 · Cómo se estructura un texto jurídico: ley, sentencia y manual** — Explica cómo se organizan una ley, una sentencia y un manual, y qué busca el lector en cada uno. Sirve para no leer los tres de la misma forma.
-- **0082 · Lectura profunda de una norma** — Enseña a leer una norma con calma: identificar sujetos, verbos y condiciones, y releer lo difícil. Se practica con una norma FICTICIA sencilla.
-- **0083 · Lectura de una sentencia: hechos, cuestión y decisión** — Enseña a separar en una sentencia los hechos, la pregunta jurídica y la decisión. Sirve para resumirla sin perder lo esencial.
-- **0084 · Lectura acelerada con control de comprensión** — Presenta técnicas para leer más rápido sin dejar de entender, con preguntas de control. Sirve para repasar textos largos con criterio.
-- **0085 · Anotación activa y subrayado útil** — Enseña a marcar lo importante y a escribir notas al margen que luego sirvan. Sirve para dejar de subrayar todo y empezar a leer con una pregunta en mente.
-- **0086 · Mapas conceptuales y esquemas de instituciones** — Enseña a representar una institución jurídica en un esquema claro, con sus requisitos y efectos. Sirve para estudiar y para explicar a otros.
-- **0087 · Notas de estudio y fichas jurídicas** — Muestra cómo hacer fichas con concepto, ejemplo, fuente y dudas. Sirve para tener un archivo propio y confiable de estudio.
-- **0088 · Estudio espaciado y repaso activo** — Explica por qué repasar a intervalos funciona mejor que repetir de corrido y cómo organizarlo en la semana. Sirve para recordar durante meses y no solo la víspera.
-- **0089 · Técnicas de memoria aplicadas a normas y conceptos** — Presenta técnicas como asociación, historias e imágenes aplicadas a listas de requisitos y conceptos. Se advierte que la memoria no reemplaza la comprensión.
-- **0090 · Planificación del estudio y preparación de evaluaciones** — Enseña a repartir el tiempo, fijar metas semanales y practicar con preguntas de examen. Sirve para llegar con orden y calma a una prueba.
-- **0091 · Preparación del examen de grado, la memoria y los concursos de ingreso** — Orienta sobre cómo prepararse para las instancias finales de la carrera y para concursos de ingreso. Se remite a las bases oficiales de cada proceso, que se verifican al desarrollar la clase.
-- **0092 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0093 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0094 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0081"></a>
+- **0081 · Cómo se estructura un texto jurídico: ley, sentencia y manual** — Explica cómo se organizan una ley, una sentencia y un manual, y qué busca el lector en cada uno. Sirve para no leer los tres de la misma forma.  
+  <sub>[← 0080](modulo-05.md#clase-0080) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0082 →](#clase-0082)</sub>
+<a id="clase-0082"></a>
+- **0082 · Lectura profunda de una norma** — Enseña a leer una norma con calma: identificar sujetos, verbos y condiciones, y releer lo difícil. Se practica con una norma FICTICIA sencilla.  
+  <sub>[← 0081](#clase-0081) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0083 →](#clase-0083)</sub>
+<a id="clase-0083"></a>
+- **0083 · Lectura de una sentencia: hechos, cuestión y decisión** — Enseña a separar en una sentencia los hechos, la pregunta jurídica y la decisión. Sirve para resumirla sin perder lo esencial.  
+  <sub>[← 0082](#clase-0082) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0084 →](#clase-0084)</sub>
+<a id="clase-0084"></a>
+- **0084 · Lectura acelerada con control de comprensión** — Presenta técnicas para leer más rápido sin dejar de entender, con preguntas de control. Sirve para repasar textos largos con criterio.  
+  <sub>[← 0083](#clase-0083) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0085 →](#clase-0085)</sub>
+<a id="clase-0085"></a>
+- **0085 · Anotación activa y subrayado útil** — Enseña a marcar lo importante y a escribir notas al margen que luego sirvan. Sirve para dejar de subrayar todo y empezar a leer con una pregunta en mente.  
+  <sub>[← 0084](#clase-0084) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0086 →](#clase-0086)</sub>
+<a id="clase-0086"></a>
+- **0086 · Mapas conceptuales y esquemas de instituciones** — Enseña a representar una institución jurídica en un esquema claro, con sus requisitos y efectos. Sirve para estudiar y para explicar a otros.  
+  <sub>[← 0085](#clase-0085) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0087 →](#clase-0087)</sub>
+<a id="clase-0087"></a>
+- **0087 · Notas de estudio y fichas jurídicas** — Muestra cómo hacer fichas con concepto, ejemplo, fuente y dudas. Sirve para tener un archivo propio y confiable de estudio.  
+  <sub>[← 0086](#clase-0086) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0088 →](#clase-0088)</sub>
+<a id="clase-0088"></a>
+- **0088 · Estudio espaciado y repaso activo** — Explica por qué repasar a intervalos funciona mejor que repetir de corrido y cómo organizarlo en la semana. Sirve para recordar durante meses y no solo la víspera.  
+  <sub>[← 0087](#clase-0087) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0089 →](#clase-0089)</sub>
+<a id="clase-0089"></a>
+- **0089 · Técnicas de memoria aplicadas a normas y conceptos** — Presenta técnicas como asociación, historias e imágenes aplicadas a listas de requisitos y conceptos. Se advierte que la memoria no reemplaza la comprensión.  
+  <sub>[← 0088](#clase-0088) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0090 →](#clase-0090)</sub>
+<a id="clase-0090"></a>
+- **0090 · Planificación del estudio y preparación de evaluaciones** — Enseña a repartir el tiempo, fijar metas semanales y practicar con preguntas de examen. Sirve para llegar con orden y calma a una prueba.  
+  <sub>[← 0089](#clase-0089) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0091 →](#clase-0091)</sub>
+<a id="clase-0091"></a>
+- **0091 · Preparación del examen de grado, la memoria y los concursos de ingreso** — Orienta sobre cómo prepararse para las instancias finales de la carrera y para concursos de ingreso. Se remite a las bases oficiales de cada proceso, que se verifican al desarrollar la clase.  
+  <sub>[← 0090](#clase-0090) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0092 →](#clase-0092)</sub>
+<a id="clase-0092"></a>
+- **0092 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0091](#clase-0091) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0093 →](#clase-0093)</sub>
+<a id="clase-0093"></a>
+- **0093 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0092](#clase-0092) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0094 →](#clase-0094)</sub>
+<a id="clase-0094"></a>
+- **0094 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0093](#clase-0093) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0095 →](modulo-07.md#clase-0095)</sub>
 
 ## 💡 Conceptos clave
 
@@ -124,7 +152,6 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto oficial de normas para practicar la lectura jurídica. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias y comunicados para practicar la lectura de fallos. |
 | [Oficina Judicial Virtual](https://oficinajudicialvirtual.pjud.cl) | Consulta de causas, útil para entender la estructura de las resoluciones. |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Recursos bibliográficos para el estudio. |
 | [Senado de la República](https://www.senado.cl) | Información oficial sobre el proceso legislativo, útil para ubicar el contexto de las normas. |
 
 ## 🔗 Dónde encaja

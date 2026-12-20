@@ -1,6 +1,6 @@
 {
  "de_que_trata": "El módulo explica cómo se financian las personas y las empresas, y cómo se vigila ese financiamiento. Parte con el sistema financiero chileno y sus reguladores, y con la supervisión de la banca. Sigue con los contratos de crédito, las tarjetas, el factoring, los créditos de consumo, la cuenta corriente, los cheques, los medios de pago y los títulos de crédito: letra de cambio, pagaré y factura. Se suman las garantías bancarias y el financiamiento estructurado.\n\nLa segunda parte entra al mercado de valores: oferta pública, emisores, intermediarios, bolsas, fondos de inversión y administración de fondos, y los mecanismos de emisión de acciones, bonos y securitización. Se estudia también la información privilegiada, la manipulación de mercado, los hechos esenciales y las facultades sancionatorias de la Comisión para el Mercado Financiero.\n\nLa tercera parte trata de tecnología y riesgos: prevención de lavado de activos y financiamiento del terrorismo, servicios financieros tecnológicos, criptoactivos con una mirada comparada, y protección de datos en finanzas abiertas.\n\nSe usan casos FICTICIOS, como un crédito a una pyme o una oferta de bonos, para que cada pieza se vea funcionar.",
- "por_que_aqui": "El módulo requiere Obligaciones, Contratos civiles, Sociedades y gobierno corporativo y Derecho tributario, porque cada operación financiera combina un contrato, una sociedad que lo celebra y un efecto tributario. Es el módulo más cargado de prerrequisitos de su bloque, junto con el de insolvencia.\n\nSe relaciona con Contabilidad, finanzas y peritaje económico, que da el lenguaje de los números; con Delitos económicos y compliance, por información privilegiada, lavado de activos y fraude; con Insolvencia, por el incumplimiento del crédito; con Libre competencia y protección del consumidor, por los créditos al consumo; y con Seguros, otro sector regulado de la economía. También mira hacia Transparencia, datos personales y gobierno abierto, por las finanzas abiertas.\n\nEn la ruta de derecho financiero, es el módulo de entrada y de panorama general.",
+ "por_que_aqui": "El módulo requiere Obligaciones, Contratos civiles, Sociedades y gobierno corporativo y Derecho tributario, porque cada operación financiera combina un contrato, una sociedad que lo celebra y un efecto tributario. Por eso se estudia con varias bases ya firmes.\n\nSe relaciona con Contabilidad, finanzas y peritaje económico, que da el lenguaje de los números; con Delitos económicos y compliance, por información privilegiada, lavado de activos y fraude; con Insolvencia, por el incumplimiento del crédito; con Libre competencia y protección del consumidor, por los créditos al consumo; y con Seguros, otro sector regulado de la economía. También mira hacia Transparencia, datos personales y gobierno abierto, por las finanzas abiertas.\n\nDentro del bloque da el panorama del dinero que se presta, se invierte y se transfiere, antes de entrar a Seguros, donde el objeto del contrato es el riesgo.",
  "antes_de_empezar": "Conviene conocer el contrato de mutuo y el pagaré en términos básicos. No hace falta saber de inversiones. Un buen hábito es ubicar siempre a tres actores: quien presta o invierte, quien recibe y quien regula.\n\nLas normas financieras cambian con frecuencia y cada reguladora publica sus criterios. Por eso, cada vez que una clase use una regla concreta, se verifica en el sitio de la Comisión para el Mercado Financiero y en la norma vigente. No se da asesoría de inversión: el módulo explica el marco jurídico, no recomienda productos.",
  "conceptos_clave": [
   {
@@ -59,17 +59,22 @@
   "Podrás reconocer las obligaciones de prevención de lavado de activos.",
   "Podrás comparar enfoques regulatorios sobre servicios financieros tecnológicos y criptoactivos."
  ],
- "como_estudiar": "Recorre el módulo en tres tandas: banca y créditos, mercado de valores y riesgos y tecnología. Para cada producto, haz una ficha con partes, documento, regulador y riesgo. Con un caso FICTICIO de pyme que pide un crédito y emite bonos, sigue el recorrido jurídico completo.\n\nEn el laboratorio adversarial, busca errores como confundir productos o citar una regla desactualizada, y desconfía de las explicaciones de IA sobre cripto o fintech. Resuelve la evaluación aplicada y la integración, verificando en la fuente oficial cada requisito.",
+ "como_estudiar": "Recorre el módulo en tres tandas: banca y créditos, mercado de valores y riesgos y tecnología. Para cada producto, haz una ficha con partes, documento, regulador y riesgo. Con un caso FICTICIO de pyme que pide un crédito y emite bonos, sigue el recorrido jurídico completo.\n\nEn el laboratorio adversarial te darán el relato FICTICIO de una pyme que pide un crédito y emite bonos, con un producto mal clasificado, por ejemplo un factoring tratado como préstamo, y una regla que ya no rige: márcalos y justifícalo con la fuente oficial. Luego resuelve la evaluación aplicada y la integración, y desconfía de las explicaciones de IA sobre criptoactivos y servicios fintech, que cambian rápido y nunca son fuente.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas bancarias, de valores y de servicios financieros, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Comisión para el Mercado Financiero",
    "descripcion": "Regulación y supervisión bancaria, de valores y de seguros.",
    "url": "https://www.cmfchile.cl"
+  },
+  {
+   "nombre": "Unidad de Análisis Financiero",
+   "descripcion": "Prevención del lavado de activos y del financiamiento del terrorismo, distinta de la Comisión para el Mercado Financiero.",
+   "url": "https://www.uaf.cl"
   },
   {
    "nombre": "Servicio Nacional del Consumidor",
@@ -83,7 +88,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "descripcion": "Resoluciones sobre cobro de créditos, cheques y pagarés, que se citan con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   }
  ]

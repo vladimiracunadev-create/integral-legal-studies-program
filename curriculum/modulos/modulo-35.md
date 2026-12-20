@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0734–0751 · Jurisdicción principal: Chile
 
-[← Módulo 34](modulo-34.md) · [Módulo 36 →](modulo-36.md)
+[← Módulo 34](modulo-34.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 36 →](modulo-36.md)
 
 ## 🎯 Objetivo
 
@@ -42,9 +42,9 @@ El módulo termina con responsabilidad: control disciplinario, filtraciones, tra
 
 Este módulo viene después de Proceso penal: etapas y garantías porque aquel presenta a los sujetos de forma breve y este los desarrolla. Si no se conocen las etapas, los roles parecen una lista de cargos; con las etapas claras, se ve que cada interviniente actúa en momentos precisos.
 
-También se apoya en Litigación penal y juicio oral: allí se aprende a intervenir en audiencias y aquí a entender desde qué función se interviene y con qué límites. Es el puente hacia Policías e investigación criminal, donde se analiza la relación entre fiscal y policía, y hacia Psicología jurídica, victimología y criminología, que profundiza la experiencia de la víctima.
+Se complementa con Litigación penal y juicio oral: allí se aprende a intervenir en audiencias y aquí a entender desde qué función se interviene y con qué límites. Se vincula con Policías e investigación criminal, donde se analiza la relación entre fiscal y policía, y con Psicología jurídica, victimología y criminología, que ofrece otra mirada sobre la experiencia de la víctima.
 
-En la ruta de quien trabaja en fiscalía, defensa o atención a víctimas, es el módulo que fija los deberes éticos que acompañan toda la práctica posterior.
+Su aporte propio es la ética de cada rol: quien termina el módulo sabe qué le está prohibido a un fiscal, a un defensor y a un querellante aunque la estrategia lo tiente, y qué deberes de reserva y de denuncia pesan sobre ellos.
 
 ## 🧰 Antes de empezar
 
@@ -56,24 +56,60 @@ Un buen hábito es estudiar cada rol con tres preguntas: qué puede hacer, qué 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0734 · Organización y autonomía del Ministerio Público** — Explica la organización y autonomía del Ministerio Público. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0735 · Rol del fiscal y principio de objetividad** — Presenta el rol del fiscal y el principio de objetividad. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0736 · Persecución penal y política de persecución** — Estudia la persecución penal y la política de persecución. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0737 · Defensoría Penal Pública y defensa técnica** — Explica la Defensoría Penal Pública y la defensa técnica. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0738 · Derecho a la defensa y asistencia letrada** — Presenta el derecho a la defensa y a la asistencia de un abogado.
-- **0739 · Defensa privada y deberes del abogado defensor** — Estudia la defensa privada y los deberes del abogado defensor.
-- **0740 · Querellante y su intervención en el proceso** — Explica el rol del querellante y su intervención en el proceso.
-- **0741 · Derechos de la víctima en el proceso penal** — Presenta los derechos de la víctima en el proceso penal. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0742 · Unidades de atención a víctimas y testigos** — Describe las unidades de atención a víctimas y testigos. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0743 · Medidas de protección de víctimas y testigos** — Estudia las medidas de protección de víctimas y testigos. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0744 · Reparación a la víctima y acción civil** — Explica la reparación a la víctima y la acción civil dentro del proceso penal.
-- **0745 · Control disciplinario y responsabilidad de los intervinientes** — Presenta el control disciplinario y la responsabilidad de los intervinientes.
-- **0746 · Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas** — Estudia la entrevista investigativa videograbada y la declaración de niños, niñas y adolescentes víctimas, para evitar su revictimización.
-- **0747 · Filtraciones y deberes éticos de fiscales y defensores frente a la prensa** — Explica los deberes éticos de fiscales y defensores frente a las filtraciones y la prensa.
-- **0748 · Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones** — Estudia la obligación de denunciar de los funcionarios públicos, su alcance, sanción y excepciones.
-- **0749 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0750 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0751 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0734"></a>
+- **0734 · Organización y autonomía del Ministerio Público** — Explica cómo está organizado el Ministerio Público y por qué es un organismo autónomo, distinto del Poder Judicial y del Gobierno. Sirve para entender de quién depende cada decisión de investigar.  
+  <sub>[← 0733](modulo-34.md#clase-0733) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0735 →](#clase-0735)</sub>
+<a id="clase-0735"></a>
+- **0735 · Rol del fiscal y principio de objetividad** — Presenta el deber del fiscal de investigar tanto lo que perjudica como lo que favorece al imputado. Sirve para comprender por qué el fiscal no es solo un acusador.  
+  <sub>[← 0734](#clase-0734) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0736 →](#clase-0736)</sub>
+<a id="clase-0736"></a>
+- **0736 · Persecución penal y política de persecución** — Estudia cómo el Ministerio Público define qué casos priorizar y con qué criterios. Sirve para entender por qué algunas investigaciones avanzan primero y qué control tienen esas decisiones.  
+  <sub>[← 0735](#clase-0735) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0737 →](#clase-0737)</sub>
+<a id="clase-0737"></a>
+- **0737 · Defensoría Penal Pública y defensa técnica** — Explica cómo funciona la defensa penal pública y qué significa que el Estado asegure un abogado a quien no puede pagarlo. Sirve para comprender cómo se hace efectivo el derecho de defensa.  
+  <sub>[← 0736](#clase-0736) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0738 →](#clase-0738)</sub>
+<a id="clase-0738"></a>
+- **0738 · Derecho a la defensa y asistencia letrada** — Presenta el derecho de toda persona imputada a ser defendida por un abogado desde el inicio del proceso. Sirve para identificar cuándo una actuación sin defensor puede ser cuestionada.  
+  <sub>[← 0737](#clase-0737) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0739 →](#clase-0739)</sub>
+<a id="clase-0739"></a>
+- **0739 · Defensa privada y deberes del abogado defensor** — Estudia los deberes del abogado particular que defiende en materia penal, como la lealtad y la reserva. Sirve para entender qué se le puede pedir y qué no a quien defiende.  
+  <sub>[← 0738](#clase-0738) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0740 →](#clase-0740)</sub>
+<a id="clase-0740"></a>
+- **0740 · Querellante y su intervención en el proceso** — Explica cuándo la víctima u otra persona puede constituirse en parte activa del proceso y qué puede hacer como querellante. Sirve para ver cómo se interviene más allá de ser solo denunciante.  
+  <sub>[← 0739](#clase-0739) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0741 →](#clase-0741)</sub>
+<a id="clase-0741"></a>
+- **0741 · Derechos de la víctima en el proceso penal** — Presenta los derechos de la víctima, como ser informada, protegida y oída. Sirve para entender qué le corresponde a la víctima aunque no sea querellante.  
+  <sub>[← 0740](#clase-0740) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0742 →](#clase-0742)</sub>
+<a id="clase-0742"></a>
+- **0742 · Unidades de atención a víctimas y testigos** — Describe qué servicios ofrece el sistema para acompañar a víctimas y testigos y cómo se solicita su ayuda. Sirve para saber a quién acudir para recibir apoyo y orientación.  
+  <sub>[← 0741](#clase-0741) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0743 →](#clase-0743)</sub>
+<a id="clase-0743"></a>
+- **0743 · Medidas de protección de víctimas y testigos** — Estudia qué medidas puede ordenar el sistema para resguardar a quienes participan en un caso, y cuándo proceden. Sirve para comprender cómo se protege a las personas que temen represalias.  
+  <sub>[← 0742](#clase-0742) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0744 →](#clase-0744)</sub>
+<a id="clase-0744"></a>
+- **0744 · Reparación a la víctima y acción civil** — Explica cómo la víctima puede pedir que se repare el daño que sufrió, dentro del proceso penal o en uno civil aparte. Sirve para ver la diferencia entre sancionar al autor y compensar a la víctima.  
+  <sub>[← 0743](#clase-0743) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0745 →](#clase-0745)</sub>
+<a id="clase-0745"></a>
+- **0745 · Control disciplinario y responsabilidad de los intervinientes** — Presenta cómo se revisa la conducta de fiscales y abogados cuando incumplen sus deberes, y qué consecuencias pueden tener. Sirve para entender los controles sobre quienes intervienen en el proceso.  
+  <sub>[← 0744](#clase-0744) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0746 →](#clase-0746)</sub>
+<a id="clase-0746"></a>
+- **0746 · Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas** — Estudia cómo se toma declaración a niños, niñas y adolescentes con una sola entrevista grabada y personal capacitado. Sirve para entender cómo se equilibra la prueba con evitar que la víctima reviva lo ocurrido.  
+  <sub>[← 0745](#clase-0745) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0747 →](#clase-0747)</sub>
+<a id="clase-0747"></a>
+- **0747 · Filtraciones y deberes éticos de fiscales y defensores frente a la prensa** — Explica los límites que tienen fiscales y defensores al hablar de un caso con la prensa, para no afectar la investigación ni los derechos de las partes. Sirve para ver por qué la reserva y la presunción de inocencia obligan a la prudencia.  
+  <sub>[← 0746](#clase-0746) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0748 →](#clase-0748)</sub>
+<a id="clase-0748"></a>
+- **0748 · Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones** — Estudia a quiénes obliga la norma de denunciar un delito que conocen por su cargo, qué sanción trae no hacerlo y qué excepciones existen. Sirve para saber cuándo un funcionario debe avisar a la justicia.  
+  <sub>[← 0747](#clase-0747) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0749 →](#clase-0749)</sub>
+<a id="clase-0749"></a>
+- **0749 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0748](#clase-0748) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0750 →](#clase-0750)</sub>
+<a id="clase-0750"></a>
+- **0750 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0749](#clase-0749) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0751 →](#clase-0751)</sub>
+<a id="clase-0751"></a>
+- **0751 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0750](#clase-0750) · [⬆ Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [0752 →](modulo-36.md#clase-0752)</sub>
 
 ## 💡 Conceptos clave
 
@@ -105,7 +141,7 @@ Fiscales y defensores no deben filtrar antecedentes de la investigación ni usar
 | Creer que la defensa pública es de menor calidad que la privada por definición. | Ambas tienen los mismos deberes técnicos y éticos; la diferencia está en quién la presta, no en su exigencia. |
 | Confundir víctima con querellante. | La víctima tiene derechos por serlo; el querellante es quien decidió ejercer la acción como parte. |
 | Suponer que toda declaración de un niño, niña o adolescente se toma como la de un adulto. | Se aplican reglas especiales para evitar la victimización secundaria; se estudian en la clase correspondiente. |
-| Dar por cierto el contenido de un deber ético sin ir a la fuente. | Los deberes se verifican en las normas y códigos vigentes; el módulo enseña a ubicarlos. |
+| Citar un deber ético de fiscales o defensores como si fuera el mismo para todos los roles | Cada interviniente tiene deberes distintos (objetividad, lealtad, reserva); se ubican en las normas y códigos vigentes de cada institución al desarrollar la clase. |
 | Olvidar que los funcionarios públicos pueden tener obligación de denunciar. | Existen deberes de denuncia con alcance y excepciones; se verifican en la norma vigente al desarrollar la clase. |
 
 ## ✅ Al terminar podrás
@@ -122,7 +158,7 @@ Fiscales y defensores no deben filtrar antecedentes de la investigación ni usar
 
 Sigue el orden: fiscalía, defensa, víctima y querellante, y por último responsabilidad. Para cada rol arma una ficha con tres columnas: facultades, deberes y límites. Contrasta las fichas al terminar el módulo para ver dónde se cruzan los roles, por ejemplo entre fiscal y víctima, o entre defensor y cliente.
 
-El laboratorio adversarial invita a revisar errores y sesgos, incluidos los de una IA que resume derechos de forma incompleta. Después resuelve la evaluación aplicada con un caso FICTICIO en que varios intervinientes actúan a la vez y cierra con la integración. Marca como pendiente cualquier regla que debas verificar en la fuente oficial.
+En el laboratorio adversarial revisa un caso FICTICIO donde varios intervinientes actúan a la vez y detecta quién se excede de su rol: un fiscal que filtra a la prensa, un defensor que oculta una prueba falsa, una víctima que cree que debe querellarse para ser protegida. Si una IA te resume derechos de la víctima, comprueba que no omita la diferencia con el querellante. Cierra con la evaluación aplicada y la integración, y marca como pendiente toda regla que debas verificar en la fuente oficial.
 
 ## 🏛️ Fuentes del módulo
 
@@ -130,11 +166,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas orgánicas del Ministerio Público y la Defensoría, con texto vigente y fecha de consulta. |
 | [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Organización, política de persecución y unidades de atención a víctimas y testigos. |
 | [Defensoría Penal Pública](https://www.dpp.cl) | Defensa pública, estándares de actuación y derechos de las personas imputadas. |
 | [Defensoría de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes en procesos judiciales. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones que muestran cómo los tribunales resuelven querellas, protección de víctimas y deberes de los intervinientes. |
 
 ## 🔗 Dónde encaja
 

@@ -1,6 +1,6 @@
 {
- "de_que_trata": "Este módulo estudia la relación más directa entre una persona y una cosa. Parte con la distinción entre derechos reales y personales: unos recaen sobre una cosa y se pueden hacer valer frente a todos, los otros se dirigen contra una persona determinada. Sigue con la posesión: qué es poseer, la diferencia entre posesión regular e irregular y las acciones posesorias que la protegen.\n\nLuego se estudia el derecho de propiedad y sus atributos (usar, gozar y disponer), y las formas de adquirirla: ocupación, accesión, tradición, sucesión y prescripción adquisitiva. Se revisan los otros derechos reales sobre cosa propia o ajena, como la copropiedad o comunidad, las servidumbres, el usufructo y la propiedad fiduciaria.\n\nEl módulo ayuda a responder preguntas muy concretas: ¿quién es dueño?, ¿qué derechos tiene quien arrienda, usa o simplemente ocupa?, ¿qué ocurre si dos personas comparten una cosa? Es útil para quien compra, vende, hereda o tiene conflictos sobre inmuebles.",
- "por_que_aqui": "Se apoya en Personas y bienes: las categorías de bienes allí vistas se usan aquí a cada paso. Requiere además nociones de Acto jurídico (la tradición es un acto) y de Obligaciones.\n\nHabilita Sucesiones y patrimonio, porque la herencia transmite derechos reales; el Derecho inmobiliario y notarial y registral, donde las inscripciones tienen un papel central; y los módulos de garantías y de procesos de ejecución. Por eso se ubica entre las materias civiles sustantivas, después de la teoría general y antes de las sucesiones.",
+ "de_que_trata": "Este módulo estudia la relación más directa entre una persona y una cosa. Parte con la distinción entre derechos reales y personales: unos recaen sobre una cosa y se pueden hacer valer frente a todos, los otros se dirigen contra una persona determinada. Sigue con la posesión: qué es poseer, la diferencia entre posesión regular e irregular y las acciones posesorias que la protegen.\n\nLuego se estudia el derecho de propiedad y sus atributos (usar, gozar y disponer), y las formas de adquirirla: ocupación, accesión, tradición, sucesión y prescripción adquisitiva. Se revisan la copropiedad o comunidad (cuya naturaleza se discute: no todos la consideran un derecho real distinto de la propiedad) y los derechos reales sobre cosa ajena, como las servidumbres, el usufructo y la propiedad fiduciaria.\n\nEl módulo ayuda a responder preguntas muy concretas: ¿quién es dueño?, ¿qué derechos tiene quien arrienda, usa o simplemente ocupa?, ¿qué ocurre si dos personas comparten una cosa? Es útil para quien compra, vende, hereda o tiene conflictos sobre inmuebles.",
+ "por_que_aqui": "Se apoya en Personas y bienes: las categorías de bienes allí vistas se usan aquí a cada paso. Requiere además nociones de Acto jurídico (la tradición es un acto) y de Obligaciones.\n\nHabilita Sucesiones y patrimonio, porque la herencia transmite derechos reales; el Derecho inmobiliario y notarial y registral, donde las inscripciones tienen un papel central; y los módulos de garantías y de procesos de ejecución. Por eso se ubica entre las materias civiles sustantivas, después de la teoría general y antes de Derecho de familia y Sucesiones.",
  "antes_de_empezar": "No necesitas ser dueño de un inmueble. Piensa en situaciones sencillas: una casa heredada entre hermanos, un vecino que usa un camino, alguien que lleva años en un terreno. Cada una ilustra un tema del módulo.\n\nCuida el uso de las palabras: propietario, poseedor y mero tenedor no son lo mismo. Las normas y los requisitos exactos (por ejemplo, plazos de prescripción) se verifican en la fuente oficial al desarrollar cada clase. Los ejemplos son FICTICIOS.",
  "conceptos_clave": [
   {
@@ -67,23 +67,18 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Aplicación judicial de acciones posesorias y reales.",
+   "descripcion": "Tribunales civiles, acciones posesorias y reales, y fiscalización judicial de los conservadores.",
    "url": "https://www.pjud.cl"
   },
   {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Información institucional sobre justicia civil.",
+   "descripcion": "Políticas del sector justicia; lo relativo a los conservadores de bienes raíces se verifica en la fuente oficial.",
    "url": "https://www.minjusticia.gob.cl"
   },
   {
    "nombre": "Diario Oficial",
    "descripcion": "Publicación oficial de normas.",
    "url": "https://www.diariooficial.interior.gob.cl"
-  },
-  {
-   "nombre": "Servicio de Registro Civil e Identificación",
-   "descripcion": "Registros relacionados con el estado civil, útil para herencias y titularidad.",
-   "url": "https://www.registrocivil.cl"
   }
  ]
 }

@@ -18,7 +18,7 @@
 
 **Bloque H · Práctica profesional** · 23 clases (20 de contenido y 3 de cierre) · Clases 1572–1594 · Jurisdicción principal: Chile
 
-[← Módulo 73](modulo-73.md) · [Módulo 75 →](modulo-75.md)
+[← Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 75 →](modulo-75.md)
 
 ## 🎯 Objetivo
 
@@ -30,9 +30,9 @@ Enseña a hablar en el ámbito jurídico: voz y presencia, preparación de una a
 
 Este módulo enseña a hablar en una audiencia: cómo preparar la presentación, cómo usar la voz y el cuerpo, y cómo hacer preguntas a testigos y peritos sin perder el control del relato. Parte por los fundamentos de la oratoria forense y por la preparación de la audiencia a partir de una teoría del caso oral, y sigue con el alegato de apertura y el de clausura.
 
-La parte técnica se ocupa del interrogatorio: el examen directo, el contraexamen y sus técnicas de confrontación, las objeciones y el interrogatorio de peritos. A eso se suman los alegatos ante tribunales superiores, la intervención en audiencias telemáticas, la negociación con la contraparte y la mediación comunitaria. Hay clases sobre deposiciones, preparación legítima de testigos y de peritos, uso de ayudas visuales y exhibición de prueba, talleres de interrogatorio con retroalimentación y ensayos de alegatos.
+La parte técnica se ocupa del interrogatorio: el examen directo, el contraexamen y sus técnicas de confrontación, las objeciones y el interrogatorio de peritos. A eso se suman los alegatos ante tribunales superiores, la intervención en audiencias telemáticas, la negociación con la contraparte y la mediación comunitaria. Hay clases sobre la deposición (institución del sistema estadounidense, vista con fines comparados), preparación legítima de testigos y de peritos, uso de ayudas visuales y exhibición de prueba, talleres de interrogatorio con retroalimentación y ensayos de alegatos.
 
-Una clase especial trata el lenguaje claro oral: cómo explicar una actuación a una víctima, a un imputado o a un testigo sin jerga. El resultado esperado es una persona capaz de preparar una intervención de cinco minutos y una de treinta, conducir un examen con preguntas bien formuladas y reaccionar con calma ante una objeción, siempre dentro de los límites éticos de la profesión.
+Una clase especial trata el lenguaje claro oral: cómo explicar una actuación a una víctima, a un imputado o a un testigo sin jerga. El resultado esperado es una persona capaz de preparar una intervención oral breve y un alegato estructurado, conducir un examen con preguntas bien formuladas y reaccionar con calma ante una objeción, siempre dentro de los límites éticos de la profesión.
 
 ![Recorrido de las clases del módulo 74](../../assets/modulos/modulo-74-recorrido.svg)
 
@@ -56,29 +56,75 @@ Advertencia ética: preparar a un testigo es explicarle el procedimiento y ayuda
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1572 · Fundamentos de la oratoria forense** — Explica qué es la oratoria forense y qué la diferencia de un discurso común.
-- **1573 · Voz, lenguaje corporal y presencia en la audiencia** — Enseña a cuidar la voz, la postura y la mirada para transmitir seguridad y respeto.
-- **1574 · Preparación de la audiencia y teoría del caso oral** — Muestra cómo se prepara una audiencia a partir de una historia coherente y una lista de objetivos.
-- **1575 · Técnica del alegato de apertura** — Enseña cómo abrir un juicio presentando la historia, qué prometer y qué evitar.
-- **1576 · Examen directo del testigo** — Explica cómo hacer preguntas abiertas y claras para que el testigo cuente su relato.
-- **1577 · Contraexamen y técnicas de confrontación** — Presenta cómo cuestionar un testimonio de forma respetuosa y eficaz, sin acosar al testigo.
-- **1578 · Objeciones durante el interrogatorio** — Explica qué son las objeciones, cuándo proceden y cómo se formulan con brevedad.
-- **1579 · Interrogatorio de peritos y contraexamen pericial** — Enseña cómo preguntar a un perito y cómo cuestionar su informe de manera técnica.
-- **1580 · Técnica del alegato de clausura** — Explica cómo cerrar el juicio resumiendo la prueba y vinculándola con la norma.
-- **1581 · Alegatos ante tribunales superiores y vista de la causa** — Enseña cómo se alega ante una corte y cómo se prepara un alegato breve y preciso.
-- **1582 · Negociación y conversación con la contraparte** — Presenta cómo conversar y negociar con la contraparte de forma honesta y eficaz.
-- **1583 · Mediación comunitaria y facilitación de conflictos vecinales** — Describe cómo facilitar el diálogo en conflictos entre vecinos sin imponer soluciones.
-- **1584 · Intervención en audiencias telemáticas** — Enseña buenas prácticas en audiencias por videoconferencia, desde la conexión hasta la presentación de documentos.
-- **1585 · Deposición en la práctica: preparación del deponente y defensa de la deposición** — Describe cómo se prepara a una persona para declarar fuera del tribunal y cómo se la defiende en esa instancia.
-- **1586 · Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones** — Explica qué es legítimo al preparar un testigo y qué sería inducir o fabricar una declaración.
-- **1587 · Preparación de peritos: informe, exposición y contraexamen** — Enseña cómo preparar a un perito para exponer su informe y responder preguntas desafiantes.
-- **1588 · Taller de interrogatorio directo y contrainterrogatorio con retroalimentación** — Propone ejercicios guiados de preguntas a un testigo, con retroalimentación sobre qué mejorar.
-- **1589 · Ensayo de alegatos de apertura y de clausura con retroalimentación** — Propone ensayos de alegatos con observación de claridad, estructura y tiempo.
-- **1590 · Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones** — Enseña a usar imágenes, planos y documentos en la audiencia y cómo se incorporan y se objetan.
-- **1591 · Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica** — Enseña cómo explicar actuaciones a personas sin formación jurídica con palabras sencillas y trato respetuoso.
-- **1592 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1593 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1594 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1572"></a>
+- **1572 · Fundamentos de la oratoria forense** — Explica qué es la oratoria forense y qué la diferencia de un discurso común.  
+  <sub>[← 1571](modulo-73.md#clase-1571) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1573 →](#clase-1573)</sub>
+<a id="clase-1573"></a>
+- **1573 · Voz, lenguaje corporal y presencia en la audiencia** — Enseña a cuidar la voz, la postura y la mirada para transmitir seguridad y respeto.  
+  <sub>[← 1572](#clase-1572) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1574 →](#clase-1574)</sub>
+<a id="clase-1574"></a>
+- **1574 · Preparación de la audiencia y teoría del caso oral** — Muestra cómo se prepara una audiencia a partir de una historia coherente y una lista de objetivos.  
+  <sub>[← 1573](#clase-1573) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1575 →](#clase-1575)</sub>
+<a id="clase-1575"></a>
+- **1575 · Técnica del alegato de apertura** — Enseña cómo abrir un juicio presentando la historia, qué prometer y qué evitar.  
+  <sub>[← 1574](#clase-1574) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1576 →](#clase-1576)</sub>
+<a id="clase-1576"></a>
+- **1576 · Examen directo del testigo** — Explica cómo hacer preguntas abiertas y claras para que el testigo cuente su relato.  
+  <sub>[← 1575](#clase-1575) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1577 →](#clase-1577)</sub>
+<a id="clase-1577"></a>
+- **1577 · Contraexamen y técnicas de confrontación** — Presenta cómo cuestionar un testimonio de forma respetuosa y eficaz, sin acosar al testigo.  
+  <sub>[← 1576](#clase-1576) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1578 →](#clase-1578)</sub>
+<a id="clase-1578"></a>
+- **1578 · Objeciones durante el interrogatorio** — Explica qué son las objeciones, cuándo proceden y cómo se formulan con brevedad.  
+  <sub>[← 1577](#clase-1577) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1579 →](#clase-1579)</sub>
+<a id="clase-1579"></a>
+- **1579 · Interrogatorio de peritos y contraexamen pericial** — Enseña cómo preguntar a un perito y cómo cuestionar su informe de manera técnica.  
+  <sub>[← 1578](#clase-1578) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1580 →](#clase-1580)</sub>
+<a id="clase-1580"></a>
+- **1580 · Técnica del alegato de clausura** — Explica cómo cerrar el juicio resumiendo la prueba y vinculándola con la norma.  
+  <sub>[← 1579](#clase-1579) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1581 →](#clase-1581)</sub>
+<a id="clase-1581"></a>
+- **1581 · Alegatos ante tribunales superiores y vista de la causa** — Enseña cómo se alega ante una corte y cómo se prepara un alegato breve y preciso.  
+  <sub>[← 1580](#clase-1580) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1582 →](#clase-1582)</sub>
+<a id="clase-1582"></a>
+- **1582 · Negociación y conversación con la contraparte** — Presenta cómo conversar y negociar con la contraparte de forma honesta y eficaz.  
+  <sub>[← 1581](#clase-1581) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1583 →](#clase-1583)</sub>
+<a id="clase-1583"></a>
+- **1583 · Mediación comunitaria y facilitación de conflictos vecinales** — Describe cómo facilitar el diálogo en conflictos entre vecinos sin imponer soluciones.  
+  <sub>[← 1582](#clase-1582) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1584 →](#clase-1584)</sub>
+<a id="clase-1584"></a>
+- **1584 · Intervención en audiencias telemáticas** — Enseña buenas prácticas en audiencias por videoconferencia, desde la conexión hasta la presentación de documentos.  
+  <sub>[← 1583](#clase-1583) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1585 →](#clase-1585)</sub>
+<a id="clase-1585"></a>
+- **1585 · Deposición en la práctica: preparación del deponente y defensa de la deposición** — Describe, con fines comparados, cómo se prepara a una persona para declarar en una deposición (institución del sistema estadounidense, no chilena) y cómo se la defiende en esa instancia.  
+  <sub>[← 1584](#clase-1584) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1586 →](#clase-1586)</sub>
+<a id="clase-1586"></a>
+- **1586 · Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones** — Explica qué es legítimo al preparar un testigo y qué sería inducir o fabricar una declaración.  
+  <sub>[← 1585](#clase-1585) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1587 →](#clase-1587)</sub>
+<a id="clase-1587"></a>
+- **1587 · Preparación de peritos: informe, exposición y contraexamen** — Enseña cómo preparar a un perito para exponer su informe y responder preguntas desafiantes.  
+  <sub>[← 1586](#clase-1586) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1588 →](#clase-1588)</sub>
+<a id="clase-1588"></a>
+- **1588 · Taller de interrogatorio directo y contrainterrogatorio con retroalimentación** — Propone ejercicios guiados de preguntas a un testigo, con retroalimentación sobre qué mejorar.  
+  <sub>[← 1587](#clase-1587) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1589 →](#clase-1589)</sub>
+<a id="clase-1589"></a>
+- **1589 · Ensayo de alegatos de apertura y de clausura con retroalimentación** — Propone ensayos de alegatos con observación de claridad, estructura y tiempo.  
+  <sub>[← 1588](#clase-1588) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1590 →](#clase-1590)</sub>
+<a id="clase-1590"></a>
+- **1590 · Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones** — Enseña a usar imágenes, planos y documentos en la audiencia y cómo se incorporan y se objetan.  
+  <sub>[← 1589](#clase-1589) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1591 →](#clase-1591)</sub>
+<a id="clase-1591"></a>
+- **1591 · Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica** — Enseña cómo explicar actuaciones a personas sin formación jurídica con palabras sencillas y trato respetuoso.  
+  <sub>[← 1590](#clase-1590) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1592 →](#clase-1592)</sub>
+<a id="clase-1592"></a>
+- **1592 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1591](#clase-1591) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1593 →](#clase-1593)</sub>
+<a id="clase-1593"></a>
+- **1593 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1592](#clase-1592) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1594 →](#clase-1594)</sub>
+<a id="clase-1594"></a>
+- **1594 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1593](#clase-1593) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1595 →](modulo-75.md#clase-1595)</sub>
 
 ## 💡 Conceptos clave
 

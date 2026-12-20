@@ -18,7 +18,7 @@
 
 **Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1839–1854 · Jurisdicción principal: Chile
 
-[← Módulo 84](modulo-84.md) · [Módulo 86 →](modulo-86.md)
+[← Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 86 →](modulo-86.md)
 
 ## 🎯 Objetivo
 
@@ -26,9 +26,9 @@ analizar el estatuto jurídico de los pueblos indígenas en Chile y los estánda
 
 ## 📖 De qué trata
 
-Este módulo estudia el Derecho de los pueblos indígenas. Parte del reconocimiento constitucional y legal y de los instrumentos internacionales, sigue con la institucionalidad, las tierras, las aguas y la consulta previa, y examina el derecho propio, el pluralismo jurídico y la interculturalidad en la justicia. Termina con el régimen especial de Rapa Nui. Sirve para trabajar con comunidades de forma respetuosa y técnicamente informada.
+Este módulo estudia el Derecho de los pueblos indígenas. Parte del reconocimiento legal y, si corresponde, constitucional (estado vigente por verificar en la fuente oficial) y de los instrumentos internacionales, sigue con la institucionalidad, las tierras, las aguas y la consulta previa, y examina el derecho propio, el pluralismo jurídico y la interculturalidad en la justicia. Termina con el régimen especial de Rapa Nui. Sirve para trabajar con comunidades de forma respetuosa y técnicamente informada.
 
-Este módulo estudia cómo el Derecho reconoce y protege a los pueblos indígenas. Parte por el reconocimiento constitucional y legal de los pueblos originarios, el convenio de la Organización Internacional del Trabajo sobre pueblos indígenas, la declaración de las Naciones Unidas y la jurisprudencia interamericana, que dan el marco de derechos.
+Este módulo estudia cómo el Derecho reconoce y protege a los pueblos indígenas. Parte por el reconocimiento legal de los pueblos originarios y, si corresponde, su reconocimiento constitucional (el estado vigente se verifica en la fuente oficial al desarrollar la clase), el convenio de la Organización Internacional del Trabajo sobre pueblos indígenas, la declaración de las Naciones Unidas y la jurisprudencia interamericana, que dan el marco de derechos.
 
 Luego baja a la institucionalidad en Chile, con la Corporación Nacional de Desarrollo Indígena, las tierras indígenas, las comunidades y su protección registral, y las aguas y territorios. Se detiene en un derecho central: la consulta previa, libre e informada, con su contenido y procedimiento. Se estudian el derecho propio y la costumbre indígena como fuente, el pluralismo jurídico y la jurisdicción indígena en perspectiva comparada, la interculturalidad en la justicia penal y de familia y los peritajes culturales e informes antropológicos.
 
@@ -56,22 +56,54 @@ Todo dato sobre reconocimiento, tierras, aguas o consulta se verifica en la fuen
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1839 · Reconocimiento constitucional y legal de los pueblos originarios** — Explica cómo se reconoce a los pueblos originarios en las normas chilenas y qué efectos tiene ese reconocimiento. Se verifica el estado vigente en la fuente oficial.
-- **1840 · Convenio 169 de la OIT y su aplicación interna** — Presenta este tratado internacional, qué reconoce y cómo se aplica dentro del país. Sirve para entender la base de la consulta y de otros derechos.
-- **1841 · Declaración de la ONU sobre derechos de los pueblos indígenas** — Explica el contenido de esta declaración y su valor como orientación internacional. Sirve para comparar derechos reconocidos con la práctica nacional.
-- **1842 · Jurisprudencia interamericana sobre pueblos indígenas y tribales** — Presenta cómo la Corte y la Comisión interamericanas han tratado los derechos de pueblos indígenas y tribales. Se citan casos solo desde fuentes oficiales.
-- **1843 · Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena** — Describe qué órganos del Estado se ocupan de los asuntos indígenas y qué hace la Corporación. Sirve para saber ante quién acudir.
-- **1844 · Tierras indígenas, comunidades y su protección registral** — Explica cómo se protegen las tierras indígenas y qué papel tienen los registros. Sirve para entender los límites a su venta y su uso.
-- **1845 · Aguas indígenas y territorios en el derecho chileno** — Presenta la relación entre aguas y territorios indígenas en el derecho chileno y los conflictos más comunes. Los detalles se verifican en la fuente oficial.
-- **1846 · Consulta previa libre e informada: contenido y procedimiento** — Explica en qué consiste el deber de consultar, quiénes participan y cómo se organiza el proceso. Sirve para evaluar si una consulta cumplió su finalidad.
-- **1847 · Derecho propio y costumbre indígena como fuente** — Examina cuándo la costumbre indígena es reconocida por el Derecho estatal y cómo se prueba. Sirve para argumentar en casos concretos.
-- **1848 · Pluralismo jurídico y jurisdicción indígena comparada** — Compara cómo otros países reconocen sistemas propios de justicia indígena. Sirve para ver alternativas y los debates que generan.
-- **1849 · Interculturalidad en justicia penal y familiar indígena** — Explica cómo tomar en cuenta la cultura de una persona indígena en procesos penales y de familia. Se estudian garantías y precauciones.
-- **1850 · Peritajes culturales e informes antropológicos en juicio** — Enseña qué son estos informes, quién los elabora y cómo se usan como prueba. Se enfatiza la evaluación crítica y respetuosa.
-- **1851 · Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui** — Describe el régimen especial de la isla y los derechos de su pueblo. Los detalles se verifican en fuentes oficiales al desarrollar la clase.
-- **1852 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1853 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1854 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1839"></a>
+- **1839 · Reconocimiento constitucional y legal de los pueblos originarios** — Explica cómo se reconoce a los pueblos originarios en las normas chilenas y qué efectos tiene ese reconocimiento. Se verifica el estado vigente en la fuente oficial.  
+  <sub>[← 1838](modulo-84.md#clase-1838) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1840 →](#clase-1840)</sub>
+<a id="clase-1840"></a>
+- **1840 · Convenio 169 de la OIT y su aplicación interna** — Presenta este tratado internacional, qué reconoce y cómo se aplica dentro del país. Sirve para entender la base de la consulta y de otros derechos.  
+  <sub>[← 1839](#clase-1839) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1841 →](#clase-1841)</sub>
+<a id="clase-1841"></a>
+- **1841 · Declaración de la ONU sobre derechos de los pueblos indígenas** — Explica el contenido de esta declaración y su valor como orientación internacional. Sirve para comparar derechos reconocidos con la práctica nacional.  
+  <sub>[← 1840](#clase-1840) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1842 →](#clase-1842)</sub>
+<a id="clase-1842"></a>
+- **1842 · Jurisprudencia interamericana sobre pueblos indígenas y tribales** — Presenta cómo la Corte y la Comisión interamericanas han tratado los derechos de pueblos indígenas y tribales. Se citan casos solo desde fuentes oficiales.  
+  <sub>[← 1841](#clase-1841) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1843 →](#clase-1843)</sub>
+<a id="clase-1843"></a>
+- **1843 · Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena** — Describe qué órganos del Estado se ocupan de los asuntos indígenas y qué hace la Corporación. Sirve para saber ante quién acudir.  
+  <sub>[← 1842](#clase-1842) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1844 →](#clase-1844)</sub>
+<a id="clase-1844"></a>
+- **1844 · Tierras indígenas, comunidades y su protección registral** — Explica cómo se protegen las tierras indígenas y qué papel tienen los registros. Sirve para entender los límites a su venta y su uso.  
+  <sub>[← 1843](#clase-1843) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1845 →](#clase-1845)</sub>
+<a id="clase-1845"></a>
+- **1845 · Aguas indígenas y territorios en el derecho chileno** — Presenta la relación entre aguas y territorios indígenas en el derecho chileno y los conflictos más comunes. Los detalles se verifican en la fuente oficial.  
+  <sub>[← 1844](#clase-1844) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1846 →](#clase-1846)</sub>
+<a id="clase-1846"></a>
+- **1846 · Consulta previa libre e informada: contenido y procedimiento** — Explica en qué consiste el deber de consultar, quiénes participan y cómo se organiza el proceso. Sirve para evaluar si una consulta cumplió su finalidad.  
+  <sub>[← 1845](#clase-1845) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1847 →](#clase-1847)</sub>
+<a id="clase-1847"></a>
+- **1847 · Derecho propio y costumbre indígena como fuente** — Examina cuándo la costumbre indígena es reconocida por el Derecho estatal y cómo se prueba. Sirve para argumentar en casos concretos.  
+  <sub>[← 1846](#clase-1846) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1848 →](#clase-1848)</sub>
+<a id="clase-1848"></a>
+- **1848 · Pluralismo jurídico y jurisdicción indígena comparada** — Compara cómo otros países reconocen sistemas propios de justicia indígena. Sirve para ver alternativas y los debates que generan.  
+  <sub>[← 1847](#clase-1847) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1849 →](#clase-1849)</sub>
+<a id="clase-1849"></a>
+- **1849 · Interculturalidad en justicia penal y familiar indígena** — Explica cómo tomar en cuenta la cultura de una persona indígena en procesos penales y de familia. Se estudian garantías y precauciones.  
+  <sub>[← 1848](#clase-1848) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1850 →](#clase-1850)</sub>
+<a id="clase-1850"></a>
+- **1850 · Peritajes culturales e informes antropológicos en juicio** — Enseña qué son estos informes, quién los elabora y cómo se usan como prueba. Se enfatiza la evaluación crítica y respetuosa.  
+  <sub>[← 1849](#clase-1849) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1851 →](#clase-1851)</sub>
+<a id="clase-1851"></a>
+- **1851 · Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui** — Describe el régimen especial de la isla y los derechos de su pueblo. Los detalles se verifican en fuentes oficiales al desarrollar la clase.  
+  <sub>[← 1850](#clase-1850) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1852 →](#clase-1852)</sub>
+<a id="clase-1852"></a>
+- **1852 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1851](#clase-1851) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1853 →](#clase-1853)</sub>
+<a id="clase-1853"></a>
+- **1853 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1852](#clase-1852) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1854 →](#clase-1854)</sub>
+<a id="clase-1854"></a>
+- **1854 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1853](#clase-1853) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1855 →](modulo-86.md#clase-1855)</sub>
 
 ## 💡 Conceptos clave
 
@@ -108,7 +140,7 @@ Es un estatuto propio para el territorio y el pueblo rapanui, con reglas particu
 
 ## ✅ Al terminar podrás
 
-- explicarás cómo se reconocen los pueblos originarios en el Derecho chileno
+- explicarás cómo se reconocen los pueblos originarios en el Derecho chileno y verificarás su estado vigente en la fuente oficial
 - aplicarás los estándares del convenio de la Organización Internacional del Trabajo y de la declaración de la ONU
 - distinguirás tierras, aguas y territorios en el régimen indígena
 - describirás el procedimiento de consulta previa y sus requisitos

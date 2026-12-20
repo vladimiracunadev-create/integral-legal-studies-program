@@ -18,7 +18,7 @@
 
 **Bloque A · Fundamentos y método** · 16 clases (13 de contenido y 3 de cierre) · Clases 0053–0068 · Jurisdicción principal: Chile
 
-[← Módulo 03](modulo-03.md) · [Módulo 05 →](modulo-05.md)
+[← Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 05 →](modulo-05.md)
 
 ## 🎯 Objetivo
 
@@ -26,13 +26,13 @@ construir y evaluar razonamientos jurídicos con rigor lógico y argumentativo.
 
 ## 📖 De qué trata
 
-Este módulo enseña a razonar con claridad en Derecho. Parte de las proposiciones y los enunciados normativos, sigue con el razonamiento deductivo e inductivo y el silogismo jurídico, y estudia los conflictos entre normas y los criterios para resolverlos. Luego revisa los argumentos jurídicos clásicos, la justificación de una decisión, las falacias y la refutación. Sirve para escribir y hablar con orden, y para detectar errores propios y ajenos.
+Entrena el razonamiento: cómo se arma un argumento, cómo se aplica una norma a un hecho y cómo se detectan errores de lógica. Es la base para escribir y evaluar cualquier análisis jurídico posterior. Se practica con casos FICTICIOS.
 
-Este módulo enseña a razonar con orden. Un buen abogado no solo conoce normas: sabe construir un argumento que se sostenga y detectar uno que no. El módulo parte de lo más pequeño, qué es una proposición, un término y un enunciado normativo, y de la diferencia entre decir cómo son las cosas y decir cómo deben ser.
+Este módulo enseña a razonar con orden. Quien razona bien en Derecho no solo conoce normas: sabe construir un argumento que se sostenga y detectar uno que no. El módulo parte de lo más pequeño, qué es una proposición, un término y un enunciado normativo, y de la diferencia entre decir cómo son las cosas y decir cómo deben ser.
 
 Luego presenta la herramienta central de la aplicación del Derecho: el silogismo jurídico y la subsunción, es decir, comprobar que un hecho concreto cabe en el supuesto de una norma. Con eso se abordan los choques entre normas (antinomias) y los criterios con que se resuelven, y se revisan los argumentos habituales del discurso jurídico: de autoridad, sistemático, teleológico y otros.
 
-La segunda parte se dedica a la estructura de un argumento (premisas, conclusión, apoyo) y a las falacias propias del discurso jurídico y forense, esos errores que suenan convincentes pero no prueban nada. El módulo termina con un problema real de la práctica: cómo argumentar cuando la ley calla. Sirve a quien redacta escritos, litiga, asesora o estudia, porque convierte la intuición en método.
+La segunda parte se dedica a la estructura de un argumento (premisas, conclusión, apoyo) y a las falacias propias del discurso jurídico y forense, esos errores que suenan convincentes pero no prueban nada. El módulo termina con un problema real de la práctica: cómo argumentar cuando la ley calla. Sirve a quien estudia Derecho y a quien debe analizar o redactar un argumento, porque convierte la intuición en método.
 
 ![Recorrido de las clases del módulo 04](../../assets/modulos/modulo-04-recorrido.svg)
 
@@ -52,22 +52,54 @@ Un hábito útil: cada vez que leas un argumento, subraya la conclusión y pregu
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0053 · Proposiciones, términos y enunciados normativos** — Distingue proposiciones verdaderas o falsas de enunciados que mandan o prohíben, y enseña a identificar el tipo de frase que se tiene delante. Sirve para no mezclar descripción y mandato.
-- **0054 · Razonamiento deductivo e inductivo** — Compara el razonamiento que va de lo general a lo particular con el que generaliza desde casos. Enseña a saber qué grado de seguridad ofrece cada uno.
-- **0055 · El silogismo jurídico y la subsunción** — Explica cómo se aplica una norma general a un caso concreto con la forma de un silogismo y cuáles son sus límites. Se practica con ejemplos FICTICIOS.
-- **0056 · Lógica de las normas y conflictos normativos** — Presenta la lógica de los mandatos, permisos y prohibiciones y cómo se detectan contradicciones entre normas. Sirve como base para el módulo de antinomias.
-- **0057 · Criterios de resolución de antinomias** — Explica los criterios clásicos para elegir qué norma aplicar cuando dos chocan: jerarquía, especialidad y temporalidad. Enseña a usarlos en un orden razonado.
-- **0058 · Argumentos jurídicos clásicos: analogía, a contrario y a fortiori** — Enseña tres argumentos tradicionales de razonamiento jurídico, cuándo sirven y cuándo no. Sirve para entender cómo se justifica una solución cuando no hay norma expresa.
-- **0059 · Argumento de autoridad, sistemático y teleológico** — Explica los argumentos que se apoyan en una autoridad, en el conjunto del sistema o en la finalidad de la norma. Enseña a distinguir si el apoyo es sólido o solo aparente.
-- **0060 · Justificación interna y externa de la decisión** — Distingue entre que la conclusión se siga de las premisas y que las premisas sean aceptables. Sirve para revisar sentencias y escritos con criterio.
-- **0061 · Estructura de un argumento: premisas, conclusión y supuestos** — Enseña a dibujar la estructura de un argumento y a sacar a la luz los supuestos que no se dicen. Es la base para analizar textos y preparar un escrito.
-- **0062 · Falacias formales y falacias informales frecuentes** — Presenta falacias frecuentes y cómo reconocerlas, con ejemplos FICTICIOS de la vida cotidiana. Sirve para detectar razonamientos que parecen válidos y no lo son.
-- **0063 · Falacias propias del discurso jurídico y forense** — Muestra errores de razonamiento típicos de escritos, alegatos y debates, como apelar a la compasión o desviar el tema. Sirve para evitar caer en ellos y para señalarlos con respeto.
-- **0064 · Contraargumentación y refutación en el debate jurídico** — Enseña a responder a un argumento ajeno atacando sus premisas o sus pasos y no a la persona. Sirve para preparar un debate o un escrito de réplica.
-- **0065 · Argumentar ante una laguna: construir la regla aplicable y justificarla** — Enseña qué hacer cuando no hay norma aplicable: proponer una regla, apoyarla en las fuentes disponibles y justificarla con claridad. Se verifica el texto oficial de las normas consultadas.
-- **0066 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0067 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0068 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0053"></a>
+- **0053 · Proposiciones, términos y enunciados normativos** — Distingue proposiciones verdaderas o falsas de enunciados que mandan o prohíben, y enseña a identificar el tipo de frase que se tiene delante. Sirve para no mezclar descripción y mandato.  
+  <sub>[← 0052](modulo-03.md#clase-0052) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0054 →](#clase-0054)</sub>
+<a id="clase-0054"></a>
+- **0054 · Razonamiento deductivo e inductivo** — Compara el razonamiento que va de lo general a lo particular con el que generaliza desde casos. Enseña a saber qué grado de seguridad ofrece cada uno.  
+  <sub>[← 0053](#clase-0053) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0055 →](#clase-0055)</sub>
+<a id="clase-0055"></a>
+- **0055 · El silogismo jurídico y la subsunción** — Explica cómo se aplica una norma general a un caso concreto con la forma de un silogismo y cuáles son sus límites. Se practica con ejemplos FICTICIOS.  
+  <sub>[← 0054](#clase-0054) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0056 →](#clase-0056)</sub>
+<a id="clase-0056"></a>
+- **0056 · Lógica de las normas y conflictos normativos** — Presenta la lógica de los mandatos, permisos y prohibiciones y cómo se detectan contradicciones entre normas. Sirve como base para el módulo de antinomias.  
+  <sub>[← 0055](#clase-0055) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0057 →](#clase-0057)</sub>
+<a id="clase-0057"></a>
+- **0057 · Criterios de resolución de antinomias** — Explica los criterios clásicos para elegir qué norma aplicar cuando dos chocan: jerarquía, especialidad y temporalidad. Enseña a usarlos en un orden razonado.  
+  <sub>[← 0056](#clase-0056) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0058 →](#clase-0058)</sub>
+<a id="clase-0058"></a>
+- **0058 · Argumentos jurídicos clásicos: analogía, a contrario y a fortiori** — Enseña tres argumentos tradicionales de razonamiento jurídico, cuándo sirven y cuándo no. Sirve para entender cómo se justifica una solución cuando no hay norma expresa.  
+  <sub>[← 0057](#clase-0057) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0059 →](#clase-0059)</sub>
+<a id="clase-0059"></a>
+- **0059 · Argumento de autoridad, sistemático y teleológico** — Explica los argumentos que se apoyan en una autoridad, en el conjunto del sistema o en la finalidad de la norma. Enseña a distinguir si el apoyo es sólido o solo aparente.  
+  <sub>[← 0058](#clase-0058) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0060 →](#clase-0060)</sub>
+<a id="clase-0060"></a>
+- **0060 · Justificación interna y externa de la decisión** — Distingue entre que la conclusión se siga de las premisas y que las premisas sean aceptables. Sirve para revisar sentencias y escritos con criterio.  
+  <sub>[← 0059](#clase-0059) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0061 →](#clase-0061)</sub>
+<a id="clase-0061"></a>
+- **0061 · Estructura de un argumento: premisas, conclusión y supuestos** — Enseña a dibujar la estructura de un argumento y a sacar a la luz los supuestos que no se dicen. Es la base para analizar textos y preparar un escrito.  
+  <sub>[← 0060](#clase-0060) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0062 →](#clase-0062)</sub>
+<a id="clase-0062"></a>
+- **0062 · Falacias formales y falacias informales frecuentes** — Presenta falacias frecuentes y cómo reconocerlas, con ejemplos FICTICIOS de la vida cotidiana. Sirve para detectar razonamientos que parecen válidos y no lo son.  
+  <sub>[← 0061](#clase-0061) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0063 →](#clase-0063)</sub>
+<a id="clase-0063"></a>
+- **0063 · Falacias propias del discurso jurídico y forense** — Muestra errores de razonamiento típicos de escritos, alegatos y debates, como apelar a la compasión o desviar el tema. Sirve para evitar caer en ellos y para señalarlos con respeto.  
+  <sub>[← 0062](#clase-0062) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0064 →](#clase-0064)</sub>
+<a id="clase-0064"></a>
+- **0064 · Contraargumentación y refutación en el debate jurídico** — Enseña a responder a un argumento ajeno atacando sus premisas o sus pasos y no a la persona. Sirve para preparar un debate o un escrito de réplica.  
+  <sub>[← 0063](#clase-0063) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0065 →](#clase-0065)</sub>
+<a id="clase-0065"></a>
+- **0065 · Argumentar ante una laguna: construir la regla aplicable y justificarla** — Enseña qué hacer cuando no hay norma aplicable: proponer una regla, apoyarla en las fuentes disponibles y justificarla con claridad. Se verifica el texto oficial de las normas consultadas.  
+  <sub>[← 0064](#clase-0064) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0066 →](#clase-0066)</sub>
+<a id="clase-0066"></a>
+- **0066 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0065](#clase-0065) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0067 →](#clase-0067)</sub>
+<a id="clase-0067"></a>
+- **0067 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0066](#clase-0066) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0068 →](#clase-0068)</sub>
+<a id="clase-0068"></a>
+- **0068 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0067](#clase-0067) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [0069 →](modulo-05.md#clase-0069)</sub>
 
 ## 💡 Conceptos clave
 
@@ -109,7 +141,7 @@ Cuando no hay norma expresa, se justifica una solución con analogía, principio
 - Resolverás una antinomia aplicando el criterio adecuado y justificándolo.
 - Reconocerás argumentos de autoridad, sistemático y teleológico en un texto.
 - Descompondrás un argumento en premisas y conclusión y evaluarás cada una.
-- Detectarás al menos diez falacias forenses y propondrás cómo responderlas.
+- Detectarás las falacias forenses más habituales y propondrás cómo responderlas.
 - Construirás un argumento razonado ante una laguna.
 
 ## 📚 Cómo estudiar el módulo
@@ -128,7 +160,6 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias y decisiones como ejemplo de razonamiento aplicado. |
 | [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Razonamiento sobre antinomias y supremacía de la Constitución. |
 | [Senado de la República](https://www.senado.cl) | Información del proceso legislativo y sus fundamentos. |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Biblioteca con recursos de apoyo para el estudio. |
 
 ## 🔗 Dónde encaja
 

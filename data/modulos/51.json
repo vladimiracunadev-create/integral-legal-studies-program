@@ -1,7 +1,7 @@
 {
- "de_que_trata": "El módulo explica cómo el Estado cobra impuestos y cómo se limita ese poder. Empieza por los principios constitucionales, la potestad tributaria y las fuentes del derecho tributario. Sigue con los conceptos de hecho gravado, obligación tributaria y sujetos, y con un tema delicado: interpretación y elusión, incluida la norma general antielusión. Describe los deberes formales del contribuyente y el rol del Servicio de Impuestos Internos.\n\nLa segunda parte recorre los impuestos principales: renta, con rentas del capital y primera categoría, rentas del trabajo y segunda categoría, impuestos finales y regímenes de tributación de la empresa; el impuesto al valor agregado, su hecho gravado, el crédito fiscal y las exportaciones; herencias y donaciones; impuestos específicos y contribuciones de bienes raíces; tributación municipal; timbres y estampillas.\n\nLa tercera parte trata del mundo internacional: residencia, fuente, establecimiento permanente, convenios para evitar la doble imposición y precios de transferencia. Cierra con infracciones y delitos tributarios y con planificación tributaria lícita.\n\nEl módulo no pretende formar contadores, sino abogados que entienden cómo un impuesto nace, cómo se controla y dónde se pueden defender los derechos del contribuyente, usando casos FICTICIOS.",
- "por_que_aqui": "El módulo requiere Personas y bienes y Acto jurídico, porque el hecho gravado suele ser un acto o una propiedad, y para analizarlos hay que conocer sus categorías civiles. Se ubica al inicio de la zona de finanzas del bloque.\n\nSe conecta con Litigación tributaria y aduanera, que continúa con auditorías y reclamaciones; con Sociedades y gobierno corporativo, porque el régimen tributario de la empresa influye en su estructura; con Contabilidad, finanzas y peritaje económico, que entrega los números; con Banca, mercado de valores y fintech, y con Libre competencia y protección del consumidor. También se relaciona con Derecho constitucional, por los principios de legalidad e igualdad, y con Delitos económicos, por los delitos tributarios.\n\nEn la ruta de asesoría empresarial y de defensa del contribuyente, es el módulo que da el vocabulario básico.",
- "antes_de_empezar": "No se necesita saber de contabilidad, aunque ayuda tener a mano las ideas de ingreso, gasto y utilidad. Los impuestos cambian con frecuencia: por eso, cada vez que una clase use una tasa o un régimen, se verifica en el sitio del Servicio de Impuestos Internos y en la norma vigente.\n\nHábito útil: para cada impuesto, contesta cuatro preguntas: qué grava, quién lo paga, cómo se calcula y cómo se controla. Todos los ejemplos numéricos son FICTICIOS y simples.",
+ "de_que_trata": "El módulo explica cómo el Estado cobra impuestos y cómo se limita ese poder. Empieza por los principios constitucionales, la potestad tributaria y las fuentes del derecho tributario. Sigue con los conceptos de hecho gravado, obligación tributaria y sujetos, y con un tema delicado: interpretación y elusión, incluida la norma general antielusión. Describe los deberes formales del contribuyente y el rol del Servicio de Impuestos Internos.\n\nLa segunda parte recorre los impuestos principales: renta, con rentas del capital y primera categoría, rentas del trabajo y segunda categoría, impuestos finales y regímenes de tributación de la empresa; el impuesto al valor agregado, su hecho gravado, el crédito fiscal y las exportaciones; herencias y donaciones; impuestos específicos y contribuciones de bienes raíces; tributación municipal; timbres y estampillas.\n\nLa tercera parte trata del mundo internacional: residencia, fuente, establecimiento permanente, convenios para evitar la doble imposición y precios de transferencia. Cierra con infracciones y delitos tributarios y con planificación tributaria lícita.\n\nEl módulo no pretende formar contadores, sino personas que entienden cómo un impuesto nace, cómo se controla y dónde se examinan los derechos del contribuyente, usando casos FICTICIOS.",
+ "por_que_aqui": "El módulo requiere Personas y bienes y Acto jurídico, porque el hecho gravado suele ser un acto o una propiedad, y para analizarlos hay que conocer sus categorías civiles. Se ubica al inicio de la zona de finanzas del bloque.\n\nSe conecta con Litigación tributaria y aduanera, que continúa con auditorías y reclamaciones; con Sociedades y gobierno corporativo, porque el régimen tributario de la empresa influye en su estructura; con Contabilidad, finanzas y peritaje económico, que entrega los números; con Banca, mercado de valores y fintech, y con Libre competencia y protección del consumidor. También se relaciona con Derecho constitucional, por los principios de legalidad e igualdad, y con Delitos económicos, por los delitos tributarios.\n\nEs el módulo que da el vocabulario básico para comprender cualquier tema tributario y leer con criterio lo que publica el Servicio de Impuestos Internos.",
+ "antes_de_empezar": "No se necesita saber de contabilidad, aunque ayuda tener a mano las ideas de ingreso, gasto y utilidad. Los impuestos cambian con frecuencia: por eso, cada vez que una clase use una tasa o un régimen, se verifica en el sitio del Servicio de Impuestos Internos y en la norma vigente.\n\nPara cada impuesto, contesta cuatro preguntas: qué grava, quién lo paga, cómo se calcula y cómo se controla. Todos los ejemplos numéricos son FICTICIOS y simples.",
  "conceptos_clave": [
   {
    "titulo": "Principio de legalidad tributaria",
@@ -30,8 +30,8 @@
    "correccion": "La planificación lícita aprovecha opciones que la ley permite; la elusión y la evasión son otra cosa."
   },
   {
-   "error": "Pensar que el IVA lo paga la empresa que vende.",
-   "correccion": "Lo paga el consumidor final; la empresa lo recauda y traspasa."
+   "error": "Pensar que el IVA lo paga, en definitiva, la empresa que vende.",
+   "correccion": "En general lo soporta el consumidor final; la empresa lo recauda y lo traspasa al Fisco, descontando el que pagó en sus compras."
   },
   {
    "error": "Confundir contribuciones con patentes municipales.",
@@ -59,11 +59,11 @@
   "Podrás describir los conceptos de residencia, fuente y establecimiento permanente.",
   "Podrás reconocer infracciones y delitos tributarios y sus consecuencias."
  ],
- "como_estudiar": "Estudia en el orden del módulo y, al final de cada impuesto, escribe una ficha con hecho gravado, sujeto, base, tasa y control. Cuando llegues al impuesto a la renta y al IVA, calcula un ejemplo FICTICIO sencillo para ver la lógica.\n\nEn el laboratorio adversarial, busca errores como aplicar una tasa desactualizada o confundir elusión con evasión, y desconfía de cualquier cifra que entregue una IA. Resuelve la evaluación aplicada y la integración, y verifica cada tasa y régimen en la fuente oficial.",
+ "como_estudiar": "Estudia en el orden del módulo y, al final de cada impuesto, escribe una ficha con hecho gravado, sujeto, base, tasa y control. Cuando llegues al impuesto a la renta y al IVA, calcula un ejemplo FICTICIO sencillo para ver la lógica.\n\nEl laboratorio adversarial de este módulo pone ejemplos tributarios con fallas: una tasa desactualizada, un crédito fiscal mal descontado, una operación llamada «planificación» que en realidad oculta hechos. Debes explicar qué falla y qué fuente lo corrige. Desconfía de cualquier cifra que entregue una IA. Resuelve la evaluación aplicada y la integración, y verifica cada tasa y régimen en la fuente oficial.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente y fecha de publicación de el Código Tributario y las leyes de impuestos, para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "descripcion": "Sentencias de cortes que revisan asuntos tributarios, para ubicar tribunal, rol y fecha de los criterios que se comentan.",
    "url": "https://www.pjud.cl"
   }
  ]

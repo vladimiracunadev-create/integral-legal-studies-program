@@ -18,7 +18,7 @@
 
 **Bloque B · Derecho público** · 22 clases (19 de contenido y 3 de cierre) · Clases 0247–0268 · Jurisdicción principal: Chile
 
-[← Módulo 14](modulo-14.md) · [Módulo 16 →](modulo-16.md)
+[← Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 16 →](modulo-16.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ conocer la contratación del Estado, el régimen municipal y los controles de pr
 
 ## 📖 De qué trata
 
-Aplica el Derecho público a tres ámbitos concretos: las compras y contratos del Estado, el gobierno local en las municipalidades, y la probidad con el control de la Contraloría. Sirve para entender cómo se gasta y se vigila el dinero público y cómo actúa el poder local.
+Lleva el Derecho público a la práctica: cómo contrata el Estado, cómo funcionan los municipios y cómo se protege la probidad. Enseña a seguir el camino del dinero y del poder público. Los casos son FICTICIOS y las reglas vigentes se verifican en la fuente oficial.
 
 Este módulo reúne cuatro piezas que organizan el uso del poder y del dinero público: la contratación pública, las municipalidades, la probidad y la Contraloría. Comienza con los principios de la contratación pública (transparencia, competencia, igualdad de los oferentes), luego estudia la licitación pública y el trato directo como formas de elegir a quien contrata con el Estado, y sigue con la ejecución y el término de los contratos administrativos.
 
@@ -52,28 +52,72 @@ Cuida la ética desde el principio: se estudia la probidad para cumplirla, y los
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0247 · Principios de la contratación pública** — Presenta los principios que guían los contratos del Estado, como libre concurrencia, transparencia y estricta sujeción a las bases.
-- **0248 · Sistema de compras públicas y su portal** — Explica el sistema de compras públicas y su portal, y cómo participan en él proveedores y organismos.
-- **0249 · Licitación pública y trato directo** — Compara licitación pública y trato directo, y cuándo se puede usar cada uno.
-- **0250 · Tribunal de Contratación Pública e impugnación de licitaciones** — Estudia el tribunal que revisa licitaciones y cómo se impugna una adjudicación, con un caso FICTICIO.
-- **0251 · Ejecución y término de contratos administrativos** — Explica cómo se ejecutan y terminan los contratos administrativos, incluidas las prerrogativas de la Administración.
-- **0252 · Contrato de obra pública y concesiones** — Presenta la obra pública y las concesiones como formas de construir y operar infraestructura.
-- **0253 · Municipalidades: organización y atribuciones** — Describe la organización y atribuciones de las municipalidades y su rol en el gobierno local.
-- **0254 · Alcalde y concejo municipal** — Estudia el papel del alcalde y del concejo municipal y cómo se reparten sus decisiones.
-- **0255 · Reclamo de ilegalidad municipal y control de los actos del municipio** — Enseña el reclamo de ilegalidad contra actos municipales y los controles sobre las decisiones del municipio.
-- **0256 · Finanzas y patrimonio municipal** — Explica las finanzas y el patrimonio municipal y cómo se controlan los recursos locales.
-- **0257 · Patentes, derechos y permisos municipales** — Revisa las patentes, derechos y permisos que otorgan los municipios y cómo se tramitan.
-- **0258 · Principio de probidad administrativa** — Estudia la probidad administrativa como principio exigible a quienes ejercen una función pública.
-- **0259 · Inhabilidades e incompatibilidades** — Explica las inhabilidades e incompatibilidades y para qué existen en el ejercicio de cargos públicos.
-- **0260 · Conflictos de intereses y declaraciones de patrimonio** — Enseña los conflictos de intereses y las declaraciones de patrimonio e intereses, como herramienta de prevención.
-- **0261 · Contraloría General de la República** — Presenta la Contraloría General de la República, su rol de control de legalidad y sus facultades.
-- **0262 · Toma de razón y dictámenes** — Explica la toma de razón y los dictámenes, y el valor que tienen para la Administración.
-- **0263 · Juicio de cuentas y responsabilidad por la gestión de fondos** — Estudia el juicio de cuentas y la responsabilidad de quienes manejan fondos públicos.
-- **0264 · Cabildos, audiencias públicas y sesiones del concejo municipal** — Explica cómo funcionan cabildos, audiencias públicas y sesiones del concejo, y cómo participar en ellos.
-- **0265 · Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control** — Analiza el nepotismo y el uso de bienes y recursos públicos con fines particulares, y los controles que existen.
-- **0266 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0267 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0268 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0247"></a>
+- **0247 · Principios de la contratación pública** — Presenta los principios que guían los contratos del Estado, como libre concurrencia, transparencia y estricta sujeción a las bases.  
+  <sub>[← 0246](modulo-14.md#clase-0246) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0248 →](#clase-0248)</sub>
+<a id="clase-0248"></a>
+- **0248 · Sistema de compras públicas y su portal** — Explica el sistema de compras públicas y su portal, y cómo participan en él proveedores y organismos.  
+  <sub>[← 0247](#clase-0247) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0249 →](#clase-0249)</sub>
+<a id="clase-0249"></a>
+- **0249 · Licitación pública y trato directo** — Compara licitación pública y trato directo, y cuándo se puede usar cada uno.  
+  <sub>[← 0248](#clase-0248) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0250 →](#clase-0250)</sub>
+<a id="clase-0250"></a>
+- **0250 · Tribunal de Contratación Pública e impugnación de licitaciones** — Estudia el tribunal que revisa licitaciones y cómo se impugna una adjudicación, con un caso FICTICIO.  
+  <sub>[← 0249](#clase-0249) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0251 →](#clase-0251)</sub>
+<a id="clase-0251"></a>
+- **0251 · Ejecución y término de contratos administrativos** — Explica cómo se ejecutan y terminan los contratos administrativos, incluidas las prerrogativas de la Administración.  
+  <sub>[← 0250](#clase-0250) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0252 →](#clase-0252)</sub>
+<a id="clase-0252"></a>
+- **0252 · Contrato de obra pública y concesiones** — Presenta el contrato de obra pública y la concesión como formas de construir y operar infraestructura desde el punto de vista de la contratación del Estado: adjudicación, ejecución y término del contrato.  
+  <sub>[← 0251](#clase-0251) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0253 →](#clase-0253)</sub>
+<a id="clase-0253"></a>
+- **0253 · Municipalidades: organización y atribuciones** — Describe la organización y atribuciones de las municipalidades y su rol en el gobierno local.  
+  <sub>[← 0252](#clase-0252) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0254 →](#clase-0254)</sub>
+<a id="clase-0254"></a>
+- **0254 · Alcalde y concejo municipal** — Estudia el papel del alcalde y del concejo municipal y cómo se reparten sus decisiones.  
+  <sub>[← 0253](#clase-0253) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0255 →](#clase-0255)</sub>
+<a id="clase-0255"></a>
+- **0255 · Reclamo de ilegalidad municipal y control de los actos del municipio** — Enseña el reclamo de ilegalidad contra actos municipales y los controles sobre las decisiones del municipio.  
+  <sub>[← 0254](#clase-0254) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0256 →](#clase-0256)</sub>
+<a id="clase-0256"></a>
+- **0256 · Finanzas y patrimonio municipal** — Explica las finanzas y el patrimonio municipal y cómo se controlan los recursos locales.  
+  <sub>[← 0255](#clase-0255) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0257 →](#clase-0257)</sub>
+<a id="clase-0257"></a>
+- **0257 · Patentes, derechos y permisos municipales** — Revisa las patentes, derechos y permisos que otorgan los municipios y cómo se tramitan.  
+  <sub>[← 0256](#clase-0256) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0258 →](#clase-0258)</sub>
+<a id="clase-0258"></a>
+- **0258 · Principio de probidad administrativa** — Estudia la probidad administrativa como principio exigible a quienes ejercen una función pública.  
+  <sub>[← 0257](#clase-0257) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0259 →](#clase-0259)</sub>
+<a id="clase-0259"></a>
+- **0259 · Inhabilidades e incompatibilidades** — Explica las inhabilidades e incompatibilidades y para qué existen en el ejercicio de cargos públicos.  
+  <sub>[← 0258](#clase-0258) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0260 →](#clase-0260)</sub>
+<a id="clase-0260"></a>
+- **0260 · Conflictos de intereses y declaraciones de patrimonio** — Enseña los conflictos de intereses y las declaraciones de patrimonio e intereses, como herramienta de prevención.  
+  <sub>[← 0259](#clase-0259) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0261 →](#clase-0261)</sub>
+<a id="clase-0261"></a>
+- **0261 · Contraloría General de la República** — Presenta la Contraloría General de la República, su rol de control de legalidad y sus facultades.  
+  <sub>[← 0260](#clase-0260) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0262 →](#clase-0262)</sub>
+<a id="clase-0262"></a>
+- **0262 · Toma de razón y dictámenes** — Explica la toma de razón y los dictámenes, y el valor que tienen para la Administración.  
+  <sub>[← 0261](#clase-0261) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0263 →](#clase-0263)</sub>
+<a id="clase-0263"></a>
+- **0263 · Juicio de cuentas y responsabilidad por la gestión de fondos** — Estudia el juicio de cuentas y la responsabilidad de quienes manejan fondos públicos.  
+  <sub>[← 0262](#clase-0262) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0264 →](#clase-0264)</sub>
+<a id="clase-0264"></a>
+- **0264 · Cabildos, audiencias públicas y sesiones del concejo municipal** — Explica cómo funcionan cabildos, audiencias públicas y sesiones del concejo, y cómo participar en ellos.  
+  <sub>[← 0263](#clase-0263) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0265 →](#clase-0265)</sub>
+<a id="clase-0265"></a>
+- **0265 · Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control** — Analiza el nepotismo y el uso de bienes y recursos públicos con fines particulares, y los controles que existen.  
+  <sub>[← 0264](#clase-0264) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0266 →](#clase-0266)</sub>
+<a id="clase-0266"></a>
+- **0266 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0265](#clase-0265) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0267 →](#clase-0267)</sub>
+<a id="clase-0267"></a>
+- **0267 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0266](#clase-0266) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0268 →](#clase-0268)</sub>
+<a id="clase-0268"></a>
+- **0268 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0267](#clase-0267) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [0269 →](modulo-16.md#clase-0269)</sub>
 
 ## 💡 Conceptos clave
 
@@ -131,9 +175,9 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 |---|---|
 | [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes, control y juicio de cuentas. |
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas oficiales de contratación y municipalidades. |
-| [Tesorería General de la República](https://www.tgr.cl) | Información oficial sobre tesorería y gestión de fondos. |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia en compras y gestión pública. |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia activa y acceso a la información sobre la gestión de los organismos públicos, incluida su contratación; el portal de compras públicas se verifica en la fuente oficial. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales que conocen reclamos municipales. |
+| [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas y decretos que afectan la contratación y los municipios. |
 
 ## 🔗 Dónde encaja
 

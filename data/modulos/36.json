@@ -1,7 +1,7 @@
 {
  "de_que_trata": "Antes de llegar a un tribunal, casi toda causa penal pasa por manos de la policía. Este módulo estudia a Carabineros y a la Policía de Investigaciones: cómo se organizan, qué pueden hacer por su cuenta y qué solo pueden hacer con instrucciones de la fiscalía o con autorización de un juez. El hilo conductor es simple: cada diligencia tiene un límite, y ese límite protege derechos.\n\nLa primera parte recorre las diligencias que se ven en la calle y en los domicilios: control de identidad, registro, incautación, entrada y registro en lugares cerrados. Luego pasa a técnicas más intrusivas, como la interceptación de comunicaciones, el agente encubierto, la entrega vigilada y el uso de informantes, donde la autorización judicial y el control posterior son esenciales.\n\nLa segunda parte baja a la metodología de investigación: entrevista e interrogatorio, análisis criminal, hipótesis, planificación y coordinación con el fiscal. Se explica cómo se conduce una investigación sin caer en sesgos de confirmación y cómo se registra lo hecho.\n\nLa tercera parte trata de responsabilidad: control de legalidad, uso de la fuerza, control interno y externo, violaciones de derechos humanos, tortura y apremios ilegítimos, y condiciones de la sala de entrevista. Todo con ejemplos FICTICIOS.",
- "por_que_aqui": "El módulo se ubica después de Proceso penal: etapas y garantías porque presupone el mapa del procedimiento: sin saber qué es el control de detención o la audiencia de exclusión de prueba, no se entiende por qué un registro mal hecho puede costar una causa. Es el primero del bloque dedicado a la investigación.\n\nHabilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas; y a Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital. Se vincula con el módulo de Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.\n\nEn la ruta de derechos humanos, sirve como puente entre el estudio de las garantías y el control del uso de la fuerza.",
- "antes_de_empezar": "Conviene conocer el esquema del proceso penal y tener una idea de la diferencia entre actuaciones autónomas de la policía y actuaciones bajo instrucción. No se requiere formación policial ni conocimientos técnicos de criminalística.\n\nUn hábito útil es leer cada diligencia con tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si no puedes responder las tres, falta información. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.",
+ "por_que_aqui": "El módulo se ubica después de Proceso penal: etapas y garantías porque presupone el mapa del procedimiento: sin saber qué es el control de detención o la audiencia de exclusión de prueba, no se entiende por qué un registro mal hecho puede costar una causa. Es el primero del bloque dedicado a la investigación.\n\nHabilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; y a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas. Se prolonga en Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital, y se vincula con Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.\n\nSu lugar propio es de bisagra entre las garantías y el uso de la fuerza: es donde el estudio de los derechos del detenido se encuentra con el control del poder de las policías, y por eso mira también los módulos de derechos humanos del Bloque G.",
+ "antes_de_empezar": "Conviene conocer el esquema del proceso penal y tener una idea de la diferencia entre actuaciones autónomas de la policía y actuaciones bajo instrucción. No se requiere formación policial ni conocimientos técnicos de criminalística.\n\nPara estudiar cada diligencia, formula tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si alguna queda sin respuesta, esa clase todavía no está comprendida. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.",
  "conceptos_clave": [
   {
    "titulo": "Autónomo, bajo instrucción o con autorización judicial",
@@ -42,8 +42,8 @@
    "correccion": "La policía actúa bajo la dirección del Ministerio Público, salvo actuaciones autónomas legalmente previstas."
   },
   {
-   "error": "Dar por cierto el contenido de un protocolo policial sin comprobar su fuente.",
-   "correccion": "Los protocolos se citan desde la fuente oficial de la institución, con fecha y vigencia."
+   "error": "Tratar un protocolo o una instrucción interna de una policía como si fuera una ley",
+   "correccion": "Un protocolo orienta la actuación, pero su valor y su jerarquía se verifican en la fuente oficial de la institución, con fecha y vigencia."
   },
   {
    "error": "Considerar el uso de la fuerza como un tema solo operativo.",
@@ -59,11 +59,11 @@
   "Podrás identificar los mecanismos de responsabilidad por uso de la fuerza, tortura y apremios ilegítimos.",
   "Podrás describir las condiciones adecuadas de una sala de entrevista y el registro de la declaración."
  ],
- "como_estudiar": "Ordena el estudio así: primero las instituciones, luego las diligencias en la calle y en lugares cerrados, después las técnicas especiales, a continuación la metodología de la investigación y, por último, la responsabilidad. Para cada diligencia, completa una ficha con quién ordena, qué derecho afecta, qué control existe y qué pasa si se hace mal.\n\nUsa el laboratorio adversarial para discutir casos FICTICIOS con diligencias dudosas y revisa los sesgos que aparecen al resumirlas con IA. Resuelve después la evaluación aplicada y la integración. Antes de cerrar, verifica en la fuente oficial las reglas concretas que hayas anotado como pendientes.",
+ "como_estudiar": "Ordena el estudio así: primero las instituciones, luego las diligencias en la calle y en lugares cerrados, después las técnicas especiales, a continuación la metodología de la investigación y, por último, la responsabilidad. Para cada diligencia, completa una ficha con quién ordena, qué derecho afecta, qué control existe y qué pasa si se hace mal.\n\nEn el laboratorio adversarial analiza casos FICTICIOS con diligencias dudosas: un control de identidad sin motivo, un registro sin autorización, una declaración tomada sin defensor. Para cada uno, decide qué prueba podría quedar excluida. Si una IA resume una técnica especial, verifica que no omita la autorización judicial. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial las reglas concretas que anotaste como pendientes.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Código Procesal Penal y normas orgánicas de las policías, con texto vigente y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
@@ -73,7 +73,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "descripcion": "Resoluciones sobre control de detención, exclusión de prueba y legalidad de diligencias, con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   },
   {

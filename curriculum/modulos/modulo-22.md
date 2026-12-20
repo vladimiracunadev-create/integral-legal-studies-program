@@ -18,7 +18,7 @@
 
 **Bloque C · Derecho privado y procesal civil** · 20 clases (17 de contenido y 3 de cierre) · Clases 0392–0411 · Jurisdicción principal: Chile
 
-[← Módulo 21](modulo-21.md) · [Módulo 23 →](modulo-23.md)
+[← Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 23 →](modulo-23.md)
 
 ## 🎯 Objetivo
 
@@ -26,11 +26,11 @@ Estudiar los derechos reales, la posesión y los modos de adquirir el dominio.
 
 ## 📖 De qué trata
 
-Este módulo estudia el poder de las personas sobre las cosas. Distingue derechos reales y personales, explica la posesión y sus clases, la inscripción conservatoria y las acciones posesorias, y el derecho de propiedad con sus atributos y modos de adquirir. Revisa ocupación, accesión, tradición y prescripción adquisitiva, la acción reivindicatoria, la copropiedad, el usufructo, las servidumbres, las garantías reales y el fideicomiso. Sirve para entender quién es dueño de qué y cómo se protege.
+Responde quién es dueño de qué y cómo se protege ese vínculo con las cosas. Recorre la posesión, la propiedad y los derechos reales, y las acciones para defenderlos. Los ejemplos son FICTICIOS y la regulación vigente se verifica en la fuente oficial.
 
 Este módulo estudia la relación más directa entre una persona y una cosa. Parte con la distinción entre derechos reales y personales: unos recaen sobre una cosa y se pueden hacer valer frente a todos, los otros se dirigen contra una persona determinada. Sigue con la posesión: qué es poseer, la diferencia entre posesión regular e irregular y las acciones posesorias que la protegen.
 
-Luego se estudia el derecho de propiedad y sus atributos (usar, gozar y disponer), y las formas de adquirirla: ocupación, accesión, tradición, sucesión y prescripción adquisitiva. Se revisan los otros derechos reales sobre cosa propia o ajena, como la copropiedad o comunidad, las servidumbres, el usufructo y la propiedad fiduciaria.
+Luego se estudia el derecho de propiedad y sus atributos (usar, gozar y disponer), y las formas de adquirirla: ocupación, accesión, tradición, sucesión y prescripción adquisitiva. Se revisan la copropiedad o comunidad (cuya naturaleza se discute: no todos la consideran un derecho real distinto de la propiedad) y los derechos reales sobre cosa ajena, como las servidumbres, el usufructo y la propiedad fiduciaria.
 
 El módulo ayuda a responder preguntas muy concretas: ¿quién es dueño?, ¿qué derechos tiene quien arrienda, usa o simplemente ocupa?, ¿qué ocurre si dos personas comparten una cosa? Es útil para quien compra, vende, hereda o tiene conflictos sobre inmuebles.
 
@@ -40,7 +40,7 @@ El módulo ayuda a responder preguntas muy concretas: ¿quién es dueño?, ¿qu�
 
 Se apoya en Personas y bienes: las categorías de bienes allí vistas se usan aquí a cada paso. Requiere además nociones de Acto jurídico (la tradición es un acto) y de Obligaciones.
 
-Habilita Sucesiones y patrimonio, porque la herencia transmite derechos reales; el Derecho inmobiliario y notarial y registral, donde las inscripciones tienen un papel central; y los módulos de garantías y de procesos de ejecución. Por eso se ubica entre las materias civiles sustantivas, después de la teoría general y antes de las sucesiones.
+Habilita Sucesiones y patrimonio, porque la herencia transmite derechos reales; el Derecho inmobiliario y notarial y registral, donde las inscripciones tienen un papel central; y los módulos de garantías y de procesos de ejecución. Por eso se ubica entre las materias civiles sustantivas, después de la teoría general y antes de Derecho de familia y Sucesiones.
 
 ## 🧰 Antes de empezar
 
@@ -52,26 +52,66 @@ Cuida el uso de las palabras: propietario, poseedor y mero tenedor no son lo mis
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0392 · Derechos reales y derechos personales** — Distingue el poder directo sobre una cosa del derecho a exigir algo a otra persona. Sirve para clasificar derechos y entender sus efectos.
-- **0393 · La posesión: concepto, elementos y clases** — Explica qué es poseer, qué se necesita y qué tipos de posesión existen. Se ilustra con ejemplos FICTICIOS de poseedores.
-- **0394 · Posesión regular e irregular** — Distingue la posesión que nace de un título adecuado de la que no. Sirve para entender sus consecuencias en la prescripción.
-- **0395 · La inscripción conservatoria y la posesión inscrita** — Explica el papel del registro de propiedad en la posesión de inmuebles. Los detalles se verifican en la fuente oficial.
-- **0396 · Acciones posesorias** — Presenta las acciones para proteger o recuperar la posesión y sus plazos. Los plazos se verifican en la fuente oficial.
-- **0397 · Precario, denuncia de obra nueva y obra ruinosa** — Explica estas figuras que protegen frente a ocupaciones, obras vecinas y construcciones en riesgo. Se ven ejemplos FICTICIOS entre vecinos.
-- **0398 · El derecho de propiedad y sus atributos** — Explica qué facultades da el dominio y qué límites tiene. Sirve para entender qué puede hacer y qué no un dueño.
-- **0399 · Modos de adquirir el dominio** — Presenta las formas en que se adquiere el dominio y cómo se clasifican. Sirve para ver cuál aplica en cada caso.
-- **0400 · Ocupación y accesión** — Explica cómo se adquieren cosas sin dueño y cómo una cosa se une a otra principal. Se ilustra con ejemplos FICTICIOS.
-- **0401 · Tradición** — Explica cómo se transfiere el dominio tras un contrato. Sirve para distinguir el contrato de la transferencia.
-- **0402 · Prescripción adquisitiva** — Explica cómo se adquiere por el uso continuado y qué requisitos se exigen. Los plazos se verifican en la fuente oficial.
-- **0403 · Acción reivindicatoria y prestaciones mutuas** — Explica cómo el dueño recupera lo que posee otro y qué debe devolverse. Sirve para entender frutos, mejoras y gastos.
-- **0404 · Copropiedad o comunidad** — Presenta cómo se usan y administran bienes entre varios dueños. Se explica cómo se sale de la comunidad.
-- **0405 · Usufructo, uso y habitación** — Presenta estos derechos de goce sobre cosa ajena, sus requisitos y su duración. Se muestran ejemplos FICTICIOS.
-- **0406 · Servidumbres y propiedad fiduciaria** — Explica cargas que benefician a un predio sobre otro y cómo se constituyen. Se verifica la regulación vigente en la fuente oficial.
-- **0407 · Derechos reales de garantía: prenda e hipoteca** — Presenta las garantías sobre bienes y cómo permiten cobrar con preferencia. Sirve para entender la seguridad del crédito.
-- **0408 · Fideicomiso y propiedad fiduciaria** — Explica cómo un bien se entrega con la condición de pasar a otra persona. Sirve para ver cómo se regula este tipo de propiedad.
-- **0409 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0410 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0411 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0392"></a>
+- **0392 · Derechos reales y derechos personales** — Distingue el poder directo sobre una cosa del derecho a exigir algo a otra persona. Sirve para clasificar derechos y entender sus efectos.  
+  <sub>[← 0391](modulo-21.md#clase-0391) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0393 →](#clase-0393)</sub>
+<a id="clase-0393"></a>
+- **0393 · La posesión: concepto, elementos y clases** — Explica qué es poseer, qué se necesita y qué tipos de posesión existen. Se ilustra con ejemplos FICTICIOS de poseedores.  
+  <sub>[← 0392](#clase-0392) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0394 →](#clase-0394)</sub>
+<a id="clase-0394"></a>
+- **0394 · Posesión regular e irregular** — Distingue la posesión que nace de un título adecuado de la que no. Sirve para entender sus consecuencias en la prescripción.  
+  <sub>[← 0393](#clase-0393) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0395 →](#clase-0395)</sub>
+<a id="clase-0395"></a>
+- **0395 · La inscripción conservatoria y la posesión inscrita** — Explica el papel del registro de propiedad en la posesión de inmuebles. Los detalles se verifican en la fuente oficial.  
+  <sub>[← 0394](#clase-0394) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0396 →](#clase-0396)</sub>
+<a id="clase-0396"></a>
+- **0396 · Acciones posesorias** — Presenta las acciones para proteger o recuperar la posesión, quién puede ejercerlas y contra qué actos; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0395](#clase-0395) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0397 →](#clase-0397)</sub>
+<a id="clase-0397"></a>
+- **0397 · Precario, denuncia de obra nueva y obra ruinosa** — Explica estas figuras que protegen frente a ocupaciones, obras vecinas y construcciones en riesgo. Se ven ejemplos FICTICIOS entre vecinos.  
+  <sub>[← 0396](#clase-0396) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0398 →](#clase-0398)</sub>
+<a id="clase-0398"></a>
+- **0398 · El derecho de propiedad y sus atributos** — Explica qué facultades da el dominio y qué límites tiene. Sirve para entender qué puede hacer y qué no un dueño.  
+  <sub>[← 0397](#clase-0397) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0399 →](#clase-0399)</sub>
+<a id="clase-0399"></a>
+- **0399 · Modos de adquirir el dominio** — Presenta las formas en que se adquiere el dominio y cómo se clasifican. Sirve para ver cuál aplica en cada caso.  
+  <sub>[← 0398](#clase-0398) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0400 →](#clase-0400)</sub>
+<a id="clase-0400"></a>
+- **0400 · Ocupación y accesión** — Explica cómo se adquieren cosas sin dueño y cómo una cosa se une a otra principal.  
+  <sub>[← 0399](#clase-0399) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0401 →](#clase-0401)</sub>
+<a id="clase-0401"></a>
+- **0401 · Tradición** — Explica cómo se transfiere el dominio tras un contrato. Sirve para distinguir el contrato de la transferencia.  
+  <sub>[← 0400](#clase-0400) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0402 →](#clase-0402)</sub>
+<a id="clase-0402"></a>
+- **0402 · Prescripción adquisitiva** — Explica cómo se adquiere el dominio por poseer una cosa durante un tiempo y qué requisitos se exigen; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0401](#clase-0401) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0403 →](#clase-0403)</sub>
+<a id="clase-0403"></a>
+- **0403 · Acción reivindicatoria y prestaciones mutuas** — Explica cómo el dueño recupera lo que posee otro y qué debe devolverse. Sirve para entender frutos, mejoras y gastos.  
+  <sub>[← 0402](#clase-0402) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0404 →](#clase-0404)</sub>
+<a id="clase-0404"></a>
+- **0404 · Copropiedad o comunidad** — Presenta cómo se usan y administran bienes entre varios dueños. Se explica cómo se sale de la comunidad.  
+  <sub>[← 0403](#clase-0403) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0405 →](#clase-0405)</sub>
+<a id="clase-0405"></a>
+- **0405 · Usufructo, uso y habitación** — Presenta estos derechos de goce sobre cosa ajena, sus requisitos y su duración.  
+  <sub>[← 0404](#clase-0404) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0406 →](#clase-0406)</sub>
+<a id="clase-0406"></a>
+- **0406 · Servidumbres y propiedad fiduciaria** — Explica las servidumbres, cargas que benefician a un predio sobre otro, y cómo se constituyen y se extinguen. Nombra la propiedad fiduciaria, cuyo funcionamiento se desarrolla en la clase de fideicomiso.  
+  <sub>[← 0405](#clase-0405) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0407 →](#clase-0407)</sub>
+<a id="clase-0407"></a>
+- **0407 · Derechos reales de garantía: prenda e hipoteca** — Estudia la prenda y la hipoteca como derechos reales: la preferencia y la persecución del bien que otorgan al acreedor y cómo se hacen valer frente a terceros. Su celebración como contrato está en el módulo de contratos civiles.  
+  <sub>[← 0406](#clase-0406) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0408 →](#clase-0408)</sub>
+<a id="clase-0408"></a>
+- **0408 · Fideicomiso y propiedad fiduciaria** — Explica el fideicomiso: un bien pasa a un propietario fiduciario con la condición de entregarse a otra persona si se cumple un hecho futuro, y qué facultades tiene cada uno mientras tanto.  
+  <sub>[← 0407](#clase-0407) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0409 →](#clase-0409)</sub>
+<a id="clase-0409"></a>
+- **0409 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0408](#clase-0408) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0410 →](#clase-0410)</sub>
+<a id="clase-0410"></a>
+- **0410 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0409](#clase-0409) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0411 →](#clase-0411)</sub>
+<a id="clase-0411"></a>
+- **0411 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0410](#clase-0410) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0412 →](modulo-23.md#clase-0412)</sub>
 
 ## 💡 Conceptos clave
 
@@ -128,10 +168,9 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | Fuente | Para qué sirve |
 |---|---|
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y reglas sobre propiedad con texto actualizado. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Aplicación judicial de acciones posesorias y reales. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre justicia civil. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles, acciones posesorias y reales, y fiscalización judicial de los conservadores. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; lo relativo a los conservadores de bienes raíces se verifica en la fuente oficial. |
 | [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de normas. |
-| [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registros relacionados con el estado civil, útil para herencias y titularidad. |
 
 ## 🔗 Dónde encaja
 

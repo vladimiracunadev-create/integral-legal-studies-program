@@ -1,7 +1,7 @@
 {
  "de_que_trata": "Este módulo trata de proteger lo que la mente produce. Comienza con los fundamentos de la propiedad intelectual e industrial, y con su gran división: el derecho de autor y los derechos conexos, por un lado, y las marcas, patentes, diseños y otros registros industriales, por el otro. La primera parte recorre el derecho de autor: obra y autoría, derechos patrimoniales y morales, limitaciones y excepciones, gestión colectiva, contratos de cesión y licencia, derechos conexos de artistas, productores y organismos de radiodifusión, y la protección del software y de las bases de datos, con licencias abiertas.\n\nLa segunda parte estudia la propiedad industrial y el Instituto Nacional de Propiedad Industrial: registro, oposición y uso de marcas, marcas notorias y conflictos entre signos, patentes de invención, modelos de utilidad, diseños industriales, secretos comerciales, indicaciones geográficas y denominaciones de origen, obtenciones vegetales y conocimientos tradicionales.\n\nLa tercera parte trata de cómo se defienden estos derechos: infracciones, medidas cautelares, acciones civiles y penales; tratados internacionales; comparación con otros sistemas; y la gran pregunta actual de las obras y contenidos generados con inteligencia artificial.\n\nSe usan casos FICTICIOS: una canción, un logotipo, una receta, un invento.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador, Contratos civiles y Responsabilidad civil. Del derecho administrativo toma la lógica de registro y de procedimientos ante un servicio público; de los contratos, la cesión y la licencia; de la responsabilidad civil, las acciones por infracción.\n\nSe conecta con Startups, venture capital y emprendimiento, donde los activos intangibles son el centro del valor; con Telecomunicaciones, medios, publicidad y plataformas, por contenidos y remoción por infracción; con Delitos económicos, por los delitos contra la propiedad intelectual e industrial; con Comercio internacional, inversión y arbitraje internacional, por tratados; con LegalTech, datos y inteligencia artificial jurídica; y con Pueblos indígenas y derecho, por los conocimientos tradicionales.\n\nEn la ruta de derecho de la innovación y la cultura, es el módulo que enseña a proteger y negociar creaciones.",
- "antes_de_empezar": "No se necesita saber de arte ni de ingeniería. Para cada tema conviene pensar en una creación FICTICIA concreta: una melodía, una marca de panadería, un invento mecánico. Observa a qué régimen pertenece cada una.\n\nHábito útil: ante cada caso, pregunta quién es el titular, cuánto dura la protección, si exige registro y qué uso está permitido sin autorización. Los plazos y requisitos se verifican en la norma vigente y en el sitio del Instituto Nacional de Propiedad Industrial. El módulo no ofrece asesoría para un caso real.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador, Contratos civiles y Responsabilidad civil. Del derecho administrativo toma la lógica de registro y de procedimientos ante un servicio público; de los contratos, la cesión y la licencia; de la responsabilidad civil, las acciones por infracción.\n\nSe conecta con Startups, venture capital y emprendimiento, donde los activos intangibles son el centro del valor; con Telecomunicaciones, medios, publicidad y plataformas, por contenidos y remoción por infracción; con Delitos económicos, por los delitos contra la propiedad intelectual e industrial; con Comercio internacional, inversión y arbitraje internacional, por tratados; con LegalTech, datos y inteligencia artificial jurídica; y con Pueblos indígenas y derecho, por los conocimientos tradicionales.\n\nAl cerrarlo, quien estudia puede decidir, ante una creación FICTICIA, si le corresponde derecho de autor, marca, patente u otro registro, y qué vía de defensa existe si alguien la copia.",
+ "antes_de_empezar": "No se necesita saber de arte ni de ingeniería. Para cada tema conviene pensar en una creación FICTICIA concreta: una melodía, una marca de panadería, un invento mecánico. Observa a qué régimen pertenece cada una.\n\nPara cada creación FICTICIA arma una tabla de cuatro columnas: titular, duración, si exige registro y usos permitidos sin autorización. Los plazos y requisitos se verifican en la norma vigente y en el sitio del Instituto Nacional de Propiedad Industrial; el organismo que lleva el registro del derecho de autor también se verifica en su sitio oficial al desarrollar la clase. El módulo no ofrece asesoría para un caso real.",
  "conceptos_clave": [
   {
    "titulo": "Obra y autoría",
@@ -59,27 +59,32 @@
   "Podrás reconocer secretos comerciales, indicaciones geográficas y obtenciones vegetales.",
   "Podrás plantear las vías civiles y penales frente a una infracción y discutir las preguntas sobre obras con IA."
  ],
- "como_estudiar": "Estudia en dos tramos: autor y conexos, y propiedad industrial. Para cada tipo de creación, completa una ficha con titular, protección, duración, registro y límites. Con una creación FICTICIA, simula el proceso de registro de una marca y su oposición.\n\nEn el laboratorio adversarial busca errores como atribuir un régimen equivocado, y recuerda que la IA nunca es fuente y puede inventar jurisprudencia. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada plazo y requisito.",
+ "como_estudiar": "Estudia en dos tramos: autor y conexos, y propiedad industrial. Para cada tipo de creación, completa una ficha con titular, protección, duración, registro y límites. Con una creación FICTICIA, simula el proceso de registro de una marca y su oposición.\n\nEn el laboratorio adversarial intenta registrar como marca lo que es una obra, o proteger como patente lo que es solo una idea, y explica el error. Sobre las obras generadas con IA no hay una respuesta segura que memorizar: una IA puede inventar jurisprudencia y no es fuente. Cierra con la evaluación aplicada y la integración, verificando cada plazo y requisito en la fuente oficial.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las leyes de propiedad intelectual e industrial. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Instituto Nacional de Propiedad Industrial",
-   "descripcion": "Registro de marcas, patentes y otros derechos industriales.",
+   "descripcion": "Registro de marcas y patentes, oposiciones y estado de los trámites de propiedad industrial.",
    "url": "https://www.inapi.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "descripcion": "Sentencias sobre infracciones de marcas, patentes y derecho de autor, ubicadas por tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   },
   {
    "nombre": "Servicio Nacional de Aduanas",
-   "descripcion": "Control en frontera de mercancías que infringen derechos.",
+   "descripcion": "Control en frontera de mercancías que infringen derechos de marca o de autor.",
    "url": "https://www.aduana.cl"
+  },
+  {
+   "nombre": "Organización Mundial de la Propiedad Intelectual",
+   "descripcion": "Tratados internacionales de propiedad intelectual e industrial, para la comparación con otros sistemas.",
+   "url": "https://www.wipo.int"
   }
  ]
 }

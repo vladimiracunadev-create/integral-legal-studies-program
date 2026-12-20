@@ -18,7 +18,7 @@
 
 **Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 1118–1132 · Jurisdicción principal: Chile
 
-[← Módulo 52](modulo-52.md) · [Módulo 54 →](modulo-54.md)
+[← Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 54 →](modulo-54.md)
 
 ## 🎯 Objetivo
 
@@ -44,33 +44,63 @@ El módulo tiene un solo prerrequisito, Sociedades y gobierno corporativo, porqu
 
 Se conecta con Derecho tributario, que parte de la renta y los ingresos; con Litigación tributaria y aduanera, donde la prueba es muchas veces contable; con Banca, mercado de valores y fintech, por el análisis de riesgo; con Insolvencia, reorganización y cobranza, por la lectura de la situación del deudor; y con Delitos económicos, por el fraude. También sirve al módulo de Estadística, probabilidad y razonamiento cuantitativo en la prueba y al de Teoría y estrategia de la prueba.
 
-En la ruta de peritajes y litigios complejos, es el módulo que da las herramientas para leer y discutir informes económicos.
+Dentro de su bloque aporta la base numérica que luego usan Banca, Seguros y Libre competencia, cuando se discuten riesgos, primas y precios.
 
 ## 🧰 Antes de empezar
 
 No se necesita saber matemática avanzada: bastan las cuatro operaciones y porcentajes. Se recomienda tener una calculadora a mano. Si los números te intimidan, avanza lento y repite cada ejemplo FICTICIO cambiando una cifra.
 
-Hábito útil: al ver cualquier cifra pregunta qué mide, de qué período es y quién la preparó. Las normas contables y de auditoría se consultan en las fuentes oficiales; el módulo explica su lógica, no entrega fórmulas para cualquier caso. Una IA puede equivocarse al calcular: siempre se recalcula.
+Un hábito que rinde: ante cualquier cifra, pregunta qué mide, de qué período es y quién la preparó. Las normas contables y de auditoría se consultan en las fuentes oficiales; el módulo explica su lógica, no entrega fórmulas para cualquier caso. Una IA puede equivocarse al calcular: siempre se recalcula.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1118 · Principios contables y normas de información financiera** — Explica qué son las normas contables y por qué las empresas las usan para presentar su información de manera comparable.
-- **1119 · Balance general y estado de resultados** — Enseña a leer los dos informes principales de una empresa y qué muestra cada uno.
-- **1120 · Flujo de efectivo y patrimonio** — Explica cómo se mueve el dinero de la empresa y qué es el patrimonio.
-- **1121 · Análisis de estados financieros e indicadores** — Presenta indicadores simples y cómo se interpretan sin caer en conclusiones apresuradas.
-- **1122 · Auditoría externa y control interno** — Describe cómo se revisa la información financiera y qué es el control interno.
-- **1123 · Valor del dinero en el tiempo** — Explica por qué una suma hoy vale distinto que la misma suma mañana.
-- **1124 · Valoración de empresas y de activos** — Presenta métodos para fijar el valor de una empresa o un bien.
-- **1125 · Costo de capital y estructura de financiamiento** — Explica el costo de financiarse y cómo se combinan deuda y capital.
-- **1126 · Cálculo de daños y lucro cesante** — Enseña cómo se calculan daños y ganancias dejadas de percibir en un juicio.
-- **1127 · Peritaje contable y económico en juicio** — Describe el rol del perito y cómo se presenta su trabajo en juicio.
-- **1128 · Informe pericial: contenido y valoración probatoria** — Explica qué debe contener un informe pericial y cómo lo valora un tribunal.
-- **1129 · Detección de fraudes y análisis forense financiero** — Presenta señales de alerta de fraude y métodos para analizarlas con cuidado.
-- **1130 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1131 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1132 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1118"></a>
+- **1118 · Principios contables y normas de información financiera** — Explica qué son las normas contables y por qué las empresas las usan para presentar su información de forma comparable.  
+  <sub>[← 1117](modulo-52.md#clase-1117) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1119 →](#clase-1119)</sub>
+<a id="clase-1119"></a>
+- **1119 · Balance general y estado de resultados** — Enseña a leer los dos informes principales de una empresa: el balance, que muestra lo que tiene y debe, y el estado de resultados, que muestra lo que ganó o perdió.  
+  <sub>[← 1118](#clase-1118) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1120 →](#clase-1120)</sub>
+<a id="clase-1120"></a>
+- **1120 · Flujo de efectivo y patrimonio** — Explica cómo entra y sale el dinero de la empresa y qué representa el patrimonio en sus estados financieros.  
+  <sub>[← 1119](#clase-1119) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1121 →](#clase-1121)</sub>
+<a id="clase-1121"></a>
+- **1121 · Análisis de estados financieros e indicadores** — Presenta indicadores simples y cómo se interpretan sin sacar conclusiones apresuradas de una sola cifra.  
+  <sub>[← 1120](#clase-1120) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1122 →](#clase-1122)</sub>
+<a id="clase-1122"></a>
+- **1122 · Auditoría externa y control interno** — Describe cómo una persona independiente revisa la información financiera y para qué sirve el control interno de la empresa.  
+  <sub>[← 1121](#clase-1121) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1123 →](#clase-1123)</sub>
+<a id="clase-1123"></a>
+- **1123 · Valor del dinero en el tiempo** — Explica por qué una suma recibida hoy vale distinto que la misma suma recibida más adelante, con un ejemplo numérico ficticio.  
+  <sub>[← 1122](#clase-1122) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1124 →](#clase-1124)</sub>
+<a id="clase-1124"></a>
+- **1124 · Valoración de empresas y de activos** — Presenta métodos para fijar el valor de una empresa o de un bien y qué supuestos hay detrás de cada uno.  
+  <sub>[← 1123](#clase-1123) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1125 →](#clase-1125)</sub>
+<a id="clase-1125"></a>
+- **1125 · Costo de capital y estructura de financiamiento** — Explica cuánto cuesta financiarse y cómo se combinan deuda y capital propio al decidir cómo pagar un proyecto.  
+  <sub>[← 1124](#clase-1124) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1126 →](#clase-1126)</sub>
+<a id="clase-1126"></a>
+- **1126 · Cálculo de daños y lucro cesante** — Enseña cómo se calculan los daños y las ganancias dejadas de percibir en un juicio y qué datos se necesitan para hacerlo.  
+  <sub>[← 1125](#clase-1125) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1127 →](#clase-1127)</sub>
+<a id="clase-1127"></a>
+- **1127 · Peritaje contable y económico en juicio** — Describe el rol de la persona perita en juicio y cómo se presenta su trabajo ante el tribunal.  
+  <sub>[← 1126](#clase-1126) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1128 →](#clase-1128)</sub>
+<a id="clase-1128"></a>
+- **1128 · Informe pericial: contenido y valoración probatoria** — Explica qué debe contener un informe pericial y cómo lo valora un tribunal frente a las demás pruebas.  
+  <sub>[← 1127](#clase-1127) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1129 →](#clase-1129)</sub>
+<a id="clase-1129"></a>
+- **1129 · Detección de fraudes y análisis forense financiero** — Presenta señales de alerta de fraude financiero y métodos para analizarlas con cuidado, sin acusar sin pruebas.  
+  <sub>[← 1128](#clase-1128) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1130 →](#clase-1130)</sub>
+<a id="clase-1130"></a>
+- **1130 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1129](#clase-1129) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1131 →](#clase-1131)</sub>
+<a id="clase-1131"></a>
+- **1131 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1130](#clase-1130) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1132 →](#clase-1132)</sub>
+<a id="clase-1132"></a>
+- **1132 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1131](#clase-1131) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1133 →](modulo-54.md#clase-1133)</sub>
 
 ## 💡 Conceptos clave
 
@@ -119,7 +149,7 @@ Un buen informe explica método, supuestos, datos y límites. Debe poder ser exa
 
 Estudia en el orden del módulo y resuelve a mano un ejemplo después de cada clase: arma un balance de una empresa FICTICIA, calcula dos indicadores y compáralos entre dos años. Para valoración y daños, repite los cálculos cambiando un supuesto y mira cómo varía el resultado.
 
-En el laboratorio adversarial practica con un informe FICTICIO con errores de supuestos o de cálculo, y recuerda que la IA nunca es fuente. Resuelve la evaluación aplicada y la integración, y verifica normas contables y de auditoría en las fuentes oficiales.
+En el laboratorio adversarial recibirás un informe pericial FICTICIO con un supuesto escondido y una suma mal hecha: tu tarea es encontrar ambas fallas y redactar las preguntas que le harías al perito. Antes de resolver la evaluación aplicada y la integración, recalcula cada cifra con calculadora, porque una IA puede equivocarse al sumar o al descontar y nunca es fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -127,10 +157,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Información financiera de emisores y normas aplicables. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas sobre contabilidad, auditoría y prueba pericial, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Información financiera que entregan las sociedades supervisadas y normas de información al mercado. |
 | [Servicio de Impuestos Internos](https://www.sii.cl) | Registros y documentos contables con efectos tributarios. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones donde los tribunales examinan peritajes e informes contables, que se citan con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 

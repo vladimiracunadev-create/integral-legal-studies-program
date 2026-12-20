@@ -18,7 +18,7 @@
 
 **Bloque H · Práctica profesional** · 19 clases (16 de contenido y 3 de cierre) · Clases 1802–1820 · Jurisdicción principal: Chile
 
-[← Módulo 82](modulo-82.md) · [Módulo 84 →](modulo-84.md)
+[← Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 84 →](modulo-84.md)
 
 ## 🎯 Objetivo
 
@@ -28,7 +28,7 @@ desarrollar un proyecto que recorra todo el ciclo de un conflicto, desde el juic
 
 Reúne todo lo aprendido en un recorrido completo de un caso ficticio: definición, discusión y prueba, sentencia, recursos, cumplimiento y ejecución, con análisis ético, actualización, verificación de fuentes, presentación oral y plan de mejora profesional.
 
-Este módulo es el cierre del programa: un proyecto que integra todo lo aprendido. Se lleva un caso FICTICIO completo, desde la definición del caso y el plan de trabajo hasta la discusión y la prueba, la sentencia y el análisis de su motivación, los recursos, el cumplimiento y la ejecución.
+Este módulo es el cierre del bloque de práctica profesional: un proyecto que integra todo lo aprendido. Se lleva un caso FICTICIO completo, desde la definición del caso y el plan de trabajo hasta la discusión y la prueba, la sentencia y el análisis de su motivación, los recursos, el cumplimiento y la ejecución.
 
 Se agregan las dimensiones profesionales: análisis ético y de gestión del caso, informe de actualización normativa y jurisprudencial, verificación de fuentes con declaración del uso de IA, presentación oral del proyecto, evaluación de pares y plan de mejora. Algunas clases miran la etapa posterior a la sentencia: decidir con el cliente si se recurre, transacciones y acuerdos posteriores, plan de ejecución con investigación de bienes y control del cumplimiento de sentencias y acuerdos con hitos y recordatorios.
 
@@ -56,25 +56,63 @@ Todo el caso es FICTICIO y sin datos personales. Las normas citadas se verifican
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1802 · Definición del caso y plan de trabajo del proyecto** — Explica cómo definir el caso ficticio y organizar el trabajo del proyecto.
-- **1803 · Fase de discusión y prueba** — Guía el desarrollo del juicio simulado en sus etapas de discusión y prueba.
-- **1804 · Sentencia y análisis de su motivación** — Enseña a leer una sentencia y examinar si está bien fundada.
-- **1805 · Recursos procedentes y fundamentación** — Explica cómo decidir si recurrir, qué recursos existen y cómo argumentarlos.
-- **1806 · Cumplimiento de la sentencia y ejecución** — Describe cómo se cumple lo resuelto y cómo se ejecuta cuando no se cumple.
-- **1807 · Análisis ético y de gestión del caso** — Guía una reflexión sobre los dilemas éticos y de gestión que surgieron en el caso.
-- **1808 · Informe de actualización normativa y jurisprudencial** — Enseña a revisar cambios en normas y jurisprudencia citando fuentes oficiales.
-- **1809 · Verificación de fuentes y declaración del uso de IA** — Explica cómo comprobar cada fuente y cómo declarar el uso de IA en el proyecto.
-- **1810 · Presentación oral del proyecto** — Enseña a exponer el proyecto final con claridad, buen orden y control del tiempo, y a responder preguntas con calma.
-- **1811 · Evaluación de pares y plan de mejora profesional** — Explica cómo evaluar el trabajo de otros con respeto y proponer metas de mejora.
-- **1812 · Portafolio profesional y planificación de la carrera jurídica** — Guía la construcción de un portafolio que muestre el recorrido y planifique la carrera.
-- **1813 · Revisión de la sentencia y decisión de recurrir con el cliente** — Enseña a conversar con el cliente sobre la decisión de recurrir y sus riesgos.
-- **1814 · Transacción y acuerdos posteriores a la sentencia** — Presenta cómo se puede llegar a un acuerdo después de una sentencia y cómo documentarlo.
-- **1815 · Plan de ejecución: investigación de bienes y reunión de estrategia de cobro** — Enseña a investigar bienes del deudor y a planificar el cobro.
-- **1816 · Revisión de cumplimiento de sentencias y acuerdos** — Explica cómo revisar si lo ordenado se cumplió y qué hacer cuando no.
-- **1817 · Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables** — Presenta herramientas para seguir hitos, plazos y responsables en la ejecución.
-- **1818 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1819 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1820 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1802"></a>
+- **1802 · Definición del caso y plan de trabajo del proyecto** — Explica cómo definir el caso ficticio y organizar el trabajo del proyecto.  
+  <sub>[← 1801](modulo-82.md#clase-1801) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1803 →](#clase-1803)</sub>
+<a id="clase-1803"></a>
+- **1803 · Fase de discusión y prueba** — Guía el desarrollo del juicio simulado en sus etapas de discusión y prueba.  
+  <sub>[← 1802](#clase-1802) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1804 →](#clase-1804)</sub>
+<a id="clase-1804"></a>
+- **1804 · Sentencia y análisis de su motivación** — Enseña a leer una sentencia y examinar si está bien fundada.  
+  <sub>[← 1803](#clase-1803) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1805 →](#clase-1805)</sub>
+<a id="clase-1805"></a>
+- **1805 · Recursos procedentes y fundamentación** — Explica cómo decidir si recurrir, qué recursos existen y cómo argumentarlos.  
+  <sub>[← 1804](#clase-1804) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1806 →](#clase-1806)</sub>
+<a id="clase-1806"></a>
+- **1806 · Cumplimiento de la sentencia y ejecución** — Describe cómo se cumple lo resuelto y cómo se ejecuta cuando no se cumple.  
+  <sub>[← 1805](#clase-1805) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1807 →](#clase-1807)</sub>
+<a id="clase-1807"></a>
+- **1807 · Análisis ético y de gestión del caso** — Guía una reflexión sobre los dilemas éticos y de gestión que surgieron en el caso.  
+  <sub>[← 1806](#clase-1806) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1808 →](#clase-1808)</sub>
+<a id="clase-1808"></a>
+- **1808 · Informe de actualización normativa y jurisprudencial** — Enseña a revisar cambios en normas y jurisprudencia citando fuentes oficiales.  
+  <sub>[← 1807](#clase-1807) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1809 →](#clase-1809)</sub>
+<a id="clase-1809"></a>
+- **1809 · Verificación de fuentes y declaración del uso de IA** — Explica cómo comprobar cada fuente del proyecto final y cómo declarar el uso de IA; la técnica general se estudia en el módulo de tecnología.  
+  <sub>[← 1808](#clase-1808) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1810 →](#clase-1810)</sub>
+<a id="clase-1810"></a>
+- **1810 · Presentación oral del proyecto** — Enseña a exponer el proyecto final con claridad, buen orden y control del tiempo, y a responder preguntas con calma.  
+  <sub>[← 1809](#clase-1809) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1811 →](#clase-1811)</sub>
+<a id="clase-1811"></a>
+- **1811 · Evaluación de pares y plan de mejora profesional** — Explica cómo evaluar el trabajo de otros con respeto y proponer metas de mejora.  
+  <sub>[← 1810](#clase-1810) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1812 →](#clase-1812)</sub>
+<a id="clase-1812"></a>
+- **1812 · Portafolio profesional y planificación de la carrera jurídica** — Guía la construcción de un portafolio que muestre el recorrido y planifique la carrera.  
+  <sub>[← 1811](#clase-1811) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1813 →](#clase-1813)</sub>
+<a id="clase-1813"></a>
+- **1813 · Revisión de la sentencia y decisión de recurrir con el cliente** — Enseña a conversar con el cliente sobre la decisión de recurrir y sus riesgos.  
+  <sub>[← 1812](#clase-1812) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1814 →](#clase-1814)</sub>
+<a id="clase-1814"></a>
+- **1814 · Transacción y acuerdos posteriores a la sentencia** — Presenta cómo se puede llegar a un acuerdo después de una sentencia y cómo documentarlo.  
+  <sub>[← 1813](#clase-1813) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1815 →](#clase-1815)</sub>
+<a id="clase-1815"></a>
+- **1815 · Plan de ejecución: investigación de bienes y reunión de estrategia de cobro** — Enseña a investigar bienes del deudor y a planificar el cobro.  
+  <sub>[← 1814](#clase-1814) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1816 →](#clase-1816)</sub>
+<a id="clase-1816"></a>
+- **1816 · Revisión de cumplimiento de sentencias y acuerdos** — Enseña a comprobar con un criterio de revisión si lo ordenado se cumplió y qué hacer ante un incumplimiento, dentro del caso FICTICIO del proyecto.  
+  <sub>[← 1815](#clase-1815) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1817 →](#clase-1817)</sub>
+<a id="clase-1817"></a>
+- **1817 · Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables** — Presenta una herramienta práctica de seguimiento de hitos, plazos y responsables; no repite el análisis jurídico de la ejecución.  
+  <sub>[← 1816](#clase-1816) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1818 →](#clase-1818)</sub>
+<a id="clase-1818"></a>
+- **1818 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1817](#clase-1817) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1819 →](#clase-1819)</sub>
+<a id="clase-1819"></a>
+- **1819 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1818](#clase-1818) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1820 →](#clase-1820)</sub>
+<a id="clase-1820"></a>
+- **1820 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1819](#clase-1819) · [⬆ Módulo 83](modulo-83.md) · [📘 Bloque H](../bloques/H/README.md) · [1821 →](modulo-84.md#clase-1821)</sub>
 
 ## 💡 Conceptos clave
 
@@ -135,7 +173,6 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Actualización normativa |
 | [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación de normas nuevas |
 | [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas de justicia y ejecución |
-| [Contraloría General de la República](https://www.contraloria.cl) | Criterios sobre actuación pública |
 
 ## 🔗 Dónde encaja
 

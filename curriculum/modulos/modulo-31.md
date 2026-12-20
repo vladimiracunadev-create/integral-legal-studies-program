@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 13 clases (10 de contenido y 3 de cierre) · Clases 0626–0638 · Jurisdicción principal: Chile
 
-[← Módulo 30](modulo-30.md) · [Módulo 32 →](modulo-32.md)
+[← Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 32 →](modulo-32.md)
 
 ## 🎯 Objetivo
 
@@ -30,9 +30,9 @@ Explica qué consecuencias tiene un delito: los fines de la pena, el catálogo d
 
 Este módulo estudia qué ocurre después de declarada la responsabilidad penal: cuál es la consecuencia jurídica de un delito y cómo se determina. Parte con las teorías de la pena y los fines de la sanción: retribución, prevención y reinserción, y qué dicen sobre por qué se castiga.
 
-Luego recorre las clases de penas: privativas y restrictivas de libertad, penas sustitutivas, multas, penas accesorias e inhabilitaciones, y las medidas de seguridad. Se estudia cómo el juez determina la pena concreta a imponer, con circunstancias atenuantes, agravantes y eximentes, y cómo influyen el grado de desarrollo del delito y la participación.
+Luego recorre las clases de penas: privativas y restrictivas de libertad, multas, penas accesorias e inhabilitaciones y penas sustitutivas, tal como las ordena el catálogo del Código Penal. Se estudia cómo el juez determina la pena concreta a imponer, con circunstancias atenuantes, agravantes y eximentes, y cómo se conectan esas reglas con lo ya visto sobre grados del delito y participación.
 
-El módulo cierra con la extinción de la responsabilidad penal: muerte, cumplimiento, amnistía, indulto, prescripción y otros modos, y con las consecuencias civiles del delito. Sirve a quien necesita entender cómo se pasa de una condena a una sanción concreta, y qué opciones existen para cumplirla, modificarla o extinguirla. Los casos son FICTICIOS.
+El módulo cierra con la extinción de la responsabilidad penal: los modos en que termina la responsabilidad penal, con especial atención a la prescripción, y con la responsabilidad civil derivada del delito y el comiso, cuya naturaleza y reglas se verifican en la fuente oficial al desarrollar la clase. Sirve a quien necesita entender cómo se pasa de una condena a una sanción concreta, y qué opciones existen para cumplirla, modificarla o extinguirla. Los casos son FICTICIOS.
 
 ![Recorrido de las clases del módulo 31](../../assets/modulos/modulo-31-recorrido.svg)
 
@@ -40,7 +40,7 @@ El módulo cierra con la extinción de la responsabilidad penal: muerte, cumplim
 
 Requiere Ley penal y teoría del delito: no se puede discutir la pena sin saber qué es delito, qué grado alcanzó y quién respondió. Es la continuación natural del módulo anterior.
 
-Prepara Derecho penal especial (donde cada delito tiene su pena), Procesal penal (porque la pena se discute en el juicio), y los módulos de ejecución penal y criminología. Se ubica en segundo lugar del bloque penal, porque une la teoría general con los delitos concretos y deja lista la mirada sobre las consecuencias que cada figura tendrá.
+Prepara Derecho penal especial (donde cada delito tiene su pena), Procesal penal (porque la pena se discute en el juicio), y se prolonga en Responsabilidad penal adolescente y ejecución de penas (cómo se cumple una condena) y en Psicología jurídica, victimología y criminología (qué dicen las ciencias sociales sobre castigar y reinsertar). Se ubica en segundo lugar del bloque penal, porque une la teoría general con los delitos concretos y deja lista la mirada sobre las consecuencias que cada figura tendrá.
 
 ## 🧰 Antes de empezar
 
@@ -52,19 +52,45 @@ Las penas concretas, sus rangos y los plazos de prescripción se verifican en la
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0626 · Teorías de la pena y fines de la sanción** — Compara las teorías de la pena y los fines de la sanción. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0627 · Catálogo de penas en el Código Penal chileno** — Presenta el catálogo de penas del Código Penal y cómo se clasifican, verificando los textos en la fuente oficial.
-- **0628 · Penas privativas y restrictivas de libertad** — Explica las penas privativas y restrictivas de libertad y cómo se aplican.
-- **0629 · Penas pecuniarias y multas** — Estudia las penas pecuniarias y las multas y cómo se determinan.
-- **0630 · Penas accesorias e inhabilitaciones** — Presenta las penas accesorias y las inhabilitaciones y sus efectos prácticos.
-- **0631 · Circunstancias atenuantes y agravantes** — Explica las circunstancias atenuantes y agravantes y cómo influyen en la pena.
-- **0632 · Determinación judicial de la pena** — Enseña cómo el tribunal determina la pena concreta, paso a paso.
-- **0633 · Penas sustitutivas a la privación de libertad** — Presenta las penas sustitutivas y cuándo permiten cumplir la condena sin cárcel.
-- **0634 · Extinción de la responsabilidad penal y prescripción** — Estudia la extinción de la responsabilidad y la prescripción de la acción y de la pena.
-- **0635 · Responsabilidad civil derivada del delito y comiso** — Explica la responsabilidad civil derivada del delito y el comiso, y cómo se reclama la reparación.
-- **0636 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0637 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0638 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0626"></a>
+- **0626 · Teorías de la pena y fines de la sanción** — Compara las teorías que justifican la pena, como retribución, prevención y reinserción, y qué fines se atribuyen hoy a la sanción. Sirve para entender qué se busca con cada pena y cómo criticarla.  
+  <sub>[← 0625](modulo-30.md#clase-0625) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0627 →](#clase-0627)</sub>
+<a id="clase-0627"></a>
+- **0627 · Catálogo de penas en el Código Penal chileno** — Presenta cómo se ordena el catálogo de penas del Código Penal chileno, según su naturaleza y su gravedad. Sirve para ubicar una pena concreta dentro del sistema; los textos se verifican en la fuente oficial.  
+  <sub>[← 0626](#clase-0626) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0628 →](#clase-0628)</sub>
+<a id="clase-0628"></a>
+- **0628 · Penas privativas y restrictivas de libertad** — Explica la diferencia entre las penas que encierran a una persona y las que solo limitan dónde puede estar o a dónde ir. Sirve para entender qué restricciones de libertad existen y cómo se cumplen.  
+  <sub>[← 0627](#clase-0627) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0629 →](#clase-0629)</sub>
+<a id="clase-0629"></a>
+- **0629 · Penas pecuniarias y multas** — Estudia las penas que consisten en dinero, como la multa, y cómo se fijan y se hacen efectivas. Sirve para distinguir la sanción económica de la reparación del daño a la víctima.  
+  <sub>[← 0628](#clase-0628) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0630 →](#clase-0630)</sub>
+<a id="clase-0630"></a>
+- **0630 · Penas accesorias e inhabilitaciones** — Presenta las penas que se agregan a la principal, como las inhabilitaciones y suspensiones, y qué efectos tienen en la vida de la persona condenada. Sirve para ver consecuencias que no aparecen al leer solo la pena principal.  
+  <sub>[← 0629](#clase-0629) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0631 →](#clase-0631)</sub>
+<a id="clase-0631"></a>
+- **0631 · Circunstancias atenuantes y agravantes** — Explica cómo los hechos que rodean un delito pueden rebajar o aumentar la pena, y cuáles son las más conocidas. Sirve para entender por qué dos delitos del mismo tipo pueden tener penas distintas.  
+  <sub>[← 0630](#clase-0630) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0632 →](#clase-0632)</sub>
+<a id="clase-0632"></a>
+- **0632 · Determinación judicial de la pena** — Enseña la secuencia con que el tribunal pasa de la pena que fija la ley a la pena concreta de un caso, considerando grado del delito, participación y circunstancias. Sirve para reconstruir paso a paso una determinación de pena FICTICIA.  
+  <sub>[← 0631](#clase-0631) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0633 →](#clase-0633)</sub>
+<a id="clase-0633"></a>
+- **0633 · Penas sustitutivas a la privación de libertad** — Presenta las penas que permiten cumplir una condena en libertad, con controles, y cuándo proceden. Sirve para comprender qué alternativas a la cárcel existen y qué condiciones se exigen.  
+  <sub>[← 0632](#clase-0632) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0634 →](#clase-0634)</sub>
+<a id="clase-0634"></a>
+- **0634 · Extinción de la responsabilidad penal y prescripción** — Estudia cómo se termina la responsabilidad penal, por ejemplo por muerte, cumplimiento o paso del tiempo, y qué distingue prescripción de la acción y de la pena. Sirve para saber cuándo ya no se puede perseguir ni ejecutar una sanción.  
+  <sub>[← 0633](#clase-0633) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0635 →](#clase-0635)</sub>
+<a id="clase-0635"></a>
+- **0635 · Responsabilidad civil derivada del delito y comiso** — Distingue la reparación civil del daño causado por el delito de las consecuencias propiamente penales, y explica el comiso de los bienes vinculados al hecho. En qué categoría legal se ubica el comiso se verifica en el texto oficial al desarrollar la clase.  
+  <sub>[← 0634](#clase-0634) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0636 →](#clase-0636)</sub>
+<a id="clase-0636"></a>
+- **0636 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0635](#clase-0635) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0637 →](#clase-0637)</sub>
+<a id="clase-0637"></a>
+- **0637 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0636](#clase-0636) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0638 →](#clase-0638)</sub>
+<a id="clase-0638"></a>
+- **0638 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0637](#clase-0637) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0639 →](modulo-32.md#clase-0639)</sub>
 
 ## 💡 Conceptos clave
 
@@ -78,7 +104,7 @@ La privativa implica privación de libertad; las sustitutivas permiten cumplir d
 
 ### Circunstancias modificatorias
 
-Son hechos que atenúan, agravan o eximen la responsabilidad y que el juez debe considerar al fijar la pena. Es como ajustar una receta FICTICIA según los ingredientes disponibles.
+Son hechos que atenúan, agravan o eximen la responsabilidad y que el juez debe considerar al fijar la pena. Es como un termostato con ajustes: la misma conducta FICTICIA puede quedar en un punto más bajo o más alto de la escala según las circunstancias probadas.
 
 ### Determinación judicial de la pena
 
@@ -97,7 +123,7 @@ Son las causas por las que la responsabilidad penal termina: cumplimiento, muert
 | Ignorar las atenuantes y agravantes | Cambian la pena concreta; el juez debe analizarlas. |
 | Confundir indulto con prescripción | Son modos distintos de extinguir la responsabilidad con efectos diferentes. |
 | Olvidar las penas accesorias | Pueden afectar la vida de la persona más allá de la pena principal. |
-| Citar rangos de pena de memoria | Se verifican en la fuente oficial vigente. |
+| Dar por sabido cuánto dura en la práctica una condena cuando hay sustitución o beneficios | La pena impuesta y la forma en que se cumple pueden diferir; se revisan las reglas de las penas sustitutivas y de la extinción en la fuente oficial, sin cifras de memoria. |
 
 ## ✅ Al terminar podrás
 
@@ -112,7 +138,7 @@ Son las causas por las que la responsabilidad penal termina: cumplimiento, muert
 
 Elabora un cuadro de penas con cuatro columnas: tipo, qué restringe, cuándo se usa y qué fin persigue. Luego plantea un caso FICTICIO con un hecho, una persona inventada y circunstancias que cambian; calcula, sin cifras reales, cómo se movería la pena con cada circunstancia.
 
-Dedica una sesión a la extinción de la responsabilidad: arma una tabla de causas con ejemplos y límites. Usa el laboratorio para ejercicios de determinación y la evaluación de cierre para comprobar que distingues los conceptos. Verifica en la fuente oficial los textos aplicables, con fecha de consulta.
+Dedica una sesión a la extinción de la responsabilidad: arma una tabla de causas con ejemplos y límites. Usa el laboratorio para ejercicios de determinación y la evaluación de cierre para comprobar que distingues los conceptos. Verifica en la fuente oficial los textos aplicables, con fecha de consulta. Deja el comiso como pendiente en tu tabla hasta revisar en esa fuente qué naturaleza y reglas se le asignan.
 
 ## 🏛️ Fuentes del módulo
 
@@ -122,7 +148,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 |---|---|
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Penal y normas sobre penas con texto actualizado. |
 | [Gendarmería de Chile](https://www.gendarmeria.gob.cl) | Ejecución de penas privativas y alternativas. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Aplicación judicial de penas. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones que fijan y revisan penas, con tribunal, rol y fecha, para estudiar cómo se fundamenta la determinación. |
 | [Defensoría Penal Pública](https://www.dpp.cl) | Defensa y garantías en la determinación de la pena. |
 | [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Política penitenciaria e información institucional. |
 

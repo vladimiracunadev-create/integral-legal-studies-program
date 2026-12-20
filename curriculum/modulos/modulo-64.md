@@ -18,7 +18,7 @@
 
 **Bloque F · Sectores regulados y especiales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1330–1343 · Jurisdicción principal: Chile
 
-[← Módulo 63](modulo-63.md) · [Módulo 65 →](modulo-65.md)
+[← Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 65 →](modulo-65.md)
 
 ## 🎯 Objetivo
 
@@ -44,32 +44,60 @@ Este módulo requiere Derecho administrativo general, Derecho administrativo san
 
 Se conecta con Seguros, que trata los seguros del transporte; con Contratos comerciales y fusiones y adquisiciones, por los contratos de transporte y logística; con Comercio internacional, inversión y arbitraje internacional, por el transporte de mercancías; con Derecho tributario y Litigación tributaria y aduanera, por el régimen aduanero de las cargas; con Derecho ambiental, por contaminación marina; y con Derecho internacional público y tratados, por el derecho espacial.
 
-En la ruta de logística y comercio ofrece el panorama de reglas de cada modo.
+Al cerrarlo, quien estudia puede seguir una misma carga FICTICIA por camión, buque y avión y decir en cada tramo qué contrato, qué autoridad y qué régimen de responsabilidad se aplican.
 
 ## 🧰 Antes de empezar
 
 No se requiere conocimiento técnico de navegación ni de aviación. Se explican los términos con ejemplos simples. Conviene tener una idea clara de qué es un contrato de transporte: alguien se obliga a trasladar personas o cosas de un lugar a otro por un precio.
 
-Hábito útil: para cada modo, completa una ficha con contrato, autoridad, responsabilidad y límite. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.
+Para cada modo de transporte, completa una ficha con cuatro datos: el contrato, la autoridad, quién responde y hasta dónde. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1330 · Contrato de transporte terrestre de personas y mercaderías** — Explica el contrato de transporte terrestre de personas y mercaderías y las obligaciones del porteador.
-- **1331 · Ley de Tránsito, licencias y responsabilidad por accidentes** — Presenta la ley de tránsito, las licencias de conducir y la responsabilidad por accidentes.
-- **1332 · Transporte público y regulación de servicios** — Estudia el transporte público y cómo se regulan sus servicios.
-- **1333 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo** — Explica el derecho marítimo: nave, armador y rol de la Dirección General del Territorio Marítimo.
-- **1334 · Contrato de fletamento, conocimiento de embarque y avería gruesa** — Presenta el fletamento, el conocimiento de embarque y la avería gruesa.
-- **1335 · Abordaje, salvamento y contaminación marina** — Estudia el abordaje, el salvamento y la contaminación marina.
-- **1336 · Código Aeronáutico y Dirección General de Aeronáutica Civil** — Explica el Código Aeronáutico y el rol de la Dirección General de Aeronáutica Civil.
-- **1337 · Transporte aéreo: Convenio de Montreal y derechos del pasajero** — Estudia el transporte aéreo, el Convenio de Montreal y los derechos del pasajero.
-- **1338 · Seguros del transporte y responsabilidad del porteador** — Presenta los seguros del transporte y la responsabilidad del porteador.
-- **1339 · Derecho espacial: tratados y responsabilidad internacional** — Explica el derecho espacial, sus tratados y la responsabilidad internacional por actividades en el espacio.
-- **1340 · Régimen portuario: puertos, empresas portuarias y concesiones** — Estudia el régimen portuario: puertos, empresas portuarias y concesiones.
-- **1341 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1342 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1343 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1330"></a>
+- **1330 · Contrato de transporte terrestre de personas y mercaderías** — Explica el contrato por el que alguien traslada personas o cosas por tierra a cambio de un precio, y las obligaciones del porteador, como entregar a salvo y a tiempo.  
+  <sub>[← 1329](modulo-63.md#clase-1329) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1331 →](#clase-1331)</sub>
+<a id="clase-1331"></a>
+- **1331 · Ley de Tránsito, licencias y responsabilidad por accidentes** — Presenta las reglas del tránsito y de las licencias de conducir y cuándo quien conduce responde por un accidente.  
+  <sub>[← 1330](#clase-1330) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1332 →](#clase-1332)</sub>
+<a id="clase-1332"></a>
+- **1332 · Transporte público y regulación de servicios** — Estudia cómo se regulan los buses, taxis y otros servicios públicos de pasajeros, y qué derechos tiene quien los usa.  
+  <sub>[← 1331](#clase-1331) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1333 →](#clase-1333)</sub>
+<a id="clase-1333"></a>
+- **1333 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo** — Introduce las ideas básicas del derecho del mar: qué es una nave, quién la explota como armador y qué hace la autoridad marítima.  
+  <sub>[← 1332](#clase-1332) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1334 →](#clase-1334)</sub>
+<a id="clase-1334"></a>
+- **1334 · Contrato de fletamento, conocimiento de embarque y avería gruesa** — Compara el contrato para usar un buque, el documento que acredita la carga embarcada y la avería gruesa, que reparte entre los interesados los sacrificios hechos para salvar la expedición.  
+  <sub>[← 1333](#clase-1333) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1335 →](#clase-1335)</sub>
+<a id="clase-1335"></a>
+- **1335 · Abordaje, salvamento y contaminación marina** — Estudia tres hechos del mar: el choque entre naves, el rescate de una nave o de su carga y la contaminación marina, con sus responsabilidades.  
+  <sub>[← 1334](#clase-1334) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1336 →](#clase-1336)</sub>
+<a id="clase-1336"></a>
+- **1336 · Código Aeronáutico y Dirección General de Aeronáutica Civil** — Explica el código que ordena la aviación civil y qué organismo autoriza aeronaves, aeropuertos y personal.  
+  <sub>[← 1335](#clase-1335) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1337 →](#clase-1337)</sub>
+<a id="clase-1337"></a>
+- **1337 · Transporte aéreo: Convenio de Montreal y derechos del pasajero** — Estudia el transporte aéreo de pasajeros, el convenio internacional que fija la responsabilidad por daños y retrasos y los derechos ante una cancelación. Los límites se verifican en la fuente oficial.  
+  <sub>[← 1336](#clase-1336) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1338 →](#clase-1338)</sub>
+<a id="clase-1338"></a>
+- **1338 · Seguros del transporte y responsabilidad del porteador** — Presenta los seguros que cubren daños en el transporte y cuándo responde el porteador o su aseguradora, comparando el caso terrestre, el marítimo y el aéreo.  
+  <sub>[← 1337](#clase-1337) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1339 →](#clase-1339)</sub>
+<a id="clase-1339"></a>
+- **1339 · Derecho espacial: tratados y responsabilidad internacional** — Explica los tratados que ordenan el uso del espacio y qué Estado responde internacionalmente por los objetos que lanza.  
+  <sub>[← 1338](#clase-1338) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1340 →](#clase-1340)</sub>
+<a id="clase-1340"></a>
+- **1340 · Régimen portuario: puertos, empresas portuarias y concesiones** — Estudia cómo se organizan los puertos, qué hacen las empresas portuarias y cómo se otorgan concesiones para operarlos.  
+  <sub>[← 1339](#clase-1339) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1341 →](#clase-1341)</sub>
+<a id="clase-1341"></a>
+- **1341 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1340](#clase-1340) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1342 →](#clase-1342)</sub>
+<a id="clase-1342"></a>
+- **1342 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1341](#clase-1341) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1343 →](#clase-1343)</sub>
+<a id="clase-1343"></a>
+- **1343 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1342](#clase-1342) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1344 →](modulo-65.md#clase-1344)</sub>
 
 ## 💡 Conceptos clave
 
@@ -102,7 +130,7 @@ Regula la actividad en el espacio mediante tratados. Establece responsabilidad i
 | Confundir abordaje con avería gruesa. | El abordaje es una colisión entre naves; la avería gruesa es un sacrificio para salvar la expedición. |
 | Suponer que el derecho espacial es solo ciencia ficción. | Es un ámbito real con tratados y responsabilidad internacional. |
 | Olvidar el seguro del transporte. | Es clave para cubrir pérdidas y repartir riesgos. |
-| Usar un límite de responsabilidad sin verificar su texto vigente. | Se consulta la fuente oficial antes de citarlo. |
+| Citar el monto máximo que debe pagar el porteador sin revisar el texto vigente del convenio. | Los límites cambian con las revisiones de los tratados; se consultan en la fuente oficial antes de usarlos en un caso. |
 
 ## ✅ Al terminar podrás
 
@@ -118,7 +146,7 @@ Regula la actividad en el espacio mediante tratados. Establece responsabilidad i
 
 Estudia modo por modo: tierra, mar, aire, espacio. Para cada uno, completa una ficha con contrato, autoridad, responsabilidad, seguro y límites. Con un caso FICTICIO de una mercadería que viaja en camión, buque y avión, detecta qué régimen se aplica en cada tramo.
 
-En el laboratorio adversarial busca errores como aplicar el régimen equivocado, y desconfía de resúmenes de IA sobre límites de responsabilidad. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada convenio y norma.
+En el laboratorio adversarial aplica a una pérdida de carga marítima las reglas del camión, o a un equipaje aéreo las del bus, y explica por qué cada modo tiene su régimen. Un resumen de IA sobre límites de responsabilidad no es fuente: se compara con el texto oficial del convenio. Cierra con la evaluación aplicada y la integración.
 
 ## 🏛️ Fuentes del módulo
 
@@ -126,11 +154,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Autoridad marítima y aeronáutica en la estructura del Estado. |
-| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Control aduanero de cargas y puertos. |
-| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados internacionales de transporte y espacio. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas de tránsito, marítimas, aeronáuticas y portuarias. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Ministerio de Defensa Nacional](https://www.defensa.cl) | Portal del ministerio del que dependen las autoridades marítima y aeronáutica; sus sitios propios se verifican al desarrollar la clase. |
+| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Control aduanero de las cargas que entran y salen por puertos y aeropuertos. |
+| [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Texto de los tratados de transporte aéreo, marítimo y espacial de que Chile es parte. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre accidentes de tránsito y daños a la carga, ubicadas por tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 

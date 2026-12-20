@@ -1,6 +1,6 @@
 {
  "de_que_trata": "Si el módulo anterior mira a una persona que trabaja, este mira a las personas que se organizan para trabajar mejor. Empieza por la libertad sindical y los estándares de la Organización Internacional del Trabajo, que son el piso común de todo sistema. Luego recorre las organizaciones sindicales: cómo se constituyen, qué tipos existen, cómo funcionan sus asambleas y qué protección tienen sus dirigentes mediante el fuero. Se explican también las prácticas antisindicales y desleales, que son las conductas con que se debilita a un sindicato.\n\nLa segunda parte estudia la negociación colectiva: quiénes pueden negociar, cómo es el procedimiento reglado, qué contenido tiene un instrumento colectivo y qué efectos produce. Se incluyen los servicios mínimos y equipos de emergencia, y la huelga, con su concepto, efectos y reemplazo.\n\nLa tercera parte trata de cómo se resuelven los conflictos: mediación y conciliación, negociación con organizaciones sindicales y reuniones de negociación, desde la preparación hasta el cierre del instrumento. Se agrega el sector público y sus límites, y una mirada comparada del diálogo social.\n\nCon ejemplos FICTICIOS de empresas y sindicatos, el módulo enseña a preparar una mesa, entender las posiciones de ambas partes y redactar acuerdos que se puedan cumplir.",
- "por_que_aqui": "El módulo viene después de Derecho del trabajo individual porque el derecho colectivo parte de lo que el contrato individual no puede resolver solo: la desigualdad de poder entre trabajador y empleador. Presupone ideas de contrato, jornada y remuneración y de término de la relación, que se usan como contenido de la negociación.\n\nHabilita a Proceso laboral, seguridad social y riesgos del trabajo, donde se tramitan prácticas antisindicales y tutela. Se conecta con Medios alternativos: negociación, mediación y arbitraje, que ofrece herramientas generales que aquí se aplican al conflicto laboral. También se vincula con Previsión social y con Derecho de la empresa, porque lo que se negocia afecta costos y organización.\n\nEn la ruta de quienes asesoran a empresas o a sindicatos, es el módulo que une derecho y práctica de la negociación.",
+ "por_que_aqui": "El módulo viene después de Derecho del trabajo individual porque el derecho colectivo parte de lo que el contrato individual no puede resolver solo: la desigualdad de poder entre trabajador y empleador. Presupone ideas de contrato, jornada y remuneración y de término de la relación, que se usan como contenido de la negociación.\n\nHabilita a Proceso laboral, seguridad social y riesgos del trabajo, donde se tramitan prácticas antisindicales y tutela. Se conecta con Medios alternativos: negociación, mediación y arbitraje, que ofrece herramientas generales que aquí se aplican al conflicto laboral. También se vincula con Previsión social y con Derecho de la empresa, porque lo que se negocia afecta costos y organización.\n\nEs el módulo que une el derecho colectivo con la práctica de la negociación: permite comprender las posiciones del sindicato y de la empresa y preparar una mesa como ejercicio de estudio.",
  "antes_de_empezar": "No se requiere haber participado en un sindicato ni haber negociado. Sí conviene tener claro el contrato individual y la noción de orden público laboral. Un hábito útil es leer cada situación desde ambas partes: qué quiere el sindicato, qué quiere la empresa y qué permite la ley.\n\nLos plazos, quórums y porcentajes exactos se verifican siempre en la norma vigente y en la Dirección del Trabajo. En el módulo se enseña la lógica, no se transcriben cifras. Los casos son FICTICIOS, sin datos personales.",
  "conceptos_clave": [
   {
@@ -35,7 +35,7 @@
   },
   {
    "error": "Confundir mediación con conciliación.",
-   "correccion": "En la mediación una persona facilita el acuerdo; en la conciliación puede proponer bases. Ambas son voluntarias."
+   "correccion": "En la mediación una persona facilita el diálogo para que las partes construyan su propio acuerdo; en la conciliación quien conduce puede proponer bases de arreglo. Si cada vía es voluntaria o si la ley o el tribunal exigen intentarla en cierta instancia se verifica en la fuente oficial."
   },
   {
    "error": "Suponer que el empleador puede reemplazar a huelguistas sin límite.",
@@ -59,11 +59,11 @@
   "Podrás distinguir mediación y conciliación y preparar una mesa de negociación.",
   "Podrás redactar el acta de una asamblea con convocatoria y quórum."
  ],
- "como_estudiar": "Estudia primero sindicatos, luego negociación, huelga y por último solución de conflictos. Para cada tema, arma una tabla «actor, derecho, límite, vía de reclamo». Cuando llegues a las clases de reuniones, practica con un caso FICTICIO: prepara posiciones de la empresa y del sindicato, y escribe un acta de acuerdos.\n\nUsa el laboratorio adversarial para detectar sesgos al representar a cada parte y errores de una IA al resumir procedimientos. Resuelve la evaluación aplicada y la integración. Verifica en la fuente oficial cada quórum, plazo o porcentaje antes de usarlo.",
+ "como_estudiar": "Estudia primero sindicatos, luego negociación, huelga y por último solución de conflictos. Para cada tema, arma una tabla «actor, derecho, límite, vía de reclamo». Cuando llegues a las clases de reuniones, practica con un caso FICTICIO: prepara posiciones de la empresa y del sindicato, y escribe un acta de acuerdos.\n\nEl laboratorio adversarial de este módulo pone a prueba tu neutralidad: debes defender primero la posición del sindicato y luego la de la empresa sobre un mismo hecho, y señalar qué etapa, plazo o prueba le falta a cada una. Si pides a una IA un resumen del procedimiento reglado, tómalo como borrador y contrástalo con la fuente. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum, plazo o porcentaje antes de usarlo.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente y fecha de publicación de las normas sobre organizaciones sindicales y negociación colectiva, para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
@@ -78,7 +78,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "descripcion": "Sentencias sobre prácticas antisindicales, tutela y huelga, para ubicar tribunal, rol y fecha de las decisiones que se comentan.",
    "url": "https://www.pjud.cl"
   }
  ]

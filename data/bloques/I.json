@@ -64,14 +64,14 @@
   }
  ],
  "al_terminar": [
-  "Podrás explicar cómo funciona el sistema electoral y qué órganos lo administran y controlan.",
-  "Podrás describir los grandes rasgos del régimen de pueblos indígenas y de la consulta previa, señalando dónde verificar cada norma.",
-  "Podrás aplicar una mirada de igualdad y no discriminación al análisis de un caso FICTICIO.",
-  "Podrás ubicar las principales prestaciones del sistema de pensiones y la institucionalidad que lo fiscaliza.",
-  "Podrás distinguir los tipos de organizaciones sin fines de lucro y sus obligaciones básicas.",
-  "Podrás explicar con ejemplos simples las ideas centrales del análisis económico y de la sociología del Derecho.",
-  "Podrás evitar errores comunes al interpretar probabilidades, estadísticas y pruebas científicas.",
-  "Podrás preparar una comunicación jurídica clara, honesta y adaptada a distintos auditorios."
+  "podrás explicar cómo funciona el sistema electoral y qué órganos lo administran y controlan.",
+  "podrás describir los grandes rasgos del régimen de pueblos indígenas y de la consulta previa, señalando dónde verificar cada norma.",
+  "podrás aplicar una mirada de igualdad y no discriminación al análisis de un caso FICTICIO.",
+  "podrás ubicar las principales prestaciones del sistema de pensiones y la institucionalidad que lo fiscaliza.",
+  "podrás distinguir los tipos de organizaciones sin fines de lucro y sus obligaciones básicas.",
+  "podrás explicar con ejemplos simples las ideas centrales del análisis económico y de la sociología del Derecho.",
+  "podrás evitar errores comunes al interpretar probabilidades, estadísticas y pruebas científicas.",
+  "podrás preparar una comunicación jurídica clara, honesta y adaptada a distintos auditorios."
  ],
  "como_estudiar": "Una ruta sugerida: no es necesario recorrer los doce módulos en orden estricto. Empieza por los que más se relacionen con tu interés profesional, pero lee primero los módulos transversales de estadística (93) y de persuasión (95) si piensas litigar, porque se aplican a casi todo.\n\nPara los módulos de materia especial (electoral, indígena, género, previsión, organizaciones, defensa, pesca y emergencias), usa este ciclo. Primero, lee la descripción de la clase en esta página para saber qué se espera. Segundo, ubica el órgano oficial que aplica la materia y revisa su sitio. Tercero, estudia la clase con una ficha que contenga: concepto, órgano competente, fuente oficial, un ejemplo FICTICIO y una duda. Cuarto, repasa a los tres días y a la semana, con tus propias palabras.\n\nPara los módulos de método (análisis económico, sociología jurídica, estadística y persuasión), la práctica es lo central. En estadística, resuelve a mano ejercicios pequeños de probabilidad condicional antes de pasar a casos de prueba. En persuasión, graba un breve alegato FICTICIO de dos minutos, escúchalo y corrige claridad y orden. En análisis económico, toma una norma cualquiera y escribe sus costos y beneficios probables, y luego los límites de ese análisis.\n\nEn los módulos que tratan de grupos y comunidades, estudia con respeto y evita generalizaciones. Contrasta siempre con fuentes oficiales y con las propias voces de las instituciones que las representan, cuando existan.\n\nCierra el bloque con un ejercicio integrador: elige una situación FICTICIA que cruce dos módulos, por ejemplo una organización comunitaria que enfrenta una emergencia, y escribe un breve informe con normas aplicables (verificadas en la fuente oficial), datos relevantes y una propuesta de comunicación al afectado.",
  "fuentes": [
@@ -131,14 +131,14 @@
     "Control del gasto electoral y rendición de cuentas": "Explica cómo se controla el gasto de las campañas y cómo se rinden cuentas. Se muestran las obligaciones de candidatos y administradores electorales.",
     "Propaganda electoral y franja televisiva": "Presenta las reglas sobre propaganda en distintos medios y cómo se asigna tiempo en televisión. Los detalles se verifican en la fuente oficial.",
     "Plebiscitos, consultas y mecanismos de democracia directa": "Compara plebiscitos, consultas y otras formas de decisión directa, y cuándo proceden. Sirve para ver cómo se complementa la democracia representativa.",
-    "Delitos electorales, cohecho político y transparencia de campañas": "Explica los delitos vinculados a las elecciones y las reglas de transparencia en las campañas. Se estudian las conductas, sin referir casos reales.",
+    "Delitos electorales, cohecho político y transparencia de campañas": "Explica los delitos vinculados a las elecciones y las reglas de transparencia en las campañas; la denominación y el alcance de las figuras se verifican en la fuente oficial. Se estudian las conductas, sin referir casos reales.",
     "Audiencias y alegatos ante la justicia electoral": "Enseña cómo se prepara y se desarrolla una audiencia ante un tribunal electoral: orden de los argumentos y uso de la prueba. Se practica con un caso FICTICIO.",
     "Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad": "Explica por qué se limita que autoridades y funcionarios intervengan en campañas y cómo se relaciona con la probidad. Se usan ejemplos FICTICIOS.",
     "Financiamiento irregular de campañas y vínculos entre política y corrupción": "Analiza cómo el aporte irregular a campañas puede conectar con corrupción y cómo se previene. Se estudian mecanismos de control, sin casos reales."
    }
   },
   "85": {
-   "resumen": "Este módulo estudia el Derecho de los pueblos indígenas. Parte del reconocimiento constitucional y legal y de los instrumentos internacionales, sigue con la institucionalidad, las tierras, las aguas y la consulta previa, y examina el derecho propio, el pluralismo jurídico y la interculturalidad en la justicia. Termina con el régimen especial de Rapa Nui. Sirve para trabajar con comunidades de forma respetuosa y técnicamente informada.",
+   "resumen": "Este módulo estudia el Derecho de los pueblos indígenas. Parte del reconocimiento legal y, si corresponde, constitucional (estado vigente por verificar en la fuente oficial) y de los instrumentos internacionales, sigue con la institucionalidad, las tierras, las aguas y la consulta previa, y examina el derecho propio, el pluralismo jurídico y la interculturalidad en la justicia. Termina con el régimen especial de Rapa Nui. Sirve para trabajar con comunidades de forma respetuosa y técnicamente informada.",
    "clases": {
     "Reconocimiento constitucional y legal de los pueblos originarios": "Explica cómo se reconoce a los pueblos originarios en las normas chilenas y qué efectos tiene ese reconocimiento. Se verifica el estado vigente en la fuente oficial.",
     "Convenio 169 de la OIT y su aplicación interna": "Presenta este tratado internacional, qué reconoce y cómo se aplica dentro del país. Sirve para entender la base de la consulta y de otros derechos.",
@@ -171,37 +171,37 @@
     "Acoso sexual y acoso laboral en el trabajo": "Distingue estas conductas, sus consecuencias y los deberes del empleador. Se analizan ejemplos FICTICIOS y las vías de reclamo.",
     "Derechos sexuales y reproductivos en el derecho chileno": "Explica el marco jurídico vigente sobre estos derechos y los debates asociados. Se contrasta con fuentes oficiales y se evita tomar partido.",
     "Diversidad sexual, identidad de género y reconocimiento legal": "Describe cómo reconoce el Derecho la diversidad sexual y de identidad de género y qué trámites existen. Los requisitos se verifican en la fuente oficial.",
-    "Institucionalidad de género y políticas públicas de igualdad": "Presenta los órganos y programas que impulsan la igualdad y cómo se evalúan. Sirve para saber a qué institución acudir."
+    "Institucionalidad de género y políticas públicas de igualdad": "Presenta los órganos y programas que impulsan la igualdad y cómo se evalúan. Sirve para conocer qué instituciones existen; sus competencias se verifican en su portal oficial al desarrollar la clase."
    }
   },
   "87": {
-   "resumen": "Este módulo explica la seguridad social: cómo se protege a las personas ante la vejez, la invalidez, la muerte, la enfermedad, el desempleo y los accidentes del trabajo. Recorre los principios, la historia, el sistema de capitalización individual, los distintos tipos de pensión, la salud previsional, los seguros y los reclamos. Sirve para orientar a quien necesita un beneficio y entender cómo se financia.",
+   "resumen": "Este módulo explica la seguridad social: cómo se protege a las personas ante la vejez, la invalidez, la muerte, la enfermedad, el desempleo y los accidentes del trabajo. Recorre los principios, la historia, el sistema de capitalización individual, los distintos tipos de pensión, la salud previsional, los seguros y los reclamos. Sirve para comprender qué beneficio puede corresponder y cómo se financia.",
    "clases": {
     "Principios y fuentes del derecho de la seguridad social": "Explica qué protege la seguridad social y bajo qué principios funciona. Sirve para entender por qué se regula de manera especial.",
     "Evolución histórica de la previsión en Chile": "Recorre las etapas de la previsión en Chile y los cambios más importantes. Se apoya en fuentes oficiales para las fechas y reformas.",
     "Sistema de capitalización individual y administradoras de fondos": "Presenta cómo se ahorra para la vejez en cuentas individuales y qué hacen las administradoras. Sirve para entender de dónde sale una pensión.",
     "Superintendencia de Pensiones y órganos de fiscalización": "Explica qué órgano controla a las administradoras y cómo se organiza la fiscalización. Sirve para saber a quién reclamar.",
     "Pensión de vejez: requisitos, modalidades y retiro programado": "Describe los requisitos y las formas de recibir una pensión de vejez. Los valores y las condiciones vigentes se verifican en la fuente oficial.",
-    "Pensión de invalidez y evaluación de la capacidad de trabajo": "Explica cómo se determina la invalidez y qué comisiones la evalúan. Sirve para orientar el reclamo de una persona con una condición de salud.",
+    "Pensión de invalidez y evaluación de la capacidad de trabajo": "Explica cómo se determina la invalidez y qué comisiones la evalúan. Sirve para analizar el reclamo de una persona con una condición de salud, en casos FICTICIOS.",
     "Pensiones de sobrevivencia y beneficiarios": "Presenta quiénes pueden recibir una pensión tras el fallecimiento de una persona y en qué orden. Se usan ejemplos FICTICIOS.",
     "Pilar solidario y pensión garantizada universal": "Explica los aportes del Estado para quienes no lograron ahorrar lo suficiente y cómo se accede. Los montos y requisitos se verifican en la fuente oficial.",
     "Salud previsional: Fonasa, isapres y garantías explícitas": "Compara el sistema público y el privado de salud y las garantías de atención. Sirve para entender los derechos de los afiliados.",
     "Seguro de cesantía y fondo solidario": "Presenta cómo protege este seguro ante el desempleo y cómo se accede a sus prestaciones. Los requisitos se verifican en la fuente oficial.",
-    "Régimen previsional de accidentes del trabajo y enfermedades profesionales": "Explica cómo se cubren los accidentes laborales y las enfermedades profesionales y qué prestaciones existen. Sirve para orientar a trabajadores y empleadores.",
+    "Régimen previsional de accidentes del trabajo y enfermedades profesionales": "Explica cómo se cubren los accidentes laborales y las enfermedades profesionales y qué prestaciones existen. Sirve para comprender los derechos y deberes de trabajadores y empleadores.",
     "Reclamaciones previsionales y litigación ante tribunales": "Enseña ante qué órgano se reclama una decisión previsional y cómo se prepara la causa. Los plazos se verifican en la fuente oficial.",
     "Cajas de compensación y crédito social: régimen y fiscalización": "Describe qué son estas instituciones, qué servicios ofrecen y cómo se fiscalizan. Sirve para entender beneficios y créditos ligados al trabajo.",
     "Asignación familiar y subsidio familiar: beneficiarios, requisitos, pago y reclamación": "Explica qué son estas ayudas, quiénes pueden recibirlas y cómo se reclaman. Los requisitos vigentes se verifican en la fuente oficial."
    }
   },
   "88": {
-   "resumen": "Este módulo estudia las organizaciones que no buscan repartir ganancias: corporaciones, fundaciones, juntas de vecinos y otras. Explica cómo se constituyen, se registran y se gobiernan, cómo se financian y qué beneficios pueden recibir, y cómo se fiscalizan y se disuelven. Termina con el voluntariado y con las obligaciones de transparencia y prevención de lavado de activos. Sirve para asesorar a organizaciones sociales con seguridad.",
+   "resumen": "Este módulo estudia las organizaciones que no buscan repartir ganancias: corporaciones, fundaciones, juntas de vecinos y otras. Explica cómo se constituyen, se registran y se gobiernan, cómo se financian y qué beneficios pueden recibir, y cómo se fiscalizan y se disuelven. Termina con el voluntariado y con las obligaciones de transparencia y prevención de lavado de activos. Sirve para comprender cómo funcionan las organizaciones sociales y qué deben cumplir.",
    "clases": {
     "Personas jurídicas sin fines de lucro: concepto y clasificación": "Distingue las clases de personas jurídicas sin fines de lucro y sus rasgos comunes. Sirve para elegir la figura que mejor calza con un proyecto.",
     "Constitución, estatutos y otorgamiento de personalidad jurídica": "Explica cómo se redactan los estatutos y cómo se obtiene personalidad jurídica. Los requisitos y plazos se verifican en la fuente oficial.",
     "Registro nacional de personas jurídicas sin fines de lucro": "Describe para qué sirve el registro y qué datos contiene. Sirve para comprobar la existencia y el estado de una organización.",
     "Gobierno interno: asambleas, directorio y responsabilidad de directores": "Explica cómo se toman las decisiones internas y qué responsabilidad tienen quienes dirigen. Se usan ejemplos FICTICIOS.",
     "Fundaciones: patrimonio afecto a un fin": "Presenta la fundación como un patrimonio destinado a un fin y cómo se administra. Sirve para distinguirla de la corporación.",
-    "Organizaciones comunitarias, juntas de vecinos y asociaciones": "Describe estas organizaciones y su regulación propia. Sirve para asesorar a organizaciones de base en su vida diaria.",
+    "Organizaciones comunitarias, juntas de vecinos y asociaciones": "Describe estas organizaciones y su regulación propia. Sirve para comprender la vida diaria de estas organizaciones.",
     "Donaciones, beneficios tributarios y fines de interés público": "Explica cómo se financian estas organizaciones y qué beneficios existen para quienes aportan. Los detalles tributarios se verifican en la fuente oficial.",
     "Fiscalización, disolución y destino de los bienes": "Describe quién controla a las organizaciones, cuándo se disuelven y qué ocurre con sus bienes. Sirve para planificar con anticipación.",
     "Voluntariado y trabajo en organizaciones sociales": "Explica el régimen del trabajo voluntario y sus diferencias con el trabajo remunerado. Sirve para evitar confusiones y conflictos.",
@@ -225,15 +225,15 @@
    }
   },
   "90": {
-   "resumen": "Este módulo recorre el Derecho del mar, la pesca y los recursos naturales ligados al agua y al bosque. Explica las zonas marítimas, el régimen de recursos hidrobiológicos, la pesca industrial y artesanal, la acuicultura, las concesiones, la fiscalización, los espacios costeros de pueblos originarios y el régimen forestal. Termina con las áreas protegidas y la pesca ilegal. Sirve para asesorar a pescadores, empresas y comunidades.",
+   "resumen": "Este módulo recorre el Derecho del mar, la pesca y los recursos naturales ligados al agua y al bosque. Explica las zonas marítimas, el régimen de recursos hidrobiológicos, la pesca industrial y artesanal, la acuicultura, las concesiones, la fiscalización, los espacios costeros de pueblos originarios y el régimen forestal. Termina con las áreas protegidas y la pesca ilegal. Sirve para comprender los derechos y deberes de pescadores, empresas y comunidades.",
    "clases": {
     "Convención sobre el Derecho del Mar y zonas marítimas": "Explica cómo se divide el mar en zonas y qué derechos tiene el Estado en cada una. Sirve para ubicar la competencia sobre un hecho en el océano.",
     "Dominio y uso de los recursos hidrobiológicos": "Presenta quién es dueño de los recursos del mar y cómo se autoriza su uso. Se verifican las reglas en la fuente oficial.",
     "Autoridad pesquera y Subsecretaría de Pesca y Acuicultura": "Describe las funciones de la autoridad pesquera y cómo se coordina con otros servicios. Sirve para saber ante quién tramitar.",
     "Pesca industrial, cuotas y límites de captura": "Explica cómo se reparten las capturas y qué controles existen. Los valores vigentes se verifican en la fuente oficial.",
-    "Pesca artesanal y áreas de manejo": "Presenta el régimen de la pesca artesanal y de las áreas donde las organizaciones manejan recursos. Sirve para orientar a caletas FICTICIAS y reales con las fuentes oficiales.",
+    "Pesca artesanal y áreas de manejo": "Presenta el régimen de la pesca artesanal y de las áreas donde las organizaciones manejan recursos. Sirve para analizar casos de caletas FICTICIAS con las fuentes oficiales.",
     "Acuicultura y concesiones acuícolas": "Explica qué es una concesión acuícola, cómo se solicita y qué obligaciones implica. Los requisitos se verifican en la fuente oficial.",
-    "Fiscalización pesquera, infracciones y delitos": "Distingue infracciones administrativas de delitos y presenta el rol de los fiscalizadores. Sirve para orientar defensas y denuncias.",
+    "Fiscalización pesquera, infracciones y delitos": "Distingue infracciones administrativas de delitos y presenta el rol de los fiscalizadores. Sirve para analizar defensas y denuncias en casos FICTICIOS.",
     "Concesiones marítimas y borde costero": "Explica cómo se autoriza el uso de la costa y el mar territorial y por qué hay conflictos de uso. Se ve un ejemplo FICTICIO.",
     "Espacios costeros marinos de pueblos originarios": "Describe el régimen que protege el uso tradicional del mar por comunidades indígenas. Se verifican los detalles en la fuente oficial.",
     "Régimen forestal y manejo de bosque nativo": "Presenta el régimen del bosque nativo y cómo se autoriza su manejo. Sirve para entender los deberes de propietarios y empresas.",
@@ -301,7 +301,7 @@
     "Estado de excepción por catástrofe y sus límites": "Presenta los límites constitucionales y el control de estas medidas. Sirve para evaluar si una restricción de derechos fue proporcional.",
     "Responsabilidad del Estado por omisión en emergencias": "Explica cuándo puede responder el Estado por no actuar ante un riesgo. Se estudia con ejemplos FICTICIOS y criterios generales.",
     "Responsabilidad de privados en incendios y desastres": "Analiza cuándo particulares pueden responder por daños en estos eventos. Se estudian requisitos y prueba.",
-    "Seguros catastróficos y mecanismos de reparación": "Presenta qué cubren los seguros ante desastres y qué otros mecanismos existen. Sirve para orientar a personas afectadas.",
+    "Seguros catastróficos y mecanismos de reparación": "Presenta qué cubren los seguros ante desastres y qué otros mecanismos existen. Sirve para comprender qué opciones existen para personas afectadas.",
     "Reconstrucción, propiedad y ordenamiento territorial": "Explica cómo se maneja la propiedad y el territorio tras un desastre y qué reglas se aplican. Se verifican en la fuente oficial.",
     "Cambio climático, adaptación y litigio climático": "Presenta el cambio climático como problema jurídico y las vías de litigio. Se citan solo fuentes oficiales.",
     "Desplazamiento, migración climática y protección internacional": "Explica la situación de personas que se desplazan por causas climáticas y qué protección existe. Se analiza el vacío de los tratados.",
@@ -318,7 +318,7 @@
     "Estructura persuasiva del escrito y del alegato": "Presenta la estructura de un escrito y de un alegato, de la apertura al petitorio. Sirve para dar orden y fuerza a la presentación.",
     "Persuasión escrita: claridad, énfasis y economía del lenguaje": "Enseña a escribir con frases breves, énfasis bien puesto y sin relleno. Se practica con la reescritura de un párrafo FICTICIO.",
     "Presencia bajo presión: nervios, tiempo e imprevistos en audiencia": "Presenta técnicas para respirar, ordenar ideas y adaptarse si algo sale mal. Sirve para audiencias reales con mayor calma.",
-    "Entrevista inicial con el cliente: escucha, preguntas y expectativas": "Enseña a escuchar, preguntar y fijar expectativas realistas en la primera reunión. Se practica con simulaciones FICTICIAS.",
+    "Entrevista inicial con el cliente: escucha, preguntas y expectativas": "Enseña a escuchar, preguntar y fijar expectativas realistas en la primera reunión, como ejercicio de comunicación persuasiva distinto de la admisión del cliente que se ve en la gestión del estudio. Se practica con simulaciones FICTICIAS.",
     "Explicar riesgos y alternativas al cliente en lenguaje claro": "Explica cómo exponer riesgos y opciones sin tecnicismos y sin prometer resultados. Sirve para que el cliente decida informado.",
     "Negociación avanzada: intereses, alternativas y concesiones": "Presenta cómo preparar una negociación identificando intereses y alternativas. Sirve para negociar sin perder de vista el objetivo.",
     "Negociar con asimetría de poder y con partes difíciles": "Enseña estrategias cuando una parte tiene más poder o actúa con dureza. Se estudian límites éticos y legales.",
@@ -328,9 +328,9 @@
     "Sesgos cognitivos y emociones de quien decide": "Presenta sesgos frecuentes y cómo influyen en quien decide. Sirve para anticipar objeciones y cuidar el propio juicio.",
     "Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal": "Explica por qué no se puede engañar al tribunal ni manipular al cliente y dónde está la frontera. Se verifican los deberes en la fuente oficial.",
     "Grupos focales jurídicos y pruebas de mensaje con público lego": "Enseña a probar un mensaje con personas legas antes de usarlo. Se advierte sobre la confidencialidad de los casos.",
-    "Lluvia de ideas jurídica y planificación de escenarios": "Presenta técnicas para generar ideas y anticipar escenarios posibles. Sirve para preparar un caso sin quedarse en una sola línea.",
-    "Revisión de los argumentos de la contraparte y de las vulnerabilidades propias": "Enseña a revisar el planteamiento ajeno y el propio para hallar vacíos. Sirve para llegar mejor preparado a una audiencia.",
-    "Preparación de argumentos y respuesta a escenarios inesperados": "Explica cómo preparar respuestas y cómo reaccionar a un giro inesperado. Se practica con simulaciones FICTICIAS.",
+    "Lluvia de ideas jurídica y planificación de escenarios": "Presenta técnicas para generar ideas y anticipar escenarios posibles, antes de fijar los argumentos. Sirve para preparar un caso sin quedarse en una sola línea.",
+    "Revisión de los argumentos de la contraparte y de las vulnerabilidades propias": "Enseña a examinar con ojo crítico el planteamiento ajeno y el propio para hallar vacíos, una vez formulados. Sirve para llegar mejor preparado a una audiencia.",
+    "Preparación de argumentos y respuesta a escenarios inesperados": "Explica cómo ensayar la presentación final de los argumentos y cómo reaccionar a un giro inesperado en la audiencia. Se practica con simulaciones FICTICIAS.",
     "Gestión de crisis reputacional y comunicación corporativa": "Presenta cómo responder ante un hecho que daña la imagen de una organización. Se destaca la coordinación con asesores jurídicos y la veracidad.",
     "Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no": "Explica qué información pueden entregar los voceros de estas instituciones y qué debe quedar reservada. Se verifican las reglas en la fuente oficial.",
     "Redes sociales y causas en curso: conducta del abogado y del cliente": "Presenta la prudencia al hablar de causas en redes sociales y los riesgos para el cliente y el proceso. Se analizan ejemplos FICTICIOS."

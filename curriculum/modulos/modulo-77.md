@@ -18,7 +18,7 @@
 
 **Bloque H · Práctica profesional** · 17 clases (14 de contenido y 3 de cierre) · Clases 1648–1664 · Jurisdicción principal: Chile
 
-[← Módulo 76](modulo-76.md) · [Módulo 78 →](modulo-78.md)
+[← Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 78 →](modulo-78.md)
 
 ## 🎯 Objetivo
 
@@ -30,7 +30,7 @@ Estudia los deberes del abogado: probidad, lealtad, secreto, conflictos de inter
 
 Este módulo trata de las reglas morales y profesionales que guían a quien ejerce el Derecho. Parte por la pregunta de por qué existe una ética profesional, con sus fundamentos filosóficos, y avanza al Código de Ética del Colegio de Abogados, la probidad, la lealtad y la veracidad ante el tribunal. Se detiene en dos deberes que definen la profesión: el secreto profesional y la gestión de conflictos de interés.
 
-Luego aborda temas prácticos: honorarios y transparencia, publicidad y captación de clientela, responsabilidad disciplinaria, civil y penal del abogado, y dilemas éticos de la práctica. Una parte actual estudia la ética del uso de inteligencia artificial: qué debe declararse, cómo se verifica una cita y qué sanciones pueden surgir por presentar contenido generado sin control. También se estudia el comité de ética y el régimen disciplinario interno de un estudio y el delicado límite entre el deber de callar y el deber de informar.
+Luego aborda temas prácticos: honorarios y transparencia, publicidad y captación de clientela, responsabilidad disciplinaria, civil y penal del abogado, y dilemas éticos de la práctica. Una parte actual estudia la ética del uso de inteligencia artificial: qué debe declararse, cómo se verifica una cita y qué responsabilidad disciplinaria o civil puede surgir por presentar contenido generado sin control, según las normas vigentes que se verifican en la fuente oficial. También se estudia el comité de ética y el régimen disciplinario interno de un estudio y el delicado límite entre el deber de callar y el deber de informar.
 
 El módulo no se limita a enumerar reglas: enseña a tomar decisiones ante situaciones ambiguas, con un método de análisis (hechos, deberes en tensión, alternativas, consecuencias, consulta). Quien lo termina sabe qué hacer cuando un cliente pide algo dudoso, cuando hay un conflicto de intereses o cuando una herramienta de IA arroja una cita que no existe.
 
@@ -56,23 +56,57 @@ Se citan los códigos y las reglas por su nombre; el contenido exacto de deberes
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1648 · Fundamentos filosóficos de la ética profesional** — Presenta las ideas filosóficas que sustentan la ética profesional y por qué importa para quien ejerce el Derecho.
-- **1649 · Código de Ética profesional del Colegio de Abogados** — Explica el contenido general del código de ética del colegio profesional y cómo se aplica.
-- **1650 · Probidad, lealtad y veracidad ante el tribunal** — Describe los deberes de decir la verdad, actuar con lealtad y comportarse con honestidad ante los tribunales.
-- **1651 · Secreto profesional y confidencialidad** — Explica qué se debe mantener reservado y cuáles son las excepciones. Se verifican las reglas en las fuentes oficiales.
-- **1652 · Conflictos de interés** — Enseña cómo reconocer cuando los intereses de un cliente chocan con los de otro y qué hacer.
-- **1653 · Honorarios, transparencia y relación con el cliente** — Explica cómo informar honorarios con transparencia y cómo cuidar la relación con el cliente.
-- **1654 · Publicidad y captación de clientela** — Describe los límites éticos a la publicidad de los servicios jurídicos.
-- **1655 · Responsabilidad disciplinaria y control ético** — Explica cómo se investigan y sancionan las faltas éticas del abogado y qué instancias intervienen en ese control.
-- **1656 · Responsabilidad civil y penal del abogado** — Describe cuándo el abogado responde por errores o conductas dañinas.
-- **1657 · Dilemas éticos de la práctica y toma de decisiones** — Propone dilemas ficticios para razonar con criterio ético y justificar la decisión tomada.
-- **1658 · Ética del uso de inteligencia artificial en la práctica jurídica** — Explica cómo usar inteligencia artificial con responsabilidad, verificando resultados y protegiendo datos.
-- **1659 · Comité de ética profesional y régimen disciplinario interno del estudio** — Describe cómo un estudio puede crear instancias internas para resolver dudas éticas y aplicar sanciones.
-- **1660 · Secreto profesional y deber de revelar: cuándo callar y cuándo informar** — Distingue las situaciones en que debe callarse y aquellas en que se debe informar, con ejemplos ficticios.
-- **1661 · Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar** — Explica las consecuencias que pueden enfrentar quienes presentan textos generados por IA con citas no comprobadas.
-- **1662 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1663 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1664 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1648"></a>
+- **1648 · Fundamentos filosóficos de la ética profesional** — Presenta las ideas filosóficas que sustentan la ética profesional y por qué importa para quien ejerce el Derecho.  
+  <sub>[← 1647](modulo-76.md#clase-1647) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1649 →](#clase-1649)</sub>
+<a id="clase-1649"></a>
+- **1649 · Código de Ética profesional del Colegio de Abogados** — Explica el contenido general del código de ética del colegio profesional y cómo se aplica.  
+  <sub>[← 1648](#clase-1648) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1650 →](#clase-1650)</sub>
+<a id="clase-1650"></a>
+- **1650 · Probidad, lealtad y veracidad ante el tribunal** — Describe los deberes de decir la verdad, actuar con lealtad y comportarse con honestidad ante los tribunales.  
+  <sub>[← 1649](#clase-1649) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1651 →](#clase-1651)</sub>
+<a id="clase-1651"></a>
+- **1651 · Secreto profesional y confidencialidad** — Explica qué se debe mantener reservado y cuáles son las excepciones. Se verifican las reglas en las fuentes oficiales.  
+  <sub>[← 1650](#clase-1650) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1652 →](#clase-1652)</sub>
+<a id="clase-1652"></a>
+- **1652 · Conflictos de interés** — Enseña cómo reconocer cuando los intereses de un cliente chocan con los de otro y qué hacer.  
+  <sub>[← 1651](#clase-1651) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1653 →](#clase-1653)</sub>
+<a id="clase-1653"></a>
+- **1653 · Honorarios, transparencia y relación con el cliente** — Explica cómo informar honorarios con transparencia y cómo cuidar la relación con el cliente.  
+  <sub>[← 1652](#clase-1652) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1654 →](#clase-1654)</sub>
+<a id="clase-1654"></a>
+- **1654 · Publicidad y captación de clientela** — Describe los límites éticos a la publicidad de los servicios jurídicos.  
+  <sub>[← 1653](#clase-1653) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1655 →](#clase-1655)</sub>
+<a id="clase-1655"></a>
+- **1655 · Responsabilidad disciplinaria y control ético** — Explica cómo se investigan y sancionan las faltas éticas del abogado y qué instancias intervienen en ese control.  
+  <sub>[← 1654](#clase-1654) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1656 →](#clase-1656)</sub>
+<a id="clase-1656"></a>
+- **1656 · Responsabilidad civil y penal del abogado** — Describe cuándo el abogado responde por errores o conductas dañinas.  
+  <sub>[← 1655](#clase-1655) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1657 →](#clase-1657)</sub>
+<a id="clase-1657"></a>
+- **1657 · Dilemas éticos de la práctica y toma de decisiones** — Propone dilemas ficticios para razonar con criterio ético y justificar la decisión tomada.  
+  <sub>[← 1656](#clase-1656) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1658 →](#clase-1658)</sub>
+<a id="clase-1658"></a>
+- **1658 · Ética del uso de inteligencia artificial en la práctica jurídica** — Explica cómo usar inteligencia artificial con responsabilidad, verificando resultados y protegiendo datos.  
+  <sub>[← 1657](#clase-1657) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1659 →](#clase-1659)</sub>
+<a id="clase-1659"></a>
+- **1659 · Comité de ética profesional y régimen disciplinario interno del estudio** — Describe cómo un estudio puede crear instancias internas para resolver dudas éticas y aplicar sanciones.  
+  <sub>[← 1658](#clase-1658) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1660 →](#clase-1660)</sub>
+<a id="clase-1660"></a>
+- **1660 · Secreto profesional y deber de revelar: cuándo callar y cuándo informar** — Distingue las situaciones en que debe callarse y aquellas en que se debe informar, con ejemplos ficticios.  
+  <sub>[← 1659](#clase-1659) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1661 →](#clase-1661)</sub>
+<a id="clase-1661"></a>
+- **1661 · Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar** — Explica que presentar textos generados por IA con citas no comprobadas puede acarrear responsabilidad disciplinaria o civil según las normas vigentes, que se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 1660](#clase-1660) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1662 →](#clase-1662)</sub>
+<a id="clase-1662"></a>
+- **1662 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1661](#clase-1661) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1663 →](#clase-1663)</sub>
+<a id="clase-1663"></a>
+- **1663 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1662](#clase-1662) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1664 →](#clase-1664)</sub>
+<a id="clase-1664"></a>
+- **1664 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1663](#clase-1663) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1665 →](modulo-78.md#clase-1665)</sub>
 
 ## 💡 Conceptos clave
 
@@ -103,7 +137,7 @@ Usar IA no exime de responsabilidad. El abogado debe verificar toda cita, proteg
 | Creer que el secreto profesional es absoluto. | Tiene excepciones y límites que la clase analiza, y se verifican en la fuente oficial. |
 | Pensar que cobrar sin contrato escrito no genera problemas. | La transparencia en honorarios evita conflictos y es un deber ético. |
 | Captar clientes con promesas de resultado. | La publicidad debe ser veraz y no puede prometer lo que no depende del abogado. |
-| Presentar una cita generada por IA sin verificarla. | Se comprueba en la fuente oficial; presentar citas inexistentes acarrea sanciones. |
+| Presentar una cita generada por IA sin verificarla. | Se comprueba en la fuente oficial; presentar citas inexistentes puede acarrear responsabilidad disciplinaria o civil según las normas vigentes (se verifica en la fuente oficial). |
 | Ignorar un conflicto de interés porque el cliente no se queja. | El conflicto debe evaluarse antes de aceptar el encargo y, si procede, informarse y manejarse. |
 | Resolver solo un dilema grave. | Se recomienda consultar con el comité ético del estudio o con el gremio. |
 
@@ -132,8 +166,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Poder Judicial](https://www.pjud.cl) | Deberes de los abogados ante los tribunales |
 | [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Regulación de la profesión |
 | [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas vigentes sobre ejercicio profesional |
-| [Contraloría General de la República](https://www.contraloria.cl) | Probidad en la función pública |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia y acceso a la información |
+| [Defensoría Penal Pública](https://www.dpp.cl) | Deberes y reglas de actuación de la defensa penal; el Código de Ética del Colegio de Abogados se verifica en su portal oficial al desarrollar la clase |
 
 ## 🔗 Dónde encaja
 

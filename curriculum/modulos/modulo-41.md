@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 34 clases (31 de contenido y 3 de cierre) · Clases 0841–0874 · Jurisdicción principal: Chile
 
-[← Módulo 40](modulo-40.md) · [Módulo 42 →](modulo-42.md)
+[← Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 42 →](modulo-42.md)
 
 ## 🎯 Objetivo
 
@@ -26,15 +26,15 @@ Comprender los delitos económicos y los sistemas de prevención y cumplimiento 
 
 ## 📖 De qué trata
 
-Cubre los delitos económicos, la corrupción, el lavado de activos y el compliance: tipos penales, responsabilidad de la empresa, programas de cumplimiento, canales de denuncia y cooperación internacional. Sirve para asesorar a empresas y para investigar delitos complejos.
+Cubre los delitos económicos, la corrupción, el lavado de activos y el compliance: tipos penales, responsabilidad de la empresa, programas de cumplimiento, canales de denuncia y cooperación internacional. Sirve para comprender cómo se previenen y se investigan delitos complejos desde la empresa, sin ofrecer asesoría.
 
-Este módulo estudia los delitos que se cometen desde la empresa y el dinero, y los sistemas con que las organizaciones intentan prevenirlos. Empieza por el concepto de derecho penal económico y su bien jurídico, y por el régimen de delitos económicos en Chile. Recorre luego los delitos por sector: sociedades anónimas y mercado de valores, bancarios, tributarios, ambientales, aduaneros, contra la libre competencia, concursales y contra la propiedad intelectual e industrial.
+Este módulo estudia los delitos que se cometen desde la empresa y el dinero, y los sistemas con que las organizaciones intentan prevenirlos. Empieza por el concepto de derecho penal económico y su bien jurídico, y por el régimen de delitos económicos en Chile. Recorre luego los delitos por sector: sociedades anónimas y mercado de valores, bancarios, tributarios, ambientales (cuyos tipos penales se ven en una clase y su relación con la regulación sectorial en otra), aduaneros, contra la libre competencia, concursales y contra la propiedad intelectual e industrial.
 
 La segunda parte trata de corrupción: pública y privada, cohecho nacional y extranjero, convenciones anticorrupción de las organizaciones internacionales y leyes con efecto extraterritorial. Sigue con el lavado de activos y el financiamiento del terrorismo, y con el rol de la Unidad de Análisis Financiero y de los reportes de operaciones, además de los datos bancarios en la investigación.
 
 La tercera parte es el corazón del compliance: responsabilidad penal de la persona jurídica, modelo de prevención, posiciones de garante, programas de cumplimiento, canal de denuncias, protección de denunciantes, investigación interna, comités y auditoría jurídica. Se explica cómo se diseña, se evalúa y se reporta un programa, siempre con empresas FICTICIAS.
 
-El módulo sirve a quien quiere asesorar a una empresa para que no delinca, o investigar a una que sí lo hizo.
+El módulo no ofrece asesoría: sirve para comprender cómo una organización puede prevenir delitos, cómo se analiza uno ya ocurrido y qué papel juegan la regulación sectorial y la investigación penal.
 
 ![Recorrido de las clases del módulo 41](../../assets/modulos/modulo-41-recorrido.svg)
 
@@ -42,54 +42,122 @@ El módulo sirve a quien quiere asesorar a una empresa para que no delinca, o in
 
 Este es de los módulos más exigentes de penal por sus tres prerrequisitos: Ley penal y teoría del delito, Derecho penal especial y Proceso penal. Se necesita la teoría para entender la responsabilidad de las personas jurídicas, los delitos en particular para reconocer las figuras de cohecho o fraude y el proceso para seguir cómo se investigan.
 
-Se conecta con módulos del bloque laboral y de empresa: Sociedades y gobierno corporativo, Banca y mercado de valores, Derecho tributario y Libre competencia, porque cada delito económico se apoya en una regulación sectorial. También enlaza con Crimen organizado, pues el lavado de activos es el puente entre ambos mundos, y con el bloque de práctica profesional, donde se aplica el diseño de programas de cumplimiento.
+Se conecta con módulos del bloque laboral, de empresa y finanzas (Sociedades y gobierno corporativo, Banca, mercado de valores y fintech, Derecho tributario) y con Libre competencia y protección del consumidor, del bloque de sectores regulados, porque cada delito económico se apoya en una regulación sectorial. También enlaza con Crimen organizado, pues el lavado de activos es el puente entre ambos mundos, y con el bloque de práctica profesional, donde se trabajan la ética y la gestión del trabajo jurídico.
 
-En la ruta de compliance es el módulo central: reúne la dogmática penal y la gestión práctica de riesgos.
+Lo propio de este módulo es unir dos lenguajes: el del Derecho penal, que pregunta quién responde, y el de la gestión de riesgos, que pregunta qué controles evitan que ocurra.
 
 ## 🧰 Antes de empezar
 
 Es útil conocer qué es una sociedad y qué es un directorio, aunque se explica al paso. No hace falta experiencia en auditoría. Sí conviene tener claro el concepto de tipicidad y de dolo, porque se usan al hablar de responsabilidad de quienes dirigen.
 
-Un hábito recomendado: cada vez que veas un delito económico, pregunta qué regulación sectorial lo explica, quién fiscaliza y qué sanción administrativa podría coexistir con la penal. Verifica en la fuente oficial los alcances de los modelos de prevención y de las leyes extraterritoriales; no se citan números aquí.
+Ante cada delito económico, pregunta qué regulación sectorial lo explica, quién fiscaliza y qué sanción administrativa podría coexistir con la penal. Verifica en la fuente oficial los alcances de los modelos de prevención y de las leyes extraterritoriales; no se citan números aquí.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0841 · Concepto y bien jurídico del derecho penal económico** — Define el derecho penal económico y el bien jurídico que protege.
-- **0842 · Régimen de delitos económicos en Chile** — Presenta el régimen de delitos económicos en Chile. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0843 · Delitos de la ley de sociedades anónimas y mercado de valores** — Estudia los delitos de la ley de sociedades anónimas y del mercado de valores.
-- **0844 · Delitos bancarios y de la intermediación financiera** — Explica los delitos bancarios y de la intermediación financiera.
-- **0845 · Delitos tributarios** — Presenta los delitos tributarios. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0846 · Delitos ambientales: tipos penales y daño al ecosistema** — Estudia los delitos ambientales: sus tipos penales y el daño al ecosistema.
-- **0847 · Delitos aduaneros y contrabando** — Explica los delitos aduaneros y el contrabando. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0848 · Delitos contra la libre competencia** — Presenta los delitos contra la libre competencia. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0849 · Delitos concursales y de insolvencia** — Estudia los delitos concursales y de insolvencia. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0850 · Delitos contra la propiedad intelectual e industrial** — Explica los delitos contra la propiedad intelectual e industrial.
-- **0851 · Delitos ambientales** — Presenta los delitos ambientales y su relación con la regulación sectorial.
-- **0852 · Corrupción pública y privada** — Estudia la corrupción pública y privada. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0853 · Cohecho a funcionario público nacional y extranjero** — Explica el cohecho a funcionario público nacional y extranjero.
-- **0854 · Lavado de activos: tipo penal y etapas** — Presenta el tipo penal del lavado de activos y sus etapas. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0855 · Financiamiento del terrorismo** — Estudia el financiamiento del terrorismo. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0856 · Unidad de Análisis Financiero y reportes de operaciones** — Explica la Unidad de Análisis Financiero y los reportes de operaciones.
-- **0857 · Responsabilidad penal de la persona jurídica y modelo de prevención** — Presenta la responsabilidad penal de la persona jurídica y el modelo de prevención.
-- **0858 · Derecho penal de la empresa: posiciones de garante y delegación de funciones** — Estudia el derecho penal de la empresa, las posiciones de garante y la delegación de funciones.
-- **0859 · Programas de cumplimiento y compliance** — Explica los programas de cumplimiento y el compliance. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0860 · Canal de denuncias y protección del denunciante** — Estudia el canal de denuncias y la protección del denunciante.
-- **0861 · Investigación interna y debida diligencia** — Presenta la investigación interna y la debida diligencia. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0862 · Comités de cumplimiento y de ética: sesiones, actas y seguimiento** — Explica cómo funcionan las sesiones, actas y seguimiento de los comités de cumplimiento y de ética.
-- **0863 · Auditoría jurídica y revisión de cumplimiento** — Presenta la auditoría jurídica y la revisión de cumplimiento.
-- **0864 · Prevención de delitos corporativos y de lavado de activos en la práctica del comité** — Aplica la prevención de delitos corporativos y de lavado de activos en la práctica del comité.
-- **0865 · Estatuto de protección de denunciantes en el sector público y privado: alcances y límites** — Estudia el estatuto de protección de denunciantes en el sector público y privado, con sus alcances y límites.
-- **0866 · Convenciones anticorrupción de Naciones Unidas, la OEA y la OCDE y su implementación en Chile** — Presenta las convenciones anticorrupción de Naciones Unidas, la OEA y la OCDE y su implementación en Chile.
-- **0867 · Programa anticorrupción dentro del modelo de prevención: diseño, evaluación y reportes** — Estudia cómo diseñar, evaluar y reportar un programa anticorrupción dentro del modelo de prevención.
-- **0868 · Riesgos de corrupción en el sistema de justicia y las policías: prevención y controles** — Analiza los riesgos de corrupción en el sistema de justicia y en las policías y los controles.
-- **0869 · Recuperación de activos, decomiso y cooperación en casos de corrupción** — Estudia la recuperación de activos, el decomiso y la cooperación en casos de corrupción.
-- **0870 · Leyes anticorrupción con efecto extraterritorial: Estados Unidos y Reino Unido frente al cohecho de funcionario extranjero** — Compara las leyes anticorrupción con efecto extraterritorial de Estados Unidos y Reino Unido frente al cohecho de funcionarios extranjeros.
-- **0871 · Datos bancarios en la investigación: reserva bancaria, levantamiento judicial y rastreo de fondos** — Explica el uso de datos bancarios en la investigación: reserva bancaria, levantamiento judicial y rastreo de fondos.
-- **0872 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0873 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0874 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0841"></a>
+- **0841 · Concepto y bien jurídico del derecho penal económico** — Explica qué es el derecho penal económico y qué interés colectivo protege, como la confianza en el mercado o el orden económico. Enseña a distinguirlo del derecho penal común, cuyas víctimas suelen ser personas concretas.  
+  <sub>[← 0840](modulo-40.md#clase-0840) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0842 →](#clase-0842)</sub>
+<a id="clase-0842"></a>
+- **0842 · Régimen de delitos económicos en Chile** — Presenta cómo se organiza en Chile la sanción penal de los delitos que afectan la actividad económica, con sus figuras principales y quiénes pueden responder. Sirve para ubicar los delitos siguientes del módulo en un solo mapa; el detalle vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0841](#clase-0841) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0843 →](#clase-0843)</sub>
+<a id="clase-0843"></a>
+- **0843 · Delitos de la ley de sociedades anónimas y mercado de valores** — Explica qué conductas de directores, gerentes y operadores del mercado pueden constituir delito, como el uso de información reservada o la manipulación de precios. Enseña a distinguir la infracción administrativa que sanciona el regulador del delito que persigue la fiscalía.  
+  <sub>[← 0842](#clase-0842) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0844 →](#clase-0844)</sub>
+<a id="clase-0844"></a>
+- **0844 · Delitos bancarios y de la intermediación financiera** — Explica los delitos que pueden cometerse en bancos y otras entidades financieras, como los otorgamientos irregulares de crédito o el uso indebido de depósitos. Enseña por qué la confianza del público en el sistema financiero es lo que se protege.  
+  <sub>[← 0843](#clase-0843) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0845 →](#clase-0845)</sub>
+<a id="clase-0845"></a>
+- **0845 · Delitos tributarios** — Explica las conductas que pueden constituir delito frente al fisco, como entregar declaraciones falsas o usar documentos tributarios falsos, y en qué se distinguen de una simple infracción. Enseña la diferencia entre evadir y eludir y qué papel cumple el servicio de impuestos antes de que un caso llegue a la fiscalía.  
+  <sub>[← 0844](#clase-0844) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0846 →](#clase-0846)</sub>
+<a id="clase-0846"></a>
+- **0846 · Delitos ambientales: tipos penales y daño al ecosistema** — Explica qué conductas contra el medio ambiente la ley sanciona penalmente, como la contaminación grave o la intervención de áreas protegidas, y qué es el daño al ecosistema. Enseña a distinguir el delito del incumplimiento que se sanciona administrativamente.  
+  <sub>[← 0845](#clase-0845) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0847 →](#clase-0847)</sub>
+<a id="clase-0847"></a>
+- **0847 · Delitos aduaneros y contrabando** — Explica cómo el control aduanero se relaciona con el contrabando, el fraude a la aduana y otros delitos de comercio exterior. Enseña con un ejemplo FICTICIO qué cambia si la mercancía es prohibida o si solo se evita pagar derechos.  
+  <sub>[← 0846](#clase-0846) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0848 →](#clase-0848)</sub>
+<a id="clase-0848"></a>
+- **0848 · Delitos contra la libre competencia** — Explica cuándo un acuerdo entre competidores, como fijar precios o repartirse mercados, puede llegar a ser delito además de infracción de libre competencia. Enseña quién puede iniciar el caso y cómo se relacionan el tribunal especializado y el proceso penal.  
+  <sub>[← 0847](#clase-0847) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0849 →](#clase-0849)</sub>
+<a id="clase-0849"></a>
+- **0849 · Delitos concursales y de insolvencia** — Explica las conductas que afectan a los acreedores en una insolvencia, como ocultar bienes o favorecer a unos acreedores sobre otros. Enseña a distinguir el fracaso empresarial de buena fe de un acto que oculta o desvía bienes.  
+  <sub>[← 0848](#clase-0848) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0850 →](#clase-0850)</sub>
+<a id="clase-0850"></a>
+- **0850 · Delitos contra la propiedad intelectual e industrial** — Explica cómo se protege penalmente la creación intelectual, como obras y programas, y los signos distintivos, como marcas, frente a la copia y la falsificación. Enseña a distinguir la infracción que se resuelve en juicio civil de la que puede perseguir la fiscalía.  
+  <sub>[← 0849](#clase-0849) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0851 →](#clase-0851)</sub>
+<a id="clase-0851"></a>
+- **0851 · Delitos ambientales** — Explica cómo la regulación sectorial, como la del agua, el aire o los residuos, define cuándo una conducta es delito y cuándo solo infracción. Enseña a revisar primero qué exige la autorización ambiental antes de calificar un hecho como ilícito penal.  
+  <sub>[← 0850](#clase-0850) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0852 →](#clase-0852)</sub>
+<a id="clase-0852"></a>
+- **0852 · Corrupción pública y privada** — Explica por qué la corrupción puede darse entre agentes del Estado y también entre privados, y qué daño causa en cada caso. Enseña a reconocer los elementos comunes, como el abuso de la posición y la ventaja indebida, antes de ver los delitos concretos.  
+  <sub>[← 0851](#clase-0851) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0853 →](#clase-0853)</sub>
+<a id="clase-0853"></a>
+- **0853 · Cohecho a funcionario público nacional y extranjero** — Explica el cohecho, es decir, ofrecer, dar o aceptar una ventaja indebida para actuar o dejar de actuar en el cargo, y qué cambia si el funcionario es extranjero. Con un ejemplo FICTICIO enseña a distinguir una atención corriente de un pago indebido.  
+  <sub>[← 0852](#clase-0852) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0854 →](#clase-0854)</sub>
+<a id="clase-0854"></a>
+- **0854 · Lavado de activos: tipo penal y etapas** — Explica cómo se describe el lavado de activos y sus etapas de colocación, ocultamiento e integración del dinero ilícito. Enseña a reconocer que se necesita un delito previo y a distinguir el lavado del mero gasto del dinero obtenido.  
+  <sub>[← 0853](#clase-0853) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0855 →](#clase-0855)</sub>
+<a id="clase-0855"></a>
+- **0855 · Financiamiento del terrorismo** — Explica cómo el dinero, incluso legítimo, puede financiar actos terroristas y por qué se sanciona esa ayuda aunque el atentado no ocurra. Enseña cómo se relaciona con el lavado y con los controles de movimientos de fondos.  
+  <sub>[← 0854](#clase-0854) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0856 →](#clase-0856)</sub>
+<a id="clase-0856"></a>
+- **0856 · Unidad de Análisis Financiero y reportes de operaciones** — Presenta la unidad que recibe y analiza los reportes de operaciones sospechosas y quiénes están obligados a reportar. Enseña a distinguir un reporte, que es una señal de alerta, de una acusación contra alguien.  
+  <sub>[← 0855](#clase-0855) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0857 →](#clase-0857)</sub>
+<a id="clase-0857"></a>
+- **0857 · Responsabilidad penal de la persona jurídica y modelo de prevención** — Explica cómo una empresa puede responder penalmente por delitos cometidos por sus trabajadores o directivos y qué es el modelo de prevención que la protege. Enseña qué elementos revisa quien evalúa si el modelo es efectivo.  
+  <sub>[← 0856](#clase-0856) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0858 →](#clase-0858)</sub>
+<a id="clase-0858"></a>
+- **0858 · Derecho penal de la empresa: posiciones de garante y delegación de funciones** — Explica qué obligaciones tiene quien dirige una empresa de vigilar los riesgos y evitar delitos, y cuándo una delegación de funciones traslada o no la responsabilidad. Enseña con un caso FICTICIO cómo se analiza quién debía actuar.  
+  <sub>[← 0857](#clase-0857) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0859 →](#clase-0859)</sub>
+<a id="clase-0859"></a>
+- **0859 · Programas de cumplimiento y compliance** — Explica qué es un programa de cumplimiento, de qué partes se compone y cómo se distingue un programa real de uno meramente formal. Enseña a revisar si los controles se aplican y si hay evidencia de que funcionan.  
+  <sub>[← 0858](#clase-0858) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0860 →](#clase-0860)</sub>
+<a id="clase-0860"></a>
+- **0860 · Canal de denuncias y protección del denunciante** — Explica cómo funciona un canal por el cual trabajadores o terceros reportan irregularidades y qué garantías se les dan frente a represalias. Enseña por qué la confidencialidad y el seguimiento del caso son claves para que el canal se use.  
+  <sub>[← 0859](#clase-0859) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0861 →](#clase-0861)</sub>
+<a id="clase-0861"></a>
+- **0861 · Investigación interna y debida diligencia** — Explica cómo se investiga internamente una denuncia o un hallazgo y qué es la debida diligencia sobre terceros, como proveedores o socios. Enseña a documentar los pasos y a respetar los derechos de las personas investigadas.  
+  <sub>[← 0860](#clase-0860) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0862 →](#clase-0862)</sub>
+<a id="clase-0862"></a>
+- **0862 · Comités de cumplimiento y de ética: sesiones, actas y seguimiento** — Explica cómo se reúnen y funcionan los comités que supervisan el cumplimiento y la ética, qué se deja registrado en las actas y cómo se da seguimiento a los acuerdos. Enseña a distinguir una sesión que solo cumple una formalidad de una que toma decisiones.  
+  <sub>[← 0861](#clase-0861) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0863 →](#clase-0863)</sub>
+<a id="clase-0863"></a>
+- **0863 · Auditoría jurídica y revisión de cumplimiento** — Explica en qué consiste revisar jurídicamente si una organización cumple sus obligaciones y cómo se presentan los hallazgos. Enseña a distinguir una auditoría de una investigación y a priorizar los riesgos encontrados.  
+  <sub>[← 0862](#clase-0862) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0864 →](#clase-0864)</sub>
+<a id="clase-0864"></a>
+- **0864 · Prevención de delitos corporativos y de lavado de activos en la práctica del comité** — Enseña, con un caso FICTICIO de comité, cómo se detectan señales de riesgo, se decide qué hacer y se deja constancia. Sirve para integrar en un ejercicio práctico lo visto sobre prevención de delitos y lavado de activos.  
+  <sub>[← 0863](#clase-0863) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0865 →](#clase-0865)</sub>
+<a id="clase-0865"></a>
+- **0865 · Estatuto de protección de denunciantes en el sector público y privado: alcances y límites** — Explica quiénes pueden ser protegidos al denunciar irregularidades, en qué sectores y frente a qué represalias. Enseña a reconocer qué protege el estatuto y qué no cubre, que se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0864](#clase-0864) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0866 →](#clase-0866)</sub>
+<a id="clase-0866"></a>
+- **0866 · Convenciones anticorrupción de Naciones Unidas, la OEA y la OCDE y su implementación en Chile** — Presenta los principales tratados anticorrupción de las organizaciones internacionales y qué compromisos asumen los Estados. Enseña a distinguir lo que el tratado exige de lo que el país ya cumplió, que se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0865](#clase-0865) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0867 →](#clase-0867)</sub>
+<a id="clase-0867"></a>
+- **0867 · Programa anticorrupción dentro del modelo de prevención: diseño, evaluación y reportes** — Enseña cómo se integra el combate a la corrupción en el modelo de prevención de una organización, cómo se evalúa su funcionamiento y qué informes se entregan a la dirección. Sirve para practicar el diseño de un programa con indicadores simples.  
+  <sub>[← 0866](#clase-0866) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0868 →](#clase-0868)</sub>
+<a id="clase-0868"></a>
+- **0868 · Riesgos de corrupción en el sistema de justicia y las policías: prevención y controles** — Examina las situaciones en que los jueces, fiscales o policías pueden quedar expuestos a corrupción y qué controles internos y externos existen. Enseña a distinguir un riesgo estructural de un hecho aislado de mala conducta.  
+  <sub>[← 0867](#clase-0867) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0869 →](#clase-0869)</sub>
+<a id="clase-0869"></a>
+- **0869 · Recuperación de activos, decomiso y cooperación en casos de corrupción** — Explica cómo se rastrean y se aseguran bienes obtenidos por corrupción y por qué suele requerirse la cooperación de otros países. Enseña a diferenciar el castigo de las personas de la recuperación del dinero público.  
+  <sub>[← 0868](#clase-0868) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0870 →](#clase-0870)</sub>
+<a id="clase-0870"></a>
+- **0870 · Leyes anticorrupción con efecto extraterritorial: Estados Unidos y Reino Unido frente al cohecho de funcionario extranjero** — Compara cómo ciertas leyes de otros países, como las de Estados Unidos y Reino Unido, alcanzan a empresas por cohecho cometido en el extranjero. Explica por qué una empresa con operaciones internacionales debe conocer varias reglas a la vez.  
+  <sub>[← 0869](#clase-0869) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0871 →](#clase-0871)</sub>
+<a id="clase-0871"></a>
+- **0871 · Datos bancarios en la investigación: reserva bancaria, levantamiento judicial y rastreo de fondos** — Explica qué protege la reserva bancaria, cuándo un juez puede ordenar levantarla y cómo se siguen los fondos en una investigación. Enseña a distinguir la información que se pide al banco de la que solo puede obtenerse con autorización judicial.  
+  <sub>[← 0870](#clase-0870) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0872 →](#clase-0872)</sub>
+<a id="clase-0872"></a>
+- **0872 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0871](#clase-0871) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0873 →](#clase-0873)</sub>
+<a id="clase-0873"></a>
+- **0873 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0872](#clase-0872) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0874 →](#clase-0874)</sub>
+<a id="clase-0874"></a>
+- **0874 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0873](#clase-0873) · [⬆ Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [0875 →](modulo-42.md#clase-0875)</sub>
 
 ## 💡 Conceptos clave
 
@@ -119,7 +187,7 @@ Un canal sirve solo si es confiable: acceso fácil, reserva, investigación impa
 |---|---|
 | Creer que tener un manual de compliance basta para eximir a la empresa. | Debe estar implementado, supervisado y adaptado a los riesgos reales. |
 | Suponer que el compliance es solo para empresas grandes. | El alcance y la forma varían, pero toda organización tiene riesgos. |
-| Confundir cohecho con soborno entre privados. | Son figuras distintas según el sujeto y el bien protegido. |
+| Tratar corrupción pública y corrupción privada como si fueran lo mismo | Se estudian por separado, con sujetos y bienes protegidos distintos; las figuras exactas se verifican en la fuente oficial al desarrollar la clase. |
 | Pensar que reportar una operación sospechosa es acusar a alguien. | Es un aviso para análisis; no implica un juicio de culpabilidad. |
 | Usar una investigación interna sin garantías mínimas. | Debe resguardar derechos de las personas investigadas, reserva y trazabilidad. |
 | Dar por vigente una norma extranjera sin revisarla. | Las leyes con efecto extraterritorial se verifican en la fuente oficial del país correspondiente. |
@@ -138,7 +206,7 @@ Un canal sirve solo si es confiable: acceso fácil, reserva, investigación impa
 
 Divide el estudio en cuatro zonas: delitos por sector, corrupción, lavado de activos y compliance. En cada zona crea un cuadro de «riesgo, tipo penal, control preventivo». Al llegar a compliance, diseña un mini-programa para una empresa FICTICIA con política, canal de denuncias, capacitación y revisión.
 
-El laboratorio adversarial sirve para detectar atajos y sesgos, incluida la confianza ciega en un modelo de IA al redactar políticas. Luego realiza la evaluación aplicada y la integración. Verifica en la fuente oficial los textos de los modelos de prevención y de las convenciones.
+En el laboratorio adversarial busca los atajos de una empresa FICTICIA: un manual sin implementar, un canal de denuncias sin reserva, un reporte de operación sospechosa tomado como acusación. Si usas una IA para redactar políticas, revisa que no copie un modelo ajeno a los riesgos de esa empresa. Luego realiza la evaluación aplicada y la integración, y verifica en la fuente oficial los textos del modelo de prevención y de las convenciones anticorrupción.
 
 ## 🏛️ Fuentes del módulo
 
@@ -146,11 +214,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Regulación del mercado de valores y unidad de análisis de supervisión financiera. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Leyes sobre delitos económicos, lavado de activos y responsabilidad de la persona jurídica, con texto vigente y fecha de consulta. |
+| [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Supervisión del mercado de valores y de entidades financieras, relevante para delitos de sociedades anónimas y bancarios. |
+| [Unidad de Análisis Financiero](https://www.uaf.cl) | Servicio distinto de la CMF que recibe y analiza reportes de operaciones sospechosas de lavado de activos y financiamiento del terrorismo. |
 | [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Libre competencia y colusión. |
 | [Contraloría General de la República](https://www.contraloria.cl) | Probidad y control del gasto público. |
-| [Servicio de Impuestos Internos](https://www.sii.cl) | Delitos y obligaciones tributarias. |
 | [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Persecución de delitos económicos y de corrupción. |
 
 ## 🔗 Dónde encaja

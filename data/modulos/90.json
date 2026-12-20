@@ -35,7 +35,7 @@
   },
   {
    "error": "Pensar que una concesión da propiedad del mar.",
-   "correccion": "Es un título de uso temporal con obligaciones."
+   "correccion": "Es un título de uso, no de propiedad, sujeto a obligaciones y a caducidad; su plazo y condiciones se verifican en la fuente oficial al desarrollar la clase."
   },
   {
    "error": "Ignorar los derechos de comunidades en el borde costero.",
@@ -83,7 +83,7 @@
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Texto vigente de normas pesqueras y forestales",
+   "descripcion": "Texto vigente de normas pesqueras y forestales; la autoridad forestal y sus fuentes se verifican en su portal oficial al desarrollar las clases forestales",
    "url": "https://www.bcn.cl"
   }
  ]

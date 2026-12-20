@@ -1,6 +1,6 @@
 {
- "de_que_trata": "Este módulo reúne dos ideas que parecen distintas y en la práctica van juntas: los contratos con que funciona una empresa y las operaciones con que una empresa se compra, se vende o se une con otra. Parte de la teoría del contrato mercantil y de los contratos más comunes: compraventa y suministro, mandato y comisión, agencia, distribución y franquicia, transporte y logística, leasing, cuentas en participación y joint ventures, y las garantías mercantiles.\n\nLa segunda parte estudia la resolución de conflictos contractuales: cláusulas escalonadas, mediación, arbitraje comercial y dispute boards. Y la tercera lleva al mundo de las adquisiciones: etapas de una operación, cartas de intención y confidencialidad, debida diligencia, compraventa de acciones o de activos, declaraciones, garantías e indemnizaciones, ofertas públicas y cierre.\n\nUna parte importante es práctica: negociar un contrato, preparar borradores, identificar cláusulas críticas, hacer una matriz de riesgos, llevar una reunión de M&A y conducir procesos de licitación o de contratación nacional e internacional. Se usan operaciones FICTICIAS entre empresas inventadas.\n\nQuien estudia el módulo aprende a leer un contrato con ojo de riesgo y a acompañar una operación desde la primera conversación hasta el cierre.",
- "por_que_aqui": "El módulo requiere Obligaciones y Sociedades y gobierno corporativo. Lo primero para entender incumplimiento, cláusula penal o garantías; lo segundo para saber quién es la parte que contrata y quién decide por ella. Por eso se estudia después de ambos y como segunda estación del recorrido empresarial.\n\nSe vincula con Startups, venture capital y emprendimiento, que usa contratos de inversión y pactos; con Insolvencia, reorganización y cobranza, donde se ve el efecto del incumplimiento; con Libre competencia y protección del consumidor, porque ciertas cláusulas y operaciones tienen límites; y con Comercio internacional, inversión y arbitraje internacional, que amplía el panorama. También enlaza con Medios alternativos: negociación, mediación y arbitraje.\n\nEn la ruta de abogacía empresarial es el módulo más práctico: reúne contratos, riesgo y negociación.",
+ "de_que_trata": "Este módulo reúne dos ideas que parecen distintas y en la práctica van juntas: los contratos con que funciona una empresa y las operaciones con que una empresa se compra, se vende o se une con otra. Parte de la teoría del contrato mercantil y de los contratos más comunes: compraventa y suministro, mandato y comisión, agencia, distribución y franquicia, transporte y logística, leasing, cuentas en participación y joint ventures, y las garantías mercantiles.\n\nLa segunda parte estudia la resolución de conflictos contractuales: cláusulas escalonadas, mediación, arbitraje comercial y dispute boards. Y la tercera lleva al mundo de las adquisiciones: etapas de una operación, cartas de intención y confidencialidad, debida diligencia, compraventa de acciones o de activos, declaraciones, garantías e indemnizaciones, ofertas públicas y cierre.\n\nUna parte importante es práctica: negociar un contrato, preparar borradores, identificar cláusulas críticas, hacer una matriz de riesgos, llevar una reunión de M&A y conducir procesos de licitación o de contratación nacional e internacional. Se usan operaciones FICTICIAS entre empresas inventadas.\n\nQuien estudia el módulo aprende a analizar un contrato identificando sus riesgos y a comprender cómo avanza una operación desde la primera conversación hasta el cierre.",
+ "por_que_aqui": "El módulo requiere Obligaciones y Sociedades y gobierno corporativo. Lo primero para entender incumplimiento, cláusula penal o garantías; lo segundo para saber quién es la parte que contrata y quién decide por ella. Por eso se estudia después de ambos y como segunda estación del recorrido empresarial.\n\nSe vincula con Startups, venture capital y emprendimiento, que usa contratos de inversión y pactos; con Insolvencia, reorganización y cobranza, donde se ve el efecto del incumplimiento; con Libre competencia y protección del consumidor, porque ciertas cláusulas y operaciones tienen límites; y con Comercio internacional, inversión y arbitraje internacional, que amplía el panorama. También enlaza con Medios alternativos: negociación, mediación y arbitraje.\n\nEs el módulo más práctico del bloque: reúne contratos, riesgo y negociación en un solo recorrido.",
  "antes_de_empezar": "Se necesita comprender qué es una obligación y cómo se incumple. No se requiere experiencia en finanzas. Es útil leer un contrato FICTICIO completo antes de empezar para familiarizarte con su estructura: partes, objeto, precio, plazo, garantías, término y solución de controversias.\n\nHábito recomendado: ante cualquier cláusula pregunta qué riesgo reparte, a quién favorece y qué pasa si falla. Las normas aplicables y los requisitos de operaciones reguladas, como las ofertas públicas, se verifican en la fuente oficial. Se enseña a negociar con ética y sin engaños.",
  "conceptos_clave": [
   {
@@ -13,7 +13,7 @@
   },
   {
    "titulo": "Debida diligencia",
-   "texto": "Es la revisión que hace el comprador para conocer lo que adquiere: contratos, deudas, litigios, permisos. Se parece a la inspección de una casa antes de comprarla; los hallazgos pueden bajar el precio o llevar a no comprar."
+   "texto": "Es la revisión que hace el comprador para conocer lo que adquiere: contratos, deudas, litigios, permisos. Se parece a llevar un auto usado a un mecánico de confianza antes de pagarlo: no basta la pintura, se piden papeles, historial y se mira el motor. Los hallazgos pueden bajar el precio o llevar a no comprar."
   },
   {
    "titulo": "Declaraciones, garantías e indemnizaciones",
@@ -30,8 +30,8 @@
    "correccion": "Define qué información se protege, por cuánto tiempo y qué ocurre si se filtra."
   },
   {
-   "error": "Pensar que la carta de intención siempre es vinculante o siempre no lo es.",
-   "correccion": "Depende de su redacción; se aclara qué partes obligan."
+   "error": "Creer que la carta de intención siempre obliga, o que nunca obliga.",
+   "correccion": "Depende de cómo esté redactada: ciertas cláusulas, como confidencialidad o exclusividad, pueden obligar y otras solo expresan intención. Se revisa cláusula por cláusula."
   },
   {
    "error": "Confundir compraventa de acciones con compraventa de activos.",
@@ -59,11 +59,11 @@
   "Podrás elegir una cláusula de solución de controversias adecuada.",
   "Podrás preparar una matriz de riesgos de un contrato y una agenda de reunión de negociación."
  ],
- "como_estudiar": "Estudia primero los contratos, luego la resolución de conflictos y por último las operaciones. Para cada contrato, haz una ficha con partes, obligaciones centrales, riesgos y garantías. Para cada operación, dibuja la línea de tiempo desde la carta de intención hasta el cierre.\n\nEn el laboratorio adversarial busca errores de redacción y sesgos al delegar el borrador a una IA, que nunca es fuente. Practica con la evaluación aplicada una negociación FICTICIA con dos equipos y cierra con la integración. Verifica en la fuente oficial lo relativo a operaciones reguladas.",
+ "como_estudiar": "Estudia primero los contratos, luego la resolución de conflictos y por último las operaciones. Para cada contrato, haz una ficha con partes, obligaciones centrales, riesgos y garantías. Para cada operación, dibuja la línea de tiempo desde la carta de intención hasta el cierre.\n\nEn el laboratorio adversarial recibirás borradores con cláusulas desequilibradas o contradictorias, como un precio sin mecanismo de ajuste, una garantía sin plazo o un arbitraje sin sede, y deberás encontrarlas y proponer una redacción mejor. Delegar el borrador a una IA es riesgoso: nunca es fuente y puede mezclar reglas de otro país. Practica con la evaluación aplicada una negociación FICTICIA con dos equipos y cierra con la integración. Verifica en la fuente oficial lo relativo a operaciones reguladas.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente y fecha de publicación de las normas mercantiles y societarias aplicables a contratos y operaciones, para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "descripcion": "Sentencias sobre incumplimiento contractual y alcance de cláusulas, para ubicar tribunal, rol y fecha de las decisiones que se comentan.",
    "url": "https://www.pjud.cl"
   }
  ]

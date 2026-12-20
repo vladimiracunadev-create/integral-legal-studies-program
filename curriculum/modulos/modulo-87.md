@@ -18,7 +18,7 @@
 
 **Bloque I · Materias especiales y transversales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1872–1888 · Jurisdicción principal: Chile
 
-[← Módulo 86](modulo-86.md) · [Módulo 88 →](modulo-88.md)
+[← Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 88 →](modulo-88.md)
 
 ## 🎯 Objetivo
 
@@ -26,13 +26,13 @@
 
 ## 📖 De qué trata
 
-Este módulo explica la seguridad social: cómo se protege a las personas ante la vejez, la invalidez, la muerte, la enfermedad, el desempleo y los accidentes del trabajo. Recorre los principios, la historia, el sistema de capitalización individual, los distintos tipos de pensión, la salud previsional, los seguros y los reclamos. Sirve para orientar a quien necesita un beneficio y entender cómo se financia.
+Este módulo explica la seguridad social: cómo se protege a las personas ante la vejez, la invalidez, la muerte, la enfermedad, el desempleo y los accidentes del trabajo. Recorre los principios, la historia, el sistema de capitalización individual, los distintos tipos de pensión, la salud previsional, los seguros y los reclamos. Sirve para comprender qué beneficio puede corresponder y cómo se financia.
 
 Este módulo explica cómo una sociedad protege a las personas frente a la vejez, la enfermedad, la invalidez, la muerte y la cesantía. Parte por los principios y fuentes de la seguridad social y por la evolución histórica de la previsión en Chile, para entender por qué el sistema es como es. Luego presenta el sistema de capitalización individual, las administradoras de fondos y la Superintendencia de Pensiones y los órganos de fiscalización.
 
 Se estudian las prestaciones una por una: pensión de vejez con sus requisitos y modalidades, pensión de invalidez y evaluación de la capacidad de trabajo, pensiones de sobrevivencia y beneficiarios, y el pilar solidario con la pensión garantizada universal. A ellas se suman la salud previsional (Fonasa, isapres y garantías explícitas), el seguro de cesantía y su fondo solidario, y el régimen de accidentes del trabajo y enfermedades profesionales.
 
-El módulo cierra con las vías de reclamación y litigación ante tribunales, las cajas de compensación y el crédito social, y las asignaciones y subsidios familiares. Se explican las reglas con ejemplos FICTICIOS y se remite a la fuente oficial para montos, porcentajes y requisitos, que cambian con las reformas. Quien lo termina puede orientar a una persona sobre qué beneficio le corresponde y ante quién reclamar.
+El módulo cierra con las vías de reclamación y litigación ante tribunales, las cajas de compensación y el crédito social, y las asignaciones y subsidios familiares. Se explican las reglas con ejemplos FICTICIOS y se remite a la fuente oficial para montos, porcentajes y requisitos, que cambian con las reformas. Quien lo termina puede comprender qué beneficio podría corresponder en un caso FICTICIO y ante qué organismo se reclama.
 
 ![Recorrido de las clases del módulo 87](../../assets/modulos/modulo-87-recorrido.svg)
 
@@ -56,29 +56,63 @@ No se citan números de leyes, porcentajes ni plazos de memoria. La IA nunca es 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1872 · Principios y fuentes del derecho de la seguridad social** — Explica qué protege la seguridad social y bajo qué principios funciona. Sirve para entender por qué se regula de manera especial.
-- **1873 · Evolución histórica de la previsión en Chile** — Recorre las etapas de la previsión en Chile y los cambios más importantes. Se apoya en fuentes oficiales para las fechas y reformas.
-- **1874 · Sistema de capitalización individual y administradoras de fondos** — Presenta cómo se ahorra para la vejez en cuentas individuales y qué hacen las administradoras. Sirve para entender de dónde sale una pensión.
-- **1875 · Superintendencia de Pensiones y órganos de fiscalización** — Explica qué órgano controla a las administradoras y cómo se organiza la fiscalización. Sirve para saber a quién reclamar.
-- **1876 · Pensión de vejez: requisitos, modalidades y retiro programado** — Describe los requisitos y las formas de recibir una pensión de vejez. Los valores y las condiciones vigentes se verifican en la fuente oficial.
-- **1877 · Pensión de invalidez y evaluación de la capacidad de trabajo** — Explica cómo se determina la invalidez y qué comisiones la evalúan. Sirve para orientar el reclamo de una persona con una condición de salud.
-- **1878 · Pensiones de sobrevivencia y beneficiarios** — Presenta quiénes pueden recibir una pensión tras el fallecimiento de una persona y en qué orden. Se usan ejemplos FICTICIOS.
-- **1879 · Pilar solidario y pensión garantizada universal** — Explica los aportes del Estado para quienes no lograron ahorrar lo suficiente y cómo se accede. Los montos y requisitos se verifican en la fuente oficial.
-- **1880 · Salud previsional: Fonasa, isapres y garantías explícitas** — Compara el sistema público y el privado de salud y las garantías de atención. Sirve para entender los derechos de los afiliados.
-- **1881 · Seguro de cesantía y fondo solidario** — Presenta cómo protege este seguro ante el desempleo y cómo se accede a sus prestaciones. Los requisitos se verifican en la fuente oficial.
-- **1882 · Régimen previsional de accidentes del trabajo y enfermedades profesionales** — Explica cómo se cubren los accidentes laborales y las enfermedades profesionales y qué prestaciones existen. Sirve para orientar a trabajadores y empleadores.
-- **1883 · Reclamaciones previsionales y litigación ante tribunales** — Enseña ante qué órgano se reclama una decisión previsional y cómo se prepara la causa. Los plazos se verifican en la fuente oficial.
-- **1884 · Cajas de compensación y crédito social: régimen y fiscalización** — Describe qué son estas instituciones, qué servicios ofrecen y cómo se fiscalizan. Sirve para entender beneficios y créditos ligados al trabajo.
-- **1885 · Asignación familiar y subsidio familiar: beneficiarios, requisitos, pago y reclamación** — Explica qué son estas ayudas, quiénes pueden recibirlas y cómo se reclaman. Los requisitos vigentes se verifican en la fuente oficial.
-- **1886 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1887 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1888 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1872"></a>
+- **1872 · Principios y fuentes del derecho de la seguridad social** — Explica qué protege la seguridad social y bajo qué principios funciona. Sirve para entender por qué se regula de manera especial.  
+  <sub>[← 1871](modulo-86.md#clase-1871) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1873 →](#clase-1873)</sub>
+<a id="clase-1873"></a>
+- **1873 · Evolución histórica de la previsión en Chile** — Recorre las etapas de la previsión en Chile y los cambios más importantes. Se apoya en fuentes oficiales para las fechas y reformas.  
+  <sub>[← 1872](#clase-1872) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1874 →](#clase-1874)</sub>
+<a id="clase-1874"></a>
+- **1874 · Sistema de capitalización individual y administradoras de fondos** — Presenta cómo se ahorra para la vejez en cuentas individuales y qué hacen las administradoras. Sirve para entender de dónde sale una pensión.  
+  <sub>[← 1873](#clase-1873) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1875 →](#clase-1875)</sub>
+<a id="clase-1875"></a>
+- **1875 · Superintendencia de Pensiones y órganos de fiscalización** — Explica qué órgano controla a las administradoras y cómo se organiza la fiscalización. Sirve para saber a quién reclamar.  
+  <sub>[← 1874](#clase-1874) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1876 →](#clase-1876)</sub>
+<a id="clase-1876"></a>
+- **1876 · Pensión de vejez: requisitos, modalidades y retiro programado** — Describe los requisitos y las formas de recibir una pensión de vejez. Los valores y las condiciones vigentes se verifican en la fuente oficial.  
+  <sub>[← 1875](#clase-1875) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1877 →](#clase-1877)</sub>
+<a id="clase-1877"></a>
+- **1877 · Pensión de invalidez y evaluación de la capacidad de trabajo** — Explica cómo se determina la invalidez y qué comisiones la evalúan. Sirve para analizar el reclamo de una persona con una condición de salud, en casos FICTICIOS.  
+  <sub>[← 1876](#clase-1876) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1878 →](#clase-1878)</sub>
+<a id="clase-1878"></a>
+- **1878 · Pensiones de sobrevivencia y beneficiarios** — Presenta quiénes pueden recibir una pensión tras el fallecimiento de una persona y en qué orden. Se usan ejemplos FICTICIOS.  
+  <sub>[← 1877](#clase-1877) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1879 →](#clase-1879)</sub>
+<a id="clase-1879"></a>
+- **1879 · Pilar solidario y pensión garantizada universal** — Explica los aportes del Estado para quienes no lograron ahorrar lo suficiente y cómo se accede. Los montos y requisitos se verifican en la fuente oficial.  
+  <sub>[← 1878](#clase-1878) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1880 →](#clase-1880)</sub>
+<a id="clase-1880"></a>
+- **1880 · Salud previsional: Fonasa, isapres y garantías explícitas** — Compara el sistema público y el privado de salud y las garantías de atención. Sirve para entender los derechos de los afiliados.  
+  <sub>[← 1879](#clase-1879) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1881 →](#clase-1881)</sub>
+<a id="clase-1881"></a>
+- **1881 · Seguro de cesantía y fondo solidario** — Presenta cómo protege este seguro ante el desempleo y cómo se accede a sus prestaciones. Los requisitos se verifican en la fuente oficial.  
+  <sub>[← 1880](#clase-1880) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1882 →](#clase-1882)</sub>
+<a id="clase-1882"></a>
+- **1882 · Régimen previsional de accidentes del trabajo y enfermedades profesionales** — Explica cómo se cubren los accidentes laborales y las enfermedades profesionales y qué prestaciones existen. Sirve para comprender los derechos y deberes de trabajadores y empleadores.  
+  <sub>[← 1881](#clase-1881) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1883 →](#clase-1883)</sub>
+<a id="clase-1883"></a>
+- **1883 · Reclamaciones previsionales y litigación ante tribunales** — Enseña ante qué órgano se reclama una decisión previsional y cómo se prepara la causa. Los plazos se verifican en la fuente oficial.  
+  <sub>[← 1882](#clase-1882) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1884 →](#clase-1884)</sub>
+<a id="clase-1884"></a>
+- **1884 · Cajas de compensación y crédito social: régimen y fiscalización** — Describe qué son estas instituciones, qué servicios ofrecen y cómo se fiscalizan. Sirve para entender beneficios y créditos ligados al trabajo.  
+  <sub>[← 1883](#clase-1883) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1885 →](#clase-1885)</sub>
+<a id="clase-1885"></a>
+- **1885 · Asignación familiar y subsidio familiar: beneficiarios, requisitos, pago y reclamación** — Explica qué son estas ayudas, quiénes pueden recibirlas y cómo se reclaman. Los requisitos vigentes se verifican en la fuente oficial.  
+  <sub>[← 1884](#clase-1884) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1886 →](#clase-1886)</sub>
+<a id="clase-1886"></a>
+- **1886 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1885](#clase-1885) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1887 →](#clase-1887)</sub>
+<a id="clase-1887"></a>
+- **1887 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1886](#clase-1886) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1888 →](#clase-1888)</sub>
+<a id="clase-1888"></a>
+- **1888 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1887](#clase-1887) · [⬆ Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [1889 →](modulo-88.md#clase-1889)</sub>
 
 ## 💡 Conceptos clave
 
 ### Capitalización individual
 
-Cada persona ahorra en su cuenta y su pensión depende de lo acumulado y de su rentabilidad. Es como una alcancía personal, a diferencia de un fondo común.
+Cada persona ahorra en su cuenta y su pensión depende de lo acumulado y de su rentabilidad. Es como una alcancía personal, a diferencia de un fondo común. El sistema ha tenido reformas: el modelo vigente, con sus componentes solidarios o de seguro, se verifica en la fuente oficial.
 
 ### Pilar solidario
 
@@ -115,13 +149,13 @@ Es una protección económica temporal por pérdida del empleo, con una cuenta i
 - identificarás el papel del pilar solidario
 - explicarás cómo funcionan la salud previsional y el seguro de cesantía
 - reconocerás el régimen de accidentes del trabajo y enfermedades profesionales
-- guiarás un reclamo previsional ante los organismos competentes
+- analizarás un reclamo previsional ante los organismos competentes
 
 ## 📚 Cómo estudiar el módulo
 
 Sigue el ciclo de vida de una persona FICTICIA: empieza a trabajar, cotiza, se enferma, pierde su empleo, se accidenta, se jubila, fallece. En cada etapa identifica qué prestación se activa y qué organismo la administra. Eso entrega un panorama ordenado.
 
-Luego estudia las instituciones y las reclamaciones. En el laboratorio adversarial detecta errores de una IA sobre requisitos y montos y verifícalos en la fuente. La evaluación aplicada pide orientar a una persona con trayectoria laboral discontinua. Cierra con la lista de datos que debes revisar por vigencia.
+Luego estudia las instituciones y las reclamaciones. En el laboratorio adversarial detecta errores de una IA sobre requisitos y montos y verifícalos en la fuente. La evaluación aplicada pide analizar el caso FICTICIO de una persona con trayectoria laboral discontinua. Cierra con la lista de datos que debes revisar por vigencia.
 
 ## 🏛️ Fuentes del módulo
 

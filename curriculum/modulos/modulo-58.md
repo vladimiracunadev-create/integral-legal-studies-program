@@ -18,7 +18,7 @@
 
 **Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1208–1227 · Jurisdicción principal: Chile
 
-[← Módulo 57](modulo-57.md) · [Módulo 59 →](modulo-59.md)
+[← Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 59 →](modulo-59.md)
 
 ## 🎯 Objetivo
 
@@ -44,44 +44,84 @@ Este módulo requiere Derecho administrativo general, Derecho administrativo san
 
 Es complemento de Urbanismo, construcción e inmobiliario, que regula el territorio; de Pesca, acuicultura, recursos forestales y del mar, que trata otros recursos; y de Pueblos indígenas y derecho, porque muchos proyectos afectan tierras y aguas indígenas. También se conecta con Derecho tributario por regalías y patentes, y con Libre competencia por el mercado eléctrico.
 
-En la ruta de infraestructura y recursos naturales, es el módulo que une propiedad, concesión y regulación.
+Su aporte propio es una pregunta que se repite en cada recurso: quién es dueño, quién otorga el derecho y bajo qué condiciones se pierde.
 
 ## 🧰 Antes de empezar
 
-Hay que tener claro qué es un bien de dominio público y qué es una concesión. No se necesitan conocimientos de hidrología, geología ni ingeniería eléctrica. Se explican los términos con analogías, como pensar en un derecho de agua como una cuota sobre un río compartido.
+Hay que tener claro qué es un bien de dominio público y qué es una concesión. No se necesitan conocimientos de hidrología, geología ni ingeniería eléctrica. Los términos se explican con ejemplos FICTICIOS, como un vecino que tiene derecho a sacar una cantidad de agua de un canal compartido.
 
-Hábito útil: ante cada recurso, responde quién es el dueño, quién otorga derechos, cómo se pierden y quién fiscaliza. El régimen de aguas y de minería ha tenido reformas, por lo que cada regla concreta se verifica en la norma vigente. Los casos son FICTICIOS.
+Un hábito que rinde: ante cada recurso, responde quién es el dueño, quién otorga derechos, cómo se pierden y quién fiscaliza. El régimen de aguas y de minería ha tenido reformas, por lo que cada regla concreta se verifica en la norma vigente. Los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1208 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales** — Explica qué son los bienes nacionales de uso público y cómo se entiende el dominio del Estado sobre los recursos naturales.
-- **1209 · Código de Aguas: dominio público y derechos de aprovechamiento** — Estudia el Código de Aguas, el dominio público del agua y los derechos de aprovechamiento.
-- **1210 · Constitución, tramitación y regularización de derechos de aguas** — Enseña cómo se constituyen, se tramitan y se regularizan los derechos de aguas, y los errores comunes en los títulos.
-- **1211 · Organizaciones de usuarios y Dirección General de Aguas** — Presenta las organizaciones de usuarios y el rol de la Dirección General de Aguas en la gestión del recurso.
-- **1212 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso** — Analiza conflictos por extracción, caudales ecológicos y prioridades de uso, con casos FICTICIO.
-- **1213 · Servicios sanitarios: agua potable y alcantarillado regulados** — Explica cómo se regulan los servicios sanitarios de agua potable y alcantarillado y los derechos de las personas usuarias.
-- **1214 · Concesión minera: constitución de la pertenencia y amparo** — Estudia la concesión minera, cómo se constituye la pertenencia y qué significa mantenerla amparada.
-- **1215 · Código de Minería y dominio minero** — Presenta el Código de Minería y el dominio minero, y la diferencia entre la propiedad del suelo y la de la mina.
-- **1216 · Exploración y explotación minera y contratos mineros** — Explica las etapas de exploración y explotación minera y los contratos más habituales de la actividad.
-- **1217 · Pequeña minería y seguridad minera** — Revisa la pequeña minería y las reglas de seguridad minera, con el rol de las autoridades fiscalizadoras.
-- **1218 · Cierre de faenas mineras y pasivos ambientales** — Estudia el cierre de faenas mineras y cómo se tratan los pasivos ambientales, verificando las normas vigentes.
-- **1219 · Litio y minerales estratégicos en la discusión regulatoria** — Presenta de forma neutral la discusión regulatoria sobre litio y minerales estratégicos y las distintas posiciones.
-- **1220 · Régimen eléctrico: generación, transmisión y distribución** — Describe el régimen eléctrico en sus tres etapas: generación, transmisión y distribución.
-- **1221 · Hidrocarburos: exploración, combustibles y distribución** — Explica la exploración, los combustibles y la distribución de hidrocarburos y sus autoridades.
-- **1222 · Coordinador Eléctrico Nacional y Comisión Nacional de Energía** — Presenta el Coordinador Eléctrico Nacional y la Comisión Nacional de Energía, qué hacen y cómo se relacionan.
-- **1223 · Energías renovables, servidumbres eléctricas y contratos de suministro** — Estudia las energías renovables, las servidumbres eléctricas y los contratos de suministro.
-- **1224 · Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes** — Explica el régimen jurídico de la energía nuclear, la seguridad radiológica y las autoridades competentes, verificando cada dato en la fuente oficial.
-- **1225 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1226 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1227 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1208"></a>
+- **1208 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales** — Enseña qué son los bienes nacionales de uso público y qué significa que el Estado tenga dominio sobre ciertos recursos, como el agua o los minerales. Es la base para entender por qué los particulares reciben derechos de uso o de explotación y no la propiedad del recurso.  
+  <sub>[← 1207](modulo-57.md#clase-1207) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1209 →](#clase-1209)</sub>
+<a id="clase-1209"></a>
+- **1209 · Código de Aguas: dominio público y derechos de aprovechamiento** — Explica que el agua es un bien nacional de uso público y qué es el derecho de aprovechamiento: un derecho para usarla, que se estudia como derecho real. Su alcance, su duración y su término se verifican en el Código vigente.  
+  <sub>[← 1208](#clase-1208) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1210 →](#clase-1210)</sub>
+<a id="clase-1210"></a>
+- **1210 · Constitución, tramitación y regularización de derechos de aguas** — Sigue el camino de un derecho de aguas, desde su solicitud hasta su registro, y cómo se regulariza un uso antiguo que no tiene título. Enseña a revisar un título y a detectar sus fallas más comunes.  
+  <sub>[← 1209](#clase-1209) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1211 →](#clase-1211)</sub>
+<a id="clase-1211"></a>
+- **1211 · Organizaciones de usuarios y Dirección General de Aguas** — Presenta las comunidades y juntas de usuarios que reparten el agua y el organismo estatal que administra el recurso y lleva su información. Sirve para saber ante quién se pide un derecho y ante quién se reclama un reparto.  
+  <sub>[← 1210](#clase-1210) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1212 →](#clase-1212)</sub>
+<a id="clase-1212"></a>
+- **1212 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso** — Analiza conflictos entre quien extrae agua, quien necesita que el río conserve un caudal mínimo y quien tiene un uso prioritario, como el consumo humano. Se trabaja con un caso FICTICIO de un valle con poca agua.  
+  <sub>[← 1211](#clase-1211) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1213 →](#clase-1213)</sub>
+<a id="clase-1213"></a>
+- **1213 · Servicios sanitarios: agua potable y alcantarillado regulados** — Explica cómo se regulan el agua potable y el alcantarillado como servicios públicos: quién los presta, qué derechos tiene la persona usuaria y ante quién reclama. Se distingue de los derechos de aprovechamiento del agua.  
+  <sub>[← 1212](#clase-1212) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1214 →](#clase-1214)</sub>
+<a id="clase-1214"></a>
+- **1214 · Concesión minera: constitución de la pertenencia y amparo** — Enseña cómo se obtiene una concesión minera, qué significa que la pertenencia quede constituida y qué debe hacer su titular para mantenerla amparada. Sirve para entender por qué una concesión se puede perder.  
+  <sub>[← 1213](#clase-1213) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1215 →](#clase-1215)</sub>
+<a id="clase-1215"></a>
+- **1215 · Código de Minería y dominio minero** — Presenta el código del sector y la idea de dominio minero: el Estado conserva el dominio de los minerales y el particular obtiene el derecho a explorarlos y explotarlos. Aclara la diferencia entre ser dueño del suelo y tener una concesión.  
+  <sub>[← 1214](#clase-1214) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1216 →](#clase-1216)</sub>
+<a id="clase-1216"></a>
+- **1216 · Exploración y explotación minera y contratos mineros** — Recorre las etapas de una operación minera, de la búsqueda de yacimientos a la extracción, y los contratos habituales entre quien tiene la concesión y quien la trabaja. Enseña qué suelen pactar las partes en cada etapa.  
+  <sub>[← 1215](#clase-1215) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1217 →](#clase-1217)</sub>
+<a id="clase-1217"></a>
+- **1217 · Pequeña minería y seguridad minera** — Explica qué distingue a la pequeña minería de la grande y qué reglas de seguridad protegen a quienes trabajan en faenas, con la autoridad que las fiscaliza. Sirve para ver cómo cambia la carga regulatoria según el tamaño.  
+  <sub>[← 1216](#clase-1216) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1218 →](#clase-1218)</sub>
+<a id="clase-1218"></a>
+- **1218 · Cierre de faenas mineras y pasivos ambientales** — Enseña qué debe hacer una empresa al terminar una faena, cómo se asegura que el cierre se cumpla y quién responde por el daño que queda. Las reglas vigentes se verifican en la fuente oficial.  
+  <sub>[← 1217](#clase-1217) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1219 →](#clase-1219)</sub>
+<a id="clase-1219"></a>
+- **1219 · Litio y minerales estratégicos en la discusión regulatoria** — Presenta, sin tomar partido, las distintas posiciones sobre quién debe explotar el litio y los minerales considerados estratégicos. Enseña a separar lo que está vigente de lo que es solo propuesta política.  
+  <sub>[← 1218](#clase-1218) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1220 →](#clase-1220)</sub>
+<a id="clase-1220"></a>
+- **1220 · Régimen eléctrico: generación, transmisión y distribución** — Describe las tres etapas del sistema eléctrico: producir la energía, transportarla por líneas de alta tensión y llevarla a hogares y empresas. Sirve para saber qué reglas y qué actores corresponden a cada etapa.  
+  <sub>[← 1219](#clase-1219) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1221 →](#clase-1221)</sub>
+<a id="clase-1221"></a>
+- **1221 · Hidrocarburos: exploración, combustibles y distribución** — Explica cómo se busca y se produce petróleo y gas, y cómo se regula la distribución de combustibles hasta el consumidor. Enseña qué autoridades intervienen en cada tramo.  
+  <sub>[← 1220](#clase-1220) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1222 →](#clase-1222)</sub>
+<a id="clase-1222"></a>
+- **1222 · Coordinador Eléctrico Nacional y Comisión Nacional de Energía** — Distingue el organismo que coordina la operación del sistema eléctrico día a día de aquel que define normas y precios del sector. Sirve para saber a quién acudir según el problema.  
+  <sub>[← 1221](#clase-1221) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1223 →](#clase-1223)</sub>
+<a id="clase-1223"></a>
+- **1223 · Energías renovables, servidumbres eléctricas y contratos de suministro** — Estudia cómo se desarrollan proyectos de energía solar, eólica y otras renovables, qué servidumbres necesitan para pasar líneas por terrenos ajenos y cómo se pactan los contratos de suministro.  
+  <sub>[← 1222](#clase-1222) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1224 →](#clase-1224)</sub>
+<a id="clase-1224"></a>
+- **1224 · Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes** — Explica quién autoriza y vigila las instalaciones y los materiales nucleares y radiactivos y qué reglas de seguridad radiológica se aplican. Cada dato se verifica en la fuente oficial.  
+  <sub>[← 1223](#clase-1223) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1225 →](#clase-1225)</sub>
+<a id="clase-1225"></a>
+- **1225 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1224](#clase-1224) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1226 →](#clase-1226)</sub>
+<a id="clase-1226"></a>
+- **1226 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1225](#clase-1225) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1227 →](#clase-1227)</sub>
+<a id="clase-1227"></a>
+- **1227 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1226](#clase-1226) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1228 →](modulo-59.md#clase-1228)</sub>
 
 ## 💡 Conceptos clave
 
 ### Dominio público y derecho de aprovechamiento
 
-El agua es un bien nacional de uso público, pero una persona puede tener un derecho para usarla. Se parece a una licencia sobre un recurso común: no se es dueño del río, sino de un derecho de uso.
+El agua es un bien nacional de uso público, pero una persona puede tener un derecho de aprovechamiento para usarla. Ese derecho se estudia como derecho real, protegido por el ordenamiento: no se es dueño del río, sino titular de un derecho sobre su uso, cuyo alcance, duración y causales de término se verifican en el Código de Aguas vigente.
 
 ### Concesión minera
 
@@ -103,10 +143,10 @@ Son derechos para pasar líneas, cañerías o caminos por terrenos ajenos. Permi
 
 | Error común | Cómo corregirlo |
 |---|---|
-| Creer que tener un derecho de agua es ser dueño del agua. | Se tiene un derecho de uso en las condiciones del título. |
+| Creer que tener un derecho de agua es ser dueño del agua. | Se tiene un derecho de aprovechamiento, de naturaleza real, sobre el uso del agua en las condiciones del título; el agua misma sigue siendo un bien nacional de uso público. |
 | Pensar que una concesión minera es propiedad plena del mineral. | Es un derecho con su régimen propio, y el dominio del Estado persiste. |
 | Suponer que un proyecto energético no pasa por evaluación ambiental. | Puede requerirla según sus características. |
-| Confundir regulación sanitaria con derechos de agua. | Los servicios sanitarios son una concesión de servicio público distinta. |
+| Confundir regulación sanitaria con derechos de agua. | Los servicios sanitarios son un servicio público regulado, distinto de los derechos de aprovechamiento de aguas. |
 | Creer que el litio está regulado como cualquier mineral. | Hay un debate regulatorio y regímenes especiales; se verifica en la fuente. |
 | Olvidar los pasivos al cierre. | La responsabilidad no termina con el cese de la actividad. |
 
@@ -124,7 +164,7 @@ Son derechos para pasar líneas, cañerías o caminos por terrenos ajenos. Permi
 
 Estudia por recurso: agua, minería, energía. Para cada uno, completa una ficha con dominio, título, organismo, obligaciones y causas de término. Con un caso FICTICIO de un proyecto minero con uso de agua y energía, une las fichas y detecta conflictos.
 
-En el laboratorio adversarial busca errores como confundir dominio con derecho de uso o citar reformas sin comprobarlas. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada requisito.
+En el laboratorio adversarial recibirás un caso FICTICIO donde un título de aguas se trata como propiedad del agua y una concesión minera como dueña del mineral: corrige ambas ideas y revisa si alguna reforma cambia el resultado. Luego resuelve la evaluación aplicada y la integración uniendo tus fichas de agua, minería y energía, sin apoyarte en una IA como fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -132,11 +172,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de los códigos de aguas y de minería y de las normas eléctricas, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
 | [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Evaluación de proyectos mineros, energéticos y de uso de agua. |
 | [Superintendencia del Medio Ambiente](https://portal.sma.gob.cl) | Fiscalización ambiental de actividades extractivas. |
 | [Contraloría General de la República](https://www.contraloria.cl) | Control de actos de la autoridad en materia de recursos. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre derechos de agua, concesiones y servidumbres, que se citan con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 

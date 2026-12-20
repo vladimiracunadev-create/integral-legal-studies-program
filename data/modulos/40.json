@@ -1,7 +1,7 @@
 {
  "de_que_trata": "El crimen organizado plantea un problema para el Derecho: los delitos ya no son hechos aislados, sino parte de estructuras que se mueven entre países, ocultan dinero y reclutan personas. Este módulo empieza por el concepto y las características de esas organizaciones, y por la asociación ilícita y su tratamiento penal. Luego recorre los fenómenos más importantes: tráfico de estupefacientes, tráfico de migrantes y trata de personas, tráfico de armas, y terrorismo.\n\nLa segunda parte muestra los instrumentos para enfrentarlos. Las técnicas especiales de investigación, la colaboración eficaz o delación compensada, la protección de testigos y personas en riesgo y el decomiso de bienes buscan desarticular estructuras y cortar su financiamiento. Cada herramienta se estudia con sus ventajas y sus riesgos para los derechos de las personas investigadas.\n\nLa tercera parte sube al ámbito internacional: cooperación penal y asistencia mutua, convenciones internacionales y cooperación policial a través de Interpol y redes de enlace, que se diferencia de la asistencia judicial formal. Todo con ejemplos FICTICIOS.\n\nQuien estudia el módulo aprende a mirar un caso complejo como una red de delitos, personas, bienes y fronteras, y a elegir la herramienta jurídica adecuada para cada parte.",
- "por_que_aqui": "Este módulo viene después de Proceso penal y de Policías e investigación criminal, porque las técnicas especiales solo se entienden sabiendo el control judicial de las diligencias y las reglas de prueba. Por eso tiene esos dos prerrequisitos y es de los módulos avanzados del bloque de penal.\n\nSe conecta con Derecho penal especial, que ofrece los tipos básicos de droga y armas; con Delitos económicos, corrupción, lavado de activos y compliance, que sigue el dinero de la criminalidad organizada; y con Ciberdelitos, OSINT y forensia digital, que añade la dimensión digital. También prepara la cooperación internacional del bloque de derecho internacional.\n\nEn la ruta de persecución de delitos complejos, es el módulo que une lo penal, lo procesal y lo internacional.",
- "antes_de_empezar": "Conviene dominar el esquema del proceso penal, las medidas cautelares y la noción de prueba ilícita, porque en este tema son centrales. No se necesitan conocimientos policiales ni de inteligencia.\n\nHábito recomendado: para cada figura (colaboración eficaz, decomiso, protección de testigos) anota qué problema resuelve, qué derecho tensiona y quién la controla. Cuando una clase hable de convenciones internacionales, ubícalas por su nombre oficial en el sitio del organismo correspondiente; no se trabaja con números de normas en este material.",
+ "por_que_aqui": "Este módulo viene después de Proceso penal y de Policías e investigación criminal, porque las técnicas especiales solo se entienden sabiendo el control judicial de las diligencias y las reglas de prueba. Por eso tiene esos dos prerrequisitos y es de los módulos avanzados del bloque de penal.\n\nSe conecta con Derecho penal especial, que ofrece los tipos básicos de droga y armas; con Delitos económicos, corrupción, lavado de activos y compliance, que sigue el dinero de la criminalidad organizada; y con Ciberdelitos, OSINT y forensia digital, que añade la dimensión digital. También se conecta con el Bloque G, donde Derecho penal internacional y derecho humanitario y Derecho internacional privado y cooperación judicial amplían la cooperación entre Estados.\n\nSu rasgo propio es unir tres miradas sobre un mismo caso: lo penal (qué delito hay), lo procesal (con qué herramienta se investiga) y lo internacional (cómo se obtiene prueba o bienes fuera del país).",
+ "antes_de_empezar": "Conviene dominar el esquema del proceso penal, las medidas cautelares y la noción de prueba ilícita, porque en este tema son centrales. No se necesitan conocimientos policiales ni de inteligencia.\n\nPara cada figura (colaboración eficaz, decomiso, protección de testigos), registra qué problema resuelve, qué derecho tensiona y quién la controla. Cuando una clase hable de convenciones internacionales, ubícalas por su nombre oficial en el sitio del organismo correspondiente; no se trabaja con números de normas en este material.",
  "conceptos_clave": [
   {
    "titulo": "Estructura y no solo hecho",
@@ -17,7 +17,7 @@
   },
   {
    "titulo": "Decomiso y recuperación de activos",
-   "texto": "Busca privar a la organización de los bienes obtenidos del delito. Se acompaña de medidas para detectar, inmovilizar y devolver activos, a veces entre países."
+   "texto": "Busca privar a la organización de los bienes obtenidos del delito. Se acompaña de medidas para detectar, inmovilizar y devolver activos, a veces entre países; su naturaleza y requisitos se verifican en la fuente oficial al desarrollar la clase."
   },
   {
    "titulo": "Cooperación internacional",
@@ -42,8 +42,8 @@
    "correccion": "Es una red de cooperación; las detenciones las realizan las policías nacionales según su derecho."
   },
   {
-   "error": "Creer que el decomiso es siempre una pena.",
-   "correccion": "Puede ser consecuencia accesoria de la condena y tiene reglas propias que se verifican en la fuente."
+   "error": "Dar por resuelto que el decomiso tiene una sola naturaleza jurídica",
+   "correccion": "Su naturaleza y sus reglas se verifican en la fuente oficial; Penas y consecuencias jurídicas del delito lo trata en la clase de responsabilidad civil y comiso, y aquí interesa como herramienta para recuperar activos."
   },
   {
    "error": "Aplicar una técnica especial sin autorización cuando se requiere.",
@@ -59,11 +59,11 @@
   "Podrás explicar el decomiso y la recuperación de activos.",
   "Podrás distinguir asistencia judicial formal y cooperación policial internacional."
  ],
- "como_estudiar": "Estudia en tres tandas: tipos de criminalidad, herramientas de persecución y cooperación internacional. Elabora una matriz con las columnas problema, herramienta, riesgo para derechos y control. Al terminar, aplica la matriz a un caso FICTICIO de red de tráfico con movimientos de dinero.\n\nUsa el laboratorio adversarial para detectar errores y sesgos, como atribuir pertenencia a una organización por apariencias, y revisa lo que una IA diga sobre convenciones internacionales: se verifica en el sitio oficial del organismo. Luego haz la evaluación aplicada y la integración.",
+ "como_estudiar": "Estudia en tres tandas: tipos de criminalidad, herramientas de persecución y cooperación internacional. Elabora una matriz con las columnas problema, herramienta, riesgo para derechos y control. Al terminar, aplica la matriz a un caso FICTICIO de red de tráfico con movimientos de dinero.\n\nEn el laboratorio adversarial busca errores como atribuir pertenencia a una organización por apariencias, confundir tráfico de migrantes con trata o creer que una red policial puede detener por sí sola. Si una IA te resume una convención internacional, ubica su texto en el sitio oficial del organismo, porque la IA nunca es fuente. Luego haz la evaluación aplicada y la integración.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Código Penal y leyes sobre drogas, asociación ilícita y técnicas de investigación, con texto vigente y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
@@ -72,9 +72,9 @@
    "url": "https://www.fiscaliadechile.cl"
   },
   {
-   "nombre": "Corte Penal Internacional",
-   "descripcion": "Referencia sobre justicia penal internacional.",
-   "url": "https://www.icc-cpi.int"
+   "nombre": "Unidad de Análisis Financiero",
+   "descripcion": "Inteligencia financiera sobre operaciones sospechosas, útil para entender cómo se sigue el dinero de una organización criminal.",
+   "url": "https://www.uaf.cl"
   },
   {
    "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",

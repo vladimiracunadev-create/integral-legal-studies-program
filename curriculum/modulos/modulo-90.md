@@ -18,7 +18,7 @@
 
 **Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1916–1930 · Jurisdicción principal: Chile
 
-[← Módulo 89](modulo-89.md) · [Módulo 91 →](modulo-91.md)
+[← Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 91 →](modulo-91.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ dominar el régimen jurídico de los recursos hidrobiológicos, forestales y del
 
 ## 📖 De qué trata
 
-Este módulo recorre el Derecho del mar, la pesca y los recursos naturales ligados al agua y al bosque. Explica las zonas marítimas, el régimen de recursos hidrobiológicos, la pesca industrial y artesanal, la acuicultura, las concesiones, la fiscalización, los espacios costeros de pueblos originarios y el régimen forestal. Termina con las áreas protegidas y la pesca ilegal. Sirve para asesorar a pescadores, empresas y comunidades.
+Este módulo recorre el Derecho del mar, la pesca y los recursos naturales ligados al agua y al bosque. Explica las zonas marítimas, el régimen de recursos hidrobiológicos, la pesca industrial y artesanal, la acuicultura, las concesiones, la fiscalización, los espacios costeros de pueblos originarios y el régimen forestal. Termina con las áreas protegidas y la pesca ilegal. Sirve para comprender los derechos y deberes de pescadores, empresas y comunidades.
 
 Este módulo explica las reglas sobre los recursos del mar y de los bosques. Parte por la Convención sobre el Derecho del Mar y sus zonas marítimas, y por el dominio y uso de los recursos hidrobiológicos. Presenta la autoridad pesquera y la Subsecretaría de Pesca y Acuicultura, y las formas de pesca: industrial, con cuotas y límites de captura, y artesanal, con áreas de manejo.
 
@@ -56,21 +56,51 @@ Las cuotas, vedas, zonas y requisitos se actualizan; se verifican en la fuente o
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1916 · Convención sobre el Derecho del Mar y zonas marítimas** — Explica cómo se divide el mar en zonas y qué derechos tiene el Estado en cada una. Sirve para ubicar la competencia sobre un hecho en el océano.
-- **1917 · Dominio y uso de los recursos hidrobiológicos** — Presenta quién es dueño de los recursos del mar y cómo se autoriza su uso. Se verifican las reglas en la fuente oficial.
-- **1918 · Autoridad pesquera y Subsecretaría de Pesca y Acuicultura** — Describe las funciones de la autoridad pesquera y cómo se coordina con otros servicios. Sirve para saber ante quién tramitar.
-- **1919 · Pesca industrial, cuotas y límites de captura** — Explica cómo se reparten las capturas y qué controles existen. Los valores vigentes se verifican en la fuente oficial.
-- **1920 · Pesca artesanal y áreas de manejo** — Presenta el régimen de la pesca artesanal y de las áreas donde las organizaciones manejan recursos. Sirve para orientar a caletas FICTICIAS y reales con las fuentes oficiales.
-- **1921 · Acuicultura y concesiones acuícolas** — Explica qué es una concesión acuícola, cómo se solicita y qué obligaciones implica. Los requisitos se verifican en la fuente oficial.
-- **1922 · Fiscalización pesquera, infracciones y delitos** — Distingue infracciones administrativas de delitos y presenta el rol de los fiscalizadores. Sirve para orientar defensas y denuncias.
-- **1923 · Concesiones marítimas y borde costero** — Explica cómo se autoriza el uso de la costa y el mar territorial y por qué hay conflictos de uso. Se ve un ejemplo FICTICIO.
-- **1924 · Espacios costeros marinos de pueblos originarios** — Describe el régimen que protege el uso tradicional del mar por comunidades indígenas. Se verifican los detalles en la fuente oficial.
-- **1925 · Régimen forestal y manejo de bosque nativo** — Presenta el régimen del bosque nativo y cómo se autoriza su manejo. Sirve para entender los deberes de propietarios y empresas.
-- **1926 · Áreas protegidas, conservación y biodiversidad marina** — Explica cómo se protegen áreas naturales y especies marinas y qué instrumentos se usan. Se verifica el estado de cada figura en la fuente oficial.
-- **1927 · Pesca ilegal y cooperación internacional** — Describe la pesca ilegal y cómo cooperan los países para enfrentarla. Sirve para ver cómo el Derecho interno y el internacional se conectan.
-- **1928 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1929 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1930 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1916"></a>
+- **1916 · Convención sobre el Derecho del Mar y zonas marítimas** — Explica cómo se divide el mar en zonas y qué derechos tiene el Estado en cada una. Sirve para ubicar la competencia sobre un hecho en el océano.  
+  <sub>[← 1915](modulo-89.md#clase-1915) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1917 →](#clase-1917)</sub>
+<a id="clase-1917"></a>
+- **1917 · Dominio y uso de los recursos hidrobiológicos** — Presenta quién es dueño de los recursos del mar y cómo se autoriza su uso. Se verifican las reglas en la fuente oficial.  
+  <sub>[← 1916](#clase-1916) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1918 →](#clase-1918)</sub>
+<a id="clase-1918"></a>
+- **1918 · Autoridad pesquera y Subsecretaría de Pesca y Acuicultura** — Describe las funciones de la autoridad pesquera y cómo se coordina con otros servicios. Sirve para saber ante quién tramitar.  
+  <sub>[← 1917](#clase-1917) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1919 →](#clase-1919)</sub>
+<a id="clase-1919"></a>
+- **1919 · Pesca industrial, cuotas y límites de captura** — Explica cómo se reparten las capturas y qué controles existen. Los valores vigentes se verifican en la fuente oficial.  
+  <sub>[← 1918](#clase-1918) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1920 →](#clase-1920)</sub>
+<a id="clase-1920"></a>
+- **1920 · Pesca artesanal y áreas de manejo** — Presenta el régimen de la pesca artesanal y de las áreas donde las organizaciones manejan recursos. Sirve para analizar casos de caletas FICTICIAS con las fuentes oficiales.  
+  <sub>[← 1919](#clase-1919) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1921 →](#clase-1921)</sub>
+<a id="clase-1921"></a>
+- **1921 · Acuicultura y concesiones acuícolas** — Explica qué es una concesión acuícola, cómo se solicita y qué obligaciones implica. Los requisitos se verifican en la fuente oficial.  
+  <sub>[← 1920](#clase-1920) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1922 →](#clase-1922)</sub>
+<a id="clase-1922"></a>
+- **1922 · Fiscalización pesquera, infracciones y delitos** — Distingue infracciones administrativas de delitos y presenta el rol de los fiscalizadores. Sirve para analizar defensas y denuncias en casos FICTICIOS.  
+  <sub>[← 1921](#clase-1921) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1923 →](#clase-1923)</sub>
+<a id="clase-1923"></a>
+- **1923 · Concesiones marítimas y borde costero** — Explica cómo se autoriza el uso de la costa y el mar territorial y por qué hay conflictos de uso. Se ve un ejemplo FICTICIO.  
+  <sub>[← 1922](#clase-1922) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1924 →](#clase-1924)</sub>
+<a id="clase-1924"></a>
+- **1924 · Espacios costeros marinos de pueblos originarios** — Describe el régimen que protege el uso tradicional del mar por comunidades indígenas. Se verifican los detalles en la fuente oficial.  
+  <sub>[← 1923](#clase-1923) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1925 →](#clase-1925)</sub>
+<a id="clase-1925"></a>
+- **1925 · Régimen forestal y manejo de bosque nativo** — Presenta el régimen del bosque nativo y cómo se autoriza su manejo. Sirve para entender los deberes de propietarios y empresas.  
+  <sub>[← 1924](#clase-1924) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1926 →](#clase-1926)</sub>
+<a id="clase-1926"></a>
+- **1926 · Áreas protegidas, conservación y biodiversidad marina** — Explica cómo se protegen áreas naturales y especies marinas y qué instrumentos se usan. Se verifica el estado de cada figura en la fuente oficial.  
+  <sub>[← 1925](#clase-1925) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1927 →](#clase-1927)</sub>
+<a id="clase-1927"></a>
+- **1927 · Pesca ilegal y cooperación internacional** — Describe la pesca ilegal y cómo cooperan los países para enfrentarla. Sirve para ver cómo el Derecho interno y el internacional se conectan.  
+  <sub>[← 1926](#clase-1926) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1928 →](#clase-1928)</sub>
+<a id="clase-1928"></a>
+- **1928 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1927](#clase-1927) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1929 →](#clase-1929)</sub>
+<a id="clase-1929"></a>
+- **1929 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1928](#clase-1928) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1930 →](#clase-1930)</sub>
+<a id="clase-1930"></a>
+- **1930 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1929](#clase-1929) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1931 →](modulo-91.md#clase-1931)</sub>
 
 ## 💡 Conceptos clave
 
@@ -100,7 +130,7 @@ Es pescar sin autorización, fuera de cuota o en zonas vedadas. Requiere coopera
 |---|---|
 | Creer que el mar es de libre uso para pescar. | Hay títulos, cuotas, vedas y autoridades que regulan la actividad. |
 | Confundir pesca artesanal con industrial. | Tienen regímenes, límites y derechos distintos. |
-| Pensar que una concesión da propiedad del mar. | Es un título de uso temporal con obligaciones. |
+| Pensar que una concesión da propiedad del mar. | Es un título de uso, no de propiedad, sujeto a obligaciones y a caducidad; su plazo y condiciones se verifican en la fuente oficial al desarrollar la clase. |
 | Ignorar los derechos de comunidades en el borde costero. | Existen espacios costeros marinos de pueblos originarios con régimen propio. |
 | Pasar por alto la protección de bosque nativo. | El manejo forestal requiere planes y autorizaciones. |
 | Usar cuotas o zonas antiguas. | Se consultan las vigentes en la fuente oficial. |
@@ -131,7 +161,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Servicio Nacional de Pesca y Acuicultura](https://www.sernapesca.cl) | Fiscalización y sanidad |
 | [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Evaluación de proyectos con efecto ambiental |
 | [Ministerio de Defensa Nacional](https://www.defensa.cl) | Autoridad marítima y borde costero |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas pesqueras y forestales |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas pesqueras y forestales; la autoridad forestal y sus fuentes se verifican en su portal oficial al desarrollar las clases forestales |
 
 ## 🔗 Dónde encaja
 

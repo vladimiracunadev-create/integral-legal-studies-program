@@ -18,7 +18,7 @@
 
 **Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 0095–0109 · Jurisdicción principal: Chile
 
-[← Módulo 06](modulo-06.md) · [Módulo 08 →](modulo-08.md)
+[← Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 08 →](modulo-08.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ investigar, contrastar y citar fuentes jurídicas con método y honestidad intel
 
 ## 📖 De qué trata
 
-Este módulo introduce el trabajo de investigar en Derecho. Enseña a formular un problema, buscar doctrina, evaluar la calidad de una fuente, usar el derecho comparado y estudiar la jurisprudencia. Luego ayuda a construir un marco normativo y a redactar un informe, y revisa la citación, el plagio y el uso responsable de la inteligencia artificial. Sirve para escribir trabajos serios, trazables y honestos.
+Enseña a investigar un problema jurídico de principio a fin: formular la pregunta, buscar y evaluar fuentes, citar bien y presentar el resultado en un informe. Incluye el uso responsable de la inteligencia artificial.
 
 Este módulo enseña a investigar en Derecho: encontrar lo que dicen las fuentes, ordenarlo y presentarlo con honestidad. Parte por distinguir qué es la investigación jurídica y sus tipos: dogmática, que analiza normas y doctrina; empírica, que observa cómo funciona el Derecho en la práctica; y comparada, que contrasta soluciones de distintos países.
 
@@ -52,21 +52,51 @@ Adopta desde el comienzo el hábito de registrar, junto a cada dato, de dónde s
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0095 · Qué es la investigación jurídica y sus tipos** — Presenta qué significa investigar en Derecho y distingue entre investigación teórica, normativa y empírica. Sirve para elegir el tipo de trabajo que se necesita.
-- **0096 · Formulación del problema y de la pregunta de investigación** — Enseña a pasar de un tema amplio a una pregunta concreta que se pueda responder. Sirve para que el trabajo tenga foco y un camino claro.
-- **0097 · Búsqueda de doctrina: libros, revistas y tesis** — Explica cómo buscar libros, artículos y tesis en bibliotecas y repositorios y cómo anotar lo encontrado. Sirve para armar una bibliografía ordenada.
-- **0098 · Evaluación de la calidad de una fuente** — Enseña a juzgar una fuente por su autor, su fecha, su método y su revisión. Sirve para distinguir material confiable de uno dudoso.
-- **0099 · Derecho comparado como método de investigación** — Introduce la comparación con otros ordenamientos como método y sus precauciones. Sirve para entender mejor una institución propia mirando cómo otros la resuelven.
-- **0100 · Jurisprudencia como objeto de análisis** — Enseña a leer sentencias como material de estudio: patrones, criterios y cambios. Se citan siempre con tribunal, rol y fecha, verificados en la fuente oficial.
-- **0101 · Construcción de un marco normativo y doctrinal** — Enseña a reunir las normas y los autores que rodean un problema y a ordenarlos. Sirve para tener una base sólida antes de escribir.
-- **0102 · Redacción de un informe o memoria jurídica** — Muestra la estructura de un informe o memoria: problema, método, análisis y conclusiones. Sirve para organizar un trabajo largo en partes manejables.
-- **0103 · Citación de normas, sentencias y doctrina** — Enseña a citar con precisión leyes, fallos y obras. Sirve para que otra persona pueda ubicar lo mismo que tú encontraste.
-- **0104 · Sistemas y estilos de citación académica** — Compara estilos de citación y cómo mantener el mismo en todo el trabajo. Sirve para evitar mezclas e inconsistencias.
-- **0105 · Plagio, atribución y ética de la investigación** — Explica qué es el plagio, cómo atribuir ideas ajenas y por qué importa la honestidad intelectual. Sirve para evitar problemas académicos y éticos.
-- **0106 · Uso responsable de la inteligencia artificial en la investigación** — Explica en qué sirven y en qué no las herramientas de IA al investigar. Nunca son fuente; todo se verifica en el texto oficial y se declara su uso.
-- **0107 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0108 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0109 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0095"></a>
+- **0095 · Qué es la investigación jurídica y sus tipos** — Presenta qué significa investigar en Derecho y distingue la investigación dogmática, la empírica y la comparada. Sirve para elegir el tipo de trabajo que se necesita.  
+  <sub>[← 0094](modulo-06.md#clase-0094) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0096 →](#clase-0096)</sub>
+<a id="clase-0096"></a>
+- **0096 · Formulación del problema y de la pregunta de investigación** — Enseña a pasar de un tema amplio a una pregunta concreta que se pueda responder. Sirve para que el trabajo tenga foco y un camino claro.  
+  <sub>[← 0095](#clase-0095) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0097 →](#clase-0097)</sub>
+<a id="clase-0097"></a>
+- **0097 · Búsqueda de doctrina: libros, revistas y tesis** — Explica cómo buscar libros, artículos y tesis en bibliotecas y repositorios y cómo anotar lo encontrado. Sirve para armar una bibliografía ordenada.  
+  <sub>[← 0096](#clase-0096) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0098 →](#clase-0098)</sub>
+<a id="clase-0098"></a>
+- **0098 · Evaluación de la calidad de una fuente** — Enseña a juzgar una fuente por su autor, su fecha, su método y su revisión. Sirve para distinguir material confiable de uno dudoso.  
+  <sub>[← 0097](#clase-0097) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0099 →](#clase-0099)</sub>
+<a id="clase-0099"></a>
+- **0099 · Derecho comparado como método de investigación** — Introduce la comparación con otros ordenamientos como método y sus precauciones. Sirve para entender mejor una institución propia mirando cómo otros la resuelven.  
+  <sub>[← 0098](#clase-0098) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0100 →](#clase-0100)</sub>
+<a id="clase-0100"></a>
+- **0100 · Jurisprudencia como objeto de análisis** — Enseña a leer sentencias como material de estudio: patrones, criterios y cambios. Se citan siempre con tribunal, rol y fecha, verificados en la fuente oficial.  
+  <sub>[← 0099](#clase-0099) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0101 →](#clase-0101)</sub>
+<a id="clase-0101"></a>
+- **0101 · Construcción de un marco normativo y doctrinal** — Enseña a reunir las normas y los autores que rodean un problema y a ordenarlos. Sirve para tener una base sólida antes de escribir.  
+  <sub>[← 0100](#clase-0100) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0102 →](#clase-0102)</sub>
+<a id="clase-0102"></a>
+- **0102 · Redacción de un informe o memoria jurídica** — Muestra la estructura de un informe o memoria: problema, método, análisis y conclusiones. Sirve para organizar un trabajo largo en partes manejables.  
+  <sub>[← 0101](#clase-0101) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0103 →](#clase-0103)</sub>
+<a id="clase-0103"></a>
+- **0103 · Citación de normas, sentencias y doctrina** — Enseña a citar con precisión leyes, fallos y obras. Sirve para que otra persona pueda ubicar lo mismo que tú encontraste.  
+  <sub>[← 0102](#clase-0102) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0104 →](#clase-0104)</sub>
+<a id="clase-0104"></a>
+- **0104 · Sistemas y estilos de citación académica** — Compara estilos de citación y cómo mantener el mismo en todo el trabajo. Sirve para evitar mezclas e inconsistencias.  
+  <sub>[← 0103](#clase-0103) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0105 →](#clase-0105)</sub>
+<a id="clase-0105"></a>
+- **0105 · Plagio, atribución y ética de la investigación** — Explica qué es el plagio, cómo atribuir ideas ajenas y por qué importa la honestidad intelectual. Sirve para evitar problemas académicos y éticos.  
+  <sub>[← 0104](#clase-0104) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0106 →](#clase-0106)</sub>
+<a id="clase-0106"></a>
+- **0106 · Uso responsable de la inteligencia artificial en la investigación** — Explica en qué sirven y en qué no las herramientas de IA al investigar. Nunca son fuente; todo se verifica en el texto oficial y se declara su uso.  
+  <sub>[← 0105](#clase-0105) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0107 →](#clase-0107)</sub>
+<a id="clase-0107"></a>
+- **0107 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0106](#clase-0106) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0108 →](#clase-0108)</sub>
+<a id="clase-0108"></a>
+- **0108 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0107](#clase-0107) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0109 →](#clase-0109)</sub>
+<a id="clase-0109"></a>
+- **0109 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0108](#clase-0108) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0110 →](modulo-08.md#clase-0110)</sub>
 
 ## 💡 Conceptos clave
 
@@ -123,10 +153,9 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | Fuente | Para qué sirve |
 |---|---|
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Normas oficiales con texto actualizado e historia. |
-| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Catálogo y recursos de biblioteca para buscar doctrina. |
+| [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Catálogo y servicios de biblioteca para buscar doctrina; la disponibilidad se verifica en la fuente oficial. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Jurisprudencia oficial y publicaciones del Poder Judicial. |
 | [Tribunal Constitucional de Chile](https://www.tcchile.cl) | Jurisprudencia constitucional para citar y contrastar. |
-| [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Fuentes internacionales útiles para el derecho comparado. |
 
 ## 🔗 Dónde encaja
 

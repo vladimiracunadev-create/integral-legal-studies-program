@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0789–0806 · Jurisdicción principal: Chile
 
-[← Módulo 37](modulo-37.md) · [Módulo 39 →](modulo-39.md)
+[← Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 39 →](modulo-39.md)
 
 ## 🎯 Objetivo
 
@@ -28,7 +28,7 @@ Comprender el aporte de la medicina legal y las ciencias forenses a la prueba pe
 
 Presenta la medicina legal y las ciencias forenses: tanatología, autopsia, lesiones, toxicología, genética, antropología, odontología y peritajes de víctimas y detenidos. Sirve para leer con criterio un informe del Servicio Médico Legal y detectar sus límites.
 
-Este módulo muestra cómo la medicina y otras ciencias contribuyen a probar o descartar hechos. Parte por el Servicio Médico Legal: qué hace, cómo se organiza y qué tipos de informes entrega. Luego recorre el trabajo con la muerte: cómo se diagnostica, qué fenómenos aparecen en el cuerpo, cómo es una autopsia y qué distingue causa de mecanismo de muerte. Se suman la lesionología, que estudia lesiones y cómo se producen, y las asfixias y muertes violentas.
+Este módulo muestra cómo la medicina y otras ciencias contribuyen a probar o descartar hechos. Parte por el Servicio Médico Legal: qué hace, cómo se organiza y qué tipos de informes entrega. Luego recorre el trabajo con la muerte: cómo se diagnostica, qué fenómenos aparecen en el cuerpo, cómo es una autopsia y qué distingue causa de mecanismo de muerte, dos conceptos que el módulo mantiene separados para no mezclar lo médico con lo jurídico. Se suman la lesionología, que estudia lesiones y cómo se producen, y las asfixias y muertes violentas.
 
 La segunda parte trata de ciencias que identifican y comparan: toxicología, genética forense y perfiles de ADN, bases de datos genéticas y su regulación, antropología forense y odontología. Cada una se explica con un caso FICTICIO sencillo que muestra qué pregunta responde y qué no.
 
@@ -42,38 +42,74 @@ El módulo cierra comparando la investigación médico-legal de la muerte en Chi
 
 El módulo sigue a Criminalística porque ambos aportan prueba técnica: uno sobre objetos y escenas, este sobre cuerpos y sustancias. Depende de Policías e investigación criminal, que muestra cómo llega un caso al perito. Es útil haber visto el proceso penal para entender cuándo y cómo se incorpora un informe del Servicio Médico Legal.
 
-Habilita a Psicología jurídica, victimología y criminología, donde se examina la experiencia de la víctima y los peritajes psicológicos; a Crimen organizado y delitos complejos, por la identificación de restos y los perfiles genéticos; y a Derecho penal especial, porque la causa de una muerte o la gravedad de una lesión definen qué delito se discute.
+Se vincula con Psicología jurídica, victimología y criminología, donde se examina la experiencia de la víctima y los peritajes psicológicos; con Crimen organizado y delitos complejos, por la identificación de restos y los perfiles genéticos; y con Derecho penal especial, porque la causa de una muerte o la gravedad de una lesión definen qué delito se discute.
 
-En la ruta de derechos humanos, la documentación de tortura y el Protocolo de Estambul son un punto de encuentro entre medicina forense y justicia.
+Un punto de encuentro con los módulos de derechos humanos del Bloque G es la documentación de la tortura: aquí se aprende cómo se examina y se registra, y allá cómo se exige responsabilidad al Estado.
 
 ## 🧰 Antes de empezar
 
 Se necesita muy poca biología: se explican los términos al paso. Lo importante es tolerar temas duros, como la muerte y la violencia sexual, con respeto y distancia profesional. Si una clase te resulta difícil, avanza con pausas y vuelve a ella.
 
-Un hábito útil es formular siempre dos preguntas ante un informe: qué dice y qué no puede decir. Anota los límites de cada técnica. No se usan datos reales ni imágenes de personas; los ejemplos son FICTICIOS. Los protocolos concretos se verifican en la fuente oficial al desarrollar cada clase.
+Ante cualquier informe, pregúntate dos cosas: qué afirma y qué no puede afirmar. Registra por escrito los límites de cada técnica. No se usan datos reales ni imágenes de personas; los ejemplos son FICTICIOS. Los protocolos concretos se verifican en la fuente oficial al desarrollar cada clase.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0789 · Servicio Médico Legal: organización y funciones** — Presenta el Servicio Médico Legal, su organización y sus funciones.
-- **0790 · Tanatología: diagnóstico de muerte y fenómenos cadavéricos** — Explica la tanatología, el diagnóstico de muerte y los fenómenos cadavéricos.
-- **0791 · Autopsia médico legal y su protocolo** — Describe la autopsia médico legal y su protocolo. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0792 · Causas y mecanismos de muerte** — Estudia las causas y los mecanismos de muerte. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0793 · Lesionología y mecanismos de lesión** — Explica la lesionología y los mecanismos de lesión. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0794 · Asfixias y muertes violentas** — Presenta las asfixias y las muertes violentas con enfoque médico-legal.
-- **0795 · Toxicología forense** — Estudia la toxicología forense y cómo se interpretan sus resultados.
-- **0796 · Genética forense y perfiles de ADN** — Explica la genética forense y los perfiles de ADN. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0797 · Bases de datos genéticas y su regulación** — Presenta las bases de datos genéticas y su regulación. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0798 · Antropología forense e identificación de restos** — Estudia la antropología forense y la identificación de restos.
-- **0799 · Odontología forense** — Explica la odontología forense y su uso en la identificación.
-- **0800 · Peritaje sexológico y examen de víctimas de delitos sexuales** — Presenta el peritaje sexológico y el examen de víctimas de delitos sexuales, con enfoque de protección.
-- **0801 · Peritaje de lesiones y examen de detenidos** — Estudia el peritaje de lesiones y el examen de detenidos. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0802 · Protocolo de Estambul y documentación de la tortura** — Explica el Protocolo de Estambul y la documentación de la tortura.
-- **0803 · Investigación médico-legal de la muerte y comparación con el coroner y el inquest** — Compara la investigación médico-legal de la muerte con el coroner y el inquest de otros sistemas.
-- **0804 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0805 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0806 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0789"></a>
+- **0789 · Servicio Médico Legal: organización y funciones** — Presenta qué hace el Servicio Médico Legal, cómo se organiza y qué tipos de informes entrega a fiscales y tribunales. Sirve para saber a quién se le pide cada peritaje y qué valor tiene su respuesta.  
+  <sub>[← 0788](modulo-37.md#clase-0788) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0790 →](#clase-0790)</sub>
+<a id="clase-0790"></a>
+- **0790 · Tanatología: diagnóstico de muerte y fenómenos cadavéricos** — Explica cómo se constata científicamente la muerte y qué cambios aparecen en el cuerpo con el paso del tiempo. Enseña por qué esos fenómenos ayudan a estimar la hora de la muerte, pero solo con un margen de incertidumbre.  
+  <sub>[← 0789](#clase-0789) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0791 →](#clase-0791)</sub>
+<a id="clase-0791"></a>
+- **0791 · Autopsia médico legal y su protocolo** — Describe las etapas de una autopsia médico legal, desde el examen externo hasta el interno y la toma de muestras. Enseña a leer el protocolo de autopsia y a entender para qué sirve cada parte del informe.  
+  <sub>[← 0790](#clase-0790) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0792 →](#clase-0792)</sub>
+<a id="clase-0792"></a>
+- **0792 · Causas y mecanismos de muerte** — Distingue la causa de la muerte, que es la lesión o enfermedad que la origina, del mecanismo, que es el modo en que el cuerpo deja de funcionar. Con un ejemplo FICTICIO muestra por qué esa diferencia importa al leer un informe.  
+  <sub>[← 0791](#clase-0791) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0793 →](#clase-0793)</sub>
+<a id="clase-0793"></a>
+- **0793 · Lesionología y mecanismos de lesión** — Explica cómo se clasifican las lesiones según el objeto que las produce, como golpes, cortes o proyectiles, y qué rasgos permiten reconocer cada tipo. Enseña a describir una lesión con precisión y a inferir con cautela cómo se produjo.  
+  <sub>[← 0792](#clase-0792) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0794 →](#clase-0794)</sub>
+<a id="clase-0794"></a>
+- **0794 · Asfixias y muertes violentas** — Presenta las distintas formas de asfixia y los hallazgos que las caracterizan, junto con el examen de muertes violentas. Enseña a distinguir lo que el examen médico puede indicar de lo que depende de la investigación del lugar.  
+  <sub>[← 0793](#clase-0793) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0795 →](#clase-0795)</sub>
+<a id="clase-0795"></a>
+- **0795 · Toxicología forense** — Explica cómo se buscan y se miden sustancias, como alcohol, drogas o venenos, en muestras de una persona. Enseña a leer un resultado: qué significa una cantidad detectada y por qué no siempre prueba que la sustancia causó el hecho.  
+  <sub>[← 0794](#clase-0794) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0796 →](#clase-0796)</sub>
+<a id="clase-0796"></a>
+- **0796 · Genética forense y perfiles de ADN** — Explica cómo se obtiene un perfil genético a partir de una muestra biológica y cómo se compara con el de una persona. Enseña a interpretar una coincidencia y a distinguir una muestra bien tomada de una contaminada.  
+  <sub>[← 0795](#clase-0795) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0797 →](#clase-0797)</sub>
+<a id="clase-0797"></a>
+- **0797 · Bases de datos genéticas y su regulación** — Explica para qué se almacenan perfiles genéticos, qué clases de registros existen y por qué su uso exige reglas claras sobre quién accede y cuánto se conservan. Con un ejemplo FICTICIO muestra el equilibrio entre la investigación y la privacidad; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0796](#clase-0796) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0798 →](#clase-0798)</sub>
+<a id="clase-0798"></a>
+- **0798 · Antropología forense e identificación de restos** — Explica cómo se identifica a una persona a partir de huesos o restos, estimando sexo, edad, estatura y rasgos individuales. Enseña por qué es clave en hallazgos antiguos o en catástrofes con muchas víctimas.  
+  <sub>[← 0797](#clase-0797) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0799 →](#clase-0799)</sub>
+<a id="clase-0799"></a>
+- **0799 · Odontología forense** — Explica cómo la dentadura, que resiste al tiempo y al fuego, permite identificar a una persona comparando registros dentales. Enseña también para qué sirve en la estimación de la edad.  
+  <sub>[← 0798](#clase-0798) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0800 →](#clase-0800)</sub>
+<a id="clase-0800"></a>
+- **0800 · Peritaje sexológico y examen de víctimas de delitos sexuales** — Presenta cómo se examina a una víctima de un delito sexual con respeto y sin revictimizar, y qué constataciones puede hacer el perito. Enseña que la ausencia de lesiones no desmiente un relato y que el examen se hace con consentimiento y protocolos de cuidado.  
+  <sub>[← 0799](#clase-0799) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0801 →](#clase-0801)</sub>
+<a id="clase-0801"></a>
+- **0801 · Peritaje de lesiones y examen de detenidos** — Explica cómo se constatan y describen las lesiones de una persona, incluidas las de quien ha sido detenido, y para qué sirve esa constatación. Enseña a distinguir una lesión previa de una posterior y a relacionarla con la versión de los hechos.  
+  <sub>[← 0800](#clase-0800) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0802 →](#clase-0802)</sub>
+<a id="clase-0802"></a>
+- **0802 · Protocolo de Estambul y documentación de la tortura** — Explica qué es el Protocolo de Estambul, la guía internacional para investigar y documentar la tortura y otros malos tratos. Enseña qué signos físicos y psicológicos se registran y por qué la documentación cuidadosa es la base de cualquier denuncia posterior.  
+  <sub>[← 0801](#clase-0801) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0803 →](#clase-0803)</sub>
+<a id="clase-0803"></a>
+- **0803 · Investigación médico-legal de la muerte y comparación con el coroner y el inquest** — Compara cómo se investiga la muerte sospechosa en un sistema con médico legista y fiscal, como el chileno, con el coroner y el inquest de otros países. Sirve para entender de dónde viene cada modelo y qué ventajas y límites tiene.  
+  <sub>[← 0802](#clase-0802) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0804 →](#clase-0804)</sub>
+<a id="clase-0804"></a>
+- **0804 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0803](#clase-0803) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0805 →](#clase-0805)</sub>
+<a id="clase-0805"></a>
+- **0805 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0804](#clase-0804) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0806 →](#clase-0806)</sub>
+<a id="clase-0806"></a>
+- **0806 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0805](#clase-0805) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0807 →](modulo-39.md#clase-0807)</sub>
 
 ## 💡 Conceptos clave
 
@@ -85,7 +121,7 @@ La causa es la enfermedad o lesión que inicia el proceso; el mecanismo es cómo
 
 Una pericia responde preguntas acotadas. Un perfil de ADN puede mostrar compatibilidad con una persona; no dice por sí solo cómo llegó ese material allí. Un informe FICTICIO sobre una lesión puede describir su mecanismo sin determinar quién la causó.
 
-### Base de datos genéticas
+### Bases de datos genéticas
 
 Guardan perfiles para comparar y ayudar a identificar. Su uso exige reglas claras sobre quién accede, por cuánto tiempo y con qué fines, porque afectan la privacidad genética. Qué dice la norma vigente se verifica en la fuente oficial.
 
@@ -111,7 +147,7 @@ Es un manual internacional para documentar de manera adecuada posibles casos de 
 ## ✅ Al terminar podrás
 
 - Podrás explicar qué hace el Servicio Médico Legal y qué tipos de informes entrega.
-- Podrás distinguir causa, mecanismo y manera de muerte en un caso FICTICIO.
+- Podrás distinguir causa y mecanismo de muerte en un caso FICTICIO.
 - Podrás describir los pasos y los límites de una autopsia médico legal.
 - Podrás explicar qué aportan toxicología, ADN, antropología y odontología a una investigación.
 - Podrás identificar las condiciones éticas y técnicas del examen de personas vivas.
@@ -122,7 +158,7 @@ Es un manual internacional para documentar de manera adecuada posibles casos de 
 
 Estudia primero la institución y la muerte, luego las ciencias de identificación y por último las personas vivas. Después de cada clase, escribe una línea con lo que la pericia puede afirmar y otra con lo que no puede afirmar. Al final, junta esas líneas en un cuadro comparativo.
 
-En el laboratorio adversarial, trabaja con informes FICTICIOS con fallas, como conclusiones sin sustento, y detecta sesgos de una IA al explicarlos. Resuelve la evaluación aplicada y la integración. Verifica protocolos y regulación en la fuente oficial antes de citar.
+En el laboratorio adversarial trabaja con informes FICTICIOS defectuosos: una conclusión que atribuye autoría, un perfil genético presentado como certeza, un examen de persona detenida sin descripción de lesiones. Marca cada defecto y reescribe la frase con el alcance correcto. Si una IA explica una técnica forense, contrasta con la fuente oficial. Resuelve la evaluación aplicada y la integración, y verifica protocolos y regulación antes de citar.
 
 ## 🏛️ Fuentes del módulo
 
@@ -130,11 +166,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Normas sobre peritajes, bases de datos genéticas y organización forense, con texto vigente y fecha de consulta. |
 | [Servicio Médico Legal](https://www.sml.gob.cl) | Organización, funciones e informes del organismo. |
 | [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Protocolo de Estambul y estándares sobre documentación de la tortura. |
 | [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Relación entre investigación penal y peritajes médico legales. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias que valoran pericias médico-legales y genéticas, con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 

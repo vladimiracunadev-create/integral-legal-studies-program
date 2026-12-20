@@ -66,24 +66,19 @@
    "url": "https://www.bcn.cl/leychile"
   },
   {
-   "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Recursos de consulta de la biblioteca del Congreso para el estudio de términos.",
-   "url": "https://www.bcn.cl"
-  },
-  {
    "nombre": "Poder Judicial de Chile",
    "descripcion": "Uso del lenguaje jurídico en resoluciones y comunicados judiciales.",
    "url": "https://www.pjud.cl"
   },
   {
-   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
-   "descripcion": "Ejemplos de textos jurídicos internacionales y su vocabulario.",
-   "url": "https://www.ohchr.org"
+   "nombre": "Tribunal Constitucional de Chile",
+   "descripcion": "Sentencias que permiten observar cómo se redacta y se razona en una decisión de alto nivel.",
+   "url": "https://www.tcchile.cl"
   },
   {
-   "nombre": "Comisión de las Naciones Unidas para el Derecho Mercantil Internacional",
-   "descripcion": "Material internacional útil para el inglés jurídico comercial.",
-   "url": "https://uncitral.un.org"
+   "nombre": "Senado de la República",
+   "descripcion": "Informes y debates legislativos, útiles para observar el lenguaje con que se redactan las leyes.",
+   "url": "https://www.senado.cl"
   }
  ]
 }

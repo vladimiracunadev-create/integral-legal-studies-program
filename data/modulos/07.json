@@ -67,7 +67,7 @@
   },
   {
    "nombre": "Biblioteca del Congreso Nacional",
-   "descripcion": "Catálogo y recursos de biblioteca para buscar doctrina.",
+   "descripcion": "Catálogo y servicios de biblioteca para buscar doctrina; la disponibilidad se verifica en la fuente oficial.",
    "url": "https://www.bcn.cl"
   },
   {
@@ -79,11 +79,6 @@
    "nombre": "Tribunal Constitucional de Chile",
    "descripcion": "Jurisprudencia constitucional para citar y contrastar.",
    "url": "https://www.tcchile.cl"
-  },
-  {
-   "nombre": "Oficina del Alto Comisionado de la ONU para los Derechos Humanos",
-   "descripcion": "Fuentes internacionales útiles para el derecho comparado.",
-   "url": "https://www.ohchr.org"
   }
  ]
 }

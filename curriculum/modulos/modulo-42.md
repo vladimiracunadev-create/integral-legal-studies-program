@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 24 clases (21 de contenido y 3 de cierre) · Clases 0875–0898 · Jurisdicción principal: Chile
 
-[← Módulo 41](modulo-41.md) · [Módulo 43 →](modulo-43.md)
+[← Módulo 41](modulo-41.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 43 →](modulo-43.md)
 
 ## 🎯 Objetivo
 
@@ -42,44 +42,92 @@ Quien estudia el módulo aprende a analizar un caso digital FICTICIO sin confund
 
 El módulo requiere Proceso penal, para saber cómo se autoriza una diligencia, y Criminalística y cadena de custodia, porque la evidencia digital sigue la misma lógica de preservación aunque cambie el soporte. Por eso viene después de ambos y se ubica en la parte final del bloque penal.
 
-Se vincula con Delitos económicos y compliance, donde aparecen fraudes y lavado con medios digitales; con Crimen organizado, por las plataformas y criptoactivos; y con el bloque de protección de datos e inteligencia artificial del programa, donde se profundizan principios generales que aquí se aplican a la investigación penal. También dialoga con Telecomunicaciones, medios y plataformas, que trata la responsabilidad de intermediarios.
+Se vincula con Delitos económicos y compliance, donde aparecen fraudes y lavado con medios digitales; con Crimen organizado, por las plataformas y criptoactivos; con Transparencia, datos personales y gobierno abierto (Bloque B), donde se estudian los principios de protección de datos que aquí se aplican a la investigación penal, y con LegalTech, datos, ciberseguridad e inteligencia artificial jurídica (Bloque H), que desarrolla la dimensión técnica y de IA. También dialoga con Telecomunicaciones, medios y plataformas, que trata la responsabilidad de intermediarios.
 
-En la ruta de investigación digital, es el módulo que une técnica, ley y ética.
+Su rasgo propio es que obliga a pensar a la vez en tres planos: la técnica (cómo se obtiene el dato), la ley (con qué autorización) y la ética (hasta dónde se puede mirar).
 
 ## 🧰 Antes de empezar
 
 No necesitas ser programador. Se explican los conceptos técnicos con ejemplos sencillos, como entender una copia forense como la fotocopia certificada de un documento. Sí se requiere cuidado: no pruebes técnicas de intrusión en sistemas reales ni uses datos de otras personas. Todos los casos son FICTICIOS.
 
-Hábito útil: cada vez que una clase proponga una fuente digital, pregúntate si hay una autorización, si se afectó la intimidad y si se puede autenticar. Verifica el alcance de la normativa de datos y de los tratados en las fuentes oficiales.
+Ante cada fuente digital que proponga una clase, verifica tres cosas: si hay autorización, si se afectó la intimidad y si se puede autenticar. Verifica el alcance de la normativa de datos y de los tratados en las fuentes oficiales.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0875 · Delincuencia informática: concepto y clasificación** — Define la delincuencia informática y su clasificación. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0876 · Normativa chilena sobre delitos informáticos** — Presenta la normativa chilena sobre delitos informáticos. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0877 · Acceso ilícito y sabotaje informático** — Estudia el acceso ilícito y el sabotaje informático. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0878 · Fraude informático y suplantación de identidad** — Explica el fraude informático y la suplantación de identidad.
-- **0879 · Interceptación y espionaje informático** — Presenta la interceptación y el espionaje informático. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0880 · Ransomware y extorsión digital** — Estudia el ransomware y la extorsión digital desde su tipificación y respuesta.
-- **0881 · Delitos sexuales en línea y material de explotación sexual infantil** — Explica los delitos sexuales en línea y el material de explotación sexual infantil, con enfoque de protección.
-- **0882 · Convenio de Budapest sobre ciberdelincuencia** — Presenta el Convenio de Budapest sobre ciberdelincuencia. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0883 · Evidencia digital y su admisibilidad** — Estudia la evidencia digital y su admisibilidad. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0884 · Forensia digital: adquisición y preservación** — Explica la forensia digital: adquisición y preservación de la evidencia.
-- **0885 · Análisis forense de dispositivos móviles y redes** — Presenta el análisis forense de dispositivos móviles y redes.
-- **0886 · OSINT: fuentes abiertas y metodología** — Introduce el OSINT: las fuentes abiertas y su metodología. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0887 · Ética, límites y legalidad de la investigación en fuentes abiertas** — Estudia la ética, los límites y la legalidad de la investigación en fuentes abiertas.
-- **0888 · Protección de datos personales en la investigación penal** — Explica la protección de datos personales en la investigación penal.
-- **0889 · Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude)** — Estudia cómo se aplican los tipos penales vigentes a delitos cometidos con inteligencia artificial, como suplantación, deepfakes y fraude.
-- **0890 · Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea** — Estudia la violencia y el acoso digital, incluida la difusión no consentida de imágenes íntimas y el hostigamiento en línea.
-- **0891 · Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)** — Analiza con un caso FICTICIO la responsabilidad del proveedor y del usuario cuando se usa inteligencia artificial para vulnerar sistemas.
-- **0892 · Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores** — Explica la conservación de datos de tráfico y los requerimientos a plataformas extranjeras para identificar autores.
-- **0893 · Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua** — Presenta la cooperación penal internacional formal e informal para la prueba electrónica, como las redes 24/7 y la asistencia mutua.
-- **0894 · Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos** — Estudia el uso, el control judicial y los límites de los programas de análisis de vínculos y cruce de datos en la investigación penal.
-- **0895 · Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático** — Distingue el fraude con tarjetas y transferencias electrónicas del fraude informático y explica la investigación y el reclamo de la víctima ante el emisor.
-- **0896 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0897 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0898 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0875"></a>
+- **0875 · Delincuencia informática: concepto y clasificación** — Define la delincuencia informática, distingue los delitos cometidos contra sistemas de los cometidos mediante sistemas y ofrece criterios para clasificarlos. Sirve para ordenar los tipos que se estudian después.  
+  <sub>[← 0874](modulo-41.md#clase-0874) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0876 →](#clase-0876)</sub>
+<a id="clase-0876"></a>
+- **0876 · Normativa chilena sobre delitos informáticos** — Presenta cómo la ley chilena describe los delitos informáticos y qué conductas cubre, como el acceso o el daño a datos. Enseña a identificar qué figura aplica a un hecho FICTICIO; el detalle vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0875](#clase-0875) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0877 →](#clase-0877)</sub>
+<a id="clase-0877"></a>
+- **0877 · Acceso ilícito y sabotaje informático** — Explica cuándo entrar a un sistema sin permiso es delito y cuándo el daño o bloqueo de un sistema se considera sabotaje. Enseña a distinguir la curiosidad de una prueba de seguridad autorizada.  
+  <sub>[← 0876](#clase-0876) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0878 →](#clase-0878)</sub>
+<a id="clase-0878"></a>
+- **0878 · Fraude informático y suplantación de identidad** — Explica cómo se engaña a una persona o se manipula un sistema para obtener un beneficio, y cuándo hacerse pasar por otro constituye una figura propia. Enseña a distinguir el fraude informático del engaño común hecho por medios digitales.  
+  <sub>[← 0877](#clase-0877) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0879 →](#clase-0879)</sub>
+<a id="clase-0879"></a>
+- **0879 · Interceptación y espionaje informático** — Explica cómo la captación indebida de comunicaciones o datos puede constituir delito y qué distingue interceptar de acceder a información guardada. Enseña a reconocer qué protege cada figura y cuándo una autoridad puede hacerlo con autorización.  
+  <sub>[← 0878](#clase-0878) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0880 →](#clase-0880)</sub>
+<a id="clase-0880"></a>
+- **0880 · Ransomware y extorsión digital** — Explica cómo un programa que bloquea datos para exigir un pago se relaciona con las figuras de extorsión y daño informático. Enseña a ordenar la respuesta: contener, preservar evidencia y denunciar, sin aconsejar pagar.  
+  <sub>[← 0879](#clase-0879) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0881 →](#clase-0881)</sub>
+<a id="clase-0881"></a>
+- **0881 · Delitos sexuales en línea y material de explotación sexual infantil** — Explica con enfoque de protección cómo se tratan penalmente la captación de menores en línea y el material de explotación sexual infantil. Enseña a las instituciones a resguardar a la víctima y a preservar evidencia sin reproducir ni difundir el material.  
+  <sub>[← 0880](#clase-0880) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0882 →](#clase-0882)</sub>
+<a id="clase-0882"></a>
+- **0882 · Convenio de Budapest sobre ciberdelincuencia** — Presenta el tratado internacional que armoniza los delitos informáticos y facilita la cooperación entre países para obtener prueba electrónica. Enseña a ubicar qué obligaciones crea y cómo se relaciona con la normativa chilena.  
+  <sub>[← 0881](#clase-0881) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0883 →](#clase-0883)</sub>
+<a id="clase-0883"></a>
+- **0883 · Evidencia digital y su admisibilidad** — Explica cuándo un dato digital, como un mensaje o un registro, puede usarse como prueba y qué se exige para considerarlo auténtico. Enseña a reconocer errores que ponen en duda su validez, como no documentar cómo se obtuvo.  
+  <sub>[← 0882](#clase-0882) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0884 →](#clase-0884)</sub>
+<a id="clase-0884"></a>
+- **0884 · Forensia digital: adquisición y preservación** — Explica cómo se copia y se resguarda la información de un equipo sin alterarla, con métodos que permiten verificar que la copia es idéntica. Enseña por qué trabajar sobre una copia protege el original.  
+  <sub>[← 0883](#clase-0883) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0885 →](#clase-0885)</sub>
+<a id="clase-0885"></a>
+- **0885 · Análisis forense de dispositivos móviles y redes** — Explica qué información se puede obtener de teléfonos y de tráfico de red, como mensajes, ubicaciones o conexiones, y qué límites técnicos y legales tiene. Enseña a leer un informe de análisis distinguiendo datos de conclusiones.  
+  <sub>[← 0884](#clase-0884) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0886 →](#clase-0886)</sub>
+<a id="clase-0886"></a>
+- **0886 · OSINT: fuentes abiertas y metodología** — Explica qué es la investigación en fuentes abiertas, cómo se planifican las búsquedas y cómo se documentan los hallazgos. Enseña a evaluar la fiabilidad de una fuente antes de usarla.  
+  <sub>[← 0885](#clase-0885) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0887 →](#clase-0887)</sub>
+<a id="clase-0887"></a>
+- **0887 · Ética, límites y legalidad de la investigación en fuentes abiertas** — Explica por qué una información pública no siempre puede usarse sin límites y cuándo la recopilación pasa a vulnerar la privacidad. Enseña a distinguir una búsqueda legítima de la vigilancia o el engaño para obtener acceso.  
+  <sub>[← 0886](#clase-0886) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0888 →](#clase-0888)</sub>
+<a id="clase-0888"></a>
+- **0888 · Protección de datos personales en la investigación penal** — Explica qué reglas se aplican cuando una investigación penal recoge, usa o conserva datos de las personas. Enseña a pensar en la finalidad, la proporcionalidad y el control; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0887](#clase-0887) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0889 →](#clase-0889)</sub>
+<a id="clase-0889"></a>
+- **0889 · Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude)** — Explica cómo conductas como suplantar identidad con voz o imagen falsas o estafar con apoyo de herramientas automatizadas se analizan con las figuras penales que ya existen. Enseña a revisar si el hecho calza con un tipo vigente antes de hablar de un vacío.  
+  <sub>[← 0888](#clase-0888) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0890 →](#clase-0890)</sub>
+<a id="clase-0890"></a>
+- **0890 · Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea** — Explica qué es la difusión de imágenes íntimas sin consentimiento y el hostigamiento reiterado en línea, y cómo se protege a la víctima. Enseña a preservar evidencia, pedir la retirada de contenidos y distinguirlo de la crítica o la broma.  
+  <sub>[← 0889](#clase-0889) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0891 →](#clase-0891)</sub>
+<a id="clase-0891"></a>
+- **0891 · Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)** — Analiza, con un caso FICTICIO, quién responde cuando una herramienta de inteligencia artificial se usa para vulnerar sistemas: la persona que la usó, quien la ofreció o ambos. Enseña a ordenar el análisis por conocimiento, intención y control, sin dar por resuelta la responsabilidad del proveedor.  
+  <sub>[← 0890](#clase-0890) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0892 →](#clase-0892)</sub>
+<a id="clase-0892"></a>
+- **0892 · Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores** — Explica qué datos de tráfico guardan los proveedores, por cuánto tiempo y cómo se piden a empresas con sede en otro país para identificar a un autor. Enseña por qué conviene pedir la conservación con rapidez, antes de que los datos se borren.  
+  <sub>[← 0891](#clase-0891) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0893 →](#clase-0893)</sub>
+<a id="clase-0893"></a>
+- **0893 · Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua** — Compara los canales formales, como la asistencia mutua, con los informales, como las redes de contacto permanente, para conseguir prueba electrónica en otro país. Enseña a elegir según la urgencia y a cuidar que lo obtenido pueda usarse luego como prueba.  
+  <sub>[← 0892](#clase-0892) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0894 →](#clase-0894)</sub>
+<a id="clase-0894"></a>
+- **0894 · Software de análisis de vínculos y cruce de datos en la investigación penal: uso, control judicial y límites de la protección de datos** — Explica cómo se cruzan registros para ver relaciones entre personas o cuentas y qué control tiene el juez sobre esa técnica. Enseña a revisar si el uso del programa es proporcional y qué reglas de protección de datos se aplican.  
+  <sub>[← 0893](#clase-0893) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0895 →](#clase-0895)</sub>
+<a id="clase-0895"></a>
+- **0895 · Fraude con tarjetas y transferencias electrónicas: investigación penal y reclamo de la víctima ante el emisor, distinto del fraude informático** — Distingue el fraude con tarjetas y transferencias, que suele investigarse con el banco y la fiscalía, del fraude informático en sentido estricto. Explica cómo se presenta el reclamo ante el emisor y qué relación tiene con la denuncia penal.  
+  <sub>[← 0894](#clase-0894) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0896 →](#clase-0896)</sub>
+<a id="clase-0896"></a>
+- **0896 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0895](#clase-0895) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0897 →](#clase-0897)</sub>
+<a id="clase-0897"></a>
+- **0897 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0896](#clase-0896) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0898 →](#clase-0898)</sub>
+<a id="clase-0898"></a>
+- **0898 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0897](#clase-0897) · [⬆ Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [0899 →](modulo-43.md#clase-0899)</sub>
 
 ## 💡 Conceptos clave
 
@@ -128,7 +176,7 @@ Los datos están en servidores en otros países. Para obtenerlos se usan conveni
 
 Empieza por los tipos penales, sigue con la prueba digital y termina con cooperación y garantías. Después de cada clase, construye una tabla de «qué dato, dónde está, quién lo controla, cómo se obtiene lícitamente». Practica con un caso FICTICIO de ransomware o de suplantación y reconstruye su investigación paso a paso.
 
-El laboratorio adversarial permite detectar errores de preservación y sesgos al usar IA para resumir hallazgos; recuerda que la IA nunca es fuente. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial los instrumentos internacionales citados.
+En el laboratorio adversarial detecta errores de preservación (trabajar sobre el original, copias sin verificación), capturas de pantalla sin contexto y búsquedas OSINT que invaden la intimidad. Recuerda que la IA nunca es fuente: si genera o analiza una imagen, se trata como hipótesis hasta que un perito la autentique. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial los instrumentos internacionales citados.
 
 ## 🏛️ Fuentes del módulo
 
@@ -136,11 +184,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Normas sobre delitos informáticos, prueba digital y datos personales, con texto vigente y fecha de consulta. |
 | [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Unidades de cibercrimen y cooperación internacional. |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Protección de datos personales y acceso a información. |
+| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a la información pública y transparencia; la reforma de la protección de datos personales se verifica en la fuente oficial al desarrollar la clase. |
 | [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados internacionales y cooperación. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre prueba electrónica y delitos informáticos, con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 

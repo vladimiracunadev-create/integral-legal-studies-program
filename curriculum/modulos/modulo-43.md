@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0899–0915 · Jurisdicción principal: Chile
 
-[← Módulo 42](modulo-42.md) · [Módulo 44 →](modulo-44.md)
+[← Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 44 →](modulo-44.md)
 
 ## 🎯 Objetivo
 
@@ -32,7 +32,7 @@ El módulo sigue el recorrido de una condena, y de una responsabilidad penal, ha
 
 La segunda parte se ocupa del control: el juez de garantía vigila la ejecución, hay audiencias de ejecución penal, se realizan visitas judiciales a establecimientos y existen vías para reclamar condiciones inadecuadas. También se estudian los indultos, la eliminación de antecedentes y los tribunales de tratamiento de drogas y de resolución de problemas, que ofrecen una alternativa ligada a tratamiento.
 
-La tercera parte incorpora estándares internacionales sobre privación de libertad y un tema vecino: el régimen jurídico de la seguridad privada y la vigilancia.
+La tercera parte incorpora estándares internacionales sobre privación de libertad y una clase sobre el régimen jurídico de la seguridad privada y la vigilancia, que se estudia aquí como un régimen de fiscalización distinto del de las policías y del sistema penitenciario.
 
 El lector aprende que la condena no termina el Derecho: sigue un régimen de derechos, deberes y control. Todo se ilustra con casos FICTICIOS.
 
@@ -40,39 +40,73 @@ El lector aprende que la condena no termina el Derecho: sigue un régimen de der
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo viene después de Ley penal y teoría del delito, donde se estudian las penas y sus fines, y de Proceso penal, porque la ejecución es la última etapa del camino procesal. Presupone saber qué es una pena sustitutiva y quién es el juez de garantía.
+El módulo viene después de Penas y consecuencias jurídicas del delito, donde se estudian las penas y sus fines, y de Proceso penal: etapas y garantías, porque la ejecución es la última etapa del camino procesal. Presupone saber qué es una pena sustitutiva y quién es el juez de garantía.
 
-Habilita el estudio de Psicología jurídica, victimología y criminología en su parte de reinserción, y se conecta con el bloque de derechos humanos, porque las condiciones de reclusión son un tema central de ese campo. También dialoga con Infancia, adolescencia y violencia intrafamiliar, en lo relativo a protección de niños, niñas y adolescentes.
+Se conecta con Psicología jurídica, victimología y criminología en su parte de reinserción, y con los módulos de derechos humanos del Bloque G (Derechos humanos: sistema universal y sistema interamericano), porque las condiciones de reclusión son un tema central de ese campo. También dialoga con Infancia, adolescencia y violencia intrafamiliar, del bloque de derecho privado, en lo relativo a la protección de niños, niñas y adolescentes.
 
-En la ruta de quien trabaja en defensa, Gendarmería o políticas penitenciarias, es el módulo que explica cómo se cumple lo que decidió el tribunal.
+Es el único módulo del bloque que sigue a la persona después de la sentencia: su aporte es mostrar que cumplir una pena sigue siendo una relación jurídica con derechos, plazos y control, y no un espacio sin Derecho.
 
 ## 🧰 Antes de empezar
 
 No se requiere experiencia penitenciaria. Sí conviene tener claro el catálogo de penas y la diferencia entre pena privativa de libertad y pena sustitutiva, estudiada en el módulo de penas. Se recomienda un tono respetuoso: se habla de personas privadas de libertad, no de etiquetas.
 
-Hábito útil: al estudiar un beneficio, anota quién lo solicita, quién lo decide, cuáles son los requisitos y cómo se revoca; los detalles se verifican en la fuente oficial. Todos los ejemplos son FICTICIOS.
+Para cada beneficio, completa una ficha con quién lo solicita, quién lo decide, qué requisitos tiene y cómo se revoca; los detalles se verifican en la fuente oficial. Todos los ejemplos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0899 · Sistema de responsabilidad penal adolescente: principios** — Presenta los principios del sistema de responsabilidad penal adolescente.
-- **0900 · Procedimiento aplicable a adolescentes infractores** — Explica el procedimiento aplicable a adolescentes infractores.
-- **0901 · Sanciones y medidas en el régimen penal adolescente** — Estudia las sanciones y medidas del régimen penal adolescente.
-- **0902 · Sistema penitenciario y Gendarmería de Chile** — Presenta el sistema penitenciario y Gendarmería de Chile. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0903 · Derechos de las personas privadas de libertad** — Explica los derechos de las personas privadas de libertad. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0904 · Libertad condicional y beneficios penitenciarios** — Estudia la libertad condicional y los beneficios penitenciarios.
-- **0905 · Cumplimiento de penas sustitutivas y su control** — Explica el cumplimiento de las penas sustitutivas y su control.
-- **0906 · Juez de garantía y control de la ejecución** — Presenta el rol del juez de garantía en el control de la ejecución.
-- **0907 · Indultos y eliminación de antecedentes** — Estudia el indulto y la eliminación de antecedentes. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0908 · Estándares internacionales sobre privación de libertad** — Explica los estándares internacionales sobre privación de libertad.
-- **0909 · Seguridad privada y vigilancia: régimen jurídico** — Presenta la seguridad privada y la vigilancia y su régimen jurídico.
-- **0910 · Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena** — Prepara para las audiencias de ejecución penal ante el juez de garantía, con incidentes y control de la pena.
-- **0911 · Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión** — Explica las visitas judiciales a establecimientos penitenciarios y el control de las condiciones de reclusión.
-- **0912 · Tribunales de tratamiento de drogas y tribunales de resolución de problemas** — Presenta los tribunales de tratamiento de drogas y los tribunales de resolución de problemas.
-- **0913 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0914 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0915 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0899"></a>
+- **0899 · Sistema de responsabilidad penal adolescente: principios** — Explica los principios que guían la justicia penal de adolescentes, como la finalidad de integración social, la privación de libertad como último recurso y las garantías adicionales. Enseña en qué se diferencia del sistema de adultos.  
+  <sub>[← 0898](modulo-42.md#clase-0898) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0900 →](#clase-0900)</sub>
+<a id="clase-0900"></a>
+- **0900 · Procedimiento aplicable a adolescentes infractores** — Explica qué cambia cuando quien está siendo investigado es un adolescente: instituciones especializadas, plazos y salidas alternativas. Enseña a seguir el camino de un caso FICTICIO desde la denuncia hasta la sentencia.  
+  <sub>[← 0899](#clase-0899) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0901 →](#clase-0901)</sub>
+<a id="clase-0901"></a>
+- **0901 · Sanciones y medidas en el régimen penal adolescente** — Compara las sanciones que pueden imponerse a adolescentes, como las que se cumplen en libertad y las que implican internación, y las medidas que apoyan su reintegración. Enseña a ver por qué la sanción se orienta a la integración y no solo al castigo.  
+  <sub>[← 0900](#clase-0900) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0902 →](#clase-0902)</sub>
+<a id="clase-0902"></a>
+- **0902 · Sistema penitenciario y Gendarmería de Chile** — Presenta cómo está organizada la institución que custodia a las personas condenadas y a quienes esperan juicio presos. Enseña qué funciones cumple, qué tipos de recintos existen y cómo se controla su actuación.  
+  <sub>[← 0901](#clase-0901) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0903 →](#clase-0903)</sub>
+<a id="clase-0903"></a>
+- **0903 · Derechos de las personas privadas de libertad** — Explica qué derechos conserva una persona que está presa, como la salud, la integridad, la defensa y la comunicación con su familia, y qué restricciones sí se justifican. Enseña a reconocer una condición de reclusión que vulnera esos derechos.  
+  <sub>[← 0902](#clase-0902) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0904 →](#clase-0904)</sub>
+<a id="clase-0904"></a>
+- **0904 · Libertad condicional y beneficios penitenciarios** — Explica cómo una persona condenada puede, cumplidos ciertos requisitos, salir antes en libertad vigilada o acceder a permisos de salida. Enseña a distinguir un beneficio, que se gana, de un derecho, y quién decide cada caso; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0903](#clase-0903) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0905 →](#clase-0905)</sub>
+<a id="clase-0905"></a>
+- **0905 · Cumplimiento de penas sustitutivas y su control** — Explica cómo funcionan las penas que se cumplen fuera de la cárcel y quién supervisa que se respeten sus condiciones. Enseña qué ocurre si la persona incumple y cómo se discute el quebrantamiento.  
+  <sub>[← 0904](#clase-0904) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0906 →](#clase-0906)</sub>
+<a id="clase-0906"></a>
+- **0906 · Juez de garantía y control de la ejecución** — Presenta cómo el juez de garantía vigila la ejecución de las condenas y resuelve las solicitudes de la persona condenada. Enseña por qué la condena no termina el control del tribunal sobre cómo se cumple.  
+  <sub>[← 0905](#clase-0905) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0907 →](#clase-0907)</sub>
+<a id="clase-0907"></a>
+- **0907 · Indultos y eliminación de antecedentes** — Explica qué es el indulto y cuándo se eliminan los antecedentes penales, y por qué ambas figuras son distintas de la libertad condicional. Enseña a distinguir lo que borra el registro de lo que solo reduce o suspende la pena.  
+  <sub>[← 0906](#clase-0906) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0908 →](#clase-0908)</sub>
+<a id="clase-0908"></a>
+- **0908 · Estándares internacionales sobre privación de libertad** — Explica qué reglas internacionales fijan estándares mínimos para tratar a quienes están privados de libertad, como las referidas a espacio, alimentación y trato. Enseña a usarlas como parámetro para evaluar una situación de reclusión.  
+  <sub>[← 0907](#clase-0907) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0909 →](#clase-0909)</sub>
+<a id="clase-0909"></a>
+- **0909 · Seguridad privada y vigilancia: régimen jurídico** — Presenta cómo se regulan los servicios de guardias y de vigilancia privada, que son un tema vecino de la justicia penal, y qué diferencia hay entre su rol y el de las policías. Enseña a ubicar sus límites de actuación; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0908](#clase-0908) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0910 →](#clase-0910)</sub>
+<a id="clase-0910"></a>
+- **0910 · Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena** — Enseña cómo se prepara y se desarrolla una audiencia en que se discuten incidentes de la ejecución, como un beneficio o el cómputo de la pena. Sirve para practicar con un caso FICTICIO la presentación de una solicitud ante el juez.  
+  <sub>[← 0909](#clase-0909) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0911 →](#clase-0911)</sub>
+<a id="clase-0911"></a>
+- **0911 · Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión** — Explica cómo un juez puede visitar un recinto y qué revisa en él, como instalaciones, higiene y trato. Enseña a usar los hallazgos para mejorar condiciones o resolver un reclamo.  
+  <sub>[← 0910](#clase-0910) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0912 →](#clase-0912)</sub>
+<a id="clase-0912"></a>
+- **0912 · Tribunales de tratamiento de drogas y tribunales de resolución de problemas** — Presenta los programas judiciales que ofrecen tratamiento en lugar de condena a personas cuyo delito se vincula con el consumo de drogas u otros problemas, con seguimiento del juez. Enseña a evaluar para quién resultan adecuados y qué compromisos exigen.  
+  <sub>[← 0911](#clase-0911) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0913 →](#clase-0913)</sub>
+<a id="clase-0913"></a>
+- **0913 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0912](#clase-0912) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0914 →](#clase-0914)</sub>
+<a id="clase-0914"></a>
+- **0914 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0913](#clase-0913) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0915 →](#clase-0915)</sub>
+<a id="clase-0915"></a>
+- **0915 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0914](#clase-0914) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0916 →](modulo-44.md#clase-0916)</sub>
 
 ## 💡 Conceptos clave
 
@@ -121,7 +155,7 @@ Combinan supervisión judicial con tratamiento para personas con consumo problem
 
 Estudia primero adolescentes, luego el sistema penitenciario y por último el control judicial y los estándares. Con un caso FICTICIO de condena, dibuja la línea de tiempo: sentencia, ingreso, beneficios, incidentes, término. En cada hito anota quién decide y con qué control.
 
-El laboratorio adversarial invita a revisar sesgos al hablar de reinserción y a verificar lo que una IA diga sobre beneficios. Luego realiza la evaluación aplicada y la integración. Cualquier requisito concreto se verifica en la fuente oficial antes de citarlo.
+En el laboratorio adversarial revisa los sesgos al hablar de reinserción (suponer que quien delinquió una vez volverá a hacerlo) y los errores sobre beneficios: darlos por automáticos o confundir indulto con eliminación de antecedentes. Si una IA te explica un beneficio penitenciario, contrasta cada requisito con la fuente oficial. Luego realiza la evaluación aplicada y la integración.
 
 ## 🏛️ Fuentes del módulo
 
@@ -129,7 +163,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Normas sobre justicia penal adolescente, penas sustitutivas y ejecución penal, con texto vigente y fecha de consulta. |
 | [Gendarmería de Chile](https://www.gendarmeria.gob.cl) | Régimen penitenciario y programas de reinserción. |
 | [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas penitenciarias y de justicia juvenil. |
 | [Defensoría Penal Pública](https://www.dpp.cl) | Defensa en ejecución de penas y justicia adolescente. |

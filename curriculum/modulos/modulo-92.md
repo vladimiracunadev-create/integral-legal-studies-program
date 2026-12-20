@@ -18,7 +18,7 @@
 
 **Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1946–1959 · Jurisdicción principal: Chile
 
-[← Módulo 91](modulo-91.md) · [Módulo 93 →](modulo-93.md)
+[← Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 93 →](modulo-93.md)
 
 ## 🎯 Objetivo
 
@@ -56,20 +56,48 @@ Si se citan datos reales, se verifican en la fuente oficial. La IA no es fuente 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1946 · Derecho y sociedad: clásicos de la sociología jurídica** — Presenta las ideas de autores clásicos sobre la relación entre Derecho y sociedad. Sirve para tener un marco para leer fenómenos jurídicos.
-- **1947 · Eficacia social de la norma y brecha entre ley y práctica** — Explica por qué una norma puede existir y no cumplirse y cómo estudiarlo. Se usan ejemplos FICTICIOS.
-- **1948 · Control social, conflicto y derecho** — Examina cómo el Derecho organiza el orden social y qué papel tiene en los conflictos. Sirve para pensar más allá de la letra de la norma.
-- **1949 · Acceso a la justicia y barreras sociales** — Identifica obstáculos económicos, geográficos y culturales para acudir a la justicia. Sirve para pensar soluciones desde la práctica.
-- **1950 · Cultura jurídica interna y externa** — Distingue la cultura de quienes trabajan en el sistema de la de quienes lo usan. Sirve para explicar diferencias de percepción.
-- **1951 · Sociología de las profesiones jurídicas** — Presenta cómo se organizan las profesiones jurídicas y cómo cambian. Sirve para pensar el propio oficio con mirada crítica.
-- **1952 · Movimientos sociales y uso estratégico del Derecho** — Explica cómo los grupos sociales usan el Derecho para lograr cambios. Se evita tomar partido y se analizan estrategias.
-- **1953 · Métodos cualitativos de investigación jurídica empírica** — Introduce entrevistas, observación y análisis de documentos. Sirve para investigar sin cifras.
-- **1954 · Encuestas, entrevistas y trabajo de campo en tribunales** — Enseña a diseñar una encuesta o una entrevista y a cuidar la ética y la reserva. Se practica con un ejemplo FICTICIO.
-- **1955 · Jurimetría y estudio cuantitativo de la jurisprudencia** — Explica cómo analizar muchas sentencias con herramientas estadísticas y qué precauciones tomar. Se citan fuentes oficiales.
-- **1956 · Captura del Estado y clientelismo: enfoques sociológicos** — Presenta cómo el poder económico o político puede condicionar decisiones públicas y cómo se estudia. Se analiza en abstracto, sin casos reales.
-- **1957 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1958 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1959 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1946"></a>
+- **1946 · Derecho y sociedad: clásicos de la sociología jurídica** — Presenta las ideas de autores clásicos sobre la relación entre Derecho y sociedad. Sirve para tener un marco para leer fenómenos jurídicos.  
+  <sub>[← 1945](modulo-91.md#clase-1945) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1947 →](#clase-1947)</sub>
+<a id="clase-1947"></a>
+- **1947 · Eficacia social de la norma y brecha entre ley y práctica** — Explica por qué una norma puede existir y no cumplirse y cómo estudiarlo. Se usan ejemplos FICTICIOS.  
+  <sub>[← 1946](#clase-1946) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1948 →](#clase-1948)</sub>
+<a id="clase-1948"></a>
+- **1948 · Control social, conflicto y derecho** — Examina cómo el Derecho organiza el orden social y qué papel tiene en los conflictos. Sirve para pensar más allá de la letra de la norma.  
+  <sub>[← 1947](#clase-1947) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1949 →](#clase-1949)</sub>
+<a id="clase-1949"></a>
+- **1949 · Acceso a la justicia y barreras sociales** — Identifica obstáculos económicos, geográficos y culturales para acudir a la justicia. Sirve para pensar soluciones desde la práctica.  
+  <sub>[← 1948](#clase-1948) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1950 →](#clase-1950)</sub>
+<a id="clase-1950"></a>
+- **1950 · Cultura jurídica interna y externa** — Distingue la cultura de quienes trabajan en el sistema de la de quienes lo usan. Sirve para explicar diferencias de percepción.  
+  <sub>[← 1949](#clase-1949) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1951 →](#clase-1951)</sub>
+<a id="clase-1951"></a>
+- **1951 · Sociología de las profesiones jurídicas** — Presenta cómo se organizan las profesiones jurídicas y cómo cambian. Sirve para pensar el propio oficio con mirada crítica.  
+  <sub>[← 1950](#clase-1950) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1952 →](#clase-1952)</sub>
+<a id="clase-1952"></a>
+- **1952 · Movimientos sociales y uso estratégico del Derecho** — Explica cómo los grupos sociales usan el Derecho para lograr cambios. Se evita tomar partido y se analizan estrategias.  
+  <sub>[← 1951](#clase-1951) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1953 →](#clase-1953)</sub>
+<a id="clase-1953"></a>
+- **1953 · Métodos cualitativos de investigación jurídica empírica** — Introduce entrevistas, observación y análisis de documentos. Sirve para investigar sin cifras.  
+  <sub>[← 1952](#clase-1952) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1954 →](#clase-1954)</sub>
+<a id="clase-1954"></a>
+- **1954 · Encuestas, entrevistas y trabajo de campo en tribunales** — Enseña a diseñar una encuesta o una entrevista y a cuidar la ética y la reserva. Se practica con un ejemplo FICTICIO.  
+  <sub>[← 1953](#clase-1953) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1955 →](#clase-1955)</sub>
+<a id="clase-1955"></a>
+- **1955 · Jurimetría y estudio cuantitativo de la jurisprudencia** — Explica cómo analizar muchas sentencias con herramientas estadísticas y qué precauciones tomar. Se citan fuentes oficiales.  
+  <sub>[← 1954](#clase-1954) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1956 →](#clase-1956)</sub>
+<a id="clase-1956"></a>
+- **1956 · Captura del Estado y clientelismo: enfoques sociológicos** — Presenta cómo el poder económico o político puede condicionar decisiones públicas y cómo se estudia. Se analiza en abstracto, sin casos reales.  
+  <sub>[← 1955](#clase-1955) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1957 →](#clase-1957)</sub>
+<a id="clase-1957"></a>
+- **1957 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1956](#clase-1956) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1958 →](#clase-1958)</sub>
+<a id="clase-1958"></a>
+- **1958 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1957](#clase-1957) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1959 →](#clase-1959)</sub>
+<a id="clase-1959"></a>
+- **1959 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1958](#clase-1958) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1960 →](modulo-93.md#clase-1960)</sub>
 
 ## 💡 Conceptos clave
 
@@ -107,7 +135,7 @@ Es el estudio cuantitativo de decisiones judiciales para detectar patrones, con 
 ## ✅ Al terminar podrás
 
 - explicarás qué estudia la sociología jurídica
-- distinguirás eficacia, validez y legitimidad de una norma
+- distinguirás la eficacia social de una norma y la brecha entre ley y práctica
 - identificarás barreras de acceso a la justicia
 - reconocerás rasgos de la cultura jurídica
 - diseñarás una pregunta de investigación empírica sencilla

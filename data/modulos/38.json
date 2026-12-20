@@ -1,7 +1,7 @@
 {
- "de_que_trata": "Este módulo muestra cómo la medicina y otras ciencias contribuyen a probar o descartar hechos. Parte por el Servicio Médico Legal: qué hace, cómo se organiza y qué tipos de informes entrega. Luego recorre el trabajo con la muerte: cómo se diagnostica, qué fenómenos aparecen en el cuerpo, cómo es una autopsia y qué distingue causa de mecanismo de muerte. Se suman la lesionología, que estudia lesiones y cómo se producen, y las asfixias y muertes violentas.\n\nLa segunda parte trata de ciencias que identifican y comparan: toxicología, genética forense y perfiles de ADN, bases de datos genéticas y su regulación, antropología forense y odontología. Cada una se explica con un caso FICTICIO sencillo que muestra qué pregunta responde y qué no.\n\nLa tercera parte se ocupa de personas vivas: peritaje sexológico, examen de víctimas de delitos sexuales, peritaje de lesiones, examen de detenidos, Protocolo de Estambul y documentación de la tortura. Se pone el acento en el trato respetuoso y en el registro riguroso.\n\nEl módulo cierra comparando la investigación médico-legal de la muerte en Chile con modelos como el coroner y el inquest, para ver otras formas de organizar la misma función.",
- "por_que_aqui": "El módulo sigue a Criminalística porque ambos aportan prueba técnica: uno sobre objetos y escenas, este sobre cuerpos y sustancias. Depende de Policías e investigación criminal, que muestra cómo llega un caso al perito. Es útil haber visto el proceso penal para entender cuándo y cómo se incorpora un informe del Servicio Médico Legal.\n\nHabilita a Psicología jurídica, victimología y criminología, donde se examina la experiencia de la víctima y los peritajes psicológicos; a Crimen organizado y delitos complejos, por la identificación de restos y los perfiles genéticos; y a Derecho penal especial, porque la causa de una muerte o la gravedad de una lesión definen qué delito se discute.\n\nEn la ruta de derechos humanos, la documentación de tortura y el Protocolo de Estambul son un punto de encuentro entre medicina forense y justicia.",
- "antes_de_empezar": "Se necesita muy poca biología: se explican los términos al paso. Lo importante es tolerar temas duros, como la muerte y la violencia sexual, con respeto y distancia profesional. Si una clase te resulta difícil, avanza con pausas y vuelve a ella.\n\nUn hábito útil es formular siempre dos preguntas ante un informe: qué dice y qué no puede decir. Anota los límites de cada técnica. No se usan datos reales ni imágenes de personas; los ejemplos son FICTICIOS. Los protocolos concretos se verifican en la fuente oficial al desarrollar cada clase.",
+ "de_que_trata": "Este módulo muestra cómo la medicina y otras ciencias contribuyen a probar o descartar hechos. Parte por el Servicio Médico Legal: qué hace, cómo se organiza y qué tipos de informes entrega. Luego recorre el trabajo con la muerte: cómo se diagnostica, qué fenómenos aparecen en el cuerpo, cómo es una autopsia y qué distingue causa de mecanismo de muerte, dos conceptos que el módulo mantiene separados para no mezclar lo médico con lo jurídico. Se suman la lesionología, que estudia lesiones y cómo se producen, y las asfixias y muertes violentas.\n\nLa segunda parte trata de ciencias que identifican y comparan: toxicología, genética forense y perfiles de ADN, bases de datos genéticas y su regulación, antropología forense y odontología. Cada una se explica con un caso FICTICIO sencillo que muestra qué pregunta responde y qué no.\n\nLa tercera parte se ocupa de personas vivas: peritaje sexológico, examen de víctimas de delitos sexuales, peritaje de lesiones, examen de detenidos, Protocolo de Estambul y documentación de la tortura. Se pone el acento en el trato respetuoso y en el registro riguroso.\n\nEl módulo cierra comparando la investigación médico-legal de la muerte en Chile con modelos como el coroner y el inquest, para ver otras formas de organizar la misma función.",
+ "por_que_aqui": "El módulo sigue a Criminalística porque ambos aportan prueba técnica: uno sobre objetos y escenas, este sobre cuerpos y sustancias. Depende de Policías e investigación criminal, que muestra cómo llega un caso al perito. Es útil haber visto el proceso penal para entender cuándo y cómo se incorpora un informe del Servicio Médico Legal.\n\nSe vincula con Psicología jurídica, victimología y criminología, donde se examina la experiencia de la víctima y los peritajes psicológicos; con Crimen organizado y delitos complejos, por la identificación de restos y los perfiles genéticos; y con Derecho penal especial, porque la causa de una muerte o la gravedad de una lesión definen qué delito se discute.\n\nUn punto de encuentro con los módulos de derechos humanos del Bloque G es la documentación de la tortura: aquí se aprende cómo se examina y se registra, y allá cómo se exige responsabilidad al Estado.",
+ "antes_de_empezar": "Se necesita muy poca biología: se explican los términos al paso. Lo importante es tolerar temas duros, como la muerte y la violencia sexual, con respeto y distancia profesional. Si una clase te resulta difícil, avanza con pausas y vuelve a ella.\n\nAnte cualquier informe, pregúntate dos cosas: qué afirma y qué no puede afirmar. Registra por escrito los límites de cada técnica. No se usan datos reales ni imágenes de personas; los ejemplos son FICTICIOS. Los protocolos concretos se verifican en la fuente oficial al desarrollar cada clase.",
  "conceptos_clave": [
   {
    "titulo": "Causa y mecanismo de muerte",
@@ -12,7 +12,7 @@
    "texto": "Una pericia responde preguntas acotadas. Un perfil de ADN puede mostrar compatibilidad con una persona; no dice por sí solo cómo llegó ese material allí. Un informe FICTICIO sobre una lesión puede describir su mecanismo sin determinar quién la causó."
   },
   {
-   "titulo": "Base de datos genéticas",
+   "titulo": "Bases de datos genéticas",
    "texto": "Guardan perfiles para comparar y ayudar a identificar. Su uso exige reglas claras sobre quién accede, por cuánto tiempo y con qué fines, porque afectan la privacidad genética. Qué dice la norma vigente se verifica en la fuente oficial."
   },
   {
@@ -52,18 +52,18 @@
  ],
  "al_terminar": [
   "Podrás explicar qué hace el Servicio Médico Legal y qué tipos de informes entrega.",
-  "Podrás distinguir causa, mecanismo y manera de muerte en un caso FICTICIO.",
+  "Podrás distinguir causa y mecanismo de muerte en un caso FICTICIO.",
   "Podrás describir los pasos y los límites de una autopsia médico legal.",
   "Podrás explicar qué aportan toxicología, ADN, antropología y odontología a una investigación.",
   "Podrás identificar las condiciones éticas y técnicas del examen de personas vivas.",
   "Podrás explicar el Protocolo de Estambul y su uso en la documentación de la tortura.",
   "Podrás comparar el sistema chileno de investigación de muertes con el coroner y el inquest."
  ],
- "como_estudiar": "Estudia primero la institución y la muerte, luego las ciencias de identificación y por último las personas vivas. Después de cada clase, escribe una línea con lo que la pericia puede afirmar y otra con lo que no puede afirmar. Al final, junta esas líneas en un cuadro comparativo.\n\nEn el laboratorio adversarial, trabaja con informes FICTICIOS con fallas, como conclusiones sin sustento, y detecta sesgos de una IA al explicarlos. Resuelve la evaluación aplicada y la integración. Verifica protocolos y regulación en la fuente oficial antes de citar.",
+ "como_estudiar": "Estudia primero la institución y la muerte, luego las ciencias de identificación y por último las personas vivas. Después de cada clase, escribe una línea con lo que la pericia puede afirmar y otra con lo que no puede afirmar. Al final, junta esas líneas en un cuadro comparativo.\n\nEn el laboratorio adversarial trabaja con informes FICTICIOS defectuosos: una conclusión que atribuye autoría, un perfil genético presentado como certeza, un examen de persona detenida sin descripción de lesiones. Marca cada defecto y reescribe la frase con el alcance correcto. Si una IA explica una técnica forense, contrasta con la fuente oficial. Resuelve la evaluación aplicada y la integración, y verifica protocolos y regulación antes de citar.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Normas sobre peritajes, bases de datos genéticas y organización forense, con texto vigente y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "descripcion": "Sentencias que valoran pericias médico-legales y genéticas, con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   }
  ]

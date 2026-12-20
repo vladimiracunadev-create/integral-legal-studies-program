@@ -18,7 +18,7 @@
 
 **Bloque B · Derecho público** · 24 clases (21 de contenido y 3 de cierre) · Clases 0180–0203 · Jurisdicción principal: Chile
 
-[← Módulo 11](modulo-11.md) · [Módulo 13 →](modulo-13.md)
+[← Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 13 →](modulo-13.md)
 
 ## 🎯 Objetivo
 
@@ -26,11 +26,11 @@ entender la organización de los poderes del Estado y el proceso de formación d
 
 ## 📖 De qué trata
 
-Describe cómo se organiza el poder del Estado: Presidente, ministros, Congreso, Poder Judicial y órganos autónomos, y cómo se crea una ley. Incluye los controles políticos como la fiscalización y la acusación constitucional. Sirve para ubicar quién decide qué y cómo se controla a quien decide.
+Muestra el reparto del poder en el Estado chileno y el camino que sigue una ley hasta ser norma. También revisa los controles políticos y el gobierno regional. Todo el módulo se apoya en ejemplos FICTICIOS y en el texto oficial vigente.
 
 Este módulo explica cómo está organizado el poder del Estado chileno y cómo se hace una ley. Empieza con la separación de funciones y los órganos del Estado: quién gobierna, quién legisla y quién juzga. Sigue con el Presidente, los ministros de Estado y el gabinete, y con el Congreso Nacional: su composición, su funcionamiento y las atribuciones exclusivas de la Cámara de Diputadas y Diputados y del Senado.
 
-Luego se detiene en las materias de ley y la jerarquía de las leyes, el proceso legislativo paso a paso y la Ley de Presupuestos con la administración financiera del Estado. Después revisa mecanismos de control político y de responsabilidad: la acusación constitucional, el juicio político y la responsabilidad de ministros y de los magistrados.
+Luego se detiene en las materias de ley y la jerarquía de las leyes, el proceso legislativo paso a paso y la Ley de Presupuestos con la administración financiera del Estado. Después revisa mecanismos de control político y de responsabilidad: la acusación constitucional, que es la forma chilena de lo que en el Derecho comparado se llama juicio político, y la responsabilidad de ministros y de los magistrados.
 
 También recorre el gobierno y la administración regional y los regímenes territoriales especiales. Es un módulo amplio que sirve para entender quién puede hacer qué, con qué límites y cómo se responde por los abusos. Todo se explica con ejemplos FICTICIOS y remite a la fuente oficial para los textos vigentes.
 
@@ -40,7 +40,7 @@ También recorre el gobierno y la administración regional y los regímenes terr
 
 Se apoya en Teoría de la Constitución, de donde viene la idea de órganos y competencias. Conviene haber estudiado Derechos fundamentales y Justicia constitucional, que muestran los límites a estos poderes.
 
-Habilita Derecho administrativo general, que parte de la organización del Ejecutivo y de la idea de legalidad, y los módulos de contratación pública, municipalidades y control, donde se aplican las reglas presupuestarias y de responsabilidad. También sirve para quienes trabajan en políticas públicas, asesoría legislativa o litigación contra el Estado.
+Habilita Derecho administrativo general, que parte de la organización del Ejecutivo y de la idea de legalidad, y los módulos de contratación pública, municipalidades y control, donde se aplican las reglas presupuestarias y de responsabilidad. También sirve para quienes estudian políticas públicas, el trabajo legislativo o los reclamos contra el Estado.
 
 ## 🧰 Antes de empezar
 
@@ -52,30 +52,78 @@ Ten un esquema simple a mano con los tres poderes y sus relaciones. Cuando se me
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0180 · Separación de funciones y órganos del Estado** — Explica cómo se reparten las funciones de gobernar, legislar y juzgar y qué es un órgano del Estado.
-- **0181 · Presidente de la República: elección y atribuciones** — Estudia cómo se elige al Presidente y cuáles son sus atribuciones como jefe de Estado y de Gobierno.
-- **0182 · Ministros de Estado y gabinete** — Explica qué son los ministros, cómo se organiza el gabinete y qué responsabilidades asumen.
-- **0183 · Potestad reglamentaria y decretos** — Enseña la potestad reglamentaria y cómo se dictan decretos, con la diferencia entre ley y reglamento.
-- **0184 · Composición y funcionamiento del Congreso Nacional** — Describe cómo se compone el Congreso Nacional y cómo funcionan sus dos cámaras, comisiones y sesiones.
-- **0185 · Estatuto parlamentario: inviolabilidad y fuero** — Estudia las garantías parlamentarias como la inviolabilidad y el fuero, y por qué existen y qué límites tienen.
-- **0186 · Atribuciones exclusivas de la Cámara y del Senado** — Compara las atribuciones exclusivas de la Cámara de Diputadas y Diputados y las del Senado.
-- **0187 · Fiscalización parlamentaria y comisiones investigadoras** — Explica la fiscalización parlamentaria y el funcionamiento de las comisiones investigadoras, y qué pueden y qué no pueden hacer.
-- **0188 · Materias de ley y jerarquía de las leyes** — Enseña qué materias deben regularse por ley y cómo se ordenan los distintos tipos de leyes por jerarquía.
-- **0189 · Iniciativa, tramitación y urgencias legislativas** — Recorre el camino de un proyecto: quién puede presentarlo, cómo se tramita y qué significan las urgencias.
-- **0190 · Ley de Presupuestos y administración financiera del Estado** — Explica cómo se prepara y aprueba la ley de presupuestos y cómo se administran los recursos del Estado.
-- **0191 · Veto y promulgación de la ley** — Estudia el veto presidencial y la promulgación, y cómo termina el camino de una ley.
-- **0192 · Acusación constitucional** — Explica la acusación constitucional, a quién se dirige, qué trámite sigue y qué consecuencias puede tener.
-- **0193 · Poder Judicial y órganos autónomos del Estado** — Presenta el Poder Judicial y los órganos autónomos del Estado, y explica por qué se les protege de la influencia política.
-- **0194 · Gobierno y administración regional** — Describe el gobierno y la administración regional, y cómo se reparten las tareas entre las autoridades regionales.
-- **0195 · Audiencias en comisiones legislativas: exposición de expertos y comparecencias** — Enseña a exponer ante comisiones legislativas y a comparecer ante ellas, con cuidado en el lenguaje y en el uso de las fuentes.
-- **0196 · Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción** — Compara las vías de remoción de magistrados, incluida la acusación constitucional, y las garantías de la independencia judicial.
-- **0197 · Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades** — Explica qué es el abuso de atribuciones, qué controles existen y qué responsabilidades puede acarrear para autoridades.
-- **0198 · Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional** — Compara modelos de juicio político con la acusación constitucional chilena para entender semejanzas y diferencias.
-- **0199 · Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor** — Estudia el rol del Senado en los nombramientos de alto nivel y cómo ese control equilibra el poder del Presidente.
-- **0200 · Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas** — Revisa los regímenes especiales para zonas extremas, insulares y rezagadas y por qué se justifica un trato territorial distinto.
-- **0201 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0202 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0203 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0180"></a>
+- **0180 · Separación de funciones y órganos del Estado** — Explica cómo se reparten las funciones de gobernar, legislar y juzgar y qué es un órgano del Estado.  
+  <sub>[← 0179](modulo-11.md#clase-0179) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0181 →](#clase-0181)</sub>
+<a id="clase-0181"></a>
+- **0181 · Presidente de la República: elección y atribuciones** — Estudia cómo se elige al Presidente y cuáles son sus atribuciones como jefe de Estado y de Gobierno.  
+  <sub>[← 0180](#clase-0180) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0182 →](#clase-0182)</sub>
+<a id="clase-0182"></a>
+- **0182 · Ministros de Estado y gabinete** — Explica qué son los ministros, cómo se organiza el gabinete y qué responsabilidades asumen.  
+  <sub>[← 0181](#clase-0181) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0183 →](#clase-0183)</sub>
+<a id="clase-0183"></a>
+- **0183 · Potestad reglamentaria y decretos** — Enseña la potestad reglamentaria y cómo se dictan decretos, con la diferencia entre ley y reglamento.  
+  <sub>[← 0182](#clase-0182) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0184 →](#clase-0184)</sub>
+<a id="clase-0184"></a>
+- **0184 · Composición y funcionamiento del Congreso Nacional** — Describe cómo se compone el Congreso Nacional y cómo funcionan sus dos cámaras, comisiones y sesiones.  
+  <sub>[← 0183](#clase-0183) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0185 →](#clase-0185)</sub>
+<a id="clase-0185"></a>
+- **0185 · Estatuto parlamentario: inviolabilidad y fuero** — Estudia las garantías parlamentarias como la inviolabilidad y el fuero, y por qué existen y qué límites tienen.  
+  <sub>[← 0184](#clase-0184) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0186 →](#clase-0186)</sub>
+<a id="clase-0186"></a>
+- **0186 · Atribuciones exclusivas de la Cámara y del Senado** — Compara las atribuciones exclusivas de la Cámara de Diputadas y Diputados y las del Senado.  
+  <sub>[← 0185](#clase-0185) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0187 →](#clase-0187)</sub>
+<a id="clase-0187"></a>
+- **0187 · Fiscalización parlamentaria y comisiones investigadoras** — Explica la fiscalización parlamentaria y el funcionamiento de las comisiones investigadoras, y qué pueden y qué no pueden hacer.  
+  <sub>[← 0186](#clase-0186) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0188 →](#clase-0188)</sub>
+<a id="clase-0188"></a>
+- **0188 · Materias de ley y jerarquía de las leyes** — Enseña qué materias deben regularse por ley y cómo se ordenan los distintos tipos de leyes por jerarquía.  
+  <sub>[← 0187](#clase-0187) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0189 →](#clase-0189)</sub>
+<a id="clase-0189"></a>
+- **0189 · Iniciativa, tramitación y urgencias legislativas** — Recorre el camino de un proyecto: quién puede presentarlo, cómo se tramita y qué significan las urgencias.  
+  <sub>[← 0188](#clase-0188) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0190 →](#clase-0190)</sub>
+<a id="clase-0190"></a>
+- **0190 · Ley de Presupuestos y administración financiera del Estado** — Explica cómo se prepara y aprueba la ley de presupuestos y cómo se administran los recursos del Estado.  
+  <sub>[← 0189](#clase-0189) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0191 →](#clase-0191)</sub>
+<a id="clase-0191"></a>
+- **0191 · Veto y promulgación de la ley** — Estudia el veto presidencial y la promulgación, y cómo termina el camino de una ley.  
+  <sub>[← 0190](#clase-0190) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0192 →](#clase-0192)</sub>
+<a id="clase-0192"></a>
+- **0192 · Acusación constitucional** — Explica la acusación constitucional, a quién se dirige, qué trámite sigue y qué consecuencias puede tener.  
+  <sub>[← 0191](#clase-0191) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0193 →](#clase-0193)</sub>
+<a id="clase-0193"></a>
+- **0193 · Poder Judicial y órganos autónomos del Estado** — Presenta el Poder Judicial y los órganos autónomos del Estado, y explica por qué se les protege de la influencia política.  
+  <sub>[← 0192](#clase-0192) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0194 →](#clase-0194)</sub>
+<a id="clase-0194"></a>
+- **0194 · Gobierno y administración regional** — Describe el gobierno y la administración regional, y cómo se reparten las tareas entre las autoridades regionales.  
+  <sub>[← 0193](#clase-0193) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0195 →](#clase-0195)</sub>
+<a id="clase-0195"></a>
+- **0195 · Audiencias en comisiones legislativas: exposición de expertos y comparecencias** — Enseña a exponer ante comisiones legislativas y a comparecer ante ellas, con cuidado en el lenguaje y en el uso de las fuentes.  
+  <sub>[← 0194](#clase-0194) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0196 →](#clase-0196)</sub>
+<a id="clase-0196"></a>
+- **0196 · Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción** — Compara las vías de remoción de magistrados, incluida la acusación constitucional, y las garantías de la independencia judicial.  
+  <sub>[← 0195](#clase-0195) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0197 →](#clase-0197)</sub>
+<a id="clase-0197"></a>
+- **0197 · Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades** — Explica qué es el abuso de atribuciones, qué controles existen y qué responsabilidades puede acarrear para autoridades.  
+  <sub>[← 0196](#clase-0196) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0198 →](#clase-0198)</sub>
+<a id="clase-0198"></a>
+- **0198 · Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional** — Compara modelos de juicio político con la acusación constitucional chilena para entender semejanzas y diferencias.  
+  <sub>[← 0197](#clase-0197) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0199 →](#clase-0199)</sub>
+<a id="clase-0199"></a>
+- **0199 · Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor** — Estudia el rol del Senado en los nombramientos de alto nivel y cómo ese control equilibra el poder del Presidente.  
+  <sub>[← 0198](#clase-0198) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0200 →](#clase-0200)</sub>
+<a id="clase-0200"></a>
+- **0200 · Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas** — Revisa los regímenes especiales para zonas extremas, insulares y rezagadas y por qué se justifica un trato territorial distinto.  
+  <sub>[← 0199](#clase-0199) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0201 →](#clase-0201)</sub>
+<a id="clase-0201"></a>
+- **0201 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0200](#clase-0200) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0202 →](#clase-0202)</sub>
+<a id="clase-0202"></a>
+- **0202 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0201](#clase-0201) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0203 →](#clase-0203)</sub>
+<a id="clase-0203"></a>
+- **0203 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0202](#clase-0202) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0204 →](modulo-13.md#clase-0204)</sub>
 
 ## 💡 Conceptos clave
 
@@ -97,7 +145,7 @@ Es la ley que fija los ingresos y gastos públicos de cada año. Muestra cómo s
 
 ### Control político y responsabilidad
 
-Son los instrumentos con que un poder fiscaliza a otro: acusación constitucional, juicio político, interpelaciones, entre otros. Se diferencian de la responsabilidad penal o civil, que se tramita en tribunales.
+Son los instrumentos con que un poder fiscaliza a otro, como la acusación constitucional (que en el Derecho comparado se conoce como juicio político) y las demás formas de fiscalización que prevé la Constitución; cuáles son y cómo se llaman se verifica en la fuente oficial al desarrollar la clase. Se diferencian de la responsabilidad penal o civil, que se tramita en tribunales.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
@@ -117,7 +165,7 @@ Son los instrumentos con que un poder fiscaliza a otro: acusación constituciona
 - Recorrerás las etapas del proceso legislativo con un ejemplo ficticio.
 - Distinguirás materias de ley y de reglamento.
 - Comprenderás la Ley de Presupuestos y la administración financiera.
-- Diferenciarás acusación constitucional, juicio político y responsabilidad de los magistrados.
+- Explicarás la acusación constitucional como versión chilena del juicio político comparado y distinguirás la responsabilidad de los magistrados.
 - Ubicarás el gobierno regional y los regímenes territoriales especiales.
 
 ## 📚 Cómo estudiar el módulo

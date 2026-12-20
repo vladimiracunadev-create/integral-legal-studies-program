@@ -18,7 +18,7 @@
 
 **Bloque F · Sectores regulados y especiales** · 21 clases (18 de contenido y 3 de cierre) · Clases 1187–1207 · Jurisdicción principal: Chile
 
-[← Módulo 56](modulo-56.md) · [Módulo 58 →](modulo-58.md)
+[← Módulo 56](modulo-56.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 58 →](modulo-58.md)
 
 ## 🎯 Objetivo
 
@@ -32,7 +32,7 @@ Este módulo explica cómo el Derecho protege el medio ambiente y cómo decide q
 
 La segunda parte sigue la vida de un proyecto. Un proyecto FICTICIO, como una planta industrial, ingresa al Sistema de Evaluación de Impacto Ambiental con una declaración o un estudio, pasa por participación ciudadana y, si corresponde, consulta indígena, y termina con una resolución de calificación ambiental y sus recursos. Se suman las normas de calidad y de emisión y los planes de prevención y de descontaminación.
 
-La tercera parte trata de control y reparación: fiscalización y sanción, programas de cumplimiento, autodenuncia, responsabilidad por daño ambiental y acción de reparación, y los Tribunales Ambientales con sus audiencias y alegatos. Se amplía a biodiversidad, áreas protegidas, recursos forestales, cambio climático, residuos y responsabilidad extendida del productor, y a deberes sobre mascotas y animales de compañía.
+La tercera parte trata de control y reparación: fiscalización y sanción, programas de cumplimiento, autodenuncia, responsabilidad por daño ambiental y acción de reparación, y los Tribunales Ambientales con sus audiencias y alegatos. Se amplía a biodiversidad, áreas protegidas, recursos forestales, cambio climático, residuos y responsabilidad extendida del productor, y, como tema vecino, a los deberes sobre mascotas y animales de compañía, que se estudian por su lógica de deber, sanción y responsabilidad civil.
 
 El lector aprende a seguir un proyecto de principio a fin y a distinguir qué autoridad decide cada cosa.
 
@@ -44,39 +44,81 @@ Este módulo requiere Derecho administrativo general, Derecho administrativo san
 
 Es la puerta del Bloque F. De él dependen Aguas, minería y energía, que opera bajo el marco ambiental, y Urbanismo, construcción e inmobiliario, que comparte la lógica de permisos y planificación territorial. También se conecta con Pueblos indígenas y derecho, por la consulta indígena; con Pesca, acuicultura, recursos forestales y del mar; y con Emergencias, catástrofes y protección civil, por la gestión del riesgo.
 
-En la ruta de derecho público y sectorial, es el módulo que fija el vocabulario para todo lo que sigue.
+Su idea más útil para el resto del bloque es el esquema permiso previo, fiscalización, sanción y reclamo, que reaparece en cada sector.
 
 ## 🧰 Antes de empezar
 
 Conviene recordar cómo se estructuran los actos administrativos y qué es un recurso administrativo. No se necesita formación científica: los conceptos técnicos, como contaminante o emisión, se explican al paso. Es útil dibujar la línea de tiempo de un proyecto con cada organismo que interviene.
 
-Hábito recomendado: ante cada instrumento, anota quién lo dicta, a quién obliga y quién fiscaliza. Las normas y los umbrales concretos se verifican en los sitios oficiales del Servicio de Evaluación Ambiental y de la Superintendencia del Medio Ambiente. Los casos son FICTICIOS, sin datos de proyectos reales.
+Un hábito que rinde: ante cada instrumento ambiental, anota quién lo dicta, a quién obliga y quién fiscaliza. Las normas y los umbrales concretos se verifican en los sitios oficiales del Servicio de Evaluación Ambiental y de la Superintendencia del Medio Ambiente. Los casos son FICTICIOS, sin datos de proyectos reales.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1187 · Constitución y derecho a vivir en un medio ambiente libre de contaminación** — Explica cómo la Constitución protege vivir en un medio ambiente libre de contaminación y qué obligaciones crea para el Estado y los particulares.
-- **1188 · Principios del derecho ambiental: prevención, precaución y contaminador pagador** — Enseña los principios de prevención, precaución y contaminador pagador y cómo guían la regulación ambiental, con ejemplos FICTICIO.
-- **1189 · Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos** — Presenta la estructura de la ley marco ambiental y sus conceptos básicos para poder leer el resto de la normativa del sector.
-- **1190 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia** — Describe el rol del Ministerio, del Servicio de Evaluación Ambiental y de la Superintendencia y cómo se reparten las funciones.
-- **1191 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos** — Explica qué proyectos y actividades deben pasar por evaluación de impacto ambiental y cómo se decide si ingresan al sistema.
-- **1192 · Declaración y Estudio de Impacto Ambiental: contenido y diferencias** — Compara la Declaración y el Estudio de Impacto Ambiental, su contenido y cuándo corresponde cada uno.
-- **1193 · Participación ciudadana y consulta indígena en la evaluación ambiental** — Enseña cómo participa la ciudadanía en la evaluación y cómo se vincula la consulta indígena con el procedimiento.
-- **1194 · Resolución de calificación ambiental y sus recursos administrativos** — Explica la resolución que aprueba o rechaza un proyecto y los recursos administrativos para impugnarla.
-- **1195 · Normas de calidad y de emisión** — Distingue las normas de calidad de las de emisión y para qué sirve cada una en el control ambiental.
-- **1196 · Planes de prevención y de descontaminación** — Presenta los planes de prevención y de descontaminación y cuándo se aplican en una zona afectada.
-- **1197 · Fiscalización y sanción por la Superintendencia del Medio Ambiente** — Explica cómo fiscaliza y sanciona la Superintendencia del Medio Ambiente y qué garantías tiene el regulado.
-- **1198 · Programas de cumplimiento y autodenuncia** — Enseña qué son los programas de cumplimiento y la autodenuncia y cómo permiten corregir una infracción.
-- **1199 · Responsabilidad por daño ambiental y acción de reparación** — Estudia la responsabilidad por daño ambiental y la acción de reparación, y quién puede demandar.
-- **1200 · Tribunales Ambientales: competencia y procedimientos** — Describe la competencia y los procedimientos de los Tribunales Ambientales y cómo llegar a ellos.
-- **1201 · Protección de la biodiversidad, áreas protegidas y recursos forestales** — Presenta la protección de la biodiversidad, las áreas protegidas y los recursos forestales como parte del régimen ambiental.
-- **1202 · Cambio climático, residuos y responsabilidad extendida del productor** — Revisa cambio climático, residuos y responsabilidad extendida del productor, verificando la normativa vigente en la fuente oficial.
-- **1203 · Audiencias, alegatos y conciliación ante los Tribunales Ambientales** — Prepara para audiencias, alegatos y conciliación ante los Tribunales Ambientales, con consejos de oratoria y de organización de la prueba.
-- **1204 · Tenencia responsable de mascotas y animales de compañía: deberes del tenedor, infracciones y multas, y responsabilidad civil por el daño del animal** — Explica los deberes de quien tiene una mascota, las infracciones y multas, y la responsabilidad civil por el daño que causa el animal.
-- **1205 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1206 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1207 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1187"></a>
+- **1187 · Constitución y derecho a vivir en un medio ambiente libre de contaminación** — Explica cómo la Constitución reconoce el derecho a vivir en un medio ambiente libre de contaminación y qué deber le impone al Estado de tutelarlo. Enseña también qué vía judicial permite reclamarlo, que se verifica en la fuente oficial.  
+  <sub>[← 1186](modulo-56.md#clase-1186) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1188 →](#clase-1188)</sub>
+<a id="clase-1188"></a>
+- **1188 · Principios del derecho ambiental: prevención, precaución y contaminador pagador** — Compara tres ideas guía: prevenir un daño que ya se conoce, actuar con cautela ante un riesgo grave aunque falte certeza científica, y hacer que pague quien contamina. Se practican con un caso FICTICIO de una planta que descarga residuos.  
+  <sub>[← 1187](#clase-1187) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1189 →](#clase-1189)</sub>
+<a id="clase-1189"></a>
+- **1189 · Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos** — Presenta la ley marco ambiental como un mapa: qué define, qué instrumentos crea y cómo se ordenan. Sirve para saber en qué parte buscar cada tema antes de pasar a las clases siguientes.  
+  <sub>[← 1188](#clase-1188) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1190 →](#clase-1190)</sub>
+<a id="clase-1190"></a>
+- **1190 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia** — Reparte las tareas entre quien diseña la política ambiental, quien evalúa los proyectos y quien fiscaliza y sanciona. Sirve para saber ante qué organismo se presenta un proyecto y ante cuál se denuncia un incumplimiento.  
+  <sub>[← 1189](#clase-1189) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1191 →](#clase-1191)</sub>
+<a id="clase-1191"></a>
+- **1191 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos** — Enseña a decidir si un proyecto debe pasar por la evaluación ambiental, revisando su tipo y su tamaño. Los listados y los umbrales exactos se verifican en la fuente oficial.  
+  <sub>[← 1190](#clase-1190) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1192 →](#clase-1192)</sub>
+<a id="clase-1192"></a>
+- **1192 · Declaración y Estudio de Impacto Ambiental: contenido y diferencias** — Compara la declaración, que basta cuando no hay efectos significativos, con el estudio, que se exige cuando sí los hay y debe proponer medidas. Sirve para entender qué contiene cada documento y por qué la revisión es más profunda en uno que en otro.  
+  <sub>[← 1191](#clase-1191) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1193 →](#clase-1193)</sub>
+<a id="clase-1193"></a>
+- **1193 · Participación ciudadana y consulta indígena en la evaluación ambiental** — Explica cómo la comunidad puede informarse y presentar observaciones a un proyecto, y en qué se distingue esa participación de la consulta indígena, que es un proceso propio. Enseña a ver qué ocurre con las observaciones recibidas.  
+  <sub>[← 1192](#clase-1192) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1194 →](#clase-1194)</sub>
+<a id="clase-1194"></a>
+- **1194 · Resolución de calificación ambiental y sus recursos administrativos** — Explica la decisión que aprueba o rechaza un proyecto y las condiciones que le impone. Enseña quién puede reclamar contra ella y qué recursos administrativos existen antes de llegar a un tribunal.  
+  <sub>[← 1193](#clase-1193) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1195 →](#clase-1195)</sub>
+<a id="clase-1195"></a>
+- **1195 · Normas de calidad y de emisión** — Distingue la norma de calidad, que fija cuánto contaminante tolera el aire, el agua o el suelo, de la de emisión, que limita lo que puede liberar una fuente. Sirve para saber a quién obliga cada una y cómo se mide.  
+  <sub>[← 1194](#clase-1194) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1196 →](#clase-1196)</sub>
+<a id="clase-1196"></a>
+- **1196 · Planes de prevención y de descontaminación** — Explica cuándo una zona con contaminación, o en riesgo de tenerla, recibe un plan de prevención o de descontaminación, y qué medidas puede imponer a las actividades del lugar. Sirve para anticipar las obligaciones locales de una empresa.  
+  <sub>[← 1195](#clase-1195) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1197 →](#clase-1197)</sub>
+<a id="clase-1197"></a>
+- **1197 · Fiscalización y sanción por la Superintendencia del Medio Ambiente** — Explica cómo inspecciona y sanciona la Superintendencia, desde la fiscalización hasta la sanción, y qué derechos tiene la empresa fiscalizada para defenderse. Sirve para seguir un procedimiento sancionatorio paso a paso.  
+  <sub>[← 1196](#clase-1196) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1198 →](#clase-1198)</sub>
+<a id="clase-1198"></a>
+- **1198 · Programas de cumplimiento y autodenuncia** — Enseña cómo una empresa puede proponer un plan para corregir la infracción, o denunciarse a sí misma, y qué cambia frente a una sanción directa. Sirve para comparar la salida cooperativa con el castigo.  
+  <sub>[← 1197](#clase-1197) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1199 →](#clase-1199)</sub>
+<a id="clase-1199"></a>
+- **1199 · Responsabilidad por daño ambiental y acción de reparación** — Explica qué es el daño ambiental en sentido jurídico, quién puede pedir que se repare y en qué consiste esa reparación. Se distingue de una indemnización común porque busca restablecer el entorno dañado.  
+  <sub>[← 1198](#clase-1198) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1200 →](#clase-1200)</sub>
+<a id="clase-1200"></a>
+- **1200 · Tribunales Ambientales: competencia y procedimientos** — Describe qué materias resuelven los Tribunales Ambientales, cómo se presenta un reclamo o una demanda y qué pasos sigue el procedimiento. Sirve para elegir el tribunal correcto y entender los plazos que se verifican en la fuente oficial.  
+  <sub>[← 1199](#clase-1199) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1201 →](#clase-1201)</sub>
+<a id="clase-1201"></a>
+- **1201 · Protección de la biodiversidad, áreas protegidas y recursos forestales** — Presenta cómo se protegen las especies, los ecosistemas, las áreas protegidas y los bosques, y qué permisos exige intervenirlos. Sirve para ver qué se necesita antes de usar un terreno con valor natural.  
+  <sub>[← 1200](#clase-1200) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1202 →](#clase-1202)</sub>
+<a id="clase-1202"></a>
+- **1202 · Cambio climático, residuos y responsabilidad extendida del productor** — Introduce tres temas del sector: las reglas ante el cambio climático, el manejo de los residuos y la responsabilidad del productor por los residuos de lo que vende. Sirve para ver cómo el deber ambiental llega a toda la vida útil de un producto; la normativa vigente se verifica en la fuente oficial.  
+  <sub>[← 1201](#clase-1201) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1203 →](#clase-1203)</sub>
+<a id="clase-1203"></a>
+- **1203 · Audiencias, alegatos y conciliación ante los Tribunales Ambientales** — Entrena la intervención oral en una audiencia ambiental: ordenar la prueba, preparar el alegato y proponer una conciliación. Se practica con un caso FICTICIO de reclamo contra una resolución.  
+  <sub>[← 1202](#clase-1202) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1204 →](#clase-1204)</sub>
+<a id="clase-1204"></a>
+- **1204 · Tenencia responsable de mascotas y animales de compañía: deberes del tenedor, infracciones y multas, y responsabilidad civil por el daño del animal** — Explica qué deberes tiene quien cuida un animal de compañía, qué infracciones y multas se prevén y cuándo debe indemnizar el daño que el animal causa. Es un tema vecino al ambiental, que se estudia aquí por su estructura de deber, sanción y responsabilidad civil.  
+  <sub>[← 1203](#clase-1203) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1205 →](#clase-1205)</sub>
+<a id="clase-1205"></a>
+- **1205 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1204](#clase-1204) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1206 →](#clase-1206)</sub>
+<a id="clase-1206"></a>
+- **1206 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1205](#clase-1205) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1207 →](#clase-1207)</sub>
+<a id="clase-1207"></a>
+- **1207 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1206](#clase-1206) · [⬆ Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [1208 →](modulo-58.md#clase-1208)</sub>
 
 ## 💡 Conceptos clave
 
@@ -109,7 +151,7 @@ Es la pérdida o disminución significativa del medio ambiente. Quien lo causa p
 | Confundir daño ambiental con cualquier contaminación. | El daño ambiental tiene un concepto legal específico. |
 | Suponer que la participación ciudadana es solo informativa. | Debe responderse y puede influir en la resolución. |
 | Olvidar la dimensión climática y de residuos. | El Derecho ambiental incluye cambio climático y responsabilidad extendida del productor. |
-| Pensar que las mascotas están fuera del Derecho. | Los deberes del tenedor y la responsabilidad por el daño del animal están regulados. |
+| Creer que los deberes sobre mascotas son parte de la evaluación de proyectos. | Son un tema vecino, regulado por deberes del tenedor y responsabilidad civil; se estudia en este módulo por su estructura de deber, sanción y reparación y no porque pertenezca al sistema de evaluación. |
 
 ## ✅ Al terminar podrás
 
@@ -125,7 +167,7 @@ Es la pérdida o disminución significativa del medio ambiente. Quien lo causa p
 
 Estudia por etapas: marco y principios, evaluación de proyectos, normas e instrumentos, fiscalización y responsabilidad, tribunales. Para cada etapa arma un diagrama de «quién, qué decide, qué recurso existe». Con un caso FICTICIO de una planta, recorre todo el camino, desde la declaración de impacto hasta una eventual demanda.
 
-En el laboratorio adversarial busca errores como atribuir un acto al organismo equivocado, y desconfía de resúmenes de IA sobre umbrales. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada umbral y plazo.
+En el laboratorio adversarial se mezclan las atribuciones: un caso FICTICIO le asigna a la Superintendencia una decisión que corresponde al organismo que evalúa, y tu tarea es corregirlo y citar la fuente oficial. Luego resuelve la evaluación aplicada y la integración recorriendo el camino completo de la planta FICTICIA, y no uses una IA para fijar umbrales o plazos: nunca es fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -133,10 +175,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas ambientales, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
 | [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Sistema de evaluación y guías de procedimiento. |
 | [Superintendencia del Medio Ambiente](https://portal.sma.gob.cl) | Fiscalización, sanciones y programas de cumplimiento. |
-| [Consejo de Defensa del Estado](https://www.cde.cl) | Acción por daño ambiental en representación del Estado. |
+| [Consejo de Defensa del Estado](https://www.cde.cl) | Representación del Estado en acciones por daño ambiental; su alcance se verifica en la fuente oficial. |
 | [Contraloría General de la República](https://www.contraloria.cl) | Control de legalidad de actos administrativos. |
 
 ## 🔗 Dónde encaja

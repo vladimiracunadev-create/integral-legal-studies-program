@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 19 clases (16 de contenido y 3 de cierre) · Clases 0752–0770 · Jurisdicción principal: Chile
 
-[← Módulo 35](modulo-35.md) · [Módulo 37 →](modulo-37.md)
+[← Módulo 35](modulo-35.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 37 →](modulo-37.md)
 
 ## 🎯 Objetivo
 
@@ -42,39 +42,77 @@ La tercera parte trata de responsabilidad: control de legalidad, uso de la fuerz
 
 El módulo se ubica después de Proceso penal: etapas y garantías porque presupone el mapa del procedimiento: sin saber qué es el control de detención o la audiencia de exclusión de prueba, no se entiende por qué un registro mal hecho puede costar una causa. Es el primero del bloque dedicado a la investigación.
 
-Habilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas; y a Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital. Se vincula con el módulo de Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.
+Habilita a Criminalística y cadena de custodia, que se ocupa de la evidencia que las policías encuentran en el sitio del suceso; a Medicina legal y ciencias forenses; y a Crimen organizado y delitos complejos, donde las técnicas especiales son protagonistas. Se prolonga en Ciberdelitos, OSINT y forensia digital, que traslada estas ideas al mundo digital, y se vincula con Derecho penal especial porque la investigación se orienta por el tipo penal que se persigue.
 
-En la ruta de derechos humanos, sirve como puente entre el estudio de las garantías y el control del uso de la fuerza.
+Su lugar propio es de bisagra entre las garantías y el uso de la fuerza: es donde el estudio de los derechos del detenido se encuentra con el control del poder de las policías, y por eso mira también los módulos de derechos humanos del Bloque G.
 
 ## 🧰 Antes de empezar
 
 Conviene conocer el esquema del proceso penal y tener una idea de la diferencia entre actuaciones autónomas de la policía y actuaciones bajo instrucción. No se requiere formación policial ni conocimientos técnicos de criminalística.
 
-Un hábito útil es leer cada diligencia con tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si no puedes responder las tres, falta información. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.
+Para estudiar cada diligencia, formula tres preguntas: quién la ordena, qué derecho afecta y cómo se controla después. Si alguna queda sin respuesta, esa clase todavía no está comprendida. Cuando una clase mencione un requisito específico, como el contenido de una autorización, anótalo como pendiente de verificación en la fuente oficial. No se necesitan datos personales de nadie: los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0752 · Carabineros y Policía de Investigaciones: organización y funciones** — Presenta la organización y funciones de Carabineros y de la Policía de Investigaciones.
-- **0753 · Control de identidad y sus límites** — Explica el control de identidad y sus límites. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0754 · Actuaciones policiales autónomas y bajo instrucción** — Distingue las actuaciones policiales autónomas de las realizadas bajo instrucción del fiscal.
-- **0755 · Registro, incautación e instrucciones generales** — Estudia el registro, la incautación y las instrucciones generales.
-- **0756 · Entrada y registro en lugares cerrados** — Explica la entrada y el registro en lugares cerrados y sus requisitos.
-- **0757 · Interceptación de comunicaciones y autorización judicial** — Presenta la interceptación de comunicaciones y por qué exige autorización judicial.
-- **0758 · Agente encubierto y entrega vigilada** — Estudia el agente encubierto y la entrega vigilada y sus controles.
-- **0759 · Informantes y fuentes de información** — Explica el rol de los informantes y las fuentes de información en la investigación.
-- **0760 · Técnicas de entrevista e interrogatorio** — Presenta las técnicas de entrevista e interrogatorio y sus límites legales.
-- **0761 · Análisis criminal y hipótesis de investigación** — Introduce el análisis criminal y la formulación de hipótesis de investigación.
-- **0762 · Planificación de la investigación y coordinación con el fiscal** — Explica la planificación de la investigación y la coordinación con el fiscal.
-- **0763 · Control de legalidad de las diligencias policiales** — Estudia el control de legalidad de las diligencias policiales.
-- **0764 · Responsabilidad de las policías: uso de la fuerza, control interno y control externo** — Analiza la responsabilidad de las policías: uso de la fuerza, control interno y control externo.
-- **0765 · Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación** — Estudia las violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación.
-- **0766 · Tortura y apremios ilegítimos: tipificación, investigación y prueba** — Explica la tortura y los apremios ilegítimos: su tipificación, su investigación y su prueba.
-- **0767 · Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor** — Estudia las condiciones del espacio de entrevista e interrogatorio, el registro de la declaración y la presencia del defensor.
-- **0768 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0769 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0770 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0752"></a>
+- **0752 · Carabineros y Policía de Investigaciones: organización y funciones** — Presenta cómo se organizan las dos policías, qué funciones tiene cada una y cómo se reparten el trabajo con el Ministerio Público. Sirve para saber a qué institución corresponde cada actuación.  
+  <sub>[← 0751](modulo-35.md#clase-0751) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0753 →](#clase-0753)</sub>
+<a id="clase-0753"></a>
+- **0753 · Control de identidad y sus límites** — Explica cuándo una policía puede pedir a una persona que se identifique y cuáles son los límites a esa facultad. Sirve para distinguir un control legítimo de un abuso, con un caso FICTICIO.  
+  <sub>[← 0752](#clase-0752) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0754 →](#clase-0754)</sub>
+<a id="clase-0754"></a>
+- **0754 · Actuaciones policiales autónomas y bajo instrucción** — Distingue lo que las policías pueden hacer por iniciativa propia, por ejemplo en casos urgentes, de lo que hacen solo cuando el fiscal lo ordena. Sirve para comprender de quién depende cada diligencia.  
+  <sub>[← 0753](#clase-0753) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0755 →](#clase-0755)</sub>
+<a id="clase-0755"></a>
+- **0755 · Registro, incautación e instrucciones generales** — Estudia cómo se registran lugares o personas y cómo se retienen objetos relacionados con el delito, y qué reglas generales ordenan estas actuaciones. Sirve para evaluar si la evidencia se obtuvo de forma válida.  
+  <sub>[← 0754](#clase-0754) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0756 →](#clase-0756)</sub>
+<a id="clase-0756"></a>
+- **0756 · Entrada y registro en lugares cerrados** — Explica qué exige entrar a un domicilio u otro lugar cerrado, cuándo basta el consentimiento y cuándo se necesita autorización. Sirve para entender cómo se equilibra la investigación con la inviolabilidad del hogar.  
+  <sub>[← 0755](#clase-0755) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0757 →](#clase-0757)</sub>
+<a id="clase-0757"></a>
+- **0757 · Interceptación de comunicaciones y autorización judicial** — Presenta por qué intervenir las comunicaciones de una persona requiere una decisión previa del juez y qué requisitos debe cumplir. Sirve para ver cómo se protege la privacidad aun en una investigación.  
+  <sub>[← 0756](#clase-0756) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0758 →](#clase-0758)</sub>
+<a id="clase-0758"></a>
+- **0758 · Agente encubierto y entrega vigilada** — Estudia dos técnicas especiales de investigación en las que el Estado actúa de forma reservada, y qué controles y límites tienen. Sirve para comprender por qué requieren autorización y no pueden provocar el delito.  
+  <sub>[← 0757](#clase-0757) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0759 →](#clase-0759)</sub>
+<a id="clase-0759"></a>
+- **0759 · Informantes y fuentes de información** — Explica qué papel tienen las personas que entregan datos a la policía, y cuánto valor tiene y cuál no esa información. Sirve para distinguir un dato de inteligencia de una prueba para el juicio.  
+  <sub>[← 0758](#clase-0758) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0760 →](#clase-0760)</sub>
+<a id="clase-0760"></a>
+- **0760 · Técnicas de entrevista e interrogatorio** — Presenta cómo se conversa con testigos y sospechosos y por qué ciertas prácticas están prohibidas. Sirve para entender los derechos de quien declara y por qué importa cómo se obtiene la declaración.  
+  <sub>[← 0759](#clase-0759) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0761 →](#clase-0761)</sub>
+<a id="clase-0761"></a>
+- **0761 · Análisis criminal y hipótesis de investigación** — Introduce cómo se ordenan datos de varios hechos para encontrar patrones y cómo se formulan hipótesis que luego se comprueban. Sirve para distinguir una hipótesis de una conclusión.  
+  <sub>[← 0760](#clase-0760) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0762 →](#clase-0762)</sub>
+<a id="clase-0762"></a>
+- **0762 · Planificación de la investigación y coordinación con el fiscal** — Explica cómo se define qué diligencias hacer, en qué orden, y cómo se mantiene a la fiscalía informada de lo que se encuentra. Sirve para ver que la investigación es dirigida por el fiscal y ejecutada por las policías.  
+  <sub>[← 0761](#clase-0761) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0763 →](#clase-0763)</sub>
+<a id="clase-0763"></a>
+- **0763 · Control de legalidad de las diligencias policiales** — Estudia cómo el juez y las partes revisan si una diligencia respetó las reglas y qué ocurre si no lo hizo. Sirve para evaluar si la evidencia obtenida puede o no usarse en juicio.  
+  <sub>[← 0762](#clase-0762) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0764 →](#clase-0764)</sub>
+<a id="clase-0764"></a>
+- **0764 · Responsabilidad de las policías: uso de la fuerza, control interno y control externo** — Analiza cuándo la policía puede usar la fuerza, bajo qué criterios, y quién controla esas actuaciones dentro y fuera de la institución. Sirve para distinguir un uso legítimo de uno que genera responsabilidad.  
+  <sub>[← 0763](#clase-0763) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0765 →](#clase-0765)</sub>
+<a id="clase-0765"></a>
+- **0765 · Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación** — Estudia los caminos para responder a una violación de derechos humanos cometida por agentes del Estado: la persecución penal, la sanción administrativa y la reparación. Sirve para ver qué consecuencias se acumulan.  
+  <sub>[← 0764](#clase-0764) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0766 →](#clase-0766)</sub>
+<a id="clase-0766"></a>
+- **0766 · Tortura y apremios ilegítimos: tipificación, investigación y prueba** — Explica cómo se define la tortura, qué es un apremio ilegítimo y cómo se investiga y se prueba. Sirve para entender por qué una declaración obtenida así carece de valor y qué responsabilidad conlleva.  
+  <sub>[← 0765](#clase-0765) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0767 →](#clase-0767)</sub>
+<a id="clase-0767"></a>
+- **0767 · Espacio de entrevista e interrogatorio: condiciones de la sala, registro de la declaración y presencia del defensor** — Estudia las condiciones que deben darse al interrogar: un lugar adecuado, el registro fiel de lo dicho y la presencia del defensor cuando corresponde. Sirve para evaluar si una declaración puede considerarse voluntaria y confiable.  
+  <sub>[← 0766](#clase-0766) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0768 →](#clase-0768)</sub>
+<a id="clase-0768"></a>
+- **0768 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0767](#clase-0767) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0769 →](#clase-0769)</sub>
+<a id="clase-0769"></a>
+- **0769 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0768](#clase-0768) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0770 →](#clase-0770)</sub>
+<a id="clase-0770"></a>
+- **0770 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0769](#clase-0769) · [⬆ Módulo 36](modulo-36.md) · [📘 Bloque D](../bloques/D/README.md) · [0771 →](modulo-37.md#clase-0771)</sub>
 
 ## 💡 Conceptos clave
 
@@ -106,7 +144,7 @@ Si una diligencia vulnera derechos, el proceso puede excluir la prueba obtenida 
 | Pensar que una confesión obtenida en una sala de interrogatorio siempre vale. | Su valor depende de que se hayan respetado el derecho a defensa, el silencio y las condiciones de la sala. |
 | Confundir informante con agente encubierto. | Son figuras distintas, con regímenes y controles diferentes. |
 | Suponer que la fiscalía no dirige la investigación policial. | La policía actúa bajo la dirección del Ministerio Público, salvo actuaciones autónomas legalmente previstas. |
-| Dar por cierto el contenido de un protocolo policial sin comprobar su fuente. | Los protocolos se citan desde la fuente oficial de la institución, con fecha y vigencia. |
+| Tratar un protocolo o una instrucción interna de una policía como si fuera una ley | Un protocolo orienta la actuación, pero su valor y su jerarquía se verifican en la fuente oficial de la institución, con fecha y vigencia. |
 | Considerar el uso de la fuerza como un tema solo operativo. | Es un tema jurídico y de derechos humanos, con control interno y externo. |
 
 ## ✅ Al terminar podrás
@@ -123,7 +161,7 @@ Si una diligencia vulnera derechos, el proceso puede excluir la prueba obtenida 
 
 Ordena el estudio así: primero las instituciones, luego las diligencias en la calle y en lugares cerrados, después las técnicas especiales, a continuación la metodología de la investigación y, por último, la responsabilidad. Para cada diligencia, completa una ficha con quién ordena, qué derecho afecta, qué control existe y qué pasa si se hace mal.
 
-Usa el laboratorio adversarial para discutir casos FICTICIOS con diligencias dudosas y revisa los sesgos que aparecen al resumirlas con IA. Resuelve después la evaluación aplicada y la integración. Antes de cerrar, verifica en la fuente oficial las reglas concretas que hayas anotado como pendientes.
+En el laboratorio adversarial analiza casos FICTICIOS con diligencias dudosas: un control de identidad sin motivo, un registro sin autorización, una declaración tomada sin defensor. Para cada uno, decide qué prueba podría quedar excluida. Si una IA resume una técnica especial, verifica que no omita la autorización judicial. Luego resuelve la evaluación aplicada y la integración, y comprueba en la fuente oficial las reglas concretas que anotaste como pendientes.
 
 ## 🏛️ Fuentes del módulo
 
@@ -131,9 +169,9 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Procesal Penal y normas orgánicas de las policías, con texto vigente y fecha de consulta. |
 | [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Instrucciones y criterios de la fiscalía sobre investigación y coordinación con policías. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre control de detención, exclusión de prueba y legalidad de diligencias, con tribunal, rol y fecha. |
 | [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes y estándares sobre uso de la fuerza, tortura y derechos de las personas detenidas. |
 | [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares internacionales sobre tortura y uso de la fuerza. |
 

@@ -18,7 +18,7 @@
 
 **Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 0302–0319 · Jurisdicción principal: Chile
 
-[← Módulo 17](modulo-17.md) · [Módulo 19 →](modulo-19.md)
+[← Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 19 →](modulo-19.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ Analizar los requisitos, vicios, efectos y extinción del acto jurídico.
 
 ## 📖 De qué trata
 
-Este módulo estudia el acto jurídico, que es el modo en que las personas crean, cambian o terminan derechos con su voluntad. Explica su clasificación, sus requisitos de existencia y validez, los vicios del consentimiento, el objeto y la causa, las solemnidades y las modalidades. Revisa la representación, las sanciones de ineficacia, la interpretación y los principios de buena fe, abuso del derecho y fraude a la ley. Sirve para saber cuándo un acto vale y cuándo puede caerse.
+Explica cómo la voluntad crea derechos: los requisitos de un acto jurídico, los vicios que lo debilitan, la representación y las sanciones cuando algo falla. Permite evaluar si un acuerdo FICTICIO es válido.
 
 Este módulo estudia la unidad de construcción del Derecho privado: el acto jurídico. Es la manifestación de voluntad dirigida a producir efectos jurídicos, como firmar un contrato, otorgar un testamento o aceptar una herencia. Parte con el hecho jurídico y el acto jurídico, y con su clasificación (unilateral y bilateral, gratuito y oneroso, entre otras).
 
@@ -52,24 +52,60 @@ Presta atención a las palabras exactas: «existencia» y «validez» no son lo 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0302 · Hecho jurídico y acto jurídico: concepto y clasificación** — Distingue los hechos que producen efectos jurídicos de los actos hechos con intención de producirlos. Sirve para fijar el vocabulario del módulo.
-- **0303 · Clasificación de los actos jurídicos** — Presenta las grandes formas de clasificar los actos: unilaterales y bilaterales, onerosos y gratuitos, entre vivos y por causa de muerte, entre otras. Se usan ejemplos FICTICIOS.
-- **0304 · Requisitos de existencia y de validez** — Explica qué se necesita para que un acto nazca y qué para que sea válido. Sirve como guía para analizar cualquier acto.
-- **0305 · La voluntad y la manifestación de voluntad** — Explica cómo se forma y se manifiesta la voluntad y cuándo el silencio vale como declaración. Sirve para reconocer cuándo hay consentimiento.
-- **0306 · El error como vicio del consentimiento** — Explica cuándo una equivocación afecta la validez del acto y qué tipos de error existen. Se ve con un ejemplo FICTICIO de compra.
-- **0307 · La fuerza como vicio del consentimiento** — Explica cuándo una presión ilegítima invalida un acto y qué requisitos tiene. Se compara con otras formas de presión permitidas.
-- **0308 · El dolo como vicio del consentimiento** — Explica cuándo un engaño intencionado afecta la validez del acto y qué efectos produce. Se distingue del simple exagerar las bondades de algo.
-- **0309 · Objeto lícito y causa lícita** — Explica qué cosas pueden ser objeto de un acto y cuándo la causa es contraria a las normas. Sirve para identificar actos prohibidos.
-- **0310 · Solemnidades y formalidades** — Distingue las exigencias de forma que son requisito de validez de las que sirven solo de prueba. Se verifica en la fuente oficial qué actos exigen escritura.
-- **0311 · Modalidades: condición, plazo y modo** — Presenta las tres modalidades y cómo cambian los efectos del acto. Se ilustra con ejemplos FICTICIOS de compra con fecha o con condición.
-- **0312 · Representación en los actos jurídicos** — Explica cómo una persona puede actuar por otra y cuáles son los efectos. Sirve para entender mandatos, poderes y representantes legales.
-- **0313 · Ineficacia: nulidad absoluta y relativa** — Presenta estas dos sanciones por defectos de validez, quién puede pedirlas y qué efectos tienen. Los plazos se verifican en la fuente oficial.
-- **0314 · Inoponibilidad y otras sanciones de ineficacia** — Explica estas otras sanciones cuando un acto no produce efectos frente a terceros. Sirve para completar el mapa de la ineficacia.
-- **0315 · Interpretación del acto jurídico** — Enseña cómo se determina el sentido de lo que las partes quisieron. Se aplican criterios de lectura con ejemplos FICTICIOS.
-- **0316 · Principios generales: buena fe, abuso del derecho y fraude a la ley** — Presenta los principios que moderan el ejercicio de derechos y evitan conductas desleales. Se analiza cómo se invocan en casos concretos.
-- **0317 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0318 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0319 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0302"></a>
+- **0302 · Hecho jurídico y acto jurídico: concepto y clasificación** — Distingue los hechos que producen efectos jurídicos de los actos hechos con intención de producirlos. Sirve para fijar el vocabulario del módulo.  
+  <sub>[← 0301](modulo-17.md#clase-0301) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0303 →](#clase-0303)</sub>
+<a id="clase-0303"></a>
+- **0303 · Clasificación de los actos jurídicos** — Presenta las grandes formas de clasificar los actos: unilaterales y bilaterales, onerosos y gratuitos, entre vivos y por causa de muerte, entre otras.  
+  <sub>[← 0302](#clase-0302) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0304 →](#clase-0304)</sub>
+<a id="clase-0304"></a>
+- **0304 · Requisitos de existencia y de validez** — Explica qué se necesita para que un acto nazca y qué para que sea válido. Sirve como guía para analizar cualquier acto.  
+  <sub>[← 0303](#clase-0303) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0305 →](#clase-0305)</sub>
+<a id="clase-0305"></a>
+- **0305 · La voluntad y la manifestación de voluntad** — Explica cómo se forma y se manifiesta la voluntad y cuándo el silencio vale como declaración. Sirve para reconocer cuándo hay consentimiento.  
+  <sub>[← 0304](#clase-0304) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0306 →](#clase-0306)</sub>
+<a id="clase-0306"></a>
+- **0306 · El error como vicio del consentimiento** — Explica cuándo una equivocación afecta la validez del acto y qué tipos de error existen. Se ve con un ejemplo FICTICIO de compra.  
+  <sub>[← 0305](#clase-0305) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0307 →](#clase-0307)</sub>
+<a id="clase-0307"></a>
+- **0307 · La fuerza como vicio del consentimiento** — Explica cuándo una presión ilegítima invalida un acto y qué requisitos tiene. Se compara con otras formas de presión permitidas.  
+  <sub>[← 0306](#clase-0306) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0308 →](#clase-0308)</sub>
+<a id="clase-0308"></a>
+- **0308 · El dolo como vicio del consentimiento** — Explica cuándo un engaño intencionado afecta la validez del acto y qué efectos produce. Se distingue del simple exagerar las bondades de algo.  
+  <sub>[← 0307](#clase-0307) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0309 →](#clase-0309)</sub>
+<a id="clase-0309"></a>
+- **0309 · Objeto lícito y causa lícita** — Explica qué cosas pueden ser objeto de un acto y cuándo la causa es contraria a las normas. Sirve para identificar actos prohibidos.  
+  <sub>[← 0308](#clase-0308) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0310 →](#clase-0310)</sub>
+<a id="clase-0310"></a>
+- **0310 · Solemnidades y formalidades** — Distingue las exigencias de forma que son requisito de validez de las que sirven solo de prueba. Se verifica en la fuente oficial qué actos exigen escritura.  
+  <sub>[← 0309](#clase-0309) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0311 →](#clase-0311)</sub>
+<a id="clase-0311"></a>
+- **0311 · Modalidades: condición, plazo y modo** — Presenta las tres modalidades y cómo cambian los efectos del acto. Se ilustra con ejemplos FICTICIOS de compra con fecha o con condición.  
+  <sub>[← 0310](#clase-0310) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0312 →](#clase-0312)</sub>
+<a id="clase-0312"></a>
+- **0312 · Representación en los actos jurídicos** — Explica cómo una persona puede actuar por otra y cuáles son los efectos. Sirve para entender mandatos, poderes y representantes legales.  
+  <sub>[← 0311](#clase-0311) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0313 →](#clase-0313)</sub>
+<a id="clase-0313"></a>
+- **0313 · Ineficacia: nulidad absoluta y relativa** — Presenta estas dos sanciones por defectos de validez, quién puede pedirlas y qué efectos tienen.  
+  <sub>[← 0312](#clase-0312) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0314 →](#clase-0314)</sub>
+<a id="clase-0314"></a>
+- **0314 · Inoponibilidad y otras sanciones de ineficacia** — Explica estas otras sanciones cuando un acto no produce efectos frente a terceros. Sirve para completar el mapa de la ineficacia.  
+  <sub>[← 0313](#clase-0313) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0315 →](#clase-0315)</sub>
+<a id="clase-0315"></a>
+- **0315 · Interpretación del acto jurídico** — Enseña cómo se determina el sentido de lo que las partes quisieron. Se aplican criterios de lectura con ejemplos FICTICIOS.  
+  <sub>[← 0314](#clase-0314) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0316 →](#clase-0316)</sub>
+<a id="clase-0316"></a>
+- **0316 · Principios generales: buena fe, abuso del derecho y fraude a la ley** — Presenta los principios que moderan el ejercicio de derechos y evitan conductas desleales. Se analiza cómo se invocan en casos concretos.  
+  <sub>[← 0315](#clase-0315) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0317 →](#clase-0317)</sub>
+<a id="clase-0317"></a>
+- **0317 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0316](#clase-0316) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0318 →](#clase-0318)</sub>
+<a id="clase-0318"></a>
+- **0318 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0317](#clase-0317) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0319 →](#clase-0319)</sub>
+<a id="clase-0319"></a>
+- **0319 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0318](#clase-0318) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [0320 →](modulo-19.md#clase-0320)</sub>
 
 ## 💡 Conceptos clave
 
@@ -100,7 +136,7 @@ Es el género de situaciones en que un acto no produce sus efectos: nulidad, ino
 | Confundir nulidad con inexistencia | Son sanciones distintas, con requisitos y efectos propios. |
 | Pensar que cualquier error anula el acto | Solo ciertos errores, con ciertas características, son vicio del consentimiento. |
 | Creer que el dolo es siempre delito | Como vicio civil tiene un alcance propio, distinto del penal. |
-| Olvidar el consentimiento del representado | El representante actúa dentro de los límites de su poder. |
+| Creer que el representante puede actuar sin límites | El representante actúa dentro de los límites de su poder. |
 | Confundir inoponibilidad con nulidad | El acto inoponible es válido entre las partes, pero no afecta a terceros. |
 | Usar un ejemplo real sin fuente | Los ejemplos del módulo son FICTICIOS; las normas se verifican en fuente oficial. |
 
@@ -111,7 +147,7 @@ Es el género de situaciones en que un acto no produce sus efectos: nulidad, ino
 - Reconocerás error, fuerza y dolo y sus consecuencias.
 - Distinguirás solemnidades y formalidades.
 - Explicarás cómo funciona la representación.
-- Comparará nulidad, inoponibilidad y otras sanciones de ineficacia.
+- Compararás nulidad, inoponibilidad y otras sanciones de ineficacia.
 
 ## 📚 Cómo estudiar el módulo
 
@@ -127,7 +163,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 |---|---|
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y reglas sobre actos jurídicos con texto actualizado. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Aplicación judicial de nulidad y vicios del consentimiento. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre registros y formalidades. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las formalidades de los actos se consultan en Ley Chile. |
 | [Diario Oficial](https://www.diariooficial.interior.gob.cl) | Publicación oficial de cambios normativos. |
 | [Servicio de Registro Civil e Identificación](https://www.registrocivil.cl) | Registros relacionados con ciertos actos solemnes. |
 

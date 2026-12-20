@@ -18,7 +18,7 @@
 
 **Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 0965–0990 · Jurisdicción principal: Chile
 
-[← Módulo 45](modulo-45.md) · [Módulo 47 →](modulo-47.md)
+[← Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 47 →](modulo-47.md)
 
 ## 🎯 Objetivo
 
@@ -50,38 +50,90 @@ En la ruta laboral es el módulo que lleva el derecho al reclamo y a la protecci
 
 Conviene saber qué es una demanda, una contestación y una prueba, de modo general. No se necesitan conocimientos de actuaría ni de medicina laboral. Se aprende el funcionamiento del sistema y las vías de reclamo.
 
-Hábito útil: para cada procedimiento, escribe quién lo inicia, ante quién, con qué plazo, qué audiencia sigue y qué recursos proceden; marca como pendiente cualquier plazo exacto y verifícalo en la norma vigente y en el sitio oficial. Los casos son FICTICIOS.
+Un buen ejercicio de partida es dibujar, para cada procedimiento, una línea con quién lo inicia, ante quién, qué audiencia sigue y qué recursos proceden. Los plazos exactos se anotan como PENDIENTE DE VERIFICAR hasta consultarlos en la norma vigente y en el sitio oficial. Los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0965 · Justicia laboral: tribunales y principios del proceso** — Presenta los tribunales laborales y los principios que guían el proceso, como oralidad e inmediación.
-- **0966 · Procedimiento de aplicación general** — Explica las etapas del procedimiento común del juicio laboral y cuándo se usa, para saber qué se hace en cada fase.
-- **0967 · Procedimiento monitorio** — Describe el procedimiento breve para ciertos reclamos y sus ventajas y límites.
-- **0968 · Procedimiento de tutela de derechos fundamentales** — Explica cómo se protege a un trabajador cuando se afectan sus derechos fundamentales en la relación laboral.
-- **0969 · Prueba en el proceso laboral** — Enseña cómo se ofrece y se valora la prueba en juicio laboral y qué papel tienen los indicios.
-- **0970 · Recursos en materia laboral** — Presenta los recursos que existen contra las decisiones laborales y sus plazos generales. Se verifica la norma vigente.
-- **0971 · Cobranza laboral y previsional** — Explica cómo se cobran deudas laborales y previsionales una vez que existe un título.
-- **0972 · Dirección del Trabajo: fiscalización y multas administrativas** — Describe cómo fiscaliza la Dirección del Trabajo y cómo se aplican y reclaman las multas.
-- **0973 · Principios y estructura de la seguridad social** — Explica por qué existe la seguridad social, cuáles son sus principios y cómo se organiza.
-- **0974 · Sistema de pensiones: capitalización individual y pilar solidario** — Compara el ahorro individual con el pilar solidario y explica de manera general quién recibe qué. Se verifican las cifras en la fuente oficial.
-- **0975 · Seguro de cesantía** — Describe qué protege este seguro, quién lo usa y cómo funciona al perder el empleo.
-- **0976 · Salud y licencias médicas** — Explica cómo funcionan las licencias, quién las paga y qué controles existen.
-- **0977 · Accidentes del trabajo y enfermedades profesionales** — Enseña qué es un accidente del trabajo, qué prestaciones existen y cómo se califican las enfermedades profesionales.
-- **0978 · Prevención de riesgos y responsabilidad civil del empleador** — Explica los deberes de prevención de riesgos y cuándo el empleador responde civilmente por un accidente.
-- **0979 · Recurso de unificación de jurisprudencia laboral** — Describe este recurso que busca uniformar criterios de los tribunales y sus requisitos generales.
-- **0980 · Audiencias preparatoria y de juicio en el procedimiento laboral** — Explica qué se hace en las dos audiencias principales del juicio laboral y cómo prepararlas.
-- **0981 · Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio** — Detalla el desarrollo de las audiencias del procedimiento común, incluida la conciliación.
-- **0982 · Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba** — Explica cómo se desarrolla la audiencia única del procedimiento breve y qué se hace en ella.
-- **0983 · Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta** — Enseña cómo se lleva un comparendo ante la Inspección del Trabajo, la mediación y el acta final.
-- **0984 · Fiscalización laboral: visita inspectiva, descargos y reconsideración** — Describe qué ocurre en una visita de fiscalización, cómo se presentan descargos y cómo se pide reconsideración.
-- **0985 · Reuniones y diligencias tras un accidente del trabajo** — Detalla las diligencias que siguen a un accidente del trabajo: reportes, investigación y reuniones.
-- **0986 · Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza** — Explica cómo se cobran cotizaciones adeudadas, tanto en forma amistosa como judicial.
-- **0987 · Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares** — Aplica el procedimiento de tutela a un caso ficticio, con indicios, audiencias y medidas cautelares.
-- **0988 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0989 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0990 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0965"></a>
+- **0965 · Justicia laboral: tribunales y principios del proceso** — Presenta los tribunales laborales y los principios que guían el proceso, como la oralidad, la inmediación y la concentración, para entender cómo se organiza un juicio.  
+  <sub>[← 0964](modulo-45.md#clase-0964) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0966 →](#clase-0966)</sub>
+<a id="clase-0966"></a>
+- **0966 · Procedimiento de aplicación general** — Explica las etapas del juicio laboral común, cuándo se usa y qué se hace en cada una, desde la demanda hasta la sentencia.  
+  <sub>[← 0965](#clase-0965) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0967 →](#clase-0967)</sub>
+<a id="clase-0967"></a>
+- **0967 · Procedimiento monitorio** — Describe el procedimiento breve para ciertos reclamos de menor cuantía, sus ventajas y los límites que obligan a usar otra vía.  
+  <sub>[← 0966](#clase-0966) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0968 →](#clase-0968)</sub>
+<a id="clase-0968"></a>
+- **0968 · Procedimiento de tutela de derechos fundamentales** — Explica cómo se protege a una persona trabajadora cuando se afectan sus derechos fundamentales en la relación laboral y por qué basta con aportar indicios.  
+  <sub>[← 0967](#clase-0967) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0969 →](#clase-0969)</sub>
+<a id="clase-0969"></a>
+- **0969 · Prueba en el proceso laboral** — Enseña cómo se ofrece y se valora la prueba en el juicio laboral, qué papel tienen los indicios y cuál es el efecto de no presentarla a tiempo.  
+  <sub>[← 0968](#clase-0968) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0970 →](#clase-0970)</sub>
+<a id="clase-0970"></a>
+- **0970 · Recursos en materia laboral** — Presenta los recursos disponibles contra las decisiones laborales, qué resuelve cada uno y cómo se cuentan sus plazos generales.  
+  <sub>[← 0969](#clase-0969) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0971 →](#clase-0971)</sub>
+<a id="clase-0971"></a>
+- **0971 · Cobranza laboral y previsional** — Explica cómo se cobran deudas de remuneraciones y cotizaciones una vez que existe un título que lo permite.  
+  <sub>[← 0970](#clase-0970) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0972 →](#clase-0972)</sub>
+<a id="clase-0972"></a>
+- **0972 · Dirección del Trabajo: fiscalización y multas administrativas** — Describe cómo fiscaliza la Dirección del Trabajo, cómo se cursan las multas administrativas y de qué forma pueden reclamarse.  
+  <sub>[← 0971](#clase-0971) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0973 →](#clase-0973)</sub>
+<a id="clase-0973"></a>
+- **0973 · Principios y estructura de la seguridad social** — Explica por qué existe la seguridad social, qué principios la guían y cómo se reparten sus funciones entre cotizaciones, aportes y Estado.  
+  <sub>[← 0972](#clase-0972) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0974 →](#clase-0974)</sub>
+<a id="clase-0974"></a>
+- **0974 · Sistema de pensiones: capitalización individual y pilar solidario** — Compara el ahorro individual con el pilar solidario y explica en términos generales quién recibe qué; las cifras y requisitos se consultan en la fuente oficial.  
+  <sub>[← 0973](#clase-0973) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0975 →](#clase-0975)</sub>
+<a id="clase-0975"></a>
+- **0975 · Seguro de cesantía** — Describe qué protege este seguro, quién puede usarlo y cómo funciona cuando se pierde el empleo.  
+  <sub>[← 0974](#clase-0974) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0976 →](#clase-0976)</sub>
+<a id="clase-0976"></a>
+- **0976 · Salud y licencias médicas** — Explica cómo funcionan las licencias médicas, quién paga el subsidio asociado y qué controles existen sobre su uso.  
+  <sub>[← 0975](#clase-0975) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0977 →](#clase-0977)</sub>
+<a id="clase-0977"></a>
+- **0977 · Accidentes del trabajo y enfermedades profesionales** — Enseña qué es un accidente del trabajo, qué prestaciones entrega el seguro y cómo se califican las enfermedades profesionales.  
+  <sub>[← 0976](#clase-0976) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0978 →](#clase-0978)</sub>
+<a id="clase-0978"></a>
+- **0978 · Prevención de riesgos y responsabilidad civil del empleador** — Explica los deberes de prevención que tiene la empresa y en qué casos el empleador responde civilmente, además del seguro, por un accidente.  
+  <sub>[← 0977](#clase-0977) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0979 →](#clase-0979)</sub>
+<a id="clase-0979"></a>
+- **0979 · Recurso de unificación de jurisprudencia laboral** — Describe este recurso, que busca uniformar los criterios de los tribunales cuando hay decisiones contradictorias, y sus requisitos generales.  
+  <sub>[← 0978](#clase-0978) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0980 →](#clase-0980)</sub>
+<a id="clase-0980"></a>
+- **0980 · Audiencias preparatoria y de juicio en el procedimiento laboral** — Explica el propósito de las dos audiencias centrales del juicio laboral, qué se decide en cada una y cómo se prepara quien litiga. Aquí interesa la visión general; el desarrollo detallado está en la clase siguiente.  
+  <sub>[← 0979](#clase-0979) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0981 →](#clase-0981)</sub>
+<a id="clase-0981"></a>
+- **0981 · Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio** — Recorre paso a paso el desarrollo de las audiencias del procedimiento común, con foco en cómo se intenta la conciliación y se fijan los hechos por probar.  
+  <sub>[← 0980](#clase-0980) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0982 →](#clase-0982)</sub>
+<a id="clase-0982"></a>
+- **0982 · Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba** — Explica cómo se desarrolla la audiencia única del procedimiento breve, donde en un solo acto se contesta, se intenta conciliar y se rinde la prueba.  
+  <sub>[← 0981](#clase-0981) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0983 →](#clase-0983)</sub>
+<a id="clase-0983"></a>
+- **0983 · Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta** — Enseña cómo se conduce un comparendo ante la Inspección del Trabajo, qué es la mediación laboral en ese ámbito administrativo y qué contiene el acta final.  
+  <sub>[← 0982](#clase-0982) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0984 →](#clase-0984)</sub>
+<a id="clase-0984"></a>
+- **0984 · Fiscalización laboral: visita inspectiva, descargos y reconsideración** — Describe lo que ocurre en una visita inspectiva, cómo se presentan descargos frente a lo observado y cuándo se puede pedir reconsideración de una multa.  
+  <sub>[← 0983](#clase-0983) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0985 →](#clase-0985)</sub>
+<a id="clase-0985"></a>
+- **0985 · Reuniones y diligencias tras un accidente del trabajo** — Detalla las diligencias posteriores a un accidente del trabajo, como el reporte, la investigación de causas y las reuniones con los organismos del seguro.  
+  <sub>[← 0984](#clase-0984) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0986 →](#clase-0986)</sub>
+<a id="clase-0986"></a>
+- **0986 · Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza** — Explica cómo se cobran las cotizaciones adeudadas, primero mediante gestiones amistosas y luego por la vía judicial, y qué audiencias pueden darse.  
+  <sub>[← 0985](#clase-0985) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0987 →](#clase-0987)</sub>
+<a id="clase-0987"></a>
+- **0987 · Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares** — Aplica el procedimiento de tutela a un caso ficticio: cómo se reúnen indicios, qué se discute en las audiencias y cuándo se piden medidas cautelares.  
+  <sub>[← 0986](#clase-0986) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0988 →](#clase-0988)</sub>
+<a id="clase-0988"></a>
+- **0988 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0987](#clase-0987) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0989 →](#clase-0989)</sub>
+<a id="clase-0989"></a>
+- **0989 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0988](#clase-0988) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0990 →](#clase-0990)</sub>
+<a id="clase-0990"></a>
+- **0990 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0989](#clase-0989) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0991 →](modulo-47.md#clase-0991)</sub>
 
 ## 💡 Conceptos clave
 
@@ -130,7 +182,7 @@ Un accidente de trabajo activa un seguro y, además, puede generar responsabilid
 
 Divide el estudio en dos partes: reclamo y protección social. En la primera, arma un diagrama de flujo de cada procedimiento con sus audiencias. En la segunda, haz un cuadro comparativo de cada seguro: cobertura, quién cotiza, quién paga y qué reclamo existe.
 
-En el laboratorio adversarial, revisa errores típicos como elegir mal la vía o mezclar seguros, y comprueba lo que una IA te resume sobre pensiones contra la fuente oficial. Resuelve la evaluación aplicada y la integración, y verifica plazos y montos en el sitio de cada organismo.
+En el laboratorio adversarial entrénate en detectar fallas de ruta: una demanda presentada por el procedimiento equivocado, una prueba que no llega a la audiencia, una licencia confundida con su subsidio o un accidente tratado como si hubiera una sola vía. Si una IA te explica pensiones o cesantía, contrástalo con la Superintendencia de Pensiones. Resuelve la evaluación aplicada y la integración, y verifica plazos y montos en el sitio de cada organismo.
 
 ## 🏛️ Fuentes del módulo
 
@@ -138,8 +190,8 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas de procedimiento laboral y de seguridad social, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales laborales y de cobranza, causas y sentencias, para ubicar tribunal, rol y fecha de los casos que se estudian. |
 | [Dirección del Trabajo](https://www.dt.gob.cl) | Fiscalización, comparendos y mediación laboral. |
 | [Superintendencia de Seguridad Social](https://www.suseso.cl) | Accidentes del trabajo, licencias y seguro laboral. |
 | [Superintendencia de Pensiones](https://www.spensiones.cl) | Sistema de pensiones y seguro de cesantía. |

@@ -18,7 +18,7 @@
 
 **Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1286–1305 · Jurisdicción principal: Chile
 
-[← Módulo 61](modulo-61.md) · [Módulo 63 →](modulo-63.md)
+[← Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 63 →](modulo-63.md)
 
 ## 🎯 Objetivo
 
@@ -44,38 +44,78 @@ Este módulo requiere Derecho administrativo general, Derecho administrativo san
 
 Se conecta con Startups, venture capital y emprendimiento, donde los activos intangibles son el centro del valor; con Telecomunicaciones, medios, publicidad y plataformas, por contenidos y remoción por infracción; con Delitos económicos, por los delitos contra la propiedad intelectual e industrial; con Comercio internacional, inversión y arbitraje internacional, por tratados; con LegalTech, datos y inteligencia artificial jurídica; y con Pueblos indígenas y derecho, por los conocimientos tradicionales.
 
-En la ruta de derecho de la innovación y la cultura, es el módulo que enseña a proteger y negociar creaciones.
+Al cerrarlo, quien estudia puede decidir, ante una creación FICTICIA, si le corresponde derecho de autor, marca, patente u otro registro, y qué vía de defensa existe si alguien la copia.
 
 ## 🧰 Antes de empezar
 
 No se necesita saber de arte ni de ingeniería. Para cada tema conviene pensar en una creación FICTICIA concreta: una melodía, una marca de panadería, un invento mecánico. Observa a qué régimen pertenece cada una.
 
-Hábito útil: ante cada caso, pregunta quién es el titular, cuánto dura la protección, si exige registro y qué uso está permitido sin autorización. Los plazos y requisitos se verifican en la norma vigente y en el sitio del Instituto Nacional de Propiedad Industrial. El módulo no ofrece asesoría para un caso real.
+Para cada creación FICTICIA arma una tabla de cuatro columnas: titular, duración, si exige registro y usos permitidos sin autorización. Los plazos y requisitos se verifican en la norma vigente y en el sitio del Instituto Nacional de Propiedad Industrial; el organismo que lleva el registro del derecho de autor también se verifica en su sitio oficial al desarrollar la clase. El módulo no ofrece asesoría para un caso real.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1286 · Fundamentos de la propiedad intelectual e industrial** — Presenta los fundamentos de la propiedad intelectual e industrial y qué las diferencia.
-- **1287 · Ley de propiedad intelectual: obra y autoría** — Explica la ley de propiedad intelectual, qué se entiende por obra y cómo se determina la autoría.
-- **1288 · Derechos patrimoniales y morales del autor** — Distingue los derechos patrimoniales y morales del autor y sus consecuencias prácticas.
-- **1289 · Limitaciones y excepciones al derecho de autor** — Estudia las limitaciones y excepciones al derecho de autor, como el uso para educación, cita o información.
-- **1290 · Gestión colectiva y contratos de cesión y licencia** — Explica la gestión colectiva y los contratos de cesión y licencia de obras.
-- **1291 · Derechos conexos de artistas, productores y organismos de radiodifusión** — Presenta los derechos conexos de artistas, productores y organismos de radiodifusión.
-- **1292 · Software, bases de datos y licencias abiertas** — Estudia software, bases de datos y licencias abiertas y cómo se protegen y comparten.
-- **1293 · Ley de propiedad industrial y el INAPI** — Presenta la ley de propiedad industrial y el rol del INAPI como organismo de registro.
-- **1294 · Marcas: registro, oposición y uso** — Explica cómo se registra una marca, cómo se presenta una oposición y qué obliga a usarla en el mercado.
-- **1295 · Marcas notorias y conflictos entre signos** — Estudia las marcas notorias y los conflictos entre signos parecidos.
-- **1296 · Patentes de invención: requisitos y procedimiento** — Enseña los requisitos y el procedimiento de las patentes de invención.
-- **1297 · Modelos de utilidad, diseños industriales y secretos comerciales** — Compara los modelos de utilidad, los diseños industriales y los secretos comerciales.
-- **1298 · Indicaciones geográficas y denominaciones de origen** — Explica las indicaciones geográficas y las denominaciones de origen y su valor comercial.
-- **1299 · Obtenciones vegetales y conocimientos tradicionales** — Presenta las obtenciones vegetales y los conocimientos tradicionales y su protección.
-- **1300 · Infracciones, medidas cautelares y acciones civiles y penales** — Estudia las infracciones y las acciones civiles, penales y cautelares para defender derechos intelectuales.
-- **1301 · Tratados internacionales y comparación con otros sistemas** — Compara los tratados internacionales y otros sistemas, siempre rotulando lo que es extranjero.
-- **1302 · Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento** — Analiza quién es autor y titular de lo que genera una inteligencia artificial y los debates sobre datos de entrenamiento.
-- **1303 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1304 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1305 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1286"></a>
+- **1286 · Fundamentos de la propiedad intelectual e industrial** — Distingue el derecho de autor de la propiedad industrial: qué protege cada uno, cómo nacen y por qué una misma creación puede tocar ambos.  
+  <sub>[← 1285](modulo-61.md#clase-1285) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1287 →](#clase-1287)</sub>
+<a id="clase-1287"></a>
+- **1287 · Ley de propiedad intelectual: obra y autoría** — Explica qué es una obra protegida, quién es su autor y qué ocurre cuando hay varios autores.  
+  <sub>[← 1286](#clase-1286) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1288 →](#clase-1288)</sub>
+<a id="clase-1288"></a>
+- **1288 · Derechos patrimoniales y morales del autor** — Distingue los derechos que permiten explotar económicamente una obra de los derechos personales del autor, como ser reconocido, y cuáles pueden transferirse.  
+  <sub>[← 1287](#clase-1287) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1289 →](#clase-1289)</sub>
+<a id="clase-1289"></a>
+- **1289 · Limitaciones y excepciones al derecho de autor** — Explica en qué casos se puede usar una obra sin permiso, como la cita, la enseñanza o la información, y dónde están los límites.  
+  <sub>[← 1288](#clase-1288) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1290 →](#clase-1290)</sub>
+<a id="clase-1290"></a>
+- **1290 · Gestión colectiva y contratos de cesión y licencia** — Enseña cómo las sociedades de gestión cobran en nombre de muchos autores y cómo se redacta una cesión o una licencia, con la diferencia entre ceder y licenciar.  
+  <sub>[← 1289](#clase-1289) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1291 →](#clase-1291)</sub>
+<a id="clase-1291"></a>
+- **1291 · Derechos conexos de artistas, productores y organismos de radiodifusión** — Presenta los derechos de quienes interpretan, graban o transmiten una obra, que son distintos de los del autor.  
+  <sub>[← 1290](#clase-1290) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1292 →](#clase-1292)</sub>
+<a id="clase-1292"></a>
+- **1292 · Software, bases de datos y licencias abiertas** — Estudia cómo se protege un programa computacional y una base de datos, y cómo funcionan las licencias abiertas que permiten usar y compartir bajo condiciones.  
+  <sub>[← 1291](#clase-1291) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1293 →](#clase-1293)</sub>
+<a id="clase-1293"></a>
+- **1293 · Ley de propiedad industrial y el INAPI** — Presenta el sistema de propiedad industrial, el organismo que registra y revisa las solicitudes y los pasos generales de un registro.  
+  <sub>[← 1292](#clase-1292) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1294 →](#clase-1294)</sub>
+<a id="clase-1294"></a>
+- **1294 · Marcas: registro, oposición y uso** — Explica el recorrido de una marca: cómo se solicita, cómo un tercero puede oponerse y por qué usarla en el mercado ayuda a conservarla. Los plazos se verifican en la fuente oficial.  
+  <sub>[← 1293](#clase-1293) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1295 →](#clase-1295)</sub>
+<a id="clase-1295"></a>
+- **1295 · Marcas notorias y conflictos entre signos** — Estudia cuándo una marca es muy conocida y recibe una protección ampliada, y cómo se resuelve el choque entre dos signos que se parecen, con ejemplos FICTICIO.  
+  <sub>[← 1294](#clase-1294) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1296 →](#clase-1296)</sub>
+<a id="clase-1296"></a>
+- **1296 · Patentes de invención: requisitos y procedimiento** — Enseña qué debe cumplir una invención para poder patentarse, como ser nueva, y cómo se tramita la solicitud.  
+  <sub>[← 1295](#clase-1295) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1297 →](#clase-1297)</sub>
+<a id="clase-1297"></a>
+- **1297 · Modelos de utilidad, diseños industriales y secretos comerciales** — Compara tres protecciones distintas: el modelo de utilidad, para mejoras de un objeto; el diseño industrial, para su apariencia; y el secreto comercial, que protege información no divulgada.  
+  <sub>[← 1296](#clase-1296) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1298 →](#clase-1298)</sub>
+<a id="clase-1298"></a>
+- **1298 · Indicaciones geográficas y denominaciones de origen** — Explica cómo el nombre de un lugar puede proteger productos ligados a ese origen, como un vino o un queso FICTICIOS, y qué diferencia hay entre indicación geográfica y denominación de origen.  
+  <sub>[← 1297](#clase-1297) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1299 →](#clase-1299)</sub>
+<a id="clase-1299"></a>
+- **1299 · Obtenciones vegetales y conocimientos tradicionales** — Presenta cómo se protege a quien crea una nueva variedad vegetal y cómo se reconoce el saber de comunidades sobre plantas, medicina o artesanía.  
+  <sub>[← 1298](#clase-1298) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1300 →](#clase-1300)</sub>
+<a id="clase-1300"></a>
+- **1300 · Infracciones, medidas cautelares y acciones civiles y penales** — Estudia qué se puede hacer cuando alguien copia o usa sin permiso: medidas urgentes, demanda de indemnización y la vía penal cuando corresponde.  
+  <sub>[← 1299](#clase-1299) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1301 →](#clase-1301)</sub>
+<a id="clase-1301"></a>
+- **1301 · Tratados internacionales y comparación con otros sistemas** — Compara cómo los tratados internacionales ordenan la protección entre países y cómo la resuelven otros sistemas, rotulando siempre lo extranjero.  
+  <sub>[← 1300](#clase-1300) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1302 →](#clase-1302)</sub>
+<a id="clase-1302"></a>
+- **1302 · Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento** — Analiza quién es autor y titular de lo que genera una inteligencia artificial y presenta los debates sobre los datos de entrenamiento, sin dar por resuelto lo que sigue en discusión.  
+  <sub>[← 1301](#clase-1301) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1303 →](#clase-1303)</sub>
+<a id="clase-1303"></a>
+- **1303 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1302](#clase-1302) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1304 →](#clase-1304)</sub>
+<a id="clase-1304"></a>
+- **1304 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1303](#clase-1303) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1305 →](#clase-1305)</sub>
+<a id="clase-1305"></a>
+- **1305 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1304](#clase-1304) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1306 →](modulo-63.md#clase-1306)</sub>
 
 ## 💡 Conceptos clave
 
@@ -124,7 +164,7 @@ Plantean preguntas abiertas sobre autoría, titularidad y datos de entrenamiento
 
 Estudia en dos tramos: autor y conexos, y propiedad industrial. Para cada tipo de creación, completa una ficha con titular, protección, duración, registro y límites. Con una creación FICTICIA, simula el proceso de registro de una marca y su oposición.
 
-En el laboratorio adversarial busca errores como atribuir un régimen equivocado, y recuerda que la IA nunca es fuente y puede inventar jurisprudencia. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada plazo y requisito.
+En el laboratorio adversarial intenta registrar como marca lo que es una obra, o proteger como patente lo que es solo una idea, y explica el error. Sobre las obras generadas con IA no hay una respuesta segura que memorizar: una IA puede inventar jurisprudencia y no es fuente. Cierra con la evaluación aplicada y la integración, verificando cada plazo y requisito en la fuente oficial.
 
 ## 🏛️ Fuentes del módulo
 
@@ -132,10 +172,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Instituto Nacional de Propiedad Industrial](https://www.inapi.cl) | Registro de marcas, patentes y otros derechos industriales. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
-| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Control en frontera de mercancías que infringen derechos. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las leyes de propiedad intelectual e industrial. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Instituto Nacional de Propiedad Industrial](https://www.inapi.cl) | Registro de marcas y patentes, oposiciones y estado de los trámites de propiedad industrial. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre infracciones de marcas, patentes y derecho de autor, ubicadas por tribunal, rol y fecha. |
+| [Servicio Nacional de Aduanas](https://www.aduana.cl) | Control en frontera de mercancías que infringen derechos de marca o de autor. |
+| [Organización Mundial de la Propiedad Intelectual](https://www.wipo.int) | Tratados internacionales de propiedad intelectual e industrial, para la comparación con otros sistemas. |
 
 ## 🔗 Dónde encaja
 

@@ -1,5 +1,5 @@
 {
- "de_que_trata": "Este módulo estudia el vínculo entre quien debe algo y quien puede exigirlo. Es una de las materias más importantes del Derecho civil, porque la mayoría de los conflictos privados se reduce a una obligación no cumplida. Comienza con el concepto y los elementos de la obligación, sus fuentes (contrato, cuasicontrato, delito, cuasidelito y ley) y las clasificaciones principales.\n\nRecorre luego las modalidades: obligaciones de especie y de género, solidarias, alternativas y facultativas, con condición, plazo y modo. Después se estudia cómo se prueban las obligaciones y cómo se extinguen: pago, dación en pago, novación, compensación, remisión, prescripción y pérdida de la cosa debida, entre otras.\n\nLa parte final se centra en el incumplimiento: cumplimiento forzado, derechos del acreedor, indemnización de perjuicios, y las garantías y prelación de créditos que protegen al acreedor. Incluye clases sobre cuasicontratos y enriquecimiento sin causa. Le sirve a quien debe pagar, a quien debe cobrar y a quien asesora a cualquiera de los dos.",
+ "de_que_trata": "Este módulo estudia el vínculo entre quien debe algo y quien puede exigirlo. Es una de las materias más importantes del Derecho civil, porque la mayoría de los conflictos privados se reduce a una obligación no cumplida. Comienza con el concepto y los elementos de la obligación, sus fuentes (contrato, cuasicontrato, delito, cuasidelito y ley) y las clasificaciones principales.\n\nRecorre luego las modalidades: obligaciones de especie y de género, solidarias, alternativas y facultativas, con condición, plazo y modo. Después se estudia cómo se prueban las obligaciones y cómo se extinguen: pago, dación en pago, novación, compensación, remisión, prescripción y pérdida de la cosa debida, entre otras.\n\nLa parte final se centra en el incumplimiento: cumplimiento forzado, derechos del acreedor, indemnización de perjuicios, y las garantías y prelación de créditos que protegen al acreedor. Incluye clases sobre cuasicontratos y enriquecimiento sin causa. Le sirve a quien debe pagar, a quien debe cobrar y a quien quiere analizar la situación de cualquiera de ellos.",
  "por_que_aqui": "Requiere Personas y bienes (quién obliga y qué se debe) y Acto jurídico (la fuente más común de obligaciones). Sin ellos no se puede entender por qué una obligación nace válida o se extingue.\n\nEs el pilar de los módulos siguientes: Contratos civiles aplica las reglas generales a cada contrato; Responsabilidad civil trata de la obligación de indemnizar; Derechos reales y Sucesiones usan nociones de obligaciones; y los módulos procesales de ejecución parten de cómo el acreedor hace valer su crédito. Por eso está en el centro del bloque de Derecho privado.",
  "antes_de_empezar": "No necesitas haber celebrado contratos. Piensa en obligaciones cotidianas: devolver un préstamo, entregar una mercancía, pagar un servicio. En cada una pregúntate quién es el acreedor, quién el deudor y qué se debe.\n\nCuida el vocabulario: «cumplir», «extinguir» y «incumplir» tienen significados técnicos. Los ejemplos son FICTICIOS y las referencias a normas se verifican en fuente oficial con fecha de consulta; el módulo explica la lógica, no reproduce artículos.",
  "conceptos_clave": [
@@ -68,7 +68,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Aplicación judicial del cumplimiento e indemnización.",
+   "descripcion": "Tribunales civiles y sentencias sobre cumplimiento e indemnización.",
    "url": "https://www.pjud.cl"
   },
   {
@@ -78,12 +78,12 @@
   },
   {
    "nombre": "Servicio Nacional del Consumidor",
-   "descripcion": "Contexto de obligaciones en relaciones de consumo.",
+   "descripcion": "Derechos del consumidor y reclamos, que ilustran obligaciones en relaciones de consumo.",
    "url": "https://www.sernac.cl"
   },
   {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Información institucional sobre justicia civil.",
+   "descripcion": "Políticas del sector justicia; la regulación civil se consulta en Ley Chile.",
    "url": "https://www.minjusticia.gob.cl"
   }
  ]

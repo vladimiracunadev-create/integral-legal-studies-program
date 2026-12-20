@@ -18,7 +18,7 @@
 
 **Bloque E · Laboral, empresa y finanzas** · 11 clases (8 de contenido y 3 de cierre) · Clases 1046–1056 · Jurisdicción principal: Chile
 
-[← Módulo 48](modulo-48.md) · [Módulo 50 →](modulo-50.md)
+[← Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 50 →](modulo-50.md)
 
 ## 🎯 Objetivo
 
@@ -44,29 +44,51 @@ Este es el módulo más corto del bloque, porque aplica lo ya estudiado. Su úni
 
 Se ubica entre Contratos comerciales y fusiones y adquisiciones, de donde toma la lógica de negociación y de salida, y Contabilidad, finanzas y peritaje económico, que enseña a leer los números que sustentan una valorización. También se relaciona con Propiedad intelectual e industrial, para proteger activos, con Banca, mercado de valores y fintech, por el financiamiento colectivo, y con Derecho del trabajo individual, por la compensación del equipo.
 
-En la ruta de abogacía para emprendedores, es el módulo de síntesis: muestra cómo se combinan muchas áreas en una empresa naciente.
+Es el módulo de síntesis del bloque: muestra cómo se combinan muchas áreas en una empresa naciente.
 
 ## 🧰 Antes de empezar
 
 No se necesita experiencia emprendiendo ni saber de finanzas avanzadas. Conviene tener claros los conceptos de acción, capital y directorio. Los números de valorización se tratan con ejemplos sencillos.
 
-Hábito útil: ante cada documento, pregunta quién cede control, quién asume riesgo y qué pasa si el proyecto falla o triunfa. Los requisitos de inversión y de oferta de valores se verifican en la fuente oficial, especialmente en la Comisión para el Mercado Financiero. Todos los casos son FICTICIOS.
+Un hábito que ayuda es preguntar, ante cada documento, quién cede control, quién asume riesgo y qué pasa si el proyecto falla o triunfa. Los requisitos de inversión y de oferta de valores se verifican en la fuente oficial, especialmente en la Comisión para el Mercado Financiero. Todos los casos son FICTICIOS.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1046 · Elección de vehículo jurídico para emprender** — Compara las formas jurídicas posibles para un emprendimiento y las consecuencias de elegir una u otra.
-- **1047 · Pacto de socios y fundadores** — Explica qué debe incluir un acuerdo entre fundadores, como roles, aportes y qué ocurre si uno se va.
-- **1048 · Propiedad intelectual y cesión de activos al emprendimiento** — Enseña cómo asegurar que la empresa sea dueña de lo que crea y cómo se ceden derechos de forma válida.
-- **1049 · Rondas de financiamiento y capital de riesgo** — Describe cómo se estructuran las rondas de inversión y qué papel cumplen los inversionistas.
-- **1050 · Instrumentos de inversión: convertibles y acciones preferentes** — Explica estos instrumentos, qué derechos dan y cómo se comparan.
-- **1051 · Planes de opciones y compensación a equipos** — Presenta cómo se ofrece participación a empleados y qué debe cuidarse al diseñar esos planes.
-- **1052 · Valorización y cláusulas de protección del inversionista** — Explica cómo se valora una empresa joven y qué cláusulas buscan proteger al inversionista.
-- **1053 · Salidas del emprendimiento y financiamiento colectivo** — Describe las formas de salir de una inversión y el financiamiento por muchas personas pequeñas.
-- **1054 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1055 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1056 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1046"></a>
+- **1046 · Elección de vehículo jurídico para emprender** — Compara las formas jurídicas posibles para un emprendimiento y muestra cómo cambian la responsabilidad, la entrada de inversionistas y la administración.  
+  <sub>[← 1045](modulo-48.md#clase-1045) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1047 →](#clase-1047)</sub>
+<a id="clase-1047"></a>
+- **1047 · Pacto de socios y fundadores** — Explica qué debe incluir un acuerdo entre fundadores, como roles, aportes y reglas de salida, y qué ocurre si uno de ellos se retira temprano.  
+  <sub>[← 1046](#clase-1046) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1048 →](#clase-1048)</sub>
+<a id="clase-1048"></a>
+- **1048 · Propiedad intelectual y cesión de activos al emprendimiento** — Enseña cómo asegurar que la empresa sea dueña de lo que crea y cómo se ceden válidamente los derechos de quien lo desarrolló antes.  
+  <sub>[← 1047](#clase-1047) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1049 →](#clase-1049)</sub>
+<a id="clase-1049"></a>
+- **1049 · Rondas de financiamiento y capital de riesgo** — Describe cómo se estructuran las rondas de inversión, qué etapas tienen y qué papel cumple cada inversionista.  
+  <sub>[← 1048](#clase-1048) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1050 →](#clase-1050)</sub>
+<a id="clase-1050"></a>
+- **1050 · Instrumentos de inversión: convertibles y acciones preferentes** — Explica dos instrumentos usados al invertir, los convertibles y las acciones preferentes, qué derechos dan y cómo se comparan.  
+  <sub>[← 1049](#clase-1049) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1051 →](#clase-1051)</sub>
+<a id="clase-1051"></a>
+- **1051 · Planes de opciones y compensación a equipos** — Presenta cómo se ofrece participación futura a quienes trabajan en el proyecto y qué debe cuidarse al diseñar esos planes.  
+  <sub>[← 1050](#clase-1050) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1052 →](#clase-1052)</sub>
+<a id="clase-1052"></a>
+- **1052 · Valorización y cláusulas de protección del inversionista** — Explica cómo se valora una empresa joven y qué cláusulas, como las preferencias de pago, buscan proteger al inversionista.  
+  <sub>[← 1051](#clase-1051) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1053 →](#clase-1053)</sub>
+<a id="clase-1053"></a>
+- **1053 · Salidas del emprendimiento y financiamiento colectivo** — Describe las formas de salir de una inversión, como la venta o la fusión, y cómo funciona el financiamiento colectivo entre muchas personas.  
+  <sub>[← 1052](#clase-1052) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1054 →](#clase-1054)</sub>
+<a id="clase-1054"></a>
+- **1054 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1053](#clase-1053) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1055 →](#clase-1055)</sub>
+<a id="clase-1055"></a>
+- **1055 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1054](#clase-1054) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1056 →](#clase-1056)</sub>
+<a id="clase-1056"></a>
+- **1056 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1055](#clase-1055) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1057 →](modulo-50.md#clase-1057)</sub>
 
 ## 💡 Conceptos clave
 
@@ -115,7 +137,7 @@ Permiten a quienes trabajan en el proyecto adquirir acciones a futuro. Son incen
 
 Haz el recorrido siguiendo la vida de una empresa FICTICIA: nacimiento, pacto, activos, primera inversión, equipo y salida. En cada etapa escribe un documento breve: acta de constitución, esquema de pacto, lista de cesiones, hoja de términos de inversión.
 
-En el laboratorio adversarial detecta errores como cláusulas contradictorias o cesiones faltantes, y cuida los sesgos de una IA que genere plantillas con aire de oficial. Después resuelve la evaluación aplicada y la integración. Verifica los requisitos en la fuente oficial antes de citar una regla.
+En el laboratorio adversarial encuentra los fallos de los documentos de una startup FICTICIA: cláusulas que se contradicen entre el pacto y los estatutos, una cesión de propiedad intelectual que falta, una ronda que deja a los fundadores sin control. Cuida además que una IA no genere plantillas con aire de oficial, porque nunca es fuente. Después resuelve la evaluación aplicada y la integración. Verifica los requisitos en la fuente oficial antes de citar una regla.
 
 ## 🏛️ Fuentes del módulo
 
@@ -123,7 +145,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas societarias y de propiedad intelectual que se usan al crear una empresa, para citarlas con jurisdicción, número y fecha de consulta. |
 | [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Oferta de valores y financiamiento colectivo. |
 | [Instituto Nacional de Propiedad Industrial](https://www.inapi.cl) | Registro de marcas y patentes del emprendimiento. |
 | [Servicio de Impuestos Internos](https://www.sii.cl) | Inicio de actividades y tributación de empresas nuevas. |

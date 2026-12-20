@@ -18,7 +18,7 @@
 
 **Bloque E · Laboral, empresa y finanzas** · 12 clases (9 de contenido y 3 de cierre) · Clases 1154–1165 · Jurisdicción principal: Chile
 
-[← Módulo 54](modulo-54.md) · [Módulo 56 →](modulo-56.md)
+[← Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 56 →](modulo-56.md)
 
 ## 🎯 Objetivo
 
@@ -34,7 +34,7 @@ La segunda parte distingue los grandes grupos: seguros de daños, donde se indem
 
 La tercera parte sigue el siniestro: aviso, liquidación y pago de la indemnización, con la figura de los liquidadores. También presenta a corredores, liquidadores y la supervisión de las aseguradoras, y los seguros obligatorios.
 
-Todo se ilustra con casos FICTICIOS cotidianos: un incendio en una tienda, un accidente de un vehículo, un reclamo por cobertura. Quien lo estudia aprende a leer una póliza con atención a exclusiones y a defender tanto a quien asegura como a quien reclama.
+Todo se ilustra con casos FICTICIOS cotidianos: un incendio en una tienda, un accidente de un vehículo, un reclamo por cobertura. Quien lo estudia aprende a leer una póliza con atención a las exclusiones y a comprender los intereses tanto de quien asegura como de quien reclama.
 
 ![Recorrido de las clases del módulo 55](../../assets/modulos/modulo-55-recorrido.svg)
 
@@ -44,30 +44,54 @@ El módulo requiere Obligaciones y Contratos civiles. Un seguro es un contrato c
 
 Se conecta con Responsabilidad civil contractual y extracontractual, porque el seguro de responsabilidad cubre lo que esa responsabilidad genera; con Banca, mercado de valores y fintech, que comparte regulación del sector; con Transporte, marítimo, aeronáutico y espacial, por los seguros del transporte; y con Salud y con Derecho del trabajo, por los seguros de personas y los de accidentes. También se vincula con Libre competencia y protección del consumidor.
 
-En la ruta de derecho de empresa y consumo, es el módulo que enseña a ver el riesgo como objeto de contrato.
+Su aporte propio es que el riesgo deja de ser solo un peligro y pasa a ser lo que se compra y se vende, con reglas especiales de buena fe.
 
 ## 🧰 Antes de empezar
 
 Basta con entender qué es un contrato y una obligación. No se necesitan cálculos actuariales. Conviene traer una póliza FICTICIA o un modelo y leerlo con lápiz: marca qué cubre, qué excluye, qué debe declarar quien asegura y qué plazos tiene.
 
-Hábito útil: ante cada caso pregunta si el riesgo estaba cubierto, si se informó bien y si el siniestro fue avisado a tiempo. Los plazos y las reglas concretas se verifican en la norma vigente y en la Comisión para el Mercado Financiero, que supervisa a las aseguradoras.
+Un hábito que rinde: ante cada póliza o siniestro, pregunta si el riesgo estaba cubierto, si se informó bien y si el siniestro fue avisado a tiempo. Los plazos y las reglas concretas se verifican en la norma vigente y en la Comisión para el Mercado Financiero, que supervisa a las aseguradoras.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1154 · Contrato de seguro: elementos y clasificación** — Explica qué es un seguro, qué elementos lo componen y cómo se clasifican.
-- **1155 · Póliza, riesgo asegurable y declaración del riesgo** — Describe qué contiene la póliza, qué riesgos se aseguran y por qué importa declararlos bien.
-- **1156 · Interés asegurable y prima** — Explica por qué quien contrata un seguro debe tener un interés en el bien o la persona asegurada y qué es la prima.
-- **1157 · Obligaciones del asegurado y del asegurador** — Describe los deberes de cada parte, como informar, pagar y cumplir.
-- **1158 · Seguros de daños y seguros de personas** — Distingue los seguros que cubren bienes de los que cubren personas.
-- **1159 · Seguro de responsabilidad civil** — Explica cómo un seguro puede cubrir los daños que el asegurado cause a terceros y qué límites y exclusiones suelen existir.
-- **1160 · Siniestro, liquidación y pago de indemnización** — Enseña cómo se avisa un siniestro, cómo se liquida y cómo se paga.
-- **1161 · Corredores, liquidadores y supervisión de aseguradoras** — Presenta el papel de corredores y liquidadores y de la autoridad que vigila a las aseguradoras.
-- **1162 · Seguros obligatorios y liquidadores de siniestros** — Explica qué seguros son obligatorios, quiénes los exigen y cómo se liquidan los siniestros.
-- **1163 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1164 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1165 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1154"></a>
+- **1154 · Contrato de seguro: elementos y clasificación** — Explica qué es un seguro, qué elementos lo componen y cómo se clasifican los distintos tipos.  
+  <sub>[← 1153](modulo-54.md#clase-1153) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1155 →](#clase-1155)</sub>
+<a id="clase-1155"></a>
+- **1155 · Póliza, riesgo asegurable y declaración del riesgo** — Describe qué contiene la póliza, qué riesgos pueden asegurarse y por qué una declaración inexacta del riesgo puede afectar la cobertura.  
+  <sub>[← 1154](#clase-1154) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1156 →](#clase-1156)</sub>
+<a id="clase-1156"></a>
+- **1156 · Interés asegurable y prima** — Explica por qué quien contrata un seguro debe tener interés en el bien o la persona asegurada y qué es la prima que paga a cambio.  
+  <sub>[← 1155](#clase-1155) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1157 →](#clase-1157)</sub>
+<a id="clase-1157"></a>
+- **1157 · Obligaciones del asegurado y del asegurador** — Describe los deberes de cada parte, como informar el riesgo, pagar la prima y pagar la indemnización cuando corresponde.  
+  <sub>[← 1156](#clase-1156) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1158 →](#clase-1158)</sub>
+<a id="clase-1158"></a>
+- **1158 · Seguros de daños y seguros de personas** — Distingue los seguros que cubren bienes de los que cubren a las personas y qué cambia en la indemnización.  
+  <sub>[← 1157](#clase-1157) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1159 →](#clase-1159)</sub>
+<a id="clase-1159"></a>
+- **1159 · Seguro de responsabilidad civil** — Explica cómo un seguro puede cubrir los daños que el asegurado cause a terceros y qué límites y exclusiones suelen existir.  
+  <sub>[← 1158](#clase-1158) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1160 →](#clase-1160)</sub>
+<a id="clase-1160"></a>
+- **1160 · Siniestro, liquidación y pago de indemnización** — Enseña cómo se avisa un siniestro, cómo se liquida el daño y cómo se paga la indemnización.  
+  <sub>[← 1159](#clase-1159) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1161 →](#clase-1161)</sub>
+<a id="clase-1161"></a>
+- **1161 · Corredores, liquidadores y supervisión de aseguradoras** — Presenta el papel de los corredores de seguros, de los liquidadores y de la autoridad que vigila a las aseguradoras, para saber a quién acudir en cada etapa.  
+  <sub>[← 1160](#clase-1160) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1162 →](#clase-1162)</sub>
+<a id="clase-1162"></a>
+- **1162 · Seguros obligatorios y liquidadores de siniestros** — Explica qué seguros la ley exige, a quiénes se exige y cómo se resuelven los siniestros que los activan.  
+  <sub>[← 1161](#clase-1161) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1163 →](#clase-1163)</sub>
+<a id="clase-1163"></a>
+- **1163 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1162](#clase-1162) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1164 →](#clase-1164)</sub>
+<a id="clase-1164"></a>
+- **1164 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1163](#clase-1163) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1165 →](#clase-1165)</sub>
+<a id="clase-1165"></a>
+- **1165 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1164](#clase-1164) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1166 →](modulo-56.md#clase-1166)</sub>
 
 ## 💡 Conceptos clave
 
@@ -116,7 +140,7 @@ Ocurrido el evento, se avisa, se investiga, se liquida y se paga. Los liquidador
 
 Estudia primero el contrato y sus elementos, luego los tipos de seguros y al final el siniestro y los intermediarios. Con una póliza FICTICIA, subraya en tres colores: cobertura, exclusión y obligación. Después reconstruye un siniestro simple desde el aviso hasta el pago.
 
-En el laboratorio adversarial, busca errores como no revisar exclusiones o confundir tipos de seguro, y desconfía de las respuestas de IA sobre cobertura. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial las reglas y los plazos.
+En el laboratorio adversarial recibirás una póliza FICTICIA con una exclusión poco visible y un aviso de siniestro tardío: decide qué cambia en la cobertura y qué debes comprobar en la norma vigente. Después resuelve la evaluación aplicada y la integración reconstruyendo el recorrido completo de un siniestro, y no uses una IA para decidir si algo está cubierto: nunca es fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -124,10 +148,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas sobre contrato de seguro y de las aseguradoras, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
 | [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Supervisión de aseguradoras y corredores, y normas del sector. |
 | [Servicio Nacional del Consumidor](https://www.sernac.cl) | Reclamos y derechos del consumidor de seguros. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre cobertura, exclusiones e indemnización, que se citan con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 

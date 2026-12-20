@@ -26,8 +26,8 @@
  ],
  "errores_frecuentes": [
   {
-   "error": "Creer que el juicio comienza con la audiencia",
-   "correccion": "Empieza con la demanda y la notificación; antes hay requisitos previos."
+   "error": "Creer que el juicio civil comienza con una audiencia",
+   "correccion": "En el procedimiento civil que se estudia aquí se inicia con la demanda escrita y su notificación; antes hay requisitos previos. Si la reforma procesal cambia esto, se verifica en la fuente oficial."
   },
   {
    "error": "Contar mal los plazos",
@@ -83,7 +83,7 @@
   },
   {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Información institucional sobre justicia civil y acceso a la justicia.",
+   "descripcion": "Acceso a la justicia y políticas del sector justicia; el estado de la reforma procesal civil se verifica en la fuente oficial.",
    "url": "https://www.minjusticia.gob.cl"
   }
  ]

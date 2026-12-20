@@ -18,7 +18,7 @@
 
 **Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1469–1487 · Jurisdicción principal: Chile
 
-[← Módulo 70](modulo-70.md) · [Módulo 72 →](modulo-72.md)
+[← Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 72 →](modulo-72.md)
 
 ## 🎯 Objetivo
 
@@ -42,7 +42,7 @@ Este módulo sigue al derecho internacional privado, de donde toma la ley aplica
 
 Da por sabidos los contratos civiles y comerciales, la idea de arbitraje que se vio en el bloque procesal y las nociones de aduana tratadas en materias tributarias. No exige conocer comercio exterior en la práctica.
 
-Habilita el módulo de derecho comparado, donde se compara cómo distintos sistemas tratan el contrato y la prueba, y los módulos de práctica profesional donde se negocia, se redacta y se gestiona un estudio con clientes internacionales. También conecta con el módulo de pesca y recursos del mar, porque varios productos de exportación chilena dependen de reglas de origen y sanitarias.
+Habilita el módulo de derecho comparado, que contrasta cómo otros sistemas organizan sus tribunales y sus procesos, y los módulos de práctica profesional donde se negocia, se redacta y se gestiona un estudio con clientes internacionales. También conecta con el módulo de pesca y recursos del mar, porque varios productos de exportación chilena dependen de reglas de origen y sanitarias.
 
 ## 🧰 Antes de empezar
 
@@ -56,25 +56,63 @@ No se citan montos, plazos de aduana ni números de tratados desde la memoria. T
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1469 · Organización Mundial del Comercio y sus acuerdos** — Explica qué hace esta organización, sus principios básicos y cómo se resuelven diferencias entre países.
-- **1470 · Tratados de libre comercio de Chile: panorama general** — Ofrece un panorama de los tratados comerciales de Chile y cómo leerlos. Se verifica la lista vigente en la fuente oficial.
-- **1471 · Aranceles, origen de las mercancías y aduanas** — Explica cómo se determina el origen de un producto y qué papel cumple la aduana al importar o exportar.
-- **1472 · Contratos internacionales de compraventa de mercaderías** — Presenta las reglas de la compraventa internacional, con énfasis en los derechos y deberes de comprador y vendedor.
-- **1473 · Incoterms y transporte internacional** — Explica qué son estos términos comerciales y cómo reparten costos y riesgos del transporte. Enseña a elegirlos con cuidado.
-- **1474 · Medios de pago y garantías en operaciones internacionales** — Describe formas de pago como la carta de crédito y las garantías, y cómo reducen el riesgo en una operación con un desconocido.
-- **1475 · Protección de la inversión extranjera y tratados de inversión** — Explica qué protegen los tratados de inversión y qué compromisos asumen los Estados frente a inversionistas.
-- **1476 · Solución de controversias entre inversionista y Estado** — Describe cómo un inversionista puede reclamar contra un Estado ante un tribunal arbitral y cuáles son las críticas al sistema.
-- **1477 · Arbitraje comercial internacional: convenio arbitral** — Enseña qué es el convenio arbitral, cómo se redacta y qué efectos tiene sobre los tribunales ordinarios.
-- **1478 · Ley chilena de arbitraje comercial internacional: marco general** — Explica de manera general cómo Chile regula el arbitraje comercial internacional. Se verifica la norma en la fuente oficial.
-- **1479 · Convención de Nueva York sobre reconocimiento de laudos** — Presenta cómo funciona el reconocimiento de laudos entre países y qué motivos permiten negarlo.
-- **1480 · Cumplimiento y anulación de laudos arbitrales** — Explica cómo se cumple un laudo, cómo se puede pedir su nulidad y qué papel tienen los tribunales.
-- **1481 · Responsabilidad social, sostenibilidad y cadenas de suministro internacionales** — Presenta cómo se aborda la responsabilidad ambiental y social de las empresas a lo largo de la cadena de suministro.
-- **1482 · Negociación internacional y gestión de controversias entre partes de distintos países** — Enseña a preparar una negociación entre partes de distintos países, a considerar diferencias culturales y a prevenir controversias.
-- **1483 · Arbitraje nacional e internacional: instituciones, reglas y comparación** — Compara el arbitraje de un país con el internacional y las principales instituciones y reglas. Sirve para elegir la vía adecuada.
-- **1484 · Zonas francas y otros regímenes aduaneros especiales: beneficios, control y deberes de los usuarios** — Explica qué son estos regímenes especiales, qué beneficios dan y qué obligaciones y controles tienen los usuarios.
-- **1485 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1486 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1487 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1469"></a>
+- **1469 · Organización Mundial del Comercio y sus acuerdos** — Explica qué hace esta organización, sus principios básicos y cómo se resuelven diferencias entre países.  
+  <sub>[← 1468](modulo-70.md#clase-1468) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1470 →](#clase-1470)</sub>
+<a id="clase-1470"></a>
+- **1470 · Tratados de libre comercio de Chile: panorama general** — Ofrece un panorama de los tratados comerciales de Chile y cómo leerlos. Se verifica la lista vigente en la fuente oficial.  
+  <sub>[← 1469](#clase-1469) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1471 →](#clase-1471)</sub>
+<a id="clase-1471"></a>
+- **1471 · Aranceles, origen de las mercancías y aduanas** — Explica cómo se determina el origen de un producto y qué papel cumple la aduana al importar o exportar.  
+  <sub>[← 1470](#clase-1470) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1472 →](#clase-1472)</sub>
+<a id="clase-1472"></a>
+- **1472 · Contratos internacionales de compraventa de mercaderías** — Presenta las reglas de la compraventa internacional, con énfasis en los derechos y deberes de comprador y vendedor.  
+  <sub>[← 1471](#clase-1471) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1473 →](#clase-1473)</sub>
+<a id="clase-1473"></a>
+- **1473 · Incoterms y transporte internacional** — Explica qué son estos términos comerciales y cómo reparten costos y riesgos del transporte. Enseña a elegirlos con cuidado.  
+  <sub>[← 1472](#clase-1472) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1474 →](#clase-1474)</sub>
+<a id="clase-1474"></a>
+- **1474 · Medios de pago y garantías en operaciones internacionales** — Describe formas de pago como la carta de crédito y las garantías, y cómo reducen el riesgo en una operación con un desconocido.  
+  <sub>[← 1473](#clase-1473) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1475 →](#clase-1475)</sub>
+<a id="clase-1475"></a>
+- **1475 · Protección de la inversión extranjera y tratados de inversión** — Explica qué protegen los tratados de inversión y qué compromisos asumen los Estados frente a inversionistas.  
+  <sub>[← 1474](#clase-1474) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1476 →](#clase-1476)</sub>
+<a id="clase-1476"></a>
+- **1476 · Solución de controversias entre inversionista y Estado** — Describe cómo un inversionista puede reclamar contra un Estado ante un tribunal arbitral y cuáles son las críticas al sistema.  
+  <sub>[← 1475](#clase-1475) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1477 →](#clase-1477)</sub>
+<a id="clase-1477"></a>
+- **1477 · Arbitraje comercial internacional: convenio arbitral** — Enseña qué es el convenio arbitral, cómo se redacta y qué efectos tiene sobre los tribunales ordinarios.  
+  <sub>[← 1476](#clase-1476) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1478 →](#clase-1478)</sub>
+<a id="clase-1478"></a>
+- **1478 · Ley chilena de arbitraje comercial internacional: marco general** — Explica de manera general cómo Chile regula el arbitraje comercial internacional. Se verifica la norma en la fuente oficial.  
+  <sub>[← 1477](#clase-1477) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1479 →](#clase-1479)</sub>
+<a id="clase-1479"></a>
+- **1479 · Convención de Nueva York sobre reconocimiento de laudos** — Presenta cómo funciona el reconocimiento de laudos entre países y qué motivos permiten negarlo.  
+  <sub>[← 1478](#clase-1478) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1480 →](#clase-1480)</sub>
+<a id="clase-1480"></a>
+- **1480 · Cumplimiento y anulación de laudos arbitrales** — Explica cómo se cumple un laudo, cómo se puede pedir su nulidad y qué papel tienen los tribunales.  
+  <sub>[← 1479](#clase-1479) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1481 →](#clase-1481)</sub>
+<a id="clase-1481"></a>
+- **1481 · Responsabilidad social, sostenibilidad y cadenas de suministro internacionales** — Presenta cómo se aborda la responsabilidad ambiental y social de las empresas a lo largo de la cadena de suministro.  
+  <sub>[← 1480](#clase-1480) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1482 →](#clase-1482)</sub>
+<a id="clase-1482"></a>
+- **1482 · Negociación internacional y gestión de controversias entre partes de distintos países** — Enseña a preparar una negociación entre partes de distintos países, a considerar diferencias culturales y a prevenir controversias.  
+  <sub>[← 1481](#clase-1481) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1483 →](#clase-1483)</sub>
+<a id="clase-1483"></a>
+- **1483 · Arbitraje nacional e internacional: instituciones, reglas y comparación** — Compara el arbitraje de un país con el internacional y las principales instituciones y reglas. Sirve para elegir la vía adecuada.  
+  <sub>[← 1482](#clase-1482) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1484 →](#clase-1484)</sub>
+<a id="clase-1484"></a>
+- **1484 · Zonas francas y otros regímenes aduaneros especiales: beneficios, control y deberes de los usuarios** — Explica qué son estos regímenes especiales, qué beneficios dan y qué obligaciones y controles tienen los usuarios.  
+  <sub>[← 1483](#clase-1483) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1485 →](#clase-1485)</sub>
+<a id="clase-1485"></a>
+- **1485 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1484](#clase-1484) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1486 →](#clase-1486)</sub>
+<a id="clase-1486"></a>
+- **1486 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1485](#clase-1485) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1487 →](#clase-1487)</sub>
+<a id="clase-1487"></a>
+- **1487 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1486](#clase-1486) · [⬆ Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [1488 →](modulo-72.md#clase-1488)</sub>
 
 ## 💡 Conceptos clave
 

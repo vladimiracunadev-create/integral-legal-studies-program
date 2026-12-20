@@ -64,14 +64,14 @@
   }
  ],
  "al_terminar": [
-  "Podrás explicar con tus palabras qué es el Derecho y distinguir entre derecho público y privado.",
-  "Podrás ordenar las fuentes formales del Derecho chileno y explicar cuál prevalece cuando dos normas chocan.",
-  "Podrás identificar el supuesto de hecho y la consecuencia de una norma sencilla y aplicar un método básico de interpretación.",
-  "Podrás reconocer las grandes etapas de la historia del Derecho y las principales escuelas de la filosofía jurídica.",
-  "Podrás construir un argumento con premisas y conclusión, y detectar falacias frecuentes en un texto.",
-  "Podrás leer una norma y una sentencia con método, y preparar fichas y esquemas de estudio.",
-  "Podrás formular una pregunta de investigación, evaluar una fuente y citar normas, sentencias y doctrina con rigor.",
-  "Podrás localizar una norma en las fuentes oficiales y comprobar su vigencia antes de citarla."
+  "podrás explicar con tus palabras qué es el Derecho y distinguir entre derecho público y privado.",
+  "podrás ordenar las fuentes formales del Derecho chileno y explicar cuál prevalece cuando dos normas chocan.",
+  "podrás identificar el supuesto de hecho y la consecuencia de una norma sencilla y aplicar un método básico de interpretación.",
+  "podrás reconocer las grandes etapas de la historia del Derecho y las principales escuelas de la filosofía jurídica.",
+  "podrás construir un argumento con premisas y conclusión, y detectar falacias frecuentes en un texto.",
+  "podrás leer una norma y una sentencia con método, y preparar fichas y esquemas de estudio.",
+  "podrás formular una pregunta de investigación, evaluar una fuente y citar normas, sentencias y doctrina con rigor.",
+  "podrás localizar una norma en las fuentes oficiales y comprobar su vigencia antes de citarla."
  ],
  "como_estudiar": "Una ruta sugerida: avanza en el orden de los módulos, pero no esperes terminar uno para empezar a usar los hábitos del siguiente. Desde la primera semana conviene aplicar las técnicas del módulo seis (lectura activa, fichas, repaso espaciado) a todo lo que leas.\n\nPara cada clase, usa un ciclo corto. Primero, lee la descripción de la clase en esta página y escribe en una línea qué esperas aprender. Segundo, lee el texto de la clase con lápiz, anotando al margen. Tercero, escribe una ficha con el concepto, un ejemplo FICTICIO propio y una duda. Cuarto, al día siguiente, intenta explicar el concepto sin mirar la ficha; al tercer día y a la semana, repite. Este repaso espaciado sirve más que releer varias veces seguidas.\n\nDedica sesiones de unos cuarenta y cinco minutos, con pausas, y cierra cada semana con una página de síntesis: ¿qué aprendí?, ¿qué sigo sin entender?, ¿qué fuente oficial debo consultar para resolverlo? Las dudas de vigencia o de texto exacto se resuelven siempre yendo a la fuente oficial, no a un resumen.\n\nEn los módulos de argumentación y de investigación, practica por escrito: redacta un argumento breve sobre un problema FICTICIO, pídele a alguien que busque sus puntos débiles y corrígelo. Para el módulo ocho, haz el ejercicio completo: busca una norma en la base oficial, anota su versión y su fecha de consulta, y revisa su historia de modificaciones.\n\nAl terminar el bloque, haz una autoevaluación: toma un texto breve, por ejemplo una norma de cualquier materia, e identifica su tipo, su jerarquía, su supuesto y su consecuencia, y cómo la citarías. Si lo logras sin ayuda, estás listo para los bloques siguientes. Recuerda que las clases están planificadas y se desarrollan de manera progresiva; vuelve a esta página para ver cómo avanza el bloque.",
  "fuentes": [
@@ -113,7 +113,7 @@
  ],
  "modulos": {
   "01": {
-   "resumen": "Este módulo presenta el Derecho como sistema de reglas: qué es, para qué sirve y en qué se distingue de la moral, la religión y los usos sociales. Recorre las ramas del Derecho, las fuentes formales (Constitución, ley, reglamento, costumbre, jurisprudencia y doctrina) y la jerarquía entre ellas. Después enseña a descomponer una norma, a interpretarla y a aplicarla en el tiempo y en el espacio, y termina con el problema de los vacíos legales. Sirve como mapa general antes de entrar en cualquier materia.",
+   "resumen": "Primer mapa del programa: qué es el Derecho, de dónde salen sus reglas, cuáles pesan más cuando chocan y cómo se leen, se aplican y se completan cuando falta una. Con este módulo ya puedes ubicar cualquier materia posterior dentro del sistema.",
    "clases": {
     "Qué es el Derecho y para qué sirve": "Presenta el Derecho como un conjunto de reglas que ordenan la convivencia y resuelven conflictos, con ejemplos FICTICIOS de la vida diaria. Sirve para tener una primera definición con la que trabajar.",
     "Derecho y otros órdenes normativos: moral, religión y usos sociales": "Compara el Derecho con la moral, la religión y los usos sociales: qué tienen en común, en qué se separan y por qué solo el Derecho cuenta con coacción organizada por el Estado.",
@@ -135,11 +135,11 @@
     "Estado de derecho, legalidad y división de poderes": "Explica el Estado de derecho, el principio de legalidad y la división de poderes. Sirve para entender por qué las autoridades solo pueden actuar dentro de lo que las normas permiten.",
     "Protocolo práctico ante un vacío legal: pasos y orden de las fuentes": "Ofrece una secuencia ordenada de pasos para actuar ante un vacío legal: comprobar el vacío, revisar las fuentes en orden y justificar la solución elegida.",
     "Inexcusabilidad: el juez no puede dejar de resolver por falta de ley y cómo lo resuelve": "Explica por qué el juez debe resolver aunque no haya ley que regule el caso y qué recursos puede usar. Se verifica en la fuente oficial el texto exacto de la regla.",
-    "Laguna frente a silencio deliberado del legislador: cómo distinguirlas": "Enseña a distinguir una laguna real de un silencio buscado por el legislador, porque en el segundo no corresponde integrar. Usa ejemplos FICTICIOS y criterios de interpretación."
+    "Laguna frente a silencio deliberado del legislador: cómo distinguirlas": "Enseña a distinguir una laguna real de un silencio buscado por el legislador, porque en el segundo caso se discute si corresponde integrar. Usa ejemplos FICTICIOS y criterios de interpretación."
    }
   },
   "02": {
-   "resumen": "Este módulo cuenta de dónde viene el Derecho chileno. Parte en Roma, sigue con el derecho común y el canónico, pasa por el derecho castellano e indiano y llega a la codificación, con el Código Civil francés como modelo y la obra de Andrés Bello en Chile. Termina con la historia constitucional chilena. Sirve para entender por qué las instituciones actuales tienen la forma que tienen y para leer los textos antiguos con más facilidad.",
+   "resumen": "Un recorrido histórico para entender por qué el Derecho chileno es como es: desde Roma hasta la codificación de Andrés Bello y la historia constitucional. Da el contexto que explica instituciones que verás después.",
    "clases": {
     "El Derecho romano: periodos y fuentes principales": "Recorre los periodos del Derecho romano y sus fuentes principales. Sirve para entender de dónde vienen muchos conceptos y términos latinos que se siguen usando.",
     "Personas, cosas y acciones en el Derecho romano": "Explica la división romana entre personas, cosas y acciones, que sigue influyendo en la forma de ordenar los códigos civiles. Se usan ejemplos FICTICIOS sencillos.",
@@ -154,7 +154,7 @@
    }
   },
   "03": {
-   "resumen": "Este módulo recorre las grandes respuestas a la pregunta sobre qué es el Derecho y por qué obliga. Estudia el iusnaturalismo, el positivismo, las ideas de Kelsen y de Hart, el realismo jurídico, las teorías de la justicia, el neoconstitucionalismo y las teorías sobre principios y derechos humanos, y termina con las visiones críticas y sociológicas. Sirve para entender por qué dos juristas pueden leer la misma norma de manera distinta.",
+   "resumen": "Presenta las grandes escuelas que responden qué es el Derecho y por qué obliga, desde el iusnaturalismo hasta las visiones críticas. Sirve para reconocer desde qué idea del Derecho habla un texto o un argumento.",
    "clases": {
     "Iusnaturalismo clásico y moderno": "Presenta la idea de que existe un orden de justicia anterior a la ley y cómo se ha defendido en sus versiones clásica y moderna. Sirve para entender los debates sobre derechos humanos.",
     "Positivismo jurídico: origen y tesis centrales": "Explica la tesis de que el Derecho depende de lo que las autoridades disponen, sin referirse a la moral. Sirve para entender por qué se separan «lo que es» y «lo que debería ser».",
@@ -171,7 +171,7 @@
    }
   },
   "04": {
-   "resumen": "Este módulo enseña a razonar con claridad en Derecho. Parte de las proposiciones y los enunciados normativos, sigue con el razonamiento deductivo e inductivo y el silogismo jurídico, y estudia los conflictos entre normas y los criterios para resolverlos. Luego revisa los argumentos jurídicos clásicos, la justificación de una decisión, las falacias y la refutación. Sirve para escribir y hablar con orden, y para detectar errores propios y ajenos.",
+   "resumen": "Entrena el razonamiento: cómo se arma un argumento, cómo se aplica una norma a un hecho y cómo se detectan errores de lógica. Es la base para escribir y evaluar cualquier análisis jurídico posterior. Se practica con casos FICTICIOS.",
    "clases": {
     "Proposiciones, términos y enunciados normativos": "Distingue proposiciones verdaderas o falsas de enunciados que mandan o prohíben, y enseña a identificar el tipo de frase que se tiene delante. Sirve para no mezclar descripción y mandato.",
     "Razonamiento deductivo e inductivo": "Compara el razonamiento que va de lo general a lo particular con el que generaliza desde casos. Enseña a saber qué grado de seguridad ofrece cada uno.",
@@ -189,7 +189,7 @@
    }
   },
   "05": {
-   "resumen": "Este módulo trata del lenguaje, la herramienta principal de quien trabaja con Derecho. Estudia los rasgos del lenguaje jurídico, las ambigüedades y la vaguedad, las definiciones legales y la redacción clara y precisa. Incluye los brocardos y locuciones latinas de uso corriente, el lenguaje claro aplicado a documentos y una introducción al inglés jurídico. Sirve para leer con exactitud, escribir mejor y no usar expresiones sin entenderlas.",
+   "resumen": "Se ocupa de las palabras del Derecho: cómo se definen, por qué se vuelven ambiguas y cómo se redacta con precisión y claridad. Incluye latinismos de uso corriente y una introducción al inglés jurídico.",
    "clases": {
     "Características del lenguaje jurídico": "Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.",
     "Ambigüedad, vaguedad y textura abierta": "Explica por qué las palabras de la ley pueden tener más de un sentido o límites borrosos. Enseña a detectar el problema y a explicarlo antes de interpretarlo.",
@@ -203,7 +203,7 @@
    }
   },
   "06": {
-   "resumen": "Este módulo es de método de estudio. Enseña a leer una ley, una sentencia y un manual, cada uno con su estructura, y a leer con comprensión y a distinta velocidad. Después presenta herramientas de anotación, mapas conceptuales, fichas, repaso espaciado y técnicas de memoria, y termina con la planificación del estudio y la preparación de exámenes, de la memoria de grado y de concursos. Sirve para estudiar menos horas y aprender mejor.",
+   "resumen": "Es el módulo de método de estudio: aprender a leer leyes, sentencias y manuales y a organizar el aprendizaje con fichas, mapas y repaso. Está pensado para que el resto del programa se estudie con orden.",
    "clases": {
     "Cómo se estructura un texto jurídico: ley, sentencia y manual": "Explica cómo se organizan una ley, una sentencia y un manual, y qué busca el lector en cada uno. Sirve para no leer los tres de la misma forma.",
     "Lectura profunda de una norma": "Enseña a leer una norma con calma: identificar sujetos, verbos y condiciones, y releer lo difícil. Se practica con una norma FICTICIA sencilla.",
@@ -219,9 +219,9 @@
    }
   },
   "07": {
-   "resumen": "Este módulo introduce el trabajo de investigar en Derecho. Enseña a formular un problema, buscar doctrina, evaluar la calidad de una fuente, usar el derecho comparado y estudiar la jurisprudencia. Luego ayuda a construir un marco normativo y a redactar un informe, y revisa la citación, el plagio y el uso responsable de la inteligencia artificial. Sirve para escribir trabajos serios, trazables y honestos.",
+   "resumen": "Enseña a investigar un problema jurídico de principio a fin: formular la pregunta, buscar y evaluar fuentes, citar bien y presentar el resultado en un informe. Incluye el uso responsable de la inteligencia artificial.",
    "clases": {
-    "Qué es la investigación jurídica y sus tipos": "Presenta qué significa investigar en Derecho y distingue entre investigación teórica, normativa y empírica. Sirve para elegir el tipo de trabajo que se necesita.",
+    "Qué es la investigación jurídica y sus tipos": "Presenta qué significa investigar en Derecho y distingue la investigación dogmática, la empírica y la comparada. Sirve para elegir el tipo de trabajo que se necesita.",
     "Formulación del problema y de la pregunta de investigación": "Enseña a pasar de un tema amplio a una pregunta concreta que se pueda responder. Sirve para que el trabajo tenga foco y un camino claro.",
     "Búsqueda de doctrina: libros, revistas y tesis": "Explica cómo buscar libros, artículos y tesis en bibliotecas y repositorios y cómo anotar lo encontrado. Sirve para armar una bibliografía ordenada.",
     "Evaluación de la calidad de una fuente": "Enseña a juzgar una fuente por su autor, su fecha, su método y su revisión. Sirve para distinguir material confiable de uno dudoso.",
@@ -236,7 +236,7 @@
    }
   },
   "08": {
-   "resumen": "Este módulo enseña a trabajar con las fuentes oficiales chilenas. Presenta la Biblioteca del Congreso Nacional con su base Ley Chile, el Diario Oficial, las versiones y fechas de consulta, y las formas en que una norma cambia o se deroga. Revisa las disposiciones transitorias, los textos refundidos, la historia de la ley y su tramitación, las bases oficiales del Poder Judicial y cierra con una lista de verificación antes de citar. Sirve para no equivocarse con la vigencia.",
+   "resumen": "Es el módulo de las fuentes oficiales: dónde se comprueba que una norma está vigente, cómo se cita con fecha y versión y cómo se sigue su historia. Termina con una lista de verificación para usar antes de afirmar algo.",
    "clases": {
     "La Biblioteca del Congreso Nacional y la Ley Chile": "Explica qué ofrece cada servicio y cómo se busca una norma en la base oficial. Sirve para acceder a la fuente y no a una copia.",
     "El Diario Oficial como medio de publicación": "Explica qué es la publicación oficial y por qué importa la fecha. Sirve para saber desde cuándo una norma existe.",

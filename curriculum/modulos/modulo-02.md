@@ -18,7 +18,7 @@
 
 **Bloque A · Fundamentos y método** · 13 clases (10 de contenido y 3 de cierre) · Clases 0025–0037 · Jurisdicción principal: Chile
 
-[← Módulo 01](modulo-01.md) · [Módulo 03 →](modulo-03.md)
+[← Módulo 01](modulo-01.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 03 →](modulo-03.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ reconocer las tradiciones históricas que dieron forma al Derecho chileno actual
 
 ## 📖 De qué trata
 
-Este módulo cuenta de dónde viene el Derecho chileno. Parte en Roma, sigue con el derecho común y el canónico, pasa por el derecho castellano e indiano y llega a la codificación, con el Código Civil francés como modelo y la obra de Andrés Bello en Chile. Termina con la historia constitucional chilena. Sirve para entender por qué las instituciones actuales tienen la forma que tienen y para leer los textos antiguos con más facilidad.
+Un recorrido histórico para entender por qué el Derecho chileno es como es: desde Roma hasta la codificación de Andrés Bello y la historia constitucional. Da el contexto que explica instituciones que verás después.
 
 Este módulo cuenta de dónde viene el Derecho chileno. Nadie inventó de la nada los contratos, los códigos o la idea de que la ley se escribe y se publica: son el resultado de siglos de tradiciones que se fueron heredando. El recorrido empieza en el Derecho romano, con sus categorías de personas, cosas y acciones, y sigue con la compilación de Justiniano y la forma en que Europa la redescubrió y la comentó en la Edad Media.
 
@@ -52,19 +52,45 @@ Evita el vicio de memorizar siglos y nombres sin conectarlos. Arma una línea de
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0025 · El Derecho romano: periodos y fuentes principales** — Recorre los periodos del Derecho romano y sus fuentes principales. Sirve para entender de dónde vienen muchos conceptos y términos latinos que se siguen usando.
-- **0026 · Personas, cosas y acciones en el Derecho romano** — Explica la división romana entre personas, cosas y acciones, que sigue influyendo en la forma de ordenar los códigos civiles. Se usan ejemplos FICTICIOS sencillos.
-- **0027 · El Corpus Iuris Civilis y su recepción posterior** — Presenta la gran compilación del emperador Justiniano y cómo fue redescubierta y estudiada siglos después. Sirve para ver cómo un texto antiguo moldeó el derecho europeo.
-- **0028 · El derecho común: glosadores y comentaristas** — Explica cómo glosadores y comentaristas estudiaron los textos romanos y formaron un derecho común en Europa. Sirve para entender el método de comentar textos legales.
-- **0029 · El derecho canónico y su influencia en el Derecho privado** — Muestra cómo el derecho de la Iglesia influyó en materias como el matrimonio, la prueba o la buena fe. Sirve para ver raíces de instituciones civiles actuales.
-- **0030 · El derecho castellano y el derecho indiano** — Describe el derecho vigente en España y el que se dictó para América, que rigió en Chile hasta la codificación. Sirve para entender el punto de partida de la república.
-- **0031 · El movimiento codificador y el Código Civil francés** — Explica por qué en la época moderna se buscó reunir las leyes en códigos ordenados y qué rasgos tiene el Código Civil francés. Es la base de la tradición continental.
-- **0032 · Andrés Bello y la codificación civil chilena** — Explica cómo Andrés Bello preparó el Código Civil chileno, qué fuentes tuvo en cuenta y por qué su obra duró tanto. La cronología se verifica en fuentes oficiales.
-- **0033 · Historia constitucional de Chile: de la Independencia a 1925** — Recorre las etapas constitucionales de Chile desde la Independencia hasta 1925, con sus ensayos y cambios. Enseña a leer cada texto en su contexto histórico.
-- **0034 · Constitución de 1925, Constitución de 1980 y debates de reforma** — Compara los rasgos generales de las Constituciones de 1925 y 1980 y los debates de reforma posteriores. Se apoya en fuentes oficiales y distingue hechos de opiniones.
-- **0035 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0036 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0037 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0025"></a>
+- **0025 · El Derecho romano: periodos y fuentes principales** — Recorre los periodos del Derecho romano y sus fuentes principales. Sirve para entender de dónde vienen muchos conceptos y términos latinos que se siguen usando.  
+  <sub>[← 0024](modulo-01.md#clase-0024) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0026 →](#clase-0026)</sub>
+<a id="clase-0026"></a>
+- **0026 · Personas, cosas y acciones en el Derecho romano** — Explica la división romana entre personas, cosas y acciones, que sigue influyendo en la forma de ordenar los códigos civiles. Se usan ejemplos FICTICIOS sencillos.  
+  <sub>[← 0025](#clase-0025) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0027 →](#clase-0027)</sub>
+<a id="clase-0027"></a>
+- **0027 · El Corpus Iuris Civilis y su recepción posterior** — Presenta la gran compilación del emperador Justiniano y cómo fue redescubierta y estudiada siglos después. Sirve para ver cómo un texto antiguo moldeó el derecho europeo.  
+  <sub>[← 0026](#clase-0026) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0028 →](#clase-0028)</sub>
+<a id="clase-0028"></a>
+- **0028 · El derecho común: glosadores y comentaristas** — Explica cómo glosadores y comentaristas estudiaron los textos romanos y formaron un derecho común en Europa. Sirve para entender el método de comentar textos legales.  
+  <sub>[← 0027](#clase-0027) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0029 →](#clase-0029)</sub>
+<a id="clase-0029"></a>
+- **0029 · El derecho canónico y su influencia en el Derecho privado** — Muestra cómo el derecho de la Iglesia influyó en materias como el matrimonio, la prueba o la buena fe. Sirve para ver raíces de instituciones civiles actuales.  
+  <sub>[← 0028](#clase-0028) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0030 →](#clase-0030)</sub>
+<a id="clase-0030"></a>
+- **0030 · El derecho castellano y el derecho indiano** — Describe el derecho vigente en España y el que se dictó para América, que rigió en Chile hasta la codificación. Sirve para entender el punto de partida de la república.  
+  <sub>[← 0029](#clase-0029) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0031 →](#clase-0031)</sub>
+<a id="clase-0031"></a>
+- **0031 · El movimiento codificador y el Código Civil francés** — Explica por qué en la época moderna se buscó reunir las leyes en códigos ordenados y qué rasgos tiene el Código Civil francés. Es la base de la tradición continental.  
+  <sub>[← 0030](#clase-0030) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0032 →](#clase-0032)</sub>
+<a id="clase-0032"></a>
+- **0032 · Andrés Bello y la codificación civil chilena** — Explica cómo Andrés Bello preparó el Código Civil chileno, qué fuentes tuvo en cuenta y por qué su obra duró tanto. La cronología se verifica en fuentes oficiales.  
+  <sub>[← 0031](#clase-0031) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0033 →](#clase-0033)</sub>
+<a id="clase-0033"></a>
+- **0033 · Historia constitucional de Chile: de la Independencia a 1925** — Recorre las etapas constitucionales de Chile desde la Independencia hasta 1925, con sus ensayos y cambios. Enseña a leer cada texto en su contexto histórico.  
+  <sub>[← 0032](#clase-0032) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0034 →](#clase-0034)</sub>
+<a id="clase-0034"></a>
+- **0034 · Constitución de 1925, Constitución de 1980 y debates de reforma** — Compara los rasgos generales de las Constituciones de 1925 y 1980 y los debates de reforma posteriores. Se apoya en fuentes oficiales y distingue hechos de opiniones.  
+  <sub>[← 0033](#clase-0033) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0035 →](#clase-0035)</sub>
+<a id="clase-0035"></a>
+- **0035 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0034](#clase-0034) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0036 →](#clase-0036)</sub>
+<a id="clase-0036"></a>
+- **0036 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0035](#clase-0035) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0037 →](#clase-0037)</sub>
+<a id="clase-0037"></a>
+- **0037 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0036](#clase-0036) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [0038 →](modulo-03.md#clase-0038)</sub>
 
 ## 💡 Conceptos clave
 
@@ -121,7 +147,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | Fuente | Para qué sirve |
 |---|---|
 | [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Archivo y biblioteca con textos históricos y constitucionales de Chile. |
-| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Textos de normas con versiones y su historia legislativa. |
+| [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Consulta de normas históricas y vigentes, con sus versiones. |
 | [Senado de la República](https://www.senado.cl) | Información institucional sobre el Congreso y su historia. |
 | [Cámara de Diputadas y Diputados](https://www.camara.cl) | Información institucional y de historia parlamentaria. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Historia y organización de los tribunales de justicia. |

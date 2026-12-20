@@ -17,7 +17,7 @@
   },
   {
    "titulo": "Control de decretos y reglamentos",
-   "texto": "Examina si las normas dictadas por el Ejecutivo respetan la Constitución y la ley. Es un contrapeso al poder reglamentario."
+   "texto": "Examina si las normas dictadas por el Ejecutivo respetan la Constitución; el control de su legalidad se hace por otras vías, que se verifican en la fuente oficial al desarrollar la clase. Es un contrapeso al poder reglamentario."
   },
   {
    "titulo": "Alegato ante el tribunal",
@@ -82,7 +82,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Relación entre tribunales ordinarios y control constitucional.",
+   "descripcion": "Tribunales ordinarios, donde puede plantearse en un caso concreto una cuestión que luego llega al Tribunal Constitucional.",
    "url": "https://www.pjud.cl"
   }
  ]

@@ -18,7 +18,7 @@
 
 **Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 1057–1076 · Jurisdicción principal: Chile
 
-[← Módulo 49](modulo-49.md) · [Módulo 51 →](modulo-51.md)
+[← Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 51 →](modulo-51.md)
 
 ## 🎯 Objetivo
 
@@ -34,17 +34,17 @@ Cuando las deudas superan lo que una persona o empresa puede pagar, aparecen los
 
 Se agregan los delitos concursales, la insolvencia transfronteriza y la mirada comparada. En la parte práctica se trabajan reuniones de acreedores, audiencias de votación y la coordinación de crisis con administradores y acreedores.
 
-Con casos FICTICIOS, el lector aprende a defender tanto a quien cobra como a quien debe, y a distinguir cuándo conviene reorganizar y cuándo liquidar.
+Con casos FICTICIOS, el lector aprende a comprender la posición de quien cobra y la de quien debe, y a distinguir cuándo corresponde reorganizar y cuándo liquidar.
 
 ![Recorrido de las clases del módulo 50](../../assets/modulos/modulo-50-recorrido.svg)
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo requiere Sociedades y gobierno corporativo, Obligaciones, Procesal civil y Procesos especiales, recursos y ejecución. Se necesita saber qué es una obligación y su cumplimiento, cómo funciona el proceso civil y qué es un título ejecutivo. Por eso se ubica después de los módulos de procesal y de empresa.
+El módulo requiere Contratos civiles, Procesal civil: teoría general y juicio ordinario y Procesos especiales, recursos y ejecución. Se necesita saber cómo se incumple un contrato, cómo funciona el proceso civil y qué es un título ejecutivo. Sociedades y gobierno corporativo no es prerrequisito, pero ayuda cuando la deudora es una empresa. Por eso se ubica después de los módulos de procesal y de contratos.
 
 Se vincula con Delitos económicos y compliance, porque los delitos concursales y la insolvencia fraudulenta se estudian desde ambas orillas; con Contratos comerciales, por las garantías y el efecto del incumplimiento; con Derecho tributario, por créditos fiscales; y con Banca, mercado de valores y fintech, por los acreedores financieros.
 
-En la ruta de abogacía de empresas o de litigios patrimoniales, es el módulo que enseña a manejar una crisis financiera dentro del Derecho.
+Es el módulo que enseña cómo el Derecho trata una crisis financiera, desde la deuda corriente hasta el concurso.
 
 ## 🧰 Antes de empezar
 
@@ -56,32 +56,72 @@ Los plazos, quórums de votación y montos mínimos se verifican en la norma vig
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1057 · Derecho de prenda general y preferencias de créditos** — Explica que los bienes del deudor garantizan sus deudas y cómo se ordena el pago entre acreedores.
-- **1058 · Cobranza extrajudicial y prescripción de deudas** — Enseña cómo se cobra sin juicio, qué conductas son lícitas y cómo opera la prescripción.
-- **1059 · Juicio ejecutivo y cumplimiento de títulos** — Describe cómo se demanda ejecutivamente y qué títulos permiten hacerlo.
-- **1060 · Embargo, remate y tercerías** — Explica cómo se embarga, cómo se remata y cuándo terceros pueden reclamar derechos sobre lo embargado.
-- **1061 · Ley de reorganización y liquidación de empresas y personas** — Presenta el marco general de los procedimientos concursales y a quiénes se aplican. Se verifica la norma vigente.
-- **1062 · Procedimiento concursal de reorganización de la empresa deudora** — Describe cómo una empresa en problemas puede buscar un acuerdo para continuar operando.
-- **1063 · Acuerdo de reorganización judicial y extrajudicial** — Compara el acuerdo judicial con el extrajudicial y sus ventajas y exigencias.
-- **1064 · Procedimiento concursal de liquidación de la empresa deudora** — Explica cómo se liquida una empresa y qué efectos tiene sobre contratos y trabajadores.
-- **1065 · Verificación de créditos y junta de acreedores** — Enseña cómo los acreedores acreditan sus créditos y cómo funciona la junta que decide.
-- **1066 · Realización de bienes y pago a los acreedores** — Describe cómo se venden los bienes y se paga en el orden que corresponde.
-- **1067 · Acciones revocatorias y responsabilidad concursal** — Explica cuándo se pueden dejar sin efecto ciertos actos del deudor y quién puede ser responsable.
-- **1068 · Procedimientos para personas deudoras** — Presenta las vías de ayuda a personas con sobreendeudamiento.
-- **1069 · Delitos concursales** — Describe los delitos asociados a la insolvencia y su fundamento.
-- **1070 · Insolvencia transfronteriza y derecho comparado** — Presenta cómo se enfrentan deudas con bienes en varios países y cómo se compara con otros sistemas.
-- **1071 · Reuniones de acreedores y negociación de acuerdos de reorganización** — Enseña a preparar una reunión con acreedores y a negociar un acuerdo de reorganización.
-- **1072 · Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores** — Explica cómo se coordina la crisis de una empresa entre administradores y acreedores.
-- **1073 · Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores** — Detalla las audiencias y reuniones del procedimiento concursal, incluida la votación de acuerdos.
-- **1074 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1075 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1076 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1057"></a>
+- **1057 · Derecho de prenda general y preferencias de créditos** — Explica que los bienes del deudor responden por todas sus deudas y cómo se ordena el pago cuando hay varios acreedores con preferencias distintas.  
+  <sub>[← 1056](modulo-49.md#clase-1056) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1058 →](#clase-1058)</sub>
+<a id="clase-1058"></a>
+- **1058 · Cobranza extrajudicial y prescripción de deudas** — Enseña cómo se cobra sin juicio, qué conductas de cobro son lícitas y cómo opera la prescripción de la deuda.  
+  <sub>[← 1057](#clase-1057) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1059 →](#clase-1059)</sub>
+<a id="clase-1059"></a>
+- **1059 · Juicio ejecutivo y cumplimiento de títulos** — Describe cómo se demanda ejecutivamente, qué títulos lo permiten y por qué la defensa del deudor está limitada a ciertas excepciones.  
+  <sub>[← 1058](#clase-1058) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1060 →](#clase-1060)</sub>
+<a id="clase-1060"></a>
+- **1060 · Embargo, remate y tercerías** — Explica cómo se embargan bienes, cómo se rematan para pagar y cuándo una persona ajena a la deuda puede reclamar derechos sobre ellos.  
+  <sub>[← 1059](#clase-1059) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1061 →](#clase-1061)</sub>
+<a id="clase-1061"></a>
+- **1061 · Ley de reorganización y liquidación de empresas y personas** — Presenta el marco general de los procedimientos concursales y a quiénes se aplica; el texto vigente se consulta en la fuente oficial.  
+  <sub>[← 1060](#clase-1060) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1062 →](#clase-1062)</sub>
+<a id="clase-1062"></a>
+- **1062 · Procedimiento concursal de reorganización de la empresa deudora** — Describe cómo una empresa en problemas puede buscar con sus acreedores un acuerdo para seguir funcionando.  
+  <sub>[← 1061](#clase-1061) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1063 →](#clase-1063)</sub>
+<a id="clase-1063"></a>
+- **1063 · Acuerdo de reorganización judicial y extrajudicial** — Compara el acuerdo judicial con el extrajudicial, qué exige cada uno y qué ventajas ofrece.  
+  <sub>[← 1062](#clase-1062) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1064 →](#clase-1064)</sub>
+<a id="clase-1064"></a>
+- **1064 · Procedimiento concursal de liquidación de la empresa deudora** — Explica cómo se liquida una empresa y qué efectos tiene sobre los contratos y sobre los trabajadores.  
+  <sub>[← 1063](#clase-1063) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1065 →](#clase-1065)</sub>
+<a id="clase-1065"></a>
+- **1065 · Verificación de créditos y junta de acreedores** — Enseña cómo los acreedores acreditan lo que se les debe y cómo funciona la junta en que se decide.  
+  <sub>[← 1064](#clase-1064) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1066 →](#clase-1066)</sub>
+<a id="clase-1066"></a>
+- **1066 · Realización de bienes y pago a los acreedores** — Describe cómo se venden los bienes del deudor y cómo se reparte lo obtenido según el orden que corresponde.  
+  <sub>[← 1065](#clase-1065) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1067 →](#clase-1067)</sub>
+<a id="clase-1067"></a>
+- **1067 · Acciones revocatorias y responsabilidad concursal** — Explica cuándo se pueden dejar sin efecto ciertos actos del deudor anteriores al concurso y quién puede ser responsable por ellos.  
+  <sub>[← 1066](#clase-1066) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1068 →](#clase-1068)</sub>
+<a id="clase-1068"></a>
+- **1068 · Procedimientos para personas deudoras** — Presenta las vías de ayuda a personas con sobreendeudamiento, distintas de las de una empresa, y qué buscan lograr.  
+  <sub>[← 1067](#clase-1067) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1069 →](#clase-1069)</sub>
+<a id="clase-1069"></a>
+- **1069 · Delitos concursales** — Describe los delitos que pueden asociarse a la insolvencia, como ocultar bienes, y por qué se sancionan.  
+  <sub>[← 1068](#clase-1068) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1070 →](#clase-1070)</sub>
+<a id="clase-1070"></a>
+- **1070 · Insolvencia transfronteriza y derecho comparado** — Presenta qué ocurre cuando un deudor tiene bienes o acreedores en varios países y cómo se compara el tratamiento con el de otros sistemas.  
+  <sub>[← 1069](#clase-1069) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1071 →](#clase-1071)</sub>
+<a id="clase-1071"></a>
+- **1071 · Reuniones de acreedores y negociación de acuerdos de reorganización** — Enseña a preparar una reunión con acreedores y a plantear las propuestas de un acuerdo de reorganización. Se trata de la estrategia de negociación, no de la votación formal.  
+  <sub>[← 1070](#clase-1070) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1072 →](#clase-1072)</sub>
+<a id="clase-1072"></a>
+- **1072 · Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores** — Explica cómo se coordina la crisis de una empresa entre sus administradores y sus acreedores antes y durante la liquidación.  
+  <sub>[← 1071](#clase-1071) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1073 →](#clase-1073)</sub>
+<a id="clase-1073"></a>
+- **1073 · Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores** — Detalla cómo se desarrollan las audiencias y reuniones formales del concurso, con foco en la votación y en cómo se registran los acuerdos.  
+  <sub>[← 1072](#clase-1072) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1074 →](#clase-1074)</sub>
+<a id="clase-1074"></a>
+- **1074 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1073](#clase-1073) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1075 →](#clase-1075)</sub>
+<a id="clase-1075"></a>
+- **1075 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1074](#clase-1074) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1076 →](#clase-1076)</sub>
+<a id="clase-1076"></a>
+- **1076 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1075](#clase-1075) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1077 →](modulo-51.md#clase-1077)</sub>
 
 ## 💡 Conceptos clave
 
 ### Prenda general y preferencias
 
-Todos los bienes del deudor responden por sus deudas, pero algunos acreedores cobran antes: trabajadores, fisco, garantías reales. Piensa en una fila donde algunos tienen un lugar adelantado según la ley.
+Todos los bienes del deudor responden por sus deudas, pero algunos acreedores cobran antes según la ley, como ciertos créditos laborales, fiscales o con garantía real; el orden exacto se verifica en la fuente oficial. Piensa en una fila donde algunos tienen un lugar adelantado.
 
 ### Juicio ejecutivo
 
@@ -93,11 +133,11 @@ La reorganización busca salvar una empresa viable con un acuerdo con sus acreed
 
 ### Junta de acreedores
 
-Es el órgano donde los acreedores votan acuerdos. El resultado obliga a todos, incluso a quienes votaron en contra, si se alcanzan las mayorías. Preparar la mesa y los votos es parte del trabajo.
+Es el órgano donde los acreedores votan acuerdos. En general, el resultado obliga a todos, incluso a quienes votaron en contra, si se alcanzan las mayorías que fija la ley. Preparar la mesa y los votos es parte del trabajo.
 
 ### Acciones revocatorias
 
-Permiten dejar sin efecto actos hechos por el deudor antes de la quiebra que perjudican a los acreedores, como vender un bien a un familiar a precio muy bajo.
+Permiten dejar sin efecto ciertos actos del deudor hechos antes de la liquidación o del inicio del procedimiento concursal que perjudican a los acreedores, como vender un bien a un familiar a precio muy bajo.
 
 ## ⚠️ Errores frecuentes y malentendidos
 
@@ -124,7 +164,7 @@ Permiten dejar sin efecto actos hechos por el deudor antes de la quiebra que per
 
 Sigue el curso de la deuda: cobranza, ejecución, concurso. En cada fase arma un diagrama de flujo con quién actúa, ante quién, qué se discute y cómo termina. Con un caso FICTICIO de empresa en crisis, realiza dos versiones: una de reorganización y otra de liquidación, y compara resultados.
 
-El laboratorio adversarial sirve para detectar errores como confundir procedimientos o ignorar preferencias, y los sesgos de una IA al explicar mayorías. Resuelve luego la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum y plazo.
+El laboratorio adversarial de este módulo plantea crisis FICTICIAS con errores sembrados: un acreedor que cobra por la vía equivocada, una preferencia mal ordenada, un acuerdo votado sin las mayorías debidas. Debes detectarlos y explicar la consecuencia. Si una IA te explica mayorías o plazos de un concurso, contrástalo con la fuente. Resuelve luego la evaluación aplicada y la integración, y verifica en la fuente oficial cada quórum y plazo.
 
 ## 🏛️ Fuentes del módulo
 
@@ -132,10 +172,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas y reformas del sistema de justicia civil y concursal. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas de cobranza y de procedimientos concursales, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles, juicios ejecutivos y causas concursales, para ubicar tribunal, rol y fecha de las resoluciones que se estudian. |
 | [Servicio de Impuestos Internos](https://www.sii.cl) | Créditos fiscales y tributación en la insolvencia. |
+| [Tesorería General de la República](https://www.tgr.cl) | Cobro de obligaciones fiscales y su lugar entre los acreedores de un deudor. |
+| [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Textos modelo sobre insolvencia y cooperación transfronteriza, útiles para la clase de insolvencia transfronteriza y derecho comparado. |
 
 ## 🔗 Dónde encaja
 

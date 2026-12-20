@@ -18,7 +18,7 @@
 
 **Bloque F · Sectores regulados y especiales** · 23 clases (20 de contenido y 3 de cierre) · Clases 1245–1267 · Jurisdicción principal: Chile
 
-[← Módulo 59](modulo-59.md) · [Módulo 61 →](modulo-61.md)
+[← Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 61 →](modulo-61.md)
 
 ## 🎯 Objetivo
 
@@ -44,41 +44,87 @@ El módulo requiere Derecho administrativo general, Derecho administrativo sanci
 
 Se conecta con Medicina legal y ciencias forenses, que comparte la mirada médico-jurídica; con Seguros, por los seguros de salud y de responsabilidad; con Educación, discapacidad, personas mayores y migración, por la protección de grupos; con Derecho de familia, por decisiones sobre menores; y con Derechos humanos, por el derecho a la salud y la bioética. También con Emergencias, catástrofes y protección civil.
 
-En la ruta de derecho sanitario y de derechos de pacientes, es el módulo que une derecho público, responsabilidad y ética.
+Al terminarlo, quien estudia puede seguir un mismo hecho FICTICIO (una atención con daño) por tres caminos a la vez: el reclamo administrativo, la responsabilidad civil o por falta de servicio y la responsabilidad ética y penal, y ver dónde se cruzan.
 
 ## 🧰 Antes de empezar
 
 No se requiere formación en salud. Se explican los términos con ejemplos cotidianos. Es importante abordar con respeto los temas sensibles, como el final de la vida, la salud mental y los cadáveres. Si algo es difícil, avanza con pausas.
 
-Hábito útil: ante cada caso FICTICIO, identifica el derecho en juego, quién responde y qué vía de reclamo existe. Las normas sanitarias se actualizan; cada regla concreta se verifica en la norma vigente y en el sitio del Ministerio de Salud y de la Superintendencia de Salud.
+Al leer cada caso FICTICIO de atención de salud, separa tres planos: qué ocurrió en la consulta, qué debía hacerse y quién responde según el prestador sea público o privado. Las normas sanitarias se actualizan; cada regla concreta se verifica en la norma vigente y en el sitio del Ministerio de Salud y de la Superintendencia de Salud.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1245 · Derecho a la salud en la Constitución y sistema público y privado** — Explica el derecho a la salud en la Constitución y cómo conviven el sistema público y el privado.
-- **1246 · Ministerio de Salud, Superintendencia de Salud y Fonasa** — Presenta el Ministerio de Salud, la Superintendencia de Salud y Fonasa y qué hace cada uno.
-- **1247 · Isapres y contrato de salud previsional** — Estudia las Isapres y el contrato de salud previsional, con sus derechos y vías de reclamo.
-- **1248 · Garantías explícitas en salud y protección financiera** — Explica las garantías explícitas en salud y la protección financiera que ofrecen.
-- **1249 · Ley de derechos y deberes de las personas en atención de salud** — Presenta la ley de derechos y deberes de las personas en la atención de salud y cómo exigirlos.
-- **1250 · Consentimiento informado y ficha clínica** — Enseña qué es el consentimiento informado y qué debe contener la ficha clínica y quién puede accederla.
-- **1251 · Responsabilidad civil médica y falta de servicio sanitario** — Estudia la responsabilidad civil médica y la falta de servicio sanitario y cómo se prueba, con casos FICTICIO.
-- **1252 · Responsabilidad penal y ética profesional en salud** — Revisa la responsabilidad penal y la ética profesional en salud y cómo se relacionan.
-- **1253 · Medicamentos, registro sanitario y fármacovigilancia** — Explica qué son los medicamentos, el registro sanitario y la fármacovigilancia, y cómo se controla su seguridad.
-- **1254 · Farmacias y regulación de la venta de medicamentos** — Estudia las farmacias y la regulación de la venta de medicamentos, con el rol del regulador.
-- **1255 · Investigación científica con seres humanos y comités de ética** — Presenta la investigación con seres humanos y el trabajo de los comités de ética.
-- **1256 · Donación y trasplante de órganos** — Explica la donación y el trasplante de órganos y los principios que los rigen.
-- **1257 · Salud mental e internación involuntaria** — Estudia la salud mental y la internación involuntaria, con las garantías para la persona afectada.
-- **1258 · Bioética: inicio y final de la vida en el debate jurídico** — Presenta de forma neutral los debates jurídicos sobre el inicio y el final de la vida.
-- **1259 · Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias** — Prepara para intervenir en sesiones y audiencias de comités de ética y de tribunales de ética profesional.
-- **1260 · Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario** — Explica el Código Sanitario, las atribuciones de la autoridad sanitaria y el sumario sanitario.
-- **1261 · Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción** — Estudia alertas y emergencias sanitarias, las cuarentenas y sus controles, y su diferencia con los estados de excepción.
-- **1262 · Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones** — Revisa la regulación del tabaco y del alcohol y la prevención y tratamiento de las adicciones.
-- **1263 · Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad** — Explica qué medicinas complementarias están reguladas, quiénes pueden ejercerlas y los límites de su publicidad.
-- **1264 · Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos** — Estudia el régimen sanitario del cadáver, los cementerios y los servicios funerarios, y los derechos de los deudos.
-- **1265 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1266 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1267 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1245"></a>
+- **1245 · Derecho a la salud en la Constitución y sistema público y privado** — Explica cómo la Constitución reconoce el derecho a la salud y cómo conviven un sistema público y uno privado, y qué puede exigir la persona en cada uno. Sirve de mapa para el resto del módulo.  
+  <sub>[← 1244](modulo-59.md#clase-1244) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1246 →](#clase-1246)</sub>
+<a id="clase-1246"></a>
+- **1246 · Ministerio de Salud, Superintendencia de Salud y Fonasa** — Distingue tres instituciones: la que define las políticas de salud, la que fiscaliza a prestadores y aseguradoras, y el fondo que financia la atención del sistema público. Sirve para saber ante quién reclamar.  
+  <sub>[← 1245](#clase-1245) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1247 →](#clase-1247)</sub>
+<a id="clase-1247"></a>
+- **1247 · Isapres y contrato de salud previsional** — Explica el contrato entre una persona y su aseguradora privada de salud: qué cubre, cómo puede cambiar su precio y cómo se reclama. Se estudia con un plan FICTICIO.  
+  <sub>[← 1246](#clase-1246) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1248 →](#clase-1248)</sub>
+<a id="clase-1248"></a>
+- **1248 · Garantías explícitas en salud y protección financiera** — Enseña qué problemas de salud tienen una cobertura asegurada y cómo se limita el gasto que debe asumir la persona. Cada cobertura se verifica en la fuente oficial.  
+  <sub>[← 1247](#clase-1247) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1249 →](#clase-1249)</sub>
+<a id="clase-1249"></a>
+- **1249 · Ley de derechos y deberes de las personas en atención de salud** — Presenta los derechos y deberes de quien se atiende, como recibir información, trato digno y reserva de sus datos, y cómo exigirlos.  
+  <sub>[← 1248](#clase-1248) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1250 →](#clase-1250)</sub>
+<a id="clase-1250"></a>
+- **1250 · Consentimiento informado y ficha clínica** — Explica la autorización informada que da el paciente antes de un tratamiento y el registro clínico donde queda su historia, con quién puede acceder a él. Sirve para ver cómo se prueba lo ocurrido en una atención.  
+  <sub>[← 1249](#clase-1249) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1251 →](#clase-1251)</sub>
+<a id="clase-1251"></a>
+- **1251 · Responsabilidad civil médica y falta de servicio sanitario** — Estudia cuándo un médico o un establecimiento debe indemnizar, qué es la falta de servicio en la atención pública y cómo se prueba el daño. Se trabaja con casos FICTICIO.  
+  <sub>[← 1250](#clase-1250) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1252 →](#clase-1252)</sub>
+<a id="clase-1252"></a>
+- **1252 · Responsabilidad penal y ética profesional en salud** — Revisa cuándo un error clínico puede ser delito y cómo se relaciona con el reproche ético de los colegios profesionales. Distingue ambos caminos y sus consecuencias.  
+  <sub>[← 1251](#clase-1251) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1253 →](#clase-1253)</sub>
+<a id="clase-1253"></a>
+- **1253 · Medicamentos, registro sanitario y fármacovigilancia** — Explica cómo un medicamento obtiene permiso para venderse y cómo se vigilan sus efectos adversos después. Sirve para ver quién responde ante un fármaco inseguro.  
+  <sub>[← 1252](#clase-1252) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1254 →](#clase-1254)</sub>
+<a id="clase-1254"></a>
+- **1254 · Farmacias y regulación de la venta de medicamentos** — Estudia qué debe cumplir una farmacia, desde su personal hasta la venta de medicamentos con receta, y qué fiscaliza la autoridad.  
+  <sub>[← 1253](#clase-1253) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1255 →](#clase-1255)</sub>
+<a id="clase-1255"></a>
+- **1255 · Investigación científica con seres humanos y comités de ética** — Explica qué exige investigar con personas: consentimiento, protección frente al riesgo y revisión previa de un comité de ética. Sirve para ver quién autoriza un estudio.  
+  <sub>[← 1254](#clase-1254) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1256 →](#clase-1256)</sub>
+<a id="clase-1256"></a>
+- **1256 · Donación y trasplante de órganos** — Presenta cómo se regula donar y recibir órganos, con ideas como el consentimiento y la prohibición de lucrar con ellos. Los detalles se verifican en la fuente oficial.  
+  <sub>[← 1255](#clase-1255) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1257 →](#clase-1257)</sub>
+<a id="clase-1257"></a>
+- **1257 · Salud mental e internación involuntaria** — Estudia las situaciones en que una persona con un problema de salud mental es internada sin su voluntad y qué controles médicos y judiciales la protegen.  
+  <sub>[← 1256](#clase-1256) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1258 →](#clase-1258)</sub>
+<a id="clase-1258"></a>
+- **1258 · Bioética: inicio y final de la vida en el debate jurídico** — Presenta, sin tomar partido, los debates jurídicos sobre cuándo empieza la vida protegida y cómo se decide sobre el final de la vida.  
+  <sub>[← 1257](#clase-1257) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1259 →](#clase-1259)</sub>
+<a id="clase-1259"></a>
+- **1259 · Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias** — Entrena la participación en sesiones y audiencias de estos órganos: preparar los antecedentes, declarar y defender una posición ordenada. Se practica con un caso FICTICIO.  
+  <sub>[← 1258](#clase-1258) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1260 →](#clase-1260)</sub>
+<a id="clase-1260"></a>
+- **1260 · Código Sanitario y autoridad sanitaria: atribuciones, fiscalización y sumario sanitario** — Explica la ley que ordena el sector sanitario, las facultades de la autoridad sanitaria para inspeccionar y cómo es el sumario sanitario que puede terminar en una sanción.  
+  <sub>[← 1259](#clase-1259) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1261 →](#clase-1261)</sub>
+<a id="clase-1261"></a>
+- **1261 · Alertas y emergencias sanitarias: facultades de la autoridad sanitaria, cuarentenas y su control, frente a los estados de excepción** — Estudia qué puede ordenar la autoridad sanitaria en una emergencia, como una cuarentena, qué controles tiene y cómo se distingue de los estados de excepción constitucional.  
+  <sub>[← 1260](#clase-1260) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1262 →](#clase-1262)</sub>
+<a id="clase-1262"></a>
+- **1262 · Regulación sanitaria del tabaco y del alcohol; prevención y tratamiento de las adicciones** — Revisa cómo se limitan el consumo y la publicidad del tabaco y del alcohol, y qué se hace para prevenir y tratar las adicciones.  
+  <sub>[← 1261](#clase-1261) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1263 →](#clase-1263)</sub>
+<a id="clase-1263"></a>
+- **1263 · Medicinas complementarias: qué está regulado, quién puede ejercerlas y límites de la publicidad** — Explica qué terapias complementarias están reguladas, quién puede ejercerlas legalmente y qué límites tiene anunciarlas.  
+  <sub>[← 1262](#clase-1262) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1264 →](#clase-1264)</sub>
+<a id="clase-1264"></a>
+- **1264 · Cadáver, cementerios y servicios funerarios: régimen sanitario y derechos de los deudos** — Estudia el trato legal del cadáver, el funcionamiento de cementerios y servicios funerarios y los derechos de la familia en el duelo.  
+  <sub>[← 1263](#clase-1263) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1265 →](#clase-1265)</sub>
+<a id="clase-1265"></a>
+- **1265 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1264](#clase-1264) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1266 →](#clase-1266)</sub>
+<a id="clase-1266"></a>
+- **1266 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1265](#clase-1265) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1267 →](#clase-1267)</sub>
+<a id="clase-1267"></a>
+- **1267 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1266](#clase-1266) · [⬆ Módulo 60](modulo-60.md) · [📘 Bloque F](../bloques/F/README.md) · [1268 →](modulo-61.md#clase-1268)</sub>
 
 ## 💡 Conceptos clave
 
@@ -92,7 +138,7 @@ La persona decide sobre su cuerpo con información suficiente. Para un procedimi
 
 ### Falta de servicio y responsabilidad médica
 
-Cuando el daño ocurre en un servicio público, se habla de falta de servicio; en un servicio privado, de responsabilidad civil por culpa. Las vías y los plazos difieren.
+Cuando el daño ocurre en un servicio público, se habla de falta de servicio; en un servicio privado, de responsabilidad civil por culpa. Las vías de reclamo y los plazos de cada régimen se verifican en la fuente oficial al desarrollar la clase.
 
 ### Farmacovigilancia
 
@@ -127,7 +173,7 @@ Puede fiscalizar, sancionar y, en una emergencia, ordenar medidas como cuarenten
 
 Estudia primero el sistema, luego la relación con pacientes, después las áreas especiales y por último la autoridad sanitaria. Para cada tema, arma una ficha con derecho, deber, responsable y vía de reclamo. Con un caso FICTICIO de una atención con daño, recorre las posibles responsabilidades.
 
-En el laboratorio adversarial busca errores como confundir regímenes y no verificar plazos, y desconfía de las respuestas de IA sobre bioética y tratamientos. Resuelve la evaluación aplicada y la integración, verificando en la fuente oficial cada regla.
+En el laboratorio adversarial prueba las confusiones típicas de este módulo: tratar a Fonasa y a las isapres como si fueran lo mismo, o llamar mala praxis a cualquier mal resultado. Recuerda que una IA no es fuente sobre tratamientos ni sobre derechos del paciente, y contrasta con el texto oficial cualquier afirmación suya. Cierra con la evaluación aplicada y la integración.
 
 ## 🏛️ Fuentes del módulo
 
@@ -135,11 +181,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Superintendencia de Salud](https://www.supersalud.gob.cl) | Contratos de salud, garantías y reclamos. |
-| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes en responsabilidad médica y salud mental. |
-| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Derecho a la salud y estándares de derechos humanos. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Sanitario, normas sobre derechos del paciente, medicamentos y trasplantes en su texto vigente. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Superintendencia de Salud](https://www.supersalud.gob.cl) | Contratos de salud previsional, garantías explícitas y reclamos de usuarios contra isapres y prestadores. |
+| [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médico-legales y de salud mental que pueden ordenarse en casos de responsabilidad médica. |
+| [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Estándares de derechos humanos sobre el derecho a la salud y la situación de grupos vulnerables. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Fallos sobre responsabilidad médica y falta de servicio sanitario, identificados por tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 

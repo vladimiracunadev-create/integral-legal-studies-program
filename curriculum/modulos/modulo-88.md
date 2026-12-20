@@ -18,7 +18,7 @@
 
 **Bloque I · Materias especiales y transversales** · 13 clases (10 de contenido y 3 de cierre) · Clases 1889–1901 · Jurisdicción principal: Chile
 
-[← Módulo 87](modulo-87.md) · [Módulo 89 →](modulo-89.md)
+[← Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 89 →](modulo-89.md)
 
 ## 🎯 Objetivo
 
@@ -26,13 +26,13 @@ conocer el régimen de las personas jurídicas sin fines de lucro y su gestión 
 
 ## 📖 De qué trata
 
-Este módulo estudia las organizaciones que no buscan repartir ganancias: corporaciones, fundaciones, juntas de vecinos y otras. Explica cómo se constituyen, se registran y se gobiernan, cómo se financian y qué beneficios pueden recibir, y cómo se fiscalizan y se disuelven. Termina con el voluntariado y con las obligaciones de transparencia y prevención de lavado de activos. Sirve para asesorar a organizaciones sociales con seguridad.
+Este módulo estudia las organizaciones que no buscan repartir ganancias: corporaciones, fundaciones, juntas de vecinos y otras. Explica cómo se constituyen, se registran y se gobiernan, cómo se financian y qué beneficios pueden recibir, y cómo se fiscalizan y se disuelven. Termina con el voluntariado y con las obligaciones de transparencia y prevención de lavado de activos. Sirve para comprender cómo funcionan las organizaciones sociales y qué deben cumplir.
 
 Este módulo trata de las organizaciones que existen para un fin social y no para repartir utilidades: fundaciones, corporaciones, juntas de vecinos y asociaciones. Parte por el concepto y la clasificación de las personas jurídicas sin fines de lucro y por su constitución: estatutos, otorgamiento de personalidad jurídica e inscripción en el registro nacional de personas jurídicas sin fines de lucro.
 
 Se estudia luego su vida interna: asambleas, directorio y responsabilidad de directores. Las fundaciones se ven como patrimonio afecto a un fin, mientras las organizaciones comunitarias, juntas de vecinos y asociaciones se explican con su lógica participativa. Se explican las donaciones, los beneficios tributarios y los fines de interés público, el voluntariado y el trabajo en organizaciones sociales, y la fiscalización, la disolución y el destino de los bienes.
 
-El módulo cierra con el cumplimiento, la transparencia y la prevención de lavado de activos en el tercer sector. El objetivo es que quien asesora a una organización social sepa qué debe escribir en sus estatutos, cómo deben decidir sus órganos, qué obligaciones de transparencia tiene y qué riesgos corre si maneja mal el dinero de donantes.
+El módulo cierra con el cumplimiento, la transparencia y la prevención de lavado de activos en el tercer sector. El objetivo es que quien estudia el tercer sector sepa qué debe escribirse en los estatutos de una organización social, cómo deben decidir sus órganos, qué obligaciones de transparencia tiene y qué riesgos corre si maneja mal el dinero de donantes.
 
 ![Recorrido de las clases del módulo 88](../../assets/modulos/modulo-88-recorrido.svg)
 
@@ -42,7 +42,7 @@ Este módulo sigue al de previsión social y tiene un punto de contacto claro: a
 
 Da por sabidos los conceptos de persona jurídica, patrimonio y contrato, y las bases de transparencia y probidad. No exige conocimientos de contabilidad.
 
-Habilita el estudio de módulos vecinos del bloque, como el de defensa nacional y el de pesca, donde también aparecen organizaciones y concesiones, y se apoya en los conocimientos de ética y gestión para entender la gobernanza. Es útil para quien trabajará en una ONG, en una fundación o en una asesoría a comunidades.
+Habilita el estudio de módulos vecinos del bloque, como el de defensa nacional y el de pesca, que tratan otras materias especiales con el mismo método de preguntar quién tiene qué derecho ante qué autoridad, y se apoya en los conocimientos de ética y gestión para entender la gobernanza. Es útil para quien trabajará en una ONG, en una fundación o en el trabajo con comunidades.
 
 ## 🧰 Antes de empezar
 
@@ -56,19 +56,45 @@ Los requisitos exactos de constitución, registro, beneficios tributarios y plaz
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1889 · Personas jurídicas sin fines de lucro: concepto y clasificación** — Distingue las clases de personas jurídicas sin fines de lucro y sus rasgos comunes. Sirve para elegir la figura que mejor calza con un proyecto.
-- **1890 · Constitución, estatutos y otorgamiento de personalidad jurídica** — Explica cómo se redactan los estatutos y cómo se obtiene personalidad jurídica. Los requisitos y plazos se verifican en la fuente oficial.
-- **1891 · Registro nacional de personas jurídicas sin fines de lucro** — Describe para qué sirve el registro y qué datos contiene. Sirve para comprobar la existencia y el estado de una organización.
-- **1892 · Gobierno interno: asambleas, directorio y responsabilidad de directores** — Explica cómo se toman las decisiones internas y qué responsabilidad tienen quienes dirigen. Se usan ejemplos FICTICIOS.
-- **1893 · Fundaciones: patrimonio afecto a un fin** — Presenta la fundación como un patrimonio destinado a un fin y cómo se administra. Sirve para distinguirla de la corporación.
-- **1894 · Organizaciones comunitarias, juntas de vecinos y asociaciones** — Describe estas organizaciones y su regulación propia. Sirve para asesorar a organizaciones de base en su vida diaria.
-- **1895 · Donaciones, beneficios tributarios y fines de interés público** — Explica cómo se financian estas organizaciones y qué beneficios existen para quienes aportan. Los detalles tributarios se verifican en la fuente oficial.
-- **1896 · Fiscalización, disolución y destino de los bienes** — Describe quién controla a las organizaciones, cuándo se disuelven y qué ocurre con sus bienes. Sirve para planificar con anticipación.
-- **1897 · Voluntariado y trabajo en organizaciones sociales** — Explica el régimen del trabajo voluntario y sus diferencias con el trabajo remunerado. Sirve para evitar confusiones y conflictos.
-- **1898 · Cumplimiento, transparencia y prevención de lavado en el tercer sector** — Presenta las obligaciones de información y de prevención de lavado de activos. Se explican las buenas prácticas para organizaciones pequeñas.
-- **1899 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1900 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1901 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1889"></a>
+- **1889 · Personas jurídicas sin fines de lucro: concepto y clasificación** — Distingue las clases de personas jurídicas sin fines de lucro y sus rasgos comunes. Sirve para elegir la figura que mejor calza con un proyecto.  
+  <sub>[← 1888](modulo-87.md#clase-1888) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1890 →](#clase-1890)</sub>
+<a id="clase-1890"></a>
+- **1890 · Constitución, estatutos y otorgamiento de personalidad jurídica** — Explica cómo se redactan los estatutos y cómo se obtiene personalidad jurídica. Los requisitos y plazos se verifican en la fuente oficial.  
+  <sub>[← 1889](#clase-1889) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1891 →](#clase-1891)</sub>
+<a id="clase-1891"></a>
+- **1891 · Registro nacional de personas jurídicas sin fines de lucro** — Describe para qué sirve el registro y qué datos contiene. Sirve para comprobar la existencia y el estado de una organización.  
+  <sub>[← 1890](#clase-1890) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1892 →](#clase-1892)</sub>
+<a id="clase-1892"></a>
+- **1892 · Gobierno interno: asambleas, directorio y responsabilidad de directores** — Explica cómo se toman las decisiones internas y qué responsabilidad tienen quienes dirigen. Se usan ejemplos FICTICIOS.  
+  <sub>[← 1891](#clase-1891) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1893 →](#clase-1893)</sub>
+<a id="clase-1893"></a>
+- **1893 · Fundaciones: patrimonio afecto a un fin** — Presenta la fundación como un patrimonio destinado a un fin y cómo se administra. Sirve para distinguirla de la corporación.  
+  <sub>[← 1892](#clase-1892) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1894 →](#clase-1894)</sub>
+<a id="clase-1894"></a>
+- **1894 · Organizaciones comunitarias, juntas de vecinos y asociaciones** — Describe estas organizaciones y su regulación propia. Sirve para comprender la vida diaria de estas organizaciones.  
+  <sub>[← 1893](#clase-1893) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1895 →](#clase-1895)</sub>
+<a id="clase-1895"></a>
+- **1895 · Donaciones, beneficios tributarios y fines de interés público** — Explica cómo se financian estas organizaciones y qué beneficios existen para quienes aportan. Los detalles tributarios se verifican en la fuente oficial.  
+  <sub>[← 1894](#clase-1894) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1896 →](#clase-1896)</sub>
+<a id="clase-1896"></a>
+- **1896 · Fiscalización, disolución y destino de los bienes** — Describe quién controla a las organizaciones, cuándo se disuelven y qué ocurre con sus bienes. Sirve para planificar con anticipación.  
+  <sub>[← 1895](#clase-1895) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1897 →](#clase-1897)</sub>
+<a id="clase-1897"></a>
+- **1897 · Voluntariado y trabajo en organizaciones sociales** — Explica el régimen del trabajo voluntario y sus diferencias con el trabajo remunerado. Sirve para evitar confusiones y conflictos.  
+  <sub>[← 1896](#clase-1896) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1898 →](#clase-1898)</sub>
+<a id="clase-1898"></a>
+- **1898 · Cumplimiento, transparencia y prevención de lavado en el tercer sector** — Presenta las obligaciones de información y de prevención de lavado de activos. Se explican las buenas prácticas para organizaciones pequeñas.  
+  <sub>[← 1897](#clase-1897) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1899 →](#clase-1899)</sub>
+<a id="clase-1899"></a>
+- **1899 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1898](#clase-1898) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1900 →](#clase-1900)</sub>
+<a id="clase-1900"></a>
+- **1900 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1899](#clase-1899) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1901 →](#clase-1901)</sub>
+<a id="clase-1901"></a>
+- **1901 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1900](#clase-1900) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1902 →](modulo-89.md#clase-1902)</sub>
 
 ## 💡 Conceptos clave
 
@@ -125,7 +151,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Registro de personas jurídicas sin fines de lucro |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas y normas sobre personas jurídicas; el organismo que administra el registro se verifica en la fuente oficial |
 | [Servicio de Impuestos Internos](https://www.sii.cl) | Tributación y beneficios por donaciones |
 | [Unidad de Análisis Financiero](https://www.uaf.cl) | Prevención de lavado de activos |
 | [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia y acceso a la información |

@@ -18,7 +18,7 @@
 
 **Bloque B · Derecho público** · 14 clases (11 de contenido y 3 de cierre) · Clases 0166–0179 · Jurisdicción principal: Chile
 
-[← Módulo 10](modulo-10.md) · [Módulo 12 →](modulo-12.md)
+[← Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 12 →](modulo-12.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ conocer la composición, atribuciones y procedimientos del control de constituci
 
 ## 📖 De qué trata
 
-Explica cómo se controla que las leyes y los actos del Estado respeten la Constitución. Presenta los modelos de control, la composición del Tribunal Constitucional y cada uno de sus procedimientos, además de los efectos de sus sentencias. Sirve para entender la última palabra constitucional y cómo llegar a ella.
+Responde a la pregunta de quién vigila que las leyes y los actos del Estado respeten la Constitución. Compara los modelos de control y los procedimientos del Tribunal Constitucional. Se trabaja con ejemplos FICTICIOS y con la fuente oficial como referencia.
 
 Este módulo estudia cómo se controla que las normas y los actos del Estado respeten la Constitución, y cómo funciona el Tribunal Constitucional. Parte con los modelos de control de constitucionalidad: concentrado o difuso, preventivo o posterior, abstracto o concreto. Con ese mapa se entiende por qué existen distintos mecanismos.
 
@@ -52,20 +52,48 @@ Cuida el vocabulario: inaplicar no es derogar, y un control preventivo no es lo 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0166 · Modelos de control de constitucionalidad** — Compara los modelos de control de constitucionalidad en el mundo y ubica el sistema chileno dentro de ellos.
-- **0167 · Composición y estatuto del Tribunal Constitucional** — Explica cómo está integrado el Tribunal Constitucional y qué reglas protegen la independencia de sus miembros.
-- **0168 · Control preventivo obligatorio de leyes orgánicas** — Estudia el control preventivo obligatorio de ciertas leyes y por qué se revisan antes de que entren en vigencia.
-- **0169 · Requerimiento de parlamentarios en la tramitación** — Enseña cuándo y cómo un grupo de parlamentarios puede acudir al Tribunal durante la tramitación de un proyecto.
-- **0170 · Inaplicabilidad por inconstitucionalidad** — Explica la inaplicabilidad, que permite pedir que una norma no se aplique en un caso concreto, con sus requisitos y utilidad práctica.
-- **0171 · Inconstitucionalidad con efecto general** — Presenta la declaración de inconstitucionalidad con efecto general y cuándo una norma deja de existir para todos.
-- **0172 · Control de decretos y reglamentos** — Enseña el control de decretos y reglamentos dictados por el Ejecutivo y qué órganos intervienen en él.
-- **0173 · Conflictos de competencia y contiendas** — Explica los conflictos de competencia entre órganos del Estado y cómo se resuelven, con ejemplos FICTICIO.
-- **0174 · Partidos políticos y responsabilidad constitucional** — Estudia el control sobre partidos políticos y las formas de responsabilidad constitucional que puede conocer el Tribunal.
-- **0175 · Efectos de las sentencias constitucionales** — Analiza qué efectos tienen las sentencias constitucionales, desde cuándo rigen y a quiénes alcanzan.
-- **0176 · Alegatos y audiencias de vista ante el Tribunal Constitucional** — Prepara para presentarse ante el Tribunal: cómo se estructura un alegato y cómo se desarrolla una audiencia de vista.
-- **0177 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0178 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0179 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0166"></a>
+- **0166 · Modelos de control de constitucionalidad** — Compara los modelos de control de constitucionalidad en el mundo y ubica el sistema chileno dentro de ellos.  
+  <sub>[← 0165](modulo-10.md#clase-0165) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0167 →](#clase-0167)</sub>
+<a id="clase-0167"></a>
+- **0167 · Composición y estatuto del Tribunal Constitucional** — Explica cómo está integrado el Tribunal Constitucional y qué reglas protegen la independencia de sus miembros.  
+  <sub>[← 0166](#clase-0166) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0168 →](#clase-0168)</sub>
+<a id="clase-0168"></a>
+- **0168 · Control preventivo obligatorio de leyes orgánicas** — Estudia el control preventivo obligatorio de ciertas leyes y por qué se revisan antes de que entren en vigencia.  
+  <sub>[← 0167](#clase-0167) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0169 →](#clase-0169)</sub>
+<a id="clase-0169"></a>
+- **0169 · Requerimiento de parlamentarios en la tramitación** — Enseña cuándo y cómo un grupo de parlamentarios puede acudir al Tribunal durante la tramitación de un proyecto.  
+  <sub>[← 0168](#clase-0168) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0170 →](#clase-0170)</sub>
+<a id="clase-0170"></a>
+- **0170 · Inaplicabilidad por inconstitucionalidad** — Explica la inaplicabilidad, que permite pedir que una norma no se aplique en un caso concreto, con sus requisitos y utilidad práctica.  
+  <sub>[← 0169](#clase-0169) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0171 →](#clase-0171)</sub>
+<a id="clase-0171"></a>
+- **0171 · Inconstitucionalidad con efecto general** — Presenta la declaración de inconstitucionalidad con efecto general y cuándo una norma deja de existir para todos.  
+  <sub>[← 0170](#clase-0170) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0172 →](#clase-0172)</sub>
+<a id="clase-0172"></a>
+- **0172 · Control de decretos y reglamentos** — Enseña el control de decretos y reglamentos dictados por el Ejecutivo y qué órganos intervienen en él.  
+  <sub>[← 0171](#clase-0171) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0173 →](#clase-0173)</sub>
+<a id="clase-0173"></a>
+- **0173 · Conflictos de competencia y contiendas** — Explica los conflictos de competencia entre órganos del Estado y cómo se resuelven, con ejemplos FICTICIOS.  
+  <sub>[← 0172](#clase-0172) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0174 →](#clase-0174)</sub>
+<a id="clase-0174"></a>
+- **0174 · Partidos políticos y responsabilidad constitucional** — Estudia el control sobre partidos políticos y las formas de responsabilidad constitucional que puede conocer el Tribunal.  
+  <sub>[← 0173](#clase-0173) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0175 →](#clase-0175)</sub>
+<a id="clase-0175"></a>
+- **0175 · Efectos de las sentencias constitucionales** — Analiza qué efectos tienen las sentencias constitucionales, desde cuándo rigen y a quiénes alcanzan.  
+  <sub>[← 0174](#clase-0174) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0176 →](#clase-0176)</sub>
+<a id="clase-0176"></a>
+- **0176 · Alegatos y audiencias de vista ante el Tribunal Constitucional** — Prepara para presentarse ante el Tribunal: cómo se estructura un alegato y cómo se desarrolla una audiencia de vista.  
+  <sub>[← 0175](#clase-0175) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0177 →](#clase-0177)</sub>
+<a id="clase-0177"></a>
+- **0177 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0176](#clase-0176) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0178 →](#clase-0178)</sub>
+<a id="clase-0178"></a>
+- **0178 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0177](#clase-0177) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0179 →](#clase-0179)</sub>
+<a id="clase-0179"></a>
+- **0179 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0178](#clase-0178) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [0180 →](modulo-12.md#clase-0180)</sub>
 
 ## 💡 Conceptos clave
 
@@ -83,7 +111,7 @@ Permite pedir que una norma no se aplique en un caso concreto porque en ese caso
 
 ### Control de decretos y reglamentos
 
-Examina si las normas dictadas por el Ejecutivo respetan la Constitución y la ley. Es un contrapeso al poder reglamentario.
+Examina si las normas dictadas por el Ejecutivo respetan la Constitución; el control de su legalidad se hace por otras vías, que se verifican en la fuente oficial al desarrollar la clase. Es un contrapeso al poder reglamentario.
 
 ### Alegato ante el tribunal
 
@@ -125,7 +153,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Texto oficial de la Constitución y de las leyes que organizan el control. |
 | [Senado de la República](https://www.senado.cl) | Proceso legislativo y sus puntos de control. |
 | [Cámara de Diputadas y Diputados](https://www.camara.cl) | Documentos de tramitación de proyectos y reformas. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Relación entre tribunales ordinarios y control constitucional. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales ordinarios, donde puede plantearse en un caso concreto una cuestión que luego llega al Tribunal Constitucional. |
 
 ## 🔗 Dónde encaja
 

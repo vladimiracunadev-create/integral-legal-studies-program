@@ -18,7 +18,7 @@
 
 **Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 1077–1102 · Jurisdicción principal: Chile
 
-[← Módulo 50](modulo-50.md) · [Módulo 52 →](modulo-52.md)
+[← Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 52 →](modulo-52.md)
 
 ## 🎯 Objetivo
 
@@ -34,7 +34,7 @@ La segunda parte recorre los impuestos principales: renta, con rentas del capita
 
 La tercera parte trata del mundo internacional: residencia, fuente, establecimiento permanente, convenios para evitar la doble imposición y precios de transferencia. Cierra con infracciones y delitos tributarios y con planificación tributaria lícita.
 
-El módulo no pretende formar contadores, sino abogados que entienden cómo un impuesto nace, cómo se controla y dónde se pueden defender los derechos del contribuyente, usando casos FICTICIOS.
+El módulo no pretende formar contadores, sino personas que entienden cómo un impuesto nace, cómo se controla y dónde se examinan los derechos del contribuyente, usando casos FICTICIOS.
 
 ![Recorrido de las clases del módulo 51](../../assets/modulos/modulo-51-recorrido.svg)
 
@@ -44,44 +44,96 @@ El módulo requiere Personas y bienes y Acto jurídico, porque el hecho gravado 
 
 Se conecta con Litigación tributaria y aduanera, que continúa con auditorías y reclamaciones; con Sociedades y gobierno corporativo, porque el régimen tributario de la empresa influye en su estructura; con Contabilidad, finanzas y peritaje económico, que entrega los números; con Banca, mercado de valores y fintech, y con Libre competencia y protección del consumidor. También se relaciona con Derecho constitucional, por los principios de legalidad e igualdad, y con Delitos económicos, por los delitos tributarios.
 
-En la ruta de asesoría empresarial y de defensa del contribuyente, es el módulo que da el vocabulario básico.
+Es el módulo que da el vocabulario básico para comprender cualquier tema tributario y leer con criterio lo que publica el Servicio de Impuestos Internos.
 
 ## 🧰 Antes de empezar
 
 No se necesita saber de contabilidad, aunque ayuda tener a mano las ideas de ingreso, gasto y utilidad. Los impuestos cambian con frecuencia: por eso, cada vez que una clase use una tasa o un régimen, se verifica en el sitio del Servicio de Impuestos Internos y en la norma vigente.
 
-Hábito útil: para cada impuesto, contesta cuatro preguntas: qué grava, quién lo paga, cómo se calcula y cómo se controla. Todos los ejemplos numéricos son FICTICIOS y simples.
+Para cada impuesto, contesta cuatro preguntas: qué grava, quién lo paga, cómo se calcula y cómo se controla. Todos los ejemplos numéricos son FICTICIOS y simples.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1077 · Principios constitucionales de la tributación** — Presenta los principios que limitan el poder de cobrar impuestos, como legalidad y justicia.
-- **1078 · Potestad tributaria y fuentes del derecho tributario** — Explica quién puede crear impuestos y cuáles son las fuentes de este Derecho.
-- **1079 · Hecho gravado, obligación tributaria y sujetos** — Define cuándo nace un impuesto, quién lo debe y cómo se identifican los sujetos.
-- **1080 · Interpretación y elusión tributaria** — Enseña cómo se interpretan las normas tributarias y qué significa eludir.
-- **1081 · Norma general antielusión** — Presenta el mecanismo de la ley contra la elusión, sus requisitos y el procedimiento. Se verifica la norma vigente.
-- **1082 · Código Tributario: deberes formales del contribuyente** — Describe los deberes de los contribuyentes, como inscribirse, emitir documentos y llevar registros.
-- **1083 · Servicio de Impuestos Internos: organización y facultades** — Explica cómo está organizado el servicio, qué facultades tiene y cuáles son sus límites.
-- **1084 · Impuesto a la renta: conceptos de renta y de ingreso** — Distingue renta e ingreso y cuándo se considera que una persona ha obtenido renta.
-- **1085 · Rentas del capital y primera categoría** — Explica cómo tributan las empresas y las rentas de capital en términos generales.
-- **1086 · Rentas del trabajo y segunda categoría** — Describe cómo tributan los sueldos y los honorarios y qué diferencias hay entre ambos en términos generales.
-- **1087 · Impuestos finales: global complementario y adicional** — Presenta los impuestos que pagan las personas sobre sus rentas totales y a quienes residen en el extranjero.
-- **1088 · Regímenes de tributación de la empresa** — Compara los regímenes que pueden elegir las empresas. Se verifica la norma vigente.
-- **1089 · Impuesto al valor agregado: hecho gravado y crédito fiscal** — Explica cuándo nace el IVA y cómo funciona el crédito que descuenta el impuesto pagado antes.
-- **1090 · Exportaciones y régimen de IVA** — Describe por qué ciertas exportaciones reciben un trato especial en el IVA.
-- **1091 · Impuestos a las herencias y donaciones** — Presenta la tributación de las transmisiones por causa de muerte y por donación.
-- **1092 · Impuestos específicos y contribuciones de bienes raíces** — Explica impuestos a ciertos productos y las contribuciones a la propiedad.
-- **1093 · Tributación municipal: patentes y derechos** — Describe las patentes y derechos que cobran los municipios, quién los paga y cómo se calcula lo debido en términos generales.
-- **1094 · Tributación internacional y convenios para evitar la doble imposición** — Explica cómo se evita pagar dos veces el mismo impuesto en dos países.
-- **1095 · Precios de transferencia** — Presenta cómo se controlan los precios entre empresas relacionadas.
-- **1096 · Tributación internacional: residencia, fuente y establecimiento permanente** — Enseña los criterios para decidir dónde y cómo tributa una persona o empresa con vínculos con otros países.
-- **1097 · Infracciones y delitos tributarios** — Distingue infracciones administrativas de delitos tributarios y sus sanciones. Se verifica la norma vigente.
-- **1098 · Planificación tributaria lícita y cumplimiento** — Explica qué decisiones son lícitas al organizar los negocios y cómo cumplir correctamente.
-- **1099 · Impuesto de timbres y estampillas y operaciones de crédito de dinero** — Presenta el impuesto sobre ciertos documentos y operaciones de crédito.
-- **1100 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1101 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1102 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1077"></a>
+- **1077 · Principios constitucionales de la tributación** — Presenta los principios que limitan el poder de cobrar impuestos, como la legalidad y la igualdad, y qué ocurre cuando una norma los desconoce.  
+  <sub>[← 1076](modulo-50.md#clase-1076) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1078 →](#clase-1078)</sub>
+<a id="clase-1078"></a>
+- **1078 · Potestad tributaria y fuentes del derecho tributario** — Explica quién puede crear impuestos y cuáles son las fuentes del Derecho tributario, desde la Constitución hasta los criterios del servicio fiscalizador.  
+  <sub>[← 1077](#clase-1077) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1079 →](#clase-1079)</sub>
+<a id="clase-1079"></a>
+- **1079 · Hecho gravado, obligación tributaria y sujetos** — Define cuándo nace un impuesto, quién lo debe y cómo se identifican los sujetos con un ejemplo ficticio.  
+  <sub>[← 1078](#clase-1078) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1080 →](#clase-1080)</sub>
+<a id="clase-1080"></a>
+- **1080 · Interpretación y elusión tributaria** — Enseña cómo se interpretan las normas tributarias y qué significa eludir un impuesto con formas jurídicas artificiales.  
+  <sub>[← 1079](#clase-1079) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1081 →](#clase-1081)</sub>
+<a id="clase-1081"></a>
+- **1081 · Norma general antielusión** — Presenta el mecanismo que permite desconocer ciertas estructuras abusivas, sus requisitos y su procedimiento; el texto vigente se consulta en la fuente oficial.  
+  <sub>[← 1080](#clase-1080) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1082 →](#clase-1082)</sub>
+<a id="clase-1082"></a>
+- **1082 · Código Tributario: deberes formales del contribuyente** — Describe los deberes de los contribuyentes, como inscribirse, emitir documentos y llevar registros, y por qué se sanciona incumplirlos aunque no haya deuda.  
+  <sub>[← 1081](#clase-1081) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1083 →](#clase-1083)</sub>
+<a id="clase-1083"></a>
+- **1083 · Servicio de Impuestos Internos: organización y facultades** — Explica cómo está organizado el servicio fiscalizador, qué facultades tiene y cuáles son sus límites.  
+  <sub>[← 1082](#clase-1082) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1084 →](#clase-1084)</sub>
+<a id="clase-1084"></a>
+- **1084 · Impuesto a la renta: conceptos de renta y de ingreso** — Distingue entre ingreso y renta y explica cuándo se considera que una persona ha obtenido una renta gravada.  
+  <sub>[← 1083](#clase-1083) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1085 →](#clase-1085)</sub>
+<a id="clase-1085"></a>
+- **1085 · Rentas del capital y primera categoría** — Explica cómo tributan, en términos generales, las rentas del capital y las empresas, que se ubican en la primera categoría.  
+  <sub>[← 1084](#clase-1084) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1086 →](#clase-1086)</sub>
+<a id="clase-1086"></a>
+- **1086 · Rentas del trabajo y segunda categoría** — Describe cómo tributan los sueldos y los honorarios en la segunda categoría y en qué se diferencian en términos generales.  
+  <sub>[← 1085](#clase-1085) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1087 →](#clase-1087)</sub>
+<a id="clase-1087"></a>
+- **1087 · Impuestos finales: global complementario y adicional** — Presenta los impuestos que pagan las personas sobre el total de sus rentas y los que afectan a quienes residen en el extranjero.  
+  <sub>[← 1086](#clase-1086) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1088 →](#clase-1088)</sub>
+<a id="clase-1088"></a>
+- **1088 · Regímenes de tributación de la empresa** — Compara los regímenes entre los que puede elegir una empresa y qué criterios hay detrás de cada uno; las condiciones vigentes se revisan en la fuente oficial.  
+  <sub>[← 1087](#clase-1087) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1089 →](#clase-1089)</sub>
+<a id="clase-1089"></a>
+- **1089 · Impuesto al valor agregado: hecho gravado y crédito fiscal** — Explica cuándo nace el IVA y cómo el crédito fiscal permite descontar lo pagado en las compras, con un ejemplo ficticio de cadena de venta.  
+  <sub>[← 1088](#clase-1088) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1090 →](#clase-1090)</sub>
+<a id="clase-1090"></a>
+- **1090 · Exportaciones y régimen de IVA** — Describe por qué ciertas exportaciones reciben un trato especial en el IVA y cómo se recupera el impuesto pagado en los insumos.  
+  <sub>[← 1089](#clase-1089) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1091 →](#clase-1091)</sub>
+<a id="clase-1091"></a>
+- **1091 · Impuestos a las herencias y donaciones** — Presenta cómo tributan los bienes que se transmiten por causa de muerte y los que se dan en donación.  
+  <sub>[← 1090](#clase-1090) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1092 →](#clase-1092)</sub>
+<a id="clase-1092"></a>
+- **1092 · Impuestos específicos y contribuciones de bienes raíces** — Explica los impuestos a ciertos productos y las contribuciones que gravan la propiedad de bienes raíces.  
+  <sub>[← 1091](#clase-1091) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1093 →](#clase-1093)</sub>
+<a id="clase-1093"></a>
+- **1093 · Tributación municipal: patentes y derechos** — Describe las patentes y derechos que cobran los municipios, quién los paga y cómo se calcula lo debido en términos generales.  
+  <sub>[← 1092](#clase-1092) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1094 →](#clase-1094)</sub>
+<a id="clase-1094"></a>
+- **1094 · Tributación internacional y convenios para evitar la doble imposición** — Explica cómo los convenios evitan que una misma renta pague impuesto en dos países y qué reparto de derechos establecen.  
+  <sub>[← 1093](#clase-1093) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1095 →](#clase-1095)</sub>
+<a id="clase-1095"></a>
+- **1095 · Precios de transferencia** — Presenta cómo se controla que los precios pactados entre empresas relacionadas se parezcan a los de mercado.  
+  <sub>[← 1094](#clase-1094) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1096 →](#clase-1096)</sub>
+<a id="clase-1096"></a>
+- **1096 · Tributación internacional: residencia, fuente y establecimiento permanente** — Enseña los criterios de residencia, fuente y establecimiento permanente para decidir dónde y cómo tributa quien tiene vínculos con varios países.  
+  <sub>[← 1095](#clase-1095) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1097 →](#clase-1097)</sub>
+<a id="clase-1097"></a>
+- **1097 · Infracciones y delitos tributarios** — Distingue las infracciones administrativas de los delitos tributarios y explica cómo se diferencian sus sanciones; el detalle se verifica en la fuente oficial.  
+  <sub>[← 1096](#clase-1096) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1098 →](#clase-1098)</sub>
+<a id="clase-1098"></a>
+- **1098 · Planificación tributaria lícita y cumplimiento** — Explica qué decisiones son legítimas al organizar los negocios y qué prácticas de cumplimiento reducen el riesgo de sanciones.  
+  <sub>[← 1097](#clase-1097) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1099 →](#clase-1099)</sub>
+<a id="clase-1099"></a>
+- **1099 · Impuesto de timbres y estampillas y operaciones de crédito de dinero** — Presenta el impuesto que grava ciertos documentos y operaciones de crédito de dinero y por qué se paga al emitirlos.  
+  <sub>[← 1098](#clase-1098) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1100 →](#clase-1100)</sub>
+<a id="clase-1100"></a>
+- **1100 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1099](#clase-1099) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1101 →](#clase-1101)</sub>
+<a id="clase-1101"></a>
+- **1101 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1100](#clase-1100) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1102 →](#clase-1102)</sub>
+<a id="clase-1102"></a>
+- **1102 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1101](#clase-1101) · [⬆ Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [1103 →](modulo-52.md#clase-1103)</sub>
 
 ## 💡 Conceptos clave
 
@@ -110,7 +162,7 @@ Cuando una renta puede ser gravada en dos países, los convenios reparten el der
 | Error común | Cómo corregirlo |
 |---|---|
 | Creer que planificar impuestos es siempre evasión. | La planificación lícita aprovecha opciones que la ley permite; la elusión y la evasión son otra cosa. |
-| Pensar que el IVA lo paga la empresa que vende. | Lo paga el consumidor final; la empresa lo recauda y traspasa. |
+| Pensar que el IVA lo paga, en definitiva, la empresa que vende. | En general lo soporta el consumidor final; la empresa lo recauda y lo traspasa al Fisco, descontando el que pagó en sus compras. |
 | Confundir contribuciones con patentes municipales. | Son tributos diferentes con hechos gravados y destinatarios distintos. |
 | Suponer que una tasa vista en un resumen sigue vigente. | Las tasas se verifican en el sitio del Servicio de Impuestos Internos. |
 | Ignorar los deberes formales. | Llevar registros, emitir documentos y declarar a tiempo evita sanciones aunque no haya deuda. |
@@ -130,7 +182,7 @@ Cuando una renta puede ser gravada en dos países, los convenios reparten el der
 
 Estudia en el orden del módulo y, al final de cada impuesto, escribe una ficha con hecho gravado, sujeto, base, tasa y control. Cuando llegues al impuesto a la renta y al IVA, calcula un ejemplo FICTICIO sencillo para ver la lógica.
 
-En el laboratorio adversarial, busca errores como aplicar una tasa desactualizada o confundir elusión con evasión, y desconfía de cualquier cifra que entregue una IA. Resuelve la evaluación aplicada y la integración, y verifica cada tasa y régimen en la fuente oficial.
+El laboratorio adversarial de este módulo pone ejemplos tributarios con fallas: una tasa desactualizada, un crédito fiscal mal descontado, una operación llamada «planificación» que en realidad oculta hechos. Debes explicar qué falla y qué fuente lo corrige. Desconfía de cualquier cifra que entregue una IA. Resuelve la evaluación aplicada y la integración, y verifica cada tasa y régimen en la fuente oficial.
 
 ## 🏛️ Fuentes del módulo
 
@@ -138,11 +190,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de el Código Tributario y las leyes de impuestos, para citarlas con jurisdicción, número y fecha de consulta. |
 | [Servicio de Impuestos Internos](https://www.sii.cl) | Circulares, oficios, formularios y tasas vigentes. |
 | [Servicio Nacional de Aduanas](https://www.aduana.cl) | Impuestos de comercio exterior. |
 | [Tribunal Constitucional](https://www.tcchile.cl) | Jurisprudencia sobre principios tributarios. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias de cortes que revisan asuntos tributarios, para ubicar tribunal, rol y fecha de los criterios que se comentan. |
 
 ## 🔗 Dónde encaja
 

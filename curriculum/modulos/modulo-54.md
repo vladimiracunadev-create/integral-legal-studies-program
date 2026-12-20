@@ -18,7 +18,7 @@
 
 **Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 1133–1153 · Jurisdicción principal: Chile
 
-[← Módulo 53](modulo-53.md) · [Módulo 55 →](modulo-55.md)
+[← Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 55 →](modulo-55.md)
 
 ## 🎯 Objetivo
 
@@ -40,11 +40,11 @@ Se usan casos FICTICIOS, como un crédito a una pyme o una oferta de bonos, para
 
 ## 🧭 Por qué está en ese lugar de la ruta
 
-El módulo requiere Obligaciones, Contratos civiles, Sociedades y gobierno corporativo y Derecho tributario, porque cada operación financiera combina un contrato, una sociedad que lo celebra y un efecto tributario. Es el módulo más cargado de prerrequisitos de su bloque, junto con el de insolvencia.
+El módulo requiere Obligaciones, Contratos civiles, Sociedades y gobierno corporativo y Derecho tributario, porque cada operación financiera combina un contrato, una sociedad que lo celebra y un efecto tributario. Por eso se estudia con varias bases ya firmes.
 
 Se relaciona con Contabilidad, finanzas y peritaje económico, que da el lenguaje de los números; con Delitos económicos y compliance, por información privilegiada, lavado de activos y fraude; con Insolvencia, por el incumplimiento del crédito; con Libre competencia y protección del consumidor, por los créditos al consumo; y con Seguros, otro sector regulado de la economía. También mira hacia Transparencia, datos personales y gobierno abierto, por las finanzas abiertas.
 
-En la ruta de derecho financiero, es el módulo de entrada y de panorama general.
+Dentro del bloque da el panorama del dinero que se presta, se invierte y se transfiere, antes de entrar a Seguros, donde el objeto del contrato es el riesgo.
 
 ## 🧰 Antes de empezar
 
@@ -56,27 +56,69 @@ Las normas financieras cambian con frecuencia y cada reguladora publica sus crit
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1133 · Sistema financiero chileno y sus reguladores** — Presenta los actores del sistema financiero y sus supervisores.
-- **1134 · Ley General de Bancos y supervisión bancaria** — Explica cómo se supervisa a los bancos y qué dice la normativa general. Se verifica la norma vigente.
-- **1135 · Operaciones de crédito de dinero y contratos bancarios** — Describe contratos como el crédito y las reglas sobre intereses y cobro.
-- **1136 · Tarjetas de crédito, factoring y créditos al consumo** — Explica las formas de crédito más usadas y sus riesgos para el consumidor.
-- **1137 · Cuenta corriente, cheques y medios de pago** — Describe cómo se usan la cuenta y el cheque y los medios de pago modernos.
-- **1138 · Títulos de crédito: letra de cambio, pagaré y factura** — Explica qué es cada título de crédito, cómo se usa para cobrar una deuda y qué requisitos deben cumplir para valer.
-- **1139 · Garantías bancarias y financiamiento estructurado** — Presenta las garantías bancarias y los financiamientos con varios acreedores.
-- **1140 · Mercado de valores: oferta pública y emisores** — Explica qué es ofrecer valores al público y qué obligaciones tienen quienes los emiten.
-- **1141 · Intermediarios de valores y bolsas** — Describe el rol de los corredores, agentes y bolsas en la compra y venta de valores y cómo se supervisan sus actividades.
-- **1142 · Fondos de inversión y administración de fondos** — Presenta cómo funcionan los fondos y quiénes los administran.
-- **1143 · Mercado de capitales: emisión de acciones, bonos y securitización** — Explica cómo una empresa obtiene recursos emitiendo instrumentos y qué es titulizar.
-- **1144 · Información privilegiada y manipulación de mercado** — Define qué es información privilegiada y cuándo es ilícito usarla o manipular precios.
-- **1145 · Comisión para el Mercado Financiero: facultades sancionatorias** — Describe las facultades del supervisor para investigar y sancionar.
-- **1146 · Prevención de lavado de activos y financiamiento del terrorismo** — Explica el sistema para detectar y reportar operaciones sospechosas y los deberes de los sujetos obligados.
-- **1147 · Ley Fintec y servicios financieros tecnológicos** — Presenta el marco para los servicios financieros que usan tecnología. Se verifica la norma vigente.
-- **1148 · Criptoactivos y regulación comparada** — Compara cómo distintos países regulan los activos digitales.
-- **1149 · Protección de datos y finanzas abiertas** — Explica cómo se comparten datos financieros con consentimiento y los resguardos necesarios.
-- **1150 · Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información** — Enseña qué debe informar una empresa que cotiza y cuándo puede reservar una información.
-- **1151 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1152 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1153 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1133"></a>
+- **1133 · Sistema financiero chileno y sus reguladores** — Presenta los actores del sistema financiero, como bancos, aseguradoras y bolsas, y qué autoridad supervisa a cada uno.  
+  <sub>[← 1132](modulo-53.md#clase-1132) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1134 →](#clase-1134)</sub>
+<a id="clase-1134"></a>
+- **1134 · Ley General de Bancos y supervisión bancaria** — Explica cómo se supervisa a los bancos y qué cubre la normativa general bancaria; el texto vigente se consulta en la fuente oficial.  
+  <sub>[← 1133](#clase-1133) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1135 →](#clase-1135)</sub>
+<a id="clase-1135"></a>
+- **1135 · Operaciones de crédito de dinero y contratos bancarios** — Describe contratos como el crédito de dinero y las reglas sobre intereses, plazos y cobro.  
+  <sub>[← 1134](#clase-1134) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1136 →](#clase-1136)</sub>
+<a id="clase-1136"></a>
+- **1136 · Tarjetas de crédito, factoring y créditos al consumo** — Explica tres formas de crédito muy usadas, la tarjeta, el factoring y el crédito de consumo, y los riesgos que presenta cada una para quien las usa.  
+  <sub>[← 1135](#clase-1135) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1137 →](#clase-1137)</sub>
+<a id="clase-1137"></a>
+- **1137 · Cuenta corriente, cheques y medios de pago** — Describe cómo se usan la cuenta corriente y el cheque y cómo funcionan los medios de pago más modernos.  
+  <sub>[← 1136](#clase-1136) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1138 →](#clase-1138)</sub>
+<a id="clase-1138"></a>
+- **1138 · Títulos de crédito: letra de cambio, pagaré y factura** — Explica qué es la letra de cambio, el pagaré y la factura como títulos de crédito, y qué requisitos deben cumplir para servir al cobro de una deuda.  
+  <sub>[← 1137](#clase-1137) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1139 →](#clase-1139)</sub>
+<a id="clase-1139"></a>
+- **1139 · Garantías bancarias y financiamiento estructurado** — Presenta las garantías que otorgan los bancos y los financiamientos en que participan varios acreedores a la vez.  
+  <sub>[← 1138](#clase-1138) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1140 →](#clase-1140)</sub>
+<a id="clase-1140"></a>
+- **1140 · Mercado de valores: oferta pública y emisores** — Explica qué significa ofrecer valores al público y qué obligaciones de información tienen quienes los emiten.  
+  <sub>[← 1139](#clase-1139) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1141 →](#clase-1141)</sub>
+<a id="clase-1141"></a>
+- **1141 · Intermediarios de valores y bolsas** — Describe el rol de corredores, agentes y bolsas en la compra y venta de valores y cómo se supervisa su actividad.  
+  <sub>[← 1140](#clase-1140) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1142 →](#clase-1142)</sub>
+<a id="clase-1142"></a>
+- **1142 · Fondos de inversión y administración de fondos** — Presenta cómo funcionan los fondos de inversión y quiénes los administran en nombre de los aportantes.  
+  <sub>[← 1141](#clase-1141) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1143 →](#clase-1143)</sub>
+<a id="clase-1143"></a>
+- **1143 · Mercado de capitales: emisión de acciones, bonos y securitización** — Explica cómo una empresa obtiene recursos emitiendo acciones o bonos y qué es titulizar un conjunto de derechos de cobro.  
+  <sub>[← 1142](#clase-1142) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1144 →](#clase-1144)</sub>
+<a id="clase-1144"></a>
+- **1144 · Información privilegiada y manipulación de mercado** — Define qué es información privilegiada y cuándo resulta ilícito usarla o manipular precios en el mercado.  
+  <sub>[← 1143](#clase-1143) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1145 →](#clase-1145)</sub>
+<a id="clase-1145"></a>
+- **1145 · Comisión para el Mercado Financiero: facultades sancionatorias** — Describe las facultades con que el organismo supervisor investiga y sanciona infracciones en el mercado financiero.  
+  <sub>[← 1144](#clase-1144) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1146 →](#clase-1146)</sub>
+<a id="clase-1146"></a>
+- **1146 · Prevención de lavado de activos y financiamiento del terrorismo** — Explica cómo el sistema detecta operaciones sospechosas, a quién deben reportarlas los sujetos obligados y qué papel cumple la unidad de análisis financiero.  
+  <sub>[← 1145](#clase-1145) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1147 →](#clase-1147)</sub>
+<a id="clase-1147"></a>
+- **1147 · Ley Fintec y servicios financieros tecnológicos** — Presenta el marco que regula los servicios financieros que usan tecnología, como las plataformas de financiamiento; su estado actual se consulta en la fuente oficial.  
+  <sub>[← 1146](#clase-1146) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1148 →](#clase-1148)</sub>
+<a id="clase-1148"></a>
+- **1148 · Criptoactivos y regulación comparada** — Compara cómo distintos países regulan los activos digitales, sin afirmar un régimen único.  
+  <sub>[← 1147](#clase-1147) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1149 →](#clase-1149)</sub>
+<a id="clase-1149"></a>
+- **1149 · Protección de datos y finanzas abiertas** — Explica cómo se comparten datos financieros con el consentimiento de la persona y qué resguardos se requieren.  
+  <sub>[← 1148](#clase-1148) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1150 →](#clase-1150)</sub>
+<a id="clase-1150"></a>
+- **1150 · Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información** — Enseña qué hechos debe informar una empresa que cotiza en bolsa y en qué casos puede reservar temporalmente una información.  
+  <sub>[← 1149](#clase-1149) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1151 →](#clase-1151)</sub>
+<a id="clase-1151"></a>
+- **1151 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1150](#clase-1150) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1152 →](#clase-1152)</sub>
+<a id="clase-1152"></a>
+- **1152 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1151](#clase-1151) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1153 →](#clase-1153)</sub>
+<a id="clase-1153"></a>
+- **1153 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1152](#clase-1152) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1154 →](modulo-55.md#clase-1154)</sub>
 
 ## 💡 Conceptos clave
 
@@ -125,7 +167,7 @@ La tecnología permite nuevos intermediarios, como plataformas de pagos o de fin
 
 Recorre el módulo en tres tandas: banca y créditos, mercado de valores y riesgos y tecnología. Para cada producto, haz una ficha con partes, documento, regulador y riesgo. Con un caso FICTICIO de pyme que pide un crédito y emite bonos, sigue el recorrido jurídico completo.
 
-En el laboratorio adversarial, busca errores como confundir productos o citar una regla desactualizada, y desconfía de las explicaciones de IA sobre cripto o fintech. Resuelve la evaluación aplicada y la integración, verificando en la fuente oficial cada requisito.
+En el laboratorio adversarial te darán el relato FICTICIO de una pyme que pide un crédito y emite bonos, con un producto mal clasificado, por ejemplo un factoring tratado como préstamo, y una regla que ya no rige: márcalos y justifícalo con la fuente oficial. Luego resuelve la evaluación aplicada y la integración, y desconfía de las explicaciones de IA sobre criptoactivos y servicios fintech, que cambian rápido y nunca son fuente.
 
 ## 🏛️ Fuentes del módulo
 
@@ -133,11 +175,12 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de las normas bancarias, de valores y de servicios financieros, con su fecha de publicación para citarlas con jurisdicción, número y fecha de consulta. |
 | [Comisión para el Mercado Financiero](https://www.cmfchile.cl) | Regulación y supervisión bancaria, de valores y de seguros. |
+| [Unidad de Análisis Financiero](https://www.uaf.cl) | Prevención del lavado de activos y del financiamiento del terrorismo, distinta de la Comisión para el Mercado Financiero. |
 | [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos del consumidor financiero. |
 | [Servicio de Impuestos Internos](https://www.sii.cl) | Efectos tributarios de operaciones financieras. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre cobro de créditos, cheques y pagarés, que se citan con tribunal, rol y fecha. |
 
 ## 🔗 Dónde encaja
 

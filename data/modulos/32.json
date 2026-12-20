@@ -1,5 +1,5 @@
 {
- "de_que_trata": "Este módulo aplica la teoría del delito a los delitos concretos que más aparecen en la práctica. Recorre los bienes jurídicos protegidos por orden: la vida (homicidios, infanticidio, aborto), la integridad corporal (lesiones), la libertad (amenazas, coacciones, secuestro), la libertad e indemnidad sexual, el honor, y la propiedad (robo, hurto, estafa, daños, receptación, abigeato).\n\nLuego pasa a los delitos contra la fe pública y el orden público, los delitos de funcionarios (cohecho, tráfico de influencias, negociación incompatible, enriquecimiento ilícito), los de tránsito y conducción bajo la influencia del alcohol, y los que afectan la seguridad del Estado y el terrorismo. Cierra con delitos contra la administración de justicia, como el falso testimonio, la denuncia calumniosa y el quebrantamiento de condena, y con el maltrato a animales.\n\nEl módulo enseña a identificar, para cada delito, el bien jurídico, el verbo rector, los elementos del tipo, las formas agravadas o atenuadas y las diferencias con delitos parecidos. Los casos son FICTICIOS. Las penas y artículos exactos se verifican en la fuente oficial vigente.",
+ "de_que_trata": "Este módulo aplica la teoría del delito a los delitos concretos que más aparecen en la práctica. Recorre los bienes jurídicos protegidos por orden: la vida (homicidios, infanticidio, aborto), la integridad corporal (lesiones), la libertad (amenazas, coacciones, secuestro), la libertad e indemnidad sexual, el honor, y la propiedad (robo, hurto, estafa, apropiación indebida, receptación, abigeato). Los daños y el incendio comparten clase, pero protegen intereses distintos: la propiedad ajena, en un caso, y la seguridad de personas y bienes frente al fuego, en el otro; la clase explica cómo separarlos y se verifica en la fuente oficial.\n\nLuego pasa a los delitos contra la fe pública y el orden público, los delitos de funcionarios (cohecho, tráfico de influencias, negociación incompatible, enriquecimiento ilícito), los de tránsito y conducción bajo la influencia del alcohol, y los que afectan la seguridad del Estado y el terrorismo. Cierra con delitos contra la administración de justicia, como el falso testimonio, la denuncia calumniosa y el quebrantamiento de condena, y con el maltrato a animales.\n\nEl módulo enseña a identificar, para cada delito, el bien jurídico, el verbo rector, los elementos del tipo, las formas agravadas o atenuadas y las diferencias con delitos parecidos. Los casos son FICTICIOS. Las penas y artículos exactos se verifican en la fuente oficial vigente.",
  "por_que_aqui": "Requiere los dos módulos anteriores del bloque penal: Ley penal y teoría del delito (las categorías de análisis) y Penas y consecuencias jurídicas (qué ocurre tras la condena). Aquí se usan ambos.\n\nPrepara Procesal penal y Litigación penal, donde se debe probar cada elemento del tipo, y los módulos de delitos económicos, de la empresa y de funcionarios públicos, que profundizan algunos de los delitos aquí presentados. Por eso se ubica al cierre del tramo de fundamentos penales y antes de la investigación y el proceso.",
  "antes_de_empezar": "Es un módulo extenso, con muchos delitos. No intentes memorizarlos todos de una vez: estudia por familias de bienes jurídicos y compara los parecidos (robo y hurto, estafa y fraude, lesiones y homicidio frustrado).\n\nMantén un tono sobrio. Algunos temas (delitos sexuales, violencia, aborto) son sensibles y se tratan con rigor técnico y respeto. Los ejemplos son FICTICIOS y sin detalles gráficos. Las descripciones típicas y las penas se verifican en la fuente oficial con fecha de consulta, nunca de memoria.",
  "conceptos_clave": [
@@ -9,7 +9,7 @@
   },
   {
    "titulo": "Tipo penal y verbo rector",
-   "texto": "El tipo describe la conducta prohibida y el verbo rector (matar, apropiarse, falsificar) identifica la acción central. Como la receta FICTICIA de un delito: sin sus ingredientes, no hay tipicidad."
+   "texto": "El tipo describe la conducta prohibida y el verbo rector (matar, apropiarse, falsificar) identifica la acción central. Es como la ficha de identidad de un delito: si faltan sus rasgos esenciales, la conducta no encaja en ese tipo."
   },
   {
    "titulo": "Delitos parecidos",
@@ -34,8 +34,8 @@
    "correccion": "Se diferencian por el medio empleado y otros elementos del tipo."
   },
   {
-   "error": "Dar por cierta una pena de memoria",
-   "correccion": "Las penas se verifican en la fuente oficial vigente."
+   "error": "Elegir el delito por la gravedad del daño y no por los elementos del tipo",
+   "correccion": "Un perjuicio grande no basta: se califica por el verbo rector, el bien jurídico y los demás elementos; y las penas se consultan en la fuente oficial, no se deducen de la intuición."
   },
   {
    "error": "Ignorar las agravantes especiales",
@@ -73,7 +73,7 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Sentencias y tribunales penales.",
+   "descripcion": "Sentencias de tribunales penales, para ver cómo se califican los delitos parecidos, con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   },
   {

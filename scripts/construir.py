@@ -218,8 +218,9 @@ def indice(mods, estados):
 def modulo(n, area, clases, mods, estados, rm):
     letra, bnombre, _ = c.bloque_de(n)
     m = c.leer_temario()[1][n]
-    prev = f"[← Módulo {n - 1:02d}](modulo-{n - 1:02d}.md)" if n > 1 else ""
-    nxt = f"[Módulo {n + 1:02d} →](modulo-{n + 1:02d}.md)" if n < len(mods) else ""
+    prev = f"[← Módulo {n - 1:02d}](modulo-{n - 1:02d}.md)" if n > 1 else "⛔ primer módulo"
+    nxt = f"[Módulo {n + 1:02d} →](modulo-{n + 1:02d}.md)" if n < len(mods) else "último módulo ⛔"
+    nav = f"{prev} · [📘 Bloque {letra}](../bloques/{letra}/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · {nxt}"
     rs = "\n".join(f"- [{r['nombre']}](../../rutas/{r['id']}.md)" for r in rm.get(n, [])) or "- Ninguna ruta lo incluye todavía."
     filas = "\n".join(f"| {k['clase']:04d} | {k['titulo']} | {'cierre' if k['tipo'] == 'cierre' else 'contenido'} | {c.estado_de(k['clase'], estados)} |" for k in clases)
     cierre = [k for k in clases if k["titulo"] == "Evaluación aplicada"][0]["clase"]
@@ -235,7 +236,7 @@ def modulo(n, area, clases, mods, estados, rm):
 
 **Bloque {letra} · {bnombre}** · {len(clases)} clases ({len(clases) - 3} de contenido y 3 de cierre) · Clases {clases[0]['clase']:04d}–{clases[-1]['clase']:04d} · Jurisdicción principal: Chile
 
-{prev} {"·" if prev and nxt else ""} {nxt}
+{nav}
 
 ## 🎯 Objetivo
 

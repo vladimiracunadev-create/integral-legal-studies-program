@@ -18,7 +18,7 @@
 
 **Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1228–1244 · Jurisdicción principal: Chile
 
-[← Módulo 58](modulo-58.md) · [Módulo 60 →](modulo-60.md)
+[← Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 60 →](modulo-60.md)
 
 ## 🎯 Objetivo
 
@@ -26,13 +26,13 @@ manejar el marco normativo de uso del suelo, edificación y negocios inmobiliari
 
 ## 📖 De qué trata
 
-Cubre urbanismo, construcción e inmobiliario: planificación del territorio, permisos, contratos de construcción, compraventa, condominios, arriendo, expropiación, vivienda social y patrimonio. Sirve para asesorar a quien construye, compra, arrienda o administra un inmueble.
+Cubre urbanismo, construcción e inmobiliario: planificación del territorio, permisos, contratos de construcción, compraventa, condominios, arriendo, expropiación, vivienda social y patrimonio. Sirve para comprender las reglas que afectan a quien construye, compra, arrienda o administra un inmueble.
 
 El módulo trata de los lugares donde vivimos y de cómo se construyen, se compran, se administran y se arriendan. Parte por la ley general de urbanismo y construcciones y su ordenanza, y por los instrumentos de planificación territorial: regional, intercomunal y comunal. Sigue con los permisos de edificación, la recepción final y la responsabilidad de la Dirección de Obras Municipales y de los distintos profesionales.
 
 La segunda parte estudia el contrato de construcción, a suma alzada y a precios unitarios, y las garantías y responsabilidades por vicios. Luego pasa a los negocios inmobiliarios: promesa de compraventa, compraventa de inmuebles nuevos, loteo, subdivisión y urbanización.
 
-La tercera parte se ocupa de vivir en comunidad y de los derechos sobre el espacio: copropiedad inmobiliaria, condominios, propiedad horizontal, asamblea, gastos comunes y litigios; arrendamiento de inmuebles urbanos; expropiación y servidumbres de utilidad pública; vivienda social y subsidios; y patrimonio cultural, con la protección de Monumentos Nacionales.
+La tercera parte se ocupa de vivir en comunidad y de los derechos sobre el espacio: la copropiedad inmobiliaria, con su régimen de condominios y su administración, y por separado la propiedad horizontal, donde se estudian la asamblea, los gastos comunes y los litigios entre copropietarios; arrendamiento de inmuebles urbanos; expropiación y servidumbres de utilidad pública; vivienda social y subsidios; y patrimonio cultural, con la protección de Monumentos Nacionales.
 
 Se trabaja con casos FICTICIOS, como un edificio con una falla, un loteo sin urbanizar o un conflicto en una asamblea, para que cada regla tenga una cara concreta.
 
@@ -44,35 +44,69 @@ Este módulo requiere Derecho administrativo general, Derecho administrativo san
 
 Se conecta con Derecho ambiental, porque los grandes proyectos urbanos pueden requerir evaluación; con Derechos reales, posesión y propiedad, por la copropiedad y el dominio; con Responsabilidad civil contractual y extracontractual, por los vicios de construcción; con Derecho tributario, por contribuciones; y con Seguros, por las garantías de obra. También dialoga con Derecho de familia y Sucesiones, ya que la vivienda es un patrimonio familiar clave.
 
-En la ruta de derecho inmobiliario y de políticas de vivienda, es el módulo que une territorio, construcción y mercado.
+Al cerrar el módulo, quien estudia puede ubicar cualquier conflicto sobre una casa, un edificio o un terreno FICTICIO en su etapa (planificación, permiso, obra, venta, vida en comunidad) y reconocer qué organismo y qué contrato intervienen en ella.
 
 ## 🧰 Antes de empezar
 
 Es útil recordar qué es un contrato de compraventa y qué es una responsabilidad por daños. No hace falta saber de arquitectura. Conviene hacer un croquis simple de un terreno FICTICIO con un edificio para visualizar la relación entre planificación, permiso y recepción.
 
-Hábito útil: ante cada documento, como un permiso o un contrato de construcción, anota quién lo emite, quién responde y cuánto dura la responsabilidad. Los plazos de garantía y los requisitos de permisos se verifican en la norma vigente y en el sitio de la municipalidad o del ministerio correspondiente.
+Una costumbre que ayuda: pon fecha a cada papel del edificio FICTICIO (permiso, recepción, entrega, garantía) y ordénalos en una línea de tiempo, anotando quién lo emite y quién responde. Los plazos de garantía y los requisitos de permisos no se memorizan: se verifican en la norma vigente y en el sitio de la municipalidad o del ministerio correspondiente.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1228 · Ley General de Urbanismo y Construcciones y su ordenanza** — Presenta la ley general de urbanismo y su ordenanza y cómo ordenan lo que se puede construir.
-- **1229 · Instrumentos de planificación territorial: regional, intercomunal y comunal** — Explica los instrumentos de planificación territorial en sus niveles regional, intercomunal y comunal.
-- **1230 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales** — Enseña el camino del permiso de edificación y de la recepción final, y la responsabilidad de la Dirección de Obras Municipales.
-- **1231 · Responsabilidad de propietario, constructor, arquitecto y revisor** — Distingue la responsabilidad de propietario, constructor, arquitecto y revisor ante fallas o incumplimientos.
-- **1232 · Contrato de construcción: suma alzada y precios unitarios** — Compara los contratos de construcción a suma alzada y a precios unitarios, sus riesgos y cláusulas habituales.
-- **1233 · Garantías y responsabilidad por vicios de construcción** — Estudia las garantías y la responsabilidad por vicios de construcción y los plazos que se verifican en la fuente oficial.
-- **1234 · Promesa de compraventa y compraventa de inmuebles nuevos** — Explica la promesa de compraventa y la compraventa de inmuebles nuevos y los derechos del comprador.
-- **1235 · Loteo, subdivisión y urbanización** — Presenta loteo, subdivisión y urbanización y los permisos que cada operación requiere.
-- **1236 · Copropiedad inmobiliaria: régimen de condominios y administración** — Explica el régimen de copropiedad inmobiliaria y cómo se administra un condominio.
-- **1237 · Propiedad horizontal: asamblea, gastos comunes y litigios** — Estudia la propiedad horizontal, la asamblea, los gastos comunes y los conflictos más frecuentes entre copropietarios.
-- **1238 · Arrendamiento de inmuebles urbanos** — Revisa el arrendamiento de inmuebles urbanos, los derechos y deberes de las partes y las vías para reclamar.
-- **1239 · Expropiación y servidumbres de utilidad pública** — Explica la expropiación y las servidumbres por utilidad pública, con indemnización y garantías.
-- **1240 · Vivienda social, subsidios y políticas habitacionales** — Presenta la vivienda social, los subsidios y las políticas habitacionales y cómo se accede a ellos.
-- **1241 · Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización** — Estudia la protección del patrimonio cultural y de los Monumentos Nacionales: declaración, protección y fiscalización.
-- **1242 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1243 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1244 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1228"></a>
+- **1228 · Ley General de Urbanismo y Construcciones y su ordenanza** — Explica la ley que ordena lo que se puede construir y la ordenanza que la detalla. Sirve para saber en qué texto buscar las normas sobre seguridad, altura o uso antes de tramitar una obra.  
+  <sub>[← 1227](modulo-58.md#clase-1227) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1229 →](#clase-1229)</sub>
+<a id="clase-1229"></a>
+- **1229 · Instrumentos de planificación territorial: regional, intercomunal y comunal** — Compara los planes regional, intercomunal y comunal y cómo encajan, de lo general a lo local. Sirve para saber qué plan decide si un terreno admite una vivienda, un comercio o una industria.  
+  <sub>[← 1228](#clase-1228) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1230 →](#clase-1230)</sub>
+<a id="clase-1230"></a>
+- **1230 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales** — Sigue el trámite de un edificio desde el permiso hasta la recepción final que permite habitarlo, y explica qué revisa la Dirección de Obras Municipales y cuándo responde.  
+  <sub>[← 1229](#clase-1229) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1231 →](#clase-1231)</sub>
+<a id="clase-1231"></a>
+- **1231 · Responsabilidad de propietario, constructor, arquitecto y revisor** — Distingue quién responde si una obra falla: el dueño del proyecto, la constructora, el arquitecto o el revisor independiente. Sirve para ubicar al responsable en un caso FICTICIO de grietas en un edificio.  
+  <sub>[← 1230](#clase-1230) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1232 →](#clase-1232)</sub>
+<a id="clase-1232"></a>
+- **1232 · Contrato de construcción: suma alzada y precios unitarios** — Compara el contrato a suma alzada, con un precio total fijo, y el de precios unitarios, que se paga por cantidades ejecutadas. Enseña cómo cambia el riesgo de cada parte y qué cláusulas conviene mirar.  
+  <sub>[← 1231](#clase-1231) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1233 →](#clase-1233)</sub>
+<a id="clase-1233"></a>
+- **1233 · Garantías y responsabilidad por vicios de construcción** — Estudia la garantía que debe dar quien construye después de entregar la obra y la responsabilidad por defectos que aparecen más tarde. Los plazos exactos se verifican en la fuente oficial.  
+  <sub>[← 1232](#clase-1232) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1234 →](#clase-1234)</sub>
+<a id="clase-1234"></a>
+- **1234 · Promesa de compraventa y compraventa de inmuebles nuevos** — Distingue la promesa, que obliga a firmar el contrato más adelante, de la compraventa ya celebrada de una vivienda nueva, y explica los derechos del comprador frente a la inmobiliaria.  
+  <sub>[← 1233](#clase-1233) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1235 →](#clase-1235)</sub>
+<a id="clase-1235"></a>
+- **1235 · Loteo, subdivisión y urbanización** — Explica la diferencia entre dividir un terreno en lotes, subdividirlo y urbanizarlo con calles y servicios, y qué permiso exige cada operación.  
+  <sub>[← 1234](#clase-1234) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1236 →](#clase-1236)</sub>
+<a id="clase-1236"></a>
+- **1236 · Copropiedad inmobiliaria: régimen de condominios y administración** — Presenta el régimen de condominios: qué es propio, qué es común y cómo se administra con un comité y un administrador. Sirve para ubicar el marco general antes de estudiar sus conflictos.  
+  <sub>[← 1235](#clase-1235) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1237 →](#clase-1237)</sub>
+<a id="clase-1237"></a>
+- **1237 · Propiedad horizontal: asamblea, gastos comunes y litigios** — Se centra en la vida diaria del edificio: cómo funciona la asamblea de copropietarios, cómo se fijan y se cobran los gastos comunes y cómo se resuelven los litigios entre vecinos. Complementa la clase anterior, que trata el régimen general.  
+  <sub>[← 1236](#clase-1236) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1238 →](#clase-1238)</sub>
+<a id="clase-1238"></a>
+- **1238 · Arrendamiento de inmuebles urbanos** — Estudia el contrato de arriendo de viviendas y locales: qué debe pagar y cuidar cada parte, cuándo termina y cómo se reclama ante un incumplimiento.  
+  <sub>[← 1237](#clase-1237) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1239 →](#clase-1239)</sub>
+<a id="clase-1239"></a>
+- **1239 · Expropiación y servidumbres de utilidad pública** — Explica cómo el Estado puede quitar una propiedad por utilidad pública pagando una indemnización, y las servidumbres que limitan un predio sin quitarlo. Sirve para ver las garantías de la persona afectada.  
+  <sub>[← 1238](#clase-1238) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1240 →](#clase-1240)</sub>
+<a id="clase-1240"></a>
+- **1240 · Vivienda social, subsidios y políticas habitacionales** — Presenta qué es la vivienda social, cómo funcionan los subsidios habitacionales y qué políticas orientan el acceso. Los requisitos concretos se verifican en la fuente oficial.  
+  <sub>[← 1239](#clase-1239) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1241 →](#clase-1241)</sub>
+<a id="clase-1241"></a>
+- **1241 · Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización** — Explica cómo se declara un bien como monumento o patrimonio, qué protección recibe y quién fiscaliza que no se dañe. Sirve para saber qué autorización exige intervenir un edificio histórico.  
+  <sub>[← 1240](#clase-1240) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1242 →](#clase-1242)</sub>
+<a id="clase-1242"></a>
+- **1242 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1241](#clase-1241) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1243 →](#clase-1243)</sub>
+<a id="clase-1243"></a>
+- **1243 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1242](#clase-1242) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1244 →](#clase-1244)</sub>
+<a id="clase-1244"></a>
+- **1244 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1243](#clase-1243) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1245 →](modulo-60.md#clase-1245)</sub>
 
 ## 💡 Conceptos clave
 
@@ -121,7 +155,7 @@ En un condominio, cada persona tiene un espacio propio y comparte espacios comun
 
 Sigue la vida de un edificio FICTICIO: terreno, planificación, permiso, construcción, recepción, venta, vida en comunidad y mejoras. En cada etapa, anota quién interviene y qué responsabilidades surgen. Haz un cuadro de plazos de garantía marcándolos como pendientes de verificación.
 
-En el laboratorio adversarial busca errores como confundir etapas del proceso o asignar responsabilidad a la persona equivocada, y desconfía de resúmenes de IA sobre plazos. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada regla.
+En el laboratorio adversarial ponle trampas a tu propia línea de tiempo: vende el departamento FICTICIO antes de la recepción, o culpa al revisor de un defecto que nació en la obra, y explica por qué cada paso está mal. Después resuelve la evaluación aplicada y la integración, y deja anotado, junto a cada plazo de garantía, qué fuente oficial lo fija.
 
 ## 🏛️ Fuentes del módulo
 
@@ -129,11 +163,11 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
-| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre urbanismo y municipalidades. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha. |
-| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Proyectos inmobiliarios con evaluación ambiental. |
-| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quienes compran vivienda. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente de la ley de urbanismo y construcciones, su ordenanza y las normas de condominios, arriendo y expropiación. Sirve para citarlas con jurisdicción, número y fecha de consulta. |
+| [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre permisos, planificación y actuación de las municipalidades y de las direcciones de obras. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre vicios de construcción, copropiedad y arriendo, para ubicarlas por tribunal, rol y fecha. |
+| [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Proyectos inmobiliarios y urbanos que ingresan a evaluación ambiental. |
+| [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quienes compran una vivienda nueva o contratan servicios inmobiliarios. |
 
 ## 🔗 Dónde encaja
 

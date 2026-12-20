@@ -1,7 +1,7 @@
 {
  "de_que_trata": "El módulo recorre los medios por los que se mueven las personas y las cosas: tierra, mar, aire y espacio. Parte con el transporte terrestre: contrato de transporte de personas y mercaderías, ley de tránsito, licencias, responsabilidad por accidentes y regulación del transporte público.\n\nLa segunda parte entra al derecho marítimo: nave, armador y la Dirección General del Territorio Marítimo y Marina Mercante; contrato de fletamento, conocimiento de embarque, avería gruesa, abordaje, salvamento y contaminación marina; y el régimen portuario con puertos, empresas portuarias y concesiones.\n\nLa tercera parte trata del derecho aeronáutico y del espacial: Código Aeronáutico, Dirección General de Aeronáutica Civil, transporte aéreo, Convenio de Montreal y derechos del pasajero, y tratados y responsabilidad internacional en el espacio. La parte final sobre seguros del transporte y responsabilidad del porteador conecta los modos entre sí.\n\nEl hilo común es la responsabilidad: quién responde cuando la carga se pierde, el pasajero se retrasa o hay un accidente. Se trabaja con casos FICTICIOS: un camión que entrega tarde, un buque con carga dañada, un vuelo cancelado.",
- "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Responsabilidad civil contractual y extracontractual. Lo primero, por la intervención de autoridades de tránsito, marítimas y aeronáuticas; lo segundo, porque el centro del transporte es la responsabilidad por daños y pérdidas.\n\nSe conecta con Seguros, que trata los seguros del transporte; con Contratos comerciales y fusiones y adquisiciones, por los contratos de transporte y logística; con Comercio internacional, inversión y arbitraje internacional, por el transporte de mercancías; con Derecho tributario y Litigación tributaria y aduanera, por el régimen aduanero de las cargas; con Derecho ambiental, por contaminación marina; y con Derecho internacional público y tratados, por el derecho espacial.\n\nEn la ruta de logística y comercio ofrece el panorama de reglas de cada modo.",
- "antes_de_empezar": "No se requiere conocimiento técnico de navegación ni de aviación. Se explican los términos con ejemplos simples. Conviene tener una idea clara de qué es un contrato de transporte: alguien se obliga a trasladar personas o cosas de un lugar a otro por un precio.\n\nHábito útil: para cada modo, completa una ficha con contrato, autoridad, responsabilidad y límite. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.",
+ "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador y Responsabilidad civil contractual y extracontractual. Lo primero, por la intervención de autoridades de tránsito, marítimas y aeronáuticas; lo segundo, porque el centro del transporte es la responsabilidad por daños y pérdidas.\n\nSe conecta con Seguros, que trata los seguros del transporte; con Contratos comerciales y fusiones y adquisiciones, por los contratos de transporte y logística; con Comercio internacional, inversión y arbitraje internacional, por el transporte de mercancías; con Derecho tributario y Litigación tributaria y aduanera, por el régimen aduanero de las cargas; con Derecho ambiental, por contaminación marina; y con Derecho internacional público y tratados, por el derecho espacial.\n\nAl cerrarlo, quien estudia puede seguir una misma carga FICTICIA por camión, buque y avión y decir en cada tramo qué contrato, qué autoridad y qué régimen de responsabilidad se aplican.",
+ "antes_de_empezar": "No se requiere conocimiento técnico de navegación ni de aviación. Se explican los términos con ejemplos simples. Conviene tener una idea clara de qué es un contrato de transporte: alguien se obliga a trasladar personas o cosas de un lugar a otro por un precio.\n\nPara cada modo de transporte, completa una ficha con cuatro datos: el contrato, la autoridad, quién responde y hasta dónde. Los convenios internacionales se citan por su nombre desde la fuente oficial, sin transcribir números, y los límites de responsabilidad se verifican en el texto vigente. Los casos son FICTICIOS.",
  "conceptos_clave": [
   {
    "titulo": "Contrato de transporte",
@@ -46,8 +46,8 @@
    "correccion": "Es clave para cubrir pérdidas y repartir riesgos."
   },
   {
-   "error": "Usar un límite de responsabilidad sin verificar su texto vigente.",
-   "correccion": "Se consulta la fuente oficial antes de citarlo."
+   "error": "Citar el monto máximo que debe pagar el porteador sin revisar el texto vigente del convenio.",
+   "correccion": "Los límites cambian con las revisiones de los tratados; se consultan en la fuente oficial antes de usarlos en un caso."
   }
  ],
  "al_terminar": [
@@ -59,31 +59,31 @@
   "Podrás describir el régimen portuario y sus concesiones.",
   "Podrás explicar los principios del derecho espacial y la responsabilidad internacional."
  ],
- "como_estudiar": "Estudia modo por modo: tierra, mar, aire, espacio. Para cada uno, completa una ficha con contrato, autoridad, responsabilidad, seguro y límites. Con un caso FICTICIO de una mercadería que viaja en camión, buque y avión, detecta qué régimen se aplica en cada tramo.\n\nEn el laboratorio adversarial busca errores como aplicar el régimen equivocado, y desconfía de resúmenes de IA sobre límites de responsabilidad. Resuelve la evaluación aplicada y la integración, y verifica en la fuente oficial cada convenio y norma.",
+ "como_estudiar": "Estudia modo por modo: tierra, mar, aire, espacio. Para cada uno, completa una ficha con contrato, autoridad, responsabilidad, seguro y límites. Con un caso FICTICIO de una mercadería que viaja en camión, buque y avión, detecta qué régimen se aplica en cada tramo.\n\nEn el laboratorio adversarial aplica a una pérdida de carga marítima las reglas del camión, o a un equipaje aéreo las del bus, y explica por qué cada modo tiene su régimen. Un resumen de IA sobre límites de responsabilidad no es fuente: se compara con el texto oficial del convenio. Cierra con la evaluación aplicada y la integración.",
  "fuentes": [
   {
    "nombre": "Biblioteca del Congreso Nacional: Ley Chile",
-   "descripcion": "Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta.",
+   "descripcion": "Texto vigente de las normas de tránsito, marítimas, aeronáuticas y portuarias. Sirve para citarlas con jurisdicción, número y fecha de consulta.",
    "url": "https://www.bcn.cl/leychile"
   },
   {
    "nombre": "Ministerio de Defensa Nacional",
-   "descripcion": "Autoridad marítima y aeronáutica en la estructura del Estado.",
+   "descripcion": "Portal del ministerio del que dependen las autoridades marítima y aeronáutica; sus sitios propios se verifican al desarrollar la clase.",
    "url": "https://www.defensa.cl"
   },
   {
    "nombre": "Servicio Nacional de Aduanas",
-   "descripcion": "Control aduanero de cargas y puertos.",
+   "descripcion": "Control aduanero de las cargas que entran y salen por puertos y aeropuertos.",
    "url": "https://www.aduana.cl"
   },
   {
    "nombre": "Ministerio de Relaciones Exteriores",
-   "descripcion": "Tratados internacionales de transporte y espacio.",
+   "descripcion": "Texto de los tratados de transporte aéreo, marítimo y espacial de que Chile es parte.",
    "url": "https://www.minrel.gob.cl"
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Tribunales, oficina judicial virtual y jurisprudencia para ubicar resoluciones con tribunal, rol y fecha.",
+   "descripcion": "Sentencias sobre accidentes de tránsito y daños a la carga, ubicadas por tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
   }
  ]

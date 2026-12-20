@@ -18,7 +18,7 @@
 
 **Bloque I · Materias especiales y transversales** · 18 clases (15 de contenido y 3 de cierre) · Clases 1821–1838 · Jurisdicción principal: Chile
 
-[← Módulo 83](modulo-83.md) · [Módulo 85 →](modulo-85.md)
+[← Módulo 83](modulo-83.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 85 →](modulo-85.md)
 
 ## 🎯 Objetivo
 
@@ -32,7 +32,7 @@ Este módulo explica cómo se organiza el poder por medio del voto. Parte por el
 
 Se revisan después las reclamaciones, la calificación y el escrutinio, y el mundo de los partidos políticos: su constitución, su democracia interna y la disolución. Una parte importante trata del dinero en la política: financiamiento público y privado, control del gasto electoral, rendición de cuentas y propaganda, con la franja televisiva. Se agregan los plebiscitos, consultas y otros mecanismos de democracia directa.
 
-La última parte estudia el lado sancionador y práctico: delitos electorales, cohecho político, transparencia de campañas, intervencionismo electoral, financiamiento irregular y los vínculos entre política y corrupción, junto con las audiencias y alegatos ante la justicia electoral. Quien lo termina sabe quién organiza una elección, cómo se reclama un resultado y qué conductas son infracciones o delitos.
+La última parte estudia el lado sancionador y práctico: delitos electorales, cohecho vinculado a elecciones (la denominación exacta se verifica en la fuente oficial), transparencia de campañas, intervencionismo electoral, financiamiento irregular y los vínculos entre política y corrupción, junto con las audiencias y alegatos ante la justicia electoral. Quien lo termina sabe quién organiza una elección, cómo se reclama un resultado y qué conductas son infracciones o delitos.
 
 ![Recorrido de las clases del módulo 84](../../assets/modulos/modulo-84-recorrido.svg)
 
@@ -56,24 +56,60 @@ Los plazos de reclamación, las reglas de financiamiento y los umbrales cambian 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **1821 · Sufragio, padrón y principios del derecho electoral** — Explica qué es el sufragio, qué es el padrón y qué principios guían el derecho electoral. Sirve para comprender las bases de cualquier elección.
-- **1822 · Sistemas electorales y fórmulas de conversión de votos en escaños** — Compara las formas de convertir votos en cargos y muestra cómo cambian los resultados con cada fórmula. Se usan ejemplos FICTICIOS con números sencillos.
-- **1823 · Inscripción automática y voto obligatorio en el sistema chileno** — Describe cómo se arma el padrón y qué significa que el voto sea obligatorio. El régimen vigente se verifica en la fuente oficial al desarrollar la clase.
-- **1824 · Servicio Electoral y administración de los procesos electorales** — Presenta el órgano que organiza los procesos electorales y sus funciones principales. Sirve para saber a quién acudir en cada trámite.
-- **1825 · Tribunal Calificador de Elecciones y tribunales electorales regionales** — Explica qué órganos juzgan las elecciones y cómo se reparte su competencia. Sirve para entender dónde se reclama cada tipo de conflicto.
-- **1826 · Reclamaciones, calificación y escrutinio de elecciones** — Enseña las etapas desde el escrutinio hasta la proclamación y cuándo y cómo se puede reclamar. Los plazos se verifican en la fuente oficial.
-- **1827 · Constitución, democracia interna y disolución de partidos políticos** — Explica cómo nace un partido, cómo deben funcionar sus órganos internos y en qué casos puede disolverse. Sirve para entender su estatuto jurídico.
-- **1828 · Financiamiento público y privado de la política** — Distingue las fuentes de dinero de la política y los límites que se imponen. Sirve para ver por qué se regula esta materia con rigor.
-- **1829 · Control del gasto electoral y rendición de cuentas** — Explica cómo se controla el gasto de las campañas y cómo se rinden cuentas. Se muestran las obligaciones de candidatos y administradores electorales.
-- **1830 · Propaganda electoral y franja televisiva** — Presenta las reglas sobre propaganda en distintos medios y cómo se asigna tiempo en televisión. Los detalles se verifican en la fuente oficial.
-- **1831 · Plebiscitos, consultas y mecanismos de democracia directa** — Compara plebiscitos, consultas y otras formas de decisión directa, y cuándo proceden. Sirve para ver cómo se complementa la democracia representativa.
-- **1832 · Delitos electorales, cohecho político y transparencia de campañas** — Explica los delitos vinculados a las elecciones y las reglas de transparencia en las campañas. Se estudian las conductas, sin referir casos reales.
-- **1833 · Audiencias y alegatos ante la justicia electoral** — Enseña cómo se prepara y se desarrolla una audiencia ante un tribunal electoral: orden de los argumentos y uso de la prueba. Se practica con un caso FICTICIO.
-- **1834 · Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad** — Explica por qué se limita que autoridades y funcionarios intervengan en campañas y cómo se relaciona con la probidad. Se usan ejemplos FICTICIOS.
-- **1835 · Financiamiento irregular de campañas y vínculos entre política y corrupción** — Analiza cómo el aporte irregular a campañas puede conectar con corrupción y cómo se previene. Se estudian mecanismos de control, sin casos reales.
-- **1836 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **1837 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **1838 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-1821"></a>
+- **1821 · Sufragio, padrón y principios del derecho electoral** — Explica qué es el sufragio, qué es el padrón y qué principios guían el derecho electoral. Sirve para comprender las bases de cualquier elección.  
+  <sub>[← 1820](modulo-83.md#clase-1820) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1822 →](#clase-1822)</sub>
+<a id="clase-1822"></a>
+- **1822 · Sistemas electorales y fórmulas de conversión de votos en escaños** — Compara las formas de convertir votos en cargos y muestra cómo cambian los resultados con cada fórmula. Se usan ejemplos FICTICIOS con números sencillos.  
+  <sub>[← 1821](#clase-1821) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1823 →](#clase-1823)</sub>
+<a id="clase-1823"></a>
+- **1823 · Inscripción automática y voto obligatorio en el sistema chileno** — Describe cómo se arma el padrón y qué significa que el voto sea obligatorio. El régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 1822](#clase-1822) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1824 →](#clase-1824)</sub>
+<a id="clase-1824"></a>
+- **1824 · Servicio Electoral y administración de los procesos electorales** — Presenta el órgano que organiza los procesos electorales y sus funciones principales. Sirve para saber a quién acudir en cada trámite.  
+  <sub>[← 1823](#clase-1823) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1825 →](#clase-1825)</sub>
+<a id="clase-1825"></a>
+- **1825 · Tribunal Calificador de Elecciones y tribunales electorales regionales** — Explica qué órganos juzgan las elecciones y cómo se reparte su competencia. Sirve para entender dónde se reclama cada tipo de conflicto.  
+  <sub>[← 1824](#clase-1824) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1826 →](#clase-1826)</sub>
+<a id="clase-1826"></a>
+- **1826 · Reclamaciones, calificación y escrutinio de elecciones** — Enseña las etapas desde el escrutinio hasta la proclamación y cuándo y cómo se puede reclamar. Los plazos se verifican en la fuente oficial.  
+  <sub>[← 1825](#clase-1825) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1827 →](#clase-1827)</sub>
+<a id="clase-1827"></a>
+- **1827 · Constitución, democracia interna y disolución de partidos políticos** — Explica cómo nace un partido, cómo deben funcionar sus órganos internos y en qué casos puede disolverse. Sirve para entender su estatuto jurídico.  
+  <sub>[← 1826](#clase-1826) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1828 →](#clase-1828)</sub>
+<a id="clase-1828"></a>
+- **1828 · Financiamiento público y privado de la política** — Distingue las fuentes de dinero de la política y los límites que se imponen. Sirve para ver por qué se regula esta materia con rigor.  
+  <sub>[← 1827](#clase-1827) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1829 →](#clase-1829)</sub>
+<a id="clase-1829"></a>
+- **1829 · Control del gasto electoral y rendición de cuentas** — Explica cómo se controla el gasto de las campañas y cómo se rinden cuentas. Se muestran las obligaciones de candidatos y administradores electorales.  
+  <sub>[← 1828](#clase-1828) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1830 →](#clase-1830)</sub>
+<a id="clase-1830"></a>
+- **1830 · Propaganda electoral y franja televisiva** — Presenta las reglas sobre propaganda en distintos medios y cómo se asigna tiempo en televisión. Los detalles se verifican en la fuente oficial.  
+  <sub>[← 1829](#clase-1829) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1831 →](#clase-1831)</sub>
+<a id="clase-1831"></a>
+- **1831 · Plebiscitos, consultas y mecanismos de democracia directa** — Compara plebiscitos, consultas y otras formas de decisión directa, y cuándo proceden. Sirve para ver cómo se complementa la democracia representativa.  
+  <sub>[← 1830](#clase-1830) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1832 →](#clase-1832)</sub>
+<a id="clase-1832"></a>
+- **1832 · Delitos electorales, cohecho político y transparencia de campañas** — Explica los delitos vinculados a las elecciones y las reglas de transparencia en las campañas; la denominación y el alcance de las figuras se verifican en la fuente oficial. Se estudian las conductas, sin referir casos reales.  
+  <sub>[← 1831](#clase-1831) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1833 →](#clase-1833)</sub>
+<a id="clase-1833"></a>
+- **1833 · Audiencias y alegatos ante la justicia electoral** — Enseña cómo se prepara y se desarrolla una audiencia ante un tribunal electoral: orden de los argumentos y uso de la prueba. Se practica con un caso FICTICIO.  
+  <sub>[← 1832](#clase-1832) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1834 →](#clase-1834)</sub>
+<a id="clase-1834"></a>
+- **1834 · Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad** — Explica por qué se limita que autoridades y funcionarios intervengan en campañas y cómo se relaciona con la probidad. Se usan ejemplos FICTICIOS.  
+  <sub>[← 1833](#clase-1833) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1835 →](#clase-1835)</sub>
+<a id="clase-1835"></a>
+- **1835 · Financiamiento irregular de campañas y vínculos entre política y corrupción** — Analiza cómo el aporte irregular a campañas puede conectar con corrupción y cómo se previene. Se estudian mecanismos de control, sin casos reales.  
+  <sub>[← 1834](#clase-1834) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1836 →](#clase-1836)</sub>
+<a id="clase-1836"></a>
+- **1836 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1835](#clase-1835) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1837 →](#clase-1837)</sub>
+<a id="clase-1837"></a>
+- **1837 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1836](#clase-1836) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1838 →](#clase-1838)</sub>
+<a id="clase-1838"></a>
+- **1838 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1837](#clase-1837) · [⬆ Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [1839 →](modulo-85.md#clase-1839)</sub>
 
 ## 💡 Conceptos clave
 
@@ -133,8 +169,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Servicio Electoral de Chile](https://www.servel.cl) | Padrón, procesos y financiamiento electoral |
 | [Tribunal Calificador de Elecciones](https://www.tricel.cl) | Calificación y reclamaciones |
 | [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas electorales |
-| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Proyectos y debate legislativo |
-| [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Transparencia en la gestión pública |
+| [Cámara de Diputadas y Diputados](https://www.camara.cl) | Tramitación de proyectos sobre materia electoral |
 
 ## 🔗 Dónde encaja
 

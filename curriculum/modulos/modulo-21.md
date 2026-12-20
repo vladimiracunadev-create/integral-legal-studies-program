@@ -18,7 +18,7 @@
 
 **Bloque C · Derecho privado y procesal civil** · 15 clases (12 de contenido y 3 de cierre) · Clases 0377–0391 · Jurisdicción principal: Chile
 
-[← Módulo 20](modulo-20.md) · [Módulo 22 →](modulo-22.md)
+[← Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 22 →](modulo-22.md)
 
 ## 🎯 Objetivo
 
@@ -26,13 +26,13 @@ Distinguir y aplicar los estatutos de responsabilidad civil y sus reglas de inde
 
 ## 📖 De qué trata
 
-Este módulo explica cuándo y cómo una persona debe reparar un daño. Presenta los fundamentos de la responsabilidad civil, distingue la contractual de la extracontractual y estudia sus elementos: hecho, culpa o dolo, daño y causalidad. Revisa la responsabilidad por el hecho de otros, de las cosas, de los animales y de los productos, las causales de exoneración y las acciones de indemnización. Sirve para evaluar si hay derecho a reclamar y cuánto.
+Aborda cuándo el Derecho obliga a reparar un daño. Enseña a verificar, paso a paso, si concurren los elementos de la responsabilidad y qué defensas existen. Se estudia con casos FICTICIOS y con la fuente oficial como referencia.
 
 Este módulo estudia cuándo una persona debe reparar el daño que causó. Parte con los fundamentos de la responsabilidad civil y distingue dos grandes vías: la contractual, que nace del incumplimiento de un contrato, y la extracontractual, que nace de un daño causado fuera de cualquier contrato, por ejemplo en un accidente.
 
 Para cada vía se estudian los elementos que deben concurrir: la conducta (incumplimiento, culpa o dolo), el daño y la relación de causalidad que une ambos. Se revisan las distintas clases de daño (patrimonial y moral), la forma de probarlos y cómo se calcula la indemnización, y se analizan supuestos especiales como la responsabilidad por el hecho de las cosas, de los animales y por el hecho ajeno.
 
-El módulo termina con las causales de exoneración y eximentes: fuerza mayor, hecho de un tercero, culpa de la víctima y otras. Le sirve a quien debe responder por un daño, a quien lo sufrió y a quien asesora a cualquiera de ellos, y conecta con casi todas las ramas, pues el deber de reparar aparece en todos lados.
+El módulo termina con las causales de exoneración y eximentes: fuerza mayor, hecho de un tercero, culpa de la víctima y otras. Le sirve a quien debe responder por un daño, a quien lo sufrió y a quien quiere analizar el caso de cualquiera de ellos, y conecta con casi todas las ramas, pues el deber de reparar aparece en todos lados.
 
 ![Recorrido de las clases del módulo 21](../../assets/modulos/modulo-21-recorrido.svg)
 
@@ -52,21 +52,51 @@ Ten claro que no todo daño da derecho a indemnización: es necesario probar los
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0377 · Fundamentos de la responsabilidad civil** — Explica por qué el Derecho exige reparar ciertos daños y cuáles son sus funciones. Sirve para entender las dos grandes vías de responsabilidad.
-- **0378 · Responsabilidad contractual: requisitos** — Presenta los requisitos para responder por incumplir un contrato. Se contrasta con la responsabilidad fuera de él.
-- **0379 · Incumplimiento, culpa y dolo contractual** — Explica cuándo el incumplimiento es imputable al deudor y qué grados de cuidado se exigen. Se ven ejemplos FICTICIOS.
-- **0380 · Responsabilidad extracontractual: delito y cuasidelito civil** — Presenta la responsabilidad por daños sin relación contractual, cuando hay intención o descuido. Sirve para analizar accidentes y daños entre desconocidos.
-- **0381 · Elementos: hecho, culpa o dolo, daño y causalidad** — Explica cada elemento y cómo se prueba. Se aplica a un caso FICTICIO paso a paso.
-- **0382 · El daño: patrimonial y moral** — Distingue el daño económico del que afecta bienes personales y cómo se acredita cada uno. Se estudia la reparación con criterios verificables.
-- **0383 · Relación de causalidad** — Explica cómo se vincula el hecho con el daño y qué pasa con las causas múltiples. Sirve para decidir qué daños se atribuyen a quién.
-- **0384 · Responsabilidad por el hecho ajeno** — Presenta cuándo se responde por quienes están bajo cuidado o dependencia. Se estudian ejemplos FICTICIOS de padres, empleadores y establecimientos.
-- **0385 · Responsabilidad por el hecho de las cosas y de los animales** — Explica quién responde cuando una cosa o un animal causan daños y por qué. Se ven ejemplos FICTICIOS de caídas y mascotas.
-- **0386 · Responsabilidad por daños en materia de consumo y productos** — Presenta cuándo los fabricantes y proveedores responden por daños y el papel del régimen de consumo. Se verifica la regulación vigente en la fuente oficial.
-- **0387 · Causales de exoneración y eximentes** — Explica qué circunstancias liberan o reducen la responsabilidad y cómo se alegan. Sirve para preparar defensas.
-- **0388 · Acción indemnizatoria, prescripción y avaluación del daño** — Enseña cómo se reclama, en qué plazo prescribe y cómo se cuantifica el daño. Los plazos se verifican en la fuente oficial.
-- **0389 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0390 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0391 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0377"></a>
+- **0377 · Fundamentos de la responsabilidad civil** — Explica por qué el Derecho exige reparar ciertos daños y cuáles son sus funciones. Sirve para entender las dos grandes vías de responsabilidad.  
+  <sub>[← 0376](modulo-20.md#clase-0376) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0378 →](#clase-0378)</sub>
+<a id="clase-0378"></a>
+- **0378 · Responsabilidad contractual: requisitos** — Presenta los requisitos para responder por incumplir un contrato. Se contrasta con la responsabilidad fuera de él.  
+  <sub>[← 0377](#clase-0377) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0379 →](#clase-0379)</sub>
+<a id="clase-0379"></a>
+- **0379 · Incumplimiento, culpa y dolo contractual** — Explica cuándo el incumplimiento es imputable al deudor y qué grados de cuidado se exigen.  
+  <sub>[← 0378](#clase-0378) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0380 →](#clase-0380)</sub>
+<a id="clase-0380"></a>
+- **0380 · Responsabilidad extracontractual: delito y cuasidelito civil** — Presenta la responsabilidad por daños sin relación contractual, cuando hay intención o descuido. Sirve para analizar accidentes y daños entre desconocidos.  
+  <sub>[← 0379](#clase-0379) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0381 →](#clase-0381)</sub>
+<a id="clase-0381"></a>
+- **0381 · Elementos: hecho, culpa o dolo, daño y causalidad** — Explica cada elemento y cómo se prueba. Se aplica a un caso FICTICIO paso a paso.  
+  <sub>[← 0380](#clase-0380) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0382 →](#clase-0382)</sub>
+<a id="clase-0382"></a>
+- **0382 · El daño: patrimonial y moral** — Distingue el daño económico del que afecta bienes personales y cómo se acredita cada uno. Se estudia la reparación con criterios verificables.  
+  <sub>[← 0381](#clase-0381) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0383 →](#clase-0383)</sub>
+<a id="clase-0383"></a>
+- **0383 · Relación de causalidad** — Explica cómo se vincula el hecho con el daño y qué pasa con las causas múltiples. Sirve para decidir qué daños se atribuyen a quién.  
+  <sub>[← 0382](#clase-0382) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0384 →](#clase-0384)</sub>
+<a id="clase-0384"></a>
+- **0384 · Responsabilidad por el hecho ajeno** — Presenta cuándo se responde por quienes están bajo cuidado o dependencia. Se estudian ejemplos FICTICIOS de padres, empleadores y establecimientos.  
+  <sub>[← 0383](#clase-0383) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0385 →](#clase-0385)</sub>
+<a id="clase-0385"></a>
+- **0385 · Responsabilidad por el hecho de las cosas y de los animales** — Explica quién responde cuando una cosa o un animal causan daños y por qué. Se ven ejemplos FICTICIOS de caídas y mascotas.  
+  <sub>[← 0384](#clase-0384) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0386 →](#clase-0386)</sub>
+<a id="clase-0386"></a>
+- **0386 · Responsabilidad por daños en materia de consumo y productos** — Presenta cuándo los fabricantes y proveedores responden por daños y el papel del régimen de consumo.  
+  <sub>[← 0385](#clase-0385) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0387 →](#clase-0387)</sub>
+<a id="clase-0387"></a>
+- **0387 · Causales de exoneración y eximentes** — Explica qué circunstancias liberan o reducen la responsabilidad y cómo se alegan. Sirve para preparar defensas.  
+  <sub>[← 0386](#clase-0386) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0388 →](#clase-0388)</sub>
+<a id="clase-0388"></a>
+- **0388 · Acción indemnizatoria, prescripción y avaluación del daño** — Enseña cómo se reclama, en qué plazo prescribe y cómo se cuantifica el daño.  
+  <sub>[← 0387](#clase-0387) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0389 →](#clase-0389)</sub>
+<a id="clase-0389"></a>
+- **0389 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0388](#clase-0388) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0390 →](#clase-0390)</sub>
+<a id="clase-0390"></a>
+- **0390 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0389](#clase-0389) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0391 →](#clase-0391)</sub>
+<a id="clase-0391"></a>
+- **0391 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0390](#clase-0390) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0392 →](modulo-22.md#clase-0392)</sub>
 
 ## 💡 Conceptos clave
 
@@ -95,7 +125,7 @@ Son circunstancias que liberan de responsabilidad, como la fuerza mayor o el hec
 | Error común | Cómo corregirlo |
 |---|---|
 | Creer que todo daño se indemniza | Se exige probar conducta, daño y causalidad. |
-| Mezclar la vía contractual y la extracontractual | Tienen requisitos distintos y, en general, no se eligen libremente. |
+| Mezclar la vía contractual y la extracontractual | Tienen requisitos distintos; si se puede elegir entre ellas o acumularlas es un punto que la doctrina discute y se verifica en la fuente oficial. |
 | Pensar que el daño moral no necesita prueba | Debe fundamentarse, aunque su prueba tiene particularidades. |
 | Ignorar la causa | Si la causa del daño es otra, la responsabilidad se descarta o se reduce. |
 | Olvidar la culpa de la víctima | Puede reducir la indemnización. |
@@ -123,10 +153,10 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | Fuente | Para qué sirve |
 |---|---|
 | [Biblioteca del Congreso Nacional · Ley Chile](https://www.bcn.cl/leychile) | Código Civil y leyes especiales sobre reparación de daños. |
-| [Poder Judicial de Chile](https://www.pjud.cl) | Aplicación judicial de la responsabilidad. |
+| [Poder Judicial de Chile](https://www.pjud.cl) | Tribunales civiles y sentencias sobre responsabilidad. |
 | [Consejo de Defensa del Estado](https://www.cde.cl) | Defensa del Estado en demandas por daños. |
 | [Servicio Nacional del Consumidor](https://www.sernac.cl) | Reparación de daños en relaciones de consumo. |
-| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Información institucional sobre justicia civil. |
+| [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Políticas del sector justicia; las reglas de responsabilidad se consultan en Ley Chile. |
 
 ## 🔗 Dónde encaja
 

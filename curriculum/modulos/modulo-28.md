@@ -18,7 +18,7 @@
 
 **Bloque C · Derecho privado y procesal civil** · 36 clases (33 de contenido y 3 de cierre) · Clases 0543–0578 · Jurisdicción principal: Chile
 
-[← Módulo 27](modulo-27.md) · [Módulo 29 →](modulo-29.md)
+[← Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 29 →](modulo-29.md)
 
 ## 🎯 Objetivo
 
@@ -26,13 +26,13 @@ Aplicar los mecanismos alternativos de solución de controversias.
 
 ## 📖 De qué trata
 
-Este módulo reúne las formas de resolver conflictos sin un juicio ordinario o con ayuda de un tercero. Distingue autocomposición de heterocomposición y estudia negociación, conciliación, mediación y arbitraje, con sus principios, roles y recursos. Revisa mecanismos prejudiciales y extrajudiciales, evaluaciones neutrales, justicia restaurativa, resolución en línea y formas híbridas. Sirve para elegir el mecanismo más adecuado a cada conflicto y acompañar a las partes.
+Compara las vías para resolver un conflicto sin juicio ordinario o con ayuda de un tercero: negociar, conciliar, mediar y arbitrar. Enseña los criterios para elegir la más adecuada. Se practica con casos FICTICIOS, sin importar reglas ajenas al Derecho chileno.
 
 Este módulo presenta las alternativas al juicio para resolver conflictos: negociar, conciliar, mediar o someterse a un árbitro. Parte con la diferencia entre autocomposición (las partes resuelven) y heterocomposición (un tercero decide), y con las ventajas y límites de cada vía. Estudia la conciliación judicial, la mediación familiar, civil, comercial, en salud y en consumo, y la transacción judicial y extrajudicial.
 
 Después se estudia el arbitraje: cláusula compromisoria y compromiso, nombramiento del árbitro, procedimiento arbitral, laudo y su eficacia, y el arbitraje comercial internacional. Se revisan herramientas más recientes, como el mini-trial, los procesos de información estructurada y la resolución de conflictos en línea.
 
-Una parte práctica enseña a negociar: preparar una negociación, conducir conversaciones difíciles, negociar indemnizaciones y reclamaciones por daños y cerrar acuerdos posteriores a un juicio. El módulo termina con sesiones de mediación familiar y acuerdo parental. Sirve a quien quiere resolver un conflicto con menos costo y desgaste, y a quien asesora a partes en disputa.
+Una parte práctica enseña a negociar: preparar una negociación, conducir conversaciones difíciles, negociar indemnizaciones y reclamaciones por daños y cerrar acuerdos posteriores a un juicio. El módulo termina con sesiones de mediación familiar y acuerdo parental. Sirve a quien quiere resolver un conflicto con menos costo y desgaste, y a quien quiere comprender cómo funcionan estas vías.
 
 ![Recorrido de las clases del módulo 28](../../assets/modulos/modulo-28-recorrido.svg)
 
@@ -52,42 +52,114 @@ Ten presente que la mediación y la negociación no son atajos para evitar la le
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0543 · Autocomposición y heterocomposición** — Distingue resolver entre las propias partes de que lo resuelva un tercero. Sirve para ubicar cada mecanismo.
-- **0544 · Negociación colaborativa** — Presenta una forma de negociar que busca beneficio mutuo. Se practica con ejemplos FICTICIOS.
-- **0545 · Conciliación judicial** — Explica cómo funciona la conciliación en el juicio y qué efectos tiene lo acordado. Se verifican las reglas en la fuente oficial.
-- **0546 · Justicia vecinal y solución de conflictos comunitarios** — Presenta cómo se resuelven conflictos entre vecinos con apoyo comunitario. Se verifican los programas vigentes en la fuente oficial.
-- **0547 · Mediación: principios y rol del mediador** — Explica los principios de la mediación y cómo actúa quien media. Sirve para distinguirla de la conciliación y del arbitraje.
-- **0548 · Mediación familiar** — Presenta cómo se desarrolla una mediación familiar y qué se puede acordar. Se verifican las reglas en la fuente oficial.
-- **0549 · Mediación en salud y consumo** — Explica cómo funciona la mediación en estas materias y sus particularidades. Se verifican los sistemas vigentes en la fuente oficial.
-- **0550 · Arbitraje: concepto y clases** — Explica qué es el arbitraje, por qué se elige y sus tipos. Sirve para distinguirlo del juicio ordinario.
-- **0551 · Cláusula compromisoria y compromiso** — Distingue los acuerdos para someter un conflicto a un árbitro, antes o después de surgir. Se ilustran con cláusulas FICTICIAS.
-- **0552 · Árbitro de derecho, arbitrador y mixto** — Presenta las tres clases de árbitro y cómo juzgan. Se explican las consecuencias de cada una.
-- **0553 · Procedimiento arbitral** — Explica cómo se desarrolla el arbitraje y qué reglas rigen sus trámites. Se verifican los reglamentos en la fuente oficial.
-- **0554 · Recursos y cumplimiento del laudo** — Explica cómo se revisa un laudo y cómo se hace cumplir. Se verifican las reglas en la fuente oficial.
-- **0555 · Arbitraje comercial internacional** — Presenta cómo funciona el arbitraje entre partes de distintos países y qué tratados se aplican. Se verifican los textos en las fuentes oficiales.
-- **0556 · Negociación directa y extrajudicial: preparación, fases y cierre** — Enseña cómo se prepara una negociación y cómo se cierra un acuerdo. Se practica con un ejemplo FICTICIO.
-- **0557 · Transacción judicial y extrajudicial: homologación y efectos procesales** — Explica cómo un acuerdo extrajudicial se hace valer y cuándo el tribunal lo aprueba. Se verifican las reglas en la fuente oficial.
-- **0558 · Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo** — Enseña a redactar un requerimiento o una propuesta previa al juicio. Se practica con una carta FICTICIA.
-- **0559 · Mediación prejudicial y mediación privada: modalidades e instituciones** — Presenta las formas de mediación fuera del juicio y las instituciones que la ofrecen. Se verifican los servicios en la fuente oficial.
-- **0560 · Conciliación extrajudicial y conciliación en materias especiales** — Explica cómo se concilian conflictos fuera del juicio y en materias especiales. Se verifican los requisitos en la fuente oficial.
-- **0561 · Mediación comercial y negociación de disputas empresariales** — Explica cómo se aplican estos mecanismos a conflictos entre empresas. Se ven ejemplos FICTICIOS.
-- **0562 · Audiencia arbitral: prueba, alegatos y laudo en la práctica** — Enseña cómo se desarrollan las audiencias de arbitraje y cómo se llega al laudo. Se practica con un caso FICTICIO.
-- **0563 · Conferencia previa al arbitraje y organización del procedimiento arbitral** — Explica cómo se preparan las partes y se organiza el procedimiento antes de partir. Sirve para evitar problemas de forma.
-- **0564 · Evaluación neutral temprana y determinación por experto** — Presenta estas formas de apoyar la solución de un conflicto con una opinión neutral. Se explican sus ventajas y límites.
-- **0565 · Minijuicio extrajudicial (mini-trial) y procesos de información estructurada** — Presenta este mecanismo para exponer la posición de las partes ante personas con poder de decisión. Se verifica su uso en la fuente especializada.
-- **0566 · Reunión privada en la mediación (caucus) y participación de abogados** — Explica el uso de reuniones separadas y el papel de los abogados en una mediación. Se debaten sus ventajas y riesgos.
-- **0567 · Negociación de indemnizaciones y reclamaciones por daños** — Enseña cómo se prepara y se conduce una negociación para reparar daños. Se practica con casos FICTICIOS.
-- **0568 · Justicia restaurativa y conferencia restaurativa** — Presenta el enfoque que repara el daño y la relación y cómo se organiza. Se verifican los programas vigentes en la fuente oficial.
-- **0569 · Negociación asistida y facilitación de conversaciones difíciles** — Enseña a facilitar la comunicación entre partes que no logran hablar. Se practica con simulaciones FICTICIAS.
-- **0570 · Negociación multipartita y construcción de coaliciones** — Explica cómo se negocia con varias partes y cómo se forman alianzas. Se estudian sus riesgos y límites.
-- **0571 · Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución** — Enseña cómo se acuerda y se cumple lo debido después de una sentencia. Se estudian pagos y acuerdos de cumplimiento.
-- **0572 · Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo** — Presenta los distintos mecanismos y criterios para elegir cuál usar. Sirve como guía final del módulo.
-- **0573 · Resolución de conflictos en línea (ODR): plataformas, garantías y límites** — Explica cómo se resuelven conflictos por plataformas digitales y qué garantías deben tener. Se discuten sus límites.
-- **0574 · Mecanismos híbridos: Med-Arb y Arb-Med** — Presenta combinaciones de mediación y arbitraje y cuándo conviene cada una. Se estudian sus riesgos.
-- **0575 · Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente** — Enseña cómo se prepara una mediación familiar desde el lado del abogado y del cliente. Se practica con casos FICTICIOS.
-- **0576 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0577 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0578 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0543"></a>
+- **0543 · Autocomposición y heterocomposición** — Distingue resolver entre las propias partes de que lo resuelva un tercero. Sirve para ubicar cada mecanismo.  
+  <sub>[← 0542](modulo-27.md#clase-0542) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0544 →](#clase-0544)</sub>
+<a id="clase-0544"></a>
+- **0544 · Negociación colaborativa** — Presenta la negociación que busca beneficio mutuo y no solo ganar: intereses frente a posiciones, opciones de ganancia común y criterios objetivos, con ejemplos FICTICIOS.  
+  <sub>[← 0543](#clase-0543) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0545 →](#clase-0545)</sub>
+<a id="clase-0545"></a>
+- **0545 · Conciliación judicial** — Explica cómo funciona la conciliación en el juicio y qué efectos tiene lo acordado.  
+  <sub>[← 0544](#clase-0544) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0546 →](#clase-0546)</sub>
+<a id="clase-0546"></a>
+- **0546 · Justicia vecinal y solución de conflictos comunitarios** — Presenta cómo se resuelven conflictos entre vecinos con apoyo de la comunidad; los programas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0545](#clase-0545) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0547 →](#clase-0547)</sub>
+<a id="clase-0547"></a>
+- **0547 · Mediación: principios y rol del mediador** — Explica los principios de la mediación y cómo actúa quien media. Sirve para distinguirla de la conciliación y del arbitraje.  
+  <sub>[← 0546](#clase-0546) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0548 →](#clase-0548)</sub>
+<a id="clase-0548"></a>
+- **0548 · Mediación familiar** — Presenta qué es la mediación familiar, en qué materias se ofrece y cómo se desarrolla en general: mediador, sesiones y acuerdo. La preparación práctica de una sesión se trabaja en la última clase del módulo.  
+  <sub>[← 0547](#clase-0547) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0549 →](#clase-0549)</sub>
+<a id="clase-0549"></a>
+- **0549 · Mediación en salud y consumo** — Explica cómo funciona la mediación en conflictos de salud y de consumo y qué particularidades tiene; los sistemas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0548](#clase-0548) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0550 →](#clase-0550)</sub>
+<a id="clase-0550"></a>
+- **0550 · Arbitraje: concepto y clases** — Explica qué es el arbitraje, por qué se elige y sus tipos. Sirve para distinguirlo del juicio ordinario.  
+  <sub>[← 0549](#clase-0549) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0551 →](#clase-0551)</sub>
+<a id="clase-0551"></a>
+- **0551 · Cláusula compromisoria y compromiso** — Distingue los acuerdos para someter un conflicto a un árbitro, antes o después de surgir. Se ilustran con cláusulas FICTICIAS.  
+  <sub>[← 0550](#clase-0550) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0552 →](#clase-0552)</sub>
+<a id="clase-0552"></a>
+- **0552 · Árbitro de derecho, arbitrador y mixto** — Presenta las tres clases de árbitro y cómo juzgan. Se explican las consecuencias de cada una.  
+  <sub>[← 0551](#clase-0551) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0553 →](#clase-0553)</sub>
+<a id="clase-0553"></a>
+- **0553 · Procedimiento arbitral** — Explica cómo se desarrolla un arbitraje en sus trámites generales: demanda, defensa, prueba y laudo; los reglamentos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0552](#clase-0552) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0554 →](#clase-0554)</sub>
+<a id="clase-0554"></a>
+- **0554 · Recursos y cumplimiento del laudo** — Explica cómo puede revisarse un laudo y cómo se hace cumplir lo resuelto por el árbitro; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0553](#clase-0553) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0555 →](#clase-0555)</sub>
+<a id="clase-0555"></a>
+- **0555 · Arbitraje comercial internacional** — Presenta cómo funciona el arbitraje entre partes de distintos países y qué tratados se aplican.  
+  <sub>[← 0554](#clase-0554) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0556 →](#clase-0556)</sub>
+<a id="clase-0556"></a>
+- **0556 · Negociación directa y extrajudicial: preparación, fases y cierre** — Enseña cómo prepararse para negociar frente a frente (objetivos, límites, alternativas), las fases de la conversación y cómo cerrar un acuerdo por escrito, con un ejemplo FICTICIO.  
+  <sub>[← 0555](#clase-0555) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0557 →](#clase-0557)</sub>
+<a id="clase-0557"></a>
+- **0557 · Transacción judicial y extrajudicial: homologación y efectos procesales** — Explica cómo un acuerdo extrajudicial se hace valer y cuándo el tribunal lo aprueba.  
+  <sub>[← 0556](#clase-0556) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0558 →](#clase-0558)</sub>
+<a id="clase-0558"></a>
+- **0558 · Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo** — Enseña a redactar un requerimiento o una propuesta de arreglo previa al juicio y cómo ese primer escrito puede abrir o cerrar la negociación, con una carta FICTICIA.  
+  <sub>[← 0557](#clase-0557) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0559 →](#clase-0559)</sub>
+<a id="clase-0559"></a>
+- **0559 · Mediación prejudicial y mediación privada: modalidades e instituciones** — Presenta las formas de mediación que se hacen antes de un juicio o de modo privado y qué instituciones las ofrecen; los servicios se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0558](#clase-0558) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0560 →](#clase-0560)</sub>
+<a id="clase-0560"></a>
+- **0560 · Conciliación extrajudicial y conciliación en materias especiales** — Explica cómo se concilia fuera de un juicio y en materias con reglas propias; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0559](#clase-0559) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0561 →](#clase-0561)</sub>
+<a id="clase-0561"></a>
+- **0561 · Mediación comercial y negociación de disputas empresariales** — Explica cómo se aplican la mediación y la negociación a conflictos entre empresas: relaciones de largo plazo, confidencialidad y costos, con ejemplos FICTICIOS.  
+  <sub>[← 0560](#clase-0560) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0562 →](#clase-0562)</sub>
+<a id="clase-0562"></a>
+- **0562 · Audiencia arbitral: prueba, alegatos y laudo en la práctica** — Enseña cómo se desarrollan las audiencias de arbitraje y cómo se llega al laudo.  
+  <sub>[← 0561](#clase-0561) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0563 →](#clase-0563)</sub>
+<a id="clase-0563"></a>
+- **0563 · Conferencia previa al arbitraje y organización del procedimiento arbitral** — Explica cómo se preparan las partes y se organiza el procedimiento antes de partir. Sirve para evitar problemas de forma.  
+  <sub>[← 0562](#clase-0562) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0564 →](#clase-0564)</sub>
+<a id="clase-0564"></a>
+- **0564 · Evaluación neutral temprana y determinación por experto** — Presenta estas formas de apoyar la solución de un conflicto con una opinión neutral. Se explican sus ventajas y límites.  
+  <sub>[← 0563](#clase-0563) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0565 →](#clase-0565)</sub>
+<a id="clase-0565"></a>
+- **0565 · Minijuicio extrajudicial (mini-trial) y procesos de información estructurada** — Presenta este mecanismo para exponer la posición de las partes ante personas con poder de decisión. Se verifica su uso en la fuente especializada.  
+  <sub>[← 0564](#clase-0564) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0566 →](#clase-0566)</sub>
+<a id="clase-0566"></a>
+- **0566 · Reunión privada en la mediación (caucus) y participación de abogados** — Explica para qué se usan las reuniones privadas con cada parte (caucus) y qué papel pueden tener los abogados en una mediación, con sus ventajas y riesgos.  
+  <sub>[← 0565](#clase-0565) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0567 →](#clase-0567)</sub>
+<a id="clase-0567"></a>
+- **0567 · Negociación de indemnizaciones y reclamaciones por daños** — Enseña cómo se prepara y se conduce una negociación para reparar un daño: cómo calcular el perjuicio, qué prueba lo respalda y cuándo conviene transar, con casos FICTICIOS.  
+  <sub>[← 0566](#clase-0566) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0568 →](#clase-0568)</sub>
+<a id="clase-0568"></a>
+- **0568 · Justicia restaurativa y conferencia restaurativa** — Presenta el enfoque que busca reparar el daño y la relación entre las personas y cómo se organiza una conferencia restaurativa; los programas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0567](#clase-0567) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0569 →](#clase-0569)</sub>
+<a id="clase-0569"></a>
+- **0569 · Negociación asistida y facilitación de conversaciones difíciles** — Enseña técnicas para facilitar la comunicación cuando las partes no logran hablar por sí solas, como escuchar, reformular y reducir la tensión, con simulaciones FICTICIAS.  
+  <sub>[← 0568](#clase-0568) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0570 →](#clase-0570)</sub>
+<a id="clase-0570"></a>
+- **0570 · Negociación multipartita y construcción de coaliciones** — Explica cómo cambia la negociación cuando intervienen más de dos partes y cómo se forman alianzas, y qué riesgos y límites éticos tiene hacerlo.  
+  <sub>[← 0569](#clase-0569) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0571 →](#clase-0571)</sub>
+<a id="clase-0571"></a>
+- **0571 · Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución** — Enseña cómo se acuerdan pagos y formas de cumplir lo debido después de una sentencia, y cómo dejar ese acuerdo por escrito y verificable.  
+  <sub>[← 0570](#clase-0570) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0572 →](#clase-0572)</sub>
+<a id="clase-0572"></a>
+- **0572 · Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo** — Presenta los distintos mecanismos y criterios para elegir cuál usar. Sirve como guía final del módulo.  
+  <sub>[← 0571](#clase-0571) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0573 →](#clase-0573)</sub>
+<a id="clase-0573"></a>
+- **0573 · Resolución de conflictos en línea (ODR): plataformas, garantías y límites** — Explica cómo se resuelven conflictos por plataformas digitales y qué garantías deben tener. Se discuten sus límites.  
+  <sub>[← 0572](#clase-0572) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0574 →](#clase-0574)</sub>
+<a id="clase-0574"></a>
+- **0574 · Mecanismos híbridos: Med-Arb y Arb-Med** — Presenta combinaciones de mediación y arbitraje y cuándo conviene cada una. Se estudian sus riesgos.  
+  <sub>[← 0573](#clase-0573) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0575 →](#clase-0575)</sub>
+<a id="clase-0575"></a>
+- **0575 · Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente** — Enseña a preparar una sesión de mediación familiar y a revisar un acuerdo parental sobre cuidado, relación directa y regular y alimentos, para que sea claro y cumplible. Es una clase de práctica con casos FICTICIOS, no de asesoría.  
+  <sub>[← 0574](#clase-0574) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0576 →](#clase-0576)</sub>
+<a id="clase-0576"></a>
+- **0576 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0575](#clase-0575) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0577 →](#clase-0577)</sub>
+<a id="clase-0577"></a>
+- **0577 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0576](#clase-0576) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0578 →](#clase-0578)</sub>
+<a id="clase-0578"></a>
+- **0578 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0577](#clase-0577) · [⬆ Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [0579 →](modulo-29.md#clase-0579)</sub>
 
 ## 💡 Conceptos clave
 

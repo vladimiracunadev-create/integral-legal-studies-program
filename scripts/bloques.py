@@ -111,6 +111,7 @@ def pagina(b, d, filas, mods_info):
     a = L_.append
     a(f"# 📘 Bloque {L} — {nombre}\n")
     a(f"**{ant} · [📚 Todos los bloques](../README.md) · [🏠 README principal](../../../README.md) · {sig}**\n")
+    a("**Saltar a un módulo:** " + " · ".join(f"[{n:02d}](../../modulos/modulo-{n:02d}.md)" for n in mods) + "\n")
     a(f"![Mapa de los módulos del bloque {L}](../../../assets/bloques/{L}-mapa.svg)\n")
     a(f"> **Estado.** Este bloque reúne {len(mods)} módulos y {total} clases. Las clases están **planificadas**: el temario y esta guía explican qué se estudiará, "
       "pero los textos de las clases aún no están escritos. Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.\n")
@@ -140,7 +141,7 @@ def pagina(b, d, filas, mods_info):
         a(_parrafos(e["resumen"]) + "\n")
         for f in (x for x in filas if x["modulo"] == n):
             txt = e["clases"].get(f["titulo"]) if f["tipo"] == "contenido" else CIERRE_TEXTO.get(f["titulo"], "")
-            a(f"- **[{f['clase']:04d} · {f['titulo']}](../../modulos/modulo-{n:02d}.md)** — {txt}")
+            a(f"- **[{f['clase']:04d} · {f['titulo']}](../../modulos/modulo-{n:02d}.md#clase-{f['clase']:04d})** — {txt}")
         a("")
     a("## Conceptos clave\n")
     for k in d["conceptos_clave"]:
@@ -277,9 +278,25 @@ def explicacion_modulo(n, clases):
     if not e:
         return None
     lineas = []
-    for k in clases:
+    todas = c.leer_plan()
+    mods_total = max(f["modulo"] for f in todas)
+    for i, k in enumerate(clases):
         txt = e["clases"].get(k["titulo"]) if k["tipo"] == "contenido" else CIERRE_TEXTO.get(k["titulo"], "")
-        lineas.append(f"- **{k['clase']:04d} · {k['titulo']}** — {txt}")
+        if i > 0:
+            ant = f"[← {clases[i-1]['clase']:04d}](#clase-{clases[i-1]['clase']:04d})"
+        elif n > 1:
+            pc = [f for f in todas if f["modulo"] == n - 1][-1]["clase"]
+            ant = f"[← {pc:04d}](modulo-{n-1:02d}.md#clase-{pc:04d})"
+        else:
+            ant = "⛔ primera clase"
+        if i < len(clases) - 1:
+            sig = f"[{clases[i+1]['clase']:04d} →](#clase-{clases[i+1]['clase']:04d})"
+        elif n < mods_total:
+            nc = [f for f in todas if f["modulo"] == n + 1][0]["clase"]
+            sig = f"[{nc:04d} →](modulo-{n+1:02d}.md#clase-{nc:04d})"
+        else:
+            sig = "última clase ⛔"
+        lineas.append(f"<a id=\"clase-{k['clase']:04d}\"></a>\n- **{k['clase']:04d} · {k['titulo']}** — {txt}  \n  <sub>{ant} · [⬆ Módulo {n:02d}](modulo-{n:02d}.md) · [📘 Bloque {letra}](../bloques/{letra}/README.md) · {sig}</sub>")
     return e["resumen"], "\n".join(lineas), letra
 
 

@@ -13,7 +13,7 @@
   },
   {
    "titulo": "Imprevisión",
-   "texto": "Es la discusión sobre si un contrato puede revisarse cuando cambian gravemente las circunstancias. Es un tema delicado que se estudia con cautela según la doctrina y la ley."
+   "texto": "Es la discusión sobre si un contrato puede revisarse cuando cambian gravemente las circunstancias. Se estudia con cautela porque la doctrina discute cuándo procede; la solución se verifica en la fuente oficial."
   },
   {
    "titulo": "Compraventa",
@@ -72,12 +72,12 @@
   },
   {
    "nombre": "Poder Judicial de Chile",
-   "descripcion": "Aplicación judicial de los contratos.",
+   "descripcion": "Tribunales civiles y sentencias sobre contratos.",
    "url": "https://www.pjud.cl"
   },
   {
    "nombre": "Ministerio de Justicia y Derechos Humanos",
-   "descripcion": "Información institucional sobre normas civiles.",
+   "descripcion": "Políticas del sector justicia; los textos de los contratos civiles se consultan en Ley Chile.",
    "url": "https://www.minjusticia.gob.cl"
   },
   {

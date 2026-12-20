@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 16 clases (13 de contenido y 3 de cierre) · Clases 0825–0840 · Jurisdicción principal: Chile
 
-[← Módulo 39](modulo-39.md) · [Módulo 41 →](modulo-41.md)
+[← Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 41 →](modulo-41.md)
 
 ## 🎯 Objetivo
 
@@ -42,36 +42,68 @@ Quien estudia el módulo aprende a mirar un caso complejo como una red de delito
 
 Este módulo viene después de Proceso penal y de Policías e investigación criminal, porque las técnicas especiales solo se entienden sabiendo el control judicial de las diligencias y las reglas de prueba. Por eso tiene esos dos prerrequisitos y es de los módulos avanzados del bloque de penal.
 
-Se conecta con Derecho penal especial, que ofrece los tipos básicos de droga y armas; con Delitos económicos, corrupción, lavado de activos y compliance, que sigue el dinero de la criminalidad organizada; y con Ciberdelitos, OSINT y forensia digital, que añade la dimensión digital. También prepara la cooperación internacional del bloque de derecho internacional.
+Se conecta con Derecho penal especial, que ofrece los tipos básicos de droga y armas; con Delitos económicos, corrupción, lavado de activos y compliance, que sigue el dinero de la criminalidad organizada; y con Ciberdelitos, OSINT y forensia digital, que añade la dimensión digital. También se conecta con el Bloque G, donde Derecho penal internacional y derecho humanitario y Derecho internacional privado y cooperación judicial amplían la cooperación entre Estados.
 
-En la ruta de persecución de delitos complejos, es el módulo que une lo penal, lo procesal y lo internacional.
+Su rasgo propio es unir tres miradas sobre un mismo caso: lo penal (qué delito hay), lo procesal (con qué herramienta se investiga) y lo internacional (cómo se obtiene prueba o bienes fuera del país).
 
 ## 🧰 Antes de empezar
 
 Conviene dominar el esquema del proceso penal, las medidas cautelares y la noción de prueba ilícita, porque en este tema son centrales. No se necesitan conocimientos policiales ni de inteligencia.
 
-Hábito recomendado: para cada figura (colaboración eficaz, decomiso, protección de testigos) anota qué problema resuelve, qué derecho tensiona y quién la controla. Cuando una clase hable de convenciones internacionales, ubícalas por su nombre oficial en el sitio del organismo correspondiente; no se trabaja con números de normas en este material.
+Para cada figura (colaboración eficaz, decomiso, protección de testigos), registra qué problema resuelve, qué derecho tensiona y quién la controla. Cuando una clase hable de convenciones internacionales, ubícalas por su nombre oficial en el sitio del organismo correspondiente; no se trabaja con números de normas en este material.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0825 · Concepto y características del crimen organizado** — Define el crimen organizado y sus características. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0826 · Asociación ilícita y organizaciones criminales** — Estudia la asociación ilícita y las organizaciones criminales.
-- **0827 · Tráfico ilícito de estupefacientes y sustancias psicotrópicas** — Explica el tráfico ilícito de estupefacientes y sustancias psicotrópicas desde su tipificación y sanción.
-- **0828 · Tráfico de migrantes y trata de personas** — Distingue el tráfico de migrantes y la trata de personas. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0829 · Tráfico de armas y delitos conexos** — Estudia el tráfico de armas y los delitos conexos. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0830 · Terrorismo y su tratamiento penal** — Explica el terrorismo y su tratamiento penal. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0831 · Técnicas especiales de investigación** — Presenta las técnicas especiales de investigación y sus controles.
-- **0832 · Colaboración eficaz y delación compensada** — Explica la colaboración eficaz y la delación compensada. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0833 · Protección de testigos y personas en riesgo** — Estudia la protección de testigos y de personas en riesgo. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0834 · Decomiso de bienes y recuperación de activos** — Explica el decomiso de bienes y la recuperación de activos. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0835 · Cooperación penal internacional y asistencia mutua** — Presenta la cooperación penal internacional y la asistencia mutua.
-- **0836 · Convenciones internacionales contra la delincuencia organizada** — Estudia las convenciones internacionales contra la delincuencia organizada.
-- **0837 · Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua** — Explica la cooperación policial internacional, como Interpol, y su diferencia con la asistencia judicial mutua.
-- **0838 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0839 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0840 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0825"></a>
+- **0825 · Concepto y características del crimen organizado** — Explica qué distingue a una organización criminal de un delito cometido en grupo: estructura, permanencia, finalidad económica y capacidad de ocultamiento. Sirve para entender por qué estos casos exigen herramientas especiales.  
+  <sub>[← 0824](modulo-39.md#clase-0824) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0826 →](#clase-0826)</sub>
+<a id="clase-0826"></a>
+- **0826 · Asociación ilícita y organizaciones criminales** — Explica cuándo el solo acuerdo estable para cometer delitos constituye una figura penal propia y en qué se diferencia de la coautoría de un delito concreto. Enseña cómo se prueba la pertenencia a una organización sin presumirla.  
+  <sub>[← 0825](#clase-0825) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0827 →](#clase-0827)</sub>
+<a id="clase-0827"></a>
+- **0827 · Tráfico ilícito de estupefacientes y sustancias psicotrópicas** — Explica cómo se describe y se sanciona el tráfico de drogas, desde la producción hasta la venta, y cómo se distingue de figuras menores como el consumo o el porte. Se estudian los grados de participación y la discusión sobre la proporcionalidad de las penas, que se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0826](#clase-0826) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0828 →](#clase-0828)</sub>
+<a id="clase-0828"></a>
+- **0828 · Tráfico de migrantes y trata de personas** — Distingue el tráfico de migrantes, que es el traslado ilegal de personas a cambio de un beneficio, de la trata, que busca explotar a la víctima. Enseña a identificar con un caso FICTICIO si hay consentimiento, explotación o engaño, y por qué esa diferencia cambia el trato a la víctima.  
+  <sub>[← 0827](#clase-0827) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0829 →](#clase-0829)</sub>
+<a id="clase-0829"></a>
+- **0829 · Tráfico de armas y delitos conexos** — Explica cómo se regulan la fabricación, la circulación y el comercio ilícito de armas y qué delitos suelen acompañarlo. Enseña a seguir la ruta de un arma desde su origen hasta su uso en otros delitos.  
+  <sub>[← 0828](#clase-0828) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0830 →](#clase-0830)</sub>
+<a id="clase-0830"></a>
+- **0830 · Terrorismo y su tratamiento penal** — Explica por qué el terrorismo tiene un tratamiento penal propio, qué exige para que un hecho se considere terrorista y qué discusión suscita su definición. Enseña a distinguirlo de la delincuencia común y a revisar las garantías que se mantienen.  
+  <sub>[← 0829](#clase-0829) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0831 →](#clase-0831)</sub>
+<a id="clase-0831"></a>
+- **0831 · Técnicas especiales de investigación** — Presenta herramientas como la entrega vigilada, el agente encubierto o la interceptación de comunicaciones y por qué requieren autorización y control. Enseña a verificar que cada una se aplique con los requisitos legales y a qué riesgo se expone la prueba si no se cumplen.  
+  <sub>[← 0830](#clase-0830) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0832 →](#clase-0832)</sub>
+<a id="clase-0832"></a>
+- **0832 · Colaboración eficaz y delación compensada** — Explica cómo una persona que participó en un delito puede obtener beneficios penales si entrega información útil para esclarecer a la organización. Con un caso FICTICIO muestra el dilema entre el interés público y la desconfianza que genera un relato interesado.  
+  <sub>[← 0831](#clase-0831) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0833 →](#clase-0833)</sub>
+<a id="clase-0833"></a>
+- **0833 · Protección de testigos y personas en riesgo** — Explica qué medidas existen para resguardar a testigos, víctimas y otras personas que corren peligro por colaborar con la justicia. Enseña a distinguir esas medidas de la reserva de identidad y por qué el imputado conserva su derecho a defenderse.  
+  <sub>[← 0832](#clase-0832) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0834 →](#clase-0834)</sub>
+<a id="clase-0834"></a>
+- **0834 · Decomiso de bienes y recuperación de activos** — Explica cómo se identifican, se aseguran y se pierden los bienes ligados a la actividad criminal y cómo se busca recuperarlos aunque estén en otro país. Enseña a distinguir las medidas sobre bienes durante el proceso de lo que se decide en la sentencia; la naturaleza jurídica del decomiso se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 0833](#clase-0833) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0835 →](#clase-0835)</sub>
+<a id="clase-0835"></a>
+- **0835 · Cooperación penal internacional y asistencia mutua** — Explica cómo un Estado pide ayuda a otro para obtener pruebas, notificar o extraditar, y qué rol tienen los tratados y las autoridades centrales. Enseña a seguir el camino de una solicitud y por qué toma tiempo.  
+  <sub>[← 0834](#clase-0834) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0836 →](#clase-0836)</sub>
+<a id="clase-0836"></a>
+- **0836 · Convenciones internacionales contra la delincuencia organizada** — Presenta los principales tratados que obligan a los Estados a tipificar delitos, cooperar y proteger a víctimas frente a la delincuencia organizada. Explica cómo se incorporan al derecho interno y por qué son una base para la cooperación.  
+  <sub>[← 0835](#clase-0835) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0837 →](#clase-0837)</sub>
+<a id="clase-0837"></a>
+- **0837 · Cooperación policial internacional: Interpol y redes de enlace policial, distinta de la asistencia judicial mutua** — Explica cómo las policías de distintos países intercambian información por canales como Interpol o redes de enlace, de manera más rápida y menos formal que la asistencia judicial. Enseña a diferenciar lo que sirve para orientar una investigación de lo que sirve como prueba en un tribunal.  
+  <sub>[← 0836](#clase-0836) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0838 →](#clase-0838)</sub>
+<a id="clase-0838"></a>
+- **0838 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0837](#clase-0837) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0839 →](#clase-0839)</sub>
+<a id="clase-0839"></a>
+- **0839 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0838](#clase-0838) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0840 →](#clase-0840)</sub>
+<a id="clase-0840"></a>
+- **0840 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0839](#clase-0839) · [⬆ Módulo 40](modulo-40.md) · [📘 Bloque D](../bloques/D/README.md) · [0841 →](modulo-41.md#clase-0841)</sub>
 
 ## 💡 Conceptos clave
 
@@ -89,7 +121,7 @@ Una persona imputada entrega información relevante a cambio de beneficios penal
 
 ### Decomiso y recuperación de activos
 
-Busca privar a la organización de los bienes obtenidos del delito. Se acompaña de medidas para detectar, inmovilizar y devolver activos, a veces entre países.
+Busca privar a la organización de los bienes obtenidos del delito. Se acompaña de medidas para detectar, inmovilizar y devolver activos, a veces entre países; su naturaleza y requisitos se verifican en la fuente oficial al desarrollar la clase.
 
 ### Cooperación internacional
 
@@ -103,7 +135,7 @@ Los delitos cruzan fronteras y la investigación también. Existe la asistencia 
 | Pensar que la colaboración eficaz equivale a un indulto. | Los beneficios dependen de la utilidad y la veracidad de la información. |
 | Mezclar tráfico de migrantes con trata de personas. | Son figuras distintas: la trata implica explotación; el tráfico, el traslado ilegal; se distingue en cada caso. |
 | Suponer que Interpol puede detener personas por sí misma. | Es una red de cooperación; las detenciones las realizan las policías nacionales según su derecho. |
-| Creer que el decomiso es siempre una pena. | Puede ser consecuencia accesoria de la condena y tiene reglas propias que se verifican en la fuente. |
+| Dar por resuelto que el decomiso tiene una sola naturaleza jurídica | Su naturaleza y sus reglas se verifican en la fuente oficial; Penas y consecuencias jurídicas del delito lo trata en la clase de responsabilidad civil y comiso, y aquí interesa como herramienta para recuperar activos. |
 | Aplicar una técnica especial sin autorización cuando se requiere. | Puede anular la diligencia y la prueba obtenida. |
 
 ## ✅ Al terminar podrás
@@ -120,7 +152,7 @@ Los delitos cruzan fronteras y la investigación también. Existe la asistencia 
 
 Estudia en tres tandas: tipos de criminalidad, herramientas de persecución y cooperación internacional. Elabora una matriz con las columnas problema, herramienta, riesgo para derechos y control. Al terminar, aplica la matriz a un caso FICTICIO de red de tráfico con movimientos de dinero.
 
-Usa el laboratorio adversarial para detectar errores y sesgos, como atribuir pertenencia a una organización por apariencias, y revisa lo que una IA diga sobre convenciones internacionales: se verifica en el sitio oficial del organismo. Luego haz la evaluación aplicada y la integración.
+En el laboratorio adversarial busca errores como atribuir pertenencia a una organización por apariencias, confundir tráfico de migrantes con trata o creer que una red policial puede detener por sí sola. Si una IA te resume una convención internacional, ubica su texto en el sitio oficial del organismo, porque la IA nunca es fuente. Luego haz la evaluación aplicada y la integración.
 
 ## 🏛️ Fuentes del módulo
 
@@ -128,9 +160,9 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 
 | Fuente | Para qué sirve |
 |---|---|
-| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Texto vigente y fecha de publicación de las normas, para citarlas con jurisdicción, número y fecha de consulta. |
+| [Biblioteca del Congreso Nacional: Ley Chile](https://www.bcn.cl/leychile) | Código Penal y leyes sobre drogas, asociación ilícita y técnicas de investigación, con texto vigente y fecha de consulta. |
 | [Ministerio Público: Fiscalía de Chile](https://www.fiscaliadechile.cl) | Unidades especializadas en crimen organizado y cooperación internacional. |
-| [Corte Penal Internacional](https://www.icc-cpi.int) | Referencia sobre justicia penal internacional. |
+| [Unidad de Análisis Financiero](https://www.uaf.cl) | Inteligencia financiera sobre operaciones sospechosas, útil para entender cómo se sigue el dinero de una organización criminal. |
 | [Oficina del Alto Comisionado de la ONU para los Derechos Humanos](https://www.ohchr.org) | Estándares de derechos humanos en la persecución penal. |
 | [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados y cooperación internacional del Estado de Chile. |
 

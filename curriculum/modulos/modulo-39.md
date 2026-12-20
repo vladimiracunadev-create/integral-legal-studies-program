@@ -18,7 +18,7 @@
 
 **Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0807–0824 · Jurisdicción principal: Chile
 
-[← Módulo 38](modulo-38.md) · [Módulo 40 →](modulo-40.md)
+[← Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 40 →](modulo-40.md)
 
 ## 🎯 Objetivo
 
@@ -42,38 +42,74 @@ El lector sale con herramientas para discutir con datos y conceptos, no solo con
 
 El módulo se apoya en Ley penal y teoría del delito: sin saber qué es la imputabilidad o la culpabilidad, el análisis de la salud mental en el proceso no se entiende. Por eso su único prerrequisito es ese módulo y puede estudiarse junto con el módulo de Medicina legal y ciencias forenses, que también trata peritajes.
 
-Habilita a Ministerio Público, defensa, querellante y víctima, donde se aplican los conocimientos sobre victimización; a Responsabilidad penal adolescente y ejecución de penas, donde la reinserción es protagonista; y a Crimen organizado, que usa teorías sobre organizaciones criminales. Complementa a Litigación penal, ya que la psicología del testimonio mejora el examen y el contraexamen.
+Se complementa con Ministerio Público, defensa, querellante y víctima, que trata los derechos de la víctima desde el proceso; con Responsabilidad penal adolescente y ejecución de penas, donde la reinserción es protagonista; y con Crimen organizado, que usa teorías sobre organizaciones criminales. También ayuda a Litigación penal, ya que la psicología del testimonio mejora el examen y el contraexamen.
 
-En la ruta de política criminal es el módulo que aporta los datos y los conceptos para evaluar leyes y programas.
+Su aporte propio es el de las ciencias sociales: ofrece datos y conceptos para evaluar con evidencia una ley o un programa de prevención, algo que el análisis jurídico por sí solo no hace.
 
 ## 🧰 Antes de empezar
 
 No se necesita formación en psicología ni en estadística. Se explican los conceptos al paso y se trabaja con ejemplos FICTICIOS. Sí conviene estar dispuesto a cuestionar ideas del sentido común sobre quién delinque y por qué.
 
-Hábitos útiles: leer cifras con la pregunta «qué mide y qué no mide». Evitar etiquetas sobre personas, porque el módulo advierte contra estereotipos. Anotar siempre la fuente de cualquier dato, preferentemente un organismo oficial como el Instituto Nacional de Estadísticas o el Ministerio Público.
+Dos prácticas ayudan: leer cada cifra preguntando qué mide y qué no mide, y evitar etiquetas sobre las personas, porque el módulo advierte contra los estereotipos. Anotar siempre la fuente de cualquier dato, preferentemente un organismo oficial como el Instituto Nacional de Estadísticas o el Ministerio Público.
 
 ## 🔎 Clase por clase
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0807 · Criminología: objeto, método y escuelas** — Presenta el objeto, el método y las escuelas de la criminología.
-- **0808 · Teorías explicativas del delito** — Estudia las teorías que explican el delito. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0809 · Criminología crítica y política criminal** — Explica la criminología crítica y la política criminal. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0810 · Estadística criminal y cifra negra** — Presenta la estadística criminal y la cifra negra del delito.
-- **0811 · Prevención del delito y seguridad ciudadana** — Estudia la prevención del delito y la seguridad ciudadana. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0812 · Victimología y tipologías de víctimas** — Explica la victimología y las tipologías de víctimas. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0813 · Victimización secundaria** — Estudia la victimización secundaria y cómo evitarla. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0814 · Psicología del testimonio y memoria** — Presenta la psicología del testimonio y de la memoria. Sirve para aplicar el concepto a un caso FICTICIO y saber qué se verifica en la fuente oficial.
-- **0815 · Peritajes psicológicos y psiquiátricos forenses** — Explica los peritajes psicológicos y psiquiátricos forenses.
-- **0816 · Imputabilidad y salud mental en el proceso penal** — Estudia la imputabilidad y la salud mental en el proceso penal.
-- **0817 · Credibilidad del relato y declaración de menores** — Explica cómo se evalúa la credibilidad del relato y la declaración de menores.
-- **0818 · Perfilación criminal y sus límites** — Presenta la perfilación criminal y sus límites. Se ilustra con un caso FICTICIO y se verifica la norma en la fuente oficial al desarrollar la clase.
-- **0819 · Violencia intrafamiliar y violencia de género** — Estudia la violencia intrafamiliar y la violencia de género desde el derecho penal.
-- **0820 · Reinserción social y desistimiento delictivo** — Explica la reinserción social y el desistimiento delictivo. Enseña a reconocer la idea central y sus límites, con apoyo de la fuente oficial al desarrollar la clase.
-- **0821 · Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal** — Presenta la justicia restaurativa: encuentros entre víctima y ofensor, círculos y mediación penal.
-- **0822 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0823 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0824 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0807"></a>
+- **0807 · Criminología: objeto, método y escuelas** — Explica qué estudia la criminología, con qué métodos lo hace y cuáles son sus escuelas, desde las clásicas hasta las modernas. Sirve para ubicar cada teoría en su época y entender que describe el delito como fenómeno social, no como norma.  
+  <sub>[← 0806](modulo-38.md#clase-0806) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0808 →](#clase-0808)</sub>
+<a id="clase-0808"></a>
+- **0808 · Teorías explicativas del delito** — Compara las grandes explicaciones del delito, como las biológicas, psicológicas y sociales, y las preguntas que cada una intenta responder. Enseña a reconocer qué evidencia apoya a cada teoría y por qué ninguna explica todos los casos.  
+  <sub>[← 0807](#clase-0807) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0809 →](#clase-0809)</sub>
+<a id="clase-0809"></a>
+- **0809 · Criminología crítica y política criminal** — Explica cómo la criminología crítica cuestiona quién define qué es delito y cómo se persigue, y cómo la política criminal convierte esos debates en decisiones públicas. Sirve para analizar con espíritu crítico una propuesta de endurecer o suavizar las penas.  
+  <sub>[← 0808](#clase-0808) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0810 →](#clase-0810)</sub>
+<a id="clase-0810"></a>
+- **0810 · Estadística criminal y cifra negra** — Explica por qué las cifras oficiales de delitos muestran solo una parte de lo ocurrido y qué es la cifra negra. Enseña a leer una estadística y a comparar denuncias con encuestas de victimización sin sacar conclusiones apresuradas.  
+  <sub>[← 0809](#clase-0809) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0811 →](#clase-0811)</sub>
+<a id="clase-0811"></a>
+- **0811 · Prevención del delito y seguridad ciudadana** — Compara las estrategias de prevención, como la situacional, la social y la comunitaria, y el papel de la seguridad ciudadana. Enseña a evaluar si un programa tiene evidencia de que funciona antes de darlo por bueno.  
+  <sub>[← 0810](#clase-0810) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0812 →](#clase-0812)</sub>
+<a id="clase-0812"></a>
+- **0812 · Victimología y tipologías de víctimas** — Explica cómo la victimología estudia a la víctima, su rol en el hecho y sus necesidades, y las clasificaciones que se han propuesto. Enseña a usar esas tipologías sin culpar a la víctima ni reducirla a una categoría.  
+  <sub>[← 0811](#clase-0811) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0813 →](#clase-0813)</sub>
+<a id="clase-0813"></a>
+- **0813 · Victimización secundaria** — Explica cómo el trato recibido durante la denuncia, la investigación y el juicio puede causar un daño adicional a la víctima. Enseña prácticas para evitarlo, como reducir repeticiones del relato y brindar información clara y respetuosa.  
+  <sub>[← 0812](#clase-0812) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0814 →](#clase-0814)</sub>
+<a id="clase-0814"></a>
+- **0814 · Psicología del testimonio y memoria** — Explica cómo funciona la memoria al recordar un hecho, qué la deforma y por qué un testigo sincero puede equivocarse. Enseña a plantear preguntas que no sugieran la respuesta y a valorar un testimonio con cautela.  
+  <sub>[← 0813](#clase-0813) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0815 →](#clase-0815)</sub>
+<a id="clase-0815"></a>
+- **0815 · Peritajes psicológicos y psiquiátricos forenses** — Explica qué puede aportar un psicólogo o un psiquiatra forense al proceso y qué preguntas puede responder. Enseña a leer esos informes distinguiendo lo que se observó de lo que se interpreta.  
+  <sub>[← 0814](#clase-0814) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0816 →](#clase-0816)</sub>
+<a id="clase-0816"></a>
+- **0816 · Imputabilidad y salud mental en el proceso penal** — Explica cómo la salud mental de una persona se relaciona con su responsabilidad penal y con las medidas que puede ordenar el tribunal. Distingue la enfermedad como diagnóstico de la imputabilidad como categoría jurídica, que decide el juez.  
+  <sub>[← 0815](#clase-0815) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0817 →](#clase-0817)</sub>
+<a id="clase-0817"></a>
+- **0817 · Credibilidad del relato y declaración de menores** — Explica los criterios con que se evalúa si un relato es consistente y cómo se escucha a niños, niñas y adolescentes con medidas de resguardo. Enseña que ninguna técnica prueba por sí sola la verdad y que su resultado es un antecedente más.  
+  <sub>[← 0816](#clase-0816) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0818 →](#clase-0818)</sub>
+<a id="clase-0818"></a>
+- **0818 · Perfilación criminal y sus límites** — Explica qué es una perfilación criminal, qué intenta inferir de la escena y por qué sus conclusiones son hipótesis y no pruebas. Con un ejemplo FICTICIO muestra cómo un perfil puede orientar la búsqueda y también inducir a error.  
+  <sub>[← 0817](#clase-0817) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0819 →](#clase-0819)</sub>
+<a id="clase-0819"></a>
+- **0819 · Violencia intrafamiliar y violencia de género** — Examina cómo el derecho penal aborda la violencia dentro de la familia y la violencia por razón de género, y qué diferencia a una de otra. Enseña a ver el ciclo de la violencia y por qué las medidas de protección de la víctima son tan importantes como la sanción.  
+  <sub>[← 0818](#clase-0818) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0820 →](#clase-0820)</sub>
+<a id="clase-0820"></a>
+- **0820 · Reinserción social y desistimiento delictivo** — Explica qué factores ayudan a que una persona deje de delinquir y cómo se organiza la reinserción social tras una condena. Sirve para evaluar con evidencia qué programas apoyan ese proceso.  
+  <sub>[← 0819](#clase-0819) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0821 →](#clase-0821)</sub>
+<a id="clase-0821"></a>
+- **0821 · Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal** — Compara los modelos que buscan reparar el daño mediante el diálogo entre víctima y ofensor, como los encuentros, los círculos y la mediación penal. Explica en qué casos pueden aplicarse, qué garantías necesitan y por qué no reemplazan sin más al proceso penal.  
+  <sub>[← 0820](#clase-0820) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0822 →](#clase-0822)</sub>
+<a id="clase-0822"></a>
+- **0822 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0821](#clase-0821) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0823 →](#clase-0823)</sub>
+<a id="clase-0823"></a>
+- **0823 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0822](#clase-0822) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0824 →](#clase-0824)</sub>
+<a id="clase-0824"></a>
+- **0824 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0823](#clase-0823) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0825 →](modulo-40.md#clase-0825)</sub>
 
 ## 💡 Conceptos clave
 
@@ -122,7 +158,7 @@ Propone reparar el daño y reconstruir relaciones mediante encuentros voluntario
 
 Divide el estudio en tres bloques: criminología y datos, víctimas y testimonio, y aplicaciones como violencia, reinserción y justicia restaurativa. Tras cada bloque, escribe una página que responda: qué idea cambió mi visión y qué dato necesitaría para sostenerla.
 
-El laboratorio adversarial sirve para detectar sesgos propios y de una IA, como los estereotipos al describir a quien delinque. Resuelve la evaluación aplicada con un caso FICTICIO que combine víctima, testigo y peritaje, y cierra con la integración. Verifica cada dato estadístico en la fuente oficial.
+En el laboratorio adversarial busca sesgos al describir a quien delinque, al leer una cifra de denuncias como si fuera la cifra real de delitos y al presentar un perfil como si probara autoría. Si una IA redacta una descripción de «perfil de delincuente», analiza qué estereotipos introduce. Resuelve la evaluación aplicada con un caso FICTICIO que combine víctima, testigo y peritaje, y cierra con la integración. Cada dato estadístico se cita desde un organismo oficial, con fecha.
 
 ## 🏛️ Fuentes del módulo
 

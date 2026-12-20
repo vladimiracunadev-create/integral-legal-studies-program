@@ -18,7 +18,7 @@
 
 **Bloque B · Derecho público** · 24 clases (21 de contenido y 3 de cierre) · Clases 0204–0227 · Jurisdicción principal: Chile
 
-[← Módulo 12](modulo-12.md) · [Módulo 14 →](modulo-14.md)
+[← Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 14 →](modulo-14.md)
 
 ## 🎯 Objetivo
 
@@ -26,7 +26,7 @@ dominar los principios, la organización y los actos de la Administración del E
 
 ## 📖 De qué trata
 
-Introduce el Derecho administrativo: cómo se organiza la Administración, qué potestades tiene y cómo actúa mediante actos y procedimientos. Cubre también recursos, control judicial, función pública, bienes nacionales, concesiones y expropiación. Sirve para analizar cualquier trato de una persona con un servicio público.
+Introduce la lógica propia del Derecho administrativo: una autoridad que actúa con poder, pero solo dentro de la ley. Enseña a analizar un acto administrativo, su procedimiento y los modos de impugnarlo.
 
 Este módulo estudia cómo actúa la Administración del Estado y qué reglas la limitan cuando se relaciona con las personas. Empieza con el concepto y las fuentes del Derecho administrativo y con la organización administrativa: ministerios, servicios públicos, descentralización y desconcentración, y la actividad empresarial del Estado.
 
@@ -52,30 +52,78 @@ Recuerda que en derecho público la regla de partida es inversa a la de los part
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-- **0204 · Concepto y fuentes del Derecho administrativo** — Define el Derecho administrativo y explica de dónde provienen sus normas.
-- **0205 · Principios de la Administración del Estado** — Presenta los principios que rigen a la Administración del Estado, como legalidad, eficiencia y control, con ejemplos FICTICIO.
-- **0206 · Organización administrativa: centralización y descentralización** — Compara centralización y descentralización y muestra cómo se distribuyen las tareas entre órganos.
-- **0207 · Servicios públicos y órganos autónomos** — Explica qué son los servicios públicos y los órganos autónomos y qué diferencias tienen con el resto de la Administración.
-- **0208 · Empresas públicas y actividad empresarial del Estado** — Estudia las empresas del Estado y el alcance de su actividad empresarial, con sus límites y controles.
-- **0209 · Potestades administrativas y discrecionalidad** — Enseña qué son las potestades administrativas, cómo se ejercen y dónde termina la discrecionalidad.
-- **0210 · Acto administrativo: concepto y elementos** — Define el acto administrativo y explica sus elementos, para poder analizar si una decisión es válida.
-- **0211 · Clasificación de los actos administrativos** — Presenta los distintos tipos de actos administrativos y para qué sirve clasificarlos.
-- **0212 · Procedimiento administrativo general** — Recorre el procedimiento administrativo general, sus etapas y principios, para saber qué debe cumplir una resolución.
-- **0213 · Silencio administrativo** — Explica el silencio administrativo, cuándo ocurre y qué efectos tiene para quien espera una respuesta.
-- **0214 · Invalidación y revocación de actos** — Distingue invalidación y revocación de actos y explica cuándo puede la Administración volver sobre sus decisiones.
-- **0215 · Recursos administrativos** — Presenta los recursos administrativos, sus plazos generales y cómo elegir entre ellos, verificando lo pertinente en la fuente oficial.
-- **0216 · Contencioso administrativo y control judicial** — Explica cómo se controla judicialmente a la Administración y qué vías existen para impugnar sus actos.
-- **0217 · Nulidad de derecho público y acción de plena jurisdicción** — Estudia la nulidad de derecho público y la acción de plena jurisdicción, y qué se puede pedir con ellas.
-- **0218 · Función pública y estatuto administrativo** — Explica la función pública y el estatuto de los funcionarios, sus derechos y deberes.
-- **0219 · Bienes nacionales y dominio público** — Define los bienes nacionales y el dominio público, y qué uso se permite a las personas sobre ellos.
-- **0220 · Servicios públicos y concesiones** — Explica cómo funcionan los servicios públicos prestados por concesión y qué obligaciones asumen los concesionarios.
-- **0221 · Servicios públicos regulados: tarifas, concesionarias y derechos del usuario** — Estudia servicios regulados como los de agua, energía o transporte, con sus tarifas y los derechos de las personas usuarias.
-- **0222 · Expropiación y limitaciones por utilidad pública** — Explica la expropiación y otras limitaciones por utilidad pública, con indemnización y garantías.
-- **0223 · Audiencias y trámites orales en el procedimiento administrativo** — Enseña a participar en audiencias y trámites orales dentro de un procedimiento administrativo y cómo registrar lo dicho.
-- **0224 · Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía** — Estudia qué hacer cuando faltan reglas expresas en el Derecho público y por qué la analogía tiene límites.
-- **0225 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.
-- **0226 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.
-- **0227 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.
+<a id="clase-0204"></a>
+- **0204 · Concepto y fuentes del Derecho administrativo** — Define el Derecho administrativo y explica de dónde provienen sus normas.  
+  <sub>[← 0203](modulo-12.md#clase-0203) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0205 →](#clase-0205)</sub>
+<a id="clase-0205"></a>
+- **0205 · Principios de la Administración del Estado** — Presenta los principios que rigen a la Administración del Estado, como legalidad, eficiencia y control, con ejemplos FICTICIOS.  
+  <sub>[← 0204](#clase-0204) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0206 →](#clase-0206)</sub>
+<a id="clase-0206"></a>
+- **0206 · Organización administrativa: centralización y descentralización** — Compara centralización y descentralización y muestra cómo se distribuyen las tareas entre órganos.  
+  <sub>[← 0205](#clase-0205) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0207 →](#clase-0207)</sub>
+<a id="clase-0207"></a>
+- **0207 · Servicios públicos y órganos autónomos** — Explica qué son los servicios públicos y los órganos autónomos y qué diferencias tienen con el resto de la Administración.  
+  <sub>[← 0206](#clase-0206) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0208 →](#clase-0208)</sub>
+<a id="clase-0208"></a>
+- **0208 · Empresas públicas y actividad empresarial del Estado** — Estudia las empresas del Estado y el alcance de su actividad empresarial, con sus límites y controles.  
+  <sub>[← 0207](#clase-0207) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0209 →](#clase-0209)</sub>
+<a id="clase-0209"></a>
+- **0209 · Potestades administrativas y discrecionalidad** — Enseña qué son las potestades administrativas, cómo se ejercen y dónde termina la discrecionalidad.  
+  <sub>[← 0208](#clase-0208) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0210 →](#clase-0210)</sub>
+<a id="clase-0210"></a>
+- **0210 · Acto administrativo: concepto y elementos** — Define el acto administrativo y explica sus elementos, para poder analizar si una decisión es válida.  
+  <sub>[← 0209](#clase-0209) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0211 →](#clase-0211)</sub>
+<a id="clase-0211"></a>
+- **0211 · Clasificación de los actos administrativos** — Presenta los distintos tipos de actos administrativos y para qué sirve clasificarlos.  
+  <sub>[← 0210](#clase-0210) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0212 →](#clase-0212)</sub>
+<a id="clase-0212"></a>
+- **0212 · Procedimiento administrativo general** — Recorre el procedimiento administrativo general, sus etapas y principios, para saber qué debe cumplir una resolución.  
+  <sub>[← 0211](#clase-0211) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0213 →](#clase-0213)</sub>
+<a id="clase-0213"></a>
+- **0213 · Silencio administrativo** — Explica el silencio administrativo, cuándo ocurre y qué efectos tiene para quien espera una respuesta.  
+  <sub>[← 0212](#clase-0212) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0214 →](#clase-0214)</sub>
+<a id="clase-0214"></a>
+- **0214 · Invalidación y revocación de actos** — Distingue invalidación y revocación de actos y explica cuándo puede la Administración volver sobre sus decisiones.  
+  <sub>[← 0213](#clase-0213) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0215 →](#clase-0215)</sub>
+<a id="clase-0215"></a>
+- **0215 · Recursos administrativos** — Presenta los recursos administrativos, sus plazos generales y cómo elegir entre ellos, verificando lo pertinente en la fuente oficial.  
+  <sub>[← 0214](#clase-0214) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0216 →](#clase-0216)</sub>
+<a id="clase-0216"></a>
+- **0216 · Contencioso administrativo y control judicial** — Explica cómo se controla judicialmente a la Administración y qué vías existen para impugnar sus actos.  
+  <sub>[← 0215](#clase-0215) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0217 →](#clase-0217)</sub>
+<a id="clase-0217"></a>
+- **0217 · Nulidad de derecho público y acción de plena jurisdicción** — Estudia la nulidad de derecho público y presenta «plena jurisdicción» como un término de la doctrina, para distinguir qué se puede pedir según las fuentes oficiales y la doctrina que se verifique al desarrollar la clase.  
+  <sub>[← 0216](#clase-0216) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0218 →](#clase-0218)</sub>
+<a id="clase-0218"></a>
+- **0218 · Función pública y estatuto administrativo** — Explica la función pública y el estatuto de los funcionarios, sus derechos y deberes.  
+  <sub>[← 0217](#clase-0217) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0219 →](#clase-0219)</sub>
+<a id="clase-0219"></a>
+- **0219 · Bienes nacionales y dominio público** — Define los bienes nacionales y el dominio público, y qué uso se permite a las personas sobre ellos.  
+  <sub>[← 0218](#clase-0218) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0220 →](#clase-0220)</sub>
+<a id="clase-0220"></a>
+- **0220 · Servicios públicos y concesiones** — Explica cómo la Administración encarga a un particular la prestación de un servicio público por concesión y qué obligaciones asume el concesionario. La obra pública y su financiamiento se ven en el módulo de contratación pública.  
+  <sub>[← 0219](#clase-0219) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0221 →](#clase-0221)</sub>
+<a id="clase-0221"></a>
+- **0221 · Servicios públicos regulados: tarifas, concesionarias y derechos del usuario** — Estudia servicios regulados como los de agua, energía o transporte, con sus tarifas y los derechos de las personas usuarias.  
+  <sub>[← 0220](#clase-0220) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0222 →](#clase-0222)</sub>
+<a id="clase-0222"></a>
+- **0222 · Expropiación y limitaciones por utilidad pública** — Explica la expropiación y otras limitaciones por utilidad pública, con indemnización y garantías.  
+  <sub>[← 0221](#clase-0221) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0223 →](#clase-0223)</sub>
+<a id="clase-0223"></a>
+- **0223 · Audiencias y trámites orales en el procedimiento administrativo** — Enseña a participar en audiencias y trámites orales dentro de un procedimiento administrativo y cómo registrar lo dicho.  
+  <sub>[← 0222](#clase-0222) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0224 →](#clase-0224)</sub>
+<a id="clase-0224"></a>
+- **0224 · Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía** — Estudia qué hacer cuando faltan reglas expresas en el Derecho público y por qué la analogía tiene límites.  
+  <sub>[← 0223](#clase-0223) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0225 →](#clase-0225)</sub>
+<a id="clase-0225"></a>
+- **0225 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 0224](#clase-0224) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0226 →](#clase-0226)</sub>
+<a id="clase-0226"></a>
+- **0226 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 0225](#clase-0225) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0227 →](#clase-0227)</sub>
+<a id="clase-0227"></a>
+- **0227 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 0226](#clase-0226) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [0228 →](modulo-14.md#clase-0228)</sub>
 
 ## 💡 Conceptos clave
 
