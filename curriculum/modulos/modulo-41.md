@@ -3,9 +3,9 @@
 
 # Módulo 41 · Delitos económicos, corrupción, lavado de activos y compliance
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 41](../../assets/modulos/modulo-41.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 27 clases (24 de contenido y 3 de cierre) · Clases 0808–0834 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 33 clases (30 de contenido y 3 de cierre) · Clases 0828–0860 · Jurisdicción principal: Chile
 
 [← Módulo 40](modulo-40.md) · [Módulo 42 →](modulo-42.md)
 
@@ -36,38 +36,44 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0808 | Concepto y bien jurídico del derecho penal económico | contenido | planificada |
-| 0809 | Régimen de delitos económicos en Chile | contenido | planificada |
-| 0810 | Delitos de la ley de sociedades anónimas y mercado de valores | contenido | planificada |
-| 0811 | Delitos bancarios y de la intermediación financiera | contenido | planificada |
-| 0812 | Delitos tributarios | contenido | planificada |
-| 0813 | Delitos ambientales: tipos penales y daño al ecosistema | contenido | planificada |
-| 0814 | Delitos aduaneros y contrabando | contenido | planificada |
-| 0815 | Delitos contra la libre competencia | contenido | planificada |
-| 0816 | Delitos concursales y de insolvencia | contenido | planificada |
-| 0817 | Delitos contra la propiedad intelectual e industrial | contenido | planificada |
-| 0818 | Delitos ambientales | contenido | planificada |
-| 0819 | Corrupción pública y privada | contenido | planificada |
-| 0820 | Cohecho a funcionario público nacional y extranjero | contenido | planificada |
-| 0821 | Lavado de activos: tipo penal y etapas | contenido | planificada |
-| 0822 | Financiamiento del terrorismo | contenido | planificada |
-| 0823 | Unidad de Análisis Financiero y reportes de operaciones | contenido | planificada |
-| 0824 | Responsabilidad penal de la persona jurídica y modelo de prevención | contenido | planificada |
-| 0825 | Derecho penal de la empresa: posiciones de garante y delegación de funciones | contenido | planificada |
-| 0826 | Programas de cumplimiento y compliance | contenido | planificada |
-| 0827 | Canal de denuncias y protección del denunciante | contenido | planificada |
-| 0828 | Investigación interna y debida diligencia | contenido | planificada |
-| 0829 | Comités de cumplimiento y de ética: sesiones, actas y seguimiento | contenido | planificada |
-| 0830 | Auditoría jurídica y revisión de cumplimiento | contenido | planificada |
-| 0831 | Prevención de delitos corporativos y de lavado de activos en la práctica del comité | contenido | planificada |
-| 0832 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0833 | Evaluación aplicada | cierre | planificada |
-| 0834 | Integración y control de vigencia | cierre | planificada |
+| 0828 | Concepto y bien jurídico del derecho penal económico | contenido | planificada |
+| 0829 | Régimen de delitos económicos en Chile | contenido | planificada |
+| 0830 | Delitos de la ley de sociedades anónimas y mercado de valores | contenido | planificada |
+| 0831 | Delitos bancarios y de la intermediación financiera | contenido | planificada |
+| 0832 | Delitos tributarios | contenido | planificada |
+| 0833 | Delitos ambientales: tipos penales y daño al ecosistema | contenido | planificada |
+| 0834 | Delitos aduaneros y contrabando | contenido | planificada |
+| 0835 | Delitos contra la libre competencia | contenido | planificada |
+| 0836 | Delitos concursales y de insolvencia | contenido | planificada |
+| 0837 | Delitos contra la propiedad intelectual e industrial | contenido | planificada |
+| 0838 | Delitos ambientales | contenido | planificada |
+| 0839 | Corrupción pública y privada | contenido | planificada |
+| 0840 | Cohecho a funcionario público nacional y extranjero | contenido | planificada |
+| 0841 | Lavado de activos: tipo penal y etapas | contenido | planificada |
+| 0842 | Financiamiento del terrorismo | contenido | planificada |
+| 0843 | Unidad de Análisis Financiero y reportes de operaciones | contenido | planificada |
+| 0844 | Responsabilidad penal de la persona jurídica y modelo de prevención | contenido | planificada |
+| 0845 | Derecho penal de la empresa: posiciones de garante y delegación de funciones | contenido | planificada |
+| 0846 | Programas de cumplimiento y compliance | contenido | planificada |
+| 0847 | Canal de denuncias y protección del denunciante | contenido | planificada |
+| 0848 | Investigación interna y debida diligencia | contenido | planificada |
+| 0849 | Comités de cumplimiento y de ética: sesiones, actas y seguimiento | contenido | planificada |
+| 0850 | Auditoría jurídica y revisión de cumplimiento | contenido | planificada |
+| 0851 | Prevención de delitos corporativos y de lavado de activos en la práctica del comité | contenido | planificada |
+| 0852 | Canales de denuncia y protección de quienes revelan irregularidades (whistleblowing) | contenido | planificada |
+| 0853 | Convenciones anticorrupción de Naciones Unidas, la OEA y la OCDE y su implementación en Chile | contenido | planificada |
+| 0854 | Programas de integridad anticorrupción: diseño, evaluación y reportes | contenido | planificada |
+| 0855 | Corrupción en la justicia y en las policías: riesgos, detección y control | contenido | planificada |
+| 0856 | Recuperación de activos, decomiso y cooperación en casos de corrupción | contenido | planificada |
+| 0857 | Leyes anticorrupción con efecto extraterritorial: comparación con el régimen estadounidense | contenido | planificada |
+| 0858 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0859 | Evaluación aplicada | cierre | planificada |
+| 0860 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0832. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0833, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0858. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0859, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 46 · Proceso laboral, seguridad social y riesgos del trabajo
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 46](../../assets/modulos/modulo-46.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 0917–0942 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 0947–0972 · Jurisdicción principal: Chile
 
 [← Módulo 45](modulo-45.md) · [Módulo 47 →](modulo-47.md)
 
@@ -35,37 +35,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0917 | Justicia laboral: tribunales y principios del proceso | contenido | planificada |
-| 0918 | Procedimiento de aplicación general | contenido | planificada |
-| 0919 | Procedimiento monitorio | contenido | planificada |
-| 0920 | Procedimiento de tutela de derechos fundamentales | contenido | planificada |
-| 0921 | Prueba en el proceso laboral | contenido | planificada |
-| 0922 | Recursos en materia laboral | contenido | planificada |
-| 0923 | Cobranza laboral y previsional | contenido | planificada |
-| 0924 | Dirección del Trabajo: fiscalización y multas administrativas | contenido | planificada |
-| 0925 | Principios y estructura de la seguridad social | contenido | planificada |
-| 0926 | Sistema de pensiones: capitalización individual y pilar solidario | contenido | planificada |
-| 0927 | Seguro de cesantía | contenido | planificada |
-| 0928 | Salud y licencias médicas | contenido | planificada |
-| 0929 | Accidentes del trabajo y enfermedades profesionales | contenido | planificada |
-| 0930 | Prevención de riesgos y responsabilidad civil del empleador | contenido | planificada |
-| 0931 | Recurso de unificación de jurisprudencia laboral | contenido | planificada |
-| 0932 | Audiencias preparatoria y de juicio en el procedimiento laboral | contenido | planificada |
-| 0933 | Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio | contenido | planificada |
-| 0934 | Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba | contenido | planificada |
-| 0935 | Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta | contenido | planificada |
-| 0936 | Fiscalización laboral: visita inspectiva, descargos y reconsideración | contenido | planificada |
-| 0937 | Reuniones y diligencias tras un accidente del trabajo | contenido | planificada |
-| 0938 | Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza | contenido | planificada |
-| 0939 | Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares | contenido | planificada |
-| 0940 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0941 | Evaluación aplicada | cierre | planificada |
-| 0942 | Integración y control de vigencia | cierre | planificada |
+| 0947 | Justicia laboral: tribunales y principios del proceso | contenido | planificada |
+| 0948 | Procedimiento de aplicación general | contenido | planificada |
+| 0949 | Procedimiento monitorio | contenido | planificada |
+| 0950 | Procedimiento de tutela de derechos fundamentales | contenido | planificada |
+| 0951 | Prueba en el proceso laboral | contenido | planificada |
+| 0952 | Recursos en materia laboral | contenido | planificada |
+| 0953 | Cobranza laboral y previsional | contenido | planificada |
+| 0954 | Dirección del Trabajo: fiscalización y multas administrativas | contenido | planificada |
+| 0955 | Principios y estructura de la seguridad social | contenido | planificada |
+| 0956 | Sistema de pensiones: capitalización individual y pilar solidario | contenido | planificada |
+| 0957 | Seguro de cesantía | contenido | planificada |
+| 0958 | Salud y licencias médicas | contenido | planificada |
+| 0959 | Accidentes del trabajo y enfermedades profesionales | contenido | planificada |
+| 0960 | Prevención de riesgos y responsabilidad civil del empleador | contenido | planificada |
+| 0961 | Recurso de unificación de jurisprudencia laboral | contenido | planificada |
+| 0962 | Audiencias preparatoria y de juicio en el procedimiento laboral | contenido | planificada |
+| 0963 | Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio | contenido | planificada |
+| 0964 | Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba | contenido | planificada |
+| 0965 | Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta | contenido | planificada |
+| 0966 | Fiscalización laboral: visita inspectiva, descargos y reconsideración | contenido | planificada |
+| 0967 | Reuniones y diligencias tras un accidente del trabajo | contenido | planificada |
+| 0968 | Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza | contenido | planificada |
+| 0969 | Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares | contenido | planificada |
+| 0970 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0971 | Evaluación aplicada | cierre | planificada |
+| 0972 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0940. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0941, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0970. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0971, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

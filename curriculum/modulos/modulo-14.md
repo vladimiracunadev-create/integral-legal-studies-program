@@ -3,9 +3,9 @@
 
 # Módulo 14 · Derecho administrativo sancionador y responsabilidad del Estado
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 14](../../assets/modulos/modulo-14.svg)
 
-**Bloque B · Derecho público** · 18 clases (15 de contenido y 3 de cierre) · Clases 0217–0234 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 18 clases (15 de contenido y 3 de cierre) · Clases 0224–0241 · Jurisdicción principal: Chile
 
 [← Módulo 13](modulo-13.md) · [Módulo 15 →](modulo-15.md)
 
@@ -34,29 +34,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0217 | Potestad sancionadora de la Administración | contenido | planificada |
-| 0218 | Principios del Derecho administrativo sancionador | contenido | planificada |
-| 0219 | Tipicidad y legalidad de las infracciones | contenido | planificada |
-| 0220 | Procedimiento sancionatorio y garantías | contenido | planificada |
-| 0221 | Superintendencias y órganos fiscalizadores | contenido | planificada |
-| 0222 | Control judicial de las sanciones | contenido | planificada |
-| 0223 | Responsabilidad extracontractual del Estado | contenido | planificada |
-| 0224 | Falta de servicio | contenido | planificada |
-| 0225 | Responsabilidad del Estado por actividad lícita y sacrificio especial | contenido | planificada |
-| 0226 | Responsabilidad del Estado legislador y juez | contenido | planificada |
-| 0227 | Responsabilidad administrativa de funcionarios | contenido | planificada |
-| 0228 | Reuniones y negociación con organismos reguladores y fiscalizadores | contenido | planificada |
-| 0229 | Inspecciones, visitas y reuniones de fiscalización administrativa | contenido | planificada |
-| 0230 | Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos | contenido | planificada |
-| 0231 | Reuniones con organismos reguladores: registro, transparencia y límites | contenido | planificada |
-| 0232 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0233 | Evaluación aplicada | cierre | planificada |
-| 0234 | Integración y control de vigencia | cierre | planificada |
+| 0224 | Potestad sancionadora de la Administración | contenido | planificada |
+| 0225 | Principios del Derecho administrativo sancionador | contenido | planificada |
+| 0226 | Tipicidad y legalidad de las infracciones | contenido | planificada |
+| 0227 | Procedimiento sancionatorio y garantías | contenido | planificada |
+| 0228 | Superintendencias y órganos fiscalizadores | contenido | planificada |
+| 0229 | Control judicial de las sanciones | contenido | planificada |
+| 0230 | Responsabilidad extracontractual del Estado | contenido | planificada |
+| 0231 | Falta de servicio | contenido | planificada |
+| 0232 | Responsabilidad del Estado por actividad lícita y sacrificio especial | contenido | planificada |
+| 0233 | Responsabilidad del Estado legislador y juez | contenido | planificada |
+| 0234 | Responsabilidad administrativa de funcionarios | contenido | planificada |
+| 0235 | Reuniones y negociación con organismos reguladores y fiscalizadores | contenido | planificada |
+| 0236 | Inspecciones, visitas y reuniones de fiscalización administrativa | contenido | planificada |
+| 0237 | Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos | contenido | planificada |
+| 0238 | Reuniones con organismos reguladores: registro, transparencia y límites | contenido | planificada |
+| 0239 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0240 | Evaluación aplicada | cierre | planificada |
+| 0241 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0232. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0233, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0239. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0240, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

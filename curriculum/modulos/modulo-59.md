@@ -3,9 +3,9 @@
 
 # Módulo 59 · Urbanismo, construcción e inmobiliario
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 59](../../assets/modulos/modulo-59.svg)
 
-**Bloque F · Sectores regulados y especiales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1177–1192 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1209–1224 · Jurisdicción principal: Chile
 
 [← Módulo 58](modulo-58.md) · [Módulo 60 →](modulo-60.md)
 
@@ -36,27 +36,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1177 | Ley General de Urbanismo y Construcciones y su ordenanza | contenido | planificada |
-| 1178 | Instrumentos de planificación territorial: regional, intercomunal y comunal | contenido | planificada |
-| 1179 | Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales | contenido | planificada |
-| 1180 | Responsabilidad de propietario, constructor, arquitecto y revisor | contenido | planificada |
-| 1181 | Contrato de construcción: suma alzada y precios unitarios | contenido | planificada |
-| 1182 | Garantías y responsabilidad por vicios de construcción | contenido | planificada |
-| 1183 | Promesa de compraventa y compraventa de inmuebles nuevos | contenido | planificada |
-| 1184 | Loteo, subdivisión y urbanización | contenido | planificada |
-| 1185 | Copropiedad inmobiliaria: régimen de condominios y administración | contenido | planificada |
-| 1186 | Propiedad horizontal: asamblea, gastos comunes y litigios | contenido | planificada |
-| 1187 | Arrendamiento de inmuebles urbanos | contenido | planificada |
-| 1188 | Expropiación y servidumbres de utilidad pública | contenido | planificada |
-| 1189 | Vivienda social, subsidios y políticas habitacionales | contenido | planificada |
-| 1190 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1191 | Evaluación aplicada | cierre | planificada |
-| 1192 | Integración y control de vigencia | cierre | planificada |
+| 1209 | Ley General de Urbanismo y Construcciones y su ordenanza | contenido | planificada |
+| 1210 | Instrumentos de planificación territorial: regional, intercomunal y comunal | contenido | planificada |
+| 1211 | Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales | contenido | planificada |
+| 1212 | Responsabilidad de propietario, constructor, arquitecto y revisor | contenido | planificada |
+| 1213 | Contrato de construcción: suma alzada y precios unitarios | contenido | planificada |
+| 1214 | Garantías y responsabilidad por vicios de construcción | contenido | planificada |
+| 1215 | Promesa de compraventa y compraventa de inmuebles nuevos | contenido | planificada |
+| 1216 | Loteo, subdivisión y urbanización | contenido | planificada |
+| 1217 | Copropiedad inmobiliaria: régimen de condominios y administración | contenido | planificada |
+| 1218 | Propiedad horizontal: asamblea, gastos comunes y litigios | contenido | planificada |
+| 1219 | Arrendamiento de inmuebles urbanos | contenido | planificada |
+| 1220 | Expropiación y servidumbres de utilidad pública | contenido | planificada |
+| 1221 | Vivienda social, subsidios y políticas habitacionales | contenido | planificada |
+| 1222 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1223 | Evaluación aplicada | cierre | planificada |
+| 1224 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1190. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1191, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1222. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1223, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

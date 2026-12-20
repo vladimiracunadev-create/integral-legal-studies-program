@@ -3,9 +3,9 @@
 
 # 🧓 Previsión social y pensiones
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,16 +65,16 @@ El programa **no** te habilita ni sustituye la asesoría de un abogado con títu
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 44 — Derecho del trabajo individual**](../curriculum/modulos/modulo-44.md) (clases 869–899). Aporta la relación laboral, remuneraciones y protección de la maternidad.
-   Clases clave: [0873 · Trabajadores a honorarios y presunción de laboralidad](../curriculum/modulos/modulo-44.md), [0882 · Remuneraciones: concepto, protección y descuentos](../curriculum/modulos/modulo-44.md), [0884 · Protección de la maternidad y la parentalidad](../curriculum/modulos/modulo-44.md)
-2. 📚 [**Módulo 45 — Derecho colectivo del trabajo**](../curriculum/modulos/modulo-45.md) (clases 900–916). Incluye la organización colectiva y la negociación en el sector público.
-   Clases clave: [0900 · Libertad sindical y estándares de la OIT](../curriculum/modulos/modulo-45.md), [0904 · Negociación colectiva: titulares y procedimiento reglado](../curriculum/modulos/modulo-45.md), [0908 · Negociación colectiva en el sector público y sus límites](../curriculum/modulos/modulo-45.md)
-3. 📚 [**Módulo 46 — Proceso laboral, seguridad social y riesgos del trabajo**](../curriculum/modulos/modulo-46.md) (clases 917–942). Es el centro del rol: proceso laboral, pensiones, salud y accidentes del trabajo.
-   Clases clave: [0926 · Sistema de pensiones: capitalización individual y pilar solidario](../curriculum/modulos/modulo-46.md), [0927 · Seguro de cesantía](../curriculum/modulos/modulo-46.md), [0928 · Salud y licencias médicas](../curriculum/modulos/modulo-46.md), [0929 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-46.md)
-4. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1211–1226). Cubre personas mayores, discapacidad y su protección jurídica.
-   Clases clave: [1218 · Protección jurídica de las personas mayores](../curriculum/modulos/modulo-61.md), [1219 · Maltrato, cuidados y mandato de salvaguarda en la vejez](../curriculum/modulos/modulo-61.md), [1216 · Ley de inclusión social de personas con discapacidad y capacidad jurídica](../curriculum/modulos/modulo-61.md)
-5. 📚 [**Módulo 87 — Previsión social y sistema de pensiones**](../curriculum/modulos/modulo-87.md) (clases 1752–1766). Es el módulo propio del rol: pensiones, fiscalización y litigación previsional.
-   Clases clave: [1754 · Sistema de capitalización individual y administradoras de fondos](../curriculum/modulos/modulo-87.md), [1756 · Pensión de vejez: requisitos, modalidades y retiro programado](../curriculum/modulos/modulo-87.md), [1757 · Pensión de invalidez y evaluación de la capacidad de trabajo](../curriculum/modulos/modulo-87.md), [1763 · Reclamaciones previsionales y litigación ante tribunales](../curriculum/modulos/modulo-87.md)
+1. 📚 [**Módulo 44 — Derecho del trabajo individual**](../curriculum/modulos/modulo-44.md) (clases 899–929). Aporta la relación laboral, remuneraciones y protección de la maternidad.
+   Clases clave: [0903 · Trabajadores a honorarios y presunción de laboralidad](../curriculum/modulos/modulo-44.md), [0912 · Remuneraciones: concepto, protección y descuentos](../curriculum/modulos/modulo-44.md), [0914 · Protección de la maternidad y la parentalidad](../curriculum/modulos/modulo-44.md)
+2. 📚 [**Módulo 45 — Derecho colectivo del trabajo**](../curriculum/modulos/modulo-45.md) (clases 930–946). Incluye la organización colectiva y la negociación en el sector público.
+   Clases clave: [0930 · Libertad sindical y estándares de la OIT](../curriculum/modulos/modulo-45.md), [0934 · Negociación colectiva: titulares y procedimiento reglado](../curriculum/modulos/modulo-45.md), [0938 · Negociación colectiva en el sector público y sus límites](../curriculum/modulos/modulo-45.md)
+3. 📚 [**Módulo 46 — Proceso laboral, seguridad social y riesgos del trabajo**](../curriculum/modulos/modulo-46.md) (clases 947–972). Es el centro del rol: proceso laboral, pensiones, salud y accidentes del trabajo.
+   Clases clave: [0956 · Sistema de pensiones: capitalización individual y pilar solidario](../curriculum/modulos/modulo-46.md), [0957 · Seguro de cesantía](../curriculum/modulos/modulo-46.md), [0958 · Salud y licencias médicas](../curriculum/modulos/modulo-46.md), [0959 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-46.md)
+4. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1243–1258). Cubre personas mayores, discapacidad y su protección jurídica.
+   Clases clave: [1250 · Protección jurídica de las personas mayores](../curriculum/modulos/modulo-61.md), [1251 · Maltrato, cuidados y mandato de salvaguarda en la vejez](../curriculum/modulos/modulo-61.md), [1248 · Ley de inclusión social de personas con discapacidad y capacidad jurídica](../curriculum/modulos/modulo-61.md)
+5. 📚 [**Módulo 87 — Previsión social y sistema de pensiones**](../curriculum/modulos/modulo-87.md) (clases 1828–1842). Es el módulo propio del rol: pensiones, fiscalización y litigación previsional.
+   Clases clave: [1830 · Sistema de capitalización individual y administradoras de fondos](../curriculum/modulos/modulo-87.md), [1832 · Pensión de vejez: requisitos, modalidades y retiro programado](../curriculum/modulos/modulo-87.md), [1833 · Pensión de invalidez y evaluación de la capacidad de trabajo](../curriculum/modulos/modulo-87.md), [1839 · Reclamaciones previsionales y litigación ante tribunales](../curriculum/modulos/modulo-87.md)
 
 ### Ampliación
 

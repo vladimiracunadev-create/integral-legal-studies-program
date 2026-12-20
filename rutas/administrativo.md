@@ -3,9 +3,9 @@
 
 # 🏢 Administrativo
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -68,16 +68,16 @@ El programa **no** te da lo esencial del oficio: práctica con expedientes reale
 
 Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
 
-1. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 175–193). Para saber quién tiene competencia y qué rango tiene cada norma que vas a invocar.
-   Clases clave: [0178 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [0183 · Materias de ley y jerarquía de las leyes](../curriculum/modulos/modulo-12.md)
-2. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 194–216). Es el centro del rol: acto, procedimiento, recursos y control judicial.
-   Clases clave: [0200 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0202 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0205 · Recursos administrativos](../curriculum/modulos/modulo-13.md), [0206 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-13.md)
-3. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 217–234). Para defender o sustentar una sanción con garantías, y para reclamar responsabilidad del Estado.
-   Clases clave: [0218 · Principios del Derecho administrativo sancionador](../curriculum/modulos/modulo-14.md), [0220 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md), [0224 · Falta de servicio](../curriculum/modulos/modulo-14.md)
-4. 📚 [**Módulo 15 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-15.md) (clases 235–255). Para licitaciones, contratos con el Estado, municipios y control de la Contraloría.
-   Clases clave: [0237 · Licitación pública y trato directo](../curriculum/modulos/modulo-15.md), [0246 · Principio de probidad administrativa](../curriculum/modulos/modulo-15.md), [0250 · Toma de razón y dictámenes](../curriculum/modulos/modulo-15.md)
-5. 📚 [**Módulo 16 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-16.md) (clases 256–268). Para pedir y negar información pública, y proteger datos dentro del Estado.
-   Clases clave: [0257 · Transparencia activa y pasiva](../curriculum/modulos/modulo-16.md), [0259 · Causales de reserva y secreto](../curriculum/modulos/modulo-16.md), [0261 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-16.md)
+1. 📚 [**Módulo 12 — Orgánica del Estado: poderes, Congreso y proceso legislativo**](../curriculum/modulos/modulo-12.md) (clases 179–199). Para saber quién tiene competencia y qué rango tiene cada norma que vas a invocar.
+   Clases clave: [0182 · Potestad reglamentaria y decretos](../curriculum/modulos/modulo-12.md), [0187 · Materias de ley y jerarquía de las leyes](../curriculum/modulos/modulo-12.md)
+2. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 200–223). Es el centro del rol: acto, procedimiento, recursos y control judicial.
+   Clases clave: [0206 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0208 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0211 · Recursos administrativos](../curriculum/modulos/modulo-13.md), [0212 · Contencioso administrativo y control judicial](../curriculum/modulos/modulo-13.md)
+3. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 224–241). Para defender o sustentar una sanción con garantías, y para reclamar responsabilidad del Estado.
+   Clases clave: [0225 · Principios del Derecho administrativo sancionador](../curriculum/modulos/modulo-14.md), [0227 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md), [0231 · Falta de servicio](../curriculum/modulos/modulo-14.md)
+4. 📚 [**Módulo 15 — Contratación pública, municipalidades, probidad y Contraloría**](../curriculum/modulos/modulo-15.md) (clases 242–263). Para licitaciones, contratos con el Estado, municipios y control de la Contraloría.
+   Clases clave: [0244 · Licitación pública y trato directo](../curriculum/modulos/modulo-15.md), [0253 · Principio de probidad administrativa](../curriculum/modulos/modulo-15.md), [0257 · Toma de razón y dictámenes](../curriculum/modulos/modulo-15.md)
+5. 📚 [**Módulo 16 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-16.md) (clases 264–277). Para pedir y negar información pública, y proteger datos dentro del Estado.
+   Clases clave: [0265 · Transparencia activa y pasiva](../curriculum/modulos/modulo-16.md), [0267 · Causales de reserva y secreto](../curriculum/modulos/modulo-16.md), [0269 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-16.md)
 
 ### Ampliación
 

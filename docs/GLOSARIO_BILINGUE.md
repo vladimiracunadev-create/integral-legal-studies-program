@@ -3,9 +3,9 @@
 
 # 🔤 Glosario bilingüe de actuaciones jurídicas (español · inglés)
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**395 actuaciones** con su nombre en español y en inglés, generadas desde el [catálogo](CATALOGO_ACTUACIONES.md). Una denominación en inglés **no** implica que exista una figura equivalente en Chile: revisa la comparación de cada registro.
+**397 actuaciones** con su nombre en español y en inglés, generadas desde el [catálogo](CATALOGO_ACTUACIONES.md). Una denominación en inglés **no** implica que exista una figura equivalente en Chile: revisa la comparación de cada registro.
 
 | Español | Inglés | Qué es |
 |---|---|---|
@@ -33,6 +33,7 @@
 | **análisis de vulnerabilidades argumentativas** | Argument vulnerability analysis | Identificación de falacias, vacíos probatorios y lagunas normativas propias antes de que los explote la contraparte. |
 | **Apostilla** | Apostille | Certificación simplificada de la autenticidad de un documento público para que surta efectos en otro Estado parte del convenio, sin cadena de legalizaciones consulares. En Chile la emite el Ministerio de Relaciones Exteriores; el documento debe ser público y emanar de un Estado parte. |
 | **Arb-Med** | Arb-Med | Se lleva el arbitraje hasta el laudo, que se redacta pero no se entrega; luego se intenta mediar y, si no hay acuerdo, se entrega el laudo. Pretende separar los roles de árbitro y mediador y mantener presión sobre las partes. |
+| **Arbitraje de inversión entre inversionista y Estado** | Investor-State arbitration | Procedimiento arbitral en que un inversionista extranjero reclama a un Estado por una medida que habría afectado su inversión, normalmente al amparo de un tratado de inversión o de un tratado de libre comercio con capítulo de inversiones. Se distingue del arbitraje comercial entre privados. |
 | **Arbitraje internacional** | International arbitration | Arbitraje con elementos extranjeros regido por ley y reglas arbitrales para disputas comerciales con conexión transfronteriza. |
 | **Arbitraje nacional** | Domestic arbitration | Procedimiento arbitral entre partes y objeto locales, regulado por la ley procesal chilena sobre arbitraje y por el acuerdo de las partes. Se distinguen el arbitraje forzoso, el prohibido y el voluntario, y los árbitros de derecho, arbitradores y mixtos. |
 | **Arbitraje simulado** | Mock Arbitration | Simulación de audiencia arbitral con escritos, prueba y laudo; hay concursos internacionales conocidos. |
@@ -223,6 +224,7 @@
 | **Gestión del conocimiento jurídico** | Knowledge Management Meeting | Reuniones para organizar plantillas, biblioteca interna, precedentes y lecciones aprendidas. |
 | **Grupos focales jurídicos** | Legal Focus Groups | Grupos de personas que reaccionan a temas del caso para estimar cómo se perciben argumentos. Se usa para validar narrativas y detectar sesgos. |
 | **Habeas corpus y revisión colateral de la condena** | Habeas Corpus and Collateral Review | Vía extraordinaria para impugnar una condena o detención por violación de derechos constitucionales, distinta de la apelación directa. |
+| **Hoja de términos (term sheet) en una negociación de M&amp;A** | Term sheet | Documento y reunión de negociación en que las partes fijan los términos esenciales de una operación antes de redactar el contrato definitivo. Suele ser en su mayor parte no vinculante, salvo cláusulas como confidencialidad o exclusividad que se pactan como obligatorias. |
 | **Impugnación de pruebas** | Challenging Evidence | Cuestionamiento de la validez, autenticidad o credibilidad de una prueba o de un testigo, ya sea mediante objeción en la audiencia o por vías formales previstas en cada procedimiento. |
 | **Innovación tecnológica y LegalTech** | Legal Innovation and LegalTech Committee | Comité que evalúa y adopta tecnologías (automatización, IA) con control de riesgos y ética. |
 | **Inscripción en conservadores** | Land registry filing | Inscripción de bienes raíces y gravámenes en el registro del conservador de bienes raíces. En Chile la inscripción es la forma de tradición del dominio de inmuebles y da publicidad a los derechos reales y limitaciones. |
@@ -259,6 +261,7 @@
 | **Mediación comercial** | Commercial mediation | Mediación de disputas entre empresas o con clientes, a menudo prevista en cláusulas contractuales. Busca preservar la relación comercial y reducir costos. |
 | **Mediación en la Dirección del Trabajo** | Labor agency mediation | Conciliación en sede administrativa entre trabajador y empleador, conducida por la Dirección del Trabajo (comparendo de conciliación) y la mediación en la negociación colectiva. No es un juicio; su resultado se registra en acta y puede tener efectos ejecutivos según el caso. |
 | **Mediación en salud** | Healthcare mediation | Mediación prejudicial, previa a la demanda por daños en salud, conducida por un mediador. Para los prestadores públicos la lleva el Consejo de Defensa del Estado y para los privados, mediadores acreditados por la Superintendencia de Salud; es requisito previo a demandar. |
+| **Mediación en salud y en consumo** | Healthcare and consumer mediation | Mediación que algunas materias sectoriales, como los reclamos por daños en prestaciones de salud y ciertos conflictos de consumo, ofrecen antes o como parte del reclamo. Su carácter obligatorio o voluntario y su institución a cargo dependen de la normativa de cada materia. |
 | **Mediación familiar** | Family Mediation | Proceso en que un mediador acreditado ayuda a las partes a acordar materias como alimentos, cuidado personal y relación directa y regular. En ciertas materias es previa y obligatoria antes de demandar, con excepciones legales. |
 | **Mediación familiar** | Family mediation | Mediación orientada a alimentos, cuidado personal y relación directa y regular, entre otras materias de familia. En Chile suele ser requisito previo para demandar, con excepciones legales. |
 | **Mediación laboral** | Labor Mediation | Proceso voluntario o previsto por ley en que un tercero imparcial ayuda a las partes a acordar. Se aplica en reclamos individuales y en la negociación colectiva. Alcance exacto y régimen: PENDIENTE DE VERIFICAR. |
@@ -293,7 +296,6 @@
 | **Negociación internacional** | International negotiation | Negociación entre partes de distintos países o entre Estados, con diferencias de cultura, idioma y ley aplicable. |
 | **Negociación multipartita** | Multiparty negotiation | Negociación con tres o más partes con intereses distintos, común en proyectos, procedimientos concursales y conflictos socioambientales. Plantea problemas de coaliciones, de representación y de consenso. |
 | **Negociación posterior al juicio** | Post-judgment negotiation | Acuerdos sobre cómo se cumple o ejecuta una resolución ya dictada, o sobre renuncia a recursos a cambio de beneficios. |
-| **Negociación precontenciosa** | Pre-litigation negotiation | Etapa de contactos y requerimientos formales previos a demandar, orientada a resolver o preparar el litigio. |
 | **Negociación prejudicial** | Pre-suit negotiation | Contactos, cartas y propuestas entre las partes antes de presentar una demanda. Permite medir riesgos, ordenar prueba y, a veces, evitar el juicio. |
 | **Negociación simulada** | Mock Negotiation | Ejercicio con roles y hechos ficticios (rotulado FICTICIO) para practicar preparación, intereses, concesiones y cierre de una negociación, con retroalimentación posterior. |
 | **Negociación sindical** | Union Negotiation | Negociación entre empleador y sindicatos o grupos de trabajadores sobre condiciones del instrumento colectivo, dentro del procedimiento reglado o de manera no reglada. |

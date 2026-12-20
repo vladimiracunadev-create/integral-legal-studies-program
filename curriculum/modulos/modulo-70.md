@@ -3,9 +3,9 @@
 
 # Módulo 70 · Derecho penal internacional y derecho humanitario
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 70](../../assets/modulos/modulo-70.svg)
 
-**Bloque G · Internacional y comparado** · 20 clases (17 de contenido y 3 de cierre) · Clases 1372–1391 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 21 clases (18 de contenido y 3 de cierre) · Clases 1411–1431 · Jurisdicción principal: Chile
 
 [← Módulo 69](modulo-69.md) · [Módulo 71 →](modulo-71.md)
 
@@ -36,31 +36,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1372 | Origen del derecho penal internacional y tribunales ad hoc | contenido | planificada |
-| 1373 | Estatuto de Roma y la Corte Penal Internacional | contenido | planificada |
-| 1374 | Genocidio y crímenes de lesa humanidad | contenido | planificada |
-| 1375 | Crímenes de guerra y crimen de agresión | contenido | planificada |
-| 1376 | Responsabilidad penal individual y del superior | contenido | planificada |
-| 1377 | Principio de complementariedad y jurisdicción universal | contenido | planificada |
-| 1378 | Cooperación con la Corte Penal Internacional y entrega de personas | contenido | planificada |
-| 1379 | Extradición, asistencia penal mutua y cooperación penal transnacional | contenido | planificada |
-| 1380 | Convenios de Ginebra y protocolos adicionales | contenido | planificada |
-| 1381 | Principios del derecho internacional humanitario | contenido | planificada |
-| 1382 | Protección de civiles, heridos y prisioneros de guerra | contenido | planificada |
-| 1383 | Sanciones internacionales, terrorismo y financiamiento transfronterizo | contenido | planificada |
-| 1384 | Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general | contenido | planificada |
-| 1385 | Justicia transicional y memoria en Chile | contenido | planificada |
-| 1386 | Verdad, reparación y garantías de no repetición: comisiones y programas | contenido | planificada |
-| 1387 | Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones | contenido | planificada |
-| 1388 | Procedimiento de extradición: audiencia, decisión y entrega | contenido | planificada |
-| 1389 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1390 | Evaluación aplicada | cierre | planificada |
-| 1391 | Integración y control de vigencia | cierre | planificada |
+| 1411 | Origen del derecho penal internacional y tribunales ad hoc | contenido | planificada |
+| 1412 | Estatuto de Roma y la Corte Penal Internacional | contenido | planificada |
+| 1413 | Genocidio y crímenes de lesa humanidad | contenido | planificada |
+| 1414 | Crímenes de guerra y crimen de agresión | contenido | planificada |
+| 1415 | Responsabilidad penal individual y del superior | contenido | planificada |
+| 1416 | Principio de complementariedad y jurisdicción universal | contenido | planificada |
+| 1417 | Cooperación con la Corte Penal Internacional y entrega de personas | contenido | planificada |
+| 1418 | Extradición, asistencia penal mutua y cooperación penal transnacional | contenido | planificada |
+| 1419 | Convenios de Ginebra y protocolos adicionales | contenido | planificada |
+| 1420 | Principios del derecho internacional humanitario | contenido | planificada |
+| 1421 | Protección de civiles, heridos y prisioneros de guerra | contenido | planificada |
+| 1422 | Sanciones internacionales, terrorismo y financiamiento transfronterizo | contenido | planificada |
+| 1423 | Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general | contenido | planificada |
+| 1424 | Justicia transicional y memoria en Chile | contenido | planificada |
+| 1425 | Verdad, reparación y garantías de no repetición: comisiones y programas | contenido | planificada |
+| 1426 | Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones | contenido | planificada |
+| 1427 | Procedimiento de extradición: audiencia, decisión y entrega | contenido | planificada |
+| 1428 | Aplicación extraterritorial de la ley penal y conflictos de jurisdicción penal entre Estados | contenido | planificada |
+| 1429 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1430 | Evaluación aplicada | cierre | planificada |
+| 1431 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1389. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1390, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1429. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1430, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

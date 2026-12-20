@@ -3,9 +3,9 @@
 
 # 🔎 Abogado de superintendencias y reguladores
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -65,18 +65,18 @@ El programa **no** te habilita para trabajar en ningún organismo ni sustituye l
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 194–216). Es la base de todo regulador: potestades, acto, procedimiento y control.
-   Clases clave: [0199 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [0200 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0202 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0211 · Servicios públicos regulados: tarifas, concesionarias y derechos del usuario](../curriculum/modulos/modulo-13.md)
-2. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 217–234). Es el módulo propio del rol: potestad sancionadora, garantías y órganos fiscalizadores.
-   Clases clave: [0217 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-14.md), [0219 · Tipicidad y legalidad de las infracciones](../curriculum/modulos/modulo-14.md), [0220 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md), [0221 · Superintendencias y órganos fiscalizadores](../curriculum/modulos/modulo-14.md)
-3. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 1085–1104). Ubica a los reguladores del sistema financiero y sus facultades.
-   Clases clave: [1085 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-54.md), [1097 · Comisión para el Mercado Financiero: facultades sancionatorias](../curriculum/modulos/modulo-54.md), [1098 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-54.md)
-4. 📚 [**Módulo 55 — Seguros**](../curriculum/modulos/modulo-55.md) (clases 1105–1116). Explica el contrato de seguro y la supervisión del sector.
-   Clases clave: [1105 · Contrato de seguro: elementos y clasificación](../curriculum/modulos/modulo-55.md), [1111 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md), [1112 · Corredores, liquidadores y supervisión de aseguradoras](../curriculum/modulos/modulo-55.md)
-5. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 1117–1137). Cubre competencia y consumo: dos formas de regular mercados.
-   Clases clave: [1117 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-56.md), [1123 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia](../curriculum/modulos/modulo-56.md), [1126 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md), [1129 · Servicio Nacional del Consumidor y procedimientos de defensa](../curriculum/modulos/modulo-56.md)
-6. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 1138–1157). Muestra un sistema completo de evaluación, fiscalización y sanción.
-   Clases clave: [1141 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia](../curriculum/modulos/modulo-57.md), [1148 · Fiscalización y sanción por la Superintendencia del Medio Ambiente](../curriculum/modulos/modulo-57.md), [1149 · Programas de cumplimiento y autodenuncia](../curriculum/modulos/modulo-57.md)
+1. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 200–223). Es la base de todo regulador: potestades, acto, procedimiento y control.
+   Clases clave: [0205 · Potestades administrativas y discrecionalidad](../curriculum/modulos/modulo-13.md), [0206 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0208 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0217 · Servicios públicos regulados: tarifas, concesionarias y derechos del usuario](../curriculum/modulos/modulo-13.md)
+2. 📚 [**Módulo 14 — Derecho administrativo sancionador y responsabilidad del Estado**](../curriculum/modulos/modulo-14.md) (clases 224–241). Es el módulo propio del rol: potestad sancionadora, garantías y órganos fiscalizadores.
+   Clases clave: [0224 · Potestad sancionadora de la Administración](../curriculum/modulos/modulo-14.md), [0226 · Tipicidad y legalidad de las infracciones](../curriculum/modulos/modulo-14.md), [0227 · Procedimiento sancionatorio y garantías](../curriculum/modulos/modulo-14.md), [0228 · Superintendencias y órganos fiscalizadores](../curriculum/modulos/modulo-14.md)
+3. 📚 [**Módulo 54 — Banca, mercado de valores y fintech**](../curriculum/modulos/modulo-54.md) (clases 1115–1135). Ubica a los reguladores del sistema financiero y sus facultades.
+   Clases clave: [1115 · Sistema financiero chileno y sus reguladores](../curriculum/modulos/modulo-54.md), [1127 · Comisión para el Mercado Financiero: facultades sancionatorias](../curriculum/modulos/modulo-54.md), [1128 · Prevención de lavado de activos y financiamiento del terrorismo](../curriculum/modulos/modulo-54.md)
+4. 📚 [**Módulo 55 — Seguros**](../curriculum/modulos/modulo-55.md) (clases 1136–1147). Explica el contrato de seguro y la supervisión del sector.
+   Clases clave: [1136 · Contrato de seguro: elementos y clasificación](../curriculum/modulos/modulo-55.md), [1142 · Siniestro, liquidación y pago de indemnización](../curriculum/modulos/modulo-55.md), [1143 · Corredores, liquidadores y supervisión de aseguradoras](../curriculum/modulos/modulo-55.md)
+5. 📚 [**Módulo 56 — Libre competencia y protección del consumidor**](../curriculum/modulos/modulo-56.md) (clases 1148–1169). Cubre competencia y consumo: dos formas de regular mercados.
+   Clases clave: [1148 · Libre competencia: bien jurídico y principios](../curriculum/modulos/modulo-56.md), [1154 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia](../curriculum/modulos/modulo-56.md), [1157 · Contratos de adhesión y cláusulas abusivas](../curriculum/modulos/modulo-56.md), [1160 · Servicio Nacional del Consumidor y procedimientos de defensa](../curriculum/modulos/modulo-56.md)
+6. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 1170–1189). Muestra un sistema completo de evaluación, fiscalización y sanción.
+   Clases clave: [1173 · Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia](../curriculum/modulos/modulo-57.md), [1180 · Fiscalización y sanción por la Superintendencia del Medio Ambiente](../curriculum/modulos/modulo-57.md), [1181 · Programas de cumplimiento y autodenuncia](../curriculum/modulos/modulo-57.md)
 
 ### Ampliación
 

@@ -3,9 +3,9 @@
 
 # Bloque F · Sectores regulados y especiales
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -128,6 +128,7 @@ Prerrequisitos: 13, 14, 20, 21
 - Obtenciones vegetales y conocimientos tradicionales
 - Infracciones, medidas cautelares y acciones civiles y penales
 - Tratados internacionales y comparación con otros sistemas
+- Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento
 
 ## 63 · Telecomunicaciones, medios, publicidad y plataformas
 Objetivo: comprender la regulación de comunicaciones, contenidos y servicios digitales y sus efectos sobre derechos y consumidores.
@@ -144,6 +145,10 @@ Prerrequisitos: 13, 14, 20
 - Responsabilidad de plataformas e intermediarios digitales
 - Moderación de contenidos y remoción por infracción de derechos
 - Inteligencia artificial y regulación de servicios digitales: comparación internacional
+- Cobertura de audiencias, grabación y acceso de la prensa a los tribunales
+- Reserva de la investigación y relación con la prensa en el proceso penal
+- Derechos de víctimas, imputados y menores frente a la exposición mediática
+- Vacíos normativos por nuevas tecnologías: plataformas, criptoactivos y datos
 
 ## 64 · Transporte, marítimo, aeronáutico y espacial
 Objetivo: conocer los regímenes del transporte terrestre, marítimo, aéreo y espacial y sus reglas de responsabilidad.

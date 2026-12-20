@@ -3,9 +3,9 @@
 
 # 🧮 Auditoría de cobertura
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -73,6 +73,27 @@ Se revisaron **13 familias** del conocimiento jurídico y su ubicación en el te
 ## Auditoría de vacíos
 
 Tras el diseño inicial se hicieron dos rondas de auditoría independiente (una por bloques y otra con otra lupa) que buscaron materias ausentes, módulos desbalanceados, roles sin ruta y prerrequisitos dudosos. Resultado: un bloque I de materias especiales y transversales, clases insertadas en módulos existentes (penal, procesal, internacional, práctica y otros), rutas por rol adicionales y correcciones de redacción. Las cifras vigentes están en el [índice](../curriculum/INDEX.md) y en el [README](../README.md). **Sigue pendiente la revisión por personas expertas de cada área.**
+
+## Temas transversales pedidos expresamente
+
+Doce temas que se auditaron contra el temario y se completaron donde había huecos. Los módulos son estables; el detalle de clases está en el [índice](../curriculum/INDEX.md).
+
+| Tema | Dónde se estudia |
+|---|---|
+| Vacíos legales: cómo proceder (lagunas, analogía, principios, inexcusabilidad) | [1](../curriculum/modulos/modulo-01.md), [4](../curriculum/modulos/modulo-04.md), [13](../curriculum/modulos/modulo-13.md), [26](../curriculum/modulos/modulo-26.md), [30](../curriculum/modulos/modulo-30.md), [63](../curriculum/modulos/modulo-63.md), [73](../curriculum/modulos/modulo-73.md) |
+| Ley y delitos informáticos | [42](../curriculum/modulos/modulo-42.md), [16](../curriculum/modulos/modulo-16.md), [80](../curriculum/modulos/modulo-80.md) |
+| Ley y delitos con inteligencia artificial | [42](../curriculum/modulos/modulo-42.md), [62](../curriculum/modulos/modulo-62.md), [63](../curriculum/modulos/modulo-63.md), [80](../curriculum/modulos/modulo-80.md) |
+| Errores al usar IA y su verificación | [80](../curriculum/modulos/modulo-80.md), [4](../curriculum/modulos/modulo-04.md), [77](../curriculum/modulos/modulo-77.md) |
+| Jurisdicción de otros países y conflictos de jurisdicción | [69](../curriculum/modulos/modulo-69.md), [72](../curriculum/modulos/modulo-72.md), [70](../curriculum/modulos/modulo-70.md), [68](../curriculum/modulos/modulo-68.md) |
+| Seguimiento de casos | [78](../curriculum/modulos/modulo-78.md), [80](../curriculum/modulos/modulo-80.md), [82](../curriculum/modulos/modulo-82.md) |
+| Creación de documentos legales válidos | [29](../curriculum/modulos/modulo-29.md), [18](../curriculum/modulos/modulo-18.md), [73](../curriculum/modulos/modulo-73.md) |
+| Obligaciones y responsabilidades de los entes de la justicia | [76](../curriculum/modulos/modulo-76.md), [12](../curriculum/modulos/modulo-12.md), [35](../curriculum/modulos/modulo-35.md), [36](../curriculum/modulos/modulo-36.md), [29](../curriculum/modulos/modulo-29.md) |
+| Manejo de los medios de comunicación | [63](../curriculum/modulos/modulo-63.md), [95](../curriculum/modulos/modulo-95.md), [77](../curriculum/modulos/modulo-77.md) |
+| Ocultamiento de información | [32](../curriculum/modulos/modulo-32.md), [41](../curriculum/modulos/modulo-41.md), [75](../curriculum/modulos/modulo-75.md), [56](../curriculum/modulos/modulo-56.md), [54](../curriculum/modulos/modulo-54.md), [16](../curriculum/modulos/modulo-16.md) |
+| Abuso de poder de autoridades y políticos | [12](../curriculum/modulos/modulo-12.md), [15](../curriculum/modulos/modulo-15.md), [32](../curriculum/modulos/modulo-32.md), [84](../curriculum/modulos/modulo-84.md), [92](../curriculum/modulos/modulo-92.md) |
+| Corrupción y su prevención | [41](../curriculum/modulos/modulo-41.md), [32](../curriculum/modulos/modulo-32.md), [15](../curriculum/modulos/modulo-15.md), [84](../curriculum/modulos/modulo-84.md) |
+
+Todos los textos de estas clases siguen **planificados**: el temario los contiene, pero aún no están escritos, y las normas concretas se verifican en la fuente oficial cuando se redacte cada clase.
 
 <!-- pie:inicio -->
 ---

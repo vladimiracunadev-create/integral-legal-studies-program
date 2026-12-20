@@ -3,9 +3,9 @@
 
 # Módulo 45 · Derecho colectivo del trabajo
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 45](../../assets/modulos/modulo-45.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 0900–0916 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 0930–0946 · Jurisdicción principal: Chile
 
 [← Módulo 44](modulo-44.md) · [Módulo 46 →](modulo-46.md)
 
@@ -34,28 +34,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0900 | Libertad sindical y estándares de la OIT | contenido | planificada |
-| 0901 | Organizaciones sindicales: constitución y tipos | contenido | planificada |
-| 0902 | Fuero sindical y protección de dirigentes | contenido | planificada |
-| 0903 | Prácticas antisindicales y desleales | contenido | planificada |
-| 0904 | Negociación colectiva: titulares y procedimiento reglado | contenido | planificada |
-| 0905 | Instrumento colectivo: contenido y efectos | contenido | planificada |
-| 0906 | Servicios mínimos y equipos de emergencia | contenido | planificada |
-| 0907 | Huelga: concepto, efectos y reemplazo | contenido | planificada |
-| 0908 | Negociación colectiva en el sector público y sus límites | contenido | planificada |
-| 0909 | Derecho colectivo comparado y diálogo social | contenido | planificada |
-| 0910 | Mediación y conciliación en conflictos laborales | contenido | planificada |
-| 0911 | Negociación con organizaciones sindicales: preparación, mesa y acuerdos | contenido | planificada |
-| 0912 | Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo | contenido | planificada |
-| 0913 | Asambleas y reuniones sindicales: convocatoria, quórum y acta | contenido | planificada |
-| 0914 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0915 | Evaluación aplicada | cierre | planificada |
-| 0916 | Integración y control de vigencia | cierre | planificada |
+| 0930 | Libertad sindical y estándares de la OIT | contenido | planificada |
+| 0931 | Organizaciones sindicales: constitución y tipos | contenido | planificada |
+| 0932 | Fuero sindical y protección de dirigentes | contenido | planificada |
+| 0933 | Prácticas antisindicales y desleales | contenido | planificada |
+| 0934 | Negociación colectiva: titulares y procedimiento reglado | contenido | planificada |
+| 0935 | Instrumento colectivo: contenido y efectos | contenido | planificada |
+| 0936 | Servicios mínimos y equipos de emergencia | contenido | planificada |
+| 0937 | Huelga: concepto, efectos y reemplazo | contenido | planificada |
+| 0938 | Negociación colectiva en el sector público y sus límites | contenido | planificada |
+| 0939 | Derecho colectivo comparado y diálogo social | contenido | planificada |
+| 0940 | Mediación y conciliación en conflictos laborales | contenido | planificada |
+| 0941 | Negociación con organizaciones sindicales: preparación, mesa y acuerdos | contenido | planificada |
+| 0942 | Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo | contenido | planificada |
+| 0943 | Asambleas y reuniones sindicales: convocatoria, quórum y acta | contenido | planificada |
+| 0944 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0945 | Evaluación aplicada | cierre | planificada |
+| 0946 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0914. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0915, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0944. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0945, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

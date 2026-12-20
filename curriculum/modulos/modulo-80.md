@@ -3,9 +3,9 @@
 
 # Módulo 80 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 80](../../assets/modulos/modulo-80.svg)
 
-**Bloque H · Práctica profesional** · 25 clases (22 de contenido y 3 de cierre) · Clases 1609–1633 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 35 clases (32 de contenido y 3 de cierre) · Clases 1673–1707 · Jurisdicción principal: Chile
 
 [← Módulo 79](modulo-79.md) · [Módulo 81 →](modulo-81.md)
 
@@ -35,36 +35,46 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1609 | Panorama del LegalTech y su ecosistema | contenido | planificada |
-| 1610 | Automatización de documentos y flujos de trabajo | contenido | planificada |
-| 1611 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
-| 1612 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
-| 1613 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
-| 1614 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
-| 1615 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
-| 1616 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
-| 1617 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
-| 1618 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
-| 1619 | Flujos transfronterizos de datos y estándares globales de privacidad | contenido | planificada |
-| 1620 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
-| 1621 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
-| 1622 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
-| 1623 | Evidencia digital y su preservación | contenido | planificada |
-| 1624 | Deepfakes y pruebas manipuladas | contenido | planificada |
-| 1625 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
-| 1626 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
-| 1627 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
-| 1628 | Comité de protección de datos y de ciberseguridad en la empresa | contenido | planificada |
-| 1629 | Innovación y LegalTech: comités de tecnología y adopción en el estudio | contenido | planificada |
-| 1630 | Seguridad y confidencialidad de la información: políticas y comités del estudio | contenido | planificada |
-| 1631 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1632 | Evaluación aplicada | cierre | planificada |
-| 1633 | Integración y control de vigencia | cierre | planificada |
+| 1673 | Panorama del LegalTech y su ecosistema | contenido | planificada |
+| 1674 | Automatización de documentos y flujos de trabajo | contenido | planificada |
+| 1675 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
+| 1676 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
+| 1677 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
+| 1678 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
+| 1679 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
+| 1680 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
+| 1681 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
+| 1682 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
+| 1683 | Flujos transfronterizos de datos y estándares globales de privacidad | contenido | planificada |
+| 1684 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
+| 1685 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
+| 1686 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
+| 1687 | Evidencia digital y su preservación | contenido | planificada |
+| 1688 | Deepfakes y pruebas manipuladas | contenido | planificada |
+| 1689 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
+| 1690 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
+| 1691 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
+| 1692 | Comité de protección de datos y de ciberseguridad en la empresa | contenido | planificada |
+| 1693 | Innovación y LegalTech: comités de tecnología y adopción en el estudio | contenido | planificada |
+| 1694 | Seguridad y confidencialidad de la información: políticas y comités del estudio | contenido | planificada |
+| 1695 | Regulación de la inteligencia artificial: modelos, enfoques de riesgo y proyectos en Chile | contenido | planificada |
+| 1696 | Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites | contenido | planificada |
+| 1697 | Seguimiento procesal de causas: calendario, alertas y control de plazos | contenido | planificada |
+| 1698 | Plataformas electrónicas de seguimiento de causas del sistema judicial | contenido | planificada |
+| 1699 | Tipología de errores de la inteligencia artificial en el trabajo jurídico | contenido | planificada |
+| 1700 | Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción | contenido | planificada |
+| 1701 | Errores de jurisdicción y de vigencia: cuando la IA mezcla Chile con otros sistemas o cita normas derogadas | contenido | planificada |
+| 1702 | Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial | contenido | planificada |
+| 1703 | Declaración de uso de IA, trazabilidad y revisión del trabajo asistido | contenido | planificada |
+| 1704 | Taller de detección de errores en textos jurídicos generados por IA | contenido | planificada |
+| 1705 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1706 | Evaluación aplicada | cierre | planificada |
+| 1707 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1631. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1632, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1705. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1706, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

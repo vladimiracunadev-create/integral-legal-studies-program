@@ -3,9 +3,9 @@
 
 # Módulo 62 · Propiedad intelectual e industrial
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 62](../../assets/modulos/modulo-62.svg)
 
-**Bloque F · Sectores regulados y especiales** · 19 clases (16 de contenido y 3 de cierre) · Clases 1227–1245 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1259–1278 · Jurisdicción principal: Chile
 
 [← Módulo 61](modulo-61.md) · [Módulo 63 →](modulo-63.md)
 
@@ -37,30 +37,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1227 | Fundamentos de la propiedad intelectual e industrial | contenido | planificada |
-| 1228 | Ley de propiedad intelectual: obra y autoría | contenido | planificada |
-| 1229 | Derechos patrimoniales y morales del autor | contenido | planificada |
-| 1230 | Limitaciones y excepciones al derecho de autor | contenido | planificada |
-| 1231 | Gestión colectiva y contratos de cesión y licencia | contenido | planificada |
-| 1232 | Derechos conexos de artistas, productores y organismos de radiodifusión | contenido | planificada |
-| 1233 | Software, bases de datos y licencias abiertas | contenido | planificada |
-| 1234 | Ley de propiedad industrial y el INAPI | contenido | planificada |
-| 1235 | Marcas: registro, oposición y uso | contenido | planificada |
-| 1236 | Marcas notorias y conflictos entre signos | contenido | planificada |
-| 1237 | Patentes de invención: requisitos y procedimiento | contenido | planificada |
-| 1238 | Modelos de utilidad, diseños industriales y secretos comerciales | contenido | planificada |
-| 1239 | Indicaciones geográficas y denominaciones de origen | contenido | planificada |
-| 1240 | Obtenciones vegetales y conocimientos tradicionales | contenido | planificada |
-| 1241 | Infracciones, medidas cautelares y acciones civiles y penales | contenido | planificada |
-| 1242 | Tratados internacionales y comparación con otros sistemas | contenido | planificada |
-| 1243 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1244 | Evaluación aplicada | cierre | planificada |
-| 1245 | Integración y control de vigencia | cierre | planificada |
+| 1259 | Fundamentos de la propiedad intelectual e industrial | contenido | planificada |
+| 1260 | Ley de propiedad intelectual: obra y autoría | contenido | planificada |
+| 1261 | Derechos patrimoniales y morales del autor | contenido | planificada |
+| 1262 | Limitaciones y excepciones al derecho de autor | contenido | planificada |
+| 1263 | Gestión colectiva y contratos de cesión y licencia | contenido | planificada |
+| 1264 | Derechos conexos de artistas, productores y organismos de radiodifusión | contenido | planificada |
+| 1265 | Software, bases de datos y licencias abiertas | contenido | planificada |
+| 1266 | Ley de propiedad industrial y el INAPI | contenido | planificada |
+| 1267 | Marcas: registro, oposición y uso | contenido | planificada |
+| 1268 | Marcas notorias y conflictos entre signos | contenido | planificada |
+| 1269 | Patentes de invención: requisitos y procedimiento | contenido | planificada |
+| 1270 | Modelos de utilidad, diseños industriales y secretos comerciales | contenido | planificada |
+| 1271 | Indicaciones geográficas y denominaciones de origen | contenido | planificada |
+| 1272 | Obtenciones vegetales y conocimientos tradicionales | contenido | planificada |
+| 1273 | Infracciones, medidas cautelares y acciones civiles y penales | contenido | planificada |
+| 1274 | Tratados internacionales y comparación con otros sistemas | contenido | planificada |
+| 1275 | Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento | contenido | planificada |
+| 1276 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1277 | Evaluación aplicada | cierre | planificada |
+| 1278 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1243. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1244, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1276. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1277, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

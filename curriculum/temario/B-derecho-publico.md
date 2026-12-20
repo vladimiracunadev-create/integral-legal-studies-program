@@ -3,9 +3,9 @@
 
 # Bloque B · Derecho público
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -94,6 +94,8 @@ Prerrequisitos: 09
 - Poder Judicial y órganos autónomos del Estado
 - Gobierno y administración regional
 - Audiencias en comisiones legislativas: exposición de expertos y comparecencias
+- Responsabilidad de los jueces y remoción por notable abandono de deberes
+- Abuso de poder y desviación de poder en el Ejecutivo y en el Congreso: control y sanciones
 
 ## 13 · Derecho administrativo general
 Objetivo: dominar los principios, la organización y los actos de la Administración del Estado.
@@ -118,6 +120,7 @@ Prerrequisitos: 09, 12
 - Servicios públicos regulados: tarifas, concesionarias y derechos del usuario
 - Expropiación y limitaciones por utilidad pública
 - Audiencias y trámites orales en el procedimiento administrativo
+- Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía
 
 ## 14 · Derecho administrativo sancionador y responsabilidad del Estado
 Objetivo: analizar la potestad sancionadora de la Administración y la responsabilidad patrimonial del Estado.
@@ -159,6 +162,7 @@ Prerrequisitos: 13
 - Toma de razón y dictámenes
 - Juicio de cuentas y responsabilidad por la gestión de fondos
 - Cabildos, audiencias públicas y sesiones del concejo municipal
+- Desviación de poder, nepotismo y uso de bienes y recursos públicos con fines particulares
 
 ## 16 · Transparencia, datos personales y gobierno abierto
 Objetivo: comprender los regímenes de acceso a la información pública y de protección de datos personales.
@@ -173,6 +177,7 @@ Prerrequisitos: 10, 13
 - Gobierno abierto y datos abiertos
 - Lobby y gestión de intereses particulares
 - Audiencias públicas y consulta ciudadana en la elaboración de normas
+- Prensa de investigación, fiscalización ciudadana y acceso a información pública en casos de corrupción
 
 <!-- pie:inicio -->
 ---

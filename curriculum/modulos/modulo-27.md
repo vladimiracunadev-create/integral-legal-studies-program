@@ -3,9 +3,9 @@
 
 # Módulo 27 · Procesos especiales, recursos y ejecución
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 27](../../assets/modulos/modulo-27.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 30 clases (27 de contenido y 3 de cierre) · Clases 0498–0527 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 30 clases (27 de contenido y 3 de cierre) · Clases 0508–0537 · Jurisdicción principal: Chile
 
 [← Módulo 26](modulo-26.md) · [Módulo 28 →](modulo-28.md)
 
@@ -34,41 +34,41 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0498 | Procedimiento sumario | contenido | planificada |
-| 0499 | Procedimiento de menor cuantía y de mínima cuantía | contenido | planificada |
-| 0500 | Juzgados de policía local: competencia y procedimiento | contenido | planificada |
-| 0501 | Procedimientos especiales en materia de arrendamiento | contenido | planificada |
-| 0502 | Juicios de partición | contenido | planificada |
-| 0503 | Procedimientos no contenciosos o actos judiciales no contenciosos | contenido | planificada |
-| 0504 | Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda | contenido | planificada |
-| 0505 | Recurso de reposición | contenido | planificada |
-| 0506 | Recurso de apelación | contenido | planificada |
-| 0507 | Recurso de casación en la forma | contenido | planificada |
-| 0508 | Recurso de casación en el fondo | contenido | planificada |
-| 0509 | Recurso de queja y de revisión | contenido | planificada |
-| 0510 | Juicio ejecutivo: título ejecutivo y requerimiento | contenido | planificada |
-| 0511 | Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas | contenido | planificada |
-| 0512 | Excepciones del juicio ejecutivo | contenido | planificada |
-| 0513 | Embargo y bienes inembargables | contenido | planificada |
-| 0514 | Realización de bienes embargados | contenido | planificada |
-| 0515 | Tercerías | contenido | planificada |
-| 0516 | Cumplimiento incidental de la sentencia | contenido | planificada |
-| 0517 | Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer | contenido | planificada |
-| 0518 | Recurso de hecho | contenido | planificada |
-| 0519 | Recurso de revisión de sentencias firmes: causales y tramitación | contenido | planificada |
-| 0520 | Remate judicial: bases, subasta y adjudicación como actuación procesal | contenido | planificada |
-| 0521 | Apremios y desacato en la ejecución: comparación con el contempt estadounidense | contenido | planificada |
-| 0522 | Tasación y cobro de costas procesales | contenido | planificada |
-| 0523 | Liquidación de obligaciones, reajustes e intereses en la ejecución | contenido | planificada |
-| 0524 | Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes | contenido | planificada |
-| 0525 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0526 | Evaluación aplicada | cierre | planificada |
-| 0527 | Integración y control de vigencia | cierre | planificada |
+| 0508 | Procedimiento sumario | contenido | planificada |
+| 0509 | Procedimiento de menor cuantía y de mínima cuantía | contenido | planificada |
+| 0510 | Juzgados de policía local: competencia y procedimiento | contenido | planificada |
+| 0511 | Procedimientos especiales en materia de arrendamiento | contenido | planificada |
+| 0512 | Juicios de partición | contenido | planificada |
+| 0513 | Procedimientos no contenciosos o actos judiciales no contenciosos | contenido | planificada |
+| 0514 | Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda | contenido | planificada |
+| 0515 | Recurso de reposición | contenido | planificada |
+| 0516 | Recurso de apelación | contenido | planificada |
+| 0517 | Recurso de casación en la forma | contenido | planificada |
+| 0518 | Recurso de casación en el fondo | contenido | planificada |
+| 0519 | Recurso de queja y de revisión | contenido | planificada |
+| 0520 | Juicio ejecutivo: título ejecutivo y requerimiento | contenido | planificada |
+| 0521 | Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas | contenido | planificada |
+| 0522 | Excepciones del juicio ejecutivo | contenido | planificada |
+| 0523 | Embargo y bienes inembargables | contenido | planificada |
+| 0524 | Realización de bienes embargados | contenido | planificada |
+| 0525 | Tercerías | contenido | planificada |
+| 0526 | Cumplimiento incidental de la sentencia | contenido | planificada |
+| 0527 | Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer | contenido | planificada |
+| 0528 | Recurso de hecho | contenido | planificada |
+| 0529 | Recurso de revisión de sentencias firmes: causales y tramitación | contenido | planificada |
+| 0530 | Remate judicial: bases, subasta y adjudicación como actuación procesal | contenido | planificada |
+| 0531 | Apremios y desacato en la ejecución: comparación con el contempt estadounidense | contenido | planificada |
+| 0532 | Tasación y cobro de costas procesales | contenido | planificada |
+| 0533 | Liquidación de obligaciones, reajustes e intereses en la ejecución | contenido | planificada |
+| 0534 | Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes | contenido | planificada |
+| 0535 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0536 | Evaluación aplicada | cierre | planificada |
+| 0537 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0525. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0526, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0535. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0536, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

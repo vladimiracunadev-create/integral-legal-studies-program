@@ -3,9 +3,9 @@
 
 # Módulo 09 · Teoría de la Constitución y bases de la institucionalidad
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 09](../../assets/modulos/modulo-09.svg)
 
-**Bloque B · Derecho público** · 17 clases (14 de contenido y 3 de cierre) · Clases 0118–0134 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 17 clases (14 de contenido y 3 de cierre) · Clases 0122–0138 · Jurisdicción principal: Chile
 
 [← Módulo 08](modulo-08.md) · [Módulo 10 →](modulo-10.md)
 
@@ -35,28 +35,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0118 | Concepto y clases de Constitución | contenido | planificada |
-| 0119 | Poder constituyente originario y derivado | contenido | planificada |
-| 0120 | Supremacía constitucional y fuerza normativa | contenido | planificada |
-| 0121 | Historia constitucional de Chile | contenido | planificada |
-| 0122 | Proceso constituyente reciente y sus lecciones | contenido | planificada |
-| 0123 | Interpretación constitucional y sus métodos | contenido | planificada |
-| 0124 | Bases de la institucionalidad | contenido | planificada |
-| 0125 | Principio de subsidiariedad y Estado social: modelos y debates | contenido | planificada |
-| 0126 | Dignidad de la persona y servicio del Estado | contenido | planificada |
-| 0127 | Estado de Derecho y principio de juridicidad | contenido | planificada |
-| 0128 | Forma de Estado unitario y descentralización | contenido | planificada |
-| 0129 | Soberanía, nacionalidad y ciudadanía | contenido | planificada |
-| 0130 | Adquisición y pérdida de la nacionalidad: acción de reclamación | contenido | planificada |
-| 0131 | Reforma constitucional y sus límites | contenido | planificada |
-| 0132 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0133 | Evaluación aplicada | cierre | planificada |
-| 0134 | Integración y control de vigencia | cierre | planificada |
+| 0122 | Concepto y clases de Constitución | contenido | planificada |
+| 0123 | Poder constituyente originario y derivado | contenido | planificada |
+| 0124 | Supremacía constitucional y fuerza normativa | contenido | planificada |
+| 0125 | Historia constitucional de Chile | contenido | planificada |
+| 0126 | Proceso constituyente reciente y sus lecciones | contenido | planificada |
+| 0127 | Interpretación constitucional y sus métodos | contenido | planificada |
+| 0128 | Bases de la institucionalidad | contenido | planificada |
+| 0129 | Principio de subsidiariedad y Estado social: modelos y debates | contenido | planificada |
+| 0130 | Dignidad de la persona y servicio del Estado | contenido | planificada |
+| 0131 | Estado de Derecho y principio de juridicidad | contenido | planificada |
+| 0132 | Forma de Estado unitario y descentralización | contenido | planificada |
+| 0133 | Soberanía, nacionalidad y ciudadanía | contenido | planificada |
+| 0134 | Adquisición y pérdida de la nacionalidad: acción de reclamación | contenido | planificada |
+| 0135 | Reforma constitucional y sus límites | contenido | planificada |
+| 0136 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0137 | Evaluación aplicada | cierre | planificada |
+| 0138 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0132. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0133, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0136. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0137, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

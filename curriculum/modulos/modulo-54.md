@@ -3,9 +3,9 @@
 
 # Módulo 54 · Banca, mercado de valores y fintech
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 54](../../assets/modulos/modulo-54.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 1085–1104 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 1115–1135 · Jurisdicción principal: Chile
 
 [← Módulo 53](modulo-53.md) · [Módulo 55 →](modulo-55.md)
 
@@ -37,31 +37,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1085 | Sistema financiero chileno y sus reguladores | contenido | planificada |
-| 1086 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
-| 1087 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
-| 1088 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
-| 1089 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
-| 1090 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
-| 1091 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
-| 1092 | Mercado de valores: oferta pública y emisores | contenido | planificada |
-| 1093 | Intermediarios de valores y bolsas | contenido | planificada |
-| 1094 | Fondos de inversión y administración de fondos | contenido | planificada |
-| 1095 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
-| 1096 | Información privilegiada y manipulación de mercado | contenido | planificada |
-| 1097 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
-| 1098 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
-| 1099 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
-| 1100 | Criptoactivos y regulación comparada | contenido | planificada |
-| 1101 | Protección de datos y finanzas abiertas | contenido | planificada |
-| 1102 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1103 | Evaluación aplicada | cierre | planificada |
-| 1104 | Integración y control de vigencia | cierre | planificada |
+| 1115 | Sistema financiero chileno y sus reguladores | contenido | planificada |
+| 1116 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
+| 1117 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
+| 1118 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
+| 1119 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
+| 1120 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
+| 1121 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
+| 1122 | Mercado de valores: oferta pública y emisores | contenido | planificada |
+| 1123 | Intermediarios de valores y bolsas | contenido | planificada |
+| 1124 | Fondos de inversión y administración de fondos | contenido | planificada |
+| 1125 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
+| 1126 | Información privilegiada y manipulación de mercado | contenido | planificada |
+| 1127 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
+| 1128 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
+| 1129 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
+| 1130 | Criptoactivos y regulación comparada | contenido | planificada |
+| 1131 | Protección de datos y finanzas abiertas | contenido | planificada |
+| 1132 | Información privilegiada, deber de revelación y ocultamiento de información al mercado | contenido | planificada |
+| 1133 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1134 | Evaluación aplicada | cierre | planificada |
+| 1135 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1102. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1103, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1133. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1134, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

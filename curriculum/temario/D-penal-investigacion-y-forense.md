@@ -3,9 +3,9 @@
 
 # Bloque D · Penal, investigación y ciencias forenses
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -43,6 +43,7 @@ Prerrequisitos: ninguno
 - Concurso de delitos y concurso aparente de leyes
 - Responsabilidad penal de las personas jurídicas
 - Delitos de omisión, de peligro y de resultado: clasificación
+- Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía
 
 ## 31 · Penas y consecuencias jurídicas del delito
 Objetivo: Conocer el sistema de penas, su determinación y las demás consecuencias jurídicas del delito.
@@ -92,6 +93,10 @@ Prerrequisitos: 30, 31
 - Delitos de tránsito y conducción bajo la influencia del alcohol
 - Control de armas y delitos de porte y tenencia
 - Delitos contra la seguridad del Estado y terrorismo
+- Obstrucción a la investigación y ocultamiento de pruebas: destrucción, alteración y encubrimiento
+- Falso testimonio y presentación de documentos o pruebas falsas
+- Abuso de funciones públicas: prevaricación, nombramientos ilegales y abusos contra particulares
+- Ocultamiento de bienes y fraude a los acreedores
 
 ## 33 · Proceso penal: etapas y garantías
 Objetivo: Dominar las etapas del proceso penal chileno, sus actores y las garantías del debido proceso.
@@ -166,6 +171,7 @@ Prerrequisitos: 33
 - Reparación a la víctima y acción civil
 - Control disciplinario y responsabilidad de los intervinientes
 - Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas
+- Responsabilidad penal, civil y disciplinaria del fiscal y del defensor por su actuación
 
 ## 36 · Policías e investigación criminal
 Objetivo: Conocer las facultades policiales y la metodología de investigación criminal bajo control judicial.
@@ -182,6 +188,7 @@ Prerrequisitos: 33
 - Análisis criminal y hipótesis de investigación
 - Planificación de la investigación y coordinación con el fiscal
 - Control de legalidad de las diligencias policiales
+- Responsabilidad de las policías: uso de la fuerza, control interno y control externo
 
 ## 37 · Criminalística y cadena de custodia
 Objetivo: Aplicar los principios de la criminalística en la escena del delito y asegurar la integridad de la evidencia.
@@ -282,6 +289,12 @@ Prerrequisitos: 30, 32, 33
 - Comités de cumplimiento y de ética: sesiones, actas y seguimiento
 - Auditoría jurídica y revisión de cumplimiento
 - Prevención de delitos corporativos y de lavado de activos en la práctica del comité
+- Canales de denuncia y protección de quienes revelan irregularidades (whistleblowing)
+- Convenciones anticorrupción de Naciones Unidas, la OEA y la OCDE y su implementación en Chile
+- Programas de integridad anticorrupción: diseño, evaluación y reportes
+- Corrupción en la justicia y en las policías: riesgos, detección y control
+- Recuperación de activos, decomiso y cooperación en casos de corrupción
+- Leyes anticorrupción con efecto extraterritorial: comparación con el régimen estadounidense
 
 ## 42 · Ciberdelitos, OSINT y forensia digital
 Objetivo: Abordar la criminalidad informática y las técnicas de investigación y prueba digital.
@@ -300,6 +313,10 @@ Prerrequisitos: 33, 37
 - OSINT: fuentes abiertas y metodología
 - Ética, límites y legalidad de la investigación en fuentes abiertas
 - Protección de datos personales en la investigación penal
+- Delitos cometidos con inteligencia artificial: suplantación, deepfakes y fraude automatizado
+- Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial
+- Prueba generada o alterada con inteligencia artificial: autenticidad y peritaje de contenido sintético
+- Violencia y acoso digital: difusión de imágenes íntimas, hostigamiento y suplantación en línea
 
 ## 43 · Responsabilidad penal adolescente y ejecución de penas
 Objetivo: Conocer el sistema penal juvenil y el régimen de cumplimiento y control de las penas.

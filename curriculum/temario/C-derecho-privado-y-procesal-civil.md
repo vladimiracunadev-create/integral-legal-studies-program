@@ -3,9 +3,9 @@
 
 # Bloque C · Derecho privado y procesal civil
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -253,6 +253,7 @@ Prerrequisitos: 17, 18, 19
 - Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos
 - Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución
 - Reforma procesal civil y su efecto en las audiencias: estado de la reforma
+- Lagunas procesales y supletoriedad entre procedimientos
 
 ## 27 · Procesos especiales, recursos y ejecución
 Objetivo: Conocer los procedimientos especiales, los recursos procesales y la ejecución civil.
@@ -337,6 +338,9 @@ Prerrequisitos: 18, 22
 - Archivero judicial y funcionarios auxiliares
 - Responsabilidad y fiscalización de la función notarial
 - Firma electrónica avanzada, certificación y documento electrónico
+- Requisitos de validez de un documento jurídico: autoría, fecha cierta, autenticidad y formalidad
+- Poderes, mandatos y representación: otorgamiento, alcance y revocación en la práctica
+- Legalización, apostilla y documentos destinados al extranjero
 
 <!-- pie:inicio -->
 ---

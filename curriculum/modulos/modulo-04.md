@@ -3,9 +3,9 @@
 
 # Módulo 04 · Lógica, argumentación y falacias
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 04](../../assets/modulos/modulo-04.svg)
 
-**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 0050–0064 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 17 clases (14 de contenido y 3 de cierre) · Clases 0052–0068 · Jurisdicción principal: Chile
 
 [← Módulo 03](modulo-03.md) · [Módulo 05 →](modulo-05.md)
 
@@ -34,26 +34,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0050 | Proposiciones, términos y enunciados normativos | contenido | planificada |
-| 0051 | Razonamiento deductivo e inductivo | contenido | planificada |
-| 0052 | El silogismo jurídico y la subsunción | contenido | planificada |
-| 0053 | Lógica de las normas y conflictos normativos | contenido | planificada |
-| 0054 | Criterios de resolución de antinomias | contenido | planificada |
-| 0055 | Argumentos jurídicos clásicos: analogía, a contrario y a fortiori | contenido | planificada |
-| 0056 | Argumento de autoridad, sistemático y teleológico | contenido | planificada |
-| 0057 | Justificación interna y externa de la decisión | contenido | planificada |
-| 0058 | Estructura de un argumento: premisas, conclusión y supuestos | contenido | planificada |
-| 0059 | Falacias formales y falacias informales frecuentes | contenido | planificada |
-| 0060 | Falacias propias del discurso jurídico y forense | contenido | planificada |
-| 0061 | Contraargumentación y refutación en el debate jurídico | contenido | planificada |
-| 0062 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0063 | Evaluación aplicada | cierre | planificada |
-| 0064 | Integración y control de vigencia | cierre | planificada |
+| 0052 | Proposiciones, términos y enunciados normativos | contenido | planificada |
+| 0053 | Razonamiento deductivo e inductivo | contenido | planificada |
+| 0054 | El silogismo jurídico y la subsunción | contenido | planificada |
+| 0055 | Lógica de las normas y conflictos normativos | contenido | planificada |
+| 0056 | Criterios de resolución de antinomias | contenido | planificada |
+| 0057 | Argumentos jurídicos clásicos: analogía, a contrario y a fortiori | contenido | planificada |
+| 0058 | Argumento de autoridad, sistemático y teleológico | contenido | planificada |
+| 0059 | Justificación interna y externa de la decisión | contenido | planificada |
+| 0060 | Estructura de un argumento: premisas, conclusión y supuestos | contenido | planificada |
+| 0061 | Falacias formales y falacias informales frecuentes | contenido | planificada |
+| 0062 | Falacias propias del discurso jurídico y forense | contenido | planificada |
+| 0063 | Contraargumentación y refutación en el debate jurídico | contenido | planificada |
+| 0064 | Argumentar ante una laguna: construir la regla aplicable y justificarla | contenido | planificada |
+| 0065 | Errores de razonamiento y falacias en las respuestas de sistemas de inteligencia artificial | contenido | planificada |
+| 0066 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0067 | Evaluación aplicada | cierre | planificada |
+| 0068 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0062. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0063, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0066. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0067, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

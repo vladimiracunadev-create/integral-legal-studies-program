@@ -178,7 +178,11 @@
   "en": "Pre-suit negotiation",
   "otras": [
    "Gestión prelitigio",
-   "Arreglo previo a la demanda"
+   "Arreglo previo a la demanda",
+   "Negociación precontenciosa",
+   "Pre-litigation negotiation",
+   "Fase precontenciosa",
+   "Gestión previa al juicio"
   ],
   "seccion": "D",
   "categoria": "negociación",
@@ -1346,53 +1350,6 @@
   "estado": "planificada"
  },
  {
-  "id": "ACT-D26",
-  "es": "Negociación precontenciosa",
-  "en": "Pre-litigation negotiation",
-  "otras": [
-   "Fase precontenciosa",
-   "Gestión previa al juicio"
-  ],
-  "seccion": "D",
-  "categoria": "negociación",
-  "subcategoria": "previa al litigio",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "Resolución de conflictos",
-  "naturaleza": "extraprocesal",
-  "etapa": "prejudicial",
-  "participantes": [
-   "Abogados",
-   "Partes"
-  ],
-  "definicion": "Etapa de contactos y requerimientos formales previos a demandar, orientada a resolver o preparar el litigio.",
-  "marco": "PENDIENTE DE VERIFICAR",
-  "comparacion": "Se solapa con la negociación prejudicial (ACT-D04); algunos usos distinguen la fase administrativa o reclamación previa que algunas materias exigen antes de demandar (PENDIENTE DE VERIFICAR por materia).",
-  "modulos": [
-   74,
-   28
-  ],
-  "clases": [
-   {
-    "modulo": 74,
-    "titulo": "Negociación y conversación con la contraparte",
-    "nueva": false
-   },
-   {
-    "modulo": 28,
-    "titulo": "Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Poder Judicial"
-  ],
-  "estado": "planificada"
- },
- {
   "id": "ACT-D27",
   "es": "Negociación posterior al juicio",
   "en": "Post-judgment negotiation",
@@ -1900,8 +1857,8 @@
    }
   ],
   "fuentes": [
-   "LeyChile",
-   "Poder Judicial"
+   "Reglas de instituciones de arbitraje y de dispute boards (PENDIENTE DE VERIFICAR)",
+   "Código Civil y Código de Comercio (Chile), para las cláusulas contractuales"
   ],
   "estado": "planificada"
  },
@@ -2094,8 +2051,8 @@
    }
   ],
   "fuentes": [
-   "LeyChile",
-   "Poder Judicial"
+   "Reglas de instituciones de arbitraje y de dispute boards (PENDIENTE DE VERIFICAR)",
+   "Código Civil y Código de Comercio (Chile), para las cláusulas contractuales"
   ],
   "estado": "planificada",
   "extra": true
@@ -3089,6 +3046,143 @@
   ],
   "fuentes": [
    "Academia Judicial"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-DX05",
+  "es": "Arbitraje de inversión entre inversionista y Estado",
+  "en": "Investor-State arbitration",
+  "otras": [
+   "Arbitraje inversionista-Estado",
+   "ISDS"
+  ],
+  "seccion": "D",
+  "categoria": "arbitraje",
+  "subcategoria": "inversión",
+  "jurisdiccion": [
+   "INT",
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho internacional de inversiones",
+  "naturaleza": "procesal",
+  "etapa": "controversia entre inversionista extranjero y Estado receptor",
+  "participantes": [
+   "Inversionista",
+   "Estado",
+   "Tribunal arbitral",
+   "Abogados de las partes",
+   "Institución administradora"
+  ],
+  "definicion": "Procedimiento arbitral en que un inversionista extranjero reclama a un Estado por una medida que habría afectado su inversión, normalmente al amparo de un tratado de inversión o de un tratado de libre comercio con capítulo de inversiones. Se distingue del arbitraje comercial entre privados.",
+  "marco": "Tratados de inversión y capítulos de inversión de tratados de libre comercio suscritos por Chile; reglas de arbitraje de la institución elegida: PENDIENTE DE VERIFICAR el tratado y las reglas aplicables a cada caso",
+  "comparacion": "Es un mecanismo internacional, no una audiencia del sistema judicial chileno; no equivale a un juicio ante tribunales nacionales ni al arbitraje comercial internacional entre privados.",
+  "modulos": [
+   71
+  ],
+  "clases": [
+   {
+    "modulo": 71,
+    "titulo": "Solución de controversias entre inversionista y Estado",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "UNCITRAL",
+   "Centro Internacional de Arreglo de Diferencias relativas a Inversiones (sitio institucional)",
+   "Ministerio de Relaciones Exteriores"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-DX06",
+  "es": "Mediación en salud y en consumo",
+  "en": "Healthcare and consumer mediation",
+  "otras": [
+   "Mediación por daños en salud",
+   "Mediación en consumo"
+  ],
+  "seccion": "D",
+  "categoria": "mediación",
+  "subcategoria": "materias especiales",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de la salud y del consumo",
+  "naturaleza": "extraprocesal",
+  "etapa": "previa a la acción judicial en las materias que la ley indica",
+  "participantes": [
+   "Reclamante",
+   "Prestador o proveedor",
+   "Mediador",
+   "Abogados"
+  ],
+  "definicion": "Mediación que algunas materias sectoriales, como los reclamos por daños en prestaciones de salud y ciertos conflictos de consumo, ofrecen antes o como parte del reclamo. Su carácter obligatorio o voluntario y su institución a cargo dependen de la normativa de cada materia.",
+  "marco": "Normativa de salud y de protección del consumidor y sus organismos competentes (por ejemplo el Servicio Nacional del Consumidor): PENDIENTE DE VERIFICAR carácter obligatorio y procedimiento vigentes",
+  "comparacion": "No tiene equivalente exacto en otros sistemas; muchos países conocen mecanismos sectoriales de reclamo previo, con reglas propias.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación en salud y consumo",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Servicio Nacional del Consumidor",
+   "Consejo de Defensa del Estado"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-DX07",
+  "es": "Hoja de términos (term sheet) en una negociación de M&A",
+  "en": "Term sheet",
+  "otras": [
+   "Carta de intención",
+   "Term sheet de inversión"
+  ],
+  "seccion": "D",
+  "categoria": "reunión negociadora",
+  "subcategoria": "operaciones corporativas",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "negociación previa al contrato definitivo",
+  "participantes": [
+   "Comprador o inversionista",
+   "Vendedor o emisor",
+   "Abogados",
+   "Asesores financieros"
+  ],
+  "definicion": "Documento y reunión de negociación en que las partes fijan los términos esenciales de una operación antes de redactar el contrato definitivo. Suele ser en su mayor parte no vinculante, salvo cláusulas como confidencialidad o exclusividad que se pactan como obligatorias.",
+  "marco": "Código Civil y Código de Comercio (Chile) para los efectos de los acuerdos preliminares; PENDIENTE DE VERIFICAR su tratamiento según el caso",
+  "comparacion": "En el common law estadounidense el term sheet o letter of intent es de uso muy extendido; en Chile se usa con el mismo propósito, y su fuerza obligatoria depende de lo pactado.",
+  "modulos": [
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Reuniones de M&A: term sheet, negociación y cierre",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero"
   ],
   "estado": "planificada",
   "extra": true

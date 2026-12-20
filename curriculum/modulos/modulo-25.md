@@ -3,9 +3,9 @@
 
 # Módulo 25 · Sucesiones y patrimonio
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 25](../../assets/modulos/modulo-25.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 0448–0466 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 0457–0475 · Jurisdicción principal: Chile
 
 [← Módulo 24](modulo-24.md) · [Módulo 26 →](modulo-26.md)
 
@@ -37,30 +37,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0448 | Concepto de sucesión por causa de muerte | contenido | planificada |
-| 0449 | Apertura de la sucesión y delación de la herencia | contenido | planificada |
-| 0450 | Capacidad e indignidad para suceder | contenido | planificada |
-| 0451 | Sucesión testada: el testamento y sus clases | contenido | planificada |
-| 0452 | Solemnidades de los testamentos | contenido | planificada |
-| 0453 | Asignaciones testamentarias: herencias y legados | contenido | planificada |
-| 0454 | Asignaciones condicionales y modales | contenido | planificada |
-| 0455 | Sucesión intestada y órdenes de sucesión | contenido | planificada |
-| 0456 | Legítimas, mejoras y cuarta de libre disposición | contenido | planificada |
-| 0457 | Desheredamiento y acción de reforma del testamento | contenido | planificada |
-| 0458 | Derecho de representación y de acrecimiento | contenido | planificada |
-| 0459 | Aceptación y repudiación de la herencia | contenido | planificada |
-| 0460 | Acción de petición de herencia y albaceas | contenido | planificada |
-| 0461 | Beneficio de inventario | contenido | planificada |
-| 0462 | Partición de bienes y comunidad hereditaria | contenido | planificada |
-| 0463 | Posesión efectiva y pago de las deudas hereditarias | contenido | planificada |
-| 0464 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0465 | Evaluación aplicada | cierre | planificada |
-| 0466 | Integración y control de vigencia | cierre | planificada |
+| 0457 | Concepto de sucesión por causa de muerte | contenido | planificada |
+| 0458 | Apertura de la sucesión y delación de la herencia | contenido | planificada |
+| 0459 | Capacidad e indignidad para suceder | contenido | planificada |
+| 0460 | Sucesión testada: el testamento y sus clases | contenido | planificada |
+| 0461 | Solemnidades de los testamentos | contenido | planificada |
+| 0462 | Asignaciones testamentarias: herencias y legados | contenido | planificada |
+| 0463 | Asignaciones condicionales y modales | contenido | planificada |
+| 0464 | Sucesión intestada y órdenes de sucesión | contenido | planificada |
+| 0465 | Legítimas, mejoras y cuarta de libre disposición | contenido | planificada |
+| 0466 | Desheredamiento y acción de reforma del testamento | contenido | planificada |
+| 0467 | Derecho de representación y de acrecimiento | contenido | planificada |
+| 0468 | Aceptación y repudiación de la herencia | contenido | planificada |
+| 0469 | Acción de petición de herencia y albaceas | contenido | planificada |
+| 0470 | Beneficio de inventario | contenido | planificada |
+| 0471 | Partición de bienes y comunidad hereditaria | contenido | planificada |
+| 0472 | Posesión efectiva y pago de las deudas hereditarias | contenido | planificada |
+| 0473 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0474 | Evaluación aplicada | cierre | planificada |
+| 0475 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0464. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0465, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0473. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0474, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

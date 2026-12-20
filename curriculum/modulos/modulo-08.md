@@ -3,9 +3,9 @@
 
 # Módulo 08 · Fuentes chilenas, vigencia e historia de la ley
 
-**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 08](../../assets/modulos/modulo-08.svg)
 
-**Bloque A · Fundamentos y método** · 13 clases (10 de contenido y 3 de cierre) · Clases 0105–0117 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 13 clases (10 de contenido y 3 de cierre) · Clases 0109–0121 · Jurisdicción principal: Chile
 
 [← Módulo 07](modulo-07.md) · [Módulo 09 →](modulo-09.md)
 
@@ -35,24 +35,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0105 | La Biblioteca del Congreso Nacional y la Ley Chile | contenido | planificada |
-| 0106 | El Diario Oficial como medio de publicación | contenido | planificada |
-| 0107 | Texto actualizado, versiones y fecha de consulta | contenido | planificada |
-| 0108 | Modificación, derogación expresa y derogación tácita | contenido | planificada |
-| 0109 | Disposiciones transitorias y vigencia diferida | contenido | planificada |
-| 0110 | Textos refundidos, coordinados y sistematizados | contenido | planificada |
-| 0111 | Historia fidedigna del establecimiento de la ley | contenido | planificada |
-| 0112 | Tramitación legislativa y sus documentos | contenido | planificada |
-| 0113 | Oficina Judicial Virtual y bases de jurisprudencia oficiales | contenido | planificada |
-| 0114 | Verificación de una norma antes de citarla | contenido | planificada |
-| 0115 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0116 | Evaluación aplicada | cierre | planificada |
-| 0117 | Integración y control de vigencia | cierre | planificada |
+| 0109 | La Biblioteca del Congreso Nacional y la Ley Chile | contenido | planificada |
+| 0110 | El Diario Oficial como medio de publicación | contenido | planificada |
+| 0111 | Texto actualizado, versiones y fecha de consulta | contenido | planificada |
+| 0112 | Modificación, derogación expresa y derogación tácita | contenido | planificada |
+| 0113 | Disposiciones transitorias y vigencia diferida | contenido | planificada |
+| 0114 | Textos refundidos, coordinados y sistematizados | contenido | planificada |
+| 0115 | Historia fidedigna del establecimiento de la ley | contenido | planificada |
+| 0116 | Tramitación legislativa y sus documentos | contenido | planificada |
+| 0117 | Oficina Judicial Virtual y bases de jurisprudencia oficiales | contenido | planificada |
+| 0118 | Verificación de una norma antes de citarla | contenido | planificada |
+| 0119 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0120 | Evaluación aplicada | cierre | planificada |
+| 0121 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0115. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0116, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0119. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0120, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
