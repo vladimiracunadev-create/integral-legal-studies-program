@@ -15,7 +15,7 @@
 <!-- cabecera:fin -->
 
 ## Para empezar
-[Empieza aquí](EMPIEZA-AQUI.md) · [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md) · [Guía del formador](GUIA_DEL_FORMADOR.md) · [Preguntas frecuentes](PREGUNTAS_FRECUENTES.md) · [Glosarios](GLOSARIO.md) · [Gestión de reuniones](GESTION_DE_REUNIONES.md) · [Catálogo de actuaciones](CATALOGO_ACTUACIONES.md) · [Auditoría LeyChile](AUDITORIA_LEYCHILE.md)
+[Empieza aquí](EMPIEZA-AQUI.md) · [Guía del estudiante](GUIA_DEL_ESTUDIANTE.md) · [Guía del formador](GUIA_DEL_FORMADOR.md) · [Preguntas frecuentes](PREGUNTAS_FRECUENTES.md) · [Glosarios](GLOSARIO.md) · [Gestión de reuniones](GESTION_DE_REUNIONES.md) · [Catálogo de actuaciones](CATALOGO_ACTUACIONES.md) · [Auditoría LeyChile](AUDITORIA_LEYCHILE.md) · [Carreras jurídicas](CARRERAS_JURIDICAS.md)
 
 ## El programa
 [Programa en una página](PROGRAMA.md) · [Alcance](ALCANCE.md) · [Pilares](PILARES.md) · [Rutas por rol](../rutas/README.md) · [Resumen de rutas](RUTAS_DE_APRENDIZAJE.md) · [Competencias](COMPETENCIAS.md) · [Matriz de cobertura](MATRIZ_COBERTURA.md)
