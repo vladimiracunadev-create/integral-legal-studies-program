@@ -419,8 +419,7 @@
   "en": "Plea Hearing",
   "otras": [
    "Plea colloquy",
-   "Guilty plea hearing",
-   "Allocution"
+   "Guilty plea hearing"
   ],
   "seccion": "G",
   "categoria": "audiencia penal",
@@ -439,7 +438,7 @@
    "Acusado",
    "Secretario del tribunal"
   ],
-  "definicion": "Audiencia en que el juez verifica que la declaración de culpabilidad sea voluntaria, informada y con base fáctica, y la acepta o rechaza. Es el mecanismo por el que termina la gran mayoría de los casos penales.",
+  "definicion": "Audiencia en que el juez verifica que la declaración de culpabilidad (guilty plea) sea voluntaria, informada y con base fáctica, y la acepta o rechaza. Suele derivar de una negociación entre fiscalía y defensa (plea bargain). Es el mecanismo por el que termina la gran mayoría de los casos penales estadounidenses.",
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre alegaciones; Criminal Procedure Law (Nueva York)",
   "comparacion": "Funcionalmente semejante al procedimiento abreviado chileno (aceptación de hechos y antecedentes), pero en EE. UU. hay negociación abierta de cargos y pena (plea bargaining) con intervención de la fiscalía; en Chile el control judicial y los topes de pena son distintos. No asimilar.",
   "modulos": [
@@ -499,7 +498,7 @@
   ],
   "definicion": "Audiencia en que el acusado cambia su alegación (por lo general de no culpable a culpable) o solicita retirar una alegación ya hecha. El juez repite la verificación de voluntariedad.",
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre alegaciones; Criminal Procedure Law (Nueva York)",
-  "comparacion": "No hay equivalente exacto en Chile; funcionalmente se acerca a la decisión de pasar a procedimiento abreviado o a la retractación de acuerdos en audiencia. Condiciones para retirar el plea: PENDIENTE DE VERIFICAR.",
+  "comparacion": "No hay equivalente exacto en Chile; se acerca funcionalmente a la discusión sobre si el caso se tramita en procedimiento abreviado, pero no existe una 'alegación' que se pueda cambiar. Condiciones para retirar el plea: PENDIENTE DE VERIFICAR.",
   "modulos": [
    72
   ],
@@ -673,7 +672,7 @@
   ],
   "definicion": "Juicio en que el juez decide los hechos y el derecho porque el acusado renunció al jurado (con aprobación del tribunal y, en el sistema federal, consentimiento de la fiscalía) o porque el delito no lo admite.",
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre renuncia al jurado; Criminal Procedure Law (Nueva York)",
-  "comparacion": "Funcionalmente semejante al juicio oral chileno, que siempre es ante tribunal letrado sin jurado. Reglas de renuncia: PENDIENTE DE VERIFICAR.",
+  "comparacion": "Funcionalmente semejante al juicio oral chileno, que se desarrolla ante jueces letrados sin jurado (tribunal colegiado en el procedimiento ordinario; juez de garantía en el simplificado). No es equivalente: en EE. UU. la renuncia al jurado es una decisión del acusado sujeta a aprobación. Reglas de renuncia: PENDIENTE DE VERIFICAR.",
   "modulos": [
    72
   ],
@@ -727,7 +726,7 @@
   ],
   "definicion": "Audiencia posterior a la condena o a la alegación en que el juez impone la pena tras oír a las partes, el informe presentencia y, en su caso, a la víctima. A nivel federal opera con directrices de sentencia hoy no obligatorias.",
   "marco": "Federal Rules of Criminal Procedure (EE. UU.) y United States Sentencing Guidelines; Penal Law y Criminal Procedure Law (Nueva York)",
-  "comparacion": "En Chile la pena se determina en la sentencia del juicio oral o, tras el veredicto, en la audiencia de determinación de pena cuando corresponde: la comunicación de sentencia puede dividirse en dos etapas. En EE. UU. hay audiencia separada con informe presentencia y víctimas con derecho a ser oídas. Reglas de determinación: PENDIENTE DE VERIFICAR.",
+  "comparacion": "En Chile, tras el veredicto de condena puede abrirse en el mismo juicio un debate específico sobre las circunstancias modificatorias y la pena; no hay informe presentencia equivalente al estadounidense. En EE. UU. hay una audiencia separada con informe presentencia y víctimas con derecho a ser oídas. Reglas de determinación: PENDIENTE DE VERIFICAR.",
   "modulos": [
    72,
    34
@@ -838,7 +837,7 @@
   ],
   "definicion": "Audiencia en que se decide si el condenado incumplió las condiciones de la libertad vigilada, la liberación supervisada o la libertad condicional, y si se revoca el beneficio y se ordena cumplir pena.",
   "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre revocación; Criminal Procedure Law (Nueva York)",
-  "comparacion": "Funcionalmente semejante a las audiencias chilenas de revocación de la suspensión condicional o de quebrantamiento de penas sustitutivas; no son idénticas. Debido proceso mínimo y estándar de prueba: PENDIENTE DE VERIFICAR.",
+  "comparacion": "Funcionalmente semejante a las audiencias chilenas de revocación de la suspensión condicional del procedimiento o de discusión del incumplimiento de penas sustitutivas; no son idénticas. Debido proceso mínimo y estándar de prueba: PENDIENTE DE VERIFICAR.",
   "modulos": [
    72,
    33
@@ -895,7 +894,7 @@
   ],
   "definicion": "Audiencia ante una junta administrativa que decide si un condenado puede salir en libertad condicional antes de terminar la pena. En el sistema federal la libertad condicional fue sustituida en gran parte por la liberación supervisada.",
   "marco": "Penal Law y Executive Law (Nueva York) sobre la Junta de Parole; Sentencing Reform Act (EE. UU.)",
-  "comparacion": "En Chile la libertad condicional se resuelve por una comisión administrativa (Comisión de Libertad Condicional) y no por un juez en audiencia; verificar el procedimiento vigente en fuente oficial: PENDIENTE DE VERIFICAR.",
+  "comparacion": "En Chile la libertad condicional se resuelve por comisiones de libertad condicional (órgano colegiado especial ligado a las Cortes de Apelaciones y a Gendarmería), no en una audiencia judicial contradictoria como en el juicio; su composición y procedimiento vigentes: PENDIENTE DE VERIFICAR en fuente oficial. En el sistema federal estadounidense la parole fue abolida para delitos recientes y subsiste la supervised release.",
   "modulos": [
    72,
    43
@@ -1344,10 +1343,9 @@
    "Defensor",
    "Imputado",
    "Querellante",
-   "Víctima",
-   "Fiscal acusador"
+   "Víctima"
   ],
-  "definicion": "Audiencia de la etapa intermedia en que se depura la acusación, se ofrecen y se excluyen pruebas, se acuerdan hechos que no requieren prueba y se fija el auto de apertura del juicio oral.",
+  "definicion": "Audiencia de la etapa intermedia, ante el juez de garantía, en que se depura la acusación, se ofrece y se excluye prueba, se acuerdan hechos que no requieren prueba (convenciones probatorias) y se dicta el auto de apertura del juicio oral.",
   "marco": "Código Procesal Penal (Chile), reglas sobre la audiencia de preparación del juicio oral",
   "comparacion": "En EE. UU., la depuración se logra mediante mociones previas al juicio (por ejemplo, para suprimir evidencia) y conferencias. Semejanza funcional. Reino Unido: plea and trial preparation hearing, solo comparativo.",
   "modulos": [
@@ -1563,7 +1561,7 @@
   ],
   "definicion": "Audiencia en que imputado y víctima acuerdan una reparación y el juez de garantía controla que sea procedente según la ley y que el consentimiento sea libre; si lo aprueba, se extingue la acción penal.",
   "marco": "Código Procesal Penal (Chile), reglas sobre acuerdos reparatorios",
-  "comparacion": "En EE. UU. hay reparaciones y compromisos civiles solo en algunos estados y para delitos menores; en general no se extingue la acción pública por pacto privado. Semejanza parcial.",
+  "comparacion": "En EE. UU. existen mecanismos de reparación o compromiso civil solo en algunos estados y para delitos menores (detalle: PENDIENTE DE VERIFICAR); en general la acción pública no se extingue por pacto privado. Semejanza parcial.",
   "modulos": [
    33
   ],
@@ -1605,13 +1603,12 @@
   "naturaleza": "procesal",
   "etapa": "juicio",
   "participantes": [
-   "Juez de garantía",
+   "Jueces del Tribunal de Juicio Oral en lo Penal",
    "Fiscal",
    "Defensor",
-   "Imputado",
+   "Imputado (acusado)",
    "Querellante",
    "Víctima",
-   "Tribunal de juicio oral en lo penal",
    "Testigos y peritos"
   ],
   "definicion": "Audiencia pública, oral, continua y contradictoria ante el Tribunal de Juicio Oral en lo Penal, en la que se rinde la prueba, se alega y se decide sobre la participación y culpabilidad del acusado.",
@@ -1665,13 +1662,12 @@
   "naturaleza": "procesal",
   "etapa": "juicio",
   "participantes": [
-   "Juez de garantía",
+   "Jueces del Tribunal de Juicio Oral en lo Penal",
    "Fiscal",
    "Defensor",
-   "Imputado",
+   "Imputado (acusado)",
    "Querellante",
-   "Víctima",
-   "Tribunal de juicio oral en lo penal"
+   "Víctima"
   ],
   "definicion": "Acto en que el tribunal comunica oralmente su decisión sobre absolución o condena, y la fundamenta, y fija la fecha de lectura integral de la sentencia. Cuando hay condena puede abrirse debate sobre la pena. Reglas del debate de pena: PENDIENTE DE VERIFICAR.",
   "marco": "Código Procesal Penal (Chile), reglas sobre deliberación y sentencia",
@@ -1837,7 +1833,7 @@
   ],
   "definicion": "Audiencias ante el tribunal superior para conocer los recursos penales, como la vista del recurso de nulidad y la apelación de resoluciones del juez de garantía.",
   "marco": "Código Procesal Penal (Chile), reglas sobre recursos",
-  "comparacion": "EE. UU.: direct appeal y habeas corpus. Chile no revisa los hechos probados salvo por la causal, y la nulidad exige causales específicas.",
+  "comparacion": "EE. UU.: direct appeal y habeas corpus. En Chile la nulidad penal no repite el juicio ni revisa libremente los hechos: exige causales específicas y el recurso se conoce en audiencia ante la corte de apelaciones o la Corte Suprema según la causal.",
   "modulos": [
    34
   ],
@@ -1891,7 +1887,7 @@
    "Querellante",
    "Víctima"
   ],
-  "definicion": "Audiencia en que se revisa la legalidad de una privación de libertad o de la actuación de un órgano de persecución penal, a petición del afectado o de otra persona.",
+  "definicion": "Audiencia ante el juez de garantía en que se examina la legalidad de una privación de libertad (o de las condiciones en que se cumple), a petición del afectado o de otra persona en su nombre. Su alcance exacto: PENDIENTE DE VERIFICAR en el texto vigente.",
   "marco": "Código Procesal Penal (Chile), reglas sobre acción de amparo ante el juez de garantía",
   "comparacion": "EE. UU.: habeas corpus. Funcionalmente próximo.",
   "modulos": [
@@ -1992,9 +1988,9 @@
    "Abogados",
    "Secretario"
   ],
-  "definicion": "Audiencia en que, tras la contestación, el juez llama a conciliación, fija los hechos controvertidos, recibe la prueba ofrecida y decide su admisión, y cita al juicio.",
+  "definicion": "Audiencia en que, tras la demanda y su contestación, el juez llama a conciliación, fija los hechos controvertidos que deben probarse, recibe el ofrecimiento de prueba y resuelve sobre su admisión, y cita a la audiencia de juicio.",
   "marco": "Código del Trabajo (Chile), reglas sobre procedimiento de aplicación general; leyes sobre tribunales laborales",
-  "comparacion": "En EE. UU. la fase equivalente es la pretrial conference; el juicio laboral no suele existir como proceso oral separado.",
+  "comparacion": "EE. UU. no tiene una jurisdicción laboral especializada general: los litigios laborales se tramitan ante tribunales civiles, y la fase comparable a la preparatoria es la pretrial conference. Semejanza solo funcional.",
   "modulos": [
    46,
    82
@@ -2167,7 +2163,7 @@
    "Abogados",
    "Secretario"
   ],
-  "definicion": "Si el trabajador reclama contra la resolución que acoge su demanda, o el empleador la reclama, se cita a una audiencia única de contestación, conciliación y prueba. Requisitos de procedencia: PENDIENTE DE VERIFICAR (cuantía y materia).",
+  "definicion": "Procedimiento especial para reclamaciones de menor cuantía: el juez resuelve primero por escrito y, si la parte afectada reclama contra esa resolución, se cita a una audiencia única de contestación, conciliación y prueba. Requisitos de procedencia (cuantía y materia): PENDIENTE DE VERIFICAR.",
   "marco": "Código del Trabajo (Chile), reglas sobre procedimiento monitorio",
   "comparacion": "EE. UU.: no existe figura equivalente; semejante a procedimientos monitorios europeos para créditos.",
   "modulos": [
@@ -2768,7 +2764,7 @@
   "naturaleza": "procesal",
   "etapa": "ejecución",
   "participantes": [
-   "Juez de cobranza laboral",
+   "Juez de cobranza laboral y previsional",
    "Entidad previsional o trabajador",
    "Deudor"
   ],
@@ -2929,7 +2925,7 @@
    "Abogados",
    "Secretario"
   ],
-  "definicion": "Audiencia obligatoria en ciertos juicios civiles en que el juez llama a las partes a conciliar y propone bases de acuerdo. Si hay acuerdo, se levanta acta con efecto de sentencia ejecutoriada. El régimen vigente tras la reforma al procedimiento civil: PENDIENTE DE VERIFICAR.",
+  "definicion": "Audiencia, propia del procedimiento civil tradicional, en que el juez llama a las partes a conciliar y propone bases de acuerdo. Si hay acuerdo se levanta acta con efecto de sentencia ejecutoriada. Su régimen y vigencia frente a la reforma al procedimiento civil: PENDIENTE DE VERIFICAR.",
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre conciliación",
   "comparacion": "EE. UU.: settlement conference o mediación annexed to the court; semejanza funcional.",
   "modulos": [
@@ -2989,7 +2985,7 @@
    "Abogados",
    "Secretario"
   ],
-  "definicion": "Audiencia del procedimiento sumario en que el demandado contesta y se llama a conciliación; luego se recibe la causa a prueba. Se debe verificar su existencia en el régimen vigente: PENDIENTE DE VERIFICAR.",
+  "definicion": "Audiencia del procedimiento sumario en que el demandado contesta y se llama a conciliación; luego, si procede, se recibe la causa a prueba. Su régimen vigente frente a la reforma al procedimiento civil: PENDIENTE DE VERIFICAR.",
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre procedimiento sumario",
   "comparacion": "Sin equivalente exacto en EE. UU.; semejante a una answer más una audiencia inicial.",
   "modulos": [
@@ -3091,9 +3087,9 @@
    "Juez",
    "Abogados"
   ],
-  "definicion": "Diligencia en que los testigos declaran bajo juramento ante el juez o el funcionario autorizado, previo cumplimiento de reglas sobre lista de testigos, tachas y contrainterrogatorio.",
+  "definicion": "Diligencia en que los testigos declaran bajo juramento ante el juez o el funcionario autorizado, conforme a reglas sobre lista de testigos, tachas e interrogatorio. Su régimen frente a la reforma al procedimiento civil: PENDIENTE DE VERIFICAR.",
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre prueba testimonial",
-  "comparacion": "EE. UU.: depositions y live testimony en trial. Chile: oralidad restringida en el sistema actual.",
+  "comparacion": "EE. UU.: depositions y testimonio en vivo (live testimony) en el trial. En Chile el sistema procesal civil tradicional es predominantemente escrito; el efecto de la reforma procesal civil: PENDIENTE DE VERIFICAR.",
   "modulos": [
    26,
    75,
@@ -3260,7 +3256,7 @@
    "Abogados",
    "Secretario"
   ],
-  "definicion": "Actuaciones solicitadas antes de demandar, como la citación para preparar la demanda o gestionar la prueba anticipada. Sus requisitos exactos: PENDIENTE DE VERIFICAR.",
+  "definicion": "Actuaciones solicitadas antes de demandar, orientadas a preparar la demanda, asegurar prueba o asegurar el resultado de la acción. Sus requisitos exactos: PENDIENTE DE VERIFICAR.",
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre medidas prejudiciales",
   "comparacion": "EE. UU.: pre-suit discovery en ciertos estados; Reino Unido: pre-action protocols.",
   "modulos": [
@@ -3311,7 +3307,7 @@
   ],
   "definicion": "Diligencias previas a la demanda para asegurar prueba que podría perderse o dificultarse, como declaración de testigos o inspección. Deben justificar urgencia o riesgo.",
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre medidas prejudiciales probatorias",
-  "comparacion": "EE. UU.: pre-suit deposition para perpetuar testimonio; semejanza parcial.",
+  "comparacion": "EE. UU.: petición para perpetuar testimonio antes de la demanda; semejanza parcial.",
   "modulos": [
    26
   ],
@@ -3504,7 +3500,7 @@
   ],
   "definicion": "Gestiones judiciales para dar fuerza ejecutiva a un título que no la tiene, como el reconocimiento de firma o la confesión de la deuda, con citación al deudor.",
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre preparación de la vía ejecutiva",
-  "comparacion": "EE. UU.: proceso de enforcement con reglas de la ley estatal.",
+  "comparacion": "EE. UU.: no existe una figura equivalente; el cobro forzoso de deudas se apoya en sentencias y en reglas estatales de enforcement. Semejanza muy parcial.",
   "modulos": [
    27,
    26
@@ -3663,7 +3659,7 @@
    "Juez",
    "Interesados"
   ],
-  "definicion": "Procedimientos en que no hay contienda entre partes sino que la ley exige intervención judicial, como la posesión efectiva o la autorización para ciertos actos. Los trámites varían según la materia.",
+  "definicion": "Procedimientos en que no hay contienda entre partes pero la ley exige intervención judicial, como ciertas autorizaciones o la posesión efectiva (cuya tramitación judicial o administrativa depende del caso). Los trámites varían según la materia: PENDIENTE DE VERIFICAR.",
   "marco": "Código de Procedimiento Civil (Chile), reglas sobre actos judiciales no contenciosos",
   "comparacion": "EE. UU.: probate court y proceedings ex parte con regímenes estatales.",
   "modulos": [
@@ -3705,7 +3701,7 @@
    "Abogados",
    "Partes"
   ],
-  "definicion": "La reforma procesal civil introduce audiencias orales (preliminar y de juicio) en reemplazo de comparendos tradicionales. Si está vigente, cómo y desde cuándo: PENDIENTE DE VERIFICAR.",
+  "definicion": "La reforma al procedimiento civil proyecta reemplazar los trámites escritos y comparendos tradicionales por un proceso oral con audiencias (preliminar y de juicio). No se debe afirmar que esté vigente: si está aprobada, su entrada en vigencia y su alcance: PENDIENTE DE VERIFICAR.",
   "marco": "PENDIENTE DE VERIFICAR (proyecto o ley de reforma al procedimiento civil, Chile)",
   "comparacion": "Latinoamérica: Código General del Proceso en Uruguay, Colombia y otros.",
   "modulos": [
@@ -3807,7 +3803,7 @@
    "Abogados",
    "Niño, niña o adolescente (cuando corresponde)"
   ],
-  "definicion": "Audiencia en que se intenta conciliación, se fijan los hechos a probar, se ofrecen y admiten pruebas y se cita a juicio. En ciertos casos se dicta sentencia sin audiencia de juicio.",
+  "definicion": "Audiencia en que se intenta conciliación, se fijan los hechos a probar, se ofrecen y admiten pruebas y, si no hay acuerdo, se cita a la audiencia de juicio. Casos en que se resuelve sin audiencia de juicio: PENDIENTE DE VERIFICAR.",
   "marco": "Ley que crea los Tribunales de Familia (Chile), reglas sobre procedimiento ordinario",
   "comparacion": "Similar a la pretrial conference estadounidense.",
   "modulos": [
@@ -3909,7 +3905,7 @@
   ],
   "rama": "Derecho de familia",
   "naturaleza": "procesal",
-  "etapa": "investigación y juicio",
+  "etapa": "durante el procedimiento",
   "participantes": [
    "Juez de familia",
    "Consejero técnico",
@@ -4018,7 +4014,7 @@
    "Partes",
    "Abogados",
    "Niño, niña o adolescente (cuando corresponde)",
-   "Servicio Nacional de Menores",
+   "Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (verificar competencia vigente)",
    "Organismos acreditados"
   ],
   "definicion": "Audiencias de los procedimientos de adopción, como la declaración de susceptibilidad, la audiencia preparatoria y de juicio y la sentencia constitutiva. Detalle de las etapas: PENDIENTE DE VERIFICAR.",
@@ -4071,7 +4067,7 @@
    "Niño, niña o adolescente (cuando corresponde)"
   ],
   "definicion": "Audiencias para fijar, aumentar, rebajar o cesar alimentos. Se aplican reglas sobre conciliación, prueba de necesidades y capacidad económica.",
-  "marco": "Ley de pensiones de alimentos (Chile), referencia sin número; Ley que crea los Tribunales de Familia (Chile)",
+  "marco": "Ley sobre abandono de familia y pago de pensiones alimenticias (Chile), referencia sin número; Ley que crea los Tribunales de Familia (Chile)",
   "comparacion": "EE. UU.: child support guidelines estatales; modelos distintos.",
   "modulos": [
    23,
@@ -4404,7 +4400,7 @@
    "Abogados",
    "Niño, niña o adolescente (cuando corresponde)"
   ],
-  "definicion": "Audiencias en que se solicita y resuelve el cumplimiento forzado de resoluciones de familia: apremios, medidas y reconducción.",
+  "definicion": "Audiencias en que se solicita y resuelve el cumplimiento forzado de resoluciones de familia, mediante apremios y otras medidas que la ley autoriza según la materia (por ejemplo, alimentos). Medidas específicas: PENDIENTE DE VERIFICAR.",
   "marco": "Ley que crea los Tribunales de Familia (Chile), reglas sobre cumplimiento",
   "comparacion": "EE. UU.: contempt hearings.",
   "modulos": [

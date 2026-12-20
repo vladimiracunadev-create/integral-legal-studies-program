@@ -201,7 +201,7 @@ Use la [plantilla de acta](../templates/ACTA_DE_REUNION.md). **No incluya** en a
 | Ética, confidencialidad y conflictos de interés | [77](../curriculum/modulos/modulo-77.md) |
 | Gestión del estudio, clientes y legal operations | [78](../curriculum/modulos/modulo-78.md) |
 | Oratoria, alegatos e interrogatorios | [74](../curriculum/modulos/modulo-74.md) |
-| Persuasión, negociación avanzada y comunicación con el cliente | [95](../curriculum/modulos/modulo-95.md) |
+| Persuasión, retórica y comunicación jurídica (incluye negociación avanzada) | [95](../curriculum/modulos/modulo-95.md) |
 | Teoría y estrategia de la prueba | [75](../curriculum/modulos/modulo-75.md) |
 | Medios alternativos: negociación, mediación y arbitraje | [28](../curriculum/modulos/modulo-28.md) |
 | Clínica jurídica y expedientes integrales | [82](../curriculum/modulos/modulo-82.md) |

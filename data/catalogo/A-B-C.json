@@ -1,3213 +1,3211 @@
 [
- {
-  "id": "ACT-A01",
-  "es": "Consulta jurídica inicial",
-  "en": "Initial Consultation",
-  "otras": [
-   "Primera consulta",
-   "Primera reunión con el cliente"
-  ],
-  "seccion": "A",
-  "categoria": "reunión inicial",
-  "subcategoria": "consulta",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "consulta",
-  "participantes": [
-   "abogado",
-   "cliente potencial"
-  ],
-  "definicion": "Primer encuentro en que la persona expone su problema y el abogado lo escucha, orienta y explica si procede asumirlo. Sirve para decidir el curso a seguir y definir el encargo.",
-  "marco": "Normas de ética profesional del Colegio de Abogados de Chile y reglas generales de secreto profesional",
-  "comparacion": "En EE. UU. la initial consultation suele ser gratuita o de tarifa fija y las reglas de ética estatales (p. ej. ABA Model Rules) protegen la confidencialidad desde la consulta, aunque no se contrate. En Chile no existe regulación procesal especial; es una actuación extraprocesal regida por la ética profesional.",
-  "modulos": [
-   78,
-   95
-  ],
-  "clases": [
-   {
-    "modulo": 78,
-    "titulo": "Consulta jurídica inicial: preparación, estructura y cierre",
-    "nueva": true
-   },
-   {
-    "modulo": 78,
-    "titulo": "Captación, entrevista inicial y relación con el cliente",
-    "nueva": false
-   },
-   {
-    "modulo": 95,
-    "titulo": "Entrevista inicial con el cliente: escucha, preguntas y expectativas",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile",
-   "American Bar Association"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-A02",
-  "es": "Entrevista con el cliente",
-  "en": "Client Interview",
-  "otras": [
-   "Entrevista inicial",
-   "Levantamiento de hechos con el cliente"
-  ],
-  "seccion": "A",
-  "categoria": "reunión inicial",
-  "subcategoria": "entrevista",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "consulta",
-  "participantes": [
-   "abogado",
-   "cliente",
-   "asistente o paralegal"
-  ],
-  "definicion": "Conversación estructurada para reconstruir los hechos, los documentos, los intereses y las expectativas del cliente. De ella depende la calificación jurídica y la estrategia.",
-  "marco": "Ética profesional y práctica clínica del Derecho",
-  "comparacion": "Equivalente funcional directo en EE. UU. (client interview); en Chile se trabaja como técnica de práctica sin norma procesal propia.",
-  "modulos": [
-   82,
-   95,
-   78
-  ],
-  "clases": [
-   {
-    "modulo": 82,
-    "titulo": "Entrevista al cliente y levantamiento de hechos",
-    "nueva": false
-   },
-   {
-    "modulo": 95,
-    "titulo": "Entrevista inicial con el cliente: escucha, preguntas y expectativas",
-    "nueva": false
-   },
-   {
-    "modulo": 78,
-    "titulo": "Captación, entrevista inicial y relación con el cliente",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-A03",
-  "es": "Reunión de admisión del caso",
-  "en": "Client Intake Meeting",
-  "otras": [
-   "Intake",
-   "Apertura del caso",
-   "Ficha de ingreso"
-  ],
-  "seccion": "A",
-  "categoria": "reunión inicial",
-  "subcategoria": "admisión",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "consulta",
-  "participantes": [
-   "abogado",
-   "cliente",
-   "administrativo del estudio"
-  ],
-  "definicion": "Reunión en que se formaliza el ingreso del asunto: datos del cliente, alcance, carta de encargo, honorarios y apertura del expediente. Se realiza tras decidir aceptar el caso.",
-  "marco": "Gestión de estudios jurídicos y ética profesional",
-  "comparacion": "Intake es término de práctica estadounidense (también en clínicas jurídicas); en Chile se denomina de modo informal «apertura de ficha» o «ingreso del cliente». No hay regulación procesal.",
-  "modulos": [
-   78
-  ],
-  "clases": [
-   {
-    "modulo": 78,
-    "titulo": "Reunión de admisión del caso y apertura del expediente del cliente",
-    "nueva": true
-   },
-   {
-    "modulo": 78,
-    "titulo": "Captación, entrevista inicial y relación con el cliente",
-    "nueva": false
-   },
-   {
-    "modulo": 78,
-    "titulo": "Control de conflictos y gestión de riesgos del estudio",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-A04",
-  "es": "Evaluación preliminar del caso",
-  "en": "Case Assessment",
-  "otras": [
-   "Early Case Assessment",
-   "Análisis de viabilidad",
-   "Evaluación inicial de la causa"
-  ],
-  "seccion": "A",
-  "categoria": "reunión inicial",
-  "subcategoria": "evaluación",
-  "jurisdiccion": [
-   "CL",
-   "US-FED",
-   "COMPARADO"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "cliente",
-   "socio supervisor"
-  ],
-  "definicion": "Análisis temprano de fortalezas, debilidades, costos, plazos, prueba disponible y alternativas, para recomendar si litigar, negociar o no actuar.",
-  "marco": "Práctica profesional; no es una actuación regulada",
-  "comparacion": "Early case assessment es práctica corriente en litigación estadounidense; en Chile es un análisis interno del estudio sin denominación formal.",
-  "modulos": [
-   78,
-   82
-  ],
-  "clases": [
-   {
-    "modulo": 78,
-    "titulo": "Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos",
-    "nueva": true
-   },
-   {
-    "modulo": 82,
-    "titulo": "Análisis del caso y calificación jurídica",
-    "nueva": false
-   },
-   {
-    "modulo": 82,
-    "titulo": "Informe al cliente y evaluación de riesgos",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-A05",
-  "es": "Investigación de hechos",
-  "en": "Fact-Finding Meeting",
-  "otras": [
-   "Fact investigation",
-   "Reunión de levantamiento de hechos",
-   "Reunión de investigación"
-  ],
-  "seccion": "A",
-  "categoria": "reunión de investigación",
-  "subcategoria": "hechos",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "cliente",
-   "investigador",
-   "testigos eventuales"
-  ],
-  "definicion": "Reunión o serie de reuniones para reconstruir y verificar los hechos con fuentes distintas del cliente: documentos, testigos, registros y lugares. Alimenta la teoría del caso.",
-  "marco": "Práctica profesional; límites de la ética y de la prueba lícita",
-  "comparacion": "La investigación privada de la defensa existe en ambos sistemas; en Chile, en materia penal, la defensa puede realizar diligencias propias dentro de los límites legales (PENDIENTE DE VERIFICAR su alcance exacto).",
-  "modulos": [
-   82,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 82,
-    "titulo": "Investigación de hechos: plan de trabajo y reunión de fact-finding",
-    "nueva": true
-   },
-   {
-    "modulo": 82,
-    "titulo": "Gestión de la prueba del caso",
-    "nueva": false
-   },
-   {
-    "modulo": 75,
-    "titulo": "Diseño de una estrategia probatoria a partir de la teoría del caso",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile",
-   "Ministerio Público"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-A06",
-  "es": "Entrevista con testigos",
-  "en": "Witness Interview",
-  "otras": [
-   "Entrevista a testigos",
-   "Declaración previa informal",
-   "Toma de dichos"
-  ],
-  "seccion": "A",
-  "categoria": "reunión de investigación",
-  "subcategoria": "testigos",
-  "jurisdiccion": [
-   "CL",
-   "US-FED",
-   "COMPARADO"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "testigo",
-   "investigador o paralegal"
-  ],
-  "definicion": "Entrevista fuera del tribunal para conocer qué sabe un testigo, evaluar su credibilidad y decidir si se presenta. No es testimonio judicial ni deposición.",
-  "marco": "Ética profesional y reglas de la prueba testimonial",
-  "comparacion": "En EE. UU. la entrevista extrajudicial es habitual y su memorándum puede ser work product; la deposición, en cambio, es declaración bajo juramento dentro del discovery. En Chile no existe equivalente exacto de la deposición; la declaración de testigos ocurre en audiencia.",
-  "modulos": [
-   82,
-   75,
-   36
-  ],
-  "clases": [
-   {
-    "modulo": 82,
-    "titulo": "Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Prueba testimonial y psicología del testimonio",
-    "nueva": false
-   },
-   {
-    "modulo": 36,
-    "titulo": "Técnicas de entrevista e interrogatorio",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-A07",
-  "es": "Consulta con peritos",
-  "en": "Expert Consultation",
-  "otras": [
-   "Consulting expert",
-   "Perito consultor",
-   "Asesoría técnica"
-  ],
-  "seccion": "A",
-  "categoria": "reunión de investigación",
-  "subcategoria": "peritos",
-  "jurisdiccion": [
-   "CL",
-   "US-FED",
-   "COMPARADO"
-  ],
-  "rama": "prueba",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "perito o asesor técnico",
-   "cliente"
-  ],
-  "definicion": "Reunión con un especialista para entender la materia técnica, evaluar la viabilidad probatoria y decidir si se contrata un informe. Puede ser confidencial si el experto solo asesora.",
-  "marco": "Reglas de prueba pericial",
-  "comparacion": "En EE. UU. se distingue entre consulting expert (no testifica, con protección de confidencialidad) y testifying expert. En Chile la figura funcional es el consultor técnico o perito de parte; la protección de confidencialidad equivalente es PENDIENTE DE VERIFICAR.",
-  "modulos": [
-   75,
-   76
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Consulta con peritos: selección, encargo, comunicaciones y límites",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Prueba pericial y valoración de informes técnicos",
-    "nueva": false
-   },
-   {
-    "modulo": 76,
-    "titulo": "Peritos, mediadores y árbitros",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile",
-   "Poder Judicial"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-A08",
-  "es": "Revisión documental",
-  "en": "Document Review Meeting",
-  "otras": [
-   "Document review",
-   "Revisión de antecedentes",
-   "Reunión de análisis documental"
-  ],
-  "seccion": "A",
-  "categoria": "reunión de investigación",
-  "subcategoria": "documentos",
-  "jurisdiccion": [
-   "CL",
-   "US-FED",
-   "COMPARADO"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "paralegal",
-   "cliente"
-  ],
-  "definicion": "Sesión de análisis ordenado de los documentos del caso para clasificar, fechar, detectar contradicciones y construir cronologías.",
-  "marco": "Práctica profesional",
-  "comparacion": "Document review es fase central de la litigación estadounidense (sobre todo en discovery); en Chile se hace como análisis interno sin estructura procesal.",
-  "modulos": [
-   82,
-   75,
-   78
-  ],
-  "clases": [
-   {
-    "modulo": 82,
-    "titulo": "Revisión documental sistemática: índices, cronologías y hallazgos",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Prueba documental e instrumentos públicos y privados",
-    "nueva": false
-   },
-   {
-    "modulo": 78,
-    "titulo": "Gestión de casos y expedientes",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-A09",
-  "es": "Debida diligencia",
-  "en": "Due Diligence Meeting",
-  "otras": [
-   "Due diligence",
-   "Auditoría legal",
-   "Revisión legal de una operación"
-  ],
-  "seccion": "A",
-  "categoria": "reunión de investigación",
-  "subcategoria": "diligencia",
-  "jurisdiccion": [
-   "CL",
-   "US-FED",
-   "COMPARADO",
-   "INT"
-  ],
-  "rama": "derecho corporativo",
-  "naturaleza": "extraprocesal",
-  "etapa": "corporativa",
-  "participantes": [
-   "abogados de ambas partes",
-   "gerencias",
-   "asesores financieros"
-  ],
-  "definicion": "Revisión y reuniones para verificar la situación legal de una empresa o activo antes de una operación (compra, inversión, financiamiento).",
-  "marco": "Práctica de derecho corporativo; PENDIENTE DE VERIFICAR normativa sectorial aplicable",
-  "comparacion": "Concepto de origen anglosajón difundido internacionalmente; en Chile no existe un procedimiento legal general. No confundir con la debida diligencia en derechos humanos o con la diligencia procesal.",
-  "modulos": [
-   48,
-   41,
-   66
-  ],
-  "clases": [
-   {
-    "modulo": 48,
-    "titulo": "Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos",
-    "nueva": true
-   },
-   {
-    "modulo": 41,
-    "titulo": "Investigación interna y debida diligencia",
-    "nueva": false
-   },
-   {
-    "modulo": 66,
-    "titulo": "Empresas y derechos humanos: principios rectores y debida diligencia",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile",
-   "Comisión para el Mercado Financiero"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-A10",
-  "es": "Evaluación de conflictos de interés",
-  "en": "Conflict Check",
-  "otras": [
-   "Conflict of Interest Check",
-   "Verificación de conflictos",
-   "Control de conflictos"
-  ],
-  "seccion": "A",
-  "categoria": "reunión inicial",
-  "subcategoria": "conflictos",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "ética profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "consulta",
-  "participantes": [
-   "abogado",
-   "encargado de cumplimiento",
-   "cliente"
-  ],
-  "definicion": "Verificación, antes de aceptar un encargo, de que no existen intereses contrapuestos con clientes actuales, anteriores o con terceros.",
-  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile",
-  "comparacion": "Equivalente funcional en EE. UU.: conflicts check bajo las reglas de ética estatales. En Chile la fuente es ética y estatutaria.",
-  "modulos": [
-   78,
-   77
-  ],
-  "clases": [
-   {
-    "modulo": 78,
-    "titulo": "Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo",
-    "nueva": true
-   },
-   {
-    "modulo": 78,
-    "titulo": "Control de conflictos y gestión de riesgos del estudio",
-    "nueva": false
-   },
-   {
-    "modulo": 77,
-    "titulo": "Conflictos de interés",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-A11",
-  "es": "Evaluación de riesgos jurídicos",
-  "en": "Legal Risk Assessment",
-  "otras": [
-   "Legal risk assessment",
-   "Mapa de riesgos legales",
-   "Análisis de contingencias"
-  ],
-  "seccion": "A",
-  "categoria": "reunión inicial",
-  "subcategoria": "riesgos",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO",
-   "INT"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "consulta",
-  "participantes": [
-   "abogado",
-   "cliente",
-   "área de cumplimiento"
-  ],
-  "definicion": "Identificación y valoración de riesgos legales de un asunto o de una empresa según probabilidad e impacto, con recomendaciones.",
-  "marco": "Práctica profesional; marcos de gestión de riesgos",
-  "comparacion": "Concepto transversal; no es actuación procesal en ningún sistema.",
-  "modulos": [
-   78,
-   82,
-   95
-  ],
-  "clases": [
-   {
-    "modulo": 78,
-    "titulo": "Matriz de riesgos jurídicos y reunión de evaluación con el cliente",
-    "nueva": true
-   },
-   {
-    "modulo": 82,
-    "titulo": "Informe al cliente y evaluación de riesgos",
-    "nueva": false
-   },
-   {
-    "modulo": 95,
-    "titulo": "Explicar riesgos y alternativas al cliente en lenguaje claro",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "LeyChile",
-   "Colegio de Abogados de Chile"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B01",
-  "es": "Conferencia preliminar",
-  "en": "Preliminary Conference",
-  "otras": [
-   "Conferencia preliminar (Nueva York)"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "preliminar",
-  "jurisdiccion": [
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "abogados de las partes",
-   "secretario del tribunal"
-  ],
-  "definicion": "En los tribunales civiles de Nueva York, primera conferencia en que se fijan el calendario del descubrimiento y las fechas del caso. Su nombre y características son propios del sistema neoyorquino.",
-  "marco": "Normas del Tribunal Supremo del Estado de Nueva York y reglas uniformes de los tribunales de primera instancia",
-  "comparacion": "No existe equivalente exacto en Chile. Funcionalmente se acerca a la audiencia preparatoria y a los comparendos del procedimiento civil, y en el proceso penal a la audiencia de preparación del juicio oral; en el sistema federal estadounidense la figura semejante es la scheduling conference.",
-  "modulos": [
-   72,
-   26
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
-    "nueva": true
-   },
-   {
-    "modulo": 26,
-    "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B02",
-  "es": "Conferencia previa al juicio",
-  "en": "Pretrial Conference",
-  "otras": [
-   "Pre-trial conference",
-   "Pretrial"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "genérica",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY",
-   "UK"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "abogados de las partes"
-  ],
-  "definicion": "Reunión con el juez antes del juicio para depurar cuestiones, simplificar el pleito, estimar prueba y explorar acuerdos. Puede ser inicial o final.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre conferencias previas; reglas estatales",
-  "comparacion": "Semejantes en Chile: audiencia preparatoria (procedimientos reformados), audiencia de preparación del juicio oral (penal) y comparendo de conciliación; ninguna es idéntica, pues en Chile la audiencia fija además la prueba a rendir bajo reglas legales distintas.",
-  "modulos": [
-   72,
-   26,
-   33
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
-    "nueva": true
-   },
-   {
-    "modulo": 26,
-    "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
-    "nueva": true
-   },
-   {
-    "modulo": 33,
-    "titulo": "Acusación y audiencia de preparación del juicio oral",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B03",
-  "es": "Conferencia final previa al juicio",
-  "en": "Final Pretrial Conference",
-  "otras": [
-   "Final pretrial",
-   "Pretrial order conference"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "final",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "abogados de las partes",
-   "partes si el juez lo exige"
-  ],
-  "definicion": "Última reunión antes del juicio en que se definen testigos, exhibits, instrucciones al jurado y cuestiones pendientes; suele terminar en una orden previa al juicio que limita la controversia.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre conferencias previas",
-  "comparacion": "Sin equivalente exacto en Chile. En lo penal, la audiencia de preparación del juicio oral cumple funciones semejantes (depuración de prueba, convenciones probatorias); en lo laboral, la audiencia preparatoria.",
-  "modulos": [
-   72,
-   33,
-   46
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Final pretrial conference y orden previa al juicio en Estados Unidos",
-    "nueva": true
-   },
-   {
-    "modulo": 33,
-    "titulo": "Acusación y audiencia de preparación del juicio oral",
-    "nueva": false
-   },
-   {
-    "modulo": 46,
-    "titulo": "Audiencias preparatoria y de juicio en el procedimiento laboral",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B04",
-  "es": "Conferencia de gestión del caso",
-  "en": "Case Management Conference",
-  "otras": [
-   "CMC"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "gestión",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY",
-   "UK"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "abogados de las partes"
-  ],
-  "definicion": "Reunión para planificar el curso del caso: calendario, descubrimiento, mociones y alternativas de solución. Refleja el rol activo del juez gestor.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.); reglas locales; Civil Procedure Rules (Reino Unido), PENDIENTE DE VERIFICAR regla específica",
-  "comparacion": "En Chile no hay gestión judicial equivalente en el procedimiento civil clásico; el rol del juez en las audiencias de los procedimientos reformados es la figura funcional. En el Reino Unido la case management conference es similar.",
-  "modulos": [
-   72
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Case management y litigación compleja en tribunales estadounidenses",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System",
-   "Courts and Tribunals Judiciary (Reino Unido)"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B05",
-  "es": "Conferencia de calendarización",
-  "en": "Scheduling Conference",
-  "otras": [
-   "Rule 16 conference",
-   "Conferencia de programación"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "calendario",
-  "jurisdiccion": [
-   "US-FED"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "abogados de las partes"
-  ],
-  "definicion": "Conferencia, o intercambio escrito, para fijar el calendario procesal: fechas del descubrimiento, de las mociones y del juicio, según el juez.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre conferencias previas y órdenes de programación",
-  "comparacion": "No existe equivalente exacto en Chile; los plazos son legales y no se negocian con el juez como calendario global. Semejante: fijación de fechas en la audiencia preparatoria.",
-  "modulos": [
-   72,
-   26
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
-    "nueva": true
-   },
-   {
-    "modulo": 26,
-    "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B06",
-  "es": "Conferencia de estado del caso",
-  "en": "Status Conference",
-  "otras": [
-   "Status hearing",
-   "Audiencia de seguimiento"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "seguimiento",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "abogados de las partes"
-  ],
-  "definicion": "Reunión breve para informar al juez sobre el avance del caso y resolver obstáculos. Puede convocarse en cualquier etapa.",
-  "marco": "Reglas procesales civiles estadounidenses y locales del tribunal; PENDIENTE DE VERIFICAR regla específica",
-  "comparacion": "Sin equivalente exacto en Chile; en lo penal y de familia hay audiencias de seguimiento o de revisión de medidas en casos concretos, pero con otra finalidad.",
-  "modulos": [
-   72
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Case management y litigación compleja en tribunales estadounidenses",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B07",
-  "es": "Conferencia de cumplimiento",
-  "en": "Compliance Conference",
-  "otras": [
-   "Conferencia de cumplimiento (Nueva York)"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "cumplimiento",
-  "jurisdiccion": [
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "abogados de las partes"
-  ],
-  "definicion": "En Nueva York, conferencia para verificar que las partes han cumplido las órdenes previas (por ejemplo, de descubrimiento) y resolver incumplimientos.",
-  "marco": "Reglas uniformes de los tribunales estatales de Nueva York; PENDIENTE DE VERIFICAR texto específico",
-  "comparacion": "No existe equivalente exacto en Chile. Funcionalmente se acerca a los incidentes de cumplimiento y a las audiencias de verificación de medidas en sede penal y familiar.",
-  "modulos": [
-   72
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B08",
-  "es": "Conferencia de descubrimiento",
-  "en": "Discovery Conference",
-  "otras": [
-   "Discovery planning conference",
-   "Rule 26(f) conference"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "descubrimiento",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "mixta",
-  "etapa": "pretrial",
-  "participantes": [
-   "abogados de las partes",
-   "juez en algunos casos"
-  ],
-  "definicion": "Reunión entre las partes (y a veces con el juez) para planificar el discovery: alcance, fuentes, plazos y tratamiento de la información electrónica.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.), reglas sobre planificación del descubrimiento",
-  "comparacion": "No hay equivalente en Chile porque no existe discovery; lo más cercano son las medidas prejudiciales probatorias y la exhibición de documentos.",
-  "modulos": [
-   72,
-   26
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Meet and confer y conferencias de descubrimiento en Estados Unidos",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
-    "nueva": true
-   },
-   {
-    "modulo": 26,
-    "titulo": "Medidas prejudiciales y cautelares",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B09",
-  "es": "Reunión de coordinación entre las partes",
-  "en": "Meet and Confer",
-  "otras": [
-   "Meet-and-confer",
-   "Conferencia entre abogados",
-   "Reunión previa obligatoria"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "entre partes",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "mixta",
-  "etapa": "pretrial",
-  "participantes": [
-   "abogados de las partes"
-  ],
-  "definicion": "Reunión obligatoria entre abogados, previa a ciertas mociones o al discovery, para intentar resolver la disputa sin intervención judicial.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.) y reglas locales de tribunales",
-  "comparacion": "Sin equivalente exacto en Chile; se parece funcionalmente a las gestiones previas de conciliación o a la negociación directa, que no son exigencia general previa a un incidente.",
-  "modulos": [
-   72,
-   74
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Meet and confer y conferencias de descubrimiento en Estados Unidos",
-    "nueva": true
-   },
-   {
-    "modulo": 74,
-    "titulo": "Negociación y conversación con la contraparte",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B10",
-  "es": "Conferencia de descubrimiento electrónico",
-  "en": "E-Discovery Conference",
-  "otras": [
-   "ESI conference",
-   "Conferencia sobre información almacenada electrónicamente"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "e-discovery",
-  "jurisdiccion": [
-   "US-FED"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "mixta",
-  "etapa": "pretrial",
-  "participantes": [
-   "abogados",
-   "técnicos en informática",
-   "juez"
-  ],
-  "definicion": "Conferencia para acordar fuentes, formatos, filtros y costos de la prueba electrónica en el descubrimiento.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.), disposiciones sobre información electrónica",
-  "comparacion": "No hay equivalente en Chile; la prueba electrónica se incorpora conforme a reglas procesales ordinarias.",
-  "modulos": [
-   72,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Meet and confer y conferencias de descubrimiento en Estados Unidos",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Prueba electrónica y su incorporación al proceso",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B11",
-  "es": "Audiencia probatoria",
-  "en": "Evidentiary Hearing",
-  "otras": [
-   "Audiencia de prueba",
-   "Fact-finding hearing"
-  ],
-  "seccion": "B",
-  "categoria": "audiencia previa al juicio",
-  "subcategoria": "prueba",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY",
-   "COMPARADO"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "partes",
-   "testigos"
-  ],
-  "definicion": "Audiencia en que el juez recibe prueba para resolver una cuestión específica (no el fondo completo), como una excepción, una medida o una moción.",
-  "marco": "Reglas procesales y de evidencia estadounidenses",
-  "comparacion": "En Chile el equivalente funcional es la audiencia de prueba de incidentes o de cautelares y, en lo penal, las audiencias de prueba para decisiones intermedias.",
-  "modulos": [
-   72,
-   33,
-   26
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings",
-    "nueva": true
-   },
-   {
-    "modulo": 33,
-    "titulo": "Exclusión de prueba y prueba ilícita",
-    "nueva": false
-   },
-   {
-    "modulo": 26,
-    "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B12",
-  "es": "Audiencia de supresión de prueba",
-  "en": "Suppression Hearing",
-  "otras": [
-   "Motion to suppress hearing",
-   "Audiencia de exclusión de prueba ilícita (en Chile)"
-  ],
-  "seccion": "B",
-  "categoria": "audiencia penal",
-  "subcategoria": "exclusión de prueba",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal penal",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "fiscal",
-   "defensa"
-  ],
-  "definicion": "Audiencia penal en que se decide si prueba obtenida con violación de derechos puede usarse.",
-  "marco": "Constitución de los Estados Unidos (garantías de las enmiendas pertinentes) y reglas procesales penales",
-  "comparacion": "En Chile hay equivalencia funcional: audiencia de preparación del juicio oral, donde se resuelve la exclusión de prueba ilícita; las reglas de fondo difieren.",
-  "modulos": [
-   72,
-   33
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings",
-    "nueva": true
-   },
-   {
-    "modulo": 33,
-    "titulo": "Exclusión de prueba y prueba ilícita",
-    "nueva": false
-   },
-   {
-    "modulo": 33,
-    "titulo": "Acusación y audiencia de preparación del juicio oral",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System",
-   "Ministerio Público",
-   "Poder Judicial"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B13",
-  "es": "Audiencia de mociones",
-  "en": "Motion Hearing",
-  "otras": [
-   "Oral argument on motion"
-  ],
-  "seccion": "B",
-  "categoria": "audiencia previa al juicio",
-  "subcategoria": "mociones",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "partes"
-  ],
-  "definicion": "Audiencia en que los abogados argumentan sobre una moción pendiente antes de que el juez decida.",
-  "marco": "Reglas procesales civiles estadounidenses",
-  "comparacion": "En Chile los incidentes y peticiones se resuelven a menudo por escrito o en audiencia de incidente; no hay figura idéntica.",
-  "modulos": [
-   72,
-   26
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing",
-    "nueva": true
-   },
-   {
-    "modulo": 26,
-    "titulo": "Excepciones dilatorias y perentorias",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B14",
-  "es": "Audiencia de medida cautelar preliminar",
-  "en": "Preliminary Injunction Hearing",
-  "otras": [
-   "TRO hearing",
-   "Audiencia de injunction"
-  ],
-  "seccion": "B",
-  "categoria": "audiencia previa al juicio",
-  "subcategoria": "cautelar",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "partes"
-  ],
-  "definicion": "Audiencia para decidir si se otorga una orden cautelar mientras dura el juicio, tras valorar probabilidad de éxito y daño irreparable.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre injunctions",
-  "comparacion": "Equivalente funcional en Chile: medidas cautelares y prejudiciales; el estándar de fondo no es idéntico.",
-  "modulos": [
-   72,
-   26,
-   33
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction",
-    "nueva": true
-   },
-   {
-    "modulo": 26,
-    "titulo": "Medidas prejudiciales y cautelares",
-    "nueva": false
-   },
-   {
-    "modulo": 33,
-    "titulo": "Medidas cautelares reales",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B15",
-  "es": "Audiencia sobre jurisdicción",
-  "en": "Jurisdictional Hearing",
-  "otras": [
-   "Hearing on jurisdiction",
-   "Audiencia de competencia"
-  ],
-  "seccion": "B",
-  "categoria": "audiencia previa al juicio",
-  "subcategoria": "jurisdicción",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "partes"
-  ],
-  "definicion": "Audiencia para resolver si el tribunal tiene competencia personal o material sobre el caso.",
-  "marco": "Reglas procesales estadounidenses sobre jurisdicción",
-  "comparacion": "En Chile la competencia se resuelve mediante excepciones dilatorias y contiendas de competencia, sin una audiencia especial uniforme.",
-  "modulos": [
-   72,
-   26
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing",
-    "nueva": true
-   },
-   {
-    "modulo": 26,
-    "titulo": "Prórroga de competencia e incompetencia",
-    "nueva": false
-   },
-   {
-    "modulo": 26,
-    "titulo": "Excepciones dilatorias y perentorias",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B16",
-  "es": "Audiencia de juicio sumario",
-  "en": "Summary Judgment Hearing",
-  "otras": [
-   "Motion for summary judgment hearing"
-  ],
-  "seccion": "B",
-  "categoria": "audiencia previa al juicio",
-  "subcategoria": "sentencia sin juicio",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "partes"
-  ],
-  "definicion": "Audiencia en que se discute si puede dictarse sentencia sin juicio por no existir hechos esenciales controvertidos.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre juicio sumario",
-  "comparacion": "No existe equivalente exacto en Chile; los procedimientos sumarios chilenos son otra figura. Funcionalmente, la excepción perentoria o el procedimiento monitorio terminan algunos casos sin etapa probatoria completa.",
-  "modulos": [
-   72,
-   26
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing",
-    "nueva": true
-   },
-   {
-    "modulo": 26,
-    "titulo": "Excepciones dilatorias y perentorias",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B17",
-  "es": "Audiencia de mociones in limine",
-  "en": "Motion in Limine Hearing",
-  "otras": [
-   "In limine hearing"
-  ],
-  "seccion": "B",
-  "categoria": "audiencia previa al juicio",
-  "subcategoria": "prueba",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "partes"
-  ],
-  "definicion": "Audiencia para resolver, antes del juicio, qué evidencia se admite o excluye.",
-  "marco": "Reglas de evidencia y práctica federal",
-  "comparacion": "En Chile se asemeja a la depuración de prueba en la audiencia de preparación del juicio oral (penal) o preparatoria.",
-  "modulos": [
-   72,
-   33
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Mociones in limine y audiencias Daubert",
-    "nueva": true
-   },
-   {
-    "modulo": 33,
-    "titulo": "Exclusión de prueba y prueba ilícita",
-    "nueva": false
-   },
-   {
-    "modulo": 33,
-    "titulo": "Acusación y audiencia de preparación del juicio oral",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B18",
-  "es": "Audiencia Daubert",
-  "en": "Daubert Hearing",
-  "otras": [
-   "Daubert challenge",
-   "Audiencia de admisibilidad pericial"
-  ],
-  "seccion": "B",
-  "categoria": "audiencia previa al juicio",
-  "subcategoria": "pericial",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "partes",
-   "perito"
-  ],
-  "definicion": "Audiencia en que el juez evalúa si la opinión de un perito es suficientemente fiable para ser admitida. Es federal; Nueva York usa en parte el estándar Frye.",
-  "marco": "Federal Rules of Evidence (EE. UU.), regla sobre peritos; criterio jurisprudencial Daubert",
-  "comparacion": "En Chile no hay filtro idéntico: los peritajes se admiten y valoran con sana crítica, y puede cuestionarse en la preparación del juicio.",
-  "modulos": [
-   72,
-   75,
-   34
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Mociones in limine y audiencias Daubert",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Prueba pericial y valoración de informes técnicos",
-    "nueva": false
-   },
-   {
-    "modulo": 34,
-    "titulo": "Declaración de peritos y su examen",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B19",
-  "es": "Conferencia de estipulaciones",
-  "en": "Stipulation Conference",
-  "otras": [
-   "Stipulations",
-   "Convenciones probatorias"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "acuerdos",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "abogados",
-   "juez"
-  ],
-  "definicion": "Reunión para acordar hechos o pruebas no controvertidos y reducir el juicio.",
-  "marco": "Reglas procesales y práctica de los tribunales",
-  "comparacion": "En Chile equivale funcionalmente a las convenciones probatorias del proceso penal y a la conciliación parcial.",
-  "modulos": [
-   72,
-   33
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada",
-    "nueva": true
-   },
-   {
-    "modulo": 33,
-    "titulo": "Acusación y audiencia de preparación del juicio oral",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-B20",
-  "es": "Conferencia de litigación compleja",
-  "en": "Complex Litigation Conference",
-  "otras": [
-   "Complex case conference",
-   "MDL conference"
-  ],
-  "seccion": "B",
-  "categoria": "conferencia previa al juicio",
-  "subcategoria": "litigios complejos",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "coordinadores de las partes"
-  ],
-  "definicion": "Reunión para organizar causas de alta complejidad (múltiples partes, acciones colectivas), con protocolos especiales.",
-  "marco": "Manual for Complex Litigation y reglas federales; PENDIENTE DE VERIFICAR otras fuentes",
-  "comparacion": "En Chile no hay equivalente exacto; acciones colectivas y de consumo siguen reglas propias.",
-  "modulos": [
-   72
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Case management y litigación compleja en tribunales estadounidenses",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "United States Courts",
-   "New York State Unified Court System"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C01",
-  "es": "Deposición",
-  "en": "Deposition",
-  "otras": [
-   "Declaración bajo juramento fuera del tribunal",
-   "Oral deposition"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "discovery",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "abogados",
-   "deponente",
-   "taquígrafo"
-  ],
-  "definicion": "Declaración sobre hechos tomada bajo juramento por abogados fuera de la sala y registrada. Parte del discovery.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.), reglas sobre deposiciones",
-  "comparacion": "No existe equivalente exacto en Chile. Lo más próximo son la prueba testimonial en audiencia y la absolución de posiciones; no se toman declaraciones previas con ese sistema.",
-  "modulos": [
-   72,
-   74,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
-    "nueva": true
-   },
-   {
-    "modulo": 74,
-    "titulo": "Deposición en la práctica: preparación del deponente y defensa de la deposición",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Prueba testimonial y psicología del testimonio",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C02",
-  "es": "Deposición de testigos",
-  "en": "Witness Deposition",
-  "otras": [
-   "Fact witness deposition"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "discovery",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "abogados",
-   "testigo"
-  ],
-  "definicion": "Deposición de quien conoce hechos del caso. Sirve para fijar su versión y evaluar su credibilidad.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.)",
-  "comparacion": "No existe equivalente exacto; en Chile el testigo declara en la audiencia y las partes lo interrogan con las reglas del procedimiento.",
-  "modulos": [
-   72,
-   74,
-   34
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
-    "nueva": true
-   },
-   {
-    "modulo": 74,
-    "titulo": "Examen directo del testigo",
-    "nueva": false
-   },
-   {
-    "modulo": 34,
-    "titulo": "Examen directo de testigos",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C03",
-  "es": "Deposición de peritos",
-  "en": "Expert Deposition",
-  "otras": [
-   "Expert witness deposition"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "discovery",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "abogados",
-   "perito"
-  ],
-  "definicion": "Deposición del perito de la contraparte para conocer sus bases, métodos y conclusiones.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.)",
-  "comparacion": "Sin equivalente exacto en Chile; el perito expone en audiencia y es contrainterrogado.",
-  "modulos": [
-   72,
-   74,
-   34
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
-    "nueva": true
-   },
-   {
-    "modulo": 74,
-    "titulo": "Interrogatorio de peritos y contraexamen pericial",
-    "nueva": false
-   },
-   {
-    "modulo": 34,
-    "titulo": "Declaración de peritos y su examen",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C04",
-  "es": "Deposición de representantes corporativos",
-  "en": "Corporate Representative Deposition",
-  "otras": [
-   "Corporate designee deposition",
-   "Deposición de persona jurídica",
-   "30(b)(6) deposition"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "discovery",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "abogados",
-   "representante designado por la empresa"
-  ],
-  "definicion": "La empresa designa a una persona que declara sobre temas definidos en nombre de la organización.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre deposición de organizaciones",
-  "comparacion": "En Chile hay absolución de posiciones del representante, con alcance y finalidad distintos.",
-  "modulos": [
-   72,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Confesión y declaración de parte",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C05",
-  "es": "Deposición de la contraparte",
-  "en": "Party Deposition",
-  "otras": [
-   "Deposition of adverse party"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "discovery",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "abogados",
-   "parte contraria"
-  ],
-  "definicion": "La parte contraria es interrogada bajo juramento antes del juicio; sus respuestas pueden usarse como admisión.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.)",
-  "comparacion": "En Chile la figura funcional es la absolución de posiciones o declaración de parte; no hay equivalencia exacta.",
-  "modulos": [
-   72,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Confesión y declaración de parte",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C06",
-  "es": "Entrevista de investigación",
-  "en": "Investigative Interview",
-  "otras": [
-   "Entrevista investigativa",
-   "Interview"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "investigación",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "práctica profesional / penal",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado o investigador",
-   "entrevistado"
-  ],
-  "definicion": "Entrevista sin valor probatorio directo para obtener información. La policía y el Ministerio Público tienen reglas propias.",
-  "marco": "Ética profesional; normas procesales penales para actuaciones policiales",
-  "comparacion": "La entrevista del abogado no es declaración judicial en ningún sistema; la policial en Chile obedece al Código Procesal Penal.",
-  "modulos": [
-   82,
-   36
-  ],
-  "clases": [
-   {
-    "modulo": 82,
-    "titulo": "Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos",
-    "nueva": true
-   },
-   {
-    "modulo": 36,
-    "titulo": "Técnicas de entrevista e interrogatorio",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Ministerio Público",
-   "LeyChile"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C07",
-  "es": "Revisión de evidencias",
-  "en": "Evidence Review",
-  "otras": [
-   "Evidence review"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "revisión",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "equipo del caso"
-  ],
-  "definicion": "Análisis sistemático de las evidencias para determinar su relevancia, fuerza y riesgos.",
-  "marco": "Práctica probatoria",
-  "comparacion": "Práctica común en todos los sistemas.",
-  "modulos": [
-   82,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 82,
-    "titulo": "Gestión de la prueba del caso",
-    "nueva": false
-   },
-   {
-    "modulo": 75,
-    "titulo": "Diseño de una estrategia probatoria a partir de la teoría del caso",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C08",
-  "es": "Revisión de pruebas digitales",
-  "en": "Digital Evidence Review",
-  "otras": [
-   "Revisión de evidencia digital"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "digital",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "prueba",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "perito informático"
-  ],
-  "definicion": "Examen de datos electrónicos para valorar su autenticidad y utilidad.",
-  "marco": "Legislación chilena sobre delitos informáticos y reglas de prueba electrónica; PENDIENTE DE VERIFICAR texto aplicable",
-  "comparacion": "Las reglas de autenticación electrónica en EE. UU. difieren.",
-  "modulos": [
-   75,
-   80,
-   42
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Prueba electrónica y su incorporación al proceso",
-    "nueva": false
-   },
-   {
-    "modulo": 80,
-    "titulo": "Evidencia digital y su preservación",
-    "nueva": false
-   },
-   {
-    "modulo": 42,
-    "titulo": "Evidencia digital y su admisibilidad",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C09",
-  "es": "Revisión de pruebas forenses",
-  "en": "Forensic Evidence Review",
-  "otras": [
-   "Review of forensic evidence"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "forense",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "prueba",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "perito forense"
-  ],
-  "definicion": "Revisión crítica de peritajes de laboratorio y de campo.",
-  "marco": "Normativa de ciencias forenses del Servicio Médico Legal y Ministerio Público; PENDIENTE DE VERIFICAR",
-  "comparacion": "Estándar de admisibilidad más estricto en EE. UU. (Daubert).",
-  "modulos": [
-   75,
-   37
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Revisión crítica de informes periciales y de evidencia forense",
-    "nueva": true
-   },
-   {
-    "modulo": 37,
-    "titulo": "Informe pericial y valor probatorio de la evidencia",
-    "nueva": false
-   },
-   {
-    "modulo": 37,
-    "titulo": "Búsqueda, levantamiento y embalaje de evidencias",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts",
-   "Servicio Médico Legal"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C10",
-  "es": "Revisión de cadena de custodia",
-  "en": "Chain of Custody Review",
-  "otras": [
-   "Chain of custody audit"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "custodia",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "prueba",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "perito"
-  ],
-  "definicion": "Verificación de que la evidencia se manejó sin interrupciones ni alteraciones desde su obtención.",
-  "marco": "Código Procesal Penal (Chile); instrucciones del Ministerio Público",
-  "comparacion": "Concepto presente en todos los sistemas.",
-  "modulos": [
-   75,
-   37
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Cadena de custodia y conservación de la evidencia",
-    "nueva": false
-   },
-   {
-    "modulo": 37,
-    "titulo": "Cadena de custodia y su documentación",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C11",
-  "es": "Revisión de información confidencial y privilegiada",
-  "en": "Privilege Review",
-  "otras": [
-   "Privilege review",
-   "Revisión de privilegio"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "privilegio",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY",
-   "CL"
-  ],
-  "rama": "procesal / ética",
-  "naturaleza": "mixta",
-  "etapa": "discovery",
-  "participantes": [
-   "abogados",
-   "revisores"
-  ],
-  "definicion": "Revisión de documentos para identificar los protegidos por privilegio o secreto antes de producirlos.",
-  "marco": "Federal Rules of Civil Procedure y de evidencia (EE. UU.); secreto profesional (Chile)",
-  "comparacion": "En Chile existe el secreto profesional; el privilegio abogado-cliente y el work product anglosajón tienen contornos distintos.",
-  "modulos": [
-   72,
-   77
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Privilegio abogado-cliente, work product y protección de información confidencial en el discovery",
-    "nueva": true
-   },
-   {
-    "modulo": 77,
-    "titulo": "Secreto profesional y confidencialidad",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C12",
-  "es": "Revisión de informes periciales",
-  "en": "Expert Report Review",
-  "otras": [
-   "Review of expert reports"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "pericial",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "prueba",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "perito"
-  ],
-  "definicion": "Análisis crítico del informe de un perito para detectar debilidades.",
-  "marco": "Normas procesales sobre prueba pericial",
-  "comparacion": "Común a todos los sistemas.",
-  "modulos": [
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Revisión crítica de informes periciales y de evidencia forense",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Prueba pericial y valoración de informes técnicos",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C13",
-  "es": "Inspección de bienes, lugares e instalaciones",
-  "en": "Inspection of Property, Premises and Facilities",
-  "otras": [
-   "Inspección ocular",
-   "Request for entry upon land",
-   "Site inspection"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "inspección",
-  "jurisdiccion": [
-   "US-FED",
-   "CL"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "prueba",
-  "participantes": [
-   "tribunal",
-   "partes",
-   "perito"
-  ],
-  "definicion": "Observación directa de bienes o lugares por las partes o el tribunal.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.); Código de Procedimiento Civil (Chile)",
-  "comparacion": "En Chile existe la inspección personal del tribunal; en EE. UU. es una solicitud entre partes en el discovery.",
-  "modulos": [
-   72,
-   75,
-   26
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Inspección de bienes y lugares en el discovery estadounidense",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Inspección personal del tribunal y otros medios",
-    "nueva": false
-   },
-   {
-    "modulo": 26,
-    "titulo": "Presunciones, inspección personal e informe de peritos",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C14",
-  "es": "Descubrimiento de pruebas",
-  "en": "Discovery",
-  "otras": [
-   "Pretrial discovery"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "discovery",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "partes",
-   "abogados",
-   "juez"
-  ],
-  "definicion": "Etapa en que las partes intercambian información relevante antes del juicio.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.)",
-  "comparacion": "No existe en Chile; se acercan las medidas prejudiciales probatorias y la exhibición de documentos.",
-  "modulos": [
-   72,
-   26
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
-    "nueva": true
-   },
-   {
-    "modulo": 26,
-    "titulo": "Medidas prejudiciales y cautelares",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C15",
-  "es": "Descubrimiento electrónico",
-  "en": "E-Discovery",
-  "otras": [
-   "Electronic discovery",
-   "ESI discovery"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "e-discovery",
-  "jurisdiccion": [
-   "US-FED"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "partes",
-   "abogados",
-   "especialistas"
-  ],
-  "definicion": "Descubrimiento de información electrónica: correos, bases de datos y mensajería.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.)",
-  "comparacion": "No existe en Chile; la prueba electrónica sigue reglas generales.",
-  "modulos": [
-   72,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Legal hold y litigation hold: deber de preservación en Estados Unidos",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Prueba electrónica y su incorporación al proceso",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C16",
-  "es": "Declaraciones escritas y juradas",
-  "en": "Affidavits and Sworn Declarations",
-  "otras": [
-   "Affidavit",
-   "Declaración jurada",
-   "Sworn statement"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "declaraciones",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY",
-   "CL"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "prueba",
-  "participantes": [
-   "declarante",
-   "notario o autoridad que recibe juramento"
-  ],
-  "definicion": "Declaración escrita sobre hechos, firmada bajo juramento o con advertencia de sanción.",
-  "marco": "Reglas procesales de cada jurisdicción",
-  "comparacion": "En Chile existen declaraciones juradas ante notario, con valor probatorio según el procedimiento; PENDIENTE DE VERIFICAR su peso.",
-  "modulos": [
-   75,
-   72
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Declaraciones juradas y declaraciones escritas como material probatorio",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Prueba documental e instrumentos públicos y privados",
-    "nueva": false
-   },
-   {
-    "modulo": 72,
-    "titulo": "Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C17",
-  "es": "Interrogatorios escritos",
-  "en": "Interrogatories",
-  "otras": [
-   "Written interrogatories"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "discovery",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "partes"
-  ],
-  "definicion": "Preguntas escritas que una parte envía a la otra, que responde bajo juramento.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.)",
-  "comparacion": "Sin equivalente exacto en Chile.",
-  "modulos": [
-   72
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C18",
-  "es": "Solicitudes de producción documental",
-  "en": "Requests for Production",
-  "otras": [
-   "RFP",
-   "Document requests"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "discovery",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "partes"
-  ],
-  "definicion": "Solicitud a otra parte de entregar documentos y objetos.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.)",
-  "comparacion": "En Chile, la exhibición de documentos es institución distinta.",
-  "modulos": [
-   72,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Exhibición de documentos, oficios y citación de terceros en el proceso chileno",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C19",
-  "es": "Solicitudes de admisión de hechos",
-  "en": "Requests for Admission",
-  "otras": [
-   "RFA"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "discovery",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "partes"
-  ],
-  "definicion": "Solicitud a la contraparte para que admita hechos o autenticidad de documentos, so pena de tenerse por admitidos.",
-  "marco": "Federal Rules of Civil Procedure (EE. UU.)",
-  "comparacion": "Funcionalmente semejante a la confesión y las convenciones probatorias.",
-  "modulos": [
-   72,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Confesión y declaración de parte",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C20",
-  "es": "Órdenes de exhibición documental",
-  "en": "Orders to Produce Documents",
-  "otras": [
-   "Motion to compel",
-   "Exhibición de documentos"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "exhibición",
-  "jurisdiccion": [
-   "CL",
-   "US-FED"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "prueba",
-  "participantes": [
-   "juez",
-   "parte requerida"
-  ],
-  "definicion": "Orden judicial para que una parte o tercero entregue documentos.",
-  "marco": "Código de Procedimiento Civil (Chile) y Federal Rules of Civil Procedure (EE. UU.)",
-  "comparacion": "Existe en ambos, con alcance distinto.",
-  "modulos": [
-   75,
-   72,
-   26
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Exhibición de documentos, oficios y citación de terceros en el proceso chileno",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
-    "nueva": true
-   },
-   {
-    "modulo": 26,
-    "titulo": "Prueba instrumental, testimonial y confesional",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C21",
-  "es": "Citaciones judiciales a terceros",
-  "en": "Subpoenas to Third Parties",
-  "otras": [
-   "Subpoena",
-   "Citación a testigos",
-   "Subpoena duces tecum"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "terceros",
-  "jurisdiccion": [
-   "US-FED",
-   "US-NY",
-   "CL"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "prueba",
-  "participantes": [
-   "juez o abogado emisor",
-   "tercero"
-  ],
-  "definicion": "Orden de comparecer o producir documentos dirigida a un tercero.",
-  "marco": "Reglas procesales de cada jurisdicción",
-  "comparacion": "En Chile, la citación de testigos y los oficios cumplen funciones semejantes.",
-  "modulos": [
-   72,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Subpoenas y citaciones a terceros en el discovery estadounidense",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Exhibición de documentos, oficios y citación de terceros en el proceso chileno",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C22",
-  "es": "Preservación de evidencia",
-  "en": "Evidence Preservation",
-  "otras": [
-   "Preservation duty"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "preservación",
-  "jurisdiccion": [
-   "CL",
-   "US-FED"
-  ],
-  "rama": "procesal",
-  "naturaleza": "mixta",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "cliente",
-   "área de TI"
-  ],
-  "definicion": "Deber de conservar evidencia relevante.",
-  "marco": "Normas procesales; PENDIENTE DE VERIFICAR regulación chilena específica",
-  "comparacion": "En EE. UU. la omisión genera sanciones (spoliation).",
-  "modulos": [
-   75,
-   72
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Preservación de evidencia y deber de conservación en litigios",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Legal hold y litigation hold: deber de preservación en Estados Unidos",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C23",
-  "es": "Legal Hold y Litigation Hold",
-  "en": "Legal Hold / Litigation Hold",
-  "otras": [
-   "Retention notice",
-   "Aviso de conservación"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "preservación",
-  "jurisdiccion": [
-   "US-FED"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "extraprocesal",
-  "etapa": "prejudicial",
-  "participantes": [
-   "abogado",
-   "cliente",
-   "área de TI"
-  ],
-  "definicion": "Instrucción interna de suspender la destrucción de datos al preverse un litigio.",
-  "marco": "Federal Rules of Civil Procedure y jurisprudencia",
-  "comparacion": "No existe deber equivalente identificado en Chile; PENDIENTE DE VERIFICAR.",
-  "modulos": [
-   72,
-   75
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Legal hold y litigation hold: deber de preservación en Estados Unidos",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Preservación de evidencia y deber de conservación en litigios",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C24",
-  "es": "Admisibilidad y exclusión de pruebas",
-  "en": "Admissibility and Exclusion of Evidence",
-  "otras": [
-   "Motion to exclude"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "admisibilidad",
-  "jurisdiccion": [
-   "CL",
-   "US-FED"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "juez",
-   "partes"
-  ],
-  "definicion": "Decisión sobre qué prueba puede usarse.",
-  "marco": "Reglas de evidencia",
-  "comparacion": "Cada sistema con reglas distintas.",
-  "modulos": [
-   72,
-   33
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Mociones in limine y audiencias Daubert",
-    "nueva": true
-   },
-   {
-    "modulo": 33,
-    "titulo": "Exclusión de prueba y prueba ilícita",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C25",
-  "es": "Impugnación de pruebas",
-  "en": "Challenging Evidence",
-  "otras": [
-   "Objections",
-   "Tachas"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "impugnación",
-  "jurisdiccion": [
-   "CL",
-   "US-FED"
-  ],
-  "rama": "procesal",
-  "naturaleza": "procesal",
-  "etapa": "juicio",
-  "participantes": [
-   "partes",
-   "juez"
-  ],
-  "definicion": "Cuestionar la validez o credibilidad de una prueba.",
-  "marco": "Código de Procedimiento Civil y Código Procesal Penal (Chile)",
-  "comparacion": "Cada sistema con reglas distintas.",
-  "modulos": [
-   75,
-   34,
-   74
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial",
-    "nueva": true
-   },
-   {
-    "modulo": 34,
-    "titulo": "Objeciones y control de la prueba",
-    "nueva": false
-   },
-   {
-    "modulo": 74,
-    "titulo": "Objeciones durante el interrogatorio",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C26",
-  "es": "Gestión de evidencia física",
-  "en": "Physical Evidence Management",
-  "otras": [
-   "Evidence handling"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "física",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "prueba",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "perito",
-   "custodio"
-  ],
-  "definicion": "Registro y resguardo de objetos probatorios.",
-  "marco": "Normas de criminalística y custodia",
-  "comparacion": "Común a todos los sistemas.",
-  "modulos": [
-   75,
-   37
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad",
-    "nueva": true
-   },
-   {
-    "modulo": 75,
-    "titulo": "Cadena de custodia y conservación de la evidencia",
-    "nueva": false
-   },
-   {
-    "modulo": 37,
-    "titulo": "Búsqueda, levantamiento y embalaje de evidencias",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C27",
-  "es": "Gestión de evidencia electrónica",
-  "en": "Electronic Evidence Management",
-  "otras": [
-   "Digital evidence handling"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "electrónica",
-  "jurisdiccion": [
-   "CL",
-   "COMPARADO"
-  ],
-  "rama": "prueba",
-  "naturaleza": "extraprocesal",
-  "etapa": "investigación",
-  "participantes": [
-   "abogado",
-   "perito informático"
-  ],
-  "definicion": "Adquisición, hash y conservación de datos.",
-  "marco": "Normas de forense digital",
-  "comparacion": "Común a todos los sistemas.",
-  "modulos": [
-   75,
-   42,
-   80
-  ],
-  "clases": [
-   {
-    "modulo": 75,
-    "titulo": "Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad",
-    "nueva": true
-   },
-   {
-    "modulo": 42,
-    "titulo": "Forensia digital: adquisición y preservación",
-    "nueva": false
-   },
-   {
-    "modulo": 80,
-    "titulo": "Evidencia digital y su preservación",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-C28",
-  "es": "Autenticidad e integridad documental",
-  "en": "Authenticity and Document Integrity",
-  "otras": [
-   "Authentication"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "autenticidad",
-  "jurisdiccion": [
-   "CL",
-   "US-FED"
-  ],
-  "rama": "prueba",
-  "naturaleza": "procesal",
-  "etapa": "prueba",
-  "participantes": [
-   "juez",
-   "perito",
-   "partes"
-  ],
-  "definicion": "Verificación de que un documento es lo que dice ser y no ha sido alterado.",
-  "marco": "Reglas probatorias; legislación chilena sobre firma electrónica",
-  "comparacion": "En EE. UU. es requisito de admisibilidad.",
-  "modulos": [
-   80,
-   29,
-   37
-  ],
-  "clases": [
-   {
-    "modulo": 80,
-    "titulo": "Peritaje informático y autenticidad de documentos digitales",
-    "nueva": false
-   },
-   {
-    "modulo": 29,
-    "titulo": "Firma electrónica avanzada, certificación y documento electrónico",
-    "nueva": false
-   },
-   {
-    "modulo": 37,
-    "titulo": "Documentos dubitados y grafotecnia",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada"
- },
- {
-  "id": "ACT-CX01",
-  "es": "Preparación de testigos",
-  "en": "Witness Preparation",
-  "otras": [
-   "Prep sessions"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "preparación",
-  "jurisdiccion": [
-   "US-FED",
-   "CL"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "abogado",
-   "testigo"
-  ],
-  "definicion": "Reunión para preparar al testigo sobre el procedimiento, sin sugerirle respuestas.",
-  "marco": "Ética profesional",
-  "comparacion": "Límites éticos estrictos.",
-  "modulos": [
-   74
-  ],
-  "clases": [
-   {
-    "modulo": 74,
-    "titulo": "Examen directo del testigo",
-    "nueva": false
-   },
-   {
-    "modulo": 74,
-    "titulo": "Preparación de la audiencia y teoría del caso oral",
-    "nueva": false
-   },
-   {
-    "modulo": 74,
-    "titulo": "Deposición en la práctica: preparación del deponente y defensa de la deposición",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada",
-  "extra": true
- },
- {
-  "id": "ACT-CX02",
-  "es": "Orden de protección de información",
-  "en": "Protective Order",
-  "otras": [
-   "Confidentiality order"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "confidencialidad",
-  "jurisdiccion": [
-   "US-FED"
-  ],
-  "rama": "procesal civil",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "juez",
-   "partes"
-  ],
-  "definicion": "Orden judicial para limitar el uso de información sensible en el discovery.",
-  "marco": "Federal Rules of Civil Procedure",
-  "comparacion": "Sin equivalente exacto en Chile.",
-  "modulos": [
-   72
-  ],
-  "clases": [
-   {
-    "modulo": 72,
-    "titulo": "Privilegio abogado-cliente, work product y protección de información confidencial en el discovery",
-    "nueva": true
-   },
-   {
-    "modulo": 72,
-    "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada",
-  "extra": true
- },
- {
-  "id": "ACT-CX03",
-  "es": "Simulación de deposición",
-  "en": "Mock Deposition",
-  "otras": [
-   "Mock deposition"
-  ],
-  "seccion": "C",
-  "categoria": "simulación",
-  "subcategoria": "simulación",
-  "jurisdiccion": [
-   "COMPARADO"
-  ],
-  "rama": "práctica profesional",
-  "naturaleza": "extraprocesal",
-  "etapa": "pretrial",
-  "participantes": [
-   "abogado",
-   "cliente"
-  ],
-  "definicion": "Ensayo de deposición.",
-  "marco": "Práctica",
-  "comparacion": "Común.",
-  "modulos": [
-   82,
-   74
-  ],
-  "clases": [
-   {
-    "modulo": 82,
-    "titulo": "Simulación de conferencia previa y de deposición",
-    "nueva": true
-   },
-   {
-    "modulo": 74,
-    "titulo": "Deposición en la práctica: preparación del deponente y defensa de la deposición",
-    "nueva": true
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada",
-  "extra": true
- },
- {
-  "id": "ACT-CX04",
-  "es": "Obtención internacional de pruebas",
-  "en": "Hague Evidence Convention",
-  "otras": [
-   "Letters of request"
-  ],
-  "seccion": "C",
-  "categoria": "prueba",
-  "subcategoria": "internacional",
-  "jurisdiccion": [
-   "INT"
-  ],
-  "rama": "derecho internacional privado",
-  "naturaleza": "procesal",
-  "etapa": "discovery",
-  "participantes": [
-   "tribunales",
-   "autoridades centrales"
-  ],
-  "definicion": "Mecanismo de cooperación internacional para obtener pruebas.",
-  "marco": "Convenios internacionales; Chile PENDIENTE DE VERIFICAR",
-  "comparacion": "Chile: PENDIENTE DE VERIFICAR.",
-  "modulos": [
-   69
-  ],
-  "clases": [
-   {
-    "modulo": 69,
-    "titulo": "Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo",
-    "nueva": true
-   },
-   {
-    "modulo": 69,
-    "titulo": "Notificación y obtención de pruebas en el extranjero",
-    "nueva": false
-   }
-  ],
-  "fuentes": [
-   "Poder Judicial",
-   "LeyChile",
-   "United States Courts"
-  ],
-  "estado": "planificada",
-  "extra": true
- }
+  {
+    "id": "ACT-A01",
+    "es": "Consulta jurídica inicial",
+    "en": "Initial Consultation",
+    "otras": [
+      "Primera consulta",
+      "Primera reunión con el cliente"
+    ],
+    "seccion": "A",
+    "categoria": "reunión inicial",
+    "subcategoria": "consulta",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "consulta",
+    "participantes": [
+      "abogado",
+      "cliente potencial"
+    ],
+    "definicion": "Primer encuentro en que la persona expone su problema y el abogado lo escucha, orienta y explica si procede asumirlo. Sirve para decidir el curso a seguir y definir el encargo.",
+    "marco": "Normas de ética profesional del Colegio de Abogados de Chile y reglas generales de secreto profesional",
+    "comparacion": "En EE. UU. la initial consultation suele ser gratuita o de tarifa fija y las reglas de ética estatales (p. ej. ABA Model Rules) protegen la confidencialidad desde la consulta, aunque no se contrate. En Chile no existe regulación procesal especial; es una actuación extraprocesal regida por la ética profesional.",
+    "modulos": [
+      78,
+      95
+    ],
+    "clases": [
+      {
+        "modulo": 78,
+        "titulo": "Consulta jurídica inicial: preparación, estructura y cierre",
+        "nueva": true
+      },
+      {
+        "modulo": 78,
+        "titulo": "Captación, entrevista inicial y relación con el cliente",
+        "nueva": false
+      },
+      {
+        "modulo": 95,
+        "titulo": "Entrevista inicial con el cliente: escucha, preguntas y expectativas",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile",
+      "American Bar Association"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-A02",
+    "es": "Entrevista con el cliente",
+    "en": "Client Interview",
+    "otras": [
+      "Entrevista inicial",
+      "Levantamiento de hechos con el cliente"
+    ],
+    "seccion": "A",
+    "categoria": "reunión inicial",
+    "subcategoria": "entrevista",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "consulta",
+    "participantes": [
+      "abogado",
+      "cliente",
+      "asistente o paralegal"
+    ],
+    "definicion": "Conversación estructurada para reconstruir los hechos, los documentos, los intereses y las expectativas del cliente. De ella depende la calificación jurídica y la estrategia.",
+    "marco": "Ética profesional y práctica clínica del Derecho",
+    "comparacion": "Equivalente funcional directo en EE. UU. (client interview); en Chile se trabaja como técnica de práctica sin norma procesal propia.",
+    "modulos": [
+      82,
+      95,
+      78
+    ],
+    "clases": [
+      {
+        "modulo": 82,
+        "titulo": "Entrevista al cliente y levantamiento de hechos",
+        "nueva": false
+      },
+      {
+        "modulo": 95,
+        "titulo": "Entrevista inicial con el cliente: escucha, preguntas y expectativas",
+        "nueva": false
+      },
+      {
+        "modulo": 78,
+        "titulo": "Captación, entrevista inicial y relación con el cliente",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-A03",
+    "es": "Reunión de admisión del caso",
+    "en": "Client Intake Meeting",
+    "otras": [
+      "Intake",
+      "Apertura del caso",
+      "Ficha de ingreso"
+    ],
+    "seccion": "A",
+    "categoria": "reunión inicial",
+    "subcategoria": "admisión",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "consulta",
+    "participantes": [
+      "abogado",
+      "cliente",
+      "administrativo del estudio"
+    ],
+    "definicion": "Reunión en que se formaliza el ingreso del asunto: datos del cliente, alcance, carta de encargo, honorarios y apertura del expediente. Se realiza tras decidir aceptar el caso.",
+    "marco": "Gestión de estudios jurídicos y ética profesional",
+    "comparacion": "Intake es término de práctica estadounidense (también en clínicas jurídicas); en Chile se denomina de modo informal «apertura de ficha» o «ingreso del cliente». No hay regulación procesal.",
+    "modulos": [
+      78
+    ],
+    "clases": [
+      {
+        "modulo": 78,
+        "titulo": "Reunión de admisión del caso y apertura del expediente del cliente",
+        "nueva": true
+      },
+      {
+        "modulo": 78,
+        "titulo": "Captación, entrevista inicial y relación con el cliente",
+        "nueva": false
+      },
+      {
+        "modulo": 78,
+        "titulo": "Control de conflictos y gestión de riesgos del estudio",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-A04",
+    "es": "Evaluación preliminar del caso",
+    "en": "Case Assessment",
+    "otras": [
+      "Early Case Assessment",
+      "Análisis de viabilidad",
+      "Evaluación inicial de la causa"
+    ],
+    "seccion": "A",
+    "categoria": "reunión inicial",
+    "subcategoria": "evaluación",
+    "jurisdiccion": [
+      "CL",
+      "US-FED",
+      "COMPARADO"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "cliente",
+      "socio supervisor"
+    ],
+    "definicion": "Análisis temprano de fortalezas, debilidades, costos, plazos, prueba disponible y alternativas, para recomendar si litigar, negociar o no actuar.",
+    "marco": "Práctica profesional; no es una actuación regulada",
+    "comparacion": "Early case assessment es práctica corriente en litigación estadounidense; en Chile es un análisis interno del estudio sin denominación formal.",
+    "modulos": [
+      78,
+      82
+    ],
+    "clases": [
+      {
+        "modulo": 78,
+        "titulo": "Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos",
+        "nueva": true
+      },
+      {
+        "modulo": 82,
+        "titulo": "Análisis del caso y calificación jurídica",
+        "nueva": false
+      },
+      {
+        "modulo": 82,
+        "titulo": "Informe al cliente y evaluación de riesgos",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-A05",
+    "es": "Investigación de hechos",
+    "en": "Fact-Finding Meeting",
+    "otras": [
+      "Fact investigation",
+      "Reunión de levantamiento de hechos",
+      "Reunión de investigación"
+    ],
+    "seccion": "A",
+    "categoria": "reunión de investigación",
+    "subcategoria": "hechos",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "cliente",
+      "investigador",
+      "testigos eventuales"
+    ],
+    "definicion": "Reunión o serie de reuniones para reconstruir y verificar los hechos con fuentes distintas del cliente: documentos, testigos, registros y lugares. Alimenta la teoría del caso.",
+    "marco": "Práctica profesional; límites de la ética y de la prueba lícita",
+    "comparacion": "La investigación privada de la defensa existe en ambos sistemas. En Chile, en materia penal, la defensa puede realizar diligencias propias dentro de los límites legales (PENDIENTE DE VERIFICAR su alcance exacto); en materia civil se trata de gestión interna del abogado.",
+    "modulos": [
+      82,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 82,
+        "titulo": "Investigación de hechos: plan de trabajo y reunión de fact-finding",
+        "nueva": true
+      },
+      {
+        "modulo": 82,
+        "titulo": "Gestión de la prueba del caso",
+        "nueva": false
+      },
+      {
+        "modulo": 75,
+        "titulo": "Diseño de una estrategia probatoria a partir de la teoría del caso",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile",
+      "Ministerio Público"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-A06",
+    "es": "Entrevista con testigos",
+    "en": "Witness Interview",
+    "otras": [
+      "Entrevista a testigos",
+      "Declaración previa informal",
+      "Toma de dichos"
+    ],
+    "seccion": "A",
+    "categoria": "reunión de investigación",
+    "subcategoria": "testigos",
+    "jurisdiccion": [
+      "CL",
+      "US-FED",
+      "COMPARADO"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "testigo",
+      "investigador o paralegal"
+    ],
+    "definicion": "Entrevista fuera del tribunal para conocer qué sabe un testigo, evaluar su credibilidad y decidir si se presenta. No es testimonio judicial ni deposición.",
+    "marco": "Ética profesional y reglas de la prueba testimonial",
+    "comparacion": "En EE. UU. la entrevista extrajudicial es habitual y su memorándum puede ser work product; la deposición, en cambio, es declaración bajo juramento dentro del discovery. En Chile no existe equivalente exacto de la deposición; la declaración de testigos ocurre en audiencia.",
+    "modulos": [
+      82,
+      75,
+      36
+    ],
+    "clases": [
+      {
+        "modulo": 82,
+        "titulo": "Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Prueba testimonial y psicología del testimonio",
+        "nueva": false
+      },
+      {
+        "modulo": 36,
+        "titulo": "Técnicas de entrevista e interrogatorio",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-A07",
+    "es": "Consulta con peritos",
+    "en": "Expert Consultation",
+    "otras": [
+      "Consulting expert",
+      "Perito consultor",
+      "Asesoría técnica"
+    ],
+    "seccion": "A",
+    "categoria": "reunión de investigación",
+    "subcategoria": "peritos",
+    "jurisdiccion": [
+      "CL",
+      "US-FED",
+      "COMPARADO"
+    ],
+    "rama": "prueba",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "perito o asesor técnico",
+      "cliente"
+    ],
+    "definicion": "Reunión con un especialista para entender la materia técnica, evaluar la viabilidad probatoria y decidir si se contrata un informe. Puede ser confidencial si el experto solo asesora.",
+    "marco": "Reglas de prueba pericial",
+    "comparacion": "En EE. UU. se distingue entre consulting expert (no testifica, con protección de confidencialidad) y testifying expert. En Chile la figura funcional es el consultor técnico o perito de parte; la protección de confidencialidad equivalente es PENDIENTE DE VERIFICAR.",
+    "modulos": [
+      75,
+      76
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Consulta con peritos: selección, encargo, comunicaciones y límites",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Prueba pericial y valoración de informes técnicos",
+        "nueva": false
+      },
+      {
+        "modulo": 76,
+        "titulo": "Peritos, mediadores y árbitros",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile",
+      "Poder Judicial"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-A08",
+    "es": "Revisión documental",
+    "en": "Document Review Meeting",
+    "otras": [
+      "Document review",
+      "Revisión de antecedentes",
+      "Reunión de análisis documental"
+    ],
+    "seccion": "A",
+    "categoria": "reunión de investigación",
+    "subcategoria": "documentos",
+    "jurisdiccion": [
+      "CL",
+      "US-FED",
+      "COMPARADO"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "paralegal",
+      "cliente"
+    ],
+    "definicion": "Sesión de análisis ordenado de los documentos del caso para clasificar, fechar, detectar contradicciones y construir cronologías.",
+    "marco": "Práctica profesional",
+    "comparacion": "Document review es fase central de la litigación estadounidense (sobre todo en discovery); en Chile se hace como análisis interno sin estructura procesal.",
+    "modulos": [
+      82,
+      75,
+      78
+    ],
+    "clases": [
+      {
+        "modulo": 82,
+        "titulo": "Revisión documental sistemática: índices, cronologías y hallazgos",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Prueba documental e instrumentos públicos y privados",
+        "nueva": false
+      },
+      {
+        "modulo": 78,
+        "titulo": "Gestión de casos y expedientes",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-A09",
+    "es": "Debida diligencia",
+    "en": "Due Diligence Meeting",
+    "otras": [
+      "Due diligence",
+      "Auditoría legal",
+      "Revisión legal de una operación"
+    ],
+    "seccion": "A",
+    "categoria": "reunión de investigación",
+    "subcategoria": "diligencia",
+    "jurisdiccion": [
+      "CL",
+      "US-FED",
+      "COMPARADO",
+      "INT"
+    ],
+    "rama": "derecho corporativo",
+    "naturaleza": "extraprocesal",
+    "etapa": "corporativa",
+    "participantes": [
+      "abogados de ambas partes",
+      "gerencias",
+      "asesores financieros"
+    ],
+    "definicion": "Revisión y reuniones para verificar la situación legal de una empresa o activo antes de una operación (compra, inversión, financiamiento).",
+    "marco": "Práctica de derecho corporativo; PENDIENTE DE VERIFICAR normativa sectorial aplicable",
+    "comparacion": "Concepto de origen anglosajón difundido internacionalmente; en Chile no existe un procedimiento legal general. No confundir con la debida diligencia en derechos humanos o con la diligencia procesal.",
+    "modulos": [
+      48,
+      41,
+      66
+    ],
+    "clases": [
+      {
+        "modulo": 48,
+        "titulo": "Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos",
+        "nueva": true
+      },
+      {
+        "modulo": 41,
+        "titulo": "Investigación interna y debida diligencia",
+        "nueva": false
+      },
+      {
+        "modulo": 66,
+        "titulo": "Empresas y derechos humanos: principios rectores y debida diligencia",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile",
+      "Comisión para el Mercado Financiero"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-A10",
+    "es": "Evaluación de conflictos de interés",
+    "en": "Conflict Check",
+    "otras": [
+      "Conflict of Interest Check",
+      "Verificación de conflictos",
+      "Control de conflictos"
+    ],
+    "seccion": "A",
+    "categoria": "reunión inicial",
+    "subcategoria": "conflictos",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "ética profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "consulta",
+    "participantes": [
+      "abogado",
+      "encargado de cumplimiento",
+      "cliente"
+    ],
+    "definicion": "Verificación, antes de aceptar un encargo, de que no existen intereses contrapuestos con clientes actuales, anteriores o con terceros.",
+    "marco": "Código de Ética Profesional del Colegio de Abogados de Chile",
+    "comparacion": "Equivalente funcional en EE. UU.: el conflicts check, regido por las reglas de ética profesional de cada estado (p. ej. ABA Model Rules como modelo). En Chile la fuente es ética y estatutaria (Código de Ética del Colegio de Abogados); el alcance obligatorio para abogados no colegiados es PENDIENTE DE VERIFICAR.",
+    "modulos": [
+      78,
+      77
+    ],
+    "clases": [
+      {
+        "modulo": 78,
+        "titulo": "Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo",
+        "nueva": true
+      },
+      {
+        "modulo": 78,
+        "titulo": "Control de conflictos y gestión de riesgos del estudio",
+        "nueva": false
+      },
+      {
+        "modulo": 77,
+        "titulo": "Conflictos de interés",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-A11",
+    "es": "Evaluación de riesgos jurídicos",
+    "en": "Legal Risk Assessment",
+    "otras": [
+      "Legal risk assessment",
+      "Mapa de riesgos legales",
+      "Análisis de contingencias"
+    ],
+    "seccion": "A",
+    "categoria": "reunión inicial",
+    "subcategoria": "riesgos",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO",
+      "INT"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "consulta",
+    "participantes": [
+      "abogado",
+      "cliente",
+      "área de cumplimiento"
+    ],
+    "definicion": "Identificación y valoración de riesgos legales de un asunto o de una empresa según probabilidad e impacto, con recomendaciones.",
+    "marco": "Práctica profesional; marcos de gestión de riesgos",
+    "comparacion": "Concepto transversal; no es actuación procesal en ningún sistema.",
+    "modulos": [
+      78,
+      82,
+      95
+    ],
+    "clases": [
+      {
+        "modulo": 78,
+        "titulo": "Matriz de riesgos jurídicos y reunión de evaluación con el cliente",
+        "nueva": true
+      },
+      {
+        "modulo": 82,
+        "titulo": "Informe al cliente y evaluación de riesgos",
+        "nueva": false
+      },
+      {
+        "modulo": 95,
+        "titulo": "Explicar riesgos y alternativas al cliente en lenguaje claro",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "LeyChile",
+      "Colegio de Abogados de Chile"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B01",
+    "es": "Conferencia preliminar",
+    "en": "Preliminary Conference",
+    "otras": [
+      "Conferencia preliminar (Nueva York)"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "preliminar",
+    "jurisdiccion": [
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "abogados de las partes",
+      "secretario del tribunal"
+    ],
+    "definicion": "En los tribunales civiles de Nueva York, primera conferencia en que se fijan el calendario del descubrimiento y las fechas del caso. Su nombre y características son propios del sistema neoyorquino.",
+    "marco": "Normas del Tribunal Supremo del Estado de Nueva York y reglas uniformes de los tribunales de primera instancia",
+    "comparacion": "No existe equivalente exacto en Chile. Funcionalmente se acerca a la audiencia preparatoria de los procedimientos reformados (laboral, de familia), y en el proceso penal a la audiencia de preparación del juicio oral; el régimen vigente del procedimiento civil está en reforma (PENDIENTE DE VERIFICAR). En el sistema federal estadounidense la figura semejante es la scheduling conference.",
+    "modulos": [
+      72,
+      26
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
+        "nueva": true
+      },
+      {
+        "modulo": 26,
+        "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B02",
+    "es": "Conferencia previa al juicio",
+    "en": "Pretrial Conference",
+    "otras": [
+      "Pre-trial conference",
+      "Pretrial"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "genérica",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY",
+      "UK"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "abogados de las partes"
+    ],
+    "definicion": "Reunión con el juez antes del juicio para depurar cuestiones, simplificar el pleito, estimar prueba y explorar acuerdos. Puede ser inicial o final.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre conferencias previas; reglas estatales",
+    "comparacion": "Semejantes en Chile: la audiencia preparatoria (procedimientos laboral y de familia), la audiencia de preparación del juicio oral (penal) y el llamado a conciliación en materia civil (PENDIENTE DE VERIFICAR su configuración actual por la reforma procesal civil). Ninguna es idéntica: en Chile esas audiencias fijan la prueba a rendir bajo reglas legales distintas y no hay una conferencia de gestión negociada con el juez.",
+    "modulos": [
+      72,
+      26,
+      33
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
+        "nueva": true
+      },
+      {
+        "modulo": 26,
+        "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
+        "nueva": true
+      },
+      {
+        "modulo": 33,
+        "titulo": "Acusación y audiencia de preparación del juicio oral",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B03",
+    "es": "Conferencia final previa al juicio",
+    "en": "Final Pretrial Conference",
+    "otras": [
+      "Final pretrial",
+      "Pretrial order conference"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "final",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "abogados de las partes",
+      "partes si el juez lo exige"
+    ],
+    "definicion": "Última reunión antes del juicio en que se definen testigos, exhibits, instrucciones al jurado y cuestiones pendientes; suele terminar en una orden previa al juicio que limita la controversia.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre conferencias previas",
+    "comparacion": "Sin equivalente exacto en Chile. En lo penal, la audiencia de preparación del juicio oral cumple funciones semejantes (depuración de prueba, convenciones probatorias); en lo laboral, la audiencia preparatoria.",
+    "modulos": [
+      72,
+      33,
+      46
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Final pretrial conference y orden previa al juicio en Estados Unidos",
+        "nueva": true
+      },
+      {
+        "modulo": 33,
+        "titulo": "Acusación y audiencia de preparación del juicio oral",
+        "nueva": false
+      },
+      {
+        "modulo": 46,
+        "titulo": "Audiencias preparatoria y de juicio en el procedimiento laboral",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B04",
+    "es": "Conferencia de gestión del caso",
+    "en": "Case Management Conference",
+    "otras": [
+      "CMC"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "gestión",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY",
+      "UK"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "abogados de las partes"
+    ],
+    "definicion": "Reunión para planificar el curso del caso: calendario, descubrimiento, mociones y alternativas de solución. Refleja el rol activo del juez gestor.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.); reglas locales; Civil Procedure Rules (Reino Unido), PENDIENTE DE VERIFICAR regla específica",
+    "comparacion": "En Chile no hay una conferencia de gestión del caso equivalente; el rol activo del juez en las audiencias de los procedimientos reformados es lo más cercano (PENDIENTE DE VERIFICAR el régimen civil, en reforma). En el Reino Unido la case management conference es similar.",
+    "modulos": [
+      72
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Case management y litigación compleja en tribunales estadounidenses",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System",
+      "Courts and Tribunals Judiciary (Reino Unido)"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B05",
+    "es": "Conferencia de calendarización",
+    "en": "Scheduling Conference",
+    "otras": [
+      "Rule 16 conference",
+      "Conferencia de programación"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "calendario",
+    "jurisdiccion": [
+      "US-FED"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "abogados de las partes"
+    ],
+    "definicion": "Conferencia, o intercambio escrito, para fijar el calendario procesal: fechas del descubrimiento, de las mociones y del juicio, según el juez.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre conferencias previas y órdenes de programación",
+    "comparacion": "No existe equivalente exacto en Chile; los plazos son legales y no se negocian con el juez como calendario global. Semejante: fijación de fechas en la audiencia preparatoria.",
+    "modulos": [
+      72,
+      26
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
+        "nueva": true
+      },
+      {
+        "modulo": 26,
+        "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B06",
+    "es": "Conferencia de estado del caso",
+    "en": "Status Conference",
+    "otras": [
+      "Status hearing",
+      "Audiencia de seguimiento"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "seguimiento",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "abogados de las partes"
+    ],
+    "definicion": "Reunión breve para informar al juez sobre el avance del caso y resolver obstáculos. Puede convocarse en cualquier etapa.",
+    "marco": "Reglas procesales civiles estadounidenses y locales del tribunal; PENDIENTE DE VERIFICAR regla específica",
+    "comparacion": "Sin equivalente exacto en Chile; existen audiencias de revisión de medidas cautelares (penal) y de seguimiento de medidas en materia de familia, pero con otra finalidad y no como informe general de avance.",
+    "modulos": [
+      72
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Case management y litigación compleja en tribunales estadounidenses",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B07",
+    "es": "Conferencia de cumplimiento",
+    "en": "Compliance Conference",
+    "otras": [
+      "Conferencia de cumplimiento (Nueva York)"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "cumplimiento",
+    "jurisdiccion": [
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "abogados de las partes"
+    ],
+    "definicion": "En Nueva York, conferencia para verificar que las partes han cumplido las órdenes previas (por ejemplo, de descubrimiento) y resolver incumplimientos.",
+    "marco": "Reglas uniformes de los tribunales estatales de Nueva York; PENDIENTE DE VERIFICAR texto específico",
+    "comparacion": "No existe equivalente exacto en Chile. Lo más cercano son las audiencias de verificación o revisión de medidas en sede penal y de familia, con finalidad distinta; el cumplimiento de resoluciones civiles sigue reglas propias (PENDIENTE DE VERIFICAR).",
+    "modulos": [
+      72
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B08",
+    "es": "Conferencia de descubrimiento",
+    "en": "Discovery Conference",
+    "otras": [
+      "Discovery planning conference",
+      "Rule 26(f) conference"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "descubrimiento",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "mixta",
+    "etapa": "pretrial",
+    "participantes": [
+      "abogados de las partes",
+      "juez en algunos casos"
+    ],
+    "definicion": "Reunión entre las partes (y a veces con el juez) para planificar el discovery: alcance, fuentes, plazos y tratamiento de la información electrónica. En el sistema federal estadounidense es una conferencia de las partes previa al plan de descubrimiento, y su resultado se informa al tribunal.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.), reglas sobre planificación del descubrimiento",
+    "comparacion": "No hay equivalente en Chile porque no existe discovery; lo más cercano son las medidas prejudiciales probatorias y la exhibición de documentos.",
+    "modulos": [
+      72,
+      26
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Meet and confer y conferencias de descubrimiento en Estados Unidos",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
+        "nueva": true
+      },
+      {
+        "modulo": 26,
+        "titulo": "Medidas prejudiciales y cautelares",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B09",
+    "es": "Reunión de coordinación entre las partes",
+    "en": "Meet and Confer",
+    "otras": [
+      "Meet-and-confer",
+      "Conferencia entre abogados",
+      "Reunión previa obligatoria"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "entre partes",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "mixta",
+    "etapa": "pretrial",
+    "participantes": [
+      "abogados de las partes"
+    ],
+    "definicion": "Reunión obligatoria entre abogados, previa a ciertas mociones o al discovery, para intentar resolver la disputa sin intervención judicial.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.) y reglas locales de tribunales",
+    "comparacion": "Sin equivalente exacto en Chile; se parece funcionalmente a la negociación directa o a la conciliación, que no son exigencia general previa a un incidente (PENDIENTE DE VERIFICAR excepciones sectoriales).",
+    "modulos": [
+      72,
+      74
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Meet and confer y conferencias de descubrimiento en Estados Unidos",
+        "nueva": true
+      },
+      {
+        "modulo": 74,
+        "titulo": "Negociación y conversación con la contraparte",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B10",
+    "es": "Conferencia de descubrimiento electrónico",
+    "en": "E-Discovery Conference",
+    "otras": [
+      "ESI conference",
+      "Conferencia sobre información almacenada electrónicamente"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "e-discovery",
+    "jurisdiccion": [
+      "US-FED"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "mixta",
+    "etapa": "pretrial",
+    "participantes": [
+      "abogados",
+      "técnicos en informática",
+      "juez"
+    ],
+    "definicion": "Conferencia para acordar fuentes, formatos, filtros y costos de la prueba electrónica en el descubrimiento.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.), disposiciones sobre información electrónica",
+    "comparacion": "No hay equivalente en Chile; la prueba electrónica se incorpora conforme a reglas procesales ordinarias.",
+    "modulos": [
+      72,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Meet and confer y conferencias de descubrimiento en Estados Unidos",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Prueba electrónica y su incorporación al proceso",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B11",
+    "es": "Audiencia probatoria",
+    "en": "Evidentiary Hearing",
+    "otras": [
+      "Audiencia de prueba",
+      "Fact-finding hearing"
+    ],
+    "seccion": "B",
+    "categoria": "audiencia previa al juicio",
+    "subcategoria": "prueba",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY",
+      "COMPARADO"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "partes",
+      "testigos"
+    ],
+    "definicion": "Audiencia en que el juez recibe prueba para resolver una cuestión específica (no el fondo completo), como una excepción, una medida o una moción.",
+    "marco": "Reglas procesales y de evidencia estadounidenses",
+    "comparacion": "En Chile el equivalente funcional son las audiencias en que se rinde prueba para resolver un incidente o una medida cautelar y, en lo penal, las audiencias de control (p. ej. cautelares) donde puede producirse prueba limitada. No hay una figura única con ese nombre.",
+    "modulos": [
+      72,
+      33,
+      26
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings",
+        "nueva": true
+      },
+      {
+        "modulo": 33,
+        "titulo": "Exclusión de prueba y prueba ilícita",
+        "nueva": false
+      },
+      {
+        "modulo": 26,
+        "titulo": "Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B12",
+    "es": "Audiencia de supresión de prueba",
+    "en": "Suppression Hearing",
+    "otras": [
+      "Motion to suppress hearing"
+    ],
+    "seccion": "B",
+    "categoria": "audiencia penal",
+    "subcategoria": "exclusión de prueba",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal penal",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "fiscal",
+      "defensa"
+    ],
+    "definicion": "Audiencia penal en que se decide si prueba obtenida con violación de derechos puede usarse.",
+    "marco": "Constitución de los Estados Unidos (garantías de las enmiendas pertinentes) y reglas procesales penales",
+    "comparacion": "En Chile hay equivalencia funcional: en la audiencia de preparación del juicio oral se resuelve la exclusión de prueba obtenida con vulneración de garantías fundamentales. Las reglas de fondo y los efectos difieren de los de la regla de exclusión estadounidense.",
+    "modulos": [
+      72,
+      33
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings",
+        "nueva": true
+      },
+      {
+        "modulo": 33,
+        "titulo": "Exclusión de prueba y prueba ilícita",
+        "nueva": false
+      },
+      {
+        "modulo": 33,
+        "titulo": "Acusación y audiencia de preparación del juicio oral",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System",
+      "Ministerio Público",
+      "Poder Judicial"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B13",
+    "es": "Audiencia de mociones",
+    "en": "Motion Hearing",
+    "otras": [
+      "Oral argument on motion"
+    ],
+    "seccion": "B",
+    "categoria": "audiencia previa al juicio",
+    "subcategoria": "mociones",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "partes"
+    ],
+    "definicion": "Audiencia en que los abogados argumentan sobre una moción pendiente antes de que el juez decida.",
+    "marco": "Reglas procesales civiles estadounidenses",
+    "comparacion": "En Chile los incidentes y peticiones se resuelven a menudo por escrito o en audiencia de incidente; no hay figura idéntica.",
+    "modulos": [
+      72,
+      26
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing",
+        "nueva": true
+      },
+      {
+        "modulo": 26,
+        "titulo": "Excepciones dilatorias y perentorias",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B14",
+    "es": "Audiencia de medida cautelar preliminar",
+    "en": "Preliminary Injunction Hearing",
+    "otras": [
+      "TRO hearing",
+      "Injunction hearing"
+    ],
+    "seccion": "B",
+    "categoria": "audiencia previa al juicio",
+    "subcategoria": "cautelar",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "partes"
+    ],
+    "definicion": "Audiencia para decidir si se otorga una orden cautelar (injunction) mientras dura el juicio, tras valorar probabilidad de éxito, daño irreparable y balance de intereses. La orden de restricción temporal (TRO) es una figura previa y más breve, a menudo dictada sin audiencia de la contraparte.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre injunctions",
+    "comparacion": "Equivalente funcional en Chile: las medidas cautelares y precautorias (incluidas las prejudiciales); el estándar de fondo y su tramitación no son idénticos.",
+    "modulos": [
+      72,
+      26,
+      33
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction",
+        "nueva": true
+      },
+      {
+        "modulo": 26,
+        "titulo": "Medidas prejudiciales y cautelares",
+        "nueva": false
+      },
+      {
+        "modulo": 33,
+        "titulo": "Medidas cautelares reales",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B15",
+    "es": "Audiencia sobre jurisdicción",
+    "en": "Jurisdictional Hearing",
+    "otras": [
+      "Hearing on jurisdiction",
+      "Audiencia de competencia"
+    ],
+    "seccion": "B",
+    "categoria": "audiencia previa al juicio",
+    "subcategoria": "jurisdicción",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "partes"
+    ],
+    "definicion": "Audiencia para resolver si el tribunal tiene competencia personal o material sobre el caso.",
+    "marco": "Reglas procesales estadounidenses sobre jurisdicción",
+    "comparacion": "En Chile la competencia se discute mediante excepciones dilatorias y contiendas de competencia, sin una audiencia especial uniforme; el régimen del procedimiento civil está en reforma (PENDIENTE DE VERIFICAR).",
+    "modulos": [
+      72,
+      26
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing",
+        "nueva": true
+      },
+      {
+        "modulo": 26,
+        "titulo": "Prórroga de competencia e incompetencia",
+        "nueva": false
+      },
+      {
+        "modulo": 26,
+        "titulo": "Excepciones dilatorias y perentorias",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B16",
+    "es": "Audiencia de juicio sumario",
+    "en": "Summary Judgment Hearing",
+    "otras": [
+      "Motion for summary judgment hearing"
+    ],
+    "seccion": "B",
+    "categoria": "audiencia previa al juicio",
+    "subcategoria": "sentencia sin juicio",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "partes"
+    ],
+    "definicion": "Audiencia en que se discute si puede dictarse sentencia sin juicio por no existir hechos esenciales controvertidos.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre juicio sumario",
+    "comparacion": "No existe equivalente exacto en Chile; el 'juicio sumario' chileno es un procedimiento distinto. Funcionalmente, algunas excepciones perentorias o procedimientos abreviados pueden terminar un caso sin etapa probatoria completa (PENDIENTE DE VERIFICAR el régimen vigente por la reforma procesal civil).",
+    "modulos": [
+      72,
+      26
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing",
+        "nueva": true
+      },
+      {
+        "modulo": 26,
+        "titulo": "Excepciones dilatorias y perentorias",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B17",
+    "es": "Audiencia de mociones in limine",
+    "en": "Motion in Limine Hearing",
+    "otras": [
+      "In limine hearing"
+    ],
+    "seccion": "B",
+    "categoria": "audiencia previa al juicio",
+    "subcategoria": "prueba",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "partes"
+    ],
+    "definicion": "Audiencia para resolver, antes del juicio, qué evidencia se admite o excluye.",
+    "marco": "Reglas de evidencia y práctica federal",
+    "comparacion": "En Chile se asemeja a la depuración de prueba en la audiencia de preparación del juicio oral (penal) o preparatoria.",
+    "modulos": [
+      72,
+      33
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Mociones in limine y audiencias Daubert",
+        "nueva": true
+      },
+      {
+        "modulo": 33,
+        "titulo": "Exclusión de prueba y prueba ilícita",
+        "nueva": false
+      },
+      {
+        "modulo": 33,
+        "titulo": "Acusación y audiencia de preparación del juicio oral",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B18",
+    "es": "Audiencia Daubert",
+    "en": "Daubert Hearing",
+    "otras": [
+      "Daubert challenge",
+      "Audiencia de admisibilidad pericial"
+    ],
+    "seccion": "B",
+    "categoria": "audiencia previa al juicio",
+    "subcategoria": "pericial",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "partes",
+      "perito"
+    ],
+    "definicion": "Audiencia en que el juez evalúa si la opinión de un perito es suficientemente fiable para ser admitida. Es federal; Nueva York usa en parte el estándar Frye.",
+    "marco": "Federal Rules of Evidence (EE. UU.), regla sobre peritos; criterio jurisprudencial Daubert",
+    "comparacion": "En Chile no hay filtro idéntico: los peritajes se admiten y valoran con sana crítica, y puede cuestionarse en la preparación del juicio.",
+    "modulos": [
+      72,
+      75,
+      34
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Mociones in limine y audiencias Daubert",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Prueba pericial y valoración de informes técnicos",
+        "nueva": false
+      },
+      {
+        "modulo": 34,
+        "titulo": "Declaración de peritos y su examen",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B19",
+    "es": "Conferencia de estipulaciones",
+    "en": "Stipulation Conference",
+    "otras": [
+      "Stipulations"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "acuerdos",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "abogados",
+      "juez"
+    ],
+    "definicion": "Reunión para acordar hechos o pruebas no controvertidos y reducir el juicio.",
+    "marco": "Reglas procesales y práctica de los tribunales",
+    "comparacion": "En Chile la figura funcional más cercana son las convenciones probatorias del proceso penal (que no son una conferencia) y los acuerdos de las partes en audiencia; no hay equivalente exacto.",
+    "modulos": [
+      72,
+      33
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada",
+        "nueva": true
+      },
+      {
+        "modulo": 33,
+        "titulo": "Acusación y audiencia de preparación del juicio oral",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-B20",
+    "es": "Conferencia de litigación compleja",
+    "en": "Complex Litigation Conference",
+    "otras": [
+      "Complex case conference",
+      "MDL conference"
+    ],
+    "seccion": "B",
+    "categoria": "conferencia previa al juicio",
+    "subcategoria": "litigios complejos",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "coordinadores de las partes"
+    ],
+    "definicion": "Reunión para organizar causas de alta complejidad (múltiples partes, acciones colectivas), con protocolos especiales.",
+    "marco": "Manual for Complex Litigation y reglas federales; PENDIENTE DE VERIFICAR otras fuentes",
+    "comparacion": "En Chile no hay equivalente exacto; las acciones colectivas y de consumo siguen reglas propias, y la coordinación de causas múltiples (MDL) es una institución federal estadounidense.",
+    "modulos": [
+      72
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Case management y litigación compleja en tribunales estadounidenses",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "United States Courts",
+      "New York State Unified Court System"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C01",
+    "es": "Deposición",
+    "en": "Deposition",
+    "otras": [
+      "Declaración bajo juramento fuera del tribunal",
+      "Oral deposition"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "discovery",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "abogados",
+      "deponente",
+      "taquígrafo"
+    ],
+    "definicion": "Declaración sobre hechos tomada bajo juramento por los abogados fuera de la sala y registrada por un taquígrafo o por video. Forma parte del discovery: permite conocer y fijar la versión del deponente antes del juicio y puede usarse para impugnar o como prueba en ciertos supuestos.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.), reglas sobre deposiciones; ley procesal civil de Nueva York",
+    "comparacion": "No existe equivalente exacto en Chile. Lo más próximo son la prueba testimonial rendida en audiencia y la absolución de posiciones (declaración de parte); en Chile no se toman declaraciones previas bajo juramento por los abogados con ese sistema.",
+    "modulos": [
+      72,
+      74,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
+        "nueva": true
+      },
+      {
+        "modulo": 74,
+        "titulo": "Deposición en la práctica: preparación del deponente y defensa de la deposición",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Prueba testimonial y psicología del testimonio",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C02",
+    "es": "Deposición de testigos",
+    "en": "Witness Deposition",
+    "otras": [
+      "Fact witness deposition"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "discovery",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "abogados",
+      "testigo"
+    ],
+    "definicion": "Deposición de un tercero que conoce hechos del caso. Sirve para fijar su versión antes del juicio, evaluar su credibilidad y detectar contradicciones; la contraparte puede interrogarla.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.)",
+    "comparacion": "No existe equivalente exacto; en Chile el testigo declara en audiencia ante el tribunal y las partes lo interrogan conforme al procedimiento aplicable.",
+    "modulos": [
+      72,
+      74,
+      34
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
+        "nueva": true
+      },
+      {
+        "modulo": 74,
+        "titulo": "Examen directo del testigo",
+        "nueva": false
+      },
+      {
+        "modulo": 34,
+        "titulo": "Examen directo de testigos",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C03",
+    "es": "Deposición de peritos",
+    "en": "Expert Deposition",
+    "otras": [
+      "Expert witness deposition"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "discovery",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "abogados",
+      "perito"
+    ],
+    "definicion": "Deposición del perito de la contraparte para conocer sus bases, métodos, datos y conclusiones antes del juicio. Permite preparar el contrainterrogatorio y, en su caso, un desafío de admisibilidad.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.)",
+    "comparacion": "Sin equivalente exacto en Chile; el perito expone en audiencia y es interrogado y contrainterrogado en ella.",
+    "modulos": [
+      72,
+      74,
+      34
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
+        "nueva": true
+      },
+      {
+        "modulo": 74,
+        "titulo": "Interrogatorio de peritos y contraexamen pericial",
+        "nueva": false
+      },
+      {
+        "modulo": 34,
+        "titulo": "Declaración de peritos y su examen",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C04",
+    "es": "Deposición de representantes corporativos",
+    "en": "Corporate Representative Deposition",
+    "otras": [
+      "Corporate designee deposition",
+      "Deposición de persona jurídica",
+      "30(b)(6) deposition"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "discovery",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "abogados",
+      "representante designado por la empresa"
+    ],
+    "definicion": "La organización designa a una o más personas que declaran, bajo juramento, sobre temas definidos en nombre de la propia empresa y con el conocimiento de ésta, no solo el personal. Permite obtener la posición institucional.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.), regla sobre deposición de organizaciones",
+    "comparacion": "En Chile existe la absolución de posiciones a través del representante de la persona jurídica, con alcance y finalidad distintos; no hay equivalente exacto.",
+    "modulos": [
+      72,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Confesión y declaración de parte",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C05",
+    "es": "Deposición de la contraparte",
+    "en": "Party Deposition",
+    "otras": [
+      "Deposition of adverse party"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "discovery",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "abogados",
+      "parte contraria"
+    ],
+    "definicion": "La parte contraria es interrogada bajo juramento por los abogados antes del juicio; sus respuestas pueden usarse en su contra como admisiones de parte.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.)",
+    "comparacion": "En Chile la figura funcional es la absolución de posiciones o declaración de parte, rendida en audiencia; no hay equivalencia exacta.",
+    "modulos": [
+      72,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Confesión y declaración de parte",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C06",
+    "es": "Entrevista de investigación",
+    "en": "Investigative Interview",
+    "otras": [
+      "Entrevista investigativa",
+      "Interview"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "investigación",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "práctica profesional / penal",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado o investigador",
+      "entrevistado"
+    ],
+    "definicion": "Entrevista sin valor probatorio directo para obtener información, realizada por el abogado, un investigador o un organismo; no es declaración judicial. Cuando la realizan la policía o el Ministerio Público rigen reglas propias.",
+    "marco": "Ética profesional; normas procesales penales para actuaciones policiales",
+    "comparacion": "La entrevista del abogado no es declaración judicial en ningún sistema; la entrevista y toma de declaración por la policía en Chile están sujetas al Código Procesal Penal.",
+    "modulos": [
+      82,
+      36
+    ],
+    "clases": [
+      {
+        "modulo": 82,
+        "titulo": "Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos",
+        "nueva": true
+      },
+      {
+        "modulo": 36,
+        "titulo": "Técnicas de entrevista e interrogatorio",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Ministerio Público",
+      "LeyChile"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C07",
+    "es": "Revisión de evidencias",
+    "en": "Evidence Review",
+    "otras": [
+      "Evidence review"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "revisión",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "equipo del caso"
+    ],
+    "definicion": "Análisis sistemático de las evidencias disponibles para determinar su relevancia, fuerza probatoria, licitud y riesgos. Alimenta la teoría del caso y la decisión de qué prueba ofrecer.",
+    "marco": "Práctica probatoria",
+    "comparacion": "Práctica común a los sistemas procesales; no es una actuación regulada como tal.",
+    "modulos": [
+      82,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 82,
+        "titulo": "Gestión de la prueba del caso",
+        "nueva": false
+      },
+      {
+        "modulo": 75,
+        "titulo": "Diseño de una estrategia probatoria a partir de la teoría del caso",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C08",
+    "es": "Revisión de pruebas digitales",
+    "en": "Digital Evidence Review",
+    "otras": [
+      "Revisión de evidencia digital"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "digital",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "prueba",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "perito informático"
+    ],
+    "definicion": "Examen de datos electrónicos (mensajes, correos, archivos, registros) para valorar su autenticidad, integridad y utilidad. Suele requerir apoyo de un perito informático.",
+    "marco": "Reglas generales de prueba; legislación chilena sobre delitos informáticos y prueba electrónica (PENDIENTE DE VERIFICAR texto aplicable)",
+    "comparacion": "Las reglas de autenticación y admisibilidad de la prueba electrónica en EE. UU. difieren de las chilenas.",
+    "modulos": [
+      75,
+      80,
+      42
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Prueba electrónica y su incorporación al proceso",
+        "nueva": false
+      },
+      {
+        "modulo": 80,
+        "titulo": "Evidencia digital y su preservación",
+        "nueva": false
+      },
+      {
+        "modulo": 42,
+        "titulo": "Evidencia digital y su admisibilidad",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C09",
+    "es": "Revisión de pruebas forenses",
+    "en": "Forensic Evidence Review",
+    "otras": [
+      "Review of forensic evidence"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "forense",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "prueba",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "perito forense"
+    ],
+    "definicion": "Revisión crítica de peritajes de laboratorio y de campo (balística, genética, toxicología, etc.): método, cadena de custodia, controles y conclusiones. Permite detectar errores y preparar el interrogatorio del perito.",
+    "marco": "Normativa de ciencias forenses del Servicio Médico Legal y Ministerio Público; PENDIENTE DE VERIFICAR",
+    "comparacion": "En EE. UU. el filtro de admisibilidad pericial es más formal (Daubert/Frye); en Chile se valora el peritaje con sana crítica (PENDIENTE DE VERIFICAR matices por materia).",
+    "modulos": [
+      75,
+      37
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Revisión crítica de informes periciales y de evidencia forense",
+        "nueva": true
+      },
+      {
+        "modulo": 37,
+        "titulo": "Informe pericial y valor probatorio de la evidencia",
+        "nueva": false
+      },
+      {
+        "modulo": 37,
+        "titulo": "Búsqueda, levantamiento y embalaje de evidencias",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts",
+      "Servicio Médico Legal"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C10",
+    "es": "Revisión de cadena de custodia",
+    "en": "Chain of Custody Review",
+    "otras": [
+      "Chain of custody audit"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "custodia",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "prueba",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "perito"
+    ],
+    "definicion": "Verificación de que la evidencia se manejó sin interrupciones ni alteraciones desde su obtención hasta su presentación, con registro de quién la tuvo y cuándo.",
+    "marco": "Código Procesal Penal (Chile) e instrucciones del Ministerio Público; PENDIENTE DE VERIFICAR detalle",
+    "comparacion": "La cadena de custodia es un concepto presente en todos los sistemas; su regulación y consecuencias procesales varían.",
+    "modulos": [
+      75,
+      37
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Cadena de custodia y conservación de la evidencia",
+        "nueva": false
+      },
+      {
+        "modulo": 37,
+        "titulo": "Cadena de custodia y su documentación",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C11",
+    "es": "Revisión de información confidencial y privilegiada",
+    "en": "Privilege Review",
+    "otras": [
+      "Privilege review",
+      "Revisión de privilegio"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "privilegio",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY",
+      "CL"
+    ],
+    "rama": "procesal / ética",
+    "naturaleza": "mixta",
+    "etapa": "discovery",
+    "participantes": [
+      "abogados",
+      "revisores"
+    ],
+    "definicion": "Revisión de documentos para identificar los protegidos por privilegio o secreto antes de producirlos a la contraparte. En el discovery estadounidense es una etapa crítica, y su error puede generar renuncia al privilegio.",
+    "marco": "Federal Rules of Civil Procedure y de evidencia (EE. UU.); secreto profesional (Chile)",
+    "comparacion": "En Chile existe el secreto profesional, pero el privilegio abogado-cliente y el work product anglosajón tienen contornos distintos; no hay discovery general que lo requiera.",
+    "modulos": [
+      72,
+      77
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Privilegio abogado-cliente, work product y protección de información confidencial en el discovery",
+        "nueva": true
+      },
+      {
+        "modulo": 77,
+        "titulo": "Secreto profesional y confidencialidad",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C12",
+    "es": "Revisión de informes periciales",
+    "en": "Expert Report Review",
+    "otras": [
+      "Review of expert reports"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "pericial",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "prueba",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "perito"
+    ],
+    "definicion": "Análisis crítico del informe de un perito para detectar debilidades de método, datos o conclusiones. Prepara el contrainterrogatorio o una impugnación.",
+    "marco": "Normas procesales sobre prueba pericial",
+    "comparacion": "Práctica común a los sistemas; las reglas de prueba pericial varían.",
+    "modulos": [
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Revisión crítica de informes periciales y de evidencia forense",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Prueba pericial y valoración de informes técnicos",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C13",
+    "es": "Inspección de bienes, lugares e instalaciones",
+    "en": "Inspection of Property, Premises and Facilities",
+    "otras": [
+      "Inspección ocular",
+      "Request for entry upon land",
+      "Site inspection"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "inspección",
+    "jurisdiccion": [
+      "US-FED",
+      "CL"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "prueba",
+    "participantes": [
+      "tribunal",
+      "partes",
+      "perito"
+    ],
+    "definicion": "Observación directa de bienes o lugares por el tribunal o por las partes. En EE. UU. se solicita entre partes en el discovery (request for entry upon land); en Chile es una diligencia probatoria del tribunal.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.); Código de Procedimiento Civil (Chile)",
+    "comparacion": "En Chile existe la inspección personal del tribunal; en EE. UU. es una solicitud entre partes en el discovery. No son equivalentes.",
+    "modulos": [
+      72,
+      75,
+      26
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Inspección de bienes y lugares en el discovery estadounidense",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Inspección personal del tribunal y otros medios",
+        "nueva": false
+      },
+      {
+        "modulo": 26,
+        "titulo": "Presunciones, inspección personal e informe de peritos",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C14",
+    "es": "Descubrimiento de pruebas",
+    "en": "Discovery",
+    "otras": [
+      "Pretrial discovery"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "discovery",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "partes",
+      "abogados",
+      "juez"
+    ],
+    "definicion": "Etapa en que las partes intercambian información y prueba relevante antes del juicio, mediante deposiciones, interrogatorios, solicitudes de documentos y de admisión de hechos. Busca evitar sorpresas y favorecer acuerdos.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.)",
+    "comparacion": "No existe en Chile; se acercan las medidas prejudiciales probatorias y la exhibición de documentos, de alcance mucho más limitado.",
+    "modulos": [
+      72,
+      26
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
+        "nueva": true
+      },
+      {
+        "modulo": 26,
+        "titulo": "Medidas prejudiciales y cautelares",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C15",
+    "es": "Descubrimiento electrónico",
+    "en": "E-Discovery",
+    "otras": [
+      "Electronic discovery",
+      "ESI discovery"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "e-discovery",
+    "jurisdiccion": [
+      "US-FED"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "partes",
+      "abogados",
+      "especialistas"
+    ],
+    "definicion": "Descubrimiento de información electrónica (ESI): correos, bases de datos, mensajería y metadatos. Exige identificar, preservar, filtrar y producir los datos.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.)",
+    "comparacion": "No existe como tal en Chile; la prueba electrónica sigue las reglas generales de prueba.",
+    "modulos": [
+      72,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Legal hold y litigation hold: deber de preservación en Estados Unidos",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Prueba electrónica y su incorporación al proceso",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C16",
+    "es": "Declaraciones escritas y juradas",
+    "en": "Affidavits and Sworn Declarations",
+    "otras": [
+      "Affidavit",
+      "Declaración jurada",
+      "Sworn statement"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "declaraciones",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY",
+      "CL"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "prueba",
+    "participantes": [
+      "declarante",
+      "notario o autoridad que recibe juramento"
+    ],
+    "definicion": "Declaración escrita sobre hechos, firmada bajo juramento (affidavit) o con advertencia de sanción. En EE. UU. se usa mucho para sustentar mociones.",
+    "marco": "Reglas procesales de cada jurisdicción",
+    "comparacion": "En Chile existen declaraciones juradas ante notario, con valor probatorio según el procedimiento; PENDIENTE DE VERIFICAR su peso en cada materia.",
+    "modulos": [
+      75,
+      72
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Declaraciones juradas y declaraciones escritas como material probatorio",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Prueba documental e instrumentos públicos y privados",
+        "nueva": false
+      },
+      {
+        "modulo": 72,
+        "titulo": "Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C17",
+    "es": "Interrogatorios escritos",
+    "en": "Interrogatories",
+    "otras": [
+      "Written interrogatories"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "discovery",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "partes"
+    ],
+    "definicion": "Preguntas escritas que una parte envía a la otra, que debe responder por escrito bajo juramento dentro de un plazo. Sirven para obtener datos básicos y posiciones de la contraparte.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.)",
+    "comparacion": "Sin equivalente exacto en Chile; funcionalmente se acercan la absolución de posiciones y los oficios, con otra mecánica.",
+    "modulos": [
+      72
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C18",
+    "es": "Solicitudes de producción documental",
+    "en": "Requests for Production",
+    "otras": [
+      "RFP",
+      "Document requests"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "discovery",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "partes"
+    ],
+    "definicion": "Solicitud a otra parte de entregar documentos, información electrónica u objetos, dentro del discovery. La parte puede objetar o entregar lo pedido.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.)",
+    "comparacion": "En Chile la exhibición de documentos es una institución distinta, de alcance más acotado.",
+    "modulos": [
+      72,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Exhibición de documentos, oficios y citación de terceros en el proceso chileno",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C19",
+    "es": "Solicitudes de admisión de hechos",
+    "en": "Requests for Admission",
+    "otras": [
+      "RFA"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "discovery",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "partes"
+    ],
+    "definicion": "Solicitud a la contraparte para que admita hechos o la autenticidad de documentos; si no responde a tiempo, se tienen por admitidos. Reduce los puntos a probar.",
+    "marco": "Federal Rules of Civil Procedure (EE. UU.)",
+    "comparacion": "Funcionalmente semejante a la confesión y a las convenciones probatorias, sin equivalencia exacta.",
+    "modulos": [
+      72,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Confesión y declaración de parte",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C20",
+    "es": "Órdenes de exhibición documental",
+    "en": "Orders to Produce Documents",
+    "otras": [
+      "Motion to compel",
+      "Exhibición de documentos"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "exhibición",
+    "jurisdiccion": [
+      "CL",
+      "US-FED"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "prueba",
+    "participantes": [
+      "juez",
+      "parte requerida"
+    ],
+    "definicion": "Orden judicial para que una parte o un tercero entregue documentos. En EE. UU. suele solicitarse mediante una moción para compeler (motion to compel) ante incumplimiento del discovery.",
+    "marco": "Código de Procedimiento Civil (Chile) y Federal Rules of Civil Procedure (EE. UU.)",
+    "comparacion": "Existe en ambos sistemas (exhibición de documentos en Chile), con alcance y presupuestos distintos.",
+    "modulos": [
+      75,
+      72,
+      26
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Exhibición de documentos, oficios y citación de terceros en el proceso chileno",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos",
+        "nueva": true
+      },
+      {
+        "modulo": 26,
+        "titulo": "Prueba instrumental, testimonial y confesional",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C21",
+    "es": "Citaciones judiciales a terceros",
+    "en": "Subpoenas to Third Parties",
+    "otras": [
+      "Subpoena",
+      "Citación a testigos",
+      "Subpoena duces tecum"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "terceros",
+    "jurisdiccion": [
+      "US-FED",
+      "US-NY",
+      "CL"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "prueba",
+    "participantes": [
+      "juez o abogado emisor",
+      "tercero"
+    ],
+    "definicion": "Orden de comparecer o de producir documentos dirigida a un tercero (subpoena duces tecum cuando pide documentos). En EE. UU. puede ser emitida por abogados habilitados bajo la autoridad del tribunal.",
+    "marco": "Reglas procesales de cada jurisdicción",
+    "comparacion": "En Chile, la citación de testigos y los oficios cumplen funciones semejantes, sin equivalencia exacta.",
+    "modulos": [
+      72,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Subpoenas y citaciones a terceros en el discovery estadounidense",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Exhibición de documentos, oficios y citación de terceros en el proceso chileno",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C22",
+    "es": "Preservación de evidencia",
+    "en": "Evidence Preservation",
+    "otras": [
+      "Preservation duty"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "preservación",
+    "jurisdiccion": [
+      "CL",
+      "US-FED"
+    ],
+    "rama": "procesal",
+    "naturaleza": "mixta",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "cliente",
+      "área de TI"
+    ],
+    "definicion": "Deber de conservar evidencia relevante cuando un litigio es razonablemente previsible. Incumplirlo puede acarrear sanciones por destrucción de prueba (spoliation).",
+    "marco": "Normas procesales; PENDIENTE DE VERIFICAR regulación chilena específica",
+    "comparacion": "En EE. UU. la omisión genera sanciones (spoliation). En Chile hay deberes de conservación en el proceso penal; un deber civil general equivalente es PENDIENTE DE VERIFICAR.",
+    "modulos": [
+      75,
+      72
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Preservación de evidencia y deber de conservación en litigios",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Legal hold y litigation hold: deber de preservación en Estados Unidos",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C23",
+    "es": "Legal Hold y Litigation Hold",
+    "en": "Legal Hold / Litigation Hold",
+    "otras": [
+      "Retention notice",
+      "Aviso de conservación"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "preservación",
+    "jurisdiccion": [
+      "US-FED"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "extraprocesal",
+    "etapa": "prejudicial",
+    "participantes": [
+      "abogado",
+      "cliente",
+      "área de TI"
+    ],
+    "definicion": "Instrucción interna de suspender la destrucción rutinaria de datos y documentos al preverse un litigio. La emite el abogado o el área legal y se comunica a las personas y sistemas afectados.",
+    "marco": "Federal Rules of Civil Procedure y jurisprudencia",
+    "comparacion": "No existe un deber equivalente identificado en Chile; PENDIENTE DE VERIFICAR.",
+    "modulos": [
+      72,
+      75
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Legal hold y litigation hold: deber de preservación en Estados Unidos",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Preservación de evidencia y deber de conservación en litigios",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C24",
+    "es": "Admisibilidad y exclusión de pruebas",
+    "en": "Admissibility and Exclusion of Evidence",
+    "otras": [
+      "Motion to exclude"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "admisibilidad",
+    "jurisdiccion": [
+      "CL",
+      "US-FED"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "juez",
+      "partes"
+    ],
+    "definicion": "Decisión del juez sobre qué prueba puede utilizarse en el juicio. Incluye exclusión por ilicitud, irrelevancia o falta de fiabilidad.",
+    "marco": "Reglas de evidencia",
+    "comparacion": "Cada sistema tiene reglas distintas: en Chile el proceso penal prevé la exclusión de prueba ilícita, impertinente o sobreabundante en la preparación del juicio; en lo civil rige el régimen general (PENDIENTE DE VERIFICAR por la reforma procesal civil).",
+    "modulos": [
+      72,
+      33
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Mociones in limine y audiencias Daubert",
+        "nueva": true
+      },
+      {
+        "modulo": 33,
+        "titulo": "Exclusión de prueba y prueba ilícita",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C25",
+    "es": "Impugnación de pruebas",
+    "en": "Challenging Evidence",
+    "otras": [
+      "Objections",
+      "Tachas"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "impugnación",
+    "jurisdiccion": [
+      "CL",
+      "US-FED"
+    ],
+    "rama": "procesal",
+    "naturaleza": "procesal",
+    "etapa": "juicio",
+    "participantes": [
+      "partes",
+      "juez"
+    ],
+    "definicion": "Cuestionamiento de la validez, autenticidad o credibilidad de una prueba o de un testigo, ya sea mediante objeción en la audiencia o por vías formales previstas en cada procedimiento.",
+    "marco": "Código de Procedimiento Civil y Código Procesal Penal (Chile)",
+    "comparacion": "En EE. UU. se usan las objeciones durante la prueba; en Chile existen mecanismos como la tacha de testigos en materia civil y las objeciones en juicio oral penal. Cada sistema tiene reglas distintas.",
+    "modulos": [
+      75,
+      34,
+      74
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial",
+        "nueva": true
+      },
+      {
+        "modulo": 34,
+        "titulo": "Objeciones y control de la prueba",
+        "nueva": false
+      },
+      {
+        "modulo": 74,
+        "titulo": "Objeciones durante el interrogatorio",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C26",
+    "es": "Gestión de evidencia física",
+    "en": "Physical Evidence Management",
+    "otras": [
+      "Evidence handling"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "física",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "prueba",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "perito",
+      "custodio"
+    ],
+    "definicion": "Registro, rotulado, almacenamiento y resguardo de objetos probatorios, para garantizar su integridad y su trazabilidad hasta el juicio.",
+    "marco": "Normas de criminalística y custodia",
+    "comparacion": "Práctica común a los sistemas; la regulación detallada varía y en Chile depende en lo penal de protocolos institucionales (PENDIENTE DE VERIFICAR).",
+    "modulos": [
+      75,
+      37
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad",
+        "nueva": true
+      },
+      {
+        "modulo": 75,
+        "titulo": "Cadena de custodia y conservación de la evidencia",
+        "nueva": false
+      },
+      {
+        "modulo": 37,
+        "titulo": "Búsqueda, levantamiento y embalaje de evidencias",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C27",
+    "es": "Gestión de evidencia electrónica",
+    "en": "Electronic Evidence Management",
+    "otras": [
+      "Digital evidence handling"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "electrónica",
+    "jurisdiccion": [
+      "CL",
+      "COMPARADO"
+    ],
+    "rama": "prueba",
+    "naturaleza": "extraprocesal",
+    "etapa": "investigación",
+    "participantes": [
+      "abogado",
+      "perito informático"
+    ],
+    "definicion": "Adquisición forense, cálculo de huellas hash y conservación de datos electrónicos, para preservar su integridad y permitir su verificación.",
+    "marco": "Normas de forense digital",
+    "comparacion": "Práctica común a los sistemas; las normas técnicas y procesales aplicables varían (PENDIENTE DE VERIFICAR en Chile).",
+    "modulos": [
+      75,
+      42,
+      80
+    ],
+    "clases": [
+      {
+        "modulo": 75,
+        "titulo": "Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad",
+        "nueva": true
+      },
+      {
+        "modulo": 42,
+        "titulo": "Forensia digital: adquisición y preservación",
+        "nueva": false
+      },
+      {
+        "modulo": 80,
+        "titulo": "Evidencia digital y su preservación",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-C28",
+    "es": "Autenticidad e integridad documental",
+    "en": "Authenticity and Document Integrity",
+    "otras": [
+      "Authentication"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "autenticidad",
+    "jurisdiccion": [
+      "CL",
+      "US-FED"
+    ],
+    "rama": "prueba",
+    "naturaleza": "procesal",
+    "etapa": "prueba",
+    "participantes": [
+      "juez",
+      "perito",
+      "partes"
+    ],
+    "definicion": "Verificación de que un documento es lo que dice ser y no ha sido alterado. En EE. UU. es requisito de admisibilidad.",
+    "marco": "Reglas probatorias; legislación chilena sobre firma electrónica",
+    "comparacion": "En EE. UU. la autenticación es requisito de admisibilidad; en Chile se vincula con la fuerza probatoria de instrumentos y con la regulación de firma electrónica, con régimen distinto.",
+    "modulos": [
+      80,
+      29,
+      37
+    ],
+    "clases": [
+      {
+        "modulo": 80,
+        "titulo": "Peritaje informático y autenticidad de documentos digitales",
+        "nueva": false
+      },
+      {
+        "modulo": 29,
+        "titulo": "Firma electrónica avanzada, certificación y documento electrónico",
+        "nueva": false
+      },
+      {
+        "modulo": 37,
+        "titulo": "Documentos dubitados y grafotecnia",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada"
+  },
+  {
+    "id": "ACT-CX01",
+    "es": "Preparación de testigos",
+    "en": "Witness Preparation",
+    "otras": [
+      "Prep sessions"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "preparación",
+    "jurisdiccion": [
+      "US-FED",
+      "CL"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "abogado",
+      "testigo"
+    ],
+    "definicion": "Reunión para preparar al testigo sobre el procedimiento, el tipo de preguntas y su rol, sin sugerirle respuestas ni alterar su versión.",
+    "marco": "Ética profesional",
+    "comparacion": "Existen límites éticos en ambos sistemas; el alcance permitido de la preparación de testigos en Chile es PENDIENTE DE VERIFICAR.",
+    "modulos": [
+      74
+    ],
+    "clases": [
+      {
+        "modulo": 74,
+        "titulo": "Examen directo del testigo",
+        "nueva": false
+      },
+      {
+        "modulo": 74,
+        "titulo": "Preparación de la audiencia y teoría del caso oral",
+        "nueva": false
+      },
+      {
+        "modulo": 74,
+        "titulo": "Deposición en la práctica: preparación del deponente y defensa de la deposición",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada",
+    "extra": true
+  },
+  {
+    "id": "ACT-CX02",
+    "es": "Orden de protección de información",
+    "en": "Protective Order",
+    "otras": [
+      "Confidentiality order"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "confidencialidad",
+    "jurisdiccion": [
+      "US-FED"
+    ],
+    "rama": "procesal civil",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "juez",
+      "partes"
+    ],
+    "definicion": "Orden judicial para limitar el acceso o el uso de información sensible o confidencial obtenida en el discovery.",
+    "marco": "Federal Rules of Civil Procedure",
+    "comparacion": "Sin equivalente exacto en Chile; la reserva de ciertas actuaciones se regula por otras vías (PENDIENTE DE VERIFICAR).",
+    "modulos": [
+      72
+    ],
+    "clases": [
+      {
+        "modulo": 72,
+        "titulo": "Privilegio abogado-cliente, work product y protección de información confidencial en el discovery",
+        "nueva": true
+      },
+      {
+        "modulo": 72,
+        "titulo": "Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada",
+    "extra": true
+  },
+  {
+    "id": "ACT-CX03",
+    "es": "Simulación de deposición",
+    "en": "Mock Deposition",
+    "otras": [
+      "Mock deposition"
+    ],
+    "seccion": "C",
+    "categoria": "simulación",
+    "subcategoria": "simulación",
+    "jurisdiccion": [
+      "COMPARADO"
+    ],
+    "rama": "práctica profesional",
+    "naturaleza": "extraprocesal",
+    "etapa": "pretrial",
+    "participantes": [
+      "abogado",
+      "cliente"
+    ],
+    "definicion": "Ensayo de una deposición con preguntas hostiles para preparar al cliente o testigo y detectar debilidades en su versión.",
+    "marco": "Práctica",
+    "comparacion": "Práctica de preparación del litigante estadounidense; en Chile no existe la deposición, aunque se preparan audiencias de modo análogo.",
+    "modulos": [
+      82,
+      74
+    ],
+    "clases": [
+      {
+        "modulo": 82,
+        "titulo": "Simulación de conferencia previa y de deposición",
+        "nueva": true
+      },
+      {
+        "modulo": 74,
+        "titulo": "Deposición en la práctica: preparación del deponente y defensa de la deposición",
+        "nueva": true
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "United States Courts"
+    ],
+    "estado": "planificada",
+    "extra": true
+  },
+  {
+    "id": "ACT-CX04",
+    "es": "Obtención internacional de pruebas",
+    "en": "Hague Evidence Convention",
+    "otras": [
+      "Letters of request"
+    ],
+    "seccion": "C",
+    "categoria": "prueba",
+    "subcategoria": "internacional",
+    "jurisdiccion": [
+      "INT"
+    ],
+    "rama": "derecho internacional privado",
+    "naturaleza": "procesal",
+    "etapa": "discovery",
+    "participantes": [
+      "tribunales",
+      "autoridades centrales"
+    ],
+    "definicion": "Mecanismo de cooperación internacional para obtener prueba ubicada en otro Estado mediante exhortos o cartas rogatorias (letters of request), a través de autoridades centrales.",
+    "marco": "Convenio de La Haya sobre obtención de pruebas en el extranjero en materia civil o comercial (1970); otros tratados y exhortos; PENDIENTE DE VERIFICAR situación de Chile",
+    "comparacion": "Chile: PENDIENTE DE VERIFICAR su participación y la vía aplicable.",
+    "modulos": [
+      69
+    ],
+    "clases": [
+      {
+        "modulo": 69,
+        "titulo": "Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo",
+        "nueva": true
+      },
+      {
+        "modulo": 69,
+        "titulo": "Notificación y obtención de pruebas en el extranjero",
+        "nueva": false
+      }
+    ],
+    "fuentes": [
+      "Poder Judicial",
+      "LeyChile",
+      "Conferencia de La Haya de Derecho Internacional Privado (HCCH)"
+    ],
+    "estado": "planificada",
+    "extra": true
+  }
 ]

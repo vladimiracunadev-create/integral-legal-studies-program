@@ -60,7 +60,7 @@
 | México | Oralidad en lo penal | Jueces profesionales, sin jurado en el modelo general |
 | Colombia | Oralidad en lo penal | Jueces profesionales; PENDIENTE DE VERIFICAR |
 | Perú | Oralidad en lo penal | Jueces profesionales |
-| Arbitraje internacional | Escrito y oral combinados | Tribunal arbitral de uno o tres árbitros |
+| Arbitraje internacional | Escrito y oral combinados | Tribunal arbitral, normalmente de uno o tres árbitros |
 | Tribunales internacionales | Escrito y audiencias orales | Jueces de carrera internacional |
 | Sistemas de derechos humanos | Predomina el escrito, con audiencias | Jueces o comisionados |
 
@@ -68,7 +68,7 @@
 
 | Sistema | Descubrimiento de prueba | Reglas de admisibilidad |
 |---|---|---|
-| Chile | Intercambio ordenado por etapas; en lo penal, la defensa accede a la investigación | Libre valoración con exclusión de prueba ilícita; ver «No equivale exactamente» |
+| Chile | Intercambio ordenado por etapas; en lo penal, la defensa accede a la investigación | Valoración conforme a las reglas de la sana crítica, con exclusión de prueba ilícita; PENDIENTE DE VERIFICAR el detalle por procedimiento |
 | EE. UU. federal | Amplio descubrimiento entre partes antes del juicio | Reglas de evidencia codificadas; exclusión de prueba obtenida con violación de garantías |
 | EE. UU. estatal | Descubrimiento con reglas estatales | Reglas de evidencia estatales, a menudo similares a las federales |
 | Reino Unido | Divulgación entre partes con deberes de revelación | Reglas de admisibilidad legales y de common law |
@@ -124,7 +124,7 @@ Las siguientes traducciones son **trampas frecuentes**. La figura chilena indica
 
 | Término extranjero | Figura chilena más cercana | Por qué no equivale |
 |---|---|---|
-| *Grand jury* (EE. UU.) | Audiencia de formalización o control judicial de la acusación | Es un cuerpo de ciudadanos que decide si hay base para acusar en ciertas causas; Chile no tiene un órgano equivalente |
+| *Grand jury* (EE. UU.) | Control judicial de la acusación en la etapa intermedia (audiencia de preparación del juicio oral) | Es un cuerpo de ciudadanos que decide si hay base para acusar; se exige a nivel federal para delitos graves y su uso varía por estado (muchos usan audiencia preliminar ante juez). Chile no tiene un órgano equivalente |
 | *Deposition* | Declaración del testigo o de la parte, o prueba de confesión | Es una declaración bajo juramento entre las partes antes del juicio, parte del descubrimiento; no es una actuación ante el juez |
 | *Discovery* | Exhibición o intercambio de documentos y prueba | El descubrimiento anglosajón es mucho más amplio y lo conducen las partes |
 | *Bail* | Medidas cautelares personales (por ejemplo, prisión preventiva) | El *bail* es una garantía económica o condiciones de libertad; las figuras chilenas tienen otra lógica y requisitos |
@@ -135,7 +135,7 @@ Las siguientes traducciones son **trampas frecuentes**. La figura chilena indica
 | *Attorney-client privilege* | Secreto profesional | Alcances y excepciones distintos según el sistema |
 | *Barrister y solicitor* | Abogado (sin distinción en Chile) | En Inglaterra y Gales la profesión tiene dos ramas |
 | *Judge y magistrate* | Juez | En algunos sistemas los términos designan niveles o competencias distintas |
-| *Instrucción* (España y Francia) | Investigación en el proceso penal chileno | La instrucción la dirige un juez, no el Ministerio Público |
+| *Instrucción* (España y Francia) | Investigación en el proceso penal chileno | Tradicionalmente la dirige un juez de instrucción y no el Ministerio Público; en la práctica actual el reparto entre juez y fiscal varía y está en reforma (PENDIENTE DE VERIFICAR por país) |
 
 ## Dónde se estudia
 

@@ -379,7 +379,7 @@ Estado de cada elemento: `planificada` significa que ya tiene ubicación curricu
 | ACT-X01 | Audiencia en juzgado de policía local | C/E | 27, 56 | 0500, 1132 | planificada |
 | ACT-X02 | Audiencias de responsabilidad penal adolescente | D | 43 | 0853, 0854 | planificada |
 | ACT-X03 | Audiencias ante la justicia militar | I | 89 | 1783, 1790 | planificada |
-| ACT-X04 | Audiencias ante el Tribunal de Arbitraje del Deporte | F | 65 | 1277 | planificada |
+| ACT-X04 | Audiencias ante el Tribunal de Arbitraje Deportivo (TAD/CAS) | F | 65 | 1277 | planificada |
 | ACT-X05 | Juicio de cuentas ante la Contraloría | B | 15 | 0251 | planificada |
 | ACT-X06 | Audiencia pública y consulta pública normativa | B | 16 | 0263, 0265 | planificada |
 | ACT-X07 | Procesos de consulta indígena | I | 85 | 1727 | planificada |
