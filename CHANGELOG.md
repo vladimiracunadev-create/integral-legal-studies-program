@@ -3,9 +3,9 @@
 
 # 📝 Cambios
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas por rol](rutas/README.md) · [📖 Docs](docs/README.md) · [🏛️ Fuentes](docs/FUENTES-OFICIALES.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
@@ -25,6 +25,7 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 - **Comunidad:** `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, `SECURITY_AND_ETHICS.md`, `SUPPORT.md`, `AGENTS.md`, plantillas de issues y de pull request.
 - **Guías:** `docs/` con empieza aquí, guía del estudiante y del formador, método, competencias, ética, preguntas frecuentes, arquitectura, alcance, validación, pruebas y fuentes oficiales.
 - **Auditoría de vacíos del temario:** bloque I con 11 módulos nuevos (84–94: electoral y partidos, pueblos indígenas, género y no discriminación, previsión social, organizaciones sin fines de lucro, defensa y justicia militar, pesca y mar, análisis económico y políticas públicas, sociología jurídica, estadística en la prueba, emergencias) y 125 clases insertadas en módulos existentes (penal, internacional, práctica, procesal, recursos, derechos reales, entre otras). Una segunda auditoría independiente agregó 16 de ellas y corrigió prerrequisitos y redacciones dudosas. Totales: 94 módulos y 1.648 clases.
+- **Revisión independiente de las 12 clases, el documento de espacios y los términos nuevos:** se precisaron 8 títulos (por ejemplo «prueba audiovisual» y «declaración a distancia»), se fusionó la clase de usurpación de identidad con la de suplantación ya existente, se movió «reuniones con el cliente» al módulo 78, se corrigieron 9 términos y el documento agrega normas de partida a verificar, el derecho a guardar silencio, intérprete y reserva de identidad.
 - **Glosarios y matrices al día con las clases nuevas:** 15 términos (usurpación de identidad, reserva bancaria, prueba visual, tenencia responsable, asignación familiar, entre otros) y 3 expresiones; la matriz de cobertura incorpora cinco filas para los temas nuevos.
 - **Software de investigación, prueba visual, datos bancarios, identidad, espacios y lenguaje:** 12 clases nuevas (software de análisis, prueba visual, datos bancarios, fraude con tarjetas, usurpación de identidad, sala de interrogatorio, juicio oral, ayudas visuales, lenguaje claro en la sala, protocolo de sala, declaración remota, reuniones con el cliente), 2 títulos precisados tras revisión, y el documento `docs/ESPACIOS_Y_LENGUAJE_EN_AUDIENCIAS.md`.
 - **Brechas confirmadas:** de las tres posibles brechas de la auditoría, dos eran reales y se cerraron con 3 clases (protección y tenencia de animales, maltrato animal, prestaciones familiares y subsidios); el estatuto de empresas de menor tamaño ya existía en el módulo 47.

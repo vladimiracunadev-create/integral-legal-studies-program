@@ -3,9 +3,9 @@
 
 # Módulo 42 · Ciberdelitos, OSINT y forensia digital
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 42](../../assets/modulos/modulo-42.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 25 clases (22 de contenido y 3 de cierre) · Clases 0875–0899 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 24 clases (21 de contenido y 3 de cierre) · Clases 0875–0898 · Jurisdicción principal: Chile
 
 [← Módulo 41](modulo-41.md) · [Módulo 43 →](modulo-43.md)
 
@@ -54,17 +54,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0891 | Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO) | contenido | planificada |
 | 0892 | Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores | contenido | planificada |
 | 0893 | Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua | contenido | planificada |
-| 0894 | Software de análisis en las investigaciones: análisis de vínculos, cruce de datos y gestión de casos, y sus límites legales | contenido | planificada |
-| 0895 | Fraude con tarjetas y banca en línea: modalidades, investigación y reclamo de la víctima | contenido | planificada |
-| 0896 | Usurpación de identidad: modalidades, investigación, prueba y reparación de la víctima | contenido | planificada |
-| 0897 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0898 | Evaluación aplicada | cierre | planificada |
-| 0899 | Integración y control de vigencia | cierre | planificada |
+| 0894 | Software de análisis en las investigaciones: análisis de vínculos y cruce de datos, y sus límites legales | contenido | planificada |
+| 0895 | Fraude con tarjetas y transferencias electrónicas: modalidades, investigación y reclamo de la víctima | contenido | planificada |
+| 0896 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0897 | Evaluación aplicada | cierre | planificada |
+| 0898 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0897. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0898, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0896. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0897, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

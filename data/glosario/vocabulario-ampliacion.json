@@ -1291,20 +1291,20 @@
  },
  {
   "expresion": "exhibir prueba",
-  "tipo": "fórmula de escrito",
-  "significado": "Mostrar al tribunal un documento, imagen o video para que forme parte de lo que se examina.",
+  "tipo": "expresión de audiencia",
+  "significado": "Mostrar al tribunal un documento, imagen o video durante la audiencia para que se examine como prueba. (En materia civil, «exhibición de documentos» puede significar otra cosa: pedir que la contraparte muestre un documento.)",
   "uso": "Se usa al presentar evidencia. Ejemplo (FICTICIO): «Solicito exhibir el video de la cámara de seguridad a la sala»."
  },
  {
   "expresion": "cámara de seguridad",
   "tipo": "jerga",
-  "significado": "Registro de video de un lugar que puede servir como prueba de lo ocurrido.",
+  "significado": "Cámara que graba un lugar; sus videos pueden servir como prueba de lo ocurrido.",
   "uso": "Se menciona en investigaciones. Ejemplo (FICTICIO): «La fiscalía pidió las cámaras del local para el día del hecho»."
  },
  {
   "expresion": "le pido que repita la pregunta",
   "tipo": "expresión de audiencia",
-  "significado": "Frase del testigo o interviniente cuando no oyó o no entendió.",
-  "uso": "Es frecuente en audiencias remotas por fallas de audio. Ejemplo (FICTICIO): «Perdone, se cortó el audio; ¿puede repetir la pregunta?»"
+  "significado": "Frase con que un testigo o interviniente pide al interrogador que repita lo que no oyó o no entendió.",
+  "uso": "Es frecuente en audiencias remotas por fallas de audio. Ejemplo (FICTICIO): «Perdone, se cortó el audio; le pido que repita la pregunta»."
  }
 ]

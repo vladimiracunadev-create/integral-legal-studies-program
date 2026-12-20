@@ -5,9 +5,9 @@
 ![Portada del programa: módulos, clases, rutas y laboratorios](assets/portada.svg)
 
 <!-- cifras:inicio -->
-## **2.017 clases · 95 módulos · 9 bloques**
+## **2.016 clases · 95 módulos · 9 bloques**
 
-[![Clases](https://img.shields.io/badge/clases-2.017%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-2.016%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
 <!-- cifras:fin -->
 
 **Programa integral de Derecho, justicia y práctica jurídica, con Chile como jurisdicción principal.**
@@ -128,7 +128,7 @@ flowchart LR
 | 39 | [Psicología jurídica, victimología y criminología](curriculum/modulos/modulo-39.md) | D | 18 | 0/18 en redacción o más |
 | 40 | [Crimen organizado y delitos complejos](curriculum/modulos/modulo-40.md) | D | 16 | 0/16 en redacción o más |
 | 41 | [Delitos económicos, corrupción, lavado de activos y compliance](curriculum/modulos/modulo-41.md) | D | 34 | 0/34 en redacción o más |
-| 42 | [Ciberdelitos, OSINT y forensia digital](curriculum/modulos/modulo-42.md) | D | 25 | 0/25 en redacción o más |
+| 42 | [Ciberdelitos, OSINT y forensia digital](curriculum/modulos/modulo-42.md) | D | 24 | 0/24 en redacción o más |
 | 43 | [Responsabilidad penal adolescente y ejecución de penas](curriculum/modulos/modulo-43.md) | D | 17 | 0/17 en redacción o más |
 | 44 | [Derecho del trabajo individual](curriculum/modulos/modulo-44.md) | E | 32 | 0/32 en redacción o más |
 | 45 | [Derecho colectivo del trabajo](curriculum/modulos/modulo-45.md) | E | 17 | 0/17 en redacción o más |
@@ -164,11 +164,11 @@ flowchart LR
 | 75 | [Teoría y estrategia de la prueba](curriculum/modulos/modulo-75.md) | H | 28 | 0/28 en redacción o más |
 | 76 | [Profesiones jurídicas y auxiliares de la justicia](curriculum/modulos/modulo-76.md) | H | 25 | 0/25 en redacción o más |
 | 77 | [Ética y deontología profesional](curriculum/modulos/modulo-77.md) | H | 17 | 0/17 en redacción o más |
-| 78 | [Gestión de estudio, clientes y legal operations](curriculum/modulos/modulo-78.md) | H | 35 | 0/35 en redacción o más |
+| 78 | [Gestión de estudio, clientes y legal operations](curriculum/modulos/modulo-78.md) | H | 36 | 0/36 en redacción o más |
 | 79 | [Administración de tribunales, diseño de cortes y Oficina Judicial Virtual](curriculum/modulos/modulo-79.md) | H | 16 | 0/16 en redacción o más |
 | 80 | [LegalTech, datos, ciberseguridad e inteligencia artificial jurídica](curriculum/modulos/modulo-80.md) | H | 33 | 0/33 en redacción o más |
 | 81 | [Casos históricos, errores judiciales y crisis](curriculum/modulos/modulo-81.md) | H | 13 | 0/13 en redacción o más |
-| 82 | [Clínica jurídica y expedientes integrales](curriculum/modulos/modulo-82.md) | H | 40 | 0/40 en redacción o más |
+| 82 | [Clínica jurídica y expedientes integrales](curriculum/modulos/modulo-82.md) | H | 39 | 0/39 en redacción o más |
 | 83 | [Proyecto final: juicio, recursos, ejecución y actualización](curriculum/modulos/modulo-83.md) | H | 19 | 0/19 en redacción o más |
 | 84 | [Derecho electoral, partidos políticos y participación ciudadana](curriculum/modulos/modulo-84.md) | I | 18 | 0/18 en redacción o más |
 | 85 | [Pueblos indígenas y derecho](curriculum/modulos/modulo-85.md) | I | 16 | 0/16 en redacción o más |

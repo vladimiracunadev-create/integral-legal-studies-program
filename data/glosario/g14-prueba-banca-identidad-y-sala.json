@@ -1,8 +1,8 @@
 [
  {
   "termino": "usurpación de identidad",
-  "simple": "Hacerse pasar por otra persona para usar sus datos, cuentas o documentos y obtener un beneficio.",
-  "tecnica": "Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. Su encuadre penal depende de los hechos: suplantación, fraude informático o falsedad. La víctima puede denunciar y pedir reparar los efectos.",
+  "simple": "Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla.",
+  "tecnica": "Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. En Chile no hay un delito general con este nombre; el encuadre (por ejemplo usurpación de nombre, fraude informático o falsedad) depende de los hechos y de la norma vigente: a verificar. La víctima puede denunciar y pedir reparar los efectos.",
   "modulos": [
    42,
    32
@@ -11,7 +11,7 @@
  {
   "termino": "reserva bancaria",
   "simple": "Norma que protege los datos de las cuentas y operaciones de una persona frente a terceros.",
-  "tecnica": "Regla de confidencialidad sobre depósitos y operaciones bancarias. Admite excepciones, como el requerimiento de la autoridad competente. Alcance y procedimiento de levantamiento: a verificar en la norma vigente.",
+  "tecnica": "Regla de confidencialidad sobre depósitos y demás operaciones bancarias (el régimen distingue secreto y reserva según el tipo de operación: a verificar). Admite excepciones, como el requerimiento de la autoridad competente. Alcance y procedimiento de levantamiento: a verificar en la norma vigente.",
   "modulos": [
    41,
    54
@@ -19,7 +19,7 @@
  },
  {
   "termino": "levantamiento de la reserva bancaria",
-  "simple": "Autorización para que un banco entregue datos de cuentas a una autoridad que investiga.",
+  "simple": "Autorización, normalmente dada por un juez, para que un banco entregue datos protegidos de cuentas en una investigación.",
   "tecnica": "Resolución que permite acceder a información bancaria protegida en una investigación. Quién la ordena y bajo qué requisitos: a verificar en la norma vigente.",
   "modulos": [
    41,
@@ -38,7 +38,7 @@
  {
   "termino": "prueba visual",
   "simple": "Imágenes o videos que se presentan para acreditar un hecho, como una cámara de vigilancia.",
-  "tecnica": "Prueba consistente en imágenes, fotografías o videos. Exige acreditar su origen, integridad y cadena de custodia, y puede ser cuestionada por edición o manipulación.",
+  "tecnica": "Prueba consistente en imágenes, fotografías o videos. Para que tenga valor conviene poder acreditar su origen, su integridad y su cadena de custodia, y puede ser cuestionada por edición o manipulación.",
   "modulos": [
    37,
    42
@@ -46,7 +46,7 @@
  },
  {
   "termino": "metadatos",
-  "simple": "Datos ocultos de un archivo que dicen cuándo, cómo y con qué se creó.",
+  "simple": "Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.",
   "tecnica": "Información asociada a un archivo digital, como fecha, dispositivo o ubicación. Sirve para evaluar autenticidad, pero puede ser alterada, por lo que se contrasta con otras fuentes.",
   "modulos": [
    42,
@@ -73,7 +73,7 @@
  {
   "termino": "maltrato animal",
   "simple": "Causar sufrimiento o daño innecesario a un animal.",
-  "tecnica": "Conducta que puede constituir un delito específico además de una infracción administrativa. Redacción y penas del tipo vigente: a verificar en la norma vigente.",
+  "tecnica": "Conducta que puede constituir un delito específico y, según el caso, también una infracción administrativa. Redacción y penas del tipo vigente: a verificar en la norma vigente.",
   "modulos": [
    32,
    57
@@ -81,7 +81,7 @@
  },
  {
   "termino": "asignación familiar",
-  "simple": "Pago que reciben algunos trabajadores por cada persona a su cargo, como hijos o cónyuge.",
+  "simple": "Pago que reciben algunas personas, como trabajadores o pensionados, por cada persona a su cargo.",
   "tecnica": "Prestación familiar vinculada a las cargas de un trabajador o beneficiario, con requisitos y tramos. Montos y vigencia: a verificar.",
   "modulos": [
    87
@@ -106,8 +106,8 @@
  },
  {
   "termino": "incomunicación del testigo",
-  "simple": "Impedir que un testigo oiga a otros o reciba ayuda mientras declara.",
-  "tecnica": "Medida para asegurar que el testigo declare con sus propios recuerdos. En declaraciones remotas exige controles adicionales: cómo se aseguran y certifican, a verificar.",
+  "simple": "Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.",
+  "tecnica": "Medida para que el testigo declare con sus propios recuerdos y no influido por otros. No se confunde con la incomunicación de un detenido o imputado. En declaraciones remotas exige controles adicionales: cómo se aseguran y certifican, a verificar.",
   "modulos": [
    79,
    74

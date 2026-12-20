@@ -3,9 +3,9 @@
 
 # Módulo 37 · Criminalística y cadena de custodia
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -48,7 +48,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0782 | Incendios y explosiones: investigación de origen | contenido | planificada |
 | 0783 | Accidentes de tránsito y reconstrucción | contenido | planificada |
 | 0784 | Informe pericial y valor probatorio de la evidencia | contenido | planificada |
-| 0785 | Prueba visual: obtención, autenticación y análisis de imágenes y videos, metadatos y cadena de custodia | contenido | planificada |
+| 0785 | Prueba audiovisual: obtención lícita, autenticación y análisis pericial de imágenes y videos | contenido | planificada |
 | 0786 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 0787 | Evaluación aplicada | cierre | planificada |
 | 0788 | Integración y control de vigencia | cierre | planificada |

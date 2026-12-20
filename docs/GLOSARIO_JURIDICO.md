@@ -3,9 +3,9 @@
 
 # 📕 Glosario jurídico
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -8683,7 +8683,7 @@ Excepción o declaración que sostiene que el tribunal no tiene competencia para
 
 ### incomunicación del testigo
 
-Medida para asegurar que el testigo declare con sus propios recuerdos. En declaraciones remotas exige controles adicionales: cómo se aseguran y certifican, a verificar.
+Medida para que el testigo declare con sus propios recuerdos y no influido por otros. No se confunde con la incomunicación de un detenido o imputado. En declaraciones remotas exige controles adicionales: cómo se aseguran y certifican, a verificar.
 
 - **Se estudia en:** [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md)
 
@@ -10276,7 +10276,7 @@ Rubro de daño patrimonial que consiste en la pérdida de ganancias que la víct
 
 ### maltrato animal
 
-Conducta que puede constituir un delito específico además de una infracción administrativa. Redacción y penas del tipo vigente: a verificar en la norma vigente.
+Conducta que puede constituir un delito específico y, según el caso, también una infracción administrativa. Redacción y penas del tipo vigente: a verificar en la norma vigente.
 
 - **Se estudia en:** [32](../curriculum/modulos/modulo-32.md), [57](../curriculum/modulos/modulo-57.md)
 
@@ -13671,7 +13671,7 @@ Prueba que consiste en la declaración de personas que han presenciado hechos y 
 
 ### prueba visual
 
-Prueba consistente en imágenes, fotografías o videos. Exige acreditar su origen, integridad y cadena de custodia, y puede ser cuestionada por edición o manipulación.
+Prueba consistente en imágenes, fotografías o videos. Para que tenga valor conviene poder acreditar su origen, su integridad y su cadena de custodia, y puede ser cuestionada por edición o manipulación.
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
 
@@ -14595,7 +14595,7 @@ Declaración unilateral de un Estado, al firmar o ratificar un tratado, que excl
 
 ### reserva bancaria
 
-Regla de confidencialidad sobre depósitos y operaciones bancarias. Admite excepciones, como el requerimiento de la autoridad competente. Alcance y procedimiento de levantamiento: a verificar en la norma vigente.
+Regla de confidencialidad sobre depósitos y demás operaciones bancarias (el régimen distingue secreto y reserva según el tipo de operación: a verificar). Admite excepciones, como el requerimiento de la autoridad competente. Alcance y procedimiento de levantamiento: a verificar en la norma vigente.
 
 - **Se estudia en:** [41](../curriculum/modulos/modulo-41.md), [54](../curriculum/modulos/modulo-54.md)
 
@@ -17146,7 +17146,7 @@ Delito contra la propiedad inmueble que consiste en ocupar un inmueble ajeno con
 
 ### usurpación de identidad
 
-Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. Su encuadre penal depende de los hechos: suplantación, fraude informático o falsedad. La víctima puede denunciar y pedir reparar los efectos.
+Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. En Chile no hay un delito general con este nombre; el encuadre (por ejemplo usurpación de nombre, fraude informático o falsedad) depende de los hechos y de la norma vigente: a verificar. La víctima puede denunciar y pedir reparar los efectos.
 
 - **Se estudia en:** [32](../curriculum/modulos/modulo-32.md), [42](../curriculum/modulos/modulo-42.md)
 

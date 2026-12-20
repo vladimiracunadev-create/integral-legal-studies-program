@@ -3,9 +3,9 @@
 
 # 💻 LegalTech e IA
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,10 +67,10 @@ Módulos núcleo de este rol, en orden numérico:
 
 1. 📚 [**Módulo 16 — Transparencia, datos personales y gobierno abierto**](../curriculum/modulos/modulo-16.md) (clases 269–282). Fija los límites de datos personales y de transparencia en cualquier sistema.
    Clases clave: [0273 · Derecho a la protección de datos personales](../curriculum/modulos/modulo-16.md), [0274 · Principios y derechos del titular de datos](../curriculum/modulos/modulo-16.md), [0275 · Agencia de protección de datos y sanciones](../curriculum/modulos/modulo-16.md)
-2. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 875–899). Cubre delitos informáticos, evidencia digital y forensia: la contracara de la tecnología.
+2. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 875–898). Cubre delitos informáticos, evidencia digital y forensia: la contracara de la tecnología.
    Clases clave: [0876 · Normativa chilena sobre delitos informáticos](../curriculum/modulos/modulo-42.md), [0883 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0884 · Forensia digital: adquisición y preservación](../curriculum/modulos/modulo-42.md)
-3. 📚 [**Módulo 63 — Telecomunicaciones, medios, publicidad y plataformas**](../curriculum/modulos/modulo-63.md) (clases 1307–1330). Ordena plataformas, comercio electrónico y regulación de servicios digitales.
-   Clases clave: [1315 · Comercio electrónico y contratación a distancia](../curriculum/modulos/modulo-63.md), [1316 · Responsabilidad de plataformas e intermediarios digitales](../curriculum/modulos/modulo-63.md), [1318 · Inteligencia artificial y regulación de servicios digitales: comparación internacional](../curriculum/modulos/modulo-63.md)
+3. 📚 [**Módulo 63 — Telecomunicaciones, medios, publicidad y plataformas**](../curriculum/modulos/modulo-63.md) (clases 1306–1329). Ordena plataformas, comercio electrónico y regulación de servicios digitales.
+   Clases clave: [1314 · Comercio electrónico y contratación a distancia](../curriculum/modulos/modulo-63.md), [1315 · Responsabilidad de plataformas e intermediarios digitales](../curriculum/modulos/modulo-63.md), [1317 · Inteligencia artificial y regulación de servicios digitales: comparación internacional](../curriculum/modulos/modulo-63.md)
 4. 📚 [**Módulo 79 — Administración de tribunales, diseño de cortes y Oficina Judicial Virtual**](../curriculum/modulos/modulo-79.md) (clases 1702–1717). Muestra cómo la justicia se digitaliza: tramitación, notificación y audiencias remotas.
    Clases clave: [1708 · Tramitación electrónica de causas](../curriculum/modulos/modulo-79.md), [1709 · Oficina Judicial Virtual y sus funcionalidades](../curriculum/modulos/modulo-79.md), [1711 · Audiencias remotas y justicia digital](../curriculum/modulos/modulo-79.md)
 5. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1718–1750). Es el módulo propio del rol: IA, alucinaciones, sesgos, ciberseguridad y blockchain.

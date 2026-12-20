@@ -3,9 +3,9 @@
 
 # Bloque H · Práctica profesional
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -59,9 +59,9 @@ Prerrequisitos: 73
 - Preparación de peritos: informe, exposición y contraexamen
 - Taller de interrogatorio directo y contrainterrogatorio con retroalimentación
 - Ensayo de alegatos de apertura y de clausura con retroalimentación
-- Uso del espacio y del cuerpo en el juicio oral: ubicación, desplazamiento y manejo de la prueba exhibida
+- Uso del espacio y del cuerpo en el juicio oral: ubicación, desplazamiento y postura frente al tribunal
 - Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones
-- Lenguaje claro en la sala: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica
+- Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica
 
 ## 75 · Teoría y estrategia de la prueba
 Objetivo: comprender cómo se acredita un hecho y diseñar la estrategia probatoria de un caso.
@@ -171,6 +171,7 @@ Prerrequisitos: 77
 - Informes periódicos al cliente y bitácora de actuaciones
 - Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad
 - Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente
+- Reuniones con el cliente: espacio, privacidad y confidencialidad, presenciales y remotas
 
 ## 79 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
 Objetivo: entender cómo se organiza, administra y digitaliza el funcionamiento de los tribunales.
@@ -187,7 +188,7 @@ Prerrequisitos: 76
 - Audiencias remotas y justicia digital
 - Tribunales especiales y jurisdicciones no ordinarias: mapa procesal
 - Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal
-- Declaración de testigos y peritos por videoconferencia: identidad, incomunicación y exhibición de prueba
+- Declaración de testigos y peritos a distancia: identidad, incomunicación y exhibición
 
 ## 80 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
 Objetivo: usar y evaluar críticamente la tecnología en el ejercicio del Derecho, con atención a sus riesgos y límites.
@@ -276,7 +277,6 @@ Prerrequisitos: 73, 74, 75
 - Simulación de audiencia laboral: preparatoria, conciliación y juicio
 - Simulación de comparendo civil: conciliación y prueba testimonial
 - Simulación de audiencia de familia: alimentos y cuidado personal
-- Reuniones con el cliente: espacio, privacidad y confidencialidad, presenciales y remotas
 
 ## 83 · Proyecto final: juicio, recursos, ejecución y actualización
 Objetivo: desarrollar un proyecto que recorra todo el ciclo de un conflicto, desde el juicio hasta la ejecución y la actualización normativa.

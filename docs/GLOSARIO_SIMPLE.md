@@ -3,9 +3,9 @@
 
 # 📘 Glosario simple
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -254,7 +254,7 @@
 - **asfixia:** Falta de oxígeno que puede causar la muerte. · *Módulos:* [38](../curriculum/modulos/modulo-38.md)
 - **asignación:** Pago adicional por un gasto o condición, como movilización o colación. · *Módulos:* [44](../curriculum/modulos/modulo-44.md)
 - **asignación condicional:** Herencia o legado sujeto a que ocurra un hecho futuro. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)
-- **asignación familiar:** Pago que reciben algunos trabajadores por cada persona a su cargo, como hijos o cónyuge. · *Módulos:* [87](../curriculum/modulos/modulo-87.md)
+- **asignación familiar:** Pago que reciben algunas personas, como trabajadores o pensionados, por cada persona a su cargo. · *Módulos:* [87](../curriculum/modulos/modulo-87.md)
 - **asignación modal:** Herencia o legado que obliga a hacer algo con lo recibido. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)
 - **asignación testamentaria:** Lo que el testamento deja a alguien. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)
 - **asignatario:** Persona llamada a recibir algo en una sucesión. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)
@@ -1467,7 +1467,7 @@
 - **incidente de seguridad:** Hecho que compromete la seguridad de los datos, como un hackeo o una filtración. · *Módulos:* [80](../curriculum/modulos/modulo-80.md)
 - **inclusión laboral de personas con discapacidad:** Reglas para que las personas con discapacidad puedan trabajar en igualdad. · *Módulos:* [44](../curriculum/modulos/modulo-44.md)
 - **incompetencia:** Falta de facultad del tribunal para conocer un asunto. · *Módulos:* [26](../curriculum/modulos/modulo-26.md)
-- **incomunicación del testigo:** Impedir que un testigo oiga a otros o reciba ayuda mientras declara. · *Módulos:* [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md)
+- **incomunicación del testigo:** Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar. · *Módulos:* [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md)
 - **inconstitucionalidad con efecto general:** La declaración de que una ley viola la Constitución y por eso desaparece para todos. · *Módulos:* [11](../curriculum/modulos/modulo-11.md)
 - **Incoterms:** Reglas internacionales que dicen quién paga el transporte y quién asume los riesgos en una venta internacional. · *Módulos:* [71](../curriculum/modulos/modulo-71.md)
 - **indemnidad sexual:** Es el derecho de niños y personas que no pueden consentir a no ser expuestos a conductas sexuales, para proteger su desarrollo. · *Módulos:* [32](../curriculum/modulos/modulo-32.md)
@@ -1671,7 +1671,7 @@
 - **lesiones graves:** Lesiones de mayor entidad, que dejan secuelas o incapacidad prolongada. · *Módulos:* [32](../curriculum/modulos/modulo-32.md), [38](../curriculum/modulos/modulo-38.md)
 - **letra de cambio:** Documento en que alguien ordena a otro pagar una suma a un tercero en una fecha. · *Módulos:* [54](../curriculum/modulos/modulo-54.md)
 - **levantamiento de evidencia:** Retiro cuidadoso de un rastro del lugar para llevarlo a análisis. · *Módulos:* [37](../curriculum/modulos/modulo-37.md)
-- **levantamiento de la reserva bancaria:** Autorización para que un banco entregue datos de cuentas a una autoridad que investiga. · *Módulos:* [41](../curriculum/modulos/modulo-41.md), [54](../curriculum/modulos/modulo-54.md)
+- **levantamiento de la reserva bancaria:** Autorización, normalmente dada por un juez, para que un banco entregue datos protegidos de cuentas en una investigación. · *Módulos:* [41](../curriculum/modulos/modulo-41.md), [54](../curriculum/modulos/modulo-54.md)
 - **levantamiento del cadáver:** Retiro oficial del cuerpo desde el lugar del hallazgo. · *Módulos:* [37](../curriculum/modulos/modulo-37.md), [38](../curriculum/modulos/modulo-38.md)
 - **lex artis:** Reglas y buenas prácticas de una profesión, como la medicina. · *Módulos:* [60](../curriculum/modulos/modulo-60.md)
 - **lex fori:** La ley del país donde se tramita el juicio. · *Módulos:* [69](../curriculum/modulos/modulo-69.md)
@@ -1806,7 +1806,7 @@
 - **mercado relevante:** Ámbito de productos y zona geográfica donde compiten las empresas. · *Módulos:* [56](../curriculum/modulos/modulo-56.md)
 - **merced de agua:** Antiguo nombre de los permisos para usar agua dados antes del código vigente. · *Módulos:* [58](../curriculum/modulos/modulo-58.md)
 - **mesa receptora de sufragios:** La mesa donde se vota en cada local de votación. · *Módulos:* [84](../curriculum/modulos/modulo-84.md)
-- **metadatos:** Datos ocultos de un archivo que dicen cuándo, cómo y con qué se creó. · *Módulos:* [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
+- **metadatos:** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó. · *Módulos:* [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
 - **método comparativo:** La forma de estudiar el derecho de varios países para ver parecidos y diferencias. · *Módulos:* [72](../curriculum/modulos/modulo-72.md)
 - **método funcional:** Comparar instituciones de distintos países según el problema que resuelven, no solo por su nombre. · *Módulos:* [72](../curriculum/modulos/modulo-72.md)
 - **microcomparación y macrocomparación:** Comparar una institución concreta es microcomparación; comparar sistemas enteros es macrocomparación. · *Módulos:* [72](../curriculum/modulos/modulo-72.md)
@@ -2888,7 +2888,7 @@
 - **usufructuario:** Es quien puede usar y aprovechar una cosa ajena sin ser dueño. · *Módulos:* [22](../curriculum/modulos/modulo-22.md)
 - **usura:** Cobrar intereses que superan lo que la ley permite. · *Módulos:* [54](../curriculum/modulos/modulo-54.md)
 - **usurpación:** Es ocupar un terreno o una propiedad ajena sin derecho para ello. · *Módulos:* [32](../curriculum/modulos/modulo-32.md)
-- **usurpación de identidad:** Hacerse pasar por otra persona para usar sus datos, cuentas o documentos y obtener un beneficio. · *Módulos:* [32](../curriculum/modulos/modulo-32.md), [42](../curriculum/modulos/modulo-42.md)
+- **usurpación de identidad:** Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla. · *Módulos:* [32](../curriculum/modulos/modulo-32.md), [42](../curriculum/modulos/modulo-42.md)
 - **utilidad:** Ganancia que queda a una empresa después de restar todos sus costos y gastos. · *Módulos:* [53](../curriculum/modulos/modulo-53.md)
 - **utilidad pública:** El beneficio para toda la comunidad que justifica ciertas restricciones o expropiaciones. · *Módulos:* [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md)
 

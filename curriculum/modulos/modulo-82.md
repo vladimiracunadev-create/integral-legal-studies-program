@@ -3,9 +3,9 @@
 
 # Módulo 82 · Clínica jurídica y expedientes integrales
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 82](../../assets/modulos/modulo-82.svg)
 
-**Bloque H · Práctica profesional** · 40 clases (37 de contenido y 3 de cierre) · Clases 1764–1803 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 39 clases (36 de contenido y 3 de cierre) · Clases 1764–1802 · Jurisdicción principal: Chile
 
 [← Módulo 81](modulo-81.md) · [Módulo 83 →](modulo-83.md)
 
@@ -72,15 +72,14 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1797 | Simulación de audiencia laboral: preparatoria, conciliación y juicio | contenido | planificada |
 | 1798 | Simulación de comparendo civil: conciliación y prueba testimonial | contenido | planificada |
 | 1799 | Simulación de audiencia de familia: alimentos y cuidado personal | contenido | planificada |
-| 1800 | Reuniones con el cliente: espacio, privacidad y confidencialidad, presenciales y remotas | contenido | planificada |
-| 1801 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1802 | Evaluación aplicada | cierre | planificada |
-| 1803 | Integración y control de vigencia | cierre | planificada |
+| 1800 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1801 | Evaluación aplicada | cierre | planificada |
+| 1802 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1801. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1802, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1800. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1801, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 53 · Contabilidad, finanzas y peritaje económico
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 53](../../assets/modulos/modulo-53.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 1119–1133 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 1118–1132 · Jurisdicción principal: Chile
 
 [← Módulo 52](modulo-52.md) · [Módulo 54 →](modulo-54.md)
 
@@ -34,26 +34,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1119 | Principios contables y normas de información financiera | contenido | planificada |
-| 1120 | Balance general y estado de resultados | contenido | planificada |
-| 1121 | Flujo de efectivo y patrimonio | contenido | planificada |
-| 1122 | Análisis de estados financieros e indicadores | contenido | planificada |
-| 1123 | Auditoría externa y control interno | contenido | planificada |
-| 1124 | Valor del dinero en el tiempo | contenido | planificada |
-| 1125 | Valoración de empresas y de activos | contenido | planificada |
-| 1126 | Costo de capital y estructura de financiamiento | contenido | planificada |
-| 1127 | Cálculo de daños y lucro cesante | contenido | planificada |
-| 1128 | Peritaje contable y económico en juicio | contenido | planificada |
-| 1129 | Informe pericial: contenido y valoración probatoria | contenido | planificada |
-| 1130 | Detección de fraudes y análisis forense financiero | contenido | planificada |
-| 1131 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1132 | Evaluación aplicada | cierre | planificada |
-| 1133 | Integración y control de vigencia | cierre | planificada |
+| 1118 | Principios contables y normas de información financiera | contenido | planificada |
+| 1119 | Balance general y estado de resultados | contenido | planificada |
+| 1120 | Flujo de efectivo y patrimonio | contenido | planificada |
+| 1121 | Análisis de estados financieros e indicadores | contenido | planificada |
+| 1122 | Auditoría externa y control interno | contenido | planificada |
+| 1123 | Valor del dinero en el tiempo | contenido | planificada |
+| 1124 | Valoración de empresas y de activos | contenido | planificada |
+| 1125 | Costo de capital y estructura de financiamiento | contenido | planificada |
+| 1126 | Cálculo de daños y lucro cesante | contenido | planificada |
+| 1127 | Peritaje contable y económico en juicio | contenido | planificada |
+| 1128 | Informe pericial: contenido y valoración probatoria | contenido | planificada |
+| 1129 | Detección de fraudes y análisis forense financiero | contenido | planificada |
+| 1130 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1131 | Evaluación aplicada | cierre | planificada |
+| 1132 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1131. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1132, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1130. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1131, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # 🗂️ Gestión judicial y de estudios
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -66,12 +66,12 @@ El programa **no** te da experiencia operando un tribunal o un estudio real, ni 
 
 **Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md), [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md).
 
-1. 📚 [**Módulo 76 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-76.md) (clases 1625–1649). Te sitúa entre las profesiones y auxiliares de la justicia: saber quién actúa, con qué función y con qué límites.
-   Clases clave: [1632 · Receptores judiciales y funcionarios de tribunales](../curriculum/modulos/modulo-76.md), [1631 · Notarios, conservadores y archiveros judiciales](../curriculum/modulos/modulo-76.md), [1634 · Peritos, mediadores y árbitros](../curriculum/modulos/modulo-76.md)
-2. 📚 [**Módulo 77 — Ética y deontología profesional**](../curriculum/modulos/modulo-77.md) (clases 1650–1666). Es el marco de secreto, conflictos de interés y honorarios que tu estudio o tribunal debe respetar a diario.
-   Clases clave: [1653 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-77.md), [1654 · Conflictos de interés](../curriculum/modulos/modulo-77.md), [1655 · Honorarios, transparencia y relación con el cliente](../curriculum/modulos/modulo-77.md)
-3. 📚 [**Módulo 78 — Gestión de estudio, clientes y legal operations**](../curriculum/modulos/modulo-78.md) (clases 1667–1701). Es el módulo más cercano a tu trabajo si gestionas un estudio o un área jurídica: organización, plazos, riesgos y conocimiento.
-   Clases clave: [1669 · Cartas de encargo y definición del alcance del servicio](../curriculum/modulos/modulo-78.md), [1671 · Gestión de plazos, agenda y vencimientos](../curriculum/modulos/modulo-78.md), [1673 · Control de conflictos y gestión de riesgos del estudio](../curriculum/modulos/modulo-78.md)
+1. 📚 [**Módulo 76 — Profesiones jurídicas y auxiliares de la justicia**](../curriculum/modulos/modulo-76.md) (clases 1624–1648). Te sitúa entre las profesiones y auxiliares de la justicia: saber quién actúa, con qué función y con qué límites.
+   Clases clave: [1631 · Receptores judiciales y funcionarios de tribunales](../curriculum/modulos/modulo-76.md), [1630 · Notarios, conservadores y archiveros judiciales](../curriculum/modulos/modulo-76.md), [1633 · Peritos, mediadores y árbitros](../curriculum/modulos/modulo-76.md)
+2. 📚 [**Módulo 77 — Ética y deontología profesional**](../curriculum/modulos/modulo-77.md) (clases 1649–1665). Es el marco de secreto, conflictos de interés y honorarios que tu estudio o tribunal debe respetar a diario.
+   Clases clave: [1652 · Secreto profesional y confidencialidad](../curriculum/modulos/modulo-77.md), [1653 · Conflictos de interés](../curriculum/modulos/modulo-77.md), [1654 · Honorarios, transparencia y relación con el cliente](../curriculum/modulos/modulo-77.md)
+3. 📚 [**Módulo 78 — Gestión de estudio, clientes y legal operations**](../curriculum/modulos/modulo-78.md) (clases 1666–1701). Es el módulo más cercano a tu trabajo si gestionas un estudio o un área jurídica: organización, plazos, riesgos y conocimiento.
+   Clases clave: [1668 · Cartas de encargo y definición del alcance del servicio](../curriculum/modulos/modulo-78.md), [1670 · Gestión de plazos, agenda y vencimientos](../curriculum/modulos/modulo-78.md), [1672 · Control de conflictos y gestión de riesgos del estudio](../curriculum/modulos/modulo-78.md)
 4. 📚 [**Módulo 79 — Administración de tribunales, diseño de cortes y Oficina Judicial Virtual**](../curriculum/modulos/modulo-79.md) (clases 1702–1717). Cubre la administración de tribunales, la tramitación electrónica y las audiencias remotas.
    Clases clave: [1702 · Organización y administración de los tribunales en Chile](../curriculum/modulos/modulo-79.md), [1704 · Gestión de causas y flujo de trabajo del tribunal](../curriculum/modulos/modulo-79.md), [1708 · Tramitación electrónica de causas](../curriculum/modulos/modulo-79.md), [1709 · Oficina Judicial Virtual y sus funcionalidades](../curriculum/modulos/modulo-79.md)
 5. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1718–1750). Aporta tecnología, protección de datos y uso responsable de IA en la operación diaria.

@@ -3,9 +3,9 @@
 
 # 🧮 Auditoría de cobertura
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -94,8 +94,8 @@ Temas que se auditaron contra el temario y se completaron donde había huecos. L
 | Ocultamiento de información | [32](../curriculum/modulos/modulo-32.md), [41](../curriculum/modulos/modulo-41.md), [75](../curriculum/modulos/modulo-75.md), [56](../curriculum/modulos/modulo-56.md), [54](../curriculum/modulos/modulo-54.md), [16](../curriculum/modulos/modulo-16.md) |
 | Abuso de poder de autoridades y políticos | [12](../curriculum/modulos/modulo-12.md), [15](../curriculum/modulos/modulo-15.md), [32](../curriculum/modulos/modulo-32.md), [84](../curriculum/modulos/modulo-84.md), [92](../curriculum/modulos/modulo-92.md) |
 | Software de investigación, prueba visual y análisis de vínculos | [42](../curriculum/modulos/modulo-42.md), [37](../curriculum/modulos/modulo-37.md), [80](../curriculum/modulos/modulo-80.md) |
-| Datos y tarjetas bancarias, fraude y usurpación de identidad | [41](../curriculum/modulos/modulo-41.md), [42](../curriculum/modulos/modulo-42.md), [54](../curriculum/modulos/modulo-54.md), [53](../curriculum/modulos/modulo-53.md) |
-| Espacios y lenguaje en reuniones, audiencias, juicios, interrogatorios y actuaciones remotas | [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md), [36](../curriculum/modulos/modulo-36.md), [82](../curriculum/modulos/modulo-82.md), [35](../curriculum/modulos/modulo-35.md); documento [Espacios y lenguaje en audiencias](ESPACIOS_Y_LENGUAJE_EN_AUDIENCIAS.md) |
+| Datos y tarjetas bancarias, fraude y suplantación de identidad | [41](../curriculum/modulos/modulo-41.md), [42](../curriculum/modulos/modulo-42.md), [54](../curriculum/modulos/modulo-54.md), [53](../curriculum/modulos/modulo-53.md) |
+| Espacios y lenguaje en reuniones, audiencias, juicios, interrogatorios y actuaciones remotas | [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md), [36](../curriculum/modulos/modulo-36.md), [82](../curriculum/modulos/modulo-82.md), [35](../curriculum/modulos/modulo-35.md), [78](../curriculum/modulos/modulo-78.md), [95](../curriculum/modulos/modulo-95.md), [28](../curriculum/modulos/modulo-28.md); documento [Espacios y lenguaje en audiencias](ESPACIOS_Y_LENGUAJE_EN_AUDIENCIAS.md) |
 | Tenencia y maltrato de animales | [57](../curriculum/modulos/modulo-57.md), [32](../curriculum/modulos/modulo-32.md), [21](../curriculum/modulos/modulo-21.md) |
 | Asignación y subsidio familiar | [87](../curriculum/modulos/modulo-87.md), [59](../curriculum/modulos/modulo-59.md) |
 | Corrupción y su prevención | [41](../curriculum/modulos/modulo-41.md), [32](../curriculum/modulos/modulo-32.md), [15](../curriculum/modulos/modulo-15.md), [84](../curriculum/modulos/modulo-84.md) |

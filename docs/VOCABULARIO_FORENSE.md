@@ -3,9 +3,9 @@
 
 # 🗣️ Vocabulario forense
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -21,8 +21,8 @@
 | Tipo | Cuántas |
 |---|:-:|
 | latinismo | 98 |
-| fórmula de escrito | 53 |
-| expresión de audiencia | 49 |
+| fórmula de escrito | 52 |
+| expresión de audiencia | 50 |
 | resolución o trámite | 57 |
 | actor del proceso | 37 |
 | tipo de audiencia | 37 |
@@ -165,7 +165,6 @@
 | **escrito de solicita medida cautelar** | Escrito que pide una medida de protección del proceso o de una persona. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se pidió una precautoria». |
 | **escrito de téngase presente** | Escrito que aporta información sin pedir nada concreto, para que conste. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se acompañó documento con téngase presente». |
 | **evacúa traslado** | Responde un escrito en el plazo dado por el tribunal. | Se escribe como título de un escrito. |
-| **exhibir prueba** | Mostrar al tribunal un documento, imagen o video para que forme parte de lo que se examina. | Se usa al presentar evidencia. Ejemplo (FICTICIO): «Solicito exhibir el video de la cámara de seguridad a la sala». |
 | **exordio** | Parte inicial del escrito que identifica al tribunal, partes y causa. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «El exordio indica rol y carátula». |
 | **ha lugar** | Se acoge o se concede lo pedido. | Se usa en resoluciones y sentencias. |
 | **hechos y fundamentos de derecho** | Secciones del escrito que narran los hechos y razonan jurídicamente. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «En los hechos se relató el contrato». |
@@ -208,12 +207,13 @@
 | **dejar constancia** | Pedir que algo quede registrado en el acta o en la grabación. | Se usa para asegurar el registro. |
 | **examen directo** | Interrogatorio que hace a su testigo la parte que lo presenta. | Precede al contraexamen. |
 | **exhibir** | Mostrar un objeto o documento a las partes o al tribunal. | Se usa al presentar prueba. |
+| **exhibir prueba** | Mostrar al tribunal un documento, imagen o video durante la audiencia para que se examine como prueba. (En materia civil, «exhibición de documentos» puede significar otra cosa: pedir que la contraparte muestre un documento.) | Se usa al presentar evidencia. Ejemplo (FICTICIO): «Solicito exhibir el video de la cámara de seguridad a la sala». |
 | **formalizar** | Comunicar de forma oficial al imputado, en una audiencia, que se le investiga por un delito. | Se usa en el proceso penal. Ejemplo (FICTICIO): «La fiscalía formalizó la investigación». |
 | **hacer reserva** | Dejar constancia de que se podrá reclamar más adelante. | Se usa para conservar derechos. Ejemplo (FICTICIO): «Hago reserva de recurrir». |
 | **honorable tribunal** | Tratamiento de respeto al tribunal colegiado. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Honorable tribunal, la defensa sostiene…». |
 | **incidente** | Cuestión accesoria que surge durante el juicio y requiere resolución. | Se plantea por escrito u oralmente. |
 | **incorporar prueba** | Introducir formalmente un elemento de prueba al juicio. | Se usa en audiencias. |
-| **le pido que repita la pregunta** | Frase del testigo o interviniente cuando no oyó o no entendió. | Es frecuente en audiencias remotas por fallas de audio. Ejemplo (FICTICIO): «Perdone, se cortó el audio; ¿puede repetir la pregunta?» |
+| **le pido que repita la pregunta** | Frase con que un testigo o interviniente pide al interrogador que repita lo que no oyó o no entendió. | Es frecuente en audiencias remotas por fallas de audio. Ejemplo (FICTICIO): «Perdone, se cortó el audio; le pido que repita la pregunta». |
 | **llamar a conciliación** | Invitar a las partes a intentar un acuerdo. | Se usa en juicios civiles y laborales. |
 | **lo resolveré en la sentencia** | Anuncio del juez de que decidirá más adelante. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Lo resolveré en la sentencia definitiva». |
 | **me opongo** | Manifestación de rechazo a lo solicitado por la contraria o a una pregunta. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Me opongo por impertinente». |
@@ -398,7 +398,7 @@
 | **alegar de bueno** | Argumentar con claridad y fuerza ante el tribunal. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Alegó de bueno y convenció». |
 | **armar el caso** | Reunir la prueba y los argumentos. | Se usa en el trabajo diario. |
 | **arreglarse fuera del juicio** | Resolver el conflicto por acuerdo sin sentencia. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Se arreglaron fuera del juicio». |
-| **cámara de seguridad** | Registro de video de un lugar que puede servir como prueba de lo ocurrido. | Se menciona en investigaciones. Ejemplo (FICTICIO): «La fiscalía pidió las cámaras del local para el día del hecho». |
+| **cámara de seguridad** | Cámara que graba un lugar; sus videos pueden servir como prueba de lo ocurrido. | Se menciona en investigaciones. Ejemplo (FICTICIO): «La fiscalía pidió las cámaras del local para el día del hecho». |
 | **cerrar el caso** | Terminar la tramitación de una causa. | Se usa coloquialmente. |
 | **dar curso a la demanda** | Admitirla a tramitación. | Se usa en tribunales. |
 | **echar andar la causa** | Dar impulso a un proceso detenido. | Uso habitual en el foro chileno. Ejemplo (FICTICIO): «Hay que echar andar la causa». |

@@ -3,9 +3,9 @@
 
 # Módulo 50 · Insolvencia, reorganización y cobranza
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 50](../../assets/modulos/modulo-50.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 1058–1077 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 1057–1076 · Jurisdicción principal: Chile
 
 [← Módulo 49](modulo-49.md) · [Módulo 51 →](modulo-51.md)
 
@@ -36,31 +36,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1058 | Derecho de prenda general y preferencias de créditos | contenido | planificada |
-| 1059 | Cobranza extrajudicial y prescripción de deudas | contenido | planificada |
-| 1060 | Juicio ejecutivo y cumplimiento de títulos | contenido | planificada |
-| 1061 | Embargo, remate y tercerías | contenido | planificada |
-| 1062 | Ley de reorganización y liquidación de empresas y personas | contenido | planificada |
-| 1063 | Procedimiento concursal de reorganización de la empresa deudora | contenido | planificada |
-| 1064 | Acuerdo de reorganización judicial y extrajudicial | contenido | planificada |
-| 1065 | Procedimiento concursal de liquidación de la empresa deudora | contenido | planificada |
-| 1066 | Verificación de créditos y junta de acreedores | contenido | planificada |
-| 1067 | Realización de bienes y pago a los acreedores | contenido | planificada |
-| 1068 | Acciones revocatorias y responsabilidad concursal | contenido | planificada |
-| 1069 | Procedimientos para personas deudoras | contenido | planificada |
-| 1070 | Delitos concursales | contenido | planificada |
-| 1071 | Insolvencia transfronteriza y derecho comparado | contenido | planificada |
-| 1072 | Reuniones de acreedores y negociación de acuerdos de reorganización | contenido | planificada |
-| 1073 | Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores | contenido | planificada |
-| 1074 | Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores | contenido | planificada |
-| 1075 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1076 | Evaluación aplicada | cierre | planificada |
-| 1077 | Integración y control de vigencia | cierre | planificada |
+| 1057 | Derecho de prenda general y preferencias de créditos | contenido | planificada |
+| 1058 | Cobranza extrajudicial y prescripción de deudas | contenido | planificada |
+| 1059 | Juicio ejecutivo y cumplimiento de títulos | contenido | planificada |
+| 1060 | Embargo, remate y tercerías | contenido | planificada |
+| 1061 | Ley de reorganización y liquidación de empresas y personas | contenido | planificada |
+| 1062 | Procedimiento concursal de reorganización de la empresa deudora | contenido | planificada |
+| 1063 | Acuerdo de reorganización judicial y extrajudicial | contenido | planificada |
+| 1064 | Procedimiento concursal de liquidación de la empresa deudora | contenido | planificada |
+| 1065 | Verificación de créditos y junta de acreedores | contenido | planificada |
+| 1066 | Realización de bienes y pago a los acreedores | contenido | planificada |
+| 1067 | Acciones revocatorias y responsabilidad concursal | contenido | planificada |
+| 1068 | Procedimientos para personas deudoras | contenido | planificada |
+| 1069 | Delitos concursales | contenido | planificada |
+| 1070 | Insolvencia transfronteriza y derecho comparado | contenido | planificada |
+| 1071 | Reuniones de acreedores y negociación de acuerdos de reorganización | contenido | planificada |
+| 1072 | Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores | contenido | planificada |
+| 1073 | Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores | contenido | planificada |
+| 1074 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1075 | Evaluación aplicada | cierre | planificada |
+| 1076 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1075. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1076, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1074. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1075, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

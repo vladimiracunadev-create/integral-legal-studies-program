@@ -3,9 +3,9 @@
 
 # Módulo 69 · Derecho internacional privado y cooperación judicial
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 69](../../assets/modulos/modulo-69.svg)
 
-**Bloque G · Internacional y comparado** · 23 clases (20 de contenido y 3 de cierre) · Clases 1425–1447 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 23 clases (20 de contenido y 3 de cierre) · Clases 1424–1446 · Jurisdicción principal: Chile
 
 [← Módulo 68](modulo-68.md) · [Módulo 70 →](modulo-70.md)
 
@@ -36,34 +36,34 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1425 | Objeto y método del derecho internacional privado | contenido | planificada |
-| 1426 | Conflictos de leyes y puntos de conexión | contenido | planificada |
-| 1427 | Código de Bustamante y su aplicación en Chile | contenido | planificada |
-| 1428 | Jurisdicción internacional y competencia de tribunales chilenos | contenido | planificada |
-| 1429 | Prueba y aplicación del derecho extranjero | contenido | planificada |
-| 1430 | Exhorto internacional y cartas rogatorias | contenido | planificada |
-| 1431 | Notificación y obtención de pruebas en el extranjero | contenido | planificada |
-| 1432 | Transferencia internacional de datos personales y jurisdicción digital | contenido | planificada |
-| 1433 | Reconocimiento y ejecución de sentencias extranjeras (exequátur) | contenido | planificada |
-| 1434 | Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros | contenido | planificada |
-| 1435 | Apostilla y legalización de documentos públicos | contenido | planificada |
-| 1436 | Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección | contenido | planificada |
-| 1437 | Sustracción internacional de menores y cooperación familiar | contenido | planificada |
-| 1438 | Alimentos, adopción y matrimonio con elemento extranjero | contenido | planificada |
-| 1439 | Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo | contenido | planificada |
-| 1440 | Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia | contenido | planificada |
-| 1441 | Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros | contenido | planificada |
-| 1442 | Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada | contenido | planificada |
-| 1443 | Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile | contenido | planificada |
-| 1444 | Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero | contenido | planificada |
-| 1445 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1446 | Evaluación aplicada | cierre | planificada |
-| 1447 | Integración y control de vigencia | cierre | planificada |
+| 1424 | Objeto y método del derecho internacional privado | contenido | planificada |
+| 1425 | Conflictos de leyes y puntos de conexión | contenido | planificada |
+| 1426 | Código de Bustamante y su aplicación en Chile | contenido | planificada |
+| 1427 | Jurisdicción internacional y competencia de tribunales chilenos | contenido | planificada |
+| 1428 | Prueba y aplicación del derecho extranjero | contenido | planificada |
+| 1429 | Exhorto internacional y cartas rogatorias | contenido | planificada |
+| 1430 | Notificación y obtención de pruebas en el extranjero | contenido | planificada |
+| 1431 | Transferencia internacional de datos personales y jurisdicción digital | contenido | planificada |
+| 1432 | Reconocimiento y ejecución de sentencias extranjeras (exequátur) | contenido | planificada |
+| 1433 | Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros | contenido | planificada |
+| 1434 | Apostilla y legalización de documentos públicos | contenido | planificada |
+| 1435 | Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección | contenido | planificada |
+| 1436 | Sustracción internacional de menores y cooperación familiar | contenido | planificada |
+| 1437 | Alimentos, adopción y matrimonio con elemento extranjero | contenido | planificada |
+| 1438 | Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo | contenido | planificada |
+| 1439 | Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia | contenido | planificada |
+| 1440 | Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros | contenido | planificada |
+| 1441 | Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada | contenido | planificada |
+| 1442 | Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile | contenido | planificada |
+| 1443 | Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero | contenido | planificada |
+| 1444 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1445 | Evaluación aplicada | cierre | planificada |
+| 1446 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1445. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1446, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1444. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1445, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

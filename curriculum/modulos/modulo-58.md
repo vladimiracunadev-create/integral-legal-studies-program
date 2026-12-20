@@ -3,9 +3,9 @@
 
 # Módulo 58 · Aguas, minería y energía
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 58](../../assets/modulos/modulo-58.svg)
 
-**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1209–1228 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1208–1227 · Jurisdicción principal: Chile
 
 [← Módulo 57](modulo-57.md) · [Módulo 59 →](modulo-59.md)
 
@@ -36,31 +36,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1209 | Bienes nacionales de uso público y dominio del Estado sobre recursos naturales | contenido | planificada |
-| 1210 | Código de Aguas: dominio público y derechos de aprovechamiento | contenido | planificada |
-| 1211 | Constitución, tramitación y regularización de derechos de aguas | contenido | planificada |
-| 1212 | Organizaciones de usuarios y Dirección General de Aguas | contenido | planificada |
-| 1213 | Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso | contenido | planificada |
-| 1214 | Servicios sanitarios: agua potable y alcantarillado regulados | contenido | planificada |
-| 1215 | Concesión minera: constitución de la pertenencia y amparo | contenido | planificada |
-| 1216 | Código de Minería y dominio minero | contenido | planificada |
-| 1217 | Exploración y explotación minera y contratos mineros | contenido | planificada |
-| 1218 | Pequeña minería y seguridad minera | contenido | planificada |
-| 1219 | Cierre de faenas mineras y pasivos ambientales | contenido | planificada |
-| 1220 | Litio y minerales estratégicos en la discusión regulatoria | contenido | planificada |
-| 1221 | Régimen eléctrico: generación, transmisión y distribución | contenido | planificada |
-| 1222 | Hidrocarburos: exploración, combustibles y distribución | contenido | planificada |
-| 1223 | Coordinador Eléctrico Nacional y Comisión Nacional de Energía | contenido | planificada |
-| 1224 | Energías renovables, servidumbres eléctricas y contratos de suministro | contenido | planificada |
-| 1225 | Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes | contenido | planificada |
-| 1226 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1227 | Evaluación aplicada | cierre | planificada |
-| 1228 | Integración y control de vigencia | cierre | planificada |
+| 1208 | Bienes nacionales de uso público y dominio del Estado sobre recursos naturales | contenido | planificada |
+| 1209 | Código de Aguas: dominio público y derechos de aprovechamiento | contenido | planificada |
+| 1210 | Constitución, tramitación y regularización de derechos de aguas | contenido | planificada |
+| 1211 | Organizaciones de usuarios y Dirección General de Aguas | contenido | planificada |
+| 1212 | Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso | contenido | planificada |
+| 1213 | Servicios sanitarios: agua potable y alcantarillado regulados | contenido | planificada |
+| 1214 | Concesión minera: constitución de la pertenencia y amparo | contenido | planificada |
+| 1215 | Código de Minería y dominio minero | contenido | planificada |
+| 1216 | Exploración y explotación minera y contratos mineros | contenido | planificada |
+| 1217 | Pequeña minería y seguridad minera | contenido | planificada |
+| 1218 | Cierre de faenas mineras y pasivos ambientales | contenido | planificada |
+| 1219 | Litio y minerales estratégicos en la discusión regulatoria | contenido | planificada |
+| 1220 | Régimen eléctrico: generación, transmisión y distribución | contenido | planificada |
+| 1221 | Hidrocarburos: exploración, combustibles y distribución | contenido | planificada |
+| 1222 | Coordinador Eléctrico Nacional y Comisión Nacional de Energía | contenido | planificada |
+| 1223 | Energías renovables, servidumbres eléctricas y contratos de suministro | contenido | planificada |
+| 1224 | Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes | contenido | planificada |
+| 1225 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1226 | Evaluación aplicada | cierre | planificada |
+| 1227 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1226. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1227, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1225. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1226, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

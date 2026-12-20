@@ -3,9 +3,9 @@
 
 # Módulo 54 · Banca, mercado de valores y fintech
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 54](../../assets/modulos/modulo-54.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 1134–1154 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 1133–1153 · Jurisdicción principal: Chile
 
 [← Módulo 53](modulo-53.md) · [Módulo 55 →](modulo-55.md)
 
@@ -37,32 +37,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1134 | Sistema financiero chileno y sus reguladores | contenido | planificada |
-| 1135 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
-| 1136 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
-| 1137 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
-| 1138 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
-| 1139 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
-| 1140 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
-| 1141 | Mercado de valores: oferta pública y emisores | contenido | planificada |
-| 1142 | Intermediarios de valores y bolsas | contenido | planificada |
-| 1143 | Fondos de inversión y administración de fondos | contenido | planificada |
-| 1144 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
-| 1145 | Información privilegiada y manipulación de mercado | contenido | planificada |
-| 1146 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
-| 1147 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
-| 1148 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
-| 1149 | Criptoactivos y regulación comparada | contenido | planificada |
-| 1150 | Protección de datos y finanzas abiertas | contenido | planificada |
-| 1151 | Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información | contenido | planificada |
-| 1152 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1153 | Evaluación aplicada | cierre | planificada |
-| 1154 | Integración y control de vigencia | cierre | planificada |
+| 1133 | Sistema financiero chileno y sus reguladores | contenido | planificada |
+| 1134 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
+| 1135 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
+| 1136 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
+| 1137 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
+| 1138 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
+| 1139 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
+| 1140 | Mercado de valores: oferta pública y emisores | contenido | planificada |
+| 1141 | Intermediarios de valores y bolsas | contenido | planificada |
+| 1142 | Fondos de inversión y administración de fondos | contenido | planificada |
+| 1143 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
+| 1144 | Información privilegiada y manipulación de mercado | contenido | planificada |
+| 1145 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
+| 1146 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
+| 1147 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
+| 1148 | Criptoactivos y regulación comparada | contenido | planificada |
+| 1149 | Protección de datos y finanzas abiertas | contenido | planificada |
+| 1150 | Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información | contenido | planificada |
+| 1151 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1152 | Evaluación aplicada | cierre | planificada |
+| 1153 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1152. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1153, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1151. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1152, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

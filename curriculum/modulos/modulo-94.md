@@ -3,9 +3,9 @@
 
 # Módulo 94 · Emergencias, catástrofes y protección civil
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 94](../../assets/modulos/modulo-94.svg)
 
-**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1978–1991 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1977–1990 · Jurisdicción principal: Chile
 
 [← Módulo 93](modulo-93.md) · [Módulo 95 →](modulo-95.md)
 
@@ -36,25 +36,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1978 | Sistema nacional de protección civil y gestión del riesgo | contenido | planificada |
-| 1979 | Servicio nacional de prevención y respuesta ante desastres | contenido | planificada |
-| 1980 | Zona de catástrofe y atribuciones extraordinarias | contenido | planificada |
-| 1981 | Estado de excepción por catástrofe y sus límites | contenido | planificada |
-| 1982 | Responsabilidad del Estado por omisión en emergencias | contenido | planificada |
-| 1983 | Responsabilidad de privados en incendios y desastres | contenido | planificada |
-| 1984 | Seguros catastróficos y mecanismos de reparación | contenido | planificada |
-| 1985 | Reconstrucción, propiedad y ordenamiento territorial | contenido | planificada |
-| 1986 | Cambio climático, adaptación y litigio climático | contenido | planificada |
-| 1987 | Desplazamiento, migración climática y protección internacional | contenido | planificada |
-| 1988 | Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad | contenido | planificada |
-| 1989 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1990 | Evaluación aplicada | cierre | planificada |
-| 1991 | Integración y control de vigencia | cierre | planificada |
+| 1977 | Sistema nacional de protección civil y gestión del riesgo | contenido | planificada |
+| 1978 | Servicio nacional de prevención y respuesta ante desastres | contenido | planificada |
+| 1979 | Zona de catástrofe y atribuciones extraordinarias | contenido | planificada |
+| 1980 | Estado de excepción por catástrofe y sus límites | contenido | planificada |
+| 1981 | Responsabilidad del Estado por omisión en emergencias | contenido | planificada |
+| 1982 | Responsabilidad de privados en incendios y desastres | contenido | planificada |
+| 1983 | Seguros catastróficos y mecanismos de reparación | contenido | planificada |
+| 1984 | Reconstrucción, propiedad y ordenamiento territorial | contenido | planificada |
+| 1985 | Cambio climático, adaptación y litigio climático | contenido | planificada |
+| 1986 | Desplazamiento, migración climática y protección internacional | contenido | planificada |
+| 1987 | Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad | contenido | planificada |
+| 1988 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1989 | Evaluación aplicada | cierre | planificada |
+| 1990 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1989. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1990, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1988. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1989, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

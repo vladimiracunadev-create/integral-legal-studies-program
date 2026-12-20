@@ -3,9 +3,9 @@
 
 # 🏛️ Espacios y lenguaje en reuniones, audiencias, juicios e interrogatorios
 
-**Integral Legal Studies Program · 95 módulos · 2.017 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.016 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.017-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.016-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -30,11 +30,12 @@ Una actuación se gana y se pierde también por cómo se ocupa el espacio y cóm
 
 | Actuación | Qué cuidar del espacio | Qué cuidar del lenguaje | Dónde se estudia |
 |---|---|---|---|
-| Reunión con el cliente | Privacidad, que nadie ajeno oiga, documentos fuera de la vista | Explicar sin tecnicismos y confirmar que entendió | [módulo 82](../curriculum/modulos/modulo-82.md), [módulo 95](../curriculum/modulos/modulo-95.md) |
+| Reunión con el cliente | Privacidad, que nadie ajeno oiga, documentos fuera de la vista; si el cliente está privado de libertad, el lugar y las condiciones de la reunión: `PENDIENTE DE VERIFICAR` | Explicar sin tecnicismos y confirmar que entendió | [módulo 78](../curriculum/modulos/modulo-78.md), [módulo 82](../curriculum/modulos/modulo-82.md), [módulo 95](../curriculum/modulos/modulo-95.md) |
 | Audiencia en sala | Ubicación de los intervinientes, acceso, orden y respeto de la sala | Tratamiento al tribunal, turnos, brevedad | [módulo 79](../curriculum/modulos/modulo-79.md), [módulo 74](../curriculum/modulos/modulo-74.md) |
 | Juicio oral | Desplazarse con propósito, distancia con testigos, manejo de la prueba exhibida | Preguntas claras, objeciones, lenguaje corporal | [módulo 74](../curriculum/modulos/modulo-74.md) |
 | Interrogatorio o entrevista | Sala sin presiones indebidas, registro audiovisual, presencia del defensor | Preguntas abiertas, lenguaje claro, no inducir | [módulo 36](../curriculum/modulos/modulo-36.md), [módulo 35](../curriculum/modulos/modulo-35.md) |
 | Audiencia o declaración remota | Fondo, luz, cámara, privacidad del entorno, incomunicación del declarante | Turnos, nombrar a quien se responde, avisar fallas | [módulo 79](../curriculum/modulos/modulo-79.md), [módulo 74](../curriculum/modulos/modulo-74.md) |
+| Intérprete o apoyo de lengua | Ubicación que le permita oír y ser oído sin interferir; cómo se solicita: `PENDIENTE DE VERIFICAR` | Frases cortas y pausas para la interpretación | [módulo 69](../curriculum/modulos/modulo-69.md) |
 | Mediación y reuniones de acuerdo | Disposición que no ponga a nadie en ventaja o aislamiento | Reformular, validar, evitar el tono de ataque | [módulo 28](../curriculum/modulos/modulo-28.md) |
 
 ## 3. Antes de entrar
@@ -66,7 +67,7 @@ Víctimas, testigos, imputados y niños deben poder entender lo que se les pregu
 
 - **El espacio no debe presionar indebidamente** ni ocultar la presencia de quien tenga derecho a estar. Quién debe estar presente y qué debe registrarse: `PENDIENTE DE VERIFICAR` según la actuación y la norma aplicable.
 - **Registro.** Dejar constancia de quiénes estuvieron, hora y duración. Si se graba, que se haga conforme a la regla aplicable.
-- **Derechos.** Informar de los derechos que correspondan antes de tomar declaración: contenido y momento, `PENDIENTE DE VERIFICAR`.
+- **Derechos.** Informar de los derechos que correspondan antes de tomar declaración, entre ellos, según la actuación, el derecho a guardar silencio y a contar con defensor: contenido y momento, `PENDIENTE DE VERIFICAR`.
 - **Preguntas.** Abiertas primero, cerradas después; no sugerir la respuesta.
 
 ## 7. Actuaciones remotas
@@ -77,7 +78,8 @@ Víctimas, testigos, imputados y niños deben poder entender lo que se les pregu
 | Incomunicación | Que el declarante no reciba ayuda ni lea respuestas | Cómo se asegura y quién lo certifica |
 | Exhibición de prueba | Probar con antelación qué se verá y cómo | Formato aceptado y oportunidad |
 | Privacidad | Entorno sin terceros; informar de quién escucha | Reglas de reserva de la audiencia |
-| Grabación | No grabar por cuenta propia | Quién registra y cómo se accede |
+| Grabación | No grabar por cuenta propia sin saber si está permitido: `PENDIENTE DE VERIFICAR` | Quién registra y cómo se accede |
+| Reserva de identidad | Cuidar que no se revele la identidad de quien la tiene protegida | Cuándo procede y cómo se protege en una audiencia a distancia |
 | Fallas | Plan B y comunicación inmediata | Efecto de una caída en la audiencia |
 
 ## 8. Lista de verificación rápida
@@ -88,6 +90,8 @@ Víctimas, testigos, imputados y niños deben poder entender lo que se les pregu
 - [ ] ¿Hay apoyos pedidos con tiempo (intérprete, accesibilidad)?
 - [ ] ¿Mis preguntas y explicaciones son claras para quien escucha?
 - [ ] ¿Quedó constancia de lo importante?
+
+**Normas de partida para verificar** (no se leyeron para este documento): el Código Procesal Penal sobre publicidad de la audiencia, declaración a distancia y registro; las leyes sobre declaración de niños y sobre uso de tecnologías en la tramitación; y los autos acordados de cada tribunal. Identificarlas y leerlas en la fuente oficial: `PENDIENTE DE VERIFICAR`.
 
 Ver también: [Gestión de reuniones](GESTION_DE_REUNIONES.md) · [Catálogo de actuaciones](CATALOGO_ACTUACIONES.md) · [Análisis audiovisual](ANALISIS_AUDIOVISUAL.md) · [Casos y simulaciones](CASOS_Y_SIMULACIONES.md)
 
