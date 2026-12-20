@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**2.860 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
+**2.875 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -984,6 +984,12 @@ Disciplina que estudia información sobre delitos, personas y lugares para detec
 
 - **Se estudia en:** [36](../curriculum/modulos/modulo-36.md)
 
+### análisis de vínculos
+
+Técnica que cruza datos para representar relaciones entre personas y hechos, normalmente con software. Su uso debe respetar los límites legales de obtención y tratamiento de datos.
+
+- **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
+
 ### análisis económico del Derecho
 
 Enfoque que aplica herramientas económicas para explicar y evaluar normas e instituciones jurídicas según sus efectos e incentivos.
@@ -1419,6 +1425,12 @@ Asignación sometida a una condición, es decir, a un hecho futuro e incierto qu
 
 - **Se estudia en:** [25](../curriculum/modulos/modulo-25.md)
 
+### asignación familiar
+
+Prestación familiar vinculada a las cargas de un trabajador o beneficiario, con requisitos y tramos. Montos y vigencia: a verificar.
+
+- **Se estudia en:** [87](../curriculum/modulos/modulo-87.md)
+
 ### asignación modal
 
 Asignación en que se impone al asignatario una carga o modo, es decir, la obligación de destinar lo recibido a un fin determinado.
@@ -1520,6 +1532,12 @@ Audiencia ante el juez de garantía en que se discuten la acusación, se ofrece 
 Audiencia del procedimiento ordinario de familia donde se intenta conciliación, se fijan los hechos a probar y se determina la prueba, y se cita al juicio.
 
 - **Se estudia en:** [23](../curriculum/modulos/modulo-23.md), [26](../curriculum/modulos/modulo-26.md)
+
+### audiencia remota
+
+Audiencia realizada total o parcialmente por medios telemáticos. Requisitos, identificación de los intervinientes y registro: a verificar en la norma y en cada tribunal.
+
+- **Se estudia en:** [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md)
 
 ### audiencia telemática
 
@@ -1697,6 +1715,12 @@ Acuerdo entre las partes que pone término a un conflicto o regula sus efectos, 
 Institución del derecho marítimo por la que los daños o gastos extraordinarios y voluntarios hechos para la salvación común de nave y carga se reparten proporcionalmente entre los interesados.
 
 - **Se estudia en:** [64](../curriculum/modulos/modulo-64.md)
+
+### ayudas visuales
+
+Material gráfico exhibido durante una intervención para facilitar la comprensión. Su uso está sujeto a las reglas de incorporación de prueba y a posibles objeciones.
+
+- **Se estudia en:** [74](../curriculum/modulos/modulo-74.md)
 
 
 ## B
@@ -2825,6 +2849,12 @@ Modalidad de clínica jurídica orientada a casos de interés colectivo, derecho
 Metodología de enseñanza práctica del Derecho en que estudiantes asumen casos, reales o ficticios, bajo la guía de docentes, desarrollando habilidades de entrevista, estrategia y litigación.
 
 - **Se estudia en:** [82](../curriculum/modulos/modulo-82.md)
+
+### clonación de tarjeta
+
+Modalidad de fraude que consiste en copiar la información de una tarjeta de pago para realizar operaciones no autorizadas. La víctima suele poder reclamar al emisor; plazos y condiciones: a verificar.
+
+- **Se estudia en:** [42](../curriculum/modulos/modulo-42.md), [54](../curriculum/modulos/modulo-54.md)
 
 ### club deportivo
 
@@ -8651,6 +8681,12 @@ Excepción o declaración que sostiene que el tribunal no tiene competencia para
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
 
+### incomunicación del testigo
+
+Medida para asegurar que el testigo declare con sus propios recuerdos. En declaraciones remotas exige controles adicionales: cómo se aseguran y certifican, a verificar.
+
+- **Se estudia en:** [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md)
+
 ### inconstitucionalidad con efecto general
 
 Declaración por el Tribunal Constitucional de que un precepto legal es contrario a la Constitución, que produce su derogación o expulsión del ordenamiento con efectos generales, previa inaplicabilidad en la forma que la Constitución prevé.
@@ -9851,6 +9887,12 @@ Operación mediante la cual se recoge un indicio de la escena aplicando técnica
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
 
+### levantamiento de la reserva bancaria
+
+Resolución que permite acceder a información bancaria protegida en una investigación. Quién la ordena y bajo qué requisitos: a verificar en la norma vigente.
+
+- **Se estudia en:** [41](../curriculum/modulos/modulo-41.md), [54](../curriculum/modulos/modulo-54.md)
+
 ### levantamiento del cadáver
 
 Diligencia que se realiza en el sitio del suceso para examinar el cuerpo y trasladarlo, con registro de su posición y estado, previo a la autopsia.
@@ -10231,6 +10273,12 @@ Rubro de daño patrimonial que consiste en la pérdida de ganancias que la víct
 
 
 ## M
+
+### maltrato animal
+
+Conducta que puede constituir un delito específico además de una infracción administrativa. Redacción y penas del tipo vigente: a verificar en la norma vigente.
+
+- **Se estudia en:** [32](../curriculum/modulos/modulo-32.md), [57](../curriculum/modulos/modulo-57.md)
 
 ### malversación de caudales públicos
 
@@ -10644,6 +10692,12 @@ Concesión histórica de uso de aguas otorgada bajo regímenes anteriores, que e
 Órgano colegiado integrado por vocales que recibe los votos y realiza el primer escrutinio en el local de votación.
 
 - **Se estudia en:** [84](../curriculum/modulos/modulo-84.md)
+
+### metadatos
+
+Información asociada a un archivo digital, como fecha, dispositivo o ubicación. Sirve para evaluar autenticidad, pero puede ser alterada, por lo que se contrasta con otras fuentes.
+
+- **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
 
 ### método comparativo
 
@@ -13615,6 +13669,12 @@ Prueba que consiste en la declaración de personas que han presenciado hechos y 
 
 - **Se estudia en:** [26](../curriculum/modulos/modulo-26.md)
 
+### prueba visual
+
+Prueba consistente en imágenes, fotografías o videos. Exige acreditar su origen, integridad y cadena de custodia, y puede ser cuestionada por edición o manipulación.
+
+- **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
+
 ### psicología del testimonio
 
 Área que investiga la memoria, la percepción y la fiabilidad del relato para evaluar la calidad de los testimonios.
@@ -13740,6 +13800,12 @@ Software malicioso que cifra información y exige un rescate, base de extorsión
 Isla de Pascua, territorio insular con régimen especial, y pueblo rapanui, con derechos reconocidos por la legislación indígena. Contenido exacto del estatuto: a verificar.
 
 - **Se estudia en:** [85](../curriculum/modulos/modulo-85.md)
+
+### rastreo de fondos
+
+Técnica de investigación que reconstruye movimientos de dinero, transferencias y cuentas intermedias, con el fin de identificar al beneficiario final y los bienes.
+
+- **Se estudia en:** [41](../curriculum/modulos/modulo-41.md), [53](../curriculum/modulos/modulo-53.md)
 
 ### ratificación
 
@@ -14526,6 +14592,12 @@ Término tradicional del Código para la nulidad relativa; el vocabulario puede 
 Declaración unilateral de un Estado, al firmar o ratificar un tratado, que excluye o modifica el efecto jurídico de ciertas disposiciones para él. No es válida si es incompatible con el objeto y fin del tratado.
 
 - **Se estudia en:** [68](../curriculum/modulos/modulo-68.md)
+
+### reserva bancaria
+
+Regla de confidencialidad sobre depósitos y operaciones bancarias. Admite excepciones, como el requerimiento de la autoridad competente. Alcance y procedimiento de levantamiento: a verificar en la norma vigente.
+
+- **Se estudia en:** [41](../curriculum/modulos/modulo-41.md), [54](../curriculum/modulos/modulo-54.md)
 
 ### reserva de ley
 
@@ -15944,6 +16016,12 @@ Jefe superior de servicio inmediatamente bajo el ministro, que coordina la acci�
 
 - **Se estudia en:** [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md)
 
+### subsidio familiar
+
+Beneficio monetario estatal para familias que cumplen requisitos socioeconómicos. Requisitos, montos y reclamación: a verificar en la norma vigente.
+
+- **Se estudia en:** [87](../curriculum/modulos/modulo-87.md)
+
 ### subsidio habitacional
 
 Aporte estatal otorgado conforme a programas sectoriales a familias que cumplen los requisitos de postulación y ahorro, destinado a acceso a vivienda.
@@ -16249,6 +16327,12 @@ Prestación de servicios laborales, total o parcialmente, fuera de las instalaci
 Temor de disgustar a ascendientes u otras personas a quienes se debe sumisión y respeto; por sí solo no basta para viciar el consentimiento.
 
 - **Se estudia en:** [18](../curriculum/modulos/modulo-18.md)
+
+### tenencia responsable
+
+Conjunto de deberes del dueño o tenedor de un animal de compañía, con infracciones y multas en caso de incumplirlos. Se distingue de la responsabilidad civil por el daño que cause el animal.
+
+- **Se estudia en:** [21](../curriculum/modulos/modulo-21.md), [57](../curriculum/modulos/modulo-57.md)
 
 ### tentativa
 
@@ -17059,6 +17143,12 @@ Cobro de intereses por sobre el máximo legal en operaciones de crédito. Puede 
 Delito contra la propiedad inmueble que consiste en ocupar un inmueble ajeno con violencia o intimidación, o sin ellas, o en alterar sus límites o aprovechar aguas ajenas, según el tipo.
 
 - **Se estudia en:** [32](../curriculum/modulos/modulo-32.md)
+
+### usurpación de identidad
+
+Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. Su encuadre penal depende de los hechos: suplantación, fraude informático o falsedad. La víctima puede denunciar y pedir reparar los efectos.
+
+- **Se estudia en:** [32](../curriculum/modulos/modulo-32.md), [42](../curriculum/modulos/modulo-42.md)
 
 ### utilidad
 

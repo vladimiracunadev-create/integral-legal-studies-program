@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**2.860 términos** explicados sin tecnicismos, para quien empieza o necesita entender una palabra del Derecho sin leer un tratado. Cada término remite a los módulos donde se estudia. Para la definición técnica, ver el [glosario jurídico](GLOSARIO_JURIDICO.md); para las expresiones del foro, el [vocabulario forense](VOCABULARIO_FORENSE.md).
+**2.875 términos** explicados sin tecnicismos, para quien empieza o necesita entender una palabra del Derecho sin leer un tratado. Cada término remite a los módulos donde se estudia. Para la definición técnica, ver el [glosario jurídico](GLOSARIO_JURIDICO.md); para las expresiones del foro, el [vocabulario forense](VOCABULARIO_FORENSE.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -181,6 +181,7 @@
 - **amparo minero:** Es el pago o actividad que debe cumplir el dueño de una concesión para no perderla. · *Módulos:* [58](../curriculum/modulos/modulo-58.md)
 - **análisis costo-beneficio:** Comparar lo que cuesta una medida con lo que aporta, para decidir si conviene. · *Módulos:* [91](../curriculum/modulos/modulo-91.md)
 - **análisis criminal:** Es el estudio de datos de delitos para entender patrones y ayudar a investigar. · *Módulos:* [36](../curriculum/modulos/modulo-36.md)
+- **análisis de vínculos:** Método para ver cómo se relacionan personas, cuentas, teléfonos o lugares dentro de una investigación. · *Módulos:* [42](../curriculum/modulos/modulo-42.md)
 - **análisis económico del Derecho:** Uso de la economía para entender cómo las normas influyen en la conducta de las personas. · *Módulos:* [91](../curriculum/modulos/modulo-91.md)
 - **análisis forense financiero:** Rastreo de movimientos de dinero para descubrir fraudes o pérdidas, usable como prueba. · *Módulos:* [53](../curriculum/modulos/modulo-53.md)
 - **analogía:** Aplicar a un caso sin regla la solución prevista para un caso parecido. · *Módulos:* [01](../curriculum/modulos/modulo-01.md), [04](../curriculum/modulos/modulo-04.md)
@@ -253,6 +254,7 @@
 - **asfixia:** Falta de oxígeno que puede causar la muerte. · *Módulos:* [38](../curriculum/modulos/modulo-38.md)
 - **asignación:** Pago adicional por un gasto o condición, como movilización o colación. · *Módulos:* [44](../curriculum/modulos/modulo-44.md)
 - **asignación condicional:** Herencia o legado sujeto a que ocurra un hecho futuro. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)
+- **asignación familiar:** Pago que reciben algunos trabajadores por cada persona a su cargo, como hijos o cónyuge. · *Módulos:* [87](../curriculum/modulos/modulo-87.md)
 - **asignación modal:** Herencia o legado que obliga a hacer algo con lo recibido. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)
 - **asignación testamentaria:** Lo que el testamento deja a alguien. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)
 - **asignatario:** Persona llamada a recibir algo en una sucesión. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)
@@ -270,6 +272,7 @@
 - **audiencia de juicio:** Audiencia donde se rinde la prueba y se discute el caso. · *Módulos:* [23](../curriculum/modulos/modulo-23.md), [26](../curriculum/modulos/modulo-26.md)
 - **audiencia de preparación del juicio oral:** Es la audiencia en que se define qué pruebas se usarán en el juicio. · *Módulos:* [33](../curriculum/modulos/modulo-33.md)
 - **audiencia preparatoria:** Primera audiencia donde se ordena el juicio de familia. · *Módulos:* [23](../curriculum/modulos/modulo-23.md), [26](../curriculum/modulos/modulo-26.md)
+- **audiencia remota:** Audiencia en que uno o más participantes intervienen por videoconferencia. · *Módulos:* [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md)
 - **audiencia telemática:** Audiencia realizada por videollamada, en que las personas participan desde distintos lugares. · *Módulos:* [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md)
 - **auditoría externa:** Revisión independiente de las cuentas de una empresa. · *Módulos:* [53](../curriculum/modulos/modulo-53.md)
 - **auditoría interna:** Revisión que una empresa hace de sus propios procesos para detectar fallas. · *Módulos:* [53](../curriculum/modulos/modulo-53.md)
@@ -299,6 +302,7 @@
 - **avalúo fiscal:** Valor que el Estado le asigna a una propiedad para calcular los impuestos que debe pagar. · *Módulos:* [51](../curriculum/modulos/modulo-51.md)
 - **avenimiento:** Acuerdo al que llegan las partes para terminar un conflicto, que el tribunal aprueba. · *Módulos:* [24](../curriculum/modulos/modulo-24.md), [28](../curriculum/modulos/modulo-28.md)
 - **avería gruesa:** Es cuando se sacrifica parte de la carga o del barco para salvar la expedición, y todos comparten la pérdida. · *Módulos:* [64](../curriculum/modulos/modulo-64.md)
+- **ayudas visuales:** Imágenes, esquemas o planos que se usan en una audiencia para explicar mejor lo que se dice. · *Módulos:* [74](../curriculum/modulos/modulo-74.md)
 
 ## B
 
@@ -489,6 +493,7 @@
 - **cliff:** Plazo inicial en que no se obtiene nada del vesting. · *Módulos:* [49](../curriculum/modulos/modulo-49.md)
 - **clínica de interés público:** Proyecto donde estudiantes ayudan a causas que benefician a comunidades. · *Módulos:* [82](../curriculum/modulos/modulo-82.md)
 - **clínica jurídica:** Espacio de aprendizaje donde estudiantes trabajan casos reales o simulados bajo supervisión. · *Módulos:* [82](../curriculum/modulos/modulo-82.md)
+- **clonación de tarjeta:** Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa. · *Módulos:* [42](../curriculum/modulos/modulo-42.md), [54](../curriculum/modulos/modulo-54.md)
 - **club deportivo:** Organización que agrupa a personas para practicar un deporte. · *Módulos:* [65](../curriculum/modulos/modulo-65.md)
 - **coacción:** Es obligar a alguien, con violencia o amenaza, a hacer o dejar de hacer algo. · *Módulos:* [32](../curriculum/modulos/modulo-32.md)
 - **coautoría:** Son varias personas que cometen juntas el delito, repartiéndose las tareas. · *Módulos:* [30](../curriculum/modulos/modulo-30.md)
@@ -1462,6 +1467,7 @@
 - **incidente de seguridad:** Hecho que compromete la seguridad de los datos, como un hackeo o una filtración. · *Módulos:* [80](../curriculum/modulos/modulo-80.md)
 - **inclusión laboral de personas con discapacidad:** Reglas para que las personas con discapacidad puedan trabajar en igualdad. · *Módulos:* [44](../curriculum/modulos/modulo-44.md)
 - **incompetencia:** Falta de facultad del tribunal para conocer un asunto. · *Módulos:* [26](../curriculum/modulos/modulo-26.md)
+- **incomunicación del testigo:** Impedir que un testigo oiga a otros o reciba ayuda mientras declara. · *Módulos:* [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md)
 - **inconstitucionalidad con efecto general:** La declaración de que una ley viola la Constitución y por eso desaparece para todos. · *Módulos:* [11](../curriculum/modulos/modulo-11.md)
 - **Incoterms:** Reglas internacionales que dicen quién paga el transporte y quién asume los riesgos en una venta internacional. · *Módulos:* [71](../curriculum/modulos/modulo-71.md)
 - **indemnidad sexual:** Es el derecho de niños y personas que no pueden consentir a no ser expuestos a conductas sexuales, para proteger su desarrollo. · *Módulos:* [32](../curriculum/modulos/modulo-32.md)
@@ -1665,6 +1671,7 @@
 - **lesiones graves:** Lesiones de mayor entidad, que dejan secuelas o incapacidad prolongada. · *Módulos:* [32](../curriculum/modulos/modulo-32.md), [38](../curriculum/modulos/modulo-38.md)
 - **letra de cambio:** Documento en que alguien ordena a otro pagar una suma a un tercero en una fecha. · *Módulos:* [54](../curriculum/modulos/modulo-54.md)
 - **levantamiento de evidencia:** Retiro cuidadoso de un rastro del lugar para llevarlo a análisis. · *Módulos:* [37](../curriculum/modulos/modulo-37.md)
+- **levantamiento de la reserva bancaria:** Autorización para que un banco entregue datos de cuentas a una autoridad que investiga. · *Módulos:* [41](../curriculum/modulos/modulo-41.md), [54](../curriculum/modulos/modulo-54.md)
 - **levantamiento del cadáver:** Retiro oficial del cuerpo desde el lugar del hallazgo. · *Módulos:* [37](../curriculum/modulos/modulo-37.md), [38](../curriculum/modulos/modulo-38.md)
 - **lex artis:** Reglas y buenas prácticas de una profesión, como la medicina. · *Módulos:* [60](../curriculum/modulos/modulo-60.md)
 - **lex fori:** La ley del país donde se tramita el juicio. · *Módulos:* [69](../curriculum/modulos/modulo-69.md)
@@ -1730,6 +1737,7 @@
 
 ## M
 
+- **maltrato animal:** Causar sufrimiento o daño innecesario a un animal. · *Módulos:* [32](../curriculum/modulos/modulo-32.md), [57](../curriculum/modulos/modulo-57.md)
 - **malversación de caudales públicos:** Es usar para fines distintos, o apropiarse, el dinero público que un funcionario administra. · *Módulos:* [32](../curriculum/modulos/modulo-32.md), [41](../curriculum/modulos/modulo-41.md)
 - **malware:** Programa malicioso que daña o espía. · *Módulos:* [42](../curriculum/modulos/modulo-42.md)
 - **mandamiento de ejecución y embargo:** Orden del tribunal de requerir de pago y embargar. · *Módulos:* [27](../curriculum/modulos/modulo-27.md)
@@ -1798,6 +1806,7 @@
 - **mercado relevante:** Ámbito de productos y zona geográfica donde compiten las empresas. · *Módulos:* [56](../curriculum/modulos/modulo-56.md)
 - **merced de agua:** Antiguo nombre de los permisos para usar agua dados antes del código vigente. · *Módulos:* [58](../curriculum/modulos/modulo-58.md)
 - **mesa receptora de sufragios:** La mesa donde se vota en cada local de votación. · *Módulos:* [84](../curriculum/modulos/modulo-84.md)
+- **metadatos:** Datos ocultos de un archivo que dicen cuándo, cómo y con qué se creó. · *Módulos:* [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
 - **método comparativo:** La forma de estudiar el derecho de varios países para ver parecidos y diferencias. · *Módulos:* [72](../curriculum/modulos/modulo-72.md)
 - **método funcional:** Comparar instituciones de distintos países según el problema que resuelven, no solo por su nombre. · *Módulos:* [72](../curriculum/modulos/modulo-72.md)
 - **microcomparación y macrocomparación:** Comparar una institución concreta es microcomparación; comparar sistemas enteros es macrocomparación. · *Módulos:* [72](../curriculum/modulos/modulo-72.md)
@@ -2294,6 +2303,7 @@
 - **prueba pericial:** Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina. · *Módulos:* [75](../curriculum/modulos/modulo-75.md), [93](../curriculum/modulos/modulo-93.md)
 - **prueba pericial biológica:** Examen de ADN usado para saber si hay parentesco. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
 - **prueba testimonial:** Prueba por declaración de testigos. · *Módulos:* [26](../curriculum/modulos/modulo-26.md)
+- **prueba visual:** Imágenes o videos que se presentan para acreditar un hecho, como una cámara de vigilancia. · *Módulos:* [37](../curriculum/modulos/modulo-37.md), [42](../curriculum/modulos/modulo-42.md)
 - **psicología del testimonio:** Estudio de cómo las personas recuerdan y relatan lo que vieron. · *Módulos:* [39](../curriculum/modulos/modulo-39.md)
 - **publicación de la ley:** Dar a conocer la ley en el Diario Oficial para que rija. · *Módulos:* [08](../curriculum/modulos/modulo-08.md)
 - **publicidad engañosa:** Es un anuncio que induce a error sobre las características o el precio de un producto. · *Módulos:* [63](../curriculum/modulos/modulo-63.md)
@@ -2320,6 +2330,7 @@
 - **rama del Derecho:** Cada gran área en que se ordena el estudio del Derecho, como el derecho civil, penal o laboral. · *Módulos:* [01](../curriculum/modulos/modulo-01.md)
 - **ransomware:** Programa que bloquea datos y exige pago para liberarlos. · *Módulos:* [42](../curriculum/modulos/modulo-42.md)
 - **Rapa Nui:** Nombre de la Isla de Pascua y de su pueblo originario, con un régimen legal especial para su territorio. · *Módulos:* [85](../curriculum/modulos/modulo-85.md)
+- **rastreo de fondos:** Seguimiento del camino que sigue el dinero entre cuentas para saber de dónde viene y a dónde fue. · *Módulos:* [41](../curriculum/modulos/modulo-41.md), [53](../curriculum/modulos/modulo-53.md)
 - **ratificación:** Acto por el cual un país confirma que quedará obligado por un tratado; normalmente sigue a la firma, aunque también puede obligarse por adhesión. · *Módulos:* [68](../curriculum/modulos/modulo-68.md)
 - **ratio decidendi:** Razón central que explica por qué un tribunal decidió como lo hizo. · *Módulos:* [06](../curriculum/modulos/modulo-06.md), [07](../curriculum/modulos/modulo-07.md)
 - **ratio decidendi y obiter dictum:** La razón central de un fallo y los comentarios laterales que contiene. · *Módulos:* [72](../curriculum/modulos/modulo-72.md)
@@ -2449,6 +2460,7 @@
 - **requisito de validez:** Es lo que debe cumplir un acto para ser plenamente válido: capacidad, voluntad sin vicios, objeto y causa lícitos. · *Módulos:* [18](../curriculum/modulos/modulo-18.md)
 - **rescisión:** Es el nombre antiguo de la nulidad relativa, que deja sin efecto un acto por un vicio. · *Módulos:* [18](../curriculum/modulos/modulo-18.md), [20](../curriculum/modulos/modulo-20.md)
 - **reserva a un tratado:** Declaración de un país que dice que no aceptará una parte de un tratado o la entenderá de cierto modo. · *Módulos:* [68](../curriculum/modulos/modulo-68.md)
+- **reserva bancaria:** Norma que protege los datos de las cuentas y operaciones de una persona frente a terceros. · *Módulos:* [41](../curriculum/modulos/modulo-41.md), [54](../curriculum/modulos/modulo-54.md)
 - **reserva de ley:** Que ciertos temas, como limitar derechos, solo puede decidirlos el legislador y no una autoridad por decreto. · *Módulos:* [10](../curriculum/modulos/modulo-10.md), [12](../curriculum/modulos/modulo-12.md)
 - **reserva marina:** Zona del mar protegida para conservar especies. · *Módulos:* [90](../curriculum/modulos/modulo-90.md)
 - **reservista:** Persona que ya cumplió servicio y puede ser llamada. · *Módulos:* [89](../curriculum/modulos/modulo-89.md)
@@ -2685,6 +2697,7 @@
 - **subrogación del asegurador:** El asegurador que pagó puede cobrar al responsable del daño lo que pagó. · *Módulos:* [55](../curriculum/modulos/modulo-55.md)
 - **subrogación del Presidente:** Quién reemplaza al Presidente cuando no puede ejercer su cargo. · *Módulos:* [12](../curriculum/modulos/modulo-12.md)
 - **subsecretario:** Autoridad que sigue al ministro en un ministerio y lo subroga. · *Módulos:* [12](../curriculum/modulos/modulo-12.md), [13](../curriculum/modulos/modulo-13.md)
+- **subsidio familiar:** Ayuda en dinero del Estado para familias de bajos ingresos con hijos u otras personas a cargo. · *Módulos:* [87](../curriculum/modulos/modulo-87.md)
 - **subsidio habitacional:** Ayuda económica del Estado para comprar, construir o arrendar una vivienda. · *Módulos:* [59](../curriculum/modulos/modulo-59.md)
 - **subsidio por incapacidad laboral:** Dinero que reemplaza el sueldo mientras se está con licencia. · *Módulos:* [46](../curriculum/modulos/modulo-46.md)
 - **subsunción:** Comprobar que un hecho real encaja dentro de lo que describe la regla. · *Módulos:* [04](../curriculum/modulos/modulo-04.md)
@@ -2738,6 +2751,7 @@
 - **tecnicismo:** Palabra propia de una disciplina, con un sentido preciso. · *Módulos:* [05](../curriculum/modulos/modulo-05.md)
 - **teletrabajo:** Trabajar para la empresa desde la casa u otro lugar, usando medios tecnológicos. · *Módulos:* [44](../curriculum/modulos/modulo-44.md)
 - **temor reverencial:** Es el miedo a desagradar a una persona a la que se respeta mucho, como un padre o un jefe. · *Módulos:* [18](../curriculum/modulos/modulo-18.md)
+- **tenencia responsable:** Obligación de cuidar bien a un animal de compañía y evitar que dañe a otros. · *Módulos:* [21](../curriculum/modulos/modulo-21.md), [57](../curriculum/modulos/modulo-57.md)
 - **tentativa:** Es intentar cometer un delito y empezar a ejecutarlo, pero sin completarlo por razones ajenas a la voluntad. · *Módulos:* [30](../curriculum/modulos/modulo-30.md)
 - **teorema de Bayes:** Fórmula para actualizar qué tan probable es algo cuando aparece nueva información. · *Módulos:* [93](../curriculum/modulos/modulo-93.md)
 - **teorema de Coase:** Si negociar no cuesta nada, las partes llegan al mismo resultado eficiente sin importar a quién la ley dé el derecho. · *Módulos:* [91](../curriculum/modulos/modulo-91.md)
@@ -2874,6 +2888,7 @@
 - **usufructuario:** Es quien puede usar y aprovechar una cosa ajena sin ser dueño. · *Módulos:* [22](../curriculum/modulos/modulo-22.md)
 - **usura:** Cobrar intereses que superan lo que la ley permite. · *Módulos:* [54](../curriculum/modulos/modulo-54.md)
 - **usurpación:** Es ocupar un terreno o una propiedad ajena sin derecho para ello. · *Módulos:* [32](../curriculum/modulos/modulo-32.md)
+- **usurpación de identidad:** Hacerse pasar por otra persona para usar sus datos, cuentas o documentos y obtener un beneficio. · *Módulos:* [32](../curriculum/modulos/modulo-32.md), [42](../curriculum/modulos/modulo-42.md)
 - **utilidad:** Ganancia que queda a una empresa después de restar todos sus costos y gastos. · *Módulos:* [53](../curriculum/modulos/modulo-53.md)
 - **utilidad pública:** El beneficio para toda la comunidad que justifica ciertas restricciones o expropiaciones. · *Módulos:* [10](../curriculum/modulos/modulo-10.md), [13](../curriculum/modulos/modulo-13.md)
 

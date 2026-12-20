@@ -1,0 +1,133 @@
+[
+ {
+  "termino": "usurpación de identidad",
+  "simple": "Hacerse pasar por otra persona para usar sus datos, cuentas o documentos y obtener un beneficio.",
+  "tecnica": "Conducta de utilizar la identidad ajena, física o digital, para engañar o defraudar. Su encuadre penal depende de los hechos: suplantación, fraude informático o falsedad. La víctima puede denunciar y pedir reparar los efectos.",
+  "modulos": [
+   42,
+   32
+  ]
+ },
+ {
+  "termino": "reserva bancaria",
+  "simple": "Norma que protege los datos de las cuentas y operaciones de una persona frente a terceros.",
+  "tecnica": "Regla de confidencialidad sobre depósitos y operaciones bancarias. Admite excepciones, como el requerimiento de la autoridad competente. Alcance y procedimiento de levantamiento: a verificar en la norma vigente.",
+  "modulos": [
+   41,
+   54
+  ]
+ },
+ {
+  "termino": "levantamiento de la reserva bancaria",
+  "simple": "Autorización para que un banco entregue datos de cuentas a una autoridad que investiga.",
+  "tecnica": "Resolución que permite acceder a información bancaria protegida en una investigación. Quién la ordena y bajo qué requisitos: a verificar en la norma vigente.",
+  "modulos": [
+   41,
+   54
+  ]
+ },
+ {
+  "termino": "rastreo de fondos",
+  "simple": "Seguimiento del camino que sigue el dinero entre cuentas para saber de dónde viene y a dónde fue.",
+  "tecnica": "Técnica de investigación que reconstruye movimientos de dinero, transferencias y cuentas intermedias, con el fin de identificar al beneficiario final y los bienes.",
+  "modulos": [
+   41,
+   53
+  ]
+ },
+ {
+  "termino": "prueba visual",
+  "simple": "Imágenes o videos que se presentan para acreditar un hecho, como una cámara de vigilancia.",
+  "tecnica": "Prueba consistente en imágenes, fotografías o videos. Exige acreditar su origen, integridad y cadena de custodia, y puede ser cuestionada por edición o manipulación.",
+  "modulos": [
+   37,
+   42
+  ]
+ },
+ {
+  "termino": "metadatos",
+  "simple": "Datos ocultos de un archivo que dicen cuándo, cómo y con qué se creó.",
+  "tecnica": "Información asociada a un archivo digital, como fecha, dispositivo o ubicación. Sirve para evaluar autenticidad, pero puede ser alterada, por lo que se contrasta con otras fuentes.",
+  "modulos": [
+   42,
+   37
+  ]
+ },
+ {
+  "termino": "análisis de vínculos",
+  "simple": "Método para ver cómo se relacionan personas, cuentas, teléfonos o lugares dentro de una investigación.",
+  "tecnica": "Técnica que cruza datos para representar relaciones entre personas y hechos, normalmente con software. Su uso debe respetar los límites legales de obtención y tratamiento de datos.",
+  "modulos": [
+   42
+  ]
+ },
+ {
+  "termino": "tenencia responsable",
+  "simple": "Obligación de cuidar bien a un animal de compañía y evitar que dañe a otros.",
+  "tecnica": "Conjunto de deberes del dueño o tenedor de un animal de compañía, con infracciones y multas en caso de incumplirlos. Se distingue de la responsabilidad civil por el daño que cause el animal.",
+  "modulos": [
+   57,
+   21
+  ]
+ },
+ {
+  "termino": "maltrato animal",
+  "simple": "Causar sufrimiento o daño innecesario a un animal.",
+  "tecnica": "Conducta que puede constituir un delito específico además de una infracción administrativa. Redacción y penas del tipo vigente: a verificar en la norma vigente.",
+  "modulos": [
+   32,
+   57
+  ]
+ },
+ {
+  "termino": "asignación familiar",
+  "simple": "Pago que reciben algunos trabajadores por cada persona a su cargo, como hijos o cónyuge.",
+  "tecnica": "Prestación familiar vinculada a las cargas de un trabajador o beneficiario, con requisitos y tramos. Montos y vigencia: a verificar.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "subsidio familiar",
+  "simple": "Ayuda en dinero del Estado para familias de bajos ingresos con hijos u otras personas a cargo.",
+  "tecnica": "Beneficio monetario estatal para familias que cumplen requisitos socioeconómicos. Requisitos, montos y reclamación: a verificar en la norma vigente.",
+  "modulos": [
+   87
+  ]
+ },
+ {
+  "termino": "clonación de tarjeta",
+  "simple": "Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.",
+  "tecnica": "Modalidad de fraude que consiste en copiar la información de una tarjeta de pago para realizar operaciones no autorizadas. La víctima suele poder reclamar al emisor; plazos y condiciones: a verificar.",
+  "modulos": [
+   42,
+   54
+  ]
+ },
+ {
+  "termino": "incomunicación del testigo",
+  "simple": "Impedir que un testigo oiga a otros o reciba ayuda mientras declara.",
+  "tecnica": "Medida para asegurar que el testigo declare con sus propios recuerdos. En declaraciones remotas exige controles adicionales: cómo se aseguran y certifican, a verificar.",
+  "modulos": [
+   79,
+   74
+  ]
+ },
+ {
+  "termino": "ayudas visuales",
+  "simple": "Imágenes, esquemas o planos que se usan en una audiencia para explicar mejor lo que se dice.",
+  "tecnica": "Material gráfico exhibido durante una intervención para facilitar la comprensión. Su uso está sujeto a las reglas de incorporación de prueba y a posibles objeciones.",
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "termino": "audiencia remota",
+  "simple": "Audiencia en que uno o más participantes intervienen por videoconferencia.",
+  "tecnica": "Audiencia realizada total o parcialmente por medios telemáticos. Requisitos, identificación de los intervinientes y registro: a verificar en la norma y en cada tribunal.",
+  "modulos": [
+   79,
+   74
+  ]
+ }
+]

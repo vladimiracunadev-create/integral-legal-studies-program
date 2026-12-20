@@ -78,7 +78,7 @@ Auditoría contra las clasificaciones oficiales de Ley Chile: [AUDITORIA_LEYCHIL
 
 ## Temas transversales pedidos expresamente
 
-Doce temas que se auditaron contra el temario y se completaron donde había huecos. Los módulos son estables; el detalle de clases está en el [índice](../curriculum/INDEX.md).
+Temas que se auditaron contra el temario y se completaron donde había huecos. Los módulos son estables; el detalle de clases está en el [índice](../curriculum/INDEX.md).
 
 | Tema | Dónde se estudia |
 |---|---|
@@ -93,6 +93,11 @@ Doce temas que se auditaron contra el temario y se completaron donde había huec
 | Manejo de los medios de comunicación | [63](../curriculum/modulos/modulo-63.md), [95](../curriculum/modulos/modulo-95.md), [77](../curriculum/modulos/modulo-77.md) |
 | Ocultamiento de información | [32](../curriculum/modulos/modulo-32.md), [41](../curriculum/modulos/modulo-41.md), [75](../curriculum/modulos/modulo-75.md), [56](../curriculum/modulos/modulo-56.md), [54](../curriculum/modulos/modulo-54.md), [16](../curriculum/modulos/modulo-16.md) |
 | Abuso de poder de autoridades y políticos | [12](../curriculum/modulos/modulo-12.md), [15](../curriculum/modulos/modulo-15.md), [32](../curriculum/modulos/modulo-32.md), [84](../curriculum/modulos/modulo-84.md), [92](../curriculum/modulos/modulo-92.md) |
+| Software de investigación, prueba visual y análisis de vínculos | [42](../curriculum/modulos/modulo-42.md), [37](../curriculum/modulos/modulo-37.md), [80](../curriculum/modulos/modulo-80.md) |
+| Datos y tarjetas bancarias, fraude y usurpación de identidad | [41](../curriculum/modulos/modulo-41.md), [42](../curriculum/modulos/modulo-42.md), [54](../curriculum/modulos/modulo-54.md), [53](../curriculum/modulos/modulo-53.md) |
+| Espacios y lenguaje en reuniones, audiencias, juicios, interrogatorios y actuaciones remotas | [74](../curriculum/modulos/modulo-74.md), [79](../curriculum/modulos/modulo-79.md), [36](../curriculum/modulos/modulo-36.md), [82](../curriculum/modulos/modulo-82.md), [35](../curriculum/modulos/modulo-35.md); documento [Espacios y lenguaje en audiencias](ESPACIOS_Y_LENGUAJE_EN_AUDIENCIAS.md) |
+| Tenencia y maltrato de animales | [57](../curriculum/modulos/modulo-57.md), [32](../curriculum/modulos/modulo-32.md), [21](../curriculum/modulos/modulo-21.md) |
+| Asignación y subsidio familiar | [87](../curriculum/modulos/modulo-87.md), [59](../curriculum/modulos/modulo-59.md) |
 | Corrupción y su prevención | [41](../curriculum/modulos/modulo-41.md), [32](../curriculum/modulos/modulo-32.md), [15](../curriculum/modulos/modulo-15.md), [84](../curriculum/modulos/modulo-84.md) |
 
 Todos los textos de estas clases siguen **planificados**: el temario los contiene, pero aún no están escritos, y las normas concretas se verifican en la fuente oficial cuando se redacte cada clase.
