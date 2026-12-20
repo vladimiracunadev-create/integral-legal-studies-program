@@ -3,9 +3,9 @@
 
 # 🧮 Auditoría de cobertura
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -85,7 +85,7 @@ Doce temas que se auditaron contra el temario y se completaron donde había huec
 | Ley y delitos con inteligencia artificial | [42](../curriculum/modulos/modulo-42.md), [62](../curriculum/modulos/modulo-62.md), [63](../curriculum/modulos/modulo-63.md), [80](../curriculum/modulos/modulo-80.md) |
 | Errores al usar IA y su verificación | [80](../curriculum/modulos/modulo-80.md), [4](../curriculum/modulos/modulo-04.md), [77](../curriculum/modulos/modulo-77.md) |
 | Jurisdicción de otros países y conflictos de jurisdicción | [69](../curriculum/modulos/modulo-69.md), [72](../curriculum/modulos/modulo-72.md), [70](../curriculum/modulos/modulo-70.md), [68](../curriculum/modulos/modulo-68.md) |
-| Seguimiento de casos | [78](../curriculum/modulos/modulo-78.md), [80](../curriculum/modulos/modulo-80.md), [82](../curriculum/modulos/modulo-82.md) |
+| Seguimiento de casos | [78](../curriculum/modulos/modulo-78.md), [79](../curriculum/modulos/modulo-79.md), [82](../curriculum/modulos/modulo-82.md), [83](../curriculum/modulos/modulo-83.md) |
 | Creación de documentos legales válidos | [29](../curriculum/modulos/modulo-29.md), [18](../curriculum/modulos/modulo-18.md), [73](../curriculum/modulos/modulo-73.md) |
 | Obligaciones y responsabilidades de los entes de la justicia | [76](../curriculum/modulos/modulo-76.md), [12](../curriculum/modulos/modulo-12.md), [35](../curriculum/modulos/modulo-35.md), [36](../curriculum/modulos/modulo-36.md), [29](../curriculum/modulos/modulo-29.md) |
 | Manejo de los medios de comunicación | [63](../curriculum/modulos/modulo-63.md), [95](../curriculum/modulos/modulo-95.md), [77](../curriculum/modulos/modulo-77.md) |

@@ -3,9 +3,9 @@
 
 # Módulo 10 · Derechos fundamentales y garantías constitucionales
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 10](../../assets/modulos/modulo-10.svg)
 
-**Bloque B · Derecho público** · 26 clases (23 de contenido y 3 de cierre) · Clases 0139–0164 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 26 clases (23 de contenido y 3 de cierre) · Clases 0138–0163 · Jurisdicción principal: Chile
 
 [← Módulo 09](modulo-09.md) · [Módulo 11 →](modulo-11.md)
 
@@ -34,37 +34,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0139 | Teoría general de los derechos fundamentales | contenido | planificada |
-| 0140 | Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad | contenido | planificada |
-| 0141 | Titularidad y eficacia horizontal de los derechos | contenido | planificada |
-| 0142 | Limitaciones, regulación y afectación de derechos | contenido | planificada |
-| 0143 | Igualdad ante la ley y no discriminación | contenido | planificada |
-| 0144 | Derecho a la vida y a la integridad | contenido | planificada |
-| 0145 | Libertad personal y seguridad individual | contenido | planificada |
-| 0146 | Debido proceso y garantías penales constitucionales | contenido | planificada |
-| 0147 | Vida privada, honra e inviolabilidad del hogar | contenido | planificada |
-| 0148 | Libertad de conciencia y de culto | contenido | planificada |
-| 0149 | Libertad de expresión y de información | contenido | planificada |
-| 0150 | Derechos de reunión, asociación y petición | contenido | planificada |
-| 0151 | Libertad de enseñanza y derecho a la educación | contenido | planificada |
-| 0152 | Derecho a la salud y a la seguridad social | contenido | planificada |
-| 0153 | Derecho de propiedad y expropiación | contenido | planificada |
-| 0154 | Libertad económica y orden público económico | contenido | planificada |
-| 0155 | Derecho a vivir en un medio ambiente libre de contaminación | contenido | planificada |
-| 0156 | Derechos de los pueblos indígenas | contenido | planificada |
-| 0157 | Recurso de protección | contenido | planificada |
-| 0158 | Procedimiento del recurso de protección: admisibilidad, prueba y sentencia | contenido | planificada |
-| 0159 | Amparo constitucional y acción de amparo económico | contenido | planificada |
-| 0160 | Estados de excepción constitucional | contenido | planificada |
-| 0161 | Tutela judicial efectiva y acceso a la justicia como derecho | contenido | planificada |
-| 0162 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0163 | Evaluación aplicada | cierre | planificada |
-| 0164 | Integración y control de vigencia | cierre | planificada |
+| 0138 | Teoría general de los derechos fundamentales | contenido | planificada |
+| 0139 | Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad | contenido | planificada |
+| 0140 | Titularidad y eficacia horizontal de los derechos | contenido | planificada |
+| 0141 | Limitaciones, regulación y afectación de derechos | contenido | planificada |
+| 0142 | Igualdad ante la ley y no discriminación | contenido | planificada |
+| 0143 | Derecho a la vida y a la integridad | contenido | planificada |
+| 0144 | Libertad personal y seguridad individual | contenido | planificada |
+| 0145 | Debido proceso y garantías penales constitucionales | contenido | planificada |
+| 0146 | Vida privada, honra e inviolabilidad del hogar | contenido | planificada |
+| 0147 | Libertad de conciencia y de culto | contenido | planificada |
+| 0148 | Libertad de expresión y de información | contenido | planificada |
+| 0149 | Derechos de reunión, asociación y petición | contenido | planificada |
+| 0150 | Libertad de enseñanza y derecho a la educación | contenido | planificada |
+| 0151 | Derecho a la salud y a la seguridad social | contenido | planificada |
+| 0152 | Derecho de propiedad y expropiación | contenido | planificada |
+| 0153 | Libertad económica y orden público económico | contenido | planificada |
+| 0154 | Derecho a vivir en un medio ambiente libre de contaminación | contenido | planificada |
+| 0155 | Derechos de los pueblos indígenas | contenido | planificada |
+| 0156 | Recurso de protección | contenido | planificada |
+| 0157 | Procedimiento del recurso de protección: admisibilidad, prueba y sentencia | contenido | planificada |
+| 0158 | Amparo constitucional y acción de amparo económico | contenido | planificada |
+| 0159 | Estados de excepción constitucional | contenido | planificada |
+| 0160 | Tutela judicial efectiva y acceso a la justicia como derecho | contenido | planificada |
+| 0161 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0162 | Evaluación aplicada | cierre | planificada |
+| 0163 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0162. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0163, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0161. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0162, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

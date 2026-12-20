@@ -3,9 +3,9 @@
 
 # Módulo 39 · Psicología jurídica, victimología y criminología
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 39](../../assets/modulos/modulo-39.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0795–0812 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0791–0808 · Jurisdicción principal: Chile
 
 [← Módulo 38](modulo-38.md) · [Módulo 40 →](modulo-40.md)
 
@@ -34,29 +34,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0795 | Criminología: objeto, método y escuelas | contenido | planificada |
-| 0796 | Teorías explicativas del delito | contenido | planificada |
-| 0797 | Criminología crítica y política criminal | contenido | planificada |
-| 0798 | Estadística criminal y cifra negra | contenido | planificada |
-| 0799 | Prevención del delito y seguridad ciudadana | contenido | planificada |
-| 0800 | Victimología y tipologías de víctimas | contenido | planificada |
-| 0801 | Victimización secundaria | contenido | planificada |
-| 0802 | Psicología del testimonio y memoria | contenido | planificada |
-| 0803 | Peritajes psicológicos y psiquiátricos forenses | contenido | planificada |
-| 0804 | Imputabilidad y salud mental en el proceso penal | contenido | planificada |
-| 0805 | Credibilidad del relato y declaración de menores | contenido | planificada |
-| 0806 | Perfilación criminal y sus límites | contenido | planificada |
-| 0807 | Violencia intrafamiliar y violencia de género | contenido | planificada |
-| 0808 | Reinserción social y desistimiento delictivo | contenido | planificada |
-| 0809 | Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal | contenido | planificada |
-| 0810 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0811 | Evaluación aplicada | cierre | planificada |
-| 0812 | Integración y control de vigencia | cierre | planificada |
+| 0791 | Criminología: objeto, método y escuelas | contenido | planificada |
+| 0792 | Teorías explicativas del delito | contenido | planificada |
+| 0793 | Criminología crítica y política criminal | contenido | planificada |
+| 0794 | Estadística criminal y cifra negra | contenido | planificada |
+| 0795 | Prevención del delito y seguridad ciudadana | contenido | planificada |
+| 0796 | Victimología y tipologías de víctimas | contenido | planificada |
+| 0797 | Victimización secundaria | contenido | planificada |
+| 0798 | Psicología del testimonio y memoria | contenido | planificada |
+| 0799 | Peritajes psicológicos y psiquiátricos forenses | contenido | planificada |
+| 0800 | Imputabilidad y salud mental en el proceso penal | contenido | planificada |
+| 0801 | Credibilidad del relato y declaración de menores | contenido | planificada |
+| 0802 | Perfilación criminal y sus límites | contenido | planificada |
+| 0803 | Violencia intrafamiliar y violencia de género | contenido | planificada |
+| 0804 | Reinserción social y desistimiento delictivo | contenido | planificada |
+| 0805 | Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal | contenido | planificada |
+| 0806 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0807 | Evaluación aplicada | cierre | planificada |
+| 0808 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0810. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0811, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0806. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0807, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

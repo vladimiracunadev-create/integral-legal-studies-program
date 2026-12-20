@@ -3,9 +3,9 @@
 
 # Módulo 61 · Educación, discapacidad, personas mayores y migración
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 61](../../assets/modulos/modulo-61.svg)
 
-**Bloque F · Sectores regulados y especiales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1243–1258 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1236–1251 · Jurisdicción principal: Chile
 
 [← Módulo 60](modulo-60.md) · [Módulo 62 →](modulo-62.md)
 
@@ -36,27 +36,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1243 | Derecho a la educación y libertad de enseñanza | contenido | planificada |
-| 1244 | Ley General de Educación y sistema de aseguramiento de la calidad | contenido | planificada |
-| 1245 | Educación superior: acreditación, Superintendencia y financiamiento estudiantil | contenido | planificada |
-| 1246 | Convivencia escolar, inclusión y derechos de estudiantes | contenido | planificada |
-| 1247 | Convención sobre los Derechos de las Personas con Discapacidad | contenido | planificada |
-| 1248 | Ley de inclusión social de personas con discapacidad y capacidad jurídica | contenido | planificada |
-| 1249 | Accesibilidad universal y no discriminación | contenido | planificada |
-| 1250 | Protección jurídica de las personas mayores | contenido | planificada |
-| 1251 | Maltrato, cuidados y mandato de salvaguarda en la vejez | contenido | planificada |
-| 1252 | Ley de migración y extranjería: ingreso, residencia y expulsión | contenido | planificada |
-| 1253 | Refugio y protección complementaria | contenido | planificada |
-| 1254 | Derechos de personas migrantes y debido proceso en procedimientos migratorios | contenido | planificada |
-| 1255 | Audiencias y procedimientos migratorios: expulsión, reclamo y comparación con el immigration court | contenido | planificada |
-| 1256 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1257 | Evaluación aplicada | cierre | planificada |
-| 1258 | Integración y control de vigencia | cierre | planificada |
+| 1236 | Derecho a la educación y libertad de enseñanza | contenido | planificada |
+| 1237 | Ley General de Educación y sistema de aseguramiento de la calidad | contenido | planificada |
+| 1238 | Educación superior: acreditación, Superintendencia y financiamiento estudiantil | contenido | planificada |
+| 1239 | Convivencia escolar, inclusión y derechos de estudiantes | contenido | planificada |
+| 1240 | Convención sobre los Derechos de las Personas con Discapacidad | contenido | planificada |
+| 1241 | Ley de inclusión social de personas con discapacidad y capacidad jurídica | contenido | planificada |
+| 1242 | Accesibilidad universal y no discriminación | contenido | planificada |
+| 1243 | Protección jurídica de las personas mayores | contenido | planificada |
+| 1244 | Maltrato, cuidados y mandato de salvaguarda en la vejez | contenido | planificada |
+| 1245 | Ley de migración y extranjería: ingreso, residencia y expulsión | contenido | planificada |
+| 1246 | Refugio y protección complementaria | contenido | planificada |
+| 1247 | Derechos de personas migrantes y debido proceso en procedimientos migratorios | contenido | planificada |
+| 1248 | Audiencias y procedimientos migratorios: expulsión, reclamo y comparación con el immigration court | contenido | planificada |
+| 1249 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1250 | Evaluación aplicada | cierre | planificada |
+| 1251 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1256. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1257, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1249. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1250, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

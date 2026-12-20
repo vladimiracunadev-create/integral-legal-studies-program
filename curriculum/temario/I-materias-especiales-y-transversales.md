@@ -3,9 +3,9 @@
 
 # Bloque I · Materias especiales y transversales
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -31,8 +31,8 @@ Prerrequisitos: 09, 12
 - Plebiscitos, consultas y mecanismos de democracia directa
 - Delitos electorales, cohecho político y transparencia de campañas
 - Audiencias y alegatos ante la justicia electoral
-- Intervencionismo electoral y uso de recursos públicos en campañas
-- Financiamiento irregular de la política y sus vínculos con la corrupción
+- Intervencionismo electoral: intervención de funcionarios en campañas y reflejo en la probidad
+- Financiamiento irregular de campañas y vínculos entre política y corrupción
 
 ## 85 · Pueblos indígenas y derecho
 Objetivo: analizar el estatuto jurídico de los pueblos indígenas en Chile y los estándares internacionales aplicables.
@@ -158,7 +158,7 @@ Prerrequisitos: 01, 09
 - Métodos cualitativos de investigación jurídica empírica
 - Encuestas, entrevistas y trabajo de campo en tribunales
 - Jurimetría y estudio cuantitativo de la jurisprudencia
-- Captura del Estado, clientelismo y control social del poder: enfoques de las ciencias sociales
+- Captura del Estado y clientelismo: enfoques sociológicos
 
 ## 93 · Estadística, probabilidad y razonamiento cuantitativo en la prueba
 Objetivo: razonar correctamente con números en el proceso y evaluar críticamente la evidencia estadística y científica.
@@ -217,9 +217,7 @@ Prerrequisitos: 04, 73, 74, 77
 - Preparación de argumentos y respuesta a escenarios inesperados
 - Gestión de crisis reputacional y comunicación corporativa
 - Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no
-- Juicios paralelos, presunción de inocencia y cobertura mediática
-- Redes sociales: conducta del abogado, del cliente y de los funcionarios
-- Comunicado, entrevista y rectificación: manejo de un caso mediático
+- Redes sociales y causas en curso: conducta del abogado y del cliente
 
 <!-- pie:inicio -->
 ---

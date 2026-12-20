@@ -3,9 +3,9 @@
 
 # Bloque H · Práctica profesional
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -33,10 +33,9 @@ Prerrequisitos: ninguno
 - Técnica legislativa: estructura de un proyecto de ley
 - Definiciones, remisiones y coherencia normativa en la redacción de leyes
 - Revisión, edición y control de calidad de textos jurídicos
-- Verificación de validez y vigencia de un documento antes de firmarlo o presentarlo
+- Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades
 - Modelos y formularios jurídicos: uso, adaptación y límites
-- Copias, certificados y documentos electrónicos: valor probatorio y control de autenticidad
-- Redactar cuando la norma es incompleta, oscura o contradictoria
+- Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria
 
 ## 74 · Oratoria, alegatos e interrogatorios
 Objetivo: desarrollar la expresión oral jurídica para alegar, interrogar y persuadir ante un tribunal.
@@ -88,7 +87,6 @@ Prerrequisitos: 26, 33
 - Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad
 - Líneas de tiempo y mapas de actores en la preparación del caso
 - Careo, reconstitución de hechos y diligencias de contrastación de versiones
-- Ocultamiento, retención o pérdida de pruebas: consecuencias procesales y preservación
 
 ## 76 · Profesiones jurídicas y auxiliares de la justicia
 Objetivo: conocer las profesiones jurídicas y los auxiliares que participan en el sistema de justicia chileno.
@@ -107,11 +105,11 @@ Prerrequisitos: ninguno
 - Enseñanza del Derecho y formación jurídica continua
 - Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema
 - Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos
-- Mapa de los actores del sistema de justicia: funciones, deberes y límites de cada uno
-- Deberes y responsabilidad disciplinaria de jueces y de auxiliares de la administración de justicia
-- Responsabilidad civil, penal y ética de jueces, fiscales y abogados por el ejercicio de su función
+- Mapa de los actores del sistema de justicia: funciones y límites
+- Responsabilidad civil y penal de jueces y fiscales por el ejercicio de su función
 - Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia
-- Control y rendición de cuentas del sistema de justicia: visitas, inspecciones y fiscalización
+- Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo
+- Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros
 
 ## 77 · Ética y deontología profesional
 Objetivo: aplicar los principios éticos y las normas de conducta que rigen el ejercicio de la profesión jurídica.
@@ -129,8 +127,7 @@ Prerrequisitos: 76
 - Ética del uso de inteligencia artificial en la práctica jurídica
 - Comité de ética profesional y régimen disciplinario interno del estudio
 - Secreto profesional y deber de revelar: cuándo callar y cuándo informar
-- Publicidad del abogado y declaraciones públicas sobre casos en curso
-- Consecuencias profesionales de presentar contenido generado por IA sin verificar
+- Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar
 
 ## 78 · Gestión de estudio, clientes y legal operations
 Objetivo: organizar un estudio jurídico o un departamento legal con criterios de gestión, eficiencia y servicio.
@@ -164,9 +161,7 @@ Prerrequisitos: 77
 - Cierre del caso: informe final y devolución de documentos
 - Evaluación retrospectiva del desempeño y lecciones aprendidas
 - Archivo, custodia y conservación del expediente y de la documentación del cliente
-- Tablero de control de la cartera de casos: indicadores y alertas de gestión
-- Seguimiento del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables
-- Bitácora del caso e informes periódicos al cliente
+- Informes periódicos al cliente y bitácora de actuaciones
 
 ## 79 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
 Objetivo: entender cómo se organiza, administra y digitaliza el funcionamiento de los tribunales.
@@ -208,16 +203,13 @@ Prerrequisitos: 73, 75
 - Comité de protección de datos y de ciberseguridad en la empresa
 - Innovación y LegalTech: comités de tecnología y adopción en el estudio
 - Seguridad y confidencialidad de la información: políticas y comités del estudio
-- Regulación de la inteligencia artificial: modelos, enfoques de riesgo y proyectos en Chile
 - Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites
-- Seguimiento procesal de causas: calendario, alertas y control de plazos
-- Plataformas electrónicas de seguimiento de causas del sistema judicial
 - Tipología de errores de la inteligencia artificial en el trabajo jurídico
 - Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción
-- Errores de jurisdicción y de vigencia: cuando la IA mezcla Chile con otros sistemas o cita normas derogadas
 - Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial
 - Declaración de uso de IA, trazabilidad y revisión del trabajo asistido
-- Taller de detección de errores en textos jurídicos generados por IA
+- Taller de detección de errores en textos jurídicos ficticios generados por IA
+- Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial
 
 ## 81 · Casos históricos, errores judiciales y crisis
 Objetivo: aprender de casos emblemáticos, errores de justicia y crisis institucionales para mejorar la práctica.
@@ -291,6 +283,7 @@ Prerrequisitos: 82
 - Transacción y acuerdos posteriores a la sentencia
 - Plan de ejecución: investigación de bienes y reunión de estrategia de cobro
 - Revisión de cumplimiento de sentencias y acuerdos
+- Control del cumplimiento de sentencias y acuerdos: hitos, recordatorios y responsables
 
 <!-- pie:inicio -->
 ---

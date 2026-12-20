@@ -3,9 +3,9 @@
 
 # Módulo 69 · Derecho internacional privado y cooperación judicial
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 69](../../assets/modulos/modulo-69.svg)
 
-**Bloque G · Internacional y comparado** · 21 clases (18 de contenido y 3 de cierre) · Clases 1390–1410 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 21 clases (18 de contenido y 3 de cierre) · Clases 1384–1404 · Jurisdicción principal: Chile
 
 [← Módulo 68](modulo-68.md) · [Módulo 70 →](modulo-70.md)
 
@@ -36,32 +36,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1390 | Objeto y método del derecho internacional privado | contenido | planificada |
-| 1391 | Conflictos de leyes y puntos de conexión | contenido | planificada |
-| 1392 | Código de Bustamante y su aplicación en Chile | contenido | planificada |
-| 1393 | Jurisdicción internacional y competencia de tribunales chilenos | contenido | planificada |
-| 1394 | Prueba y aplicación del derecho extranjero | contenido | planificada |
-| 1395 | Exhorto internacional y cartas rogatorias | contenido | planificada |
-| 1396 | Notificación y obtención de pruebas en el extranjero | contenido | planificada |
-| 1397 | Transferencia internacional de datos personales y jurisdicción digital | contenido | planificada |
-| 1398 | Reconocimiento y ejecución de sentencias extranjeras (exequátur) | contenido | planificada |
-| 1399 | Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros | contenido | planificada |
-| 1400 | Apostilla y legalización de documentos públicos | contenido | planificada |
-| 1401 | Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección | contenido | planificada |
-| 1402 | Sustracción internacional de menores y cooperación familiar | contenido | planificada |
-| 1403 | Alimentos, adopción y matrimonio con elemento extranjero | contenido | planificada |
-| 1404 | Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo | contenido | planificada |
-| 1405 | Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia | contenido | planificada |
-| 1406 | Cómo determinar la jurisdicción y la ley aplicable en un caso con elementos extranjeros: guía de decisión | contenido | planificada |
-| 1407 | Litispendencia internacional, forum non conveniens y conflictos de jurisdicción | contenido | planificada |
-| 1408 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1409 | Evaluación aplicada | cierre | planificada |
-| 1410 | Integración y control de vigencia | cierre | planificada |
+| 1384 | Objeto y método del derecho internacional privado | contenido | planificada |
+| 1385 | Conflictos de leyes y puntos de conexión | contenido | planificada |
+| 1386 | Código de Bustamante y su aplicación en Chile | contenido | planificada |
+| 1387 | Jurisdicción internacional y competencia de tribunales chilenos | contenido | planificada |
+| 1388 | Prueba y aplicación del derecho extranjero | contenido | planificada |
+| 1389 | Exhorto internacional y cartas rogatorias | contenido | planificada |
+| 1390 | Notificación y obtención de pruebas en el extranjero | contenido | planificada |
+| 1391 | Transferencia internacional de datos personales y jurisdicción digital | contenido | planificada |
+| 1392 | Reconocimiento y ejecución de sentencias extranjeras (exequátur) | contenido | planificada |
+| 1393 | Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros | contenido | planificada |
+| 1394 | Apostilla y legalización de documentos públicos | contenido | planificada |
+| 1395 | Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección | contenido | planificada |
+| 1396 | Sustracción internacional de menores y cooperación familiar | contenido | planificada |
+| 1397 | Alimentos, adopción y matrimonio con elemento extranjero | contenido | planificada |
+| 1398 | Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo | contenido | planificada |
+| 1399 | Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia | contenido | planificada |
+| 1400 | Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros | contenido | planificada |
+| 1401 | Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada | contenido | planificada |
+| 1402 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1403 | Evaluación aplicada | cierre | planificada |
+| 1404 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1408. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1409, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1402. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1403, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

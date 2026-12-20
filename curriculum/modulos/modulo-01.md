@@ -3,9 +3,9 @@
 
 # Módulo 01 · Introducción al Derecho y pensamiento jurídico
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -52,7 +52,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0016 | Integración del Derecho: lagunas, analogía y principios generales | contenido | planificada |
 | 0017 | Relación jurídica, sujetos, objeto y derecho subjetivo | contenido | planificada |
 | 0018 | Estado de derecho, legalidad y división de poderes | contenido | planificada |
-| 0019 | Cómo proceder ante un vacío legal: protocolo de análisis, del texto a los principios | contenido | planificada |
+| 0019 | Protocolo práctico ante un vacío legal: pasos y orden de las fuentes | contenido | planificada |
 | 0020 | Inexcusabilidad: el juez no puede dejar de resolver por falta de ley y cómo lo resuelve | contenido | planificada |
 | 0021 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
 | 0022 | Evaluación aplicada | cierre | planificada |

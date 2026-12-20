@@ -3,9 +3,9 @@
 
 # Módulo 26 · Procesal civil: teoría general y juicio ordinario
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 26](../../assets/modulos/modulo-26.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 32 clases (29 de contenido y 3 de cierre) · Clases 0476–0507 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 32 clases (29 de contenido y 3 de cierre) · Clases 0474–0505 · Jurisdicción principal: Chile
 
 [← Módulo 25](modulo-25.md) · [Módulo 27 →](modulo-27.md)
 
@@ -36,43 +36,43 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0476 | Jurisdicción: concepto, características y límites | contenido | planificada |
-| 0477 | Acción, pretensión y proceso | contenido | planificada |
-| 0478 | Organización de los tribunales civiles | contenido | planificada |
-| 0479 | Competencia absoluta y relativa | contenido | planificada |
-| 0480 | Prórroga de competencia e incompetencia | contenido | planificada |
-| 0481 | Las partes y el patrocinio | contenido | planificada |
-| 0482 | Capacidad procesal y representación en juicio | contenido | planificada |
-| 0483 | Principios formativos del procedimiento | contenido | planificada |
-| 0484 | Actos procesales, plazos y notificaciones | contenido | planificada |
-| 0485 | Demanda y requisitos | contenido | planificada |
-| 0486 | Emplazamiento y contestación de la demanda | contenido | planificada |
-| 0487 | Excepciones dilatorias y perentorias | contenido | planificada |
-| 0488 | Incidentes, nulidad procesal y abandono del procedimiento | contenido | planificada |
-| 0489 | Réplica, dúplica y conciliación | contenido | planificada |
-| 0490 | Prueba: carga y medios de prueba | contenido | planificada |
-| 0491 | Prueba instrumental, testimonial y confesional | contenido | planificada |
-| 0492 | Presunciones, inspección personal e informe de peritos | contenido | planificada |
-| 0493 | Apreciación de la prueba | contenido | planificada |
-| 0494 | Medidas prejudiciales y cautelares | contenido | planificada |
-| 0495 | La sentencia: requisitos y clases | contenido | planificada |
-| 0496 | Cosa juzgada y costas | contenido | planificada |
-| 0497 | Implicancias y recusaciones de los jueces | contenido | planificada |
-| 0498 | Acumulación de autos y de acciones | contenido | planificada |
-| 0499 | Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba | contenido | planificada |
-| 0500 | Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba | contenido | planificada |
-| 0501 | Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos | contenido | planificada |
-| 0502 | Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución | contenido | planificada |
-| 0503 | Reforma procesal civil y su efecto en las audiencias: estado de la reforma | contenido | planificada |
-| 0504 | Lagunas procesales y supletoriedad entre procedimientos | contenido | planificada |
-| 0505 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0506 | Evaluación aplicada | cierre | planificada |
-| 0507 | Integración y control de vigencia | cierre | planificada |
+| 0474 | Jurisdicción: concepto, características y límites | contenido | planificada |
+| 0475 | Acción, pretensión y proceso | contenido | planificada |
+| 0476 | Organización de los tribunales civiles | contenido | planificada |
+| 0477 | Competencia absoluta y relativa | contenido | planificada |
+| 0478 | Prórroga de competencia e incompetencia | contenido | planificada |
+| 0479 | Las partes y el patrocinio | contenido | planificada |
+| 0480 | Capacidad procesal y representación en juicio | contenido | planificada |
+| 0481 | Principios formativos del procedimiento | contenido | planificada |
+| 0482 | Actos procesales, plazos y notificaciones | contenido | planificada |
+| 0483 | Demanda y requisitos | contenido | planificada |
+| 0484 | Emplazamiento y contestación de la demanda | contenido | planificada |
+| 0485 | Excepciones dilatorias y perentorias | contenido | planificada |
+| 0486 | Incidentes, nulidad procesal y abandono del procedimiento | contenido | planificada |
+| 0487 | Réplica, dúplica y conciliación | contenido | planificada |
+| 0488 | Prueba: carga y medios de prueba | contenido | planificada |
+| 0489 | Prueba instrumental, testimonial y confesional | contenido | planificada |
+| 0490 | Presunciones, inspección personal e informe de peritos | contenido | planificada |
+| 0491 | Apreciación de la prueba | contenido | planificada |
+| 0492 | Medidas prejudiciales y cautelares | contenido | planificada |
+| 0493 | La sentencia: requisitos y clases | contenido | planificada |
+| 0494 | Cosa juzgada y costas | contenido | planificada |
+| 0495 | Implicancias y recusaciones de los jueces | contenido | planificada |
+| 0496 | Acumulación de autos y de acciones | contenido | planificada |
+| 0497 | Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba | contenido | planificada |
+| 0498 | Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba | contenido | planificada |
+| 0499 | Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos | contenido | planificada |
+| 0500 | Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución | contenido | planificada |
+| 0501 | Reforma procesal civil y su efecto en las audiencias: estado de la reforma | contenido | planificada |
+| 0502 | Lagunas procesales y supletoriedad entre procedimientos | contenido | planificada |
+| 0503 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0504 | Evaluación aplicada | cierre | planificada |
+| 0505 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0505. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0506, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0503. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0504, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

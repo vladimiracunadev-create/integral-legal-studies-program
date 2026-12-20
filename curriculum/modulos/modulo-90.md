@@ -3,9 +3,9 @@
 
 # Módulo 90 · Pesca, acuicultura, recursos forestales y del mar
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 90](../../assets/modulos/modulo-90.svg)
 
-**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1870–1884 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1856–1870 · Jurisdicción principal: Chile
 
 [← Módulo 89](modulo-89.md) · [Módulo 91 →](modulo-91.md)
 
@@ -37,26 +37,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1870 | Convención sobre el Derecho del Mar y zonas marítimas | contenido | planificada |
-| 1871 | Dominio y uso de los recursos hidrobiológicos | contenido | planificada |
-| 1872 | Autoridad pesquera y Subsecretaría de Pesca y Acuicultura | contenido | planificada |
-| 1873 | Pesca industrial, cuotas y límites de captura | contenido | planificada |
-| 1874 | Pesca artesanal y áreas de manejo | contenido | planificada |
-| 1875 | Acuicultura y concesiones acuícolas | contenido | planificada |
-| 1876 | Fiscalización pesquera, infracciones y delitos | contenido | planificada |
-| 1877 | Concesiones marítimas y borde costero | contenido | planificada |
-| 1878 | Espacios costeros marinos de pueblos originarios | contenido | planificada |
-| 1879 | Régimen forestal y manejo de bosque nativo | contenido | planificada |
-| 1880 | Áreas protegidas, conservación y biodiversidad marina | contenido | planificada |
-| 1881 | Pesca ilegal y cooperación internacional | contenido | planificada |
-| 1882 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1883 | Evaluación aplicada | cierre | planificada |
-| 1884 | Integración y control de vigencia | cierre | planificada |
+| 1856 | Convención sobre el Derecho del Mar y zonas marítimas | contenido | planificada |
+| 1857 | Dominio y uso de los recursos hidrobiológicos | contenido | planificada |
+| 1858 | Autoridad pesquera y Subsecretaría de Pesca y Acuicultura | contenido | planificada |
+| 1859 | Pesca industrial, cuotas y límites de captura | contenido | planificada |
+| 1860 | Pesca artesanal y áreas de manejo | contenido | planificada |
+| 1861 | Acuicultura y concesiones acuícolas | contenido | planificada |
+| 1862 | Fiscalización pesquera, infracciones y delitos | contenido | planificada |
+| 1863 | Concesiones marítimas y borde costero | contenido | planificada |
+| 1864 | Espacios costeros marinos de pueblos originarios | contenido | planificada |
+| 1865 | Régimen forestal y manejo de bosque nativo | contenido | planificada |
+| 1866 | Áreas protegidas, conservación y biodiversidad marina | contenido | planificada |
+| 1867 | Pesca ilegal y cooperación internacional | contenido | planificada |
+| 1868 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1869 | Evaluación aplicada | cierre | planificada |
+| 1870 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1882. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1883, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1868. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1869, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

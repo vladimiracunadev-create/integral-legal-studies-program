@@ -3,9 +3,9 @@
 
 # Módulo 56 · Libre competencia y protección del consumidor
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 56](../../assets/modulos/modulo-56.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 22 clases (19 de contenido y 3 de cierre) · Clases 1148–1169 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 1142–1162 · Jurisdicción principal: Chile
 
 [← Módulo 55](modulo-55.md) · [Módulo 57 →](modulo-57.md)
 
@@ -35,33 +35,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1148 | Libre competencia: bien jurídico y principios | contenido | planificada |
-| 1149 | Mercado relevante y poder de mercado | contenido | planificada |
-| 1150 | Colusión y carteles | contenido | planificada |
-| 1151 | Abuso de posición dominante | contenido | planificada |
-| 1152 | Prácticas verticales y restricciones | contenido | planificada |
-| 1153 | Control de operaciones de concentración | contenido | planificada |
-| 1154 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
-| 1155 | Delitos y sanciones por colusión | contenido | planificada |
-| 1156 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
-| 1157 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
-| 1158 | Publicidad engañosa y deberes de información | contenido | planificada |
-| 1159 | Garantía legal y derecho de retracto | contenido | planificada |
-| 1160 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
-| 1161 | Acciones colectivas y comercio electrónico | contenido | planificada |
-| 1162 | Protección de datos del consumidor y tratamiento comercial | contenido | planificada |
-| 1163 | Procedimiento de consumo ante los juzgados de policía local | contenido | planificada |
-| 1164 | Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia | contenido | planificada |
-| 1165 | Declaraciones y delación compensada ante la Fiscalía Nacional Económica | contenido | planificada |
-| 1166 | Colusión, delación compensada y ocultamiento de acuerdos | contenido | planificada |
-| 1167 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1168 | Evaluación aplicada | cierre | planificada |
-| 1169 | Integración y control de vigencia | cierre | planificada |
+| 1142 | Libre competencia: bien jurídico y principios | contenido | planificada |
+| 1143 | Mercado relevante y poder de mercado | contenido | planificada |
+| 1144 | Colusión y carteles | contenido | planificada |
+| 1145 | Abuso de posición dominante | contenido | planificada |
+| 1146 | Prácticas verticales y restricciones | contenido | planificada |
+| 1147 | Control de operaciones de concentración | contenido | planificada |
+| 1148 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 1149 | Delitos y sanciones por colusión | contenido | planificada |
+| 1150 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
+| 1151 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
+| 1152 | Publicidad engañosa y deberes de información | contenido | planificada |
+| 1153 | Garantía legal y derecho de retracto | contenido | planificada |
+| 1154 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
+| 1155 | Acciones colectivas y comercio electrónico | contenido | planificada |
+| 1156 | Protección de datos del consumidor y tratamiento comercial | contenido | planificada |
+| 1157 | Procedimiento de consumo ante los juzgados de policía local | contenido | planificada |
+| 1158 | Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 1159 | Declaraciones y delación compensada ante la Fiscalía Nacional Económica | contenido | planificada |
+| 1160 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1161 | Evaluación aplicada | cierre | planificada |
+| 1162 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1167. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1168, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1160. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1161, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

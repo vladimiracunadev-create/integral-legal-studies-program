@@ -3,9 +3,9 @@
 
 # Módulo 85 · Pueblos indígenas y derecho
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 85](../../assets/modulos/modulo-85.svg)
 
-**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1796–1810 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1782–1796 · Jurisdicción principal: Chile
 
 [← Módulo 84](modulo-84.md) · [Módulo 86 →](modulo-86.md)
 
@@ -36,26 +36,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1796 | Reconocimiento constitucional y legal de los pueblos originarios | contenido | planificada |
-| 1797 | Convenio 169 de la OIT y su aplicación interna | contenido | planificada |
-| 1798 | Declaración de la ONU sobre derechos de los pueblos indígenas | contenido | planificada |
-| 1799 | Jurisprudencia interamericana sobre pueblos indígenas y tribales | contenido | planificada |
-| 1800 | Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena | contenido | planificada |
-| 1801 | Tierras indígenas, comunidades y su protección registral | contenido | planificada |
-| 1802 | Aguas indígenas y territorios en el derecho chileno | contenido | planificada |
-| 1803 | Consulta previa libre e informada: contenido y procedimiento | contenido | planificada |
-| 1804 | Derecho propio y costumbre indígena como fuente | contenido | planificada |
-| 1805 | Pluralismo jurídico y jurisdicción indígena comparada | contenido | planificada |
-| 1806 | Interculturalidad en justicia penal y familiar indígena | contenido | planificada |
-| 1807 | Peritajes culturales e informes antropológicos en juicio | contenido | planificada |
-| 1808 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1809 | Evaluación aplicada | cierre | planificada |
-| 1810 | Integración y control de vigencia | cierre | planificada |
+| 1782 | Reconocimiento constitucional y legal de los pueblos originarios | contenido | planificada |
+| 1783 | Convenio 169 de la OIT y su aplicación interna | contenido | planificada |
+| 1784 | Declaración de la ONU sobre derechos de los pueblos indígenas | contenido | planificada |
+| 1785 | Jurisprudencia interamericana sobre pueblos indígenas y tribales | contenido | planificada |
+| 1786 | Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena | contenido | planificada |
+| 1787 | Tierras indígenas, comunidades y su protección registral | contenido | planificada |
+| 1788 | Aguas indígenas y territorios en el derecho chileno | contenido | planificada |
+| 1789 | Consulta previa libre e informada: contenido y procedimiento | contenido | planificada |
+| 1790 | Derecho propio y costumbre indígena como fuente | contenido | planificada |
+| 1791 | Pluralismo jurídico y jurisdicción indígena comparada | contenido | planificada |
+| 1792 | Interculturalidad en justicia penal y familiar indígena | contenido | planificada |
+| 1793 | Peritajes culturales e informes antropológicos en juicio | contenido | planificada |
+| 1794 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1795 | Evaluación aplicada | cierre | planificada |
+| 1796 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1808. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1809, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1794. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1795, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 33 · Proceso penal: etapas y garantías
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 33](../../assets/modulos/modulo-33.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 35 clases (32 de contenido y 3 de cierre) · Clases 0672–0706 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 35 clases (32 de contenido y 3 de cierre) · Clases 0669–0703 · Jurisdicción principal: Chile
 
 [← Módulo 32](modulo-32.md) · [Módulo 34 →](modulo-34.md)
 
@@ -34,46 +34,46 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0672 | Evolución del proceso penal chileno y la reforma procesal | contenido | planificada |
-| 0673 | Principios del sistema acusatorio | contenido | planificada |
-| 0674 | Debido proceso y presunción de inocencia | contenido | planificada |
-| 0675 | Competencia penal y jueces de garantía | contenido | planificada |
-| 0676 | Sujetos procesales y sus roles | contenido | planificada |
-| 0677 | Acción penal pública, privada y mixta | contenido | planificada |
-| 0678 | Inicio del procedimiento: denuncia y querella | contenido | planificada |
-| 0679 | Investigación formalizada y desformalizada | contenido | planificada |
-| 0680 | Principio de oportunidad y facultad de no investigar | contenido | planificada |
-| 0681 | Formalización de la investigación | contenido | planificada |
-| 0682 | Medidas cautelares personales | contenido | planificada |
-| 0683 | Medidas cautelares personales distintas de la prisión preventiva | contenido | planificada |
-| 0684 | Prisión preventiva y sus requisitos | contenido | planificada |
-| 0685 | Audiencia de revisión, sustitución y apelación de cautelares | contenido | planificada |
-| 0686 | Medidas cautelares reales | contenido | planificada |
-| 0687 | Detención y control de detención | contenido | planificada |
-| 0688 | Acción de amparo ante el juez de garantía | contenido | planificada |
-| 0689 | Salidas alternativas: suspensión condicional del procedimiento | contenido | planificada |
-| 0690 | Acuerdos reparatorios | contenido | planificada |
-| 0691 | Salidas alternativas: condiciones, incumplimiento y revocación | contenido | planificada |
-| 0692 | Cierre de la investigación y decisiones del fiscal | contenido | planificada |
-| 0693 | Sobreseimiento y su impugnación | contenido | planificada |
-| 0694 | Acusación y audiencia de preparación del juicio oral | contenido | planificada |
-| 0695 | Exclusión de prueba y prueba ilícita | contenido | planificada |
-| 0696 | Audiencia de juicio oral: desarrollo y reglas de dirección | contenido | planificada |
-| 0697 | Procedimiento simplificado y monitorio | contenido | planificada |
-| 0698 | Juzgados de policía local y justicia vecinal | contenido | planificada |
-| 0699 | Procedimiento abreviado | contenido | planificada |
-| 0700 | Procedimiento por delito de acción penal privada | contenido | planificada |
-| 0701 | Mapa de las audiencias del proceso penal chileno y su secuencia | contenido | planificada |
-| 0702 | Audiencia de debate sobre exclusión de prueba y convenciones probatorias | contenido | planificada |
-| 0703 | Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral | contenido | planificada |
-| 0704 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0705 | Evaluación aplicada | cierre | planificada |
-| 0706 | Integración y control de vigencia | cierre | planificada |
+| 0669 | Evolución del proceso penal chileno y la reforma procesal | contenido | planificada |
+| 0670 | Principios del sistema acusatorio | contenido | planificada |
+| 0671 | Debido proceso y presunción de inocencia | contenido | planificada |
+| 0672 | Competencia penal y jueces de garantía | contenido | planificada |
+| 0673 | Sujetos procesales y sus roles | contenido | planificada |
+| 0674 | Acción penal pública, privada y mixta | contenido | planificada |
+| 0675 | Inicio del procedimiento: denuncia y querella | contenido | planificada |
+| 0676 | Investigación formalizada y desformalizada | contenido | planificada |
+| 0677 | Principio de oportunidad y facultad de no investigar | contenido | planificada |
+| 0678 | Formalización de la investigación | contenido | planificada |
+| 0679 | Medidas cautelares personales | contenido | planificada |
+| 0680 | Medidas cautelares personales distintas de la prisión preventiva | contenido | planificada |
+| 0681 | Prisión preventiva y sus requisitos | contenido | planificada |
+| 0682 | Audiencia de revisión, sustitución y apelación de cautelares | contenido | planificada |
+| 0683 | Medidas cautelares reales | contenido | planificada |
+| 0684 | Detención y control de detención | contenido | planificada |
+| 0685 | Acción de amparo ante el juez de garantía | contenido | planificada |
+| 0686 | Salidas alternativas: suspensión condicional del procedimiento | contenido | planificada |
+| 0687 | Acuerdos reparatorios | contenido | planificada |
+| 0688 | Salidas alternativas: condiciones, incumplimiento y revocación | contenido | planificada |
+| 0689 | Cierre de la investigación y decisiones del fiscal | contenido | planificada |
+| 0690 | Sobreseimiento y su impugnación | contenido | planificada |
+| 0691 | Acusación y audiencia de preparación del juicio oral | contenido | planificada |
+| 0692 | Exclusión de prueba y prueba ilícita | contenido | planificada |
+| 0693 | Audiencia de juicio oral: desarrollo y reglas de dirección | contenido | planificada |
+| 0694 | Procedimiento simplificado y monitorio | contenido | planificada |
+| 0695 | Juzgados de policía local y justicia vecinal | contenido | planificada |
+| 0696 | Procedimiento abreviado | contenido | planificada |
+| 0697 | Procedimiento por delito de acción penal privada | contenido | planificada |
+| 0698 | Mapa de las audiencias del proceso penal chileno y su secuencia | contenido | planificada |
+| 0699 | Audiencia de debate sobre exclusión de prueba y convenciones probatorias | contenido | planificada |
+| 0700 | Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral | contenido | planificada |
+| 0701 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0702 | Evaluación aplicada | cierre | planificada |
+| 0703 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0704. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0705, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0701. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0702, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

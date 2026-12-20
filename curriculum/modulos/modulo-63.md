@@ -3,9 +3,9 @@
 
 # Módulo 63 · Telecomunicaciones, medios, publicidad y plataformas
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 63](../../assets/modulos/modulo-63.svg)
 
-**Bloque F · Sectores regulados y especiales** · 19 clases (16 de contenido y 3 de cierre) · Clases 1279–1297 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1272–1291 · Jurisdicción principal: Chile
 
 [← Módulo 62](modulo-62.md) · [Módulo 64 →](modulo-64.md)
 
@@ -36,30 +36,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1279 | Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones | contenido | planificada |
-| 1280 | Concesiones, permisos y espectro radioeléctrico | contenido | planificada |
-| 1281 | Derechos del usuario de servicios de telecomunicaciones | contenido | planificada |
-| 1282 | Neutralidad de red y libre competencia en el sector | contenido | planificada |
-| 1283 | Libertad de expresión, prensa y derecho a la información | contenido | planificada |
-| 1284 | Consejo Nacional de Televisión y regulación de contenidos | contenido | planificada |
-| 1285 | Publicidad: límites, publicidad engañosa y autorregulación | contenido | planificada |
-| 1286 | Derecho a la honra, rectificación y responsabilidad de medios | contenido | planificada |
-| 1287 | Comercio electrónico y contratación a distancia | contenido | planificada |
-| 1288 | Responsabilidad de plataformas e intermediarios digitales | contenido | planificada |
-| 1289 | Moderación de contenidos y remoción por infracción de derechos | contenido | planificada |
-| 1290 | Inteligencia artificial y regulación de servicios digitales: comparación internacional | contenido | planificada |
-| 1291 | Cobertura de audiencias, grabación y acceso de la prensa a los tribunales | contenido | planificada |
-| 1292 | Reserva de la investigación y relación con la prensa en el proceso penal | contenido | planificada |
-| 1293 | Derechos de víctimas, imputados y menores frente a la exposición mediática | contenido | planificada |
-| 1294 | Vacíos normativos por nuevas tecnologías: plataformas, criptoactivos y datos | contenido | planificada |
-| 1295 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1296 | Evaluación aplicada | cierre | planificada |
-| 1297 | Integración y control de vigencia | cierre | planificada |
+| 1272 | Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones | contenido | planificada |
+| 1273 | Concesiones, permisos y espectro radioeléctrico | contenido | planificada |
+| 1274 | Derechos del usuario de servicios de telecomunicaciones | contenido | planificada |
+| 1275 | Neutralidad de red y libre competencia en el sector | contenido | planificada |
+| 1276 | Libertad de expresión, prensa y derecho a la información | contenido | planificada |
+| 1277 | Consejo Nacional de Televisión y regulación de contenidos | contenido | planificada |
+| 1278 | Publicidad: límites, publicidad engañosa y autorregulación | contenido | planificada |
+| 1279 | Derecho a la honra, rectificación y responsabilidad de medios | contenido | planificada |
+| 1280 | Comercio electrónico y contratación a distancia | contenido | planificada |
+| 1281 | Responsabilidad de plataformas e intermediarios digitales | contenido | planificada |
+| 1282 | Moderación de contenidos y remoción por infracción de derechos | contenido | planificada |
+| 1283 | Inteligencia artificial y regulación de servicios digitales: comparación internacional | contenido | planificada |
+| 1284 | Cobertura de audiencias, grabación y acceso de la prensa a los tribunales | contenido | planificada |
+| 1285 | Reserva de la investigación y relación con la prensa en el proceso penal | contenido | planificada |
+| 1286 | Derechos de víctimas, imputados y menores frente a la exposición mediática | contenido | planificada |
+| 1287 | Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos | contenido | planificada |
+| 1288 | Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales | contenido | planificada |
+| 1289 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1290 | Evaluación aplicada | cierre | planificada |
+| 1291 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1295. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1296, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1289. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1290, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

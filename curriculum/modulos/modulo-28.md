@@ -3,9 +3,9 @@
 
 # Módulo 28 · Medios alternativos: negociación, mediación y arbitraje
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 28](../../assets/modulos/modulo-28.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 36 clases (33 de contenido y 3 de cierre) · Clases 0538–0573 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 36 clases (33 de contenido y 3 de cierre) · Clases 0536–0571 · Jurisdicción principal: Chile
 
 [← Módulo 27](modulo-27.md) · [Módulo 29 →](modulo-29.md)
 
@@ -35,47 +35,47 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0538 | Autocomposición y heterocomposición | contenido | planificada |
-| 0539 | Negociación colaborativa | contenido | planificada |
-| 0540 | Conciliación judicial | contenido | planificada |
-| 0541 | Justicia vecinal y solución de conflictos comunitarios | contenido | planificada |
-| 0542 | Mediación: principios y rol del mediador | contenido | planificada |
-| 0543 | Mediación familiar | contenido | planificada |
-| 0544 | Mediación en salud y consumo | contenido | planificada |
-| 0545 | Arbitraje: concepto y clases | contenido | planificada |
-| 0546 | Cláusula compromisoria y compromiso | contenido | planificada |
-| 0547 | Árbitro de derecho, arbitrador y mixto | contenido | planificada |
-| 0548 | Procedimiento arbitral | contenido | planificada |
-| 0549 | Recursos y cumplimiento del laudo | contenido | planificada |
-| 0550 | Arbitraje comercial internacional | contenido | planificada |
-| 0551 | Negociación directa y extrajudicial: preparación, fases y cierre | contenido | planificada |
-| 0552 | Transacción judicial y extrajudicial: homologación y efectos procesales | contenido | planificada |
-| 0553 | Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo | contenido | planificada |
-| 0554 | Mediación prejudicial y mediación privada: modalidades e instituciones | contenido | planificada |
-| 0555 | Conciliación extrajudicial y conciliación en materias especiales | contenido | planificada |
-| 0556 | Mediación comercial y negociación de disputas empresariales | contenido | planificada |
-| 0557 | Audiencia arbitral: prueba, alegatos y laudo en la práctica | contenido | planificada |
-| 0558 | Conferencia previa al arbitraje y organización del procedimiento arbitral | contenido | planificada |
-| 0559 | Evaluación neutral temprana y determinación por experto | contenido | planificada |
-| 0560 | Minijuicio extrajudicial (mini-trial) y procesos de información estructurada | contenido | planificada |
-| 0561 | Reunión privada en la mediación (caucus) y participación de abogados | contenido | planificada |
-| 0562 | Negociación de indemnizaciones y reclamaciones por daños | contenido | planificada |
-| 0563 | Justicia restaurativa y conferencia restaurativa | contenido | planificada |
-| 0564 | Negociación asistida y facilitación de conversaciones difíciles | contenido | planificada |
-| 0565 | Negociación multipartita y construcción de coaliciones | contenido | planificada |
-| 0566 | Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución | contenido | planificada |
-| 0567 | Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo | contenido | planificada |
-| 0568 | Resolución de conflictos en línea (ODR): plataformas, garantías y límites | contenido | planificada |
-| 0569 | Mecanismos híbridos: Med-Arb y Arb-Med | contenido | planificada |
-| 0570 | Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente | contenido | planificada |
-| 0571 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0572 | Evaluación aplicada | cierre | planificada |
-| 0573 | Integración y control de vigencia | cierre | planificada |
+| 0536 | Autocomposición y heterocomposición | contenido | planificada |
+| 0537 | Negociación colaborativa | contenido | planificada |
+| 0538 | Conciliación judicial | contenido | planificada |
+| 0539 | Justicia vecinal y solución de conflictos comunitarios | contenido | planificada |
+| 0540 | Mediación: principios y rol del mediador | contenido | planificada |
+| 0541 | Mediación familiar | contenido | planificada |
+| 0542 | Mediación en salud y consumo | contenido | planificada |
+| 0543 | Arbitraje: concepto y clases | contenido | planificada |
+| 0544 | Cláusula compromisoria y compromiso | contenido | planificada |
+| 0545 | Árbitro de derecho, arbitrador y mixto | contenido | planificada |
+| 0546 | Procedimiento arbitral | contenido | planificada |
+| 0547 | Recursos y cumplimiento del laudo | contenido | planificada |
+| 0548 | Arbitraje comercial internacional | contenido | planificada |
+| 0549 | Negociación directa y extrajudicial: preparación, fases y cierre | contenido | planificada |
+| 0550 | Transacción judicial y extrajudicial: homologación y efectos procesales | contenido | planificada |
+| 0551 | Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo | contenido | planificada |
+| 0552 | Mediación prejudicial y mediación privada: modalidades e instituciones | contenido | planificada |
+| 0553 | Conciliación extrajudicial y conciliación en materias especiales | contenido | planificada |
+| 0554 | Mediación comercial y negociación de disputas empresariales | contenido | planificada |
+| 0555 | Audiencia arbitral: prueba, alegatos y laudo en la práctica | contenido | planificada |
+| 0556 | Conferencia previa al arbitraje y organización del procedimiento arbitral | contenido | planificada |
+| 0557 | Evaluación neutral temprana y determinación por experto | contenido | planificada |
+| 0558 | Minijuicio extrajudicial (mini-trial) y procesos de información estructurada | contenido | planificada |
+| 0559 | Reunión privada en la mediación (caucus) y participación de abogados | contenido | planificada |
+| 0560 | Negociación de indemnizaciones y reclamaciones por daños | contenido | planificada |
+| 0561 | Justicia restaurativa y conferencia restaurativa | contenido | planificada |
+| 0562 | Negociación asistida y facilitación de conversaciones difíciles | contenido | planificada |
+| 0563 | Negociación multipartita y construcción de coaliciones | contenido | planificada |
+| 0564 | Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución | contenido | planificada |
+| 0565 | Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo | contenido | planificada |
+| 0566 | Resolución de conflictos en línea (ODR): plataformas, garantías y límites | contenido | planificada |
+| 0567 | Mecanismos híbridos: Med-Arb y Arb-Med | contenido | planificada |
+| 0568 | Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente | contenido | planificada |
+| 0569 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0570 | Evaluación aplicada | cierre | planificada |
+| 0571 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0571. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0572, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0569. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0570, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Bloque G · Internacional y comparado
 
-**Integral Legal Studies Program · 95 módulos · 1.971 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.971-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -100,8 +100,8 @@ Prerrequisitos: 03, 05, 68
 - Alimentos, adopción y matrimonio con elemento extranjero
 - Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo
 - Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia
-- Cómo determinar la jurisdicción y la ley aplicable en un caso con elementos extranjeros: guía de decisión
-- Litispendencia internacional, forum non conveniens y conflictos de jurisdicción
+- Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros
+- Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada
 
 ## 70 · Derecho penal internacional y derecho humanitario
 Objetivo: comprender los crímenes internacionales, la jurisdicción de la Corte Penal Internacional y las reglas del derecho humanitario.
@@ -123,7 +123,7 @@ Prerrequisitos: 66, 68, 06
 - Verdad, reparación y garantías de no repetición: comisiones y programas
 - Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones
 - Procedimiento de extradición: audiencia, decisión y entrega
-- Aplicación extraterritorial de la ley penal y conflictos de jurisdicción penal entre Estados
+- Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción
 
 ## 71 · Comercio internacional, inversión y arbitraje internacional
 Objetivo: analizar el marco jurídico del comercio, la inversión extranjera y los métodos de solución de controversias transnacionales.
@@ -198,14 +198,13 @@ Prerrequisitos: 01, 02, 03
 - Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges
 - Juicios de menor cuantía y small claims: comparación con la justicia de policía local
 - Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias
-- Jurisdicción personal, competencia territorial (venue) y forum non conveniens en el sistema estadounidense
+- Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense
 - Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte
-- Organización judicial y competencia en España y Francia: jurisdicción ordinaria y administrativa
+- Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes
 - Organización judicial y competencia en Alemania: jurisdicciones especializadas
 - Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial
 - Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional
-- Tribunales de la Unión Europea y del Consejo de Europa: competencia y acceso
-- Ejercicio de la abogacía en otro país: habilitación, admisión y límites para abogados extranjeros
+- Tribunal de Justicia de la Unión Europea: competencia y acceso
 
 <!-- pie:inicio -->
 ---
