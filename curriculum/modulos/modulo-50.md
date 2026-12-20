@@ -177,6 +177,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Servicio de Impuestos Internos](https://www.sii.cl) | Créditos fiscales y tributación en la insolvencia. |
 | [Tesorería General de la República](https://www.tgr.cl) | Cobro de obligaciones fiscales y su lugar entre los acreedores de un deudor. |
 | [Comisión de las Naciones Unidas para el Derecho Mercantil Internacional](https://uncitral.un.org) | Textos modelo sobre insolvencia y cooperación transfronteriza, útiles para la clase de insolvencia transfronteriza y derecho comparado. |
+| [Superintendencia de Insolvencia y Reemprendimiento](https://www.superir.gob.cl) | Organismo del procedimiento concursal: punto de partida para liquidación y reorganización. |
 
 ## 🔗 Dónde encaja
 

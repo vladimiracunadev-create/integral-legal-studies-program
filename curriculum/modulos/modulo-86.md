@@ -168,6 +168,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Organización de los Estados Americanos](https://www.oas.org) | Convención de Belém do Pará y su seguimiento |
 | [Ministerio Público](https://www.fiscaliadechile.cl) | Atención a víctimas y persecución penal |
 | [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes sobre derechos de las mujeres |
+| [Ministerio de la Mujer y la Equidad de Género](https://www.minmujeryeg.gob.cl) | Institucionalidad en materia de género y equidad. |
 
 ## 🔗 Dónde encaja
 

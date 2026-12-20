@@ -85,6 +85,11 @@
    "nombre": "Biblioteca del Congreso Nacional",
    "descripcion": "Texto vigente de normas previsionales",
    "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Instituto de Previsión Social",
+   "descripcion": "Organismo que administra prestaciones previsionales.",
+   "url": "https://www.ips.gob.cl"
   }
  ]
 }

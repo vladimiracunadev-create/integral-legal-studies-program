@@ -167,6 +167,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Ministerio de Justicia y Derechos Humanos](https://www.minjusticia.gob.cl) | Regulación de la profesión |
 | [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Normas vigentes sobre ejercicio profesional |
 | [Defensoría Penal Pública](https://www.dpp.cl) | Deberes y reglas de actuación de la defensa penal; el Código de Ética del Colegio de Abogados se verifica en su portal oficial al desarrollar la clase |
+| [Colegio de Abogados de Chile](https://www.colegioabogados.cl) | Entidad gremial: punto de partida para la ética profesional (no es organismo público). |
 
 ## 🔗 Dónde encaja
 

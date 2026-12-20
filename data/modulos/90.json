@@ -85,6 +85,11 @@
    "nombre": "Biblioteca del Congreso Nacional",
    "descripcion": "Texto vigente de normas pesqueras y forestales; la autoridad forestal y sus fuentes se verifican en su portal oficial al desarrollar las clases forestales",
    "url": "https://www.bcn.cl"
+  },
+  {
+   "nombre": "Conaf",
+   "descripcion": "Recursos forestales: punto de partida para el componente forestal del módulo.",
+   "url": "https://www.conaf.cl"
   }
  ]
 }

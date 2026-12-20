@@ -90,6 +90,11 @@
    "nombre": "Poder Judicial de Chile",
    "descripcion": "Cautelares y recursos de protección por contenido en línea, ubicados por tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Subtel",
+   "descripcion": "Regulación de telecomunicaciones: punto de partida para concesiones y servicios.",
+   "url": "https://www.subtel.gob.cl"
   }
  ]
 }

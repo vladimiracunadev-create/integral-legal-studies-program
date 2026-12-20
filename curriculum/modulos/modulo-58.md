@@ -177,6 +177,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Superintendencia del Medio Ambiente](https://portal.sma.gob.cl) | Fiscalización ambiental de actividades extractivas. |
 | [Contraloría General de la República](https://www.contraloria.cl) | Control de actos de la autoridad en materia de recursos. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Resoluciones sobre derechos de agua, concesiones y servidumbres, que se citan con tribunal, rol y fecha. |
+| [Dirección General de Aguas](https://dga.mop.gob.cl) | Organismo que administra la información sobre aguas; para el módulo sirve de punto de partida para derechos de aprovechamiento. |
 
 ## 🔗 Dónde encaja
 

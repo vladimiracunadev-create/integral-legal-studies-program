@@ -180,6 +180,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Superintendencia del Medio Ambiente](https://portal.sma.gob.cl) | Fiscalización, sanciones y programas de cumplimiento. |
 | [Consejo de Defensa del Estado](https://www.cde.cl) | Representación del Estado en acciones por daño ambiental; su alcance se verifica en la fuente oficial. |
 | [Contraloría General de la República](https://www.contraloria.cl) | Control de legalidad de actos administrativos. |
+| [Conaf](https://www.conaf.cl) | Bosques y áreas protegidas: dónde mirar para los temas forestales y de conservación del módulo. |
 
 ## 🔗 Dónde encaja
 

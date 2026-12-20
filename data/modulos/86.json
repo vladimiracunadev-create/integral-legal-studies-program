@@ -85,6 +85,11 @@
    "nombre": "Instituto Nacional de Derechos Humanos",
    "descripcion": "Informes sobre derechos de las mujeres",
    "url": "https://www.indh.cl"
+  },
+  {
+   "nombre": "Ministerio de la Mujer y la Equidad de Género",
+   "descripcion": "Institucionalidad en materia de género y equidad.",
+   "url": "https://www.minmujeryeg.gob.cl"
   }
  ]
 }

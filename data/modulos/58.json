@@ -85,6 +85,11 @@
    "nombre": "Poder Judicial de Chile",
    "descripcion": "Resoluciones sobre derechos de agua, concesiones y servidumbres, que se citan con tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Dirección General de Aguas",
+   "descripcion": "Organismo que administra la información sobre aguas; para el módulo sirve de punto de partida para derechos de aprovechamiento.",
+   "url": "https://dga.mop.gob.cl"
   }
  ]
 }

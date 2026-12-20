@@ -171,6 +171,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Servicio Nacional de Migraciones](https://serviciomigraciones.cl) | Residencia, visas, refugio y procedimientos migratorios. |
 | [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Informes y estándares de derechos humanos sobre discapacidad, personas mayores y migrantes. |
 | [Defensoría de la Niñez](https://www.defensorianinez.cl) | Derechos de niños, niñas y adolescentes en la escuela y en el sistema de educación. |
+| [Ministerio de Educación](https://www.mineduc.cl) | Portada del ministerio de educación; punto de partida para educación superior e inclusión. |
 
 ## 🔗 Dónde encaja
 

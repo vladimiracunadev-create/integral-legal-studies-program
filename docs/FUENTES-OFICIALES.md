@@ -38,6 +38,7 @@ Directorio de dónde verificar. Se cita la fuente oficial, no una copia. **Regis
 | Defensoría Penal Pública | Defensa penal | <https://www.dpp.cl> |
 | Servicio Médico Legal | Pericias médico-legales | <https://www.sml.gob.cl> |
 | Registro Civil e Identificación | Registros civiles | <https://www.registrocivil.cl> |
+| Colegio de Abogados de Chile (gremial, no es organismo público) | Ética y vida gremial de la abogacía | <https://www.colegioabogados.cl> |
 
 ## Chile · órganos autónomos, tribunales especiales y estadística
 
@@ -83,6 +84,22 @@ Directorio de dónde verificar. Se cita la fuente oficial, no una copia. **Regis
 | Subsecretaría de Pesca y Acuicultura | <https://www.subpesca.cl> |
 | Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) | <https://www.senapred.cl> |
 | Corporación Nacional de Desarrollo Indígena (Conadi) | <https://www.conadi.gob.cl> |
+| Dirección General de Aguas (MOP) | <https://dga.mop.gob.cl> |
+| Ministerio de Obras Públicas | <https://www.mop.gob.cl> |
+| Ministerio de Salud | <https://www.minsal.cl> |
+| Ministerio de Vivienda y Urbanismo | <https://www.minvu.cl> |
+| Servicio Agrícola y Ganadero (SAG) | <https://www.sag.gob.cl> |
+| Servicio Nacional de Turismo (Sernatur) | <https://www.sernatur.cl> |
+| Dirección General del Territorio Marítimo y de Marina Mercante (Directemar) | <https://www.directemar.cl> |
+| Dirección General de Aeronáutica Civil (DGAC) | <https://www.dgac.gob.cl> |
+| Subsecretaría de Telecomunicaciones (Subtel) | <https://www.subtel.gob.cl> |
+| Superintendencia de Insolvencia y Reemprendimiento | <https://www.superir.gob.cl> |
+| Ministerio de Educación | <https://www.mineduc.cl> |
+| Corporación Nacional Forestal (Conaf) | <https://www.conaf.cl> |
+| Ministerio de la Mujer y la Equidad de Género | <https://www.minmujeryeg.gob.cl> |
+| Instituto de Previsión Social (IPS) | <https://www.ips.gob.cl> |
+| Consejo Nacional de Televisión (CNTV) | <https://www.cntv.cl> |
+| Ministerio de las Culturas, las Artes y el Patrimonio | <https://www.cultura.gob.cl> |
 
 ## Internacional
 
@@ -92,6 +109,8 @@ Directorio de dónde verificar. Se cita la fuente oficial, no una copia. **Regis
 | Comisión Interamericana de Derechos Humanos | <https://www.oas.org/es/cidh> |
 | Corte Interamericana de Derechos Humanos | <https://www.corteidh.or.cr> |
 | Corte Internacional de Justicia | <https://www.icj-cij.org> |
+| Comité Internacional de la Cruz Roja (derecho humanitario) | <https://www.icrc.org> |
+| Oficina de las Naciones Unidas contra la Droga y el Delito (UNODC) | <https://www.unodc.org> |
 | Corte Penal Internacional | <https://www.icc-cpi.int> |
 | OIT · NORMLEX | <https://normlex.ilo.org> |
 | Organización Mundial del Comercio | <https://www.wto.org> |

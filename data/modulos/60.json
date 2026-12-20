@@ -85,6 +85,11 @@
    "nombre": "Poder Judicial de Chile",
    "descripcion": "Fallos sobre responsabilidad médica y falta de servicio sanitario, identificados por tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Ministerio de Salud",
+   "descripcion": "Portada del ministerio de salud; punto de partida para regulación sanitaria, farmacia y bioética.",
+   "url": "https://www.minsal.cl"
   }
  ]
 }

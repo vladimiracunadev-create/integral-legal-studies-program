@@ -159,6 +159,8 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Servicio Nacional de Aduanas](https://www.aduana.cl) | Control aduanero de las cargas que entran y salen por puertos y aeropuertos. |
 | [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Texto de los tratados de transporte aéreo, marítimo y espacial de que Chile es parte. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre accidentes de tránsito y daños a la carga, ubicadas por tribunal, rol y fecha. |
+| [Directemar](https://www.directemar.cl) | Autoridad marítima: punto de partida para transporte marítimo. |
+| [Dirección General de Aeronáutica Civil](https://www.dgac.gob.cl) | Autoridad aeronáutica civil: punto de partida para transporte aéreo. |
 
 ## 🔗 Dónde encaja
 

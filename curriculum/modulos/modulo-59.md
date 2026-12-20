@@ -168,6 +168,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre vicios de construcción, copropiedad y arriendo, para ubicarlas por tribunal, rol y fecha. |
 | [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Proyectos inmobiliarios y urbanos que ingresan a evaluación ambiental. |
 | [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quienes compran una vivienda nueva o contratan servicios inmobiliarios. |
+| [Ministerio de Vivienda y Urbanismo](https://www.minvu.cl) | Portada del ministerio de vivienda y urbanismo; punto de partida para instrumentos de planificación y construcción. |
 
 ## 🔗 Dónde encaja
 

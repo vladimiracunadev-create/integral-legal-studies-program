@@ -85,6 +85,11 @@
    "nombre": "Servicio Nacional del Consumidor",
    "descripcion": "Derechos de quienes compran una vivienda nueva o contratan servicios inmobiliarios.",
    "url": "https://www.sernac.cl"
+  },
+  {
+   "nombre": "Ministerio de Vivienda y Urbanismo",
+   "descripcion": "Portada del ministerio de vivienda y urbanismo; punto de partida para instrumentos de planificación y construcción.",
+   "url": "https://www.minvu.cl"
   }
  ]
 }

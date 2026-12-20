@@ -192,6 +192,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Consejo para la Transparencia](https://www.consejotransparencia.cl) | Acceso a la información pública. Quién ejerce hoy la protección de datos personales se verifica en la norma vigente, porque la institucionalidad cambia. |
 | [Fiscalía Nacional Económica](https://www.fne.gob.cl) | Libre competencia en telecomunicaciones y mercados digitales, relacionada con la neutralidad de red. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Cautelares y recursos de protección por contenido en línea, ubicados por tribunal, rol y fecha. |
+| [Subtel](https://www.subtel.gob.cl) | Regulación de telecomunicaciones: punto de partida para concesiones y servicios. |
 
 ## 🔗 Dónde encaja
 

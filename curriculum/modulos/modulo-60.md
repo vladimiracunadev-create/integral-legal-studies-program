@@ -186,6 +186,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Servicio Médico Legal](https://www.sml.gob.cl) | Peritajes médico-legales y de salud mental que pueden ordenarse en casos de responsabilidad médica. |
 | [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Estándares de derechos humanos sobre el derecho a la salud y la situación de grupos vulnerables. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Fallos sobre responsabilidad médica y falta de servicio sanitario, identificados por tribunal, rol y fecha. |
+| [Ministerio de Salud](https://www.minsal.cl) | Portada del ministerio de salud; punto de partida para regulación sanitaria, farmacia y bioética. |
 
 ## 🔗 Dónde encaja
 

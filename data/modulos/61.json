@@ -85,6 +85,11 @@
    "nombre": "Defensoría de la Niñez",
    "descripcion": "Derechos de niños, niñas y adolescentes en la escuela y en el sistema de educación.",
    "url": "https://www.defensorianinez.cl"
+  },
+  {
+   "nombre": "Ministerio de Educación",
+   "descripcion": "Portada del ministerio de educación; punto de partida para educación superior e inclusión.",
+   "url": "https://www.mineduc.cl"
   }
  ]
 }

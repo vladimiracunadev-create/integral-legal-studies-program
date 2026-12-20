@@ -183,6 +183,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Ministerio de Relaciones Exteriores](https://www.minrel.gob.cl) | Tratados y cooperación penal |
 | [Ministerio Público](https://www.fiscaliadechile.cl) | Persecución penal y cooperación internacional |
 | [Instituto Nacional de Derechos Humanos](https://www.indh.cl) | Memoria, verdad y reparación en Chile |
+| [Comité Internacional de la Cruz Roja](https://www.icrc.org) | Fuente de referencia sobre derecho internacional humanitario. |
 
 ## 🔗 Dónde encaja
 

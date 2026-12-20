@@ -85,6 +85,16 @@
    "nombre": "Poder Judicial de Chile",
    "descripcion": "Sentencias sobre accidentes de tránsito y daños a la carga, ubicadas por tribunal, rol y fecha.",
    "url": "https://www.pjud.cl"
+  },
+  {
+   "nombre": "Directemar",
+   "descripcion": "Autoridad marítima: punto de partida para transporte marítimo.",
+   "url": "https://www.directemar.cl"
+  },
+  {
+   "nombre": "Dirección General de Aeronáutica Civil",
+   "descripcion": "Autoridad aeronáutica civil: punto de partida para transporte aéreo.",
+   "url": "https://www.dgac.gob.cl"
   }
  ]
 }

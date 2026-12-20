@@ -85,6 +85,11 @@
    "nombre": "Contraloría General de la República",
    "descripcion": "Control de legalidad de actos administrativos.",
    "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "Conaf",
+   "descripcion": "Bosques y áreas protegidas: dónde mirar para los temas forestales y de conservación del módulo.",
+   "url": "https://www.conaf.cl"
   }
  ]
 }

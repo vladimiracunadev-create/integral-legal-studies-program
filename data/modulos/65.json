@@ -85,6 +85,16 @@
    "nombre": "Contraloría General de la República",
    "descripcion": "Dictámenes sobre la actuación de los organismos públicos que fiscalizan estos sectores.",
    "url": "https://www.contraloria.cl"
+  },
+  {
+   "nombre": "SAG",
+   "descripcion": "Servicio agrícola y ganadero: punto de partida para sanidad agropecuaria y alimentos.",
+   "url": "https://www.sag.gob.cl"
+  },
+  {
+   "nombre": "Sernatur",
+   "descripcion": "Servicio Nacional de Turismo: punto de partida para la regulación turística.",
+   "url": "https://www.sernatur.cl"
   }
  ]
 }

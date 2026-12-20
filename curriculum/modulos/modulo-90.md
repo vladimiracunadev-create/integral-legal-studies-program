@@ -162,6 +162,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Servicio de Evaluación Ambiental](https://www.sea.gob.cl) | Evaluación de proyectos con efecto ambiental |
 | [Ministerio de Defensa Nacional](https://www.defensa.cl) | Autoridad marítima y borde costero |
 | [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas pesqueras y forestales; la autoridad forestal y sus fuentes se verifican en su portal oficial al desarrollar las clases forestales |
+| [Conaf](https://www.conaf.cl) | Recursos forestales: punto de partida para el componente forestal del módulo. |
 
 ## 🔗 Dónde encaja
 

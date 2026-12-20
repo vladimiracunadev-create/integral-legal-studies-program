@@ -168,6 +168,7 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Superintendencia de Salud](https://www.supersalud.gob.cl) | Salud previsional, Fonasa e isapres |
 | [Dirección del Trabajo](https://www.dt.gob.cl) | Relaciones laborales y cotizaciones |
 | [Biblioteca del Congreso Nacional](https://www.bcn.cl) | Texto vigente de normas previsionales |
+| [Instituto de Previsión Social](https://www.ips.gob.cl) | Organismo que administra prestaciones previsionales. |
 
 ## 🔗 Dónde encaja
 

@@ -168,6 +168,8 @@ Fuentes oficiales para empezar a verificar. La lista completa y cómo comprobar 
 | [Servicio Nacional del Consumidor](https://www.sernac.cl) | Derechos de quien compra alimentos o contrata un paquete turístico. |
 | [Poder Judicial de Chile](https://www.pjud.cl) | Sentencias sobre contratos agrarios, hospedaje y contratos deportivos, ubicadas por tribunal, rol y fecha. |
 | [Contraloría General de la República](https://www.contraloria.cl) | Dictámenes sobre la actuación de los organismos públicos que fiscalizan estos sectores. |
+| [SAG](https://www.sag.gob.cl) | Servicio agrícola y ganadero: punto de partida para sanidad agropecuaria y alimentos. |
+| [Sernatur](https://www.sernatur.cl) | Servicio Nacional de Turismo: punto de partida para la regulación turística. |
 
 ## 🔗 Dónde encaja
 

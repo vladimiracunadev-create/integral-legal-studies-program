@@ -85,6 +85,11 @@
    "nombre": "Instituto Nacional de Derechos Humanos",
    "descripcion": "Memoria, verdad y reparación en Chile",
    "url": "https://www.indh.cl"
+  },
+  {
+   "nombre": "Comité Internacional de la Cruz Roja",
+   "descripcion": "Fuente de referencia sobre derecho internacional humanitario.",
+   "url": "https://www.icrc.org"
   }
  ]
 }
