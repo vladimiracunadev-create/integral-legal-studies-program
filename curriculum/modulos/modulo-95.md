@@ -3,9 +3,9 @@
 
 # Módulo 95 · Persuasión, retórica y comunicación jurídica
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 95](../../assets/modulos/modulo-95.svg)
 
-**Bloque I · Materias especiales y transversales** · 19 clases (16 de contenido y 3 de cierre) · Clases 1653–1671 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 24 clases (21 de contenido y 3 de cierre) · Clases 1867–1890 · Jurisdicción principal: Chile
 
 [← Módulo 94](modulo-94.md)  
 
@@ -37,30 +37,35 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1653 | Retórica clásica y su vigencia en el Derecho | contenido | planificada |
-| 1654 | Ethos, pathos y logos en el discurso jurídico | contenido | planificada |
-| 1655 | Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente | contenido | planificada |
-| 1656 | Narrativa del caso: hechos, personajes y coherencia | contenido | planificada |
-| 1657 | Estructura persuasiva del escrito y del alegato | contenido | planificada |
-| 1658 | Persuasión escrita: claridad, énfasis y economía del lenguaje | contenido | planificada |
-| 1659 | Presencia bajo presión: nervios, tiempo e imprevistos en audiencia | contenido | planificada |
-| 1660 | Entrevista inicial con el cliente: escucha, preguntas y expectativas | contenido | planificada |
-| 1661 | Explicar riesgos y alternativas al cliente en lenguaje claro | contenido | planificada |
-| 1662 | Negociación avanzada: intereses, alternativas y concesiones | contenido | planificada |
-| 1663 | Negociar con asimetría de poder y con partes difíciles | contenido | planificada |
-| 1664 | Comunicación pública y medios: hablar de un caso sin comprometerlo | contenido | planificada |
-| 1665 | Escalar un caso: recursos, instancias superiores y litigio estratégico | contenido | planificada |
-| 1666 | Incidencia, campañas y trabajo con comunidades y legisladores | contenido | planificada |
-| 1667 | Sesgos cognitivos y emociones de quien decide | contenido | planificada |
-| 1668 | Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal | contenido | planificada |
-| 1669 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1670 | Evaluación aplicada | cierre | planificada |
-| 1671 | Integración y control de vigencia | cierre | planificada |
+| 1867 | Retórica clásica y su vigencia en el Derecho | contenido | planificada |
+| 1868 | Ethos, pathos y logos en el discurso jurídico | contenido | planificada |
+| 1869 | Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente | contenido | planificada |
+| 1870 | Narrativa del caso: hechos, personajes y coherencia | contenido | planificada |
+| 1871 | Estructura persuasiva del escrito y del alegato | contenido | planificada |
+| 1872 | Persuasión escrita: claridad, énfasis y economía del lenguaje | contenido | planificada |
+| 1873 | Presencia bajo presión: nervios, tiempo e imprevistos en audiencia | contenido | planificada |
+| 1874 | Entrevista inicial con el cliente: escucha, preguntas y expectativas | contenido | planificada |
+| 1875 | Explicar riesgos y alternativas al cliente en lenguaje claro | contenido | planificada |
+| 1876 | Negociación avanzada: intereses, alternativas y concesiones | contenido | planificada |
+| 1877 | Negociar con asimetría de poder y con partes difíciles | contenido | planificada |
+| 1878 | Comunicación pública y medios: hablar de un caso sin comprometerlo | contenido | planificada |
+| 1879 | Escalar un caso: recursos, instancias superiores y litigio estratégico | contenido | planificada |
+| 1880 | Incidencia, campañas y trabajo con comunidades y legisladores | contenido | planificada |
+| 1881 | Sesgos cognitivos y emociones de quien decide | contenido | planificada |
+| 1882 | Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal | contenido | planificada |
+| 1883 | Grupos focales jurídicos y pruebas de mensaje con público lego | contenido | planificada |
+| 1884 | Lluvia de ideas jurídica y planificación de escenarios | contenido | planificada |
+| 1885 | Revisión de los argumentos de la contraparte y de las vulnerabilidades propias | contenido | planificada |
+| 1886 | Preparación de argumentos y respuesta a escenarios inesperados | contenido | planificada |
+| 1887 | Gestión de crisis reputacional y comunicación corporativa | contenido | planificada |
+| 1888 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1889 | Evaluación aplicada | cierre | planificada |
+| 1890 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1669. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1670, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1888. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1889, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

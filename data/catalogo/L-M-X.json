@@ -1,0 +1,4885 @@
+[
+ {
+  "id": "ACT-L01",
+  "es": "Vista de recursos de protección",
+  "en": "No aplica",
+  "otras": [
+   "Alegato en la vista del recurso de protección",
+   "Vista de la causa de protección"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia constitucional",
+  "subcategoria": "vista ante Corte de Apelaciones",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho constitucional",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Corte de Apelaciones (sala)",
+   "Relator",
+   "Abogados del recurrente y del recurrido",
+   "Órgano o persona recurrida",
+   "Ministerio Público/Consejo de Defensa del Estado cuando proceda"
+  ],
+  "definicion": "Etapa oral breve en que la sala de la Corte de Apelaciones oye los alegatos de los abogados antes de fallar la acción cautelar de derechos fundamentales. Las partes y el relator tienen intervenciones acotadas; no hay prueba oral como en un juicio.",
+  "marco": "Constitución Política de la República y Auto Acordado de la Corte Suprema sobre tramitación del recurso de protección (Chile); PENDIENTE DE VERIFICAR el detalle de la vista",
+  "comparacion": "No existe equivalente exacto en EE. UU.; lo más cercano es una acción de injunction o un habeas/constitutional claim con oral argument. En otros países latinoamericanos se parece al amparo, la tutela colombiana o el mandado de segurança brasileño, con procedimientos escritos y preferentes.",
+  "modulos": [
+   10,
+   74
+  ],
+  "clases": [
+   {
+    "modulo": 10,
+    "titulo": "Procedimiento del recurso de protección: admisibilidad, prueba y sentencia",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Alegatos ante tribunales superiores y vista de la causa",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L02",
+  "es": "Vista de recursos de amparo",
+  "en": "Habeas corpus hearing",
+  "otras": [
+   "Alegato en acción de amparo",
+   "Amparo constitucional (vista)"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia constitucional",
+  "subcategoria": "amparo de libertad personal",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho constitucional y procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Corte de Apelaciones",
+   "Relator",
+   "Abogado del amparado",
+   "Fiscal o autoridad recurrida",
+   "Defensor penal"
+  ],
+  "definicion": "Vista de la acción que protege la libertad personal y la seguridad individual frente a detenciones o privaciones ilegales o arbitrarias. En Chile se tramita con preferencia y la sala oye a los intervinientes; en lo penal existe además el amparo ante el juez de garantía.",
+  "marco": "Constitución Política de la República y Código Procesal Penal (Chile); PENDIENTE DE VERIFICAR el procedimiento de vista",
+  "comparacion": "El habeas corpus estadounidense es la figura histórica equivalente; en EE. UU. se litiga ante tribunales federales o estatales, con reglas propias de agotamiento de recursos. No son idénticos.",
+  "modulos": [
+   10,
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 10,
+    "titulo": "Amparo constitucional y acción de amparo económico",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Acción de amparo ante el juez de garantía",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile",
+   "LeyChile",
+   "United States Courts"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L03",
+  "es": "Alegatos constitucionales",
+  "en": "Constitutional oral argument",
+  "otras": [
+   "Alegato ante tribunal constitucional",
+   "Alegato en materia de derechos fundamentales"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia constitucional",
+  "subcategoria": "alegato oral",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "COMPARADO"
+  ],
+  "rama": "Derecho constitucional",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Tribunal",
+   "Abogados de las partes",
+   "Órganos del Estado intervinientes",
+   "Terceros (amicus) cuando se admitan"
+  ],
+  "definicion": "Presentación oral de argumentos constitucionales ante el tribunal competente (Corte de Apelaciones, Corte Suprema o Tribunal Constitucional). Exige encuadrar el caso en parámetros de control, derechos y estándares de interpretación.",
+  "marco": "Constitución Política de la República, Ley Orgánica Constitucional del Tribunal Constitucional (Chile); PENDIENTE DE VERIFICAR reglas de alegato",
+  "comparacion": "En EE. UU. el oral argument ante la Corte Suprema federal es muy breve y centrado en preguntas de los jueces; en Chile el alegato es más estructurado por turnos. Existen amici curiae en ambos sistemas con alcance distinto.",
+  "modulos": [
+   74,
+   11
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Alegatos ante tribunales superiores y vista de la causa",
+    "nueva": false
+   },
+   {
+    "modulo": 11,
+    "titulo": "Alegatos y audiencias de vista ante el Tribunal Constitucional",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L04",
+  "es": "Audiencias ante el Tribunal Constitucional",
+  "en": "Constitutional Court hearing",
+  "otras": [
+   "Vista ante el Tribunal Constitucional",
+   "Audiencia pública del Tribunal Constitucional",
+   "Alegatos en inaplicabilidad e inconstitucionalidad"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia constitucional",
+  "subcategoria": "control de constitucionalidad",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho constitucional",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Tribunal Constitucional (pleno o sala)",
+   "Abogados de las partes",
+   "Órganos legitimados",
+   "Relator y secretaría"
+  ],
+  "definicion": "Sesiones en que el Tribunal Constitucional oye alegatos en procesos como inaplicabilidad, inconstitucionalidad o requerimientos de parlamentarios. Procede cuando el tribunal lo dispone y varía según el tipo de acción.",
+  "marco": "Constitución Política de la República y Ley Orgánica Constitucional del Tribunal Constitucional (Chile); PENDIENTE DE VERIFICAR modalidades de audiencia",
+  "comparacion": "En Alemania, España y Colombia los tribunales constitucionales tienen vistas con formatos propios; en EE. UU. no hay un tribunal constitucional separado y la Corte Suprema ejerce control difuso.",
+  "modulos": [
+   11
+  ],
+  "clases": [
+   {
+    "modulo": 11,
+    "titulo": "Inaplicabilidad por inconstitucionalidad",
+    "nueva": false
+   },
+   {
+    "modulo": 11,
+    "titulo": "Inconstitucionalidad con efecto general",
+    "nueva": false
+   },
+   {
+    "modulo": 11,
+    "titulo": "Requerimiento de parlamentarios en la tramitación",
+    "nueva": false
+   },
+   {
+    "modulo": 11,
+    "titulo": "Alegatos y audiencias de vista ante el Tribunal Constitucional",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Tribunal Constitucional de Chile",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L05",
+  "es": "Audiencias administrativas",
+  "en": "Administrative hearing",
+  "otras": [
+   "Audiencia en sede administrativa",
+   "Comparendo administrativo",
+   "Audiencia de descargos"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia administrativa",
+  "subcategoria": "procedimiento administrativo",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho administrativo",
+  "naturaleza": "administrativa",
+  "etapa": "procedimiento administrativo",
+  "participantes": [
+   "Órgano administrativo",
+   "Interesado y su abogado",
+   "Funcionario instructor",
+   "Terceros interesados"
+  ],
+  "definicion": "Instancia, oral o escrita, en que la Administración oye al interesado, recibe alegaciones o prueba antes de resolver. En Chile el procedimiento general es predominantemente escrito, con audiencias solo cuando la ley o el órgano las prevé.",
+  "marco": "Ley de Bases de los Procedimientos Administrativos (Chile) y leyes sectoriales; PENDIENTE DE VERIFICAR audiencias específicas",
+  "comparacion": "En EE. UU. la Administrative Procedure Act regula hearings formales ante Administrative Law Judges, con características judiciales; en Chile el procedimiento administrativo no es jurisdiccional.",
+  "modulos": [
+   13
+  ],
+  "clases": [
+   {
+    "modulo": 13,
+    "titulo": "Procedimiento administrativo general",
+    "nueva": false
+   },
+   {
+    "modulo": 13,
+    "titulo": "Audiencias y trámites orales en el procedimiento administrativo",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L06",
+  "es": "Reuniones de fiscalización administrativa",
+  "en": "Agency inspection or compliance meeting",
+  "otras": [
+   "Visita inspectiva",
+   "Reunión con el fiscalizador",
+   "Acta de fiscalización"
+  ],
+  "seccion": "L",
+  "categoria": "reunión administrativa",
+  "subcategoria": "fiscalización",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho administrativo sancionador",
+  "naturaleza": "administrativa",
+  "etapa": "fiscalización",
+  "participantes": [
+   "Fiscalizador del servicio u órgano",
+   "Representante del fiscalizado",
+   "Abogado",
+   "Peritos o encargado de cumplimiento"
+  ],
+  "definicion": "Encuentro o visita en que un órgano fiscalizador examina el cumplimiento de la normativa y levanta un acta. El abogado debe preparar documentos, cautelar derechos y registrar lo ocurrido.",
+  "marco": "Normativa sectorial de cada superintendencia o servicio fiscalizador (Chile); PENDIENTE DE VERIFICAR según el órgano",
+  "comparacion": "En EE. UU. equivalen a inspecciones de agencias (por ejemplo OSHA o EPA) con límites de la Cuarta Enmienda; la exigencia de orden varía según el sector.",
+  "modulos": [
+   14
+  ],
+  "clases": [
+   {
+    "modulo": 14,
+    "titulo": "Superintendencias y órganos fiscalizadores",
+    "nueva": false
+   },
+   {
+    "modulo": 14,
+    "titulo": "Procedimiento sancionatorio y garantías",
+    "nueva": false
+   },
+   {
+    "modulo": 14,
+    "titulo": "Inspecciones, visitas y reuniones de fiscalización administrativa",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L07",
+  "es": "Investigaciones sumarias",
+  "en": "No aplica",
+  "otras": [
+   "Investigación sumaria administrativa"
+  ],
+  "seccion": "L",
+  "categoria": "procedimiento disciplinario",
+  "subcategoria": "investigación sumaria",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho administrativo y función pública",
+  "naturaleza": "administrativa",
+  "etapa": "investigación",
+  "participantes": [
+   "Fiscal o investigador designado",
+   "Funcionario investigado",
+   "Testigos",
+   "Autoridad que ordena"
+  ],
+  "definicion": "Procedimiento disciplinario breve, de menor complejidad, para esclarecer hechos que podrían constituir infracciones administrativas de funcionarios. Incluye declaraciones y la formulación de cargos si corresponde.",
+  "marco": "Estatuto Administrativo (Chile) y estatutos especiales; PENDIENTE DE VERIFICAR plazos y trámites",
+  "comparacion": "No hay equivalente exacto en EE. UU.; se asemeja a investigaciones internas y a procedimientos disciplinarios del servicio civil (civil service) o de inspectores generales.",
+  "modulos": [
+   14
+  ],
+  "clases": [
+   {
+    "modulo": 14,
+    "titulo": "Responsabilidad administrativa de funcionarios",
+    "nueva": false
+   },
+   {
+    "modulo": 14,
+    "titulo": "Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Contraloría General de la República"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L08",
+  "es": "Sumarios administrativos",
+  "en": "No aplica",
+  "otras": [
+   "Sumario administrativo",
+   "Proceso disciplinario administrativo"
+  ],
+  "seccion": "L",
+  "categoria": "procedimiento disciplinario",
+  "subcategoria": "sumario",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho administrativo y función pública",
+  "naturaleza": "administrativa",
+  "etapa": "investigación y sanción",
+  "participantes": [
+   "Fiscal instructor",
+   "Actuario",
+   "Funcionario inculpado y su abogado",
+   "Testigos",
+   "Autoridad que resuelve"
+  ],
+  "definicion": "Procedimiento disciplinario formal para investigar hechos graves y, si procede, proponer una sanción a funcionarios públicos, con cargos, descargos, prueba y vista fiscal. Su control se hace por la autoridad y la Contraloría.",
+  "marco": "Estatuto Administrativo y reglas de la Contraloría General de la República (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. el equivalente funcional son los procedimientos de adverse action del servicio civil federal; en España, el expediente disciplinario.",
+  "modulos": [
+   13,
+   14
+  ],
+  "clases": [
+   {
+    "modulo": 13,
+    "titulo": "Función pública y estatuto administrativo",
+    "nueva": false
+   },
+   {
+    "modulo": 14,
+    "titulo": "Responsabilidad administrativa de funcionarios",
+    "nueva": false
+   },
+   {
+    "modulo": 14,
+    "titulo": "Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Contraloría General de la República"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L09",
+  "es": "Declaraciones en procedimientos disciplinarios",
+  "en": "Statement in disciplinary proceedings",
+  "otras": [
+   "Declaración del inculpado",
+   "Declaración de testigos en sumario",
+   "Audiencia disciplinaria"
+  ],
+  "seccion": "L",
+  "categoria": "declaración en sede administrativa",
+  "subcategoria": "prueba disciplinaria",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho administrativo disciplinario",
+  "naturaleza": "administrativa",
+  "etapa": "investigación y sanción",
+  "participantes": [
+   "Funcionario o profesional investigado",
+   "Fiscal o instructor",
+   "Abogado del declarante",
+   "Actuario o ministro de fe"
+  ],
+  "definicion": "Declaraciones prestadas por inculpados, testigos o terceros en procedimientos disciplinarios, de colegios profesionales o de órganos públicos. Exigen preparar al declarante, cuidar la defensa y el valor probatorio del acta.",
+  "marco": "Estatuto Administrativo y reglamentos disciplinarios de cada institución (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se parece a la Garrity o Weingarten interview en empleo público; el alcance de los derechos varía. No es equivalente al juicio penal.",
+  "modulos": [
+   14,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 14,
+    "titulo": "Responsabilidad administrativa de funcionarios",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Responsabilidad disciplinaria y control ético",
+    "nueva": false
+   },
+   {
+    "modulo": 14,
+    "titulo": "Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Contraloría General de la República"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L10",
+  "es": "Audiencias tributarias",
+  "en": "Tax court hearing",
+  "otras": [
+   "Audiencia ante el Tribunal Tributario y Aduanero",
+   "Audiencia de reclamo tributario"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia tributaria",
+  "subcategoria": "reclamación tributaria",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho tributario",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez tributario y aduanero",
+   "Contribuyente y su abogado",
+   "Servicio de Impuestos Internos",
+   "Peritos y testigos"
+  ],
+  "definicion": "Audiencias del procedimiento de reclamación contra liquidaciones o resoluciones del Servicio de Impuestos Internos, con prueba, alegatos y eventual conciliación. Se rige por reglas especiales de oralidad y escritura.",
+  "marco": "Código Tributario (Chile) y ley que crea los Tribunales Tributarios y Aduaneros; PENDIENTE DE VERIFICAR modalidades de audiencia",
+  "comparacion": "En EE. UU. se parece al juicio ante el United States Tax Court; en el IRS existe además la instancia de Appeals con reuniones informales de conferencia previa a la litigación.",
+  "modulos": [
+   52
+  ],
+  "clases": [
+   {
+    "modulo": 52,
+    "titulo": "Procedimiento general de reclamaciones tributarias",
+    "nueva": false
+   },
+   {
+    "modulo": 52,
+    "titulo": "Prueba y sentencia en materia tributaria",
+    "nueva": false
+   },
+   {
+    "modulo": 52,
+    "titulo": "Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Tribunales Tributarios y Aduaneros",
+   "Servicio de Impuestos Internos",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L11",
+  "es": "Audiencias aduaneras",
+  "en": "Customs hearing",
+  "otras": [
+   "Audiencia por infracción aduanera",
+   "Audiencia ante el Tribunal Tributario y Aduanero en materia aduanera"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia aduanera",
+  "subcategoria": "infracciones aduaneras",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho aduanero",
+  "naturaleza": "mixta",
+  "etapa": "investigación y juicio",
+  "participantes": [
+   "Servicio Nacional de Aduanas",
+   "Importador o agente de aduanas",
+   "Abogado",
+   "Juez del Tribunal Tributario y Aduanero"
+  ],
+  "definicion": "Audiencias en reclamaciones o procedimientos por infracciones a la ordenanza de aduanas, ya sea ante la propia Aduana o ante el tribunal competente. Cubren descargos, prueba y alegatos.",
+  "marco": "Ordenanza de Aduanas y ley de Tribunales Tributarios y Aduaneros (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. existe el Court of International Trade y procedimientos ante U.S. Customs and Border Protection (por ejemplo, petitions); formatos distintos.",
+  "modulos": [
+   52
+  ],
+  "clases": [
+   {
+    "modulo": 52,
+    "titulo": "Infracciones aduaneras y procedimiento",
+    "nueva": false
+   },
+   {
+    "modulo": 52,
+    "titulo": "Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Servicio Nacional de Aduanas",
+   "Tribunales Tributarios y Aduaneros",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L12",
+  "es": "Diligencias probatorias tributarias y aduaneras",
+  "en": "Tax and customs evidentiary proceedings",
+  "otras": [
+   "Prueba en reclamo tributario",
+   "Inspección y peritaje tributario",
+   "Citación del SII"
+  ],
+  "seccion": "L",
+  "categoria": "prueba",
+  "subcategoria": "diligencias probatorias",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho tributario y aduanero",
+  "naturaleza": "mixta",
+  "etapa": "fiscalización y juicio",
+  "participantes": [
+   "Fiscalizador",
+   "Contribuyente",
+   "Perito contable",
+   "Tribunal",
+   "Abogado"
+  ],
+  "definicion": "Diligencias de fiscalización y de prueba (citaciones, inspecciones, informes periciales, exhibición de documentos) en procesos tributarios y aduaneros. Su manejo condiciona el resultado del reclamo.",
+  "marco": "Código Tributario y Ordenanza de Aduanas (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. incluyen IRS summons, audits y discovery en el Tax Court; los límites y garantías son propios del derecho federal.",
+  "modulos": [
+   52
+  ],
+  "clases": [
+   {
+    "modulo": 52,
+    "titulo": "Fiscalización y proceso de auditoría tributaria",
+    "nueva": false
+   },
+   {
+    "modulo": 52,
+    "titulo": "Prueba y sentencia en materia tributaria",
+    "nueva": false
+   },
+   {
+    "modulo": 52,
+    "titulo": "Diligencias probatorias y de fiscalización en materia tributaria y aduanera",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Servicio de Impuestos Internos",
+   "Servicio Nacional de Aduanas",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L13",
+  "es": "Audiencias ambientales",
+  "en": "Environmental hearing",
+  "otras": [
+   "Audiencia ante el Tribunal Ambiental",
+   "Audiencia de prueba ambiental"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia ambiental",
+  "subcategoria": "procesos ambientales",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "COMPARADO"
+  ],
+  "rama": "Derecho ambiental",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Ministros del Tribunal Ambiental",
+   "Superintendencia del Medio Ambiente",
+   "Titular del proyecto",
+   "Comunidades",
+   "Abogados",
+   "Peritos"
+  ],
+  "definicion": "Audiencias ante los Tribunales Ambientales para conocer reclamaciones, demandas por daño ambiental y otros asuntos. Incorporan prueba científica, peritajes y alegatos orales.",
+  "marco": "Ley que crea los Tribunales Ambientales (Chile) y Ley sobre Bases Generales del Medio Ambiente; PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. no existen tribunales ambientales especializados federales; la litigación va a cortes federales y a agencias como la EPA. En otros países hay cortes ambientales (por ejemplo, India o Australia).",
+  "modulos": [
+   57
+  ],
+  "clases": [
+   {
+    "modulo": 57,
+    "titulo": "Tribunales Ambientales: competencia y procedimientos",
+    "nueva": false
+   },
+   {
+    "modulo": 57,
+    "titulo": "Audiencias, alegatos y conciliación ante los Tribunales Ambientales",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Tribunales Ambientales",
+   "Superintendencia del Medio Ambiente",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L14",
+  "es": "Alegatos ambientales",
+  "en": "Environmental oral argument",
+  "otras": [
+   "Alegato ante Tribunal Ambiental",
+   "Vista de la causa ambiental"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia ambiental",
+  "subcategoria": "alegatos",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho ambiental",
+  "naturaleza": "procesal",
+  "etapa": "juicio y recursos",
+  "participantes": [
+   "Tribunal Ambiental",
+   "Abogados del reclamante, del servicio y del titular",
+   "Corte Suprema (recursos)"
+  ],
+  "definicion": "Exposición oral de argumentos jurídicos y técnicos sobre legalidad de actos ambientales o daño ambiental. Se articulan con prueba pericial y con la revisión de la Corte Suprema en recursos.",
+  "marco": "Ley que crea los Tribunales Ambientales (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "Equivale funcionalmente al oral argument en revisiones judiciales de agencias en EE. UU., aunque con estructura distinta.",
+  "modulos": [
+   57
+  ],
+  "clases": [
+   {
+    "modulo": 57,
+    "titulo": "Tribunales Ambientales: competencia y procedimientos",
+    "nueva": false
+   },
+   {
+    "modulo": 57,
+    "titulo": "Audiencias, alegatos y conciliación ante los Tribunales Ambientales",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Tribunales Ambientales",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L15",
+  "es": "Conciliaciones ambientales",
+  "en": "Environmental settlement conference",
+  "otras": [
+   "Audiencia de conciliación ambiental",
+   "Conciliación en daño ambiental"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia ambiental",
+  "subcategoria": "conciliación",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho ambiental",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Ministro del Tribunal Ambiental",
+   "Partes",
+   "Comunidades afectadas",
+   "Autoridad ambiental"
+  ],
+  "definicion": "Instancia dentro del proceso ambiental en que las partes buscan acuerdos sobre reparación o medidas. La conciliación en daño ambiental tiene limitaciones por el interés público.",
+  "marco": "Ley que crea los Tribunales Ambientales (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se asemeja a consent decrees negociados con agencias; la lógica de interés público es similar, pero el mecanismo es distinto.",
+  "modulos": [
+   57
+  ],
+  "clases": [
+   {
+    "modulo": 57,
+    "titulo": "Tribunales Ambientales: competencia y procedimientos",
+    "nueva": false
+   },
+   {
+    "modulo": 57,
+    "titulo": "Responsabilidad por daño ambiental y acción de reparación",
+    "nueva": false
+   },
+   {
+    "modulo": 57,
+    "titulo": "Audiencias, alegatos y conciliación ante los Tribunales Ambientales",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Tribunales Ambientales",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L16",
+  "es": "Junta de acreedores",
+  "en": "Creditors meeting",
+  "otras": [
+   "Reunión de acreedores",
+   "Junta de verificación y reorganización"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia concursal",
+  "subcategoria": "junta de acreedores",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho concursal",
+  "naturaleza": "procesal",
+  "etapa": "insolvencia",
+  "participantes": [
+   "Veedor o liquidador",
+   "Deudor",
+   "Acreedores",
+   "Juez",
+   "Abogados"
+  ],
+  "definicion": "Reunión de los acreedores del deudor para conocer información, verificar créditos, votar acuerdos o designar representantes. Es el órgano de decisión colectiva del concurso.",
+  "marco": "Ley de Reorganización y Liquidación de Empresas y Personas (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. la reunión equivalente es el meeting of creditors conducido por el trustee en bankruptcy, con rol más informativo; no es idéntico.",
+  "modulos": [
+   50
+  ],
+  "clases": [
+   {
+    "modulo": 50,
+    "titulo": "Verificación de créditos y junta de acreedores",
+    "nueva": false
+   },
+   {
+    "modulo": 50,
+    "titulo": "Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Superintendencia de Insolvencia y Reemprendimiento",
+   "LeyChile",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L17",
+  "es": "Audiencias concursales",
+  "en": "Bankruptcy hearing",
+  "otras": [
+   "Audiencia de reorganización",
+   "Audiencia de liquidación"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia concursal",
+  "subcategoria": "audiencias del concurso",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho concursal",
+  "naturaleza": "procesal",
+  "etapa": "insolvencia",
+  "participantes": [
+   "Juez civil con competencia concursal",
+   "Deudor",
+   "Acreedores",
+   "Veedor o liquidador",
+   "Superintendencia"
+  ],
+  "definicion": "Audiencias ante el tribunal en procesos de reorganización o liquidación: admisión, impugnaciones, aprobación de acuerdos y otras decisiones. Combinan trámites escritos y orales.",
+  "marco": "Ley de Reorganización y Liquidación de Empresas y Personas (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se tramitan ante bankruptcy courts (Capítulos 7, 11 y otros) con hearings propios; la terminología y los efectos difieren.",
+  "modulos": [
+   50
+  ],
+  "clases": [
+   {
+    "modulo": 50,
+    "titulo": "Procedimiento concursal de reorganización de la empresa deudora",
+    "nueva": false
+   },
+   {
+    "modulo": 50,
+    "titulo": "Procedimiento concursal de liquidación de la empresa deudora",
+    "nueva": false
+   },
+   {
+    "modulo": 50,
+    "titulo": "Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Superintendencia de Insolvencia y Reemprendimiento",
+   "LeyChile",
+   "United States Courts"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L18",
+  "es": "Reuniones con organismos reguladores",
+  "en": "Regulator meeting",
+  "otras": [
+   "Reunión con superintendencia",
+   "Audiencia con el regulador",
+   "Reunión de consulta regulatoria"
+  ],
+  "seccion": "L",
+  "categoria": "reunión regulatoria",
+  "subcategoria": "relación con reguladores",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho regulatorio y administrativo",
+  "naturaleza": "administrativa",
+  "etapa": "consulta y fiscalización",
+  "participantes": [
+   "Regulador",
+   "Empresa o titular",
+   "Abogado externo o interno",
+   "Encargado de cumplimiento"
+  ],
+  "definicion": "Reuniones con superintendencias o servicios para consultas, planes de cumplimiento o negociación de medidas. Deben registrarse y respetar reglas de probidad y de lobby.",
+  "marco": "Ley sobre Lobby y Gestión de Intereses Particulares y normativa sectorial (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se comparan con meetings con agencias y registros bajo leyes de lobbying; reglas federales específicas.",
+  "modulos": [
+   14,
+   16
+  ],
+  "clases": [
+   {
+    "modulo": 14,
+    "titulo": "Superintendencias y órganos fiscalizadores",
+    "nueva": false
+   },
+   {
+    "modulo": 16,
+    "titulo": "Lobby y gestión de intereses particulares",
+    "nueva": false
+   },
+   {
+    "modulo": 14,
+    "titulo": "Reuniones con organismos reguladores: registro, transparencia y límites",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L19",
+  "es": "Audiencias electorales",
+  "en": "Election hearing",
+  "otras": [
+   "Audiencia ante el Tribunal Calificador de Elecciones",
+   "Alegatos ante tribunal electoral regional"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia electoral",
+  "subcategoria": "justicia electoral",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho electoral",
+  "naturaleza": "procesal",
+  "etapa": "reclamación",
+  "participantes": [
+   "Tribunal Calificador de Elecciones o Tribunal Electoral Regional",
+   "Candidatos",
+   "Partidos",
+   "Servicio Electoral",
+   "Abogados"
+  ],
+  "definicion": "Audiencias ante la justicia electoral para reclamaciones, calificación de elecciones y asuntos de partidos. Tienen plazos breves y gran visibilidad pública.",
+  "marco": "Constitución Política y leyes electorales (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. los litigios electorales se llevan en cortes federales y estatales ordinarias y, para asuntos de campañas, ante la Federal Election Commission; no hay tribunal electoral separado.",
+  "modulos": [
+   84
+  ],
+  "clases": [
+   {
+    "modulo": 84,
+    "titulo": "Tribunal Calificador de Elecciones y tribunales electorales regionales",
+    "nueva": false
+   },
+   {
+    "modulo": 84,
+    "titulo": "Reclamaciones, calificación y escrutinio de elecciones",
+    "nueva": false
+   },
+   {
+    "modulo": 84,
+    "titulo": "Audiencias y alegatos ante la justicia electoral",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Tribunal Calificador de Elecciones",
+   "Servicio Electoral",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L20",
+  "es": "Audiencias de libre competencia",
+  "en": "Competition law hearing",
+  "otras": [
+   "Audiencia pública ante el TDLC",
+   "Vista de la causa ante el TDLC",
+   "Audiencia ante la FNE"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia especial",
+  "subcategoria": "libre competencia",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "UE"
+  ],
+  "rama": "Derecho de la competencia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Ministros del Tribunal de Defensa de la Libre Competencia",
+   "Fiscalía Nacional Económica",
+   "Partes",
+   "Economistas y peritos",
+   "Terceros"
+  ],
+  "definicion": "Audiencias ante el Tribunal de Defensa de la Libre Competencia en causas contenciosas, consultas y control de concentraciones, con prueba económica y alegatos. Hay también audiencias públicas y reuniones con la Fiscalía.",
+  "marco": "Decreto Ley de Defensa de la Libre Competencia (Chile); PENDIENTE DE VERIFICAR modalidades",
+  "comparacion": "En EE. UU. se litigan ante cortes federales con la FTC o el DOJ; en la UE ante la Comisión y el Tribunal General. La estructura institucional chilena es distinta.",
+  "modulos": [
+   56
+  ],
+  "clases": [
+   {
+    "modulo": 56,
+    "titulo": "Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia",
+    "nueva": false
+   },
+   {
+    "modulo": 56,
+    "titulo": "Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Tribunal de Defensa de la Libre Competencia",
+   "Fiscalía Nacional Económica",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L21",
+  "es": "Procedimientos ante tribunales especiales",
+  "en": "Special courts proceedings",
+  "otras": [
+   "Justicia especializada",
+   "Tribunales fuera del Poder Judicial"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia especial",
+  "subcategoria": "tribunales especiales",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Organización judicial",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Tribunal especial",
+   "Partes",
+   "Abogados"
+  ],
+  "definicion": "Procedimientos ante tribunales con competencia especializada, dentro o fuera del Poder Judicial (tributarios, ambientales, de contratación pública, libre competencia, electorales, militares). Cada uno tiene reglas y recursos propios.",
+  "marco": "Constitución, Código Orgánico de Tribunales y leyes orgánicas de cada tribunal (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. hay tribunales especializados (Tax Court, Bankruptcy Court, Court of International Trade); la lógica federal es distinta de la chilena.",
+  "modulos": [
+   12,
+   79
+  ],
+  "clases": [
+   {
+    "modulo": 12,
+    "titulo": "Poder Judicial y órganos autónomos del Estado",
+    "nueva": false
+   },
+   {
+    "modulo": 79,
+    "titulo": "Organización y administración de los tribunales en Chile",
+    "nueva": false
+   },
+   {
+    "modulo": 79,
+    "titulo": "Tribunales especiales y jurisdicciones no ordinarias: mapa procesal",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L22",
+  "es": "Audiencias internacionales",
+  "en": "International hearing",
+  "otras": [
+   "Audiencia ante tribunales internacionales",
+   "Hearing before an international court"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia internacional",
+  "subcategoria": "tribunales internacionales",
+  "jurisdiccion": [
+   "INT"
+  ],
+  "rama": "Derecho internacional público",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Tribunal internacional",
+   "Estados",
+   "Agentes y consejeros",
+   "Expertos"
+  ],
+  "definicion": "Fases orales ante tribunales interestatales y arbitrales internacionales (por ejemplo, Corte Internacional de Justicia), precedidas por fase escrita. Combinan alegatos y respuestas a preguntas de los jueces.",
+  "marco": "Estatutos y reglamentos de cada tribunal internacional; PENDIENTE DE VERIFICAR",
+  "comparacion": "No existe equivalente en los sistemas internos; las audiencias se rigen por tratados y reglas de cada corte.",
+  "modulos": [
+   68
+  ],
+  "clases": [
+   {
+    "modulo": 68,
+    "titulo": "Corte Internacional de Justicia y tribunales internacionales",
+    "nueva": false
+   },
+   {
+    "modulo": 68,
+    "titulo": "Audiencias orales ante tribunales internacionales: fase escrita y fase oral",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Corte Internacional de Justicia",
+   "Naciones Unidas"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-L23",
+  "es": "Procedimientos ante organismos internacionales de derechos humanos",
+  "en": "Human rights bodies proceedings",
+  "otras": [
+   "Audiencias de la Comisión y de la Corte Interamericana",
+   "Comunicaciones ante comités de la ONU"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia internacional",
+  "subcategoria": "derechos humanos",
+  "jurisdiccion": [
+   "INT",
+   "CL"
+  ],
+  "rama": "Derechos humanos",
+  "naturaleza": "procesal",
+  "etapa": "recursos internacionales",
+  "participantes": [
+   "Comisión o Comité",
+   "Corte",
+   "Peticionarios y representantes",
+   "Estado",
+   "Víctimas"
+  ],
+  "definicion": "Procedimientos (con audiencias públicas o escritos) ante sistemas universal e interamericano de derechos humanos, que requieren agotar recursos internos y cumplir plazos y requisitos.",
+  "marco": "Convención Americana sobre Derechos Humanos y tratados del sistema universal; PENDIENTE DE VERIFICAR reglamentos",
+  "comparacion": "El sistema europeo (TEDH) y el africano tienen procedimientos distintos; el sistema interamericano es subsidiario al interno.",
+  "modulos": [
+   66,
+   67
+  ],
+  "clases": [
+   {
+    "modulo": 66,
+    "titulo": "Comunicaciones individuales ante los comités",
+    "nueva": false
+   },
+   {
+    "modulo": 67,
+    "titulo": "Procedimiento de petición individual ante la Comisión",
+    "nueva": false
+   },
+   {
+    "modulo": 67,
+    "titulo": "Procedimiento contencioso ante la Corte",
+    "nueva": false
+   },
+   {
+    "modulo": 67,
+    "titulo": "Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Corte Interamericana de Derechos Humanos",
+   "Comisión Interamericana de Derechos Humanos",
+   "ONU Derechos Humanos"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-LX01",
+  "es": "Meeting of creditors en quiebra federal estadounidense",
+  "en": "Section 341 meeting of creditors",
+  "otras": [
+   "Reunión 341"
+  ],
+  "seccion": "L",
+  "categoria": "audiencia concursal",
+  "subcategoria": "bankruptcy",
+  "jurisdiccion": [
+   "US-FED"
+  ],
+  "rama": "Derecho concursal",
+  "naturaleza": "procesal",
+  "etapa": "insolvencia",
+  "participantes": [
+   "Trustee",
+   "Deudor",
+   "Acreedores",
+   "Abogado del deudor"
+  ],
+  "definicion": "Reunión obligatoria bajo juramento en que el deudor responde preguntas del trustee y de acreedores sobre su situación patrimonial. No decide el caso.",
+  "marco": "Bankruptcy Code (EE. UU.); sin números",
+  "comparacion": "No existe equivalente exacto en Chile; la junta de acreedores chilena tiene funciones decisorias distintas.",
+  "modulos": [
+   50
+  ],
+  "clases": [
+   {
+    "modulo": 50,
+    "titulo": "Verificación de créditos y junta de acreedores",
+    "nueva": false
+   },
+   {
+    "modulo": 50,
+    "titulo": "Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-M01",
+  "es": "Reunión de revisión de la sentencia",
+  "en": "Judgment Review",
+  "otras": [
+   "Análisis de la sentencia con el cliente",
+   "Reunión de lectura de fallo"
+  ],
+  "seccion": "M",
+  "categoria": "posterior al juicio",
+  "subcategoria": "revisión de sentencia",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Práctica profesional",
+  "naturaleza": "extraprocesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Abogado",
+   "Cliente",
+   "Equipo de litigación"
+  ],
+  "definicion": "Reunión en que se analizan los fundamentos y efectos de la sentencia, su firmeza y los plazos para actuar. Es el punto de partida para decidir si recurrir, cumplir o negociar.",
+  "marco": "Código de Procedimiento Civil y Código Procesal Penal (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se llama judgment review o post-trial review; la sentencia chilena se examina por plazos y causales de recursos distintos.",
+  "modulos": [
+   83
+  ],
+  "clases": [
+   {
+    "modulo": 83,
+    "titulo": "Sentencia y análisis de su motivación",
+    "nueva": false
+   },
+   {
+    "modulo": 83,
+    "titulo": "Revisión de la sentencia y decisión de recurrir con el cliente",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M02",
+  "es": "Reunión de revisión posterior al juicio",
+  "en": "Post-Trial Review",
+  "otras": [
+   "Revisión post juicio",
+   "Debriefing posterior al juicio"
+  ],
+  "seccion": "M",
+  "categoria": "posterior al juicio",
+  "subcategoria": "revisión de resultados",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Práctica profesional",
+  "naturaleza": "extraprocesal",
+  "etapa": "recursos y cierre",
+  "participantes": [
+   "Abogado principal",
+   "Equipo",
+   "Cliente"
+  ],
+  "definicion": "Reunión interna o con el cliente para evaluar lo ocurrido en el juicio, valorar prueba, estrategia y riesgos de los pasos siguientes. Prepara los recursos o el cumplimiento.",
+  "marco": "No aplica norma específica; práctica profesional",
+  "comparacion": "En EE. UU. la expresión también remite a mociones posteriores al juicio; en Chile es solo práctica interna.",
+  "modulos": [
+   83
+  ],
+  "clases": [
+   {
+    "modulo": 83,
+    "titulo": "Sentencia y análisis de su motivación",
+    "nueva": false
+   },
+   {
+    "modulo": 83,
+    "titulo": "Revisión de la sentencia y decisión de recurrir con el cliente",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M03",
+  "es": "Reunión de estrategia de apelación",
+  "en": "Appeal Strategy Meeting",
+  "otras": [
+   "Reunión para decidir recursos",
+   "Estrategia recursiva"
+  ],
+  "seccion": "M",
+  "categoria": "posterior al juicio",
+  "subcategoria": "estrategia recursiva",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Abogado",
+   "Cliente",
+   "Abogado especialista en recursos"
+  ],
+  "definicion": "Reunión para decidir qué recurso interponer, con qué causales y fundamentos, y con qué costo y probabilidades. En Chile exige verificar procedencia, plazos y preparación de la causal.",
+  "marco": "Código de Procedimiento Civil y Código Procesal Penal (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se evalúa notice of appeal, preservación de objeciones y standard of review; la apelación es más limitada que en Chile.",
+  "modulos": [
+   83,
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 83,
+    "titulo": "Recursos procedentes y fundamentación",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Recurso de apelación",
+    "nueva": false
+   },
+   {
+    "modulo": 83,
+    "titulo": "Revisión de la sentencia y decisión de recurrir con el cliente",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M04",
+  "es": "Audiencia de mociones posteriores al juicio",
+  "en": "Post-Trial Motion Hearing",
+  "otras": [
+   "Audiencia de mociones post-trial",
+   "Post-verdict motions hearing"
+  ],
+  "seccion": "M",
+  "categoria": "audiencia posterior al juicio",
+  "subcategoria": "mociones posteriores",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal civil y penal estadounidense",
+  "naturaleza": "procesal",
+  "etapa": "posterior al juicio",
+  "participantes": [
+   "Juez",
+   "Abogados",
+   "Parte condenada"
+  ],
+  "definicion": "Audiencia ante el juez de primera instancia sobre peticiones posteriores a veredicto, como judgment as a matter of law o new trial. Busca corregir errores antes de la apelación.",
+  "marco": "Federal Rules of Civil Procedure y Federal Rules of Criminal Procedure (EE. UU.), reglas sobre mociones posteriores al juicio",
+  "comparacion": "No existe equivalente exacto en Chile; funcionalmente se asemeja a recursos de reposición o aclaración y al recurso de nulidad, pero ante otro tribunal en el segundo.",
+  "modulos": [
+   72,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment",
+    "nueva": true
+   },
+   {
+    "modulo": 34,
+    "titulo": "Recurso de nulidad penal: causales y requisitos de procedencia",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "New York State Unified Court System"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M05",
+  "es": "Audiencia de moción por nuevo juicio",
+  "en": "New Trial Motion Hearing",
+  "otras": [
+   "Motion for new trial",
+   "Audiencia de nuevo juicio"
+  ],
+  "seccion": "M",
+  "categoria": "audiencia posterior al juicio",
+  "subcategoria": "nuevo juicio",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal estadounidense",
+  "naturaleza": "procesal",
+  "etapa": "posterior al juicio",
+  "participantes": [
+   "Juez",
+   "Abogados",
+   "Fiscal o contraparte"
+  ],
+  "definicion": "Audiencia donde se pide al tribunal anular el veredicto y repetir el juicio por errores, prueba nueva u otras causas. Se resuelve por el mismo juez.",
+  "marco": "Federal Rules of Civil Procedure y Federal Rules of Criminal Procedure (EE. UU.), reglas sobre nuevo juicio",
+  "comparacion": "No existe equivalente exacto en Chile; lo más cercano es el recurso de nulidad penal (ante tribunal superior) y la revisión de sentencia firme, con causales distintas.",
+  "modulos": [
+   72,
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment",
+    "nueva": true
+   },
+   {
+    "modulo": 27,
+    "titulo": "Recurso de revisión de sentencias firmes: causales y tramitación",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "New York State Unified Court System"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M06",
+  "es": "Alegato oral en apelación",
+  "en": "Appellate Oral Argument",
+  "otras": [
+   "Oral argument",
+   "Alegato ante tribunal de alzada"
+  ],
+  "seccion": "M",
+  "categoria": "audiencia de recursos",
+  "subcategoria": "alegato apelación",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Tribunal de alzada",
+   "Abogados",
+   "Relator o clerk"
+  ],
+  "definicion": "Alegato ante el tribunal superior sobre errores de derecho o de hecho alegados. En EE. UU. es breve y de preguntas; en Chile se produce en la vista de la causa con relación previa.",
+  "marco": "Código de Procedimiento Civil, Código Procesal Penal (Chile), Federal Rules of Appellate Procedure (EE. UU.); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se resuelve con memorandos (briefs) y oral argument selectivo; Chile combina escrito y alegato.",
+  "modulos": [
+   74,
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Alegatos ante tribunales superiores y vista de la causa",
+    "nueva": false
+   },
+   {
+    "modulo": 72,
+    "titulo": "Apelación y alegato oral en tribunales federales y de Nueva York",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile",
+   "United States Courts",
+   "New York State Unified Court System"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M07",
+  "es": "Acuerdo posterior a la sentencia",
+  "en": "Post-Judgment Settlement",
+  "otras": [
+   "Transacción posterior al fallo",
+   "Acuerdo de cumplimiento"
+  ],
+  "seccion": "M",
+  "categoria": "negociación posterior",
+  "subcategoria": "transacción",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho procesal y civil",
+  "naturaleza": "mixta",
+  "etapa": "ejecución y recursos",
+  "participantes": [
+   "Partes",
+   "Abogados",
+   "Juez o mediador si procede"
+  ],
+  "definicion": "Reunión o negociación para acordar el cumplimiento de la sentencia o poner fin a recursos mediante transacción. Puede pactar plazos, rebajas o garantías.",
+  "marco": "Código Civil y Código de Procedimiento Civil (Chile), sobre transacción; PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se instrumenta con stipulations o satisfaction of judgment; en Chile con transacción y, en su caso, aprobación judicial.",
+  "modulos": [
+   28,
+   83
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Conciliación judicial",
+    "nueva": false
+   },
+   {
+    "modulo": 83,
+    "titulo": "Transacción y acuerdos posteriores a la sentencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M08",
+  "es": "Reunión de ejecución de la sentencia",
+  "en": "Judgment Enforcement Meeting",
+  "otras": [
+   "Reunión de cobro",
+   "Estrategia de cumplimiento forzado"
+  ],
+  "seccion": "M",
+  "categoria": "posterior al juicio",
+  "subcategoria": "ejecución",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "extraprocesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Abogado",
+   "Cliente acreedor",
+   "Receptor o ejecutor"
+  ],
+  "definicion": "Reunión para diseñar la ejecución: ubicar bienes, elegir medidas y costear. Define si se acude al cumplimiento incidental, al juicio ejecutivo o a otras vías.",
+  "marco": "Código de Procedimiento Civil (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. incluyen discovery in aid of enforcement, garnishment y liens; las herramientas varían por estado.",
+  "modulos": [
+   27,
+   83
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Cumplimiento incidental de la sentencia",
+    "nueva": false
+   },
+   {
+    "modulo": 83,
+    "titulo": "Cumplimiento de la sentencia y ejecución",
+    "nueva": false
+   },
+   {
+    "modulo": 83,
+    "titulo": "Plan de ejecución: investigación de bienes y reunión de estrategia de cobro",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M09",
+  "es": "Audiencia por desacato",
+  "en": "Contempt Hearing",
+  "otras": [
+   "Audiencia de apremio",
+   "Audiencia por incumplimiento de resolución"
+  ],
+  "seccion": "M",
+  "categoria": "audiencia posterior al juicio",
+  "subcategoria": "desacato y apremio",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Juez",
+   "Parte requirente",
+   "Parte incumplidora",
+   "Abogados"
+  ],
+  "definicion": "Audiencia para decidir si una parte incumplió una orden judicial y qué sanción o apremio corresponde. En Chile los apremios y el desacato están en normas procesales y penales.",
+  "marco": "Código de Procedimiento Civil y Código Penal (Chile), sobre apremios y desacato; PENDIENTE DE VERIFICAR",
+  "comparacion": "El contempt of court estadounidense (civil y criminal) es un poder inherente más amplio; en Chile no existe equivalente idéntico.",
+  "modulos": [
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Apremios y desacato en la ejecución: comparación con el contempt estadounidense",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M10",
+  "es": "Reunión de revisión de cumplimiento",
+  "en": "Compliance Review",
+  "otras": [
+   "Seguimiento de cumplimiento",
+   "Revisión del cumplimiento de la sentencia"
+  ],
+  "seccion": "M",
+  "categoria": "posterior al juicio",
+  "subcategoria": "cumplimiento",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Práctica profesional",
+  "naturaleza": "extraprocesal",
+  "etapa": "ejecución y cierre",
+  "participantes": [
+   "Abogado",
+   "Cliente",
+   "Contraparte",
+   "Perito o fiscalizador"
+  ],
+  "definicion": "Reunión para verificar que se cumplan las obligaciones fijadas en la sentencia o acuerdos, documentar avances y decidir acciones por incumplimiento.",
+  "marco": "Normativa procesal de cada caso (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. aparece como compliance monitoring en consent decrees y supervisión judicial; en Chile es práctica profesional.",
+  "modulos": [
+   83
+  ],
+  "clases": [
+   {
+    "modulo": 83,
+    "titulo": "Cumplimiento de la sentencia y ejecución",
+    "nueva": false
+   },
+   {
+    "modulo": 83,
+    "titulo": "Revisión de cumplimiento de sentencias y acuerdos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M11",
+  "es": "Reunión de cierre del caso",
+  "en": "Case Closure Meeting",
+  "otras": [
+   "Cierre de expediente",
+   "Reunión final con el cliente"
+  ],
+  "seccion": "M",
+  "categoria": "posterior al juicio",
+  "subcategoria": "cierre",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Práctica profesional",
+  "naturaleza": "extraprocesal",
+  "etapa": "cierre",
+  "participantes": [
+   "Abogado",
+   "Cliente",
+   "Administrativo del estudio"
+  ],
+  "definicion": "Reunión final con el cliente para entregar el informe, devolver documentos, cobrar honorarios pendientes y archivar. Cierra deberes de información y custodia.",
+  "marco": "Código de Ética profesional del Colegio de Abogados (Chile)",
+  "comparacion": "En EE. UU. se formaliza con closing letter y retention policy; la regulación varía por estado.",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Gestión de casos y expedientes",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Cierre del caso: informe final y devolución de documentos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M12",
+  "es": "Reunión de lecciones aprendidas",
+  "en": "Lessons Learned Meeting",
+  "otras": [
+   "Post mortem del caso",
+   "Revisión de aprendizajes"
+  ],
+  "seccion": "M",
+  "categoria": "posterior al juicio",
+  "subcategoria": "evaluación interna",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Práctica profesional",
+  "naturaleza": "extraprocesal",
+  "etapa": "cierre",
+  "participantes": [
+   "Equipo del estudio",
+   "Socios",
+   "Cliente (opcional)"
+  ],
+  "definicion": "Reunión interna para identificar aciertos, errores y mejoras del caso y alimentar plantillas y capacitación. No reemplaza el informe al cliente.",
+  "marco": "No aplica norma específica; práctica profesional",
+  "comparacion": "En EE. UU. se llama after-action review o post-mortem; sin diferencias jurídicas relevantes.",
+  "modulos": [
+   82,
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Reflexión crítica sobre el desempeño",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Gestión del conocimiento y plantillas",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Evaluación retrospectiva del desempeño y lecciones aprendidas",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "No aplica"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M13",
+  "es": "Evaluación de sentencias",
+  "en": "Judgment evaluation",
+  "otras": [
+   "Análisis crítico de fallos",
+   "Revisión de fundamentación"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "análisis de sentencia",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Teoría del Derecho y práctica",
+  "naturaleza": "extraprocesal",
+  "etapa": "posterior al fallo",
+  "participantes": [
+   "Abogado",
+   "Cliente"
+  ],
+  "definicion": "Técnica de análisis de estructura, razonamiento, valoración de prueba y vicios de una sentencia para decidir acciones. Sirve para recursos y para el aprendizaje.",
+  "marco": "Normas procesales aplicables a la sentencia (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En common law se compara con case briefing y anotación del holding; en Chile se hace con la motivación del fallo.",
+  "modulos": [
+   83,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 83,
+    "titulo": "Sentencia y análisis de su motivación",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Sentencia penal: fundamentación, condena y absolución",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M14",
+  "es": "Recursos ordinarios y extraordinarios",
+  "en": "Ordinary and extraordinary appeals",
+  "otras": [
+   "Medios de impugnación",
+   "Recursos procesales"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "recursos",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Tribunal",
+   "Recurrente",
+   "Recurrido",
+   "Abogados"
+  ],
+  "definicion": "Mecanismos para impugnar resoluciones: reposición, apelación, casación, nulidad, queja, revisión. Cada uno tiene procedencia, causales y plazos propios.",
+  "marco": "Código de Procedimiento Civil, Código Procesal Penal y Código del Trabajo (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. la apelación se limita a errores de derecho y a final judgments salvo excepciones; en Chile hay mayor variedad de recursos.",
+  "modulos": [
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Recurso de reposición",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Recurso de apelación",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Recurso de casación en la forma",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Recurso de casación en el fondo",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Recurso de queja y de revisión",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M15",
+  "es": "Cumplimiento voluntario y forzado",
+  "en": "Voluntary and compulsory compliance",
+  "otras": [
+   "Cumplimiento de sentencias",
+   "Cumplimiento de resoluciones judiciales"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "cumplimiento",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Parte vencida",
+   "Parte vencedora",
+   "Tribunal",
+   "Receptor judicial"
+  ],
+  "definicion": "Satisfacción de lo ordenado por una sentencia, ya sea por el obligado o por medidas de ejecución forzada. Exige distinguir obligaciones de dar, hacer y no hacer.",
+  "marco": "Código de Procedimiento Civil (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. el cumplimiento voluntario se documenta por satisfaction of judgment; la ejecución forzada usa writs of execution.",
+  "modulos": [
+   27,
+   23
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Cumplimiento incidental de la sentencia",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Cumplimiento de la pensión de alimentos: apremios y retención",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M16",
+  "es": "Ejecución de sentencias nacionales y extranjeras",
+  "en": "Enforcement of domestic and foreign judgments",
+  "otras": [
+   "Ejecución de fallos"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "ejecución",
+  "jurisdiccion": [
+   "CL",
+   "INT",
+   "US-FED"
+  ],
+  "rama": "Derecho procesal e internacional privado",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Tribunal",
+   "Ejecutante",
+   "Ejecutado",
+   "Corte Suprema (exequátur)"
+  ],
+  "definicion": "Ejecución de sentencias firmes del propio país y, con autorización previa, de decisiones extranjeras. En Chile las extranjeras requieren exequátur.",
+  "marco": "Código de Procedimiento Civil y tratados aplicables (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se usa el Uniform Foreign-Country Money Judgments Recognition Act en la mayoría de estados; el sistema difiere por jurisdicción.",
+  "modulos": [
+   27,
+   69
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Cumplimiento incidental de la sentencia",
+    "nueva": false
+   },
+   {
+    "modulo": 69,
+    "titulo": "Reconocimiento y ejecución de sentencias extranjeras (exequátur)",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M17",
+  "es": "Reconocimiento de resoluciones extranjeras",
+  "en": "Recognition of foreign judgments",
+  "otras": [
+   "Reconocimiento de fallos extranjeros"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "reconocimiento",
+  "jurisdiccion": [
+   "CL",
+   "INT",
+   "US-FED"
+  ],
+  "rama": "Derecho internacional privado",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Corte Suprema",
+   "Solicitante",
+   "Contraparte"
+  ],
+  "definicion": "Procedimiento para dar efectos en el país a una resolución dictada en el extranjero, con control de requisitos como reciprocidad y orden público.",
+  "marco": "Código de Procedimiento Civil y tratados (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En la UE rigen reglamentos de reconocimiento mutuo; en EE. UU. lo regula el derecho estatal.",
+  "modulos": [
+   69
+  ],
+  "clases": [
+   {
+    "modulo": 69,
+    "titulo": "Reconocimiento y ejecución de sentencias extranjeras (exequátur)",
+    "nueva": false
+   },
+   {
+    "modulo": 69,
+    "titulo": "Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Corte Suprema de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M18",
+  "es": "Exequátur",
+  "en": "Exequatur",
+  "otras": [
+   "Pase de sentencia extranjera",
+   "Execuátur"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "exequátur",
+  "jurisdiccion": [
+   "CL",
+   "INT"
+  ],
+  "rama": "Derecho internacional privado",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Corte Suprema",
+   "Solicitante",
+   "Parte demandada"
+  ],
+  "definicion": "Trámite ante la Corte Suprema para autorizar el cumplimiento de una sentencia extranjera en Chile tras verificar requisitos. Incluye notificación y oposición.",
+  "marco": "Código de Procedimiento Civil (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En otros países se llama exequatur o reconocimiento, con tribunales y requisitos distintos.",
+  "modulos": [
+   69
+  ],
+  "clases": [
+   {
+    "modulo": 69,
+    "titulo": "Reconocimiento y ejecución de sentencias extranjeras (exequátur)",
+    "nueva": false
+   },
+   {
+    "modulo": 69,
+    "titulo": "Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Corte Suprema de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M19",
+  "es": "Seguimiento de acuerdos",
+  "en": "Settlement follow-up",
+  "otras": [
+   "Control de cumplimiento de acuerdos",
+   "Monitoreo de transacciones"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "seguimiento",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Práctica profesional",
+  "naturaleza": "extraprocesal",
+  "etapa": "ejecución y cierre",
+  "participantes": [
+   "Abogado",
+   "Partes",
+   "Mediador o conciliador"
+  ],
+  "definicion": "Control del cumplimiento de acuerdos alcanzados en conciliación, mediación o transacción, con registro, plazos y medidas ante incumplimiento.",
+  "marco": "Normas de conciliación y mediación aplicables (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se hace por enforcement of settlement agreements; la ejecutabilidad depende del instrumento.",
+  "modulos": [
+   28,
+   83
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Conciliación judicial",
+    "nueva": false
+   },
+   {
+    "modulo": 83,
+    "titulo": "Revisión de cumplimiento de sentencias y acuerdos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M20",
+  "es": "Cobro de costas",
+  "en": "Taxation and recovery of costs",
+  "otras": [
+   "Tasación de costas",
+   "Cobro de costas procesales"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "costas",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Secretario",
+   "Parte vencedora",
+   "Parte vencida",
+   "Tribunal"
+  ],
+  "definicion": "Trámite para tasar y cobrar las costas procesales y personales fijadas en la sentencia. Se rige por la regla de quien pierde paga con matices.",
+  "marco": "Código de Procedimiento Civil (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. aplica la American rule: cada parte paga sus honorarios salvo excepciones, y se recuperan solo ciertas costs.",
+  "modulos": [
+   26,
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Cosa juzgada y costas",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Tasación y cobro de costas procesales",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M21",
+  "es": "Liquidación de obligaciones",
+  "en": "Calculation of judgment debts",
+  "otras": [
+   "Liquidación del crédito",
+   "Cálculo de reajustes e intereses"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "liquidación",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal y civil",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Ejecutante",
+   "Ejecutado",
+   "Tribunal",
+   "Perito contable"
+  ],
+  "definicion": "Determinación del monto exacto adeudado en ejecución, con capital, reajustes, intereses y costas. Puede requerir informe pericial.",
+  "marco": "Código de Procedimiento Civil y Código Civil (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se llama calculation of judgment amount, con post-judgment interest definido por ley.",
+  "modulos": [
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Juicio ejecutivo: título ejecutivo y requerimiento",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Liquidación de obligaciones, reajustes e intereses en la ejecución",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M22",
+  "es": "Archivo y custodia del expediente",
+  "en": "Case file retention and custody",
+  "otras": [
+   "Archivo judicial",
+   "Conservación documental",
+   "Cierre y archivo de carpeta"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "archivo",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Función judicial y práctica profesional",
+  "naturaleza": "mixta",
+  "etapa": "cierre",
+  "participantes": [
+   "Archivero judicial",
+   "Abogado",
+   "Cliente"
+  ],
+  "definicion": "Reglas y prácticas para archivar el expediente judicial y los documentos del estudio, resguardando confidencialidad y plazos de conservación.",
+  "marco": "Código Orgánico de Tribunales (Chile) y políticas de custodia del estudio; PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. rigen reglas estatales de retención y ABA Model Rules; los plazos varían.",
+  "modulos": [
+   29,
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 29,
+    "titulo": "Archivero judicial y funcionarios auxiliares",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Gestión de casos y expedientes",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Archivo, custodia y conservación del expediente y de la documentación del cliente",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile",
+   "Colegio de Abogados de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-M23",
+  "es": "Evaluación retrospectiva del desempeño jurídico",
+  "en": "Retrospective legal performance review",
+  "otras": [
+   "Auditoría posterior del caso",
+   "Evaluación del desempeño"
+  ],
+  "seccion": "M",
+  "categoria": "técnica o trámite posterior",
+  "subcategoria": "evaluación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica profesional",
+  "naturaleza": "extraprocesal",
+  "etapa": "cierre",
+  "participantes": [
+   "Equipo",
+   "Socios",
+   "Cliente"
+  ],
+  "definicion": "Revisión estructurada del desempeño técnico, ético y de gestión tras el cierre, con indicadores y mejoras.",
+  "marco": "No aplica norma específica; práctica profesional",
+  "comparacion": "En EE. UU. se asocia a post-matter review; no hay diferencia jurídica sustancial.",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Indicadores de desempeño y rentabilidad",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Evaluación retrospectiva del desempeño y lecciones aprendidas",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "No aplica"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X01",
+  "es": "Audiencia en juzgado de policía local",
+  "en": "No aplica",
+  "otras": [
+   "Comparendo en policía local"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia especial",
+  "subcategoria": "policía local",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Procesal contravencional y consumo",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de policía local",
+   "Denunciante",
+   "Denunciado",
+   "Abogados"
+  ],
+  "definicion": "Audiencia de conciliación, contestación y prueba ante los juzgados de policía local en faltas, tránsito, consumo y otras materias de su competencia.",
+  "marco": "Ley que establece el procedimiento ante los Juzgados de Policía Local (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "Se asemeja a municipal courts o traffic courts de EE. UU., con competencia propia.",
+  "modulos": [
+   27,
+   56
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Juzgados de policía local: competencia y procedimiento",
+    "nueva": false
+   },
+   {
+    "modulo": 56,
+    "titulo": "Procedimiento de consumo ante los juzgados de policía local",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X02",
+  "es": "Audiencias de responsabilidad penal adolescente",
+  "en": "Juvenile justice hearing",
+  "otras": [
+   "Audiencias de adolescentes infractores"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia penal",
+  "subcategoria": "justicia juvenil",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Penal adolescente",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Adolescente",
+   "Familia"
+  ],
+  "definicion": "Audiencias en el procedimiento de responsabilidad penal adolescente, con garantías reforzadas y sanciones orientadas a la reinserción.",
+  "marco": "Ley de Responsabilidad Penal Adolescente (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. los juvenile courts tienen enfoque rehabilitador y reglas estatales.",
+  "modulos": [
+   43
+  ],
+  "clases": [
+   {
+    "modulo": 43,
+    "titulo": "Procedimiento aplicable a adolescentes infractores",
+    "nueva": false
+   },
+   {
+    "modulo": 43,
+    "titulo": "Sanciones y medidas en el régimen penal adolescente",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X03",
+  "es": "Audiencias ante la justicia militar",
+  "en": "Military justice hearing",
+  "otras": [
+   "Consejo de guerra",
+   "Audiencia ante la Corte Marcial"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia especial",
+  "subcategoria": "justicia militar",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho militar",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez militar",
+   "Fiscal militar",
+   "Defensor",
+   "Acusado"
+  ],
+  "definicion": "Procedimientos ante tribunales militares chilenos en materias de su competencia, hoy acotada. Incluyen diligencias de fiscalía y audiencias.",
+  "marco": "Código de Justicia Militar (Chile); PENDIENTE DE VERIFICAR competencia vigente",
+  "comparacion": "En EE. UU. el courts-martial se rige por el Uniform Code of Military Justice; el sistema es más amplio.",
+  "modulos": [
+   89
+  ],
+  "clases": [
+   {
+    "modulo": 89,
+    "titulo": "Jurisdicción militar: competencia y límites",
+    "nueva": false
+   },
+   {
+    "modulo": 89,
+    "titulo": "Audiencias y diligencias ante la justicia militar y la Corte Marcial",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X04",
+  "es": "Audiencias ante el Tribunal de Arbitraje del Deporte",
+  "en": "Court of Arbitration for Sport hearing",
+  "otras": [
+   "Audiencia ante el TAS"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia arbitral",
+  "subcategoria": "deporte",
+  "jurisdiccion": [
+   "INT",
+   "CL"
+  ],
+  "rama": "Derecho deportivo",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Panel arbitral",
+   "Atletas",
+   "Federaciones",
+   "Abogados"
+  ],
+  "definicion": "Audiencias ante el TAS en disputas deportivas internacionales, con procedimiento arbitral especializado.",
+  "marco": "Código de Arbitraje en materia de Deporte (TAS); PENDIENTE DE VERIFICAR",
+  "comparacion": "El deporte chileno también tiene instancias de justicia deportiva, pero el TAS es internacional.",
+  "modulos": [
+   65
+  ],
+  "clases": [
+   {
+    "modulo": 65,
+    "titulo": "Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Tribunal Arbitral del Deporte"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X05",
+  "es": "Juicio de cuentas ante la Contraloría",
+  "en": "No aplica",
+  "otras": [
+   "Audiencia de juicio de cuentas"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia administrativa",
+  "subcategoria": "juicio de cuentas",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho administrativo y financiero",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Contralor o juez de cuentas",
+   "Cuentadante",
+   "Abogado"
+  ],
+  "definicion": "Procedimiento por el que la Contraloría juzga la responsabilidad de quienes administran fondos públicos, con audiencia al cuentadante.",
+  "marco": "Ley Orgánica de la Contraloría General de la República (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. equivalen funcionalmente a auditorías del GAO o del inspector general, sin juicio de cuentas.",
+  "modulos": [
+   15
+  ],
+  "clases": [
+   {
+    "modulo": 15,
+    "titulo": "Juicio de cuentas y responsabilidad por la gestión de fondos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Contraloría General de la República",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X06",
+  "es": "Audiencia pública y consulta pública normativa",
+  "en": "Public hearing / notice and comment",
+  "otras": [
+   "Consulta ciudadana"
+  ],
+  "seccion": "X",
+  "categoria": "participación",
+  "subcategoria": "audiencia pública",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho administrativo",
+  "naturaleza": "administrativa",
+  "etapa": "participación",
+  "participantes": [
+   "Autoridad",
+   "Ciudadanos",
+   "Organizaciones",
+   "Expertos"
+  ],
+  "definicion": "Instancia de participación en que la autoridad recibe opiniones sobre normas o proyectos. Puede ser obligatoria o voluntaria.",
+  "marco": "Ley sobre asociaciones y participación ciudadana en la gestión pública (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. el notice-and-comment rulemaking es un procedimiento formal con efectos jurídicos.",
+  "modulos": [
+   16
+  ],
+  "clases": [
+   {
+    "modulo": 16,
+    "titulo": "Gobierno abierto y datos abiertos",
+    "nueva": false
+   },
+   {
+    "modulo": 16,
+    "titulo": "Audiencias públicas y consulta ciudadana en la elaboración de normas",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X07",
+  "es": "Procesos de consulta indígena",
+  "en": "Free, prior and informed consultation",
+  "otras": [
+   "Consulta previa",
+   "Reuniones de consulta a pueblos indígenas"
+  ],
+  "seccion": "X",
+  "categoria": "participación",
+  "subcategoria": "consulta indígena",
+  "jurisdiccion": [
+   "CL",
+   "INT"
+  ],
+  "rama": "Derecho indígena",
+  "naturaleza": "administrativa",
+  "etapa": "participación",
+  "participantes": [
+   "Autoridad",
+   "Comunidades",
+   "Facilitadores",
+   "Abogados"
+  ],
+  "definicion": "Procedimiento reglado de reuniones para consultar a pueblos indígenas medidas que puedan afectarles. Exige buena fe y pertinencia cultural.",
+  "marco": "Convenio sobre Pueblos Indígenas y Tribales (OIT) y reglamento de consulta indígena (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se hace por tribal consultation con tribus federales; Canadá tiene el duty to consult.",
+  "modulos": [
+   85
+  ],
+  "clases": [
+   {
+    "modulo": 85,
+    "titulo": "Consulta previa libre e informada: contenido y procedimiento",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Desarrollo Social y Familia",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X08",
+  "es": "Participación ciudadana en evaluación ambiental",
+  "en": "Public participation in environmental review",
+  "otras": [
+   "PAC",
+   "Reuniones con la comunidad"
+  ],
+  "seccion": "X",
+  "categoria": "participación",
+  "subcategoria": "evaluación ambiental",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho ambiental",
+  "naturaleza": "administrativa",
+  "etapa": "participación",
+  "participantes": [
+   "Servicio de Evaluación Ambiental",
+   "Titular",
+   "Comunidades"
+  ],
+  "definicion": "Mecanismos de observaciones y reuniones con la comunidad en la evaluación de proyectos. La autoridad debe ponderar las observaciones.",
+  "marco": "Ley sobre Bases Generales del Medio Ambiente y su reglamento (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. NEPA exige public comment en evaluaciones.",
+  "modulos": [
+   57
+  ],
+  "clases": [
+   {
+    "modulo": 57,
+    "titulo": "Participación ciudadana y consulta indígena en la evaluación ambiental",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X09",
+  "es": "Comité de Ministros y recursos administrativos ambientales",
+  "en": "No aplica",
+  "otras": [
+   "Reclamación administrativa ambiental"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia administrativa",
+  "subcategoria": "recursos ambientales",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho ambiental",
+  "naturaleza": "administrativa",
+  "etapa": "recursos",
+  "participantes": [
+   "Comité",
+   "Reclamante",
+   "Titular"
+  ],
+  "definicion": "Instancias administrativas de revisión de decisiones ambientales antes de llegar al tribunal ambiental.",
+  "marco": "Ley sobre Bases Generales del Medio Ambiente (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "Sin equivalente exacto en EE. UU.",
+  "modulos": [
+   57
+  ],
+  "clases": [
+   {
+    "modulo": 57,
+    "titulo": "Resolución de calificación ambiental y sus recursos administrativos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X10",
+  "es": "Asambleas de juntas de vecinos y organizaciones comunitarias",
+  "en": "Community meeting",
+  "otras": [
+   "Asamblea vecinal"
+  ],
+  "seccion": "X",
+  "categoria": "reunión comunitaria",
+  "subcategoria": "organizaciones sociales",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho comunitario",
+  "naturaleza": "extraprocesal",
+  "etapa": "organización",
+  "participantes": [
+   "Dirigentes",
+   "Vecinos",
+   "Municipalidad"
+  ],
+  "definicion": "Reuniones formales de organizaciones comunitarias para tomar decisiones y elegir directivas.",
+  "marco": "Ley sobre Juntas de Vecinos y Organizaciones Comunitarias (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se asemejan a homeowner association meetings o neighborhood councils.",
+  "modulos": [
+   88
+  ],
+  "clases": [
+   {
+    "modulo": 88,
+    "titulo": "Organizaciones comunitarias, juntas de vecinos y asociaciones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X11",
+  "es": "Cabildos y audiencias municipales",
+  "en": "Town hall meeting",
+  "otras": [
+   "Cabildo abierto",
+   "Consejo municipal"
+  ],
+  "seccion": "X",
+  "categoria": "participación",
+  "subcategoria": "municipal",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho municipal",
+  "naturaleza": "administrativa",
+  "etapa": "participación",
+  "participantes": [
+   "Alcalde",
+   "Concejales",
+   "Vecinos"
+  ],
+  "definicion": "Reuniones del concejo y audiencias públicas municipales, con participación vecinal.",
+  "marco": "Ley Orgánica Constitucional de Municipalidades (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. town halls y city council meetings tienen reglas de open meetings.",
+  "modulos": [
+   15
+  ],
+  "clases": [
+   {
+    "modulo": 15,
+    "titulo": "Alcalde y concejo municipal",
+    "nueva": false
+   },
+   {
+    "modulo": 15,
+    "titulo": "Cabildos, audiencias públicas y sesiones del concejo municipal",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X12",
+  "es": "Audiencias de comisiones del Congreso",
+  "en": "Legislative committee hearing",
+  "otras": [
+   "Comparecencia ante comisión",
+   "Audiencia legislativa"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia legislativa",
+  "subcategoria": "comisiones",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho parlamentario",
+  "naturaleza": "administrativa",
+  "etapa": "legislativa",
+  "participantes": [
+   "Parlamentarios",
+   "Expositores",
+   "Ministerios"
+  ],
+  "definicion": "Sesiones en que comisiones oyen expertos, autoridades y ciudadanos durante la tramitación de leyes o fiscalización.",
+  "marco": "Reglamentos de la Cámara y del Senado (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. los congressional hearings tienen poder de citación y testimonios bajo juramento.",
+  "modulos": [
+   12
+  ],
+  "clases": [
+   {
+    "modulo": 12,
+    "titulo": "Fiscalización parlamentaria y comisiones investigadoras",
+    "nueva": false
+   },
+   {
+    "modulo": 12,
+    "titulo": "Audiencias en comisiones legislativas: exposición de expertos y comparecencias",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Congreso Nacional de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X13",
+  "es": "Audiencias de supervisión en el Congreso de EE. UU.",
+  "en": "Congressional oversight hearing",
+  "otras": [
+   "Senate confirmation hearing"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia legislativa",
+  "subcategoria": "oversight",
+  "jurisdiccion": [
+   "US-FED"
+  ],
+  "rama": "Derecho constitucional estadounidense",
+  "naturaleza": "administrativa",
+  "etapa": "legislativa",
+  "participantes": [
+   "Comité",
+   "Testigo",
+   "Abogado"
+  ],
+  "definicion": "Audiencias de comités del Congreso con testimonio, citaciones y exhibición de documentos.",
+  "marco": "Constitución de EE. UU. y reglas de cada cámara",
+  "comparacion": "En Chile las comisiones investigadoras no tienen todas las facultades del Congreso estadounidense.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Audiencias de supervisión y confirmación en el Congreso de EE. UU.",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Congress"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X14",
+  "es": "Careo",
+  "en": "Confrontation of witnesses",
+  "otras": [
+   "Careo de testigos"
+  ],
+  "seccion": "X",
+  "categoria": "prueba",
+  "subcategoria": "contrastación",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Tribunal",
+   "Testigos",
+   "Fiscal",
+   "Defensor"
+  ],
+  "definicion": "Confrontación de declaraciones de dos personas para aclarar contradicciones.",
+  "marco": "Código Procesal Penal (Chile); PENDIENTE DE VERIFICAR alcance",
+  "comparacion": "En EE. UU. se afronta por cross-examination; el careo formal no es frecuente.",
+  "modulos": [
+   75
+  ],
+  "clases": [
+   {
+    "modulo": 75,
+    "titulo": "Careo, reconstitución de hechos y diligencias de contrastación de versiones",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X15",
+  "es": "Reconstitución de escena",
+  "en": "Crime scene reconstruction",
+  "otras": [
+   "Reconstrucción de los hechos"
+  ],
+  "seccion": "X",
+  "categoria": "prueba",
+  "subcategoria": "reconstitución",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Criminalística",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Fiscal",
+   "Policías",
+   "Peritos",
+   "Imputado"
+  ],
+  "definicion": "Diligencia de reproducción de los hechos con peritos para verificar hipótesis.",
+  "marco": "Código Procesal Penal (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. se usan reenactments y demostraciones con control judicial.",
+  "modulos": [
+   75,
+   36
+  ],
+  "clases": [
+   {
+    "modulo": 75,
+    "titulo": "Careo, reconstitución de hechos y diligencias de contrastación de versiones",
+    "nueva": true
+   },
+   {
+    "modulo": 36,
+    "titulo": "Planificación de la investigación y coordinación con el fiscal",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Ministerio Público"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X16",
+  "es": "Audiencia de unificación de jurisprudencia",
+  "en": "No aplica",
+  "otras": [
+   "Vista del recurso de unificación"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia laboral",
+  "subcategoria": "recursos",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho laboral",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Corte Suprema",
+   "Abogados"
+  ],
+  "definicion": "Vista del recurso de unificación de jurisprudencia laboral ante la Corte Suprema.",
+  "marco": "Código del Trabajo (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "Sin equivalente exacto en EE. UU.; se asemeja a certiorari por conflicto entre cortes.",
+  "modulos": [
+   46
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Recurso de unificación de jurisprudencia laboral",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X17",
+  "es": "Alegatos ante la Corte Suprema",
+  "en": "Supreme Court oral argument",
+  "otras": [
+   "Vista de la causa en la Corte Suprema"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia de recursos",
+  "subcategoria": "alegatos",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Corte Suprema",
+   "Abogados",
+   "Relator"
+  ],
+  "definicion": "Vista de recursos como casación o queja en sala de la Corte Suprema.",
+  "marco": "Código de Procedimiento Civil y Código Orgánico de Tribunales (Chile)",
+  "comparacion": "La Corte Suprema estadounidense selecciona casos por certiorari.",
+  "modulos": [
+   74,
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Alegatos ante tribunales superiores y vista de la causa",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Recurso de casación en el fondo",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X18",
+  "es": "Sesiones de comités de ética de investigación",
+  "en": "Institutional Review Board meeting",
+  "otras": [
+   "Comité ético científico",
+   "IRB"
+  ],
+  "seccion": "X",
+  "categoria": "comité",
+  "subcategoria": "ética",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Bioética",
+  "naturaleza": "administrativa",
+  "etapa": "investigación",
+  "participantes": [
+   "Comité",
+   "Investigador"
+  ],
+  "definicion": "Sesiones de revisión ética de investigaciones con seres humanos.",
+  "marco": "Ley sobre investigación científica en seres humanos (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. IRB regulados por Common Rule.",
+  "modulos": [
+   60
+  ],
+  "clases": [
+   {
+    "modulo": 60,
+    "titulo": "Investigación científica con seres humanos y comités de ética",
+    "nueva": false
+   },
+   {
+    "modulo": 60,
+    "titulo": "Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Salud"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X19",
+  "es": "Tribunales de ética de colegios profesionales",
+  "en": "Professional ethics hearing",
+  "otras": [
+   "Tribunal de ética médica",
+   "Consejo regional de ética"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia disciplinaria",
+  "subcategoria": "ética profesional",
+  "jurisdiccion": [
+   "CL",
+   "US-NY"
+  ],
+  "rama": "Derecho profesional",
+  "naturaleza": "administrativa",
+  "etapa": "sanción",
+  "participantes": [
+   "Tribunal ético",
+   "Profesional",
+   "Denunciante"
+  ],
+  "definicion": "Procedimientos éticos ante colegios profesionales.",
+  "marco": "Estatutos de cada colegio profesional (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. los State Medical Boards y Grievance Committees.",
+  "modulos": [
+   60
+  ],
+  "clases": [
+   {
+    "modulo": 60,
+    "titulo": "Responsabilidad penal y ética profesional en salud",
+    "nueva": false
+   },
+   {
+    "modulo": 60,
+    "titulo": "Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Colegios profesionales"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X20",
+  "es": "Audiencias disciplinarias del Colegio de Abogados",
+  "en": "Bar disciplinary hearing",
+  "otras": [
+   "Tribunal de ética del Colegio"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia disciplinaria",
+  "subcategoria": "abogacía",
+  "jurisdiccion": [
+   "CL",
+   "US-NY"
+  ],
+  "rama": "Ética profesional",
+  "naturaleza": "administrativa",
+  "etapa": "sanción",
+  "participantes": [
+   "Consejo",
+   "Abogado",
+   "Reclamante"
+  ],
+  "definicion": "Procedimiento disciplinario para abogados.",
+  "marco": "Código de Ética profesional del Colegio de Abogados (Chile)",
+  "comparacion": "En Nueva York existe el Attorney Grievance Committee.",
+  "modulos": [
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 77,
+    "titulo": "Responsabilidad disciplinaria y control ético",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X21",
+  "es": "Mesas de justicia restaurativa",
+  "en": "Restorative justice conference",
+  "otras": [
+   "Círculos restaurativos"
+  ],
+  "seccion": "X",
+  "categoria": "justicia restaurativa",
+  "subcategoria": "encuentros",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Penal y criminología",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Víctima",
+   "Ofensor",
+   "Facilitador"
+  ],
+  "definicion": "Encuentros para reparar daños con participación de víctima y ofensor.",
+  "marco": "PENDIENTE DE VERIFICAR",
+  "comparacion": "Se desarrollan en Nueva Zelanda, Canadá y otras.",
+  "modulos": [
+   39
+  ],
+  "clases": [
+   {
+    "modulo": 39,
+    "titulo": "Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Justicia y Derechos Humanos"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X22",
+  "es": "Ceremonia de juramento de abogados",
+  "en": "Bar admission ceremony",
+  "otras": [
+   "Juramento de abogado"
+  ],
+  "seccion": "X",
+  "categoria": "ceremonia",
+  "subcategoria": "habilitación",
+  "jurisdiccion": [
+   "CL",
+   "US-NY"
+  ],
+  "rama": "Profesiones jurídicas",
+  "naturaleza": "administrativa",
+  "etapa": "habilitación",
+  "participantes": [
+   "Corte Suprema",
+   "Postulante"
+  ],
+  "definicion": "Acto de juramento para ejercer la abogacía.",
+  "marco": "Código Orgánico de Tribunales (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "En Nueva York ante Appellate Division.",
+  "modulos": [
+   76
+  ],
+  "clases": [
+   {
+    "modulo": 76,
+    "titulo": "La abogacía: acceso, título y habilitación",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X23",
+  "es": "Audiencias de la Corte Interamericana",
+  "en": "Inter-American Court hearing",
+  "otras": [
+   "Audiencia pública Corte IDH"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia internacional",
+  "subcategoria": "derechos humanos",
+  "jurisdiccion": [
+   "INT"
+  ],
+  "rama": "Derechos humanos",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Corte",
+   "Estado",
+   "Víctimas",
+   "Comisión"
+  ],
+  "definicion": "Audiencias públicas de la Corte IDH.",
+  "marco": "Convención Americana y Reglamento de la Corte",
+  "comparacion": "No aplica a EE. UU. que no es parte contenciosa.",
+  "modulos": [
+   67
+  ],
+  "clases": [
+   {
+    "modulo": 67,
+    "titulo": "Procedimiento contencioso ante la Corte",
+    "nueva": false
+   },
+   {
+    "modulo": 67,
+    "titulo": "Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Corte IDH"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X24",
+  "es": "Audiencias del Tribunal Europeo de Derechos Humanos",
+  "en": "European Court of Human Rights hearing",
+  "otras": [
+   "Audiencia TEDH"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia internacional",
+  "subcategoria": "derechos humanos",
+  "jurisdiccion": [
+   "INT",
+   "COMPARADO"
+  ],
+  "rama": "Derechos humanos",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Tribunal",
+   "Estados",
+   "Demandantes"
+  ],
+  "definicion": "Audiencias públicas del TEDH.",
+  "marco": "Convenio Europeo de Derechos Humanos; PENDIENTE DE VERIFICAR reglas",
+  "comparacion": "No aplica a Chile.",
+  "modulos": [
+   66
+  ],
+  "clases": [
+   {
+    "modulo": 66,
+    "titulo": "Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "TEDH"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X25",
+  "es": "Audiencias de la Corte Internacional de Justicia",
+  "en": "International Court of Justice hearing",
+  "otras": [
+   "Alegatos orales CIJ"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia internacional",
+  "subcategoria": "controversias interestatales",
+  "jurisdiccion": [
+   "INT"
+  ],
+  "rama": "Derecho internacional público",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Corte",
+   "Agentes de Estados"
+  ],
+  "definicion": "Fases orales ante la CIJ.",
+  "marco": "Estatuto de la Corte Internacional de Justicia",
+  "comparacion": "No aplica a derecho interno.",
+  "modulos": [
+   68
+  ],
+  "clases": [
+   {
+    "modulo": 68,
+    "titulo": "Corte Internacional de Justicia y tribunales internacionales",
+    "nueva": false
+   },
+   {
+    "modulo": 68,
+    "titulo": "Audiencias orales ante tribunales internacionales: fase escrita y fase oral",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "CIJ"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X26",
+  "es": "Audiencias ante la Corte Penal Internacional",
+  "en": "International Criminal Court hearing",
+  "otras": [
+   "Confirmación de cargos"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia internacional",
+  "subcategoria": "derecho penal internacional",
+  "jurisdiccion": [
+   "INT"
+  ],
+  "rama": "Derecho penal internacional",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Sala",
+   "Fiscal",
+   "Defensa",
+   "Víctimas"
+  ],
+  "definicion": "Audiencias en la CPI.",
+  "marco": "Estatuto de Roma",
+  "comparacion": "No aplica a Chile directamente.",
+  "modulos": [
+   70
+  ],
+  "clases": [
+   {
+    "modulo": 70,
+    "titulo": "Estatuto de Roma y la Corte Penal Internacional",
+    "nueva": false
+   },
+   {
+    "modulo": 70,
+    "titulo": "Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "CPI"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X27",
+  "es": "Audiencia de extradición",
+  "en": "Extradition hearing",
+  "otras": [
+   "Extradición pasiva"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia penal",
+  "subcategoria": "cooperación",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Penal internacional",
+  "naturaleza": "procesal",
+  "etapa": "cooperación",
+  "participantes": [
+   "Corte Suprema",
+   "Requerido",
+   "Fiscal"
+  ],
+  "definicion": "Procedimiento de entrega a otro Estado.",
+  "marco": "Código Procesal Penal y tratados (Chile)",
+  "comparacion": "En EE. UU. ante magistrate judge.",
+  "modulos": [
+   70
+  ],
+  "clases": [
+   {
+    "modulo": 70,
+    "titulo": "Extradición, asistencia penal mutua y cooperación penal transnacional",
+    "nueva": false
+   },
+   {
+    "modulo": 70,
+    "titulo": "Procedimiento de extradición: audiencia, decisión y entrega",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X28",
+  "es": "Apostilla",
+  "en": "Apostille",
+  "otras": [
+   "Legalización"
+  ],
+  "seccion": "X",
+  "categoria": "trámite",
+  "subcategoria": "documentos",
+  "jurisdiccion": [
+   "CL",
+   "INT"
+  ],
+  "rama": "Derecho internacional privado",
+  "naturaleza": "administrativa",
+  "etapa": "cooperación",
+  "participantes": [
+   "Ministerio de Relaciones Exteriores",
+   "Interesado"
+  ],
+  "definicion": "Certificación de documentos públicos.",
+  "marco": "Convenio de La Haya sobre apostilla",
+  "comparacion": "En EE. UU. por Secretary of State.",
+  "modulos": [
+   69
+  ],
+  "clases": [
+   {
+    "modulo": 69,
+    "titulo": "Apostilla y legalización de documentos públicos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Relaciones Exteriores"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X29",
+  "es": "Exhorto internacional",
+  "en": "Letters rogatory",
+  "otras": [
+   "Carta rogatoria"
+  ],
+  "seccion": "X",
+  "categoria": "trámite",
+  "subcategoria": "cooperación",
+  "jurisdiccion": [
+   "CL",
+   "INT"
+  ],
+  "rama": "Derecho internacional privado",
+  "naturaleza": "procesal",
+  "etapa": "cooperación",
+  "participantes": [
+   "Tribunal",
+   "Autoridad central"
+  ],
+  "definicion": "Solicitud de colaboración judicial.",
+  "marco": "Convenciones interamericanas y de La Haya",
+  "comparacion": "En EE. UU. Hague Service Convention.",
+  "modulos": [
+   69
+  ],
+  "clases": [
+   {
+    "modulo": 69,
+    "titulo": "Exhorto internacional y cartas rogatorias",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Relaciones Exteriores"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X30",
+  "es": "Otorgamiento de escritura pública",
+  "en": "Notarial execution",
+  "otras": [
+   "Firma ante notario"
+  ],
+  "seccion": "X",
+  "categoria": "trámite notarial",
+  "subcategoria": "fe pública",
+  "jurisdiccion": [
+   "CL",
+   "US-NY"
+  ],
+  "rama": "Derecho notarial",
+  "naturaleza": "extraprocesal",
+  "etapa": "preventiva",
+  "participantes": [
+   "Notario",
+   "Otorgantes"
+  ],
+  "definicion": "Acto notarial de autorización de instrumentos.",
+  "marco": "Código Orgánico de Tribunales (Chile)",
+  "comparacion": "El notary public estadounidense tiene función más limitada.",
+  "modulos": [
+   29
+  ],
+  "clases": [
+   {
+    "modulo": 29,
+    "titulo": "Escrituras públicas e instrumentos privados autorizados",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X31",
+  "es": "Inscripción en conservadores",
+  "en": "Land registry filing",
+  "otras": [
+   "Inscripción registral"
+  ],
+  "seccion": "X",
+  "categoria": "trámite registral",
+  "subcategoria": "registros",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho registral",
+  "naturaleza": "administrativa",
+  "etapa": "preventiva",
+  "participantes": [
+   "Conservador",
+   "Solicitante"
+  ],
+  "definicion": "Inscripción de bienes y gravámenes.",
+  "marco": "Código Civil y Reglamento del Registro Conservatorio de Bienes Raíces (Chile)",
+  "comparacion": "En EE. UU. recording statutes.",
+  "modulos": [
+   29
+  ],
+  "clases": [
+   {
+    "modulo": 29,
+    "titulo": "Conservadores de Bienes Raíces",
+    "nueva": false
+   },
+   {
+    "modulo": 29,
+    "titulo": "Registro de propiedad, hipotecas y prohibiciones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X32",
+  "es": "Sesiones de mediación comunitaria",
+  "en": "Community mediation",
+  "otras": [
+   "Mediación vecinal"
+  ],
+  "seccion": "X",
+  "categoria": "ADR",
+  "subcategoria": "mediación",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Medios alternativos",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Mediador",
+   "Vecinos"
+  ],
+  "definicion": "Mediación de conflictos vecinales.",
+  "marco": "PENDIENTE DE VERIFICAR",
+  "comparacion": "Community mediation centers en EE. UU.",
+  "modulos": [
+   74,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Mediación comunitaria y facilitación de conflictos vecinales",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Justicia vecinal y solución de conflictos comunitarios",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Justicia y Derechos Humanos"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X33",
+  "es": "Audiencia de partición de bienes",
+  "en": "Partition hearing",
+  "otras": [
+   "Nombramiento de partidor"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia civil",
+  "subcategoria": "partición",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho civil",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Partidor",
+   "Comuneros"
+  ],
+  "definicion": "Comparendo en juicios de partición.",
+  "marco": "Código de Procedimiento Civil (Chile)",
+  "comparacion": "Partition action en EE. UU.",
+  "modulos": [
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Juicios de partición",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X34",
+  "es": "Remate público judicial",
+  "en": "Judicial sale",
+  "otras": [
+   "Subasta"
+  ],
+  "seccion": "X",
+  "categoria": "diligencia de ejecución",
+  "subcategoria": "remate",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Martillero",
+   "Tribunal",
+   "Postores"
+  ],
+  "definicion": "Venta pública de bienes embargados.",
+  "marco": "Código de Procedimiento Civil (Chile)",
+  "comparacion": "Sheriff sale en EE. UU.",
+  "modulos": [
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Realización de bienes embargados",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X35",
+  "es": "Diligencia de embargo",
+  "en": "Levy of execution",
+  "otras": [
+   "Embargo con receptor"
+  ],
+  "seccion": "X",
+  "categoria": "diligencia de ejecución",
+  "subcategoria": "embargo",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Receptor",
+   "Ejecutado",
+   "Ministro de fe"
+  ],
+  "definicion": "Traba de bienes por receptor judicial.",
+  "marco": "Código de Procedimiento Civil (Chile)",
+  "comparacion": "Levy en EE. UU.",
+  "modulos": [
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Embargo y bienes inembargables",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X36",
+  "es": "Lanzamiento",
+  "en": "Eviction enforcement",
+  "otras": [
+   "Desalojo"
+  ],
+  "seccion": "X",
+  "categoria": "diligencia de ejecución",
+  "subcategoria": "lanzamiento",
+  "jurisdiccion": [
+   "CL",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Receptor",
+   "Fuerza pública"
+  ],
+  "definicion": "Ejecución de desalojo.",
+  "marco": "Código de Procedimiento Civil (Chile)",
+  "comparacion": "Eviction por marshal o sheriff.",
+  "modulos": [
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Procedimientos especiales en materia de arrendamiento",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X37",
+  "es": "Testamento ante notario",
+  "en": "Will execution",
+  "otras": [
+   "Otorgamiento de testamento"
+  ],
+  "seccion": "X",
+  "categoria": "trámite notarial",
+  "subcategoria": "sucesiones",
+  "jurisdiccion": [
+   "CL",
+   "US-NY"
+  ],
+  "rama": "Derecho sucesorio",
+  "naturaleza": "extraprocesal",
+  "etapa": "preventiva",
+  "participantes": [
+   "Notario",
+   "Testigos",
+   "Testador"
+  ],
+  "definicion": "Acto solemne de testar.",
+  "marco": "Código Civil (Chile)",
+  "comparacion": "Will execution con testigos.",
+  "modulos": [
+   25
+  ],
+  "clases": [
+   {
+    "modulo": 25,
+    "titulo": "Solemnidades de los testamentos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X38",
+  "es": "Audiencia ante el Consejo para la Transparencia",
+  "en": "No aplica",
+  "otras": [
+   "Amparo al derecho de acceso"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia administrativa",
+  "subcategoria": "transparencia",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Transparencia",
+  "naturaleza": "administrativa",
+  "etapa": "recursos",
+  "participantes": [
+   "Consejo",
+   "Requirente",
+   "Órgano"
+  ],
+  "definicion": "Procedimiento por denegación de acceso.",
+  "marco": "Ley de Transparencia (Chile)",
+  "comparacion": "FOIA en EE. UU.",
+  "modulos": [
+   16
+  ],
+  "clases": [
+   {
+    "modulo": 16,
+    "titulo": "Consejo para la Transparencia",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Consejo para la Transparencia"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X39",
+  "es": "Audiencias ante el Tribunal de Contratación Pública",
+  "en": "No aplica",
+  "otras": [
+   "Impugnación de licitación"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia especial",
+  "subcategoria": "compras públicas",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Contratación pública",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Tribunal",
+   "Oferentes",
+   "Órgano"
+  ],
+  "definicion": "Audiencias de impugnación.",
+  "marco": "Ley de Compras Públicas (Chile)",
+  "comparacion": "Bid protest en EE. UU.",
+  "modulos": [
+   15
+  ],
+  "clases": [
+   {
+    "modulo": 15,
+    "titulo": "Tribunal de Contratación Pública e impugnación de licitaciones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Tribunal de Contratación Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X40",
+  "es": "Reclamo de ilegalidad municipal",
+  "en": "No aplica",
+  "otras": [
+   "Reclamación municipal"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia de recursos",
+  "subcategoria": "municipal",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho municipal",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Corte de Apelaciones",
+   "Reclamante",
+   "Municipalidad"
+  ],
+  "definicion": "Control judicial de actos municipales.",
+  "marco": "Ley Orgánica de Municipalidades (Chile)",
+  "comparacion": "Judicial review en EE. UU.",
+  "modulos": [
+   15
+  ],
+  "clases": [
+   {
+    "modulo": 15,
+    "titulo": "Reclamo de ilegalidad municipal y control de los actos del municipio",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X41",
+  "es": "Mediación en la Dirección del Trabajo",
+  "en": "Labor agency mediation",
+  "otras": [
+   "Comparendo de conciliación"
+  ],
+  "seccion": "X",
+  "categoria": "ADR laboral",
+  "subcategoria": "mediación",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho laboral",
+  "naturaleza": "administrativa",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Inspector",
+   "Trabajador",
+   "Empleador"
+  ],
+  "definicion": "Conciliación administrativa laboral.",
+  "marco": "Código del Trabajo (Chile)",
+  "comparacion": "EEOC o FMCS en EE. UU.",
+  "modulos": [
+   46
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Dirección del Trabajo: fiscalización y multas administrativas",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Dirección del Trabajo"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X42",
+  "es": "Mediación y reclamo ante el SERNAC",
+  "en": "Consumer agency mediation",
+  "otras": [
+   "Mediación SERNAC"
+  ],
+  "seccion": "X",
+  "categoria": "ADR consumo",
+  "subcategoria": "mediación",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del consumidor",
+  "naturaleza": "administrativa",
+  "etapa": "prejudicial",
+  "participantes": [
+   "SERNAC",
+   "Consumidor",
+   "Proveedor"
+  ],
+  "definicion": "Mediación en conflictos de consumo.",
+  "marco": "Ley de Protección de los Derechos del Consumidor (Chile)",
+  "comparacion": "Consumer protection agencies en EE. UU.",
+  "modulos": [
+   56
+  ],
+  "clases": [
+   {
+    "modulo": 56,
+    "titulo": "Servicio Nacional del Consumidor y procedimientos de defensa",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "SERNAC"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X43",
+  "es": "Mediación en salud",
+  "en": "Healthcare mediation",
+  "otras": [
+   "Mediación Consejo de Defensa del Estado"
+  ],
+  "seccion": "X",
+  "categoria": "ADR",
+  "subcategoria": "salud",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de la salud",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Mediador",
+   "Paciente",
+   "Prestador"
+  ],
+  "definicion": "Mediación por daños en salud.",
+  "marco": "Ley sobre derechos y deberes del paciente (Chile)",
+  "comparacion": "Medical mediation panels en algunos estados.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación en salud y consumo",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Consejo de Defensa del Estado"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X44",
+  "es": "Delación compensada ante la FNE",
+  "en": "Leniency application",
+  "otras": [
+   "Reunión de delación"
+  ],
+  "seccion": "X",
+  "categoria": "reunión regulatoria",
+  "subcategoria": "colusión",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Libre competencia",
+  "naturaleza": "administrativa",
+  "etapa": "investigación",
+  "participantes": [
+   "FNE",
+   "Delator",
+   "Abogado"
+  ],
+  "definicion": "Reuniones para acogerse a beneficios.",
+  "marco": "Decreto Ley de Defensa de la Libre Competencia (Chile)",
+  "comparacion": "Leniency Program del DOJ.",
+  "modulos": [
+   56
+  ],
+  "clases": [
+   {
+    "modulo": 56,
+    "titulo": "Colusión y carteles",
+    "nueva": false
+   },
+   {
+    "modulo": 56,
+    "titulo": "Declaraciones y delación compensada ante la Fiscalía Nacional Económica",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Fiscalía Nacional Económica"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X45",
+  "es": "Sesiones de la Comisión de Libertad Condicional",
+  "en": "Parole board hearing",
+  "otras": [
+   "Parole hearing"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia de ejecución penal",
+  "subcategoria": "libertad condicional",
+  "jurisdiccion": [
+   "CL",
+   "US-NY"
+  ],
+  "rama": "Ejecución penal",
+  "naturaleza": "administrativa",
+  "etapa": "ejecución",
+  "participantes": [
+   "Comisión",
+   "Condenado"
+  ],
+  "definicion": "Decisión sobre libertad condicional.",
+  "marco": "Decreto Ley sobre Libertad Condicional (Chile)",
+  "comparacion": "Parole Board en NY.",
+  "modulos": [
+   43
+  ],
+  "clases": [
+   {
+    "modulo": 43,
+    "titulo": "Libertad condicional y beneficios penitenciarios",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Gendarmería de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X46",
+  "es": "Visita judicial a cárceles",
+  "en": "Prison inspection visit",
+  "otras": [
+   "Visita carcelaria"
+  ],
+  "seccion": "X",
+  "categoria": "diligencia judicial",
+  "subcategoria": "privados de libertad",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho penitenciario",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Jueces",
+   "Gendarmería",
+   "Internos"
+  ],
+  "definicion": "Visitas judiciales a recintos penitenciarios.",
+  "marco": "Código Orgánico de Tribunales (Chile); PENDIENTE DE VERIFICAR",
+  "comparacion": "Prison oversight en EE. UU.",
+  "modulos": [
+   43
+  ],
+  "clases": [
+   {
+    "modulo": 43,
+    "titulo": "Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X47",
+  "es": "Tribunales de tratamiento de drogas",
+  "en": "Drug court",
+  "otras": [
+   "Tribunal de resolución de problemas"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia especial",
+  "subcategoria": "tratamiento",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Penal",
+  "naturaleza": "procesal",
+  "etapa": "alternativa",
+  "participantes": [
+   "Juez",
+   "Fiscal",
+   "Defensor",
+   "Imputado"
+  ],
+  "definicion": "Tribunales con seguimiento del tratamiento.",
+  "marco": "PENDIENTE DE VERIFICAR",
+  "comparacion": "Drug courts en EE. UU.",
+  "modulos": [
+   43
+  ],
+  "clases": [
+   {
+    "modulo": 43,
+    "titulo": "Tribunales de tratamiento de drogas y tribunales de resolución de problemas",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X48",
+  "es": "Investigación médico-legal de muertes: coroner e inquest",
+  "en": "Coroner inquest",
+  "otras": [
+   "Inquest"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia especial",
+  "subcategoria": "muerte",
+  "jurisdiccion": [
+   "UK",
+   "US-NY",
+   "CL"
+  ],
+  "rama": "Medicina legal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Coroner",
+   "Peritos",
+   "Familia"
+  ],
+  "definicion": "Audiencia para determinar causa de muerte.",
+  "marco": "Coroners Act (Reino Unido)",
+  "comparacion": "En Chile el Servicio Médico Legal con Fiscalía.",
+  "modulos": [
+   38
+  ],
+  "clases": [
+   {
+    "modulo": 38,
+    "titulo": "Investigación médico-legal de la muerte y comparación con el coroner y el inquest",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Servicio Médico Legal"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X49",
+  "es": "Audiencia ante Administrative Law Judge",
+  "en": "ALJ hearing",
+  "otras": [
+   "Administrative hearing"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia administrativa",
+  "subcategoria": "agencias",
+  "jurisdiccion": [
+   "US-FED"
+  ],
+  "rama": "Derecho administrativo estadounidense",
+  "naturaleza": "administrativa",
+  "etapa": "juicio",
+  "participantes": [
+   "ALJ",
+   "Agencia",
+   "Particular"
+  ],
+  "definicion": "Audiencia formal ante agencias.",
+  "marco": "Administrative Procedure Act (EE. UU.)",
+  "comparacion": "Sin equivalente exacto en Chile.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X50",
+  "es": "Audiencia en juicios de menor cuantía",
+  "en": "Small claims hearing",
+  "otras": [
+   "Small claims court"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia civil",
+  "subcategoria": "menor cuantía",
+  "jurisdiccion": [
+   "US-NY",
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez",
+   "Partes"
+  ],
+  "definicion": "Procedimiento simplificado.",
+  "marco": "CPLR (Nueva York)",
+  "comparacion": "En Chile procedimiento de menor cuantía.",
+  "modulos": [
+   27,
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Procedimiento de menor cuantía y de mínima cuantía",
+    "nueva": false
+   },
+   {
+    "modulo": 72,
+    "titulo": "Juicios de menor cuantía y small claims: comparación con la justicia de policía local",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "New York State Unified Court System"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X51",
+  "es": "Audiencias de tribunales administrativos del Reino Unido",
+  "en": "Tribunal hearing",
+  "otras": [
+   "First-tier Tribunal"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia administrativa",
+  "subcategoria": "tribunales",
+  "jurisdiccion": [
+   "UK"
+  ],
+  "rama": "Derecho administrativo británico",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Panel",
+   "Partes"
+  ],
+  "definicion": "Audiencias en tribunales administrativos.",
+  "marco": "Tribunals, Courts and Enforcement Act",
+  "comparacion": "Sin equivalente en Chile.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "HM Courts & Tribunals Service"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X52",
+  "es": "Audiencias migratorias",
+  "en": "Immigration court hearing",
+  "otras": [
+   "Removal hearing"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia administrativa",
+  "subcategoria": "migración",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Derecho migratorio",
+  "naturaleza": "mixta",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez",
+   "Migrante",
+   "Servicio"
+  ],
+  "definicion": "Procedimientos de expulsión y reclamo.",
+  "marco": "Ley de Migración y Extranjería (Chile)",
+  "comparacion": "Immigration courts del Departamento de Justicia.",
+  "modulos": [
+   61
+  ],
+  "clases": [
+   {
+    "modulo": 61,
+    "titulo": "Derechos de personas migrantes y debido proceso en procedimientos migratorios",
+    "nueva": false
+   },
+   {
+    "modulo": 61,
+    "titulo": "Audiencias y procedimientos migratorios: expulsión, reclamo y comparación con el immigration court",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Servicio Nacional de Migraciones"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X53",
+  "es": "Relación de la causa",
+  "en": "No aplica",
+  "otras": [
+   "Relación por el relator"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia de recursos",
+  "subcategoria": "vista",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Relator",
+   "Sala"
+  ],
+  "definicion": "Exposición del relator antes de alegatos.",
+  "marco": "Código Orgánico de Tribunales (Chile)",
+  "comparacion": "Clerk summary en EE. UU.",
+  "modulos": [
+   76
+  ],
+  "clases": [
+   {
+    "modulo": 76,
+    "titulo": "Procuradores del número y relatores",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X54",
+  "es": "Pleno de la Corte Suprema y autos acordados",
+  "en": "No aplica",
+  "otras": [
+   "Acuerdo del Pleno"
+  ],
+  "seccion": "X",
+  "categoria": "sesión institucional",
+  "subcategoria": "gobierno judicial",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Organización judicial",
+  "naturaleza": "administrativa",
+  "etapa": "gobierno judicial",
+  "participantes": [
+   "Ministros"
+  ],
+  "definicion": "Sesiones del Pleno para acuerdos.",
+  "marco": "Código Orgánico de Tribunales (Chile)",
+  "comparacion": "Judicial Conference en EE. UU.",
+  "modulos": [
+   76
+  ],
+  "clases": [
+   {
+    "modulo": 76,
+    "titulo": "Organización y funcionamiento de las Cortes de Apelaciones y de la Corte Suprema",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial de Chile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X55",
+  "es": "Entrevista investigativa videograbada",
+  "en": "Forensic interview",
+  "otras": [
+   "Entrevista videograbada"
+  ],
+  "seccion": "X",
+  "categoria": "diligencia penal",
+  "subcategoria": "víctimas niñas",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Entrevistador",
+   "Fiscal"
+  ],
+  "definicion": "Entrevista especializada a niños.",
+  "marco": "Ley sobre entrevistas videograbadas (Chile)",
+  "comparacion": "Forensic interview en EE. UU.",
+  "modulos": [
+   35
+  ],
+  "clases": [
+   {
+    "modulo": 35,
+    "titulo": "Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Ministerio Público"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X56",
+  "es": "Sesión de la Comisión de Evaluación Ambiental",
+  "en": "Environmental permitting board",
+  "otras": [
+   "Votación de proyectos"
+  ],
+  "seccion": "X",
+  "categoria": "sesión administrativa",
+  "subcategoria": "evaluación ambiental",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho ambiental",
+  "naturaleza": "administrativa",
+  "etapa": "evaluación",
+  "participantes": [
+   "Comisión",
+   "Titular"
+  ],
+  "definicion": "Sesión de votación de proyectos.",
+  "marco": "Ley sobre Bases Generales del Medio Ambiente (Chile)",
+  "comparacion": "No hay equivalente exacto.",
+  "modulos": [
+   57
+  ],
+  "clases": [
+   {
+    "modulo": 57,
+    "titulo": "Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Servicio de Evaluación Ambiental"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X57",
+  "es": "Procedimiento sancionatorio ante la CMF",
+  "en": "Securities regulator enforcement hearing",
+  "otras": [
+   "Formulación de cargos CMF"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia administrativa",
+  "subcategoria": "mercado de valores",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Mercado financiero",
+  "naturaleza": "administrativa",
+  "etapa": "sanción",
+  "participantes": [
+   "CMF",
+   "Investigado"
+  ],
+  "definicion": "Cargos y descargos.",
+  "marco": "Ley Orgánica de la CMF (Chile)",
+  "comparacion": "SEC enforcement.",
+  "modulos": [
+   54
+  ],
+  "clases": [
+   {
+    "modulo": 54,
+    "titulo": "Comisión para el Mercado Financiero: facultades sancionatorias",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "CMF"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X58",
+  "es": "Examen Periódico Universal",
+  "en": "Universal Periodic Review",
+  "otras": [
+   "EPU"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia internacional",
+  "subcategoria": "derechos humanos",
+  "jurisdiccion": [
+   "INT",
+   "CL"
+  ],
+  "rama": "Derechos humanos",
+  "naturaleza": "administrativa",
+  "etapa": "supervisión",
+  "participantes": [
+   "Estado",
+   "Consejo"
+  ],
+  "definicion": "Diálogo interactivo.",
+  "marco": "Resolución del Consejo de Derechos Humanos",
+  "comparacion": "Sin equivalente interno.",
+  "modulos": [
+   66
+  ],
+  "clases": [
+   {
+    "modulo": 66,
+    "titulo": "Consejo de Derechos Humanos y examen periódico universal",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "ONU Derechos Humanos"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X59",
+  "es": "Diálogo con comités de tratados",
+  "en": "Treaty body review",
+  "otras": [
+   "Informes periódicos"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia internacional",
+  "subcategoria": "derechos humanos",
+  "jurisdiccion": [
+   "INT",
+   "CL"
+  ],
+  "rama": "Derechos humanos",
+  "naturaleza": "administrativa",
+  "etapa": "supervisión",
+  "participantes": [
+   "Comité",
+   "Estado"
+  ],
+  "definicion": "Examen de informes.",
+  "marco": "Tratados de DDHH",
+  "comparacion": "Sin equivalente interno.",
+  "modulos": [
+   66
+  ],
+  "clases": [
+   {
+    "modulo": 66,
+    "titulo": "Informes periódicos de Chile y recomendaciones de los órganos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "ONU Derechos Humanos"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-X60",
+  "es": "Comisiones de verdad",
+  "en": "Truth commission hearing",
+  "otras": [
+   "Audiencias de verdad"
+  ],
+  "seccion": "X",
+  "categoria": "audiencia especial",
+  "subcategoria": "justicia transicional",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Justicia transicional",
+  "naturaleza": "extraprocesal",
+  "etapa": "transicional",
+  "participantes": [
+   "Comisión",
+   "Víctimas"
+  ],
+  "definicion": "Audiencias de verdad.",
+  "marco": "PENDIENTE DE VERIFICAR",
+  "comparacion": "Sudáfrica TRC.",
+  "modulos": [
+   70
+  ],
+  "clases": [
+   {
+    "modulo": 70,
+    "titulo": "Verdad, reparación y garantías de no repetición: comisiones y programas",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Justicia y Derechos Humanos"
+  ],
+  "estado": "planificada"
+ }
+]

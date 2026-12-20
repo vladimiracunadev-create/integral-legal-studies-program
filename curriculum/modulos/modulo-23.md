@@ -3,9 +3,9 @@
 
 # Módulo 23 · Derecho de familia
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 23](../../assets/modulos/modulo-23.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 27 clases (24 de contenido y 3 de cierre) · Clases 0389–0415 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 31 clases (28 de contenido y 3 de cierre) · Clases 0398–0428 · Jurisdicción principal: Chile
 
 [← Módulo 22](modulo-22.md) · [Módulo 24 →](modulo-24.md)
 
@@ -35,38 +35,42 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0389 | Principios y fuentes del Derecho de familia | contenido | planificada |
-| 0390 | Parentesco y sus efectos | contenido | planificada |
-| 0391 | Esponsales y requisitos del matrimonio | contenido | planificada |
-| 0392 | Celebración del matrimonio y su prueba | contenido | planificada |
-| 0393 | Derechos y deberes entre los cónyuges | contenido | planificada |
-| 0394 | Régimen de sociedad conyugal | contenido | planificada |
-| 0395 | Patrimonio reservado de la mujer casada en sociedad conyugal | contenido | planificada |
-| 0396 | Régimen de separación de bienes | contenido | planificada |
-| 0397 | Capitulaciones y pactos matrimoniales | contenido | planificada |
-| 0398 | Régimen de participación en los gananciales | contenido | planificada |
-| 0399 | Liquidación y partición de los regímenes matrimoniales | contenido | planificada |
-| 0400 | Bienes familiares | contenido | planificada |
-| 0401 | Separación judicial | contenido | planificada |
-| 0402 | Nulidad del matrimonio | contenido | planificada |
-| 0403 | Divorcio y sus causales | contenido | planificada |
-| 0404 | Compensación económica | contenido | planificada |
-| 0405 | Acuerdo de unión civil | contenido | planificada |
-| 0406 | Filiación: determinación y acciones | contenido | planificada |
-| 0407 | Reclamación e impugnación de filiación: legitimación y plazos | contenido | planificada |
-| 0408 | Patria potestad y autoridad parental | contenido | planificada |
-| 0409 | Guardas: tutelas, curadurías e interdicción por demencia | contenido | planificada |
-| 0410 | Alimentos y cuidado personal | contenido | planificada |
-| 0411 | Cumplimiento de la pensión de alimentos: apremios y retención | contenido | planificada |
-| 0412 | Tribunales de familia y procedimiento ordinario | contenido | planificada |
-| 0413 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0414 | Evaluación aplicada | cierre | planificada |
-| 0415 | Integración y control de vigencia | cierre | planificada |
+| 0398 | Principios y fuentes del Derecho de familia | contenido | planificada |
+| 0399 | Parentesco y sus efectos | contenido | planificada |
+| 0400 | Esponsales y requisitos del matrimonio | contenido | planificada |
+| 0401 | Celebración del matrimonio y su prueba | contenido | planificada |
+| 0402 | Derechos y deberes entre los cónyuges | contenido | planificada |
+| 0403 | Régimen de sociedad conyugal | contenido | planificada |
+| 0404 | Patrimonio reservado de la mujer casada en sociedad conyugal | contenido | planificada |
+| 0405 | Régimen de separación de bienes | contenido | planificada |
+| 0406 | Capitulaciones y pactos matrimoniales | contenido | planificada |
+| 0407 | Régimen de participación en los gananciales | contenido | planificada |
+| 0408 | Liquidación y partición de los regímenes matrimoniales | contenido | planificada |
+| 0409 | Bienes familiares | contenido | planificada |
+| 0410 | Separación judicial | contenido | planificada |
+| 0411 | Nulidad del matrimonio | contenido | planificada |
+| 0412 | Divorcio y sus causales | contenido | planificada |
+| 0413 | Compensación económica | contenido | planificada |
+| 0414 | Acuerdo de unión civil | contenido | planificada |
+| 0415 | Filiación: determinación y acciones | contenido | planificada |
+| 0416 | Reclamación e impugnación de filiación: legitimación y plazos | contenido | planificada |
+| 0417 | Patria potestad y autoridad parental | contenido | planificada |
+| 0418 | Guardas: tutelas, curadurías e interdicción por demencia | contenido | planificada |
+| 0419 | Alimentos y cuidado personal | contenido | planificada |
+| 0420 | Cumplimiento de la pensión de alimentos: apremios y retención | contenido | planificada |
+| 0421 | Tribunales de familia y procedimiento ordinario | contenido | planificada |
+| 0422 | Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio | contenido | planificada |
+| 0423 | Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica | contenido | planificada |
+| 0424 | Audiencias en divorcio, compensación económica y filiación | contenido | planificada |
+| 0425 | Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento | contenido | planificada |
+| 0426 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0427 | Evaluación aplicada | cierre | planificada |
+| 0428 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0413. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0414, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0426. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0427, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

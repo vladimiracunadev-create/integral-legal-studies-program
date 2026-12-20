@@ -3,9 +3,9 @@
 
 # Bloque I · Materias especiales y transversales
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -30,6 +30,7 @@ Prerrequisitos: 09, 12
 - Propaganda electoral y franja televisiva
 - Plebiscitos, consultas y mecanismos de democracia directa
 - Delitos electorales, cohecho político y transparencia de campañas
+- Audiencias y alegatos ante la justicia electoral
 
 ## 85 · Pueblos indígenas y derecho
 Objetivo: analizar el estatuto jurídico de los pueblos indígenas en Chile y los estándares internacionales aplicables.
@@ -108,6 +109,7 @@ Prerrequisitos: 09, 10, 70
 - Carrera militar, disciplina y régimen sancionatorio interno
 - Derechos fundamentales del personal uniformado
 - Seguridad pública, orden público y uso de la fuerza
+- Audiencias y diligencias ante la justicia militar y la Corte Marcial
 
 ## 90 · Pesca, acuicultura, recursos forestales y del mar
 Objetivo: dominar el régimen jurídico de los recursos hidrobiológicos, forestales y del espacio marítimo.
@@ -206,6 +208,11 @@ Prerrequisitos: 04, 73, 74, 77
 - Incidencia, campañas y trabajo con comunidades y legisladores
 - Sesgos cognitivos y emociones de quien decide
 - Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal
+- Grupos focales jurídicos y pruebas de mensaje con público lego
+- Lluvia de ideas jurídica y planificación de escenarios
+- Revisión de los argumentos de la contraparte y de las vulnerabilidades propias
+- Preparación de argumentos y respuesta a escenarios inesperados
+- Gestión de crisis reputacional y comunicación corporativa
 
 <!-- pie:inicio -->
 ---

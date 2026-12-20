@@ -3,9 +3,9 @@
 
 # 🤖 IA jurídica
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -59,6 +59,35 @@ Cada módulo incluye una trampa donde la IA alucina autoridad. Señales típicas
 Todo trabajo declara: herramienta, para qué se usó, qué se verificó y dónde. Plantilla en [templates/DECLARACION_USO_IA.md](../templates/DECLARACION_USO_IA.md).
 
 Ver también [PROMPT-MAESTRO](../PROMPT-MAESTRO.md) y los perfiles de [agents/](../agents/README.md).
+
+## Agentes y skills propuestos para audiencias y reuniones
+
+> [!NOTE]
+> Estado de todos: `propuesto`. **No se implementan ahora.** Son perfiles de texto, no programas que se ejecuten.
+
+**Principio:** ninguna herramienta sustituye decisiones que corresponden a profesionales habilitados o a autoridades. Todo agente apoya el estudio y la preparación; la decisión y la responsabilidad son humanas.
+
+Reglas comunes a todos los perfiles:
+
+- **Verificación de fuentes:** toda norma, fallo o cita se contrasta en fuente oficial ([fuentes oficiales](FUENTES-OFICIALES.md)); lo no verificado se marca `PENDIENTE DE VERIFICAR`.
+- **Revisión humana:** una persona revisa y firma lo que se use.
+- **Citación:** jurisdicción, número, publicación, vigencia y fecha de consulta (normas); tribunal, rol y fecha (sentencias).
+- **Protección de datos:** solo datos ficticios o anonimizados; nunca información de clientes.
+- **Prevención de alucinaciones:** no completa vacíos con datos que «suenan bien»; pregunta o declara el límite.
+
+| Agente | Función | Límites | Estado |
+|---|---|---|---|
+| Investigación jurídica | Proponer una ruta de búsqueda, fuentes y términos | No afirma el contenido de una norma ni de un fallo; solo orienta dónde buscar | `propuesto` |
+| Análisis documental | Clasificar, extraer fechas, partes y cronologías de documentos ficticios | No interpreta su valor probatorio ni sustituye la lectura del original | `propuesto` |
+| Preparación de audiencias | Armar listas de preparación, guiones de práctica y preguntas de repaso | No redacta ni sugiere declaraciones de testigos; no induce respuestas | `propuesto` |
+| Revisión de normativa | Preparar el control de vigencia, modificaciones y derogaciones | No afirma vigencia; entrega lista de verificación | `propuesto` |
+| Simulación jurídica | Encarnar un rol (contraparte, juez, testigo) en ejercicios rotulados FICTICIO | No es un tribunal ni una parte real; no emite resoluciones con valor | `propuesto` |
+| Estrategia procesal | Plantear hipótesis, riesgos y alternativas de un caso ficticio | No recomienda una conducta en un caso real ni garantiza resultados | `propuesto` |
+| Negociación | Practicar intereses, alternativas y propuestas con roles | No decide por las partes ni pacta en su nombre | `propuesto` |
+| Revisión de jurisprudencia | Organizar fichas y detectar fallos contradictorios para su lectura | No cita fallos de memoria; solo trabaja con fichas verificadas | `propuesto` |
+| Control curricular | Revisar numeración de módulos, enlaces, rótulos FICTICIO y coherencia | No modifica contenido sin revisión; no agrega normas | `propuesto` |
+
+Cada perfil, si se llega a implementar, vivirá en [agents/](../agents/README.md) y exigirá la [declaración de uso de IA](../templates/DECLARACION_USO_IA.md).
 
 <!-- pie:inicio -->
 ---

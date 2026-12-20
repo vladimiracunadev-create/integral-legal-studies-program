@@ -3,9 +3,9 @@
 
 # Bloque C · Derecho privado y procesal civil
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -177,6 +177,10 @@ Prerrequisitos: 17, 18
 - Alimentos y cuidado personal
 - Cumplimiento de la pensión de alimentos: apremios y retención
 - Tribunales de familia y procedimiento ordinario
+- Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio
+- Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica
+- Audiencias en divorcio, compensación económica y filiación
+- Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento
 
 ## 24 · Infancia, adolescencia y violencia intrafamiliar
 Objetivo: Conocer la protección de niños y adolescentes y el tratamiento de la violencia intrafamiliar.
@@ -193,6 +197,10 @@ Prerrequisitos: 23
 - Procedimiento y medidas cautelares en violencia intrafamiliar
 - Delitos de violencia en el ámbito familiar
 - Mediación familiar y derivación a redes de apoyo
+- Audiencia de medidas de protección y revisión de medidas cautelares en familia
+- Audiencias en los procedimientos de adopción
+- Audiencias de violencia intrafamiliar: cautelares y juicio
+- Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso
 
 ## 25 · Sucesiones y patrimonio
 Objetivo: Comprender la sucesión por causa de muerte y la transmisión del patrimonio.
@@ -240,6 +248,11 @@ Prerrequisitos: 17, 18, 19
 - Cosa juzgada y costas
 - Implicancias y recusaciones de los jueces
 - Acumulación de autos y de acciones
+- Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba
+- Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba
+- Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos
+- Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución
+- Reforma procesal civil y su efecto en las audiencias: estado de la reforma
 
 ## 27 · Procesos especiales, recursos y ejecución
 Objetivo: Conocer los procedimientos especiales, los recursos procesales y la ejecución civil.
@@ -266,6 +279,11 @@ Prerrequisitos: 26
 - Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer
 - Recurso de hecho
 - Recurso de revisión de sentencias firmes: causales y tramitación
+- Remate judicial: bases, subasta y adjudicación como actuación procesal
+- Apremios y desacato en la ejecución: comparación con el contempt estadounidense
+- Tasación y cobro de costas procesales
+- Liquidación de obligaciones, reajustes e intereses en la ejecución
+- Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes
 
 ## 28 · Medios alternativos: negociación, mediación y arbitraje
 Objetivo: Aplicar los mecanismos alternativos de solución de controversias.
@@ -283,6 +301,26 @@ Prerrequisitos: 19, 26
 - Procedimiento arbitral
 - Recursos y cumplimiento del laudo
 - Arbitraje comercial internacional
+- Negociación directa y extrajudicial: preparación, fases y cierre
+- Transacción judicial y extrajudicial: homologación y efectos procesales
+- Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo
+- Mediación prejudicial y mediación privada: modalidades e instituciones
+- Conciliación extrajudicial y conciliación en materias especiales
+- Mediación comercial y negociación de disputas empresariales
+- Audiencia arbitral: prueba, alegatos y laudo en la práctica
+- Conferencia previa al arbitraje y organización del procedimiento arbitral
+- Evaluación neutral temprana y determinación por experto
+- Minijuicio extrajudicial (mini-trial) y procesos de información estructurada
+- Reunión privada en la mediación (caucus) y participación de abogados
+- Negociación de indemnizaciones y reclamaciones por daños
+- Justicia restaurativa y conferencia restaurativa
+- Negociación asistida y facilitación de conversaciones difíciles
+- Negociación multipartita y construcción de coaliciones
+- Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución
+- Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo
+- Resolución de conflictos en línea (ODR): plataformas, garantías y límites
+- Mecanismos híbridos: Med-Arb y Arb-Med
+- Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente
 
 ## 29 · Función notarial, registral y fe pública
 Objetivo: Comprender la función de notarios, conservadores y archiveros y el valor de la fe pública.

@@ -3,9 +3,9 @@
 
 # Módulo 11 · Justicia constitucional y Tribunal Constitucional
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 11](../../assets/modulos/modulo-11.svg)
 
-**Bloque B · Derecho público** · 13 clases (10 de contenido y 3 de cierre) · Clases 0161–0173 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 14 clases (11 de contenido y 3 de cierre) · Clases 0161–0174 · Jurisdicción principal: Chile
 
 [← Módulo 10](modulo-10.md) · [Módulo 12 →](modulo-12.md)
 
@@ -45,14 +45,15 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0168 | Conflictos de competencia y contiendas | contenido | planificada |
 | 0169 | Partidos políticos y responsabilidad constitucional | contenido | planificada |
 | 0170 | Efectos de las sentencias constitucionales | contenido | planificada |
-| 0171 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0172 | Evaluación aplicada | cierre | planificada |
-| 0173 | Integración y control de vigencia | cierre | planificada |
+| 0171 | Alegatos y audiencias de vista ante el Tribunal Constitucional | contenido | planificada |
+| 0172 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0173 | Evaluación aplicada | cierre | planificada |
+| 0174 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0171. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0172, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0172. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0173, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

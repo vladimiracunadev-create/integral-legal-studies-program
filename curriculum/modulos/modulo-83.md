@@ -3,9 +3,9 @@
 
 # Módulo 83 · Proyecto final: juicio, recursos, ejecución y actualización
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 83](../../assets/modulos/modulo-83.svg)
 
-**Bloque H · Práctica profesional** · 14 clases (11 de contenido y 3 de cierre) · Clases 1478–1491 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 18 clases (15 de contenido y 3 de cierre) · Clases 1686–1703 · Jurisdicción principal: Chile
 
 [← Módulo 82](modulo-82.md) · [Módulo 84 →](modulo-84.md)
 
@@ -34,25 +34,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1478 | Definición del caso y plan de trabajo del proyecto | contenido | planificada |
-| 1479 | Fase de discusión y prueba | contenido | planificada |
-| 1480 | Sentencia y análisis de su motivación | contenido | planificada |
-| 1481 | Recursos procedentes y fundamentación | contenido | planificada |
-| 1482 | Cumplimiento de la sentencia y ejecución | contenido | planificada |
-| 1483 | Análisis ético y de gestión del caso | contenido | planificada |
-| 1484 | Informe de actualización normativa y jurisprudencial | contenido | planificada |
-| 1485 | Verificación de fuentes y declaración del uso de IA | contenido | planificada |
-| 1486 | Presentación oral del proyecto | contenido | planificada |
-| 1487 | Evaluación de pares y plan de mejora profesional | contenido | planificada |
-| 1488 | Portafolio profesional y planificación de la carrera jurídica | contenido | planificada |
-| 1489 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1490 | Evaluación aplicada | cierre | planificada |
-| 1491 | Integración y control de vigencia | cierre | planificada |
+| 1686 | Definición del caso y plan de trabajo del proyecto | contenido | planificada |
+| 1687 | Fase de discusión y prueba | contenido | planificada |
+| 1688 | Sentencia y análisis de su motivación | contenido | planificada |
+| 1689 | Recursos procedentes y fundamentación | contenido | planificada |
+| 1690 | Cumplimiento de la sentencia y ejecución | contenido | planificada |
+| 1691 | Análisis ético y de gestión del caso | contenido | planificada |
+| 1692 | Informe de actualización normativa y jurisprudencial | contenido | planificada |
+| 1693 | Verificación de fuentes y declaración del uso de IA | contenido | planificada |
+| 1694 | Presentación oral del proyecto | contenido | planificada |
+| 1695 | Evaluación de pares y plan de mejora profesional | contenido | planificada |
+| 1696 | Portafolio profesional y planificación de la carrera jurídica | contenido | planificada |
+| 1697 | Revisión de la sentencia y decisión de recurrir con el cliente | contenido | planificada |
+| 1698 | Transacción y acuerdos posteriores a la sentencia | contenido | planificada |
+| 1699 | Plan de ejecución: investigación de bienes y reunión de estrategia de cobro | contenido | planificada |
+| 1700 | Revisión de cumplimiento de sentencias y acuerdos | contenido | planificada |
+| 1701 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1702 | Evaluación aplicada | cierre | planificada |
+| 1703 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1489. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1490, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1701. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1702, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

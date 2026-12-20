@@ -3,9 +3,9 @@
 
 # Módulo 84 · Derecho electoral, partidos políticos y participación ciudadana
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 84](../../assets/modulos/modulo-84.svg)
 
-**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1492–1506 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1704–1719 · Jurisdicción principal: Chile
 
 [← Módulo 83](modulo-83.md) · [Módulo 85 →](modulo-85.md)
 
@@ -35,26 +35,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1492 | Sufragio, padrón y principios del derecho electoral | contenido | planificada |
-| 1493 | Sistemas electorales y fórmulas de conversión de votos en escaños | contenido | planificada |
-| 1494 | Inscripción automática y voto obligatorio en el sistema chileno | contenido | planificada |
-| 1495 | Servicio Electoral y administración de los procesos electorales | contenido | planificada |
-| 1496 | Tribunal Calificador de Elecciones y tribunales electorales regionales | contenido | planificada |
-| 1497 | Reclamaciones, calificación y escrutinio de elecciones | contenido | planificada |
-| 1498 | Constitución, democracia interna y disolución de partidos políticos | contenido | planificada |
-| 1499 | Financiamiento público y privado de la política | contenido | planificada |
-| 1500 | Control del gasto electoral y rendición de cuentas | contenido | planificada |
-| 1501 | Propaganda electoral y franja televisiva | contenido | planificada |
-| 1502 | Plebiscitos, consultas y mecanismos de democracia directa | contenido | planificada |
-| 1503 | Delitos electorales, cohecho político y transparencia de campañas | contenido | planificada |
-| 1504 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1505 | Evaluación aplicada | cierre | planificada |
-| 1506 | Integración y control de vigencia | cierre | planificada |
+| 1704 | Sufragio, padrón y principios del derecho electoral | contenido | planificada |
+| 1705 | Sistemas electorales y fórmulas de conversión de votos en escaños | contenido | planificada |
+| 1706 | Inscripción automática y voto obligatorio en el sistema chileno | contenido | planificada |
+| 1707 | Servicio Electoral y administración de los procesos electorales | contenido | planificada |
+| 1708 | Tribunal Calificador de Elecciones y tribunales electorales regionales | contenido | planificada |
+| 1709 | Reclamaciones, calificación y escrutinio de elecciones | contenido | planificada |
+| 1710 | Constitución, democracia interna y disolución de partidos políticos | contenido | planificada |
+| 1711 | Financiamiento público y privado de la política | contenido | planificada |
+| 1712 | Control del gasto electoral y rendición de cuentas | contenido | planificada |
+| 1713 | Propaganda electoral y franja televisiva | contenido | planificada |
+| 1714 | Plebiscitos, consultas y mecanismos de democracia directa | contenido | planificada |
+| 1715 | Delitos electorales, cohecho político y transparencia de campañas | contenido | planificada |
+| 1716 | Audiencias y alegatos ante la justicia electoral | contenido | planificada |
+| 1717 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1718 | Evaluación aplicada | cierre | planificada |
+| 1719 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1504. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1505, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1717. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1718, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Bloque D · Penal, investigación y ciencias forenses
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -125,6 +125,9 @@ Prerrequisitos: 30
 - Juzgados de policía local y justicia vecinal
 - Procedimiento abreviado
 - Procedimiento por delito de acción penal privada
+- Mapa de las audiencias del proceso penal chileno y su secuencia
+- Audiencia de debate sobre exclusión de prueba y convenciones probatorias
+- Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral
 
 ## 34 · Litigación penal y juicio oral
 Objetivo: Desarrollar las destrezas de litigación para preparar y ejecutar un juicio oral penal.
@@ -162,6 +165,7 @@ Prerrequisitos: 33
 - Medidas de protección de víctimas y testigos
 - Reparación a la víctima y acción civil
 - Control disciplinario y responsabilidad de los intervinientes
+- Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas
 
 ## 36 · Policías e investigación criminal
 Objetivo: Conocer las facultades policiales y la metodología de investigación criminal bajo control judicial.
@@ -214,6 +218,7 @@ Prerrequisitos: 36
 - Peritaje sexológico y examen de víctimas de delitos sexuales
 - Peritaje de lesiones y examen de detenidos
 - Protocolo de Estambul y documentación de la tortura
+- Investigación médico-legal de la muerte y comparación con el coroner y el inquest
 
 ## 39 · Psicología jurídica, victimología y criminología
 Objetivo: Integrar los aportes de la psicología, la victimología y la criminología a la comprensión del delito.
@@ -232,6 +237,7 @@ Prerrequisitos: 30
 - Perfilación criminal y sus límites
 - Violencia intrafamiliar y violencia de género
 - Reinserción social y desistimiento delictivo
+- Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal
 
 ## 40 · Crimen organizado y delitos complejos
 Objetivo: Analizar las estructuras criminales y los instrumentos jurídicos para su persecución.
@@ -273,6 +279,9 @@ Prerrequisitos: 30, 32, 33
 - Programas de cumplimiento y compliance
 - Canal de denuncias y protección del denunciante
 - Investigación interna y debida diligencia
+- Comités de cumplimiento y de ética: sesiones, actas y seguimiento
+- Auditoría jurídica y revisión de cumplimiento
+- Prevención de delitos corporativos y de lavado de activos en la práctica del comité
 
 ## 42 · Ciberdelitos, OSINT y forensia digital
 Objetivo: Abordar la criminalidad informática y las técnicas de investigación y prueba digital.
@@ -306,6 +315,9 @@ Prerrequisitos: 31, 33
 - Indultos y eliminación de antecedentes
 - Estándares internacionales sobre privación de libertad
 - Seguridad privada y vigilancia: régimen jurídico
+- Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena
+- Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión
+- Tribunales de tratamiento de drogas y tribunales de resolución de problemas
 
 <!-- pie:inicio -->
 ---

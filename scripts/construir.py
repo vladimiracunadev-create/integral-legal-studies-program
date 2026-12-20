@@ -12,6 +12,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import comun as c
 import glosarios  # noqa: E402
+import catalogo  # noqa: E402
 
 R = c.RAIZ
 INI, FIN = "<!-- cabecera:inicio -->", "<!-- cabecera:fin -->"
@@ -354,6 +355,12 @@ def main(revisar=False):
     escribir(R / "docs" / "RUTAS_DE_APRENDIZAJE.md", rutas_md(mods, rutas))
     escribir(R / "rutas" / "README.md", rutas_indice(mods))
     reemplazar_bloque(R / "README.md", "rutas-rol", lista_rutas("rutas/"))
+    regs = catalogo.cargar()
+    if regs:
+        escribir(R / "docs" / "CATALOGO_ACTUACIONES.md", catalogo.catalogo_md(regs))
+        escribir(R / "docs" / "MATRIZ_TRAZABILIDAD.md", catalogo.trazabilidad_md(regs) + catalogo.requisitos_md())
+        escribir(R / "docs" / "GLOSARIO_BILINGUE.md", catalogo.bilingue_md(regs))
+        escribir(R / "data" / "catalogo" / "catalogo.csv", catalogo.csv_texto(regs))
     terminos, vocab = glosarios.cargar()
     escribir(R / "docs" / "GLOSARIO.md", glosarios.indice_md(terminos, vocab))
     escribir(R / "docs" / "GLOSARIO_SIMPLE.md", glosarios.simple_md(terminos))

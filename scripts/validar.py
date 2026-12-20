@@ -81,6 +81,8 @@ def validar_datos(err, mods):
             err.append(f"rutas: «{r['id']}» cita módulos inexistentes {malos}")
     import glosarios
     glosarios.validar(err)
+    import catalogo
+    catalogo.validar(err)
     for k, v in c.leer_estados().items():
         if v not in c.ESTADOS or not k.isdigit() or not 1 <= int(k) <= len(c.leer_plan()):
             err.append(f"estado.json: entrada inválida {k}: {v}")

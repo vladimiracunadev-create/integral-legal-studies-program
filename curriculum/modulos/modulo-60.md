@@ -3,9 +3,9 @@
 
 # Módulo 60 · Salud, farmacia, bioética y responsabilidad médica
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 60](../../assets/modulos/modulo-60.svg)
 
-**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1095–1111 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 18 clases (15 de contenido y 3 de cierre) · Clases 1193–1210 · Jurisdicción principal: Chile
 
 [← Módulo 59](modulo-59.md) · [Módulo 61 →](modulo-61.md)
 
@@ -36,28 +36,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1095 | Derecho a la salud en la Constitución y sistema público y privado | contenido | planificada |
-| 1096 | Ministerio de Salud, Superintendencia de Salud y Fonasa | contenido | planificada |
-| 1097 | Isapres y contrato de salud previsional | contenido | planificada |
-| 1098 | Garantías explícitas en salud y protección financiera | contenido | planificada |
-| 1099 | Ley de derechos y deberes de las personas en atención de salud | contenido | planificada |
-| 1100 | Consentimiento informado y ficha clínica | contenido | planificada |
-| 1101 | Responsabilidad civil médica y falta de servicio sanitario | contenido | planificada |
-| 1102 | Responsabilidad penal y ética profesional en salud | contenido | planificada |
-| 1103 | Medicamentos, registro sanitario y fármacovigilancia | contenido | planificada |
-| 1104 | Farmacias y regulación de la venta de medicamentos | contenido | planificada |
-| 1105 | Investigación científica con seres humanos y comités de ética | contenido | planificada |
-| 1106 | Donación y trasplante de órganos | contenido | planificada |
-| 1107 | Salud mental e internación involuntaria | contenido | planificada |
-| 1108 | Bioética: inicio y final de la vida en el debate jurídico | contenido | planificada |
-| 1109 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1110 | Evaluación aplicada | cierre | planificada |
-| 1111 | Integración y control de vigencia | cierre | planificada |
+| 1193 | Derecho a la salud en la Constitución y sistema público y privado | contenido | planificada |
+| 1194 | Ministerio de Salud, Superintendencia de Salud y Fonasa | contenido | planificada |
+| 1195 | Isapres y contrato de salud previsional | contenido | planificada |
+| 1196 | Garantías explícitas en salud y protección financiera | contenido | planificada |
+| 1197 | Ley de derechos y deberes de las personas en atención de salud | contenido | planificada |
+| 1198 | Consentimiento informado y ficha clínica | contenido | planificada |
+| 1199 | Responsabilidad civil médica y falta de servicio sanitario | contenido | planificada |
+| 1200 | Responsabilidad penal y ética profesional en salud | contenido | planificada |
+| 1201 | Medicamentos, registro sanitario y fármacovigilancia | contenido | planificada |
+| 1202 | Farmacias y regulación de la venta de medicamentos | contenido | planificada |
+| 1203 | Investigación científica con seres humanos y comités de ética | contenido | planificada |
+| 1204 | Donación y trasplante de órganos | contenido | planificada |
+| 1205 | Salud mental e internación involuntaria | contenido | planificada |
+| 1206 | Bioética: inicio y final de la vida en el debate jurídico | contenido | planificada |
+| 1207 | Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias | contenido | planificada |
+| 1208 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1209 | Evaluación aplicada | cierre | planificada |
+| 1210 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1109. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1110, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1208. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1209, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

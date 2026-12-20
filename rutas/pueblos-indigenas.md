@@ -3,9 +3,9 @@
 
 # 🪶 Pueblos indígenas y derechos de grupos
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -69,16 +69,16 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [0121 · Historia constitucional de Chile](../curriculum/modulos/modulo-09.md), [0122 · Proceso constituyente reciente y sus lecciones](../curriculum/modulos/modulo-09.md), [0120 · Supremacía constitucional y fuerza normativa](../curriculum/modulos/modulo-09.md)
 2. 📚 [**Módulo 10 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-10.md) (clases 0135–0160). Incluye los derechos de los pueblos indígenas y las garantías para exigirlos.
    Clases clave: [0152 · Derechos de los pueblos indígenas](../curriculum/modulos/modulo-10.md), [0153 · Recurso de protección](../curriculum/modulos/modulo-10.md), [0139 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-10.md)
-3. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 1041–1059). Conecta evaluación ambiental, participación y consulta indígena.
-   Clases clave: [1047 · Participación ciudadana y consulta indígena en la evaluación ambiental](../curriculum/modulos/modulo-57.md), [1045 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos](../curriculum/modulos/modulo-57.md), [1054 · Tribunales Ambientales: competencia y procedimientos](../curriculum/modulos/modulo-57.md)
-4. 📚 [**Módulo 58 — Aguas, minería y energía**](../curriculum/modulos/modulo-58.md) (clases 1060–1078). Aborda aguas y recursos naturales, frecuentes en conflictos territoriales.
-   Clases clave: [1061 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-58.md), [1064 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso](../curriculum/modulos/modulo-58.md), [1060 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales](../curriculum/modulos/modulo-58.md)
-5. 📚 [**Módulo 66 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-66.md) (clases 1190–1207). Da los estándares universales sobre derechos de pueblos y no discriminación.
-   Clases clave: [1190 · Concepto y fundamentos de los derechos humanos](../curriculum/modulos/modulo-66.md), [1194 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-66.md), [1201 · Empresas y derechos humanos: principios rectores y debida diligencia](../curriculum/modulos/modulo-66.md)
-6. 📚 [**Módulo 67 — Derechos humanos: sistema interamericano**](../curriculum/modulos/modulo-67.md) (clases 1208–1225). Reúne la jurisprudencia y los mecanismos del sistema interamericano.
-   Clases clave: [1219 · Control de convencionalidad](../curriculum/modulos/modulo-67.md), [1218 · Reparaciones integrales y garantías de no repetición](../curriculum/modulos/modulo-67.md), [1217 · Procedimiento contencioso ante la Corte](../curriculum/modulos/modulo-67.md)
-7. 📚 [**Módulo 85 — Pueblos indígenas y derecho**](../curriculum/modulos/modulo-85.md) (clases 1507–1521). Es el módulo propio del rol: consulta, tierras, derecho propio y peritajes culturales.
-   Clases clave: [1508 · Convenio 169 de la OIT y su aplicación interna](../curriculum/modulos/modulo-85.md), [1514 · Consulta previa libre e informada: contenido y procedimiento](../curriculum/modulos/modulo-85.md), [1515 · Derecho propio y costumbre indígena como fuente](../curriculum/modulos/modulo-85.md), [1518 · Peritajes culturales e informes antropológicos en juicio](../curriculum/modulos/modulo-85.md)
+3. 📚 [**Módulo 57 — Derecho ambiental**](../curriculum/modulos/modulo-57.md) (clases 1138–1157). Conecta evaluación ambiental, participación y consulta indígena.
+   Clases clave: [1144 · Participación ciudadana y consulta indígena en la evaluación ambiental](../curriculum/modulos/modulo-57.md), [1142 · Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos](../curriculum/modulos/modulo-57.md), [1151 · Tribunales Ambientales: competencia y procedimientos](../curriculum/modulos/modulo-57.md)
+4. 📚 [**Módulo 58 — Aguas, minería y energía**](../curriculum/modulos/modulo-58.md) (clases 1158–1176). Aborda aguas y recursos naturales, frecuentes en conflictos territoriales.
+   Clases clave: [1159 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-58.md), [1162 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso](../curriculum/modulos/modulo-58.md), [1158 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales](../curriculum/modulos/modulo-58.md)
+5. 📚 [**Módulo 66 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-66.md) (clases 1290–1308). Da los estándares universales sobre derechos de pueblos y no discriminación.
+   Clases clave: [1290 · Concepto y fundamentos de los derechos humanos](../curriculum/modulos/modulo-66.md), [1294 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez](../curriculum/modulos/modulo-66.md), [1301 · Empresas y derechos humanos: principios rectores y debida diligencia](../curriculum/modulos/modulo-66.md)
+6. 📚 [**Módulo 67 — Derechos humanos: sistema interamericano**](../curriculum/modulos/modulo-67.md) (clases 1309–1327). Reúne la jurisprudencia y los mecanismos del sistema interamericano.
+   Clases clave: [1320 · Control de convencionalidad](../curriculum/modulos/modulo-67.md), [1319 · Reparaciones integrales y garantías de no repetición](../curriculum/modulos/modulo-67.md), [1318 · Procedimiento contencioso ante la Corte](../curriculum/modulos/modulo-67.md)
+7. 📚 [**Módulo 85 — Pueblos indígenas y derecho**](../curriculum/modulos/modulo-85.md) (clases 1720–1734). Es el módulo propio del rol: consulta, tierras, derecho propio y peritajes culturales.
+   Clases clave: [1721 · Convenio 169 de la OIT y su aplicación interna](../curriculum/modulos/modulo-85.md), [1727 · Consulta previa libre e informada: contenido y procedimiento](../curriculum/modulos/modulo-85.md), [1728 · Derecho propio y costumbre indígena como fuente](../curriculum/modulos/modulo-85.md), [1731 · Peritajes culturales e informes antropológicos en juicio](../curriculum/modulos/modulo-85.md)
 
 ### Ampliación
 

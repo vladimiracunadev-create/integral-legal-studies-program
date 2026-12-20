@@ -3,9 +3,9 @@
 
 # Módulo 32 · Derecho penal especial
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 32](../../assets/modulos/modulo-32.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 34 clases (31 de contenido y 3 de cierre) · Clases 0573–0606 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 34 clases (31 de contenido y 3 de cierre) · Clases 0620–0653 · Jurisdicción principal: Chile
 
 [← Módulo 31](modulo-31.md) · [Módulo 33 →](modulo-33.md)
 
@@ -35,45 +35,45 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0573 | Delitos contra la vida: homicidio simple y calificado | contenido | planificada |
-| 0574 | Parricidio y femicidio | contenido | planificada |
-| 0575 | Infanticidio, aborto y su regulación | contenido | planificada |
-| 0576 | Auxilio al suicidio y homicidio en riña | contenido | planificada |
-| 0577 | Lesiones y su gradación | contenido | planificada |
-| 0578 | Delitos contra la libertad: secuestro y sustracción de menores | contenido | planificada |
-| 0579 | Amenazas y coacciones | contenido | planificada |
-| 0580 | Delitos contra la integridad de niños, niñas y adolescentes | contenido | planificada |
-| 0581 | Delitos contra la libertad e indemnidad sexual | contenido | planificada |
-| 0582 | Violación, abuso sexual y estupro: tipos y prueba | contenido | planificada |
-| 0583 | Acoso sexual, exhibicionismo y otros delitos sexuales menores | contenido | planificada |
-| 0584 | Delitos contra la inviolabilidad del domicilio y la intimidad | contenido | planificada |
-| 0585 | Delitos contra el honor: injuria y calumnia | contenido | planificada |
-| 0586 | Hurto y robo con fuerza | contenido | planificada |
-| 0587 | Robo en lugar habitado, no habitado y por sorpresa | contenido | planificada |
-| 0588 | Robo con violencia o intimidación | contenido | planificada |
-| 0589 | Receptación y abigeato | contenido | planificada |
-| 0590 | Usurpación y delitos contra la propiedad inmueble | contenido | planificada |
-| 0591 | Estafa y otros engaños | contenido | planificada |
-| 0592 | Apropiación indebida y administración desleal | contenido | planificada |
-| 0593 | Daños e incendio | contenido | planificada |
-| 0594 | Delitos de falsedad: falsificación de instrumentos | contenido | planificada |
-| 0595 | Delitos contra la fe pública y el orden público | contenido | planificada |
-| 0596 | Delitos de la función pública cometidos por funcionarios | contenido | planificada |
-| 0597 | Cohecho y soborno | contenido | planificada |
-| 0598 | Malversación de caudales públicos y fraude al fisco | contenido | planificada |
-| 0599 | Tráfico de influencias, negociación incompatible y enriquecimiento ilícito | contenido | planificada |
-| 0600 | Delitos en materia de tráfico de drogas | contenido | planificada |
-| 0601 | Delitos de tránsito y conducción bajo la influencia del alcohol | contenido | planificada |
-| 0602 | Control de armas y delitos de porte y tenencia | contenido | planificada |
-| 0603 | Delitos contra la seguridad del Estado y terrorismo | contenido | planificada |
-| 0604 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0605 | Evaluación aplicada | cierre | planificada |
-| 0606 | Integración y control de vigencia | cierre | planificada |
+| 0620 | Delitos contra la vida: homicidio simple y calificado | contenido | planificada |
+| 0621 | Parricidio y femicidio | contenido | planificada |
+| 0622 | Infanticidio, aborto y su regulación | contenido | planificada |
+| 0623 | Auxilio al suicidio y homicidio en riña | contenido | planificada |
+| 0624 | Lesiones y su gradación | contenido | planificada |
+| 0625 | Delitos contra la libertad: secuestro y sustracción de menores | contenido | planificada |
+| 0626 | Amenazas y coacciones | contenido | planificada |
+| 0627 | Delitos contra la integridad de niños, niñas y adolescentes | contenido | planificada |
+| 0628 | Delitos contra la libertad e indemnidad sexual | contenido | planificada |
+| 0629 | Violación, abuso sexual y estupro: tipos y prueba | contenido | planificada |
+| 0630 | Acoso sexual, exhibicionismo y otros delitos sexuales menores | contenido | planificada |
+| 0631 | Delitos contra la inviolabilidad del domicilio y la intimidad | contenido | planificada |
+| 0632 | Delitos contra el honor: injuria y calumnia | contenido | planificada |
+| 0633 | Hurto y robo con fuerza | contenido | planificada |
+| 0634 | Robo en lugar habitado, no habitado y por sorpresa | contenido | planificada |
+| 0635 | Robo con violencia o intimidación | contenido | planificada |
+| 0636 | Receptación y abigeato | contenido | planificada |
+| 0637 | Usurpación y delitos contra la propiedad inmueble | contenido | planificada |
+| 0638 | Estafa y otros engaños | contenido | planificada |
+| 0639 | Apropiación indebida y administración desleal | contenido | planificada |
+| 0640 | Daños e incendio | contenido | planificada |
+| 0641 | Delitos de falsedad: falsificación de instrumentos | contenido | planificada |
+| 0642 | Delitos contra la fe pública y el orden público | contenido | planificada |
+| 0643 | Delitos de la función pública cometidos por funcionarios | contenido | planificada |
+| 0644 | Cohecho y soborno | contenido | planificada |
+| 0645 | Malversación de caudales públicos y fraude al fisco | contenido | planificada |
+| 0646 | Tráfico de influencias, negociación incompatible y enriquecimiento ilícito | contenido | planificada |
+| 0647 | Delitos en materia de tráfico de drogas | contenido | planificada |
+| 0648 | Delitos de tránsito y conducción bajo la influencia del alcohol | contenido | planificada |
+| 0649 | Control de armas y delitos de porte y tenencia | contenido | planificada |
+| 0650 | Delitos contra la seguridad del Estado y terrorismo | contenido | planificada |
+| 0651 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0652 | Evaluación aplicada | cierre | planificada |
+| 0653 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0604. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0605, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0651. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0652, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -1,0 +1,4479 @@
+[
+ {
+  "id": "ACT-G01",
+  "es": "Primera comparecencia ante el juez (initial appearance)",
+  "en": "Initial Appearance",
+  "otras": [
+   "Primera comparecencia",
+   "Presentación ante el magistrado",
+   "Preliminary arraignment (en algunos estados)"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "primera audiencia tras la detención",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal",
+   "Magistrate judge (juez magistrado federal)"
+  ],
+  "definicion": "Primera comparecencia del detenido ante un juez tras el arresto: se le informa de los cargos y derechos (incluido el derecho a abogado) y se decide sobre libertad y asistencia letrada. En el sistema federal la preside un magistrate judge; en Nueva York el primer contacto judicial se confunde con el arraignment.",
+  "marco": "Federal Rules of Criminal Procedure (EE. UU.), reglas sobre la comparecencia inicial; Criminal Procedure Law (Nueva York)",
+  "comparacion": "Federal: initial appearance sin demora innecesaria tras el arresto y separada del arraignment. Nueva York: el arraignment ante el tribunal penal local cumple esa función inicial. En Chile la figura funcionalmente más cercana es la audiencia de control de la detención, pero no son idénticas (en Chile se controla la legalidad de la detención y se puede formalizar en el mismo acto). No aplicar lo estadounidense como derecho chileno. Garantías: Cuarta y Sexta Enmiendas.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Procesos y roles del juez: sistema inquisitivo y adversarial",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G02",
+  "es": "Audiencia preliminar o de causa probable (preliminary hearing)",
+  "en": "Preliminary Hearing",
+  "otras": [
+   "Probable cause hearing",
+   "Preliminary examination",
+   "Felony hearing o felony complaint hearing (Nueva York)"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "control de causa probable",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal",
+   "Testigos de la acusación"
+  ],
+  "definicion": "Audiencia ante juez en que el fiscal debe mostrar que existe causa probable de que se cometió un delito grave y que el acusado lo cometió, para mantener el caso. Puede omitirse si hay acusación previa del gran jurado o si el acusado renuncia.",
+  "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre audiencia preliminar; Criminal Procedure Law (Nueva York), regla sobre audiencia de delito grave",
+  "comparacion": "Federal: se celebra si el acusado no ha sido acusado por gran jurado; se evita si hay indictment. Nueva York: se denomina felony hearing y compite con la vía del gran jurado. Chile no tiene audiencia de causa probable equivalente; el filtro funcional posterior es la audiencia de preparación del juicio oral, y la formalización no exige prueba de causa probable. Detalles de plazos y renuncias: PENDIENTE DE VERIFICAR en texto oficial.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Gran jurado en Estados Unidos: función, secreto y acusación formal",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G03",
+  "es": "Lectura de cargos y declaración de culpabilidad o inocencia (arraignment)",
+  "en": "Arraignment",
+  "otras": [
+   "Arraignment on the indictment",
+   "Audiencia de lectura de cargos"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "audiencia de cargos y alegación inicial",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "pretrial",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal"
+  ],
+  "definicion": "Audiencia en que se leen o entregan los cargos formales y el acusado alega culpable, no culpable u otra alegación permitida; se fijan fechas y se decide sobre libertad. En Nueva York es la primera audiencia ante el tribunal penal.",
+  "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre arraignment; Criminal Procedure Law (Nueva York)",
+  "comparacion": "Federal: tras indictment o information, ante juez de distrito. Nueva York: primera aparición ante tribunal local y luego ante el tribunal superior tras la acusación. No existe equivalente exacto en Chile; la audiencia de formalización de la investigación comunica cargos pero el imputado no formula una alegación de culpabilidad.",
+  "modulos": [
+   72,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G04",
+  "es": "Audiencia de fianza (bail hearing)",
+  "en": "Bail Hearing",
+  "otras": [
+   "Bail determination",
+   "Release hearing",
+   "Bond hearing"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "libertad provisional",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "pretrial",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal",
+   "Servicio previo al juicio (pretrial services)"
+  ],
+  "definicion": "Audiencia en que el juez decide si el acusado queda en libertad antes del juicio, con qué condiciones o con qué garantía económica. Se debe respetar la prohibición de fianzas excesivas de la Octava Enmienda.",
+  "marco": "Bail Reform Act (EE. UU.); Criminal Procedure Law (Nueva York)",
+  "comparacion": "Nueva York ha reformado su régimen de fianza en los últimos años: régimen vigente PENDIENTE DE VERIFICAR. Federal: la libertad es la regla salvo riesgo de fuga o peligro. Chile no usa fianza como eje: las medidas cautelares personales se discuten en la audiencia de medidas cautelares (la caución económica es una cautelar entre otras).",
+  "modulos": [
+   72,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Fianza y detención previa al juicio en Estados Unidos",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G05",
+  "es": "Audiencia de detención previa al juicio (detention hearing)",
+  "en": "Detention Hearing",
+  "otras": [
+   "Pretrial detention hearing",
+   "Dangerousness hearing"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "prisión preventiva",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "pretrial",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal",
+   "Pretrial services"
+  ],
+  "definicion": "Audiencia en que se decide si el acusado permanecerá detenido hasta el juicio por riesgo de fuga o de peligro para otros o para la comunidad. En el sistema federal el fiscal puede solicitarla en categorías de delitos previstas por ley.",
+  "marco": "Bail Reform Act (EE. UU.), régimen de detención previa al juicio",
+  "comparacion": "Chile: equivalente funcional es la audiencia en que se discute la prisión preventiva dentro de las medidas cautelares personales. Los requisitos y presunciones difieren; no asimilar. Nueva York: criterios tras reformas, PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Fianza y detención previa al juicio en Estados Unidos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G06",
+  "es": "Proceso ante el gran jurado (grand jury proceeding)",
+  "en": "Grand Jury Proceeding",
+  "otras": [
+   "Gran jurado",
+   "Grand jury indictment"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "acusación formal por jurado",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Gran jurado (ciudadanos)",
+   "Fiscal",
+   "Testigos",
+   "Secretario"
+  ],
+  "definicion": "Cuerpo de ciudadanos que, en sesiones reservadas y con el fiscal, decide si hay causa probable para acusar formalmente (indictment). No asiste el abogado defensor en la sesión federal.",
+  "marco": "Quinta Enmienda de la Constitución de EE. UU.; Federal Rules of Criminal Procedure (EE. UU.); Criminal Procedure Law (Nueva York)",
+  "comparacion": "La Quinta Enmienda exige gran jurado para delitos graves federales pero no se aplica obligatoriamente a los estados; Nueva York lo exige por su propia Constitución para delitos graves. En Chile no existe: el fiscal formaliza y acusa bajo control judicial. Reglas de secreto, derecho a declarar: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Gran jurado en Estados Unidos: función, secreto y acusación formal",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G07",
+  "es": "Audiencia de competencia para ser juzgado (competency hearing)",
+  "en": "Competency Hearing",
+  "otras": [
+   "Competency to stand trial",
+   "Fitness hearing",
+   "Audiencia de aptitud procesal"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "capacidad del acusado",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "pretrial",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal",
+   "Peritos psiquiatras o psicólogos forenses"
+  ],
+  "definicion": "Audiencia en que el juez determina si el acusado comprende el proceso y puede colaborar con su defensa. Si no, el proceso se suspende y se ordena tratamiento. Es distinta de la inimputabilidad por enfermedad mental al momento del hecho.",
+  "marco": "Debido proceso (Quinta y Decimocuarta Enmiendas); Federal Rules of Criminal Procedure (EE. UU.) y estatutos federales sobre incompetencia; Criminal Procedure Law (Nueva York)",
+  "comparacion": "Chile: figuras funcionalmente cercanas son el procedimiento para la aplicación de medidas de seguridad al enajenado mental y la internación provisoria; no hay idéntica 'audiencia de competencia'. PENDIENTE DE VERIFICAR el tratamiento chileno de la incapacidad sobreviniente.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G08",
+  "es": "Audiencia de aceptación de la declaración de culpabilidad (plea hearing)",
+  "en": "Plea Hearing",
+  "otras": [
+   "Plea colloquy",
+   "Guilty plea hearing",
+   "Allocution"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "acuerdos de culpabilidad",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "pretrial",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal"
+  ],
+  "definicion": "Audiencia en que el juez verifica que la declaración de culpabilidad sea voluntaria, informada y con base fáctica, y la acepta o rechaza. Es el mecanismo por el que termina la gran mayoría de los casos penales.",
+  "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre alegaciones; Criminal Procedure Law (Nueva York)",
+  "comparacion": "Funcionalmente semejante al procedimiento abreviado chileno (aceptación de hechos y antecedentes), pero en EE. UU. hay negociación abierta de cargos y pena (plea bargaining) con intervención de la fiscalía; en Chile el control judicial y los topes de pena son distintos. No asimilar.",
+  "modulos": [
+   72,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G09",
+  "es": "Audiencia de cambio de alegación (change of plea hearing)",
+  "en": "Change of Plea Hearing",
+  "otras": [
+   "Plea withdrawal",
+   "Rearraignment"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "modificación de la alegación",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "pretrial",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal"
+  ],
+  "definicion": "Audiencia en que el acusado cambia su alegación (por lo general de no culpable a culpable) o solicita retirar una alegación ya hecha. El juez repite la verificación de voluntariedad.",
+  "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre alegaciones; Criminal Procedure Law (Nueva York)",
+  "comparacion": "No hay equivalente exacto en Chile; funcionalmente se acerca a la decisión de pasar a procedimiento abreviado o a la retractación de acuerdos en audiencia. Condiciones para retirar el plea: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G10",
+  "es": "Selección del jurado (voir dire)",
+  "en": "Voir Dire",
+  "otras": [
+   "Jury selection",
+   "Empanelment"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "selección del jurado",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal",
+   "Jurados potenciales"
+  ],
+  "definicion": "Interrogatorio de los candidatos a jurado para detectar sesgos y formar un jurado imparcial. Cada parte puede pedir exclusión por causa o ejercer un número limitado de recusaciones perentorias.",
+  "marco": "Sexta Enmienda de la Constitución de EE. UU.; Federal Rules of Criminal Procedure (EE. UU.); Criminal Procedure Law (Nueva York)",
+  "comparacion": "En el juicio con jurado estadounidense los abogados participan activamente; en Nueva York y a nivel federal las prácticas difieren (quién interroga). Chile no tiene jurado: el juicio oral lo dicta un tribunal de tres jueces. Prohibición de discriminación en recusaciones perentorias: PENDIENTE DE VERIFICAR el detalle.",
+  "modulos": [
+   72,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Selección del jurado y juicio por jurado o ante juez en Estados Unidos",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G11",
+  "es": "Juicio con jurado (jury trial)",
+  "en": "Jury Trial",
+  "otras": [
+   "Trial by jury",
+   "Juicio por jurados"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "juicio oral",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal",
+   "Jurado",
+   "Testigos"
+  ],
+  "definicion": "Juicio en que el jurado decide sobre los hechos y emite el veredicto de culpabilidad, y el juez dirige el proceso, resuelve sobre prueba e instruye al jurado sobre el derecho.",
+  "marco": "Sexta Enmienda de la Constitución de EE. UU.; Federal Rules of Criminal Procedure (EE. UU.); Criminal Procedure Law (Nueva York)",
+  "comparacion": "El derecho al jurado existe para delitos no menores; número de jurados y unanimidad pueden variar por jurisdicción: PENDIENTE DE VERIFICAR. En Chile, el juicio oral es público y oral pero sin jurado; la valoración es por sana crítica con estándar de duda razonable.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Selección del jurado y juicio por jurado o ante juez en Estados Unidos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G12",
+  "es": "Juicio ante juez sin jurado (bench trial)",
+  "en": "Bench Trial",
+  "otras": [
+   "Non-jury trial",
+   "Juicio ante juez"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "juicio oral",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez",
+   "Fiscal",
+   "Defensor",
+   "Acusado"
+  ],
+  "definicion": "Juicio en que el juez decide los hechos y el derecho porque el acusado renunció al jurado (con aprobación del tribunal y, en el sistema federal, consentimiento de la fiscalía) o porque el delito no lo admite.",
+  "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre renuncia al jurado; Criminal Procedure Law (Nueva York)",
+  "comparacion": "Funcionalmente semejante al juicio oral chileno, que siempre es ante tribunal letrado sin jurado. Reglas de renuncia: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Selección del jurado y juicio por jurado o ante juez en Estados Unidos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G13",
+  "es": "Audiencia de sentencia o determinación de la pena (sentencing hearing)",
+  "en": "Sentencing Hearing",
+  "otras": [
+   "Sentencing",
+   "Audiencia de imposición de pena"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "determinación de la pena",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "posterior al juicio",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal",
+   "Probation officer (informe presentencia)",
+   "Víctima"
+  ],
+  "definicion": "Audiencia posterior a la condena o a la alegación en que el juez impone la pena tras oír a las partes, el informe presentencia y, en su caso, a la víctima. A nivel federal opera con directrices de sentencia hoy no obligatorias.",
+  "marco": "Federal Rules of Criminal Procedure (EE. UU.) y United States Sentencing Guidelines; Penal Law y Criminal Procedure Law (Nueva York)",
+  "comparacion": "En Chile la pena se determina en la sentencia del juicio oral o, tras el veredicto, en la audiencia de determinación de pena cuando corresponde: la comunicación de sentencia puede dividirse en dos etapas. En EE. UU. hay audiencia separada con informe presentencia y víctimas con derecho a ser oídas. Reglas de determinación: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   72,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos",
+    "nueva": true
+   },
+   {
+    "modulo": 34,
+    "titulo": "Veredicto, sentencia y determinación de pena",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G14",
+  "es": "Audiencia de restitución (restitution hearing)",
+  "en": "Restitution Hearing",
+  "otras": [
+   "Restitution determination"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "reparación a la víctima",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "posterior al juicio",
+  "participantes": [
+   "Juez o magistrado",
+   "Fiscal (prosecutor)",
+   "Defensor o abogado defensor",
+   "Acusado",
+   "Secretario del tribunal",
+   "Víctima"
+  ],
+  "definicion": "Audiencia en que se fija el monto y la forma en que el condenado debe reparar el daño económico a la víctima, como parte de la pena o de sus condiciones.",
+  "marco": "Mandatory Victims Restitution Act (EE. UU.); Penal Law (Nueva York)",
+  "comparacion": "En Chile la reparación se obtiene por la acción civil en el proceso penal o mediante acuerdo reparatorio; no existe una audiencia de restitución idéntica. Alcance federal y estatal: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G15",
+  "es": "Audiencia de revocación (revocation hearing)",
+  "en": "Revocation Hearing",
+  "otras": [
+   "Probation revocation hearing",
+   "Supervised release revocation hearing",
+   "Violation of probation hearing"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "incumplimiento de condiciones",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Juez",
+   "Fiscal",
+   "Defensor",
+   "Condenado",
+   "Probation officer"
+  ],
+  "definicion": "Audiencia en que se decide si el condenado incumplió las condiciones de la libertad vigilada, la liberación supervisada o la libertad condicional, y si se revoca el beneficio y se ordena cumplir pena.",
+  "marco": "Federal Rules of Criminal Procedure (EE. UU.), regla sobre revocación; Criminal Procedure Law (Nueva York)",
+  "comparacion": "Funcionalmente semejante a las audiencias chilenas de revocación de la suspensión condicional o de quebrantamiento de penas sustitutivas; no son idénticas. Debido proceso mínimo y estándar de prueba: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   72,
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos",
+    "nueva": true
+   },
+   {
+    "modulo": 33,
+    "titulo": "Salidas alternativas: condiciones, incumplimiento y revocación",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-G16",
+  "es": "Audiencia de libertad condicional (parole hearing)",
+  "en": "Parole Hearing",
+  "otras": [
+   "Parole board hearing",
+   "Parole release hearing"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "beneficios de egreso",
+  "jurisdiccion": [
+   "US-NY",
+   "US-FED"
+  ],
+  "rama": "Derecho penitenciario",
+  "naturaleza": "administrativa",
+  "etapa": "ejecución",
+  "participantes": [
+   "Junta de parole (Board of Parole)",
+   "Condenado",
+   "Víctimas",
+   "Abogado"
+  ],
+  "definicion": "Audiencia ante una junta administrativa que decide si un condenado puede salir en libertad condicional antes de terminar la pena. En el sistema federal la libertad condicional fue sustituida en gran parte por la liberación supervisada.",
+  "marco": "Penal Law y Executive Law (Nueva York) sobre la Junta de Parole; Sentencing Reform Act (EE. UU.)",
+  "comparacion": "En Chile la libertad condicional se resuelve por una comisión administrativa (Comisión de Libertad Condicional) y no por un juez en audiencia; verificar el procedimiento vigente en fuente oficial: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   72,
+   43
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos",
+    "nueva": true
+   },
+   {
+    "modulo": 43,
+    "titulo": "Libertad condicional y beneficios penitenciarios",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-GX01",
+  "es": "Mociones posteriores al juicio y apelación directa",
+  "en": "Post-Trial Motions and Direct Appeal",
+  "otras": [
+   "Motion for new trial",
+   "Notice of appeal"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "impugnación",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Juez",
+   "Fiscal",
+   "Defensor",
+   "Condenado"
+  ],
+  "definicion": "Conjunto de mociones y recursos tras la sentencia: nuevo juicio, absolución por insuficiencia o apelación ante tribunal superior por errores de derecho.",
+  "marco": "Federal Rules of Criminal Procedure y Federal Rules of Appellate Procedure (EE. UU.); Criminal Procedure Law (Nueva York)",
+  "comparacion": "En Chile los recursos principales son el de nulidad y la apelación (ver clases chilenas); la apelación estadounidense revisa errores y no repite el juicio. El fiscal no puede apelar una absolución del jurado por la prohibición de doble persecución. Detalles: PENDIENTE DE VERIFICAR.",
+  "modulos": [
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-GX02",
+  "es": "Habeas corpus y revisión colateral de la condena",
+  "en": "Habeas Corpus and Collateral Review",
+  "otras": [
+   "Writ of habeas corpus",
+   "Post-conviction relief"
+  ],
+  "seccion": "G",
+  "categoria": "audiencia penal",
+  "subcategoria": "revisión extraordinaria",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Condenado",
+   "Juez",
+   "Fiscal",
+   "Abogado"
+  ],
+  "definicion": "Vía extraordinaria para impugnar una condena o detención por violación de derechos constitucionales, distinta de la apelación directa.",
+  "marco": "Habeas corpus (Constitución de EE. UU.) y estatutos federales sobre revisión; Criminal Procedure Law (Nueva York)",
+  "comparacion": "Funcionalmente cercano, en Chile, al amparo y al recurso de revisión de sentencia firme; no equivalente exacto.",
+  "modulos": [
+   72,
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 72,
+    "titulo": "Proceso penal estadounidense: panorama federal y estatal y fases del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 72,
+    "titulo": "Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos",
+    "nueva": true
+   },
+   {
+    "modulo": 33,
+    "titulo": "Acción de amparo ante el juez de garantía",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "Cornell Legal Information Institute (referencia)",
+   "Departamento de Justicia de EE. UU.",
+   "New York State Unified Court System",
+   "Legislatura del Estado de Nueva York (texto oficial)"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-H01",
+  "es": "Audiencia de control de la detención",
+  "en": "No aplica (equivalente funcional: Initial Appearance / Preliminary Arraignment)",
+  "otras": [
+   "Control de detención",
+   "Audiencia de control de detención y formalización (cuando se realizan juntas)"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "detención y legalidad",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Audiencia a la que se lleva a la persona detenida para que el juez de garantía verifique la legalidad de la detención y resguarde sus derechos; a continuación el fiscal puede formalizar y solicitar cautelares.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre detención y control de la detención",
+  "comparacion": "EE. UU.: initial appearance; la semejanza es funcional, no idéntica. Países hispanohablantes con sistema acusatorio tienen audiencias similares con otros nombres.",
+  "modulos": [
+   33,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Detención y control de detención",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencias penales chilenas: control de detención y formalización",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H02",
+  "es": "Audiencia de formalización de la investigación",
+  "en": "No aplica (equivalente funcional parcial: Arraignment / Indictment)",
+  "otras": [
+   "Formalización",
+   "Audiencia de formalización"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "comunicación de cargos",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Audiencia en que el fiscal comunica al imputado, en presencia del juez de garantía, que lo investiga por uno o más delitos. Tiene efectos procesales, como la suspensión de la prescripción y la posibilidad de solicitar medidas cautelares.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre formalización de la investigación",
+  "comparacion": "No equivale a una acusación. EE. UU.: el indictment o information formaliza cargos para el juicio; en Chile la acusación es una etapa posterior. Latinoamérica: figuras similares con nombres variables.",
+  "modulos": [
+   33,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Formalización de la investigación",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencias penales chilenas: control de detención y formalización",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H03",
+  "es": "Audiencia de medidas cautelares personales",
+  "en": "No aplica (equivalente funcional: Bail Hearing / Detention Hearing)",
+  "otras": [
+   "Audiencia de cautelares",
+   "Audiencia de prisión preventiva"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "cautelares personales",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Audiencia en que el fiscal o el querellante solicitan y el juez de garantía resuelve medidas que restringen la libertad del imputado durante el proceso, desde las menos intensas hasta la prisión preventiva.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre medidas cautelares personales",
+  "comparacion": "EE. UU.: bail hearing y detention hearing, con mecanismos distintos (fianza). Funcionalmente semejante; no idéntica.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Medidas cautelares personales",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Medidas cautelares personales distintas de la prisión preventiva",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Prisión preventiva y sus requisitos",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H04",
+  "es": "Audiencia de revisión de la prisión preventiva y de otras cautelares",
+  "en": "No aplica (equivalente funcional: bail review / detention review)",
+  "otras": [
+   "Revisión de cautelares",
+   "Sustitución de la prisión preventiva",
+   "Apelación de la prisión preventiva (ante la corte de apelaciones)"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "cautelares personales",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación o juicio",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Audiencia en que se solicita modificar, sustituir o revocar una medida cautelar ya decretada, por cambios en las circunstancias. La decisión puede apelarse según el régimen legal.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre revisión y sustitución de medidas cautelares y sobre apelación",
+  "comparacion": "EE. UU.: motion to reopen bail o review de bail; semejanza funcional.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Audiencia de revisión, sustitución y apelación de cautelares",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H05",
+  "es": "Cierre de la investigación y audiencias asociadas (cuando corresponde)",
+  "en": "No aplica (equivalente funcional parcial: close of investigation / charging decision)",
+  "otras": [
+   "Declaración de cierre",
+   "Audiencia para fijar plazo de investigación",
+   "Audiencia de ampliación del plazo de investigación"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "decisión del fiscal",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "El cierre de la investigación es una decisión del fiscal, que no siempre da lugar a audiencia. Las audiencias aparecen cuando se discute el plazo de investigación o el imputado solicita su fijación o cierre. Qué audiencias exactas proceden en cada hipótesis: PENDIENTE DE VERIFICAR.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre cierre de la investigación y plazo para investigar",
+  "comparacion": "Funcional: en EE. UU. la decisión de acusar o no recae en el fiscal o en el gran jurado. No hay audiencia equivalente.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Cierre de la investigación y decisiones del fiscal",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Sobreseimiento y su impugnación",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H06",
+  "es": "Audiencia de preparación del juicio oral",
+  "en": "No aplica (equivalente funcional: Pretrial Conference / Motion Hearing)",
+  "otras": [
+   "Preparación del juicio oral",
+   "Audiencia intermedia",
+   "APJO (sigla informal)"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "etapa intermedia",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "pretrial",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima",
+   "Fiscal acusador"
+  ],
+  "definicion": "Audiencia de la etapa intermedia en que se depura la acusación, se ofrecen y se excluyen pruebas, se acuerdan hechos que no requieren prueba y se fija el auto de apertura del juicio oral.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre la audiencia de preparación del juicio oral",
+  "comparacion": "En EE. UU., la depuración se logra mediante mociones previas al juicio (por ejemplo, para suprimir evidencia) y conferencias. Semejanza funcional. Reino Unido: plea and trial preparation hearing, solo comparativo.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Acusación y audiencia de preparación del juicio oral",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Audiencia de debate sobre exclusión de prueba y convenciones probatorias",
+    "nueva": true
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H07",
+  "es": "Procedimiento abreviado",
+  "en": "No aplica (equivalente funcional parcial: Guilty Plea / Plea Agreement)",
+  "otras": [
+   "Audiencia de procedimiento abreviado",
+   "Juicio abreviado"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "término anticipado",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "pretrial o juicio",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Procedimiento en que el imputado acepta los hechos y los antecedentes de la investigación y se sustituye el juicio oral por una audiencia ante el juez de garantía, que dicta sentencia con control de requisitos legales.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre procedimiento abreviado",
+  "comparacion": "EE. UU.: plea bargaining. Diferencias: en Chile hay topes legales de pena, aceptación de antecedentes y control judicial; en EE. UU. hay negociación más abierta. Derecho comparado: conformidad en España, procedimientos abreviados en Argentina.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Procedimiento abreviado",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H08",
+  "es": "Procedimiento simplificado",
+  "en": "No aplica",
+  "otras": [
+   "Audiencia de procedimiento simplificado",
+   "Juicio simplificado"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "procedimiento especial",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Procedimiento para faltas y delitos de menor gravedad previstos por ley, con audiencia única ante el juez de garantía y reglas más breves. Puede iniciarse con requerimiento del fiscal.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre procedimiento simplificado",
+  "comparacion": "EE. UU.: misdemeanor courts y summary trials; semejanza funcional.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Procedimiento simplificado y monitorio",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H09",
+  "es": "Audiencia de suspensión condicional del procedimiento",
+  "en": "No aplica (equivalente funcional: Deferred Prosecution / Pretrial Diversion)",
+  "otras": [
+   "Suspensión condicional",
+   "SCP (sigla informal)"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "salida alternativa",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Audiencia en que se acuerda suspender el procedimiento contra el imputado con condiciones a cumplir durante un plazo; si las cumple, se sobresee definitivamente.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre suspensión condicional del procedimiento",
+  "comparacion": "EE. UU.: deferred prosecution agreements y programas de diversion; semejanza funcional, con condiciones y control distintos.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Salidas alternativas: suspensión condicional del procedimiento",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Salidas alternativas: condiciones, incumplimiento y revocación",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H10",
+  "es": "Audiencia de aprobación del acuerdo reparatorio",
+  "en": "No aplica (equivalente funcional parcial: Restitution agreement / Civil compromise)",
+  "otras": [
+   "Acuerdo reparatorio",
+   "Audiencia de acuerdo reparatorio"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "salida alternativa",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Audiencia en que imputado y víctima acuerdan una reparación y el juez de garantía controla que sea procedente según la ley y que el consentimiento sea libre; si lo aprueba, se extingue la acción penal.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre acuerdos reparatorios",
+  "comparacion": "En EE. UU. hay reparaciones y compromisos civiles solo en algunos estados y para delitos menores; en general no se extingue la acción pública por pacto privado. Semejanza parcial.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Acuerdos reparatorios",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H11",
+  "es": "Audiencia de juicio oral",
+  "en": "Trial (equivalente funcional: Bench Trial)",
+  "otras": [
+   "Juicio oral",
+   "Juicio oral en lo penal"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "juicio",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima",
+   "Tribunal de juicio oral en lo penal",
+   "Testigos y peritos"
+  ],
+  "definicion": "Audiencia pública, oral, continua y contradictoria ante el Tribunal de Juicio Oral en lo Penal, en la que se rinde la prueba, se alega y se decide sobre la participación y culpabilidad del acusado.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre juicio oral",
+  "comparacion": "Sin jurado. EE. UU.: jury trial o bench trial. La prueba se valora por sana crítica con estándar de duda razonable.",
+  "modulos": [
+   33,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Audiencia de juicio oral: desarrollo y reglas de dirección",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Veredicto, sentencia y determinación de pena",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H12",
+  "es": "Comunicación de la sentencia y lectura del fallo",
+  "en": "Verdict and Sentencing (equivalente funcional parcial)",
+  "otras": [
+   "Lectura de sentencia",
+   "Comunicación de la decisión",
+   "Audiencia de determinación de pena"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "cierre del juicio",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima",
+   "Tribunal de juicio oral en lo penal"
+  ],
+  "definicion": "Acto en que el tribunal comunica oralmente su decisión sobre absolución o condena, y la fundamenta, y fija la fecha de lectura integral de la sentencia. Cuando hay condena puede abrirse debate sobre la pena. Reglas del debate de pena: PENDIENTE DE VERIFICAR.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre deliberación y sentencia",
+  "comparacion": "EE. UU.: el veredicto lo da el jurado y la sentencia es una audiencia aparte. No asimilar.",
+  "modulos": [
+   34,
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 34,
+    "titulo": "Veredicto, sentencia y determinación de pena",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Sentencia penal: fundamentación, condena y absolución",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Comunicación de la sentencia y audiencia de determinación de pena en el juicio oral",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H13",
+  "es": "Audiencias vinculadas con la ejecución penal",
+  "en": "No aplica (equivalente funcional: Revocation Hearing, Parole Hearing)",
+  "otras": [
+   "Audiencias ante el juez de garantía en ejecución",
+   "Audiencia de control de la ejecución"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "ejecución",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Condenado",
+   "Gendarmería de Chile"
+  ],
+  "definicion": "Audiencias en que el juez controla el cumplimiento de la pena y resuelve incidentes: penas sustitutivas, quebrantamiento, abonos y otros. Qué beneficios penitenciarios se resuelven en audiencia y cuáles por vía administrativa: PENDIENTE DE VERIFICAR.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre ejecución; leyes sobre penas sustitutivas y Gendarmería (nombres a verificar)",
+  "comparacion": "EE. UU.: probation y supervised release con revocation hearings; parole boards.",
+  "modulos": [
+   43
+  ],
+  "clases": [
+   {
+    "modulo": 43,
+    "titulo": "Juez de garantía y control de la ejecución",
+    "nueva": false
+   },
+   {
+    "modulo": 43,
+    "titulo": "Cumplimiento de penas sustitutivas y su control",
+    "nueva": false
+   },
+   {
+    "modulo": 43,
+    "titulo": "Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H14",
+  "es": "Audiencias relacionadas con sobreseimientos",
+  "en": "No aplica (equivalente funcional: Motion to Dismiss)",
+  "otras": [
+   "Audiencia de sobreseimiento",
+   "Sobreseimiento definitivo o temporal"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "término del proceso",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación o etapa intermedia",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Audiencias en que se solicita y discute poner término al procedimiento por causales legales, de forma definitiva o temporal; su resolución puede ser impugnada.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre sobreseimiento",
+  "comparacion": "EE. UU.: motion to dismiss y dismissal; semejanza funcional.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Sobreseimiento y su impugnación",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-H15",
+  "es": "Audiencias relativas a impugnaciones y recursos penales",
+  "en": "No aplica (equivalente funcional: Direct Appeal)",
+  "otras": [
+   "Audiencia de nulidad penal",
+   "Vista del recurso de nulidad",
+   "Audiencia de apelación en lo penal"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "recursos",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "recursos",
+  "participantes": [
+   "Corte de apelaciones o Corte Suprema",
+   "Fiscal",
+   "Defensor",
+   "Recurrente"
+  ],
+  "definicion": "Audiencias ante el tribunal superior para conocer los recursos penales, como la vista del recurso de nulidad y la apelación de resoluciones del juez de garantía.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre recursos",
+  "comparacion": "EE. UU.: direct appeal y habeas corpus. Chile no revisa los hechos probados salvo por la causal, y la nulidad exige causales específicas.",
+  "modulos": [
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 34,
+    "titulo": "Recursos: nulidad penal y apelación",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Recurso de nulidad penal: causales y requisitos de procedencia",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Tramitación del recurso de nulidad y recursos extraordinarios en lo penal",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-HX01",
+  "es": "Audiencia de amparo ante el juez de garantía",
+  "en": "Habeas Corpus (equivalente funcional)",
+  "otras": [
+   "Amparo ante el juez de garantía",
+   "Audiencia de amparo"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "garantías",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Audiencia en que se revisa la legalidad de una privación de libertad o de la actuación de un órgano de persecución penal, a petición del afectado o de otra persona.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre acción de amparo ante el juez de garantía",
+  "comparacion": "EE. UU.: habeas corpus. Funcionalmente próximo.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Acción de amparo ante el juez de garantía",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-HX02",
+  "es": "Audiencia de revocación de la suspensión condicional y quebrantamiento de condiciones",
+  "en": "Revocation Hearing (equivalente funcional)",
+  "otras": [
+   "Audiencia de incumplimiento de condiciones"
+  ],
+  "seccion": "H",
+  "categoria": "audiencia penal",
+  "subcategoria": "salida alternativa",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación",
+  "participantes": [
+   "Juez de garantía",
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Querellante",
+   "Víctima"
+  ],
+  "definicion": "Audiencia en que se debate si el imputado incumplió las condiciones de una salida alternativa y se decide revocarla para reabrir el procedimiento.",
+  "marco": "Código Procesal Penal (Chile), reglas sobre revocación de la suspensión condicional",
+  "comparacion": "EE. UU.: probation revocation hearing; semejanza funcional.",
+  "modulos": [
+   33
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Salidas alternativas: condiciones, incumplimiento y revocación",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Mapa de las audiencias del proceso penal chileno y su secuencia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio Público de Chile",
+   "Defensoría Penal Pública"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-I01",
+  "es": "Audiencia preparatoria laboral",
+  "en": "No aplica (equivalente funcional: Pretrial Conference)",
+  "otras": [
+   "Audiencia preparatoria"
+  ],
+  "seccion": "I",
+  "categoria": "audiencia laboral",
+  "subcategoria": "procedimiento de aplicación general",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de letras del trabajo",
+   "Trabajador",
+   "Empleador",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Audiencia en que, tras la contestación, el juez llama a conciliación, fija los hechos controvertidos, recibe la prueba ofrecida y decide su admisión, y cita al juicio.",
+  "marco": "Código del Trabajo (Chile), reglas sobre procedimiento de aplicación general; leyes sobre tribunales laborales",
+  "comparacion": "En EE. UU. la fase equivalente es la pretrial conference; el juicio laboral no suele existir como proceso oral separado.",
+  "modulos": [
+   46,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Procedimiento de aplicación general",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencia laboral: preparatoria, conciliación y juicio",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I02",
+  "es": "Audiencia de conciliación laboral",
+  "en": "No aplica (equivalente funcional: Settlement Conference)",
+  "otras": [
+   "Conciliación laboral",
+   "Llamado a conciliación"
+  ],
+  "seccion": "I",
+  "categoria": "audiencia laboral",
+  "subcategoria": "conciliación judicial",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de letras del trabajo",
+   "Trabajador",
+   "Empleador",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Instancia dentro de la audiencia preparatoria (y eventualmente en la de juicio) en que el juez propone bases de acuerdo. Si hay acuerdo, se ratifica y tiene efecto de sentencia ejecutoriada.",
+  "marco": "Código del Trabajo (Chile), reglas sobre conciliación en el procedimiento laboral",
+  "comparacion": "EE. UU.: settlement conference con juez distinto o mediador.",
+  "modulos": [
+   28,
+   46
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Conciliación judicial",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Procedimiento de aplicación general",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I03",
+  "es": "Audiencia de juicio laboral",
+  "en": "Trial (equivalente funcional parcial)",
+  "otras": [
+   "Juicio laboral",
+   "Audiencia de juicio"
+  ],
+  "seccion": "I",
+  "categoria": "audiencia laboral",
+  "subcategoria": "audiencia de juicio",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de letras del trabajo",
+   "Trabajador",
+   "Empleador",
+   "Abogados",
+   "Secretario",
+   "Testigos",
+   "Peritos"
+  ],
+  "definicion": "Audiencia oral en que se rinde la prueba admitida en la preparatoria, se alega y el juez dicta sentencia, con valoración por sana crítica.",
+  "marco": "Código del Trabajo (Chile), reglas sobre audiencia de juicio",
+  "comparacion": "Sin jurado. EE. UU.: trial ante juez o jurado según el caso.",
+  "modulos": [
+   46,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Procedimiento de aplicación general",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Prueba en el proceso laboral",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencia laboral: preparatoria, conciliación y juicio",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I04",
+  "es": "Audiencia única del procedimiento monitorio",
+  "en": "No aplica",
+  "otras": [
+   "Procedimiento monitorio",
+   "Audiencia del monitorio"
+  ],
+  "seccion": "I",
+  "categoria": "audiencia laboral",
+  "subcategoria": "procedimiento monitorio",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de letras del trabajo",
+   "Trabajador",
+   "Empleador",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Si el trabajador reclama contra la resolución que acoge su demanda, o el empleador la reclama, se cita a una audiencia única de contestación, conciliación y prueba. Requisitos de procedencia: PENDIENTE DE VERIFICAR (cuantía y materia).",
+  "marco": "Código del Trabajo (Chile), reglas sobre procedimiento monitorio",
+  "comparacion": "EE. UU.: no existe figura equivalente; semejante a procedimientos monitorios europeos para créditos.",
+  "modulos": [
+   46
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Procedimiento monitorio",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I05",
+  "es": "Comparendo ante la Inspección del Trabajo",
+  "en": "No aplica (equivalente funcional: Agency Conference)",
+  "otras": [
+   "Comparendo de conciliación",
+   "Reclamo ante la Inspección",
+   "Comparendo administrativo"
+  ],
+  "seccion": "I",
+  "categoria": "audiencia laboral",
+  "subcategoria": "conciliación administrativa",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "administrativa",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Inspector o conciliador de la Dirección del Trabajo",
+   "Trabajador",
+   "Empleador",
+   "Abogados o representantes"
+  ],
+  "definicion": "Reunión administrativa en que la Dirección del Trabajo cita a las partes en un reclamo y procura un acuerdo o levanta constancia. Puede ser antecedente prejudicial o del reclamo administrativo.",
+  "marco": "Dirección del Trabajo (Chile); Código del Trabajo (Chile)",
+  "comparacion": "Funcionalmente semejante al reclamo ante la agencia laboral estatal (por ejemplo, el Departamento de Trabajo de EE. UU.); no equivalente.",
+  "modulos": [
+   46
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta",
+    "nueva": true
+   },
+   {
+    "modulo": 46,
+    "titulo": "Dirección del Trabajo: fiscalización y multas administrativas",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I06",
+  "es": "Mediación laboral",
+  "en": "Labor Mediation",
+  "otras": [
+   "Mediación ante la Dirección del Trabajo",
+   "Mediación en la negociación colectiva",
+   "Buenos oficios"
+  ],
+  "seccion": "I",
+  "categoria": "negociación",
+  "subcategoria": "mediación",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "mixta",
+  "etapa": "prejudicial o colectiva",
+  "participantes": [
+   "Mediador",
+   "Trabajador o sindicato",
+   "Empleador"
+  ],
+  "definicion": "Proceso voluntario o previsto por ley en que un tercero imparcial ayuda a las partes a acordar. Se aplica en reclamos individuales y en la negociación colectiva. Alcance exacto y régimen: PENDIENTE DE VERIFICAR.",
+  "marco": "Código del Trabajo (Chile); Dirección del Trabajo (Chile)",
+  "comparacion": "EE. UU.: Federal Mediation and Conciliation Service. Comparado con la mediación familiar y civil chilena.",
+  "modulos": [
+   46,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta",
+    "nueva": true
+   },
+   {
+    "modulo": 28,
+    "titulo": "Mediación: principios y rol del mediador",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I07",
+  "es": "Fiscalización laboral",
+  "en": "Labor Inspection",
+  "otras": [
+   "Inspección laboral",
+   "Visita inspectiva"
+  ],
+  "seccion": "I",
+  "categoria": "actuación administrativa",
+  "subcategoria": "fiscalización",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "administrativa",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Fiscalizador de la Dirección del Trabajo",
+   "Empleador",
+   "Trabajadores"
+  ],
+  "definicion": "Visita o citación de la Dirección del Trabajo para verificar cumplimiento de la normativa laboral. Puede terminar en acta, multa y reconsideración administrativa.",
+  "marco": "Dirección del Trabajo (Chile); Código del Trabajo (Chile)",
+  "comparacion": "EE. UU.: Wage and Hour Division y OSHA, con normas distintas.",
+  "modulos": [
+   46
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Dirección del Trabajo: fiscalización y multas administrativas",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Fiscalización laboral: visita inspectiva, descargos y reconsideración",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I08",
+  "es": "Negociación colectiva",
+  "en": "Collective Bargaining",
+  "otras": [
+   "Negociación reglada",
+   "Negociación colectiva no reglada",
+   "Reunión de negociación colectiva"
+  ],
+  "seccion": "I",
+  "categoria": "negociación",
+  "subcategoria": "negociación colectiva",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho colectivo del trabajo",
+  "naturaleza": "mixta",
+  "etapa": "colectiva",
+  "participantes": [
+   "Sindicato o grupo negociador",
+   "Empleador",
+   "Abogados",
+   "Dirección del Trabajo (mediación)"
+  ],
+  "definicion": "Proceso entre empleador y organización de trabajadores para fijar condiciones comunes de trabajo y remuneraciones. Las reuniones de la mesa se rigen por plazos y procedimientos legales para la negociación reglada.",
+  "marco": "Código del Trabajo (Chile), normas sobre negociación colectiva",
+  "comparacion": "EE. UU.: National Labor Relations Act con deber de negociar de buena fe. Distintos modelos por país.",
+  "modulos": [
+   45
+  ],
+  "clases": [
+   {
+    "modulo": 45,
+    "titulo": "Negociación colectiva: titulares y procedimiento reglado",
+    "nueva": false
+   },
+   {
+    "modulo": 45,
+    "titulo": "Instrumento colectivo: contenido y efectos",
+    "nueva": false
+   },
+   {
+    "modulo": 45,
+    "titulo": "Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I09",
+  "es": "Negociación de desvinculaciones",
+  "en": "Separation Negotiation",
+  "otras": [
+   "Reunión de despido",
+   "Negociación de término de contrato"
+  ],
+  "seccion": "I",
+  "categoria": "negociación",
+  "subcategoria": "terminación de contrato",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Empleador",
+   "Trabajador",
+   "Abogados",
+   "Recursos Humanos"
+  ],
+  "definicion": "Reunión en que se comunica el término de la relación laboral y se negocian causal, pagos y finiquito. Exige cuidar la voluntad del trabajador y los requisitos de validez del finiquito.",
+  "marco": "Código del Trabajo (Chile), reglas sobre término del contrato y finiquito",
+  "comparacion": "EE. UU.: severance agreements; en Chile los derechos laborales son irrenunciables mientras dura el contrato.",
+  "modulos": [
+   44
+  ],
+  "clases": [
+   {
+    "modulo": 44,
+    "titulo": "Terminación del contrato: causales y finiquito",
+    "nueva": false
+   },
+   {
+    "modulo": 44,
+    "titulo": "Negociación de desvinculaciones: reunión, finiquito e indemnizaciones",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I10",
+  "es": "Negociación de indemnizaciones laborales",
+  "en": "Severance and Settlement Negotiation",
+  "otras": [
+   "Transacción laboral",
+   "Acuerdo de término"
+  ],
+  "seccion": "I",
+  "categoria": "negociación",
+  "subcategoria": "indemnizaciones",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Empleador",
+   "Trabajador",
+   "Abogados"
+  ],
+  "definicion": "Reunión o intercambio para fijar montos de indemnización por despido, accidente u otra causa, y documentarla en finiquito o transacción. Validez y límites: PENDIENTE DE VERIFICAR.",
+  "marco": "Código del Trabajo (Chile); Código Civil (Chile) sobre transacción",
+  "comparacion": "EE. UU.: settlement agreements con cláusulas de renuncia a reclamos.",
+  "modulos": [
+   44
+  ],
+  "clases": [
+   {
+    "modulo": 44,
+    "titulo": "Despido injustificado, indemnizaciones y tutela laboral",
+    "nueva": false
+   },
+   {
+    "modulo": 44,
+    "titulo": "Negociación de desvinculaciones: reunión, finiquito e indemnizaciones",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I11",
+  "es": "Reunión de investigación interna en la empresa",
+  "en": "Internal Investigation Interview",
+  "otras": [
+   "Entrevista de investigación",
+   "Investigación interna"
+  ],
+  "seccion": "I",
+  "categoria": "actuación interna",
+  "subcategoria": "investigación interna",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "extraprocesal",
+  "etapa": "interna",
+  "participantes": [
+   "Investigador",
+   "Entrevistado",
+   "Representante de la empresa",
+   "Abogado"
+  ],
+  "definicion": "Reuniones y entrevistas con trabajadores y testigos para esclarecer hechos denunciados, con reserva, resguardo del debido proceso y documentación.",
+  "marco": "Código del Trabajo (Chile) y reglamento interno de la empresa; Ley Karin (Chile), referencia sin número",
+  "comparacion": "EE. UU.: internal investigations con Upjohn warnings y privilegio abogado-cliente.",
+  "modulos": [
+   44
+  ],
+  "clases": [
+   {
+    "modulo": 44,
+    "titulo": "Investigación interna en la empresa: entrevistas, medidas de resguardo e informe",
+    "nueva": true
+   },
+   {
+    "modulo": 44,
+    "titulo": "Ley Karin: acoso laboral, sexual y violencia en el trabajo",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I12",
+  "es": "Investigación de acoso laboral, sexual y violencia en el trabajo",
+  "en": "Workplace Harassment Investigation",
+  "otras": [
+   "Procedimiento Ley Karin",
+   "Investigación por acoso"
+  ],
+  "seccion": "I",
+  "categoria": "actuación interna",
+  "subcategoria": "investigación y sanción",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "mixta",
+  "etapa": "interna",
+  "participantes": [
+   "Empleador",
+   "Denunciante",
+   "Denunciado",
+   "Dirección del Trabajo",
+   "Investigador"
+  ],
+  "definicion": "Procedimiento de denuncia, investigación y medidas de resguardo ante acoso o violencia en el trabajo. Plazos y quién investiga: PENDIENTE DE VERIFICAR en el texto vigente.",
+  "marco": "Ley Karin (Chile), referencia sin número; Código del Trabajo (Chile)",
+  "comparacion": "EE. UU.: Title VII y EEOC; no equivalente al régimen chileno.",
+  "modulos": [
+   44,
+   86
+  ],
+  "clases": [
+   {
+    "modulo": 44,
+    "titulo": "Ley Karin: acoso laboral, sexual y violencia en el trabajo",
+    "nueva": false
+   },
+   {
+    "modulo": 86,
+    "titulo": "Acoso sexual y acoso laboral en el trabajo",
+    "nueva": false
+   },
+   {
+    "modulo": 44,
+    "titulo": "Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I13",
+  "es": "Reuniones tras un accidente del trabajo",
+  "en": "Workplace Accident Meetings",
+  "otras": [
+   "Investigación de accidentes",
+   "Reunión con el organismo administrador"
+  ],
+  "seccion": "I",
+  "categoria": "actuación interna",
+  "subcategoria": "accidentes",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de la seguridad social",
+  "naturaleza": "mixta",
+  "etapa": "interna",
+  "participantes": [
+   "Empleador",
+   "Comité paritario",
+   "Organismo administrador",
+   "Trabajador accidentado"
+  ],
+  "definicion": "Reuniones para investigar causas, adoptar medidas, notificar y calificar el accidente y tratar prestaciones y eventuales acciones civiles.",
+  "marco": "Ley de accidentes del trabajo y enfermedades profesionales (Chile), referencia sin número; Código del Trabajo (Chile)",
+  "comparacion": "EE. UU.: workers' compensation y OSHA con reglas distintas.",
+  "modulos": [
+   46
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Accidentes del trabajo y enfermedades profesionales",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Prevención de riesgos y responsabilidad civil del empleador",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Reuniones y diligencias tras un accidente del trabajo",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I14",
+  "es": "Reuniones y gestiones sobre cotizaciones previsionales",
+  "en": "Pension Contribution Collection",
+  "otras": [
+   "Cobranza previsional",
+   "Gestión extrajudicial de cotizaciones"
+  ],
+  "seccion": "I",
+  "categoria": "actuación interna",
+  "subcategoria": "previsión",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de la seguridad social",
+  "naturaleza": "mixta",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Empleador",
+   "Entidad previsional",
+   "Trabajador",
+   "Abogado"
+  ],
+  "definicion": "Gestiones y reuniones con instituciones previsionales y empleadores para regularizar deudas. La cobranza judicial sigue un procedimiento especial.",
+  "marco": "Código del Trabajo (Chile); leyes de seguridad social (Chile), referencia sin número",
+  "comparacion": "Sin equivalente exacto en EE. UU.",
+  "modulos": [
+   46
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Cobranza laboral y previsional",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I15",
+  "es": "Procedimiento de tutela de derechos fundamentales laborales",
+  "en": "No aplica",
+  "otras": [
+   "Tutela laboral",
+   "Audiencias de tutela"
+  ],
+  "seccion": "I",
+  "categoria": "audiencia laboral",
+  "subcategoria": "tutela",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de letras del trabajo",
+   "Trabajador",
+   "Empleador",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Procedimiento para proteger derechos fundamentales del trabajador vulnerados en la relación laboral, con regla probatoria de indicios y posibles medidas cautelares.",
+  "marco": "Código del Trabajo (Chile), reglas sobre tutela de derechos fundamentales",
+  "comparacion": "En EE. UU. hay acciones antidiscriminación con otros estándares.",
+  "modulos": [
+   46
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Procedimiento de tutela de derechos fundamentales",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I16",
+  "es": "Procedimiento de cobro laboral y previsional",
+  "en": "No aplica",
+  "otras": [
+   "Cobranza laboral y previsional"
+  ],
+  "seccion": "I",
+  "categoria": "audiencia laboral",
+  "subcategoria": "cobranza",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Juez de cobranza laboral",
+   "Entidad previsional o trabajador",
+   "Deudor"
+  ],
+  "definicion": "Procedimiento ejecutivo para cobrar títulos laborales y cotizaciones. Audiencias y diligencias de cobranza: PENDIENTE DE VERIFICAR.",
+  "marco": "Código del Trabajo (Chile), reglas sobre cobranza laboral y previsional",
+  "comparacion": "Funcionalmente semejante al juicio ejecutivo civil.",
+  "modulos": [
+   46
+  ],
+  "clases": [
+   {
+    "modulo": 46,
+    "titulo": "Cobranza laboral y previsional",
+    "nueva": false
+   },
+   {
+    "modulo": 46,
+    "titulo": "Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I17",
+  "es": "Reuniones sindicales",
+  "en": "Union Meetings",
+  "otras": [
+   "Asamblea sindical",
+   "Directorio sindical",
+   "Asamblea de constitución"
+  ],
+  "seccion": "I",
+  "categoria": "actuación interna",
+  "subcategoria": "vida sindical",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho colectivo del trabajo",
+  "naturaleza": "extraprocesal",
+  "etapa": "colectiva",
+  "participantes": [
+   "Dirigentes",
+   "Socios",
+   "Inspección del Trabajo (ministro de fe)"
+  ],
+  "definicion": "Reuniones de constitución y funcionamiento de sindicatos: asambleas, directorios, elecciones, estatutos y actas. Se aplican reglas de quórum, ministro de fe y fuero.",
+  "marco": "Código del Trabajo (Chile), reglas sobre organizaciones sindicales",
+  "comparacion": "EE. UU.: union meetings regulados por el LMRDA y la NLRA.",
+  "modulos": [
+   45
+  ],
+  "clases": [
+   {
+    "modulo": 45,
+    "titulo": "Organizaciones sindicales: constitución y tipos",
+    "nueva": false
+   },
+   {
+    "modulo": 45,
+    "titulo": "Fuero sindical y protección de dirigentes",
+    "nueva": false
+   },
+   {
+    "modulo": 45,
+    "titulo": "Asambleas y reuniones sindicales: convocatoria, quórum y acta",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-I18",
+  "es": "Reuniones de negociación de convenios colectivos",
+  "en": "Collective Agreement Negotiation",
+  "otras": [
+   "Mesa de negociación",
+   "Negociación de convenio colectivo"
+  ],
+  "seccion": "I",
+  "categoria": "negociación",
+  "subcategoria": "convenios",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho colectivo del trabajo",
+  "naturaleza": "mixta",
+  "etapa": "colectiva",
+  "participantes": [
+   "Directiva sindical",
+   "Empleador",
+   "Asesores",
+   "Mediador"
+  ],
+  "definicion": "Reuniones de la mesa para acordar el convenio o contrato colectivo: propuestas, contrapropuestas, quórum y cierre. Se distinguen convenios y contratos colectivos según el procedimiento.",
+  "marco": "Código del Trabajo (Chile), normas sobre negociación colectiva",
+  "comparacion": "Derecho comparado: convenios sectoriales en Europa.",
+  "modulos": [
+   45
+  ],
+  "clases": [
+   {
+    "modulo": 45,
+    "titulo": "Instrumento colectivo: contenido y efectos",
+    "nueva": false
+   },
+   {
+    "modulo": 45,
+    "titulo": "Derecho colectivo comparado y diálogo social",
+    "nueva": false
+   },
+   {
+    "modulo": 45,
+    "titulo": "Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Dirección del Trabajo",
+   "Superintendencia de Seguridad Social"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J01",
+  "es": "Comparendo de conciliación",
+  "en": "Settlement Conference",
+  "otras": [
+   "Audiencia de conciliación civil"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "conciliación",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez civil",
+   "Demandante",
+   "Demandado",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Audiencia obligatoria en ciertos juicios civiles en que el juez llama a las partes a conciliar y propone bases de acuerdo. Si hay acuerdo, se levanta acta con efecto de sentencia ejecutoriada. El régimen vigente tras la reforma al procedimiento civil: PENDIENTE DE VERIFICAR.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre conciliación",
+  "comparacion": "EE. UU.: settlement conference o mediación annexed to the court; semejanza funcional.",
+  "modulos": [
+   26,
+   28,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Réplica, dúplica y conciliación",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Conciliación judicial",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de comparendo civil: conciliación y prueba testimonial",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J02",
+  "es": "Comparendo de contestación en juicio sumario",
+  "en": "No aplica",
+  "otras": [
+   "Audiencia de contestación y conciliación del juicio sumario"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "contestación",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez civil",
+   "Demandante",
+   "Demandado",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Audiencia del procedimiento sumario en que el demandado contesta y se llama a conciliación; luego se recibe la causa a prueba. Se debe verificar su existencia en el régimen vigente: PENDIENTE DE VERIFICAR.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre procedimiento sumario",
+  "comparacion": "Sin equivalente exacto en EE. UU.; semejante a una answer más una audiencia inicial.",
+  "modulos": [
+   27,
+   26
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Procedimiento sumario",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J03",
+  "es": "Diligencia de absolución de posiciones",
+  "en": "Deposition of a Party (equivalente funcional parcial)",
+  "otras": [
+   "Confesión judicial",
+   "Absolución de posiciones",
+   "Prueba confesional"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "prueba",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "probatoria",
+  "participantes": [
+   "Absolvente",
+   "Juez",
+   "Parte contraria"
+  ],
+  "definicion": "Diligencia en que una parte responde bajo juramento a las preguntas (posiciones) formuladas por la contraria, y que puede producir confesión.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre confesión en juicio",
+  "comparacion": "EE. UU.: deposition y requests for admission, con alcance y control distintos (entre partes, fuera del tribunal).",
+  "modulos": [
+   26,
+   75
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Prueba instrumental, testimonial y confesional",
+    "nueva": false
+   },
+   {
+    "modulo": 75,
+    "titulo": "Confesión y declaración de parte",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J04",
+  "es": "Diligencia de declaración testimonial",
+  "en": "Witness Testimony",
+  "otras": [
+   "Prueba testimonial",
+   "Audiencia de testigos"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "prueba",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "probatoria",
+  "participantes": [
+   "Testigos",
+   "Juez",
+   "Abogados"
+  ],
+  "definicion": "Diligencia en que los testigos declaran bajo juramento ante el juez o el funcionario autorizado, previo cumplimiento de reglas sobre lista de testigos, tachas y contrainterrogatorio.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre prueba testimonial",
+  "comparacion": "EE. UU.: depositions y live testimony en trial. Chile: oralidad restringida en el sistema actual.",
+  "modulos": [
+   26,
+   75,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Prueba instrumental, testimonial y confesional",
+    "nueva": false
+   },
+   {
+    "modulo": 75,
+    "titulo": "Prueba testimonial y psicología del testimonio",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de comparendo civil: conciliación y prueba testimonial",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J05",
+  "es": "Inspección personal del tribunal",
+  "en": "Judicial View (equivalente funcional parcial)",
+  "otras": [
+   "Inspección ocular",
+   "Reconocimiento judicial"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "prueba",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "probatoria",
+  "participantes": [
+   "Juez",
+   "Partes",
+   "Peritos"
+  ],
+  "definicion": "Diligencia en que el juez reconoce directamente un lugar, cosa o persona para formar su convicción sobre un hecho. Se levanta acta.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre inspección personal del tribunal",
+  "comparacion": "EE. UU.: view of the premises; poco frecuente.",
+  "modulos": [
+   26,
+   75
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Presunciones, inspección personal e informe de peritos",
+    "nueva": false
+   },
+   {
+    "modulo": 75,
+    "titulo": "Inspección personal del tribunal y otros medios",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J06",
+  "es": "Audiencias y diligencias periciales",
+  "en": "Expert Report and Testimony",
+  "otras": [
+   "Informe de peritos",
+   "Nombramiento de peritos",
+   "Peritaje"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "prueba",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "probatoria",
+  "participantes": [
+   "Perito",
+   "Juez",
+   "Partes"
+  ],
+  "definicion": "Diligencias para designar peritos, recibir su juramento, practicar el reconocimiento y presentar el informe. Pueden incluir audiencia para designar perito o aclaraciones.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre informe de peritos",
+  "comparacion": "EE. UU.: expert witnesses; Daubert o Frye en cuanto a admisibilidad (solo comparativo).",
+  "modulos": [
+   26,
+   75,
+   53
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Presunciones, inspección personal e informe de peritos",
+    "nueva": false
+   },
+   {
+    "modulo": 75,
+    "titulo": "Prueba pericial y valoración de informes técnicos",
+    "nueva": false
+   },
+   {
+    "modulo": 53,
+    "titulo": "Informe pericial: contenido y valoración probatoria",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J07",
+  "es": "Diligencias prejudiciales",
+  "en": "Pre-Action Procedure",
+  "otras": [
+   "Gestiones prejudiciales",
+   "Medidas prejudiciales"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "actuación previa",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Juez civil",
+   "Demandante",
+   "Demandado",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Actuaciones solicitadas antes de demandar, como la citación para preparar la demanda o gestionar la prueba anticipada. Sus requisitos exactos: PENDIENTE DE VERIFICAR.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre medidas prejudiciales",
+  "comparacion": "EE. UU.: pre-suit discovery en ciertos estados; Reino Unido: pre-action protocols.",
+  "modulos": [
+   26
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Medidas prejudiciales y cautelares",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J08",
+  "es": "Medidas prejudiciales probatorias",
+  "en": "Pre-Action Disclosure / Preservation of Evidence",
+  "otras": [
+   "Prueba anticipada",
+   "Medidas prejudiciales probatorias"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "actuación previa",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Juez civil",
+   "Demandante",
+   "Demandado",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Diligencias previas a la demanda para asegurar prueba que podría perderse o dificultarse, como declaración de testigos o inspección. Deben justificar urgencia o riesgo.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre medidas prejudiciales probatorias",
+  "comparacion": "EE. UU.: pre-suit deposition para perpetuar testimonio; semejanza parcial.",
+  "modulos": [
+   26
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Medidas prejudiciales y cautelares",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J09",
+  "es": "Medidas prejudiciales precautorias",
+  "en": "Provisional Remedies Before Suit",
+  "otras": [
+   "Cautelares anticipadas"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "actuación previa",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Juez civil",
+   "Demandante",
+   "Demandado",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Medidas solicitadas antes de demandar para asegurar el resultado de la acción, bajo la condición de presentar la demanda en el plazo legal. Requisitos de ley: PENDIENTE DE VERIFICAR.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre medidas prejudiciales precautorias",
+  "comparacion": "EE. UU.: temporary restraining order e injunctions en sentido amplio.",
+  "modulos": [
+   26
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Medidas prejudiciales y cautelares",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J10",
+  "es": "Medidas precautorias",
+  "en": "Interim Injunction / Attachment",
+  "otras": [
+   "Medidas cautelares civiles",
+   "Retención, secuestro, prohibición de celebrar actos"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "cautelar",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez civil",
+   "Demandante",
+   "Demandado",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Medidas dictadas durante el juicio para asegurar el resultado de la acción, como retención de bienes o prohibiciones. Exigen requisitos y a veces caución.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre medidas precautorias",
+  "comparacion": "EE. UU.: preliminary injunction y prejudgment attachment.",
+  "modulos": [
+   26
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Medidas prejudiciales y cautelares",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J11",
+  "es": "Exhibición de documentos",
+  "en": "Document Production / Discovery (equivalente funcional parcial)",
+  "otras": [
+   "Exhibición de instrumentos",
+   "Medida de exhibición"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "prueba",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "probatoria o prejudicial",
+  "participantes": [
+   "Juez civil",
+   "Demandante",
+   "Demandado",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Diligencia para que una parte o un tercero muestre documentos pertinentes. Puede pedirse como medida prejudicial o en el juicio.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre exhibición de documentos",
+  "comparacion": "EE. UU.: discovery amplio entre partes, sin equivalente en Chile; Chile exige justificar pertinencia.",
+  "modulos": [
+   26
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Prueba instrumental, testimonial y confesional",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J12",
+  "es": "Gestiones preparatorias de la vía ejecutiva",
+  "en": "No aplica",
+  "otras": [
+   "Preparación de la vía ejecutiva",
+   "Reconocimiento de firma y confesión de deuda"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "ejecución",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Deudor",
+   "Acreedor",
+   "Juez"
+  ],
+  "definicion": "Gestiones judiciales para dar fuerza ejecutiva a un título que no la tiene, como el reconocimiento de firma o la confesión de la deuda, con citación al deudor.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre preparación de la vía ejecutiva",
+  "comparacion": "EE. UU.: proceso de enforcement con reglas de la ley estatal.",
+  "modulos": [
+   27,
+   26
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas",
+    "nueva": false
+   },
+   {
+    "modulo": 26,
+    "titulo": "Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J13",
+  "es": "Actuaciones de ejecución",
+  "en": "Enforcement Proceedings",
+  "otras": [
+   "Requerimiento de pago",
+   "Embargo",
+   "Cumplimiento"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "ejecución",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Ministro de fe",
+   "Deudor",
+   "Acreedor",
+   "Tribunal"
+  ],
+  "definicion": "Diligencias del juicio ejecutivo y del cumplimiento forzado: requerimiento de pago, embargo, designación de depositario y realización de bienes.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre juicio ejecutivo y cumplimiento",
+  "comparacion": "EE. UU.: writs of execution y garnishment.",
+  "modulos": [
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Juicio ejecutivo: título ejecutivo y requerimiento",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Embargo y bienes inembargables",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Realización de bienes embargados",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Cumplimiento incidental de la sentencia",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J14",
+  "es": "Remate judicial",
+  "en": "Judicial Sale / Foreclosure Auction",
+  "otras": [
+   "Subasta pública",
+   "Remate"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "ejecución",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Martillero o ministro de fe",
+   "Postores",
+   "Juez",
+   "Acreedor"
+  ],
+  "definicion": "Venta forzada en pública subasta de bienes embargados para pagar la deuda, con bases, publicación, subasta y adjudicación.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre realización de bienes embargados",
+  "comparacion": "EE. UU.: sheriff's sale o foreclosure auction con reglas estatales.",
+  "modulos": [
+   27,
+   50
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Realización de bienes embargados",
+    "nueva": false
+   },
+   {
+    "modulo": 50,
+    "titulo": "Embargo, remate y tercerías",
+    "nueva": false
+   },
+   {
+    "modulo": 27,
+    "titulo": "Remate judicial: bases, subasta y adjudicación como actuación procesal",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-J15",
+  "es": "Procedimientos voluntarios o no contenciosos",
+  "en": "Non-Contentious Proceedings (Probate / Ex Parte)",
+  "otras": [
+   "Actos judiciales no contenciosos",
+   "Jurisdicción voluntaria"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "no contencioso",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "especial",
+  "participantes": [
+   "Solicitante",
+   "Juez",
+   "Interesados"
+  ],
+  "definicion": "Procedimientos en que no hay contienda entre partes sino que la ley exige intervención judicial, como la posesión efectiva o la autorización para ciertos actos. Los trámites varían según la materia.",
+  "marco": "Código de Procedimiento Civil (Chile), reglas sobre actos judiciales no contenciosos",
+  "comparacion": "EE. UU.: probate court y proceedings ex parte con regímenes estatales.",
+  "modulos": [
+   27
+  ],
+  "clases": [
+   {
+    "modulo": 27,
+    "titulo": "Procedimientos no contenciosos o actos judiciales no contenciosos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-JX01",
+  "es": "Reforma procesal civil: nuevas audiencias y su estado",
+  "en": "Civil Procedure Reform",
+  "otras": [
+   "Nuevo Código Procesal Civil",
+   "Reforma al procedimiento civil"
+  ],
+  "seccion": "J",
+  "categoria": "audiencia civil",
+  "subcategoria": "transición normativa",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Jueces",
+   "Abogados",
+   "Partes"
+  ],
+  "definicion": "La reforma procesal civil introduce audiencias orales (preliminar y de juicio) en reemplazo de comparendos tradicionales. Si está vigente, cómo y desde cuándo: PENDIENTE DE VERIFICAR.",
+  "marco": "PENDIENTE DE VERIFICAR (proyecto o ley de reforma al procedimiento civil, Chile)",
+  "comparacion": "Latinoamérica: Código General del Proceso en Uruguay, Colombia y otros.",
+  "modulos": [
+   26
+  ],
+  "clases": [
+   {
+    "modulo": 26,
+    "titulo": "Reforma procesal civil y su efecto en las audiencias: estado de la reforma",
+    "nueva": true
+   },
+   {
+    "modulo": 26,
+    "titulo": "Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Código de Procedimiento Civil (texto oficial en LeyChile)"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-K01",
+  "es": "Mediación familiar",
+  "en": "Family Mediation",
+  "otras": [
+   "Mediación previa obligatoria",
+   "Sesiones de mediación"
+  ],
+  "seccion": "K",
+  "categoria": "mediación familiar",
+  "subcategoria": "mediación",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "mixta",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Mediador familiar",
+   "Partes",
+   "Abogados (asesoría)"
+  ],
+  "definicion": "Proceso en que un mediador acreditado ayuda a las partes a acordar materias como alimentos, cuidado personal y relación directa y regular. En ciertas materias es previa y obligatoria antes de demandar, con excepciones legales.",
+  "marco": "Ley que crea los Tribunales de Familia (Chile); reglamento de mediación familiar (Chile)",
+  "comparacion": "EE. UU.: court-annexed family mediation. Derecho comparado: mediación en España y Argentina.",
+  "modulos": [
+   28,
+   24
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación familiar",
+    "nueva": false
+   },
+   {
+    "modulo": 24,
+    "titulo": "Mediación familiar y derivación a redes de apoyo",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Sesiones de mediación familiar y acuerdo parental: preparación del abogado y del cliente",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K02",
+  "es": "Audiencia preparatoria de familia",
+  "en": "No aplica",
+  "otras": [
+   "Audiencia preparatoria"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "audiencia preparatoria",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)"
+  ],
+  "definicion": "Audiencia en que se intenta conciliación, se fijan los hechos a probar, se ofrecen y admiten pruebas y se cita a juicio. En ciertos casos se dicta sentencia sin audiencia de juicio.",
+  "marco": "Ley que crea los Tribunales de Familia (Chile), reglas sobre procedimiento ordinario",
+  "comparacion": "Similar a la pretrial conference estadounidense.",
+  "modulos": [
+   23,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 23,
+    "titulo": "Tribunales de familia y procedimiento ordinario",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencia de familia: alimentos y cuidado personal",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K03",
+  "es": "Audiencia de juicio de familia",
+  "en": "Family Court Trial",
+  "otras": [
+   "Audiencia de juicio"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "audiencia de juicio",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)",
+   "Testigos",
+   "Peritos"
+  ],
+  "definicion": "Audiencia oral en que se rinde la prueba admitida y se dicta sentencia o se fija la fecha de lectura. Es continua y concentrada.",
+  "marco": "Ley que crea los Tribunales de Familia (Chile), reglas sobre procedimiento ordinario",
+  "comparacion": "EE. UU.: bench trial en family court.",
+  "modulos": [
+   23,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 23,
+    "titulo": "Tribunales de familia y procedimiento ordinario",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencia de familia: alimentos y cuidado personal",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K04",
+  "es": "Audiencia de medidas de protección",
+  "en": "No aplica",
+  "otras": [
+   "Medidas de protección de niños"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "protección",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "investigación y juicio",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)"
+  ],
+  "definicion": "Audiencia en que el tribunal resuelve medidas para amparar derechos de un niño, niña o adolescente amenazados o vulnerados, con participación de redes de protección.",
+  "marco": "Ley que crea los Tribunales de Familia (Chile); leyes de protección de la niñez (Chile)",
+  "comparacion": "EE. UU.: child protection hearings (dependency).",
+  "modulos": [
+   24
+  ],
+  "clases": [
+   {
+    "modulo": 24,
+    "titulo": "Medidas de protección judiciales",
+    "nueva": false
+   },
+   {
+    "modulo": 24,
+    "titulo": "Sistema de protección de la niñez en Chile",
+    "nueva": false
+   },
+   {
+    "modulo": 24,
+    "titulo": "Audiencia de medidas de protección y revisión de medidas cautelares en familia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K05",
+  "es": "Audiencia de revisión de medidas cautelares",
+  "en": "No aplica",
+  "otras": [
+   "Revisión de medidas cautelares en familia"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "cautelares",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "durante el procedimiento",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)"
+  ],
+  "definicion": "Audiencia en que se revisan medidas cautelares ya decretadas en materias de familia, por cambio de circunstancias o incumplimiento.",
+  "marco": "Ley que crea los Tribunales de Familia (Chile), reglas sobre medidas cautelares",
+  "comparacion": "Funcional similar a la modificación de medidas provisionales en EE. UU.",
+  "modulos": [
+   24
+  ],
+  "clases": [
+   {
+    "modulo": 24,
+    "titulo": "Medidas de protección judiciales",
+    "nueva": false
+   },
+   {
+    "modulo": 24,
+    "titulo": "Audiencia de medidas de protección y revisión de medidas cautelares en familia",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K06",
+  "es": "Audiencias relacionadas con adopción",
+  "en": "Adoption Hearings",
+  "otras": [
+   "Declaración de susceptibilidad",
+   "Procedimiento de adopción"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "adopción",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)",
+   "Servicio Nacional de Menores",
+   "Organismos acreditados"
+  ],
+  "definicion": "Audiencias de los procedimientos de adopción, como la declaración de susceptibilidad, la audiencia preparatoria y de juicio y la sentencia constitutiva. Detalle de las etapas: PENDIENTE DE VERIFICAR.",
+  "marco": "Ley de adopción (Chile), referencia sin número; Ley que crea los Tribunales de Familia (Chile)",
+  "comparacion": "EE. UU.: adoption finalization hearings.",
+  "modulos": [
+   24
+  ],
+  "clases": [
+   {
+    "modulo": 24,
+    "titulo": "Adopción",
+    "nueva": false
+   },
+   {
+    "modulo": 24,
+    "titulo": "Audiencias en los procedimientos de adopción",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K07",
+  "es": "Audiencias sobre alimentos",
+  "en": "Child Support Hearings",
+  "otras": [
+   "Audiencia de alimentos",
+   "Fijación de alimentos"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "alimentos",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)"
+  ],
+  "definicion": "Audiencias para fijar, aumentar, rebajar o cesar alimentos. Se aplican reglas sobre conciliación, prueba de necesidades y capacidad económica.",
+  "marco": "Ley de pensiones de alimentos (Chile), referencia sin número; Ley que crea los Tribunales de Familia (Chile)",
+  "comparacion": "EE. UU.: child support guidelines estatales; modelos distintos.",
+  "modulos": [
+   23,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 23,
+    "titulo": "Alimentos y cuidado personal",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Cumplimiento de la pensión de alimentos: apremios y retención",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencia de familia: alimentos y cuidado personal",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K08",
+  "es": "Audiencias sobre cuidado personal",
+  "en": "Custody Hearings",
+  "otras": [
+   "Tuición",
+   "Audiencia de cuidado personal"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "cuidado personal",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)"
+  ],
+  "definicion": "Audiencias para decidir con quién vive el niño o niña y cómo se ejerce su cuidado personal, con prioridad en el interés superior y el derecho a ser oído.",
+  "marco": "Código Civil (Chile) y Ley que crea los Tribunales de Familia (Chile)",
+  "comparacion": "EE. UU.: child custody hearings. Terminología distinta.",
+  "modulos": [
+   23,
+   24,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 23,
+    "titulo": "Alimentos y cuidado personal",
+    "nueva": false
+   },
+   {
+    "modulo": 24,
+    "titulo": "Interés superior del niño y derecho a ser oído",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencia de familia: alimentos y cuidado personal",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K09",
+  "es": "Audiencias sobre relación directa y regular",
+  "en": "Visitation Hearings",
+  "otras": [
+   "Régimen de visitas"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "relación directa y regular",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)"
+  ],
+  "definicion": "Audiencias para fijar o modificar el régimen de relación directa y regular entre el niño y quien no vive con él, con atención al interés superior.",
+  "marco": "Código Civil (Chile) y Ley que crea los Tribunales de Familia (Chile)",
+  "comparacion": "EE. UU.: visitation / parenting time.",
+  "modulos": [
+   24,
+   23
+  ],
+  "clases": [
+   {
+    "modulo": 24,
+    "titulo": "Relación directa y regular con los hijos",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K10",
+  "es": "Audiencias de violencia intrafamiliar",
+  "en": "Domestic Violence Hearings (Protection Orders)",
+  "otras": [
+   "Audiencia de VIF",
+   "Medidas de protección en VIF"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "violencia intrafamiliar",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)",
+   "Fiscalía (si hay delito)"
+  ],
+  "definicion": "Audiencias para decretar medidas cautelares y de protección en violencia intrafamiliar y para juzgar los hechos no constitutivos de delito. Se coordina con la justicia penal.",
+  "marco": "Ley sobre violencia intrafamiliar (Chile), referencia sin número; Ley que crea los Tribunales de Familia (Chile)",
+  "comparacion": "EE. UU.: protective order hearings.",
+  "modulos": [
+   24
+  ],
+  "clases": [
+   {
+    "modulo": 24,
+    "titulo": "Violencia intrafamiliar: concepto y sujetos",
+    "nueva": false
+   },
+   {
+    "modulo": 24,
+    "titulo": "Procedimiento y medidas cautelares en violencia intrafamiliar",
+    "nueva": false
+   },
+   {
+    "modulo": 24,
+    "titulo": "Audiencias de violencia intrafamiliar: cautelares y juicio",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K11",
+  "es": "Audiencias de divorcio",
+  "en": "Divorce Hearings",
+  "otras": [
+   "Divorcio por mutuo acuerdo",
+   "Divorcio unilateral",
+   "Audiencia de divorcio"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "divorcio",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)"
+  ],
+  "definicion": "Audiencias en que se tramita el divorcio, con reglas distintas según sea por mutuo acuerdo o unilateral, y se resuelven compensación económica y materias de hijos.",
+  "marco": "Ley de matrimonio civil (Chile), referencia sin número; Ley que crea los Tribunales de Familia (Chile)",
+  "comparacion": "EE. UU.: no-fault divorce con reglas estatales.",
+  "modulos": [
+   23
+  ],
+  "clases": [
+   {
+    "modulo": 23,
+    "titulo": "Divorcio y sus causales",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Compensación económica",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Audiencias en divorcio, compensación económica y filiación",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K12",
+  "es": "Audiencias relativas a filiación",
+  "en": "Paternity / Parentage Hearings",
+  "otras": [
+   "Reclamación de filiación",
+   "Impugnación de paternidad"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "filiación",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)"
+  ],
+  "definicion": "Audiencias en las acciones de reclamación o impugnación de filiación, con prueba científica y reglas de legitimación y plazo.",
+  "marco": "Código Civil (Chile) y Ley que crea los Tribunales de Familia (Chile)",
+  "comparacion": "EE. UU.: paternity actions.",
+  "modulos": [
+   23
+  ],
+  "clases": [
+   {
+    "modulo": 23,
+    "titulo": "Filiación: determinación y acciones",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Reclamación e impugnación de filiación: legitimación y plazos",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Audiencias en divorcio, compensación económica y filiación",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K13",
+  "es": "Audiencias de cumplimiento de resoluciones de familia",
+  "en": "Enforcement and Contempt Hearings",
+  "otras": [
+   "Apremios",
+   "Audiencia de incumplimiento"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "cumplimiento",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "ejecución",
+  "participantes": [
+   "Juez de familia",
+   "Consejero técnico",
+   "Partes",
+   "Abogados",
+   "Niño, niña o adolescente (cuando corresponde)"
+  ],
+  "definicion": "Audiencias en que se solicita y resuelve el cumplimiento forzado de resoluciones de familia: apremios, medidas y reconducción.",
+  "marco": "Ley que crea los Tribunales de Familia (Chile), reglas sobre cumplimiento",
+  "comparacion": "EE. UU.: contempt hearings.",
+  "modulos": [
+   23
+  ],
+  "clases": [
+   {
+    "modulo": 23,
+    "titulo": "Cumplimiento de la pensión de alimentos: apremios y retención",
+    "nueva": false
+   },
+   {
+    "modulo": 23,
+    "titulo": "Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-K14",
+  "es": "Entrevista reservada de niños, niñas y adolescentes",
+  "en": "Child Interview (in camera interview)",
+  "otras": [
+   "Audiencia reservada",
+   "Escucha del niño"
+  ],
+  "seccion": "K",
+  "categoria": "audiencia de familia",
+  "subcategoria": "derecho a ser oído",
+  "jurisdiccion": [
+   "CL"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "procesal",
+  "etapa": "juicio",
+  "participantes": [
+   "Juez",
+   "Consejero técnico",
+   "Niño, niña o adolescente"
+  ],
+  "definicion": "Entrevista que el juez realiza con el niño, niña o adolescente en forma reservada y adaptada a su edad, cuando corresponda, para escuchar su opinión. Se levanta registro y se resguarda su confidencialidad.",
+  "marco": "Ley que crea los Tribunales de Familia (Chile); Convención sobre los Derechos del Niño",
+  "comparacion": "EE. UU.: in camera interview o guardian ad litem; reglas variables.",
+  "modulos": [
+   24
+  ],
+  "clases": [
+   {
+    "modulo": 24,
+    "titulo": "Interés superior del niño y derecho a ser oído",
+    "nueva": false
+   },
+   {
+    "modulo": 24,
+    "titulo": "Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile (Biblioteca del Congreso Nacional)",
+   "Poder Judicial de Chile",
+   "Ministerio de Justicia y Derechos Humanos (mediación familiar)"
+  ],
+  "estado": "planificada"
+ }
+]

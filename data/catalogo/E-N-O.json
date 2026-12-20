@@ -1,0 +1,5548 @@
+[
+ {
+  "id": "ACT-E01",
+  "es": "Reunión de estrategia del caso",
+  "en": "Case Strategy Meeting",
+  "otras": [
+   "reunión de planificación del caso",
+   "comité de caso"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "planificación general",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Sesión del equipo para fijar objetivos del cliente, teoría del caso, líneas de acción, plazos y reparto de tareas. Sirve para alinear al equipo antes de actuar y revisar el plan cuando cambian los hechos.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Diseño de la estrategia procesal",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Teoría del caso y estrategia de litigación",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E02",
+  "es": "Reunión de estrategia de litigación",
+  "en": "Litigation Strategy Meeting",
+  "otras": [
+   "reunión de preparación de juicio",
+   "sesión de planificación del litigio"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "planificación del juicio",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Reunión para diseñar la conducción del juicio o de la audiencia: orden de la prueba, testigos, objeciones previsibles, alegatos y reparto de roles. Se complementa con la preparación específica de cada audiencia.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82,
+   74,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo",
+    "nueva": true
+   },
+   {
+    "modulo": 74,
+    "titulo": "Preparación de la audiencia y teoría del caso oral",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Teoría del caso y estrategia de litigación",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E03",
+  "es": "Reunión de estrategia de la defensa",
+  "en": "Defense Strategy Meeting",
+  "otras": [
+   "reunión de defensa",
+   "sesión de estrategia defensiva"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "defensa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado defensor",
+   "equipo de defensa",
+   "imputado o demandado (según el caso)"
+  ],
+  "definicion": "Sesión donde la defensa (penal, civil o laboral) define su posición: negar, justificar, excepcionar, negociar o acordar salidas. Se decide con el cliente dentro de los límites éticos de la defensa.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82,
+   34,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Estrategia de defensa y de acusación: decisiones clave y límites legítimos",
+    "nueva": true
+   },
+   {
+    "modulo": 34,
+    "titulo": "Teoría del caso y estrategia de litigación",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Dilemas éticos de la práctica y toma de decisiones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E04",
+  "es": "Reunión de estrategia de la acusación o persecución",
+  "en": "Prosecution Strategy Meeting",
+  "otras": [
+   "reunión de estrategia del fiscal",
+   "planificación de la persecución penal"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "acusación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "fiscal",
+   "equipo de fiscales y policías",
+   "querellante (según el caso)"
+  ],
+  "definicion": "Reunión del órgano que persigue (Ministerio Público en Chile; prosecutors en EE. UU.) o del querellante para definir hipótesis, prueba, salidas y acusación, con deber de objetividad en el caso chileno. No es una reunión con la defensa.",
+  "marco": "Ley Orgánica del Ministerio Público y Código Procesal Penal (Chile); en EE. UU., normas de las oficinas fiscales federales y estatales (PENDIENTE DE VERIFICAR su denominación exacta)",
+  "comparacion": "En EE. UU. el prosecutor tiene amplia discreción de cargos y negociación; en Chile el fiscal debe actuar con objetividad y la facultad de no iniciar o archivar está reglada; no hay equivalencia exacta.",
+  "modulos": [
+   82,
+   35,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Estrategia de defensa y de acusación: decisiones clave y límites legítimos",
+    "nueva": true
+   },
+   {
+    "modulo": 35,
+    "titulo": "Rol del fiscal y principio de objetividad",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Teoría del caso y estrategia de litigación",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E05",
+  "es": "Lluvia de ideas jurídica",
+  "en": "Legal Brainstorming",
+  "otras": [
+   "sesión de ideas del caso",
+   "tormenta de ideas jurídica"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "creatividad estratégica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Sesión abierta para generar hipótesis, teorías alternativas y líneas argumentales sin descartarlas de inmediato, y luego filtrarlas con criterio jurídico y probatorio.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   95,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Lluvia de ideas jurídica y planificación de escenarios",
+    "nueva": true
+   },
+   {
+    "modulo": 34,
+    "titulo": "Teoría del caso y estrategia de litigación",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E06",
+  "es": "Planificación de escenarios jurídicos",
+  "en": "Scenario Planning",
+  "otras": [
+   "análisis de escenarios",
+   "escenarios de resolución del caso"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "análisis prospectivo",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Ejercicio de construir escenarios posibles de resultado (favorable, intermedio, adverso) con sus condiciones, probabilidades razonadas y respuestas previstas.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   95,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Lluvia de ideas jurídica y planificación de escenarios",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Evaluación de la fortaleza del caso y análisis de riesgos procesales",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Informe al cliente y evaluación de riesgos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E07",
+  "es": "Evaluación de la fortaleza del caso",
+  "en": "Case Strength Assessment",
+  "otras": [
+   "valoración del caso",
+   "case evaluation (uso informal)"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "evaluación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Análisis crítico de hechos, prueba, derecho aplicable y riesgos para estimar las posibilidades del caso. Es base para negociar, litigar o desistir y para informar con honestidad al cliente.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Evaluación de la fortaleza del caso y análisis de riesgos procesales",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Informe al cliente y evaluación de riesgos",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Negociación y salida alternativa del conflicto",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E08",
+  "es": "Revisión de precedentes jurídicos",
+  "en": "Legal Precedent Review",
+  "otras": [
+   "estudio de jurisprudencia",
+   "revisión jurisprudencial"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "investigación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "investigación y estrategia",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Revisión de sentencias relevantes, favorables y desfavorables, para definir cómo pesan en el caso. En Chile la jurisprudencia no es vinculante como en common law; en EE. UU. el stare decisis condiciona la argumentación.",
+  "marco": "Fuentes del derecho chileno (jurisprudencia no vinculante, salvo efectos de ciertos fallos); doctrina del precedente en EE. UU. (stare decisis)",
+  "comparacion": "En common law el precedente vinculante es central (stare decisis); en Chile el precedente tiene valor persuasivo; no se debe presentar un modelo como aplicable al otro.",
+  "modulos": [
+   82,
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Revisión de precedentes y de escritos antes de su presentación",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Investigación de normas y jurisprudencia aplicable",
+    "nueva": false
+   },
+   {
+    "modulo": 72,
+    "titulo": "Precedente y jurisprudencia en civil law y common law",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E09",
+  "es": "Revisión de los argumentos de la contraparte",
+  "en": "Opposing Arguments Review",
+  "otras": [
+   "análisis de la posición contraria",
+   "simulación del argumento adversario"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "contraargumentación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Sesión donde el equipo asume la mejor versión de la teoría adversaria para anticipar réplicas y reforzar los puntos débiles propios.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   95,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Revisión de los argumentos de la contraparte y de las vulnerabilidades propias",
+    "nueva": true
+   },
+   {
+    "modulo": 34,
+    "titulo": "Teoría del caso y estrategia de litigación",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Estructura persuasiva del escrito y del alegato",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E10",
+  "es": "Revisión de la teoría del caso",
+  "en": "Case Theory Review",
+  "otras": [
+   "control de coherencia de la teoría del caso"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "revisión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (permanente)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Revisión periódica de si los hechos, la prueba y la norma sostienen una sola historia coherente; se ajusta cuando aparece prueba nueva.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   34,
+   82,
+   74
+  ],
+  "clases": [
+   {
+    "modulo": 34,
+    "titulo": "Teoría del caso y estrategia de litigación",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo",
+    "nueva": true
+   },
+   {
+    "modulo": 74,
+    "titulo": "Preparación de la audiencia y teoría del caso oral",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E11",
+  "es": "Revisión de escritos jurídicos antes de su presentación",
+  "en": "Legal Brief Review",
+  "otras": [
+   "revisión de borradores",
+   "control de calidad de escritos",
+   "brief review (informal)"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "control de calidad",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Revisión colectiva de demandas, contestaciones, recursos o informes: coherencia, citas verificadas, plazos, tono y riesgos. En EE. UU. el brief tiene forma y reglas propias; en Chile se trata de escritos con sus formalidades procesales.",
+  "marco": "Normas procesales aplicables al escrito (Chile) y reglas de cortes federales o estatales sobre briefs (EE. UU.); PENDIENTE DE VERIFICAR",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82,
+   95
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Revisión de precedentes y de escritos antes de su presentación",
+    "nueva": true
+   },
+   {
+    "modulo": 95,
+    "titulo": "Estructura persuasiva del escrito y del alegato",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Investigación de normas y jurisprudencia aplicable",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E12",
+  "es": "Preparación de argumentos",
+  "en": "Argument Preparation",
+  "otras": [
+   "ensayo del alegato",
+   "preparación del alegato"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "preparación oral y escrita",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Sesión para estructurar y ensayar argumentos orales o escritos, preparar preguntas del tribunal y delimitar el orden y énfasis del discurso.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   95,
+   74
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Preparación de argumentos y respuesta a escenarios inesperados",
+    "nueva": true
+   },
+   {
+    "modulo": 74,
+    "titulo": "Preparación de la audiencia y teoría del caso oral",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Estructura persuasiva del escrito y del alegato",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E13",
+  "es": "Reunión de crisis jurídica",
+  "en": "Legal Crisis Meeting",
+  "otras": [
+   "reunión de contingencia",
+   "comité de crisis legal"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "gestión de crisis",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Reunión convocada con urgencia ante un hecho grave (medida cautelar, denuncia, sentencia adversa, filtración) para decidir acciones, comunicaciones y responsabilidades inmediatas.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82,
+   95,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 95,
+    "titulo": "Gestión de crisis reputacional y comunicación corporativa",
+    "nueva": true
+   },
+   {
+    "modulo": 77,
+    "titulo": "Dilemas éticos de la práctica y toma de decisiones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E14",
+  "es": "Revisión de costos de litigación",
+  "en": "Litigation Cost Review",
+  "otras": [
+   "análisis de costos del juicio",
+   "revisión de presupuesto del caso"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "costos y presupuesto",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Revisión del gasto, el tiempo y el riesgo de continuar un litigio frente a su beneficio esperado. Informa decisiones de transar, apelar o desistir; no incluye cifras en este catálogo.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   78,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Presupuesto y control de costos de un litigio",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Matrices y árboles de decisión y análisis de costos y beneficios en la litigación",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Informe al cliente y evaluación de riesgos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E15",
+  "es": "Reunión de decisión jurídica",
+  "en": "Legal Decision Meeting",
+  "otras": [
+   "reunión de decisión con el cliente",
+   "toma de decisión estratégica"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "decisión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "cliente",
+   "abogado responsable",
+   "socios o directivos (según el caso)"
+  ],
+  "definicion": "Sesión en que el cliente, informado por el abogado, decide entre las opciones del caso (litigar, negociar, desistir, apelar). La decisión sobre objetivos corresponde al cliente.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile (deber de informar y respeto de la autonomía del cliente)",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Informe al cliente y evaluación de riesgos",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Dilemas éticos de la práctica y toma de decisiones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E16",
+  "es": "Reunión de coordinación entre abogados",
+  "en": "Counsel Coordination Meeting",
+  "otras": [
+   "coordinación de co-abogados",
+   "reunión de counsel",
+   "reunión interequipos"
+  ],
+  "seccion": "E",
+  "categoria": "estrategia",
+  "subcategoria": "coordinación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogados del estudio",
+   "abogados externos o extranjeros",
+   "abogado interno del cliente"
+  ],
+  "definicion": "Reunión entre abogados de un mismo cliente (internos, externos, de varias jurisdicciones) para repartir tareas, unificar mensajes y evitar contradicciones. Habitual en casos multijurisdiccionales.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   78,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Contratación y supervisión de abogados externos",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E17",
+  "es": "construcción de la teoría del caso",
+  "en": "Case theory building",
+  "otras": [
+   "teoría fáctica, jurídica y probatoria"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Integración de una narración fáctica, una calificación jurídica y un plan de prueba en una sola versión coherente y verificable.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   34,
+   74,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 34,
+    "titulo": "Teoría del caso y estrategia de litigación",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Preparación de la audiencia y teoría del caso oral",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E18",
+  "es": "estrategias defensivas y ofensivas legítimas",
+  "en": "Legitimate defensive and offensive strategies",
+  "otras": [
+   "estrategia de ataque y de defensa"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Elección de acciones (excepciones, contraataque, cautelares, negociación) dentro de la ley y la ética, sin abuso del proceso ni dilaciones indebidas.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Estrategia de defensa y de acusación: decisiones clave y límites legítimos",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Diseño de la estrategia procesal",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Dilemas éticos de la práctica y toma de decisiones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E19",
+  "es": "análisis de vulnerabilidades argumentativas",
+  "en": "Argument vulnerability analysis",
+  "otras": [
+   "revisión de puntos débiles",
+   "red teaming jurídico (uso informal)"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Identificación de falacias, vacíos probatorios y lagunas normativas propias antes de que los explote la contraparte.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   95
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Revisión de los argumentos de la contraparte y de las vulnerabilidades propias",
+    "nueva": true
+   },
+   {
+    "modulo": 95,
+    "titulo": "Estructura persuasiva del escrito y del alegato",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Sesgos cognitivos y emociones de quien decide",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E20",
+  "es": "evaluación de riesgos procesales",
+  "en": "Procedural risk assessment",
+  "otras": [
+   "mapa de riesgos del caso"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Estimación razonada de riesgos de plazo, prueba, nulidad, costas y resultado, con medidas de mitigación.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Evaluación de la fortaleza del caso y análisis de riesgos procesales",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Informe al cliente y evaluación de riesgos",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Diseño de la estrategia procesal",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E21",
+  "es": "análisis de escenarios jurídicos",
+  "en": "Legal scenario analysis",
+  "otras": [
+   "escenarios de resultado"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Descripción comparada de escenarios de resolución del caso y de sus consecuencias, para decidir con información.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   95,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Lluvia de ideas jurídica y planificación de escenarios",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Evaluación de la fortaleza del caso y análisis de riesgos procesales",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Informe al cliente y evaluación de riesgos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E22",
+  "es": "matrices de decisión",
+  "en": "Decision matrices",
+  "otras": [
+   "matriz de opciones",
+   "matriz de criterios"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Tabla que compara opciones estratégicas según criterios explícitos (riesgo, costo, tiempo, impacto) para justificar una decisión.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Matrices y árboles de decisión y análisis de costos y beneficios en la litigación",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Diseño de la estrategia procesal",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Informe al cliente y evaluación de riesgos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E23",
+  "es": "análisis de costos y beneficios",
+  "en": "Cost-benefit analysis",
+  "otras": [
+   "relación costo-beneficio del litigio"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Comparación de lo que cuesta y arriesga una vía frente a lo que probablemente se obtiene; no sustituye la valoración jurídica ni la voluntad del cliente.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82,
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Matrices y árboles de decisión y análisis de costos y beneficios en la litigación",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Presupuesto y control de costos de un litigio",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Informe al cliente y evaluación de riesgos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E24",
+  "es": "elaboración de líneas temporales",
+  "en": "Timeline building",
+  "otras": [
+   "cronología del caso",
+   "chronology"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Construcción ordenada de hechos y documentos en el tiempo para detectar contradicciones, plazos y prescripciones.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   75,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 75,
+    "titulo": "Líneas de tiempo y mapas de actores en la preparación del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Entrevista al cliente y levantamiento de hechos",
+    "nueva": false
+   },
+   {
+    "modulo": 75,
+    "titulo": "Diseño de una estrategia probatoria a partir de la teoría del caso",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E25",
+  "es": "mapas de actores",
+  "en": "Stakeholder and actor mapping",
+  "otras": [
+   "mapa de partes e intervinientes",
+   "actor map"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Representación de personas, instituciones y relaciones involucradas, con sus intereses y su posible influencia en el caso.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   75,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 75,
+    "titulo": "Líneas de tiempo y mapas de actores en la preparación del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Diseño de la estrategia procesal",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Entrevista al cliente y levantamiento de hechos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E26",
+  "es": "árboles de decisión",
+  "en": "Decision trees",
+  "otras": [
+   "árbol de decisiones procesales"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Esquema que ramifica decisiones y resultados posibles para visualizar rutas del caso; las probabilidades asignadas son juicios fundados, no cifras exactas.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Matrices y árboles de decisión y análisis de costos y beneficios en la litigación",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Evaluación de la fortaleza del caso y análisis de riesgos procesales",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Diseño de la estrategia procesal",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E27",
+  "es": "estrategia probatoria",
+  "en": "Evidence strategy",
+  "otras": [
+   "plan de prueba",
+   "evidence plan"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Plan de qué hechos probar, con qué medios, en qué orden y con qué riesgos de exclusión o de valoración.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   75,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 75,
+    "titulo": "Diseño de una estrategia probatoria a partir de la teoría del caso",
+    "nueva": false
+   },
+   {
+    "modulo": 75,
+    "titulo": "Líneas de tiempo y mapas de actores en la preparación del caso",
+    "nueva": true
+   },
+   {
+    "modulo": 34,
+    "titulo": "Teoría del caso y estrategia de litigación",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E28",
+  "es": "coordinación interdisciplinaria",
+  "en": "Interdisciplinary coordination",
+  "otras": [
+   "trabajo con peritos y otras profesiones"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Coordinación con peritos, contadores, psicólogos, ingenieros u otros profesionales, resguardando secreto profesional y la independencia del perito.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   78,
+   75,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso",
+    "nueva": true
+   },
+   {
+    "modulo": 75,
+    "titulo": "Diseño de una estrategia probatoria a partir de la teoría del caso",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Dilemas éticos de la práctica y toma de decisiones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E29",
+  "es": "evaluación de precedentes favorables y desfavorables",
+  "en": "Assessment of favorable and adverse precedents",
+  "otras": [
+   "jurisprudencia a favor y en contra"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Análisis de fallos que apoyan o perjudican la posición, con su distinción por hechos y su peso; en Chile, valor persuasivo; en EE. UU., obligación de revelar autoridad adversa directamente aplicable, según reglas de ética (PENDIENTE DE VERIFICAR).",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   82,
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Revisión de precedentes y de escritos antes de su presentación",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Investigación de normas y jurisprudencia aplicable",
+    "nueva": false
+   },
+   {
+    "modulo": 72,
+    "titulo": "Precedente y jurisprudencia en civil law y common law",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-E30",
+  "es": "preparación para escenarios inesperados",
+  "en": "Contingency preparation",
+  "otras": [
+   "plan B del alegato",
+   "respuesta a imprevistos"
+  ],
+  "seccion": "E",
+  "categoria": "técnica de estrategia",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y estrategia procesal",
+  "naturaleza": "extraprocesal",
+  "etapa": "estrategia (prejudicial, pretrial o juicio)",
+  "participantes": [
+   "abogado responsable",
+   "equipo del caso",
+   "cliente (según el caso)"
+  ],
+  "definicion": "Anticipación de objeciones, cambios de testigos, falta de prueba o preguntas del tribunal, con respuestas ensayadas.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y práctica profesional del litigio; no existe una regulación procesal específica de la reunión interna",
+  "comparacion": "Práctica de las firmas y de los tribunales en EE. UU. (case strategy meetings, litigation planning) y en Reino Unido (case conferences con counsel); sin regulación procesal específica; en Chile es una actividad interna del abogado, no una actuación procesal",
+  "modulos": [
+   95,
+   74
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Preparación de argumentos y respuesta a escenarios inesperados",
+    "nueva": true
+   },
+   {
+    "modulo": 95,
+    "titulo": "Presencia bajo presión: nervios, tiempo e imprevistos en audiencia",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Preparación de la audiencia y teoría del caso oral",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N01",
+  "es": "Negociación contractual",
+  "en": "Contract Negotiation",
+  "otras": [
+   "mesa de negociación",
+   "negociación de términos"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "contratos",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones entre partes para acordar el contenido de un contrato: objeto, precio, riesgos y salida. Se prepara con intereses, alternativas y límites.",
+  "marco": "Código Civil y Código de Comercio (Chile)",
+  "comparacion": "En common law prevalece la negociación sobre documentos detallados (term sheets, drafts); en civil law, el contrato se integra con normas supletorias; sin diferencias de principio que impidan negociar en ambos",
+  "modulos": [
+   48,
+   95
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Negociación contractual comercial: preparación, mesa y cierre",
+    "nueva": true
+   },
+   {
+    "modulo": 95,
+    "titulo": "Negociación avanzada: intereses, alternativas y concesiones",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Teoría general del contrato mercantil",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N02",
+  "es": "Revisión contractual",
+  "en": "Contract Review",
+  "otras": [
+   "due diligence contractual",
+   "revisión de borradores"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "contratos",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Revisión sistemática de un contrato propio o ajeno para detectar riesgos, vacíos, inconsistencias y obligaciones críticas antes de firmar o renovar.",
+  "marco": "Código Civil y Código de Comercio (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48,
+   73
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Revisión contractual y matriz de riesgos del contrato",
+    "nueva": true
+   },
+   {
+    "modulo": 73,
+    "titulo": "Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N03",
+  "es": "Junta de accionistas",
+  "en": "Shareholders' Meeting",
+  "otras": [
+   "asamblea de accionistas",
+   "junta ordinaria o extraordinaria"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "órgano social",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "mixta",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Órgano en que los accionistas deciden materias reservadas por ley y estatutos (estados financieros, directorio, reformas). Tiene reglas de citación, quórum y acta.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Annual and special meetings of shareholders (EE. UU., según estado); asamblea general (ES, FR, DE con denominación propia)",
+  "modulos": [
+   47
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Junta de accionistas y quórum",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta",
+    "nueva": true
+   },
+   {
+    "modulo": 47,
+    "titulo": "Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N04",
+  "es": "Reunión de directorio",
+  "en": "Board of Directors Meeting",
+  "otras": [
+   "sesión de directorio",
+   "board meeting"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "órgano de administración",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "mixta",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Sesión del directorio para ejercer la administración superior: aprobar políticas, supervisar la gerencia y gestionar riesgos. Sus acuerdos constan en acta.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Directorio: deberes, responsabilidad y comités",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento",
+    "nueva": true
+   },
+   {
+    "modulo": 47,
+    "titulo": "Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N05",
+  "es": "Reuniones sobre fusiones y adquisiciones (M&A)",
+  "en": "Mergers and Acquisitions (M&A) Meetings",
+  "otras": [
+   "negociación de M&A",
+   "comité de transacción",
+   "deal meetings"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "transacciones",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y mercado de capitales",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Conjunto de reuniones de estructuración, negociación, auditoría y cierre de operaciones de fusión, compra de acciones o activos y OPA.",
+  "marco": "Ley sobre Sociedades Anónimas, normas de mercado de valores y libre competencia (Chile)",
+  "comparacion": "En EE. UU. intervienen la SEC y, según el caso, la FTC y el Departamento de Justicia; en Europa, control de concentraciones de la UE; no hay equivalencia automática con Chile",
+  "modulos": [
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Reuniones de M&A: term sheet, negociación y cierre",
+    "nueva": true
+   },
+   {
+    "modulo": 48,
+    "titulo": "Operaciones de M&A: etapas y estructuración",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Due diligence legal",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N06",
+  "es": "Reestructuración empresarial",
+  "en": "Corporate Restructuring Meeting",
+  "otras": [
+   "reorganización societaria",
+   "reunión de reestructura"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "reorganización",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones para rediseñar estructura jurídica, deuda, activos o personal de la empresa (fusión, división, transformación o acuerdos con acreedores).",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47,
+   50
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Transformación, fusión y división de sociedades",
+    "nueva": false
+   },
+   {
+    "modulo": 50,
+    "titulo": "Reuniones de acreedores y negociación de acuerdos de reorganización",
+    "nueva": true
+   },
+   {
+    "modulo": 50,
+    "titulo": "Procedimiento concursal de reorganización de la empresa deudora",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N07",
+  "es": "Reunión de cumplimiento normativo (compliance)",
+  "en": "Compliance Meeting",
+  "otras": [
+   "comité de cumplimiento",
+   "revisión del modelo de prevención"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "cumplimiento",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho penal económico y compliance",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reunión periódica para revisar riesgos regulatorios, controles, denuncias y capacitación, con registro de decisiones.",
+  "marco": "Ley de responsabilidad penal de las personas jurídicas y normas sectoriales (Chile)",
+  "comparacion": "Compliance programs bajo guías del Departamento de Justicia y la SEC (EE. UU.); Reino Unido: Bribery Act y su guía de procedimientos adecuados",
+  "modulos": [
+   41
+  ],
+  "clases": [
+   {
+    "modulo": 41,
+    "titulo": "Comités de cumplimiento y de ética: sesiones, actas y seguimiento",
+    "nueva": true
+   },
+   {
+    "modulo": 41,
+    "titulo": "Programas de cumplimiento y compliance",
+    "nueva": false
+   },
+   {
+    "modulo": 41,
+    "titulo": "Responsabilidad penal de la persona jurídica y modelo de prevención",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N08",
+  "es": "Reunión de gobierno corporativo",
+  "en": "Corporate Governance Meeting",
+  "otras": [
+   "sesión de gobierno corporativo",
+   "comité de gobierno"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "gobierno",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Sesión para revisar prácticas de dirección y control: independencia, conflictos de interés, transparencia y responsabilidades.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Directorio: deberes, responsabilidad y comités",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N09",
+  "es": "Comité de ética",
+  "en": "Ethics Committee",
+  "otras": [
+   "comité de integridad",
+   "comisión de ética empresarial"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "cumplimiento",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho penal económico y compliance",
+  "naturaleza": "administrativa",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Órgano interno que recibe denuncias, evalúa conductas y propone sanciones o mejoras al código de conducta.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   41,
+   47
+  ],
+  "clases": [
+   {
+    "modulo": 41,
+    "titulo": "Comités de cumplimiento y de ética: sesiones, actas y seguimiento",
+    "nueva": true
+   },
+   {
+    "modulo": 41,
+    "titulo": "Canal de denuncias y protección del denunciante",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N10",
+  "es": "Auditoría jurídica",
+  "en": "Legal Audit",
+  "otras": [
+   "revisión legal integral",
+   "legal due diligence interna"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "revisión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Revisión sistemática de contratos, litigios, licencias y cumplimiento de una empresa para identificar riesgos y planes de acción.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   41,
+   48,
+   53
+  ],
+  "clases": [
+   {
+    "modulo": 41,
+    "titulo": "Auditoría jurídica y revisión de cumplimiento",
+    "nueva": true
+   },
+   {
+    "modulo": 48,
+    "titulo": "Due diligence legal",
+    "nueva": false
+   },
+   {
+    "modulo": 53,
+    "titulo": "Auditoría externa y control interno",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N11",
+  "es": "Investigación interna",
+  "en": "Internal Investigation",
+  "otras": [
+   "investigación corporativa",
+   "internal inquiry"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "investigación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho penal económico y compliance",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Indagación interna de hechos presuntamente irregulares, con plan, entrevistas, resguardo de prueba y garantías para los involucrados.",
+  "marco": "Código del Trabajo, ley de responsabilidad penal de personas jurídicas y modelos de prevención (Chile)",
+  "comparacion": "Upjohn warnings y privilegio abogado-cliente en EE. UU.; en Chile el alcance del secreto profesional es distinto",
+  "modulos": [
+   41,
+   44
+  ],
+  "clases": [
+   {
+    "modulo": 41,
+    "titulo": "Investigación interna y debida diligencia",
+    "nueva": false
+   },
+   {
+    "modulo": 41,
+    "titulo": "Canal de denuncias y protección del denunciante",
+    "nueva": false
+   },
+   {
+    "modulo": 44,
+    "titulo": "Investigación de acoso laboral: plan, entrevistas e informe",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N12",
+  "es": "Prevención de delitos corporativos",
+  "en": "Corporate Crime Prevention Meeting",
+  "otras": [
+   "comité de prevención de delitos",
+   "reunión del encargado de prevención"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "prevención",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho penal económico y compliance",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reunión del encargado de prevención y la alta dirección para evaluar riesgos penales, controles y capacitación.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   41
+  ],
+  "clases": [
+   {
+    "modulo": 41,
+    "titulo": "Prevención de delitos corporativos y de lavado de activos en la práctica del comité",
+    "nueva": true
+   },
+   {
+    "modulo": 41,
+    "titulo": "Responsabilidad penal de la persona jurídica y modelo de prevención",
+    "nueva": false
+   },
+   {
+    "modulo": 41,
+    "titulo": "Programas de cumplimiento y compliance",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N13",
+  "es": "Prevención de lavado de activos",
+  "en": "Anti-Money Laundering (AML) Meeting",
+  "otras": [
+   "comité de prevención de lavado",
+   "reunión AML"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "prevención",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho penal económico y compliance",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reunión para evaluar señales de alerta, operaciones sospechosas, debida diligencia del cliente y reportes ante la autoridad financiera.",
+  "marco": "Ley de lavado de activos y normativa de la Unidad de Análisis Financiero (Chile)",
+  "comparacion": "Bank Secrecy Act y FinCEN (EE. UU.); directivas antilavado de la UE; no se presentan como aplicables en Chile",
+  "modulos": [
+   41
+  ],
+  "clases": [
+   {
+    "modulo": 41,
+    "titulo": "Prevención de delitos corporativos y de lavado de activos en la práctica del comité",
+    "nueva": true
+   },
+   {
+    "modulo": 41,
+    "titulo": "Lavado de activos: tipo penal y etapas",
+    "nueva": false
+   },
+   {
+    "modulo": 41,
+    "titulo": "Unidad de Análisis Financiero y reportes de operaciones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N14",
+  "es": "Reunión sobre protección de datos personales",
+  "en": "Data Protection Meeting",
+  "otras": [
+   "comité de datos",
+   "reunión de privacidad"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "datos",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho de protección de datos",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reunión de revisión de tratamientos de datos, bases de licitud, derechos de titulares, incidentes y proveedores.",
+  "marco": "Ley sobre protección de la vida privada y su reforma (Chile)",
+  "comparacion": "RGPD en la UE; en EE. UU., regulación sectorial y estatal (por ejemplo, California); distintos de Chile",
+  "modulos": [
+   80,
+   16
+  ],
+  "clases": [
+   {
+    "modulo": 80,
+    "titulo": "Comité de protección de datos y de ciberseguridad en la empresa",
+    "nueva": true
+   },
+   {
+    "modulo": 16,
+    "titulo": "Derecho a la protección de datos personales",
+    "nueva": false
+   },
+   {
+    "modulo": 80,
+    "titulo": "Ciberseguridad y protección de la información del cliente",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N15",
+  "es": "Reunión de propiedad intelectual",
+  "en": "Intellectual Property Meeting",
+  "otras": [
+   "comité de propiedad intelectual",
+   "revisión de portafolio de PI"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "propiedad intelectual",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Propiedad intelectual",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reunión para gestionar marcas, patentes, derechos de autor y secretos comerciales: titularidad, registros, licencias e infracciones.",
+  "marco": "Ley de propiedad intelectual y ley de propiedad industrial (Chile)",
+  "comparacion": "Lanham Act y U.S. Copyright Act (EE. UU.); Convenio de Berna y sistemas regionales",
+  "modulos": [
+   62,
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 62,
+    "titulo": "Fundamentos de la propiedad intelectual e industrial",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Franquicias, distribución, licencias y transferencia tecnológica: negociación",
+    "nueva": true
+   },
+   {
+    "modulo": 62,
+    "titulo": "Gestión colectiva y contratos de cesión y licencia",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N16",
+  "es": "Negociación de licencias",
+  "en": "License Negotiation",
+  "otras": [
+   "negociación de licencias de PI",
+   "licensing negotiation"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "propiedad intelectual",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Propiedad intelectual y contratos",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Negociación de condiciones de uso de marcas, software, patentes u obras: alcance, exclusividad, territorio, contraprestación y terminación.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48,
+   62,
+   95
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Franquicias, distribución, licencias y transferencia tecnológica: negociación",
+    "nueva": true
+   },
+   {
+    "modulo": 62,
+    "titulo": "Gestión colectiva y contratos de cesión y licencia",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Negociación avanzada: intereses, alternativas y concesiones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N17",
+  "es": "Resolución de conflictos societarios",
+  "en": "Corporate Dispute Resolution",
+  "otras": [
+   "conflictos entre socios",
+   "shareholder disputes"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "conflictos",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "mixta",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones de negociación, mediación o arbitraje entre socios o con administradores, y evaluación de acciones judiciales o de impugnación de acuerdos.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47,
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Conflictos societarios y de administración: vías de solución",
+    "nueva": true
+   },
+   {
+    "modulo": 47,
+    "titulo": "Derechos de minorías y derecho a retiro",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N18",
+  "es": "Reorganización concursal",
+  "en": "Reorganization (Chapter 11-type) Meeting",
+  "otras": [
+   "reunión de reorganización",
+   "negociación del acuerdo de reorganización"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "insolvencia",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "COMPARADO"
+  ],
+  "rama": "Derecho concursal",
+  "naturaleza": "mixta",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones con deudor, acreedores y veedor o liquidador para un acuerdo de reorganización conforme al régimen concursal.",
+  "marco": "Ley de reorganización y liquidación de empresas y personas (Chile)",
+  "comparacion": "Reorganización del Bankruptcy Code (EE. UU.) ofrece mecanismos de debtor in possession; no hay equivalencia exacta con el régimen chileno",
+  "modulos": [
+   50
+  ],
+  "clases": [
+   {
+    "modulo": 50,
+    "titulo": "Reuniones de acreedores y negociación de acuerdos de reorganización",
+    "nueva": true
+   },
+   {
+    "modulo": 50,
+    "titulo": "Procedimiento concursal de reorganización de la empresa deudora",
+    "nueva": false
+   },
+   {
+    "modulo": 50,
+    "titulo": "Acuerdo de reorganización judicial y extrajudicial",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Superintendencia de Insolvencia y Reemprendimiento",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N19",
+  "es": "Liquidación empresarial",
+  "en": "Liquidation Meeting",
+  "otras": [
+   "reunión de liquidación",
+   "liquidation proceedings"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "insolvencia",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "COMPARADO"
+  ],
+  "rama": "Derecho concursal",
+  "naturaleza": "mixta",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones del liquidador con acreedores y deudor para realizar bienes y pagar créditos según el orden legal.",
+  "marco": "Ley de reorganización y liquidación de empresas y personas (Chile)",
+  "comparacion": "Liquidación bajo el Bankruptcy Code (EE. UU.) con trustee; no equivalente exacto",
+  "modulos": [
+   50
+  ],
+  "clases": [
+   {
+    "modulo": 50,
+    "titulo": "Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores",
+    "nueva": true
+   },
+   {
+    "modulo": 50,
+    "titulo": "Procedimiento concursal de liquidación de la empresa deudora",
+    "nueva": false
+   },
+   {
+    "modulo": 50,
+    "titulo": "Verificación de créditos y junta de acreedores",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Superintendencia de Insolvencia y Reemprendimiento",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N20",
+  "es": "Reunión de acreedores",
+  "en": "Creditors' Meeting",
+  "otras": [
+   "junta de acreedores",
+   "meeting of creditors"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "insolvencia",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "COMPARADO"
+  ],
+  "rama": "Derecho concursal",
+  "naturaleza": "procesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reunión en que los acreedores verificados deliberan y votan propuestas, acuerdos o designaciones en un procedimiento concursal.",
+  "marco": "Ley de reorganización y liquidación de empresas y personas (Chile)",
+  "comparacion": "Reunión de acreedores (meeting of creditors) del régimen concursal federal de EE. UU., con trustee y examen del deudor; alcance procesal distinto del chileno",
+  "modulos": [
+   50
+  ],
+  "clases": [
+   {
+    "modulo": 50,
+    "titulo": "Verificación de créditos y junta de acreedores",
+    "nueva": false
+   },
+   {
+    "modulo": 50,
+    "titulo": "Reuniones de acreedores y negociación de acuerdos de reorganización",
+    "nueva": true
+   },
+   {
+    "modulo": 50,
+    "titulo": "Acuerdo de reorganización judicial y extrajudicial",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Superintendencia de Insolvencia y Reemprendimiento",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N21",
+  "es": "Negociación sindical",
+  "en": "Union Negotiation",
+  "otras": [
+   "negociación colectiva",
+   "mesa sindical"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "relaciones colectivas",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "COMPARADO"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "mixta",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Negociación entre empleador y sindicatos o grupos de trabajadores sobre condiciones del instrumento colectivo, dentro del procedimiento reglado o de manera no reglada.",
+  "marco": "Código del Trabajo (Chile)",
+  "comparacion": "Collective bargaining bajo la National Labor Relations Act (EE. UU.); modelos europeos de diálogo social",
+  "modulos": [
+   45
+  ],
+  "clases": [
+   {
+    "modulo": 45,
+    "titulo": "Negociación con organizaciones sindicales: preparación, mesa y acuerdos",
+    "nueva": true
+   },
+   {
+    "modulo": 45,
+    "titulo": "Negociación colectiva: titulares y procedimiento reglado",
+    "nueva": false
+   },
+   {
+    "modulo": 45,
+    "titulo": "Huelga: concepto, efectos y reemplazo",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Dirección del Trabajo"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N22",
+  "es": "Reunión de desvinculación laboral",
+  "en": "Employee Termination Meeting",
+  "otras": [
+   "entrevista de término de contrato",
+   "reunión de finiquito"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "relaciones individuales",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reunión para comunicar el término del contrato, explicar causales y pagos y cerrar el finiquito, cuidando trato y forma.",
+  "marco": "Código del Trabajo (Chile)",
+  "comparacion": "En EE. UU. predomina el at-will employment con límites; en Chile el despido exige causal y formalidades",
+  "modulos": [
+   44
+  ],
+  "clases": [
+   {
+    "modulo": 44,
+    "titulo": "Reunión de desvinculación laboral: preparación, comunicación y finiquito",
+    "nueva": true
+   },
+   {
+    "modulo": 44,
+    "titulo": "Terminación del contrato: causales y finiquito",
+    "nueva": false
+   },
+   {
+    "modulo": 44,
+    "titulo": "Despido por necesidades de la empresa y autodespido",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Dirección del Trabajo"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N23",
+  "es": "Investigación de acoso laboral",
+  "en": "Workplace Harassment Investigation",
+  "otras": [
+   "investigación Ley Karin",
+   "procedimiento de denuncia por acoso"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "investigación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho del trabajo",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Procedimiento interno de recepción, medidas de resguardo, entrevistas, informe y decisión ante denuncias de acoso o violencia en el trabajo.",
+  "marco": "Código del Trabajo y ley sobre acoso, violencia y protección en el trabajo (Chile)",
+  "comparacion": "Title VII y guías de la EEOC (EE. UU.); no equivalentes",
+  "modulos": [
+   44,
+   41
+  ],
+  "clases": [
+   {
+    "modulo": 44,
+    "titulo": "Investigación de acoso laboral: plan, entrevistas e informe",
+    "nueva": true
+   },
+   {
+    "modulo": 44,
+    "titulo": "Ley Karin: acoso laboral, sexual y violencia en el trabajo",
+    "nueva": false
+   },
+   {
+    "modulo": 41,
+    "titulo": "Investigación interna y debida diligencia",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Dirección del Trabajo"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N24",
+  "es": "Gestión de crisis reputacional",
+  "en": "Reputational Crisis Management",
+  "otras": [
+   "comité de crisis",
+   "crisis communications"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "crisis",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica y comunicación",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reunión que coordina comunicación pública, estrategia jurídica y medidas operativas ante un hecho que daña la reputación, sin comprometer el caso.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile; normas sectoriales según el caso",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   95,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Gestión de crisis reputacional y comunicación corporativa",
+    "nueva": true
+   },
+   {
+    "modulo": 95,
+    "titulo": "Comunicación pública y medios: hablar de un caso sin comprometerlo",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N25",
+  "es": "Negociación con organismos reguladores",
+  "en": "Regulator Negotiation",
+  "otras": [
+   "acuerdo con la autoridad",
+   "mesa con la superintendencia",
+   "regulatory engagement"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "relación con la autoridad",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho administrativo",
+  "naturaleza": "administrativa",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones con la autoridad fiscalizadora para explicar hechos, proponer programas de cumplimiento o negociar medidas dentro del marco legal.",
+  "marco": "Ley de bases del procedimiento administrativo y leyes sectoriales de cada superintendencia (Chile)",
+  "comparacion": "Consent decrees y settlements con SEC, FTC o DOJ (EE. UU.); no equivalentes",
+  "modulos": [
+   14
+  ],
+  "clases": [
+   {
+    "modulo": 14,
+    "titulo": "Reuniones y negociación con organismos reguladores y fiscalizadores",
+    "nueva": true
+   },
+   {
+    "modulo": 14,
+    "titulo": "Procedimiento sancionatorio y garantías",
+    "nueva": false
+   },
+   {
+    "modulo": 14,
+    "titulo": "Superintendencias y órganos fiscalizadores",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Contraloría General de la República"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N26",
+  "es": "constitución de sociedades",
+  "en": "Company formation",
+  "otras": [
+   "reunión de fundadores"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones para elegir tipo social, aportes, estatutos y administración al crear una sociedad.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47,
+   49
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Constitución de sociedades y entrada y salida de socios: negociación y acuerdos",
+    "nueva": true
+   },
+   {
+    "modulo": 49,
+    "titulo": "Elección de vehículo jurídico para emprender",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Clasificación de las sociedades y sus elementos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N27",
+  "es": "acuerdos de accionistas",
+  "en": "Shareholders' agreements",
+  "otras": [
+   "pacto de accionistas"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Negociación y redacción de acuerdos sobre voto, transferencia de acciones y gobierno entre accionistas.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   49,
+   47
+  ],
+  "clases": [
+   {
+    "modulo": 49,
+    "titulo": "Pacto de socios y fundadores",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Constitución de sociedades y entrada y salida de socios: negociación y acuerdos",
+    "nueva": true
+   },
+   {
+    "modulo": 47,
+    "titulo": "Junta de accionistas y quórum",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N28",
+  "es": "entrada y salida de socios",
+  "en": "Admission and exit of partners",
+  "otras": [
+   "incorporación y retiro de socios"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones para negociar condiciones de ingreso, valorización y salida de un socio.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47,
+   49
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Constitución de sociedades y entrada y salida de socios: negociación y acuerdos",
+    "nueva": true
+   },
+   {
+    "modulo": 47,
+    "titulo": "Derechos de minorías y derecho a retiro",
+    "nueva": false
+   },
+   {
+    "modulo": 49,
+    "titulo": "Pacto de socios y fundadores",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N29",
+  "es": "negociación de inversiones",
+  "en": "Investment negotiation",
+  "otras": [
+   "ronda de inversión"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones con inversionistas para fijar términos, derechos y gobierno.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48,
+   49
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras",
+    "nueva": true
+   },
+   {
+    "modulo": 49,
+    "titulo": "Rondas de financiamiento y capital de riesgo",
+    "nueva": false
+   },
+   {
+    "modulo": 49,
+    "titulo": "Pacto de socios y fundadores",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N30",
+  "es": "financiamiento empresarial",
+  "en": "Corporate financing",
+  "otras": [
+   "reunión de crédito",
+   "deuda y capital"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Negociación con bancos u otros financistas de crédito, garantías y obligaciones.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48,
+   49
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras",
+    "nueva": true
+   },
+   {
+    "modulo": 49,
+    "titulo": "Rondas de financiamiento y capital de riesgo",
+    "nueva": false
+   },
+   {
+    "modulo": 49,
+    "titulo": "Salidas del emprendimiento y financiamiento colectivo",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N31",
+  "es": "pactos societarios",
+  "en": "Corporate pacts",
+  "otras": [
+   "pacto de socios",
+   "acuerdos parasociales"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Acuerdos entre socios fuera de los estatutos, con efectos entre ellos; su alcance frente a terceros es limitado y debe verificarse.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   49,
+   47
+  ],
+  "clases": [
+   {
+    "modulo": 49,
+    "titulo": "Pacto de socios y fundadores",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Constitución de sociedades y entrada y salida de socios: negociación y acuerdos",
+    "nueva": true
+   },
+   {
+    "modulo": 47,
+    "titulo": "Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N32",
+  "es": "conflictos de administración",
+  "en": "Management disputes",
+  "otras": [
+   "disputas entre administradores y socios"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Controversias sobre actuaciones de administradores, deberes, responsabilidad y remoción.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Conflictos societarios y de administración: vías de solución",
+    "nueva": true
+   },
+   {
+    "modulo": 47,
+    "titulo": "Gerencia y administración de la sociedad",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Directorio: deberes, responsabilidad y comités",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N33",
+  "es": "insolvencia",
+  "en": "Insolvency",
+  "otras": [
+   "crisis financiera de la empresa"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones con asesores, acreedores y administradores ante dificultades de pago; evaluación de vías preconcursales y concursales.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   50
+  ],
+  "clases": [
+   {
+    "modulo": 50,
+    "titulo": "Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores",
+    "nueva": true
+   },
+   {
+    "modulo": 50,
+    "titulo": "Ley de reorganización y liquidación de empresas y personas",
+    "nueva": false
+   },
+   {
+    "modulo": 50,
+    "titulo": "Reuniones de acreedores y negociación de acuerdos de reorganización",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N34",
+  "es": "responsabilidad empresarial",
+  "en": "Corporate liability",
+  "otras": [
+   "responsabilidad de la empresa y sus administradores"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Análisis civil, penal y administrativo de la responsabilidad de la empresa y sus directivos, con medidas de prevención.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47,
+   41
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica",
+    "nueva": false
+   },
+   {
+    "modulo": 41,
+    "titulo": "Responsabilidad penal de la persona jurídica y modelo de prevención",
+    "nueva": false
+   },
+   {
+    "modulo": 41,
+    "titulo": "Comités de cumplimiento y de ética: sesiones, actas y seguimiento",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N35",
+  "es": "licitaciones públicas y privadas",
+  "en": "Public and private tenders",
+  "otras": [
+   "procesos de licitación",
+   "bidding meetings"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones para preparar ofertas, aclaraciones, impugnaciones y adjudicación en licitaciones públicas y privadas.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   15,
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 15,
+    "titulo": "Licitación pública y trato directo",
+    "nueva": false
+   },
+   {
+    "modulo": 15,
+    "titulo": "Tribunal de Contratación Pública e impugnación de licitaciones",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Licitaciones privadas y procesos competitivos de contratación",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N36",
+  "es": "contratación comercial nacional e internacional",
+  "en": "Domestic and international commercial contracting",
+  "otras": [
+   "contratos comerciales transfronterizos"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Negociación y estructuración de contratos comerciales entre partes de uno o varios países, con elección de ley y foro.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Contratación comercial nacional e internacional: negociación con proveedores y clientes",
+    "nueva": true
+   },
+   {
+    "modulo": 48,
+    "titulo": "Teoría general del contrato mercantil",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N37",
+  "es": "negociación con proveedores",
+  "en": "Supplier negotiation",
+  "otras": [
+   "gestión de proveedores"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Negociación de condiciones de suministro, calidad, plazos y responsabilidad.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Contratación comercial nacional e internacional: negociación con proveedores y clientes",
+    "nueva": true
+   },
+   {
+    "modulo": 48,
+    "titulo": "Compraventa mercantil y suministro",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Negociación contractual comercial: preparación, mesa y cierre",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N38",
+  "es": "negociación con clientes",
+  "en": "Customer negotiation",
+  "otras": [
+   "negociación comercial con clientes"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Negociación de condiciones de venta o servicio, pagos, garantías y responsabilidad.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Contratación comercial nacional e internacional: negociación con proveedores y clientes",
+    "nueva": true
+   },
+   {
+    "modulo": 48,
+    "titulo": "Compraventa mercantil y suministro",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Negociación contractual comercial: preparación, mesa y cierre",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N39",
+  "es": "franquicias",
+  "en": "Franchising",
+  "otras": [
+   "contratos de franquicia"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Reuniones de diseño y negociación de franquicias: marca, know-how, canon y control.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48,
+   62
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Franquicias, distribución, licencias y transferencia tecnológica: negociación",
+    "nueva": true
+   },
+   {
+    "modulo": 48,
+    "titulo": "Agencia, distribución y franquicia",
+    "nueva": false
+   },
+   {
+    "modulo": 62,
+    "titulo": "Gestión colectiva y contratos de cesión y licencia",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N40",
+  "es": "transferencia tecnológica",
+  "en": "Technology transfer",
+  "otras": [
+   "licencias de tecnología"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Negociación de transferencia de conocimientos, patentes o software, con confidencialidad y propiedad de mejoras.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48,
+   62
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Franquicias, distribución, licencias y transferencia tecnológica: negociación",
+    "nueva": true
+   },
+   {
+    "modulo": 62,
+    "titulo": "Gestión colectiva y contratos de cesión y licencia",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Cartas de intención y acuerdos de confidencialidad",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N41",
+  "es": "contratos de distribución",
+  "en": "Distribution agreements",
+  "otras": [
+   "distribución y agencia"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Negociación de términos de territorio, exclusividad, metas y término de relaciones de distribución.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Franquicias, distribución, licencias y transferencia tecnológica: negociación",
+    "nueva": true
+   },
+   {
+    "modulo": 48,
+    "titulo": "Agencia, distribución y franquicia",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Negociación contractual comercial: preparación, mesa y cierre",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N42",
+  "es": "acuerdos de confidencialidad",
+  "en": "Non-disclosure agreements (NDA)",
+  "otras": [
+   "NDA",
+   "pacto de confidencialidad"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Acuerdo para proteger información compartida en negociaciones o proyectos, con alcance, duración y sanciones.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Cartas de intención y acuerdos de confidencialidad",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Revisión contractual y matriz de riesgos del contrato",
+    "nueva": true
+   },
+   {
+    "modulo": 48,
+    "titulo": "Due diligence legal",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N43",
+  "es": "acuerdos de comercialización",
+  "en": "Commercialization agreements",
+  "otras": [
+   "acuerdos de venta y marketing conjunto"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Acuerdos para vender o promocionar productos en conjunto o a través de terceros.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Franquicias, distribución, licencias y transferencia tecnológica: negociación",
+    "nueva": true
+   },
+   {
+    "modulo": 48,
+    "titulo": "Agencia, distribución y franquicia",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Negociación contractual comercial: preparación, mesa y cierre",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N44",
+  "es": "juntas ordinarias",
+  "en": "Ordinary shareholders' meetings",
+  "otras": [
+   "junta ordinaria de accionistas"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Junta anual en que se tratan materias periódicas como balance, utilidades y elección del directorio.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta",
+    "nueva": true
+   },
+   {
+    "modulo": 47,
+    "titulo": "Junta de accionistas y quórum",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N45",
+  "es": "juntas extraordinarias",
+  "en": "Extraordinary shareholders' meetings",
+  "otras": [
+   "junta extraordinaria de accionistas"
+  ],
+  "seccion": "N",
+  "categoria": "técnica corporativa",
+  "subcategoria": "técnica o reunión corporativa",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Junta convocada para materias de competencia especial o urgentes, como reforma de estatutos, fusiones o disolución.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta",
+    "nueva": true
+   },
+   {
+    "modulo": 47,
+    "titulo": "Junta de accionistas y quórum",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Transformación, fusión y división de sociedades",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N46",
+  "es": "comité de riesgos",
+  "en": "Risk committee",
+  "otras": [
+   "comité de gestión de riesgos"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "comité",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Comité que revisa el mapa de riesgos, controles y planes de contingencia de la empresa.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47,
+   41
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento",
+    "nueva": true
+   },
+   {
+    "modulo": 47,
+    "titulo": "Directorio: deberes, responsabilidad y comités",
+    "nueva": false
+   },
+   {
+    "modulo": 41,
+    "titulo": "Programas de cumplimiento y compliance",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N47",
+  "es": "comité de auditoría",
+  "en": "Audit committee",
+  "otras": [
+   "comité de directores o de auditoría"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "comité",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Comité encargado de supervisar información financiera, control interno y auditoría; su existencia y composición dependen de la normativa aplicable.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   47,
+   53
+  ],
+  "clases": [
+   {
+    "modulo": 47,
+    "titulo": "Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento",
+    "nueva": true
+   },
+   {
+    "modulo": 53,
+    "titulo": "Auditoría externa y control interno",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Directorio: deberes, responsabilidad y comités",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N48",
+  "es": "comité de cumplimiento",
+  "en": "Compliance committee",
+  "otras": [
+   "comité de integridad"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "comité",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Comité que supervisa el programa de cumplimiento y recibe reportes del encargado de prevención.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   41
+  ],
+  "clases": [
+   {
+    "modulo": 41,
+    "titulo": "Comités de cumplimiento y de ética: sesiones, actas y seguimiento",
+    "nueva": true
+   },
+   {
+    "modulo": 41,
+    "titulo": "Programas de cumplimiento y compliance",
+    "nueva": false
+   },
+   {
+    "modulo": 41,
+    "titulo": "Responsabilidad penal de la persona jurídica y modelo de prevención",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N49",
+  "es": "comité de ciberseguridad",
+  "en": "Cybersecurity committee",
+  "otras": [
+   "comité de seguridad de la información"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "comité",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Comité que supervisa riesgos cibernéticos, respuesta a incidentes y continuidad.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   80,
+   47
+  ],
+  "clases": [
+   {
+    "modulo": 80,
+    "titulo": "Comité de protección de datos y de ciberseguridad en la empresa",
+    "nueva": true
+   },
+   {
+    "modulo": 80,
+    "titulo": "Ciberseguridad y protección de la información del cliente",
+    "nueva": false
+   },
+   {
+    "modulo": 47,
+    "titulo": "Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-N50",
+  "es": "comité de protección de datos",
+  "en": "Data protection committee",
+  "otras": [
+   "comité de privacidad"
+  ],
+  "seccion": "N",
+  "categoria": "corporativa",
+  "subcategoria": "comité",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial y societario",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa",
+  "participantes": [
+   "abogado o equipo jurídico",
+   "representantes de la empresa",
+   "contraparte o asesores (según el caso)"
+  ],
+  "definicion": "Comité que supervisa tratamiento de datos, incidentes y derechos de los titulares.",
+  "marco": "Ley sobre Sociedades Anónimas, Código de Comercio y estatutos sociales (Chile)",
+  "comparacion": "Equivalentes funcionales en EE. UU. (Delaware y otros estados; reglas de la SEC para sociedades abiertas) y en Europa (derecho de sociedades nacional y directivas de la UE); no se presentan como aplicables en Chile",
+  "modulos": [
+   80,
+   16
+  ],
+  "clases": [
+   {
+    "modulo": 80,
+    "titulo": "Comité de protección de datos y de ciberseguridad en la empresa",
+    "nueva": true
+   },
+   {
+    "modulo": 16,
+    "titulo": "Derecho a la protección de datos personales",
+    "nueva": false
+   },
+   {
+    "modulo": 80,
+    "titulo": "Protección de datos personales y privacidad en el estudio jurídico",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Comisión para el Mercado Financiero",
+   "Diario Oficial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O01",
+  "es": "Reunión de socios",
+  "en": "Partners' Meeting",
+  "otras": [
+   "junta de socios del estudio",
+   "partnership meeting"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "gobierno",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Reunión en que los socios deciden estrategia, políticas, incorporación de socios y asuntos económicos del estudio.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Reuniones de socios y gobierno interno del estudio jurídico",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Modelos de organización de un estudio jurídico",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Código de Ética profesional del Colegio de Abogados",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O02",
+  "es": "Comité de admisión de nuevos clientes",
+  "en": "New Client Intake Committee",
+  "otras": [
+   "comité de aceptación de clientes",
+   "new business committee"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "admisión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Comité que revisa solicitudes de nuevos clientes: conflictos, riesgos, reputación y capacidad antes de aceptar un encargo.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Comité de admisión de clientes y de conflictos de interés del estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Control de conflictos y gestión de riesgos del estudio",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Cartas de encargo y definición del alcance del servicio",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O03",
+  "es": "Comité de conflictos de interés",
+  "en": "Conflicts Committee",
+  "otras": [
+   "comité de conflictos",
+   "conflicts check"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "conflictos",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Comité que analiza posibles conflictos entre clientes y con el estudio y decide aceptar, rechazar o establecer barreras de información (ethical walls, concepto anglosajón; en Chile PENDIENTE DE VERIFICAR su uso).",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Comité de admisión de clientes y de conflictos de interés del estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 77,
+    "titulo": "Conflictos de interés",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Control de conflictos y gestión de riesgos del estudio",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O04",
+  "es": "Comité disciplinario interno",
+  "en": "Internal Disciplinary Committee",
+  "otras": [
+   "comité de conducta",
+   "régimen disciplinario del estudio"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "disciplina",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Comité del estudio que conoce faltas internas conforme a su reglamento; distinto del control ético del Colegio de Abogados y de los tribunales.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 77,
+    "titulo": "Comité de ética profesional y régimen disciplinario interno del estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 77,
+    "titulo": "Responsabilidad disciplinaria y control ético",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Código de Ética profesional del Colegio de Abogados",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O05",
+  "es": "Comité de ética profesional",
+  "en": "Professional Ethics Committee",
+  "otras": [
+   "comité de ética del estudio",
+   "general counsel de la firma (en EE. UU.)"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "ética",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Órgano que orienta dilemas éticos, revisa consultas y promueve cumplimiento del código de ética.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 77,
+    "titulo": "Comité de ética profesional y régimen disciplinario interno del estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 77,
+    "titulo": "Código de Ética profesional del Colegio de Abogados",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Dilemas éticos de la práctica y toma de decisiones",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O06",
+  "es": "Reunión de asignación de casos",
+  "en": "Case Assignment Meeting",
+  "otras": [
+   "asignación de asuntos",
+   "staffing meeting"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "asignación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Reunión para asignar casos y equipos según especialidad, carga y plazos.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Asignación de casos, coordinación y supervisión de equipos jurídicos",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Gestión de casos y expedientes",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Gestión de plazos, agenda y vencimientos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O07",
+  "es": "Coordinación de equipos jurídicos",
+  "en": "Legal Team Coordination",
+  "otras": [
+   "reunión semanal de equipo",
+   "reunión de seguimiento"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "coordinación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Reuniones periódicas para seguimiento de casos, plazos y comunicación entre abogados y apoyo.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Asignación de casos, coordinación y supervisión de equipos jurídicos",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Gestión de plazos, agenda y vencimientos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O08",
+  "es": "Supervisión profesional",
+  "en": "Professional Supervision",
+  "otras": [
+   "supervisión de abogados jóvenes",
+   "mentoría"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "supervisión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Revisión de trabajo y acompañamiento de abogados con menos experiencia, con deberes de dirección.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Asignación de casos, coordinación y supervisión de equipos jurídicos",
+    "nueva": true
+   },
+   {
+    "modulo": 77,
+    "titulo": "Responsabilidad disciplinaria y control ético",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Gestión del conocimiento y plantillas",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O09",
+  "es": "Evaluación de abogados",
+  "en": "Associate Performance Review",
+  "otras": [
+   "evaluación de desempeño",
+   "performance review"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "evaluación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Evaluación periódica de calidad, productividad, ética y trabajo en equipo.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Evaluación del desempeño, carrera y promoción de socios",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Indicadores de desempeño y rentabilidad",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Asignación de casos, coordinación y supervisión de equipos jurídicos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O10",
+  "es": "Promoción de socios",
+  "en": "Partner Promotion",
+  "otras": [
+   "ascenso a socio",
+   "partner track"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "carrera",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Proceso interno para decidir ascenso a socio, con criterios de desempeño, aportes y estrategia.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Evaluación del desempeño, carrera y promoción de socios",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Reuniones de socios y gobierno interno del estudio jurídico",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Modelos de organización de un estudio jurídico",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O11",
+  "es": "Reunión de distribución de honorarios",
+  "en": "Fee Distribution Meeting",
+  "otras": [
+   "reparto de ingresos del estudio",
+   "profit sharing"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "gestión económica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Reunión para decidir criterios de distribución interna de ingresos entre socios; sin cifras en este catálogo.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Modelos de partnership y de remuneración en firmas de EE. UU. y Reino Unido (lockstep, eat-what-you-kill, según firma); sin cifras",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Facturación, cobranza y distribución de ingresos en el estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Fijación de honorarios y modelos de cobro",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Reuniones de socios y gobierno interno del estudio jurídico",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O12",
+  "es": "Reunión de facturación",
+  "en": "Billing Meeting",
+  "otras": [
+   "revisión de facturación",
+   "billing review"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "gestión económica",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Revisión de horas, gastos, facturas y cobranza, con transparencia al cliente.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Facturación, cobranza y distribución de ingresos en el estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Fijación de honorarios y modelos de cobro",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Honorarios, transparencia y relación con el cliente",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O13",
+  "es": "Captación de clientes",
+  "en": "Business Development Meeting",
+  "otras": [
+   "desarrollo de negocios",
+   "marketing jurídico"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "desarrollo",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Reunión para planificar contacto con clientes y relaciones profesionales dentro de las reglas éticas sobre publicidad.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Planificación estratégica y captación de clientes del estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Marketing jurídico responsable y reputación profesional",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Publicidad y captación de clientela",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O14",
+  "es": "Planificación estratégica del estudio",
+  "en": "Firm Strategic Planning",
+  "otras": [
+   "retiro estratégico",
+   "strategic retreat"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "estrategia",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Sesión de largo plazo sobre áreas de práctica, mercado, personas y tecnología.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Planificación estratégica y captación de clientes del estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Modelos de organización de un estudio jurídico",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Indicadores de desempeño y rentabilidad",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O15",
+  "es": "Gestión del conocimiento jurídico",
+  "en": "Knowledge Management Meeting",
+  "otras": [
+   "comité de conocimiento",
+   "know-how"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "conocimiento",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Reuniones para organizar plantillas, biblioteca interna, precedentes y lecciones aprendidas.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78,
+   80
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Gestión del conocimiento y plantillas",
+    "nueva": false
+   },
+   {
+    "modulo": 80,
+    "titulo": "Innovación y LegalTech: comités de tecnología y adopción en el estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 80,
+    "titulo": "Panorama del LegalTech y su ecosistema",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O16",
+  "es": "Innovación tecnológica y LegalTech",
+  "en": "Legal Innovation and LegalTech Committee",
+  "otras": [
+   "comité de innovación",
+   "legal tech committee"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "tecnología",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Comité que evalúa y adopta tecnologías (automatización, IA) con control de riesgos y ética.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   80,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 80,
+    "titulo": "Innovación y LegalTech: comités de tecnología y adopción en el estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 80,
+    "titulo": "Panorama del LegalTech y su ecosistema",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Ética del uso de inteligencia artificial en la práctica jurídica",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O17",
+  "es": "Seguridad y confidencialidad de la información",
+  "en": "Information Security and Confidentiality Committee",
+  "otras": [
+   "comité de seguridad",
+   "comité de información confidencial"
+  ],
+  "seccion": "O",
+  "categoria": "interna del estudio",
+  "subcategoria": "seguridad",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Comité que define políticas de acceso, respaldo, incidentes y secreto profesional.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   80,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 80,
+    "titulo": "Seguridad y confidencialidad de la información: políticas y comités del estudio",
+    "nueva": true
+   },
+   {
+    "modulo": 80,
+    "titulo": "Ciberseguridad y protección de la información del cliente",
+    "nueva": false
+   },
+   {
+    "modulo": 77,
+    "titulo": "Secreto profesional y confidencialidad",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O18",
+  "es": "organización de estudios pequeños",
+  "en": "Small law practice management",
+  "otras": [
+   "estudio unipersonal y pequeño"
+  ],
+  "seccion": "O",
+  "categoria": "organización y gestión",
+  "subcategoria": "organización y gestión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Organización de estudios de pocos abogados: gestión de tiempos, clientes, delegación y herramientas simples.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Modelos de organización de un estudio jurídico",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Gestión de casos y expedientes",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O19",
+  "es": "organización de estudios medianos",
+  "en": "Mid-size firm management",
+  "otras": [
+   "estudio mediano"
+  ],
+  "seccion": "O",
+  "categoria": "organización y gestión",
+  "subcategoria": "organización y gestión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Organización con áreas de práctica y mayor formalidad de procesos y supervisión.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Reuniones de socios y gobierno interno del estudio jurídico",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Asignación de casos, coordinación y supervisión de equipos jurídicos",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O20",
+  "es": "organización de estudios grandes",
+  "en": "Large firm management",
+  "otras": [
+   "gran firma"
+  ],
+  "seccion": "O",
+  "categoria": "organización y gestión",
+  "subcategoria": "organización y gestión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Gestión de firmas con múltiples oficinas, comités y estructuras de gobierno profesionalizadas.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Reuniones de socios y gobierno interno del estudio jurídico",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Indicadores de desempeño y rentabilidad",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O21",
+  "es": "organización de estudios internacionales",
+  "en": "International firm and networks",
+  "otras": [
+   "redes de firmas",
+   "global law firm"
+  ],
+  "seccion": "O",
+  "categoria": "organización y gestión",
+  "subcategoria": "organización y gestión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Gestión de oficinas en distintas jurisdicciones o de alianzas entre firmas, con conflictos y reglas de ejercicio locales.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78,
+   77
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión",
+    "nueva": true
+   },
+   {
+    "modulo": 78,
+    "titulo": "Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso",
+    "nueva": true
+   },
+   {
+    "modulo": 77,
+    "titulo": "Conflictos de interés",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O22",
+  "es": "gestión de fiscalías y organismos de persecución",
+  "en": "Prosecutor's office management",
+  "otras": [
+   "gestión del Ministerio Público"
+  ],
+  "seccion": "O",
+  "categoria": "organización y gestión",
+  "subcategoria": "organización y gestión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Organización de equipos fiscales: asignación de casos, supervisión y criterios de actuación.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   76,
+   35
+  ],
+  "clases": [
+   {
+    "modulo": 76,
+    "titulo": "Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos",
+    "nueva": true
+   },
+   {
+    "modulo": 76,
+    "titulo": "Fiscales y Ministerio Público",
+    "nueva": false
+   },
+   {
+    "modulo": 35,
+    "titulo": "Rol del fiscal y principio de objetividad",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O23",
+  "es": "gestión de defensorías",
+  "en": "Public defender office management",
+  "otras": [
+   "defensoría penal pública"
+  ],
+  "seccion": "O",
+  "categoria": "organización y gestión",
+  "subcategoria": "organización y gestión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Organización de equipos de defensa pública: carga de trabajo, calidad y supervisión.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   76,
+   35
+  ],
+  "clases": [
+   {
+    "modulo": 76,
+    "titulo": "Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos",
+    "nueva": true
+   },
+   {
+    "modulo": 76,
+    "titulo": "Defensoría Penal Pública y asistencia jurídica gratuita",
+    "nueva": false
+   },
+   {
+    "modulo": 35,
+    "titulo": "Defensoría Penal Pública y defensa técnica",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O24",
+  "es": "gestión de departamentos jurídicos empresariales",
+  "en": "In-house legal department management",
+  "otras": [
+   "fiscalía corporativa",
+   "general counsel office"
+  ],
+  "seccion": "O",
+  "categoria": "organización y gestión",
+  "subcategoria": "organización y gestión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Organización del área legal de una empresa: relación con el negocio, abogados externos y comités.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   78,
+   76
+  ],
+  "clases": [
+   {
+    "modulo": 78,
+    "titulo": "Legal operations en el departamento jurídico de una empresa",
+    "nueva": false
+   },
+   {
+    "modulo": 76,
+    "titulo": "Abogados internos, asesores y otras carreras jurídicas",
+    "nueva": false
+   },
+   {
+    "modulo": 78,
+    "titulo": "Contratación y supervisión de abogados externos",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-O25",
+  "es": "gestión de servicios jurídicos de organismos públicos",
+  "en": "Government legal department management",
+  "otras": [
+   "asesoría jurídica pública",
+   "consejo de defensa del Estado"
+  ],
+  "seccion": "O",
+  "categoria": "organización y gestión",
+  "subcategoria": "organización y gestión",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Ejercicio profesional y gestión de estudios jurídicos",
+  "naturaleza": "administrativa",
+  "etapa": "interna",
+  "participantes": [
+   "socios",
+   "abogados del estudio",
+   "personal de apoyo (según el caso)"
+  ],
+  "definicion": "Organización de asesorías jurídicas y servicios del Estado: control, representación judicial y probidad.",
+  "marco": "Código de Ética Profesional del Colegio de Abogados de Chile y prácticas organizacionales del estudio; no hay regulación procesal",
+  "comparacion": "Práctica de law firms en EE. UU. y Reino Unido (partnership meetings, committees); estructura distinta de los estudios chilenos (sociedades de profesionales o personas naturales); sin equivalencia exacta",
+  "modulos": [
+   76
+  ],
+  "clases": [
+   {
+    "modulo": 76,
+    "titulo": "Organización y gestión de fiscalías, defensorías y organismos públicos jurídicos",
+    "nueva": true
+   },
+   {
+    "modulo": 76,
+    "titulo": "Abogados internos, asesores y otras carreras jurídicas",
+    "nueva": false
+   },
+   {
+    "modulo": 76,
+    "titulo": "Corporaciones de asistencia judicial, pro bono y acceso a la justicia",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ }
+]

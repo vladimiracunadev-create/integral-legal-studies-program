@@ -3,9 +3,9 @@
 
 # 🏛️ Fuentes oficiales
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -105,6 +105,40 @@ Directorio de dónde verificar. Se cita la fuente oficial, no una copia. **Regis
 5. Anota la **fecha de consulta** y el enlace.
 
 > Los enlaces se revisan mensualmente con [`scripts/revisar_enlaces.py`](../scripts/revisar_enlaces.py). Si uno falla, abre un issue.
+
+## Estados Unidos e internacional para el catálogo de actuaciones
+
+Fuentes para comparar actuaciones (audiencias, conferencias previas, deposiciones, mociones, arbitraje y cooperación). Las direcciones de las instituciones **ya publicadas** en este documento (ONU, Corte Internacional de Justicia, Corte Interamericana, CNUDMI) están en las secciones anteriores; las demás se completan **al verificar**.
+
+| Institución | Qué consultar | URL |
+|---|---|---|
+| United States Courts (poder judicial federal) | Organización de los tribunales federales, reglas, formularios y guías públicas | PENDIENTE DE VERIFICAR |
+| Textos federales de procedimiento civil | Reglas federales de procedimiento civil: conferencias, descubrimiento, mociones | PENDIENTE DE VERIFICAR |
+| Textos federales de procedimiento penal | Reglas federales de procedimiento penal: etapas y audiencias | PENDIENTE DE VERIFICAR |
+| Textos federales de prueba | Reglas federales de prueba: admisibilidad, testigos, objeciones | PENDIENTE DE VERIFICAR |
+| New York State Unified Court System | Organización, reglas y formularios de los tribunales del estado de Nueva York | PENDIENTE DE VERIFICAR |
+| EUR-Lex | Derecho de la Unión Europea (tratados, normas y jurisprudencia) | PENDIENTE DE VERIFICAR |
+| Naciones Unidas | Tratados, documentos y bases de datos oficiales | ver sección Internacional |
+| CNUDMI / UNCITRAL | Textos modelo y reglas sobre arbitraje, conciliación e insolvencia | ver sección Internacional |
+| Corte Internacional de Justicia | Procedimiento, decisiones y reglamento | ver sección Internacional |
+| Corte Interamericana de Derechos Humanos | Procedimiento, sentencias y reglamento | ver sección Internacional |
+| Tribunal Europeo de Derechos Humanos | Procedimiento, sentencias y base de datos de jurisprudencia | PENDIENTE DE VERIFICAR |
+
+### Campos a registrar por fuente
+
+| Campo | Qué se anota |
+|---|---|
+| Institución | Órgano que publica |
+| Título | Nombre exacto del texto |
+| URL | Dirección oficial (PENDIENTE DE VERIFICAR hasta comprobarla) |
+| Fecha de publicación | La del texto o de su última versión |
+| Fecha de consulta | Día en que se leyó |
+| Jurisdicción | País, estado, federal, internacional |
+| Vigencia | Vigente, modificado, derogado o PENDIENTE DE VERIFICAR |
+| Artículos relevantes | Solo los comprobados en el texto |
+| Restricciones de reutilización | Condiciones de copia, cita o incorporación |
+
+> Las URLs y las fechas se completan **al verificar**; hasta entonces figuran como `PENDIENTE DE VERIFICAR`. Las **fuentes académicas** se distinguen de las **normas vinculantes** y de la **jurisprudencia**: una guía universitaria o un artículo no es derecho. Para las Federal Rules y textos estatales se identifica siempre la versión y la fecha de consulta.
 
 <!-- pie:inicio -->
 ---

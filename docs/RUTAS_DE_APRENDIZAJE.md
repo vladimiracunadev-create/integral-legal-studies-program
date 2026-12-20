@@ -3,9 +3,9 @@
 
 # 🧭 Rutas de aprendizaje
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -19,52 +19,52 @@
 | Ruta | Módulos | Clases |
 |---|:-:|:-:|
 | 🧱 [Fundamentos](../rutas/fundamentos.md) | 8 | 117 |
-| ⚔️ [Litigación](../rutas/litigacion.md) | 14 | 269 |
-| 🏛️ [Fiscalía](../rutas/fiscalia.md) | 15 | 297 |
-| 🛡️ [Defensa penal](../rutas/defensa-penal.md) | 10 | 208 |
-| ⚖️ [Judicatura](../rutas/judicatura.md) | 18 | 371 |
-| 📘 [Civil](../rutas/civil.md) | 9 | 196 |
-| 👪 [Familia](../rutas/familia.md) | 10 | 195 |
-| 👷 [Laboral](../rutas/laboral.md) | 5 | 87 |
-| 💼 [Corporativo y M&A](../rutas/corporativo.md) | 7 | 123 |
-| ✅ [Compliance y derecho penal económico](../rutas/compliance.md) | 5 | 98 |
-| 🧾 [Tributario](../rutas/tributario.md) | 3 | 54 |
-| 🏢 [Administrativo](../rutas/administrativo.md) | 5 | 86 |
-| 🌿 [Ambiental](../rutas/ambiental.md) | 7 | 119 |
-| 🩺 [Sanitario](../rutas/sanitario.md) | 3 | 49 |
-| 💡 [Propiedad intelectual](../rutas/propiedad-intelectual.md) | 3 | 56 |
-| 🏦 [Financiero y fintech](../rutas/financiero.md) | 5 | 97 |
-| 🌎 [Internacional y derechos humanos](../rutas/internacional.md) | 7 | 126 |
-| 🔬 [Criminalística y forense](../rutas/criminalistica.md) | 7 | 118 |
-| 🎓 [Académico](../rutas/academico.md) | 10 | 142 |
-| 🖋️ [Notarial y registral](../rutas/notarial.md) | 8 | 145 |
-| 💻 [LegalTech e IA](../rutas/legaltech.md) | 5 | 79 |
-| 🗂️ [Gestión judicial y de estudios](../rutas/gestion-judicial.md) | 5 | 80 |
-| 🤝 [Árbitro y mediador](../rutas/arbitro-mediador.md) | 7 | 138 |
-| 🔍 [Perito judicial](../rutas/perito.md) | 7 | 133 |
-| 🚓 [Policía y análisis de investigación](../rutas/policia-investigativa.md) | 6 | 111 |
-| 📜 [Asesor legislativo](../rutas/asesor-legislativo.md) | 8 | 130 |
-| 🗳️ [Derecho electoral y político](../rutas/electoral-politico.md) | 6 | 102 |
-| 🪶 [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md) | 7 | 132 |
-| 🟣 [Género y no discriminación](../rutas/genero-no-discriminacion.md) | 7 | 146 |
-| 🧓 [Previsión social y pensiones](../rutas/previsional.md) | 5 | 87 |
-| 🤲 [Organizaciones sin fines de lucro](../rutas/tercer-sector.md) | 5 | 92 |
-| 🎖️ [Defensa nacional y justicia militar](../rutas/justicia-militar-defensa.md) | 6 | 115 |
-| 🐟 [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) | 6 | 104 |
-| 📊 [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) | 7 | 123 |
-| 🚨 [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md) | 6 | 97 |
-| 🏘️ [Abogado municipal](../rutas/abogado-municipal.md) | 6 | 102 |
-| 🏛️ [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) | 10 | 194 |
-| 🧒 [Defensor de la niñez](../rutas/defensor-ninez.md) | 7 | 133 |
-| 🚦 [Juez de policía local](../rutas/juez-policia-local.md) | 8 | 154 |
-| 📋 [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) | 7 | 124 |
-| 🏢 [Abogado interno de empresa](../rutas/abogado-in-house.md) | 9 | 164 |
-| ✊ [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md) | 9 | 166 |
-| 🧳 [Abogado migratorio](../rutas/abogado-migratorio.md) | 5 | 98 |
-| 🕊️ [Abogado de víctimas y querellante](../rutas/abogado-de-victimas.md) | 6 | 122 |
-| ⚓ [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) | 6 | 132 |
-| 🔎 [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) | 6 | 106 |
-| 🗣️ [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) | 6 | 103 |
+| ⚔️ [Litigación](../rutas/litigacion.md) | 14 | 328 |
+| 🏛️ [Fiscalía](../rutas/fiscalia.md) | 15 | 318 |
+| 🛡️ [Defensa penal](../rutas/defensa-penal.md) | 10 | 230 |
+| ⚖️ [Judicatura](../rutas/judicatura.md) | 18 | 410 |
+| 📘 [Civil](../rutas/civil.md) | 9 | 226 |
+| 👪 [Familia](../rutas/familia.md) | 10 | 237 |
+| 👷 [Laboral](../rutas/laboral.md) | 5 | 105 |
+| 💼 [Corporativo y M&A](../rutas/corporativo.md) | 7 | 142 |
+| ✅ [Compliance y derecho penal económico](../rutas/compliance.md) | 5 | 104 |
+| 🧾 [Tributario](../rutas/tributario.md) | 3 | 56 |
+| 🏢 [Administrativo](../rutas/administrativo.md) | 5 | 94 |
+| 🌿 [Ambiental](../rutas/ambiental.md) | 7 | 125 |
+| 🩺 [Sanitario](../rutas/sanitario.md) | 3 | 52 |
+| 💡 [Propiedad intelectual](../rutas/propiedad-intelectual.md) | 3 | 59 |
+| 🏦 [Financiero y fintech](../rutas/financiero.md) | 5 | 105 |
+| 🌎 [Internacional y derechos humanos](../rutas/internacional.md) | 7 | 174 |
+| 🔬 [Criminalística y forense](../rutas/criminalistica.md) | 7 | 129 |
+| 🎓 [Académico](../rutas/academico.md) | 10 | 181 |
+| 🖋️ [Notarial y registral](../rutas/notarial.md) | 8 | 150 |
+| 💻 [LegalTech e IA](../rutas/legaltech.md) | 5 | 84 |
+| 🗂️ [Gestión judicial y de estudios](../rutas/gestion-judicial.md) | 5 | 103 |
+| 🤝 [Árbitro y mediador](../rutas/arbitro-mediador.md) | 7 | 176 |
+| 🔍 [Perito judicial](../rutas/perito.md) | 7 | 146 |
+| 🚓 [Policía y análisis de investigación](../rutas/policia-investigativa.md) | 6 | 115 |
+| 📜 [Asesor legislativo](../rutas/asesor-legislativo.md) | 8 | 134 |
+| 🗳️ [Derecho electoral y político](../rutas/electoral-politico.md) | 6 | 105 |
+| 🪶 [Pueblos indígenas y derechos de grupos](../rutas/pueblos-indigenas.md) | 7 | 135 |
+| 🟣 [Género y no discriminación](../rutas/genero-no-discriminacion.md) | 7 | 161 |
+| 🧓 [Previsión social y pensiones](../rutas/previsional.md) | 5 | 105 |
+| 🤲 [Organizaciones sin fines de lucro](../rutas/tercer-sector.md) | 5 | 98 |
+| 🎖️ [Defensa nacional y justicia militar](../rutas/justicia-militar-defensa.md) | 6 | 119 |
+| 🐟 [Recursos naturales, pesca y mar](../rutas/recursos-naturales-pesca.md) | 6 | 106 |
+| 📊 [Políticas públicas y análisis económico](../rutas/politicas-publicas.md) | 7 | 128 |
+| 🚨 [Emergencias y protección civil](../rutas/emergencias-proteccion-civil.md) | 6 | 99 |
+| 🏘️ [Abogado municipal](../rutas/abogado-municipal.md) | 6 | 110 |
+| 🏛️ [Abogado del Estado y defensa fiscal](../rutas/abogado-del-estado.md) | 10 | 220 |
+| 🧒 [Defensor de la niñez](../rutas/defensor-ninez.md) | 7 | 147 |
+| 🚦 [Juez de policía local](../rutas/juez-policia-local.md) | 8 | 176 |
+| 📋 [Fiscalizador y conciliador laboral](../rutas/inspector-del-trabajo.md) | 7 | 167 |
+| 🏢 [Abogado interno de empresa](../rutas/abogado-in-house.md) | 9 | 206 |
+| ✊ [Derechos humanos y litigio de interés público](../rutas/derechos-humanos.md) | 9 | 200 |
+| 🧳 [Abogado migratorio](../rutas/abogado-migratorio.md) | 5 | 103 |
+| 🕊️ [Abogado de víctimas y querellante](../rutas/abogado-de-victimas.md) | 6 | 131 |
+| ⚓ [Liquidador, veedor y asesor concursal](../rutas/liquidador-concursal.md) | 6 | 149 |
+| 🔎 [Abogado de superintendencias y reguladores](../rutas/regulador-sectorial.md) | 6 | 114 |
+| 🗣️ [Comunicación y persuasión jurídica](../rutas/comunicacion-persuasion.md) | 6 | 142 |
 
 ## 🧱 Fundamentos
 

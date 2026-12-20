@@ -1,0 +1,3096 @@
+[
+ {
+  "id": "ACT-D01",
+  "es": "Negociación directa",
+  "en": "Direct negotiation",
+  "otras": [
+   "Negociación bilateral",
+   "Trato directo"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "negociación sin tercero - autocomposición",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "consulta / prejudicial",
+  "participantes": [
+   "Partes",
+   "Abogados"
+  ],
+  "definicion": "Conversación entre las partes, sola o con sus abogados, para resolver un conflicto sin intervención de un tercero. Es la forma más simple y frecuente de autocomposición.",
+  "marco": "Principios generales de autonomía de la voluntad y autocomposición del derecho chileno",
+  "comparacion": "En todos los sistemas es el primer recurso; en EE. UU. se habla de negociación como etapa previa a litigar. No hay diferencia estructural relevante.",
+  "modulos": [
+   28,
+   74,
+   95
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Autocomposición y heterocomposición",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación colaborativa",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Negociación y conversación con la contraparte",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Negociación avanzada: intereses, alternativas y concesiones",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación directa y extrajudicial: preparación, fases y cierre",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial",
+   "Ministerio de Justicia y Derechos Humanos"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D02",
+  "es": "Negociación extrajudicial",
+  "en": "Out-of-court negotiation",
+  "otras": [
+   "Arreglo extrajudicial",
+   "Negociación privada"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "fuera del tribunal",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Partes",
+   "Abogados",
+   "Terceros interesados"
+  ],
+  "definicion": "Negociación realizada fuera de un proceso judicial, que puede terminar en contrato o transacción. Se usa para evitar o terminar litigios.",
+  "marco": "Código Civil (Chile), normas sobre contratos y transacción",
+  "comparacion": "Equivalente funcional del out-of-court settlement estadounidense; en Chile su ejecutabilidad depende de la forma en que se documente.",
+  "modulos": [
+   28,
+   20
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Autocomposición y heterocomposición",
+    "nueva": false
+   },
+   {
+    "modulo": 20,
+    "titulo": "Contrato de transacción",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación directa y extrajudicial: preparación, fases y cierre",
+    "nueva": true
+   },
+   {
+    "modulo": 28,
+    "titulo": "Transacción judicial y extrajudicial: homologación y efectos procesales",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D03",
+  "es": "Conferencia de acuerdo",
+  "en": "Settlement Conference",
+  "otras": [
+   "Reunión de avenimiento",
+   "Audiencia de conciliación (equivalente funcional chileno)"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "conferencia judicial",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY",
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "pretrial",
+  "participantes": [
+   "Juez o magistrado",
+   "Abogados",
+   "Partes",
+   "Representantes con facultad de acordar"
+  ],
+  "definicion": "Reunión convocada o dirigida por un juez o magistrado para que las partes exploren un acuerdo antes del juicio. En EE. UU. suele ser una etapa habitual del pretrial.",
+  "marco": "Federal Rules of Civil Procedure (EE. UU.) y reglas de los tribunales estatales de Nueva York, normas sobre conferencias previas; en Chile, normas procesales de conciliación judicial",
+  "comparacion": "Sin equivalente exacto en Chile: la figura funcional es el llamado a conciliación del juez en el procedimiento civil, que es un trámite del proceso y no una conferencia separada. No debe presentarse como instituto chileno.",
+  "modulos": [
+   28,
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Conciliación judicial",
+    "nueva": false
+   },
+   {
+    "modulo": 72,
+    "titulo": "Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "New York State Unified Court System",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D04",
+  "es": "Negociación prejudicial",
+  "en": "Pre-suit negotiation",
+  "otras": [
+   "Gestión prelitigio",
+   "Arreglo previo a la demanda"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "previa a litigar",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Abogados",
+   "Partes",
+   "Aseguradoras (si las hay)"
+  ],
+  "definicion": "Contactos, cartas y propuestas entre las partes antes de presentar una demanda. Permite medir riesgos, ordenar prueba y, a veces, evitar el juicio.",
+  "marco": "PENDIENTE DE VERIFICAR (normas chilenas sobre medidas prejudiciales no son lo mismo que negociación prejudicial)",
+  "comparacion": "En EE. UU. incluye demand letters y a veces requisitos previos de aviso; en Chile no hay un trámite general equivalente, salvo mediaciones previas obligatorias en ciertas materias.",
+  "modulos": [
+   74,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Negociación y conversación con la contraparte",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D05",
+  "es": "Mediación",
+  "en": "Mediation",
+  "otras": [
+   "Mediación asistida",
+   "Proceso de mediación"
+  ],
+  "seccion": "D",
+  "categoria": "mediación",
+  "subcategoria": "general",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "mixta",
+  "etapa": "prejudicial / pretrial",
+  "participantes": [
+   "Mediador",
+   "Partes",
+   "Abogados"
+  ],
+  "definicion": "Proceso voluntario o preceptivo en que un tercero imparcial facilita el diálogo para que las partes construyan su propio acuerdo. El mediador no decide el conflicto.",
+  "marco": "Ley y reglamento de mediación (Chile), sin número; reglas de tribunales y centros de mediación en EE. UU.",
+  "comparacion": "En EE. UU. la mediación es frecuente y a menudo ordenada por el tribunal; en Chile es obligatoria previa en familia y se ofrece en otras áreas. Los alcances difieren por materia.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación: principios y rol del mediador",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Mediación prejudicial y mediación privada: modalidades e instituciones",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Ministerio de Justicia y Derechos Humanos",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D06",
+  "es": "Conciliación",
+  "en": "Conciliation",
+  "otras": [
+   "Avenimiento",
+   "Conciliación extrajudicial"
+  ],
+  "seccion": "D",
+  "categoria": "conciliación",
+  "subcategoria": "general",
+  "jurisdiccion": [
+   "CL",
+   "ES",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "mixta",
+  "etapa": "prejudicial / procesal",
+  "participantes": [
+   "Conciliador",
+   "Partes",
+   "Abogados"
+  ],
+  "definicion": "Procedimiento en que un tercero propone o facilita bases de acuerdo, con un rol más activo que el mediador. Su sentido varía según el país.",
+  "marco": "PENDIENTE DE VERIFICAR (varía por materia)",
+  "comparacion": "En algunos países conciliación y mediación se usan casi como sinónimos; en Chile la conciliación se asocia al juez; en España existe conciliación previa. No asumir identidad terminológica.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Conciliación judicial",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Mediación: principios y rol del mediador",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Conciliación extrajudicial y conciliación en materias especiales",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D07",
+  "es": "Conciliación judicial",
+  "en": "Judicial conciliation",
+  "otras": [
+   "Llamado a conciliación",
+   "Audiencia de conciliación",
+   "Court-annexed settlement attempt"
+  ],
+  "seccion": "D",
+  "categoria": "conciliación",
+  "subcategoria": "dentro del proceso",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho procesal civil / laboral / familia",
+  "naturaleza": "procesal",
+  "etapa": "procesal (inicio o durante el proceso)",
+  "participantes": [
+   "Juez",
+   "Partes",
+   "Abogados"
+  ],
+  "definicion": "Trámite en que el juez propone a las partes bases de arreglo dentro del proceso. Si hay acuerdo, se deja constancia y produce efectos procesales.",
+  "marco": "Código de Procedimiento Civil (Chile), Código del Trabajo y normas de tribunales de familia, sin números",
+  "comparacion": "En EE. UU. el equivalente funcional es el settlement conference o la mediación anexa al tribunal; no son idénticos al llamado a conciliación chileno.",
+  "modulos": [
+   28,
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Conciliación judicial",
+    "nueva": false
+   },
+   {
+    "modulo": 72,
+    "titulo": "Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D08",
+  "es": "Mediación privada",
+  "en": "Private mediation",
+  "otras": [
+   "Mediación contratada",
+   "Mediación institucional privada"
+  ],
+  "seccion": "D",
+  "categoria": "mediación",
+  "subcategoria": "privada",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "INT"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Mediador privado",
+   "Partes",
+   "Abogados"
+  ],
+  "definicion": "Mediación en que las partes contratan a un mediador o centro privado, sin ser derivadas por un tribunal. Rige el acuerdo de mediación y las reglas del centro.",
+  "marco": "Reglamentos de centros de mediación y principios generales de contratación; PENDIENTE DE VERIFICAR el marco legal específico por materia",
+  "comparacion": "Común en EE. UU. con proveedores privados; en Chile coexiste con el sistema público y los centros acreditados.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación: principios y rol del mediador",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Mediación prejudicial y mediación privada: modalidades e instituciones",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Justicia y Derechos Humanos",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D09",
+  "es": "Mediación laboral",
+  "en": "Labor mediation",
+  "otras": [
+   "Mediación en la Dirección del Trabajo",
+   "Conciliación laboral previa"
+  ],
+  "seccion": "D",
+  "categoria": "mediación",
+  "subcategoria": "trabajo",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "COMPARADO"
+  ],
+  "rama": "Derecho laboral",
+  "naturaleza": "mixta",
+  "etapa": "prejudicial / procesal laboral",
+  "participantes": [
+   "Mediador",
+   "Trabajador",
+   "Empleador",
+   "Representantes sindicales"
+  ],
+  "definicion": "Procesos de mediación o conciliación orientados a conflictos individuales o colectivos de trabajo, antes o durante el proceso. Su organización depende de cada país.",
+  "marco": "Código del Trabajo (Chile) y normas de la autoridad laboral, sin números; en EE. UU., servicios federales de mediación",
+  "comparacion": "En EE. UU. hay un servicio federal de mediación y conciliación para negociaciones colectivas; en Chile conviven la mediación en la autoridad laboral y la conciliación en tribunales.",
+  "modulos": [
+   45,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 45,
+    "titulo": "Negociación colectiva: titulares y procedimiento reglado",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Conciliación judicial",
+    "nueva": false
+   },
+   {
+    "modulo": 45,
+    "titulo": "Mediación y conciliación en conflictos laborales",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Dirección del Trabajo",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D10",
+  "es": "Mediación familiar",
+  "en": "Family mediation",
+  "otras": [
+   "Mediación previa obligatoria en familia",
+   "Mediación en derecho de familia"
+  ],
+  "seccion": "D",
+  "categoria": "mediación",
+  "subcategoria": "familia",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho de familia",
+  "naturaleza": "mixta",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Mediador familiar",
+   "Cónyuges o convivientes",
+   "Padres",
+   "Abogados"
+  ],
+  "definicion": "Mediación orientada a alimentos, cuidado personal y relación directa y regular, entre otras materias. En Chile suele ser requisito previo para demandar.",
+  "marco": "Ley que crea los Tribunales de Familia y reglamento de mediación (Chile), sin números",
+  "comparacion": "En EE. UU. la mediación familiar suele ser ordenada por el tribunal o voluntaria; en Chile es preceptiva en materias determinadas con excepciones.",
+  "modulos": [
+   28,
+   24
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación familiar",
+    "nueva": false
+   },
+   {
+    "modulo": 24,
+    "titulo": "Mediación familiar y derivación a redes de apoyo",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Ministerio de Justicia y Derechos Humanos",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D11",
+  "es": "Mediación comercial",
+  "en": "Commercial mediation",
+  "otras": [
+   "Mediación empresarial",
+   "Mediación mercantil"
+  ],
+  "seccion": "D",
+  "categoria": "mediación",
+  "subcategoria": "comercial",
+  "jurisdiccion": [
+   "CL",
+   "INT",
+   "COMPARADO"
+  ],
+  "rama": "Derecho comercial",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial / pretrial",
+  "participantes": [
+   "Mediador",
+   "Empresas",
+   "Abogados",
+   "Directivos con poder de decisión"
+  ],
+  "definicion": "Mediación de disputas entre empresas o con clientes, a menudo prevista en cláusulas contractuales. Busca preservar la relación comercial y reducir costos.",
+  "marco": "Reglas de centros de mediación y arbitraje; en el plano internacional, instrumentos sobre mediación comercial internacional (PENDIENTE DE VERIFICAR estado de adhesión de Chile)",
+  "comparacion": "Muy usada en EE. UU. y Reino Unido; en Chile, especialmente a través de centros de arbitraje y mediación.",
+  "modulos": [
+   28,
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación: principios y rol del mediador",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Mediación comercial y negociación de disputas empresariales",
+    "nueva": true
+   },
+   {
+    "modulo": 48,
+    "titulo": "Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial",
+   "Centros de Arbitraje y Mediación"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D12",
+  "es": "Audiencia arbitral",
+  "en": "Arbitral hearing",
+  "otras": [
+   "Audiencia de prueba arbitral",
+   "Hearing"
+  ],
+  "seccion": "D",
+  "categoria": "arbitraje",
+  "subcategoria": "audiencia",
+  "jurisdiccion": [
+   "CL",
+   "INT"
+  ],
+  "rama": "Arbitraje",
+  "naturaleza": "procesal (arbitral)",
+  "etapa": "procedimiento arbitral",
+  "participantes": [
+   "Árbitro o tribunal arbitral",
+   "Partes",
+   "Abogados",
+   "Testigos y peritos",
+   "Secretario arbitral"
+  ],
+  "definicion": "Etapa oral del procedimiento arbitral en que se presentan alegatos, testigos y peritos. Su forma se define por el árbitro, las reglas del centro y el acuerdo de las partes.",
+  "marco": "Código Orgánico de Tribunales y Código de Procedimiento Civil (Chile), normas sobre arbitraje; reglas de centros arbitrales",
+  "comparacion": "Los reglamentos internacionales permiten audiencias más flexibles que el procedimiento arbitral chileno por defecto.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Procedimiento arbitral",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Audiencia arbitral: prueba, alegatos y laudo en la práctica",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial",
+   "Centros de Arbitraje y Mediación"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D13",
+  "es": "Conferencia previa al arbitraje",
+  "en": "Pre-arbitration conference",
+  "otras": [
+   "Reunión organizativa",
+   "Case management conference",
+   "Preliminary meeting"
+  ],
+  "seccion": "D",
+  "categoria": "arbitraje",
+  "subcategoria": "conferencia previa",
+  "jurisdiccion": [
+   "INT",
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Arbitraje",
+  "naturaleza": "procesal (arbitral)",
+  "etapa": "inicio del arbitraje",
+  "participantes": [
+   "Árbitro",
+   "Partes",
+   "Abogados",
+   "Secretario"
+  ],
+  "definicion": "Reunión inicial para fijar calendario, reglas, idioma, prueba y confidencialidad antes del debate. Más común en arbitraje internacional.",
+  "marco": "Reglas de centros arbitrales; PENDIENTE DE VERIFICAR su aplicación específica en arbitraje chileno",
+  "comparacion": "En arbitraje internacional se conoce como organizational meeting o preliminary hearing; en arbitraje chileno ad hoc es menos formal.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Procedimiento arbitral",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Arbitraje comercial internacional",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Conferencia previa al arbitraje y organización del procedimiento arbitral",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Centros de Arbitraje y Mediación",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D14",
+  "es": "Evaluación neutral temprana",
+  "en": "Early Neutral Evaluation (ENE)",
+  "otras": [
+   "Evaluación temprana del caso"
+  ],
+  "seccion": "D",
+  "categoria": "ADR",
+  "subcategoria": "evaluación",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY",
+   "UK",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "mixta",
+  "etapa": "pretrial temprano",
+  "participantes": [
+   "Evaluador neutral",
+   "Abogados",
+   "Partes"
+  ],
+  "definicion": "Un tercero neutral, normalmente experto, entrega una opinión no vinculante sobre fortalezas y debilidades de cada parte para orientar la negociación.",
+  "marco": "Programas de tribunales federales y estatales de EE. UU. sobre ADR; no existe regulación general equivalente en Chile",
+  "comparacion": "Sin equivalente exacto en Chile; la figura más cercana es la opinión de un perito o la propuesta del conciliador. No presentar como instituto chileno.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Autocomposición y heterocomposición",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Evaluación neutral temprana y determinación por experto",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "New York State Unified Court System"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D15",
+  "es": "Minijuicio extrajudicial",
+  "en": "Mini-Trial",
+  "otras": [
+   "Mini juicio",
+   "Procedimiento de información estructurada"
+  ],
+  "seccion": "D",
+  "categoria": "ADR",
+  "subcategoria": "presentación y negociación",
+  "jurisdiccion": [
+   "US-FED",
+   "INT",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial / pretrial",
+  "participantes": [
+   "Ejecutivos con poder de decisión",
+   "Abogados",
+   "Tercero neutral"
+  ],
+  "definicion": "Las partes presentan resumidamente su caso a ejecutivos de alto nivel y a un neutral; luego negocian. Es un proceso privado y no vinculante.",
+  "marco": "Acuerdo contractual entre las partes y reglas de centros ADR; no es una figura regulada legalmente en Chile",
+  "comparacion": "No hay equivalente exacto en Chile; se emplea como proceso contractual atípico.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Autocomposición y heterocomposición",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Minijuicio extrajudicial (mini-trial) y procesos de información estructurada",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Centros de Arbitraje y Mediación"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D16",
+  "es": "Reunión privada durante mediación",
+  "en": "Caucus",
+  "otras": [
+   "Sesión separada",
+   "Reunión individual con el mediador",
+   "Private caucus"
+  ],
+  "seccion": "D",
+  "categoria": "mediación",
+  "subcategoria": "sesión separada",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "durante la mediación",
+  "participantes": [
+   "Mediador",
+   "Una de las partes",
+   "Abogado"
+  ],
+  "definicion": "El mediador se reúne por separado con cada parte para explorar intereses y confidencias. Debe respetar la confidencialidad y la imparcialidad.",
+  "marco": "Reglamento de mediación (Chile) y códigos de ética de mediadores; PENDIENTE DE VERIFICAR el detalle por institución",
+  "comparacion": "En EE. UU. es una técnica estándar; en Chile se practica como parte de las técnicas del mediador, con límites de confidencialidad.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación: principios y rol del mediador",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Reunión privada en la mediación (caucus) y participación de abogados",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Justicia y Derechos Humanos",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D17",
+  "es": "Negociación colectiva",
+  "en": "Collective bargaining",
+  "otras": [
+   "Negociación sindical",
+   "Negociación reglada"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "laboral colectiva",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "COMPARADO"
+  ],
+  "rama": "Derecho laboral colectivo",
+  "naturaleza": "mixta",
+  "etapa": "laboral colectiva",
+  "participantes": [
+   "Sindicato",
+   "Empleador",
+   "Trabajadores",
+   "Dirección del Trabajo"
+  ],
+  "definicion": "Procedimiento en que trabajadores organizados y empleador negocian condiciones comunes de trabajo, con reglas sobre plazos, huelga y contratos o convenios colectivos.",
+  "marco": "Código del Trabajo (Chile), libro sobre negociación colectiva; en EE. UU., legislación federal de relaciones laborales",
+  "comparacion": "En EE. UU. el marco federal y el sistema por unidad de negociación difieren del modelo chileno.",
+  "modulos": [
+   45
+  ],
+  "clases": [
+   {
+    "modulo": 45,
+    "titulo": "Negociación colectiva: titulares y procedimiento reglado",
+    "nueva": false
+   },
+   {
+    "modulo": 45,
+    "titulo": "Negociación colectiva en el sector público y sus límites",
+    "nueva": false
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Dirección del Trabajo"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D18",
+  "es": "Negociación de indemnizaciones",
+  "en": "Damages and claims negotiation",
+  "otras": [
+   "Negociación de siniestros",
+   "Arreglo de daños"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "patrimonial",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Derecho civil / seguros",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Víctima o demandante",
+   "Abogados",
+   "Aseguradoras",
+   "Peritos"
+  ],
+  "definicion": "Negociación del monto y forma de reparación de un daño, con frecuencia con aseguradoras. Requiere valorar prueba, riesgo y costos del juicio.",
+  "marco": "Código Civil (Chile), responsabilidad extracontractual y contractual; normas de seguros",
+  "comparacion": "En EE. UU. se distingue la negociación con aseguradoras y sus prácticas; en Chile destacan los finiquitos y transacciones.",
+  "modulos": [
+   20,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 20,
+    "titulo": "Contrato de transacción",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación colaborativa",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación de indemnizaciones y reclamaciones por daños",
+    "nueva": true
+   },
+   {
+    "modulo": 28,
+    "titulo": "Transacción judicial y extrajudicial: homologación y efectos procesales",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D19",
+  "es": "Negociación de reconocimiento de culpabilidad",
+  "en": "Plea bargaining",
+  "otras": [
+   "Plea negotiation",
+   "Plea deal",
+   "Acuerdo con la fiscalía"
+  ],
+  "seccion": "D",
+  "categoria": "negociación penal",
+  "subcategoria": "penal",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY",
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Derecho procesal penal",
+  "naturaleza": "procesal",
+  "etapa": "investigación / pretrial penal",
+  "participantes": [
+   "Fiscal",
+   "Defensor",
+   "Imputado",
+   "Juez"
+  ],
+  "definicion": "En EE. UU., el acusado negocia con el fiscal un reconocimiento de culpabilidad a cambio de beneficios. En Chile no existe como tal: se distinguen el procedimiento abreviado, las salidas alternativas (suspensión condicional del procedimiento y acuerdos reparatorios) y el principio de oportunidad.",
+  "marco": "Código Procesal Penal (Chile) para abreviado y salidas alternativas; Federal Rules of Criminal Procedure y normas de Nueva York sobre pleas",
+  "comparacion": "No existe equivalente exacto en Chile. En el procedimiento abreviado el imputado acepta los hechos y los antecedentes de la investigación, pero el juez controla y la pena tiene límites legales; no es negociación libre. No presentar el plea bargaining como figura chilena.",
+  "modulos": [
+   33,
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Procedimiento abreviado",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Salidas alternativas: suspensión condicional del procedimiento",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Acuerdos reparatorios",
+    "nueva": false
+   },
+   {
+    "modulo": 33,
+    "titulo": "Salidas alternativas: condiciones, incumplimiento y revocación",
+    "nueva": false
+   },
+   {
+    "modulo": 72,
+    "titulo": "Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Ministerio Público",
+   "United States Courts",
+   "New York State Unified Court System"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D20",
+  "es": "Conferencia restaurativa",
+  "en": "Restorative conference",
+  "otras": [
+   "Círculo restaurativo",
+   "Family group conference",
+   "Encuentro víctima-ofensor"
+  ],
+  "seccion": "D",
+  "categoria": "justicia restaurativa",
+  "subcategoria": "conferencia",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Derecho penal / justicia restaurativa",
+  "naturaleza": "mixta",
+  "etapa": "investigación o ejecución",
+  "participantes": [
+   "Facilitador",
+   "Víctima",
+   "Persona imputada o condenada",
+   "Comunidad"
+  ],
+  "definicion": "Encuentro facilitado entre afectados y responsables para reparar el daño y acordar compromisos. Puede coexistir con el proceso penal con límites legales.",
+  "marco": "PENDIENTE DE VERIFICAR en Chile; en acuerdos reparatorios hay una conexión funcional parcial",
+  "comparacion": "En EE. UU. y otros países hay programas formales; en Chile se vincula parcialmente con acuerdos reparatorios, sin equivaler plenamente.",
+  "modulos": [
+   33,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Acuerdos reparatorios",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Justicia restaurativa y conferencia restaurativa",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial",
+   "Ministerio Público"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D21",
+  "es": "Justicia restaurativa",
+  "en": "Restorative justice",
+  "otras": [
+   "Justicia reparadora"
+  ],
+  "seccion": "D",
+  "categoria": "justicia restaurativa",
+  "subcategoria": "enfoque",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO",
+   "INT"
+  ],
+  "rama": "Derecho penal / criminología",
+  "naturaleza": "mixta",
+  "etapa": "varias",
+  "participantes": [
+   "Víctima",
+   "Persona responsable",
+   "Facilitador",
+   "Comunidad",
+   "Fiscal o juez"
+  ],
+  "definicion": "Enfoque que centra la respuesta al delito en reparar el daño y restablecer relaciones, más que en castigar. Utiliza encuentros facilitados con garantías.",
+  "marco": "PENDIENTE DE VERIFICAR (principios internacionales y normas chilenas dispersas)",
+  "comparacion": "Recomendaciones de organismos internacionales y legislaciones nacionales varían; en Chile aparece en acuerdos reparatorios y en justicia juvenil.",
+  "modulos": [
+   33,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 33,
+    "titulo": "Acuerdos reparatorios",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Justicia vecinal y solución de conflictos comunitarios",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Justicia restaurativa y conferencia restaurativa",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Naciones Unidas (UNODC)"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D22",
+  "es": "Negociación asistida",
+  "en": "Facilitated negotiation",
+  "otras": [
+   "Facilitación",
+   "Negociación con facilitador"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "con tercero facilitador",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Facilitador",
+   "Partes",
+   "Abogados"
+  ],
+  "definicion": "Negociación en que un tercero ayuda a ordenar la conversación sin proponer soluciones ni decidir.",
+  "marco": "PENDIENTE DE VERIFICAR",
+  "comparacion": "Se parece a la mediación pero con menos estructura formal; no hay régimen legal único.",
+  "modulos": [
+   28,
+   74
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Negociación colaborativa",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Mediación comunitaria y facilitación de conflictos vecinales",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación asistida y facilitación de conversaciones difíciles",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D23",
+  "es": "Negociación multipartita",
+  "en": "Multiparty negotiation",
+  "otras": [
+   "Negociación con varias partes",
+   "Negociación de coaliciones"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "múltiples partes",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO",
+   "INT"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial / corporativa",
+  "participantes": [
+   "Varias partes",
+   "Abogados",
+   "Facilitadores"
+  ],
+  "definicion": "Negociación con tres o más partes con intereses distintos, común en proyectos, quiebras y conflictos ambientales. Plantea problemas de coaliciones y consenso.",
+  "marco": "Principios generales; PENDIENTE DE VERIFICAR por materia",
+  "comparacion": "Aparece en reorganizaciones concursales, consulta ambiental y litigios masivos en EE. UU.",
+  "modulos": [
+   95,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Negociación avanzada: intereses, alternativas y concesiones",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Negociar con asimetría de poder y con partes difíciles",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación multipartita y construcción de coaliciones",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D24",
+  "es": "Negociación internacional",
+  "en": "International negotiation",
+  "otras": [
+   "Negociación transfronteriza",
+   "Negociación entre Estados",
+   "Negociación comercial internacional"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "internacional",
+  "jurisdiccion": [
+   "INT",
+   "COMPARADO",
+   "CL"
+  ],
+  "rama": "Derecho internacional / comercio",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial / corporativa",
+  "participantes": [
+   "Partes extranjeras",
+   "Abogados",
+   "Mediadores",
+   "Diplomáticos (cuando corresponde)"
+  ],
+  "definicion": "Negociación entre partes de distintos países o entre Estados, con diferencias de cultura, idioma y ley aplicable.",
+  "marco": "Derecho internacional público y privado; tratados aplicables (PENDIENTE DE VERIFICAR)",
+  "comparacion": "Los estilos y los marcos legales varían entre sistemas; debe comparar sin trasladar reglas.",
+  "modulos": [
+   71,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 71,
+    "titulo": "Solución de controversias entre inversionista y Estado",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Arbitraje comercial internacional",
+    "nueva": false
+   },
+   {
+    "modulo": 71,
+    "titulo": "Negociación internacional y gestión de controversias entre partes de distintos países",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Relaciones Exteriores",
+   "LeyChile"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D25",
+  "es": "Negociación contractual",
+  "en": "Contract negotiation",
+  "otras": [
+   "Negociación de contrato",
+   "Redacción negociada"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "contractual",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Derecho de contratos",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa / prejudicial",
+  "participantes": [
+   "Abogados",
+   "Partes",
+   "Equipos comerciales"
+  ],
+  "definicion": "Negociación de los términos de un contrato antes de su firma o su modificación posterior.",
+  "marco": "Código Civil y Código de Comercio (Chile); derecho contractual de Nueva York cuando se elija",
+  "comparacion": "Los contratos en Nueva York o ley inglesa suelen ser más extensos; en Chile pesan más las normas supletorias.",
+  "modulos": [
+   48,
+   95
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Negociación avanzada: intereses, alternativas y concesiones",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Negociación contractual: borradores, cláusulas críticas y cierre",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D26",
+  "es": "Negociación precontenciosa",
+  "en": "Pre-litigation negotiation",
+  "otras": [
+   "Fase precontenciosa",
+   "Gestión previa al juicio"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "previa al litigio",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Abogados",
+   "Partes"
+  ],
+  "definicion": "Etapa de contactos y requerimientos formales previos a demandar, orientada a resolver o preparar el litigio.",
+  "marco": "PENDIENTE DE VERIFICAR",
+  "comparacion": "Equivale a la negociación prejudicial; algunos usos distinguen la fase administrativa o reclamación previa.",
+  "modulos": [
+   74,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Negociación y conversación con la contraparte",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación prejudicial y precontenciosa: requerimientos, cartas y propuestas de arreglo",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D27",
+  "es": "Negociación posterior al juicio",
+  "en": "Post-judgment negotiation",
+  "otras": [
+   "Negociación de cumplimiento",
+   "Acuerdo de pago de sentencia"
+  ],
+  "seccion": "D",
+  "categoria": "negociación",
+  "subcategoria": "ejecución",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "mixta",
+  "etapa": "ejecución / cierre",
+  "participantes": [
+   "Acreedor",
+   "Deudor",
+   "Abogados"
+  ],
+  "definicion": "Acuerdos sobre cómo se cumple o ejecuta una resolución ya dictada, o sobre renuncia a recursos a cambio de beneficios.",
+  "marco": "Código de Procedimiento Civil (Chile), normas de cumplimiento de sentencias",
+  "comparacion": "En EE. UU. se negocian post-trial settlements y planes de pago; en Chile se suelen documentar como convenios de ejecución.",
+  "modulos": [
+   28,
+   20
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Recursos y cumplimiento del laudo",
+    "nueva": false
+   },
+   {
+    "modulo": 20,
+    "titulo": "Contrato de transacción",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación posterior al juicio: cumplimiento, pagos y acuerdos de ejecución",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D28",
+  "es": "Transacción judicial y extrajudicial",
+  "en": "Settlement agreement",
+  "otras": [
+   "Avenimiento",
+   "Acuerdo transaccional",
+   "Settlement"
+  ],
+  "seccion": "D",
+  "categoria": "transacción",
+  "subcategoria": "contrato y acuerdo procesal",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho civil / procesal",
+  "naturaleza": "mixta",
+  "etapa": "prejudicial / procesal",
+  "participantes": [
+   "Partes",
+   "Abogados",
+   "Juez (si es judicial)"
+  ],
+  "definicion": "Acuerdo en que las partes terminan o previenen un litigio con concesiones recíprocas. Puede hacerse dentro o fuera del proceso.",
+  "marco": "Código Civil (Chile), título sobre transacción; normas procesales de avenimiento",
+  "comparacion": "En EE. UU. el settlement agreement puede convertirse en consent decree; en Chile la transacción es contrato con efecto de cosa juzgada limitado.",
+  "modulos": [
+   20,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 20,
+    "titulo": "Contrato de transacción",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Transacción judicial y extrajudicial: homologación y efectos procesales",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D29",
+  "es": "Métodos alternativos de resolución de conflictos",
+  "en": "Alternative Dispute Resolution (ADR)",
+  "otras": [
+   "MARC",
+   "Mecanismos alternativos",
+   "Medios alternativos de solución de conflictos"
+  ],
+  "seccion": "D",
+  "categoria": "ADR",
+  "subcategoria": "panorama",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO",
+   "INT"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "mixta",
+  "etapa": "varias",
+  "participantes": [
+   "Partes",
+   "Terceros neutrales",
+   "Abogados"
+  ],
+  "definicion": "Conjunto de procesos distintos del juicio ordinario para resolver conflictos: negociación, mediación, conciliación, arbitraje y otros.",
+  "marco": "PENDIENTE DE VERIFICAR (marco chileno disperso)",
+  "comparacion": "El ADR estadounidense está muy integrado en los tribunales; en Chile se desarrolla por áreas.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Autocomposición y heterocomposición",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Negociación colaborativa",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Mediación: principios y rol del mediador",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Arbitraje: concepto y clases",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D30",
+  "es": "Resolución de conflictos en línea",
+  "en": "Online Dispute Resolution (ODR)",
+  "otras": [
+   "Mediación en línea",
+   "Plataformas de resolución en línea"
+  ],
+  "seccion": "D",
+  "categoria": "ODR",
+  "subcategoria": "tecnológico",
+  "jurisdiccion": [
+   "INT",
+   "US-FED",
+   "UK",
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos / tecnología",
+  "naturaleza": "mixta",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Partes",
+   "Neutral",
+   "Plataforma",
+   "Abogados"
+  ],
+  "definicion": "Uso de plataformas digitales para negociar, mediar o arbitrar. Plantea problemas de seguridad, prueba, firma y acceso.",
+  "marco": "PENDIENTE DE VERIFICAR",
+  "comparacion": "En la UE existió una plataforma para consumo; en EE. UU. hay programas de tribunales y empresas; en Chile hay iniciativas parciales.",
+  "modulos": [
+   28,
+   74
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación en salud y consumo",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Intervención en audiencias telemáticas",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Resolución de conflictos en línea (ODR): plataformas, garantías y límites",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial",
+   "Servicio Nacional del Consumidor"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D31",
+  "es": "Med-Arb",
+  "en": "Med-Arb",
+  "otras": [
+   "Mediación-arbitraje"
+  ],
+  "seccion": "D",
+  "categoria": "ADR híbrido",
+  "subcategoria": "híbrido",
+  "jurisdiccion": [
+   "INT",
+   "US-FED",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "mixta",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Mediador-árbitro",
+   "Partes"
+  ],
+  "definicion": "Proceso que empieza con mediación y, si no hay acuerdo, pasa a arbitraje. Cuando lo hace la misma persona hay riesgos de imparcialidad y confidencialidad.",
+  "marco": "Acuerdo contractual de las partes; PENDIENTE DE VERIFICAR en Chile",
+  "comparacion": "En Chile se usa por acuerdo de las partes; no hay regulación específica general.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Arbitraje: concepto y clases",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Mecanismos híbridos: Med-Arb y Arb-Med",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D32",
+  "es": "Arb-Med",
+  "en": "Arb-Med",
+  "otras": [
+   "Arbitraje-mediación"
+  ],
+  "seccion": "D",
+  "categoria": "ADR híbrido",
+  "subcategoria": "híbrido",
+  "jurisdiccion": [
+   "INT",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "mixta",
+  "etapa": "arbitral",
+  "participantes": [
+   "Árbitro",
+   "Mediador",
+   "Partes"
+  ],
+  "definicion": "Se dicta o se prepara el laudo y luego se intenta mediar; si falla se entrega el laudo. Pretende separar roles y mantener presión.",
+  "marco": "Acuerdo contractual; PENDIENTE DE VERIFICAR",
+  "comparacion": "Hay variantes en Asia y arbitraje internacional; en Chile es contractual.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Arbitraje: concepto y clases",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Mecanismos híbridos: Med-Arb y Arb-Med",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D33",
+  "es": "Arbitraje nacional",
+  "en": "Domestic arbitration",
+  "otras": [
+   "Arbitraje interno"
+  ],
+  "seccion": "D",
+  "categoria": "arbitraje",
+  "subcategoria": "nacional",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Arbitraje",
+  "naturaleza": "procesal (arbitral)",
+  "etapa": "arbitral",
+  "participantes": [
+   "Árbitro",
+   "Partes",
+   "Abogados"
+  ],
+  "definicion": "Procedimiento arbitral entre partes y objeto locales, regulado por la ley chilena sobre arbitraje y por el acuerdo.",
+  "marco": "Código Orgánico de Tribunales y Código de Procedimiento Civil (Chile), sin números",
+  "comparacion": "Distinto del arbitraje comercial internacional, que tiene su propia ley.",
+  "modulos": [
+   28,
+   71
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Arbitraje: concepto y clases",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Cláusula compromisoria y compromiso",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Árbitro de derecho, arbitrador y mixto",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Procedimiento arbitral",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Recursos y cumplimiento del laudo",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Audiencia arbitral: prueba, alegatos y laudo en la práctica",
+    "nueva": true
+   },
+   {
+    "modulo": 71,
+    "titulo": "Arbitraje nacional e internacional: instituciones, reglas y comparación",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D34",
+  "es": "Arbitraje internacional",
+  "en": "International arbitration",
+  "otras": [
+   "Arbitraje comercial internacional",
+   "International commercial arbitration"
+  ],
+  "seccion": "D",
+  "categoria": "arbitraje",
+  "subcategoria": "internacional",
+  "jurisdiccion": [
+   "CL",
+   "INT",
+   "US-FED",
+   "UK"
+  ],
+  "rama": "Arbitraje internacional",
+  "naturaleza": "procesal (arbitral)",
+  "etapa": "arbitral",
+  "participantes": [
+   "Tribunal arbitral",
+   "Partes",
+   "Abogados",
+   "Testigos y peritos"
+  ],
+  "definicion": "Arbitraje con elementos extranjeros regido por ley y reglas arbitrales para disputas comerciales con conexión transfronteriza.",
+  "marco": "Ley de arbitraje comercial internacional (Chile); Convención de Nueva York; reglas institucionales",
+  "comparacion": "El modelo internacional inspirado en la ley modelo es compartido por varios sistemas; no confundir con arbitraje chileno interno.",
+  "modulos": [
+   28,
+   71
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Arbitraje comercial internacional",
+    "nueva": false
+   },
+   {
+    "modulo": 71,
+    "titulo": "Arbitraje comercial internacional: convenio arbitral",
+    "nueva": false
+   },
+   {
+    "modulo": 71,
+    "titulo": "Ley chilena de arbitraje comercial internacional: marco general",
+    "nueva": false
+   },
+   {
+    "modulo": 71,
+    "titulo": "Convención de Nueva York sobre reconocimiento de laudos",
+    "nueva": false
+   },
+   {
+    "modulo": 71,
+    "titulo": "Cumplimiento y anulación de laudos arbitrales",
+    "nueva": false
+   },
+   {
+    "modulo": 71,
+    "titulo": "Arbitraje nacional e internacional: instituciones, reglas y comparación",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial",
+   "UNCITRAL"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-D35",
+  "es": "Mecanismos de resolución de controversias contractuales",
+  "en": "Contractual dispute resolution mechanisms",
+  "otras": [
+   "Cláusulas escalonadas",
+   "Multi-tier dispute resolution clauses"
+  ],
+  "seccion": "D",
+  "categoria": "ADR contractual",
+  "subcategoria": "contratos",
+  "jurisdiccion": [
+   "CL",
+   "INT",
+   "US-NY",
+   "UK"
+  ],
+  "rama": "Derecho de contratos",
+  "naturaleza": "extraprocesal",
+  "etapa": "corporativa / prejudicial",
+  "participantes": [
+   "Partes",
+   "Abogados",
+   "Neutrales"
+  ],
+  "definicion": "Cláusulas que ordenan negociación, mediación y arbitraje en etapas, o dispute boards en obras. Son voluntarias y contractuales.",
+  "marco": "Código Civil y reglas institucionales (Chile y exterior)",
+  "comparacion": "Frecuentes en contratos internacionales y de construcción.",
+  "modulos": [
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-DX01",
+  "es": "Oferta formal de transacción (offer of judgment)",
+  "en": "Offer of judgment",
+  "otras": [
+   "Rule 68 offer",
+   "Formal settlement offer"
+  ],
+  "seccion": "D",
+  "categoria": "transacción",
+  "subcategoria": "oferta",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Derecho procesal civil",
+  "naturaleza": "procesal",
+  "etapa": "pretrial",
+  "participantes": [
+   "Demandado",
+   "Demandante",
+   "Abogados"
+  ],
+  "definicion": "Oferta formal de acuerdo con efectos sobre costas si el rechazo conduce a un resultado menos favorable.",
+  "marco": "Federal Rules of Civil Procedure (EE. UU.) y normas estatales",
+  "comparacion": "No existe equivalente exacto en Chile; la transacción y el avenimiento tienen otro régimen de costas.",
+  "modulos": [
+   20,
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 20,
+    "titulo": "Contrato de transacción",
+    "nueva": false
+   },
+   {
+    "modulo": 72,
+    "titulo": "Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "New York State Unified Court System"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-DX02",
+  "es": "Ombudsman y mediación institucional",
+  "en": "Ombudsman",
+  "otras": [
+   "Defensor del cliente",
+   "Defensoría"
+  ],
+  "seccion": "D",
+  "categoria": "mediación",
+  "subcategoria": "institucional",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Ombudsman",
+   "Persona reclamante",
+   "Institución"
+  ],
+  "definicion": "Persona o unidad independiente que recibe reclamos y propone soluciones sin carácter vinculante en bancos, universidades u organismos.",
+  "marco": "PENDIENTE DE VERIFICAR",
+  "comparacion": "Varía mucho por sector; no confundir con tribunales ni con el arbitraje.",
+  "modulos": [
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación en salud y consumo",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Métodos alternativos de resolución de conflictos: panorama y selección del mecanismo",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-DX03",
+  "es": "Determinación por experto",
+  "en": "Expert determination",
+  "otras": [
+   "Peritaje arbitral",
+   "Experto decisor"
+  ],
+  "seccion": "D",
+  "categoria": "ADR",
+  "subcategoria": "técnica",
+  "jurisdiccion": [
+   "UK",
+   "INT",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos",
+  "naturaleza": "extraprocesal",
+  "etapa": "prejudicial",
+  "participantes": [
+   "Experto",
+   "Partes"
+  ],
+  "definicion": "Las partes encargan a un experto la resolución vinculante de un punto técnico, por acuerdo.",
+  "marco": "Acuerdo contractual; PENDIENTE DE VERIFICAR en Chile",
+  "comparacion": "En Chile el equivalente funcional suele ser el peritaje contractual o el arbitraje técnico.",
+  "modulos": [
+   75,
+   28
+  ],
+  "clases": [
+   {
+    "modulo": 75,
+    "titulo": "Prueba pericial y valoración de informes técnicos",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Evaluación neutral temprana y determinación por experto",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-DX04",
+  "es": "Dispute boards",
+  "en": "Dispute boards",
+  "otras": [
+   "Paneles de resolución de disputas",
+   "Comités de disputas"
+  ],
+  "seccion": "D",
+  "categoria": "ADR contractual",
+  "subcategoria": "obras",
+  "jurisdiccion": [
+   "INT",
+   "COMPARADO"
+  ],
+  "rama": "Derecho de la construcción",
+  "naturaleza": "extraprocesal",
+  "etapa": "ejecución contractual",
+  "participantes": [
+   "Panel de expertos",
+   "Contratante",
+   "Contratista"
+  ],
+  "definicion": "Paneles permanentes que siguen un proyecto y resuelven o recomiendan sobre disputas de obra.",
+  "marco": "Contratos y reglas de instituciones internacionales (PENDIENTE DE VERIFICAR)",
+  "comparacion": "Frecuente en contratos de infraestructura internacional.",
+  "modulos": [
+   48
+  ],
+  "clases": [
+   {
+    "modulo": 48,
+    "titulo": "Cláusulas de resolución de conflictos y arbitraje comercial",
+    "nueva": false
+   },
+   {
+    "modulo": 48,
+    "titulo": "Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "Poder Judicial"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-F01",
+  "es": "Juicio simulado",
+  "en": "Mock Trial",
+  "otras": [
+   "Simulación de juicio oral",
+   "Juicio ficticio"
+  ],
+  "seccion": "F",
+  "categoria": "simulación",
+  "subcategoria": "juicio completo",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica / pedagogía",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Estudiantes",
+   "Jueces simulados",
+   "Observadores",
+   "Docente"
+  ],
+  "definicion": "Representación didáctica de un juicio con caso ficticio, roles y reglas procesales. Permite practicar teoría del caso, prueba y alegatos.",
+  "marco": "Reglas de la clínica o del programa; rotulado FICTICIO",
+  "comparacion": "Los mock trials en EE. UU. son una actividad muy difundida; en Chile se usa en clínicas y talleres.",
+  "modulos": [
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencia",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Diseño de la estrategia procesal",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Juicio simulado completo (mock trial): diseño, roles y evaluación",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Diseño de casos simulados de complejidad progresiva y rotación de roles",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F02",
+  "es": "Tribunal simulado de argumentación",
+  "en": "Moot Court",
+  "otras": [
+   "Moot",
+   "Concurso de debate judicial",
+   "Competencia de alegatos"
+  ],
+  "seccion": "F",
+  "categoria": "simulación",
+  "subcategoria": "apelación y argumentación",
+  "jurisdiccion": [
+   "US-FED",
+   "INT",
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Estudiantes",
+   "Jueces simulados",
+   "Docente"
+  ],
+  "definicion": "Simulación centrada en escritos y alegatos orales ante un tribunal, típicamente de apelación o internacional.",
+  "marco": "Reglas del concurso o programa; modelo de tribunales superiores",
+  "comparacion": "En EE. UU. e internacional (p. ej. concursos de derecho internacional) es tradicional; en Chile hay concursos universitarios.",
+  "modulos": [
+   74,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Técnica del alegato de apertura",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Técnica del alegato de clausura",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Tribunal simulado de argumentación (moot court): escrito y alegato oral",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F03",
+  "es": "Jurado simulado",
+  "en": "Mock Jury",
+  "otras": [
+   "Jurado ficticio",
+   "Panel de jurados simulados"
+  ],
+  "seccion": "F",
+  "categoria": "simulación",
+  "subcategoria": "jurado",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Derecho procesal / psicología jurídica",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento y estrategia",
+  "participantes": [
+   "Jurados simulados",
+   "Equipo de litigio",
+   "Consultores"
+  ],
+  "definicion": "Grupo de personas que escucha una versión corta del caso y delibera para probar estrategias. Se usa también como práctica real previa al juicio en EE. UU.",
+  "marco": "Prácticas profesionales de litigación; no es institución legal",
+  "comparacion": "No hay jurado en el proceso chileno; se usa solo como herramienta comparada o de entrenamiento.",
+  "modulos": [
+   95,
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Sesgos cognitivos y emociones de quien decide",
+    "nueva": false
+   },
+   {
+    "modulo": 72,
+    "titulo": "Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F04",
+  "es": "Deposición simulada",
+  "en": "Mock Deposition",
+  "otras": [
+   "Deposición ficticia",
+   "Ejercicio de deposition"
+  ],
+  "seccion": "F",
+  "categoria": "simulación",
+  "subcategoria": "prueba",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Procedimiento civil comparado",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Estudiantes",
+   "Testigo simulado",
+   "Abogados"
+  ],
+  "definicion": "Ensayo del interrogatorio de testigos o partes fuera del tribunal, propio del discovery estadounidense.",
+  "marco": "Federal Rules of Civil Procedure (EE. UU.), normas sobre deposiciones",
+  "comparacion": "No existe equivalente exacto en Chile; la figura más próxima es la declaración de parte o la prueba testimonial anticipada.",
+  "modulos": [
+   74,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Examen directo del testigo",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Contraexamen y técnicas de confrontación",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Deposición simulada: preparación, examen y objeciones",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F05",
+  "es": "Negociación simulada",
+  "en": "Mock Negotiation",
+  "otras": [
+   "Simulación de negociación",
+   "Role-play de negociación"
+  ],
+  "seccion": "F",
+  "categoria": "simulación",
+  "subcategoria": "negociación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos / pedagogía",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Estudiantes",
+   "Observadores",
+   "Docente"
+  ],
+  "definicion": "Ejercicio con roles y hechos ficticios para practicar preparación, concesiones y cierre.",
+  "marco": "Metodología del programa",
+  "comparacion": "Muy común en formación de negociación en EE. UU. y Europa.",
+  "modulos": [
+   82,
+   95
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Negociación y salida alternativa del conflicto",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Negociación avanzada: intereses, alternativas y concesiones",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulaciones de negociación, mediación y arbitraje con roles",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F06",
+  "es": "Mediación simulada",
+  "en": "Mock Mediation",
+  "otras": [
+   "Role-play de mediación"
+  ],
+  "seccion": "F",
+  "categoria": "simulación",
+  "subcategoria": "mediación",
+  "jurisdiccion": [
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Resolución de conflictos / pedagogía",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Mediador simulado",
+   "Partes simuladas",
+   "Observadores"
+  ],
+  "definicion": "Ejercicio en que se practica el rol del mediador, el caucus y la redacción de acuerdos.",
+  "marco": "Metodología del programa",
+  "comparacion": "Práctica estándar en capacitación de mediadores.",
+  "modulos": [
+   28,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Mediación: principios y rol del mediador",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulaciones de negociación, mediación y arbitraje con roles",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Ministerio de Justicia y Derechos Humanos"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F07",
+  "es": "Arbitraje simulado",
+  "en": "Mock Arbitration",
+  "otras": [
+   "Simulación de arbitraje"
+  ],
+  "seccion": "F",
+  "categoria": "simulación",
+  "subcategoria": "arbitraje",
+  "jurisdiccion": [
+   "INT",
+   "CL",
+   "COMPARADO"
+  ],
+  "rama": "Arbitraje / pedagogía",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Árbitros simulados",
+   "Abogados",
+   "Testigos simulados"
+  ],
+  "definicion": "Simulación de audiencia arbitral con escritos, prueba y laudo; hay concursos internacionales conocidos.",
+  "marco": "Reglas del concurso o programa",
+  "comparacion": "En concursos internacionales se simula arbitraje comercial o de inversión; en Chile se aplica en clínicas.",
+  "modulos": [
+   28,
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 28,
+    "titulo": "Procedimiento arbitral",
+    "nueva": false
+   },
+   {
+    "modulo": 28,
+    "titulo": "Arbitraje comercial internacional",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulaciones de negociación, mediación y arbitraje con roles",
+    "nueva": true
+   },
+   {
+    "modulo": 28,
+    "titulo": "Audiencia arbitral: prueba, alegatos y laudo en la práctica",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F08",
+  "es": "Audiencia simulada",
+  "en": "Mock Hearing",
+  "otras": [
+   "Simulación de audiencia",
+   "Audiencia ficticia"
+  ],
+  "seccion": "F",
+  "categoria": "simulación",
+  "subcategoria": "audiencia",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "COMPARADO"
+  ],
+  "rama": "Práctica jurídica",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Juez simulado",
+   "Abogados",
+   "Partes",
+   "Observadores"
+  ],
+  "definicion": "Audiencia reducida (cautelar, de control de detención, de prueba, etc.) con caso ficticio para practicar intervenciones breves.",
+  "marco": "Reglas del programa; rotulado FICTICIO",
+  "comparacion": "Complemento del mock trial para audiencias específicas.",
+  "modulos": [
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencia",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Audiencias simuladas progresivas: de la audiencia simple al juicio completo",
+    "nueva": true
+   },
+   {
+    "modulo": 82,
+    "titulo": "Diseño de casos simulados de complejidad progresiva y rotación de roles",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Poder Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F09",
+  "es": "Preparación de testigos",
+  "en": "Witness Preparation",
+  "otras": [
+   "Entrenamiento de testigos",
+   "Witness prep",
+   "Preparación del declarante"
+  ],
+  "seccion": "F",
+  "categoria": "preparación",
+  "subcategoria": "testigos",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Ética profesional / litigación",
+  "naturaleza": "extraprocesal",
+  "etapa": "previa a juicio",
+  "participantes": [
+   "Abogado",
+   "Testigo"
+  ],
+  "definicion": "Preparar legítimamente a un testigo significa explicarle el procedimiento, repasar los hechos que él conoce, familiarizarlo con la sala y las preguntas posibles, y recordarle decir la verdad. Inducir, manipular o fabricar su declaración (sugerir qué decir, entregar hechos que no vivió, ocultar o alterar su recuerdo) es faltar a la ética y puede ser delito o infracción procesal.",
+  "marco": "Códigos de ética profesional del abogado (Chile) y Model Rules of Professional Conduct y normas de Nueva York (EE. UU.); PENDIENTE DE VERIFICAR el alcance exacto en Chile",
+  "comparacion": "En EE. UU. la witness preparation es una práctica reconocida con límites éticos; en Chile no está regulada como tal y la ética impone no inducir. Diferencia clave: informar y ordenar vs. dictar o alterar.",
+  "modulos": [
+   74,
+   75,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Examen directo del testigo",
+    "nueva": false
+   },
+   {
+    "modulo": 75,
+    "titulo": "Prueba testimonial y psicología del testimonio",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Ética de la litigación penal",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Colegio de Abogados de Chile",
+   "American Bar Association"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F10",
+  "es": "Preparación de peritos",
+  "en": "Expert Witness Preparation",
+  "otras": [
+   "Preparación del perito",
+   "Expert prep"
+  ],
+  "seccion": "F",
+  "categoria": "preparación",
+  "subcategoria": "peritos",
+  "jurisdiccion": [
+   "CL",
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Ética profesional / prueba pericial",
+  "naturaleza": "extraprocesal",
+  "etapa": "previa a juicio",
+  "participantes": [
+   "Abogado",
+   "Perito"
+  ],
+  "definicion": "Preparar legítimamente a un perito implica entregarle los antecedentes completos, aclarar su rol, revisar la metodología y practicar su exposición. Inducirlo a cambiar conclusiones, influir en su independencia o entregarle conclusiones prefabricadas es ilegítimo.",
+  "marco": "Código Procesal Penal, Código de Procedimiento Civil (Chile) sobre peritos; Federal Rules of Evidence (EE. UU.) sobre expertos; PENDIENTE DE VERIFICAR",
+  "comparacion": "En EE. UU. el experto puede ser contratado por una parte, con reglas de divulgación; en Chile el perito judicial es designado por tribunal o propuesto por partes, con independencia como deber.",
+  "modulos": [
+   75,
+   74,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 75,
+    "titulo": "Prueba pericial y valoración de informes técnicos",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Interrogatorio de peritos y contraexamen pericial",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Declaración de peritos y su examen",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Preparación de peritos: informe, exposición y contraexamen",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "LeyChile",
+   "United States Courts"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F11",
+  "es": "Práctica de interrogatorio directo",
+  "en": "Direct examination practice",
+  "otras": [
+   "Ensayo de examen directo"
+  ],
+  "seccion": "F",
+  "categoria": "entrenamiento",
+  "subcategoria": "interrogatorio",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Litigación oral",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Abogado",
+   "Testigo simulado",
+   "Observadores"
+  ],
+  "definicion": "Ejercicio repetido de preguntas abiertas para que el testigo cuente los hechos con orden y claridad.",
+  "marco": "Metodología de litigación oral",
+  "comparacion": "Corresponde al examen directo chileno y al direct examination estadounidense.",
+  "modulos": [
+   74,
+   34
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Examen directo del testigo",
+    "nueva": false
+   },
+   {
+    "modulo": 34,
+    "titulo": "Examen directo de testigos",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Taller de interrogatorio directo y contrainterrogatorio con retroalimentación",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F12",
+  "es": "Práctica de contrainterrogatorio",
+  "en": "Cross-examination practice",
+  "otras": [
+   "Ensayo de contraexamen"
+  ],
+  "seccion": "F",
+  "categoria": "entrenamiento",
+  "subcategoria": "interrogatorio",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Litigación oral",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Abogado",
+   "Testigo simulado",
+   "Observadores"
+  ],
+  "definicion": "Entrenamiento de preguntas cerradas y sugestivas para confrontar o limitar a un testigo, respetando objeciones y límites éticos.",
+  "marco": "Metodología de litigación oral",
+  "comparacion": "Equivale al contraexamen chileno y a la cross-examination.",
+  "modulos": [
+   74
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Contraexamen y técnicas de confrontación",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Objeciones durante el interrogatorio",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Taller de interrogatorio directo y contrainterrogatorio con retroalimentación",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F13",
+  "es": "Ensayo de alegatos de apertura",
+  "en": "Opening statement rehearsal",
+  "otras": [
+   "Práctica de alegato inicial"
+  ],
+  "seccion": "F",
+  "categoria": "entrenamiento",
+  "subcategoria": "alegato",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Litigación oral",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Abogado",
+   "Observadores"
+  ],
+  "definicion": "Ensayo cronometrado del alegato inicial con retroalimentación sobre estructura, claridad y límites.",
+  "marco": "Metodología de litigación oral",
+  "comparacion": "Corresponde a la apertura del juicio oral.",
+  "modulos": [
+   74
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Técnica del alegato de apertura",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Preparación de la audiencia y teoría del caso oral",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Ensayo de alegatos de apertura y de clausura con retroalimentación",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F14",
+  "es": "Ensayo de alegatos de clausura",
+  "en": "Closing argument rehearsal",
+  "otras": [
+   "Práctica de alegato final"
+  ],
+  "seccion": "F",
+  "categoria": "entrenamiento",
+  "subcategoria": "alegato",
+  "jurisdiccion": [
+   "CL",
+   "US-FED"
+  ],
+  "rama": "Litigación oral",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Abogado",
+   "Observadores"
+  ],
+  "definicion": "Ensayo del alegato final que une prueba y derecho, con retroalimentación.",
+  "marco": "Metodología de litigación oral",
+  "comparacion": "Corresponde a la clausura del juicio oral.",
+  "modulos": [
+   74
+  ],
+  "clases": [
+   {
+    "modulo": 74,
+    "titulo": "Técnica del alegato de clausura",
+    "nueva": false
+   },
+   {
+    "modulo": 74,
+    "titulo": "Ensayo de alegatos de apertura y de clausura con retroalimentación",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F15",
+  "es": "Grupos focales jurídicos",
+  "en": "Legal Focus Groups",
+  "otras": [
+   "Focus group jurídico",
+   "Pruebas de mensaje"
+  ],
+  "seccion": "F",
+  "categoria": "estrategia",
+  "subcategoria": "investigación de percepción",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY",
+   "COMPARADO"
+  ],
+  "rama": "Litigación / psicología jurídica",
+  "naturaleza": "extraprocesal",
+  "etapa": "previa a juicio",
+  "participantes": [
+   "Moderador",
+   "Participantes legos",
+   "Equipo de litigio"
+  ],
+  "definicion": "Grupos de personas que reaccionan a temas del caso para estimar cómo se perciben argumentos. Se usa para validar narrativas y detectar sesgos.",
+  "marco": "Prácticas profesionales; sujeto a confidencialidad y ética",
+  "comparacion": "Más extendido en EE. UU. por el jurado; en Chile sirve para probar claridad del relato.",
+  "modulos": [
+   95
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Sesgos cognitivos y emociones de quien decide",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Estructura persuasiva del escrito y del alegato",
+    "nueva": false
+   },
+   {
+    "modulo": 95,
+    "titulo": "Grupos focales jurídicos y pruebas de mensaje con público lego",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F16",
+  "es": "Simulación de selección de jurado",
+  "en": "Mock Voir Dire",
+  "otras": [
+   "Voir dire simulado",
+   "Selección simulada de jurados"
+  ],
+  "seccion": "F",
+  "categoria": "simulación",
+  "subcategoria": "jurado",
+  "jurisdiccion": [
+   "US-FED",
+   "US-NY"
+  ],
+  "rama": "Derecho procesal comparado",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Juez simulado",
+   "Abogados",
+   "Candidatos a jurado simulados"
+  ],
+  "definicion": "Ejercicio de interrogatorio de candidatos a jurado y planteamiento de recusaciones.",
+  "marco": "Federal Rules of Criminal Procedure y normas de Nueva York sobre selección del jurado",
+  "comparacion": "No existe equivalente exacto en Chile, que no tiene jurado.",
+  "modulos": [
+   95,
+   72
+  ],
+  "clases": [
+   {
+    "modulo": 95,
+    "titulo": "Sesgos cognitivos y emociones de quien decide",
+    "nueva": false
+   },
+   {
+    "modulo": 72,
+    "titulo": "Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "United States Courts",
+   "New York State Unified Court System"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-F17",
+  "es": "Revisión crítica por equipo contrario",
+  "en": "Legal Red Team Review",
+  "otras": [
+   "Red team jurídico",
+   "Equipo adversario",
+   "Murder board"
+  ],
+  "seccion": "F",
+  "categoria": "estrategia",
+  "subcategoria": "revisión adversarial",
+  "jurisdiccion": [
+   "US-FED",
+   "COMPARADO",
+   "CL"
+  ],
+  "rama": "Litigación / estrategia",
+  "naturaleza": "extraprocesal",
+  "etapa": "previa a juicio",
+  "participantes": [
+   "Equipo de litigio",
+   "Red team"
+  ],
+  "definicion": "Un equipo independiente ataca el caso, los escritos y el plan para descubrir debilidades antes de la audiencia.",
+  "marco": "Prácticas profesionales",
+  "comparacion": "En EE. UU. se llama murder board para alegatos de apelación; en Chile se usa informalmente.",
+  "modulos": [
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Diseño de la estrategia procesal",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Reflexión crítica sobre el desempeño",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Revisión crítica por equipo contrario (red team) del caso",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada"
+ },
+ {
+  "id": "ACT-FX01",
+  "es": "Evaluación y rúbricas de simulaciones",
+  "en": "Simulation assessment",
+  "otras": [
+   "Rúbrica de evaluación",
+   "Retroalimentación estructurada"
+  ],
+  "seccion": "F",
+  "categoria": "evaluación",
+  "subcategoria": "simulación",
+  "jurisdiccion": [
+   "COMPARADO",
+   "CL"
+  ],
+  "rama": "Pedagogía jurídica",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Docente",
+   "Observadores",
+   "Estudiantes"
+  ],
+  "definicion": "Criterios objetivos para evaluar desempeño: preparación, técnica, ética y trabajo en equipo.",
+  "marco": "Metodología del programa",
+  "comparacion": "Estándar en clínicas jurídicas.",
+  "modulos": [
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Reflexión crítica sobre el desempeño",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada",
+  "extra": true
+ },
+ {
+  "id": "ACT-FX02",
+  "es": "Simulación progresiva de complejidad",
+  "en": "Progressive simulation",
+  "otras": [
+   "Escalera de simulaciones",
+   "Roles rotativos"
+  ],
+  "seccion": "F",
+  "categoria": "simulación",
+  "subcategoria": "diseño",
+  "jurisdiccion": [
+   "COMPARADO",
+   "CL"
+  ],
+  "rama": "Pedagogía jurídica",
+  "naturaleza": "extraprocesal",
+  "etapa": "entrenamiento",
+  "participantes": [
+   "Docente",
+   "Estudiantes"
+  ],
+  "definicion": "Secuencia de ejercicios que parte de entrevistas y audiencias breves y avanza a juicios completos, con rotación de roles.",
+  "marco": "Metodología del programa",
+  "comparacion": "Buenas prácticas de educación clínica.",
+  "modulos": [
+   82
+  ],
+  "clases": [
+   {
+    "modulo": 82,
+    "titulo": "Metodología de la clínica jurídica",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Simulación de audiencia",
+    "nueva": false
+   },
+   {
+    "modulo": 82,
+    "titulo": "Diseño de casos simulados de complejidad progresiva y rotación de roles",
+    "nueva": true
+   }
+  ],
+  "fuentes": [
+   "Academia Judicial"
+  ],
+  "estado": "planificada",
+  "extra": true
+ }
+]

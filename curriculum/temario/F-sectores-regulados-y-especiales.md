@@ -3,9 +3,9 @@
 
 # Bloque F · Sectores regulados y especiales
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -34,6 +34,7 @@ Prerrequisitos: 13, 14, 15
 - Tribunales Ambientales: competencia y procedimientos
 - Protección de la biodiversidad, áreas protegidas y recursos forestales
 - Cambio climático, residuos y responsabilidad extendida del productor
+- Audiencias, alegatos y conciliación ante los Tribunales Ambientales
 
 ## 58 · Aguas, minería y energía
 Objetivo: dominar el régimen de los recursos naturales de uso económico y su relación con propiedad, concesiones y regulación sectorial.
@@ -89,6 +90,7 @@ Prerrequisitos: 13, 14, 30
 - Donación y trasplante de órganos
 - Salud mental e internación involuntaria
 - Bioética: inicio y final de la vida en el debate jurídico
+- Comités de ética y tribunales de ética profesional en salud: sesiones y audiencias
 
 ## 61 · Educación, discapacidad, personas mayores y migración
 Objetivo: estudiar la protección jurídica de grupos que requieren regulación especial y de la movilidad humana.
@@ -105,6 +107,7 @@ Prerrequisitos: 13, 14, 15
 - Ley de migración y extranjería: ingreso, residencia y expulsión
 - Refugio y protección complementaria
 - Derechos de personas migrantes y debido proceso en procedimientos migratorios
+- Audiencias y procedimientos migratorios: expulsión, reclamo y comparación con el immigration court
 
 ## 62 · Propiedad intelectual e industrial
 Objetivo: dominar los regímenes de derecho de autor, marcas, patentes y otras creaciones, con sus procedimientos y su protección.

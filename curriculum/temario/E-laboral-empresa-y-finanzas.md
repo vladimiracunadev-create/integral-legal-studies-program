@@ -3,9 +3,9 @@
 
 # Bloque E · Laboral, empresa y finanzas
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -41,6 +41,11 @@ Prerrequisitos: 17, 18
 - Terminación del contrato: causales y finiquito
 - Despido por necesidades de la empresa y autodespido
 - Despido injustificado, indemnizaciones y tutela laboral
+- Investigación de acoso laboral: plan, entrevistas e informe
+- Reunión de desvinculación laboral: preparación, comunicación y finiquito
+- Negociación de desvinculaciones: reunión, finiquito e indemnizaciones
+- Investigación interna en la empresa: entrevistas, medidas de resguardo e informe
+- Procedimiento de investigación de la Ley Karin: denuncia, entrevistas y resolución
 
 ## 45 · Derecho colectivo del trabajo
 Objetivo: Analizar la organización sindical, la negociación colectiva y la huelga en el sistema chileno.
@@ -55,6 +60,10 @@ Prerrequisitos: 44
 - Huelga: concepto, efectos y reemplazo
 - Negociación colectiva en el sector público y sus límites
 - Derecho colectivo comparado y diálogo social
+- Mediación y conciliación en conflictos laborales
+- Negociación con organizaciones sindicales: preparación, mesa y acuerdos
+- Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo
+- Asambleas y reuniones sindicales: convocatoria, quórum y acta
 
 ## 46 · Proceso laboral, seguridad social y riesgos del trabajo
 Objetivo: (La previsión social se profundiza en el módulo 87.) Dominar los procedimientos judiciales laborales y los sistemas de seguridad social y de accidentes del trabajo.
@@ -74,6 +83,14 @@ Prerrequisitos: 26, 44
 - Accidentes del trabajo y enfermedades profesionales
 - Prevención de riesgos y responsabilidad civil del empleador
 - Recurso de unificación de jurisprudencia laboral
+- Audiencias preparatoria y de juicio en el procedimiento laboral
+- Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio
+- Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba
+- Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta
+- Fiscalización laboral: visita inspectiva, descargos y reconsideración
+- Reuniones y diligencias tras un accidente del trabajo
+- Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza
+- Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares
 
 ## 47 · Sociedades y gobierno corporativo
 Objetivo: Conocer los tipos societarios, su administración y las reglas de gobierno corporativo aplicables en Chile.
@@ -97,6 +114,10 @@ Prerrequisitos: 19, 20
 - Grupos empresariales y sociedades relacionadas
 - Empresa familiar: protocolo, sucesión y gobierno
 - Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica
+- Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta
+- Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento
+- Conflictos societarios y de administración: vías de solución
+- Constitución de sociedades y entrada y salida de socios: negociación y acuerdos
 
 ## 48 · Contratos comerciales y fusiones y adquisiciones
 Objetivo: Estructurar contratos mercantiles y operaciones de adquisición y reorganización empresarial.
@@ -117,6 +138,16 @@ Prerrequisitos: 19, 47
 - Declaraciones, garantías e indemnizaciones
 - Ofertas públicas de adquisición de acciones
 - Integración posterior y cierre de la operación
+- Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos
+- Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards
+- Negociación contractual: borradores, cláusulas críticas y cierre
+- Negociación contractual comercial: preparación, mesa y cierre
+- Revisión contractual y matriz de riesgos del contrato
+- Reuniones de M&A: term sheet, negociación y cierre
+- Franquicias, distribución, licencias y transferencia tecnológica: negociación
+- Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras
+- Licitaciones privadas y procesos competitivos de contratación
+- Contratación comercial nacional e internacional: negociación con proveedores y clientes
 
 ## 49 · Startups, venture capital y emprendimiento
 Objetivo: Aplicar el derecho societario y contractual a la creación y financiamiento de empresas de base tecnológica.
@@ -147,6 +178,9 @@ Prerrequisitos: 20, 26, 27
 - Procedimientos para personas deudoras
 - Delitos concursales
 - Insolvencia transfronteriza y derecho comparado
+- Reuniones de acreedores y negociación de acuerdos de reorganización
+- Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores
+- Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores
 
 ## 51 · Derecho tributario
 Objetivo: Comprender el sistema tributario chileno, sus principales impuestos y las reglas de aplicación e interpretación.
@@ -188,6 +222,8 @@ Prerrequisitos: 26, 51
 - Valoración, clasificación y origen de las mercancías
 - Infracciones aduaneras y procedimiento
 - Defensa del contribuyente y acciones constitucionales
+- Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista
+- Diligencias probatorias y de fiscalización en materia tributaria y aduanera
 
 ## 53 · Contabilidad, finanzas y peritaje económico
 Objetivo: Leer información financiera y emplear herramientas económicas en la práctica jurídica y pericial.
@@ -258,6 +294,8 @@ Prerrequisitos: 19, 51
 - Acciones colectivas y comercio electrónico
 - Protección de datos del consumidor y tratamiento comercial
 - Procedimiento de consumo ante los juzgados de policía local
+- Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia
+- Declaraciones y delación compensada ante la Fiscalía Nacional Económica
 
 <!-- pie:inicio -->
 ---

@@ -3,9 +3,9 @@
 
 # Módulo 21 · Responsabilidad civil contractual y extracontractual
 
-**Integral Legal Studies Program · 95 módulos · 1.671 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.890 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.671-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.890-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 21](../../assets/modulos/modulo-21.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 15 clases (12 de contenido y 3 de cierre) · Clases 0354–0368 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 15 clases (12 de contenido y 3 de cierre) · Clases 0363–0377 · Jurisdicción principal: Chile
 
 [← Módulo 20](modulo-20.md) · [Módulo 22 →](modulo-22.md)
 
@@ -36,26 +36,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0354 | Fundamentos de la responsabilidad civil | contenido | planificada |
-| 0355 | Responsabilidad contractual: requisitos | contenido | planificada |
-| 0356 | Incumplimiento, culpa y dolo contractual | contenido | planificada |
-| 0357 | Responsabilidad extracontractual: delito y cuasidelito civil | contenido | planificada |
-| 0358 | Elementos: hecho, culpa o dolo, daño y causalidad | contenido | planificada |
-| 0359 | El daño: patrimonial y moral | contenido | planificada |
-| 0360 | Relación de causalidad | contenido | planificada |
-| 0361 | Responsabilidad por el hecho ajeno | contenido | planificada |
-| 0362 | Responsabilidad por el hecho de las cosas y de los animales | contenido | planificada |
-| 0363 | Responsabilidad por daños en materia de consumo y productos | contenido | planificada |
-| 0364 | Causales de exoneración y eximentes | contenido | planificada |
-| 0365 | Acción indemnizatoria, prescripción y avaluación del daño | contenido | planificada |
-| 0366 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0367 | Evaluación aplicada | cierre | planificada |
-| 0368 | Integración y control de vigencia | cierre | planificada |
+| 0363 | Fundamentos de la responsabilidad civil | contenido | planificada |
+| 0364 | Responsabilidad contractual: requisitos | contenido | planificada |
+| 0365 | Incumplimiento, culpa y dolo contractual | contenido | planificada |
+| 0366 | Responsabilidad extracontractual: delito y cuasidelito civil | contenido | planificada |
+| 0367 | Elementos: hecho, culpa o dolo, daño y causalidad | contenido | planificada |
+| 0368 | El daño: patrimonial y moral | contenido | planificada |
+| 0369 | Relación de causalidad | contenido | planificada |
+| 0370 | Responsabilidad por el hecho ajeno | contenido | planificada |
+| 0371 | Responsabilidad por el hecho de las cosas y de los animales | contenido | planificada |
+| 0372 | Responsabilidad por daños en materia de consumo y productos | contenido | planificada |
+| 0373 | Causales de exoneración y eximentes | contenido | planificada |
+| 0374 | Acción indemnizatoria, prescripción y avaluación del daño | contenido | planificada |
+| 0375 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0376 | Evaluación aplicada | cierre | planificada |
+| 0377 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0366. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0367, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0375. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0376, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
