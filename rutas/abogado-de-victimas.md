@@ -3,9 +3,9 @@
 
 # 🕊️ Abogado de víctimas y querellante
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,16 +67,16 @@ Módulos núcleo de este rol, en orden numérico:
 
 1. 📚 [**Módulo 10 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-10.md) (clases 139–164). Es el marco de derechos y garantías en que se mueve toda la víctima y todo imputado.
    Clases clave: [0139 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-10.md), [0146 · Debido proceso y garantías penales constitucionales](../curriculum/modulos/modulo-10.md), [0161 · Tutela judicial efectiva y acceso a la justicia como derecho](../curriculum/modulos/modulo-10.md)
-2. 📚 [**Módulo 24 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-24.md) (clases 439–457). Cubre la violencia intrafamiliar y la protección de niñas, niños y adolescentes.
-   Clases clave: [0440 · Interés superior del niño y derecho a ser oído](../curriculum/modulos/modulo-24.md), [0447 · Violencia intrafamiliar: concepto y sujetos](../curriculum/modulos/modulo-24.md), [0448 · Procedimiento y medidas cautelares en violencia intrafamiliar](../curriculum/modulos/modulo-24.md)
-3. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 673–707). Muestra las etapas por las que pasa una causa y dónde interviene la víctima.
-   Clases clave: [0679 · Inicio del procedimiento: denuncia y querella](../curriculum/modulos/modulo-33.md), [0682 · Formalización de la investigación](../curriculum/modulos/modulo-33.md), [0690 · Salidas alternativas: suspensión condicional del procedimiento](../curriculum/modulos/modulo-33.md), [0691 · Acuerdos reparatorios](../curriculum/modulos/modulo-33.md)
-4. 📚 [**Módulo 35 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-35.md) (clases 728–744). Es el módulo propio del rol: querellante, derechos de la víctima y reparación.
-   Clases clave: [0734 · Querellante y su intervención en el proceso](../curriculum/modulos/modulo-35.md), [0735 · Derechos de la víctima en el proceso penal](../curriculum/modulos/modulo-35.md), [0737 · Medidas de protección de víctimas y testigos](../curriculum/modulos/modulo-35.md), [0738 · Reparación a la víctima y acción civil](../curriculum/modulos/modulo-35.md)
-5. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 797–814). Explica cómo se vive el delito y por qué el proceso puede dañar de nuevo.
-   Clases clave: [0802 · Victimología y tipologías de víctimas](../curriculum/modulos/modulo-39.md), [0803 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0807 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md)
-6. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1816–1832). Aporta la perspectiva de género y la debida diligencia reforzada.
-   Clases clave: [1820 · Estereotipos de género y sesgos en la decisión judicial](../curriculum/modulos/modulo-86.md), [1822 · Convención de Belém do Pará y debida diligencia reforzada](../curriculum/modulos/modulo-86.md), [1824 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-86.md)
+2. 📚 [**Módulo 24 — Infancia, adolescencia y violencia intrafamiliar**](../curriculum/modulos/modulo-24.md) (clases 440–458). Cubre la violencia intrafamiliar y la protección de niñas, niños y adolescentes.
+   Clases clave: [0441 · Interés superior del niño y derecho a ser oído](../curriculum/modulos/modulo-24.md), [0448 · Violencia intrafamiliar: concepto y sujetos](../curriculum/modulos/modulo-24.md), [0449 · Procedimiento y medidas cautelares en violencia intrafamiliar](../curriculum/modulos/modulo-24.md)
+3. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 675–709). Muestra las etapas por las que pasa una causa y dónde interviene la víctima.
+   Clases clave: [0681 · Inicio del procedimiento: denuncia y querella](../curriculum/modulos/modulo-33.md), [0684 · Formalización de la investigación](../curriculum/modulos/modulo-33.md), [0692 · Salidas alternativas: suspensión condicional del procedimiento](../curriculum/modulos/modulo-33.md), [0693 · Acuerdos reparatorios](../curriculum/modulos/modulo-33.md)
+4. 📚 [**Módulo 35 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-35.md) (clases 730–747). Es el módulo propio del rol: querellante, derechos de la víctima y reparación.
+   Clases clave: [0736 · Querellante y su intervención en el proceso](../curriculum/modulos/modulo-35.md), [0737 · Derechos de la víctima en el proceso penal](../curriculum/modulos/modulo-35.md), [0739 · Medidas de protección de víctimas y testigos](../curriculum/modulos/modulo-35.md), [0740 · Reparación a la víctima y acción civil](../curriculum/modulos/modulo-35.md)
+5. 📚 [**Módulo 39 — Psicología jurídica, victimología y criminología**](../curriculum/modulos/modulo-39.md) (clases 801–818). Explica cómo se vive el delito y por qué el proceso puede dañar de nuevo.
+   Clases clave: [0806 · Victimología y tipologías de víctimas](../curriculum/modulos/modulo-39.md), [0807 · Victimización secundaria](../curriculum/modulos/modulo-39.md), [0811 · Credibilidad del relato y declaración de menores](../curriculum/modulos/modulo-39.md)
+6. 📚 [**Módulo 86 — Género, no discriminación y violencia contra las mujeres**](../curriculum/modulos/modulo-86.md) (clases 1819–1835). Aporta la perspectiva de género y la debida diligencia reforzada.
+   Clases clave: [1823 · Estereotipos de género y sesgos en la decisión judicial](../curriculum/modulos/modulo-86.md), [1825 · Convención de Belém do Pará y debida diligencia reforzada](../curriculum/modulos/modulo-86.md), [1827 · Violencia en el ámbito de la pareja y medidas de protección](../curriculum/modulos/modulo-86.md)
 
 ### Ampliación
 

@@ -3,9 +3,9 @@
 
 # Módulo 35 · Ministerio Público, defensa, querellante y víctima
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 35](../../assets/modulos/modulo-35.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0728–0744 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0730–0747 · Jurisdicción principal: Chile
 
 [← Módulo 34](modulo-34.md) · [Módulo 36 →](modulo-36.md)
 
@@ -34,28 +34,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0728 | Organización y autonomía del Ministerio Público | contenido | planificada |
-| 0729 | Rol del fiscal y principio de objetividad | contenido | planificada |
-| 0730 | Persecución penal y política de persecución | contenido | planificada |
-| 0731 | Defensoría Penal Pública y defensa técnica | contenido | planificada |
-| 0732 | Derecho a la defensa y asistencia letrada | contenido | planificada |
-| 0733 | Defensa privada y deberes del abogado defensor | contenido | planificada |
-| 0734 | Querellante y su intervención en el proceso | contenido | planificada |
-| 0735 | Derechos de la víctima en el proceso penal | contenido | planificada |
-| 0736 | Unidades de atención a víctimas y testigos | contenido | planificada |
-| 0737 | Medidas de protección de víctimas y testigos | contenido | planificada |
-| 0738 | Reparación a la víctima y acción civil | contenido | planificada |
-| 0739 | Control disciplinario y responsabilidad de los intervinientes | contenido | planificada |
-| 0740 | Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas | contenido | planificada |
-| 0741 | Filtraciones, vocerías y deberes éticos de fiscales y defensores frente a la prensa | contenido | planificada |
-| 0742 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0743 | Evaluación aplicada | cierre | planificada |
-| 0744 | Integración y control de vigencia | cierre | planificada |
+| 0730 | Organización y autonomía del Ministerio Público | contenido | planificada |
+| 0731 | Rol del fiscal y principio de objetividad | contenido | planificada |
+| 0732 | Persecución penal y política de persecución | contenido | planificada |
+| 0733 | Defensoría Penal Pública y defensa técnica | contenido | planificada |
+| 0734 | Derecho a la defensa y asistencia letrada | contenido | planificada |
+| 0735 | Defensa privada y deberes del abogado defensor | contenido | planificada |
+| 0736 | Querellante y su intervención en el proceso | contenido | planificada |
+| 0737 | Derechos de la víctima en el proceso penal | contenido | planificada |
+| 0738 | Unidades de atención a víctimas y testigos | contenido | planificada |
+| 0739 | Medidas de protección de víctimas y testigos | contenido | planificada |
+| 0740 | Reparación a la víctima y acción civil | contenido | planificada |
+| 0741 | Control disciplinario y responsabilidad de los intervinientes | contenido | planificada |
+| 0742 | Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas | contenido | planificada |
+| 0743 | Filtraciones y deberes éticos de fiscales y defensores frente a la prensa | contenido | planificada |
+| 0744 | Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones | contenido | planificada |
+| 0745 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0746 | Evaluación aplicada | cierre | planificada |
+| 0747 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0742. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0743, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0745. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0746, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

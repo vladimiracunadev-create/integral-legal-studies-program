@@ -3,9 +3,9 @@
 
 # Módulo 70 · Derecho penal internacional y derecho humanitario
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 70](../../assets/modulos/modulo-70.svg)
 
-**Bloque G · Internacional y comparado** · 22 clases (19 de contenido y 3 de cierre) · Clases 1417–1438 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 22 clases (19 de contenido y 3 de cierre) · Clases 1423–1444 · Jurisdicción principal: Chile
 
 [← Módulo 69](modulo-69.md) · [Módulo 71 →](modulo-71.md)
 
@@ -36,33 +36,33 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1417 | Origen del derecho penal internacional y tribunales ad hoc | contenido | planificada |
-| 1418 | Estatuto de Roma y la Corte Penal Internacional | contenido | planificada |
-| 1419 | Genocidio y crímenes de lesa humanidad | contenido | planificada |
-| 1420 | Crímenes de guerra y crimen de agresión | contenido | planificada |
-| 1421 | Responsabilidad penal individual y del superior | contenido | planificada |
-| 1422 | Principio de complementariedad y jurisdicción universal | contenido | planificada |
-| 1423 | Cooperación con la Corte Penal Internacional y entrega de personas | contenido | planificada |
-| 1424 | Extradición, asistencia penal mutua y cooperación penal transnacional | contenido | planificada |
-| 1425 | Convenios de Ginebra y protocolos adicionales | contenido | planificada |
-| 1426 | Principios del derecho internacional humanitario | contenido | planificada |
-| 1427 | Protección de civiles, heridos y prisioneros de guerra | contenido | planificada |
-| 1428 | Sanciones internacionales, terrorismo y financiamiento transfronterizo | contenido | planificada |
-| 1429 | Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general | contenido | planificada |
-| 1430 | Justicia transicional y memoria en Chile | contenido | planificada |
-| 1431 | Verdad, reparación y garantías de no repetición: comisiones y programas | contenido | planificada |
-| 1432 | Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones | contenido | planificada |
-| 1433 | Procedimiento de extradición: audiencia, decisión y entrega | contenido | planificada |
-| 1434 | Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción | contenido | planificada |
-| 1435 | Concurrencia entre la Corte Penal Internacional y la justicia chilena: competencia y casos ficticios | contenido | planificada |
-| 1436 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1437 | Evaluación aplicada | cierre | planificada |
-| 1438 | Integración y control de vigencia | cierre | planificada |
+| 1423 | Origen del derecho penal internacional y tribunales ad hoc | contenido | planificada |
+| 1424 | Estatuto de Roma y la Corte Penal Internacional | contenido | planificada |
+| 1425 | Genocidio y crímenes de lesa humanidad | contenido | planificada |
+| 1426 | Crímenes de guerra y crimen de agresión | contenido | planificada |
+| 1427 | Responsabilidad penal individual y del superior | contenido | planificada |
+| 1428 | Principio de complementariedad y jurisdicción universal | contenido | planificada |
+| 1429 | Cooperación con la Corte Penal Internacional y entrega de personas | contenido | planificada |
+| 1430 | Extradición, asistencia penal mutua y cooperación penal transnacional | contenido | planificada |
+| 1431 | Convenios de Ginebra y protocolos adicionales | contenido | planificada |
+| 1432 | Principios del derecho internacional humanitario | contenido | planificada |
+| 1433 | Protección de civiles, heridos y prisioneros de guerra | contenido | planificada |
+| 1434 | Sanciones internacionales, terrorismo y financiamiento transfronterizo | contenido | planificada |
+| 1435 | Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general | contenido | planificada |
+| 1436 | Justicia transicional y memoria en Chile | contenido | planificada |
+| 1437 | Verdad, reparación y garantías de no repetición: comisiones y programas | contenido | planificada |
+| 1438 | Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones | contenido | planificada |
+| 1439 | Procedimiento de extradición: audiencia, decisión y entrega | contenido | planificada |
+| 1440 | Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción | contenido | planificada |
+| 1441 | Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad) | contenido | planificada |
+| 1442 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1443 | Evaluación aplicada | cierre | planificada |
+| 1444 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1436. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1437, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1442. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1443, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

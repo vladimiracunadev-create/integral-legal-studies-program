@@ -3,9 +3,9 @@
 
 # Módulo 79 · Administración de tribunales, diseño de cortes y Oficina Judicial Virtual
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 79](../../assets/modulos/modulo-79.svg)
 
-**Bloque H · Práctica profesional** · 14 clases (11 de contenido y 3 de cierre) · Clases 1664–1677 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 14 clases (11 de contenido y 3 de cierre) · Clases 1668–1681 · Jurisdicción principal: Chile
 
 [← Módulo 78](modulo-78.md) · [Módulo 80 →](modulo-80.md)
 
@@ -34,25 +34,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1664 | Organización y administración de los tribunales en Chile | contenido | planificada |
-| 1665 | Corporación Administrativa del Poder Judicial | contenido | planificada |
-| 1666 | Gestión de causas y flujo de trabajo del tribunal | contenido | planificada |
-| 1667 | Estadísticas judiciales y medición del desempeño | contenido | planificada |
-| 1668 | Diseño y arquitectura de salas y edificios judiciales | contenido | planificada |
-| 1669 | Acceso a la justicia y accesibilidad física | contenido | planificada |
-| 1670 | Tramitación electrónica de causas | contenido | planificada |
-| 1671 | Oficina Judicial Virtual y sus funcionalidades | contenido | planificada |
-| 1672 | Notificación electrónica y firma electrónica en el proceso | contenido | planificada |
-| 1673 | Audiencias remotas y justicia digital | contenido | planificada |
-| 1674 | Tribunales especiales y jurisdicciones no ordinarias: mapa procesal | contenido | planificada |
-| 1675 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1676 | Evaluación aplicada | cierre | planificada |
-| 1677 | Integración y control de vigencia | cierre | planificada |
+| 1668 | Organización y administración de los tribunales en Chile | contenido | planificada |
+| 1669 | Corporación Administrativa del Poder Judicial | contenido | planificada |
+| 1670 | Gestión de causas y flujo de trabajo del tribunal | contenido | planificada |
+| 1671 | Estadísticas judiciales y medición del desempeño | contenido | planificada |
+| 1672 | Diseño y arquitectura de salas y edificios judiciales | contenido | planificada |
+| 1673 | Acceso a la justicia y accesibilidad física | contenido | planificada |
+| 1674 | Tramitación electrónica de causas | contenido | planificada |
+| 1675 | Oficina Judicial Virtual y sus funcionalidades | contenido | planificada |
+| 1676 | Notificación electrónica y firma electrónica en el proceso | contenido | planificada |
+| 1677 | Audiencias remotas y justicia digital | contenido | planificada |
+| 1678 | Tribunales especiales y jurisdicciones no ordinarias: mapa procesal | contenido | planificada |
+| 1679 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1680 | Evaluación aplicada | cierre | planificada |
+| 1681 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1675. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1676, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1679. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1680, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

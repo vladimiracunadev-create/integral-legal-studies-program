@@ -3,9 +3,9 @@
 
 # Módulo 67 · Derechos humanos: sistema interamericano
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 67](../../assets/modulos/modulo-67.svg)
 
-**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1351–1369 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1356–1374 · Jurisdicción principal: Chile
 
 [← Módulo 66](modulo-66.md) · [Módulo 68 →](modulo-68.md)
 
@@ -36,30 +36,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1351 | Organización de los Estados Americanos y su sistema de protección | contenido | planificada |
-| 1352 | Declaración Americana de los Derechos y Deberes del Hombre | contenido | planificada |
-| 1353 | Convención Americana sobre Derechos Humanos: estructura y derechos | contenido | planificada |
-| 1354 | Obligaciones de respeto y garantía | contenido | planificada |
-| 1355 | Comisión Interamericana de Derechos Humanos y sus funciones | contenido | planificada |
-| 1356 | Procedimiento de petición individual ante la Comisión | contenido | planificada |
-| 1357 | Medidas cautelares y soluciones amistosas | contenido | planificada |
-| 1358 | Corte Interamericana de Derechos Humanos: composición y competencia | contenido | planificada |
-| 1359 | Opiniones consultivas de la Corte Interamericana | contenido | planificada |
-| 1360 | Procedimiento contencioso ante la Corte | contenido | planificada |
-| 1361 | Reparaciones integrales y garantías de no repetición | contenido | planificada |
-| 1362 | Control de convencionalidad | contenido | planificada |
-| 1363 | Supervisión de cumplimiento de sentencias | contenido | planificada |
-| 1364 | Cumplimiento de decisiones interamericanas por el Estado de Chile | contenido | planificada |
-| 1365 | Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano | contenido | planificada |
-| 1366 | Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato | contenido | planificada |
-| 1367 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1368 | Evaluación aplicada | cierre | planificada |
-| 1369 | Integración y control de vigencia | cierre | planificada |
+| 1356 | Organización de los Estados Americanos y su sistema de protección | contenido | planificada |
+| 1357 | Declaración Americana de los Derechos y Deberes del Hombre | contenido | planificada |
+| 1358 | Convención Americana sobre Derechos Humanos: estructura y derechos | contenido | planificada |
+| 1359 | Obligaciones de respeto y garantía | contenido | planificada |
+| 1360 | Comisión Interamericana de Derechos Humanos y sus funciones | contenido | planificada |
+| 1361 | Procedimiento de petición individual ante la Comisión | contenido | planificada |
+| 1362 | Medidas cautelares y soluciones amistosas | contenido | planificada |
+| 1363 | Corte Interamericana de Derechos Humanos: composición y competencia | contenido | planificada |
+| 1364 | Opiniones consultivas de la Corte Interamericana | contenido | planificada |
+| 1365 | Procedimiento contencioso ante la Corte | contenido | planificada |
+| 1366 | Reparaciones integrales y garantías de no repetición | contenido | planificada |
+| 1367 | Control de convencionalidad | contenido | planificada |
+| 1368 | Supervisión de cumplimiento de sentencias | contenido | planificada |
+| 1369 | Cumplimiento de decisiones interamericanas por el Estado de Chile | contenido | planificada |
+| 1370 | Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano | contenido | planificada |
+| 1371 | Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato | contenido | planificada |
+| 1372 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1373 | Evaluación aplicada | cierre | planificada |
+| 1374 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1367. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1368, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1372. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1373, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 12 · Orgánica del Estado: poderes, Congreso y proceso legislativo
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 12](../../assets/modulos/modulo-12.svg)
 
-**Bloque B · Derecho público** · 22 clases (19 de contenido y 3 de cierre) · Clases 0179–0200 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 23 clases (20 de contenido y 3 de cierre) · Clases 0179–0201 · Jurisdicción principal: Chile
 
 [← Módulo 11](modulo-11.md) · [Módulo 13 →](modulo-13.md)
 
@@ -52,15 +52,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0194 | Audiencias en comisiones legislativas: exposición de expertos y comparecencias | contenido | planificada |
 | 0195 | Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción | contenido | planificada |
 | 0196 | Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades | contenido | planificada |
-| 0197 | Control de la discrecionalidad política y responsabilidad política de ministros: juicio político comparado | contenido | planificada |
-| 0198 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0199 | Evaluación aplicada | cierre | planificada |
-| 0200 | Integración y control de vigencia | cierre | planificada |
+| 0197 | Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional | contenido | planificada |
+| 0198 | Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor | contenido | planificada |
+| 0199 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0200 | Evaluación aplicada | cierre | planificada |
+| 0201 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0198. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0199, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0199. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0200, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

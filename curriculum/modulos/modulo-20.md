@@ -3,9 +3,9 @@
 
 # Módulo 20 · Contratos civiles
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 20](../../assets/modulos/modulo-20.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 30 clases (27 de contenido y 3 de cierre) · Clases 0343–0372 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 30 clases (27 de contenido y 3 de cierre) · Clases 0344–0373 · Jurisdicción principal: Chile
 
 [← Módulo 19](modulo-19.md) · [Módulo 21 →](modulo-21.md)
 
@@ -35,41 +35,41 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0343 | Concepto y clasificación de los contratos | contenido | planificada |
-| 0344 | Contratos atípicos, mixtos y buena fe contractual | contenido | planificada |
-| 0345 | Principios: autonomía de la voluntad y fuerza obligatoria | contenido | planificada |
-| 0346 | Formación del consentimiento: oferta y aceptación | contenido | planificada |
-| 0347 | Responsabilidad precontractual y contratación electrónica | contenido | planificada |
-| 0348 | Efectos del contrato y efecto relativo | contenido | planificada |
-| 0349 | Imprevisión y revisión del contrato por cambio de circunstancias | contenido | planificada |
-| 0350 | Contratos preparatorios: la promesa | contenido | planificada |
-| 0351 | Resolución por incumplimiento y excepción de contrato no cumplido | contenido | planificada |
-| 0352 | Compraventa: elementos y obligaciones de las partes | contenido | planificada |
-| 0353 | Compraventa: saneamiento y vicios redhibitorios | contenido | planificada |
-| 0354 | Pactos accesorios a la compraventa | contenido | planificada |
-| 0355 | Lesión enorme y rescisión por lesión | contenido | planificada |
-| 0356 | Permuta y cesión de derechos | contenido | planificada |
-| 0357 | Arrendamiento de cosas | contenido | planificada |
-| 0358 | Arrendamiento de predios urbanos: renta, plazo y término | contenido | planificada |
-| 0359 | Arrendamiento de servicios y contrato de obra | contenido | planificada |
-| 0360 | Mandato civil | contenido | planificada |
-| 0361 | Mutuo y comodato | contenido | planificada |
-| 0362 | Depósito y secuestro | contenido | planificada |
-| 0363 | Fianza | contenido | planificada |
-| 0364 | Prenda e hipoteca | contenido | planificada |
-| 0365 | Contrato de transacción | contenido | planificada |
-| 0366 | Sociedad civil | contenido | planificada |
-| 0367 | Renta vitalicia y juegos de azar | contenido | planificada |
-| 0368 | Donación entre vivos | contenido | planificada |
-| 0369 | Contratos de adhesión y protección del consumidor | contenido | planificada |
-| 0370 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0371 | Evaluación aplicada | cierre | planificada |
-| 0372 | Integración y control de vigencia | cierre | planificada |
+| 0344 | Concepto y clasificación de los contratos | contenido | planificada |
+| 0345 | Contratos atípicos, mixtos y buena fe contractual | contenido | planificada |
+| 0346 | Principios: autonomía de la voluntad y fuerza obligatoria | contenido | planificada |
+| 0347 | Formación del consentimiento: oferta y aceptación | contenido | planificada |
+| 0348 | Responsabilidad precontractual y contratación electrónica | contenido | planificada |
+| 0349 | Efectos del contrato y efecto relativo | contenido | planificada |
+| 0350 | Imprevisión y revisión del contrato por cambio de circunstancias | contenido | planificada |
+| 0351 | Contratos preparatorios: la promesa | contenido | planificada |
+| 0352 | Resolución por incumplimiento y excepción de contrato no cumplido | contenido | planificada |
+| 0353 | Compraventa: elementos y obligaciones de las partes | contenido | planificada |
+| 0354 | Compraventa: saneamiento y vicios redhibitorios | contenido | planificada |
+| 0355 | Pactos accesorios a la compraventa | contenido | planificada |
+| 0356 | Lesión enorme y rescisión por lesión | contenido | planificada |
+| 0357 | Permuta y cesión de derechos | contenido | planificada |
+| 0358 | Arrendamiento de cosas | contenido | planificada |
+| 0359 | Arrendamiento de predios urbanos: renta, plazo y término | contenido | planificada |
+| 0360 | Arrendamiento de servicios y contrato de obra | contenido | planificada |
+| 0361 | Mandato civil | contenido | planificada |
+| 0362 | Mutuo y comodato | contenido | planificada |
+| 0363 | Depósito y secuestro | contenido | planificada |
+| 0364 | Fianza | contenido | planificada |
+| 0365 | Prenda e hipoteca | contenido | planificada |
+| 0366 | Contrato de transacción | contenido | planificada |
+| 0367 | Sociedad civil | contenido | planificada |
+| 0368 | Renta vitalicia y juegos de azar | contenido | planificada |
+| 0369 | Donación entre vivos | contenido | planificada |
+| 0370 | Contratos de adhesión y protección del consumidor | contenido | planificada |
+| 0371 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0372 | Evaluación aplicada | cierre | planificada |
+| 0373 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0370. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0371, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0371. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0372, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Bloque D · Penal, investigación y ciencias forenses
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -96,7 +96,8 @@ Prerrequisitos: 30, 31
 - Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento
 - Falso testimonio y presentación de documentos o pruebas falsas
 - Prevaricación y abusos de empleados públicos contra particulares: figuras y límites
-- Delitos contra la administración de justicia: denuncia calumniosa, simulación de delito y quebrantamientos
+- Denuncia calumniosa, simulación de delito y quebrantamiento de condena y de medidas cautelares
+- Obstrucción y amenazas a testigos, peritos e intervinientes en el proceso penal
 
 ## 33 · Proceso penal: etapas y garantías
 Objetivo: Dominar las etapas del proceso penal chileno, sus actores y las garantías del debido proceso.
@@ -171,7 +172,8 @@ Prerrequisitos: 33
 - Reparación a la víctima y acción civil
 - Control disciplinario y responsabilidad de los intervinientes
 - Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas
-- Filtraciones, vocerías y deberes éticos de fiscales y defensores frente a la prensa
+- Filtraciones y deberes éticos de fiscales y defensores frente a la prensa
+- Obligación de denunciar de los funcionarios públicos: alcance, sanción y excepciones
 
 ## 36 · Policías e investigación criminal
 Objetivo: Conocer las facultades policiales y la metodología de investigación criminal bajo control judicial.
@@ -189,7 +191,8 @@ Prerrequisitos: 33
 - Planificación de la investigación y coordinación con el fiscal
 - Control de legalidad de las diligencias policiales
 - Responsabilidad de las policías: uso de la fuerza, control interno y control externo
-- Violaciones de derechos humanos por agentes del Estado: sumarios administrativos y judiciales y control de las policías
+- Violaciones de derechos humanos por agentes del Estado: investigación penal, sumario administrativo y reparación
+- Tortura y apremios ilegítimos: tipificación, investigación y prueba
 
 ## 37 · Criminalística y cadena de custodia
 Objetivo: Aplicar los principios de la criminalística en la escena del delito y asegurar la integridad de la evidencia.
@@ -318,6 +321,7 @@ Prerrequisitos: 33, 37
 - Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea
 - Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)
 - Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores
+- Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua
 
 ## 43 · Responsabilidad penal adolescente y ejecución de penas
 Objetivo: Conocer el sistema penal juvenil y el régimen de cumplimiento y control de las penas.

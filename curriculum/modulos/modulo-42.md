@@ -3,9 +3,9 @@
 
 # Módulo 42 · Ciberdelitos, OSINT y forensia digital
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 42](../../assets/modulos/modulo-42.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 21 clases (18 de contenido y 3 de cierre) · Clases 0863–0883 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 22 clases (19 de contenido y 3 de cierre) · Clases 0867–0888 · Jurisdicción principal: Chile
 
 [← Módulo 41](modulo-41.md) · [Módulo 43 →](modulo-43.md)
 
@@ -35,32 +35,33 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0863 | Delincuencia informática: concepto y clasificación | contenido | planificada |
-| 0864 | Normativa chilena sobre delitos informáticos | contenido | planificada |
-| 0865 | Acceso ilícito y sabotaje informático | contenido | planificada |
-| 0866 | Fraude informático y suplantación de identidad | contenido | planificada |
-| 0867 | Interceptación y espionaje informático | contenido | planificada |
-| 0868 | Ransomware y extorsión digital | contenido | planificada |
-| 0869 | Delitos sexuales en línea y material de explotación sexual infantil | contenido | planificada |
-| 0870 | Convenio de Budapest sobre ciberdelincuencia | contenido | planificada |
-| 0871 | Evidencia digital y su admisibilidad | contenido | planificada |
-| 0872 | Forensia digital: adquisición y preservación | contenido | planificada |
-| 0873 | Análisis forense de dispositivos móviles y redes | contenido | planificada |
-| 0874 | OSINT: fuentes abiertas y metodología | contenido | planificada |
-| 0875 | Ética, límites y legalidad de la investigación en fuentes abiertas | contenido | planificada |
-| 0876 | Protección de datos personales en la investigación penal | contenido | planificada |
-| 0877 | Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude) | contenido | planificada |
-| 0878 | Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea | contenido | planificada |
-| 0879 | Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO) | contenido | planificada |
-| 0880 | Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores | contenido | planificada |
-| 0881 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0882 | Evaluación aplicada | cierre | planificada |
-| 0883 | Integración y control de vigencia | cierre | planificada |
+| 0867 | Delincuencia informática: concepto y clasificación | contenido | planificada |
+| 0868 | Normativa chilena sobre delitos informáticos | contenido | planificada |
+| 0869 | Acceso ilícito y sabotaje informático | contenido | planificada |
+| 0870 | Fraude informático y suplantación de identidad | contenido | planificada |
+| 0871 | Interceptación y espionaje informático | contenido | planificada |
+| 0872 | Ransomware y extorsión digital | contenido | planificada |
+| 0873 | Delitos sexuales en línea y material de explotación sexual infantil | contenido | planificada |
+| 0874 | Convenio de Budapest sobre ciberdelincuencia | contenido | planificada |
+| 0875 | Evidencia digital y su admisibilidad | contenido | planificada |
+| 0876 | Forensia digital: adquisición y preservación | contenido | planificada |
+| 0877 | Análisis forense de dispositivos móviles y redes | contenido | planificada |
+| 0878 | OSINT: fuentes abiertas y metodología | contenido | planificada |
+| 0879 | Ética, límites y legalidad de la investigación en fuentes abiertas | contenido | planificada |
+| 0880 | Protección de datos personales en la investigación penal | contenido | planificada |
+| 0881 | Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude) | contenido | planificada |
+| 0882 | Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea | contenido | planificada |
+| 0883 | Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO) | contenido | planificada |
+| 0884 | Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores | contenido | planificada |
+| 0885 | Cooperación penal internacional formal e informal para la prueba electrónica: redes 24/7 y asistencia mutua | contenido | planificada |
+| 0886 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0887 | Evaluación aplicada | cierre | planificada |
+| 0888 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0881. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0882, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0886. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0887, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

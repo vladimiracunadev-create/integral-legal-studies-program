@@ -3,9 +3,9 @@
 
 # Módulo 66 · Derechos humanos: sistema universal
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 66](../../assets/modulos/modulo-66.svg)
 
-**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1332–1350 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1337–1355 · Jurisdicción principal: Chile
 
 [← Módulo 65](modulo-65.md) · [Módulo 67 →](modulo-67.md)
 
@@ -36,30 +36,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1332 | Concepto y fundamentos de los derechos humanos | contenido | planificada |
-| 1333 | Origen histórico y la Declaración Universal de Derechos Humanos | contenido | planificada |
-| 1334 | Pacto Internacional de Derechos Civiles y Políticos | contenido | planificada |
-| 1335 | Pacto Internacional de Derechos Económicos, Sociales y Culturales | contenido | planificada |
-| 1336 | Convenciones temáticas: tortura, discriminación racial, mujer, niñez | contenido | planificada |
-| 1337 | Protección internacional de personas migrantes, refugiadas y apátridas | contenido | planificada |
-| 1338 | Convención sobre los Derechos de las Personas con Discapacidad: sistema universal | contenido | planificada |
-| 1339 | Comités de tratados y observaciones generales | contenido | planificada |
-| 1340 | Comunicaciones individuales ante los comités | contenido | planificada |
-| 1341 | Consejo de Derechos Humanos y examen periódico universal | contenido | planificada |
-| 1342 | Procedimientos especiales y relatores temáticos | contenido | planificada |
-| 1343 | Empresas y derechos humanos: principios rectores y debida diligencia | contenido | planificada |
-| 1344 | Incorporación de tratados de derechos humanos en Chile | contenido | planificada |
-| 1345 | Informes periódicos de Chile y recomendaciones de los órganos | contenido | planificada |
-| 1346 | Litigación estratégica de derechos humanos y causas de interés público | contenido | planificada |
-| 1347 | Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias | contenido | planificada |
-| 1348 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1349 | Evaluación aplicada | cierre | planificada |
-| 1350 | Integración y control de vigencia | cierre | planificada |
+| 1337 | Concepto y fundamentos de los derechos humanos | contenido | planificada |
+| 1338 | Origen histórico y la Declaración Universal de Derechos Humanos | contenido | planificada |
+| 1339 | Pacto Internacional de Derechos Civiles y Políticos | contenido | planificada |
+| 1340 | Pacto Internacional de Derechos Económicos, Sociales y Culturales | contenido | planificada |
+| 1341 | Convenciones temáticas: tortura, discriminación racial, mujer, niñez | contenido | planificada |
+| 1342 | Protección internacional de personas migrantes, refugiadas y apátridas | contenido | planificada |
+| 1343 | Convención sobre los Derechos de las Personas con Discapacidad: sistema universal | contenido | planificada |
+| 1344 | Comités de tratados y observaciones generales | contenido | planificada |
+| 1345 | Comunicaciones individuales ante los comités | contenido | planificada |
+| 1346 | Consejo de Derechos Humanos y examen periódico universal | contenido | planificada |
+| 1347 | Procedimientos especiales y relatores temáticos | contenido | planificada |
+| 1348 | Empresas y derechos humanos: principios rectores y debida diligencia | contenido | planificada |
+| 1349 | Incorporación de tratados de derechos humanos en Chile | contenido | planificada |
+| 1350 | Informes periódicos de Chile y recomendaciones de los órganos | contenido | planificada |
+| 1351 | Litigación estratégica de derechos humanos y causas de interés público | contenido | planificada |
+| 1352 | Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias | contenido | planificada |
+| 1353 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1354 | Evaluación aplicada | cierre | planificada |
+| 1355 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1348. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1349, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1353. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1354, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

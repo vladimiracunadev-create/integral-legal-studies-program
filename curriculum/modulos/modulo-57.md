@@ -3,9 +3,9 @@
 
 # Módulo 57 · Derecho ambiental
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 57](../../assets/modulos/modulo-57.svg)
 
-**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1171–1190 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1176–1195 · Jurisdicción principal: Chile
 
 [← Módulo 56](modulo-56.md) · [Módulo 58 →](modulo-58.md)
 
@@ -36,31 +36,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1171 | Constitución y derecho a vivir en un medio ambiente libre de contaminación | contenido | planificada |
-| 1172 | Principios del derecho ambiental: prevención, precaución y contaminador pagador | contenido | planificada |
-| 1173 | Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos | contenido | planificada |
-| 1174 | Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia | contenido | planificada |
-| 1175 | Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos | contenido | planificada |
-| 1176 | Declaración y Estudio de Impacto Ambiental: contenido y diferencias | contenido | planificada |
-| 1177 | Participación ciudadana y consulta indígena en la evaluación ambiental | contenido | planificada |
-| 1178 | Resolución de calificación ambiental y sus recursos administrativos | contenido | planificada |
-| 1179 | Normas de calidad y de emisión | contenido | planificada |
-| 1180 | Planes de prevención y de descontaminación | contenido | planificada |
-| 1181 | Fiscalización y sanción por la Superintendencia del Medio Ambiente | contenido | planificada |
-| 1182 | Programas de cumplimiento y autodenuncia | contenido | planificada |
-| 1183 | Responsabilidad por daño ambiental y acción de reparación | contenido | planificada |
-| 1184 | Tribunales Ambientales: competencia y procedimientos | contenido | planificada |
-| 1185 | Protección de la biodiversidad, áreas protegidas y recursos forestales | contenido | planificada |
-| 1186 | Cambio climático, residuos y responsabilidad extendida del productor | contenido | planificada |
-| 1187 | Audiencias, alegatos y conciliación ante los Tribunales Ambientales | contenido | planificada |
-| 1188 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1189 | Evaluación aplicada | cierre | planificada |
-| 1190 | Integración y control de vigencia | cierre | planificada |
+| 1176 | Constitución y derecho a vivir en un medio ambiente libre de contaminación | contenido | planificada |
+| 1177 | Principios del derecho ambiental: prevención, precaución y contaminador pagador | contenido | planificada |
+| 1178 | Ley sobre Bases Generales del Medio Ambiente: estructura y conceptos | contenido | planificada |
+| 1179 | Institucionalidad ambiental: Ministerio, Servicio de Evaluación Ambiental y Superintendencia | contenido | planificada |
+| 1180 | Sistema de Evaluación de Impacto Ambiental: proyectos y actividades sometidos | contenido | planificada |
+| 1181 | Declaración y Estudio de Impacto Ambiental: contenido y diferencias | contenido | planificada |
+| 1182 | Participación ciudadana y consulta indígena en la evaluación ambiental | contenido | planificada |
+| 1183 | Resolución de calificación ambiental y sus recursos administrativos | contenido | planificada |
+| 1184 | Normas de calidad y de emisión | contenido | planificada |
+| 1185 | Planes de prevención y de descontaminación | contenido | planificada |
+| 1186 | Fiscalización y sanción por la Superintendencia del Medio Ambiente | contenido | planificada |
+| 1187 | Programas de cumplimiento y autodenuncia | contenido | planificada |
+| 1188 | Responsabilidad por daño ambiental y acción de reparación | contenido | planificada |
+| 1189 | Tribunales Ambientales: competencia y procedimientos | contenido | planificada |
+| 1190 | Protección de la biodiversidad, áreas protegidas y recursos forestales | contenido | planificada |
+| 1191 | Cambio climático, residuos y responsabilidad extendida del productor | contenido | planificada |
+| 1192 | Audiencias, alegatos y conciliación ante los Tribunales Ambientales | contenido | planificada |
+| 1193 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1194 | Evaluación aplicada | cierre | planificada |
+| 1195 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1188. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1189, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1193. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1194, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

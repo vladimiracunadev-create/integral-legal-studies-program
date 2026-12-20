@@ -3,9 +3,9 @@
 
 # Módulo 72 · Derecho comparado: civil law y common law
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 72](../../assets/modulos/modulo-72.svg)
 
-**Bloque G · Internacional y comparado** · 62 clases (59 de contenido y 3 de cierre) · Clases 1457–1518 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 62 clases (59 de contenido y 3 de cierre) · Clases 1463–1524 · Jurisdicción principal: Chile
 
 [← Módulo 71](modulo-71.md) · [Módulo 73 →](modulo-73.md)
 
@@ -36,73 +36,73 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1457 | Objeto y método del derecho comparado | contenido | planificada |
-| 1458 | Familias jurídicas y sus clasificaciones | contenido | planificada |
-| 1459 | Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada | contenido | planificada |
-| 1460 | Tradición romano-germánica y codificación | contenido | planificada |
-| 1461 | Influencia del Código Civil francés y del derecho español en Chile | contenido | planificada |
-| 1462 | Tradición del common law y su evolución histórica | contenido | planificada |
-| 1463 | Precedente y jurisprudencia en civil law y common law | contenido | planificada |
-| 1464 | Fuentes del derecho en ambos sistemas | contenido | planificada |
-| 1465 | Procesos y roles del juez: sistema inquisitivo y adversarial | contenido | planificada |
-| 1466 | Convergencias contemporáneas entre sistemas | contenido | planificada |
-| 1467 | Derecho comparado latinoamericano y circulación de modelos jurídicos | contenido | planificada |
-| 1468 | Uso responsable del derecho extranjero en argumentación jurídica | contenido | planificada |
-| 1469 | Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status | contenido | planificada |
-| 1470 | Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento | contenido | planificada |
-| 1471 | Final pretrial conference y orden previa al juicio en Estados Unidos | contenido | planificada |
-| 1472 | Case management y litigación compleja en tribunales estadounidenses | contenido | planificada |
-| 1473 | Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada | contenido | planificada |
-| 1474 | Meet and confer y conferencias de descubrimiento en Estados Unidos | contenido | planificada |
-| 1475 | Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas | contenido | planificada |
-| 1476 | E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos | contenido | planificada |
-| 1477 | Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings | contenido | planificada |
-| 1478 | Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing | contenido | planificada |
-| 1479 | Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction | contenido | planificada |
-| 1480 | Mociones in limine y audiencias Daubert | contenido | planificada |
-| 1481 | Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada | contenido | planificada |
-| 1482 | Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria | contenido | planificada |
-| 1483 | Privilegio abogado-cliente, work product y protección de información confidencial en el discovery | contenido | planificada |
-| 1484 | Inspección de bienes y lugares en el discovery estadounidense | contenido | planificada |
-| 1485 | Legal hold y litigation hold: deber de preservación en Estados Unidos | contenido | planificada |
-| 1486 | Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión | contenido | planificada |
-| 1487 | Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos | contenido | planificada |
-| 1488 | Subpoenas y citaciones a terceros en el discovery estadounidense | contenido | planificada |
-| 1489 | Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena | contenido | planificada |
-| 1490 | Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas | contenido | planificada |
-| 1491 | Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines | contenido | planificada |
-| 1492 | Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense | contenido | planificada |
-| 1493 | Proceso penal estadounidense: panorama federal y estatal y fases del caso | contenido | planificada |
-| 1494 | Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas | contenido | planificada |
-| 1495 | Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense | contenido | planificada |
-| 1496 | Gran jurado en Estados Unidos: función, secreto y acusación formal | contenido | planificada |
-| 1497 | Fianza y detención previa al juicio en Estados Unidos | contenido | planificada |
-| 1498 | Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos | contenido | planificada |
-| 1499 | Selección del jurado y juicio por jurado o ante juez en Estados Unidos | contenido | planificada |
-| 1500 | Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos | contenido | planificada |
-| 1501 | Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos | contenido | planificada |
-| 1502 | Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment | contenido | planificada |
-| 1503 | Apelación y alegato oral en tribunales federales y de Nueva York | contenido | planificada |
-| 1504 | Audiencias de supervisión y confirmación en el Congreso de EE. UU. | contenido | planificada |
-| 1505 | Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges | contenido | planificada |
-| 1506 | Juicios de menor cuantía y small claims: comparación con la justicia de policía local | contenido | planificada |
-| 1507 | Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias | contenido | planificada |
-| 1508 | Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense | contenido | planificada |
-| 1509 | Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte | contenido | planificada |
-| 1510 | Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes | contenido | planificada |
-| 1511 | Organización judicial y competencia en Alemania: jurisdicciones especializadas | contenido | planificada |
-| 1512 | Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial | contenido | planificada |
-| 1513 | Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional | contenido | planificada |
-| 1514 | Tribunal de Justicia de la Unión Europea: competencia y acceso | contenido | planificada |
-| 1515 | Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido | contenido | planificada |
-| 1516 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1517 | Evaluación aplicada | cierre | planificada |
-| 1518 | Integración y control de vigencia | cierre | planificada |
+| 1463 | Objeto y método del derecho comparado | contenido | planificada |
+| 1464 | Familias jurídicas y sus clasificaciones | contenido | planificada |
+| 1465 | Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada | contenido | planificada |
+| 1466 | Tradición romano-germánica y codificación | contenido | planificada |
+| 1467 | Influencia del Código Civil francés y del derecho español en Chile | contenido | planificada |
+| 1468 | Tradición del common law y su evolución histórica | contenido | planificada |
+| 1469 | Precedente y jurisprudencia en civil law y common law | contenido | planificada |
+| 1470 | Fuentes del derecho en ambos sistemas | contenido | planificada |
+| 1471 | Procesos y roles del juez: sistema inquisitivo y adversarial | contenido | planificada |
+| 1472 | Convergencias contemporáneas entre sistemas | contenido | planificada |
+| 1473 | Derecho comparado latinoamericano y circulación de modelos jurídicos | contenido | planificada |
+| 1474 | Uso responsable del derecho extranjero en argumentación jurídica | contenido | planificada |
+| 1475 | Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status | contenido | planificada |
+| 1476 | Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento | contenido | planificada |
+| 1477 | Final pretrial conference y orden previa al juicio en Estados Unidos | contenido | planificada |
+| 1478 | Case management y litigación compleja en tribunales estadounidenses | contenido | planificada |
+| 1479 | Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada | contenido | planificada |
+| 1480 | Meet and confer y conferencias de descubrimiento en Estados Unidos | contenido | planificada |
+| 1481 | Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas | contenido | planificada |
+| 1482 | E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos | contenido | planificada |
+| 1483 | Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings | contenido | planificada |
+| 1484 | Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing | contenido | planificada |
+| 1485 | Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction | contenido | planificada |
+| 1486 | Mociones in limine y audiencias Daubert | contenido | planificada |
+| 1487 | Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada | contenido | planificada |
+| 1488 | Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria | contenido | planificada |
+| 1489 | Privilegio abogado-cliente, work product y protección de información confidencial en el discovery | contenido | planificada |
+| 1490 | Inspección de bienes y lugares en el discovery estadounidense | contenido | planificada |
+| 1491 | Legal hold y litigation hold: deber de preservación en Estados Unidos | contenido | planificada |
+| 1492 | Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión | contenido | planificada |
+| 1493 | Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos | contenido | planificada |
+| 1494 | Subpoenas y citaciones a terceros en el discovery estadounidense | contenido | planificada |
+| 1495 | Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena | contenido | planificada |
+| 1496 | Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas | contenido | planificada |
+| 1497 | Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines | contenido | planificada |
+| 1498 | Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense | contenido | planificada |
+| 1499 | Proceso penal estadounidense: panorama federal y estatal y fases del caso | contenido | planificada |
+| 1500 | Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas | contenido | planificada |
+| 1501 | Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense | contenido | planificada |
+| 1502 | Gran jurado en Estados Unidos: función, secreto y acusación formal | contenido | planificada |
+| 1503 | Fianza y detención previa al juicio en Estados Unidos | contenido | planificada |
+| 1504 | Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos | contenido | planificada |
+| 1505 | Selección del jurado y juicio por jurado o ante juez en Estados Unidos | contenido | planificada |
+| 1506 | Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos | contenido | planificada |
+| 1507 | Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos | contenido | planificada |
+| 1508 | Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment | contenido | planificada |
+| 1509 | Apelación y alegato oral en tribunales federales y de Nueva York | contenido | planificada |
+| 1510 | Audiencias de supervisión y confirmación en el Congreso de EE. UU. | contenido | planificada |
+| 1511 | Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges | contenido | planificada |
+| 1512 | Juicios de menor cuantía y small claims: comparación con la justicia de policía local | contenido | planificada |
+| 1513 | Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias | contenido | planificada |
+| 1514 | Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense | contenido | planificada |
+| 1515 | Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte | contenido | planificada |
+| 1516 | Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes | contenido | planificada |
+| 1517 | Organización judicial y competencia en Alemania: jurisdicciones especializadas | contenido | planificada |
+| 1518 | Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial | contenido | planificada |
+| 1519 | Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional | contenido | planificada |
+| 1520 | Tribunal de Justicia de la Unión Europea: competencia y acceso | contenido | planificada |
+| 1521 | Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido | contenido | planificada |
+| 1522 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1523 | Evaluación aplicada | cierre | planificada |
+| 1524 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1516. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1517, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1522. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1523, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

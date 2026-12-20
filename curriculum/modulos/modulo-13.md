@@ -3,9 +3,9 @@
 
 # Módulo 13 · Derecho administrativo general
 
-**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.977 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.977-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 13](../../assets/modulos/modulo-13.svg)
 
-**Bloque B · Derecho público** · 24 clases (21 de contenido y 3 de cierre) · Clases 0201–0224 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 24 clases (21 de contenido y 3 de cierre) · Clases 0202–0225 · Jurisdicción principal: Chile
 
 [← Módulo 12](modulo-12.md) · [Módulo 14 →](modulo-14.md)
 
@@ -35,35 +35,35 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0201 | Concepto y fuentes del Derecho administrativo | contenido | planificada |
-| 0202 | Principios de la Administración del Estado | contenido | planificada |
-| 0203 | Organización administrativa: centralización y descentralización | contenido | planificada |
-| 0204 | Servicios públicos y órganos autónomos | contenido | planificada |
-| 0205 | Empresas públicas y actividad empresarial del Estado | contenido | planificada |
-| 0206 | Potestades administrativas y discrecionalidad | contenido | planificada |
-| 0207 | Acto administrativo: concepto y elementos | contenido | planificada |
-| 0208 | Clasificación de los actos administrativos | contenido | planificada |
-| 0209 | Procedimiento administrativo general | contenido | planificada |
-| 0210 | Silencio administrativo | contenido | planificada |
-| 0211 | Invalidación y revocación de actos | contenido | planificada |
-| 0212 | Recursos administrativos | contenido | planificada |
-| 0213 | Contencioso administrativo y control judicial | contenido | planificada |
-| 0214 | Nulidad de derecho público y acción de plena jurisdicción | contenido | planificada |
-| 0215 | Función pública y estatuto administrativo | contenido | planificada |
-| 0216 | Bienes nacionales y dominio público | contenido | planificada |
-| 0217 | Servicios públicos y concesiones | contenido | planificada |
-| 0218 | Servicios públicos regulados: tarifas, concesionarias y derechos del usuario | contenido | planificada |
-| 0219 | Expropiación y limitaciones por utilidad pública | contenido | planificada |
-| 0220 | Audiencias y trámites orales en el procedimiento administrativo | contenido | planificada |
-| 0221 | Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía | contenido | planificada |
-| 0222 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0223 | Evaluación aplicada | cierre | planificada |
-| 0224 | Integración y control de vigencia | cierre | planificada |
+| 0202 | Concepto y fuentes del Derecho administrativo | contenido | planificada |
+| 0203 | Principios de la Administración del Estado | contenido | planificada |
+| 0204 | Organización administrativa: centralización y descentralización | contenido | planificada |
+| 0205 | Servicios públicos y órganos autónomos | contenido | planificada |
+| 0206 | Empresas públicas y actividad empresarial del Estado | contenido | planificada |
+| 0207 | Potestades administrativas y discrecionalidad | contenido | planificada |
+| 0208 | Acto administrativo: concepto y elementos | contenido | planificada |
+| 0209 | Clasificación de los actos administrativos | contenido | planificada |
+| 0210 | Procedimiento administrativo general | contenido | planificada |
+| 0211 | Silencio administrativo | contenido | planificada |
+| 0212 | Invalidación y revocación de actos | contenido | planificada |
+| 0213 | Recursos administrativos | contenido | planificada |
+| 0214 | Contencioso administrativo y control judicial | contenido | planificada |
+| 0215 | Nulidad de derecho público y acción de plena jurisdicción | contenido | planificada |
+| 0216 | Función pública y estatuto administrativo | contenido | planificada |
+| 0217 | Bienes nacionales y dominio público | contenido | planificada |
+| 0218 | Servicios públicos y concesiones | contenido | planificada |
+| 0219 | Servicios públicos regulados: tarifas, concesionarias y derechos del usuario | contenido | planificada |
+| 0220 | Expropiación y limitaciones por utilidad pública | contenido | planificada |
+| 0221 | Audiencias y trámites orales en el procedimiento administrativo | contenido | planificada |
+| 0222 | Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía | contenido | planificada |
+| 0223 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0224 | Evaluación aplicada | cierre | planificada |
+| 0225 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0222. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0223, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0223. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0224, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
