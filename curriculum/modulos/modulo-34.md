@@ -3,9 +3,9 @@
 
 # Módulo 34 · Litigación penal y juicio oral
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 34](../../assets/modulos/modulo-34.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 20 clases (17 de contenido y 3 de cierre) · Clases 0704–0723 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 20 clases (17 de contenido y 3 de cierre) · Clases 0708–0727 · Jurisdicción principal: Chile
 
 [← Módulo 33](modulo-33.md) · [Módulo 35 →](modulo-35.md)
 
@@ -34,31 +34,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0704 | Teoría del caso y estrategia de litigación | contenido | planificada |
-| 0705 | Alegato de apertura: teoría del caso en juicio penal | contenido | planificada |
-| 0706 | Examen directo de testigos | contenido | planificada |
-| 0707 | Contraexamen y técnicas de refutación | contenido | planificada |
-| 0708 | Objeciones y control de la prueba | contenido | planificada |
-| 0709 | Incorporación de prueba documental y material | contenido | planificada |
-| 0710 | Declaración de peritos y su examen | contenido | planificada |
-| 0711 | Prueba de referencia y testigo de oídas | contenido | planificada |
-| 0712 | Valoración de la prueba y sana crítica | contenido | planificada |
-| 0713 | Estándar de convicción más allá de toda duda razonable | contenido | planificada |
-| 0714 | Alegato de clausura: valoración de la prueba en juicio penal | contenido | planificada |
-| 0715 | Veredicto, sentencia y determinación de pena | contenido | planificada |
-| 0716 | Recursos: nulidad penal y apelación | contenido | planificada |
-| 0717 | Recurso de nulidad penal: causales y requisitos de procedencia | contenido | planificada |
-| 0718 | Tramitación del recurso de nulidad y recursos extraordinarios en lo penal | contenido | planificada |
-| 0719 | Ética de la litigación penal | contenido | planificada |
-| 0720 | Sentencia penal: fundamentación, condena y absolución | contenido | planificada |
-| 0721 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0722 | Evaluación aplicada | cierre | planificada |
-| 0723 | Integración y control de vigencia | cierre | planificada |
+| 0708 | Teoría del caso y estrategia de litigación | contenido | planificada |
+| 0709 | Alegato de apertura: teoría del caso en juicio penal | contenido | planificada |
+| 0710 | Examen directo de testigos | contenido | planificada |
+| 0711 | Contraexamen y técnicas de refutación | contenido | planificada |
+| 0712 | Objeciones y control de la prueba | contenido | planificada |
+| 0713 | Incorporación de prueba documental y material | contenido | planificada |
+| 0714 | Declaración de peritos y su examen | contenido | planificada |
+| 0715 | Prueba de referencia y testigo de oídas | contenido | planificada |
+| 0716 | Valoración de la prueba y sana crítica | contenido | planificada |
+| 0717 | Estándar de convicción más allá de toda duda razonable | contenido | planificada |
+| 0718 | Alegato de clausura: valoración de la prueba en juicio penal | contenido | planificada |
+| 0719 | Veredicto, sentencia y determinación de pena | contenido | planificada |
+| 0720 | Recursos: nulidad penal y apelación | contenido | planificada |
+| 0721 | Recurso de nulidad penal: causales y requisitos de procedencia | contenido | planificada |
+| 0722 | Tramitación del recurso de nulidad y recursos extraordinarios en lo penal | contenido | planificada |
+| 0723 | Ética de la litigación penal | contenido | planificada |
+| 0724 | Sentencia penal: fundamentación, condena y absolución | contenido | planificada |
+| 0725 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0726 | Evaluación aplicada | cierre | planificada |
+| 0727 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0721. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0722, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0725. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0726, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 48 · Contratos comerciales y fusiones y adquisiciones
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 48](../../assets/modulos/modulo-48.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 29 clases (26 de contenido y 3 de cierre) · Clases 0993–1021 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 29 clases (26 de contenido y 3 de cierre) · Clases 1001–1029 · Jurisdicción principal: Chile
 
 [← Módulo 47](modulo-47.md) · [Módulo 49 →](modulo-49.md)
 
@@ -35,40 +35,40 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0993 | Teoría general del contrato mercantil | contenido | planificada |
-| 0994 | Compraventa mercantil y suministro | contenido | planificada |
-| 0995 | Mandato y comisión mercantil | contenido | planificada |
-| 0996 | Agencia, distribución y franquicia | contenido | planificada |
-| 0997 | Contratos de transporte y logística | contenido | planificada |
-| 0998 | Leasing, arrendamiento y contratos de colaboración | contenido | planificada |
-| 0999 | Cuentas en participación y joint ventures | contenido | planificada |
-| 1000 | Garantías mercantiles y prendas sin desplazamiento | contenido | planificada |
-| 1001 | Cláusulas de resolución de conflictos y arbitraje comercial | contenido | planificada |
-| 1002 | Operaciones de M&A: etapas y estructuración | contenido | planificada |
-| 1003 | Cartas de intención y acuerdos de confidencialidad | contenido | planificada |
-| 1004 | Due diligence legal | contenido | planificada |
-| 1005 | Contrato de compraventa de acciones o de activos | contenido | planificada |
-| 1006 | Declaraciones, garantías e indemnizaciones | contenido | planificada |
-| 1007 | Ofertas públicas de adquisición de acciones | contenido | planificada |
-| 1008 | Integración posterior y cierre de la operación | contenido | planificada |
-| 1009 | Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos | contenido | planificada |
-| 1010 | Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards | contenido | planificada |
-| 1011 | Negociación contractual: borradores, cláusulas críticas y cierre | contenido | planificada |
-| 1012 | Negociación contractual comercial: preparación, mesa y cierre | contenido | planificada |
-| 1013 | Revisión contractual y matriz de riesgos del contrato | contenido | planificada |
-| 1014 | Reuniones de M&A: term sheet, negociación y cierre | contenido | planificada |
-| 1015 | Franquicias, distribución, licencias y transferencia tecnológica: negociación | contenido | planificada |
-| 1016 | Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras | contenido | planificada |
-| 1017 | Licitaciones privadas y procesos competitivos de contratación | contenido | planificada |
-| 1018 | Contratación comercial nacional e internacional: negociación con proveedores y clientes | contenido | planificada |
-| 1019 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1020 | Evaluación aplicada | cierre | planificada |
-| 1021 | Integración y control de vigencia | cierre | planificada |
+| 1001 | Teoría general del contrato mercantil | contenido | planificada |
+| 1002 | Compraventa mercantil y suministro | contenido | planificada |
+| 1003 | Mandato y comisión mercantil | contenido | planificada |
+| 1004 | Agencia, distribución y franquicia | contenido | planificada |
+| 1005 | Contratos de transporte y logística | contenido | planificada |
+| 1006 | Leasing, arrendamiento y contratos de colaboración | contenido | planificada |
+| 1007 | Cuentas en participación y joint ventures | contenido | planificada |
+| 1008 | Garantías mercantiles y prendas sin desplazamiento | contenido | planificada |
+| 1009 | Cláusulas de resolución de conflictos y arbitraje comercial | contenido | planificada |
+| 1010 | Operaciones de M&A: etapas y estructuración | contenido | planificada |
+| 1011 | Cartas de intención y acuerdos de confidencialidad | contenido | planificada |
+| 1012 | Due diligence legal | contenido | planificada |
+| 1013 | Contrato de compraventa de acciones o de activos | contenido | planificada |
+| 1014 | Declaraciones, garantías e indemnizaciones | contenido | planificada |
+| 1015 | Ofertas públicas de adquisición de acciones | contenido | planificada |
+| 1016 | Integración posterior y cierre de la operación | contenido | planificada |
+| 1017 | Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos | contenido | planificada |
+| 1018 | Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards | contenido | planificada |
+| 1019 | Negociación contractual: borradores, cláusulas críticas y cierre | contenido | planificada |
+| 1020 | Negociación contractual comercial: preparación, mesa y cierre | contenido | planificada |
+| 1021 | Revisión contractual y matriz de riesgos del contrato | contenido | planificada |
+| 1022 | Reuniones de M&A: term sheet, negociación y cierre | contenido | planificada |
+| 1023 | Franquicias, distribución, licencias y transferencia tecnológica: negociación | contenido | planificada |
+| 1024 | Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras | contenido | planificada |
+| 1025 | Licitaciones privadas y procesos competitivos de contratación | contenido | planificada |
+| 1026 | Contratación comercial nacional e internacional: negociación con proveedores y clientes | contenido | planificada |
+| 1027 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1028 | Evaluación aplicada | cierre | planificada |
+| 1029 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1019. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1020, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1027. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1028, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

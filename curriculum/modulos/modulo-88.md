@@ -3,9 +3,9 @@
 
 # Módulo 88 · Fundaciones, corporaciones y organizaciones sin fines de lucro
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 88](../../assets/modulos/modulo-88.svg)
 
-**Bloque I · Materias especiales y transversales** · 13 clases (10 de contenido y 3 de cierre) · Clases 1829–1841 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 13 clases (10 de contenido y 3 de cierre) · Clases 1848–1860 · Jurisdicción principal: Chile
 
 [← Módulo 87](modulo-87.md) · [Módulo 89 →](modulo-89.md)
 
@@ -35,24 +35,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1829 | Personas jurídicas sin fines de lucro: concepto y clasificación | contenido | planificada |
-| 1830 | Constitución, estatutos y otorgamiento de personalidad jurídica | contenido | planificada |
-| 1831 | Registro nacional de personas jurídicas sin fines de lucro | contenido | planificada |
-| 1832 | Gobierno interno: asambleas, directorio y responsabilidad de directores | contenido | planificada |
-| 1833 | Fundaciones: patrimonio afecto a un fin | contenido | planificada |
-| 1834 | Organizaciones comunitarias, juntas de vecinos y asociaciones | contenido | planificada |
-| 1835 | Donaciones, beneficios tributarios y fines de interés público | contenido | planificada |
-| 1836 | Fiscalización, disolución y destino de los bienes | contenido | planificada |
-| 1837 | Voluntariado y trabajo en organizaciones sociales | contenido | planificada |
-| 1838 | Cumplimiento, transparencia y prevención de lavado en el tercer sector | contenido | planificada |
-| 1839 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1840 | Evaluación aplicada | cierre | planificada |
-| 1841 | Integración y control de vigencia | cierre | planificada |
+| 1848 | Personas jurídicas sin fines de lucro: concepto y clasificación | contenido | planificada |
+| 1849 | Constitución, estatutos y otorgamiento de personalidad jurídica | contenido | planificada |
+| 1850 | Registro nacional de personas jurídicas sin fines de lucro | contenido | planificada |
+| 1851 | Gobierno interno: asambleas, directorio y responsabilidad de directores | contenido | planificada |
+| 1852 | Fundaciones: patrimonio afecto a un fin | contenido | planificada |
+| 1853 | Organizaciones comunitarias, juntas de vecinos y asociaciones | contenido | planificada |
+| 1854 | Donaciones, beneficios tributarios y fines de interés público | contenido | planificada |
+| 1855 | Fiscalización, disolución y destino de los bienes | contenido | planificada |
+| 1856 | Voluntariado y trabajo en organizaciones sociales | contenido | planificada |
+| 1857 | Cumplimiento, transparencia y prevención de lavado en el tercer sector | contenido | planificada |
+| 1858 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1859 | Evaluación aplicada | cierre | planificada |
+| 1860 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1839. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1840, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1858. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1859, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

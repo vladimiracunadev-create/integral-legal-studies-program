@@ -3,9 +3,9 @@
 
 # Bloque D · Penal, investigación y ciencias forenses
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -96,6 +96,7 @@ Prerrequisitos: 30, 31
 - Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento
 - Falso testimonio y presentación de documentos o pruebas falsas
 - Prevaricación y abusos de empleados públicos contra particulares: figuras y límites
+- Delitos contra la administración de justicia: denuncia calumniosa, simulación de delito y quebrantamientos
 
 ## 33 · Proceso penal: etapas y garantías
 Objetivo: Dominar las etapas del proceso penal chileno, sus actores y las garantías del debido proceso.
@@ -170,6 +171,7 @@ Prerrequisitos: 33
 - Reparación a la víctima y acción civil
 - Control disciplinario y responsabilidad de los intervinientes
 - Entrevista investigativa videograbada y declaración de niños, niñas y adolescentes víctimas
+- Filtraciones, vocerías y deberes éticos de fiscales y defensores frente a la prensa
 
 ## 36 · Policías e investigación criminal
 Objetivo: Conocer las facultades policiales y la metodología de investigación criminal bajo control judicial.
@@ -187,6 +189,7 @@ Prerrequisitos: 33
 - Planificación de la investigación y coordinación con el fiscal
 - Control de legalidad de las diligencias policiales
 - Responsabilidad de las policías: uso de la fuerza, control interno y control externo
+- Violaciones de derechos humanos por agentes del Estado: sumarios administrativos y judiciales y control de las policías
 
 ## 37 · Criminalística y cadena de custodia
 Objetivo: Aplicar los principios de la criminalística en la escena del delito y asegurar la integridad de la evidencia.
@@ -313,6 +316,8 @@ Prerrequisitos: 33, 37
 - Protección de datos personales en la investigación penal
 - Delitos cometidos con inteligencia artificial: cómo se aplican los tipos vigentes (suplantación, deepfakes y fraude)
 - Violencia y acoso digital: difusión no consentida de imágenes íntimas y hostigamiento en línea
+- Uso de inteligencia artificial para vulnerar sistemas: responsabilidad del proveedor y del usuario (caso práctico FICTICIO)
+- Conservación de datos de tráfico y requerimientos a plataformas extranjeras para identificar autores
 
 ## 43 · Responsabilidad penal adolescente y ejecución de penas
 Objetivo: Conocer el sistema penal juvenil y el régimen de cumplimiento y control de las penas.

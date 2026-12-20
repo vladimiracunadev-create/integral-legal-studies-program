@@ -3,9 +3,9 @@
 
 # Módulo 24 · Infancia, adolescencia y violencia intrafamiliar
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 24](../../assets/modulos/modulo-24.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 0436–0454 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 19 clases (16 de contenido y 3 de cierre) · Clases 0439–0457 · Jurisdicción principal: Chile
 
 [← Módulo 23](modulo-23.md) · [Módulo 25 →](modulo-25.md)
 
@@ -34,30 +34,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0436 | Convención sobre los Derechos del Niño | contenido | planificada |
-| 0437 | Interés superior del niño y derecho a ser oído | contenido | planificada |
-| 0438 | Sistema de protección de la niñez en Chile | contenido | planificada |
-| 0439 | Medidas de protección judiciales | contenido | planificada |
-| 0440 | Adopción | contenido | planificada |
-| 0441 | Relación directa y regular con los hijos | contenido | planificada |
-| 0442 | Sustracción internacional de menores | contenido | planificada |
-| 0443 | Responsabilidad penal adolescente | contenido | planificada |
-| 0444 | Violencia intrafamiliar: concepto y sujetos | contenido | planificada |
-| 0445 | Procedimiento y medidas cautelares en violencia intrafamiliar | contenido | planificada |
-| 0446 | Delitos de violencia en el ámbito familiar | contenido | planificada |
-| 0447 | Mediación familiar y derivación a redes de apoyo | contenido | planificada |
-| 0448 | Audiencia de medidas de protección y revisión de medidas cautelares en familia | contenido | planificada |
-| 0449 | Audiencias en los procedimientos de adopción | contenido | planificada |
-| 0450 | Audiencias de violencia intrafamiliar: cautelares y juicio | contenido | planificada |
-| 0451 | Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso | contenido | planificada |
-| 0452 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0453 | Evaluación aplicada | cierre | planificada |
-| 0454 | Integración y control de vigencia | cierre | planificada |
+| 0439 | Convención sobre los Derechos del Niño | contenido | planificada |
+| 0440 | Interés superior del niño y derecho a ser oído | contenido | planificada |
+| 0441 | Sistema de protección de la niñez en Chile | contenido | planificada |
+| 0442 | Medidas de protección judiciales | contenido | planificada |
+| 0443 | Adopción | contenido | planificada |
+| 0444 | Relación directa y regular con los hijos | contenido | planificada |
+| 0445 | Sustracción internacional de menores | contenido | planificada |
+| 0446 | Responsabilidad penal adolescente | contenido | planificada |
+| 0447 | Violencia intrafamiliar: concepto y sujetos | contenido | planificada |
+| 0448 | Procedimiento y medidas cautelares en violencia intrafamiliar | contenido | planificada |
+| 0449 | Delitos de violencia en el ámbito familiar | contenido | planificada |
+| 0450 | Mediación familiar y derivación a redes de apoyo | contenido | planificada |
+| 0451 | Audiencia de medidas de protección y revisión de medidas cautelares en familia | contenido | planificada |
+| 0452 | Audiencias en los procedimientos de adopción | contenido | planificada |
+| 0453 | Audiencias de violencia intrafamiliar: cautelares y juicio | contenido | planificada |
+| 0454 | Entrevista reservada y escucha de niños, niñas y adolescentes en el proceso | contenido | planificada |
+| 0455 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0456 | Evaluación aplicada | cierre | planificada |
+| 0457 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0452. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0453, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0455. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0456, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

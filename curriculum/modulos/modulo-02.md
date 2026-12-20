@@ -3,9 +3,9 @@
 
 # Módulo 02 · Historia del Derecho
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 02](../../assets/modulos/modulo-02.svg)
 
-**Bloque A · Fundamentos y método** · 13 clases (10 de contenido y 3 de cierre) · Clases 0024–0036 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 13 clases (10 de contenido y 3 de cierre) · Clases 0025–0037 · Jurisdicción principal: Chile
 
 [← Módulo 01](modulo-01.md) · [Módulo 03 →](modulo-03.md)
 
@@ -34,24 +34,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0024 | El Derecho romano: periodos y fuentes principales | contenido | planificada |
-| 0025 | Personas, cosas y acciones en el Derecho romano | contenido | planificada |
-| 0026 | El Corpus Iuris Civilis y su recepción posterior | contenido | planificada |
-| 0027 | El derecho común: glosadores y comentaristas | contenido | planificada |
-| 0028 | El derecho canónico y su influencia en el Derecho privado | contenido | planificada |
-| 0029 | El derecho castellano y el derecho indiano | contenido | planificada |
-| 0030 | El movimiento codificador y el Código Civil francés | contenido | planificada |
-| 0031 | Andrés Bello y la codificación civil chilena | contenido | planificada |
-| 0032 | Historia constitucional de Chile: de la Independencia a 1925 | contenido | planificada |
-| 0033 | Constitución de 1925, Constitución de 1980 y debates de reforma | contenido | planificada |
-| 0034 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0035 | Evaluación aplicada | cierre | planificada |
-| 0036 | Integración y control de vigencia | cierre | planificada |
+| 0025 | El Derecho romano: periodos y fuentes principales | contenido | planificada |
+| 0026 | Personas, cosas y acciones en el Derecho romano | contenido | planificada |
+| 0027 | El Corpus Iuris Civilis y su recepción posterior | contenido | planificada |
+| 0028 | El derecho común: glosadores y comentaristas | contenido | planificada |
+| 0029 | El derecho canónico y su influencia en el Derecho privado | contenido | planificada |
+| 0030 | El derecho castellano y el derecho indiano | contenido | planificada |
+| 0031 | El movimiento codificador y el Código Civil francés | contenido | planificada |
+| 0032 | Andrés Bello y la codificación civil chilena | contenido | planificada |
+| 0033 | Historia constitucional de Chile: de la Independencia a 1925 | contenido | planificada |
+| 0034 | Constitución de 1925, Constitución de 1980 y debates de reforma | contenido | planificada |
+| 0035 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0036 | Evaluación aplicada | cierre | planificada |
+| 0037 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0034. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0035, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0035. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0036, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

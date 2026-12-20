@@ -3,9 +3,9 @@
 
 # Módulo 32 · Derecho penal especial
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 32](../../assets/modulos/modulo-32.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 37 clases (34 de contenido y 3 de cierre) · Clases 0632–0668 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 38 clases (35 de contenido y 3 de cierre) · Clases 0635–0672 · Jurisdicción principal: Chile
 
 [← Módulo 31](modulo-31.md) · [Módulo 33 →](modulo-33.md)
 
@@ -35,48 +35,49 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0632 | Delitos contra la vida: homicidio simple y calificado | contenido | planificada |
-| 0633 | Parricidio y femicidio | contenido | planificada |
-| 0634 | Infanticidio, aborto y su regulación | contenido | planificada |
-| 0635 | Auxilio al suicidio y homicidio en riña | contenido | planificada |
-| 0636 | Lesiones y su gradación | contenido | planificada |
-| 0637 | Delitos contra la libertad: secuestro y sustracción de menores | contenido | planificada |
-| 0638 | Amenazas y coacciones | contenido | planificada |
-| 0639 | Delitos contra la integridad de niños, niñas y adolescentes | contenido | planificada |
-| 0640 | Delitos contra la libertad e indemnidad sexual | contenido | planificada |
-| 0641 | Violación, abuso sexual y estupro: tipos y prueba | contenido | planificada |
-| 0642 | Acoso sexual, exhibicionismo y otros delitos sexuales menores | contenido | planificada |
-| 0643 | Delitos contra la inviolabilidad del domicilio y la intimidad | contenido | planificada |
-| 0644 | Delitos contra el honor: injuria y calumnia | contenido | planificada |
-| 0645 | Hurto y robo con fuerza | contenido | planificada |
-| 0646 | Robo en lugar habitado, no habitado y por sorpresa | contenido | planificada |
-| 0647 | Robo con violencia o intimidación | contenido | planificada |
-| 0648 | Receptación y abigeato | contenido | planificada |
-| 0649 | Usurpación y delitos contra la propiedad inmueble | contenido | planificada |
-| 0650 | Estafa y otros engaños | contenido | planificada |
-| 0651 | Apropiación indebida y administración desleal | contenido | planificada |
-| 0652 | Daños e incendio | contenido | planificada |
-| 0653 | Delitos de falsedad: falsificación de instrumentos | contenido | planificada |
-| 0654 | Delitos contra la fe pública y el orden público | contenido | planificada |
-| 0655 | Delitos de la función pública cometidos por funcionarios | contenido | planificada |
-| 0656 | Cohecho y soborno | contenido | planificada |
-| 0657 | Malversación de caudales públicos y fraude al fisco | contenido | planificada |
-| 0658 | Tráfico de influencias, negociación incompatible y enriquecimiento ilícito | contenido | planificada |
-| 0659 | Delitos en materia de tráfico de drogas | contenido | planificada |
-| 0660 | Delitos de tránsito y conducción bajo la influencia del alcohol | contenido | planificada |
-| 0661 | Control de armas y delitos de porte y tenencia | contenido | planificada |
-| 0662 | Delitos contra la seguridad del Estado y terrorismo | contenido | planificada |
-| 0663 | Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento | contenido | planificada |
-| 0664 | Falso testimonio y presentación de documentos o pruebas falsas | contenido | planificada |
-| 0665 | Prevaricación y abusos de empleados públicos contra particulares: figuras y límites | contenido | planificada |
-| 0666 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0667 | Evaluación aplicada | cierre | planificada |
-| 0668 | Integración y control de vigencia | cierre | planificada |
+| 0635 | Delitos contra la vida: homicidio simple y calificado | contenido | planificada |
+| 0636 | Parricidio y femicidio | contenido | planificada |
+| 0637 | Infanticidio, aborto y su regulación | contenido | planificada |
+| 0638 | Auxilio al suicidio y homicidio en riña | contenido | planificada |
+| 0639 | Lesiones y su gradación | contenido | planificada |
+| 0640 | Delitos contra la libertad: secuestro y sustracción de menores | contenido | planificada |
+| 0641 | Amenazas y coacciones | contenido | planificada |
+| 0642 | Delitos contra la integridad de niños, niñas y adolescentes | contenido | planificada |
+| 0643 | Delitos contra la libertad e indemnidad sexual | contenido | planificada |
+| 0644 | Violación, abuso sexual y estupro: tipos y prueba | contenido | planificada |
+| 0645 | Acoso sexual, exhibicionismo y otros delitos sexuales menores | contenido | planificada |
+| 0646 | Delitos contra la inviolabilidad del domicilio y la intimidad | contenido | planificada |
+| 0647 | Delitos contra el honor: injuria y calumnia | contenido | planificada |
+| 0648 | Hurto y robo con fuerza | contenido | planificada |
+| 0649 | Robo en lugar habitado, no habitado y por sorpresa | contenido | planificada |
+| 0650 | Robo con violencia o intimidación | contenido | planificada |
+| 0651 | Receptación y abigeato | contenido | planificada |
+| 0652 | Usurpación y delitos contra la propiedad inmueble | contenido | planificada |
+| 0653 | Estafa y otros engaños | contenido | planificada |
+| 0654 | Apropiación indebida y administración desleal | contenido | planificada |
+| 0655 | Daños e incendio | contenido | planificada |
+| 0656 | Delitos de falsedad: falsificación de instrumentos | contenido | planificada |
+| 0657 | Delitos contra la fe pública y el orden público | contenido | planificada |
+| 0658 | Delitos de la función pública cometidos por funcionarios | contenido | planificada |
+| 0659 | Cohecho y soborno | contenido | planificada |
+| 0660 | Malversación de caudales públicos y fraude al fisco | contenido | planificada |
+| 0661 | Tráfico de influencias, negociación incompatible y enriquecimiento ilícito | contenido | planificada |
+| 0662 | Delitos en materia de tráfico de drogas | contenido | planificada |
+| 0663 | Delitos de tránsito y conducción bajo la influencia del alcohol | contenido | planificada |
+| 0664 | Control de armas y delitos de porte y tenencia | contenido | planificada |
+| 0665 | Delitos contra la seguridad del Estado y terrorismo | contenido | planificada |
+| 0666 | Ocultamiento, destrucción y alteración de pruebas: figuras penales aplicables y encubrimiento | contenido | planificada |
+| 0667 | Falso testimonio y presentación de documentos o pruebas falsas | contenido | planificada |
+| 0668 | Prevaricación y abusos de empleados públicos contra particulares: figuras y límites | contenido | planificada |
+| 0669 | Delitos contra la administración de justicia: denuncia calumniosa, simulación de delito y quebrantamientos | contenido | planificada |
+| 0670 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0671 | Evaluación aplicada | cierre | planificada |
+| 0672 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0666. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0667, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0670. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0671, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 07 · Investigación jurídica, doctrina y citación
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 07](../../assets/modulos/modulo-07.svg)
 
-**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 0093–0107 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 0094–0108 · Jurisdicción principal: Chile
 
 [← Módulo 06](modulo-06.md) · [Módulo 08 →](modulo-08.md)
 
@@ -36,26 +36,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0093 | Qué es la investigación jurídica y sus tipos | contenido | planificada |
-| 0094 | Formulación del problema y de la pregunta de investigación | contenido | planificada |
-| 0095 | Búsqueda de doctrina: libros, revistas y tesis | contenido | planificada |
-| 0096 | Evaluación de la calidad de una fuente | contenido | planificada |
-| 0097 | Derecho comparado como método de investigación | contenido | planificada |
-| 0098 | Jurisprudencia como objeto de análisis | contenido | planificada |
-| 0099 | Construcción de un marco normativo y doctrinal | contenido | planificada |
-| 0100 | Redacción de un informe o memoria jurídica | contenido | planificada |
-| 0101 | Citación de normas, sentencias y doctrina | contenido | planificada |
-| 0102 | Sistemas y estilos de citación académica | contenido | planificada |
-| 0103 | Plagio, atribución y ética de la investigación | contenido | planificada |
-| 0104 | Uso responsable de la inteligencia artificial en la investigación | contenido | planificada |
-| 0105 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0106 | Evaluación aplicada | cierre | planificada |
-| 0107 | Integración y control de vigencia | cierre | planificada |
+| 0094 | Qué es la investigación jurídica y sus tipos | contenido | planificada |
+| 0095 | Formulación del problema y de la pregunta de investigación | contenido | planificada |
+| 0096 | Búsqueda de doctrina: libros, revistas y tesis | contenido | planificada |
+| 0097 | Evaluación de la calidad de una fuente | contenido | planificada |
+| 0098 | Derecho comparado como método de investigación | contenido | planificada |
+| 0099 | Jurisprudencia como objeto de análisis | contenido | planificada |
+| 0100 | Construcción de un marco normativo y doctrinal | contenido | planificada |
+| 0101 | Redacción de un informe o memoria jurídica | contenido | planificada |
+| 0102 | Citación de normas, sentencias y doctrina | contenido | planificada |
+| 0103 | Sistemas y estilos de citación académica | contenido | planificada |
+| 0104 | Plagio, atribución y ética de la investigación | contenido | planificada |
+| 0105 | Uso responsable de la inteligencia artificial en la investigación | contenido | planificada |
+| 0106 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0107 | Evaluación aplicada | cierre | planificada |
+| 0108 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0105. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0106, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0106. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0107, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

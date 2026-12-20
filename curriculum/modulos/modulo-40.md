@@ -3,9 +3,9 @@
 
 # Módulo 40 · Crimen organizado y delitos complejos
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 40](../../assets/modulos/modulo-40.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 15 clases (12 de contenido y 3 de cierre) · Clases 0809–0823 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 15 clases (12 de contenido y 3 de cierre) · Clases 0815–0829 · Jurisdicción principal: Chile
 
 [← Módulo 39](modulo-39.md) · [Módulo 41 →](modulo-41.md)
 
@@ -35,26 +35,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0809 | Concepto y características del crimen organizado | contenido | planificada |
-| 0810 | Asociación ilícita y organizaciones criminales | contenido | planificada |
-| 0811 | Tráfico ilícito de estupefacientes y sustancias psicotrópicas | contenido | planificada |
-| 0812 | Tráfico de migrantes y trata de personas | contenido | planificada |
-| 0813 | Tráfico de armas y delitos conexos | contenido | planificada |
-| 0814 | Terrorismo y su tratamiento penal | contenido | planificada |
-| 0815 | Técnicas especiales de investigación | contenido | planificada |
-| 0816 | Colaboración eficaz y delación compensada | contenido | planificada |
-| 0817 | Protección de testigos y personas en riesgo | contenido | planificada |
-| 0818 | Decomiso de bienes y recuperación de activos | contenido | planificada |
-| 0819 | Cooperación penal internacional y asistencia mutua | contenido | planificada |
-| 0820 | Convenciones internacionales contra la delincuencia organizada | contenido | planificada |
-| 0821 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0822 | Evaluación aplicada | cierre | planificada |
-| 0823 | Integración y control de vigencia | cierre | planificada |
+| 0815 | Concepto y características del crimen organizado | contenido | planificada |
+| 0816 | Asociación ilícita y organizaciones criminales | contenido | planificada |
+| 0817 | Tráfico ilícito de estupefacientes y sustancias psicotrópicas | contenido | planificada |
+| 0818 | Tráfico de migrantes y trata de personas | contenido | planificada |
+| 0819 | Tráfico de armas y delitos conexos | contenido | planificada |
+| 0820 | Terrorismo y su tratamiento penal | contenido | planificada |
+| 0821 | Técnicas especiales de investigación | contenido | planificada |
+| 0822 | Colaboración eficaz y delación compensada | contenido | planificada |
+| 0823 | Protección de testigos y personas en riesgo | contenido | planificada |
+| 0824 | Decomiso de bienes y recuperación de activos | contenido | planificada |
+| 0825 | Cooperación penal internacional y asistencia mutua | contenido | planificada |
+| 0826 | Convenciones internacionales contra la delincuencia organizada | contenido | planificada |
+| 0827 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0828 | Evaluación aplicada | cierre | planificada |
+| 0829 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0821. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0822, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0827. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0828, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 36 · Policías e investigación criminal
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 36](../../assets/modulos/modulo-36.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 16 clases (13 de contenido y 3 de cierre) · Clases 0740–0755 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0745–0761 · Jurisdicción principal: Chile
 
 [← Módulo 35](modulo-35.md) · [Módulo 37 →](modulo-37.md)
 
@@ -34,27 +34,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0740 | Carabineros y Policía de Investigaciones: organización y funciones | contenido | planificada |
-| 0741 | Control de identidad y sus límites | contenido | planificada |
-| 0742 | Actuaciones policiales autónomas y bajo instrucción | contenido | planificada |
-| 0743 | Registro, incautación e instrucciones generales | contenido | planificada |
-| 0744 | Entrada y registro en lugares cerrados | contenido | planificada |
-| 0745 | Interceptación de comunicaciones y autorización judicial | contenido | planificada |
-| 0746 | Agente encubierto y entrega vigilada | contenido | planificada |
-| 0747 | Informantes y fuentes de información | contenido | planificada |
-| 0748 | Técnicas de entrevista e interrogatorio | contenido | planificada |
-| 0749 | Análisis criminal y hipótesis de investigación | contenido | planificada |
-| 0750 | Planificación de la investigación y coordinación con el fiscal | contenido | planificada |
-| 0751 | Control de legalidad de las diligencias policiales | contenido | planificada |
-| 0752 | Responsabilidad de las policías: uso de la fuerza, control interno y control externo | contenido | planificada |
-| 0753 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0754 | Evaluación aplicada | cierre | planificada |
-| 0755 | Integración y control de vigencia | cierre | planificada |
+| 0745 | Carabineros y Policía de Investigaciones: organización y funciones | contenido | planificada |
+| 0746 | Control de identidad y sus límites | contenido | planificada |
+| 0747 | Actuaciones policiales autónomas y bajo instrucción | contenido | planificada |
+| 0748 | Registro, incautación e instrucciones generales | contenido | planificada |
+| 0749 | Entrada y registro en lugares cerrados | contenido | planificada |
+| 0750 | Interceptación de comunicaciones y autorización judicial | contenido | planificada |
+| 0751 | Agente encubierto y entrega vigilada | contenido | planificada |
+| 0752 | Informantes y fuentes de información | contenido | planificada |
+| 0753 | Técnicas de entrevista e interrogatorio | contenido | planificada |
+| 0754 | Análisis criminal y hipótesis de investigación | contenido | planificada |
+| 0755 | Planificación de la investigación y coordinación con el fiscal | contenido | planificada |
+| 0756 | Control de legalidad de las diligencias policiales | contenido | planificada |
+| 0757 | Responsabilidad de las policías: uso de la fuerza, control interno y control externo | contenido | planificada |
+| 0758 | Violaciones de derechos humanos por agentes del Estado: sumarios administrativos y judiciales y control de las policías | contenido | planificada |
+| 0759 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0760 | Evaluación aplicada | cierre | planificada |
+| 0761 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0753. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0754, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0759. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0760, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

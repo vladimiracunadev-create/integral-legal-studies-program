@@ -3,9 +3,9 @@
 
 # Módulo 19 · Obligaciones
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 19](../../assets/modulos/modulo-19.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 27 clases (24 de contenido y 3 de cierre) · Clases 0313–0339 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 27 clases (24 de contenido y 3 de cierre) · Clases 0316–0342 · Jurisdicción principal: Chile
 
 [← Módulo 18](modulo-18.md) · [Módulo 20 →](modulo-20.md)
 
@@ -35,38 +35,38 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0313 | Concepto y elementos de la obligación | contenido | planificada |
-| 0314 | Fuentes de las obligaciones | contenido | planificada |
-| 0315 | Cuasicontratos: gestión de negocios ajenos y pago de lo no debido | contenido | planificada |
-| 0316 | Obligaciones civiles y naturales | contenido | planificada |
-| 0317 | Enriquecimiento sin causa y su acción de restitución | contenido | planificada |
-| 0318 | Obligaciones de dar, hacer y no hacer | contenido | planificada |
-| 0319 | Obligaciones de especie o cuerpo cierto y de género | contenido | planificada |
-| 0320 | Obligaciones condicionales, a plazo y modales | contenido | planificada |
-| 0321 | Obligaciones solidarias | contenido | planificada |
-| 0322 | Obligaciones indivisibles y divisibles | contenido | planificada |
-| 0323 | Obligaciones alternativas y facultativas | contenido | planificada |
-| 0324 | Cumplimiento voluntario: el pago | contenido | planificada |
-| 0325 | Prueba de las obligaciones y de su extinción | contenido | planificada |
-| 0326 | Pago con subrogación y pago por consignación | contenido | planificada |
-| 0327 | Dación en pago y novación | contenido | planificada |
-| 0328 | Remisión, compensación y confusión | contenido | planificada |
-| 0329 | Pérdida de la cosa debida e imposibilidad de cumplimiento | contenido | planificada |
-| 0330 | Prescripción extintiva | contenido | planificada |
-| 0331 | Cumplimiento forzado y derechos del acreedor | contenido | planificada |
-| 0332 | Mora del deudor: requisitos y efectos | contenido | planificada |
-| 0333 | Indemnización de perjuicios por incumplimiento | contenido | planificada |
-| 0334 | Cláusula penal y estipulaciones sobre la indemnización | contenido | planificada |
-| 0335 | Garantías y prelación de créditos | contenido | planificada |
-| 0336 | Acción oblicua, acción pauliana y medidas conservativas del acreedor | contenido | planificada |
-| 0337 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0338 | Evaluación aplicada | cierre | planificada |
-| 0339 | Integración y control de vigencia | cierre | planificada |
+| 0316 | Concepto y elementos de la obligación | contenido | planificada |
+| 0317 | Fuentes de las obligaciones | contenido | planificada |
+| 0318 | Cuasicontratos: gestión de negocios ajenos y pago de lo no debido | contenido | planificada |
+| 0319 | Obligaciones civiles y naturales | contenido | planificada |
+| 0320 | Enriquecimiento sin causa y su acción de restitución | contenido | planificada |
+| 0321 | Obligaciones de dar, hacer y no hacer | contenido | planificada |
+| 0322 | Obligaciones de especie o cuerpo cierto y de género | contenido | planificada |
+| 0323 | Obligaciones condicionales, a plazo y modales | contenido | planificada |
+| 0324 | Obligaciones solidarias | contenido | planificada |
+| 0325 | Obligaciones indivisibles y divisibles | contenido | planificada |
+| 0326 | Obligaciones alternativas y facultativas | contenido | planificada |
+| 0327 | Cumplimiento voluntario: el pago | contenido | planificada |
+| 0328 | Prueba de las obligaciones y de su extinción | contenido | planificada |
+| 0329 | Pago con subrogación y pago por consignación | contenido | planificada |
+| 0330 | Dación en pago y novación | contenido | planificada |
+| 0331 | Remisión, compensación y confusión | contenido | planificada |
+| 0332 | Pérdida de la cosa debida e imposibilidad de cumplimiento | contenido | planificada |
+| 0333 | Prescripción extintiva | contenido | planificada |
+| 0334 | Cumplimiento forzado y derechos del acreedor | contenido | planificada |
+| 0335 | Mora del deudor: requisitos y efectos | contenido | planificada |
+| 0336 | Indemnización de perjuicios por incumplimiento | contenido | planificada |
+| 0337 | Cláusula penal y estipulaciones sobre la indemnización | contenido | planificada |
+| 0338 | Garantías y prelación de créditos | contenido | planificada |
+| 0339 | Acción oblicua, acción pauliana y medidas conservativas del acreedor | contenido | planificada |
+| 0340 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0341 | Evaluación aplicada | cierre | planificada |
+| 0342 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0337. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0338, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0340. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0341, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

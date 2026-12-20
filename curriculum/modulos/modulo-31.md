@@ -3,9 +3,9 @@
 
 # Módulo 31 · Penas y consecuencias jurídicas del delito
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 31](../../assets/modulos/modulo-31.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 13 clases (10 de contenido y 3 de cierre) · Clases 0619–0631 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 13 clases (10 de contenido y 3 de cierre) · Clases 0622–0634 · Jurisdicción principal: Chile
 
 [← Módulo 30](modulo-30.md) · [Módulo 32 →](modulo-32.md)
 
@@ -34,24 +34,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0619 | Teorías de la pena y fines de la sanción | contenido | planificada |
-| 0620 | Catálogo de penas en el Código Penal chileno | contenido | planificada |
-| 0621 | Penas privativas y restrictivas de libertad | contenido | planificada |
-| 0622 | Penas pecuniarias y multas | contenido | planificada |
-| 0623 | Penas accesorias e inhabilitaciones | contenido | planificada |
-| 0624 | Circunstancias atenuantes y agravantes | contenido | planificada |
-| 0625 | Determinación judicial de la pena | contenido | planificada |
-| 0626 | Penas sustitutivas a la privación de libertad | contenido | planificada |
-| 0627 | Extinción de la responsabilidad penal y prescripción | contenido | planificada |
-| 0628 | Responsabilidad civil derivada del delito y comiso | contenido | planificada |
-| 0629 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0630 | Evaluación aplicada | cierre | planificada |
-| 0631 | Integración y control de vigencia | cierre | planificada |
+| 0622 | Teorías de la pena y fines de la sanción | contenido | planificada |
+| 0623 | Catálogo de penas en el Código Penal chileno | contenido | planificada |
+| 0624 | Penas privativas y restrictivas de libertad | contenido | planificada |
+| 0625 | Penas pecuniarias y multas | contenido | planificada |
+| 0626 | Penas accesorias e inhabilitaciones | contenido | planificada |
+| 0627 | Circunstancias atenuantes y agravantes | contenido | planificada |
+| 0628 | Determinación judicial de la pena | contenido | planificada |
+| 0629 | Penas sustitutivas a la privación de libertad | contenido | planificada |
+| 0630 | Extinción de la responsabilidad penal y prescripción | contenido | planificada |
+| 0631 | Responsabilidad civil derivada del delito y comiso | contenido | planificada |
+| 0632 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0633 | Evaluación aplicada | cierre | planificada |
+| 0634 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0629. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0630, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0632. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0633, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

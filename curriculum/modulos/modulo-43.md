@@ -3,9 +3,9 @@
 
 # Módulo 43 · Responsabilidad penal adolescente y ejecución de penas
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 43](../../assets/modulos/modulo-43.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0876–0892 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0884–0900 · Jurisdicción principal: Chile
 
 [← Módulo 42](modulo-42.md) · [Módulo 44 →](modulo-44.md)
 
@@ -35,28 +35,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0876 | Sistema de responsabilidad penal adolescente: principios | contenido | planificada |
-| 0877 | Procedimiento aplicable a adolescentes infractores | contenido | planificada |
-| 0878 | Sanciones y medidas en el régimen penal adolescente | contenido | planificada |
-| 0879 | Sistema penitenciario y Gendarmería de Chile | contenido | planificada |
-| 0880 | Derechos de las personas privadas de libertad | contenido | planificada |
-| 0881 | Libertad condicional y beneficios penitenciarios | contenido | planificada |
-| 0882 | Cumplimiento de penas sustitutivas y su control | contenido | planificada |
-| 0883 | Juez de garantía y control de la ejecución | contenido | planificada |
-| 0884 | Indultos y eliminación de antecedentes | contenido | planificada |
-| 0885 | Estándares internacionales sobre privación de libertad | contenido | planificada |
-| 0886 | Seguridad privada y vigilancia: régimen jurídico | contenido | planificada |
-| 0887 | Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena | contenido | planificada |
-| 0888 | Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión | contenido | planificada |
-| 0889 | Tribunales de tratamiento de drogas y tribunales de resolución de problemas | contenido | planificada |
-| 0890 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0891 | Evaluación aplicada | cierre | planificada |
-| 0892 | Integración y control de vigencia | cierre | planificada |
+| 0884 | Sistema de responsabilidad penal adolescente: principios | contenido | planificada |
+| 0885 | Procedimiento aplicable a adolescentes infractores | contenido | planificada |
+| 0886 | Sanciones y medidas en el régimen penal adolescente | contenido | planificada |
+| 0887 | Sistema penitenciario y Gendarmería de Chile | contenido | planificada |
+| 0888 | Derechos de las personas privadas de libertad | contenido | planificada |
+| 0889 | Libertad condicional y beneficios penitenciarios | contenido | planificada |
+| 0890 | Cumplimiento de penas sustitutivas y su control | contenido | planificada |
+| 0891 | Juez de garantía y control de la ejecución | contenido | planificada |
+| 0892 | Indultos y eliminación de antecedentes | contenido | planificada |
+| 0893 | Estándares internacionales sobre privación de libertad | contenido | planificada |
+| 0894 | Seguridad privada y vigilancia: régimen jurídico | contenido | planificada |
+| 0895 | Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena | contenido | planificada |
+| 0896 | Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión | contenido | planificada |
+| 0897 | Tribunales de tratamiento de drogas y tribunales de resolución de problemas | contenido | planificada |
+| 0898 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0899 | Evaluación aplicada | cierre | planificada |
+| 0900 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0890. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0891, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0898. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0899, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

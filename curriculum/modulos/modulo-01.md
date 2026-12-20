@@ -3,9 +3,9 @@
 
 # Módulo 01 · Introducción al Derecho y pensamiento jurídico
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 01](../../assets/modulos/modulo-01.svg)
 
-**Bloque A · Fundamentos y método** · 23 clases (20 de contenido y 3 de cierre) · Clases 0001–0023 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 24 clases (21 de contenido y 3 de cierre) · Clases 0001–0024 · Jurisdicción principal: Chile
 
   [Módulo 02 →](modulo-02.md)
 
@@ -54,14 +54,15 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0018 | Estado de derecho, legalidad y división de poderes | contenido | planificada |
 | 0019 | Protocolo práctico ante un vacío legal: pasos y orden de las fuentes | contenido | planificada |
 | 0020 | Inexcusabilidad: el juez no puede dejar de resolver por falta de ley y cómo lo resuelve | contenido | planificada |
-| 0021 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0022 | Evaluación aplicada | cierre | planificada |
-| 0023 | Integración y control de vigencia | cierre | planificada |
+| 0021 | Laguna frente a silencio deliberado del legislador: cómo distinguirlas | contenido | planificada |
+| 0022 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0023 | Evaluación aplicada | cierre | planificada |
+| 0024 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0021. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0022, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0022. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0023, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

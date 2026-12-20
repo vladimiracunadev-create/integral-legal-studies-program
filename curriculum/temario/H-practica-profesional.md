@@ -3,9 +3,9 @@
 
 # Bloque H · Práctica profesional
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -110,6 +110,7 @@ Prerrequisitos: ninguno
 - Responsabilidad de peritos, receptores, notarios y otros auxiliares de la justicia
 - Fiscalización y rendición de cuentas del sistema de justicia: visitas judiciales y control disciplinario y externo
 - Ejercicio transfronterizo de la abogacía: habilitación y admisión de abogados extranjeros
+- Nombramiento, calificación y remoción de jueces y fiscales: control del sistema de justicia
 
 ## 77 · Ética y deontología profesional
 Objetivo: aplicar los principios éticos y las normas de conducta que rigen el ejercicio de la profesión jurídica.
@@ -128,6 +129,8 @@ Prerrequisitos: 76
 - Comité de ética profesional y régimen disciplinario interno del estudio
 - Secreto profesional y deber de revelar: cuándo callar y cuándo informar
 - Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar
+- Sanciones a abogados por citas inexistentes generadas por IA: comparación entre sistemas
+- Deber de denunciar: funcionarios públicos, abogados y su límite con el secreto profesional
 
 ## 78 · Gestión de estudio, clientes y legal operations
 Objetivo: organizar un estudio jurídico o un departamento legal con criterios de gestión, eficiencia y servicio.
@@ -210,6 +213,8 @@ Prerrequisitos: 73, 75
 - Declaración de uso de IA, trazabilidad y revisión del trabajo asistido
 - Taller de detección de errores en textos jurídicos ficticios generados por IA
 - Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial
+- Auditoría y transparencia de los algoritmos usados en el sistema de justicia: comparación internacional
+- Registro y custodia de las pruebas del uso de IA en un caso: instrucciones, resultados y versiones
 
 ## 81 · Casos históricos, errores judiciales y crisis
 Objetivo: aprender de casos emblemáticos, errores de justicia y crisis institucionales para mejorar la práctica.

@@ -50,16 +50,16 @@ El programa **no** te habilita para ejercer ni sustituye la práctica con person
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 10 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-10.md) (clases 138–163). Aporta el piso de derechos fundamentales y las acciones de tutela.
-   Clases clave: [0138 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-10.md), [0142 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-10.md), [0156 · Recurso de protección](../curriculum/modulos/modulo-10.md)
-2. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 199–222). Es tu herramienta central: acto administrativo, procedimiento y recursos.
-   Clases clave: [0205 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0207 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0210 · Recursos administrativos](../curriculum/modulos/modulo-13.md)
-3. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1236–1251). Contiene la ley de migración, el refugio y el debido proceso migratorio.
-   Clases clave: [1245 · Ley de migración y extranjería: ingreso, residencia y expulsión](../curriculum/modulos/modulo-61.md), [1246 · Refugio y protección complementaria](../curriculum/modulos/modulo-61.md), [1247 · Derechos de personas migrantes y debido proceso en procedimientos migratorios](../curriculum/modulos/modulo-61.md)
-4. 📚 [**Módulo 66 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-66.md) (clases 1321–1339). Explica la protección internacional de migrantes, refugiados y apátridas.
-   Clases clave: [1326 · Protección internacional de personas migrantes, refugiadas y apátridas](../curriculum/modulos/modulo-66.md), [1328 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-66.md), [1329 · Comunicaciones individuales ante los comités](../curriculum/modulos/modulo-66.md)
-5. 📚 [**Módulo 69 — Derecho internacional privado y cooperación judicial**](../curriculum/modulos/modulo-69.md) (clases 1384–1404). Trata documentos extranjeros, apostilla y cooperación judicial.
-   Clases clave: [1384 · Objeto y método del derecho internacional privado](../curriculum/modulos/modulo-69.md), [1389 · Exhorto internacional y cartas rogatorias](../curriculum/modulos/modulo-69.md), [1394 · Apostilla y legalización de documentos públicos](../curriculum/modulos/modulo-69.md)
+1. 📚 [**Módulo 10 — Derechos fundamentales y garantías constitucionales**](../curriculum/modulos/modulo-10.md) (clases 139–164). Aporta el piso de derechos fundamentales y las acciones de tutela.
+   Clases clave: [0139 · Teoría general de los derechos fundamentales](../curriculum/modulos/modulo-10.md), [0143 · Igualdad ante la ley y no discriminación](../curriculum/modulos/modulo-10.md), [0157 · Recurso de protección](../curriculum/modulos/modulo-10.md)
+2. 📚 [**Módulo 13 — Derecho administrativo general**](../curriculum/modulos/modulo-13.md) (clases 201–224). Es tu herramienta central: acto administrativo, procedimiento y recursos.
+   Clases clave: [0207 · Acto administrativo: concepto y elementos](../curriculum/modulos/modulo-13.md), [0209 · Procedimiento administrativo general](../curriculum/modulos/modulo-13.md), [0212 · Recursos administrativos](../curriculum/modulos/modulo-13.md)
+3. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1244–1259). Contiene la ley de migración, el refugio y el debido proceso migratorio.
+   Clases clave: [1253 · Ley de migración y extranjería: ingreso, residencia y expulsión](../curriculum/modulos/modulo-61.md), [1254 · Refugio y protección complementaria](../curriculum/modulos/modulo-61.md), [1255 · Derechos de personas migrantes y debido proceso en procedimientos migratorios](../curriculum/modulos/modulo-61.md)
+4. 📚 [**Módulo 66 — Derechos humanos: sistema universal**](../curriculum/modulos/modulo-66.md) (clases 1332–1350). Explica la protección internacional de migrantes, refugiados y apátridas.
+   Clases clave: [1337 · Protección internacional de personas migrantes, refugiadas y apátridas](../curriculum/modulos/modulo-66.md), [1339 · Comités de tratados y observaciones generales](../curriculum/modulos/modulo-66.md), [1340 · Comunicaciones individuales ante los comités](../curriculum/modulos/modulo-66.md)
+5. 📚 [**Módulo 69 — Derecho internacional privado y cooperación judicial**](../curriculum/modulos/modulo-69.md) (clases 1395–1416). Trata documentos extranjeros, apostilla y cooperación judicial.
+   Clases clave: [1395 · Objeto y método del derecho internacional privado](../curriculum/modulos/modulo-69.md), [1400 · Exhorto internacional y cartas rogatorias](../curriculum/modulos/modulo-69.md), [1405 · Apostilla y legalización de documentos públicos](../curriculum/modulos/modulo-69.md)
 
 ### Ampliación
 

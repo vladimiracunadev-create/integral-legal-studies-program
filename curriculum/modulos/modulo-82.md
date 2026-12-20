@@ -3,9 +3,9 @@
 
 # Módulo 82 · Clínica jurídica y expedientes integrales
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 82](../../assets/modulos/modulo-82.svg)
 
-**Bloque H · Práctica profesional** · 39 clases (36 de contenido y 3 de cierre) · Clases 1706–1744 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 39 clases (36 de contenido y 3 de cierre) · Clases 1725–1763 · Jurisdicción principal: Chile
 
 [← Módulo 81](modulo-81.md) · [Módulo 83 →](modulo-83.md)
 
@@ -36,50 +36,50 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1706 | Metodología de la clínica jurídica | contenido | planificada |
-| 1707 | Entrevista al cliente y levantamiento de hechos | contenido | planificada |
-| 1708 | Análisis del caso y calificación jurídica | contenido | planificada |
-| 1709 | Investigación de normas y jurisprudencia aplicable | contenido | planificada |
-| 1710 | Diseño de la estrategia procesal | contenido | planificada |
-| 1711 | Elaboración del expediente ficticio | contenido | planificada |
-| 1712 | Redacción de la demanda o acusación del caso | contenido | planificada |
-| 1713 | Gestión de la prueba del caso | contenido | planificada |
-| 1714 | Simulación de audiencia | contenido | planificada |
-| 1715 | Negociación y salida alternativa del conflicto | contenido | planificada |
-| 1716 | Informe al cliente y evaluación de riesgos | contenido | planificada |
-| 1717 | Reflexión crítica sobre el desempeño | contenido | planificada |
-| 1718 | Clínica de interés público: litigio estratégico y trabajo con comunidades | contenido | planificada |
-| 1719 | Investigación de hechos: plan de trabajo y reunión de fact-finding | contenido | planificada |
-| 1720 | Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos | contenido | planificada |
-| 1721 | Revisión documental sistemática: índices, cronologías y hallazgos | contenido | planificada |
-| 1722 | Simulación de conferencia previa y de deposición | contenido | planificada |
-| 1723 | Juicio simulado completo (mock trial): diseño, roles y evaluación | contenido | planificada |
-| 1724 | Diseño de casos simulados de complejidad progresiva y rotación de roles | contenido | planificada |
-| 1725 | Tribunal simulado de argumentación (moot court): escrito y alegato oral | contenido | planificada |
-| 1726 | Deposición simulada: preparación, examen y objeciones | contenido | planificada |
-| 1727 | Simulaciones de negociación, mediación y arbitraje con roles | contenido | planificada |
-| 1728 | Audiencias simuladas progresivas: de la audiencia simple al juicio completo | contenido | planificada |
-| 1729 | Revisión crítica por equipo contrario (red team) del caso | contenido | planificada |
-| 1730 | Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación | contenido | planificada |
-| 1731 | Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo | contenido | planificada |
-| 1732 | Estrategia de defensa y de acusación: decisiones clave y límites legítimos | contenido | planificada |
-| 1733 | Evaluación de la fortaleza del caso y análisis de riesgos procesales | contenido | planificada |
-| 1734 | Revisión de precedentes y de escritos antes de su presentación | contenido | planificada |
-| 1735 | Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso | contenido | planificada |
-| 1736 | Matrices y árboles de decisión y análisis de costos y beneficios en la litigación | contenido | planificada |
-| 1737 | Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire | contenido | planificada |
-| 1738 | Simulación de audiencias penales chilenas: control de detención y formalización | contenido | planificada |
-| 1739 | Simulación de audiencia laboral: preparatoria, conciliación y juicio | contenido | planificada |
-| 1740 | Simulación de comparendo civil: conciliación y prueba testimonial | contenido | planificada |
-| 1741 | Simulación de audiencia de familia: alimentos y cuidado personal | contenido | planificada |
-| 1742 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1743 | Evaluación aplicada | cierre | planificada |
-| 1744 | Integración y control de vigencia | cierre | planificada |
+| 1725 | Metodología de la clínica jurídica | contenido | planificada |
+| 1726 | Entrevista al cliente y levantamiento de hechos | contenido | planificada |
+| 1727 | Análisis del caso y calificación jurídica | contenido | planificada |
+| 1728 | Investigación de normas y jurisprudencia aplicable | contenido | planificada |
+| 1729 | Diseño de la estrategia procesal | contenido | planificada |
+| 1730 | Elaboración del expediente ficticio | contenido | planificada |
+| 1731 | Redacción de la demanda o acusación del caso | contenido | planificada |
+| 1732 | Gestión de la prueba del caso | contenido | planificada |
+| 1733 | Simulación de audiencia | contenido | planificada |
+| 1734 | Negociación y salida alternativa del conflicto | contenido | planificada |
+| 1735 | Informe al cliente y evaluación de riesgos | contenido | planificada |
+| 1736 | Reflexión crítica sobre el desempeño | contenido | planificada |
+| 1737 | Clínica de interés público: litigio estratégico y trabajo con comunidades | contenido | planificada |
+| 1738 | Investigación de hechos: plan de trabajo y reunión de fact-finding | contenido | planificada |
+| 1739 | Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos | contenido | planificada |
+| 1740 | Revisión documental sistemática: índices, cronologías y hallazgos | contenido | planificada |
+| 1741 | Simulación de conferencia previa y de deposición | contenido | planificada |
+| 1742 | Juicio simulado completo (mock trial): diseño, roles y evaluación | contenido | planificada |
+| 1743 | Diseño de casos simulados de complejidad progresiva y rotación de roles | contenido | planificada |
+| 1744 | Tribunal simulado de argumentación (moot court): escrito y alegato oral | contenido | planificada |
+| 1745 | Deposición simulada: preparación, examen y objeciones | contenido | planificada |
+| 1746 | Simulaciones de negociación, mediación y arbitraje con roles | contenido | planificada |
+| 1747 | Audiencias simuladas progresivas: de la audiencia simple al juicio completo | contenido | planificada |
+| 1748 | Revisión crítica por equipo contrario (red team) del caso | contenido | planificada |
+| 1749 | Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación | contenido | planificada |
+| 1750 | Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo | contenido | planificada |
+| 1751 | Estrategia de defensa y de acusación: decisiones clave y límites legítimos | contenido | planificada |
+| 1752 | Evaluación de la fortaleza del caso y análisis de riesgos procesales | contenido | planificada |
+| 1753 | Revisión de precedentes y de escritos antes de su presentación | contenido | planificada |
+| 1754 | Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso | contenido | planificada |
+| 1755 | Matrices y árboles de decisión y análisis de costos y beneficios en la litigación | contenido | planificada |
+| 1756 | Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire | contenido | planificada |
+| 1757 | Simulación de audiencias penales chilenas: control de detención y formalización | contenido | planificada |
+| 1758 | Simulación de audiencia laboral: preparatoria, conciliación y juicio | contenido | planificada |
+| 1759 | Simulación de comparendo civil: conciliación y prueba testimonial | contenido | planificada |
+| 1760 | Simulación de audiencia de familia: alimentos y cuidado personal | contenido | planificada |
+| 1761 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1762 | Evaluación aplicada | cierre | planificada |
+| 1763 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1742. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1743, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1761. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1762, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # 🚓 Policía y análisis de investigación
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -66,18 +66,18 @@ El programa **no** te forma como funcionario policial: no incluye formación ope
 
 **Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md), [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md).
 
-1. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 669–703). Es el mapa del proceso: dónde encaja tu diligencia, qué controla el juez y qué excluye prueba.
-   Clases clave: [0681 · Prisión preventiva y sus requisitos](../curriculum/modulos/modulo-33.md), [0684 · Detención y control de detención](../curriculum/modulos/modulo-33.md), [0692 · Exclusión de prueba y prueba ilícita](../curriculum/modulos/modulo-33.md)
-2. 📚 [**Módulo 35 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-35.md) (clases 724–739). Entiende a quienes intervienen: fiscal, defensa, querellante y víctima, y las medidas de protección.
-   Clases clave: [0725 · Rol del fiscal y principio de objetividad](../curriculum/modulos/modulo-35.md), [0731 · Derechos de la víctima en el proceso penal](../curriculum/modulos/modulo-35.md), [0733 · Medidas de protección de víctimas y testigos](../curriculum/modulos/modulo-35.md)
-3. 📚 [**Módulo 36 — Policías e investigación criminal**](../curriculum/modulos/modulo-36.md) (clases 740–755). Es tu módulo central: facultades policiales, control de identidad, entrada y registro, análisis criminal.
-   Clases clave: [0741 · Control de identidad y sus límites](../curriculum/modulos/modulo-36.md), [0744 · Entrada y registro en lugares cerrados](../curriculum/modulos/modulo-36.md), [0745 · Interceptación de comunicaciones y autorización judicial](../curriculum/modulos/modulo-36.md), [0751 · Control de legalidad de las diligencias policiales](../curriculum/modulos/modulo-36.md)
-4. 📚 [**Módulo 37 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-37.md) (clases 756–772). Escena, evidencia y cadena de custodia: de ahí depende el valor de lo que recoges.
-   Clases clave: [0757 · Protocolo de actuación en el sitio del suceso](../curriculum/modulos/modulo-37.md), [0760 · Búsqueda, levantamiento y embalaje de evidencias](../curriculum/modulos/modulo-37.md), [0761 · Cadena de custodia y su documentación](../curriculum/modulos/modulo-37.md)
-5. 📚 [**Módulo 40 — Crimen organizado y delitos complejos**](../curriculum/modulos/modulo-40.md) (clases 809–823). Para delitos complejos: técnicas especiales, colaboración eficaz y cooperación internacional.
-   Clases clave: [0815 · Técnicas especiales de investigación](../curriculum/modulos/modulo-40.md), [0816 · Colaboración eficaz y delación compensada](../curriculum/modulos/modulo-40.md), [0817 · Protección de testigos y personas en riesgo](../curriculum/modulos/modulo-40.md)
-6. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 857–875). Para investigación digital y fuentes abiertas, dentro de la ley y con respeto de datos personales.
-   Clases clave: [0865 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0868 · OSINT: fuentes abiertas y metodología](../curriculum/modulos/modulo-42.md), [0869 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-42.md), [0870 · Protección de datos personales en la investigación penal](../curriculum/modulos/modulo-42.md)
+1. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 673–707). Es el mapa del proceso: dónde encaja tu diligencia, qué controla el juez y qué excluye prueba.
+   Clases clave: [0685 · Prisión preventiva y sus requisitos](../curriculum/modulos/modulo-33.md), [0688 · Detención y control de detención](../curriculum/modulos/modulo-33.md), [0696 · Exclusión de prueba y prueba ilícita](../curriculum/modulos/modulo-33.md)
+2. 📚 [**Módulo 35 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-35.md) (clases 728–744). Entiende a quienes intervienen: fiscal, defensa, querellante y víctima, y las medidas de protección.
+   Clases clave: [0729 · Rol del fiscal y principio de objetividad](../curriculum/modulos/modulo-35.md), [0735 · Derechos de la víctima en el proceso penal](../curriculum/modulos/modulo-35.md), [0737 · Medidas de protección de víctimas y testigos](../curriculum/modulos/modulo-35.md)
+3. 📚 [**Módulo 36 — Policías e investigación criminal**](../curriculum/modulos/modulo-36.md) (clases 745–761). Es tu módulo central: facultades policiales, control de identidad, entrada y registro, análisis criminal.
+   Clases clave: [0746 · Control de identidad y sus límites](../curriculum/modulos/modulo-36.md), [0749 · Entrada y registro en lugares cerrados](../curriculum/modulos/modulo-36.md), [0750 · Interceptación de comunicaciones y autorización judicial](../curriculum/modulos/modulo-36.md), [0756 · Control de legalidad de las diligencias policiales](../curriculum/modulos/modulo-36.md)
+4. 📚 [**Módulo 37 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-37.md) (clases 762–778). Escena, evidencia y cadena de custodia: de ahí depende el valor de lo que recoges.
+   Clases clave: [0763 · Protocolo de actuación en el sitio del suceso](../curriculum/modulos/modulo-37.md), [0766 · Búsqueda, levantamiento y embalaje de evidencias](../curriculum/modulos/modulo-37.md), [0767 · Cadena de custodia y su documentación](../curriculum/modulos/modulo-37.md)
+5. 📚 [**Módulo 40 — Crimen organizado y delitos complejos**](../curriculum/modulos/modulo-40.md) (clases 815–829). Para delitos complejos: técnicas especiales, colaboración eficaz y cooperación internacional.
+   Clases clave: [0821 · Técnicas especiales de investigación](../curriculum/modulos/modulo-40.md), [0822 · Colaboración eficaz y delación compensada](../curriculum/modulos/modulo-40.md), [0823 · Protección de testigos y personas en riesgo](../curriculum/modulos/modulo-40.md)
+6. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 863–883). Para investigación digital y fuentes abiertas, dentro de la ley y con respeto de datos personales.
+   Clases clave: [0871 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0874 · OSINT: fuentes abiertas y metodología](../curriculum/modulos/modulo-42.md), [0875 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-42.md), [0876 · Protección de datos personales en la investigación penal](../curriculum/modulos/modulo-42.md)
 
 ### Ampliación
 

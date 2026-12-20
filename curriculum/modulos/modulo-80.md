@@ -3,9 +3,9 @@
 
 # Módulo 80 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 80](../../assets/modulos/modulo-80.svg)
 
-**Bloque H · Práctica profesional** · 32 clases (29 de contenido y 3 de cierre) · Clases 1661–1692 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 34 clases (31 de contenido y 3 de cierre) · Clases 1678–1711 · Jurisdicción principal: Chile
 
 [← Módulo 79](modulo-79.md) · [Módulo 81 →](modulo-81.md)
 
@@ -35,43 +35,45 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1661 | Panorama del LegalTech y su ecosistema | contenido | planificada |
-| 1662 | Automatización de documentos y flujos de trabajo | contenido | planificada |
-| 1663 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
-| 1664 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
-| 1665 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
-| 1666 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
-| 1667 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
-| 1668 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
-| 1669 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
-| 1670 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
-| 1671 | Flujos transfronterizos de datos y estándares globales de privacidad | contenido | planificada |
-| 1672 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
-| 1673 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
-| 1674 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
-| 1675 | Evidencia digital y su preservación | contenido | planificada |
-| 1676 | Deepfakes y pruebas manipuladas | contenido | planificada |
-| 1677 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
-| 1678 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
-| 1679 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
-| 1680 | Comité de protección de datos y de ciberseguridad en la empresa | contenido | planificada |
-| 1681 | Innovación y LegalTech: comités de tecnología y adopción en el estudio | contenido | planificada |
-| 1682 | Seguridad y confidencialidad de la información: políticas y comités del estudio | contenido | planificada |
-| 1683 | Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites | contenido | planificada |
-| 1684 | Tipología de errores de la inteligencia artificial en el trabajo jurídico | contenido | planificada |
-| 1685 | Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción | contenido | planificada |
-| 1686 | Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial | contenido | planificada |
-| 1687 | Declaración de uso de IA, trazabilidad y revisión del trabajo asistido | contenido | planificada |
-| 1688 | Taller de detección de errores en textos jurídicos ficticios generados por IA | contenido | planificada |
-| 1689 | Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial | contenido | planificada |
-| 1690 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1691 | Evaluación aplicada | cierre | planificada |
-| 1692 | Integración y control de vigencia | cierre | planificada |
+| 1678 | Panorama del LegalTech y su ecosistema | contenido | planificada |
+| 1679 | Automatización de documentos y flujos de trabajo | contenido | planificada |
+| 1680 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
+| 1681 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
+| 1682 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
+| 1683 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
+| 1684 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
+| 1685 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
+| 1686 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
+| 1687 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
+| 1688 | Flujos transfronterizos de datos y estándares globales de privacidad | contenido | planificada |
+| 1689 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
+| 1690 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
+| 1691 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
+| 1692 | Evidencia digital y su preservación | contenido | planificada |
+| 1693 | Deepfakes y pruebas manipuladas | contenido | planificada |
+| 1694 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
+| 1695 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
+| 1696 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
+| 1697 | Comité de protección de datos y de ciberseguridad en la empresa | contenido | planificada |
+| 1698 | Innovación y LegalTech: comités de tecnología y adopción en el estudio | contenido | planificada |
+| 1699 | Seguridad y confidencialidad de la información: políticas y comités del estudio | contenido | planificada |
+| 1700 | Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites | contenido | planificada |
+| 1701 | Tipología de errores de la inteligencia artificial en el trabajo jurídico | contenido | planificada |
+| 1702 | Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción | contenido | planificada |
+| 1703 | Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial | contenido | planificada |
+| 1704 | Declaración de uso de IA, trazabilidad y revisión del trabajo asistido | contenido | planificada |
+| 1705 | Taller de detección de errores en textos jurídicos ficticios generados por IA | contenido | planificada |
+| 1706 | Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial | contenido | planificada |
+| 1707 | Auditoría y transparencia de los algoritmos usados en el sistema de justicia: comparación internacional | contenido | planificada |
+| 1708 | Registro y custodia de las pruebas del uso de IA en un caso: instrucciones, resultados y versiones | contenido | planificada |
+| 1709 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1710 | Evaluación aplicada | cierre | planificada |
+| 1711 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1690. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1691, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1709. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1710, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 16 · Transparencia, datos personales y gobierno abierto
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 16](../../assets/modulos/modulo-16.svg)
 
-**Bloque B · Derecho público** · 13 clases (10 de contenido y 3 de cierre) · Clases 0263–0275 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 13 clases (10 de contenido y 3 de cierre) · Clases 0266–0278 · Jurisdicción principal: Chile
 
 [← Módulo 15](modulo-15.md) · [Módulo 17 →](modulo-17.md)
 
@@ -35,24 +35,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0263 | Principio de transparencia y publicidad | contenido | planificada |
-| 0264 | Transparencia activa y pasiva | contenido | planificada |
-| 0265 | Consejo para la Transparencia | contenido | planificada |
-| 0266 | Causales de reserva y secreto | contenido | planificada |
-| 0267 | Derecho a la protección de datos personales | contenido | planificada |
-| 0268 | Principios y derechos del titular de datos | contenido | planificada |
-| 0269 | Agencia de protección de datos y sanciones | contenido | planificada |
-| 0270 | Gobierno abierto y datos abiertos | contenido | planificada |
-| 0271 | Lobby y gestión de intereses particulares | contenido | planificada |
-| 0272 | Audiencias públicas y consulta ciudadana en la elaboración de normas | contenido | planificada |
-| 0273 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0274 | Evaluación aplicada | cierre | planificada |
-| 0275 | Integración y control de vigencia | cierre | planificada |
+| 0266 | Principio de transparencia y publicidad | contenido | planificada |
+| 0267 | Transparencia activa y pasiva | contenido | planificada |
+| 0268 | Consejo para la Transparencia | contenido | planificada |
+| 0269 | Causales de reserva y secreto | contenido | planificada |
+| 0270 | Derecho a la protección de datos personales | contenido | planificada |
+| 0271 | Principios y derechos del titular de datos | contenido | planificada |
+| 0272 | Agencia de protección de datos y sanciones | contenido | planificada |
+| 0273 | Gobierno abierto y datos abiertos | contenido | planificada |
+| 0274 | Lobby y gestión de intereses particulares | contenido | planificada |
+| 0275 | Audiencias públicas y consulta ciudadana en la elaboración de normas | contenido | planificada |
+| 0276 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 0277 | Evaluación aplicada | cierre | planificada |
+| 0278 | Integración y control de vigencia | cierre | planificada |
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0273. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0274, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 0276. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 0277, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

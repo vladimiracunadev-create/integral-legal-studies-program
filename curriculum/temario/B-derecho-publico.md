@@ -3,9 +3,9 @@
 
 # Bloque B · Derecho público
 
-**Integral Legal Studies Program · 95 módulos · 1.955 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 1.974 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.955-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-1.974-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -96,6 +96,7 @@ Prerrequisitos: 09
 - Audiencias en comisiones legislativas: exposición de expertos y comparecencias
 - Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción
 - Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades
+- Control de la discrecionalidad política y responsabilidad política de ministros: juicio político comparado
 
 ## 13 · Derecho administrativo general
 Objetivo: dominar los principios, la organización y los actos de la Administración del Estado.
@@ -140,6 +141,7 @@ Prerrequisitos: 13
 - Inspecciones, visitas y reuniones de fiscalización administrativa
 - Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos
 - Reuniones con organismos reguladores: registro, transparencia y límites
+- Error judicial y responsabilidad del Estado por la actuación de fiscales y tribunales
 
 ## 15 · Contratación pública, municipalidades, probidad y Contraloría
 Objetivo: conocer la contratación del Estado, el régimen municipal y los controles de probidad.
