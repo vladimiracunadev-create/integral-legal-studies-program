@@ -221,6 +221,49 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1152 | Evaluación aplicada | cierre | planificada |
 | 1153 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+38 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[amortización](../../docs/glosarios/letra-a.md):** Reducción gradual de una deuda con pagos, o reparto del costo de un bien intangible en el tiempo.
+- **[aval](../../docs/glosarios/letra-a.md):** Garantía personal que una persona da para responder del pago de un pagaré o letra.
+- **[boleta de garantía](../../docs/glosarios/letra-b.md):** Documento bancario que asegura que se cumplirá un contrato o una oferta.
+- **[bolsa de valores](../../docs/glosarios/letra-b.md):** Mercado organizado donde se compran y venden acciones y otros valores.
+- **[bono](../../docs/glosarios/letra-b.md):** Documento por el cual una empresa o el Estado se compromete a devolver un dinero con intereses.
+- **[cesión de créditos](../../docs/glosarios/letra-c.md):** Traspaso de un derecho de cobro de una persona a otra.
+- **[cheque](../../docs/glosarios/letra-c.md):** Orden escrita para que el banco pague una suma de dinero de la cuenta de quien lo firma.
+- **[clonación de tarjeta](../../docs/glosarios/letra-c.md):** Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.
+- **[Comisión para el Mercado Financiero](../../docs/glosarios/letra-c.md):** Organismo del Estado que supervisa bancos, bolsa y seguros.
+- **[corredor de bolsa](../../docs/glosarios/letra-c.md):** Profesional o empresa que compra y vende valores por encargo de otros.
+- **[costo total del crédito](../../docs/glosarios/letra-c.md):** Valor total que cuesta un préstamo, sumando intereses y otros cargos.
+- **[crédito de consumo](../../docs/glosarios/letra-c.md):** Préstamo que una persona pide para gastos personales, no para su negocio.
+- **[criptoactivo](../../docs/glosarios/letra-c.md):** Activo digital que se transfiere en redes electrónicas, como las criptomonedas.
+- **[cuenta corriente](../../docs/glosarios/letra-c.md):** Cuenta bancaria desde la que se puede girar dinero con cheques y otros medios.
+- **[depósito a plazo](../../docs/glosarios/letra-d.md):** Dinero que se deja en el banco por un tiempo fijo a cambio de intereses.
+- **[encaje bancario](../../docs/glosarios/letra-e.md):** Parte del dinero de los clientes que el banco debe mantener guardado como reserva.
+- **[endoso](../../docs/glosarios/letra-e.md):** Firma al reverso de un título para pasarlo a otra persona.
+- **[factoring](../../docs/glosarios/letra-f.md):** Venta de facturas por cobrar a una empresa financiera para obtener dinero antes.
+- **[factura](../../docs/glosarios/letra-f.md):** Documento que un vendedor entrega para registrar una venta, con datos del comprador y los impuestos.
+- **[finanzas abiertas](../../docs/glosarios/letra-f.md):** Sistema donde los clientes pueden compartir sus datos financieros con otras empresas con su permiso.
+- **[fondo mutuo](../../docs/glosarios/letra-f.md):** Dinero de muchas personas juntado y administrado por una empresa para invertirlo.
+- **[garantía bancaria](../../docs/glosarios/letra-g.md):** Compromiso del banco de pagar si su cliente no cumple una obligación.
+- **[información privilegiada](../../docs/glosarios/letra-i.md):** Datos importantes y no públicos que dan ventaja al comprar o vender valores.
+- **[interés compuesto](../../docs/glosarios/letra-i.md):** Interés que se calcula sobre el capital más los intereses ya acumulados.
+- **[interés convencional](../../docs/glosarios/letra-i.md):** Interés acordado libremente entre quien presta y quien recibe el préstamo, dentro de lo que la ley permite.
+- **[interés máximo convencional](../../docs/glosarios/letra-i.md):** Tope que la ley fija a los intereses que se pueden cobrar.
+- **[letra de cambio](../../docs/glosarios/letra-l.md):** Documento en que alguien ordena a otro pagar una suma a un tercero en una fecha.
+- **[levantamiento de la reserva bancaria](../../docs/glosarios/letra-l.md):** Autorización de la autoridad competente, por ejemplo un juez, para que un banco entregue datos protegidos de cuentas en una investigación.
+- **[oferta pública de valores](../../docs/glosarios/letra-o.md):** Invitar al público en general a comprar acciones, bonos u otros valores.
+- **[pagaré](../../docs/glosarios/letra-p.md):** Documento en que una persona promete pagar una suma a otra en una fecha.
+- **[protesto de cheque](../../docs/glosarios/letra-p.md):** Constancia de que un cheque no fue pagado por el banco.
+- **[reserva bancaria](../../docs/glosarios/letra-r.md):** Norma que protege los datos de las cuentas y operaciones de una persona frente a terceros.
+- **[securitización](../../docs/glosarios/letra-s.md):** Convertir deudas por cobrar en títulos que se pueden vender a inversionistas.
+- **[solvencia](../../docs/glosarios/letra-s.md):** Capacidad de una empresa para pagar todas sus deudas a largo plazo.
+- **[sujeto obligado](../../docs/glosarios/letra-s.md):** Persona o empresa a la que la ley le exige informar y controlar sus operaciones para prevenir delitos financieros.
+- **[tarjeta de crédito](../../docs/glosarios/letra-t.md):** Tarjeta que permite comprar hoy y pagar después, con un límite de crédito.
+- **[usura](../../docs/glosarios/letra-u.md):** Cobrar intereses que superan lo que la ley permite.
+- **[valores](../../docs/glosarios/letra-v.md):** Documentos o derechos negociables, como acciones y bonos, que representan inversión.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1151. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

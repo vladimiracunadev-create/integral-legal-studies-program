@@ -181,6 +181,41 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0121 | Evaluación aplicada | cierre | planificada |
 | 0122 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+30 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+
+- **[Banco de sentencias](../../docs/glosarios/letra-b.md):** Base oficial de sentencias de tribunales de consulta pública.
+- **[Biblioteca del Congreso Nacional](../../docs/glosarios/letra-b.md):** Institución que mantiene la base oficial de leyes y su historia.
+- **[citación](../../docs/glosarios/letra-c.md):** Indicar con precisión de dónde viene una norma, una sentencia o una idea.
+- **[comisión legislativa](../../docs/glosarios/letra-c.md):** Grupo de parlamentarios que estudia un proyecto antes de votarlo en la sala.
+- **[derogación](../../docs/glosarios/letra-d.md):** Dejar sin efecto una regla ya existente, ya sea por otra ley nueva o por incompatibilidad.
+- **[derogación expresa](../../docs/glosarios/letra-d.md):** Cuando una ley nueva dice claramente que deja sin efecto a una anterior.
+- **[derogación tácita](../../docs/glosarios/letra-d.md):** Cuando una ley nueva es incompatible con una anterior y esta queda sin efecto sin decirlo.
+- **[Diario Oficial](../../docs/glosarios/letra-d.md):** Publicación oficial donde se hacen públicas las leyes y otras normas para que empiecen a regir.
+- **[disposición transitoria](../../docs/glosarios/letra-d.md):** Regla que dice cómo pasar de la ley antigua a la nueva.
+- **[efecto inmediato de la ley](../../docs/glosarios/letra-e.md):** Que una ley nueva rige desde que entra en vigencia para situaciones futuras y en curso.
+- **[elemento histórico](../../docs/glosarios/letra-e.md):** Interpretar una ley según las discusiones y circunstancias de cuando se creó.
+- **[fecha de consulta](../../docs/glosarios/letra-f.md):** Día en que se miró una norma, para saber qué versión se usó.
+- **[fuente primaria](../../docs/glosarios/letra-f.md):** Documento original, como la ley o la sentencia misma.
+- **[historia de la ley](../../docs/glosarios/letra-h.md):** Documentos de la tramitación de una ley que ayudan a entender qué quiso decir el legislador.
+- **[jurisprudencia](../../docs/glosarios/letra-j.md):** Lo que los tribunales han resuelto antes y que sirve para entender cómo se aplica una regla.
+- **[Ley Chile](../../docs/glosarios/letra-l.md):** Sitio de la Biblioteca del Congreso con las leyes de Chile y sus versiones.
+- **[ley (fuente formal)](../../docs/glosarios/letra-l.md):** Norma general y obligatoria dictada por el órgano competente siguiendo el procedimiento que fija la Constitución.
+- **[marco normativo](../../docs/glosarios/letra-m.md):** Conjunto de normas que regulan el tema que se estudia.
+- **[mensaje](../../docs/glosarios/letra-m.md):** Proyecto de ley presentado por el Presidente de la República.
+- **[moción parlamentaria](../../docs/glosarios/letra-m.md):** Proyecto de ley presentado por diputados o senadores.
+- **[Oficina Judicial Virtual](../../docs/glosarios/letra-o.md):** Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet.
+- **[promulgación](../../docs/glosarios/letra-p.md):** Acto del Presidente que declara que una ley existe y ordena publicarla.
+- **[proyecto de ley](../../docs/glosarios/letra-p.md):** Propuesta de ley que se discute en el Congreso antes de ser aprobada.
+- **[publicación de la ley](../../docs/glosarios/letra-p.md):** Dar a conocer la ley en el Diario Oficial para que rija.
+- **[técnica legislativa](../../docs/glosarios/letra-t.md):** Conjunto de reglas para redactar leyes de forma clara, ordenada y coherente.
+- **[texto refundido](../../docs/glosarios/letra-t.md):** Versión que reúne en un solo texto una ley con sus modificaciones, ordenada oficialmente.
+- **[tramitación legislativa](../../docs/glosarios/letra-t.md):** Camino que sigue un proyecto desde su ingreso hasta que es ley.
+- **[vacancia legal](../../docs/glosarios/letra-v.md):** Plazo entre la publicación de una ley y el momento en que empieza a regir.
+- **[verificación de la norma](../../docs/glosarios/letra-v.md):** Comprobar que la ley que se cita está vigente y bien transcrita.
+- **[vigencia](../../docs/glosarios/letra-v.md):** Tiempo durante el cual una regla existe y se puede aplicar.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0120. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

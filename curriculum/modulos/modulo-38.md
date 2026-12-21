@@ -205,6 +205,92 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0805 | Evaluación aplicada | cierre | planificada |
 | 0806 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+81 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[acreditación de laboratorio](../../docs/glosarios/letra-a.md):** Reconocimiento formal de que un laboratorio es competente para ciertos ensayos.
+- **[ADN](../../docs/glosarios/letra-a.md):** Material genético propio de cada persona, que sirve para identificarla.
+- **[ADN de contacto](../../docs/glosarios/letra-a.md):** Rastro genético que queda al tocar algo.
+- **[ADN mitocondrial](../../docs/glosarios/letra-a.md):** Material genético heredado por vía materna, útil en muestras degradadas.
+- **[alcoholemia](../../docs/glosarios/letra-a.md):** Medición de alcohol en la sangre de una persona.
+- **[algor mortis](../../docs/glosarios/letra-a.md):** Enfriamiento del cuerpo después de la muerte.
+- **[antropología forense](../../docs/glosarios/letra-a.md):** Estudio de huesos y restos para saber quién era la persona y qué le pasó.
+- **[asfixia](../../docs/glosarios/letra-a.md):** Falta de oxígeno que puede causar la muerte.
+- **[auto acordado](../../docs/glosarios/letra-a.md):** Normas de funcionamiento que los propios tribunales superiores dictan para tramitar ciertos procesos.
+- **[autopsia](../../docs/glosarios/letra-a.md):** Es el examen médico del cuerpo de una persona fallecida para saber por qué y cómo murió.
+- **[base de datos genética](../../docs/glosarios/letra-b.md):** Registro de perfiles de ADN para compararlos en investigaciones.
+- **[cadáver](../../docs/glosarios/letra-c.md):** Cuerpo de una persona fallecida.
+- **[calibración](../../docs/glosarios/letra-c.md):** Comprobar un instrumento contra una referencia conocida.
+- **[causa de muerte](../../docs/glosarios/letra-c.md):** Lo que originó la muerte, como una enfermedad o una herida.
+- **[constatación de lesiones](../../docs/glosarios/letra-c.md):** Examen médico que deja constancia de las heridas de una persona.
+- **[contramuestra](../../docs/glosarios/letra-c.md):** Porción de la muestra que se guarda para un análisis posterior.
+- **[contramuestra de referencia](../../docs/glosarios/letra-c.md):** Muestra de origen conocido con la que se compara un rastro.
+- **[cotejo genético](../../docs/glosarios/letra-c.md):** Comparación del ADN de una muestra con el de una persona.
+- **[cromatografía](../../docs/glosarios/letra-c.md):** Técnica que separa los componentes de una mezcla para identificarlos.
+- **[cromosoma Y en análisis forense](../../docs/glosarios/letra-c.md):** Análisis del ADN que pasa de padre a hijo.
+- **[data de muerte](../../docs/glosarios/letra-d.md):** Cálculo aproximado de cuándo murió una persona.
+- **[distancia de disparo](../../docs/glosarios/letra-d.md):** Estimación de cuán lejos estaba el arma al disparar.
+- **[electroforesis](../../docs/glosarios/letra-e.md):** Técnica que separa fragmentos de material biológico mediante electricidad.
+- **[ensayo de aptitud](../../docs/glosarios/letra-e.md):** Examen externo en que un laboratorio analiza muestras cuya respuesta no conoce.
+- **[entomología forense](../../docs/glosarios/letra-e.md):** Uso de los insectos hallados en un cuerpo para estimar tiempos y lugares.
+- **[equimosis](../../docs/glosarios/letra-e.md):** Moretón causado por sangre que se infiltra en los tejidos.
+- **[error aleatorio](../../docs/glosarios/letra-e.md):** Variación imprevisible entre mediciones de una misma cosa.
+- **[error sistemático](../../docs/glosarios/letra-e.md):** Desviación que empuja los resultados siempre hacia el mismo lado.
+- **[escala verbal de apoyo](../../docs/glosarios/letra-e.md):** Frases con que un perito describe cuánto respalda un hallazgo una versión frente a otra.
+- **[especificidad de una prueba](../../docs/glosarios/letra-e.md):** Capacidad de un examen para descartar lo que no está presente.
+- **[espectrometría de masas](../../docs/glosarios/letra-e.md):** Técnica que identifica sustancias según la masa de sus fragmentos.
+- **[examen sexológico](../../docs/glosarios/letra-e.md):** Examen médico a una persona que denuncia un delito sexual.
+- **[examen toxicológico de orientación](../../docs/glosarios/letra-e.md):** Primer examen que sugiere la presencia de drogas o tóxicos.
+- **[excoriación](../../docs/glosarios/letra-e.md):** Raspadura que daña la capa superficial de la piel.
+- **[fenómeno de pérdida alélica](../../docs/glosarios/letra-f.md):** Parte del perfil genético no aparece en el análisis de una muestra escasa.
+- **[fenómenos cadavéricos](../../docs/glosarios/letra-f.md):** Cambios que sufre el cuerpo tras la muerte.
+- **[genética forense](../../docs/glosarios/letra-g.md):** Uso del ADN para identificar personas en una investigación.
+- **[herida contusa](../../docs/glosarios/letra-h.md):** Rotura de la piel por un golpe.
+- **[herida cortante](../../docs/glosarios/letra-h.md):** Corte hecho por un filo.
+- **[herida punzante](../../docs/glosarios/letra-h.md):** Herida hecha por un objeto en punta.
+- **[hipótesis alternativa forense](../../docs/glosarios/letra-h.md):** La otra explicación posible del hallazgo, normalmente la que sostiene la defensa.
+- **[incertidumbre de medición](../../docs/glosarios/letra-i.md):** Margen dentro del cual puede estar el valor real de algo medido.
+- **[informe de autopsia](../../docs/glosarios/letra-i.md):** Documento donde el médico escribe lo que halló al examinar el cuerpo.
+- **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
+- **[intervalo posmortem](../../docs/glosarios/letra-i.md):** Tiempo transcurrido desde la muerte.
+- **[lesiones autoinfligidas](../../docs/glosarios/letra-l.md):** Daños que una persona se causa a sí misma.
+- **[lesiones de defensa](../../docs/glosarios/letra-l.md):** Heridas que suelen aparecer en manos y brazos al intentar protegerse.
+- **[lesiones graves](../../docs/glosarios/letra-l.md):** Lesiones de mayor entidad, que dejan secuelas o incapacidad prolongada.
+- **[levantamiento del cadáver](../../docs/glosarios/letra-l.md):** Retiro oficial del cuerpo desde el lugar del hallazgo.
+- **[livideces cadavéricas](../../docs/glosarios/letra-l.md):** Manchas que se forman donde la sangre baja tras la muerte.
+- **[manera de muerte](../../docs/glosarios/letra-m.md):** Si la muerte fue natural, accidental, suicida u homicida.
+- **[marcadores STR](../../docs/glosarios/letra-m.md):** Trozos repetidos del ADN que varían entre personas y sirven para identificar.
+- **[mecanismo de muerte](../../docs/glosarios/letra-m.md):** Forma en que el cuerpo dejó de funcionar hasta fallecer.
+- **[medicina legal](../../docs/glosarios/letra-m.md):** Rama de la medicina que ayuda a la justicia con conocimientos médicos.
+- **[mezcla de ADN](../../docs/glosarios/letra-m.md):** Muestra con material genético de más de una persona.
+- **[muestra biológica](../../docs/glosarios/letra-m.md):** Sangre, saliva u otro fluido del cuerpo que se analiza.
+- **[muestra dubitada](../../docs/glosarios/letra-m.md):** Rastro cuyo origen se desconoce y se quiere averiguar.
+- **[muestra indubitada](../../docs/glosarios/letra-m.md):** Muestra de la que se sabe con certeza de quién o de qué viene.
+- **[muestra testigo](../../docs/glosarios/letra-m.md):** Muestra tomada de una zona sin rastro para comparar y detectar contaminación.
+- **[odontología forense](../../docs/glosarios/letra-o.md):** Identificación de personas y lesiones a partir de los dientes.
+- **[patrón de manchas de sangre](../../docs/glosarios/letra-p.md):** Estudio de la forma de las manchas para reconstruir cómo se produjeron.
+- **[perfil de ADN](../../docs/glosarios/letra-p.md):** Es la huella genética de una persona, que sirve para identificarla comparando muestras de sangre, saliva u otros restos.
+- **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
+- **[población de referencia](../../docs/glosarios/letra-p.md):** Grupo de personas u objetos con el que se compara un rastro para saber qué tan raro es.
+- **[Protocolo de Estambul](../../docs/glosarios/letra-p.md):** Guía internacional para investigar y documentar la tortura.
+- **[prueba de certeza](../../docs/glosarios/letra-p.md):** Examen que confirma la identidad de una sustancia o rastro.
+- **[prueba de orientación](../../docs/glosarios/letra-p.md):** Examen rápido que sugiere qué puede ser algo, sin asegurarlo.
+- **[putrefacción](../../docs/glosarios/letra-p.md):** Descomposición del cuerpo por acción de microorganismos.
+- **[razón de verosimilitud](../../docs/glosarios/letra-r.md):** Comparación entre qué tan esperable es una prueba si una versión es cierta y si lo es la otra.
+- **[reacción en cadena de la polimerasa](../../docs/glosarios/letra-r.md):** Técnica que hace muchas copias de un trozo de ADN.
+- **[repetibilidad](../../docs/glosarios/letra-r.md):** Obtener lo mismo al repetir la medición en iguales condiciones.
+- **[reproducibilidad](../../docs/glosarios/letra-r.md):** Que otra persona o laboratorio llegue a un resultado equivalente.
+- **[residuos de disparo](../../docs/glosarios/letra-r.md):** Partículas que pueden quedar en manos o ropa al disparar.
+- **[rigor mortis](../../docs/glosarios/letra-r.md):** Endurecimiento de los músculos que aparece después de la muerte.
+- **[sensibilidad de una prueba](../../docs/glosarios/letra-s.md):** Capacidad de un examen para detectar lo que sí está presente.
+- **[Servicio Médico Legal](../../docs/glosarios/letra-s.md):** Es el organismo público de expertos que realiza autopsias, peritajes médicos y exámenes que piden fiscales y tribunales.
+- **[tanatología](../../docs/glosarios/letra-t.md):** Estudio de la muerte y de los cambios del cuerpo después de ella.
+- **[tortura](../../docs/glosarios/letra-t.md):** Daño grave, físico o mental, causado a una persona por funcionarios para castigarla u obtener algo.
+- **[toxicología forense](../../docs/glosarios/letra-t.md):** Detección de drogas, alcohol y venenos en el cuerpo o en muestras.
+- **[transferencia secundaria de ADN](../../docs/glosarios/letra-t.md):** Rastro genético que llega a un lugar a través de otra persona u objeto.
+- **[validación de método](../../docs/glosarios/letra-v.md):** Demostrar con pruebas que una técnica sirve para lo que se usa.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0804. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

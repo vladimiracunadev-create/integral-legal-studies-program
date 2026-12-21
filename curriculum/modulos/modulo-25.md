@@ -208,6 +208,74 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0479 | Evaluación aplicada | cierre | planificada |
 | 0480 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+63 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+
+- **[acción de petición de herencia](../../docs/glosarios/letra-a.md):** Demanda para que se reconozca a un heredero y se le entreguen los bienes.
+- **[acción de reforma del testamento](../../docs/glosarios/letra-a.md):** Demanda para corregir un testamento que perjudica la legítima.
+- **[aceptación de la herencia](../../docs/glosarios/letra-a.md):** Decisión de recibir la herencia.
+- **[acto jurídico unilateral](../../docs/glosarios/letra-a.md):** Es el que nace de la voluntad de una sola persona, como un testamento.
+- **[acto por causa de muerte](../../docs/glosarios/letra-a.md):** Es el que produce efectos recién cuando la persona fallece, como un testamento.
+- **[albacea](../../docs/glosarios/letra-a.md):** Persona encargada de cumplir lo que dice el testamento.
+- **[apertura de la sucesión](../../docs/glosarios/letra-a.md):** Momento en que se abre el derecho a heredar.
+- **[asignación condicional](../../docs/glosarios/letra-a.md):** Herencia o legado sujeto a que ocurra un hecho futuro.
+- **[asignación modal](../../docs/glosarios/letra-a.md):** Herencia o legado que obliga a hacer algo con lo recibido.
+- **[asignación testamentaria](../../docs/glosarios/letra-a.md):** Lo que el testamento deja a alguien.
+- **[asignatario](../../docs/glosarios/letra-a.md):** Persona llamada a recibir algo en una sucesión.
+- **[beneficio de inventario](../../docs/glosarios/letra-b.md):** Forma de heredar que limita la responsabilidad de las deudas al valor de lo recibido.
+- **[beneficio de separación](../../docs/glosarios/letra-b.md):** Es proteger a los acreedores de una herencia para que cobren antes que los acreedores del heredero.
+- **[causante](../../docs/glosarios/letra-c.md):** Persona fallecida cuyos bienes se heredan.
+- **[comunidad](../../docs/glosarios/letra-c.md):** Cuando varias personas son dueñas de una misma cosa a la vez.
+- **[comunidad hereditaria](../../docs/glosarios/letra-c.md):** Bienes de la herencia que pertenecen a todos los herederos mientras no se dividan.
+- **[comurientes](../../docs/glosarios/letra-c.md):** Son personas que mueren en el mismo accidente y no se sabe quién murió primero.
+- **[conviviente civil](../../docs/glosarios/letra-c.md):** Persona que celebró un acuerdo de unión civil.
+- **[cónyuge](../../docs/glosarios/letra-c.md):** Cada una de las personas que están casadas entre sí.
+- **[cuarta de libre disposición](../../docs/glosarios/letra-c.md):** Porción de los bienes que el testador puede dejar a quien quiera.
+- **[declaración de muerte presunta](../../docs/glosarios/letra-d.md):** Es la decisión del juez que da por muerta a una persona desaparecida que no da noticias por mucho tiempo.
+- **[delación de la herencia](../../docs/glosarios/letra-d.md):** Ofrecimiento legal de la herencia a quienes pueden recibirla.
+- **[derecho de acrecimiento](../../docs/glosarios/letra-d.md):** Parte del que no hereda se suma a los demás.
+- **[derecho de representación](../../docs/glosarios/letra-d.md):** Los hijos ocupan el lugar de su padre fallecido para heredar.
+- **[desheredamiento](../../docs/glosarios/letra-d.md):** Privar de la herencia a un hijo por una causa legal.
+- **[donación](../../docs/glosarios/letra-d.md):** Es regalar un bien en vida sin recibir nada a cambio.
+- **[fideicomiso](../../docs/glosarios/letra-f.md):** Es un bien que pasa a otra persona al ocurrir un hecho futuro e incierto.
+- **[grado de parentesco](../../docs/glosarios/letra-g.md):** Medida de la cercanía familiar entre dos personas.
+- **[heredero](../../docs/glosarios/letra-h.md):** Persona que recibe todo o parte de los bienes de un fallecido.
+- **[herencia](../../docs/glosarios/letra-h.md):** Conjunto de bienes y deudas que deja una persona al morir.
+- **[herencia yacente](../../docs/glosarios/letra-h.md):** Herencia que aún no ha sido aceptada.
+- **[impuesto a la herencia](../../docs/glosarios/letra-i.md):** Impuesto que se paga al recibir bienes de una persona fallecida.
+- **[incapacidad para suceder](../../docs/glosarios/letra-i.md):** Imposibilidad legal de heredar.
+- **[indignidad para suceder](../../docs/glosarios/letra-i.md):** Impedimento para heredar a quien cometió faltas graves contra el difunto.
+- **[inventario solemne](../../docs/glosarios/letra-i.md):** Lista oficial de los bienes de la herencia.
+- **[legado](../../docs/glosarios/letra-l.md):** Un bien concreto que una persona deja en su testamento a alguien.
+- **[legatario](../../docs/glosarios/letra-l.md):** Persona a quien se deja un bien determinado en el testamento.
+- **[legítima](../../docs/glosarios/letra-l.md):** La parte de la herencia que la ley reserva a ciertos familiares.
+- **[legítima rigorosa y efectiva](../../docs/glosarios/letra-l.md):** Dos formas de calcular la parte reservada de la herencia.
+- **[legitimario](../../docs/glosarios/letra-l.md):** Heredero que la ley protege con una parte reservada.
+- **[masa hereditaria](../../docs/glosarios/letra-m.md):** Conjunto de bienes del fallecido que se reparte.
+- **[modo](../../docs/glosarios/letra-m.md):** Es una carga que se impone a quien recibe algo, como destinar una herencia a una obra.
+- **[muerte natural](../../docs/glosarios/letra-m.md):** Es el fallecimiento comprobado de una persona, con el que se acaba su existencia legal.
+- **[muerte presunta](../../docs/glosarios/letra-m.md):** Cuando alguien desaparece por mucho tiempo y un juez declara que se presume que murió.
+- **[órdenes de sucesión](../../docs/glosarios/letra-o.md):** Orden de parientes llamados a heredar por ley.
+- **[pago de las deudas hereditarias](../../docs/glosarios/letra-p.md):** Quién y cómo se pagan las deudas del difunto.
+- **[partición](../../docs/glosarios/letra-p.md):** Es dividir un bien común entre quienes son dueños.
+- **[partición de bienes](../../docs/glosarios/letra-p.md):** División de lo que pertenece a varios dueños.
+- **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
+- **[patrimonio](../../docs/glosarios/letra-p.md):** Todo lo que una persona tiene: bienes, derechos y también sus deudas.
+- **[posesión efectiva](../../docs/glosarios/letra-p.md):** Trámite que reconoce legalmente a los herederos de alguien fallecido.
+- **[posesión efectiva de la herencia](../../docs/glosarios/letra-p.md):** Resolución que reconoce a los herederos como tales.
+- **[repudiación de la herencia](../../docs/glosarios/letra-r.md):** Decisión de no recibir la herencia.
+- **[solemnidades del testamento](../../docs/glosarios/letra-s.md):** Formalidades que el testamento debe cumplir para ser válido.
+- **[sucesión intestada](../../docs/glosarios/letra-s.md):** Herencia que se reparte por ley porque no hay testamento.
+- **[sucesión por causa de muerte](../../docs/glosarios/letra-s.md):** Traspaso de los bienes de una persona cuando fallece.
+- **[testador](../../docs/glosarios/letra-t.md):** Persona que hace un testamento.
+- **[testamento](../../docs/glosarios/letra-t.md):** Documento donde una persona decide qué pasa con sus bienes después de su muerte.
+- **[testamento abierto](../../docs/glosarios/letra-t.md):** Testamento cuyo contenido conocen los testigos.
+- **[testamento cerrado](../../docs/glosarios/letra-t.md):** Testamento escrito y sellado que no se lee al otorgarlo.
+- **[testamento menos solemne o privilegiado](../../docs/glosarios/letra-t.md):** Testamento con menos requisitos, para casos especiales.
+- **[testamento solemne](../../docs/glosarios/letra-t.md):** Testamento hecho con las formalidades que exige la ley.
+- **[universalidad jurídica](../../docs/glosarios/letra-u.md):** Es un conjunto de bienes y deudas que la ley trata como una sola unidad, como una herencia.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0478. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

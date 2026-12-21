@@ -186,6 +186,45 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1900 | Evaluación aplicada | cierre | planificada |
 | 1901 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[acta de asamblea](../../docs/glosarios/letra-a.md):** Documento que deja constancia de lo ocurrido en una reunión.
+- **[asamblea](../../docs/glosarios/letra-a.md):** Reunión de los socios de una organización para tomar las decisiones importantes.
+- **[asamblea general](../../docs/glosarios/letra-a.md):** Reunión de todos los socios.
+- **[asamblea ordinaria y extraordinaria](../../docs/glosarios/letra-a.md):** Reuniones periódicas y reuniones especiales de los socios.
+- **[asociación](../../docs/glosarios/letra-a.md):** Grupo de personas que se une para un fin común.
+- **[beneficio tributario](../../docs/glosarios/letra-b.md):** Ventaja en impuestos por una actividad.
+- **[corporación](../../docs/glosarios/letra-c.md):** Grupo de personas que se une de manera estable para un fin común que no es ganar dinero.
+- **[destino de los bienes](../../docs/glosarios/letra-d.md):** Qué ocurre con los bienes al disolverse la organización.
+- **[directorio](../../docs/glosarios/letra-d.md):** El grupo de personas que dirige y administra una organización.
+- **[disolución de la corporación](../../docs/glosarios/letra-d.md):** Término legal de la existencia de una organización.
+- **[disolución de persona jurídica](../../docs/glosarios/letra-d.md):** El término legal de una organización, tras el cual debe decidirse qué ocurre con sus bienes.
+- **[donación con fines de interés público](../../docs/glosarios/letra-d.md):** Aporte a una causa de beneficio social.
+- **[estatutos](../../docs/glosarios/letra-e.md):** Las reglas internas de una organización: su nombre, objetivos, forma de decidir y de elegir autoridades.
+- **[fines de lucro](../../docs/glosarios/letra-f.md):** Son las ganancias que una organización busca repartir entre sus integrantes.
+- **[fundación](../../docs/glosarios/letra-f.md):** Organización creada para usar un conjunto de bienes en un fin determinado, como ayudar o educar.
+- **[fundador](../../docs/glosarios/letra-f.md):** Persona que crea una fundación.
+- **[junta de vecinos](../../docs/glosarios/letra-j.md):** Organización de los vecinos de una comunidad.
+- **[organización comunitaria](../../docs/glosarios/letra-o.md):** Grupo de vecinos organizado para atender asuntos del barrio o de la comunidad, como una junta de vecinos.
+- **[organización funcional](../../docs/glosarios/letra-o.md):** Organización comunitaria por un fin específico.
+- **[patrimonio afecto a un fin](../../docs/glosarios/letra-p.md):** Conjunto de bienes dedicado a un objetivo.
+- **[persona jurídica](../../docs/glosarios/letra-p.md):** Una organización, como una empresa o una fundación, que la ley trata como un sujeto propio, distinto de quienes la forman.
+- **[persona jurídica de derecho privado](../../docs/glosarios/letra-p.md):** Es una organización formada por particulares a la que la ley reconoce como si fuera una persona.
+- **[persona jurídica sin fines de lucro](../../docs/glosarios/letra-p.md):** Organización formal que no reparte ganancias entre sus miembros.
+- **[personalidad jurídica](../../docs/glosarios/letra-p.md):** La capacidad de una persona o una organización para tener derechos y deberes reconocidos por la ley.
+- **[personería jurídica](../../docs/glosarios/letra-p.md):** Es el reconocimiento oficial de que una organización existe como persona ante la ley.
+- **[prevención de lavado de activos en el tercer sector](../../docs/glosarios/letra-p.md):** Evitar que las organizaciones se usen para encubrir dinero ilícito.
+- **[quórum](../../docs/glosarios/letra-q.md):** Número mínimo de asistentes para decidir.
+- **[registro de personas jurídicas sin fines de lucro](../../docs/glosarios/letra-r.md):** Registro público de estas organizaciones.
+- **[sociedad](../../docs/glosarios/letra-s.md):** Es la unión de personas que ponen dinero o trabajo en común para obtener ganancias que se reparten.
+- **[sociedad civil](../../docs/glosarios/letra-s.md):** Es una sociedad que se dedica a negocios que no son comerciales, como servicios profesionales o agrícolas.
+- **[socio o asociado](../../docs/glosarios/letra-s.md):** Integrante de una asociación.
+- **[transparencia de las organizaciones](../../docs/glosarios/letra-t.md):** Deber de informar sobre cómo se usan los recursos.
+- **[voluntariado](../../docs/glosarios/letra-v.md):** Trabajo que alguien hace por decisión propia, sin pago, para ayudar a otros.
+- **[voluntario](../../docs/glosarios/letra-v.md):** Persona que colabora sin recibir remuneración.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1899. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

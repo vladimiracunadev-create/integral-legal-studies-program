@@ -273,6 +273,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0577 | Evaluación aplicada | cierre | planificada |
 | 0578 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+21 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+
+- **[acta de mediación](../../docs/glosarios/letra-a.md):** Documento que deja constancia del resultado de la mediación.
+- **[arbitraje](../../docs/glosarios/letra-a.md):** Juicio resuelto por un árbitro y no por un juez.
+- **[árbitro](../../docs/glosarios/letra-a.md):** Persona elegida para resolver un conflicto.
+- **[árbitro arbitrador](../../docs/glosarios/letra-a.md):** Árbitro que falla según su prudencia y equidad.
+- **[árbitro de derecho](../../docs/glosarios/letra-a.md):** Árbitro que falla aplicando la ley.
+- **[árbitro mixto](../../docs/glosarios/letra-a.md):** Árbitro que sigue la ley en el procedimiento y la equidad en el fondo.
+- **[audiencia de conciliación](../../docs/glosarios/letra-a.md):** Audiencia donde el juez propone un acuerdo.
+- **[autocomposición](../../docs/glosarios/letra-a.md):** Solución del conflicto por las propias partes.
+- **[avenimiento](../../docs/glosarios/letra-a.md):** Acuerdo al que llegan las partes para terminar un conflicto, que el tribunal aprueba.
+- **[cláusula compromisoria](../../docs/glosarios/letra-c.md):** Cláusula del contrato que somete futuros conflictos a arbitraje.
+- **[compromiso arbitral](../../docs/glosarios/letra-c.md):** Acuerdo para someter un conflicto concreto a arbitraje.
+- **[conciliación](../../docs/glosarios/letra-c.md):** Acuerdo entre las partes propuesto con ayuda del juez.
+- **[heterocomposición](../../docs/glosarios/letra-h.md):** Solución del conflicto por un tercero que decide.
+- **[justicia vecinal](../../docs/glosarios/letra-j.md):** Solución de conflictos de la comunidad por medios cercanos.
+- **[laudo](../../docs/glosarios/letra-l.md):** Sentencia que dicta el árbitro.
+- **[laudo arbitral](../../docs/glosarios/letra-l.md):** La decisión final que dicta un árbitro.
+- **[mediación familiar](../../docs/glosarios/letra-m.md):** Proceso en que un tercero ayuda a la familia a llegar a acuerdos.
+- **[mediación previa familiar](../../docs/glosarios/letra-m.md):** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
+- **[mediador](../../docs/glosarios/letra-m.md):** Tercero imparcial que ayuda a las partes a conversar.
+- **[negociación](../../docs/glosarios/letra-n.md):** Conversación directa entre las partes para llegar a un acuerdo.
+- **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0576. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

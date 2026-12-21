@@ -225,6 +225,51 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0202 | Evaluación aplicada | cierre | planificada |
 | 0203 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+40 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+
+- **[acusación constitucional](../../docs/glosarios/letra-a.md):** Juicio político en el Congreso contra altas autoridades por infracciones graves a sus deberes.
+- **[Banco Central](../../docs/glosarios/letra-b.md):** El banco autónomo que cuida la estabilidad de los precios y del sistema de pagos.
+- **[bicameralismo](../../docs/glosarios/letra-b.md):** Sistema en que el Congreso tiene dos cámaras que revisan las leyes.
+- **[Cámara de Diputados](../../docs/glosarios/letra-c.md):** La cámara del Congreso cuyos miembros son elegidos por distritos y que fiscaliza al gobierno.
+- **[comisión investigadora](../../docs/glosarios/letra-c.md):** Grupo de diputados que investiga hechos del Gobierno para fiscalizarlo.
+- **[comisión mixta](../../docs/glosarios/letra-c.md):** Grupo de diputados y senadores que busca acuerdo cuando las dos cámaras discrepan sobre un proyecto.
+- **[Consejo de Seguridad Nacional](../../docs/glosarios/letra-c.md):** Organismo que asesora al Presidente en materias de seguridad.
+- **[consejo regional](../../docs/glosarios/letra-c.md):** El órgano que fiscaliza y toma decisiones sobre los asuntos de la región.
+- **[contienda de competencia](../../docs/glosarios/letra-c.md):** Disputa sobre qué autoridad debe resolver un asunto.
+- **[cuenta pública](../../docs/glosarios/letra-c.md):** El discurso anual del Presidente al Congreso sobre el estado del país.
+- **[decreto con fuerza de ley](../../docs/glosarios/letra-d.md):** Norma dictada por el Presidente con autorización del Congreso, que tiene el mismo rango que una ley.
+- **[decreto supremo](../../docs/glosarios/letra-d.md):** Orden escrita del Presidente o de un ministro que da una instrucción sobre un asunto de gobierno.
+- **[delegado presidencial](../../docs/glosarios/letra-d.md):** Representante del Presidente en una región o provincia.
+- **[fuero parlamentario](../../docs/glosarios/letra-f.md):** Protección que impide procesar a un diputado o senador sin un trámite previo ante los tribunales.
+- **[gobernador regional](../../docs/glosarios/letra-g.md):** La autoridad elegida por voto popular que dirige el gobierno de la región.
+- **[gobierno regional](../../docs/glosarios/letra-g.md):** El gobierno de una región, formado por el gobernador y el consejo regional.
+- **[iniciativa exclusiva](../../docs/glosarios/letra-i.md):** Materias de ley que solo el Presidente puede proponer.
+- **[iniciativa popular de ley](../../docs/glosarios/letra-i.md):** La posibilidad de que la ciudadanía proponga una ley reuniendo firmas.
+- **[interpelación](../../docs/glosarios/letra-i.md):** Cuando la Cámara cita a un ministro a responder preguntas sobre su gestión.
+- **[inviolabilidad parlamentaria](../../docs/glosarios/letra-i.md):** Los parlamentarios no pueden ser perseguidos por lo que opinan o votan en el ejercicio de su cargo.
+- **[jefe de Estado y jefe de gobierno](../../docs/glosarios/letra-j.md):** El primero representa al país y el segundo dirige la acción de gobierno; en Chile ambos roles los cumple el Presidente.
+- **[jerarquía de las normas](../../docs/glosarios/letra-j.md):** El orden de importancia de las normas: si dos chocan, gana la de rango superior.
+- **[Ley de Presupuestos](../../docs/glosarios/letra-l.md):** La ley anual que fija cuánto puede gastar el Estado y en qué.
+- **[ley interpretativa constitucional](../../docs/glosarios/letra-l.md):** Ley que aclara el sentido de un artículo de la Constitución.
+- **[ley orgánica constitucional](../../docs/glosarios/letra-l.md):** Una ley sobre materias que la Constitución exige regular con mayoría reforzada, como los tribunales o los partidos.
+- **[mensaje y moción](../../docs/glosarios/letra-m.md):** El mensaje es un proyecto de ley que presenta el Presidente; la moción, uno que presentan parlamentarios.
+- **[ministro de Estado](../../docs/glosarios/letra-m.md):** Colaborador directo del Presidente que dirige un ministerio.
+- **[potestad reglamentaria](../../docs/glosarios/letra-p.md):** La facultad del Presidente de dictar normas para ejecutar las leyes, de rango inferior a ellas.
+- **[Presidente de la República (atribuciones)](../../docs/glosarios/letra-p.md):** Las facultades que le da la Constitución al Presidente, como gobernar, nombrar ministros y proponer leyes.
+- **[promulgación y publicación de la ley](../../docs/glosarios/letra-p.md):** La orden del Presidente de que una ley rige y su difusión oficial en el Diario Oficial.
+- **[proyecto de acuerdo](../../docs/glosarios/letra-p.md):** Una petición de la Cámara al Presidente, que no obliga pero expresa su postura.
+- **[quórum calificado](../../docs/glosarios/letra-q.md):** Mayoría especial que exige más votos que la simple para aprobar ciertas leyes.
+- **[régimen presidencial](../../docs/glosarios/letra-r.md):** Sistema donde el Presidente es a la vez jefe de Estado y de gobierno y no depende de la confianza del Congreso para seguir en el cargo.
+- **[reserva de ley](../../docs/glosarios/letra-r.md):** Que ciertos temas, como limitar derechos, solo puede decidirlos el legislador y no una autoridad por decreto.
+- **[Senado](../../docs/glosarios/letra-s.md):** La cámara del Congreso cuyos miembros representan a las regiones y que decide las acusaciones constitucionales.
+- **[separación de funciones](../../docs/glosarios/letra-s.md):** El poder se reparte entre distintos órganos para que ninguno concentre todo y se controlen entre sí.
+- **[subrogación del Presidente](../../docs/glosarios/letra-s.md):** Quién reemplaza al Presidente cuando no puede ejercer su cargo.
+- **[subsecretario](../../docs/glosarios/letra-s.md):** Autoridad que sigue al ministro en un ministerio y lo subroga.
+- **[urgencia legislativa](../../docs/glosarios/letra-u.md):** Una orden del gobierno al Congreso para que despache un proyecto dentro de un plazo más corto.
+- **[veto presidencial](../../docs/glosarios/letra-v.md):** El Presidente devuelve una ley aprobada al Congreso con observaciones antes de promulgarla.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0201. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

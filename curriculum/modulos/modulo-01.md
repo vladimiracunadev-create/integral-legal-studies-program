@@ -227,6 +227,71 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0023 | Evaluación aplicada | cierre | planificada |
 | 0024 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+60 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+
+- **[analogía](../../docs/glosarios/letra-a.md):** Aplicar a un caso sin regla la solución prevista para un caso parecido.
+- **[analogía jurídica](../../docs/glosarios/letra-a.md):** Aplicar a un caso no regulado la norma de un caso parecido, por la misma razón.
+- **[bilateralidad](../../docs/glosarios/letra-b.md):** Característica del Derecho: frente a un deber de una persona siempre hay un derecho de otra para exigirlo.
+- **[coercibilidad](../../docs/glosarios/letra-c.md):** Posibilidad de que el Estado obligue por la fuerza a cumplir una norma o aplique una sanción.
+- **[consecuencia jurídica](../../docs/glosarios/letra-c.md):** Lo que la regla ordena que suceda cuando se da la situación que describe, como una obligación, un permiso o una sanción.
+- **[Constitución](../../docs/glosarios/letra-c.md):** La ley más importante del país: organiza el Estado y reconoce los derechos de las personas.
+- **[costumbre jurídica](../../docs/glosarios/letra-c.md):** Práctica repetida por la gente porque la considera obligatoria, que la ley reconoce en ciertos casos.
+- **[criterio de jerarquía](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la de rango superior.
+- **[decreto](../../docs/glosarios/letra-d.md):** Orden escrita de una autoridad administrativa, de alcance general o particular, que se somete a control de legalidad.
+- **[derecho adjetivo](../../docs/glosarios/letra-d.md):** Normas que dicen cómo se hace valer un derecho ante un tribunal, es decir, el procedimiento.
+- **[derecho privado](../../docs/glosarios/letra-d.md):** Parte del Derecho que regula las relaciones entre particulares en condición de igualdad, como comprar, casarse o heredar.
+- **[derecho público](../../docs/glosarios/letra-d.md):** Parte del Derecho que regula al Estado y su relación con las personas, donde el Estado actúa con autoridad.
+- **[derecho subjetivo](../../docs/glosarios/letra-d.md):** Poder que una persona tiene, reconocido por la ley, para exigir algo o actuar de cierta manera.
+- **[derecho sustantivo](../../docs/glosarios/letra-d.md):** Normas que dicen qué derechos y deberes tienen las personas, no cómo se reclaman.
+- **[derechos adquiridos](../../docs/glosarios/letra-d.md):** Derechos que ya entraron al patrimonio de una persona y que una ley nueva no debería quitarle.
+- **[doctrina](../../docs/glosarios/letra-d.md):** Opiniones y estudios de los juristas sobre cómo entender y aplicar el Derecho.
+- **[efecto inmediato de la ley](../../docs/glosarios/letra-e.md):** Que una ley nueva rige desde que entra en vigencia para situaciones futuras y en curso.
+- **[eficacia de la norma](../../docs/glosarios/letra-e.md):** Que la regla realmente se cumpla en la vida diaria y no quede solo escrita.
+- **[elemento gramatical](../../docs/glosarios/letra-e.md):** Interpretar una ley fijándose en el significado de las palabras que usa.
+- **[elemento histórico](../../docs/glosarios/letra-e.md):** Interpretar una ley según las discusiones y circunstancias de cuando se creó.
+- **[elemento lógico](../../docs/glosarios/letra-e.md):** Interpretar una ley buscando su sentido razonable y coherente con su finalidad.
+- **[elemento sistemático](../../docs/glosarios/letra-e.md):** Interpretar una ley leyéndola en conjunto con las demás normas del ordenamiento.
+- **[equidad natural](../../docs/glosarios/letra-e.md):** Criterio de justicia aplicado al caso concreto cuando la ley es insuficiente.
+- **[Estado de Derecho](../../docs/glosarios/letra-e.md):** Un Estado donde todos, también las autoridades, deben respetar la ley y sus actos pueden ser controlados.
+- **[extraterritorialidad](../../docs/glosarios/letra-e.md):** Que una ley de un país se aplica a hechos o personas fuera de su territorio en casos excepcionales.
+- **[fuente formal del Derecho](../../docs/glosarios/letra-f.md):** Lugar o forma por donde nacen las reglas que obligan, como la ley, la costumbre o las sentencias.
+- **[hecho jurídico](../../docs/glosarios/letra-h.md):** Suceso que la ley toma en cuenta para crear, cambiar o extinguir derechos.
+- **[historia de la ley](../../docs/glosarios/letra-h.md):** Documentos de la tramitación de una ley que ayudan a entender qué quiso decir el legislador.
+- **[interpretación de la ley](../../docs/glosarios/letra-i.md):** Determinar qué quiere decir una ley para aplicarla a un caso concreto.
+- **[irretroactividad](../../docs/glosarios/letra-i.md):** Regla de que las leyes nuevas miran hacia adelante y no cambian lo que pasó antes.
+- **[jerarquía normativa](../../docs/glosarios/letra-j.md):** Orden de importancia de las reglas: las de arriba mandan sobre las de abajo.
+- **[jurisprudencia](../../docs/glosarios/letra-j.md):** Lo que los tribunales han resuelto antes y que sirve para entender cómo se aplica una regla.
+- **[laguna jurídica](../../docs/glosarios/letra-l.md):** Situación para la que ninguna regla da una respuesta directa.
+- **[ley (fuente formal)](../../docs/glosarios/letra-l.md):** Norma general y obligatoria dictada por el órgano competente siguiendo el procedimiento que fija la Constitución.
+- **[moral](../../docs/glosarios/letra-m.md):** Conjunto de ideas personales o sociales sobre lo bueno y lo malo, que no se puede imponer por la fuerza del Estado.
+- **[norma imperativa](../../docs/glosarios/letra-n.md):** Norma que ordena hacer algo obligatoriamente.
+- **[norma jurídica](../../docs/glosarios/letra-n.md):** Regla que dice qué se debe, se puede o no se puede hacer, y qué consecuencia sigue si no se cumple.
+- **[norma permisiva](../../docs/glosarios/letra-n.md):** Norma que permite o autoriza hacer algo.
+- **[norma prohibitiva](../../docs/glosarios/letra-n.md):** Norma que prohíbe hacer algo.
+- **[norma supletoria](../../docs/glosarios/letra-n.md):** Norma que se aplica solo si las partes no acordaron algo distinto.
+- **[objeto del derecho](../../docs/glosarios/letra-o.md):** Aquello sobre lo cual recae un derecho: una cosa, una prestación o un bien.
+- **[orden público](../../docs/glosarios/letra-o.md):** Reglas tan importantes para la sociedad que las personas no pueden dejarlas sin efecto por acuerdo entre ellas.
+- **[poder ejecutivo](../../docs/glosarios/letra-p.md):** El Presidente y la administración, que gobiernan y ejecutan las leyes.
+- **[poder judicial](../../docs/glosarios/letra-p.md):** El conjunto de tribunales que resuelve conflictos y aplica la ley.
+- **[poder legislativo](../../docs/glosarios/letra-p.md):** El órgano que hace las leyes.
+- **[principio de legalidad (derecho público)](../../docs/glosarios/letra-p.md):** Los órganos del Estado deben actuar dentro de sus competencias y en la forma que la ley establece.
+- **[principios generales del Derecho](../../docs/glosarios/letra-p.md):** Ideas básicas de justicia que sirven para resolver cuando la ley no dice nada claro.
+- **[promulgación y publicación de la ley](../../docs/glosarios/letra-p.md):** La orden del Presidente de que una ley rige y su difusión oficial en el Diario Oficial.
+- **[rama del Derecho](../../docs/glosarios/letra-r.md):** Cada gran área en que se ordena el estudio del Derecho, como el derecho civil, penal o laboral.
+- **[reglamento](../../docs/glosarios/letra-r.md):** Norma dictada por la autoridad administrativa, especialmente el Presidente, para aplicar y detallar una ley.
+- **[relación jurídica](../../docs/glosarios/letra-r.md):** Vínculo entre personas regulado por el Derecho que les da derechos y deberes.
+- **[separación de poderes](../../docs/glosarios/letra-s.md):** Reparto del poder del Estado en órganos distintos para que se controlen entre sí.
+- **[sujeto de derecho](../../docs/glosarios/letra-s.md):** Persona, natural o jurídica, que puede tener derechos y deberes.
+- **[supremacía constitucional](../../docs/glosarios/letra-s.md):** Principio según el cual la Constitución está por encima de todas las demás normas, y ninguna ley u orden puede contradecirla.
+- **[supuesto de hecho](../../docs/glosarios/letra-s.md):** La situación que la regla describe y que, si ocurre en la vida real, hace que la regla se aplique.
+- **[territorialidad de la ley](../../docs/glosarios/letra-t.md):** Principio según el cual la ley chilena rige en el territorio de Chile para todos los que están en él.
+- **[tradición continental](../../docs/glosarios/letra-t.md):** Modelo jurídico de países como Chile, basado principalmente en leyes escritas y códigos.
+- **[usos sociales](../../docs/glosarios/letra-u.md):** Costumbres de trato social, como saludar o vestirse de cierta forma, que se cumplen por presión del grupo y no por ley.
+- **[validez de la norma](../../docs/glosarios/letra-v.md):** Que la norma fue creada por quien podía y por el procedimiento correcto.
+- **[vigencia](../../docs/glosarios/letra-v.md):** Tiempo durante el cual una regla existe y se puede aplicar.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0022. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

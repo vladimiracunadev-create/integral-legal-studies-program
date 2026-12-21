@@ -217,6 +217,36 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1185 | Evaluación aplicada | cierre | planificada |
 | 1186 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[abuso de posición dominante](../../docs/glosarios/letra-a.md):** Que una empresa muy poderosa use su fuerza para perjudicar a competidores.
+- **[acción colectiva de consumo](../../docs/glosarios/letra-a.md):** Demanda que defiende los intereses de muchos consumidores afectados por una misma situación.
+- **[asimetría de información](../../docs/glosarios/letra-a.md):** Cuando una parte sabe más que la otra en un negocio.
+- **[barrera de entrada](../../docs/glosarios/letra-b.md):** Obstáculo que dificulta que nuevas empresas ingresen a un mercado.
+- **[cartel](../../docs/glosarios/letra-c.md):** Acuerdo entre empresas competidoras para no competir, como fijar precios.
+- **[cláusula abusiva](../../docs/glosarios/letra-c.md):** Cláusula injusta puesta por la empresa que daña al consumidor.
+- **[colusión](../../docs/glosarios/letra-c.md):** Acuerdo secreto entre competidores para no competir.
+- **[comercio electrónico](../../docs/glosarios/letra-c.md):** Compra y venta de bienes o servicios por internet.
+- **[contrato de adhesión](../../docs/glosarios/letra-c.md):** Contrato con cláusulas fijadas por una parte, que la otra solo acepta o rechaza.
+- **[costo total del crédito](../../docs/glosarios/letra-c.md):** Valor total que cuesta un préstamo, sumando intereses y otros cargos.
+- **[crédito de consumo](../../docs/glosarios/letra-c.md):** Préstamo que una persona pide para gastos personales, no para su negocio.
+- **[derecho a un medio ambiente libre de contaminación](../../docs/glosarios/letra-d.md):** El derecho a vivir en un entorno limpio y sano.
+- **[Fiscalía Nacional Económica](../../docs/glosarios/letra-f.md):** Organismo que investiga y acusa atentados contra la libre competencia.
+- **[garantía legal del consumidor](../../docs/glosarios/letra-g.md):** Derecho a reparación, cambio o devolución cuando un producto nuevo viene defectuoso.
+- **[integración horizontal](../../docs/glosarios/letra-i.md):** Unión de empresas que compiten en el mismo mercado.
+- **[integración vertical](../../docs/glosarios/letra-i.md):** Unión de empresas de distintos niveles de la cadena, como proveedor y distribuidor.
+- **[juzgado de policía local](../../docs/glosarios/letra-j.md):** Tribunal local que conoce infracciones menores y los reclamos de consumidores.
+- **[libre competencia](../../docs/glosarios/letra-l.md):** Que las empresas compitan sin trampas, en beneficio de los consumidores.
+- **[mercado relevante](../../docs/glosarios/letra-m.md):** Ámbito de productos y zona geográfica donde compiten las empresas.
+- **[posición dominante](../../docs/glosarios/letra-p.md):** Situación de una empresa tan fuerte que puede actuar sin depender de sus competidores.
+- **[regulación económica](../../docs/glosarios/letra-r.md):** Reglas del Estado para controlar precios, calidad o acceso en ciertos mercados.
+- **[retracto](../../docs/glosarios/letra-r.md):** Derecho de arrepentirse de una compra dentro de un plazo y devolver el producto.
+- **[Servicio Nacional del Consumidor](../../docs/glosarios/letra-s.md):** Organismo del Estado que defiende los derechos de quienes compran o usan servicios.
+- **[tarjeta de crédito](../../docs/glosarios/letra-t.md):** Tarjeta que permite comprar hoy y pagar después, con un límite de crédito.
+- **[Tribunal de Defensa de la Libre Competencia](../../docs/glosarios/letra-t.md):** Tribunal especial que decide casos de prácticas que dañan la competencia.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1184. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

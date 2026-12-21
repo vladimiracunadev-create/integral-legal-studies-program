@@ -197,6 +197,42 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0138 | Evaluación aplicada | cierre | planificada |
 | 0139 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+31 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+
+- **[acción de reclamación de nacionalidad](../../docs/glosarios/letra-a.md):** Reclamo ante la Corte Suprema de quien ha perdido o le han desconocido su nacionalidad.
+- **[Asamblea constituyente](../../docs/glosarios/letra-a.md):** Un grupo de personas elegidas para redactar una Constitución nueva.
+- **[bases de la institucionalidad](../../docs/glosarios/letra-b.md):** Los principios fundamentales con que la Constitución describe cómo es el Estado y cómo debe actuar.
+- **[carta de nacionalización](../../docs/glosarios/letra-c.md):** Documento que reconoce como chilena a una persona extranjera que cumplió los requisitos para ello.
+- **[ciudadanía](../../docs/glosarios/letra-c.md):** La condición que permite votar y ser elegido para cargos públicos.
+- **[cláusula pétrea](../../docs/glosarios/letra-c.md):** Una parte de la Constitución que no se puede cambiar.
+- **[Constitución material y formal](../../docs/glosarios/letra-c.md):** La formal es el documento escrito; la material es el conjunto de reglas y prácticas que de verdad organizan el poder, estén o no en ese documento.
+- **[Constitución rígida y flexible](../../docs/glosarios/letra-c.md):** Una Constitución es rígida si cambiarla exige un trámite más difícil que el de una ley común, y flexible si se cambia igual que una ley.
+- **[derecho a sufragio](../../docs/glosarios/letra-d.md):** El derecho a votar en las elecciones y consultas.
+- **[descentralización](../../docs/glosarios/letra-d.md):** Traspasar poder y recursos desde el gobierno central a gobiernos más cercanos a la gente.
+- **[Estado de Derecho](../../docs/glosarios/letra-e.md):** Un Estado donde todos, también las autoridades, deben respetar la ley y sus actos pueden ser controlados.
+- **[Estado federal](../../docs/glosarios/letra-e.md):** País formado por varias unidades con gobierno y leyes propias que comparten un gobierno nacional.
+- **[Estado unitario](../../docs/glosarios/letra-e.md):** País con un solo gobierno central que manda en todo el territorio, aunque delegue tareas a regiones y comunas.
+- **[fuerza normativa de la Constitución](../../docs/glosarios/letra-f.md):** Que la Constitución no es solo una declaración de principios: obliga de verdad a las autoridades y a las personas.
+- **[garantías constitucionales](../../docs/glosarios/letra-g.md):** Los mecanismos y protecciones que aseguran que los derechos de la Constitución se respeten.
+- **[interpretación constitucional](../../docs/glosarios/letra-i.md):** Los métodos para entender qué significa una norma de la Constitución, que suele ser más abierta que una ley.
+- **[jerarquía de las normas](../../docs/glosarios/letra-j.md):** El orden de importancia de las normas: si dos chocan, gana la de rango superior.
+- **[nacionalidad](../../docs/glosarios/letra-n.md):** El vínculo jurídico de una persona con un país, que le da derechos y deberes especiales.
+- **[nacionalidad por ius soli y ius sanguinis](../../docs/glosarios/letra-n.md):** Dos formas de ser chileno: por nacer en el territorio o por ser hijo de chilenos.
+- **[pérdida de la ciudadanía](../../docs/glosarios/letra-p.md):** Que una persona deja de poder votar y ser elegida por una causa que fija la Constitución.
+- **[plebiscito constitucional](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía aprueba o rechaza un texto de Constitución o una reforma importante.
+- **[poder constituyente derivado](../../docs/glosarios/letra-p.md):** La facultad de cambiar la Constitución siguiendo las reglas que ella misma establece, como las votaciones y mayorías exigidas.
+- **[poder constituyente originario](../../docs/glosarios/letra-p.md):** La fuerza que crea una Constitución nueva desde cero, sin depender de reglas anteriores. Se entiende que nace del pueblo.
+- **[principio de juridicidad](../../docs/glosarios/letra-p.md):** Los órganos del Estado solo pueden hacer lo que la ley les permite y deben actuar dentro de sus competencias.
+- **[principio de subsidiariedad](../../docs/glosarios/letra-p.md):** Idea de que el Estado debe intervenir sobre todo cuando las personas o grupos no pueden hacerlo por sí mismos.
+- **[quórum calificado](../../docs/glosarios/letra-q.md):** Mayoría especial que exige más votos que la simple para aprobar ciertas leyes.
+- **[reforma constitucional](../../docs/glosarios/letra-r.md):** Cambio formal al texto de la Constitución, aprobado con mayorías especiales.
+- **[régimen presidencial](../../docs/glosarios/letra-r.md):** Sistema donde el Presidente es a la vez jefe de Estado y de gobierno y no depende de la confianza del Congreso para seguir en el cargo.
+- **[república democrática](../../docs/glosarios/letra-r.md):** Forma de gobierno donde las autoridades son elegidas y el poder se ejerce en nombre del pueblo.
+- **[soberanía](../../docs/glosarios/letra-s.md):** El poder supremo de una comunidad para decidir su destino, que se ejerce por votación y por las autoridades.
+- **[supremacía constitucional](../../docs/glosarios/letra-s.md):** Principio según el cual la Constitución está por encima de todas las demás normas, y ninguna ley u orden puede contradecirla.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0137. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

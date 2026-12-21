@@ -180,6 +180,40 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0637 | Evaluación aplicada | cierre | planificada |
 | 0638 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+29 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[abono de tiempo](../../docs/glosarios/letra-a.md):** Es descontar de la condena el tiempo que la persona ya estuvo detenida o en prisión preventiva.
+- **[acción civil en el proceso penal](../../docs/glosarios/letra-a.md):** Es la demanda para exigir una indemnización por el daño causado por el delito, presentada dentro del juicio penal.
+- **[amnistía](../../docs/glosarios/letra-a.md):** Es una ley que borra un delito o sus efectos penales, como si no se hubiera cometido.
+- **[circunstancia agravante](../../docs/glosarios/letra-c.md):** Es un hecho que permite subir la pena porque hace el delito más grave o reprochable.
+- **[circunstancia atenuante](../../docs/glosarios/letra-c.md):** Es un hecho que permite bajar la pena porque reduce la gravedad o la culpa del acusado.
+- **[circunstancia eximente](../../docs/glosarios/letra-c.md):** Es una situación que impide que el acusado sea castigado, aunque haya realizado el hecho.
+- **[comiso](../../docs/glosarios/letra-c.md):** Es la pérdida de los bienes o instrumentos usados en un delito o ganados con él, que pasan al Estado.
+- **[concurso de delitos](../../docs/glosarios/letra-c.md):** Es cuando una misma persona comete varios delitos y la ley decide cómo se suman o se combinan las penas.
+- **[concurso ideal](../../docs/glosarios/letra-c.md):** Es cuando un solo hecho constituye dos o más delitos a la vez.
+- **[concurso real](../../docs/glosarios/letra-c.md):** Son varios hechos distintos que constituyen varios delitos, juzgados juntos.
+- **[crimen, simple delito y falta](../../docs/glosarios/letra-c.md):** Son las tres categorías de gravedad de los hechos castigados: de más grave a menos grave.
+- **[decomiso](../../docs/glosarios/letra-d.md):** Pérdida de bienes ligados a un delito a favor del Estado.
+- **[determinación de la pena](../../docs/glosarios/letra-d.md):** Es el proceso por el cual el juez decide cuánta pena exacta le corresponde a una persona condenada.
+- **[extinción de la responsabilidad penal](../../docs/glosarios/letra-e.md):** Son las razones por las que ya no se puede castigar, como la muerte o el paso del tiempo.
+- **[indulto](../../docs/glosarios/letra-i.md):** Es el perdón total o parcial de una pena concedido por la autoridad.
+- **[inhabilitación](../../docs/glosarios/letra-i.md):** Es la pérdida del derecho a ejercer un cargo, un oficio o ciertos derechos por un tiempo.
+- **[irreprochable conducta anterior](../../docs/glosarios/letra-i.md):** Es no tener condenas previas ni antecedentes penales, lo que puede rebajar la pena.
+- **[libertad vigilada](../../docs/glosarios/letra-l.md):** Es cumplir la pena en libertad, pero con control y obligaciones impuestas por un delegado.
+- **[multa](../../docs/glosarios/letra-m.md):** Es una pena que obliga a pagar una suma de dinero al Estado.
+- **[pena](../../docs/glosarios/letra-p.md):** Es el castigo que impone un tribunal a quien es declarado culpable de un delito.
+- **[pena accesoria](../../docs/glosarios/letra-p.md):** Es una pena adicional que se agrega automáticamente a la pena principal.
+- **[pena restrictiva de libertad](../../docs/glosarios/letra-p.md):** Es una pena que limita dónde puede estar la persona, sin encerrarla en una cárcel.
+- **[pena sustitutiva](../../docs/glosarios/letra-p.md):** Es una pena que reemplaza la cárcel, como cumplir en libertad con controles o hacer trabajos para la comunidad.
+- **[prescripción de la acción penal](../../docs/glosarios/letra-p.md):** Es perder la posibilidad de perseguir un delito porque ha pasado demasiado tiempo.
+- **[prescripción de la pena](../../docs/glosarios/letra-p.md):** Es perder la posibilidad de hacer cumplir una pena porque ha pasado demasiado tiempo.
+- **[presidio y reclusión](../../docs/glosarios/letra-p.md):** Son dos nombres de penas de cárcel, que varían en gravedad y en duración.
+- **[reclusión nocturna y reclusión parcial](../../docs/glosarios/letra-r.md):** Es cumplir la pena durmiendo en un recinto, pero pudiendo salir durante el día.
+- **[reincidencia](../../docs/glosarios/letra-r.md):** Es cometer un nuevo delito después de haber sido condenado antes por otro.
+- **[remisión condicional de la pena](../../docs/glosarios/letra-r.md):** Es no cumplir la pena en la cárcel si se cumplen ciertas condiciones durante un tiempo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0636. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

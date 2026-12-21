@@ -186,6 +186,45 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1761 | Evaluación aplicada | cierre | planificada |
 | 1762 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[administración ciega del reconocimiento](../../docs/glosarios/letra-a.md):** Quien dirige el reconocimiento no sabe quién es el sospechoso, para no dar pistas.
+- **[análisis de incidentes sin culpa](../../docs/glosarios/letra-a.md):** Revisar un error para aprender de él, sin partir buscando a quién castigar.
+- **[caso emblemático](../../docs/glosarios/letra-c.md):** Caso muy conocido que provocó cambios o debates en el sistema.
+- **[causa raíz](../../docs/glosarios/letra-c.md):** La razón de fondo por la que algo falló, no solo el último tropiezo.
+- **[ciencia dudosa](../../docs/glosarios/letra-c.md):** Pruebas periciales sin base científica sólida.
+- **[condena errónea](../../docs/glosarios/letra-c.md):** Condena de una persona que en realidad no cometió el delito.
+- **[confesión falsa](../../docs/glosarios/letra-c.md):** Declaración de culpa de alguien que no cometió el hecho, por presión o error.
+- **[confesión inducida](../../docs/glosarios/letra-c.md):** Admitir un hecho porque la forma del interrogatorio empuja a hacerlo.
+- **[confianza del testigo](../../docs/glosarios/letra-c.md):** La seguridad con que alguien afirma algo no garantiza que sea cierto.
+- **[contaminación de la muestra](../../docs/glosarios/letra-c.md):** Cuando a una muestra le llega material ajeno y el resultado deja de ser confiable.
+- **[contaminación del testimonio](../../docs/glosarios/letra-c.md):** Cuando lo que el testigo oye o ve después termina metido en su recuerdo.
+- **[crisis institucional](../../docs/glosarios/letra-c.md):** Momento en que una institución deja de funcionar o de ser creída como antes.
+- **[entrevista investigativa no sugestiva](../../docs/glosarios/letra-e.md):** Preguntar de forma abierta para que la persona cuente, sin ponerle palabras en la boca.
+- **[error judicial](../../docs/glosarios/letra-e.md):** Decisión de un tribunal que resulta equivocada. Solo en casos graves y declarados por la Corte Suprema, como una condena injustificada en lo penal, da derecho a indemnización del Estado.
+- **[evidencia exculpatoria](../../docs/glosarios/letra-e.md):** Antecedente que ayuda a mostrar que la persona no es responsable.
+- **[exoneración](../../docs/glosarios/letra-e.md):** Reconocer que una persona condenada o acusada no era responsable.
+- **[foco en el arma](../../docs/glosarios/letra-f.md):** Ante un arma, la persona mira el arma y recuerda menos la cara.
+- **[incentivo del testigo](../../docs/glosarios/letra-i.md):** Beneficio que puede llevar a alguien a declarar lo que conviene.
+- **[juicio paralelo](../../docs/glosarios/letra-j.md):** Cuando los medios o las redes «condenan» a alguien antes que el tribunal.
+- **[legitimidad judicial](../../docs/glosarios/letra-l.md):** La razón por la que la gente acepta las decisiones de los jueces.
+- **[memoria histórica judicial](../../docs/glosarios/letra-m.md):** Recordar cómo actuó la justicia en momentos graves para no repetir sus faltas.
+- **[método del caso](../../docs/glosarios/letra-m.md):** Aprender estudiando un asunto concreto: qué pasó, qué se decidió y qué habría podido hacerse mejor.
+- **[populismo penal](../../docs/glosarios/letra-p.md):** Responder a un caso que causa conmoción endureciendo penas sin estudiar si sirve.
+- **[reapertura del caso](../../docs/glosarios/letra-r.md):** Volver a examinar un asunto porque aparecen antecedentes nuevos.
+- **[reconocimiento de personas](../../docs/glosarios/letra-r.md):** Cuando un testigo señala a alguien como autor, por ejemplo en una rueda.
+- **[reforma reactiva](../../docs/glosarios/letra-r.md):** Cambio de reglas impulsado por un caso que causó gran impacto.
+- **[registro audiovisual del interrogatorio](../../docs/glosarios/letra-r.md):** Grabar el interrogatorio permite revisar después cómo se preguntó y qué se respondió.
+- **[responsabilidad del Estado por error judicial](../../docs/glosarios/letra-r.md):** Posibilidad de que el Estado indemnice a quien fue perjudicado por una decisión judicial errónea.
+- **[retroalimentación al testigo](../../docs/glosarios/letra-r.md):** Decirle al testigo que «acertó» y con eso inflar su seguridad.
+- **[revisión integral de condenas](../../docs/glosarios/letra-r.md):** Equipo o proceso que examina si una condena pudo ser errónea.
+- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Mostrar al testigo varias personas parecidas para ver si identifica a alguna.
+- **[sesgo de resultado](../../docs/glosarios/letra-s.md):** Juzgar una decisión solo por cómo terminó, no por lo que se sabía al tomarla.
+- **[sobreafirmación pericial](../../docs/glosarios/letra-s.md):** Cuando el perito dice con más seguridad de lo que su método permite.
+- **[visión de túnel](../../docs/glosarios/letra-v.md):** Aferrarse a un sospechoso o a una teoría y dejar de mirar otras posibilidades.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1760. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

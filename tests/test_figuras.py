@@ -11,7 +11,7 @@ import comun as c  # noqa: E402
 class TestFiguras(unittest.TestCase):
     def test_svg_bien_formados(self):
         archivos = list((RAIZ / "assets").rglob("*.svg"))
-        self.assertEqual(len(archivos), 3 + 2 * len(c.modulos(c.leer_plan())) + 2 * len(c.leer_temario()[0]))
+        self.assertEqual(len(archivos), 4 + 2 * len(c.modulos(c.leer_plan())) + 2 * len(c.leer_temario()[0]))
         for a in archivos:
             xml.dom.minidom.parse(str(a))
 

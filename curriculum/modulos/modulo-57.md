@@ -220,6 +220,76 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1206 | Evaluación aplicada | cierre | planificada |
 | 1207 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+65 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+
+- **[acción de reparación ambiental](../../docs/glosarios/letra-a.md):** Es la demanda para exigir que se restaure el ambiente dañado.
+- **[adenda ambiental](../../docs/glosarios/letra-a.md):** Documento donde el titular responde las dudas y observaciones que le hacen los organismos durante la evaluación.
+- **[área de influencia](../../docs/glosarios/letra-a.md):** Es el territorio que puede verse afectado por un proyecto, aunque quede fuera del terreno donde se construye.
+- **[área protegida](../../docs/glosarios/letra-a.md):** Es un territorio que el Estado reserva para cuidar su naturaleza, como un parque.
+- **[autodenuncia](../../docs/glosarios/letra-a.md):** Es cuando la propia empresa avisa a la autoridad que cometió una infracción ambiental.
+- **[biodiversidad](../../docs/glosarios/letra-b.md):** Es la variedad de especies de plantas, animales y ecosistemas.
+- **[consulta indígena](../../docs/glosarios/letra-c.md):** Es el proceso por el cual se pregunta a los pueblos indígenas antes de decidir medidas que puedan afectarlos directamente.
+- **[contaminador pagador](../../docs/glosarios/letra-c.md):** Quien contamina o daña el ambiente debe hacerse cargo del costo de evitarlo o repararlo.
+- **[daño ambiental](../../docs/glosarios/letra-d.md):** Es una pérdida o deterioro importante del ambiente o de alguno de sus componentes.
+- **[declaración de impacto ambiental](../../docs/glosarios/letra-d.md):** Documento más simple que presenta una empresa para mostrar que su proyecto no causa efectos ambientales graves.
+- **[ecosistema](../../docs/glosarios/letra-e.md):** Conjunto de seres vivos y el lugar donde viven y se relacionan entre sí.
+- **[especie en peligro de extinción](../../docs/glosarios/letra-e.md):** Animal o planta de la que quedan tan pocos ejemplares que podría desaparecer.
+- **[estándar de remediación ambiental](../../docs/glosarios/letra-e.md):** Nivel de limpieza que se exige a un sitio contaminado para considerarlo reparado.
+- **[estudio de impacto ambiental](../../docs/glosarios/letra-e.md):** Informe detallado y completo que se exige a proyectos que pueden afectar de forma importante el ambiente o a las personas.
+- **[evaluación ambiental con condiciones](../../docs/glosarios/letra-e.md):** Aprobación de un proyecto, pero obligándolo a cumplir exigencias específicas.
+- **[evaluación ambiental estratégica](../../docs/glosarios/letra-e.md):** Análisis ambiental que se hace a una política o plan del Estado antes de aprobarlo, no a un proyecto concreto.
+- **[evaluación de riesgo ambiental](../../docs/glosarios/letra-e.md):** Estudio que calcula qué tan probable y grave puede ser un daño al ambiente.
+- **[glaciar](../../docs/glosarios/letra-g.md):** Gran masa de hielo en las montañas o zonas frías, que guarda agua dulce.
+- **[humedal](../../docs/glosarios/letra-h.md):** Zona con agua que sirve de refugio a muchas especies, como lagunas y pantanos.
+- **[impacto ambiental](../../docs/glosarios/letra-i.md):** Cambio en el ambiente provocado por una obra o actividad humana.
+- **[incendio forestal](../../docs/glosarios/letra-i.md):** Fuego que se propaga en bosques o campos.
+- **[ingreso al sistema de evaluación](../../docs/glosarios/letra-i.md):** Momento en que el titular presenta formalmente su proyecto para que sea revisado ambientalmente.
+- **[instrumento de gestión ambiental](../../docs/glosarios/letra-i.md):** Herramienta que usa el Estado para proteger el ambiente: normas, planes, evaluaciones, educación.
+- **[justicia ambiental](../../docs/glosarios/letra-j.md):** Idea de que los beneficios y los daños ambientales deben repartirse de manera justa entre las personas.
+- **[línea de base](../../docs/glosarios/letra-l.md):** Es la fotografía del estado del ambiente en una zona antes de que un proyecto se instale.
+- **[litigio climático](../../docs/glosarios/letra-l.md):** Juicio para exigir acciones frente al cambio climático.
+- **[maltrato animal](../../docs/glosarios/letra-m.md):** Causar sufrimiento o daño innecesario a un animal.
+- **[medidas de mitigación, reparación y compensación](../../docs/glosarios/letra-m.md):** Acciones que el proyecto debe hacer para reducir, arreglar o compensar el daño ambiental que causará.
+- **[medio ambiente libre de contaminación](../../docs/glosarios/letra-m.md):** Es el derecho de toda persona a vivir en un entorno limpio, que la Constitución protege.
+- **[mitigación del cambio climático](../../docs/glosarios/letra-m.md):** Acciones para reducir emisiones que causan el cambio climático.
+- **[monumento nacional](../../docs/glosarios/letra-m.md):** Bien histórico, natural o arqueológico protegido por el Estado.
+- **[norma de calidad ambiental](../../docs/glosarios/letra-n.md):** Es un límite que fija cuánta contaminación puede haber en el aire, el agua o el suelo para proteger a las personas.
+- **[norma de emisión](../../docs/glosarios/letra-n.md):** Es el límite de contaminantes que puede liberar una fuente, como una chimenea o una planta.
+- **[ordenanza ambiental municipal](../../docs/glosarios/letra-o.md):** Norma que dicta una municipalidad para proteger el ambiente en su comuna.
+- **[organismos con competencia ambiental](../../docs/glosarios/letra-o.md):** Servicios públicos que revisan un proyecto según su materia: agua, patrimonio, salud, suelo, etc.
+- **[parque nacional](../../docs/glosarios/letra-p.md):** Área protegida de gran valor natural, de uso restringido.
+- **[participación ciudadana ambiental](../../docs/glosarios/letra-p.md):** Es la posibilidad de que vecinos y organizaciones opinen y hagan observaciones durante la evaluación de un proyecto.
+- **[patrimonio ambiental](../../docs/glosarios/letra-p.md):** Los recursos naturales y culturales de un lugar que se consideran valiosos de proteger.
+- **[permiso ambiental sectorial](../../docs/glosarios/letra-p.md):** Autorización de un servicio específico que el proyecto necesita además de la aprobación ambiental.
+- **[pertinencia de ingreso](../../docs/glosarios/letra-p.md):** Consulta previa para saber si un proyecto o su modificación necesita pasar por evaluación ambiental.
+- **[plan de manejo forestal](../../docs/glosarios/letra-p.md):** Documento técnico que explica cómo se explotará un bosque.
+- **[plan de seguimiento ambiental](../../docs/glosarios/letra-p.md):** Controles que el titular debe hacer durante la vida del proyecto para ver si cumple lo prometido.
+- **[principio precautorio](../../docs/glosarios/letra-p.md):** Si hay una duda seria sobre si una actividad puede dañar gravemente el ambiente, se actúa con cautela aunque no haya certeza científica.
+- **[principio preventivo](../../docs/glosarios/letra-p.md):** Es la idea de que conviene evitar el daño al ambiente antes de que ocurra, cuando ya se conocen sus riesgos.
+- **[procedimiento sancionatorio ambiental](../../docs/glosarios/letra-p.md):** Proceso administrativo en que se investiga si una empresa incumplió y se decide su castigo.
+- **[programa de cumplimiento](../../docs/glosarios/letra-p.md):** Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción.
+- **[reciclaje](../../docs/glosarios/letra-r.md):** Convertir desechos en materiales para volver a usarlos.
+- **[reclamación ambiental](../../docs/glosarios/letra-r.md):** Reclamo ante un tribunal especializado contra actos de la autoridad ambiental.
+- **[relave](../../docs/glosarios/letra-r.md):** Residuo líquido o pastoso que queda tras procesar el mineral.
+- **[residuo](../../docs/glosarios/letra-r.md):** Lo que se desecha después de usar algo.
+- **[resolución de calificación ambiental](../../docs/glosarios/letra-r.md):** Es la decisión oficial que aprueba o rechaza un proyecto desde el punto de vista ambiental.
+- **[responsabilidad extendida del productor](../../docs/glosarios/letra-r.md):** Obliga a fabricantes e importadores a hacerse cargo de los residuos que generan sus productos cuando se descartan.
+- **[revisión de la resolución de calificación](../../docs/glosarios/letra-r.md):** Posibilidad de que la autoridad modifique una aprobación ambiental si cambian las circunstancias previstas.
+- **[sanción administrativa ambiental](../../docs/glosarios/letra-s.md):** Castigo que impone la Superintendencia a quien incumple una exigencia ambiental.
+- **[santuario de la naturaleza](../../docs/glosarios/letra-s.md):** Lugar protegido por su valor científico o natural.
+- **[Servicio de Evaluación Ambiental](../../docs/glosarios/letra-s.md):** Es el organismo público que revisa los proyectos para decidir si pueden hacerse y bajo qué condiciones ambientales.
+- **[Sistema de Evaluación de Impacto Ambiental](../../docs/glosarios/letra-s.md):** Es el trámite en que se revisan los efectos ambientales de un proyecto antes de que pueda ejecutarse.
+- **[Superintendencia del Medio Ambiente](../../docs/glosarios/letra-s.md):** Es el organismo que vigila que las empresas cumplan sus compromisos ambientales y las sanciona si no lo hacen.
+- **[tenencia responsable](../../docs/glosarios/letra-t.md):** Obligación de cuidar bien a un animal de compañía y evitar que dañe a otros.
+- **[titular del proyecto](../../docs/glosarios/letra-t.md):** Persona o empresa que quiere realizar una obra o actividad y que debe pedir los permisos ambientales.
+- **[tribunal ambiental](../../docs/glosarios/letra-t.md):** Es un tribunal especializado que resuelve conflictos ambientales.
+- **[zona de interés turístico](../../docs/glosarios/letra-z.md):** Territorio declarado de valor para el turismo.
+- **[zona de sacrificio](../../docs/glosarios/letra-z.md):** Territorio donde se concentran muchas industrias contaminantes y la población sufre sus efectos.
+- **[zona latente](../../docs/glosarios/letra-z.md):** Es un territorio donde la contaminación está cerca del límite pero todavía no lo supera.
+- **[zona saturada](../../docs/glosarios/letra-z.md):** Lugar donde la contaminación supera lo permitido por la norma de calidad ambiental.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1205. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

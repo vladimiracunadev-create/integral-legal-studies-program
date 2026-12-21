@@ -204,6 +204,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0460 | Evaluación aplicada | cierre | planificada |
 | 0461 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+
+- **[adopción](../../docs/glosarios/letra-a.md):** Proceso legal por el cual una persona pasa a ser hijo de quienes no son sus padres biológicos.
+- **[adopción internacional](../../docs/glosarios/letra-a.md):** Adopción en que los adoptantes viven en otro país.
+- **[adoptabilidad](../../docs/glosarios/letra-a.md):** Que un niño pueda ser adoptado por ciertas razones legales.
+- **[autoridad parental](../../docs/glosarios/letra-a.md):** Conjunto de deberes y derechos de los padres sobre sus hijos.
+- **[avenimiento](../../docs/glosarios/letra-a.md):** Acuerdo al que llegan las partes para terminar un conflicto, que el tribunal aprueba.
+- **[consejo técnico](../../docs/glosarios/letra-c.md):** Equipo de profesionales que asesora al juez de familia.
+- **[Convenio de La Haya sobre sustracción de menores](../../docs/glosarios/letra-c.md):** Tratado para devolver rápido a los niños llevados ilegalmente a otro país.
+- **[cuidado alternativo](../../docs/glosarios/letra-c.md):** Que un niño viva en otro lugar cuando no puede estar con su familia.
+- **[cuidado personal](../../docs/glosarios/letra-c.md):** Quién vive con el niño y se ocupa de su día a día.
+- **[cuidado personal compartido](../../docs/glosarios/letra-c.md):** Cuando ambos padres cuidan a los hijos en forma alternada.
+- **[cuidado personal unilateral](../../docs/glosarios/letra-c.md):** Cuando solo uno de los padres cuida a los hijos y el otro los visita.
+- **[derecho a ser oído](../../docs/glosarios/letra-d.md):** Derecho del niño a dar su opinión en lo que le afecta.
+- **[familia de acogida](../../docs/glosarios/letra-f.md):** Familia que cuida temporalmente a un niño ajeno.
+- **[inimputabilidad por edad](../../docs/glosarios/letra-i.md):** Menores de cierta edad no pueden ser penalmente responsables.
+- **[interés superior del niño](../../docs/glosarios/letra-i.md):** Principio de que lo mejor para el niño debe guiar toda decisión.
+- **[mediación familiar](../../docs/glosarios/letra-m.md):** Proceso en que un tercero ayuda a la familia a llegar a acuerdos.
+- **[mediación previa familiar](../../docs/glosarios/letra-m.md):** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
+- **[medida cautelar de protección a la víctima](../../docs/glosarios/letra-m.md):** Orden del tribunal para proteger a quien denuncia violencia.
+- **[medida de protección](../../docs/glosarios/letra-m.md):** Decisión del juez para resguardar a un niño en riesgo.
+- **[niño, niña y adolescente](../../docs/glosarios/letra-n.md):** Persona que aún no es adulta.
+- **[reconocimiento de paternidad](../../docs/glosarios/letra-r.md):** Declarar voluntariamente que se es madre o padre de un hijo.
+- **[relación directa y regular](../../docs/glosarios/letra-r.md):** El derecho del niño a mantener contacto frecuente con el progenitor con quien no vive.
+- **[sistema de garantías de derechos de la niñez](../../docs/glosarios/letra-s.md):** Red de instituciones que protegen los derechos de los niños.
+- **[tribunal de familia](../../docs/glosarios/letra-t.md):** Tribunal que ve los conflictos familiares.
+- **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
+- **[vulneración de derechos](../../docs/glosarios/letra-v.md):** Situación en que se daña o se pone en riesgo a un niño.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0459. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

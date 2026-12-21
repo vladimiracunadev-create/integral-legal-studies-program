@@ -208,6 +208,44 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1284 | Evaluación aplicada | cierre | planificada |
 | 1285 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+33 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+
+- **[abandono de personas mayores](../../docs/glosarios/letra-a.md):** Dejar sin cuidado a una persona mayor que depende de otros.
+- **[accesibilidad universal](../../docs/glosarios/letra-a.md):** Es que entornos, productos y servicios puedan ser usados por todas las personas, con o sin discapacidad.
+- **[acoso escolar](../../docs/glosarios/letra-a.md):** Maltrato repetido hacia un estudiante por parte de otros.
+- **[acreditación institucional](../../docs/glosarios/letra-a.md):** Certificación de que una universidad o instituto cumple estándares de calidad.
+- **[ajustes razonables](../../docs/glosarios/letra-a.md):** Son cambios específicos que se hacen en un caso concreto para que una persona con discapacidad pueda participar en igualdad.
+- **[apoyos para el ejercicio de la capacidad jurídica](../../docs/glosarios/letra-a.md):** Ayudas para que una persona con discapacidad tome sus propias decisiones.
+- **[capacidad jurídica de personas con discapacidad](../../docs/glosarios/letra-c.md):** Es el reconocimiento de que las personas con discapacidad pueden decidir y actuar por sí mismas, con apoyos si los necesitan.
+- **[colegio particular pagado](../../docs/glosarios/letra-c.md):** Colegio financiado solo por las familias.
+- **[convivencia escolar](../../docs/glosarios/letra-c.md):** Forma en que se relacionan estudiantes, familias y docentes en un colegio.
+- **[crédito con garantía estatal](../../docs/glosarios/letra-c.md):** Préstamo para estudios superiores que el Estado respalda.
+- **[discapacidad](../../docs/glosarios/letra-d.md):** Condición en que una persona enfrenta barreras para participar plenamente en la sociedad.
+- **[discriminación por discapacidad](../../docs/glosarios/letra-d.md):** Trato injusto a una persona por su discapacidad.
+- **[diseño universal](../../docs/glosarios/letra-d.md):** Diseñar espacios y productos para que puedan usarlos todas las personas.
+- **[educación parvularia](../../docs/glosarios/letra-e.md):** Educación de niños pequeños antes de entrar al colegio.
+- **[establecimiento de larga estadía](../../docs/glosarios/letra-e.md):** Residencia donde viven personas mayores que necesitan cuidados.
+- **[expulsión de extranjeros](../../docs/glosarios/letra-e.md):** Orden de abandonar el país a un extranjero por razones legales.
+- **[expulsión y cancelación de matrícula](../../docs/glosarios/letra-e.md):** Medidas más graves que un colegio puede aplicar a un estudiante, solo bajo condiciones.
+- **[extranjero](../../docs/glosarios/letra-e.md):** Persona que no tiene la nacionalidad chilena.
+- **[gratuidad en educación superior](../../docs/glosarios/letra-g.md):** Beneficio para que ciertos estudiantes no paguen su carrera.
+- **[libertad de enseñanza](../../docs/glosarios/letra-l.md):** Es el derecho a abrir y mantener colegios y a elegir el tipo de educación.
+- **[mandato de salvaguarda](../../docs/glosarios/letra-m.md):** Documento en que una persona nombra a alguien de confianza para decidir por ella si pierde sus facultades.
+- **[permanencia definitiva](../../docs/glosarios/letra-p.md):** Autorización para vivir en Chile sin límite de tiempo.
+- **[persona mayor](../../docs/glosarios/letra-p.md):** Persona de edad avanzada con derechos especiales de protección.
+- **[principio de no devolución](../../docs/glosarios/letra-p.md):** Prohíbe enviar a una persona de vuelta a un país donde corre peligro de persecución o tortura.
+- **[reconocimiento oficial](../../docs/glosarios/letra-r.md):** Autorización del Estado para que un colegio entregue títulos válidos.
+- **[refugio](../../docs/glosarios/letra-r.md):** Es la protección que da un país a quien huye de persecución en el suyo.
+- **[reglamento interno escolar](../../docs/glosarios/letra-r.md):** Normas de convivencia que cada colegio fija.
+- **[reunificación familiar](../../docs/glosarios/letra-r.md):** Posibilidad de que un migrante traiga a su familia al país.
+- **[solicitante de asilo](../../docs/glosarios/letra-s.md):** Persona que pide protección porque no puede volver a su país.
+- **[sostenedor educacional](../../docs/glosarios/letra-s.md):** Persona o entidad que mantiene y administra un colegio.
+- **[subvención escolar](../../docs/glosarios/letra-s.md):** Dinero que el Estado entrega a los colegios por cada alumno.
+- **[Superintendencia de Educación](../../docs/glosarios/letra-s.md):** Organismo que fiscaliza que los colegios cumplan la ley.
+- **[visa de residencia](../../docs/glosarios/letra-v.md):** Autorización para vivir en Chile por un tiempo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1283. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

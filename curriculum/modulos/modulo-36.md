@@ -209,6 +209,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0769 | Evaluación aplicada | cierre | planificada |
 | 0770 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
+- **[agente encubierto](../../docs/glosarios/letra-a.md):** Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar.
+- **[amparo ante el juez de garantía](../../docs/glosarios/letra-a.md):** Es pedir al juez que revise si una detención o una privación de libertad es legal.
+- **[análisis criminal](../../docs/glosarios/letra-a.md):** Es el estudio de datos de delitos para entender patrones y ayudar a investigar.
+- **[audiencia de control de detención](../../docs/glosarios/letra-a.md):** Es la audiencia en que un juez revisa si la detención fue legal.
+- **[Carabineros de Chile](../../docs/glosarios/letra-c.md):** Es la policía uniformada que mantiene el orden público y la seguridad.
+- **[control de identidad](../../docs/glosarios/letra-c.md):** Es cuando la policía pide a una persona que se identifique, en casos permitidos por la ley.
+- **[detención](../../docs/glosarios/letra-d.md):** Es privar de libertad a alguien por un corto tiempo para ponerlo ante un juez.
+- **[entrada y registro](../../docs/glosarios/letra-e.md):** Es cuando la policía entra a un lugar cerrado, como una casa, para buscar pruebas.
+- **[entrega vigilada](../../docs/glosarios/letra-e.md):** Dejar que un envío ilegal avance bajo observación para descubrir a los responsables.
+- **[entrevista cognitiva](../../docs/glosarios/letra-e.md):** Forma de preguntar que ayuda a recordar sin sugerir respuestas.
+- **[flagrancia](../../docs/glosarios/letra-f.md):** Es la situación en que el delito se está cometiendo o acaba de cometerse y se sorprende a quien lo hace.
+- **[hipótesis de investigación](../../docs/glosarios/letra-h.md):** Es la explicación provisional que se maneja sobre cómo ocurrió un delito, para guiar las diligencias.
+- **[identificación por rueda de reconocimiento](../../docs/glosarios/letra-i.md):** Pedir al testigo que señale a la persona entre varias parecidas.
+- **[información posterior engañosa](../../docs/glosarios/letra-i.md):** Datos recibidos después del hecho que terminan alterando el recuerdo.
+- **[interceptación de comunicaciones](../../docs/glosarios/letra-i.md):** Es la autorización de un juez para que la policía escuche o capte las comunicaciones de una persona en una investigación.
+- **[interrogatorio policial](../../docs/glosarios/letra-i.md):** Es cuando la policía pregunta a un imputado sobre los hechos, con sus derechos garantizados.
+- **[operación encubierta](../../docs/glosarios/letra-o.md):** Investigación en que un agente se infiltra para obtener información.
+- **[orden de detención](../../docs/glosarios/letra-o.md):** Es el mandato de un juez para detener a una persona.
+- **[orden de investigar](../../docs/glosarios/letra-o.md):** Es la instrucción del fiscal a la policía para que haga ciertas diligencias.
+- **[parte policial](../../docs/glosarios/letra-p.md):** Es el informe escrito que la policía hace sobre lo que ocurrió y lo que hizo.
+- **[Policía de Investigaciones](../../docs/glosarios/letra-p.md):** Es la policía civil que investiga los delitos y ayuda a la fiscalía.
+- **[reconocimiento fotográfico](../../docs/glosarios/letra-r.md):** Identificar a una persona entre varias fotografías.
+- **[relato libre](../../docs/glosarios/letra-r.md):** Dejar que la persona cuente lo ocurrido con sus palabras.
+- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
+- **[técnicas especiales de investigación](../../docs/glosarios/letra-t.md):** Son métodos especiales, como infiltrarse o interceptar comunicaciones, que se usan en delitos graves y complejos.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0768. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

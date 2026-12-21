@@ -205,6 +205,50 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1837 | Evaluación aplicada | cierre | planificada |
 | 1838 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+39 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[aporte reservado](../../docs/glosarios/letra-a.md):** Una donación a una campaña cuyo autor no se hace público.
+- **[calificación de elecciones](../../docs/glosarios/letra-c.md):** La revisión oficial que declara válida una elección y proclama a los electos.
+- **[candidatura independiente](../../docs/glosarios/letra-c.md):** La de una persona que se presenta sin pertenecer a un partido.
+- **[ciudadanía](../../docs/glosarios/letra-c.md):** La condición que permite votar y ser elegido para cargos públicos.
+- **[cohecho electoral](../../docs/glosarios/letra-c.md):** Comprar o vender votos u ofrecer beneficios para influir en el voto.
+- **[consulta ciudadana](../../docs/glosarios/letra-c.md):** Votación no decisiva en que se pregunta la opinión de la comunidad.
+- **[democracia interna de partidos](../../docs/glosarios/letra-d.md):** Reglas para que los partidos decidan sus autoridades y candidatos con participación de sus miembros.
+- **[derecho a sufragio](../../docs/glosarios/letra-d.md):** El derecho a votar en las elecciones y consultas.
+- **[Derecho electoral](../../docs/glosarios/letra-d.md):** La rama del derecho que regula cómo se vota y se eligen autoridades.
+- **[distrito electoral](../../docs/glosarios/letra-d.md):** La zona geográfica donde se elige a ciertos candidatos.
+- **[escrutinio](../../docs/glosarios/letra-e.md):** El conteo de los votos.
+- **[financiamiento de campañas](../../docs/glosarios/letra-f.md):** El dinero con que se pagan las campañas electorales.
+- **[franja electoral](../../docs/glosarios/letra-f.md):** Los espacios de televisión gratuitos para propaganda de las candidaturas.
+- **[iniciativa popular de ley](../../docs/glosarios/letra-i.md):** La posibilidad de que la ciudadanía proponga una ley reuniendo firmas.
+- **[inscripción automática](../../docs/glosarios/letra-i.md):** Que las personas habilitadas queden en el padrón sin hacer trámites.
+- **[lista electoral](../../docs/glosarios/letra-l.md):** El conjunto de candidatos que se presenta junto en una elección.
+- **[mesa receptora de sufragios](../../docs/glosarios/letra-m.md):** La mesa donde se vota en cada local de votación.
+- **[militante](../../docs/glosarios/letra-m.md):** Persona afiliada a un partido político.
+- **[pacto electoral](../../docs/glosarios/letra-p.md):** Acuerdo entre partidos para competir juntos en una elección.
+- **[padrón electoral](../../docs/glosarios/letra-p.md):** La lista de las personas habilitadas para votar.
+- **[partido político](../../docs/glosarios/letra-p.md):** Organización de personas que busca participar en la vida pública y llegar a cargos de elección.
+- **[pérdida de la ciudadanía](../../docs/glosarios/letra-p.md):** Que una persona deja de poder votar y ser elegida por una causa que fija la Constitución.
+- **[plebiscito](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía decide directamente sobre una propuesta.
+- **[plebiscito constitucional](../../docs/glosarios/letra-p.md):** Votación en que la ciudadanía aprueba o rechaza un texto de Constitución o una reforma importante.
+- **[propaganda electoral](../../docs/glosarios/letra-p.md):** Mensajes para convencer de votar por una opción.
+- **[reclamación electoral](../../docs/glosarios/letra-r.md):** Presentación para impugnar el resultado o el proceso de una elección.
+- **[referéndum](../../docs/glosarios/letra-r.md):** Votación para aprobar o rechazar una decisión pública importante.
+- **[responsabilidad constitucional de partidos](../../docs/glosarios/letra-r.md):** La posibilidad de sancionar a un partido que atente contra los principios democráticos básicos.
+- **[segunda vuelta](../../docs/glosarios/letra-s.md):** Votación entre los dos más votados cuando nadie obtiene la mayoría necesaria.
+- **[Servicio Electoral](../../docs/glosarios/letra-s.md):** El organismo que administra el padrón y supervisa los procesos y gastos electorales.
+- **[sistema electoral](../../docs/glosarios/letra-s.md):** La forma en que los votos se transforman en cargos en cada elección.
+- **[sistema mayoritario](../../docs/glosarios/letra-s.md):** Sistema donde gana quien obtiene más votos.
+- **[sistema proporcional](../../docs/glosarios/letra-s.md):** Sistema donde los cargos se reparten según la proporción de votos de cada lista.
+- **[sufragio](../../docs/glosarios/letra-s.md):** El derecho y acto de votar para elegir autoridades o decidir una consulta.
+- **[Tribunal Calificador de Elecciones](../../docs/glosarios/letra-t.md):** El tribunal que revisa y declara oficialmente el resultado de elecciones importantes.
+- **[tribunal electoral regional](../../docs/glosarios/letra-t.md):** El tribunal que resuelve reclamos de elecciones en una región.
+- **[vocal de mesa](../../docs/glosarios/letra-v.md):** Persona designada para atender una mesa de votación el día de la elección.
+- **[voto obligatorio](../../docs/glosarios/letra-v.md):** El deber legal de ir a votar bajo sanción.
+- **[voto voluntario](../../docs/glosarios/letra-v.md):** El sistema en que cada persona decide si va a votar.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1836. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

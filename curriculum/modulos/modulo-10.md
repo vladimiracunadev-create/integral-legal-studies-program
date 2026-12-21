@@ -232,6 +232,68 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0164 | Evaluación aplicada | cierre | planificada |
 | 0165 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+57 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+
+- **[acción de tutela](../../docs/glosarios/letra-a.md):** Reclamo judicial para pedir protección inmediata de un derecho.
+- **[acto arbitrario o ilegal](../../docs/glosarios/letra-a.md):** Una decisión que no tiene base en la ley o que es caprichosa e injusta.
+- **[admisibilidad del recurso de protección](../../docs/glosarios/letra-a.md):** La revisión inicial de si el reclamo cumple los requisitos básicos para ser analizado.
+- **[amparo constitucional](../../docs/glosarios/letra-a.md):** Acción para pedir que se detenga una privación ilegal de la libertad personal.
+- **[amparo económico](../../docs/glosarios/letra-a.md):** Acción para reclamar cuando se vulnera la libertad de emprender o el Estado actúa sin respetar las reglas de la actividad económica.
+- **[auto acordado](../../docs/glosarios/letra-a.md):** Normas de funcionamiento que los propios tribunales superiores dictan para tramitar ciertos procesos.
+- **[bloque de constitucionalidad](../../docs/glosarios/letra-b.md):** Conjunto de normas, incluidas algunas de tratados de derechos humanos, que se usan junto a la Constitución para juzgar leyes y actos.
+- **[censura previa](../../docs/glosarios/letra-c.md):** Que una autoridad revise y prohíba un contenido antes de que se publique.
+- **[contenido esencial de los derechos](../../docs/glosarios/letra-c.md):** El núcleo mínimo de un derecho que la ley no puede tocar.
+- **[control de convencionalidad](../../docs/glosarios/letra-c.md):** Revisar que las leyes y actos internos respeten los tratados de derechos humanos, especialmente la Convención Americana.
+- **[debido proceso](../../docs/glosarios/letra-d.md):** Es el derecho a un juicio justo, con un juez imparcial, derecho a defenderse y reglas conocidas de antemano.
+- **[derecho a la educación](../../docs/glosarios/letra-d.md):** El derecho de toda persona a estudiar y a que el Estado asegure ese acceso.
+- **[derecho a la salud](../../docs/glosarios/letra-d.md):** El derecho a proteger la salud y a recibir atención sanitaria.
+- **[derecho a la vida](../../docs/glosarios/letra-d.md):** El derecho a que nadie atente contra tu vida y a vivir con protección del Estado.
+- **[derecho a un medio ambiente libre de contaminación](../../docs/glosarios/letra-d.md):** El derecho a vivir en un entorno limpio y sano.
+- **[derecho de asociación](../../docs/glosarios/letra-d.md):** El derecho a formar organizaciones como clubes, sindicatos o fundaciones sin pedir permiso previo.
+- **[derecho de petición](../../docs/glosarios/letra-d.md):** El derecho a pedir algo a las autoridades y a recibir respuesta.
+- **[derecho de propiedad](../../docs/glosarios/letra-d.md):** El derecho a ser dueño de bienes y a que no se los quiten sin una causa legal y compensación.
+- **[derecho de reunión](../../docs/glosarios/letra-d.md):** El derecho a juntarse pacíficamente con otras personas.
+- **[derechos civiles y políticos](../../docs/glosarios/letra-d.md):** Libertades personales y de participación, como expresarse, circular libremente o votar.
+- **[derechos económicos, sociales y culturales](../../docs/glosarios/letra-d.md):** Derechos como la salud, la educación o el trabajo, que requieren que el Estado ofrezca prestaciones.
+- **[derechos fundamentales](../../docs/glosarios/letra-d.md):** Los derechos básicos de toda persona, reconocidos por la Constitución, que el Estado debe respetar y proteger.
+- **[discriminación arbitraria](../../docs/glosarios/letra-d.md):** Es tratar peor a una persona sin justificación razonable por su sexo, origen, edad u otra característica.
+- **[eficacia horizontal de los derechos](../../docs/glosarios/letra-e.md):** La idea de que los derechos también se deben respetar entre particulares, y no solo frente al Estado.
+- **[estado de asamblea](../../docs/glosarios/letra-e.md):** Régimen de excepción para tiempos de guerra exterior.
+- **[estado de catástrofe](../../docs/glosarios/letra-e.md):** Régimen de excepción que se declara ante una calamidad pública, como un terremoto.
+- **[estado de emergencia](../../docs/glosarios/letra-e.md):** Régimen de excepción ante grave alteración del orden público o daño a la seguridad de la nación.
+- **[estado de excepción](../../docs/glosarios/letra-e.md):** Régimen especial que permite al gobierno restringir ciertos derechos ante una emergencia grave.
+- **[estado de sitio](../../docs/glosarios/letra-e.md):** Régimen de excepción para casos de guerra interna o conmoción grave.
+- **[estados de excepción constitucional](../../docs/glosarios/letra-e.md):** Situaciones graves, como guerra o catástrofe, en que la Constitución permite restringir temporalmente algunos derechos.
+- **[expropiación](../../docs/glosarios/letra-e.md):** Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.
+- **[función social de la propiedad](../../docs/glosarios/letra-f.md):** Que el dominio puede tener límites cuando el interés de la comunidad lo exige.
+- **[garantías constitucionales](../../docs/glosarios/letra-g.md):** Los mecanismos y protecciones que aseguran que los derechos de la Constitución se respeten.
+- **[garantías penales constitucionales](../../docs/glosarios/letra-g.md):** Reglas básicas que protegen a quien es investigado o acusado de un delito, como la presunción de inocencia.
+- **[honra](../../docs/glosarios/letra-h.md):** La buena fama y la dignidad de una persona frente a los demás.
+- **[igualdad ante la ley](../../docs/glosarios/letra-i.md):** Principio de que la ley no puede tratar distinto a las personas sin una razón justificada.
+- **[indemnización expropiatoria](../../docs/glosarios/letra-i.md):** El pago que recibe el dueño cuando el Estado le quita un bien por razones de interés público.
+- **[inviolabilidad de las comunicaciones](../../docs/glosarios/letra-i.md):** Que nadie puede abrir ni intervenir tus cartas, llamadas o mensajes sin respaldo legal.
+- **[inviolabilidad del hogar](../../docs/glosarios/letra-i.md):** Que nadie puede entrar a tu casa ni revisarla sin una causa legal.
+- **[juez natural](../../docs/glosarios/letra-j.md):** El derecho a ser juzgado por el tribunal que la ley fijó antes, no por uno creado para el caso.
+- **[libertad de culto](../../docs/glosarios/letra-l.md):** El derecho a practicar la religión que uno elija, o a no practicar ninguna.
+- **[libertad de expresión](../../docs/glosarios/letra-l.md):** El derecho a decir y publicar lo que piensas sin censura previa, respondiendo después por abusos.
+- **[libertad de información](../../docs/glosarios/letra-l.md):** El derecho a buscar, recibir y difundir información y noticias.
+- **[libertad de trabajo](../../docs/glosarios/letra-l.md):** El derecho a elegir y ejercer un trabajo sin imposiciones indebidas.
+- **[libertad personal](../../docs/glosarios/letra-l.md):** El derecho a moverse libremente y a no ser detenido sin razón legal.
+- **[limitación a la propiedad](../../docs/glosarios/letra-l.md):** Una restricción legal sobre lo que el dueño puede hacer con su bien, sin quitárselo.
+- **[orden de no innovar](../../docs/glosarios/letra-o.md):** Una orden del tribunal para que nada cambie mientras se resuelve el caso.
+- **[orden público económico](../../docs/glosarios/letra-o.md):** Las reglas con que la Constitución y la ley organizan la economía y limitan la actuación del Estado y de los privados.
+- **[principio de proporcionalidad](../../docs/glosarios/letra-p.md):** Que una restricción de un derecho debe ser adecuada, necesaria y razonable frente al fin que busca.
+- **[prohibición de tortura y tratos crueles](../../docs/glosarios/letra-p.md):** Está prohibido torturar y dar tratos crueles o degradantes a cualquier persona, sin excepciones.
+- **[pueblos indígenas](../../docs/glosarios/letra-p.md):** Comunidades originarias que existían antes del Estado y tienen una cultura e identidad propias.
+- **[recurso de amparo](../../docs/glosarios/letra-r.md):** Solicitud urgente a un tribunal para que ordene liberar a quien está detenido o amenazado en su libertad sin respaldo legal.
+- **[recurso de protección](../../docs/glosarios/letra-r.md):** Acción rápida ante la Corte de Apelaciones para proteger derechos constitucionales amenazados o vulnerados por un acto ilegal o arbitrario.
+- **[reserva de ley](../../docs/glosarios/letra-r.md):** Que ciertos temas, como limitar derechos, solo puede decidirlos el legislador y no una autoridad por decreto.
+- **[seguridad individual](../../docs/glosarios/letra-s.md):** La protección de que nadie sea arrestado ni preso de forma arbitraria y de conocer las razones.
+- **[tutela judicial efectiva](../../docs/glosarios/letra-t.md):** El derecho a acudir a un tribunal y obtener una respuesta real a tu reclamo.
+- **[utilidad pública](../../docs/glosarios/letra-u.md):** El beneficio para toda la comunidad que justifica ciertas restricciones o expropiaciones.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0163. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

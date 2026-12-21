@@ -204,6 +204,46 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1870 | Evaluación aplicada | cierre | planificada |
 | 1871 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+35 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[acción afirmativa](../../docs/glosarios/letra-a.md):** Medida temporal para corregir desigualdades históricas.
+- **[acoso sexual](../../docs/glosarios/letra-a.md):** Es el requerimiento sexual no deseado hecho por alguien, en especial en el trabajo, que perjudica a quien lo recibe.
+- **[brecha de género](../../docs/glosarios/letra-b.md):** Diferencia entre hombres y mujeres en acceso a recursos u oportunidades.
+- **[cambio de sexo registral](../../docs/glosarios/letra-c.md):** Modificar el nombre y sexo en el registro civil.
+- **[categoría sospechosa](../../docs/glosarios/letra-c.md):** Característica, como el sexo, cuyo uso para distinguir se mira con mucha desconfianza.
+- **[CEDAW](../../docs/glosarios/letra-c.md):** Convención internacional contra la discriminación hacia las mujeres.
+- **[Convención de Belém do Pará](../../docs/glosarios/letra-c.md):** Tratado americano contra la violencia hacia las mujeres.
+- **[debida diligencia reforzada](../../docs/glosarios/letra-d.md):** Es el deber del Estado de investigar con especial cuidado y rapidez la violencia contra las mujeres.
+- **[derechos reproductivos](../../docs/glosarios/letra-d.md):** Derecho a decidir sobre tener o no hijos.
+- **[derechos sexuales](../../docs/glosarios/letra-d.md):** Derecho a vivir la sexualidad libremente y con seguridad.
+- **[discriminación arbitraria](../../docs/glosarios/letra-d.md):** Es tratar peor a una persona sin justificación razonable por su sexo, origen, edad u otra característica.
+- **[discriminación directa](../../docs/glosarios/letra-d.md):** Trato desigual explícito por una característica.
+- **[discriminación indirecta](../../docs/glosarios/letra-d.md):** Regla neutra en apariencia que perjudica a un grupo.
+- **[estereotipo de género](../../docs/glosarios/letra-e.md):** Es una idea fija sobre cómo deben ser o comportarse las mujeres y los hombres, que puede llevar a trato injusto.
+- **[femicidio](../../docs/glosarios/letra-f.md):** Es matar a una mujer por el hecho de ser mujer, o matar a quien es o ha sido su cónyuge, conviviente o pareja, en los casos que la ley señala.
+- **[femicidio íntimo](../../docs/glosarios/letra-f.md):** Muerte de una mujer a manos de su pareja o expareja.
+- **[género](../../docs/glosarios/letra-g.md):** Roles y características que la sociedad asigna a hombres y mujeres.
+- **[identidad de género](../../docs/glosarios/letra-i.md):** Vivencia interna de cada persona sobre su género.
+- **[igualdad formal](../../docs/glosarios/letra-i.md):** Que la ley trate igual a todas las personas.
+- **[igualdad sustantiva](../../docs/glosarios/letra-i.md):** Igualdad real en resultados, no solo en el texto de la ley.
+- **[interseccionalidad](../../docs/glosarios/letra-i.md):** Es reconocer que varias condiciones, como ser mujer, indígena y pobre, se suman y generan discriminaciones distintas.
+- **[medida cautelar de protección](../../docs/glosarios/letra-m.md):** Medida urgente para proteger a una víctima durante el proceso.
+- **[orientación sexual](../../docs/glosarios/letra-o.md):** Atracción afectiva y sexual hacia otras personas.
+- **[perspectiva de género](../../docs/glosarios/letra-p.md):** Es mirar un caso considerando que hombres y mujeres suelen estar en posiciones desiguales, para no repetir prejuicios.
+- **[sesgo de género](../../docs/glosarios/letra-s.md):** Prejuicio que afecta decisiones por el género de las personas.
+- **[sexo](../../docs/glosarios/letra-s.md):** Características biológicas que distinguen a hombres y mujeres.
+- **[transversalización de género](../../docs/glosarios/letra-t.md):** Incorporar el enfoque de género en toda política pública.
+- **[víctima](../../docs/glosarios/letra-v.md):** Persona que sufre un delito o sus consecuencias.
+- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
+- **[violencia de género](../../docs/glosarios/letra-v.md):** Es la violencia que se ejerce contra alguien por razón de su género, principalmente contra las mujeres.
+- **[violencia económica](../../docs/glosarios/letra-v.md):** Control del dinero para dominar a otra persona.
+- **[violencia en el pololeo](../../docs/glosarios/letra-v.md):** Maltrato dentro de relaciones de pareja sin convivencia.
+- **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
+- **[violencia psicológica](../../docs/glosarios/letra-v.md):** Maltrato que daña la mente o la autoestima.
+- **[violencia sexual](../../docs/glosarios/letra-v.md):** Cualquier acto sexual impuesto sin consentimiento.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1869. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

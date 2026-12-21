@@ -226,6 +226,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1445 | Evaluación aplicada | cierre | planificada |
 | 1446 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+
+- **[apostilla](../../docs/glosarios/letra-a.md):** Sello que certifica que un documento público es auténtico para usarlo en otro país.
+- **[autoridad central (cooperación judicial)](../../docs/glosarios/letra-a.md):** El organismo de cada país designado para recibir y enviar los pedidos de cooperación entre tribunales.
+- **[calificación (derecho internacional privado)](../../docs/glosarios/letra-c.md):** Decidir a qué categoría jurídica pertenece un asunto para saber qué ley le toca.
+- **[carta rogatoria](../../docs/glosarios/letra-c.md):** Una petición de un tribunal a otro, de otro país, para que realice una diligencia, como notificar o tomar declaración.
+- **[cláusula de elección de ley](../../docs/glosarios/letra-c.md):** Parte de un contrato en que las partes acuerdan qué ley regirá.
+- **[cláusula de sumisión a jurisdicción](../../docs/glosarios/letra-c.md):** Parte de un contrato en que las partes acuerdan qué tribunales resolverán sus disputas.
+- **[Código de Bustamante](../../docs/glosarios/letra-c.md):** Tratado americano antiguo con reglas para resolver conflictos entre leyes de distintos países.
+- **[competencia judicial internacional](../../docs/glosarios/letra-c.md):** La pregunta de si un tribunal de un país puede resolver un caso con elementos de otro país.
+- **[conflicto de leyes](../../docs/glosarios/letra-c.md):** Situación en que dos o más países podrían aplicar su ley a un mismo asunto.
+- **[derecho extranjero (uso en argumentación)](../../docs/glosarios/letra-d.md):** Citar leyes o fallos de otros países para apoyar un argumento, con cuidado.
+- **[derecho internacional privado](../../docs/glosarios/letra-d.md):** Rama que decide qué ley y qué tribunal se aplican cuando un caso involucra a más de un país.
+- **[exequátur](../../docs/glosarios/letra-e.md):** Trámite para que una sentencia dictada en otro país valga en Chile.
+- **[exhorto internacional](../../docs/glosarios/letra-e.md):** Solicitud de un tribunal a otro de otro país para que realice una diligencia, como notificar o tomar declaración.
+- **[inmunidad de ejecución](../../docs/glosarios/letra-i.md):** Protección de los bienes de un Estado extranjero frente a embargos o remates.
+- **[legalización de documentos](../../docs/glosarios/letra-l.md):** Trámite para que un documento de un país sea aceptado como auténtico en otro.
+- **[lex fori](../../docs/glosarios/letra-l.md):** La ley del país donde se tramita el juicio.
+- **[lex loci celebrationis y lex loci executionis](../../docs/glosarios/letra-l.md):** Reglas sobre la ley aplicable a un contrato: la del lugar donde se firma o la del lugar donde se cumple.
+- **[ley personal (nacionalidad y domicilio)](../../docs/glosarios/letra-l.md):** La ley que sigue a la persona, según su nacionalidad o el lugar donde vive.
+- **[orden público internacional](../../docs/glosarios/letra-o.md):** Principios básicos del país que impiden aplicar una ley o sentencia extranjera contraria a ellos.
+- **[punto de conexión](../../docs/glosarios/letra-p.md):** El dato que decide qué ley se aplica a un caso con elementos de varios países, como el domicilio o el lugar del contrato.
+- **[reciprocidad (reconocimiento de sentencias)](../../docs/glosarios/letra-r.md):** Chile reconoce los fallos de un país si ese país reconoce los fallos chilenos.
+- **[reenvío](../../docs/glosarios/letra-r.md):** Cuando la ley extranjera aplicable remite de vuelta a la ley del país del juez o a la de un tercer país.
+- **[residencia habitual](../../docs/glosarios/letra-r.md):** El lugar donde una persona, especialmente un niño, vive de manera estable.
+- **[restitución internacional de menores](../../docs/glosarios/letra-r.md):** El regreso de un niño llevado ilegalmente a otro país por uno de sus padres, al país donde vivía.
+- **[sentencia extranjera](../../docs/glosarios/letra-s.md):** Fallo dictado por un tribunal de otro país, que puede o no valer en Chile.
+- **[sustracción internacional de menores](../../docs/glosarios/letra-s.md):** Cuando un niño es llevado o retenido en otro país sin consentimiento de quien tiene su cuidado.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1444. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

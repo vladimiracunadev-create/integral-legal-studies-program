@@ -189,6 +189,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0108 | Evaluación aplicada | cierre | planificada |
 | 0109 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+
+- **[alucinación de la IA](../../docs/glosarios/letra-a.md):** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
+- **[bibliografía](../../docs/glosarios/letra-b.md):** Lista de las obras que se usaron o citaron en un trabajo.
+- **[cita textual](../../docs/glosarios/letra-c.md):** Reproducir las palabras exactas de una fuente entre comillas y con referencia.
+- **[citación](../../docs/glosarios/letra-c.md):** Indicar con precisión de dónde viene una norma, una sentencia o una idea.
+- **[derecho comparado](../../docs/glosarios/letra-d.md):** Estudio de cómo distintos países regulan un mismo problema, para entender y mejorar el derecho.
+- **[doctrina](../../docs/glosarios/letra-d.md):** Opiniones y estudios de los juristas sobre cómo entender y aplicar el Derecho.
+- **[estado del arte](../../docs/glosarios/letra-e.md):** Resumen de lo que ya se ha escrito sobre el tema que se investiga.
+- **[fecha de consulta](../../docs/glosarios/letra-f.md):** Día en que se miró una norma, para saber qué versión se usó.
+- **[fuente primaria](../../docs/glosarios/letra-f.md):** Documento original, como la ley o la sentencia misma.
+- **[fuente secundaria](../../docs/glosarios/letra-f.md):** Texto que explica o comenta las fuentes originales, como un manual.
+- **[hipótesis](../../docs/glosarios/letra-h.md):** Respuesta provisional a la pregunta de investigación que se somete a prueba.
+- **[investigación dogmática](../../docs/glosarios/letra-i.md):** Estudio de lo que dicen las normas y la doctrina sobre una institución.
+- **[investigación empírica](../../docs/glosarios/letra-i.md):** Estudio del Derecho a partir de datos observados de la realidad.
+- **[investigación jurídica](../../docs/glosarios/letra-i.md):** Estudio ordenado de un problema de Derecho para llegar a una conclusión fundada.
+- **[jurisprudencia](../../docs/glosarios/letra-j.md):** Lo que los tribunales han resuelto antes y que sirve para entender cómo se aplica una regla.
+- **[lectura crítica](../../docs/glosarios/letra-l.md):** Leer evaluando argumentos, supuestos y calidad de las fuentes.
+- **[marco normativo](../../docs/glosarios/letra-m.md):** Conjunto de normas que regulan el tema que se estudia.
+- **[memoria jurídica](../../docs/glosarios/letra-m.md):** Informe escrito que analiza un problema de Derecho con método y fuentes.
+- **[muestreo](../../docs/glosarios/letra-m.md):** Elegir un grupo representativo de casos para estudiar en lugar de todos.
+- **[obiter dicta](../../docs/glosarios/letra-o.md):** Comentarios que un juez hace de pasada en una sentencia, sin que sean la razón de su decisión.
+- **[paráfrasis](../../docs/glosarios/letra-p.md):** Expresar con tus palabras la idea de otro, citando igual la fuente.
+- **[plagio](../../docs/glosarios/letra-p.md):** Presentar ideas o palabras de otro como propias.
+- **[pregunta de investigación](../../docs/glosarios/letra-p.md):** Pregunta concreta que un estudio jurídico busca responder.
+- **[ratio decidendi](../../docs/glosarios/letra-r.md):** Razón central que explica por qué un tribunal decidió como lo hizo.
+- **[revisión de literatura](../../docs/glosarios/letra-r.md):** Lectura ordenada de lo escrito sobre un tema para fundar una investigación.
+- **[sistema de citación](../../docs/glosarios/letra-s.md):** Conjunto de reglas para citar fuentes de forma uniforme.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0107. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

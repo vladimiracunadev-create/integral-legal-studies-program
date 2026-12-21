@@ -197,6 +197,49 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1929 | Evaluación aplicada | cierre | planificada |
 | 1930 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+38 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[acuicultura](../../docs/glosarios/letra-a.md):** Cultivo de peces, algas y mariscos.
+- **[alta mar](../../docs/glosarios/letra-a.md):** Mar que está fuera de la jurisdicción de cualquier Estado.
+- **[área de manejo](../../docs/glosarios/letra-a.md):** Zona de la costa que organizaciones de pescadores administran para cuidar los recursos.
+- **[área protegida](../../docs/glosarios/letra-a.md):** Es un territorio que el Estado reserva para cuidar su naturaleza, como un parque.
+- **[arte de pesca](../../docs/glosarios/letra-a.md):** Instrumento usado para pescar, como redes o anzuelos.
+- **[autorización de pesca](../../docs/glosarios/letra-a.md):** Permiso para pescar una especie en una zona.
+- **[bien nacional de uso público](../../docs/glosarios/letra-b.md):** Es un bien que pertenece a la nación y que todos pueden usar, como calles, plazas o playas.
+- **[biodiversidad](../../docs/glosarios/letra-b.md):** Es la variedad de especies de plantas, animales y ecosistemas.
+- **[borde costero](../../docs/glosarios/letra-b.md):** Franja de tierra y mar junto a la costa.
+- **[bosque nativo](../../docs/glosarios/letra-b.md):** Bosque con árboles y especies originales del país.
+- **[caleta](../../docs/glosarios/letra-c.md):** Lugar de la costa donde desembarcan pescadores artesanales.
+- **[centro de cultivo](../../docs/glosarios/letra-c.md):** Instalación donde se crían peces o mariscos.
+- **[concesión de acuicultura](../../docs/glosarios/letra-c.md):** Autorización para cultivar peces o mariscos en un lugar determinado.
+- **[concesión marítima](../../docs/glosarios/letra-c.md):** Permiso para usar la playa o el mar para actividades.
+- **[consulta indígena](../../docs/glosarios/letra-c.md):** Es el proceso por el cual se pregunta a los pueblos indígenas antes de decidir medidas que puedan afectarlos directamente.
+- **[cuota de captura](../../docs/glosarios/letra-c.md):** Cantidad máxima de pesca permitida.
+- **[Dirección General del Territorio Marítimo](../../docs/glosarios/letra-d.md):** Autoridad marítima que controla puertos, naves y costas.
+- **[espacio costero marino de pueblos originarios](../../docs/glosarios/letra-e.md):** Es una zona del mar que se destina a las comunidades indígenas para su uso tradicional.
+- **[especie en peligro de extinción](../../docs/glosarios/letra-e.md):** Animal o planta de la que quedan tan pocos ejemplares que podría desaparecer.
+- **[humedal](../../docs/glosarios/letra-h.md):** Zona con agua que sirve de refugio a muchas especies, como lagunas y pantanos.
+- **[mar territorial](../../docs/glosarios/letra-m.md):** Es la franja de mar junto a la costa sobre la que un país ejerce su soberanía.
+- **[parque nacional](../../docs/glosarios/letra-p.md):** Área protegida de gran valor natural, de uso restringido.
+- **[pesca artesanal](../../docs/glosarios/letra-p.md):** Pesca hecha por pescadores en embarcaciones pequeñas.
+- **[pesca ilegal, no declarada y no reglamentada](../../docs/glosarios/letra-p.md):** Pesca fuera de la ley o sin informar a la autoridad.
+- **[pesca industrial](../../docs/glosarios/letra-p.md):** Pesca hecha por empresas con barcos grandes.
+- **[plan de manejo forestal](../../docs/glosarios/letra-p.md):** Documento técnico que explica cómo se explotará un bosque.
+- **[plataforma continental](../../docs/glosarios/letra-p.md):** Fondo marino que se extiende desde la costa.
+- **[playa](../../docs/glosarios/letra-p.md):** Orilla del mar donde llegan las olas.
+- **[recursos hidrobiológicos](../../docs/glosarios/letra-r.md):** Seres vivos del agua que se pueden pescar o cultivar.
+- **[registro pesquero artesanal](../../docs/glosarios/letra-r.md):** Lista oficial de pescadores artesanales y sus embarcaciones.
+- **[reserva marina](../../docs/glosarios/letra-r.md):** Zona del mar protegida para conservar especies.
+- **[santuario de la naturaleza](../../docs/glosarios/letra-s.md):** Lugar protegido por su valor científico o natural.
+- **[sernapesca](../../docs/glosarios/letra-s.md):** Servicio que fiscaliza la pesca y la acuicultura.
+- **[talla mínima](../../docs/glosarios/letra-t.md):** Tamaño mínimo de un pez para poder pescarlo.
+- **[terreno de playa](../../docs/glosarios/letra-t.md):** Terreno cerca de la costa, de propiedad fiscal.
+- **[veda](../../docs/glosarios/letra-v.md):** Prohibición temporal de pescar o cazar para proteger una especie.
+- **[zona contigua](../../docs/glosarios/letra-z.md):** Franja de mar junto al mar territorial donde el Estado puede controlar algunas materias.
+- **[zona económica exclusiva](../../docs/glosarios/letra-z.md):** Es el área del mar junto a la costa donde un país tiene derecho exclusivo a los recursos.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1928. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

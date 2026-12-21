@@ -183,6 +183,49 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0093 | Evaluación aplicada | cierre | planificada |
 | 0094 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+38 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+
+- **[articulado](../../docs/glosarios/letra-a.md):** El cuerpo de una ley ordenado en disposiciones numeradas.
+- **[cedulario](../../docs/glosarios/letra-c.md):** Lista de temas o preguntas que pueden salir en un examen oral.
+- **[concurso de antecedentes](../../docs/glosarios/letra-c.md):** Selección para un cargo comparando los méritos de los postulantes.
+- **[considerando](../../docs/glosarios/letra-c.md):** Cada razón o fundamento numerado que el juez expone en la sentencia.
+- **[cronograma de estudio](../../docs/glosarios/letra-c.md):** Plan con qué estudiar cada día y cuándo repasar.
+- **[cuadro comparativo](../../docs/glosarios/letra-c.md):** Tabla que pone lado a lado instituciones parecidas.
+- **[cuestión jurídica](../../docs/glosarios/letra-c.md):** La pregunta de Derecho que el caso obliga a responder.
+- **[curva del olvido](../../docs/glosarios/letra-c.md):** Lo aprendido se va borrando con el tiempo si no se repasa.
+- **[epígrafe](../../docs/glosarios/letra-e.md):** El título corto de una parte del texto que anuncia su contenido.
+- **[examen de grado](../../docs/glosarios/letra-e.md):** Examen final con que se obtiene el grado o título universitario en Derecho.
+- **[exposición de motivos](../../docs/glosarios/letra-e.md):** La parte que cuenta por qué se quiso dictar una norma.
+- **[ficha de estudio](../../docs/glosarios/letra-f.md):** Tarjeta o resumen breve de una norma, sentencia o concepto para repasar.
+- **[ficha de sentencia](../../docs/glosarios/letra-f.md):** Resumen ordenado de un fallo: hechos, problema, decisión y razones.
+- **[hechos relevantes](../../docs/glosarios/letra-h.md):** Los hechos que, si cambiaran, podrían cambiar la solución.
+- **[historia procesal](../../docs/glosarios/letra-h.md):** El camino del caso: quién demandó, qué se resolvió y quién reclamó.
+- **[lectura analítica](../../docs/glosarios/letra-l.md):** Leer despacio separando ideas, condiciones, excepciones y efectos.
+- **[lectura crítica](../../docs/glosarios/letra-l.md):** Leer evaluando argumentos, supuestos y calidad de las fuentes.
+- **[lectura exploratoria](../../docs/glosarios/letra-l.md):** Mirada rápida inicial para saber de qué trata un texto y cómo está ordenado.
+- **[mapa conceptual](../../docs/glosarios/letra-m.md):** Esquema que une ideas con flechas para ver cómo se relacionan.
+- **[memoria de prueba](../../docs/glosarios/letra-m.md):** Trabajo de investigación escrito para obtener el grado en Derecho.
+- **[metacognición](../../docs/glosarios/letra-m.md):** Darse cuenta de cuánto se entiende y ajustar la forma de estudiar.
+- **[nemotecnia](../../docs/glosarios/letra-n.md):** Trucos para recordar, como siglas o imágenes.
+- **[obiter dicta](../../docs/glosarios/letra-o.md):** Comentarios que un juez hace de pasada en una sentencia, sin que sean la razón de su decisión.
+- **[palacio de la memoria](../../docs/glosarios/letra-p.md):** Imaginar un recorrido conocido y ubicar en él lo que hay que recordar.
+- **[parte considerativa](../../docs/glosarios/letra-p.md):** La parte donde el tribunal explica sus razones.
+- **[parte expositiva](../../docs/glosarios/letra-p.md):** La parte de la sentencia que resume quiénes litigan, qué piden y qué pasó en el juicio.
+- **[parte resolutiva](../../docs/glosarios/letra-p.md):** Parte final de la sentencia donde el tribunal dice qué decide.
+- **[práctica de recuperación](../../docs/glosarios/letra-p.md):** Intentar recordar sin mirar, porque eso fija mejor lo aprendido.
+- **[práctica intercalada](../../docs/glosarios/letra-p.md):** Mezclar tipos de problemas en vez de repetir siempre el mismo.
+- **[ratio decidendi](../../docs/glosarios/letra-r.md):** Razón central que explica por qué un tribunal decidió como lo hizo.
+- **[recuerdo activo](../../docs/glosarios/letra-r.md):** Estudiar tratando de recordar sin mirar los apuntes.
+- **[repaso espaciado](../../docs/glosarios/letra-r.md):** Repasar lo aprendido a intervalos crecientes para recordarlo mejor.
+- **[sentencia](../../docs/glosarios/letra-s.md):** Decisión final de un tribunal que resuelve un conflicto.
+- **[subvocalización](../../docs/glosarios/letra-s.md):** Pronunciar mentalmente cada palabra mientras se lee.
+- **[tarjetas de estudio](../../docs/glosarios/letra-t.md):** Fichas con pregunta por un lado y respuesta por otro.
+- **[vistos](../../docs/glosarios/letra-v.md):** Parte inicial de ciertos actos donde se listan los antecedentes considerados.
+- **[voto de prevención](../../docs/glosarios/letra-v.md):** Un juez concuerda con el resultado, pero agrega o cambia razones.
+- **[voto disidente](../../docs/glosarios/letra-v.md):** Opinión del juez que no está de acuerdo con la mayoría.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0092. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

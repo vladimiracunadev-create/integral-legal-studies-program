@@ -216,6 +216,48 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0267 | Evaluación aplicada | cierre | planificada |
 | 0268 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+37 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+
+- **[adjudicación](../../docs/glosarios/letra-a.md):** La decisión de entregar el contrato a la oferta elegida.
+- **[alcalde](../../docs/glosarios/letra-a.md):** La autoridad máxima de la municipalidad, elegida por la comunidad.
+- **[bases de licitación](../../docs/glosarios/letra-b.md):** El documento que explica las reglas del concurso para elegir al proveedor del Estado.
+- **[concejal](../../docs/glosarios/letra-c.md):** Persona elegida para integrar el concejo municipal.
+- **[concejo municipal](../../docs/glosarios/letra-c.md):** El grupo de concejales que fiscaliza al alcalde y aprueba decisiones clave del municipio.
+- **[concesión de obra pública](../../docs/glosarios/letra-c.md):** Que un privado construye y opera una obra pública y se paga con su uso.
+- **[concesión de servicio público](../../docs/glosarios/letra-c.md):** Autorización del Estado a un particular para prestar un servicio público bajo ciertas reglas.
+- **[conflicto de intereses](../../docs/glosarios/letra-c.md):** Cuando el interés personal de un funcionario puede influir en una decisión pública que debe tomar.
+- **[Contraloría General de la República](../../docs/glosarios/letra-c.md):** El organismo que controla que los actos del Estado respeten la ley y que revisa el uso de los dineros públicos.
+- **[contrato administrativo](../../docs/glosarios/letra-c.md):** Contrato en que una de las partes es un organismo del Estado para cumplir fines públicos.
+- **[convenio marco](../../docs/glosarios/letra-c.md):** Un acuerdo previo con proveedores para que los organismos compren de un catálogo.
+- **[declaración de intereses y patrimonio](../../docs/glosarios/letra-d.md):** Documento donde una autoridad informa sus bienes y relaciones para prevenir conflictos.
+- **[dictamen](../../docs/glosarios/letra-d.md):** Opinión formal de la Contraloría sobre cómo interpretar la ley para los organismos públicos.
+- **[Dirección de Compras Públicas](../../docs/glosarios/letra-d.md):** El organismo que administra el sistema de compras del Estado.
+- **[funcionario público](../../docs/glosarios/letra-f.md):** Persona que trabaja para el Estado y se rige por reglas especiales.
+- **[garantía de fiel cumplimiento](../../docs/glosarios/letra-g.md):** Un respaldo para asegurar que el contratista cumplirá lo prometido.
+- **[garantía de seriedad de la oferta](../../docs/glosarios/letra-g.md):** Un respaldo que deja el oferente para asegurar que mantendrá su oferta.
+- **[gobierno regional](../../docs/glosarios/letra-g.md):** El gobierno de una región, formado por el gobernador y el consejo regional.
+- **[inhabilidad e incompatibilidad](../../docs/glosarios/letra-i.md):** Impedimentos para ocupar un cargo o ejercer a la vez ciertas actividades.
+- **[inhabilidad para contratar](../../docs/glosarios/letra-i.md):** Impedimento legal para que ciertas personas o empresas contraten con el Estado.
+- **[juicio de cuentas](../../docs/glosarios/letra-j.md):** El juicio donde se revisa si quien administró fondos públicos los manejó bien.
+- **[licitación privada](../../docs/glosarios/letra-l.md):** Concurso restringido a algunos invitados para contratar con el Estado.
+- **[licitación pública](../../docs/glosarios/letra-l.md):** Procedimiento abierto en que el Estado invita a competir para contratar al mejor oferente.
+- **[municipalidad](../../docs/glosarios/letra-m.md):** El gobierno local de una comuna, con alcalde y concejo, que atiende necesidades de sus vecinos.
+- **[obra pública](../../docs/glosarios/letra-o.md):** Construcción de infraestructura para uso de la comunidad, como un puente o una carretera.
+- **[oferente](../../docs/glosarios/letra-o.md):** La persona o empresa que presenta una oferta en una licitación.
+- **[ordenanza municipal](../../docs/glosarios/letra-o.md):** Una norma local dictada por el municipio que rige en su comuna.
+- **[patente comercial](../../docs/glosarios/letra-p.md):** La autorización y pago local para ejercer un negocio en la comuna.
+- **[plan regulador comunal](../../docs/glosarios/letra-p.md):** El plan que define cómo se pueden usar los terrenos de una comuna.
+- **[probidad](../../docs/glosarios/letra-p.md):** Actuar con honradez y anteponer el interés público al propio.
+- **[probidad administrativa](../../docs/glosarios/letra-p.md):** El deber de los funcionarios de actuar con honestidad, anteponiendo el interés general al personal.
+- **[responsabilidad del funcionario](../../docs/glosarios/letra-r.md):** La obligación del funcionario de responder por sus faltas administrativas, civiles o penales.
+- **[terminación anticipada del contrato](../../docs/glosarios/letra-t.md):** El fin de un contrato público antes de lo previsto, por una causa específica.
+- **[toma de razón](../../docs/glosarios/letra-t.md):** El control previo de la Contraloría que revisa la legalidad de ciertos decretos antes de que rijan.
+- **[tráfico de influencias](../../docs/glosarios/letra-t.md):** Usar el cargo público para conseguir favores o ventajas.
+- **[trato directo](../../docs/glosarios/letra-t.md):** Contratar con un proveedor sin hacer concurso, solo en casos que la ley permite.
+- **[Tribunal de Contratación Pública](../../docs/glosarios/letra-t.md):** El tribunal que revisa si una licitación del Estado cumplió la ley.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0266. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

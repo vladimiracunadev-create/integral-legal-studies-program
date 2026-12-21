@@ -205,6 +205,45 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1359 | Evaluación aplicada | cierre | planificada |
 | 1360 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+
+- **[agencia de viajes](../../docs/glosarios/letra-a.md):** Empresa que organiza y vende viajes.
+- **[alimento](../../docs/glosarios/letra-a.md):** Producto que se come o bebe para nutrirse.
+- **[aparcería](../../docs/glosarios/letra-a.md):** Contrato agrario en que se reparte la producción entre dueño y quien trabaja la tierra.
+- **[arrendamiento de predios rústicos](../../docs/glosarios/letra-a.md):** Contrato para usar un campo a cambio de dinero.
+- **[bono de riego](../../docs/glosarios/letra-b.md):** Subsidio del Estado para obras de riego.
+- **[cambio de uso de suelo rural](../../docs/glosarios/letra-c.md):** Autorización para usar un terreno rural en algo que no sea agrícola.
+- **[cláusula de salida](../../docs/glosarios/letra-c.md):** Monto pactado para que un jugador pueda dejar un club antes del término del contrato.
+- **[club deportivo](../../docs/glosarios/letra-c.md):** Organización que agrupa a personas para practicar un deporte.
+- **[contrato de hospedaje](../../docs/glosarios/letra-c.md):** Es el acuerdo para alojarse en un hotel u otro lugar a cambio de un pago.
+- **[cuarentena agrícola](../../docs/glosarios/letra-c.md):** Aislamiento para evitar que entren o se propaguen plagas.
+- **[deportista profesional](../../docs/glosarios/letra-d.md):** Persona que vive de practicar un deporte.
+- **[dopaje](../../docs/glosarios/letra-d.md):** Uso de sustancias prohibidas para mejorar el rendimiento.
+- **[estadio seguro](../../docs/glosarios/letra-e.md):** Programa de seguridad en recintos deportivos.
+- **[etiquetado de alimentos](../../docs/glosarios/letra-e.md):** Es la información que deben llevar los envases de alimentos sobre ingredientes y nutrición.
+- **[federación deportiva](../../docs/glosarios/letra-f.md):** Organización que agrupa a clubes de un mismo deporte.
+- **[inocuidad alimentaria](../../docs/glosarios/letra-i.md):** Garantía de que un alimento no hace daño a quien lo consume.
+- **[junta de vigilancia](../../docs/glosarios/letra-j.md):** Es la organización de los usuarios de un mismo río que reparte y cuida el agua entre ellos.
+- **[mediería](../../docs/glosarios/letra-m.md):** Contrato en que dueño y trabajador de un campo reparten lo producido.
+- **[paquete turístico](../../docs/glosarios/letra-p.md):** Conjunto de servicios de viaje vendidos juntos.
+- **[plaga](../../docs/glosarios/letra-p.md):** Organismo que daña cultivos o animales.
+- **[predio rústico](../../docs/glosarios/letra-p.md):** Terreno ubicado en el campo y usado para agricultura o ganadería.
+- **[prestador de servicios turísticos](../../docs/glosarios/letra-p.md):** Persona o empresa que ofrece hospedaje, viajes o excursiones.
+- **[reforma agraria](../../docs/glosarios/letra-r.md):** Redistribución de tierras agrícolas hecha por el Estado en el siglo pasado.
+- **[riego](../../docs/glosarios/letra-r.md):** Aportar agua a los cultivos de forma artificial.
+- **[rotulación de alimentos](../../docs/glosarios/letra-r.md):** Información escrita en el envase de un alimento.
+- **[sanción deportiva](../../docs/glosarios/letra-s.md):** Castigo impuesto por incumplir normas de un deporte.
+- **[sanidad animal](../../docs/glosarios/letra-s.md):** Salud de los animales y control de enfermedades.
+- **[sanidad vegetal](../../docs/glosarios/letra-s.md):** Salud de las plantas y control de plagas.
+- **[servidumbre de acueducto](../../docs/glosarios/letra-s.md):** Derecho a hacer pasar agua por un terreno ajeno.
+- **[sobrerreserva](../../docs/glosarios/letra-s.md):** Reservar más cupos que los disponibles.
+- **[sumario sanitario](../../docs/glosarios/letra-s.md):** Investigación de la autoridad de salud ante una infracción.
+- **[transferencia de jugador](../../docs/glosarios/letra-t.md):** Traspaso de un deportista de un club a otro.
+- **[tribunal de disciplina deportivo](../../docs/glosarios/letra-t.md):** Órgano que juzga infracciones en un deporte.
+- **[zona de interés turístico](../../docs/glosarios/letra-z.md):** Territorio declarado de valor para el turismo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1358. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -199,6 +199,38 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1853 | Evaluación aplicada | cierre | planificada |
 | 1854 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[asociación indígena](../../docs/glosarios/letra-a.md):** Organización de personas indígenas con fines comunes.
+- **[autodeterminación](../../docs/glosarios/letra-a.md):** Derecho de los pueblos a decidir su propio desarrollo.
+- **[autonomía indígena](../../docs/glosarios/letra-a.md):** Capacidad de un pueblo para gobernarse en sus asuntos internos.
+- **[buena fe en la consulta](../../docs/glosarios/letra-b.md):** Que el Estado consulte con ánimo real de llegar a acuerdo.
+- **[calidad indígena](../../docs/glosarios/letra-c.md):** Condición de ser reconocido legalmente como indígena.
+- **[comunidad indígena](../../docs/glosarios/letra-c.md):** Grupo de personas del mismo pueblo que se organiza formalmente.
+- **[consentimiento libre, previo e informado](../../docs/glosarios/letra-c.md):** Acuerdo de un pueblo antes de una decisión que lo afecta gravemente.
+- **[consulta previa indígena](../../docs/glosarios/letra-c.md):** Derecho de los pueblos indígenas a ser consultados antes de medidas que los puedan afectar.
+- **[Convenio 169 de la OIT](../../docs/glosarios/letra-c.md):** Tratado internacional que reconoce derechos de pueblos indígenas, como la consulta sobre decisiones que los afectan.
+- **[Corporación Nacional de Desarrollo Indígena](../../docs/glosarios/letra-c.md):** Organismo del Estado encargado de políticas para pueblos indígenas.
+- **[Corte Interamericana de Derechos Humanos (pueblos indígenas)](../../docs/glosarios/letra-c.md):** Tribunal regional que ha fallado sobre derechos de pueblos indígenas.
+- **[costumbre indígena como atenuante](../../docs/glosarios/letra-c.md):** Consideración de la cultura de la persona al juzgar delitos.
+- **[derecho consuetudinario indígena](../../docs/glosarios/letra-d.md):** Costumbres y normas propias de los pueblos indígenas.
+- **[Fondo de Tierras y Aguas Indígenas](../../docs/glosarios/letra-f.md):** Mecanismo para comprar o regularizar tierras y aguas para indígenas.
+- **[intérprete intercultural](../../docs/glosarios/letra-i.md):** Persona que traduce la lengua y la cultura en un proceso.
+- **[medida administrativa susceptible de afectar directamente](../../docs/glosarios/letra-m.md):** Decisión del Estado que puede cambiar la vida de un pueblo y exige consulta.
+- **[peritaje antropológico](../../docs/glosarios/letra-p.md):** Informe de un experto que explica la cultura de una persona indígena ante un tribunal.
+- **[peritaje cultural](../../docs/glosarios/letra-p.md):** Informe experto sobre prácticas culturales relevantes en un caso.
+- **[pluralismo jurídico](../../docs/glosarios/letra-p.md):** Existencia de varios sistemas de normas en un mismo territorio.
+- **[propiedad comunal indígena](../../docs/glosarios/letra-p.md):** Propiedad de la tierra que pertenece a toda la comunidad.
+- **[pueblo indígena](../../docs/glosarios/letra-p.md):** Pueblo originario con cultura e historia propias que existía antes del Estado.
+- **[pueblo tribal](../../docs/glosarios/letra-p.md):** Pueblo con identidad cultural propia no necesariamente originario.
+- **[Rapa Nui](../../docs/glosarios/letra-r.md):** Nombre de la Isla de Pascua y de su pueblo originario, con un régimen legal especial para su territorio.
+- **[reconocimiento constitucional de pueblos indígenas](../../docs/glosarios/letra-r.md):** Mención en la Constitución de que existen y tienen derechos.
+- **[territorio indígena](../../docs/glosarios/letra-t.md):** Espacio ocupado y utilizado por un pueblo indígena.
+- **[tierra indígena](../../docs/glosarios/letra-t.md):** Tierras que la ley protege por ser de personas o comunidades indígenas.
+- **[título de merced](../../docs/glosarios/letra-t.md):** Documento histórico que reconoció tierras a comunidades mapuche.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1852. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

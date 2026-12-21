@@ -205,6 +205,58 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0823 | Evaluación aplicada | cierre | planificada |
 | 0824 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+47 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
+- **[cifra negra](../../docs/glosarios/letra-c.md):** Delitos que ocurren pero nunca llegan a conocerse.
+- **[criminología](../../docs/glosarios/letra-c.md):** Es el estudio científico del delito, de quienes lo cometen, de las víctimas y de cómo reacciona la sociedad.
+- **[desistimiento delictivo](../../docs/glosarios/letra-d.md):** Proceso por el cual alguien deja de delinquir.
+- **[efecto de anclaje](../../docs/glosarios/letra-e.md):** La primera cifra escuchada arrastra las estimaciones posteriores.
+- **[efecto de focalización en el arma](../../docs/glosarios/letra-e.md):** Un arma acapara la atención y se recuerdan peor otros detalles.
+- **[enajenación mental](../../docs/glosarios/letra-e.md):** Estado en que una persona no comprende ni controla lo que hace por grave enfermedad mental.
+- **[entrevista cognitiva](../../docs/glosarios/letra-e.md):** Forma de preguntar que ayuda a recordar sin sugerir respuestas.
+- **[entrevista investigativa](../../docs/glosarios/letra-e.md):** Conversación técnica para obtener el relato de una persona sin influir en él.
+- **[escuela clásica](../../docs/glosarios/letra-e.md):** Corriente que veía al delincuente como alguien que elige actuar y debe ser castigado con proporcionalidad.
+- **[escuela positivista](../../docs/glosarios/letra-e.md):** Corriente que busca explicar el delito por causas científicas, biológicas o sociales.
+- **[evaluación de credibilidad](../../docs/glosarios/letra-e.md):** Análisis técnico para ver si un relato es consistente y fiable.
+- **[factores de riesgo](../../docs/glosarios/letra-f.md):** Circunstancias que aumentan la probabilidad de delinquir o de ser víctima.
+- **[factores protectores](../../docs/glosarios/letra-f.md):** Condiciones que reducen la probabilidad de delinquir.
+- **[falso recuerdo](../../docs/glosarios/letra-f.md):** Recordar con convicción algo que no ocurrió así.
+- **[identificación por rueda de reconocimiento](../../docs/glosarios/letra-i.md):** Pedir al testigo que señale a la persona entre varias parecidas.
+- **[imputabilidad](../../docs/glosarios/letra-i.md):** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
+- **[información posterior engañosa](../../docs/glosarios/letra-i.md):** Datos recibidos después del hecho que terminan alterando el recuerdo.
+- **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
+- **[inimputable](../../docs/glosarios/letra-i.md):** Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.
+- **[memoria reconstructiva](../../docs/glosarios/letra-m.md):** La memoria no graba como una cámara: se rearma al recordar.
+- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
+- **[perfilación criminal](../../docs/glosarios/letra-p.md):** Intento de describir rasgos probables de un autor a partir del delito.
+- **[pericia psicológica](../../docs/glosarios/letra-p.md):** Es el informe de un psicólogo, pedido por la justicia, sobre el estado mental o el relato de una persona.
+- **[pericia psiquiátrica](../../docs/glosarios/letra-p.md):** Evaluación de un médico psiquiatra sobre la salud mental de una persona.
+- **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
+- **[política criminal](../../docs/glosarios/letra-p.md):** Decisiones del Estado sobre cómo prevenir y responder al delito.
+- **[pregunta sugestiva](../../docs/glosarios/letra-p.md):** Pregunta que ya insinúa la respuesta esperada.
+- **[prevención situacional](../../docs/glosarios/letra-p.md):** Medidas que reducen la oportunidad de cometer delitos, como mejor iluminación.
+- **[prevención social del delito](../../docs/glosarios/letra-p.md):** Programas que atacan causas sociales como la exclusión o la violencia temprana.
+- **[psicología del testimonio](../../docs/glosarios/letra-p.md):** Estudio de cómo las personas recuerdan y relatan lo que vieron.
+- **[reconocimiento fotográfico](../../docs/glosarios/letra-r.md):** Identificar a una persona entre varias fotografías.
+- **[reinserción social](../../docs/glosarios/letra-r.md):** Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.
+- **[relato libre](../../docs/glosarios/letra-r.md):** Dejar que la persona cuente lo ocurrido con sus palabras.
+- **[salud mental](../../docs/glosarios/letra-s.md):** Estado de bienestar psicológico de una persona.
+- **[seguridad ciudadana](../../docs/glosarios/letra-s.md):** Condición de tranquilidad frente al delito en la vida diaria.
+- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
+- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
+- **[sesgo retrospectivo](../../docs/glosarios/letra-s.md):** Ver algo como previsible solo porque ya se sabe cómo terminó.
+- **[teoría de la asociación diferencial](../../docs/glosarios/letra-t.md):** Idea de que se aprende a delinquir en el trato con otras personas.
+- **[teoría del etiquetamiento](../../docs/glosarios/letra-t.md):** Idea de que ser rotulado como delincuente puede reforzar esa conducta.
+- **[víctima](../../docs/glosarios/letra-v.md):** Persona que sufre un delito o sus consecuencias.
+- **[victimización primaria](../../docs/glosarios/letra-v.md):** Daño que produce el propio delito a la víctima.
+- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
+- **[victimología](../../docs/glosarios/letra-v.md):** Estudio de las víctimas de los delitos y de lo que viven.
+- **[violencia de género](../../docs/glosarios/letra-v.md):** Es la violencia que se ejerce contra alguien por razón de su género, principalmente contra las mujeres.
+- **[violencia intrafamiliar](../../docs/glosarios/letra-v.md):** Es la violencia, física o psicológica, que ocurre entre personas de una misma familia o que conviven.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0822. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -213,6 +213,53 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0732 | Evaluación aplicada | cierre | planificada |
 | 0733 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+42 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[acreditación del perito](../../docs/glosarios/letra-a.md):** Preguntas para mostrar que el experto sabe de lo que habla.
+- **[acusación](../../docs/glosarios/letra-a.md):** Es el documento donde la fiscalía dice qué delito atribuye al imputado y qué pruebas presentará.
+- **[alegato de apertura](../../docs/glosarios/letra-a.md):** Es el discurso inicial del abogado donde explica al tribunal qué probará.
+- **[apelación (penal)](../../docs/glosarios/letra-a.md):** Es pedir a un tribunal superior que revise una resolución que se considera injusta o equivocada.
+- **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
+- **[carga de la prueba (penal)](../../docs/glosarios/letra-c.md):** Es la obligación de la fiscalía de demostrar la culpabilidad, no del acusado de probar su inocencia.
+- **[cohecho electoral](../../docs/glosarios/letra-c.md):** Comprar o vender votos u ofrecer beneficios para influir en el voto.
+- **[conocimiento científicamente afianzado](../../docs/glosarios/letra-c.md):** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
+- **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
+- **[convención probatoria](../../docs/glosarios/letra-c.md):** Acuerdo de las partes para dar por probado un hecho y no discutirlo.
+- **[corroboración](../../docs/glosarios/letra-c.md):** Apoyo que una prueba recibe de otra independiente.
+- **[duda razonable](../../docs/glosarios/letra-d.md):** Es el nivel de seguridad que se exige para condenar: si queda una duda seria sobre la culpabilidad, se debe absolver.
+- **[evidenciar contradicción](../../docs/glosarios/letra-e.md):** Mostrar que el testigo había dicho algo distinto antes.
+- **[examen directo](../../docs/glosarios/letra-e.md):** Es el interrogatorio con que una parte pregunta a su propio testigo para que cuente lo que sabe.
+- **[exclusión de prueba](../../docs/glosarios/letra-e.md):** Es la decisión del juez de dejar fuera una prueba que no puede usarse en el juicio.
+- **[fuente de prueba](../../docs/glosarios/letra-f.md):** La persona o cosa que ya contiene la información antes del juicio.
+- **[hecho notorio](../../docs/glosarios/letra-h.md):** Hecho tan conocido que no requiere ser probado.
+- **[juicio oral](../../docs/glosarios/letra-j.md):** Es la audiencia pública donde se presentan las pruebas ante los jueces y se decide si el acusado es culpable.
+- **[litigación](../../docs/glosarios/letra-l.md):** Es el trabajo del abogado para presentar un caso ante un tribunal con técnica y estrategia.
+- **[máximas de la experiencia](../../docs/glosarios/letra-m.md):** Enseñanzas generales de la vida usadas para razonar sobre la prueba.
+- **[medida cautelar de protección](../../docs/glosarios/letra-m.md):** Medida urgente para proteger a una víctima durante el proceso.
+- **[metapericia](../../docs/glosarios/letra-m.md):** Informe que evalúa cómo se hizo otra pericia.
+- **[objeto de la prueba](../../docs/glosarios/letra-o.md):** Los hechos que hay que demostrar en un juicio.
+- **[perito de parte](../../docs/glosarios/letra-p.md):** Experto que una de las partes presenta para que informe.
+- **[presunción de inocencia](../../docs/glosarios/letra-p.md):** Toda persona debe ser tratada como inocente mientras no se pruebe su culpabilidad en un juicio con garantías.
+- **[prueba anticipada](../../docs/glosarios/letra-p.md):** Prueba que se rinde antes del juicio porque después podría no estar disponible.
+- **[prueba de cargo](../../docs/glosarios/letra-p.md):** Prueba que apoya la acusación.
+- **[prueba de descargo](../../docs/glosarios/letra-p.md):** Prueba que favorece al acusado.
+- **[prueba de referencia](../../docs/glosarios/letra-p.md):** Es cuando un testigo cuenta lo que otra persona le dijo, en vez de lo que él mismo vio o escuchó.
+- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
+- **[prueba sobreviniente](../../docs/glosarios/letra-p.md):** Prueba sobre algo que surge o se conoce después del momento de ofrecerla.
+- **[recurso de nulidad penal](../../docs/glosarios/letra-r.md):** Es el recurso para pedir que se anule un juicio o una sentencia penal porque hubo errores graves de derecho o de procedimiento.
+- **[recurso de revisión (penal)](../../docs/glosarios/letra-r.md):** Es pedir reabrir un caso ya juzgado, cuando aparecen razones graves que muestran un error.
+- **[refrescar la memoria](../../docs/glosarios/letra-r.md):** Mostrar a quien declara lo que dijo antes para ayudarlo a recordar.
+- **[sana crítica](../../docs/glosarios/letra-s.md):** Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué.
+- **[sentar las bases](../../docs/glosarios/letra-s.md):** Preguntas previas para mostrar al tribunal que una prueba se puede incorporar.
+- **[sentencia condenatoria y absolutoria](../../docs/glosarios/letra-s.md):** Es la sentencia que declara culpable al acusado o que lo declara inocente.
+- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
+- **[testigo de oídas](../../docs/glosarios/letra-t.md):** Es un testigo que no vio los hechos, solo escuchó que otro se los contó.
+- **[testigo experto](../../docs/glosarios/letra-t.md):** Persona que presenció o entiende un hecho gracias a sus conocimientos especiales.
+- **[testigo hostil](../../docs/glosarios/letra-t.md):** Testigo que responde en contra de quien lo presentó o evade sus preguntas.
+- **[veredicto](../../docs/glosarios/letra-v.md):** Es la decisión del tribunal sobre si el acusado es culpable o inocente.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0731. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

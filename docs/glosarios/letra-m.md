@@ -1,0 +1,1040 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 📖 Diccionario · letra M
+
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+[← L](letra-l.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [N →](letra-n.md)
+
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+
+> ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
+
+**140 términos**, con la versión simple y la técnica.
+
+### maltrato animal
+
+Conducta que constituye un delito específico, con pena de presidio y multa, y puede acarrear la inhabilidad de por vida para tener animales; según el caso también puede haber infracción administrativa.
+
+- **En simple:** Causar sufrimiento o daño innecesario a un animal.
+- **Módulos:** [32](../../curriculum/modulos/modulo-32.md), [57](../../curriculum/modulos/modulo-57.md)
+
+### malversación de caudales públicos
+
+Delito funcionario en que quien tiene a su cargo caudales o efectos públicos los sustrae, los destina a un uso diferente o consiente que otro lo haga. Protege el patrimonio fiscal y la probidad en la función pública.
+
+- **En simple:** Es usar para fines distintos, o apropiarse, el dinero público que un funcionario administra.
+- **Módulos:** [32](../../curriculum/modulos/modulo-32.md), [41](../../curriculum/modulos/modulo-41.md)
+
+### malware
+
+Programa informático diseñado para dañar, espiar o controlar sistemas. Comprende virus, troyanos y otros programas usados para cometer delitos informáticos.
+
+- **En simple:** Programa malicioso que daña o espía.
+- **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### mancipatio
+
+Negocio formal del derecho romano, realizado ante testigos, para transmitir bienes de la categoría más importante y ciertas potestades.
+
+- **En simple:** Acto solemne romano para transferir ciertas cosas.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### mandamiento de ejecución y embargo
+
+Resolución que ordena requerir de pago al deudor y, de no hacerlo, trabar embargo sobre sus bienes.
+
+- **En simple:** Orden del tribunal de requerir de pago y embargar.
+- **Módulos:** [27](../../curriculum/modulos/modulo-27.md)
+
+### mandante y mandatario
+
+Partes del mandato: el mandante confía la gestión y el mandatario la desempeña por cuenta del primero.
+
+- **En simple:** Son quien encarga un negocio y quien lo realiza a su nombre.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md), [26](../../curriculum/modulos/modulo-26.md)
+
+### mandato
+
+Contrato en que una persona confía la gestión de uno o más negocios a otra, que se hace cargo por cuenta y riesgo de la primera.
+
+- **En simple:** Encargo que una persona da a otra para que actúe por su cuenta y riesgo.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### mandato de salvaguarda
+
+Instrumento por el cual una persona anticipa la designación de quien administrará sus asuntos en caso de pérdida de capacidad. PENDIENTE DE VERIFICAR su regulación.
+
+- **En simple:** Documento en que una persona nombra a alguien de confianza para decidir por ella si pierde sus facultades.
+- **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
+
+### mandato judicial
+
+Mandato en que una parte faculta a otra para actuar en juicio en su nombre.
+
+- **En simple:** Poder para que alguien represente a la parte en el juicio.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### mandato mercantil
+
+Contrato en que el mandatario ejecuta actos de comercio por cuenta del mandante.
+
+- **En simple:** Encargo para hacer negocios por cuenta de otro.
+- **Módulos:** [48](../../curriculum/modulos/modulo-48.md)
+
+### manera de muerte
+
+Clasificación médico legal del origen de la muerte según su contexto, que orienta la investigación, pero no equivale a una conclusión jurídica de responsabilidad.
+
+- **En simple:** Si la muerte fue natural, accidental, suicida u homicida.
+- **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+
+### manifestación de voluntad
+
+Exteriorización de la voluntad interna, que puede ser expresa o tácita, y excepcionalmente deducirse del silencio cuando la ley lo permite.
+
+- **En simple:** Es expresar de algún modo la decisión, por palabras, por escrito o por hechos.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md)
+
+### manifestación minera
+
+Acto de solicitud mediante el cual se inicia el procedimiento para constituir una concesión de explotación, con requisitos de ubicación, plazos y publicidad.
+
+- **En simple:** Aviso que hace quien descubre un mineral para iniciar el trámite de su concesión.
+- **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### manipulación
+
+Influencia que oculta información o explota vulnerabilidades, contraria a la ética de la persuasión.
+
+- **En simple:** Influir en alguien engañándolo o aprovechándose de sus debilidades.
+- **Módulos:** [77](../../curriculum/modulos/modulo-77.md), [95](../../curriculum/modulos/modulo-95.md)
+
+### manipulación de mercado
+
+Conductas que distorsionan precios o volúmenes de transacción de valores para obtener beneficio indebido.
+
+- **En simple:** Maniobras para alterar artificialmente el precio de un valor.
+- **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
+
+### mapa conceptual
+
+Representación gráfica de conceptos y relaciones entre ellos, útil para organizar instituciones jurídicas y comprender su estructura.
+
+- **En simple:** Esquema que une ideas con flechas para ver cómo se relacionan.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### mapa del proceso
+
+Representación ordenada de las fases, actos, alternativas, recursos y puntos de decisión de un procedimiento, usada para planificar y anticipar riesgos.
+
+- **En simple:** Dibujo de las etapas del juicio, sus decisiones y sus salidas.
+- **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+
+### mar territorial
+
+Zona adyacente a las costas sobre la cual el Estado ejerce soberanía, con derecho de paso inocente para naves extranjeras, conforme a la Convención del Derecho del Mar.
+
+- **En simple:** Es la franja de mar junto a la costa sobre la que un país ejerce su soberanía.
+- **Módulos:** [90](../../curriculum/modulos/modulo-90.md)
+
+### marca comercial
+
+Signo susceptible de representación gráfica que distingue productos o servicios en el mercado, protegido mediante registro en el organismo competente.
+
+- **En simple:** Signo que distingue los productos o servicios de una empresa.
+- **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### marca de tiempo
+
+Dato temporal cuya interpretación exige considerar zona horaria, sincronización del reloj y posibles alteraciones.
+
+- **En simple:** Fecha y hora que un sistema asocia a un archivo o evento.
+- **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### marca notoria
+
+Marca ampliamente conocida por el sector pertinente del público, que goza de protección reforzada frente a signos que puedan inducir a confusión o aprovechar su reputación.
+
+- **En simple:** Es una marca tan conocida que merece protección especial, incluso en rubros distintos.
+- **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### marcadores STR
+
+Secuencias cortas repetidas en tándem cuyo número de repeticiones conforma el perfil usado en genética forense.
+
+- **En simple:** Trozos repetidos del ADN que varían entre personas y sirven para identificar.
+- **Módulos:** [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md)
+
+### marco normativo
+
+Delimitación y ordenación de las normas vigentes, de distinto nivel, aplicables a un problema jurídico, que sirve de base para su análisis dentro de una investigación o un dictamen.
+
+- **En simple:** Conjunto de normas que regulan el tema que se estudia.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [08](../../curriculum/modulos/modulo-08.md)
+
+### margen de error
+
+Semiamplitud de un intervalo de confianza, que cuantifica la incertidumbre por muestreo pero no los sesgos.
+
+- **En simple:** Rango de imprecisión que acompaña a una cifra obtenida de una muestra.
+- **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### marketing jurídico
+
+Estrategias de comunicación y reputación de estudios jurídicos, sujetas a normas éticas sobre publicidad.
+
+- **En simple:** Forma de dar a conocer los servicios de un abogado respetando límites éticos.
+- **Módulos:** [77](../../curriculum/modulos/modulo-77.md), [78](../../curriculum/modulos/modulo-78.md)
+
+### masa hereditaria
+
+Conjunto del patrimonio del causante que da base a la sucesión y sobre el cual se calculan legítimas y asignaciones.
+
+- **En simple:** Conjunto de bienes del fallecido que se reparte.
+- **Módulos:** [25](../../curriculum/modulos/modulo-25.md)
+
+### material de explotación sexual infantil
+
+Contenido que representa abuso sexual de menores, cuya producción, tenencia y difusión se sancionan.
+
+- **En simple:** Imágenes de abuso de menores, cuya posesión y difusión son delito.
+- **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### matrimonio
+
+Contrato solemne por el cual dos personas se unen actual e indefinidamente, con el fin de vivir juntas, procrear y auxiliarse mutuamente; produce efectos personales y patrimoniales entre los cónyuges.
+
+- **En simple:** Unión legal de dos personas para vivir juntas y ayudarse.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### matrimonio putativo
+
+Matrimonio declarado nulo que, habiendo sido celebrado con buena fe y justa causa de error al menos por uno de los cónyuges, produce los mismos efectos civiles de uno válido hasta la sentencia.
+
+- **En simple:** Matrimonio anulado en que se protege a quien actuó de buena fe.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### matriz de decisión de recurrir
+
+Instrumento que pondera fundamentos, posibilidades de éxito, costos, tiempo, riesgos y objetivos del cliente para aconsejar si recurrir o aceptar el fallo.
+
+- **En simple:** Cuadro para comparar si conviene impugnar: probabilidades, costos, plazos y riesgos.
+- **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+
+### matriz de hechos y pruebas
+
+Herramienta que vincula los elementos fácticos de la pretensión o defensa con los medios disponibles, sus debilidades y los vacíos por cubrir.
+
+- **En simple:** Cuadro que une cada hecho con la prueba que lo demuestra.
+- **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
+
+### matriz de responsables
+
+Herramienta que asigna roles de ejecución, aprobación, consulta e información a cada actividad de un trabajo colectivo para evitar vacíos y duplicidades.
+
+- **En simple:** Cuadro que dice quién hace, quién revisa y a quién se informa cada tarea.
+- **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+
+### Max Weber
+
+Autor clásico que analizó el Derecho moderno como racional y formal y tipificó formas de dominación legítima.
+
+- **En simple:** Sociólogo clásico que estudió la autoridad y el tipo de racionalidad del Derecho.
+- **Módulos:** [92](../../curriculum/modulos/modulo-92.md)
+
+### máximas de la experiencia
+
+Generalizaciones obtenidas de la observación común, que junto a la lógica y el conocimiento científico limitan la valoración judicial.
+
+- **En simple:** Enseñanzas generales de la vida usadas para razonar sobre la prueba.
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
+
+### mayoría de edad
+
+Edad fijada por la ley a partir de la cual la persona natural alcanza la plena capacidad de ejercicio, salvo que esté en interdicción.
+
+- **En simple:** Es la edad desde la cual la ley considera que una persona puede actuar por sí misma en todos sus asuntos.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [23](../../curriculum/modulos/modulo-23.md)
+
+### mecanismo de muerte
+
+Proceso fisiológico mediante el cual una causa produce la muerte, por ejemplo una hemorragia; se distingue de la causa que lo origina.
+
+- **En simple:** Forma en que el cuerpo dejó de funcionar hasta fallecer.
+- **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+
+### mediación comercial
+
+Mecanismo voluntario donde un mediador facilita el acuerdo. El mediador no decide el conflicto; el acuerdo alcanzado vale como contrato entre las partes y puede hacerse cumplir en la forma que corresponda.
+
+- **En simple:** Procedimiento para resolver conflictos con ayuda de un tercero neutral.
+- **Módulos:** [48](../../curriculum/modulos/modulo-48.md)
+
+### mediación comunitaria
+
+Mecanismo colaborativo en que un mediador facilita el diálogo entre vecinos o miembros de una comunidad para alcanzar acuerdos propios sobre conflictos locales, sin imponer una decisión.
+
+- **En simple:** Ayuda de un tercero neutral para que vecinos o grupos conversen y resuelvan un conflicto cotidiano.
+- **Módulos:** [74](../../curriculum/modulos/modulo-74.md)
+
+### mediación familiar
+
+Proceso voluntario en que un mediador imparcial ayuda a las partes en conflictos familiares a alcanzar acuerdos propios, sin imponer soluciones.
+
+- **En simple:** Proceso en que un tercero ayuda a la familia a llegar a acuerdos.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md), [28](../../curriculum/modulos/modulo-28.md)
+
+### mediación laboral
+
+Procedimiento voluntario o legal en que un mediador, normalmente de la Dirección del Trabajo, facilita acuerdo entre las partes.
+
+- **En simple:** Intervención de un tercero para ayudar a llegar a acuerdo en la negociación.
+- **Módulos:** [45](../../curriculum/modulos/modulo-45.md)
+
+### mediación previa familiar
+
+Etapa previa y obligatoria en materias como alimentos, cuidado personal y relación directa y regular, para que las partes busquen acuerdo con un mediador antes de demandar, con excepciones legales.
+
+- **En simple:** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [24](../../curriculum/modulos/modulo-24.md), [28](../../curriculum/modulos/modulo-28.md)
+
+### mediador
+
+Tercero neutral que facilita la comunicación entre las partes para que alcancen su propio acuerdo, sin decidir el conflicto.
+
+- **En simple:** Tercero imparcial que ayuda a las partes a conversar.
+- **Módulos:** [28](../../curriculum/modulos/modulo-28.md)
+
+### mediana
+
+Medida de tendencia central que divide en dos mitades los datos ordenados y es menos sensible a valores extremos.
+
+- **En simple:** Valor que queda en el centro al ordenar los datos de menor a mayor.
+- **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### medicina legal
+
+Disciplina que aplica conocimientos médicos y biológicos a cuestiones jurídicas, como la determinación de causas de muerte, lesiones y delitos sexuales.
+
+- **En simple:** Rama de la medicina que ayuda a la justicia con conocimientos médicos.
+- **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+
+### medida administrativa susceptible de afectar directamente
+
+Acto cuyo contenido puede afectar directamente a los pueblos y que, conforme al Convenio, gatilla el deber de consulta.
+
+- **En simple:** Decisión del Estado que puede cambiar la vida de un pueblo y exige consulta.
+- **Módulos:** [85](../../curriculum/modulos/modulo-85.md)
+
+### medida cautelar
+
+En el sistema interamericano, solicitud que la Comisión dirige a un Estado para que proteja a personas en situación de gravedad y urgencia con riesgo de daño irreparable. Distinta de las medidas provisionales de la Corte, que son vinculantes.
+
+- **En simple:** Orden urgente para evitar un daño grave e irreparable mientras se resuelve un asunto.
+- **No confundir con:** Medidas provisionales: las dicta la Corte Interamericana y son obligatorias; las cautelares las emite la Comisión.
+- **Módulos:** [67](../../curriculum/modulos/modulo-67.md)
+
+### medida cautelar arbitral
+
+Medida provisional que el tribunal arbitral puede dictar para conservar el statu quo, evitar perjuicios o proteger bienes y pruebas. Su ejecución puede requerir auxilio judicial.
+
+- **En simple:** Orden urgente de un árbitro para proteger derechos mientras dura el arbitraje.
+- **Módulos:** [71](../../curriculum/modulos/modulo-71.md)
+
+### medida cautelar de protección
+
+Medida provisoria decretada para resguardar a la víctima mientras se tramita el proceso.
+
+- **En simple:** Medida urgente para proteger a una víctima durante el proceso.
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [86](../../curriculum/modulos/modulo-86.md)
+
+### medida cautelar de protección a la víctima
+
+Medida decretada por el tribunal para resguardar a la víctima de violencia intrafamiliar, como prohibición de acercarse, salida del hogar o suspensión de visitas.
+
+- **En simple:** Orden del tribunal para proteger a quien denuncia violencia.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
+### medida cautelar personal
+
+Restricción provisoria de la libertad del imputado solicitada para asegurar los fines del procedimiento o proteger a la víctima o la sociedad. Va desde la citación hasta la prisión preventiva, y debe ser proporcional y excepcional.
+
+- **En simple:** Es una medida que limita la libertad de una persona durante el proceso, como la prisión preventiva o prohibir acercarse a alguien.
+- **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
+
+### medida cautelar real
+
+Medida que recae sobre bienes del imputado o demandado para asegurar el cumplimiento de una eventual sentencia o evitar que se oculten, como la prohibición de gravar o enajenar.
+
+- **En simple:** Es la medida que protege bienes, como prohibir vender una propiedad, mientras dura el juicio.
+- **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
+
+### medida de protección
+
+Medida judicial que dispone el tribunal de familia para cesar la vulneración de derechos de un niño, como inscripción en programas, orden de reparación o cuidado alternativo.
+
+- **En simple:** Decisión del juez para resguardar a un niño en riesgo.
+- **Módulos:** [24](../../curriculum/modulos/modulo-24.md)
+
+### medida disciplinaria
+
+Consecuencia prevista en el estatuto aplicable que se impone tras un procedimiento, como censura, multa, suspensión o destitución.
+
+- **En simple:** Sanción al funcionario por incumplir sus deberes.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### medida prejudicial
+
+Gestión que se solicita antes de la demanda para preparar el juicio, asegurar pruebas o resguardar derechos.
+
+- **En simple:** Medida que se pide antes de demandar.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### medida provisional sancionatoria
+
+Decisión cautelar, habilitada por ley, fundada y proporcionada, que protege el interés público o asegura la eficacia de la resolución final.
+
+- **En simple:** Medida urgente para evitar daños mientras se investiga.
+- **No confundir con:** No es una sanción: no presupone que la infracción esté acreditada.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### medidas cautelares personales
+
+Restricciones a la libertad personal que el juez de garantía puede decretar durante el proceso penal para asegurar los fines del procedimiento, de menor a mayor intensidad. Exigen resolución judicial fundada y son siempre excepcionales y revisables.
+
+- **En simple:** Medidas que limitan la libertad de una persona investigada mientras dura el proceso penal, como la prisión preventiva o el arresto domiciliario.
+- **Módulos:** [33](../../curriculum/modulos/modulo-33.md)
+
+### medidas de mitigación, reparación y compensación
+
+Conjunto de medidas que el titular propone para hacerse cargo de los efectos adversos significativos: mitigar los reduce o minimiza, reparar restablece el componente afectado y compensar produce un efecto positivo alternativo equivalente.
+
+- **En simple:** Acciones que el proyecto debe hacer para reducir, arreglar o compensar el daño ambiental que causará.
+- **No confundir con:** Mitigar, reparar y compensar no son sinónimos.
+- **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
+
+### medidas de protección a testigos
+
+Medidas adoptadas por el Ministerio Público o el tribunal para proteger a testigos y víctimas en riesgo.
+
+- **En simple:** Resguardos para que quien declara no sea dañado.
+- **Módulos:** [40](../../curriculum/modulos/modulo-40.md)
+
+### medidas de salvaguardia
+
+Medidas de emergencia y temporales que restringen importaciones cuando su aumento causa o amenaza causar daño grave a la rama de producción nacional, reguladas por el sistema multilateral.
+
+- **En simple:** Restricciones temporales a las importaciones cuando un aumento súbito daña a la industria local.
+- **Módulos:** [71](../../curriculum/modulos/modulo-71.md)
+
+### medidas de satisfacción
+
+Modalidad de reparación integral que busca reconocer la dignidad de las víctimas y restablecer su memoria, mediante actos públicos, publicación de la sentencia, monumentos o conmemoraciones.
+
+- **En simple:** Reparaciones no económicas que reconocen el daño, como disculpas públicas o recordatorios.
+- **Módulos:** [67](../../curriculum/modulos/modulo-67.md), [70](../../curriculum/modulos/modulo-70.md)
+
+### medidas prejudiciales
+
+Medidas que se solicitan al tribunal antes de iniciar el juicio para preparar la demanda o asegurar su resultado, por ejemplo la exhibición de documentos o la declaración jurada de una persona. Pueden ser preparatorias, probatorias o precautorias.
+
+- **En simple:** Pasos que se piden antes de demandar para asegurar pruebas o bienes, como pedir que alguien declare o que un documento se exhiba.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md), [27](../../curriculum/modulos/modulo-27.md)
+
+### medidas provisionales
+
+Medidas que dicta la Corte Interamericana en casos de extrema gravedad y urgencia para evitar daños irreparables a personas, aunque el asunto aún no esté sometido a ella cuando la Comisión lo solicita. Son obligatorias para el Estado.
+
+- **En simple:** Órdenes urgentes de la Corte Interamericana para evitar un daño grave e irreparable a personas.
+- **No confundir con:** Las medidas cautelares las otorga la Comisión; las provisionales, la Corte.
+- **Módulos:** [67](../../curriculum/modulos/modulo-67.md)
+
+### mediería
+
+Contrato agrario en que una parte aporta la tierra y otra el trabajo, repartiéndose frutos.
+
+- **En simple:** Contrato en que dueño y trabajador de un campo reparten lo producido.
+- **Módulos:** [65](../../curriculum/modulos/modulo-65.md)
+
+### medio ambiente libre de contaminación
+
+Garantía constitucional chilena que protege el derecho a vivir en un medio ambiente libre de contaminación, con deber del Estado de tutelarlo y de preservar la naturaleza. Se protege mediante la acción constitucional de protección frente a actos u omisiones ilegales imputables a autoridad o a persona determinada.
+
+- **En simple:** Es el derecho de toda persona a vivir en un entorno limpio, que la Constitución protege.
+- **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
+
+### medio de prueba
+
+Instrumento o procedimiento por el que se incorporan al proceso elementos de convicción sobre los hechos. Su admisibilidad y valor dependen de la ley y del procedimiento aplicable.
+
+- **En simple:** Forma permitida por la ley de demostrar ante el tribunal que algo ocurrió, como un documento o un testigo.
+- **Módulos:** [75](../../curriculum/modulos/modulo-75.md)
+
+### medios de prueba
+
+Instrumentos que la ley reconoce para acreditar hechos en juicio, como documentos, testigos, confesión, inspección, peritos y presunciones.
+
+- **En simple:** Formas permitidas de probar un hecho.
+- **Módulos:** [26](../../curriculum/modulos/modulo-26.md)
+
+### mejor alternativa a un acuerdo negociado
+
+Concepto de negociación que designa el curso de acción más favorable disponible si no se alcanza acuerdo, y que determina el límite hasta donde conviene ceder.
+
+- **En simple:** La mejor opción que tienes si la negociación fracasa.
+- **No confundir con:** Suele abreviarse como BATNA.
+- **Módulos:** [95](../../curriculum/modulos/modulo-95.md)
+
+### mejor alternativa al acuerdo negociado
+
+Curso de acción más conveniente disponible para una parte si la negociación fracasa, usado como referencia para aceptar o rechazar propuestas.
+
+- **En simple:** Lo mejor que se puede hacer si no hay acuerdo; sirve de piso para negociar.
+- **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
+
+### mejoras
+
+Obras hechas en una cosa para conservarla, aumentarla o embellecerla, que pueden ser necesarias, útiles o voluptuarias.
+
+- **En simple:** Son las obras o gastos que aumentan o conservan el valor de una cosa.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### memorando de análisis del caso
+
+Documento de trabajo que expone los hechos, las cuestiones jurídicas, las fuentes verificadas, el análisis, los riesgos y una recomendación para decidir la estrategia.
+
+- **En simple:** Informe interno que resume hechos, derecho, riesgos y camino recomendado.
+- **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
+
+### memorando jurídico
+
+Documento interno, habitualmente estructurado en hechos, cuestión jurídica, análisis y conclusión, que sistematiza la investigación para orientar una decisión del equipo o del cliente. Prioriza la objetividad sobre la persuasión.
+
+- **En simple:** Nota interna que resume un problema legal, las normas y los riesgos para que otro abogado decida.
+- **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
+
+### memoria de prueba
+
+Trabajo de investigación individual o grupal que algunas universidades exigen para la graduación. Su exigencia varía según el reglamento de cada institución.
+
+- **En simple:** Trabajo de investigación escrito para obtener el grado en Derecho.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### memoria histórica
+
+Conjunto de procesos sociales, educativos y simbólicos que preservan el recuerdo de violaciones masivas de derechos humanos como forma de reparación y de prevención de su repetición.
+
+- **En simple:** El esfuerzo de una sociedad por recordar y comprender los hechos graves de su pasado.
+- **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+
+### memoria histórica judicial
+
+Reconstrucción crítica de la actuación de los tribunales en episodios históricos, a partir de fuentes verificables, con fines de reconocimiento, aprendizaje y prevención.
+
+- **En simple:** Recordar cómo actuó la justicia en momentos graves para no repetir sus faltas.
+- **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+
+### memoria jurídica
+
+Trabajo escrito que desarrolla un problema jurídico con estructura académica: introducción, desarrollo, conclusiones y bibliografía.
+
+- **En simple:** Informe escrito que analiza un problema de Derecho con método y fuentes.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md)
+
+### memoria reconstructiva
+
+Concepción según la cual el recuerdo se reelabora en cada recuperación y puede incorporar información posterior.
+
+- **En simple:** La memoria no graba como una cámara: se rearma al recordar.
+- **Módulos:** [39](../../curriculum/modulos/modulo-39.md)
+
+### memoria volátil
+
+Datos en memoria de trabajo, como procesos y conexiones, cuya captura debe priorizarse cuando sea pertinente.
+
+- **En simple:** Información que se pierde al apagar el equipo.
+- **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### menor adulto
+
+Persona menor de edad que ha superado la edad de la infancia legal según el Código Civil; es incapaz relativo, por lo que actúa mediante representante o autorización, con excepciones en ciertos actos.
+
+- **En simple:** Es un adolescente que la ley trata distinto a un niño pequeño: puede actuar con ciertos apoyos.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [23](../../curriculum/modulos/modulo-23.md)
+
+### mensaje
+
+Iniciativa legislativa del Presidente de la República, distinta de la moción parlamentaria.
+
+- **En simple:** Proyecto de ley presentado por el Presidente de la República.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### mensaje y moción
+
+Las dos formas de iniciativa legislativa: el mensaje proviene del Presidente de la República y la moción de diputados o senadores, con materias de iniciativa exclusiva que corresponden solo al primero.
+
+- **En simple:** El mensaje es un proyecto de ley que presenta el Presidente; la moción, uno que presentan parlamentarios.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### mera tenencia
+
+Tenencia de una cosa reconociendo dominio ajeno, sin ánimo de señor y dueño.
+
+- **En simple:** Es tener una cosa reconociendo que es de otro, como un arrendatario.
+- **No confundir con:** No es posesión, porque falta el ánimo de dueño.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### mercado de valores
+
+Conjunto de operaciones de emisión y transacción de valores, regulado y supervisado por la autoridad financiera.
+
+- **En simple:** Lugar donde se compran y venden acciones y bonos.
+- **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
+
+### mercado relevante
+
+Espacio de producto y geografía en que se evalúa la competencia para analizar el poder de mercado.
+
+- **En simple:** Ámbito de productos y zona geográfica donde compiten las empresas.
+- **Módulos:** [56](../../curriculum/modulos/modulo-56.md)
+
+### merced de agua
+
+Concesión histórica de uso de aguas otorgada bajo regímenes anteriores, que en muchos casos subsiste como derecho de aprovechamiento por regularización o inscripción.
+
+- **En simple:** Antiguo nombre de los permisos para usar agua dados antes del código vigente.
+- **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### mesa receptora de sufragios
+
+Órgano colegiado integrado por vocales que recibe los votos y realiza el primer escrutinio en el local de votación.
+
+- **En simple:** La mesa donde se vota en cada local de votación.
+- **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
+
+### metaanálisis
+
+Síntesis cuantitativa de resultados de estudios comparables, ponderados según su precisión.
+
+- **En simple:** Método que combina los resultados de varios estudios sobre lo mismo.
+- **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### metacognición
+
+Conocimiento y regulación de los propios procesos de aprendizaje, que permite planificar, supervisar la comprensión y corregir estrategias.
+
+- **En simple:** Darse cuenta de cuánto se entiende y ajustar la forma de estudiar.
+- **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
+
+### metadatos
+
+Información asociada a un archivo digital, como fecha, dispositivo o ubicación. Sirve para evaluar autenticidad, pero puede ser alterada, por lo que se contrasta con otras fuentes.
+
+- **En simple:** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.
+- **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [42](../../curriculum/modulos/modulo-42.md)
+
+### metadatos del archivo
+
+Información asociada a un archivo digital que puede revelar autoría, historial o comentarios y que conviene revisar antes de enviarlo.
+
+- **En simple:** Datos ocultos de un documento, como autor o versiones anteriores.
+- **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
+
+### metapericia
+
+Análisis experto del método, la coherencia y el respaldo de un peritaje ajeno, sin examinar necesariamente al sujeto o la muestra.
+
+- **En simple:** Informe que evalúa cómo se hizo otra pericia.
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [39](../../curriculum/modulos/modulo-39.md)
+
+### método comparativo
+
+Conjunto de procedimientos para contrastar sistemas, instituciones o normas de distintos ordenamientos, atendiendo a su función, contexto y fuentes, con fines académicos, de reforma o de argumentación.
+
+- **En simple:** La forma de estudiar el derecho de varios países para ver parecidos y diferencias.
+- **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
+
+### método del caso
+
+Estrategia de estudio que analiza un asunto particular para extraer problemas, criterios de decisión y lecciones, cuidando no generalizar más allá de lo que el caso permite.
+
+- **En simple:** Aprender estudiando un asunto concreto: qué pasó, qué se decidió y qué habría podido hacerse mejor.
+- **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+
+### método funcional
+
+Enfoque comparativo que contrasta instituciones por la función que cumplen frente a un mismo problema social, reconociendo que soluciones distintas pueden ser equivalentes.
+
+- **En simple:** Comparar instituciones de distintos países según el problema que resuelven, no solo por su nombre.
+- **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
+
+### mezcla de ADN
+
+Perfil con aportes de varios contribuyentes cuya interpretación exige criterios estadísticos propios.
+
+- **En simple:** Muestra con material genético de más de una persona.
+- **Módulos:** [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md)
+
+### microcomparación y macrocomparación
+
+Niveles del análisis comparado: la microcomparación contrasta normas e instituciones específicas, y la macrocomparación, el estilo, las fuentes y la estructura global de los sistemas jurídicos.
+
+- **En simple:** Comparar una institución concreta es microcomparación; comparar sistemas enteros es macrocomparación.
+- **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
+
+### microtráfico
+
+Venta o transferencia de pequeñas cantidades de droga, sancionada específicamente por la ley.
+
+- **En simple:** Venta de drogas en pequeñas cantidades.
+- **Módulos:** [40](../../curriculum/modulos/modulo-40.md)
+
+### militante
+
+Persona inscrita en un partido político, sujeta a sus estatutos y a su régimen interno.
+
+- **En simple:** Persona afiliada a un partido político.
+- **Módulos:** [84](../../curriculum/modulos/modulo-84.md)
+
+### mina
+
+Yacimiento o conjunto de labores destinadas a explotar sustancias minerales; en derecho minero distingue entre la sustancia concesible y las no concesibles.
+
+- **En simple:** Lugar de donde se extraen minerales.
+- **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### Ministerio de Defensa Nacional
+
+Secretaría de Estado a cargo de la política de defensa y de la conducción civil de las Fuerzas Armadas.
+
+- **En simple:** Ministerio civil a cargo de la política de defensa.
+- **Módulos:** [89](../../curriculum/modulos/modulo-89.md)
+
+### Ministerio Público
+
+Organismo autónomo y jerarquizado a cargo de la dirección exclusiva de la investigación de los hechos punibles, del ejercicio de la acción penal pública y de la protección de víctimas y testigos. Actúa por medio de fiscales.
+
+- **En simple:** Es el organismo del Estado que investiga los delitos y acusa a los responsables ante los tribunales.
+- **Módulos:** [35](../../curriculum/modulos/modulo-35.md)
+
+### ministro de Estado
+
+Autoridad que colabora directamente con el Presidente en el gobierno y la administración del Estado, a cargo de un ministerio, con responsabilidades políticas y administrativas.
+
+- **En simple:** Colaborador directo del Presidente que dirige un ministerio.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### ministro de fe
+
+Funcionario que por ley está facultado para dar fe de actos y documentos, como notarios, conservadores y receptores.
+
+- **En simple:** Funcionario que certifica la verdad de un acto.
+- **Módulos:** [29](../../curriculum/modulos/modulo-29.md)
+
+### ministro de fe fiscalizador
+
+Calidad que algunas leyes atribuyen a ciertos funcionarios, cuyas constataciones se presumen ciertas salvo prueba en contrario.
+
+- **En simple:** Funcionario cuyos hechos constatados gozan de especial credibilidad.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### minoría
+
+Accionistas que no alcanzan el control y cuentan con derechos de información, impugnación y retiro.
+
+- **En simple:** Socios con menos votos, que la ley protege de abusos.
+- **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
+
+### minucias dactilares
+
+Puntos característicos de las crestas papilares, como terminaciones y bifurcaciones, usados en el cotejo.
+
+- **En simple:** Pequeños detalles de las líneas de los dedos que se comparan.
+- **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
+
+### minuta de técnica legislativa
+
+Informe interno que examina estructura, coherencia, remisiones, derogaciones, transitorios y efectos de una propuesta normativa.
+
+- **En simple:** Documento que explica y revisa cómo está redactado un proyecto.
+- **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
+
+### mitigación del cambio climático
+
+Medidas dirigidas a reducir emisiones de gases de efecto invernadero o aumentar sumideros.
+
+- **En simple:** Acciones para reducir emisiones que causan el cambio climático.
+- **Módulos:** [57](../../curriculum/modulos/modulo-57.md), [94](../../curriculum/modulos/modulo-94.md)
+
+### moción parlamentaria
+
+Iniciativa legislativa originada en parlamentarios, sujeta a las limitaciones de iniciativa que fija la Constitución.
+
+- **En simple:** Proyecto de ley presentado por diputados o senadores.
+- **Módulos:** [08](../../curriculum/modulos/modulo-08.md)
+
+### moda
+
+Medida de tendencia central que identifica la categoría o valor de mayor frecuencia en una distribución.
+
+- **En simple:** El valor que más se repite en un conjunto de datos.
+- **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### modelo de cobro
+
+Esquema de honorarios: por hora, tarifa fija (flat fee), retainer mensual o éxito, según el tipo de asunto y la voluntad de las partes.
+
+- **En simple:** Forma en que se calculan los honorarios, por hora, tarifa fija o por resultado.
+- **Módulos:** [78](../../curriculum/modulos/modulo-78.md)
+
+### modelo de lenguaje
+
+Sistema de IA entrenado en grandes volúmenes de texto que genera respuestas plausibles, sin garantía de exactitud.
+
+- **En simple:** Programa que predice y genera texto a partir de grandes cantidades de datos.
+- **Módulos:** [80](../../curriculum/modulos/modulo-80.md)
+
+### modelo de prevención de delitos
+
+Conjunto de políticas, controles y procedimientos adoptados por una organización para prevenir la comisión de ciertos delitos. Su adecuada implementación es relevante para eximir o atenuar su responsabilidad penal.
+
+- **En simple:** Es el sistema que una empresa adopta para evitar que se cometan delitos dentro de ella.
+- **Módulos:** [30](../../curriculum/modulos/modulo-30.md), [41](../../curriculum/modulos/modulo-41.md), [47](../../curriculum/modulos/modulo-47.md)
+
+### modelo de utilidad
+
+Título que protege mejoras o novedades en la forma o disposición de objetos de uso práctico.
+
+- **En simple:** Protección para una mejora práctica a un objeto ya conocido.
+- **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### modo
+
+Gravamen impuesto al beneficiario de una liberalidad, que debe cumplir para conservar lo recibido.
+
+- **En simple:** Es una carga que se impone a quien recibe algo, como destinar una herencia a una obra.
+- **Módulos:** [18](../../curriculum/modulos/modulo-18.md), [25](../../curriculum/modulos/modulo-25.md)
+
+### modo de adquirir
+
+Hecho al que la ley atribuye la facultad de hacer adquirir el dominio: ocupación, accesión, tradición, sucesión y prescripción.
+
+- **En simple:** Es la forma legal para llegar a ser dueño de algo.
+- **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### monumento nacional
+
+Categoría de protección patrimonial regulada por la ley respectiva, que incluye monumentos históricos, zonas típicas, santuarios de la naturaleza y monumentos arqueológicos.
+
+- **En simple:** Bien histórico, natural o arqueológico protegido por el Estado.
+- **Módulos:** [57](../../curriculum/modulos/modulo-57.md), [59](../../curriculum/modulos/modulo-59.md)
+
+### mora del acreedor
+
+Retardo injustificado del acreedor en recibir la prestación ofrecida, que puede llevar al pago por consignación.
+
+- **En simple:** Es cuando el acreedor se niega sin motivo a recibir lo que se le debe.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md)
+
+### mora del deudor
+
+Retardo imputable en el cumplimiento de la obligación, que normalmente exige requerimiento y genera indemnización.
+
+- **En simple:** Es el retraso culpable en cumplir una deuda, después de haber sido requerido.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md)
+
+### moral
+
+Orden normativo que valora la conducta según su bondad interna, cuya exigencia es de conciencia y no de coacción institucional. Se distingue del Derecho por su unilateralidad, interioridad y falta de sanción organizada, aunque ambos órdenes se influyen.
+
+- **En simple:** Conjunto de ideas personales o sociales sobre lo bueno y lo malo, que no se puede imponer por la fuerza del Estado.
+- **No confundir con:** Una conducta inmoral no siempre es ilícita, ni toda conducta ilícita es inmoral.
+- **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
+
+### motivación de la sentencia
+
+Exigencia de que la sentencia exponga los fundamentos fácticos y jurídicos de la decisión, incluyendo la valoración de la prueba. Permite el control por las partes y por los tribunales superiores y es garantía del debido proceso.
+
+- **En simple:** Las razones que el juez explica por escrito para justificar su decisión, de modo que las partes entiendan por qué se resolvió así.
+- **Módulos:** [73](../../curriculum/modulos/modulo-73.md), [83](../../curriculum/modulos/modulo-83.md)
+
+### movimiento social
+
+Acción colectiva organizada que busca cambios en la sociedad y que puede utilizar litigio, lobby o reformas normativas.
+
+- **En simple:** Grupo organizado que busca cambios sociales, a veces usando el Derecho.
+- **Módulos:** [92](../../curriculum/modulos/modulo-92.md)
+
+### muerte encefálica
+
+Criterio clínico y legal de determinación de la muerte para efectos de ciertas actuaciones, entre ellas la donación de órganos, con exigencias de certificación.
+
+- **En simple:** Pérdida total y definitiva de funciones del cerebro.
+- **Módulos:** [60](../../curriculum/modulos/modulo-60.md)
+
+### muerte natural
+
+Fin de la existencia de la persona natural por su fallecimiento, acreditado mediante certificación médica e inscripción en el Registro Civil. Produce, entre otros efectos, la apertura de la sucesión.
+
+- **En simple:** Es el fallecimiento comprobado de una persona, con el que se acaba su existencia legal.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [25](../../curriculum/modulos/modulo-25.md)
+
+### muerte presunta
+
+Declaración judicial de fallecimiento de quien ha desaparecido, sin noticias, tras cumplirse los requisitos y plazos legales. Produce efectos patrimoniales y sucesorios que la ley regula por etapas.
+
+- **En simple:** Cuando alguien desaparece por mucho tiempo y un juez declara que se presume que murió.
+- **No confundir con:** Se confunde con la muerte natural, que es el fallecimiento comprobado.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [25](../../curriculum/modulos/modulo-25.md)
+
+### muestra biológica
+
+Material de origen humano recogido para análisis genético o toxicológico, cuya obtención y custodia deben respetar garantías y protocolos.
+
+- **En simple:** Sangre, saliva u otro fluido del cuerpo que se analiza.
+- **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
+
+### muestra dubitada
+
+Material de procedencia no establecida que se somete a comparación con muestras de referencia.
+
+- **En simple:** Rastro cuyo origen se desconoce y se quiere averiguar.
+- **No confundir con:** No confundir con muestra indubitada.
+- **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
+
+### muestra indubitada
+
+Material de origen acreditado que sirve de patrón en un cotejo pericial.
+
+- **En simple:** Muestra de la que se sabe con certeza de quién o de qué viene.
+- **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
+
+### muestra representativa
+
+Subconjunto cuyas características relevantes reflejan las de la población, de modo que permite generalizar con un error estimable.
+
+- **En simple:** Parte de un grupo que se parece a él lo suficiente para sacar conclusiones.
+- **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### muestra testigo
+
+Material recogido del mismo soporte en área aparentemente limpia, que permite distinguir aportes del sustrato.
+
+- **En simple:** Muestra tomada de una zona sin rastro para comparar y detectar contaminación.
+- **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
+
+### muestreo
+
+Procedimiento de selección de una parte de la población para investigar, cuya calidad determina la validez de las conclusiones.
+
+- **En simple:** Elegir un grupo representativo de casos para estudiar en lugar de todos.
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [93](../../curriculum/modulos/modulo-93.md)
+
+### muestreo aleatorio
+
+Método de selección probabilística que permite estimar el error de muestreo y reduce sesgos introducidos por quien escoge.
+
+- **En simple:** Elegir al azar, de modo que todos tengan posibilidad conocida de ser seleccionados.
+- **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### muestreo por conveniencia
+
+Selección no probabilística basada en la disponibilidad de los casos, que limita la posibilidad de generalizar los resultados.
+
+- **En simple:** Estudiar a quienes resulta más fácil encontrar.
+- **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### muletilla jurídica
+
+Fórmula reiterada por costumbre en escritos o resoluciones que alarga el texto y puede oscurecer la idea principal.
+
+- **En simple:** Frase de relleno que se repite sin agregar nada.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### multa
+
+Pena pecuniaria consistente en el pago de una cantidad de dinero, que se determina según la ley y la situación del condenado. Su incumplimiento puede dar lugar a sustitución o apremios.
+
+- **En simple:** Es una pena que obliga a pagar una suma de dinero al Estado.
+- **Módulos:** [31](../../curriculum/modulos/modulo-31.md)
+
+### multa administrativa
+
+Sanción pecuniaria aplicada por un organismo con potestad sancionadora, cuyo monto y gradación se rigen por la ley, y que puede reclamarse judicialmente dentro de plazo.
+
+- **En simple:** Una sanción en dinero que impone un organismo público.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### multa administrativa laboral
+
+Sanción pecuniaria aplicada por la Dirección del Trabajo, reclamable ante el tribunal.
+
+- **En simple:** Sanción en dinero que impone la autoridad por incumplir normas laborales.
+- **Módulos:** [46](../../curriculum/modulos/modulo-46.md)
+
+### municipalidad
+
+Corporación autónoma de derecho público con personalidad jurídica y patrimonio propio, encargada de la administración local de cada comuna y de satisfacer las necesidades de la comunidad, compuesta por el alcalde y el concejo.
+
+- **En simple:** El gobierno local de una comuna, con alcalde y concejo, que atiende necesidades de sus vecinos.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### mutualidad
+
+Corporación privada sin fines de lucro que administra el seguro de accidentes del trabajo y enfermedades profesionales.
+
+- **En simple:** Entidad que administra el seguro de accidentes laborales.
+- **Módulos:** [46](../../curriculum/modulos/modulo-46.md)
+
+### mutuo
+
+Contrato real en que una de las partes entrega a la otra cierta cantidad de cosas fungibles con cargo de restituir otras tantas del mismo género y calidad.
+
+- **En simple:** Préstamo de dinero u otra cosa que se gasta, que debe devolverse en igual cantidad.
+- **No confundir con:** Se diferencia del comodato, en que se devuelve la misma cosa.
+- **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### mutuo acuerdo de las partes
+
+Causal de término fundada en el consentimiento de empleador y trabajador, que debe constar con claridad y sin vicios en el finiquito o documento respectivo.
+
+- **En simple:** Terminar el contrato porque ambas partes lo deciden.
+- **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
+
+**[Inicio](../../README.md)** · **[Índice](../../curriculum/INDEX.md)** · **[Rutas por rol](../../rutas/README.md)** ·
+**[Glosario](../../docs/GLOSARIO.md)** · **[Fuentes](../../docs/FUENTES-OFICIALES.md)** · **[Reuniones](../../docs/GESTION_DE_REUNIONES.md)** · **[Roadmap](../../ROADMAP.md)** ·
+**[Cambios](../../CHANGELOG.md)** · **[Contribuir](../../CONTRIBUTING.md)** · **[Seguridad](../../SECURITY.md)** ·
+**[Soporte](../../SUPPORT.md)** · **[Licencias](../../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

@@ -249,6 +249,94 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0375 | Evaluación aplicada | cierre | planificada |
 | 0376 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+83 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+
+- **[aceptación](../../docs/glosarios/letra-a.md):** Es responder que sí a la oferta.
+- **[acto a título gratuito](../../docs/glosarios/letra-a.md):** Es el que beneficia a una persona sin que esta pague nada a cambio, como una donación.
+- **[acto a título oneroso](../../docs/glosarios/letra-a.md):** Es el que beneficia a ambas partes, que se dan algo una a la otra, como una compraventa.
+- **[acto jurídico bilateral](../../docs/glosarios/letra-a.md):** Es el que nace del acuerdo entre dos o más personas, como un contrato.
+- **[agencia oficiosa](../../docs/glosarios/letra-a.md):** Cuando alguien administra los asuntos de otra persona sin que se lo hayan pedido, para evitarle un perjuicio.
+- **[arras](../../docs/glosarios/letra-a.md):** Es una suma que se entrega para asegurar un contrato o para poder retractarse.
+- **[arrendador y arrendatario](../../docs/glosarios/letra-a.md):** Son quien da en arriendo una cosa y quien la recibe pagando una renta.
+- **[arrendamiento](../../docs/glosarios/letra-a.md):** Contrato en que una persona usa una cosa de otra a cambio de un pago.
+- **[autonomía de la voluntad](../../docs/glosarios/letra-a.md):** La libertad de las personas para decidir si contratan y con qué contenido.
+- **[beneficio de excusión](../../docs/glosarios/letra-b.md):** Es el derecho del fiador a exigir que primero se cobre al deudor principal.
+- **[buena fe](../../docs/glosarios/letra-b.md):** Actuar con honestidad y lealtad en los acuerdos y en el cumplimiento.
+- **[cesión de derechos](../../docs/glosarios/letra-c.md):** Es transferir un crédito o derecho a otra persona.
+- **[cláusula penal](../../docs/glosarios/letra-c.md):** Es una multa pactada de antemano si alguien incumple el contrato.
+- **[comodato](../../docs/glosarios/letra-c.md):** Préstamo de una cosa para usarla y devolver la misma cosa.
+- **[compraventa](../../docs/glosarios/letra-c.md):** Contrato en que una parte entrega algo y la otra paga un precio por ello.
+- **[condición resolutoria](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto que, si ocurre, hace desaparecer un derecho ya adquirido.
+- **[consentimiento](../../docs/glosarios/letra-c.md):** Es el acuerdo de las partes en celebrar un contrato.
+- **[consumidor](../../docs/glosarios/letra-c.md):** Es quien compra o usa productos o servicios como destinatario final.
+- **[contratación electrónica](../../docs/glosarios/letra-c.md):** Son contratos celebrados por internet o medios digitales.
+- **[contrato](../../docs/glosarios/letra-c.md):** Es un acuerdo entre personas que las obliga a cumplir lo que pactaron.
+- **[contrato aleatorio](../../docs/glosarios/letra-c.md):** Es el contrato en que lo que se gana o se pierde depende del azar, como un seguro.
+- **[contrato atípico](../../docs/glosarios/letra-c.md):** Es un contrato que no está regulado por la ley, sino creado por las partes.
+- **[contrato bilateral](../../docs/glosarios/letra-c.md):** Contrato en que ambas partes quedan obligadas entre sí.
+- **[contrato conmutativo](../../docs/glosarios/letra-c.md):** Es el contrato en que ambas partes saben desde el inicio lo que darán y recibirán.
+- **[contrato consensual](../../docs/glosarios/letra-c.md):** Es el que se perfecciona con el simple acuerdo, sin papeles especiales.
+- **[contrato de ejecución instantánea](../../docs/glosarios/letra-c.md):** Es el que se cumple de una vez, como comprar un producto en una tienda.
+- **[contrato de obra](../../docs/glosarios/letra-c.md):** Es el contrato en que alguien se obliga a hacer una obra a cambio de un precio.
+- **[contrato de promesa](../../docs/glosarios/letra-c.md):** Un acuerdo previo en que las partes se comprometen a firmar más adelante el contrato definitivo.
+- **[contrato de tracto sucesivo](../../docs/glosarios/letra-c.md):** Es el que se cumple en el tiempo, como un arriendo.
+- **[contrato dirigido](../../docs/glosarios/letra-c.md):** Es el contrato cuyo contenido está fijado en parte por la ley.
+- **[contrato nominado](../../docs/glosarios/letra-c.md):** Es el que la ley regula con nombre propio, como la compraventa.
+- **[contrato principal y accesorio](../../docs/glosarios/letra-c.md):** Es la diferencia entre un contrato que vale solo y otro que depende de otro, como la fianza.
+- **[contrato real](../../docs/glosarios/letra-c.md):** Es el que se perfecciona solo al entregar la cosa, como el préstamo.
+- **[contrato solemne](../../docs/glosarios/letra-c.md):** Es el que requiere cumplir una forma especial, como una escritura.
+- **[contrato unilateral](../../docs/glosarios/letra-c.md):** Es el contrato en que solo una parte queda obligada, como el préstamo.
+- **[convención](../../docs/glosarios/letra-c.md):** Es un acuerdo entre personas para crear, cambiar o terminar derechos.
+- **[depósito](../../docs/glosarios/letra-d.md):** Es entregar una cosa a otro para que la guarde y la devuelva.
+- **[desahucio](../../docs/glosarios/letra-d.md):** Es el aviso de que el contrato de arriendo no continuará.
+- **[donación](../../docs/glosarios/letra-d.md):** Es regalar un bien en vida sin recibir nada a cambio.
+- **[efecto relativo de los contratos](../../docs/glosarios/letra-e.md):** Significa que el contrato obliga a quienes lo firman, no a terceros.
+- **[elementos de la esencia, de la naturaleza y accidentales](../../docs/glosarios/letra-e.md):** Son las partes de un contrato: lo imprescindible, lo que va de forma automática y lo que se agrega.
+- **[estipulación a favor de otro](../../docs/glosarios/letra-e.md):** Es cuando un contrato otorga un beneficio a un tercero que no lo firmó.
+- **[evicción](../../docs/glosarios/letra-e.md):** Es perder la cosa comprada porque un tercero demuestra ser el dueño.
+- **[excepción de contrato no cumplido](../../docs/glosarios/letra-e.md):** Defensa de quien no cumple porque la otra parte tampoco ha cumplido.
+- **[fiador](../../docs/glosarios/letra-f.md):** Es quien se obliga a pagar si el deudor no cumple.
+- **[fianza](../../docs/glosarios/letra-f.md):** Garantía en que una persona se compromete a pagar la deuda de otra si esta no paga.
+- **[garantía](../../docs/glosarios/letra-g.md):** Es algo que se da para asegurar que una deuda se pagará.
+- **[gestión de negocios ajenos](../../docs/glosarios/letra-g.md):** Es administrar sin permiso los asuntos de otro porque no puede hacerlo, y luego rendirle cuentas.
+- **[hipoteca](../../docs/glosarios/letra-h.md):** Garantía sobre un inmueble que permite al acreedor cobrar con su venta si no le pagan.
+- **[insinuación de donación](../../docs/glosarios/letra-i.md):** Es la autorización judicial que se exige para ciertas donaciones de cierto monto.
+- **[intereses](../../docs/glosarios/letra-i.md):** Es la ganancia que produce el dinero prestado o adeudado.
+- **[interpretación de los contratos](../../docs/glosarios/letra-i.md):** Es descubrir qué quisieron realmente las partes cuando el contrato es poco claro.
+- **[lesión](../../docs/glosarios/letra-l.md):** Es el perjuicio económico que sufre quien da mucho más de lo que recibe en un negocio.
+- **[lesión enorme](../../docs/glosarios/letra-l.md):** Cuando en una compraventa de inmueble el precio es muy injusto para una de las partes.
+- **[mandante y mandatario](../../docs/glosarios/letra-m.md):** Son quien encarga un negocio y quien lo realiza a su nombre.
+- **[mandato](../../docs/glosarios/letra-m.md):** Encargo que una persona da a otra para que actúe por su cuenta y riesgo.
+- **[mutuo](../../docs/glosarios/letra-m.md):** Préstamo de dinero u otra cosa que se gasta, que debe devolverse en igual cantidad.
+- **[oferta](../../docs/glosarios/letra-o.md):** Propuesta de contrato que alguien hace a otro, firme y con los elementos esenciales.
+- **[oferta y aceptación](../../docs/glosarios/letra-o.md):** Es la propuesta de contratar y la respuesta que la acepta, y juntas forman el acuerdo.
+- **[pacto comisorio](../../docs/glosarios/letra-p.md):** Es una cláusula que dice que el contrato termina si no se paga.
+- **[pacto de retracto](../../docs/glosarios/letra-p.md):** Es una cláusula que permite arrepentirse de la compraventa dentro de un plazo.
+- **[pacto de retroventa](../../docs/glosarios/letra-p.md):** Es una cláusula que permite al vendedor recomprar la cosa.
+- **[permuta](../../docs/glosarios/letra-p.md):** Intercambio de una cosa por otra, sin dinero.
+- **[poder](../../docs/glosarios/letra-p.md):** Es el documento que autoriza a alguien a actuar por otro.
+- **[poder de representación](../../docs/glosarios/letra-p.md):** Es la autorización que permite a una persona actuar a nombre de otra.
+- **[precio](../../docs/glosarios/letra-p.md):** Es el dinero que se paga por una cosa en una compraventa.
+- **[prenda](../../docs/glosarios/letra-p.md):** Garantía sobre un bien mueble para asegurar una deuda.
+- **[promesa de compraventa](../../docs/glosarios/letra-p.md):** Es un contrato en que las partes se comprometen a firmar más adelante la compraventa.
+- **[promesa de contrato](../../docs/glosarios/letra-p.md):** Acuerdo para celebrar un contrato más adelante, con condiciones definidas.
+- **[proveedor](../../docs/glosarios/letra-p.md):** Es quien vende productos o presta servicios de manera habitual.
+- **[renta de arrendamiento](../../docs/glosarios/letra-r.md):** Es el pago periódico que se hace por usar una cosa arrendada.
+- **[rescisión](../../docs/glosarios/letra-r.md):** Es el nombre antiguo de la nulidad relativa, que deja sin efecto un acto por un vicio.
+- **[resolución del contrato](../../docs/glosarios/letra-r.md):** Es dejar sin efecto un contrato porque una parte no cumplió.
+- **[responsabilidad precontractual](../../docs/glosarios/letra-r.md):** Es la responsabilidad por romper negociaciones de mala fe antes de firmar un contrato.
+- **[retractación de la oferta](../../docs/glosarios/letra-r.md):** Es arrepentirse de una oferta antes de que sea aceptada.
+- **[saneamiento de la evicción](../../docs/glosarios/letra-s.md):** Es la obligación del vendedor de proteger al comprador si un tercero le quita la cosa.
+- **[secuestro](../../docs/glosarios/letra-s.md):** Es dejar una cosa en disputa en manos de un tercero hasta que se resuelva.
+- **[sociedad](../../docs/glosarios/letra-s.md):** Es la unión de personas que ponen dinero o trabajo en común para obtener ganancias que se reparten.
+- **[sociedad civil](../../docs/glosarios/letra-s.md):** Es una sociedad que se dedica a negocios que no son comerciales, como servicios profesionales o agrícolas.
+- **[subarriendo](../../docs/glosarios/letra-s.md):** Es arrendar a otro lo que uno ya tiene arrendado.
+- **[teoría de la imprevisión](../../docs/glosarios/letra-t.md):** Es la idea de ajustar un contrato cuando algo imprevisible lo hace injusto.
+- **[transacción](../../docs/glosarios/letra-t.md):** Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.
+- **[vicio redhibitorio](../../docs/glosarios/letra-v.md):** Defecto oculto grave de una cosa vendida que el comprador no conocía.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0374. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -190,6 +190,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1958 | Evaluación aplicada | cierre | planificada |
 | 1959 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+21 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[acceso a la justicia](../../docs/glosarios/letra-a.md):** Posibilidad real de las personas de reclamar sus derechos ante los tribunales.
+- **[anomia](../../docs/glosarios/letra-a.md):** Situación en que las normas pierden fuerza o no se cumplen en la sociedad.
+- **[anonimización](../../docs/glosarios/letra-a.md):** Quitar datos que identifican a las personas de una base de datos.
+- **[barreras de acceso a la justicia](../../docs/glosarios/letra-b.md):** Obstáculos que impiden que alguien reclame sus derechos, como costos o distancia.
+- **[brecha entre ley y práctica](../../docs/glosarios/letra-b.md):** Diferencia entre lo que dice la norma y lo que realmente ocurre.
+- **[control social](../../docs/glosarios/letra-c.md):** Mecanismos con que la sociedad hace que las personas cumplan las normas.
+- **[cultura jurídica](../../docs/glosarios/letra-c.md):** Ideas y actitudes de la gente y de los juristas sobre el Derecho.
+- **[Durkheim](../../docs/glosarios/letra-d.md):** Sociólogo clásico que estudió cómo las normas y el derecho cohesionan a la sociedad.
+- **[eficacia de la norma](../../docs/glosarios/letra-e.md):** Que la regla realmente se cumpla en la vida diaria y no quede solo escrita.
+- **[eficacia social](../../docs/glosarios/letra-e.md):** Qué tanto la gente realmente sigue una regla en la sociedad.
+- **[encuesta](../../docs/glosarios/letra-e.md):** Cuestionario aplicado a una muestra de personas para medir opiniones o hechos.
+- **[incidencia](../../docs/glosarios/letra-i.md):** Esfuerzo organizado para influir en leyes, políticas o decisiones públicas.
+- **[investigación cualitativa](../../docs/glosarios/letra-i.md):** Estudio basado en entrevistas y observación, no en números.
+- **[investigación cuantitativa](../../docs/glosarios/letra-i.md):** Estudio basado en datos numéricos y estadísticas.
+- **[investigación empírica](../../docs/glosarios/letra-i.md):** Estudio del Derecho a partir de datos observados de la realidad.
+- **[jurimetría](../../docs/glosarios/letra-j.md):** Estudio con números y datos de cómo deciden los tribunales.
+- **[Max Weber](../../docs/glosarios/letra-m.md):** Sociólogo clásico que estudió la autoridad y el tipo de racionalidad del Derecho.
+- **[movimiento social](../../docs/glosarios/letra-m.md):** Grupo organizado que busca cambios sociales, a veces usando el Derecho.
+- **[profesiones jurídicas](../../docs/glosarios/letra-p.md):** Oficios del Derecho como la abogacía, la judicatura y el notariado.
+- **[sociología del Derecho](../../docs/glosarios/letra-s.md):** Estudia cómo funciona el Derecho dentro de la sociedad.
+- **[trabajo de campo](../../docs/glosarios/letra-t.md):** Observar y recoger datos en el lugar donde ocurre el fenómeno, como un tribunal.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1957. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

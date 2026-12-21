@@ -197,6 +197,56 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1715 | Evaluación aplicada | cierre | planificada |
 | 1716 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+45 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[accesibilidad judicial](../../docs/glosarios/letra-a.md):** Posibilidad de que cualquier persona entre y use los tribunales sin barreras.
+- **[administrador de tribunal](../../docs/glosarios/letra-a.md):** Profesional que organiza recursos, agenda y personal del tribunal.
+- **[agendamiento de audiencias](../../docs/glosarios/letra-a.md):** Programar fechas, salas y jueces para las audiencias.
+- **[ajuste de procedimiento](../../docs/glosarios/letra-a.md):** Cambio razonable para que una persona con discapacidad pueda participar.
+- **[audiencia fallida](../../docs/glosarios/letra-a.md):** Audiencia citada que no se puede realizar.
+- **[audiencia remota](../../docs/glosarios/letra-a.md):** Audiencia en que uno o más participantes intervienen por videoconferencia.
+- **[audiencia telemática](../../docs/glosarios/letra-a.md):** Audiencia realizada por videollamada, en que las personas participan desde distintos lugares.
+- **[autenticación del usuario](../../docs/glosarios/letra-a.md):** Comprobar que quien entra al sistema es quien dice ser.
+- **[brecha digital](../../docs/glosarios/letra-b.md):** La desventaja de quien no tiene internet, equipo o manejo digital.
+- **[caída del sistema](../../docs/glosarios/letra-c.md):** Cuando la plataforma no funciona y no se puede tramitar.
+- **[carga de trabajo judicial](../../docs/glosarios/letra-c.md):** Cantidad de causas que debe atender un tribunal.
+- **[carpeta electrónica](../../docs/glosarios/letra-c.md):** El expediente de un juicio en formato digital.
+- **[causa reservada en el sistema](../../docs/glosarios/letra-c.md):** Causa cuyos datos no puede ver cualquiera.
+- **[causas pendientes](../../docs/glosarios/letra-c.md):** Los asuntos que siguen abiertos.
+- **[comité de jueces](../../docs/glosarios/letra-c.md):** Grupo de jueces que acuerda asuntos de organización interna.
+- **[comprobante de ingreso electrónico](../../docs/glosarios/letra-c.md):** Constancia de que un escrito fue enviado y recibido.
+- **[distribución de causas](../../docs/glosarios/letra-d.md):** Forma en que se asigna cada caso al juez que lo verá.
+- **[flujo de separación de usuarios](../../docs/glosarios/letra-f.md):** Rutas distintas en el edificio para que ciertas personas no se crucen.
+- **[gobierno judicial](../../docs/glosarios/letra-g.md):** Quién decide y administra los recursos y personas de los tribunales.
+- **[grabación de audiencia](../../docs/glosarios/letra-g.md):** El registro en audio o video de lo ocurrido en la sala.
+- **[incomunicación del testigo](../../docs/glosarios/letra-i.md):** Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.
+- **[ingreso de causas](../../docs/glosarios/letra-i.md):** Momento en que un asunto entra al sistema del tribunal.
+- **[juez presidente](../../docs/glosarios/letra-j.md):** Juez que coordina el funcionamiento de un tribunal con varios jueces.
+- **[juzgado](../../docs/glosarios/letra-j.md):** Tribunal con un solo juez que conoce y resuelve causas.
+- **[juzgado de familia](../../docs/glosarios/letra-j.md):** Tribunal que ve asuntos de familia, como pensiones, cuidado de hijos o divorcio.
+- **[juzgado de garantía](../../docs/glosarios/letra-j.md):** Tribunal penal que controla que se respeten derechos durante la investigación.
+- **[notificación electrónica](../../docs/glosarios/letra-n.md):** Aviso oficial de una resolución enviado por correo o sistema digital.
+- **[Oficina Judicial Virtual](../../docs/glosarios/letra-o.md):** Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet.
+- **[primera y segunda instancia](../../docs/glosarios/letra-p.md):** Las dos etapas en que un caso puede ser revisado: primero en el juzgado y luego en la Corte.
+- **[publicidad de las actuaciones](../../docs/glosarios/letra-p.md):** Por regla general, lo que hace un tribunal puede conocerse.
+- **[rezago judicial](../../docs/glosarios/letra-r.md):** Acumulación de causas que demoran más de lo razonable.
+- **[rol de la causa](../../docs/glosarios/letra-r.md):** El número que identifica un juicio en el tribunal.
+- **[sala de entrevista especial](../../docs/glosarios/letra-s.md):** Lugar acondicionado para que niños o víctimas declaren con menos tensión.
+- **[sala de testigos reservada](../../docs/glosarios/letra-s.md):** Espacio para que un testigo o víctima espere sin encontrarse con la otra parte.
+- **[superintendencia directiva, correccional y económica](../../docs/glosarios/letra-s.md):** Facultad de la Corte Suprema de vigilar, corregir y administrar a los tribunales.
+- **[tasa de resolución](../../docs/glosarios/letra-t.md):** Cuántas causas se cierran en relación con las que entran.
+- **[término de causas](../../docs/glosarios/letra-t.md):** Asuntos que el tribunal cierra en un período.
+- **[tiempo de tramitación](../../docs/glosarios/letra-t.md):** Cuánto demora una causa desde que entra hasta que termina.
+- **[tramitación electrónica](../../docs/glosarios/letra-t.md):** Hacer los trámites del juicio por internet, sin papel.
+- **[transparencia judicial](../../docs/glosarios/letra-t.md):** Que se pueda saber cómo funcionan y deciden los tribunales.
+- **[tribunal de primera instancia](../../docs/glosarios/letra-t.md):** Tribunal donde parte un juicio.
+- **[tribunal oral en lo penal](../../docs/glosarios/letra-t.md):** Tribunal de tres jueces que realiza el juicio oral y decide si hay condena.
+- **[unidad de atención de público](../../docs/glosarios/letra-u.md):** El lugar del tribunal donde se recibe y orienta a las personas.
+- **[unidad de causas](../../docs/glosarios/letra-u.md):** El equipo que lleva el orden de los expedientes.
+- **[unidad de sala](../../docs/glosarios/letra-u.md):** El equipo que asiste para que las audiencias funcionen.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1714. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

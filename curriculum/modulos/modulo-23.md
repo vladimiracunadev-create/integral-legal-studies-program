@@ -253,6 +253,95 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0441 | Evaluación aplicada | cierre | planificada |
 | 0442 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+84 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+
+- **[acción de impugnación de filiación](../../docs/glosarios/letra-a.md):** Demanda para dejar sin efecto una filiación ya establecida.
+- **[acción de reclamación de filiación](../../docs/glosarios/letra-a.md):** Demanda para que se declare quién es el padre o madre de una persona.
+- **[acuerdo completo y suficiente](../../docs/glosarios/letra-a.md):** Acuerdo que regula bien todo lo importante tras la separación.
+- **[acuerdo de unión civil](../../docs/glosarios/letra-a.md):** Contrato que regula la vida en común de dos personas sin casarse.
+- **[administración de la sociedad conyugal](../../docs/glosarios/letra-a.md):** Quién maneja los bienes de la pareja en este régimen.
+- **[afinidad](../../docs/glosarios/letra-a.md):** Parentesco que une a una persona con la familia de su cónyuge.
+- **[alimentante](../../docs/glosarios/letra-a.md):** Persona que debe pagar los alimentos.
+- **[alimentario](../../docs/glosarios/letra-a.md):** Persona que tiene derecho a recibir alimentos.
+- **[alimentos](../../docs/glosarios/letra-a.md):** Dinero o ayuda que una persona debe dar a familiares que no pueden mantenerse.
+- **[alimentos provisorios](../../docs/glosarios/letra-a.md):** Pensión transitoria mientras dura el juicio de alimentos.
+- **[apremio por no pago de alimentos](../../docs/glosarios/letra-a.md):** Medida para obligar a pagar la pensión de alimentos.
+- **[audiencia de juicio](../../docs/glosarios/letra-a.md):** Audiencia donde se rinde la prueba y se discute el caso.
+- **[audiencia preparatoria](../../docs/glosarios/letra-a.md):** Primera audiencia donde se ordena el juicio de familia.
+- **[autoridad parental](../../docs/glosarios/letra-a.md):** Conjunto de deberes y derechos de los padres sobre sus hijos.
+- **[bien de familia](../../docs/glosarios/letra-b.md):** Es una casa que la ley protege para que no se pierda por deudas ni se venda fácilmente.
+- **[bien familiar](../../docs/glosarios/letra-b.md):** Bien declarado por un juez como el hogar de la familia, que no puede venderse sin permiso.
+- **[bien propio](../../docs/glosarios/letra-b.md):** Bien que pertenece a uno solo de los cónyuges.
+- **[bienes familiares](../../docs/glosarios/letra-b.md):** Bienes que protegen la vivienda y el hogar de la familia.
+- **[capitulaciones matrimoniales](../../docs/glosarios/letra-c.md):** Pactos que los novios hacen sobre sus bienes antes o al casarse.
+- **[cese de la convivencia](../../docs/glosarios/letra-c.md):** Que la pareja casada deje de vivir junta.
+- **[compensación económica](../../docs/glosarios/letra-c.md):** Pago que un cónyuge puede exigir al otro tras terminar el matrimonio por haberse dedicado a la casa o a los hijos.
+- **[conciliación](../../docs/glosarios/letra-c.md):** Acuerdo entre las partes propuesto con ayuda del juez.
+- **[consanguinidad](../../docs/glosarios/letra-c.md):** Parentesco entre personas que descienden unas de otras o de un antepasado común.
+- **[consejo técnico](../../docs/glosarios/letra-c.md):** Equipo de profesionales que asesora al juez de familia.
+- **[consentimiento matrimonial](../../docs/glosarios/letra-c.md):** Voluntad libre de ambas personas de casarse.
+- **[convivencia de hecho](../../docs/glosarios/letra-c.md):** Pareja que vive junta sin casarse ni firmar un acuerdo.
+- **[conviviente civil](../../docs/glosarios/letra-c.md):** Persona que celebró un acuerdo de unión civil.
+- **[cónyuge](../../docs/glosarios/letra-c.md):** Cada una de las personas que están casadas entre sí.
+- **[crédito de participación](../../docs/glosarios/letra-c.md):** Derecho a recibir parte de las ganancias del otro cónyuge.
+- **[cuidado personal](../../docs/glosarios/letra-c.md):** Quién vive con el niño y se ocupa de su día a día.
+- **[cuidado personal compartido](../../docs/glosarios/letra-c.md):** Cuando ambos padres cuidan a los hijos en forma alternada.
+- **[cuidado personal unilateral](../../docs/glosarios/letra-c.md):** Cuando solo uno de los padres cuida a los hijos y el otro los visita.
+- **[curador](../../docs/glosarios/letra-c.md):** Persona designada para cuidar a quien no puede administrarse por sí mismo y manejar sus asuntos.
+- **[curaduría](../../docs/glosarios/letra-c.md):** Protección legal de una persona mayor que no puede administrar sus bienes.
+- **[deber de cohabitación](../../docs/glosarios/letra-d.md):** Obligación de los cónyuges de vivir juntos.
+- **[deber de fidelidad](../../docs/glosarios/letra-d.md):** Obligación de los cónyuges de ser leales entre sí.
+- **[deber de socorro](../../docs/glosarios/letra-d.md):** Obligación de los cónyuges de ayudarse en lo económico y en la vida diaria.
+- **[divorcio](../../docs/glosarios/letra-d.md):** Terminar legalmente un matrimonio, por acuerdo o por decisión de un juez.
+- **[divorcio por culpa](../../docs/glosarios/letra-d.md):** Divorcio basado en una falta grave de uno de los cónyuges.
+- **[divorcio por mutuo acuerdo](../../docs/glosarios/letra-d.md):** Divorcio pedido por ambos cónyuges de común acuerdo.
+- **[divorcio unilateral](../../docs/glosarios/letra-d.md):** Divorcio pedido por uno solo de los cónyuges.
+- **[emancipación](../../docs/glosarios/letra-e.md):** Es cuando un hijo menor sale del control legal de sus padres.
+- **[esponsales](../../docs/glosarios/letra-e.md):** Promesa de matrimonio hecha entre dos personas.
+- **[estado civil](../../docs/glosarios/letra-e.md):** La situación de una persona frente a la familia: soltera, casada, viuda, etc.
+- **[filiación](../../docs/glosarios/letra-f.md):** El vínculo jurídico que une a un hijo con su padre y su madre.
+- **[gananciales](../../docs/glosarios/letra-g.md):** Utilidades o ganancias que se obtienen durante el matrimonio.
+- **[grado de parentesco](../../docs/glosarios/letra-g.md):** Medida de la cercanía familiar entre dos personas.
+- **[guarda](../../docs/glosarios/letra-g.md):** Es la institución legal para proteger a una persona incapaz y manejar sus asuntos.
+- **[haber propio](../../docs/glosarios/letra-h.md):** Bienes que cada cónyuge conserva como suyos dentro de la sociedad conyugal.
+- **[haber social](../../docs/glosarios/letra-h.md):** Conjunto de bienes que forman parte de la sociedad conyugal.
+- **[hijo matrimonial y no matrimonial](../../docs/glosarios/letra-h.md):** Distinción histórica entre hijos de parejas casadas y no casadas.
+- **[impedimento matrimonial](../../docs/glosarios/letra-i.md):** Circunstancia que prohíbe o invalida un matrimonio.
+- **[interdicción](../../docs/glosarios/letra-i.md):** Declaración judicial de que una persona no puede manejar sus bienes, por ejemplo por demencia o disipación.
+- **[liquidación de la sociedad conyugal](../../docs/glosarios/letra-l.md):** Reparto final de los bienes cuando termina la sociedad conyugal.
+- **[matrimonio](../../docs/glosarios/letra-m.md):** Unión legal de dos personas para vivir juntas y ayudarse.
+- **[matrimonio putativo](../../docs/glosarios/letra-m.md):** Matrimonio anulado en que se protege a quien actuó de buena fe.
+- **[mayoría de edad](../../docs/glosarios/letra-m.md):** Es la edad desde la cual la ley considera que una persona puede actuar por sí misma en todos sus asuntos.
+- **[mediación previa familiar](../../docs/glosarios/letra-m.md):** Intento obligatorio de acuerdo antes de ir a juicio en ciertas causas de familia.
+- **[menor adulto](../../docs/glosarios/letra-m.md):** Es un adolescente que la ley trata distinto a un niño pequeño: puede actuar con ciertos apoyos.
+- **[nulidad de matrimonio](../../docs/glosarios/letra-n.md):** Declarar que un matrimonio nunca fue válido.
+- **[nulidad matrimonial](../../docs/glosarios/letra-n.md):** Declaración de que un matrimonio nunca fue válido.
+- **[oficial del Registro Civil](../../docs/glosarios/letra-o.md):** Funcionario que celebra los matrimonios y los inscribe.
+- **[parentesco](../../docs/glosarios/letra-p.md):** Lazo de familia entre personas, por sangre, por matrimonio o por adopción.
+- **[participación en los gananciales](../../docs/glosarios/letra-p.md):** Régimen en que cada cónyuge administra lo suyo y al final se reparten ganancias.
+- **[partida de nacimiento](../../docs/glosarios/letra-p.md):** Es el documento que prueba cuándo y de quién nació una persona.
+- **[patria potestad](../../docs/glosarios/letra-p.md):** Derechos y deberes de los padres sobre los bienes de sus hijos menores.
+- **[presunción de paternidad](../../docs/glosarios/letra-p.md):** Regla que supone que el hijo de una mujer casada es de su marido.
+- **[prueba pericial biológica](../../docs/glosarios/letra-p.md):** Examen de ADN usado para saber si hay parentesco.
+- **[reconocimiento de hijo](../../docs/glosarios/letra-r.md):** Acto por el cual un padre o madre declara que alguien es su hijo.
+- **[reconocimiento de paternidad](../../docs/glosarios/letra-r.md):** Declarar voluntariamente que se es madre o padre de un hijo.
+- **[régimen de bienes en el matrimonio](../../docs/glosarios/letra-r.md):** Reglas sobre quién es dueño de qué y quién administra los bienes durante el matrimonio.
+- **[régimen matrimonial](../../docs/glosarios/letra-r.md):** Reglas sobre cómo se manejan los bienes de un matrimonio.
+- **[Registro Civil](../../docs/glosarios/letra-r.md):** Es la oficina del Estado donde se anotan nacimientos, matrimonios y defunciones de las personas.
+- **[registro nacional de deudores de pensión de alimentos](../../docs/glosarios/letra-r.md):** Lista pública de quienes no pagan la pensión de alimentos.
+- **[relación directa y regular](../../docs/glosarios/letra-r.md):** El derecho del niño a mantener contacto frecuente con el progenitor con quien no vive.
+- **[retención de pensión](../../docs/glosarios/letra-r.md):** Descuento de la pensión directamente del sueldo.
+- **[separación de bienes](../../docs/glosarios/letra-s.md):** Régimen en que cada cónyuge maneja sus propios bienes.
+- **[separación de hecho](../../docs/glosarios/letra-s.md):** Cuando una pareja casada vive separada sin que haya sentencia.
+- **[separación judicial](../../docs/glosarios/letra-s.md):** Sentencia que permite a los cónyuges vivir separados sin disolver el matrimonio.
+- **[sociedad conyugal](../../docs/glosarios/letra-s.md):** Régimen en que parte de los bienes del matrimonio forma un haber común, que administra por regla general el marido; los demás bienes siguen siendo propios de cada cónyuge.
+- **[tribunal de familia](../../docs/glosarios/letra-t.md):** Tribunal que ve los conflictos familiares.
+- **[tuición](../../docs/glosarios/letra-t.md):** Antiguo nombre del cuidado personal de los hijos.
+- **[tutela](../../docs/glosarios/letra-t.md):** Protección legal de una persona menor que no tiene padres que la representen.
+- **[tutor](../../docs/glosarios/letra-t.md):** Es la persona encargada del cuidado de un menor cuando faltan sus padres que lo representen.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0440. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

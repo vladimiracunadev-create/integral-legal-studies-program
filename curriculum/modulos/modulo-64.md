@@ -193,6 +193,38 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1342 | Evaluación aplicada | cierre | planificada |
 | 1343 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+
+- **[abordaje](../../docs/glosarios/letra-a.md):** Choque entre dos barcos.
+- **[accidente de tránsito](../../docs/glosarios/letra-a.md):** Choque o hecho en que participan vehículos en la vía y hay daños.
+- **[aeronave](../../docs/glosarios/letra-a.md):** Vehículo que vuela, como avión o helicóptero.
+- **[armador](../../docs/glosarios/letra-a.md):** Persona que explota un barco con fines comerciales.
+- **[arribada forzosa](../../docs/glosarios/letra-a.md):** Llegada a un puerto distinto por una emergencia.
+- **[avería gruesa](../../docs/glosarios/letra-a.md):** Es cuando se sacrifica parte de la carga o del barco para salvar la expedición, y todos comparten la pérdida.
+- **[capitán de nave](../../docs/glosarios/letra-c.md):** Persona que manda un barco.
+- **[carta de porte](../../docs/glosarios/letra-c.md):** Documento que acredita el transporte terrestre de mercaderías.
+- **[contrato de fletamento](../../docs/glosarios/letra-c.md):** Alquiler de un barco o de espacio en él para transportar carga.
+- **[denegación de embarque](../../docs/glosarios/letra-d.md):** Cuando la aerolínea no deja subir a un pasajero que tenía pasaje.
+- **[derecho espacial](../../docs/glosarios/letra-d.md):** Reglas jurídicas sobre actividades en el espacio ultraterrestre.
+- **[Dirección General del Territorio Marítimo](../../docs/glosarios/letra-d.md):** Autoridad marítima que controla puertos, naves y costas.
+- **[infracción de tránsito](../../docs/glosarios/letra-i.md):** Falta cometida al manejar o circular.
+- **[licencia de conducir](../../docs/glosarios/letra-l.md):** Permiso para manejar vehículos.
+- **[límite de responsabilidad del porteador](../../docs/glosarios/letra-l.md):** Tope de dinero que el transportista debe pagar si hay daño a la carga.
+- **[nave](../../docs/glosarios/letra-n.md):** Barco, embarcación apta para navegar.
+- **[naviero](../../docs/glosarios/letra-n.md):** Empresario que se dedica a la navegación mercante.
+- **[permiso de circulación](../../docs/glosarios/letra-p.md):** Pago y autorización anual para usar un vehículo.
+- **[porteador](../../docs/glosarios/letra-p.md):** Quien se encarga de transportar.
+- **[retraso y cancelación de vuelo](../../docs/glosarios/letra-r.md):** Cuando el vuelo sale muy tarde o no se realiza.
+- **[revisión técnica](../../docs/glosarios/letra-r.md):** Control periódico de que un vehículo está en condiciones de circular.
+- **[salvamento marítimo](../../docs/glosarios/letra-s.md):** Rescate de un barco o carga en peligro en el mar.
+- **[seguro de transporte](../../docs/glosarios/letra-s.md):** Seguro que cubre pérdidas de mercaderías durante el viaje.
+- **[seguro obligatorio de accidentes personales](../../docs/glosarios/letra-s.md):** Seguro que cubre a las víctimas de accidentes de tránsito.
+- **[sobreventa de pasajes](../../docs/glosarios/letra-s.md):** Venta de más pasajes que asientos disponibles.
+- **[transporte aéreo](../../docs/glosarios/letra-t.md):** Es el traslado de pasajeros o carga por avión.
+- **[varadura](../../docs/glosarios/letra-v.md):** Cuando un barco queda atascado en el fondo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1341. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

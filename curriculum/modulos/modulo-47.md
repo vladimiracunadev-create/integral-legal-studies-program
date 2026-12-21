@@ -237,6 +237,62 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1015 | Evaluación aplicada | cierre | planificada |
 | 1016 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+51 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[acción](../../docs/glosarios/letra-a.md):** Parte de la propiedad de una sociedad anónima.
+- **[accionista](../../docs/glosarios/letra-a.md):** Dueño de acciones de una sociedad.
+- **[accionista controlador](../../docs/glosarios/letra-a.md):** Accionista que decide en la práctica los rumbos de la sociedad.
+- **[aporte social](../../docs/glosarios/letra-a.md):** Lo que cada socio pone en la sociedad: dinero, bienes o trabajo.
+- **[capital social](../../docs/glosarios/letra-c.md):** Suma de aportes que los socios entregan a la sociedad.
+- **[comité de directores](../../docs/glosarios/letra-c.md):** Grupo de directores que revisa operaciones sensibles de la sociedad.
+- **[contrato de sociedad](../../docs/glosarios/letra-c.md):** Acuerdo entre dos o más personas para aportar bienes o trabajo y repartirse las ganancias.
+- **[cooperativa](../../docs/glosarios/letra-c.md):** Organización de personas que se unen para hacer actividades útiles a todas.
+- **[deber de diligencia](../../docs/glosarios/letra-d.md):** Obligación de administrar con el cuidado de una persona prudente.
+- **[deber de lealtad](../../docs/glosarios/letra-d.md):** Obligación de no anteponer el interés propio al de la sociedad.
+- **[derecho a retiro](../../docs/glosarios/letra-d.md):** Derecho a salirse de la sociedad recibiendo el valor de las acciones.
+- **[derecho a voto](../../docs/glosarios/letra-d.md):** Poder de los accionistas para decidir en las juntas.
+- **[director](../../docs/glosarios/letra-d.md):** Persona elegida para integrar el directorio de una sociedad anónima.
+- **[directorio](../../docs/glosarios/letra-d.md):** El grupo de personas que dirige y administra una organización.
+- **[disolución de sociedad](../../docs/glosarios/letra-d.md):** Término de la sociedad por causa legal o por acuerdo.
+- **[dividendo](../../docs/glosarios/letra-d.md):** Parte de las ganancias que se reparte a los accionistas.
+- **[división de sociedad](../../docs/glosarios/letra-d.md):** Repartir una sociedad en dos o más nuevas.
+- **[empresa filial y coligada](../../docs/glosarios/letra-e.md):** Empresas controladas por otra o con participación importante de otra.
+- **[empresa individual de responsabilidad limitada](../../docs/glosarios/letra-e.md):** Forma de que una persona tenga su negocio con patrimonio separado del personal.
+- **[empresa (laboral)](../../docs/glosarios/letra-e.md):** Conjunto de personas y medios organizados bajo una dirección para un fin, aunque tenga varios locales.
+- **[escritura de constitución](../../docs/glosarios/letra-e.md):** Documento donde se crea una sociedad.
+- **[estatutos sociales](../../docs/glosarios/letra-e.md):** Reglas internas que gobiernan la sociedad.
+- **[fusión de sociedades](../../docs/glosarios/letra-f.md):** Unión de dos empresas en una sola.
+- **[gerente](../../docs/glosarios/letra-g.md):** Persona que administra el día a día de la empresa.
+- **[gobierno corporativo](../../docs/glosarios/letra-g.md):** Reglas y prácticas con que se dirige y controla una empresa.
+- **[grupo empresarial](../../docs/glosarios/letra-g.md):** Conjunto de empresas bajo un mismo control.
+- **[junta de accionistas](../../docs/glosarios/letra-j.md):** Reunión de los dueños de acciones para tomar decisiones importantes.
+- **[junta extraordinaria de accionistas](../../docs/glosarios/letra-j.md):** Reunión especial de dueños para decidir temas importantes.
+- **[junta ordinaria de accionistas](../../docs/glosarios/letra-j.md):** Reunión anual de dueños para revisar el balance y elegir directores.
+- **[liquidación de sociedad](../../docs/glosarios/letra-l.md):** Proceso de vender bienes y pagar deudas al terminar la sociedad.
+- **[minoría](../../docs/glosarios/letra-m.md):** Socios con menos votos, que la ley protege de abusos.
+- **[modelo de prevención de delitos](../../docs/glosarios/letra-m.md):** Es el sistema que una empresa adopta para evitar que se cometan delitos dentro de ella.
+- **[objeto social](../../docs/glosarios/letra-o.md):** Actividad a la que se dedica la sociedad.
+- **[operación con partes relacionadas](../../docs/glosarios/letra-o.md):** Negocio entre la sociedad y personas ligadas a ella.
+- **[personalidad jurídica](../../docs/glosarios/letra-p.md):** La capacidad de una persona o una organización para tener derechos y deberes reconocidos por la ley.
+- **[protocolo familiar](../../docs/glosarios/letra-p.md):** Acuerdo escrito de una familia sobre cómo manejar su empresa.
+- **[razón social](../../docs/glosarios/letra-r.md):** Nombre bajo el cual actúa una sociedad.
+- **[responsabilidad penal de la persona jurídica](../../docs/glosarios/letra-r.md):** Es que una empresa u otra organización pueda ser castigada penalmente por delitos cometidos dentro de ella o en su beneficio.
+- **[series de acciones](../../docs/glosarios/letra-s.md):** Clases de acciones con derechos distintos.
+- **[sociedad anónima](../../docs/glosarios/letra-s.md):** Sociedad cuyo capital está dividido en acciones y donde los accionistas responden solo por lo que aportaron.
+- **[sociedad anónima abierta](../../docs/glosarios/letra-s.md):** Sociedad cuyas acciones se transan en el mercado de valores.
+- **[sociedad anónima cerrada](../../docs/glosarios/letra-s.md):** Sociedad cuyas acciones no se ofrecen al público.
+- **[sociedad colectiva](../../docs/glosarios/letra-s.md):** Sociedad donde los socios responden con todo su patrimonio personal.
+- **[sociedad comercial](../../docs/glosarios/letra-s.md):** Sociedad creada para actos de comercio.
+- **[sociedad de capital](../../docs/glosarios/letra-s.md):** Sociedad donde importa el dinero aportado y no quién lo aporta.
+- **[sociedad de personas](../../docs/glosarios/letra-s.md):** Sociedad donde importa quién es cada socio.
+- **[sociedad de responsabilidad limitada](../../docs/glosarios/letra-s.md):** Sociedad donde los socios arriesgan solo lo que aportaron, con pocos socios y poca formalidad.
+- **[sociedad en comandita](../../docs/glosarios/letra-s.md):** Sociedad con socios gestores y socios que solo ponen capital.
+- **[sociedad por acciones](../../docs/glosarios/letra-s.md):** Sociedad flexible creada con estatutos libres, que puede tener un solo dueño.
+- **[socio](../../docs/glosarios/letra-s.md):** Persona que forma parte de una sociedad aportando algo.
+- **[transformación de sociedad](../../docs/glosarios/letra-t.md):** Cambiar el tipo de sociedad sin que la sociedad desaparezca.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1014. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

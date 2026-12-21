@@ -247,6 +247,43 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0541 | Evaluación aplicada | cierre | planificada |
 | 0542 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+32 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+
+- **[actos judiciales no contenciosos](../../docs/glosarios/letra-a.md):** Gestiones ante el juez en que no hay conflicto.
+- **[apelación (civil)](../../docs/glosarios/letra-a.md):** Pedir a un tribunal superior que revise un fallo.
+- **[bienes inembargables](../../docs/glosarios/letra-b.md):** Bienes que la ley no permite retener por deudas.
+- **[casación](../../docs/glosarios/letra-c.md):** Recurso para anular sentencias que infringen la ley o el procedimiento.
+- **[casación en el fondo](../../docs/glosarios/letra-c.md):** Recurso contra una sentencia que aplicó mal la ley.
+- **[casación en la forma](../../docs/glosarios/letra-c.md):** Recurso que anula una sentencia por vicios del procedimiento.
+- **[cumplimiento incidental](../../docs/glosarios/letra-c.md):** Hacer cumplir la sentencia dentro del mismo juicio.
+- **[depositario judicial](../../docs/glosarios/letra-d.md):** Persona que guarda los bienes embargados.
+- **[embargo](../../docs/glosarios/letra-e.md):** Retención de bienes del deudor para pagar la deuda.
+- **[excepciones del juicio ejecutivo](../../docs/glosarios/letra-e.md):** Defensas posibles para el deudor en el juicio ejecutivo.
+- **[interdicto posesorio](../../docs/glosarios/letra-i.md):** Acción rápida para proteger la posesión de un inmueble.
+- **[juicio de arrendamiento](../../docs/glosarios/letra-j.md):** Juicio por problemas de un contrato de arriendo.
+- **[juicio de hacienda](../../docs/glosarios/letra-j.md):** Juicio en que el Fisco es parte.
+- **[mandamiento de ejecución y embargo](../../docs/glosarios/letra-m.md):** Orden del tribunal de requerir de pago y embargar.
+- **[medidas prejudiciales](../../docs/glosarios/letra-m.md):** Pasos que se piden antes de demandar para asegurar pruebas o bienes, como pedir que alguien declare o que un documento se exhiba.
+- **[partición de bienes](../../docs/glosarios/letra-p.md):** División de lo que pertenece a varios dueños.
+- **[partidor](../../docs/glosarios/letra-p.md):** Árbitro que divide los bienes de la herencia.
+- **[procedimiento ordinario](../../docs/glosarios/letra-p.md):** Tramitación general de los juicios civiles.
+- **[procedimiento sumario](../../docs/glosarios/letra-p.md):** Tramitación más rápida de ciertos juicios civiles.
+- **[recurso](../../docs/glosarios/letra-r.md):** Medio para pedir que se revise una resolución.
+- **[recurso de hecho](../../docs/glosarios/letra-r.md):** Reclamo cuando el tribunal rechaza una apelación indebidamente.
+- **[recurso de queja](../../docs/glosarios/letra-r.md):** Reclamo por faltas graves de un juez al dictar una resolución.
+- **[recurso de revisión](../../docs/glosarios/letra-r.md):** Recurso para anular una sentencia firme por causas excepcionales.
+- **[remate](../../docs/glosarios/letra-r.md):** Venta pública de bienes embargados.
+- **[requerimiento de pago](../../docs/glosarios/letra-r.md):** Orden formal al deudor para que pague.
+- **[responsabilidad del empleador](../../docs/glosarios/letra-r.md):** Es la responsabilidad de quien contrata por los daños que causa su trabajador.
+- **[sentencia definitiva](../../docs/glosarios/letra-s.md):** Fallo que pone fin a la cuestión principal del juicio.
+- **[sentencia firme o ejecutoriada](../../docs/glosarios/letra-s.md):** Fallo que ya no puede ser impugnado.
+- **[tercería](../../docs/glosarios/letra-t.md):** Intervención de un tercero en un juicio para defender su derecho.
+- **[tipos de audiencia](../../docs/glosarios/letra-t.md):** Distintos encuentros orales ante el juez.
+- **[título ejecutivo](../../docs/glosarios/letra-t.md):** Documento que permite cobrar judicialmente de forma directa.
+- **[tribunal de alzada](../../docs/glosarios/letra-t.md):** Tribunal superior que conoce una apelación.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0540. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -383,6 +383,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1548 | Evaluación aplicada | cierre | planificada |
 | 1549 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+
+- **[circulación de modelos jurídicos](../../docs/glosarios/letra-c.md):** El paso de ideas y reglas jurídicas de unos países a otros.
+- **[civil law](../../docs/glosarios/letra-c.md):** Tradición jurídica donde la ley escrita y los códigos son la fuente principal.
+- **[Código Civil francés (influencia)](../../docs/glosarios/letra-c.md):** El código napoleónico, que sirvió de modelo a muchos códigos de América Latina.
+- **[common law](../../docs/glosarios/letra-c.md):** Tradición jurídica de países como Inglaterra y Estados Unidos, donde los jueces crean derecho con sus sentencias.
+- **[convergencia de sistemas](../../docs/glosarios/letra-c.md):** Cada vez se parecen más los sistemas de distintos países en la forma de resolver conflictos.
+- **[derecho comparado](../../docs/glosarios/letra-d.md):** Estudio de cómo distintos países regulan un mismo problema, para entender y mejorar el derecho.
+- **[derecho consuetudinario (sistema)](../../docs/glosarios/letra-d.md):** Sistemas jurídicos en que las normas se basan sobre todo en la costumbre y la tradición de la comunidad.
+- **[derecho extranjero (uso en argumentación)](../../docs/glosarios/letra-d.md):** Citar leyes o fallos de otros países para apoyar un argumento, con cuidado.
+- **[derecho religioso (sistema)](../../docs/glosarios/letra-d.md):** Sistemas jurídicos en que las reglas provienen de textos y tradiciones religiosas.
+- **[derecho romano-germánico](../../docs/glosarios/letra-d.md):** Tradición jurídica basada en códigos y en el derecho romano, a la que pertenece Chile.
+- **[equity](../../docs/glosarios/letra-e.md):** Reglas del common law inglés creadas para corregir la rigidez de la ley y dar soluciones más justas.
+- **[falsos amigos](../../docs/glosarios/letra-f.md):** Palabras de otro idioma que se parecen a una española pero significan otra cosa.
+- **[familia jurídica](../../docs/glosarios/letra-f.md):** Grupo de sistemas jurídicos que comparten origen, técnicas y estilo.
+- **[fuentes formales del derecho](../../docs/glosarios/letra-f.md):** Las vías por las que nacen las normas: ley, costumbre, jurisprudencia, doctrina, entre otras.
+- **[jurado y juez profesional](../../docs/glosarios/letra-j.md):** En algunos países un grupo de ciudadanos decide los hechos; en otros, lo hace un juez profesional.
+- **[jurisprudencia (civil law)](../../docs/glosarios/letra-j.md):** El conjunto de fallos de los tribunales que ayudan a interpretar la ley.
+- **[método comparativo](../../docs/glosarios/letra-m.md):** La forma de estudiar el derecho de varios países para ver parecidos y diferencias.
+- **[método funcional](../../docs/glosarios/letra-m.md):** Comparar instituciones de distintos países según el problema que resuelven, no solo por su nombre.
+- **[microcomparación y macrocomparación](../../docs/glosarios/letra-m.md):** Comparar una institución concreta es microcomparación; comparar sistemas enteros es macrocomparación.
+- **[precedente vinculante y persuasivo](../../docs/glosarios/letra-p.md):** Un fallo anterior puede obligar a un tribunal a seguirlo, o solo servirle de guía.
+- **[ratio decidendi y obiter dictum](../../docs/glosarios/letra-r.md):** La razón central de un fallo y los comentarios laterales que contiene.
+- **[sistema adversarial](../../docs/glosarios/letra-s.md):** Modelo de juicio donde las partes se enfrentan ante un juez que actúa como árbitro neutral.
+- **[sistema inquisitivo](../../docs/glosarios/letra-s.md):** Modelo de proceso en que el juez dirige la investigación y gran parte del caso.
+- **[sistema jurídico mixto](../../docs/glosarios/letra-s.md):** Un país cuyo derecho combina elementos de más de una tradición.
+- **[stare decisis](../../docs/glosarios/letra-s.md):** Regla de que los tribunales deben seguir lo decidido en casos anteriores similares.
+- **[trasplante jurídico](../../docs/glosarios/letra-t.md):** Cuando una institución jurídica de un país se copia o adapta en otro.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1547. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

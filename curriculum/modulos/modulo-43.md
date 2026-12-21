@@ -203,6 +203,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0914 | Evaluación aplicada | cierre | planificada |
 | 0915 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[adolescente infractor](../../docs/glosarios/letra-a.md):** Joven que cometió un delito y es juzgado por un sistema especial.
+- **[beneficio intrapenitenciario](../../docs/glosarios/letra-b.md):** Permiso o ventaja que se obtiene en la cárcel por buen comportamiento.
+- **[conmutación de pena](../../docs/glosarios/letra-c.md):** Reemplazo de una pena por otra menos gravosa.
+- **[desistimiento delictivo](../../docs/glosarios/letra-d.md):** Proceso por el cual alguien deja de delinquir.
+- **[eliminación de antecedentes](../../docs/glosarios/letra-e.md):** Borrar el registro de condena una vez cumplida la pena.
+- **[factores de riesgo](../../docs/glosarios/letra-f.md):** Circunstancias que aumentan la probabilidad de delinquir o de ser víctima.
+- **[Gendarmería de Chile](../../docs/glosarios/letra-g.md):** Es la institución que vigila y administra las cárceles y controla a quienes cumplen penas.
+- **[guardia de seguridad](../../docs/glosarios/letra-g.md):** Persona que vigila un lugar contratada por privados.
+- **[indulto particular](../../docs/glosarios/letra-i.md):** Perdón de la pena a una persona concreta.
+- **[internación en régimen cerrado](../../docs/glosarios/letra-i.md):** Privación de libertad del adolescente en un centro.
+- **[juez de garantía](../../docs/glosarios/letra-j.md):** Es el juez que cuida que se respeten los derechos de las personas durante la investigación de un delito.
+- **[libertad asistida](../../docs/glosarios/letra-l.md):** Sanción en que el joven vive en comunidad con apoyo y control.
+- **[libertad condicional](../../docs/glosarios/letra-l.md):** Salida anticipada de la cárcel con condiciones.
+- **[libertad vigilada](../../docs/glosarios/letra-l.md):** Es cumplir la pena en libertad, pero con control y obligaciones impuestas por un delegado.
+- **[pena privativa de libertad](../../docs/glosarios/letra-p.md):** Castigo que consiste en encierro.
+- **[pena sustitutiva](../../docs/glosarios/letra-p.md):** Es una pena que reemplaza la cárcel, como cumplir en libertad con controles o hacer trabajos para la comunidad.
+- **[régimen penitenciario](../../docs/glosarios/letra-r.md):** Reglas de vida y trato en las cárceles.
+- **[Reglas Mandela](../../docs/glosarios/letra-r.md):** Reglas internacionales sobre trato digno a las personas presas.
+- **[reinserción social](../../docs/glosarios/letra-r.md):** Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.
+- **[remisión condicional de la pena](../../docs/glosarios/letra-r.md):** Es no cumplir la pena en la cárcel si se cumplen ciertas condiciones durante un tiempo.
+- **[responsabilidad penal adolescente](../../docs/glosarios/letra-r.md):** Es el sistema especial para juzgar y sancionar a adolescentes que cometen delitos, pensado para su edad.
+- **[sanción penal adolescente](../../docs/glosarios/letra-s.md):** Consecuencia del delito para un joven, enfocada en su reinserción.
+- **[seguridad ciudadana](../../docs/glosarios/letra-s.md):** Condición de tranquilidad frente al delito en la vida diaria.
+- **[seguridad privada](../../docs/glosarios/letra-s.md):** Servicios de vigilancia ofrecidos por empresas particulares.
+- **[Servicio Nacional de Menores](../../docs/glosarios/letra-s.md):** Institución que atiende a jóvenes en protección y justicia penal.
+- **[tortura](../../docs/glosarios/letra-t.md):** Daño grave, físico o mental, causado a una persona por funcionarios para castigarla u obtener algo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0913. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

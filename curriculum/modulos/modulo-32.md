@@ -290,6 +290,60 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0677 | Evaluación aplicada | cierre | planificada |
 | 0678 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+49 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[abigeato](../../docs/glosarios/letra-a.md):** Es el robo de animales de campo, como vacas, caballos u ovejas.
+- **[aborto](../../docs/glosarios/letra-a.md):** Es la interrupción del embarazo, regulada de forma especial por la ley penal.
+- **[abuso sexual](../../docs/glosarios/letra-a.md):** Son actos sexuales sin consentimiento que no llegan a ser una violación.
+- **[acoso sexual](../../docs/glosarios/letra-a.md):** Es el requerimiento sexual no deseado hecho por alguien, en especial en el trabajo, que perjudica a quien lo recibe.
+- **[administración desleal](../../docs/glosarios/letra-a.md):** Es perjudicar a quien confió su patrimonio a otra persona, porque quien lo administra abusa de su cargo.
+- **[amenazas](../../docs/glosarios/letra-a.md):** Es anunciar a alguien que se le hará un mal, para asustarlo o presionarlo.
+- **[apropiación indebida](../../docs/glosarios/letra-a.md):** Es quedarse con algo que se recibió con obligación de devolverlo o entregarlo.
+- **[asociación ilícita](../../docs/glosarios/letra-a.md):** Es el acuerdo de varias personas para formar un grupo estable dedicado a cometer delitos.
+- **[auxilio al suicidio](../../docs/glosarios/letra-a.md):** Es ayudar a otra persona a quitarse la vida, lo que la ley castiga.
+- **[bien jurídico](../../docs/glosarios/letra-b.md):** Es lo que la ley quiere proteger al castigar un delito, como la vida, la libertad, la propiedad o la fe pública.
+- **[calumnia](../../docs/glosarios/letra-c.md):** Es acusar falsamente a alguien de haber cometido un delito.
+- **[coacción](../../docs/glosarios/letra-c.md):** Es obligar a alguien, con violencia o amenaza, a hacer o dejar de hacer algo.
+- **[cohecho](../../docs/glosarios/letra-c.md):** Es ofrecer, pedir o recibir dinero u otro beneficio indebido para que un funcionario haga o deje de hacer algo propio de su cargo.
+- **[conducción en estado de ebriedad](../../docs/glosarios/letra-c.md):** Es manejar un vehículo con alcohol en el cuerpo en niveles que la ley castiga.
+- **[daños](../../docs/glosarios/letra-d.md):** Es destruir o estropear una cosa que pertenece a otra persona.
+- **[delito](../../docs/glosarios/letra-d.md):** Es una conducta que la ley castiga con una pena, realizada de forma voluntaria y culpable.
+- **[delito de peligro](../../docs/glosarios/letra-d.md):** Se castiga aunque no ocurra daño, porque la conducta crea un riesgo para algo importante.
+- **[enriquecimiento ilícito](../../docs/glosarios/letra-e.md):** Es tener un patrimonio que no se puede explicar con los ingresos legales de un funcionario.
+- **[estafa](../../docs/glosarios/letra-e.md):** Es engañar a alguien para que entregue dinero u otra cosa, causándole un perjuicio.
+- **[estupro](../../docs/glosarios/letra-e.md):** Es el acto sexual con una persona menor, que no es violación, pero en que hay engaño o abuso de confianza.
+- **[exhibicionismo](../../docs/glosarios/letra-e.md):** Es mostrar los genitales o realizar actos sexuales ante otros, sin su consentimiento.
+- **[falsificación de instrumento público](../../docs/glosarios/letra-f.md):** Es hacer o alterar un documento oficial para que parezca verdadero.
+- **[femicidio](../../docs/glosarios/letra-f.md):** Es matar a una mujer por el hecho de ser mujer, o matar a quien es o ha sido su cónyuge, conviviente o pareja, en los casos que la ley señala.
+- **[femicidio íntimo](../../docs/glosarios/letra-f.md):** Muerte de una mujer a manos de su pareja o expareja.
+- **[homicidio calificado](../../docs/glosarios/letra-h.md):** Es matar a otra persona con circunstancias especialmente graves, como actuar a traición, por premio o con ensañamiento.
+- **[homicidio en riña](../../docs/glosarios/letra-h.md):** Es una muerte ocurrida en una pelea entre varias personas, sin que se sepa quién la causó.
+- **[homicidio simple](../../docs/glosarios/letra-h.md):** Es matar a otra persona sin que concurran las circunstancias que lo hacen más grave.
+- **[hurto](../../docs/glosarios/letra-h.md):** Es llevarse algo que es de otra persona, sin su permiso, sin usar fuerza ni amenazas.
+- **[incendio](../../docs/glosarios/letra-i.md):** Es provocar fuego en un lugar poniendo en peligro a las personas o los bienes.
+- **[indemnidad sexual](../../docs/glosarios/letra-i.md):** Es el derecho de niños y personas que no pueden consentir a no ser expuestos a conductas sexuales, para proteger su desarrollo.
+- **[infanticidio](../../docs/glosarios/letra-i.md):** Es el delito de matar a un recién nacido dentro de un tiempo cercano al parto.
+- **[injuria](../../docs/glosarios/letra-i.md):** Es decir o hacer algo que daña el honor o la reputación de otra persona.
+- **[lesiones](../../docs/glosarios/letra-l.md):** Son los daños al cuerpo o la salud de una persona causados por otra.
+- **[lesiones graves](../../docs/glosarios/letra-l.md):** Lesiones de mayor entidad, que dejan secuelas o incapacidad prolongada.
+- **[maltrato animal](../../docs/glosarios/letra-m.md):** Causar sufrimiento o daño innecesario a un animal.
+- **[malversación de caudales públicos](../../docs/glosarios/letra-m.md):** Es usar para fines distintos, o apropiarse, el dinero público que un funcionario administra.
+- **[parricidio](../../docs/glosarios/letra-p.md):** Es matar a un familiar cercano, como el padre, la madre, el hijo o la pareja, según lo describe la ley.
+- **[porte ilegal de arma](../../docs/glosarios/letra-p.md):** Es llevar consigo un arma sin tener autorización de la ley.
+- **[receptación](../../docs/glosarios/letra-r.md):** Es comprar, guardar o vender cosas que se sabe, o se debía saber, que eran robadas.
+- **[robo con fuerza](../../docs/glosarios/letra-r.md):** Es apropiarse de cosas ajenas entrando o rompiendo algo para llegar a ellas.
+- **[robo con intimidación](../../docs/glosarios/letra-r.md):** Es quitar algo ajeno amenazando a la víctima o usando la fuerza sobre ella.
+- **[robo en lugar habitado](../../docs/glosarios/letra-r.md):** Es entrar a una casa donde vive gente y llevarse cosas.
+- **[robo por sorpresa](../../docs/glosarios/letra-r.md):** Es quitar una cosa de las manos o del cuerpo de alguien de forma rápida e inesperada.
+- **[sustracción de menores](../../docs/glosarios/letra-s.md):** Es llevarse a un niño o niña de su casa o de quien lo cuida, sin autorización.
+- **[tráfico ilícito de drogas](../../docs/glosarios/letra-t.md):** Es producir, vender o transportar sustancias prohibidas sin autorización.
+- **[usurpación](../../docs/glosarios/letra-u.md):** Es ocupar un terreno o una propiedad ajena sin derecho para ello.
+- **[usurpación de identidad](../../docs/glosarios/letra-u.md):** Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla.
+- **[violación](../../docs/glosarios/letra-v.md):** Es el acto sexual sin consentimiento, con fuerza, amenaza o aprovechando la indefensión de la víctima.
+- **[violación de morada](../../docs/glosarios/letra-v.md):** Es entrar a la casa de otra persona sin su permiso y contra su voluntad.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0676. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

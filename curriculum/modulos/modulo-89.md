@@ -191,6 +191,47 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1914 | Evaluación aplicada | cierre | planificada |
 | 1915 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[abandono de servicio](../../docs/glosarios/letra-a.md):** Dejar el puesto o servicio sin autorización.
+- **[conducción de la defensa](../../docs/glosarios/letra-c.md):** Quién dirige las fuerzas: autoridades civiles elegidas.
+- **[conscripción](../../docs/glosarios/letra-c.md):** Servicio militar obligatorio.
+- **[consumidor](../../docs/glosarios/letra-c.md):** Es quien compra o usa productos o servicios como destinatario final.
+- **[contratación electrónica](../../docs/glosarios/letra-c.md):** Son contratos celebrados por internet o medios digitales.
+- **[control de orden público](../../docs/glosarios/letra-c.md):** Medidas para mantener la paz y seguridad en la calle.
+- **[Corte Marcial](../../docs/glosarios/letra-c.md):** Tribunal de apelación de la justicia militar.
+- **[dado de baja](../../docs/glosarios/letra-d.md):** Término del servicio de un militar o policía.
+- **[delito militar](../../docs/glosarios/letra-d.md):** Delito que afecta bienes o deberes propios de la función militar.
+- **[derecho de los conflictos armados](../../docs/glosarios/letra-d.md):** Reglas que limitan cómo se hace la guerra.
+- **[Derecho internacional humanitario](../../docs/glosarios/letra-d.md):** Reglas que limitan la violencia en la guerra y protegen a civiles y heridos.
+- **[deserción](../../docs/glosarios/letra-d.md):** Ausentarse sin permiso por un tiempo prolongado y sin intención de volver.
+- **[desobediencia militar](../../docs/glosarios/letra-d.md):** No cumplir una orden de un superior.
+- **[estado de asamblea](../../docs/glosarios/letra-e.md):** Régimen de excepción para tiempos de guerra exterior.
+- **[estado de catástrofe](../../docs/glosarios/letra-e.md):** Régimen de excepción que se declara ante una calamidad pública, como un terremoto.
+- **[estado de emergencia](../../docs/glosarios/letra-e.md):** Régimen de excepción ante grave alteración del orden público o daño a la seguridad de la nación.
+- **[estado de excepción](../../docs/glosarios/letra-e.md):** Régimen especial que permite al gobierno restringir ciertos derechos ante una emergencia grave.
+- **[estado de sitio](../../docs/glosarios/letra-e.md):** Régimen de excepción para casos de guerra interna o conmoción grave.
+- **[Estado Mayor Conjunto](../../docs/glosarios/letra-e.md):** Organismo que asesora en la planificación militar.
+- **[estados de excepción constitucional](../../docs/glosarios/letra-e.md):** Situaciones graves, como guerra o catástrofe, en que la Constitución permite restringir temporalmente algunos derechos.
+- **[fiscalía militar](../../docs/glosarios/letra-f.md):** Órgano que investiga delitos militares.
+- **[Fuerzas Armadas](../../docs/glosarios/letra-f.md):** Instituciones militares del Estado: Ejército, Armada y Fuerza Aérea.
+- **[Fuerzas de Orden y Seguridad Pública](../../docs/glosarios/letra-f.md):** Carabineros y Policía de Investigaciones.
+- **[jefe de la defensa nacional](../../docs/glosarios/letra-j.md):** Autoridad militar a cargo de un territorio en un estado de excepción.
+- **[justicia militar](../../docs/glosarios/letra-j.md):** El sistema de tribunales y reglas especial para delitos propios de las Fuerzas Armadas.
+- **[Ministerio de Defensa Nacional](../../docs/glosarios/letra-m.md):** Ministerio civil a cargo de la política de defensa.
+- **[no deliberación militar](../../docs/glosarios/letra-n.md):** Los militares no pueden opinar políticamente como institución.
+- **[obediencia debida](../../docs/glosarios/letra-o.md):** Cumplir órdenes del superior, con límites.
+- **[proveedor](../../docs/glosarios/letra-p.md):** Es quien vende productos o presta servicios de manera habitual.
+- **[reservista](../../docs/glosarios/letra-r.md):** Persona que ya cumplió servicio y puede ser llamada.
+- **[seguridad nacional](../../docs/glosarios/letra-s.md):** Protección del Estado frente a amenazas graves.
+- **[sumario administrativo militar](../../docs/glosarios/letra-s.md):** Investigación interna de faltas disciplinarias.
+- **[tiempo de paz y tiempo de guerra](../../docs/glosarios/letra-t.md):** Dos situaciones distintas en que cambian las reglas militares.
+- **[toque de queda](../../docs/glosarios/letra-t.md):** Prohibición de circular en ciertas horas.
+- **[tribunal militar](../../docs/glosarios/letra-t.md):** Tribunal que juzga delitos y faltas militares.
+- **[uso de la fuerza](../../docs/glosarios/letra-u.md):** Empleo de medios coercitivos por agentes del Estado, con límites.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1913. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

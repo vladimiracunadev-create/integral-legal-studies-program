@@ -176,6 +176,36 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1055 | Evaluación aplicada | cierre | planificada |
 | 1056 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[acción](../../docs/glosarios/letra-a.md):** Parte de la propiedad de una sociedad anónima.
+- **[acciones preferentes](../../docs/glosarios/letra-a.md):** Acciones que dan ventajas, como cobrar primero.
+- **[capital de riesgo](../../docs/glosarios/letra-c.md):** Dinero de inversionistas que apuestan por empresas nuevas con alto potencial.
+- **[cláusula antidilución](../../docs/glosarios/letra-c.md):** Cláusula que protege al inversionista si se emiten acciones más baratas.
+- **[cliff](../../docs/glosarios/letra-c.md):** Plazo inicial en que no se obtiene nada del vesting.
+- **[derecho de acompañamiento](../../docs/glosarios/letra-d.md):** Derecho a vender junto con quien vende.
+- **[derecho de arrastre](../../docs/glosarios/letra-d.md):** Obligación de vender si la mayoría vende.
+- **[dilución](../../docs/glosarios/letra-d.md):** Pérdida de porcentaje de propiedad cuando entran nuevos socios.
+- **[due diligence](../../docs/glosarios/letra-d.md):** Revisión detallada de una empresa antes de comprarla o invertir en ella.
+- **[financiamiento colectivo](../../docs/glosarios/letra-f.md):** Reunir dinero de muchas personas para un proyecto.
+- **[inversionista ángel](../../docs/glosarios/letra-i.md):** Persona que invierte su dinero en emprendimientos tempranos.
+- **[joint venture](../../docs/glosarios/letra-j.md):** Alianza de empresas para un proyecto común.
+- **[nota convertible](../../docs/glosarios/letra-n.md):** Préstamo que luego se convierte en acciones.
+- **[opciones de acciones](../../docs/glosarios/letra-o.md):** Derecho a comprar acciones a un precio fijado.
+- **[pacto de socios](../../docs/glosarios/letra-p.md):** Acuerdo entre los socios sobre cómo se tomarán decisiones y qué pasa si alguno sale.
+- **[preferencia de liquidación](../../docs/glosarios/letra-p.md):** Prioridad del inversionista para recuperar su dinero.
+- **[ronda de inversión](../../docs/glosarios/letra-r.md):** Etapa en que una startup recibe dinero de inversionistas.
+- **[SAFE](../../docs/glosarios/letra-s.md):** Acuerdo para recibir acciones futuras a cambio de dinero hoy.
+- **[salida del emprendimiento](../../docs/glosarios/letra-s.md):** Cómo los inversionistas recuperan su inversión.
+- **[series de acciones](../../docs/glosarios/letra-s.md):** Clases de acciones con derechos distintos.
+- **[sociedad por acciones](../../docs/glosarios/letra-s.md):** Sociedad flexible creada con estatutos libres, que puede tener un solo dueño.
+- **[startup](../../docs/glosarios/letra-s.md):** Empresa joven con ideas nuevas y gran potencial de crecimiento.
+- **[term sheet](../../docs/glosarios/letra-t.md):** Resumen no vinculante de las condiciones de una inversión.
+- **[valorización de empresa](../../docs/glosarios/letra-v.md):** Cálculo de cuánto vale una empresa.
+- **[vesting](../../docs/glosarios/letra-v.md):** Obtener poco a poco el derecho a las acciones con el tiempo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1054. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -193,6 +193,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1944 | Evaluación aplicada | cierre | planificada |
 | 1945 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+18 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[análisis costo-beneficio](../../docs/glosarios/letra-a.md):** Comparar lo que cuesta una medida con lo que aporta, para decidir si conviene.
+- **[análisis económico del Derecho](../../docs/glosarios/letra-a.md):** Uso de la economía para entender cómo las normas influyen en la conducta de las personas.
+- **[asimetría de información](../../docs/glosarios/letra-a.md):** Cuando una parte sabe más que la otra en un negocio.
+- **[costos de transacción](../../docs/glosarios/letra-c.md):** Gastos de negociar, vigilar y hacer cumplir un acuerdo.
+- **[criterio de Kaldor-Hicks](../../docs/glosarios/letra-c.md):** Un cambio es bueno si quienes ganan podrían compensar a quienes pierden, aunque no lo hagan.
+- **[disuasión](../../docs/glosarios/letra-d.md):** Efecto de una sanción que hace que las personas eviten cometer una infracción.
+- **[eficiencia económica](../../docs/glosarios/letra-e.md):** Usar los recursos de la mejor manera para lograr lo máximo con lo que hay.
+- **[evaluación de impacto regulatorio](../../docs/glosarios/letra-e.md):** Análisis previo de los efectos que tendría una nueva norma.
+- **[externalidad](../../docs/glosarios/letra-e.md):** Efecto de la actividad de alguien sobre terceros que no se refleja en su precio.
+- **[fallo de mercado](../../docs/glosarios/letra-f.md):** Situación en que el mercado por sí solo no logra un resultado eficiente.
+- **[incentivo](../../docs/glosarios/letra-i.md):** Algo que empuja a las personas a actuar de cierta forma.
+- **[óptimo de Pareto](../../docs/glosarios/letra-o.md):** Situación en la que nadie puede mejorar sin que otro empeore.
+- **[política pública](../../docs/glosarios/letra-p.md):** Plan de acción del Estado para resolver un problema de la sociedad.
+- **[racionalidad económica](../../docs/glosarios/letra-r.md):** Idea de que las personas eligen lo que más les conviene según costos y beneficios.
+- **[regulación económica](../../docs/glosarios/letra-r.md):** Reglas del Estado para controlar precios, calidad o acceso en ciertos mercados.
+- **[riesgo moral](../../docs/glosarios/letra-r.md):** Cambio de conducta de quien se siente protegido de las consecuencias, por ejemplo por tener un seguro.
+- **[selección adversa](../../docs/glosarios/letra-s.md):** Que quienes más riesgo tienen sean quienes más buscan contratar, porque la otra parte no lo sabe.
+- **[teorema de Coase](../../docs/glosarios/letra-t.md):** Si negociar no cuesta nada, las partes llegan al mismo resultado eficiente sin importar a quién la ley dé el derecho.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1943. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

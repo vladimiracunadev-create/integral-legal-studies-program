@@ -250,6 +250,41 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1044 | Evaluación aplicada | cierre | planificada |
 | 1045 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+30 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[acto de comercio](../../docs/glosarios/letra-a.md):** Operación que la ley considera propia del comercio.
+- **[acuerdo de confidencialidad](../../docs/glosarios/letra-a.md):** Pacto de no revelar información reservada.
+- **[ajuste de precio](../../docs/glosarios/letra-a.md):** Corrección del precio de compra según cifras reales.
+- **[arbitraje comercial](../../docs/glosarios/letra-a.md):** Solución de una disputa de negocios por un árbitro y no por un juez.
+- **[Banco Central](../../docs/glosarios/letra-b.md):** El banco autónomo que cuida la estabilidad de los precios y del sistema de pagos.
+- **[carta de intención](../../docs/glosarios/letra-c.md):** Documento previo donde las partes expresan su interés en negociar.
+- **[cierre de la operación](../../docs/glosarios/letra-c.md):** Momento final en que se firman y pagan los acuerdos de una compra de empresa.
+- **[cláusula de indemnización](../../docs/glosarios/letra-c.md):** Cláusula que obliga a compensar daños por incumplimientos.
+- **[comerciante](../../docs/glosarios/letra-c.md):** Persona que se dedica de forma habitual a actos de comercio.
+- **[comisión mercantil](../../docs/glosarios/letra-c.md):** Encargo de hacer una operación a nombre propio y por cuenta de otro.
+- **[compraventa mercantil](../../docs/glosarios/letra-c.md):** Compra y venta de bienes con fines de reventa.
+- **[conocimiento de embarque](../../docs/glosarios/letra-c.md):** Documento que prueba el transporte de mercancías por mar.
+- **[contrato de agencia](../../docs/glosarios/letra-c.md):** Acuerdo para promover negocios de otro de forma estable.
+- **[contrato de colaboración empresarial](../../docs/glosarios/letra-c.md):** Acuerdo para trabajar juntos sin fundirse en una sola empresa.
+- **[contrato de distribución](../../docs/glosarios/letra-c.md):** Acuerdo para vender los productos de un fabricante.
+- **[contrato de suministro](../../docs/glosarios/letra-c.md):** Acuerdo para entregar bienes de manera periódica.
+- **[contrato de transporte](../../docs/glosarios/letra-c.md):** Acuerdo para llevar personas o mercancías de un lugar a otro.
+- **[contrato mercantil](../../docs/glosarios/letra-c.md):** Contrato que se hace en el ámbito del comercio.
+- **[cuentas en participación](../../docs/glosarios/letra-c.md):** Negocio donde un gestor actúa y otro aporta y comparte resultados.
+- **[declaraciones y garantías](../../docs/glosarios/letra-d.md):** Afirmaciones del vendedor sobre el estado del negocio, por las que responde si son falsas.
+- **[due diligence](../../docs/glosarios/letra-d.md):** Revisión detallada de una empresa antes de comprarla o invertir en ella.
+- **[fianza y aval](../../docs/glosarios/letra-f.md):** Garantía en que un tercero se obliga a pagar si el deudor no cumple.
+- **[franquicia](../../docs/glosarios/letra-f.md):** Derecho a usar la marca y el sistema de negocio de otro.
+- **[fusión de sociedades](../../docs/glosarios/letra-f.md):** Unión de dos empresas en una sola.
+- **[joint venture](../../docs/glosarios/letra-j.md):** Alianza de empresas para un proyecto común.
+- **[leasing](../../docs/glosarios/letra-l.md):** Arriendo de un bien con opción de compra al final.
+- **[mandato mercantil](../../docs/glosarios/letra-m.md):** Encargo para hacer negocios por cuenta de otro.
+- **[mediación comercial](../../docs/glosarios/letra-m.md):** Procedimiento para resolver conflictos con ayuda de un tercero neutral.
+- **[oferta pública de adquisición de acciones](../../docs/glosarios/letra-o.md):** Oferta abierta a todos los accionistas para comprarles sus acciones.
+- **[prenda sin desplazamiento](../../docs/glosarios/letra-p.md):** Garantía sobre un bien que el deudor sigue usando.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1043. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

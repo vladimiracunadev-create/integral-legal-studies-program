@@ -313,7 +313,7 @@ El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.
 | 🗣️ [Espacios y lenguaje en audiencias](docs/ESPACIOS_Y_LENGUAJE_EN_AUDIENCIAS.md) | Cómo usar el espacio, la voz y las palabras en reuniones, audiencias, juicios, interrogatorios y actuaciones remotas; reglas concretas, `PENDIENTE DE VERIFICAR` |
 | 🧭 [Carreras jurídicas](docs/CARRERAS_JURIDICAS.md) | Cómo llegar a ser abogado y a los cargos del Poder Judicial, con requisitos verificados en el Código Orgánico de Tribunales; el resto, `PENDIENTE DE VERIFICAR` |
 | 🤝 [Gestión de reuniones](docs/GESTION_DE_REUNIONES.md) | Tipos de reuniones del abogado (cliente, contraparte, peritos, testigos, equipo, previas a audiencia), con agenda, preparación, acta y seguimiento |
-| 📖 [Tres glosarios](docs/GLOSARIO.md) | [Simple](docs/GLOSARIO_SIMPLE.md) para empezar, [jurídico](docs/GLOSARIO_JURIDICO.md) para profesionales y [vocabulario forense](docs/VOCABULARIO_FORENSE.md) con latinismos, fórmulas y siglas del foro |
+| 📖 [Glosarios](docs/GLOSARIO.md) | 3.287 términos y 590 expresiones: [simple](docs/GLOSARIO_SIMPLE.md), [jurídico](docs/GLOSARIO_JURIDICO.md), [vocabulario forense](docs/VOCABULARIO_FORENSE.md), diccionario por letra, por bloque, [conceptos frente a frente](docs/glosarios/pares.md), [inglés–español](docs/glosarios/ingles.md) y [prueba y ciencias forenses](docs/glosarios/prueba-estadistica-forense.md) |
 | 🧾 [Plantillas](templates/) | Clase, ficha de norma, ficha de sentencia, expediente, acta de reunión y declaración de uso de IA |
 | 👥 [Roles del sistema](data/roles.json) | Competencias, límites, documentos y fuentes de cada actor del sistema |
 | 🤖 [Agentes de apoyo](agents/README.md) | Ocho perfiles de texto, opcionales, para estudiar con IA con controles |

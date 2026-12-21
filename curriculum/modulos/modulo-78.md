@@ -277,6 +277,34 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1699 | Evaluación aplicada | cierre | planificada |
 | 1700 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+23 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[abogado externo](../../docs/glosarios/letra-a.md):** Abogado independiente al que una empresa contrata para casos puntuales.
+- **[abogado interno](../../docs/glosarios/letra-a.md):** Abogado que trabaja dentro de una empresa y asesora a su organización.
+- **[agenda de vencimientos](../../docs/glosarios/letra-a.md):** Calendario de fechas límite de los casos.
+- **[alcance del servicio](../../docs/glosarios/letra-a.md):** Lo que el abogado se compromete a hacer, y lo que no.
+- **[captación de clientes](../../docs/glosarios/letra-c.md):** Forma de conseguir nuevos clientes, que tiene límites éticos.
+- **[carta de encargo](../../docs/glosarios/letra-c.md):** Documento donde el abogado y el cliente dejan escrito qué servicio se prestará y bajo qué condiciones.
+- **[conflicto de interés](../../docs/glosarios/letra-c.md):** Situación en que un abogado no puede ayudar a una persona porque sus intereses chocan con los de otra a quien también representa o ayudó.
+- **[deber de información al cliente](../../docs/glosarios/letra-d.md):** Obligación de explicar al cliente cómo va su caso, sus riesgos y costos.
+- **[entrevista inicial](../../docs/glosarios/letra-e.md):** Primera conversación con el cliente para entender su problema.
+- **[estudio jurídico](../../docs/glosarios/letra-e.md):** Oficina donde uno o más abogados prestan servicios legales.
+- **[fiscalía interna de empresa](../../docs/glosarios/letra-f.md):** Equipo legal de una empresa.
+- **[gestión de casos](../../docs/glosarios/letra-g.md):** Forma de organizar los datos, documentos y tareas de cada caso.
+- **[gestión de riesgos del estudio](../../docs/glosarios/letra-g.md):** Medidas para evitar errores y reclamos en la oficina.
+- **[gestión del conocimiento](../../docs/glosarios/letra-g.md):** Forma de guardar y compartir lo que aprende el equipo.
+- **[honorarios](../../docs/glosarios/letra-h.md):** Pago que recibe un abogado por sus servicios.
+- **[indicador de desempeño](../../docs/glosarios/letra-i.md):** Medida que muestra qué tan bien funciona el estudio.
+- **[legal operations](../../docs/glosarios/letra-l.md):** Forma de organizar y mejorar la gestión del trabajo legal, con procesos y tecnología.
+- **[marketing jurídico](../../docs/glosarios/letra-m.md):** Forma de dar a conocer los servicios de un abogado respetando límites éticos.
+- **[modelo de cobro](../../docs/glosarios/letra-m.md):** Forma en que se calculan los honorarios, por hora, tarifa fija o por resultado.
+- **[pacto de cuota litis](../../docs/glosarios/letra-p.md):** Acuerdo en que el abogado cobra solo un porcentaje de lo que se gane en el juicio.
+- **[plazo procesal](../../docs/glosarios/letra-p.md):** Tiempo que la ley da para realizar un acto en el juicio, como apelar.
+- **[retainer](../../docs/glosarios/letra-r.md):** Pago periódico que el cliente hace para tener al abogado disponible.
+- **[socio y asociado](../../docs/glosarios/letra-s.md):** El socio es dueño o copropietario del estudio; el asociado trabaja allí sin ser dueño.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1698. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

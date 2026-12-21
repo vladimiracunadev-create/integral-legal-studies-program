@@ -216,6 +216,74 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1226 | Evaluación aplicada | cierre | planificada |
 | 1227 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+63 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+
+- **[aguas subterráneas](../../docs/glosarios/letra-a.md):** Aguas que están bajo la tierra y se sacan con pozos.
+- **[aguas superficiales](../../docs/glosarios/letra-a.md):** Aguas que corren o están sobre la tierra, como ríos y lagos.
+- **[amparo minero](../../docs/glosarios/letra-a.md):** Es el pago o actividad que debe cumplir el dueño de una concesión para no perderla.
+- **[asociación de canalistas](../../docs/glosarios/letra-a.md):** Agrupación de regantes que usan un mismo canal.
+- **[bien nacional de uso público](../../docs/glosarios/letra-b.md):** Es un bien que pertenece a la nación y que todos pueden usar, como calles, plazas o playas.
+- **[catastro público de aguas](../../docs/glosarios/letra-c.md):** Base de datos oficial con información de las aguas y sus derechos.
+- **[cauce](../../docs/glosarios/letra-c.md):** El lugar por donde corre un río o arroyo.
+- **[caudal ecológico](../../docs/glosarios/letra-c.md):** Es la cantidad mínima de agua que debe quedar en un río para que su ecosistema siga vivo.
+- **[cierre de faenas mineras](../../docs/glosarios/letra-c.md):** Es el conjunto de tareas para dejar un lugar seguro y estable cuando una mina termina de operar.
+- **[cliente libre](../../docs/glosarios/letra-c.md):** Consumidor grande que negocia directamente el precio de su electricidad.
+- **[cliente regulado](../../docs/glosarios/letra-c.md):** Consumidor de electricidad que paga una tarifa fijada por la autoridad.
+- **[combustible líquido](../../docs/glosarios/letra-c.md):** Producto como bencina o diésel que se usa para mover motores.
+- **[comunidad de aguas](../../docs/glosarios/letra-c.md):** Grupo de personas que comparten un mismo canal o fuente de agua.
+- **[concesión de exploración](../../docs/glosarios/letra-c.md):** Permiso para buscar minerales en un terreno.
+- **[concesión de explotación](../../docs/glosarios/letra-c.md):** Permiso para extraer y aprovechar los minerales descubiertos.
+- **[concesión eléctrica](../../docs/glosarios/letra-c.md):** Autorización del Estado para instalar y operar líneas u obras eléctricas.
+- **[concesión minera](../../docs/glosarios/letra-c.md):** Es la autorización que da el Estado a una persona para explorar o explotar minerales en un lugar determinado.
+- **[concesión sanitaria](../../docs/glosarios/letra-c.md):** Autorización para que una empresa preste agua potable o alcantarillado en un territorio.
+- **[contrato de opción minero](../../docs/glosarios/letra-c.md):** Acuerdo por el cual una persona se reserva el derecho de comprar una concesión minera dentro de un plazo.
+- **[contrato de suministro eléctrico](../../docs/glosarios/letra-c.md):** Acuerdo por el que una empresa se obliga a entregar electricidad a un cliente.
+- **[contrato especial de operación petrolera](../../docs/glosarios/letra-c.md):** Acuerdo entre el Estado y una empresa para explorar o explotar petróleo.
+- **[cuenca hidrográfica](../../docs/glosarios/letra-c.md):** Territorio cuyas aguas desembocan en un mismo río, lago o mar.
+- **[demanda de mensura](../../docs/glosarios/letra-d.md):** Solicitud para medir y fijar los límites exactos de una concesión minera.
+- **[derecho de aprovechamiento consuntivo](../../docs/glosarios/letra-d.md):** Derecho a usar el agua gastándola, sin devolverla a su cauce.
+- **[derecho de aprovechamiento de aguas](../../docs/glosarios/letra-d.md):** Es el derecho a usar una cantidad de agua de ríos, lagos o napas, sin ser dueño del agua misma.
+- **[derecho de aprovechamiento de ejercicio eventual](../../docs/glosarios/letra-d.md):** Derecho a usar agua solo cuando sobra después de atender a los demás.
+- **[derecho de aprovechamiento de ejercicio permanente](../../docs/glosarios/letra-d.md):** Derecho a usar agua de manera continua, todo el año.
+- **[derecho de aprovechamiento no consuntivo](../../docs/glosarios/letra-d.md):** Derecho a usar el agua y devolverla, como en una central hidroeléctrica.
+- **[Dirección General de Aguas](../../docs/glosarios/letra-d.md):** Es el servicio público que administra y vigila el uso de las aguas del país.
+- **[distribución eléctrica](../../docs/glosarios/letra-d.md):** Entrega de la electricidad a hogares, comercios e industrias.
+- **[dominio minero](../../docs/glosarios/letra-d.md):** Es la idea de que el Estado es dueño de las minas y puede entregar derechos para trabajarlas.
+- **[empresa de servicios sanitarios](../../docs/glosarios/letra-e.md):** Compañía que entrega agua potable y recoge aguas servidas.
+- **[estudio de impacto en la red eléctrica](../../docs/glosarios/letra-e.md):** Análisis que ve cómo afectará un nuevo proyecto de energía al sistema.
+- **[generación eléctrica](../../docs/glosarios/letra-g.md):** Producción de electricidad en centrales, solares, eólicas, hidráulicas u otras.
+- **[glaciar](../../docs/glosarios/letra-g.md):** Gran masa de hielo en las montañas o zonas frías, que guarda agua dulce.
+- **[hidrocarburo](../../docs/glosarios/letra-h.md):** Combustible natural como el petróleo y el gas.
+- **[juicio de oposición minero](../../docs/glosarios/letra-j.md):** Pleito para impugnar una solicitud minera que afecta derechos propios.
+- **[junta de vigilancia](../../docs/glosarios/letra-j.md):** Es la organización de los usuarios de un mismo río que reparte y cuida el agua entre ellos.
+- **[junta de vigilancia (cuenca)](../../docs/glosarios/letra-j.md):** Organización que reparte el agua entre usuarios de un río o sección de él.
+- **[litio](../../docs/glosarios/letra-l.md):** Metal liviano usado en baterías, que genera debate sobre quién debe explotarlo.
+- **[manifestación minera](../../docs/glosarios/letra-m.md):** Aviso que hace quien descubre un mineral para iniciar el trámite de su concesión.
+- **[merced de agua](../../docs/glosarios/letra-m.md):** Antiguo nombre de los permisos para usar agua dados antes del código vigente.
+- **[mina](../../docs/glosarios/letra-m.md):** Lugar de donde se extraen minerales.
+- **[net billing](../../docs/glosarios/letra-n.md):** Sistema para que un hogar con paneles solares venda a la red la energía que le sobra.
+- **[pasivo ambiental minero](../../docs/glosarios/letra-p.md):** Es el daño o riesgo que una mina abandonada deja en el ambiente.
+- **[patente minera](../../docs/glosarios/letra-p.md):** Pago anual que debe hacer el dueño de una concesión para mantenerla.
+- **[pequeña minería](../../docs/glosarios/letra-p.md):** Es la minería hecha por productores de menor tamaño, con apoyo especial del Estado.
+- **[pertenencia minera](../../docs/glosarios/letra-p.md):** Es el terreno concreto sobre el que se tiene el derecho a explotar una mina.
+- **[regalía minera](../../docs/glosarios/letra-r.md):** Pago adicional que una empresa minera hace al Estado por explotar recursos que pertenecen a todos.
+- **[registro de propiedad de aguas](../../docs/glosarios/letra-r.md):** Libro público donde se anotan los derechos de agua y sus traspasos.
+- **[regularización de derechos de agua](../../docs/glosarios/letra-r.md):** Trámite para formalizar el uso de agua que se venía haciendo sin papeles al día.
+- **[relave](../../docs/glosarios/letra-r.md):** Residuo líquido o pastoso que queda tras procesar el mineral.
+- **[riego](../../docs/glosarios/letra-r.md):** Aportar agua a los cultivos de forma artificial.
+- **[sentencia constitutiva de concesión minera](../../docs/glosarios/letra-s.md):** Resolución del juez que crea la concesión minera.
+- **[sequía](../../docs/glosarios/letra-s.md):** Período largo con mucha menos agua de la normal.
+- **[servicio sanitario](../../docs/glosarios/letra-s.md):** Es el servicio de agua potable, alcantarillado y tratamiento de aguas servidas.
+- **[servidumbre de acueducto](../../docs/glosarios/letra-s.md):** Derecho a hacer pasar agua por un terreno ajeno.
+- **[servidumbre eléctrica](../../docs/glosarios/letra-s.md):** Derecho a pasar líneas o instalar torres eléctricas en terrenos ajenos.
+- **[servidumbre minera](../../docs/glosarios/letra-s.md):** Es el derecho a usar terrenos vecinos para poder trabajar una mina.
+- **[sustancia concesible](../../docs/glosarios/letra-s.md):** Mineral que cualquier persona puede pedir permiso para explotar.
+- **[tarifa de servicios sanitarios](../../docs/glosarios/letra-t.md):** Precio regulado que se cobra por el agua potable y alcantarillado.
+- **[transmisión eléctrica](../../docs/glosarios/letra-t.md):** Transporte de electricidad en alta tensión desde las centrales hacia las ciudades.
+- **[zona de escasez hídrica](../../docs/glosarios/letra-z.md):** Territorio donde se declara que falta agua y se permiten medidas especiales.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1225. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

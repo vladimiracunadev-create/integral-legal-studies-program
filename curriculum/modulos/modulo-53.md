@@ -192,6 +192,43 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1131 | Evaluación aplicada | cierre | planificada |
 | 1132 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+32 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[activo](../../docs/glosarios/letra-a.md):** Todo lo que una empresa posee y tiene valor, como dinero, bienes y derechos.
+- **[amortización](../../docs/glosarios/letra-a.md):** Reducción gradual de una deuda con pagos, o reparto del costo de un bien intangible en el tiempo.
+- **[análisis forense financiero](../../docs/glosarios/letra-a.md):** Rastreo de movimientos de dinero para descubrir fraudes o pérdidas, usable como prueba.
+- **[apalancamiento financiero](../../docs/glosarios/letra-a.md):** Uso de deuda para financiar un negocio y aumentar lo que podría ganar, a costa de más riesgo.
+- **[auditoría externa](../../docs/glosarios/letra-a.md):** Revisión independiente de las cuentas de una empresa.
+- **[auditoría interna](../../docs/glosarios/letra-a.md):** Revisión que una empresa hace de sus propios procesos para detectar fallas.
+- **[balance general](../../docs/glosarios/letra-b.md):** Foto de lo que tiene y lo que debe una empresa en un momento dado.
+- **[contabilidad tributaria](../../docs/glosarios/letra-c.md):** Registros de la empresa que sirven para calcular y justificar los impuestos que paga.
+- **[control interno](../../docs/glosarios/letra-c.md):** Procedimientos de una empresa para evitar errores y fraudes y cuidar sus recursos.
+- **[costo de capital](../../docs/glosarios/letra-c.md):** Lo que le cuesta a una empresa financiarse con deuda o con aportes de sus dueños.
+- **[depreciación](../../docs/glosarios/letra-d.md):** Pérdida de valor de un bien físico por el uso o el paso del tiempo.
+- **[estado de resultados](../../docs/glosarios/letra-e.md):** Documento que muestra cuánto ganó o perdió una empresa en un período.
+- **[estados financieros](../../docs/glosarios/letra-e.md):** Informes que muestran la situación y los resultados de una empresa.
+- **[flujo de caja descontado](../../docs/glosarios/letra-f.md):** Método para valorar un negocio sumando el valor actual de lo que se espera que genere.
+- **[flujo de efectivo](../../docs/glosarios/letra-f.md):** Registro de cuánto dinero entró y salió de una empresa en un período.
+- **[fraude contable](../../docs/glosarios/letra-f.md):** Falsear los registros de una empresa para engañar sobre su situación real.
+- **[indicador financiero](../../docs/glosarios/letra-i.md):** Cifra calculada con los estados financieros para entender cómo anda una empresa.
+- **[interés compuesto](../../docs/glosarios/letra-i.md):** Interés que se calcula sobre el capital más los intereses ya acumulados.
+- **[liquidez](../../docs/glosarios/letra-l.md):** Facilidad con que una empresa puede pagar sus deudas de corto plazo.
+- **[lucro cesante](../../docs/glosarios/letra-l.md):** La ganancia que alguien dejó de recibir por culpa de un daño.
+- **[normas internacionales de información financiera](../../docs/glosarios/letra-n.md):** Reglas contables comunes que usan muchos países para que los estados financieros sean comparables.
+- **[opinión de auditoría](../../docs/glosarios/letra-o.md):** Conclusión final del auditor sobre si los estados financieros son confiables.
+- **[pasivo](../../docs/glosarios/letra-p.md):** Todas las deudas y obligaciones que una empresa debe pagar.
+- **[patrimonio contable](../../docs/glosarios/letra-p.md):** Lo que realmente le queda a los dueños de la empresa después de pagar todas sus deudas.
+- **[peritaje contable](../../docs/glosarios/letra-p.md):** Informe de un experto en contabilidad que ayuda al juez a entender cuentas y cifras.
+- **[provisión](../../docs/glosarios/letra-p.md):** Dinero que la empresa aparta en sus cuentas por una deuda probable pero aún incierta.
+- **[rastreo de fondos](../../docs/glosarios/letra-r.md):** Seguimiento del camino que sigue el dinero entre cuentas para saber de dónde viene y a dónde fue.
+- **[solvencia](../../docs/glosarios/letra-s.md):** Capacidad de una empresa para pagar todas sus deudas a largo plazo.
+- **[tasa de descuento](../../docs/glosarios/letra-t.md):** Porcentaje usado para calcular cuánto vale hoy un dinero que se recibirá en el futuro.
+- **[utilidad](../../docs/glosarios/letra-u.md):** Ganancia que queda a una empresa después de restar todos sus costos y gastos.
+- **[valor actual](../../docs/glosarios/letra-v.md):** Lo que vale hoy una suma de dinero que se recibirá más adelante.
+- **[valor del dinero en el tiempo](../../docs/glosarios/letra-v.md):** Una suma hoy vale más que la misma suma en el futuro.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1130. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

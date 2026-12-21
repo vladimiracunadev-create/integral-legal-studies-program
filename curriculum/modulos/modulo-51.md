@@ -238,6 +238,75 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1101 | Evaluación aplicada | cierre | planificada |
 | 1102 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+64 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[abuso de formas jurídicas](../../docs/glosarios/letra-a.md):** Usar contratos o estructuras legales solo para pagar menos impuesto, sin una razón real de negocio.
+- **[avalúo fiscal](../../docs/glosarios/letra-a.md):** Valor que el Estado le asigna a una propiedad para calcular los impuestos que debe pagar.
+- **[base imponible](../../docs/glosarios/letra-b.md):** Monto sobre el cual se calcula el impuesto que hay que pagar.
+- **[boleta](../../docs/glosarios/letra-b.md):** Comprobante que se entrega a quien compra como consumidor final.
+- **[contabilidad tributaria](../../docs/glosarios/letra-c.md):** Registros de la empresa que sirven para calcular y justificar los impuestos que paga.
+- **[contribución de bienes raíces](../../docs/glosarios/letra-c.md):** Impuesto que se paga cada año por ser dueño de una casa, terreno u otro inmueble.
+- **[contribuyente](../../docs/glosarios/letra-c.md):** Persona o empresa que debe pagar un impuesto.
+- **[convenio para evitar la doble tributación](../../docs/glosarios/letra-c.md):** Tratado entre países para que una misma ganancia no pague impuestos dos veces.
+- **[crédito fiscal](../../docs/glosarios/letra-c.md):** Descuento del IVA ya pagado en las compras contra el IVA cobrado en las ventas.
+- **[débito fiscal](../../docs/glosarios/letra-d.md):** El IVA que cobra el vendedor a sus clientes y debe entregar al Fisco.
+- **[declaración de impuestos](../../docs/glosarios/letra-d.md):** Informe que se presenta al Servicio de Impuestos Internos con los ingresos y datos para calcular el impuesto.
+- **[derechos municipales](../../docs/glosarios/letra-d.md):** Pagos que se hacen a la municipalidad por permisos y servicios, como construir.
+- **[devolución de impuestos](../../docs/glosarios/letra-d.md):** Dinero que el Fisco regresa al contribuyente cuando pagó de más.
+- **[doble imposición](../../docs/glosarios/letra-d.md):** Que el mismo ingreso pague impuestos en dos países.
+- **[documento tributario electrónico](../../docs/glosarios/letra-d.md):** Factura, boleta u otro papel de venta emitido por medios electrónicos y reconocido por el Fisco.
+- **[elusión tributaria](../../docs/glosarios/letra-e.md):** Usar maniobras artificiosas para pagar menos impuestos sin violar directamente la ley.
+- **[establecimiento permanente](../../docs/glosarios/letra-e.md):** Presencia estable de una empresa extranjera en otro país, que justifica cobrarle impuestos allí.
+- **[evasión tributaria](../../docs/glosarios/letra-e.md):** Ocultar ingresos o engañar para no pagar impuestos.
+- **[exención tributaria](../../docs/glosarios/letra-e.md):** Caso en que la ley dice que, aunque se cumpla la situación gravada, no se paga el impuesto.
+- **[exportación](../../docs/glosarios/letra-e.md):** Venta de bienes o servicios al extranjero.
+- **[factura](../../docs/glosarios/letra-f.md):** Documento que un vendedor entrega para registrar una venta, con datos del comprador y los impuestos.
+- **[giro de impuestos](../../docs/glosarios/letra-g.md):** Cobro formal que el Fisco emite cuando determina que se debe un impuesto.
+- **[hecho gravado](../../docs/glosarios/letra-h.md):** Situación que, cuando ocurre, hace nacer la obligación de pagar un impuesto.
+- **[igualdad tributaria](../../docs/glosarios/letra-i.md):** Los impuestos deben tratar de igual forma a quienes están en la misma situación y no discriminar sin razón.
+- **[impuesto](../../docs/glosarios/letra-i.md):** Pago al Estado que no da nada a cambio en forma directa; sirve para financiar el gasto de todos.
+- **[impuesto a la herencia](../../docs/glosarios/letra-i.md):** Impuesto que se paga al recibir bienes de una persona fallecida.
+- **[impuesto a la renta](../../docs/glosarios/letra-i.md):** Impuesto que se paga por las ganancias o ingresos que se obtienen en un año.
+- **[impuesto a las donaciones](../../docs/glosarios/letra-i.md):** Impuesto por recibir bienes en vida como regalo de otra persona.
+- **[impuesto adicional](../../docs/glosarios/letra-i.md):** Impuesto que paga quien no vive ni tiene domicilio en Chile por rentas obtenidas en el país.
+- **[impuesto al valor agregado](../../docs/glosarios/letra-i.md):** Impuesto que se cobra en cada venta, sobre el valor que se agrega.
+- **[impuesto de primera categoría](../../docs/glosarios/letra-i.md):** Impuesto que pagan las empresas por las utilidades de su actividad.
+- **[impuesto de segunda categoría](../../docs/glosarios/letra-i.md):** Impuesto que pagan trabajadores dependientes y algunos profesionales sobre sus sueldos.
+- **[impuesto global complementario](../../docs/glosarios/letra-i.md):** Impuesto anual que pagan las personas por el total de sus ingresos del año.
+- **[infracción tributaria](../../docs/glosarios/letra-i.md):** Incumplimiento de una norma tributaria que puede ser sancionado con multa.
+- **[ingreso no constitutivo de renta](../../docs/glosarios/letra-i.md):** Dinero que recibes pero que la ley dice que no cuenta como ganancia para efectos de impuesto.
+- **[inicio de actividades](../../docs/glosarios/letra-i.md):** Aviso formal al Servicio de Impuestos Internos de que una persona o empresa comienza a trabajar o a vender.
+- **[intercambio de información tributaria](../../docs/glosarios/letra-i.md):** Cooperación entre autoridades de distintos países para compartir datos y controlar impuestos.
+- **[no confiscatoriedad](../../docs/glosarios/letra-n.md):** Los impuestos no pueden ser tan altos que le quiten a la persona lo que es suyo.
+- **[norma general antielusión](../../docs/glosarios/letra-n.md):** Regla que permite al Fisco desconocer operaciones hechas solo para no pagar impuestos.
+- **[obligación tributaria](../../docs/glosarios/letra-o.md):** Deber de pagar un impuesto que nace cuando se cumple lo que la ley describe.
+- **[operación renta](../../docs/glosarios/letra-o.md):** Período anual en que las personas y empresas declaran sus rentas del año anterior.
+- **[pago provisional mensual](../../docs/glosarios/letra-p.md):** Anticipo mensual de impuestos que las empresas pagan antes de la declaración anual.
+- **[paraíso tributario](../../docs/glosarios/letra-p.md):** País o territorio con impuestos muy bajos o poca transparencia usado para ocultar ingresos.
+- **[patente municipal](../../docs/glosarios/letra-p.md):** Permiso y pago anual a la municipalidad para poder operar un negocio.
+- **[planificación tributaria](../../docs/glosarios/letra-p.md):** Ordenar los negocios para pagar los impuestos que corresponde, sin artificios.
+- **[precios de transferencia](../../docs/glosarios/letra-p.md):** Precios entre empresas del mismo grupo, que deben ser similares a los del mercado.
+- **[prescripción tributaria](../../docs/glosarios/letra-p.md):** Pérdida del derecho del Fisco de cobrar o del contribuyente de pedir por el paso del tiempo.
+- **[principio de legalidad tributaria](../../docs/glosarios/letra-p.md):** Solo una ley puede crear o cambiar impuestos; ni una autoridad ni un reglamento pueden hacerlo por sí solos.
+- **[querella por delito tributario](../../docs/glosarios/letra-q.md):** Acción penal que el Fisco presenta contra quien cometió un delito de impuestos.
+- **[régimen de renta atribuida](../../docs/glosarios/letra-r.md):** Forma de tributar en que los dueños pagan impuesto por las utilidades de la empresa, se retiren o no.
+- **[régimen pro pyme](../../docs/glosarios/letra-r.md):** Forma simplificada de tributar pensada para empresas pequeñas y medianas.
+- **[remanente de crédito fiscal](../../docs/glosarios/letra-r.md):** Saldo de IVA a favor que queda cuando el IVA pagado en compras supera el cobrado en ventas.
+- **[renta](../../docs/glosarios/letra-r.md):** Ganancia o ingreso que una persona o empresa obtiene y que la ley considera sujeto a impuesto.
+- **[renta de fuente chilena](../../docs/glosarios/letra-r.md):** Ingresos que provienen de bienes o actividades en Chile y que pagan impuesto aquí.
+- **[residencia tributaria](../../docs/glosarios/letra-r.md):** Lugar donde una persona o empresa se considera vinculada para efectos de pagar impuestos.
+- **[retención de impuestos](../../docs/glosarios/letra-r.md):** Descuento que un tercero hace de un pago para enterarlo al Fisco por cuenta de otro.
+- **[rol único tributario](../../docs/glosarios/letra-r.md):** Número de identificación que usan personas y empresas para sus trámites tributarios.
+- **[simulación tributaria](../../docs/glosarios/letra-s.md):** Fingir un acto o negocio que en realidad no es el que se hizo, para pagar menos impuesto.
+- **[sociedad de inversiones](../../docs/glosarios/letra-s.md):** Empresa creada para administrar inversiones de sus socios, no para producir bienes o servicios.
+- **[sujeto activo](../../docs/glosarios/letra-s.md):** El Estado o ente público que tiene derecho a cobrar el impuesto.
+- **[sujeto pasivo](../../docs/glosarios/letra-s.md):** Quien tiene que pagar el impuesto o cumplir lo que la ley tributaria le exige.
+- **[tasa](../../docs/glosarios/letra-t.md):** Pago por un servicio concreto que el Estado presta a quien lo pide, como un trámite.
+- **[tasa impositiva](../../docs/glosarios/letra-t.md):** Porcentaje que se aplica sobre el monto gravado para saber cuánto impuesto se paga.
+- **[tributo](../../docs/glosarios/letra-t.md):** Pago obligatorio que las personas y empresas hacen al Estado para financiar los gastos públicos.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1100. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

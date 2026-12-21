@@ -238,6 +238,60 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0989 | Evaluación aplicada | cierre | planificada |
 | 0990 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+49 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[accidente de trayecto](../../docs/glosarios/letra-a.md):** Accidente ocurrido en el camino directo entre la casa y el trabajo.
+- **[accidente del trabajo](../../docs/glosarios/letra-a.md):** Daño que sufre una persona por causa o con ocasión de su trabajo.
+- **[administradora de fondos de pensiones](../../docs/glosarios/letra-a.md):** Empresa que administra el ahorro previsional de los trabajadores.
+- **[afiliado](../../docs/glosarios/letra-a.md):** Persona inscrita en el sistema de pensiones o de salud.
+- **[carta de despido](../../docs/glosarios/letra-c.md):** Documento que informa al trabajador por qué se le despide.
+- **[cobranza previsional](../../docs/glosarios/letra-c.md):** Cobrar al empleador las cotizaciones que no pagó.
+- **[comité paritario](../../docs/glosarios/letra-c.md):** Grupo de trabajadores y empresa que cuida la seguridad en el trabajo.
+- **[conciliación laboral](../../docs/glosarios/letra-c.md):** Acuerdo entre las partes propuesto por el juez para terminar el conflicto.
+- **[control de asistencia](../../docs/glosarios/letra-c.md):** Sistema donde se anota la hora de entrada y salida del trabajador.
+- **[cotización previsional](../../docs/glosarios/letra-c.md):** Aporte mensual que se descuenta del sueldo para pensión y salud.
+- **[deber de protección del empleador](../../docs/glosarios/letra-d.md):** Obligación de cuidar la vida y salud de quienes trabajan.
+- **[demanda laboral](../../docs/glosarios/letra-d.md):** Escrito con el que el trabajador reclama sus derechos ante el tribunal.
+- **[derechos fundamentales del trabajador](../../docs/glosarios/letra-d.md):** Derechos de toda persona, como la intimidad o la honra, que también rigen dentro de la empresa.
+- **[desafuero](../../docs/glosarios/letra-d.md):** Autorización judicial para despedir a quien tiene fuero.
+- **[Dirección del Trabajo](../../docs/glosarios/letra-d.md):** Organismo del Estado que fiscaliza que se cumplan las leyes laborales.
+- **[enfermedad profesional](../../docs/glosarios/letra-e.md):** Enfermedad causada por el trabajo que se hace.
+- **[exhibición de documentos](../../docs/glosarios/letra-e.md):** Obligación de mostrar documentos pedidos por la otra parte.
+- **[impulso procesal de oficio](../../docs/glosarios/letra-i.md):** El tribunal avanza el juicio sin que las partes tengan que pedirlo.
+- **[indicios de laboralidad](../../docs/glosarios/letra-i.md):** Señales de la vida real que muestran que alguien en verdad trabaja como empleado.
+- **[Inspección del Trabajo](../../docs/glosarios/letra-i.md):** Oficina pública que fiscaliza que se cumplan las leyes laborales.
+- **[Juzgado de Letras del Trabajo](../../docs/glosarios/letra-j.md):** Tribunal que resuelve conflictos entre trabajadores y empleadores.
+- **[ley de protección al empleo](../../docs/glosarios/letra-l.md):** Reglas que permiten suspender o reducir jornada en crisis, manteniendo el vínculo.
+- **[licencia médica](../../docs/glosarios/letra-l.md):** Autorización de reposo del trabajador por enfermedad.
+- **[liquidación de cobranza](../../docs/glosarios/letra-l.md):** Cálculo de lo que se debe pagar tras la sentencia.
+- **[multa administrativa laboral](../../docs/glosarios/letra-m.md):** Sanción en dinero que impone la autoridad por incumplir normas laborales.
+- **[mutualidad](../../docs/glosarios/letra-m.md):** Entidad que administra el seguro de accidentes laborales.
+- **[nulidad del despido](../../docs/glosarios/letra-n.md):** Sanción que obliga a pagar sueldos si no se pagaron las cotizaciones al despedir.
+- **[pensión](../../docs/glosarios/letra-p.md):** Pago periódico que recibe una persona al retirarse o por invalidez o muerte.
+- **[pensión de invalidez](../../docs/glosarios/letra-p.md):** Pensión para quien no puede trabajar por enfermedad o accidente.
+- **[pensión de sobrevivencia](../../docs/glosarios/letra-p.md):** Pensión para la familia de la persona fallecida.
+- **[prevención de riesgos](../../docs/glosarios/letra-p.md):** Medidas para evitar accidentes y enfermedades laborales.
+- **[principio de concentración](../../docs/glosarios/letra-p.md):** Se trata de resolver todo en pocas audiencias seguidas.
+- **[principio de inmediación](../../docs/glosarios/letra-p.md):** El juez debe presenciar directamente las pruebas.
+- **[principio de oralidad](../../docs/glosarios/letra-p.md):** El juicio se hace hablando en audiencia, no solo por escrito.
+- **[procedimiento monitorio](../../docs/glosarios/letra-p.md):** Trámite rápido para reclamos laborales de menor monto: el juez puede acoger el reclamo de inmediato y, si la otra parte no reclama a tiempo, esa decisión queda firme.
+- **[prueba confesional](../../docs/glosarios/letra-p.md):** Declaración de la parte sobre hechos que la perjudican.
+- **[recargo legal de la indemnización](../../docs/glosarios/letra-r.md):** Aumento del pago cuando el despido se declara injustificado.
+- **[reclamo de multa](../../docs/glosarios/letra-r.md):** Reclamar judicialmente una sanción de la Inspección del Trabajo.
+- **[recurso de apelación (laboral)](../../docs/glosarios/letra-r.md):** Pedir a un tribunal superior que revise ciertas resoluciones laborales.
+- **[recurso de nulidad laboral](../../docs/glosarios/letra-r.md):** Recurso para anular una sentencia laboral por graves errores.
+- **[recurso de unificación de jurisprudencia](../../docs/glosarios/letra-r.md):** Recurso para que la Corte Suprema uniforme criterios cuando los tribunales fallan distinto.
+- **[responsabilidad civil del empleador](../../docs/glosarios/letra-r.md):** Obligación de la empresa de compensar el daño que sufre un trabajador por falta de seguridad.
+- **[seguridad social](../../docs/glosarios/letra-s.md):** Sistema que protege a las personas ante riesgos como enfermedad, vejez o desempleo.
+- **[seguro de accidentes del trabajo](../../docs/glosarios/letra-s.md):** Seguro que cubre accidentes y enfermedades causados por el trabajo.
+- **[seguro de cesantía](../../docs/glosarios/letra-s.md):** Seguro que da un ingreso temporal a quien pierde su empleo.
+- **[sistema de capitalización individual](../../docs/glosarios/letra-s.md):** Sistema de pensiones donde cada persona ahorra en su propia cuenta y su pensión depende de lo ahorrado.
+- **[subsidio por incapacidad laboral](../../docs/glosarios/letra-s.md):** Dinero que reemplaza el sueldo mientras se está con licencia.
+- **[trabajador independiente](../../docs/glosarios/letra-t.md):** Quien trabaja por cuenta propia, sin jefe ni horario impuesto.
+- **[tutela laboral](../../docs/glosarios/letra-t.md):** Protección especial que permite al trabajador reclamar cuando la empresa vulnera sus derechos fundamentales.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0988. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

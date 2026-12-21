@@ -228,6 +228,47 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1266 | Evaluación aplicada | cierre | planificada |
 | 1267 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+
+- **[acreditación de prestadores](../../docs/glosarios/letra-a.md):** Certificación de que un centro de salud cumple estándares de calidad.
+- **[alta médica](../../docs/glosarios/letra-a.md):** Autorización del médico para que el paciente deje el hospital.
+- **[autorización sanitaria](../../docs/glosarios/letra-a.md):** Permiso que da la autoridad de salud para funcionar a locales y establecimientos.
+- **[cementerio](../../docs/glosarios/letra-c.md):** Lugar autorizado para sepultar cadáveres, sujeto a normas sanitarias.
+- **[comité ético científico](../../docs/glosarios/letra-c.md):** Grupo que revisa si una investigación con personas es ética.
+- **[consentimiento informado](../../docs/glosarios/letra-c.md):** Es la autorización que da un paciente luego de que le explican en qué consiste un tratamiento y sus riesgos.
+- **[cotización de salud](../../docs/glosarios/letra-c.md):** Parte del sueldo que se destina a financiar la salud del trabajador.
+- **[cuidados paliativos](../../docs/glosarios/letra-c.md):** Atención para aliviar el dolor y mejorar la calidad de vida de enfermos graves.
+- **[directriz anticipada](../../docs/glosarios/letra-d.md):** Instrucciones que alguien deja para su tratamiento si no puede decidir después.
+- **[donante de órganos](../../docs/glosarios/letra-d.md):** Persona que permite que sus órganos se usen para salvar a otros.
+- **[emergencia sanitaria](../../docs/glosarios/letra-e.md):** Situación grave de salud pública en que la autoridad puede tomar medidas excepcionales.
+- **[ensayo clínico](../../docs/glosarios/letra-e.md):** Estudio con personas para ver si un tratamiento funciona y es seguro.
+- **[eutanasia](../../docs/glosarios/letra-e.md):** Poner fin a la vida de una persona enferma para evitar su sufrimiento.
+- **[falta de servicio sanitario](../../docs/glosarios/letra-f.md):** Es cuando un hospital público atiende mal o tarde, y por eso causa un daño a un paciente.
+- **[farmacovigilancia](../../docs/glosarios/letra-f.md):** Vigilancia de los efectos no deseados de los medicamentos.
+- **[ficha clínica](../../docs/glosarios/letra-f.md):** Es el registro donde se anotan los datos de salud y tratamientos de un paciente.
+- **[Fonasa](../../docs/glosarios/letra-f.md):** Es el seguro público de salud en Chile.
+- **[garantías explícitas en salud](../../docs/glosarios/letra-g.md):** Es un conjunto de enfermedades con acceso, plazos y costos garantizados por ley.
+- **[historia clínica](../../docs/glosarios/letra-h.md):** Registro de la atención y evolución de un paciente.
+- **[internación involuntaria](../../docs/glosarios/letra-i.md):** Hospitalización psiquiátrica que se hace sin que la persona la acepte.
+- **[interrupción del embarazo](../../docs/glosarios/letra-i.md):** Término voluntario de un embarazo en las situaciones que la ley permite.
+- **[Isapre](../../docs/glosarios/letra-i.md):** Es una empresa privada de salud donde las personas pueden afiliarse y pagar su plan.
+- **[lex artis](../../docs/glosarios/letra-l.md):** Reglas y buenas prácticas de una profesión, como la medicina.
+- **[muerte encefálica](../../docs/glosarios/letra-m.md):** Pérdida total y definitiva de funciones del cerebro.
+- **[negligencia médica](../../docs/glosarios/letra-n.md):** Error o descuido grave de un profesional de la salud que daña al paciente.
+- **[obligación de medios](../../docs/glosarios/letra-o.md):** Compromiso de hacer lo posible, sin garantizar un resultado.
+- **[prestador de salud](../../docs/glosarios/letra-p.md):** Hospital, clínica, consultorio o profesional que entrega atención médica.
+- **[receta médica](../../docs/glosarios/letra-r.md):** Documento donde el médico indica un medicamento.
+- **[registro sanitario](../../docs/glosarios/letra-r.md):** Autorización para vender un medicamento o alimento.
+- **[secreto profesional médico](../../docs/glosarios/letra-s.md):** Deber del médico de no revelar lo que sabe de su paciente.
+- **[seguro de salud](../../docs/glosarios/letra-s.md):** Sistema que cubre parte de los gastos médicos de una persona.
+- **[servicios funerarios](../../docs/glosarios/letra-s.md):** Servicios que se contratan para velar, trasladar y sepultar o cremar a una persona fallecida.
+- **[sumario sanitario](../../docs/glosarios/letra-s.md):** Investigación de la autoridad de salud ante una infracción.
+- **[Superintendencia de Salud](../../docs/glosarios/letra-s.md):** Es el organismo que supervisa a las isapres, al Fonasa y a los prestadores de salud.
+- **[trasplante](../../docs/glosarios/letra-t.md):** Cirugía en que un órgano sano reemplaza a uno enfermo.
+- **[urgencia vital](../../docs/glosarios/letra-u.md):** Situación en que una persona puede morir o quedar con grave daño si no la atienden de inmediato.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1265. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

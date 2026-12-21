@@ -262,6 +262,102 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0946 | Evaluación aplicada | cierre | planificada |
 | 0947 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+91 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[acoso laboral](../../docs/glosarios/letra-a.md):** Maltrato repetido en el trabajo que humilla o daña a la persona.
+- **[acoso laboral (procedimiento de denuncia)](../../docs/glosarios/letra-a.md):** Camino interno o administrativo para denunciar maltrato en el trabajo.
+- **[acoso sexual](../../docs/glosarios/letra-a.md):** Es el requerimiento sexual no deseado hecho por alguien, en especial en el trabajo, que perjudica a quien lo recibe.
+- **[ajenidad](../../docs/glosarios/letra-a.md):** Trabajar para otro, que se queda con los frutos y asume los riesgos del negocio.
+- **[anexo de contrato](../../docs/glosarios/letra-a.md):** Documento firmado después que cambia algo del contrato de trabajo.
+- **[asignación](../../docs/glosarios/letra-a.md):** Pago adicional por un gasto o condición, como movilización o colación.
+- **[autodespido](../../docs/glosarios/letra-a.md):** Cuando el trabajador se va porque el empleador lo incumplió gravemente y reclama como si lo hubieran despedido.
+- **[caducidad del contrato](../../docs/glosarios/letra-c.md):** Pérdida del contrato por una falta grave del trabajador.
+- **[carta de despido](../../docs/glosarios/letra-c.md):** Documento que informa al trabajador por qué se le despide.
+- **[causal de término del contrato](../../docs/glosarios/letra-c.md):** Razón que la ley permite para terminar un contrato de trabajo.
+- **[cláusula del contrato de trabajo](../../docs/glosarios/letra-c.md):** Cada punto que se acuerda en el contrato: sueldo, horario, lugar y tareas.
+- **[Código del Trabajo](../../docs/glosarios/letra-c.md):** Ley que reúne las reglas principales sobre contratos de trabajo, jornada, sueldos y despidos.
+- **[comisión](../../docs/glosarios/letra-c.md):** Pago que depende del resultado de las ventas realizadas.
+- **[contratista](../../docs/glosarios/letra-c.md):** Empresa que se obliga a hacer un trabajo para otra, con sus propios trabajadores.
+- **[contrato a honorarios](../../docs/glosarios/letra-c.md):** Acuerdo para prestar un servicio pagando por boleta, sin ser empleado.
+- **[contrato a plazo fijo](../../docs/glosarios/letra-c.md):** Contrato de trabajo que termina en una fecha acordada.
+- **[contrato de trabajo](../../docs/glosarios/letra-c.md):** Acuerdo por el cual una persona trabaja para otra bajo sus órdenes y recibe un pago.
+- **[contrato de trabajo (elementos)](../../docs/glosarios/letra-c.md):** Lo que debe haber para que exista un contrato de trabajo: servicio, pago y dependencia.
+- **[contrato indefinido](../../docs/glosarios/letra-c.md):** Contrato de trabajo sin fecha de término.
+- **[contrato por obra o faena](../../docs/glosarios/letra-c.md):** Contrato que dura lo que dura una tarea o proyecto concreto.
+- **[control de asistencia](../../docs/glosarios/letra-c.md):** Sistema donde se anota la hora de entrada y salida del trabajador.
+- **[deber de protección del empleador](../../docs/glosarios/letra-d.md):** Obligación de cuidar la vida y salud de quienes trabajan.
+- **[derecho a desconexión](../../docs/glosarios/letra-d.md):** Derecho a no contestar mensajes ni llamadas del trabajo durante el descanso.
+- **[derecho a información y retención](../../docs/glosarios/letra-d.md):** Facultad de la empresa principal de exigir antecedentes y retener pagos para cumplir obligaciones laborales.
+- **[derecho de reunión y de no discriminación laboral](../../docs/glosarios/letra-d.md):** Garantía de que en el trabajo no se discrimine por motivos prohibidos.
+- **[derechos fundamentales del trabajador](../../docs/glosarios/letra-d.md):** Derechos de toda persona, como la intimidad o la honra, que también rigen dentro de la empresa.
+- **[desafuero](../../docs/glosarios/letra-d.md):** Autorización judicial para despedir a quien tiene fuero.
+- **[descanso semanal](../../docs/glosarios/letra-d.md):** Días libres a la semana en que no se debe trabajar.
+- **[descuento legal](../../docs/glosarios/letra-d.md):** Monto que se rebaja del sueldo porque la ley lo exige, como cotizaciones.
+- **[despido disciplinario](../../docs/glosarios/letra-d.md):** Despido que se funda en faltas o incumplimientos del trabajador.
+- **[despido injustificado](../../docs/glosarios/letra-d.md):** Despido que el juez considera sin causa suficiente.
+- **[despido por necesidades de la empresa](../../docs/glosarios/letra-d.md):** Término del contrato por razones económicas u organizacionales, no por culpa del trabajador.
+- **[empleador](../../docs/glosarios/letra-e.md):** Persona o empresa que contrata a un trabajador y le paga por su trabajo.
+- **[empresa de servicios transitorios](../../docs/glosarios/letra-e.md):** Empresa que pone trabajadores a disposición de otra por tiempo limitado.
+- **[empresa (laboral)](../../docs/glosarios/letra-e.md):** Conjunto de personas y medios organizados bajo una dirección para un fin, aunque tenga varios locales.
+- **[empresa principal](../../docs/glosarios/letra-e.md):** La empresa que contrata a otra para que haga parte de su trabajo.
+- **[escrituración del contrato](../../docs/glosarios/letra-e.md):** Dejar el contrato de trabajo por escrito y firmado dentro del plazo legal.
+- **[feriado anual](../../docs/glosarios/letra-f.md):** Vacaciones pagadas del trabajador.
+- **[finiquito](../../docs/glosarios/letra-f.md):** Documento que cierra la relación laboral y deja constancia de lo pagado.
+- **[fuentes del derecho del trabajo](../../docs/glosarios/letra-f.md):** Los lugares de donde salen las reglas laborales: la ley, los contratos, los acuerdos y la costumbre.
+- **[fuero maternal](../../docs/glosarios/letra-f.md):** Protección que impide despedir a una trabajadora durante el embarazo y un tiempo después del parto sin autorización de un juez.
+- **[gratificación](../../docs/glosarios/letra-g.md):** Parte de las utilidades o pago adicional que reciben los trabajadores.
+- **[horas extraordinarias](../../docs/glosarios/letra-h.md):** Horas trabajadas por sobre la jornada pactada, que se pagan con recargo.
+- **[inclusión laboral de personas con discapacidad](../../docs/glosarios/letra-i.md):** Reglas para que las personas con discapacidad puedan trabajar en igualdad.
+- **[indemnización por años de servicio](../../docs/glosarios/letra-i.md):** Pago que recibe el trabajador por el tiempo trabajado cuando lo despiden sin causa.
+- **[indemnización sustitutiva del aviso previo](../../docs/glosarios/letra-i.md):** Dinero que se paga cuando no se avisó con anticipación el despido.
+- **[indicios de laboralidad](../../docs/glosarios/letra-i.md):** Señales de la vida real que muestran que alguien en verdad trabaja como empleado.
+- **[ingreso mínimo](../../docs/glosarios/letra-i.md):** Monto mínimo que la ley permite pagar por una jornada completa.
+- **[irrenunciabilidad de derechos laborales](../../docs/glosarios/letra-i.md):** El trabajador no puede renunciar por adelantado a los derechos mínimos que la ley le da mientras dura el contrato.
+- **[ius variandi](../../docs/glosarios/letra-i.md):** Facultad del empleador de cambiar algunas condiciones del trabajo, dentro de límites legales.
+- **[jornada de trabajo](../../docs/glosarios/letra-j.md):** Las horas que cada día o semana la persona debe dedicar a su trabajo.
+- **[jornada parcial](../../docs/glosarios/letra-j.md):** Jornada de trabajo más corta que la completa.
+- **[jornada pasiva](../../docs/glosarios/letra-j.md):** Tiempo que se está a disposición sin trabajar activamente, como en traslados.
+- **[ley de protección al empleo](../../docs/glosarios/letra-l.md):** Reglas que permiten suspender o reducir jornada en crisis, manteniendo el vínculo.
+- **[liquidación de sueldo](../../docs/glosarios/letra-l.md):** Documento que muestra qué se pagó y qué se descontó en el mes.
+- **[mutuo acuerdo de las partes](../../docs/glosarios/letra-m.md):** Terminar el contrato porque ambas partes lo deciden.
+- **[norma más favorable](../../docs/glosarios/letra-n.md):** Si dos reglas se aplican al mismo caso, se usa la que más beneficia al trabajador.
+- **[nulidad del despido](../../docs/glosarios/letra-n.md):** Sanción que obliga a pagar sueldos si no se pagaron las cotizaciones al despedir.
+- **[pacto de horas extraordinarias](../../docs/glosarios/letra-p.md):** Acuerdo escrito para trabajar horas extra cuando haya necesidad de la empresa.
+- **[permiso laboral](../../docs/glosarios/letra-p.md):** Autorización para ausentarse del trabajo por un motivo legal, como nacimiento o fallecimiento.
+- **[permiso postnatal parental](../../docs/glosarios/letra-p.md):** Tiempo adicional de descanso tras el parto, que puede usar la madre o el padre.
+- **[prenatal y postnatal](../../docs/glosarios/letra-p.md):** Descansos pagados de la madre antes y después del parto.
+- **[presunción de laboralidad](../../docs/glosarios/letra-p.md):** Si alguien trabaja bajo las órdenes de otro, se supone que es trabajador, aunque haya firmado otro tipo de contrato.
+- **[primacía de la realidad](../../docs/glosarios/letra-p.md):** Importa lo que de verdad ocurre en el trabajo, no lo que diga el papel firmado.
+- **[principio de continuidad laboral](../../docs/glosarios/letra-p.md):** La idea de que, en lo posible, el contrato de trabajo debe mantenerse en el tiempo.
+- **[principio protector](../../docs/glosarios/letra-p.md):** El Derecho del Trabajo busca equilibrar la relación porque el trabajador suele tener menos poder que su empleador.
+- **[recargo legal de la indemnización](../../docs/glosarios/letra-r.md):** Aumento del pago cuando el despido se declara injustificado.
+- **[reglamento interno](../../docs/glosarios/letra-r.md):** Documento con las reglas de orden, higiene y seguridad de la empresa.
+- **[remuneración](../../docs/glosarios/letra-r.md):** Todo lo que el trabajador recibe de su empleador a cambio de su trabajo.
+- **[renuncia del trabajador](../../docs/glosarios/letra-r.md):** Decisión del propio trabajador de terminar su contrato.
+- **[responsabilidad solidaria](../../docs/glosarios/letra-r.md):** Todos los responsables pueden ser cobrados por la deuda completa.
+- **[responsabilidad subsidiaria](../../docs/glosarios/letra-r.md):** Se cobra a un segundo responsable solo si el primero no paga.
+- **[sala cuna](../../docs/glosarios/letra-s.md):** Servicio de cuidado de hijos pequeños que ciertas empresas deben ofrecer o pagar.
+- **[sistema excepcional de jornada](../../docs/glosarios/letra-s.md):** Forma especial de organizar los horarios, por ejemplo en faenas aisladas, que requiere autorización.
+- **[subcontratación](../../docs/glosarios/letra-s.md):** Cuando una empresa encarga parte de su trabajo a otra, que usa a sus propios trabajadores.
+- **[subordinación o dependencia](../../docs/glosarios/letra-s.md):** Cuando una persona trabaja bajo las órdenes y la supervisión de otra, que le indica cómo, cuándo y dónde hacer su labor.
+- **[sueldo base](../../docs/glosarios/letra-s.md):** Pago fijo mensual que recibe el trabajador, sin extras.
+- **[suministro de trabajadores](../../docs/glosarios/letra-s.md):** Una empresa pone a disposición de otra a personas que trabajan para ella.
+- **[teletrabajo](../../docs/glosarios/letra-t.md):** Trabajar para la empresa desde la casa u otro lugar, usando medios tecnológicos.
+- **[trabajador](../../docs/glosarios/letra-t.md):** Persona que presta servicios a otra, bajo su dirección, a cambio de un pago.
+- **[trabajador a honorarios](../../docs/glosarios/letra-t.md):** Persona que presta servicios y emite boletas, sin ser empleada formal de quien la contrata.
+- **[trabajador agrícola](../../docs/glosarios/letra-t.md):** Persona que trabaja en el campo, en cultivos y labores de temporada.
+- **[trabajador artista y de espectáculos](../../docs/glosarios/letra-t.md):** Quien trabaja en actividades artísticas, como actores, músicos o técnicos de escena.
+- **[trabajador de casa particular](../../docs/glosarios/letra-t.md):** Persona que hace aseo y cuidados en un hogar a cambio de un pago.
+- **[trabajador independiente](../../docs/glosarios/letra-t.md):** Quien trabaja por cuenta propia, sin jefe ni horario impuesto.
+- **[trabajo en plataformas digitales](../../docs/glosarios/letra-t.md):** Trabajo que se organiza y paga a través de una aplicación, como el reparto o el transporte.
+- **[trabajo infantil](../../docs/glosarios/letra-t.md):** Trabajo realizado por menores de edad que la ley prohíbe o limita.
+- **[turno](../../docs/glosarios/letra-t.md):** Horario rotativo en que se reparte el trabajo en varios equipos.
+- **[tutela laboral](../../docs/glosarios/letra-t.md):** Protección especial que permite al trabajador reclamar cuando la empresa vulnera sus derechos fundamentales.
+- **[vacaciones](../../docs/glosarios/letra-v.md):** Descanso pagado al que tiene derecho quien trabaja después de un tiempo de trabajo.
+- **[violencia en el trabajo](../../docs/glosarios/letra-v.md):** Agresiones o maltrato, físico o verbal, dentro del ámbito laboral.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0945. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

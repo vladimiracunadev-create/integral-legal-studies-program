@@ -191,6 +191,36 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1988 | Evaluación aplicada | cierre | planificada |
 | 1989 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[adaptación al cambio climático](../../docs/glosarios/letra-a.md):** Ajustes para reducir daños del cambio climático.
+- **[alerta temprana](../../docs/glosarios/letra-a.md):** Aviso anticipado para que la población se proteja.
+- **[amenaza natural](../../docs/glosarios/letra-a.md):** Fenómeno como un terremoto o inundación que puede causar daño.
+- **[bombero voluntario](../../docs/glosarios/letra-b.md):** Persona que combate incendios y atiende emergencias sin sueldo.
+- **[Cuerpo de Bomberos](../../docs/glosarios/letra-c.md):** Institución voluntaria que combate incendios y atiende emergencias.
+- **[daño por caso fortuito](../../docs/glosarios/letra-d.md):** Daño inevitable por un hecho imprevisto, que puede eximir de responsabilidad.
+- **[desastre](../../docs/glosarios/letra-d.md):** Daño muy grande causado por un fenómeno natural o humano.
+- **[desplazado ambiental](../../docs/glosarios/letra-d.md):** Persona que debe dejar su hogar por causas ambientales.
+- **[emergencia](../../docs/glosarios/letra-e.md):** Situación grave y repentina que exige actuar rápido.
+- **[emergencia sanitaria](../../docs/glosarios/letra-e.md):** Situación grave de salud pública en que la autoridad puede tomar medidas excepcionales.
+- **[estados de excepción constitucional](../../docs/glosarios/letra-e.md):** Situaciones graves, como guerra o catástrofe, en que la Constitución permite restringir temporalmente algunos derechos.
+- **[evacuación](../../docs/glosarios/letra-e.md):** Salida ordenada de personas de una zona peligrosa.
+- **[fuerza mayor](../../docs/glosarios/letra-f.md):** Hecho imprevisible que no se puede resistir, como un terremoto.
+- **[gestión del riesgo de desastres](../../docs/glosarios/letra-g.md):** Forma de prevenir y reducir daños por catástrofes.
+- **[incendio forestal](../../docs/glosarios/letra-i.md):** Fuego que se propaga en bosques o campos.
+- **[litigio climático](../../docs/glosarios/letra-l.md):** Juicio para exigir acciones frente al cambio climático.
+- **[mitigación del cambio climático](../../docs/glosarios/letra-m.md):** Acciones para reducir emisiones que causan el cambio climático.
+- **[plan de emergencia](../../docs/glosarios/letra-p.md):** Documento que dice qué hacer ante una emergencia.
+- **[protección civil](../../docs/glosarios/letra-p.md):** Sistema para proteger a las personas y bienes ante desastres.
+- **[reconstrucción](../../docs/glosarios/letra-r.md):** Reparación y levantamiento de lo destruido por un desastre.
+- **[seguro catastrófico](../../docs/glosarios/letra-s.md):** Seguro que cubre terremoto, tsunami y otras catástrofes.
+- **[seguro contra incendio](../../docs/glosarios/letra-s.md):** Seguro que cubre daños por fuego.
+- **[Servicio Nacional de Prevención y Respuesta ante Desastres](../../docs/glosarios/letra-s.md):** Servicio público que coordina el manejo de emergencias.
+- **[vulnerabilidad](../../docs/glosarios/letra-v.md):** Condición que hace más probable sufrir daño por un desastre.
+- **[zona de catástrofe](../../docs/glosarios/letra-z.md):** Área declarada afectada por un desastre.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1987. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

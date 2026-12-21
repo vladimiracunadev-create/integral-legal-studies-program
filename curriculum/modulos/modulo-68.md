@@ -236,6 +236,70 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1422 | Evaluación aplicada | cierre | planificada |
 | 1423 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+59 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+
+- **[adhesión](../../docs/glosarios/letra-a.md):** Cuando un Estado se une a un tratado que otros ya negociaron y firmaron.
+- **[agotamiento de los recursos internos](../../docs/glosarios/letra-a.md):** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional.
+- **[arbitraje interestatal](../../docs/glosarios/letra-a.md):** Los Estados en disputa aceptan que un árbitro decida y respetan su decisión.
+- **[Asamblea General de las Naciones Unidas](../../docs/glosarios/letra-a.md):** El órgano de la ONU donde están representados todos los Estados miembros.
+- **[atribución de conducta al Estado](../../docs/glosarios/letra-a.md):** Reglas que determinan cuándo lo que hizo una persona se considera hecho por el Estado.
+- **[cambio climático (derecho internacional)](../../docs/glosarios/letra-c.md):** El calentamiento del planeta y las reglas internacionales para reducir sus causas y efectos.
+- **[cambio fundamental de circunstancias](../../docs/glosarios/letra-c.md):** Una situación nueva y muy distinta que, en casos muy limitados, permite terminar un tratado.
+- **[Carta de la Organización de los Estados Americanos](../../docs/glosarios/letra-c.md):** El tratado que creó la OEA y define cómo funciona.
+- **[Carta de las Naciones Unidas](../../docs/glosarios/letra-c.md):** El tratado fundacional de la ONU, que fija sus objetivos y órganos.
+- **[circunstancias que excluyen la ilicitud](../../docs/glosarios/letra-c.md):** Situaciones, como la legítima defensa o la fuerza mayor, que justifican una conducta que normalmente sería ilegal.
+- **[Consejo de Seguridad](../../docs/glosarios/letra-c.md):** El órgano de la ONU encargado de mantener la paz y la seguridad internacionales.
+- **[contramedida](../../docs/glosarios/letra-c.md):** Reacción de un Estado que responde a un acto ilegal de otro con una medida que normalmente sería ilegal.
+- **[Convención de Viena sobre el Derecho de los Tratados](../../docs/glosarios/letra-c.md):** Tratado que fija las reglas sobre cómo se hacen, interpretan y terminan los tratados.
+- **[Corte Internacional de Justicia](../../docs/glosarios/letra-c.md):** Tribunal principal de la ONU que resuelve conflictos entre países.
+- **[cosa juzgada internacional](../../docs/glosarios/letra-c.md):** El caso ya resuelto por un tribunal internacional no se vuelve a discutir igual.
+- **[costumbre internacional](../../docs/glosarios/letra-c.md):** Regla que los países siguen de manera constante porque la consideran obligatoria.
+- **[denuncia de un tratado](../../docs/glosarios/letra-d.md):** Cuando un Estado anuncia que se retira de un tratado.
+- **[depositario de un tratado](../../docs/glosarios/letra-d.md):** La entidad que guarda el texto del tratado y los documentos de los Estados que lo aceptan.
+- **[derechos esenciales que emanan de la naturaleza humana](../../docs/glosarios/letra-d.md):** Expresión de la Constitución que reconoce derechos que existen aunque no estén todos escritos en ella.
+- **[espacio ultraterrestre](../../docs/glosarios/letra-e.md):** El espacio más allá de la atmósfera, que no puede ser apropiado por ningún país.
+- **[Estado (derecho internacional)](../../docs/glosarios/letra-e.md):** Una comunidad con territorio, población y gobierno propios, reconocida como país.
+- **[excepción preliminar](../../docs/glosarios/letra-e.md):** Alegación del Estado, al inicio de un caso internacional, para que no se examine el fondo.
+- **[fuentes del derecho internacional](../../docs/glosarios/letra-f.md):** Las maneras en que nacen las reglas entre países: tratados, costumbre y principios generales.
+- **[hecho ilícito internacional](../../docs/glosarios/letra-h.md):** Una conducta de un Estado que incumple una obligación internacional.
+- **[inmunidad de ejecución](../../docs/glosarios/letra-i.md):** Protección de los bienes de un Estado extranjero frente a embargos o remates.
+- **[inmunidad de jurisdicción](../../docs/glosarios/letra-i.md):** Regla por la cual un país no puede ser juzgado por los tribunales de otro sin su consentimiento.
+- **[inmunidad diplomática](../../docs/glosarios/letra-i.md):** Protección que tienen los diplomáticos para que el país donde trabajan no los juzgue ni los detenga.
+- **[integración regional](../../docs/glosarios/letra-i.md):** Cuando varios países se unen para coordinar su economía o su política.
+- **[ius cogens](../../docs/glosarios/letra-i.md):** Normas tan fundamentales que ningún tratado puede contradecirlas.
+- **[jurisdicción de la Corte Internacional de Justicia](../../docs/glosarios/letra-j.md):** Los casos que puede resolver la Corte de La Haya, que dependen de que los Estados la acepten.
+- **[jurisprudencia y doctrina (fuentes auxiliares)](../../docs/glosarios/letra-j.md):** Fallos y opiniones de expertos que ayudan a determinar qué dice el derecho internacional.
+- **[jus cogens](../../docs/glosarios/letra-j.md):** Normas internacionales tan importantes que ningún país puede dejarlas de lado, ni siquiera por un tratado.
+- **[Naciones Unidas](../../docs/glosarios/letra-n.md):** Organización mundial de países creada para mantener la paz y promover los derechos y la cooperación.
+- **[negociación, adopción y firma del tratado](../../docs/glosarios/letra-n.md):** Las primeras etapas para hacer un tratado: conversar los términos, aprobar el texto y firmarlo.
+- **[negociación, buenos oficios, mediación y conciliación](../../docs/glosarios/letra-n.md):** Formas amistosas de resolver una disputa entre Estados, con o sin ayuda de un tercero.
+- **[norma imperativa de derecho internacional](../../docs/glosarios/letra-n.md):** Regla tan fundamental que ningún acuerdo entre países puede dejarla sin efecto.
+- **[nulidad de los tratados](../../docs/glosarios/letra-n.md):** Causas que dejan sin valor a un tratado, como el engaño o la fuerza.
+- **[obligación erga omnes](../../docs/glosarios/letra-o.md):** Obligación que un Estado debe a toda la comunidad internacional, no solo a otro país en particular.
+- **[opinión consultiva](../../docs/glosarios/letra-o.md):** Respuesta de un tribunal internacional a una consulta jurídica, sin resolver un conflicto concreto.
+- **[organización internacional](../../docs/glosarios/letra-o.md):** Una entidad creada por varios Estados para cumplir fines comunes, como la ONU.
+- **[pacta sunt servanda](../../docs/glosarios/letra-p.md):** Principio de que los acuerdos se cumplen.
+- **[principio de precaución](../../docs/glosarios/letra-p.md):** Ante un riesgo grave para el ambiente, se actúa para prevenirlo aunque falte certeza científica total.
+- **[protección diplomática](../../docs/glosarios/letra-p.md):** El Estado reclama a otro Estado en nombre de un nacional suyo perjudicado.
+- **[protocolo facultativo](../../docs/glosarios/letra-p.md):** Un tratado adicional que agrega algo a otro tratado, y que cada Estado decide si acepta o no.
+- **[ratificación](../../docs/glosarios/letra-r.md):** Acto por el cual un país confirma que quedará obligado por un tratado; normalmente sigue a la firma, aunque también puede obligarse por adhesión.
+- **[reconocimiento de Estados y gobiernos](../../docs/glosarios/letra-r.md):** Cuando un país acepta que otro es un Estado o que cierto gobierno lo representa.
+- **[reserva a un tratado](../../docs/glosarios/letra-r.md):** Declaración de un país que dice que no aceptará una parte de un tratado o la entenderá de cierto modo.
+- **[responsabilidad internacional del Estado](../../docs/glosarios/letra-r.md):** Obligación de un país de reparar cuando incumple una de sus obligaciones internacionales.
+- **[Secretaría General de las Naciones Unidas](../../docs/glosarios/letra-s.md):** El órgano administrativo de la ONU, dirigido por su Secretario General.
+- **[Sistema del Tratado Antártico](../../docs/glosarios/letra-s.md):** El conjunto de acuerdos que regulan el uso pacífico y científico de la Antártica.
+- **[soft law](../../docs/glosarios/letra-s.md):** Reglas o recomendaciones internacionales que no obligan jurídicamente, pero orientan la conducta de los países.
+- **[solución pacífica de controversias](../../docs/glosarios/letra-s.md):** Obligación de resolver los conflictos entre países sin usar la fuerza.
+- **[sujeto de derecho internacional](../../docs/glosarios/letra-s.md):** Quien puede tener derechos y deberes directamente según las reglas entre países.
+- **[territorio (derecho internacional)](../../docs/glosarios/letra-t.md):** El espacio de tierra, mar y aire sobre el que un Estado ejerce su autoridad.
+- **[tratado bilateral y multilateral](../../docs/glosarios/letra-t.md):** Un tratado entre dos Estados es bilateral; entre muchos, es multilateral.
+- **[tratado ejecutivo o acuerdo en forma simplificada](../../docs/glosarios/letra-t.md):** Acuerdo que entra en vigor sin pasar por todo el trámite de aprobación de un tratado completo.
+- **[tratado internacional](../../docs/glosarios/letra-t.md):** Acuerdo escrito entre Estados u organizaciones, regido por el derecho internacional.
+- **[Tribunal Internacional del Derecho del Mar](../../docs/glosarios/letra-t.md):** Tribunal especializado en disputas sobre el uso del mar.
+- **[zona de libre comercio y unión aduanera](../../docs/glosarios/letra-z.md):** En la zona de libre comercio los países se rebajan impuestos entre sí; en la unión aduanera, además, cobran lo mismo a terceros.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1421. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

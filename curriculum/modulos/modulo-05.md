@@ -175,6 +175,51 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0079 | Evaluación aplicada | cierre | planificada |
 | 0080 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+40 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+
+- **[accessorium sequitur principale](../../docs/glosarios/letra-a.md):** Lo accesorio sigue la suerte de lo principal.
+- **[ambigüedad](../../docs/glosarios/letra-a.md):** Cuando una palabra o frase puede entenderse de dos o más maneras.
+- **[anfibología](../../docs/glosarios/letra-a.md):** Frase que puede entenderse de dos maneras por cómo está armada.
+- **[arcaísmo forense](../../docs/glosarios/letra-a.md):** Palabra o giro antiguo que se sigue usando en los escritos.
+- **[brocardo](../../docs/glosarios/letra-b.md):** Frase breve, casi siempre en latín, que resume una regla del Derecho.
+- **[calco lingüístico](../../docs/glosarios/letra-c.md):** Copiar la forma de una expresión extranjera y que suene raro o engañe.
+- **[cláusula general](../../docs/glosarios/letra-c.md):** Regla amplia que da al juez un criterio flexible.
+- **[concepto jurídico indeterminado](../../docs/glosarios/letra-c.md):** Expresión abierta, como «buena fe», que se precisa en cada caso.
+- **[consideration](../../docs/glosarios/letra-c.md):** En inglés jurídico, «consideration» es la contraprestación de un contrato, no una mera consideración.
+- **[definición legal](../../docs/glosarios/letra-d.md):** Significado de una palabra que la propia ley establece para sus fines.
+- **[doublet jurídico](../../docs/glosarios/letra-d.md):** Parejas de palabras casi iguales, típicas del inglés legal.
+- **[dura lex sed lex](../../docs/glosarios/letra-d.md):** La ley es dura, pero es la ley.
+- **[estipulación de significado](../../docs/glosarios/letra-e.md):** Decir en un documento qué se entenderá por una palabra.
+- **[falsos amigos](../../docs/glosarios/letra-f.md):** Palabras de otro idioma que se parecen a una española pero significan otra cosa.
+- **[gerundio de posterioridad](../../docs/glosarios/letra-g.md):** Usar un gerundio para algo que ocurrió después, lo que es incorrecto.
+- **[ignorantia juris non excusat](../../docs/glosarios/letra-i.md):** No saber la ley no libera de cumplirla.
+- **[lectura fácil](../../docs/glosarios/letra-l.md):** Texto adaptado para personas con dificultades de comprensión.
+- **[legibilidad](../../docs/glosarios/letra-l.md):** Qué tan fácil es leer un texto.
+- **[lenguaje claro](../../docs/glosarios/letra-l.md):** Escribir los documentos jurídicos de forma que cualquier persona los entienda.
+- **[lenguaje inclusivo en el Derecho](../../docs/glosarios/letra-l.md):** Uso de expresiones que no excluyan a personas, especialmente por género.
+- **[lenguaje jurídico](../../docs/glosarios/letra-l.md):** Forma de hablar y escribir propia del Derecho, con términos técnicos.
+- **[lex posterior](../../docs/glosarios/letra-l.md):** La regla más nueva desplaza a la anterior del mismo nivel.
+- **[lex specialis](../../docs/glosarios/letra-l.md):** La regla especial prevalece sobre la general.
+- **[locución latina](../../docs/glosarios/letra-l.md):** Expresión en latín que se usa en el lenguaje jurídico.
+- **[muletilla jurídica](../../docs/glosarios/letra-m.md):** Frase de relleno que se repite sin agregar nada.
+- **[nemo auditur](../../docs/glosarios/letra-n.md):** Nadie puede aprovecharse de su propia mala conducta para pedir algo.
+- **[nominalización](../../docs/glosarios/letra-n.md):** Convertir acciones en sustantivos, lo que vuelve pesada la frase.
+- **[polisemia](../../docs/glosarios/letra-p.md):** Cuando una palabra tiene más de un significado.
+- **[polisemia jurídica](../../docs/glosarios/letra-p.md):** Una misma palabra con varios sentidos según la materia.
+- **[redacción jurídica](../../docs/glosarios/letra-r.md):** Escritura propia de contratos, escritos y sentencias, clara y ordenada.
+- **[registro lingüístico](../../docs/glosarios/letra-r.md):** El nivel de formalidad que se elige según a quién se habla.
+- **[semántica jurídica](../../docs/glosarios/letra-s.md):** El estudio de qué significan las palabras en el Derecho.
+- **[sentido natural y obvio](../../docs/glosarios/letra-s.md):** El significado corriente que una palabra tiene para cualquiera.
+- **[tecnicismo](../../docs/glosarios/letra-t.md):** Palabra propia de una disciplina, con un sentido preciso.
+- **[término de arte](../../docs/glosarios/letra-t.md):** Palabra con un sentido propio del oficio, distinto del corriente.
+- **[textura abierta](../../docs/glosarios/letra-t.md):** Toda regla tiene zonas dudosas donde su aplicación no es obvia.
+- **[traducción funcional](../../docs/glosarios/letra-t.md):** Traducir pensando en qué hace la figura, no palabra por palabra.
+- **[ubi lex non distinguit](../../docs/glosarios/letra-u.md):** Donde la ley no distingue, el intérprete tampoco debe hacerlo.
+- **[vaguedad](../../docs/glosarios/letra-v.md):** Falta de límites claros en una palabra, que deja dudosos algunos casos.
+- **[voz pasiva encubridora](../../docs/glosarios/letra-v.md):** Frases en que no se sabe quién hizo la acción.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0078. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

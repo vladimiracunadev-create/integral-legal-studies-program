@@ -216,6 +216,44 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1304 | Evaluación aplicada | cierre | planificada |
 | 1305 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+33 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+
+- **[autor](../../docs/glosarios/letra-a.md):** Persona que crea una obra.
+- **[caducidad de marca](../../docs/glosarios/letra-c.md):** Pérdida del registro de una marca.
+- **[cesión de derechos de autor](../../docs/glosarios/letra-c.md):** Traspaso de derechos económicos sobre una obra.
+- **[cita legítima](../../docs/glosarios/letra-c.md):** Uso de un fragmento de una obra ajena indicando el autor, dentro de lo permitido.
+- **[competencia desleal](../../docs/glosarios/letra-c.md):** Prácticas poco honestas para quitar clientes a otros comerciantes.
+- **[denominación de origen](../../docs/glosarios/letra-d.md):** Nombre de un lugar que vincula la calidad de un producto con ese territorio.
+- **[derecho moral del autor](../../docs/glosarios/letra-d.md):** Derecho a que se reconozca la autoría y se respete la obra.
+- **[derecho patrimonial del autor](../../docs/glosarios/letra-d.md):** Es el derecho del autor a ganar dinero con su obra y autorizar su uso.
+- **[derechos conexos](../../docs/glosarios/letra-d.md):** Derechos de artistas, productores y emisoras sobre sus interpretaciones o emisiones.
+- **[diseño industrial](../../docs/glosarios/letra-d.md):** Protección de la apariencia externa de un producto.
+- **[dominio público (propiedad intelectual)](../../docs/glosarios/letra-d.md):** Obras que ya pueden usarse libremente porque terminaron los derechos económicos.
+- **[falsificación de marcas](../../docs/glosarios/letra-f.md):** Imitar o copiar una marca para vender productos como si fueran del titular.
+- **[indicación geográfica](../../docs/glosarios/letra-i.md):** Nombre que identifica un producto por el lugar de donde viene.
+- **[licencia Creative Commons](../../docs/glosarios/letra-l.md):** Permiso estándar que da el autor para usar su obra bajo ciertas condiciones.
+- **[licencia de software libre](../../docs/glosarios/letra-l.md):** Permiso que deja usar, copiar y modificar un programa.
+- **[licencia de uso](../../docs/glosarios/letra-l.md):** Es un permiso para usar una obra o invento bajo ciertas condiciones, sin transferir su propiedad.
+- **[marca comercial](../../docs/glosarios/letra-m.md):** Signo que distingue los productos o servicios de una empresa.
+- **[marca notoria](../../docs/glosarios/letra-m.md):** Es una marca tan conocida que merece protección especial, incluso en rubros distintos.
+- **[modelo de utilidad](../../docs/glosarios/letra-m.md):** Protección para una mejora práctica a un objeto ya conocido.
+- **[nulidad de marca](../../docs/glosarios/letra-n.md):** Anulación de un registro que no debió concederse.
+- **[obra](../../docs/glosarios/letra-o.md):** Creación intelectual original, como un libro, canción o pintura.
+- **[obra colectiva](../../docs/glosarios/letra-o.md):** Obra hecha por varias personas bajo la dirección de una sola.
+- **[obra derivada](../../docs/glosarios/letra-o.md):** Obra que se basa en otra anterior, como una traducción o adaptación.
+- **[obra en colaboración](../../docs/glosarios/letra-o.md):** Obra creada entre varios autores en conjunto.
+- **[obtención vegetal](../../docs/glosarios/letra-o.md):** Variedad nueva de planta que su creador puede proteger.
+- **[oposición de marca](../../docs/glosarios/letra-o.md):** Reclamo contra el registro de una marca por parte de un tercero.
+- **[patente de invención](../../docs/glosarios/letra-p.md):** Derecho exclusivo temporal sobre una invención.
+- **[registro de marca](../../docs/glosarios/letra-r.md):** Inscripción que da derecho exclusivo a usar una marca.
+- **[registro de propiedad intelectual](../../docs/glosarios/letra-r.md):** Anotación oficial de una obra que sirve como prueba de autoría.
+- **[secreto empresarial](../../docs/glosarios/letra-s.md):** Información confidencial valiosa que una empresa protege.
+- **[sociedad de gestión colectiva](../../docs/glosarios/letra-s.md):** Organización que cobra y reparte pagos por el uso de obras.
+- **[software](../../docs/glosarios/letra-s.md):** Programas de computador.
+- **[uso justo](../../docs/glosarios/letra-u.md):** Uso permitido de obras sin pagar, en casos limitados.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1303. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

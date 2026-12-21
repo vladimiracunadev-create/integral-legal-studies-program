@@ -192,6 +192,44 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0067 | Evaluación aplicada | cierre | planificada |
 | 0068 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+33 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+
+- **[analogía](../../docs/glosarios/letra-a.md):** Aplicar a un caso sin regla la solución prevista para un caso parecido.
+- **[analogía jurídica](../../docs/glosarios/letra-a.md):** Aplicar a un caso no regulado la norma de un caso parecido, por la misma razón.
+- **[antinomia](../../docs/glosarios/letra-a.md):** Choque entre dos reglas que dicen cosas incompatibles sobre el mismo caso.
+- **[argumento a contrario](../../docs/glosarios/letra-a.md):** Concluir que lo que la ley no menciona queda excluido de su regla.
+- **[argumento a fortiori](../../docs/glosarios/letra-a.md):** Razonar que, si algo vale para un caso menor, con más razón vale para uno mayor.
+- **[argumento de autoridad](../../docs/glosarios/letra-a.md):** Apoyar una tesis en que la sostiene una persona o fuente respetada.
+- **[argumento de hombre de paja](../../docs/glosarios/letra-a.md):** Deformar la postura del contrario para atacarla más fácilmente.
+- **[argumento teleológico](../../docs/glosarios/letra-a.md):** Interpretar la norma según el fin que busca lograr.
+- **[conflicto normativo](../../docs/glosarios/letra-c.md):** Cuando dos normas ordenan cosas incompatibles para el mismo caso.
+- **[contraargumento](../../docs/glosarios/letra-c.md):** Argumento que se opone a otro para debilitarlo.
+- **[criterio cronológico](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la más reciente.
+- **[criterio de especialidad](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la más específica sobre la general.
+- **[criterio de jerarquía](../../docs/glosarios/letra-c.md):** Si dos normas chocan, prevalece la de rango superior.
+- **[elemento lógico](../../docs/glosarios/letra-e.md):** Interpretar una ley buscando su sentido razonable y coherente con su finalidad.
+- **[falacia](../../docs/glosarios/letra-f.md):** Razonamiento que parece bueno pero tiene un error que lo hace engañoso.
+- **[falacia ad hominem](../../docs/glosarios/letra-f.md):** Atacar a la persona que opina en vez de responder a lo que dice.
+- **[falacia formal](../../docs/glosarios/letra-f.md):** Error en la forma del razonamiento que hace inválida la conclusión aunque las premisas parezcan ciertas.
+- **[falacia informal](../../docs/glosarios/letra-f.md):** Error de razonamiento que depende del contenido o del contexto, no de la forma.
+- **[justificación interna y externa](../../docs/glosarios/letra-j.md):** Una decisión debe ser lógica por dentro y tener premisas bien fundadas por fuera.
+- **[laguna jurídica](../../docs/glosarios/letra-l.md):** Situación para la que ninguna regla da una respuesta directa.
+- **[lógica jurídica](../../docs/glosarios/letra-l.md):** Reglas del buen razonamiento aplicadas al Derecho.
+- **[pendiente resbaladiza](../../docs/glosarios/letra-p.md):** Sostener sin pruebas que un paso llevará inevitablemente a una cadena de males.
+- **[petición de principio](../../docs/glosarios/letra-p.md):** Dar por probado en la premisa lo mismo que se quiere demostrar.
+- **[ponderación](../../docs/glosarios/letra-p.md):** Pesar dos derechos o valores que chocan para decidir cuál debe ceder más en el caso concreto.
+- **[premisa](../../docs/glosarios/letra-p.md):** Afirmación de la que parte un argumento para llegar a una conclusión.
+- **[razonamiento deductivo](../../docs/glosarios/letra-r.md):** Partir de una regla general para llegar a una conclusión sobre un caso particular.
+- **[razonamiento inductivo](../../docs/glosarios/letra-r.md):** Partir de casos particulares para sacar una regla general probable.
+- **[refutación](../../docs/glosarios/letra-r.md):** Mostrar con razones que un argumento es incorrecto.
+- **[regla (norma)](../../docs/glosarios/letra-r.md):** Norma que se cumple o no se cumple, de forma todo o nada.
+- **[sesgo de confirmación](../../docs/glosarios/letra-s.md):** Tendencia a buscar solo datos que apoyan lo que ya se cree.
+- **[silogismo jurídico](../../docs/glosarios/letra-s.md):** Razonamiento en que la regla general y los hechos del caso llevan a una conclusión.
+- **[subsunción](../../docs/glosarios/letra-s.md):** Comprobar que un hecho real encaja dentro de lo que describe la regla.
+- **[supuesto de hecho](../../docs/glosarios/letra-s.md):** La situación que la regla describe y que, si ocurre en la vida real, hace que la regla se aplique.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0066. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -208,6 +208,47 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1819 | Evaluación aplicada | cierre | planificada |
 | 1820 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+36 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[acta de acuerdo posterior al fallo](../../docs/glosarios/letra-a.md):** Escrito donde las partes fijan cómo cumplirán o ajustarán lo decidido.
+- **[acta de inicio del proyecto](../../docs/glosarios/letra-a.md):** Documento breve que fija qué se hará, con qué alcance, quién y cómo se revisará.
+- **[actualización normativa](../../docs/glosarios/letra-a.md):** Revisión de qué cambios en leyes o fallos afectan un tema.
+- **[admisibilidad del recurso](../../docs/glosarios/letra-a.md):** Si el recurso cumple los requisitos para que el tribunal lo estudie.
+- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando una herramienta de IA inventa datos, citas o fallos que suenan reales.
+- **[análisis de la motivación](../../docs/glosarios/letra-a.md):** Revisar si la sentencia explica de verdad por qué decidió así.
+- **[bitácora del proyecto](../../docs/glosarios/letra-b.md):** Diario breve de decisiones, cambios y motivos durante el trabajo.
+- **[calendario de pagos](../../docs/glosarios/letra-c.md):** Lista de cuánto y cuándo debe pagarse según lo acordado.
+- **[ciclo del conflicto](../../docs/glosarios/letra-c.md):** El recorrido completo de un problema: desde que nace hasta que se cumple la solución.
+- **[cláusula de incumplimiento](../../docs/glosarios/letra-c.md):** Parte del acuerdo que dice qué pasa si alguien no cumple.
+- **[consentimiento informado del cliente](../../docs/glosarios/letra-c.md):** El cliente decide después de entender opciones, riesgos y costos.
+- **[costo de cobranza](../../docs/glosarios/letra-c.md):** Lo que cuesta intentar cobrar, que puede superar lo recuperable.
+- **[criterios de aceptación](../../docs/glosarios/letra-c.md):** Las condiciones que un trabajo debe cumplir para darse por bueno.
+- **[cumplimiento de la sentencia](../../docs/glosarios/letra-c.md):** Hacer efectivo lo que ordenó el tribunal.
+- **[declaración de uso de IA](../../docs/glosarios/letra-d.md):** Aviso que indica si se usó inteligencia artificial en un trabajo y cómo.
+- **[defensa oral del proyecto](../../docs/glosarios/letra-d.md):** Explicar el trabajo ante una comisión y responder sus preguntas.
+- **[entregable](../../docs/glosarios/letra-e.md):** El producto concreto que hay que presentar al terminar una etapa.
+- **[estudio de solvencia](../../docs/glosarios/letra-e.md):** Averiguar si el deudor tiene con qué pagar antes de gastar en cobrarle.
+- **[evaluación de pares](../../docs/glosarios/letra-e.md):** Revisión del trabajo de alguien hecha por compañeros.
+- **[fecha de corte de la investigación](../../docs/glosarios/letra-f.md):** El día hasta el cual se revisaron las fuentes; lo posterior puede haber cambiado.
+- **[hito del proyecto](../../docs/glosarios/letra-h.md):** Punto de control que marca que una etapa importante quedó terminada.
+- **[hoja de seguimiento del cumplimiento](../../docs/glosarios/letra-h.md):** Planilla donde se anota qué debe cumplirse, quién, cuándo y qué falta.
+- **[informe de actualización jurídica](../../docs/glosarios/letra-i.md):** Documento que avisa qué cambió en normas o fallos y cómo afecta el caso.
+- **[lecciones aprendidas](../../docs/glosarios/letra-l.md):** Lo que conviene repetir o cambiar la próxima vez.
+- **[mapa del proceso](../../docs/glosarios/letra-m.md):** Dibujo de las etapas del juicio, sus decisiones y sus salidas.
+- **[matriz de decisión de recurrir](../../docs/glosarios/letra-m.md):** Cuadro para comparar si conviene impugnar: probabilidades, costos, plazos y riesgos.
+- **[matriz de responsables](../../docs/glosarios/letra-m.md):** Cuadro que dice quién hace, quién revisa y a quién se informa cada tarea.
+- **[motivación de la sentencia](../../docs/glosarios/letra-m.md):** Las razones que el juez explica por escrito para justificar su decisión, de modo que las partes entiendan por qué se resolvió así.
+- **[plan de desarrollo profesional](../../docs/glosarios/letra-p.md):** Metas concretas para seguir aprendiendo, con pasos y fechas.
+- **[plan de trabajo](../../docs/glosarios/letra-p.md):** Calendario y pasos para llevar a cabo un proyecto.
+- **[portafolio profesional](../../docs/glosarios/letra-p.md):** Carpeta con trabajos que muestran las habilidades de quien lo presenta.
+- **[recordatorio de vencimiento](../../docs/glosarios/letra-r.md):** Aviso anticipado para que ninguna fecha se pase.
+- **[registro de verificación de fuentes](../../docs/glosarios/letra-r.md):** Tabla que muestra cada cita, dónde se comprobó y cuándo.
+- **[retroalimentación entre pares](../../docs/glosarios/letra-r.md):** Comentarios de compañeros para mejorar el trabajo de cada uno.
+- **[tabla de agravios](../../docs/glosarios/letra-t.md):** Cuadro que junta cada defecto del fallo con el perjuicio y lo que se pide.
+- **[teoría del caso del proyecto](../../docs/glosarios/letra-t.md):** El relato que une hechos, pruebas y derecho para explicar por qué se pide algo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1818. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

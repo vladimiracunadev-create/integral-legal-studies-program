@@ -181,6 +181,39 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1164 | Evaluación aplicada | cierre | planificada |
 | 1165 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+28 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[asegurado](../../docs/glosarios/letra-a.md):** Persona cuyo bien, vida o responsabilidad está protegida por el seguro.
+- **[asegurador](../../docs/glosarios/letra-a.md):** Empresa que se compromete a pagar si ocurre el evento cubierto por el seguro.
+- **[beneficiario de seguro](../../docs/glosarios/letra-b.md):** Persona que recibe el dinero del seguro cuando ocurre el evento.
+- **[Comisión para el Mercado Financiero](../../docs/glosarios/letra-c.md):** Organismo del Estado que supervisa bancos, bolsa y seguros.
+- **[contratante de seguro](../../docs/glosarios/letra-c.md):** Persona que firma el seguro y paga la prima.
+- **[contrato de seguro](../../docs/glosarios/letra-c.md):** Acuerdo donde, a cambio de una prima, una aseguradora asume un riesgo.
+- **[corredor de seguros](../../docs/glosarios/letra-c.md):** Intermediario que asesora y ayuda a contratar seguros.
+- **[declaración del riesgo](../../docs/glosarios/letra-d.md):** Información que el asegurado entrega al asegurador sobre lo que quiere asegurar.
+- **[deducible](../../docs/glosarios/letra-d.md):** Parte del daño que debe pagar el asegurado de su bolsillo antes de que el seguro pague.
+- **[exclusión de cobertura](../../docs/glosarios/letra-e.md):** Situaciones que el seguro no cubre, aunque ocurran.
+- **[indemnización de seguro](../../docs/glosarios/letra-i.md):** Pago que hace el asegurador por la pérdida cubierta.
+- **[infraseguro](../../docs/glosarios/letra-i.md):** Cuando se asegura un bien por menos de lo que vale y el seguro paga proporcionalmente menos.
+- **[interés asegurable](../../docs/glosarios/letra-i.md):** Relación económica con lo asegurado, de modo que si ocurre algo uno pierde algo.
+- **[liquidador de siniestros](../../docs/glosarios/letra-l.md):** Experto que evalúa el daño y propone el monto que debe pagar el seguro.
+- **[póliza](../../docs/glosarios/letra-p.md):** Documento que contiene las condiciones del seguro contratado.
+- **[prima](../../docs/glosarios/letra-p.md):** Precio que se paga por tener un seguro.
+- **[renta vitalicia](../../docs/glosarios/letra-r.md):** Pensión pagada por una aseguradora de por vida a cambio del ahorro del afiliado.
+- **[riesgo asegurable](../../docs/glosarios/letra-r.md):** Posible evento incierto y no deseado que un seguro puede cubrir.
+- **[riesgo moral](../../docs/glosarios/letra-r.md):** Cambio de conducta de quien se siente protegido de las consecuencias, por ejemplo por tener un seguro.
+- **[seguro de daños](../../docs/glosarios/letra-s.md):** Seguro que cubre pérdidas en bienes o en el patrimonio del asegurado.
+- **[seguro de responsabilidad civil](../../docs/glosarios/letra-s.md):** Seguro que paga lo que el asegurado deba a otro por un daño que le causó.
+- **[seguro de vida](../../docs/glosarios/letra-s.md):** Seguro que paga a los beneficiarios cuando fallece el asegurado.
+- **[seguro obligatorio](../../docs/glosarios/letra-s.md):** Seguro que la ley exige tener, como el de vehículos.
+- **[selección adversa](../../docs/glosarios/letra-s.md):** Que quienes más riesgo tienen sean quienes más buscan contratar, porque la otra parte no lo sabe.
+- **[siniestro](../../docs/glosarios/letra-s.md):** Hecho que activa la cobertura del seguro, como un incendio o accidente.
+- **[sobreseguro](../../docs/glosarios/letra-s.md):** Asegurar algo por más de su valor real, lo que no da derecho a cobrar de más.
+- **[subrogación del asegurador](../../docs/glosarios/letra-s.md):** El asegurador que pagó puede cobrar al responsable del daño lo que pagó.
+- **[suma asegurada](../../docs/glosarios/letra-s.md):** Máximo que el seguro pagará por el siniestro.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1163. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

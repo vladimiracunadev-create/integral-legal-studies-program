@@ -238,6 +238,76 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0345 | Evaluación aplicada | cierre | planificada |
 | 0346 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+65 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+
+- **[acción oblicua](../../docs/glosarios/letra-a.md):** Es cuando el acreedor ejerce los derechos que su deudor no usa.
+- **[acción pauliana](../../docs/glosarios/letra-a.md):** Acción para dejar sin efecto actos con que el deudor se despoja de bienes para no pagar.
+- **[acreedor](../../docs/glosarios/letra-a.md):** La persona que tiene derecho a exigir que se le cumpla una obligación.
+- **[beneficio de separación](../../docs/glosarios/letra-b.md):** Es proteger a los acreedores de una herencia para que cobren antes que los acreedores del heredero.
+- **[bien fungible](../../docs/glosarios/letra-b.md):** Es una cosa intercambiable por otra igual, como el dinero o el trigo.
+- **[caso fortuito o fuerza mayor](../../docs/glosarios/letra-c.md):** Es un hecho imprevisible e imposible de resistir, como un terremoto.
+- **[cláusula penal](../../docs/glosarios/letra-c.md):** Es una multa pactada de antemano si alguien incumple el contrato.
+- **[compensación](../../docs/glosarios/letra-c.md):** Cuando dos personas se deben cosas similares y las deudas se descuentan hasta donde alcancen.
+- **[comunidad como cuasicontrato](../../docs/glosarios/letra-c.md):** Es la situación en que varios dueños comparten un bien sin haberlo pactado.
+- **[condición](../../docs/glosarios/letra-c.md):** Un hecho futuro e incierto del que depende que un derecho nazca o desaparezca.
+- **[condición resolutoria](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto que, si ocurre, hace desaparecer un derecho ya adquirido.
+- **[condición suspensiva](../../docs/glosarios/letra-c.md):** Es un hecho futuro e incierto del que depende que el derecho nazca.
+- **[confusión](../../docs/glosarios/letra-c.md):** Es cuando una misma persona queda como deudora y acreedora de la misma deuda.
+- **[consignación](../../docs/glosarios/letra-c.md):** Depositar lo debido ante el tribunal cuando el acreedor se niega a recibirlo.
+- **[cuasicontrato](../../docs/glosarios/letra-c.md):** Un hecho voluntario que, sin haber contrato, genera obligaciones, como pagar por error algo que no se debía.
+- **[cumplimiento específico](../../docs/glosarios/letra-c.md):** Es exigir exactamente lo prometido, no dinero a cambio.
+- **[cumplimiento forzado](../../docs/glosarios/letra-c.md):** Es obligar judicialmente al deudor a cumplir lo pactado.
+- **[dación en pago](../../docs/glosarios/letra-d.md):** Es cuando el acreedor acepta recibir otra cosa distinta de lo que se le debía.
+- **[derecho de prenda general](../../docs/glosarios/letra-d.md):** Es el derecho del acreedor sobre todos los bienes del deudor para cobrar su deuda.
+- **[deudor](../../docs/glosarios/letra-d.md):** Es quien debe dar, hacer o no hacer algo a otra persona.
+- **[enriquecimiento sin causa](../../docs/glosarios/letra-e.md):** Beneficiarse a costa de otro sin una razón que lo justifique.
+- **[fuente de las obligaciones](../../docs/glosarios/letra-f.md):** Es el origen de una deuda: un contrato, un daño, una ley o un cuasicontrato.
+- **[garantía](../../docs/glosarios/letra-g.md):** Es algo que se da para asegurar que una deuda se pagará.
+- **[gestión de negocios ajenos](../../docs/glosarios/letra-g.md):** Es administrar sin permiso los asuntos de otro porque no puede hacerlo, y luego rendirle cuentas.
+- **[imposibilidad de cumplimiento](../../docs/glosarios/letra-i.md):** Es cuando algo ocurre que hace imposible cumplir lo debido, sin culpa del deudor.
+- **[indemnización de perjuicios](../../docs/glosarios/letra-i.md):** Dinero que paga quien causa un daño para compensarlo.
+- **[intereses](../../docs/glosarios/letra-i.md):** Es la ganancia que produce el dinero prestado o adeudado.
+- **[mora del acreedor](../../docs/glosarios/letra-m.md):** Es cuando el acreedor se niega sin motivo a recibir lo que se le debe.
+- **[mora del deudor](../../docs/glosarios/letra-m.md):** Es el retraso culpable en cumplir una deuda, después de haber sido requerido.
+- **[novación](../../docs/glosarios/letra-n.md):** Reemplazar una obligación por otra nueva, extinguiendo la anterior.
+- **[obligación](../../docs/glosarios/letra-o.md):** Un vínculo por el cual alguien debe dar, hacer o no hacer algo a favor de otro.
+- **[obligación a plazo](../../docs/glosarios/letra-o.md):** Es la que debe cumplirse o termina en una fecha futura.
+- **[obligación alternativa](../../docs/glosarios/letra-o.md):** Es la deuda en que se puede cumplir con una u otra cosa, pero no con ambas.
+- **[obligación civil](../../docs/glosarios/letra-o.md):** Es la deuda que el acreedor puede exigir por la vía judicial.
+- **[obligación condicional](../../docs/glosarios/letra-o.md):** Es la que nace o desaparece según ocurra o no un hecho incierto.
+- **[obligación de dar](../../docs/glosarios/letra-o.md):** Es la deuda de entregar una cosa o transferir su propiedad.
+- **[obligación de dinero](../../docs/glosarios/letra-o.md):** Es la deuda de pagar una suma de plata.
+- **[obligación de especie o cuerpo cierto](../../docs/glosarios/letra-o.md):** Es la deuda de entregar una cosa determinada e individual, como este auto en particular.
+- **[obligación de género](../../docs/glosarios/letra-o.md):** Es la deuda de entregar una cantidad de cosas de una clase, como diez sacos de trigo.
+- **[obligación de hacer](../../docs/glosarios/letra-o.md):** Es la deuda de realizar una actividad, como construir o pintar.
+- **[obligación de no hacer](../../docs/glosarios/letra-o.md):** Es la deuda de abstenerse de algo, como no competir.
+- **[obligación de sujeto múltiple](../../docs/glosarios/letra-o.md):** Es la deuda en que hay varios acreedores o varios deudores.
+- **[obligación divisible](../../docs/glosarios/letra-o.md):** Es la deuda que se puede cumplir en partes.
+- **[obligación facultativa](../../docs/glosarios/letra-o.md):** Es la deuda de una cosa, pero se puede pagar con otra si el deudor lo prefiere.
+- **[obligación indivisible](../../docs/glosarios/letra-o.md):** Es la deuda que no se puede cumplir por partes, como entregar un caballo.
+- **[obligación modal](../../docs/glosarios/letra-o.md):** Es la que impone una carga específica al beneficiado.
+- **[obligación natural](../../docs/glosarios/letra-o.md):** Deuda que no se puede exigir en juicio, pero que si se paga voluntariamente no se puede reclamar de vuelta.
+- **[obligación simplemente conjunta](../../docs/glosarios/letra-o.md):** Es la deuda donde cada deudor debe solo su parte.
+- **[obligación solidaria](../../docs/glosarios/letra-o.md):** Deuda en que cada deudor puede ser obligado a pagar el total.
+- **[pago](../../docs/glosarios/letra-p.md):** Es cumplir con lo que se debe, entregando o haciendo lo pactado.
+- **[pago de lo no debido](../../docs/glosarios/letra-p.md):** Es pagar algo por error que en realidad no se debía y poder pedir su devolución.
+- **[pago por consignación](../../docs/glosarios/letra-p.md):** Pagar una deuda depositándola en el tribunal cuando el acreedor no quiere o no puede recibirla.
+- **[pago por subrogación](../../docs/glosarios/letra-p.md):** Es cuando un tercero paga la deuda y pasa a ocupar el lugar del acreedor.
+- **[pasivo del patrimonio](../../docs/glosarios/letra-p.md):** Son las deudas y obligaciones que alguien debe.
+- **[plazo](../../docs/glosarios/letra-p.md):** Un momento o un período fijado para que algo comience o termine.
+- **[plazo suspensivo y extintivo](../../docs/glosarios/letra-p.md):** Es la fecha desde la cual comienza o hasta la cual dura un derecho.
+- **[prelación de créditos](../../docs/glosarios/letra-p.md):** Es el orden en que se pagan las deudas cuando no alcanza para todos.
+- **[prescripción extintiva](../../docs/glosarios/letra-p.md):** La pérdida del derecho a reclamar por haber pasado el tiempo sin hacerlo.
+- **[prescripción liberatoria](../../docs/glosarios/letra-p.md):** Es la pérdida del derecho a cobrar una deuda por no haberla reclamado a tiempo.
+- **[prestación](../../docs/glosarios/letra-p.md):** Es lo que debe cumplir el deudor: dar, hacer o no hacer algo.
+- **[reajuste](../../docs/glosarios/letra-r.md):** Es el aumento de una deuda para mantener su valor ante la inflación.
+- **[remisión](../../docs/glosarios/letra-r.md):** Es el perdón de una deuda por parte del acreedor.
+- **[solidaridad activa](../../docs/glosarios/letra-s.md):** Es cuando cada acreedor puede cobrar toda la deuda.
+- **[solidaridad pasiva](../../docs/glosarios/letra-s.md):** Es cuando cada deudor responde por toda la deuda.
+- **[vínculo jurídico](../../docs/glosarios/letra-v.md):** Es el lazo que obliga al deudor a cumplir y da al acreedor el derecho de exigirlo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0344. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -273,6 +273,65 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0712 | Evaluación aplicada | cierre | planificada |
 | 0713 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+54 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[abono de tiempo](../../docs/glosarios/letra-a.md):** Es descontar de la condena el tiempo que la persona ya estuvo detenida o en prisión preventiva.
+- **[acción penal previa instancia particular](../../docs/glosarios/letra-a.md):** Es cuando el Estado puede investigar solo si antes la víctima lo denuncia.
+- **[acción penal privada](../../docs/glosarios/letra-a.md):** Es la acción para delitos que solo se persiguen si la víctima presenta una querella.
+- **[acción penal pública](../../docs/glosarios/letra-a.md):** Es la acción para perseguir delitos que el Estado investiga por sí mismo, sin que lo pida la víctima.
+- **[acuerdo reparatorio](../../docs/glosarios/letra-a.md):** Es un trato entre quien cometió ciertos delitos, como algunos patrimoniales o lesiones menos graves, y la víctima: se repara el daño, el juez lo aprueba y el caso termina.
+- **[acusación](../../docs/glosarios/letra-a.md):** Es el documento donde la fiscalía dice qué delito atribuye al imputado y qué pruebas presentará.
+- **[amparo ante el juez de garantía](../../docs/glosarios/letra-a.md):** Es pedir al juez que revise si una detención o una privación de libertad es legal.
+- **[apelación (penal)](../../docs/glosarios/letra-a.md):** Es pedir a un tribunal superior que revise una resolución que se considera injusta o equivocada.
+- **[archivo provisional](../../docs/glosarios/letra-a.md):** Es cuando la fiscalía deja el caso guardado porque no hay datos para seguir investigando.
+- **[arraigo](../../docs/glosarios/letra-a.md):** Es la prohibición de salir del país o de la ciudad mientras dura la causa.
+- **[arresto domiciliario](../../docs/glosarios/letra-a.md):** Es permanecer en la casa, como medida cautelar mientras dura el proceso.
+- **[audiencia de control de detención](../../docs/glosarios/letra-a.md):** Es la audiencia en que un juez revisa si la detención fue legal.
+- **[audiencia de formalización](../../docs/glosarios/letra-a.md):** Es la audiencia donde el fiscal informa al imputado, ante el juez, que se le investiga por un delito.
+- **[audiencia de preparación del juicio oral](../../docs/glosarios/letra-a.md):** Es la audiencia en que se define qué pruebas se usarán en el juicio.
+- **[auto de apertura del juicio oral](../../docs/glosarios/letra-a.md):** Es la resolución que fija qué se va a juzgar y con qué pruebas.
+- **[carpeta investigativa](../../docs/glosarios/letra-c.md):** Es el archivo donde la fiscalía guarda todo lo que se investiga en un caso penal.
+- **[comunicación de no perseverar](../../docs/glosarios/letra-c.md):** Es cuando la fiscalía informa que no seguirá con el proceso porque no tiene pruebas suficientes.
+- **[Conservador de Bienes Raíces](../../docs/glosarios/letra-c.md):** Es el funcionario y oficina donde se inscriben las propiedades y sus cambios.
+- **[convención probatoria](../../docs/glosarios/letra-c.md):** Acuerdo de las partes para dar por probado un hecho y no discutirlo.
+- **[crimen, simple delito y falta](../../docs/glosarios/letra-c.md):** Son las tres categorías de gravedad de los hechos castigados: de más grave a menos grave.
+- **[debido proceso](../../docs/glosarios/letra-d.md):** Es el derecho a un juicio justo, con un juez imparcial, derecho a defenderse y reglas conocidas de antemano.
+- **[denuncia](../../docs/glosarios/letra-d.md):** Es avisar a la policía o a la fiscalía que ocurrió un delito.
+- **[derecho a guardar silencio](../../docs/glosarios/letra-d.md):** Es el derecho a no declarar si no se quiere, y que eso no pueda usarse en contra.
+- **[detención](../../docs/glosarios/letra-d.md):** Es privar de libertad a alguien por un corto tiempo para ponerlo ante un juez.
+- **[exclusión de prueba](../../docs/glosarios/letra-e.md):** Es la decisión del juez de dejar fuera una prueba que no puede usarse en el juicio.
+- **[facultad de no investigar](../../docs/glosarios/letra-f.md):** Es la decisión de la fiscalía de no investigar porque los hechos no constituyen delito.
+- **[flagrancia](../../docs/glosarios/letra-f.md):** Es la situación en que el delito se está cometiendo o acaba de cometerse y se sorprende a quien lo hace.
+- **[formalización de la investigación](../../docs/glosarios/letra-f.md):** Es cuando el fiscal le comunica oficialmente a una persona, ante el juez, que la está investigando por un delito.
+- **[garantías penales constitucionales](../../docs/glosarios/letra-g.md):** Reglas básicas que protegen a quien es investigado o acusado de un delito, como la presunción de inocencia.
+- **[imputado](../../docs/glosarios/letra-i.md):** Es la persona a la que se investiga o acusa de un delito, antes de ser condenada.
+- **[intervinientes](../../docs/glosarios/letra-i.md):** Son quienes participan en el proceso penal con derechos, como fiscal, imputado, defensor y víctima.
+- **[investigación desformalizada](../../docs/glosarios/letra-i.md):** Es la etapa de investigación antes de que la persona sea informada formalmente de que se le investiga.
+- **[juez de garantía](../../docs/glosarios/letra-j.md):** Es el juez que cuida que se respeten los derechos de las personas durante la investigación de un delito.
+- **[juez natural](../../docs/glosarios/letra-j.md):** El derecho a ser juzgado por el tribunal que la ley fijó antes, no por uno creado para el caso.
+- **[juicio oral](../../docs/glosarios/letra-j.md):** Es la audiencia pública donde se presentan las pruebas ante los jueces y se decide si el acusado es culpable.
+- **[medida cautelar personal](../../docs/glosarios/letra-m.md):** Es una medida que limita la libertad de una persona durante el proceso, como la prisión preventiva o prohibir acercarse a alguien.
+- **[medida cautelar real](../../docs/glosarios/letra-m.md):** Es la medida que protege bienes, como prohibir vender una propiedad, mientras dura el juicio.
+- **[medidas cautelares personales](../../docs/glosarios/letra-m.md):** Medidas que limitan la libertad de una persona investigada mientras dura el proceso penal, como la prisión preventiva o el arresto domiciliario.
+- **[presunción de inocencia](../../docs/glosarios/letra-p.md):** Toda persona debe ser tratada como inocente mientras no se pruebe su culpabilidad en un juicio con garantías.
+- **[principio acusatorio](../../docs/glosarios/letra-p.md):** El juez que decide no es quien investiga ni quien acusa: la acusación la presenta otro y el juez resuelve imparcialmente.
+- **[principio de oportunidad](../../docs/glosarios/letra-p.md):** Es la facultad de la fiscalía de no perseguir un caso cuando es de poca gravedad.
+- **[prisión preventiva](../../docs/glosarios/letra-p.md):** Es mantener presa a una persona mientras se investiga o se la juzga, antes de que haya sentencia.
+- **[procedimiento abreviado](../../docs/glosarios/letra-p.md):** Es un juicio más corto en el que el acusado acepta los hechos y una pena menor, sin juicio oral completo.
+- **[procedimiento simplificado](../../docs/glosarios/letra-p.md):** Es una forma rápida de juzgar delitos menores y faltas.
+- **[prueba anticipada](../../docs/glosarios/letra-p.md):** Prueba que se rinde antes del juicio porque después podría no estar disponible.
+- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
+- **[prueba sobreviniente](../../docs/glosarios/letra-p.md):** Prueba sobre algo que surge o se conoce después del momento de ofrecerla.
+- **[querella](../../docs/glosarios/letra-q.md):** Es presentar un escrito ante el tribunal para acusar a alguien de un delito y actuar como parte en el proceso.
+- **[salida alternativa](../../docs/glosarios/letra-s.md):** Es una forma de terminar un caso penal sin llegar a un juicio completo.
+- **[sobreseimiento](../../docs/glosarios/letra-s.md):** Es la decisión del juez de terminar un proceso penal sin condena, porque no hay mérito para seguir.
+- **[sobreseimiento definitivo](../../docs/glosarios/letra-s.md):** Es una decisión que cierra para siempre un caso penal.
+- **[sobreseimiento temporal](../../docs/glosarios/letra-s.md):** Es una decisión que suspende un caso penal por un tiempo, hasta que aparezcan nuevos antecedentes.
+- **[suspensión condicional del procedimiento](../../docs/glosarios/letra-s.md):** Es un acuerdo por el cual el caso se detiene y se cierra si la persona cumple ciertas condiciones durante un tiempo.
+- **[tribunal de juicio oral en lo penal](../../docs/glosarios/letra-t.md):** Es el tribunal formado por tres jueces que dicta sentencia en los juicios orales.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0711. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

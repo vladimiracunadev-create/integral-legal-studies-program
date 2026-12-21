@@ -230,6 +230,46 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0897 | Evaluación aplicada | cierre | planificada |
 | 0898 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+35 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[acceso ilícito](../../docs/glosarios/letra-a.md):** Entrar a un sistema sin permiso.
+- **[adquisición forense](../../docs/glosarios/letra-a.md):** Copiar un dispositivo de manera controlada para analizarlo sin alterarlo.
+- **[análisis de vínculos](../../docs/glosarios/letra-a.md):** Método para ver cómo se relacionan personas, cuentas, teléfonos o lugares dentro de una investigación.
+- **[bloqueador de escritura](../../docs/glosarios/letra-b.md):** Aparato que impide modificar un disco mientras se copia.
+- **[ciberdelito](../../docs/glosarios/letra-c.md):** Delito cometido usando computadores o redes.
+- **[cifrado](../../docs/glosarios/letra-c.md):** Transformar información para que solo la lea quien tiene la clave.
+- **[clonación de tarjeta](../../docs/glosarios/letra-c.md):** Copiar los datos de una tarjeta para usarla sin que su dueño lo sepa.
+- **[Convenio de Budapest](../../docs/glosarios/letra-c.md):** Tratado internacional sobre ciberdelincuencia.
+- **[copia bit a bit](../../docs/glosarios/letra-c.md):** Réplica completa de un soporte, incluidas las zonas que parecen vacías.
+- **[dato informático](../../docs/glosarios/letra-d.md):** Información digital almacenada o transmitida por un sistema.
+- **[datos de tráfico](../../docs/glosarios/letra-d.md):** Información sobre una comunicación, sin incluir lo que se dijo.
+- **[delito informático](../../docs/glosarios/letra-d.md):** Es un delito que se comete usando sistemas informáticos o que atenta contra ellos o contra los datos.
+- **[evidencia digital](../../docs/glosarios/letra-e.md):** Es la información guardada en computadores, teléfonos o redes que sirve como prueba en un juicio.
+- **[forensia digital](../../docs/glosarios/letra-f.md):** Es el análisis técnico de aparatos y redes para recuperar y preservar datos que sirvan como prueba.
+- **[fuente abierta](../../docs/glosarios/letra-f.md):** Información accesible al público sin permisos especiales.
+- **[grooming](../../docs/glosarios/letra-g.md):** Engaño de un adulto a un menor por internet con fines sexuales.
+- **[hash](../../docs/glosarios/letra-h.md):** Huella matemática que permite verificar que un archivo no cambió.
+- **[imagen forense](../../docs/glosarios/letra-i.md):** Copia exacta de un dispositivo digital para analizarla sin alterar el original.
+- **[ingeniería social](../../docs/glosarios/letra-i.md):** Engañar a una persona para que entregue datos o permita un acceso.
+- **[interceptación de comunicaciones](../../docs/glosarios/letra-i.md):** Es la autorización de un juez para que la policía escuche o capte las comunicaciones de una persona en una investigación.
+- **[malware](../../docs/glosarios/letra-m.md):** Programa malicioso que daña o espía.
+- **[marca de tiempo](../../docs/glosarios/letra-m.md):** Fecha y hora que un sistema asocia a un archivo o evento.
+- **[material de explotación sexual infantil](../../docs/glosarios/letra-m.md):** Imágenes de abuso de menores, cuya posesión y difusión son delito.
+- **[memoria volátil](../../docs/glosarios/letra-m.md):** Información que se pierde al apagar el equipo.
+- **[metadatos](../../docs/glosarios/letra-m.md):** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.
+- **[OSINT](../../docs/glosarios/letra-o.md):** Es obtener información útil investigando solo fuentes públicas, como sitios web y redes sociales.
+- **[phishing](../../docs/glosarios/letra-p.md):** Engaño por correo o mensaje para robar claves o dinero.
+- **[prueba audiovisual](../../docs/glosarios/letra-p.md):** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.
+- **[prueba digital](../../docs/glosarios/letra-p.md):** Información electrónica usada para probar hechos.
+- **[ransomware](../../docs/glosarios/letra-r.md):** Programa que bloquea datos y exige pago para liberarlos.
+- **[registros de actividad (logs)](../../docs/glosarios/letra-r.md):** Anotaciones automáticas de lo que ocurre en un sistema.
+- **[sabotaje informático](../../docs/glosarios/letra-s.md):** Dañar o inutilizar un sistema o sus datos.
+- **[sistema informático](../../docs/glosarios/letra-s.md):** Equipos y programas que procesan datos.
+- **[suplantación de identidad](../../docs/glosarios/letra-s.md):** Hacerse pasar por otra persona.
+- **[usurpación de identidad](../../docs/glosarios/letra-u.md):** Hacerse pasar por otra persona para usar sus datos, cuentas o documentos, con el fin de obtener un beneficio o de perjudicarla.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0896. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

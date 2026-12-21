@@ -201,6 +201,33 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0595 | Evaluación aplicada | cierre | planificada |
 | 0596 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+22 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+
+- **[archivero judicial](../../docs/glosarios/letra-a.md):** Funcionario que guarda los expedientes y documentos judiciales.
+- **[autorización de firma](../../docs/glosarios/letra-a.md):** Verificación notarial de la firma de un documento.
+- **[certificado de dominio vigente](../../docs/glosarios/letra-c.md):** Documento que muestra quién es el dueño de un inmueble.
+- **[certificado de hipotecas y gravámenes](../../docs/glosarios/letra-c.md):** Documento que muestra si un inmueble tiene deudas o limitaciones.
+- **[certificado de nacimiento](../../docs/glosarios/letra-c.md):** Documento que prueba la fecha y datos del nacimiento.
+- **[documento electrónico](../../docs/glosarios/letra-d.md):** Documento almacenado en formato digital.
+- **[escritura pública](../../docs/glosarios/letra-e.md):** Documento hecho ante notario con formalidades legales.
+- **[fe pública](../../docs/glosarios/letra-f.md):** Garantía de que un documento o acto es verdadero.
+- **[firma electrónica avanzada](../../docs/glosarios/letra-f.md):** Firma digital con mayor seguridad que permite acreditar quién firmó.
+- **[firma electrónica simple](../../docs/glosarios/letra-f.md):** Firma digital sin mayores garantías.
+- **[instrumento privado](../../docs/glosarios/letra-i.md):** Documento hecho por particulares sin intervención de funcionario.
+- **[instrumento público](../../docs/glosarios/letra-i.md):** Documento autorizado por funcionario competente.
+- **[legalización de firma](../../docs/glosarios/letra-l.md):** Certificación de que una firma es auténtica.
+- **[ministro de fe](../../docs/glosarios/letra-m.md):** Funcionario que certifica la verdad de un acto.
+- **[notario](../../docs/glosarios/letra-n.md):** Funcionario que da fe de actos y contratos.
+- **[oficial del Registro Civil](../../docs/glosarios/letra-o.md):** Funcionario que celebra los matrimonios y los inscribe.
+- **[protocolización](../../docs/glosarios/letra-p.md):** Archivar un documento en el protocolo del notario.
+- **[protocolo](../../docs/glosarios/letra-p.md):** Registro de escrituras y documentos del notario.
+- **[receptor judicial](../../docs/glosarios/letra-r.md):** Funcionario que realiza notificaciones y diligencias.
+- **[relator](../../docs/glosarios/letra-r.md):** Funcionario que expone las causas ante tribunales superiores.
+- **[secretario de tribunal](../../docs/glosarios/letra-s.md):** Funcionario que da fe de actos del tribunal.
+- **[transacción](../../docs/glosarios/letra-t.md):** Es un acuerdo en que las partes ceden algo para evitar un juicio o terminarlo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0594. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -200,6 +200,55 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0963 | Evaluación aplicada | cierre | planificada |
 | 0964 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+44 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[adecuaciones necesarias](../../docs/glosarios/letra-a.md):** Ajustes que debe hacer la empresa para mantener servicios esenciales durante la huelga.
+- **[afiliación sindical](../../docs/glosarios/letra-a.md):** Hacerse miembro de un sindicato.
+- **[arbitraje laboral](../../docs/glosarios/letra-a.md):** Decisión de un árbitro que resuelve el conflicto colectivo.
+- **[bien de uso público](../../docs/glosarios/letra-b.md):** Son los espacios que todos pueden usar, como plazas, calles y playas.
+- **[bien fiscal (Estado)](../../docs/glosarios/letra-b.md):** Son bienes del Estado que no usa el público en general, como edificios de oficinas.
+- **[bien nacional](../../docs/glosarios/letra-b.md):** Es un bien que pertenece al Estado y a toda la nación, como una calle o una playa.
+- **[bien público](../../docs/glosarios/letra-b.md):** Es lo que pertenece a la nación y sirve a toda la comunidad.
+- **[contrato colectivo](../../docs/glosarios/letra-c.md):** Contrato que fija las condiciones de trabajo de un grupo de trabajadores.
+- **[convenio colectivo](../../docs/glosarios/letra-c.md):** Acuerdo entre empleador y trabajadores fuera de la negociación reglada.
+- **[cuota sindical](../../docs/glosarios/letra-c.md):** Aporte que pagan los socios para sostener el sindicato.
+- **[derecho a la honra](../../docs/glosarios/letra-d.md):** Es el derecho a que no se dañe la buena fama y dignidad de una persona.
+- **[derecho a la intimidad](../../docs/glosarios/letra-d.md):** Es el derecho a que se respete la vida privada de cada persona.
+- **[derechos reales administrativos](../../docs/glosarios/letra-d.md):** Son derechos sobre bienes del Estado, como las concesiones.
+- **[desafuero](../../docs/glosarios/letra-d.md):** Autorización judicial para despedir a quien tiene fuero.
+- **[diálogo social](../../docs/glosarios/letra-d.md):** Conversación organizada entre trabajadores, empresas y Estado.
+- **[dirigente sindical](../../docs/glosarios/letra-d.md):** Trabajador elegido para representar al sindicato.
+- **[estatutos sindicales](../../docs/glosarios/letra-e.md):** Reglas internas del sindicato.
+- **[extensión de beneficios](../../docs/glosarios/letra-e.md):** Dar a otros trabajadores los beneficios logrados en la negociación.
+- **[fallo arbitral](../../docs/glosarios/letra-f.md):** Decisión del árbitro en un conflicto colectivo.
+- **[federación y confederación](../../docs/glosarios/letra-f.md):** Agrupaciones de sindicatos de distintos niveles.
+- **[fuero sindical](../../docs/glosarios/letra-f.md):** Protección que impide despedir a dirigentes sindicales sin permiso de un juez.
+- **[huelga](../../docs/glosarios/letra-h.md):** Suspensión colectiva del trabajo para presionar en una negociación.
+- **[instrumento colectivo](../../docs/glosarios/letra-i.md):** Acuerdo escrito que resulta de la negociación entre trabajadores y empleador.
+- **[libertad sindical](../../docs/glosarios/letra-l.md):** Derecho a formar sindicatos y a participar en ellos sin represalias.
+- **[mediación laboral](../../docs/glosarios/letra-m.md):** Intervención de un tercero para ayudar a llegar a acuerdo en la negociación.
+- **[negociación colectiva](../../docs/glosarios/letra-n.md):** Conversación formal entre trabajadores organizados y empleador para acordar condiciones de trabajo.
+- **[negociación colectiva no reglada](../../docs/glosarios/letra-n.md):** Negociación sin las etapas formales que fija la ley.
+- **[negociación colectiva reglada](../../docs/glosarios/letra-n.md):** Negociación con etapas y plazos que fija la ley.
+- **[Organización Internacional del Trabajo](../../docs/glosarios/letra-o.md):** Organismo internacional que fija estándares laborales y de libertad sindical.
+- **[persona jurídica de derecho público](../../docs/glosarios/letra-p.md):** Es un organismo del Estado que la ley reconoce como persona con derechos y deberes propios.
+- **[piso de la negociación](../../docs/glosarios/letra-p.md):** Beneficios mínimos que el nuevo contrato colectivo debe mantener.
+- **[práctica antisindical](../../docs/glosarios/letra-p.md):** Acto del empleador que perjudica o frena la actividad del sindicato.
+- **[práctica desleal en la negociación](../../docs/glosarios/letra-p.md):** Conducta de mala fe de las partes durante la negociación colectiva.
+- **[proyecto de contrato colectivo](../../docs/glosarios/letra-p.md):** Propuesta que presenta el sindicato al empleador para negociar.
+- **[reemplazo en huelga](../../docs/glosarios/letra-r.md):** Contratar a otras personas para hacer las tareas de quienes están en huelga.
+- **[respuesta del empleador](../../docs/glosarios/letra-r.md):** Contestación formal a la propuesta de los trabajadores.
+- **[servicios mínimos](../../docs/glosarios/letra-s.md):** Trabajos que deben seguir funcionando durante una huelga para evitar daños graves.
+- **[sindicato](../../docs/glosarios/letra-s.md):** Organización de trabajadores para defender sus intereses ante el empleador.
+- **[sindicato de empresa](../../docs/glosarios/letra-s.md):** Sindicato formado por trabajadores de una misma empresa.
+- **[sindicato de trabajadores independientes](../../docs/glosarios/letra-s.md):** Sindicato de personas que trabajan por cuenta propia.
+- **[sindicato de trabajadores transitorios](../../docs/glosarios/letra-s.md):** Sindicato de quienes trabajan por temporadas o por obra.
+- **[sindicato interempresa](../../docs/glosarios/letra-s.md):** Sindicato que reúne trabajadores de distintas empresas.
+- **[última oferta](../../docs/glosarios/letra-u.md):** Propuesta final del empleador antes de la huelga.
+- **[votación de huelga](../../docs/glosarios/letra-v.md):** Votación de los trabajadores para decidir si paran o aceptan.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0962. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

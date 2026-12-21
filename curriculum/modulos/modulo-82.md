@@ -291,6 +291,50 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1800 | Evaluación aplicada | cierre | planificada |
 | 1801 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+39 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[aprendizaje experiencial](../../docs/glosarios/letra-a.md):** Aprender haciendo y luego pensando en lo que se hizo.
+- **[árbol de decisión](../../docs/glosarios/letra-a.md):** Diagrama de opciones y consecuencias posibles para decidir mejor.
+- **[calificación jurídica](../../docs/glosarios/letra-c.md):** Decidir qué figura legal corresponde a los hechos de un caso.
+- **[carpeta del caso ficticio](../../docs/glosarios/letra-c.md):** El conjunto ordenado de antecedentes inventados para practicar.
+- **[clínica de interés público](../../docs/glosarios/letra-c.md):** Proyecto donde estudiantes ayudan a causas que benefician a comunidades.
+- **[clínica jurídica](../../docs/glosarios/letra-c.md):** Espacio de aprendizaje donde estudiantes trabajan casos reales o simulados bajo supervisión.
+- **[conferencia de preparación del juicio](../../docs/glosarios/letra-c.md):** Reunión previa para ordenar qué se discute y qué prueba se presentará.
+- **[conflicto de interés en la clínica](../../docs/glosarios/letra-c.md):** Cuando atender a alguien choca con deberes hacia otro o con intereses propios.
+- **[cronología del caso](../../docs/glosarios/letra-c.md):** Los hechos ordenados por fecha para ver qué pasó primero.
+- **[derivación del caso](../../docs/glosarios/letra-d.md):** Enviar a la persona a quien sí puede atender su problema.
+- **[dificultad progresiva](../../docs/glosarios/letra-d.md):** Empezar con casos simples y subir poco a poco.
+- **[encargo profesional simulado](../../docs/glosarios/letra-e.md):** Definir qué pide el cliente ficticio y hasta dónde llega el servicio.
+- **[equipo adversarial](../../docs/glosarios/letra-e.md):** Grupo que ataca tu propio caso para encontrar sus puntos débiles antes que la contraparte.
+- **[escucha activa](../../docs/glosarios/letra-e.md):** Atender de verdad: preguntar, resumir y confirmar lo entendido.
+- **[estrategia probatoria](../../docs/glosarios/letra-e.md):** Plan de qué pruebas presentar y cómo, para demostrar lo que la parte necesita probar.
+- **[evaluación de riesgos del caso](../../docs/glosarios/letra-e.md):** Cálculo de qué puede salir bien o mal en un caso.
+- **[expediente ficticio](../../docs/glosarios/letra-e.md):** Carpeta de práctica con un caso inventado para ejercitar el trabajo del abogado.
+- **[guion de simulación](../../docs/glosarios/letra-g.md):** Documento con los hechos, roles y reglas de un ejercicio.
+- **[hoja de hechos](../../docs/glosarios/letra-h.md):** Resumen ordenado de lo que pasó, con su fuente y lo que aún falta.
+- **[índice de documentos](../../docs/glosarios/letra-i.md):** Lista numerada de papeles y archivos del caso para encontrarlos rápido.
+- **[informe al cliente](../../docs/glosarios/letra-i.md):** Explicación escrita u oral al cliente sobre el estado y riesgos de su caso.
+- **[litigio de alto impacto](../../docs/glosarios/letra-l.md):** Caso elegido para producir un cambio más allá de las partes.
+- **[litigio estratégico](../../docs/glosarios/letra-l.md):** Llevar un caso a tribunales para lograr cambios que beneficien a muchas personas.
+- **[matriz de hechos y pruebas](../../docs/glosarios/letra-m.md):** Cuadro que une cada hecho con la prueba que lo demuestra.
+- **[mejor alternativa al acuerdo negociado](../../docs/glosarios/letra-m.md):** Lo mejor que se puede hacer si no hay acuerdo; sirve de piso para negociar.
+- **[memorando de análisis del caso](../../docs/glosarios/letra-m.md):** Informe interno que resume hechos, derecho, riesgos y camino recomendado.
+- **[observador de la simulación](../../docs/glosarios/letra-o.md):** Participante que no actúa: mira, anota y comenta.
+- **[ofrecimiento de prueba](../../docs/glosarios/letra-o.md):** Etapa en que las partes dicen qué pruebas quieren presentar en el juicio.
+- **[pregunta de embudo](../../docs/glosarios/letra-p.md):** Partir con preguntas amplias y luego ir a los detalles.
+- **[preparación de testigos](../../docs/glosarios/letra-p.md):** Explicar al testigo cómo será la audiencia, sin decirle qué contar.
+- **[punto débil del caso](../../docs/glosarios/letra-p.md):** El aspecto donde la propia posición es más fácil de atacar.
+- **[retroalimentación formativa](../../docs/glosarios/letra-r.md):** Comentarios concretos dados a tiempo para mejorar, no solo para poner nota.
+- **[rol asignado](../../docs/glosarios/letra-r.md):** El papel que cada uno representa en la simulación.
+- **[rotación de roles](../../docs/glosarios/letra-r.md):** Turnarse para hacer de demandante, demandado, testigo o juez.
+- **[rúbrica de evaluación](../../docs/glosarios/letra-r.md):** Tabla con los criterios y niveles para calificar un desempeño.
+- **[sesión de cierre reflexivo](../../docs/glosarios/letra-s.md):** Conversación después del ejercicio sobre qué salió bien y qué cambiar.
+- **[simulación de audiencia](../../docs/glosarios/letra-s.md):** Práctica en que estudiantes actúan una audiencia como si fuera real.
+- **[supervisión clínica](../../docs/glosarios/letra-s.md):** Un abogado o docente con experiencia revisa y orienta lo que hace el estudiante.
+- **[tribunal simulado](../../docs/glosarios/letra-t.md):** Personas que hacen de jueces en un ejercicio y resuelven o comentan.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1799. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

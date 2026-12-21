@@ -211,6 +211,57 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1378 | Evaluación aplicada | cierre | planificada |
 | 1379 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+46 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+
+- **[acceso a remedio](../../docs/glosarios/letra-a.md):** El derecho de las víctimas de abusos de empresas a obtener una solución real: reclamo, sanción o reparación.
+- **[agotamiento de los recursos internos](../../docs/glosarios/letra-a.md):** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional.
+- **[ajuste razonable](../../docs/glosarios/letra-a.md):** Un cambio concreto y posible que se hace para que una persona con discapacidad pueda ejercer sus derechos en igualdad.
+- **[Alto Comisionado de las Naciones Unidas para los Derechos Humanos](../../docs/glosarios/letra-a.md):** El funcionario de la ONU y su oficina que se ocupan de promover y vigilar los derechos humanos.
+- **[amicus curiae](../../docs/glosarios/letra-a.md):** Un tercero que presenta un escrito al tribunal para ayudarle con su experiencia, sin ser parte del juicio.
+- **[apátrida](../../docs/glosarios/letra-a.md):** Persona a la que ningún país reconoce como nacional.
+- **[capacidad jurídica (derechos humanos)](../../docs/glosarios/letra-c.md):** El reconocimiento de que toda persona, también con discapacidad, puede decidir y actuar en el derecho.
+- **[Carta de las Naciones Unidas](../../docs/glosarios/letra-c.md):** El tratado fundacional de la ONU, que fija sus objetivos y órganos.
+- **[Carta Internacional de Derechos Humanos](../../docs/glosarios/letra-c.md):** El conjunto de los textos básicos de la ONU sobre derechos humanos.
+- **[comité de tratados](../../docs/glosarios/letra-c.md):** Grupo de personas expertas que vigila si los países cumplen un tratado de derechos humanos.
+- **[comunicación individual](../../docs/glosarios/letra-c.md):** Reclamo que una persona presenta ante un comité internacional cuando dice que su país violó sus derechos.
+- **[Consejo de Derechos Humanos](../../docs/glosarios/letra-c.md):** El órgano de la ONU formado por Estados que vigila la situación de los derechos humanos en el mundo.
+- **[debida diligencia empresarial](../../docs/glosarios/letra-d.md):** Revisar con cuidado si la actividad de una empresa puede dañar derechos de otros y actuar para evitarlo.
+- **[debida diligencia en derechos humanos](../../docs/glosarios/letra-d.md):** Revisar con anticipación si la actividad de una empresa puede dañar derechos, y actuar para evitarlo.
+- **[Declaración Universal de Derechos Humanos](../../docs/glosarios/letra-d.md):** Documento de las Naciones Unidas que enumera los derechos de todas las personas; es una guía moral y política muy influyente.
+- **[derechos de tercera generación](../../docs/glosarios/letra-d.md):** Derechos que se reconocen a las personas y grupos en conjunto, como vivir en un ambiente sano o a la paz.
+- **[derechos esenciales que emanan de la naturaleza humana](../../docs/glosarios/letra-d.md):** Expresión de la Constitución que reconoce derechos que existen aunque no estén todos escritos en ella.
+- **[derechos humanos](../../docs/glosarios/letra-d.md):** Derechos básicos que toda persona tiene por ser persona, sin que nadie se los tenga que conceder.
+- **[dictamen de comité](../../docs/glosarios/letra-d.md):** La decisión de un comité de la ONU sobre una queja individual.
+- **[discapacidad (enfoque de derechos)](../../docs/glosarios/letra-d.md):** Hoy se entiende que la discapacidad nace de las barreras que pone la sociedad, no solo de la condición de la persona.
+- **[discriminación contra la mujer](../../docs/glosarios/letra-d.md):** Cualquier trato que perjudique a las mujeres por ser mujeres y les impida ejercer sus derechos.
+- **[discriminación racial](../../docs/glosarios/letra-d.md):** Tratar peor a alguien por su raza, color, linaje u origen.
+- **[examen periódico universal](../../docs/glosarios/letra-e.md):** Revisión que hace el Consejo de Derechos Humanos de la ONU sobre cómo cada país cumple sus compromisos, por turnos.
+- **[indivisibilidad e interdependencia de los derechos](../../docs/glosarios/letra-i.md):** Los derechos humanos forman un conjunto: no se puede proteger bien unos si se dejan de lado los otros.
+- **[informe periódico](../../docs/glosarios/letra-i.md):** Un reporte que cada Estado entrega cada cierto tiempo para contar cómo cumple un tratado.
+- **[interés público (litigación)](../../docs/glosarios/letra-i.md):** Casos que se llevan a tribunales no solo por una persona, sino por un problema que afecta a muchas.
+- **[litigio estratégico](../../docs/glosarios/letra-l.md):** Llevar un caso a tribunales para lograr cambios que beneficien a muchas personas.
+- **[observación general](../../docs/glosarios/letra-o.md):** Un texto en que un comité de expertos explica cómo entiende un derecho de un tratado.
+- **[observaciones finales](../../docs/glosarios/letra-o.md):** Las conclusiones y recomendaciones que un comité da a un Estado después de revisar su informe.
+- **[Pacto Internacional de Derechos Civiles y Políticos](../../docs/glosarios/letra-p.md):** Tratado que protege libertades como la vida, la expresión, el debido proceso y la participación política.
+- **[Pacto Internacional de Derechos Económicos, Sociales y Culturales](../../docs/glosarios/letra-p.md):** Tratado que protege derechos como la salud, la educación, el trabajo y la seguridad social.
+- **[plan nacional de empresas y derechos humanos](../../docs/glosarios/letra-p.md):** Un documento del Estado que fija cómo exigirá a las empresas respetar derechos humanos.
+- **[principio de igualdad y no discriminación](../../docs/glosarios/letra-p.md):** Nadie puede ser tratado peor por razones como su origen, sexo, religión o condición, sin una razón válida.
+- **[principio de no devolución](../../docs/glosarios/letra-p.md):** Prohíbe enviar a una persona de vuelta a un país donde corre peligro de persecución o tortura.
+- **[principio pro persona](../../docs/glosarios/letra-p.md):** Cuando hay dudas sobre qué norma aplicar, se elige la que protege mejor a la persona.
+- **[principios rectores sobre empresas y derechos humanos](../../docs/glosarios/letra-p.md):** Reglas de la ONU que dicen que las empresas también deben evitar dañar los derechos de las personas.
+- **[procedimientos especiales](../../docs/glosarios/letra-p.md):** Expertos de la ONU encargados de vigilar un tema o un país de derechos humanos y de informar sobre él.
+- **[progresividad y no regresividad](../../docs/glosarios/letra-p.md):** Los derechos deben ir mejorando con el tiempo, y el Estado no puede quitar sin buenas razones lo que ya se logró.
+- **[protocolo facultativo](../../docs/glosarios/letra-p.md):** Un tratado adicional que agrega algo a otro tratado, y que cada Estado decide si acepta o no.
+- **[refugiado](../../docs/glosarios/letra-r.md):** Persona que huyó de su país por un temor fundado de ser perseguida y no puede volver.
+- **[relator especial](../../docs/glosarios/letra-r.md):** Un experto independiente de la ONU que estudia un tema o un país en derechos humanos y publica informes.
+- **[restricción legítima de derechos](../../docs/glosarios/letra-r.md):** Una limitación a un derecho que sí es aceptable porque cumple condiciones estrictas.
+- **[soft law](../../docs/glosarios/letra-s.md):** Reglas o recomendaciones internacionales que no obligan jurídicamente, pero orientan la conducta de los países.
+- **[trabajador migrante](../../docs/glosarios/letra-t.md):** Persona que viaja a otro país para trabajar o que trabaja en un país que no es el suyo.
+- **[universalidad de los derechos humanos](../../docs/glosarios/letra-u.md):** La idea de que todas las personas tienen derechos humanos, sin importar dónde nacieron o quiénes son.
+- **[víctima (derechos humanos)](../../docs/glosarios/letra-v.md):** La persona cuyos derechos humanos fueron vulnerados, y a veces también sus familiares.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1377. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

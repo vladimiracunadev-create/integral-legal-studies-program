@@ -211,6 +211,54 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1397 | Evaluación aplicada | cierre | planificada |
 | 1398 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+43 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+
+- **[agotamiento de los recursos internos](../../docs/glosarios/letra-a.md):** Exigencia de intentar primero todos los caminos judiciales del propio país antes de acudir a una instancia internacional.
+- **[allanamiento (ante la Corte Interamericana)](../../docs/glosarios/letra-a.md):** Cuando el Estado reconoce los hechos o su responsabilidad en un caso internacional.
+- **[amicus curiae](../../docs/glosarios/letra-a.md):** Un tercero que presenta un escrito al tribunal para ayudarle con su experiencia, sin ser parte del juicio.
+- **[Carta de la Organización de los Estados Americanos](../../docs/glosarios/letra-c.md):** El tratado que creó la OEA y define cómo funciona.
+- **[Comisión Interamericana de Derechos Humanos](../../docs/glosarios/letra-c.md):** Órgano americano que recibe denuncias de violaciones de derechos humanos y puede llevar casos a la Corte.
+- **[control de convencionalidad](../../docs/glosarios/letra-c.md):** Revisar que las leyes y actos internos respeten los tratados de derechos humanos, especialmente la Convención Americana.
+- **[Convención Americana sobre Derechos Humanos](../../docs/glosarios/letra-c.md):** Tratado principal del continente americano sobre derechos humanos, también llamado Pacto de San José.
+- **[Corte Interamericana de Derechos Humanos](../../docs/glosarios/letra-c.md):** Tribunal americano que juzga si un Estado violó la Convención Americana y ordena reparaciones.
+- **[cosa juzgada internacional](../../docs/glosarios/letra-c.md):** El caso ya resuelto por un tribunal internacional no se vuelve a discutir igual.
+- **[deber de adoptar disposiciones de derecho interno](../../docs/glosarios/letra-d.md):** La obligación del Estado de cambiar sus leyes o prácticas para que los derechos se puedan cumplir.
+- **[derecho a la verdad](../../docs/glosarios/letra-d.md):** Derecho de las víctimas y de la sociedad a conocer lo que ocurrió en graves violaciones de derechos humanos.
+- **[desaparición forzada](../../docs/glosarios/letra-d.md):** Cuando agentes del Estado o personas con su apoyo privan de libertad a alguien y niegan saber dónde está.
+- **[ejecución extrajudicial](../../docs/glosarios/letra-e.md):** Matar a una persona por orden o con apoyo del Estado, sin juicio ni proceso legal.
+- **[estándar interamericano](../../docs/glosarios/letra-e.md):** Lo que la jurisprudencia de la Corte Interamericana exige a los Estados en un tema.
+- **[excepción preliminar](../../docs/glosarios/letra-e.md):** Alegación del Estado, al inicio de un caso internacional, para que no se examine el fondo.
+- **[garantías de no repetición](../../docs/glosarios/letra-g.md):** Medidas para que lo ocurrido no vuelva a pasar.
+- **[indemnización compensatoria](../../docs/glosarios/letra-i.md):** Dinero que se paga a la víctima por los daños sufridos.
+- **[informe de admisibilidad](../../docs/glosarios/letra-i.md):** Decisión de la Comisión sobre si una petición cumple los requisitos para ser examinada.
+- **[informe de fondo](../../docs/glosarios/letra-i.md):** Documento de la Comisión que decide si el Estado violó derechos y recomienda qué hacer.
+- **[ley de amnistía](../../docs/glosarios/letra-l.md):** Una ley que perdona delitos del pasado, de modo que no se castigue a sus autores.
+- **[litigio estratégico](../../docs/glosarios/letra-l.md):** Llevar un caso a tribunales para lograr cambios que beneficien a muchas personas.
+- **[medida cautelar](../../docs/glosarios/letra-m.md):** Orden urgente para evitar un daño grave e irreparable mientras se resuelve un asunto.
+- **[medidas de satisfacción](../../docs/glosarios/letra-m.md):** Reparaciones no económicas que reconocen el daño, como disculpas públicas o recordatorios.
+- **[medidas provisionales](../../docs/glosarios/letra-m.md):** Órdenes urgentes de la Corte Interamericana para evitar un daño grave e irreparable a personas.
+- **[obligación de investigar, juzgar y sancionar](../../docs/glosarios/letra-o.md):** Deber del Estado de investigar las violaciones graves y castigar a los responsables.
+- **[obligación de respeto y garantía](../../docs/glosarios/letra-o.md):** Deber del Estado de no violar los derechos y de asegurar que las personas puedan ejercerlos.
+- **[opinión consultiva](../../docs/glosarios/letra-o.md):** Respuesta de un tribunal internacional a una consulta jurídica, sin resolver un conflicto concreto.
+- **[Organización de los Estados Americanos](../../docs/glosarios/letra-o.md):** Organización regional de países del continente americano, de la cual depende el sistema interamericano de derechos humanos.
+- **[Pacto de San José](../../docs/glosarios/letra-p.md):** Otro nombre de la Convención Americana sobre Derechos Humanos.
+- **[petición individual](../../docs/glosarios/letra-p.md):** Denuncia que una persona o grupo presenta ante la Comisión Interamericana por una violación de derechos humanos.
+- **[principio de igualdad y no discriminación](../../docs/glosarios/letra-p.md):** Nadie puede ser tratado peor por razones como su origen, sexo, religión o condición, sin una razón válida.
+- **[principio pro persona](../../docs/glosarios/letra-p.md):** Cuando hay dudas sobre qué norma aplicar, se elige la que protege mejor a la persona.
+- **[prohibición de tortura y tratos crueles](../../docs/glosarios/letra-p.md):** Está prohibido torturar y dar tratos crueles o degradantes a cualquier persona, sin excepciones.
+- **[Protocolo de San Salvador](../../docs/glosarios/letra-p.md):** Tratado americano que agrega derechos económicos, sociales y culturales a la Convención Americana.
+- **[pueblos indígenas](../../docs/glosarios/letra-p.md):** Comunidades originarias que existían antes del Estado y tienen una cultura e identidad propias.
+- **[rehabilitación](../../docs/glosarios/letra-r.md):** Atención médica, psicológica o social para que las víctimas se recuperen del daño sufrido.
+- **[reparación integral](../../docs/glosarios/letra-r.md):** Conjunto de medidas para compensar y remediar el daño a una víctima, no solo con dinero.
+- **[restitución](../../docs/glosarios/letra-r.md):** Reparación que intenta devolver a la víctima a la situación en que estaba antes de la violación.
+- **[restricción legítima de derechos](../../docs/glosarios/letra-r.md):** Una limitación a un derecho que sí es aceptable porque cumple condiciones estrictas.
+- **[solución amistosa](../../docs/glosarios/letra-s.md):** Acuerdo al que llegan la víctima y el Estado, con ayuda de la Comisión, para cerrar el caso.
+- **[supervisión de cumplimiento](../../docs/glosarios/letra-s.md):** Seguimiento que hace un tribunal para comprobar que el Estado cumple lo que ordenó en su sentencia.
+- **[suspensión de garantías](../../docs/glosarios/letra-s.md):** La posibilidad, en emergencias graves, de limitar temporalmente algunos derechos, con reglas estrictas.
+- **[víctima (derechos humanos)](../../docs/glosarios/letra-v.md):** La persona cuyos derechos humanos fueron vulnerados, y a veces también sus familiares.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1396. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -272,6 +272,52 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0873 | Evaluación aplicada | cierre | planificada |
 | 0874 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+41 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[administración desleal](../../docs/glosarios/letra-a.md):** Es perjudicar a quien confió su patrimonio a otra persona, porque quien lo administra abusa de su cargo.
+- **[administración desleal de empresa](../../docs/glosarios/letra-a.md):** Abuso del manejo de bienes ajenos en perjuicio de su dueño.
+- **[bien jurídico supraindividual](../../docs/glosarios/letra-b.md):** Interés que pertenece a la sociedad entera, no a una persona.
+- **[blanqueo de capitales](../../docs/glosarios/letra-b.md):** Disimular el origen ilegal de dinero para hacerlo pasar como legítimo.
+- **[canal de denuncias](../../docs/glosarios/letra-c.md):** Medio seguro para que se informen irregularidades en una organización.
+- **[cohecho](../../docs/glosarios/letra-c.md):** Es ofrecer, pedir o recibir dinero u otro beneficio indebido para que un funcionario haga o deje de hacer algo propio de su cargo.
+- **[compliance](../../docs/glosarios/letra-c.md):** Es el conjunto de reglas y controles que una empresa se pone para cumplir la ley y prevenir delitos.
+- **[contrabando](../../docs/glosarios/letra-c.md):** Introducir o sacar mercancías del país evadiendo la aduana.
+- **[corrupción](../../docs/glosarios/letra-c.md):** Uso indebido de un cargo o poder para obtener beneficios privados.
+- **[debida diligencia](../../docs/glosarios/letra-d.md):** Revisión cuidadosa para conocer a quien se contrata y prevenir riesgos.
+- **[delación compensada](../../docs/glosarios/letra-d.md):** Rebaja de pena a quien colabora entregando información sobre otros.
+- **[delegación de funciones](../../docs/glosarios/letra-d.md):** Entregar a otro ciertas tareas con sus responsabilidades.
+- **[delito ambiental](../../docs/glosarios/letra-d.md):** Daño grave al medio ambiente sancionado penalmente.
+- **[delito de cuello blanco](../../docs/glosarios/letra-d.md):** Delito cometido por personas respetables en el ámbito de su profesión.
+- **[delito económico](../../docs/glosarios/letra-d.md):** Delito que afecta el orden económico, como fraudes o corrupción en la empresa.
+- **[delito tributario](../../docs/glosarios/letra-d.md):** Engaño al fisco para pagar menos impuestos.
+- **[denunciante protegido](../../docs/glosarios/letra-d.md):** Persona que alerta una irregularidad y debe estar a resguardo de represalias.
+- **[derecho penal económico](../../docs/glosarios/letra-d.md):** Es la parte del derecho penal que sanciona abusos y fraudes cometidos en la actividad económica y empresarial.
+- **[enriquecimiento ilícito](../../docs/glosarios/letra-e.md):** Es tener un patrimonio que no se puede explicar con los ingresos legales de un funcionario.
+- **[etapas del lavado de activos](../../docs/glosarios/letra-e.md):** Pasos con que se disimula el dinero ilícito: introducirlo, moverlo y reincorporarlo.
+- **[fraude al fisco](../../docs/glosarios/letra-f.md):** Engaño que perjudica el patrimonio del Estado.
+- **[insolvencia](../../docs/glosarios/letra-i.md):** Incapacidad de pagar las deudas.
+- **[investigación interna](../../docs/glosarios/letra-i.md):** Revisión que hace la empresa para aclarar una irregularidad.
+- **[lavado de activos](../../docs/glosarios/letra-l.md):** Es disfrazar dinero que viene de un delito para que parezca que se obtuvo legalmente.
+- **[levantamiento de la reserva bancaria](../../docs/glosarios/letra-l.md):** Autorización de la autoridad competente, por ejemplo un juez, para que un banco entregue datos protegidos de cuentas en una investigación.
+- **[malversación de caudales públicos](../../docs/glosarios/letra-m.md):** Es usar para fines distintos, o apropiarse, el dinero público que un funcionario administra.
+- **[manipulación de mercado](../../docs/glosarios/letra-m.md):** Maniobras para alterar artificialmente el precio de un valor.
+- **[mercado de valores](../../docs/glosarios/letra-m.md):** Lugar donde se compran y venden acciones y bonos.
+- **[modelo de prevención de delitos](../../docs/glosarios/letra-m.md):** Es el sistema que una empresa adopta para evitar que se cometan delitos dentro de ella.
+- **[negociación incompatible](../../docs/glosarios/letra-n.md):** Que un funcionario o gestor se interese en un negocio donde debe actuar con imparcialidad.
+- **[oficial de cumplimiento](../../docs/glosarios/letra-o.md):** Encargado de que la empresa cumpla las normas.
+- **[operación sospechosa](../../docs/glosarios/letra-o.md):** Movimiento de dinero que parece raro y se reporta a la autoridad.
+- **[persona expuesta políticamente](../../docs/glosarios/letra-p.md):** Persona con cargo público relevante, sujeta a mayor vigilancia financiera.
+- **[posición de garante](../../docs/glosarios/letra-p.md):** Es el deber especial de una persona de evitar que ocurra un daño, por su rol o por haber creado el riesgo.
+- **[propiedad industrial](../../docs/glosarios/letra-p.md):** Derechos sobre marcas, patentes y diseños.
+- **[propiedad intelectual](../../docs/glosarios/letra-p.md):** Derechos del autor sobre sus obras.
+- **[quiebra](../../docs/glosarios/letra-q.md):** Situación de una empresa que no puede pagar sus deudas y entra a un procedimiento concursal.
+- **[rastreo de fondos](../../docs/glosarios/letra-r.md):** Seguimiento del camino que sigue el dinero entre cuentas para saber de dónde viene y a dónde fue.
+- **[reserva bancaria](../../docs/glosarios/letra-r.md):** Norma que protege los datos de las cuentas y operaciones de una persona frente a terceros.
+- **[responsabilidad penal de la persona jurídica](../../docs/glosarios/letra-r.md):** Es que una empresa u otra organización pueda ser castigada penalmente por delitos cometidos dentro de ella o en su beneficio.
+- **[soborno](../../docs/glosarios/letra-s.md):** Entregar o prometer beneficios para obtener favores indebidos.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0872. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

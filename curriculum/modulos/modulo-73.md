@@ -221,6 +221,53 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1570 | Evaluación aplicada | cierre | planificada |
 | 1571 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+42 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[anteproyecto de ley](../../docs/glosarios/letra-a.md):** Borrador de una ley antes de presentarlo formalmente.
+- **[citación](../../docs/glosarios/letra-c.md):** Indicar con precisión de dónde viene una norma, una sentencia o una idea.
+- **[cláusula contractual](../../docs/glosarios/letra-c.md):** Cada una de las reglas o acuerdos escritos dentro de un contrato.
+- **[cláusula de divisibilidad](../../docs/glosarios/letra-c.md):** Si una parte del contrato no vale, el resto sigue.
+- **[cláusula de integridad](../../docs/glosarios/letra-c.md):** El contrato escrito reemplaza las conversaciones previas.
+- **[cláusula de solución de controversias](../../docs/glosarios/letra-c.md):** Dice cómo y ante quién se resolverán los conflictos.
+- **[conector lógico](../../docs/glosarios/letra-c.md):** Palabra que une ideas mostrando causa, contraste o consecuencia.
+- **[control de calidad del texto jurídico](../../docs/glosarios/letra-c.md):** Revisión final de un escrito para corregir errores, citas y claridad antes de presentarlo.
+- **[control de cambios](../../docs/glosarios/letra-c.md):** Función que muestra lo agregado o borrado en un borrador.
+- **[control de versiones del documento](../../docs/glosarios/letra-c.md):** Saber cuál es el borrador vigente y qué cambió.
+- **[correo de envío profesional](../../docs/glosarios/letra-c.md):** Mensaje breve y claro que acompaña un documento.
+- **[cuadro de coherencia de peticiones](../../docs/glosarios/letra-c.md):** Tabla que comprueba que cada petición tenga hechos y derecho que la apoyen.
+- **[definiciones contractuales](../../docs/glosarios/letra-d.md):** Parte del contrato donde se explica qué significan las palabras importantes que se usarán después.
+- **[dictamen jurídico](../../docs/glosarios/letra-d.md):** Opinión escrita de un abogado que responde una consulta legal y recomienda qué hacer.
+- **[escrito de trámite](../../docs/glosarios/letra-e.md):** Escrito breve que pide o informa algo simple dentro de un juicio ya iniciado, como pedir copias o fijar domicilio.
+- **[estructura lógica del escrito](../../docs/glosarios/letra-e.md):** Orden con que se presenta un escrito: qué se afirma, por qué y qué se pide.
+- **[fundamentación de agravios](../../docs/glosarios/letra-f.md):** Explicación que da quien recurre sobre qué le perjudica de la resolución y por qué está equivocada.
+- **[fundamentos de derecho](../../docs/glosarios/letra-f.md):** Las normas y razones jurídicas que apoyan lo que se pide.
+- **[individualización de las partes](../../docs/glosarios/letra-i.md):** Identificar con claridad quién pide y contra quién.
+- **[interpretación contra el redactor](../../docs/glosarios/letra-i.md):** Si la cláusula es oscura, puede entenderse en contra de quien la redactó.
+- **[lectura en frío](../../docs/glosarios/letra-l.md):** Releer el texto después de una pausa, como si fuera ajeno.
+- **[lenguaje claro](../../docs/glosarios/letra-l.md):** Escribir los documentos jurídicos de forma que cualquier persona los entienda.
+- **[memorando jurídico](../../docs/glosarios/letra-m.md):** Nota interna que resume un problema legal, las normas y los riesgos para que otro abogado decida.
+- **[metadatos del archivo](../../docs/glosarios/letra-m.md):** Datos ocultos de un documento, como autor o versiones anteriores.
+- **[minuta de técnica legislativa](../../docs/glosarios/letra-m.md):** Documento que explica y revisa cómo está redactado un proyecto.
+- **[motivación de la sentencia](../../docs/glosarios/letra-m.md):** Las razones que el juez explica por escrito para justificar su decisión, de modo que las partes entiendan por qué se resolvió así.
+- **[norma modificatoria](../../docs/glosarios/letra-n.md):** Regla que cambia el texto de otra.
+- **[nota al pie](../../docs/glosarios/letra-n.md):** Texto breve al final de la página para fuentes o aclaraciones.
+- **[otrosí redactado](../../docs/glosarios/letra-o.md):** Petición adicional que se agrega después de la principal en un escrito.
+- **[párrafo de una sola idea](../../docs/glosarios/letra-p.md):** Cada párrafo trata un punto y lo desarrolla.
+- **[petición subsidiaria](../../docs/glosarios/letra-p.md):** Lo que se pide por si no se acoge lo principal.
+- **[petitorio](../../docs/glosarios/letra-p.md):** La parte final donde se pide concretamente lo que se quiere.
+- **[redacción en orden de importancia](../../docs/glosarios/letra-r.md):** Poner primero lo principal y después los detalles.
+- **[referencia circular](../../docs/glosarios/letra-r.md):** Dos partes que se remiten una a otra sin resolver nada.
+- **[relato de hechos](../../docs/glosarios/letra-r.md):** La parte del escrito que cuenta lo sucedido de forma ordenada.
+- **[remisión interna](../../docs/glosarios/letra-r.md):** Decir «véase la cláusula tal» dentro del mismo texto.
+- **[remisión normativa](../../docs/glosarios/letra-r.md):** Cuando una norma dice que, para algo, hay que aplicar otra norma.
+- **[suma del escrito](../../docs/glosarios/letra-s.md):** Resumen en la parte superior que dice qué se pide.
+- **[técnica legislativa](../../docs/glosarios/letra-t.md):** Conjunto de reglas para redactar leyes de forma clara, ordenada y coherente.
+- **[término definido](../../docs/glosarios/letra-t.md):** Palabra que el documento define y luego usa siempre igual.
+- **[uniformidad terminológica](../../docs/glosarios/letra-u.md):** Usar la misma palabra para la misma cosa en todo el texto.
+- **[vicios del lenguaje forense](../../docs/glosarios/letra-v.md):** Defectos comunes al escribir en Derecho, como frases enredadas, palabras innecesarias o expresiones antiguas.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1569. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

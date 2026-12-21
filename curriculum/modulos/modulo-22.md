@@ -207,6 +207,72 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0410 | Evaluación aplicada | cierre | planificada |
 | 0411 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+61 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque C](../../docs/glosarios/bloque-C.md).
+
+- **[accesión](../../docs/glosarios/letra-a.md):** Es adquirir lo que se une a lo que ya es nuestro, como el aluvión.
+- **[acción de dominio](../../docs/glosarios/letra-a.md):** Es la demanda del dueño para que se reconozca su propiedad.
+- **[acción posesoria](../../docs/glosarios/letra-a.md):** Es la acción para proteger o recuperar la posesión de un inmueble.
+- **[acción reivindicatoria](../../docs/glosarios/letra-a.md):** Demanda del dueño para recuperar una cosa que está en manos de otro.
+- **[aluvión](../../docs/glosarios/letra-a.md):** Es el terreno que el río va dejando poco a poco pegado a un predio.
+- **[bien consumible](../../docs/glosarios/letra-b.md):** Es una cosa que se acaba al usarla, como la comida o el combustible.
+- **[bien inmueble](../../docs/glosarios/letra-b.md):** Cosa que no se puede mover, como un terreno o una casa.
+- **[bien mueble](../../docs/glosarios/letra-b.md):** Cosa que se puede trasladar de un lugar a otro, como un vehículo o un mueble.
+- **[bien mueble por naturaleza](../../docs/glosarios/letra-b.md):** Es un objeto que se puede mover de un lugar a otro, como un auto o un celular.
+- **[bienes nacionales de uso público](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa toda la gente, como calles, plazas y playas.
+- **[buena fe en la posesión](../../docs/glosarios/letra-b.md):** Es creer que se adquirió la cosa legítimamente, sin fraude.
+- **[comunidad](../../docs/glosarios/letra-c.md):** Cuando varias personas son dueñas de una misma cosa a la vez.
+- **[comunidad como cuasicontrato](../../docs/glosarios/letra-c.md):** Es la situación en que varios dueños comparten un bien sin haberlo pactado.
+- **[Conservador de Bienes Raíces](../../docs/glosarios/letra-c.md):** Es el funcionario y oficina donde se inscriben las propiedades y sus cambios.
+- **[copropietario o comunero](../../docs/glosarios/letra-c.md):** Es cada uno de los dueños de una cosa en común.
+- **[corpus y ánimo](../../docs/glosarios/letra-c.md):** Son los dos elementos de la posesión: tener la cosa y creerse dueño.
+- **[denuncia de obra nueva](../../docs/glosarios/letra-d.md):** Es la acción para detener una obra que amenaza perjudicar a otro.
+- **[derecho de uso y habitación](../../docs/glosarios/letra-d.md):** Son derechos para usar una cosa o vivir en una casa sin ser dueño.
+- **[derecho personal](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene contra una persona determinada, como el derecho a que me paguen una deuda.
+- **[derecho real](../../docs/glosarios/letra-d.md):** Es un derecho que se tiene directamente sobre una cosa, como ser dueño de una casa.
+- **[derechos reales administrativos](../../docs/glosarios/letra-d.md):** Son derechos sobre bienes del Estado, como las concesiones.
+- **[dominio](../../docs/glosarios/letra-d.md):** Es el derecho de ser dueño de una cosa y usarla como se quiera dentro de la ley.
+- **[edificación y plantación en suelo ajeno](../../docs/glosarios/letra-e.md):** Es construir o plantar en terreno de otro, lo que genera reglas especiales.
+- **[fideicomiso](../../docs/glosarios/letra-f.md):** Es un bien que pasa a otra persona al ocurrir un hecho futuro e incierto.
+- **[frutos naturales y civiles](../../docs/glosarios/letra-f.md):** Son lo que produce una cosa: cosechas o rentas.
+- **[hipoteca](../../docs/glosarios/letra-h.md):** Garantía sobre un inmueble que permite al acreedor cobrar con su venta si no le pagan.
+- **[inmueble por adherencia](../../docs/glosarios/letra-i.md):** Es un objeto que está pegado a un terreno, como un árbol o una construcción.
+- **[inmueble por destinación](../../docs/glosarios/letra-i.md):** Es un objeto móvil que se pone al servicio de un terreno de forma permanente y se considera parte de él.
+- **[inscripción conservatoria](../../docs/glosarios/letra-i.md):** Es la anotación de una propiedad o derecho en el registro del Conservador.
+- **[justo título](../../docs/glosarios/letra-j.md):** Es el acto que sirve de base para ser dueño, como una compraventa válida.
+- **[mejoras](../../docs/glosarios/letra-m.md):** Son las obras o gastos que aumentan o conservan el valor de una cosa.
+- **[mera tenencia](../../docs/glosarios/letra-m.md):** Es tener una cosa reconociendo que es de otro, como un arrendatario.
+- **[modo de adquirir](../../docs/glosarios/letra-m.md):** Es la forma legal para llegar a ser dueño de algo.
+- **[nuda propiedad](../../docs/glosarios/letra-n.md):** Es la propiedad que queda al dueño cuando otro tiene el usufructo.
+- **[ocupación](../../docs/glosarios/letra-o.md):** Es adquirir una cosa de nadie, como pescar un pez.
+- **[partición](../../docs/glosarios/letra-p.md):** Es dividir un bien común entre quienes son dueños.
+- **[posesión](../../docs/glosarios/letra-p.md):** Tener una cosa con ánimo de ser su dueño.
+- **[posesión inscrita](../../docs/glosarios/letra-p.md):** Es la posesión de un inmueble que consta en el Conservador de Bienes Raíces.
+- **[posesión irregular](../../docs/glosarios/letra-p.md):** Es la posesión a la que le falta alguno de los requisitos de la regular.
+- **[posesión regular](../../docs/glosarios/letra-p.md):** Es la posesión que se apoya en un título justo y buena fe.
+- **[precario](../../docs/glosarios/letra-p.md):** Es el uso de una cosa ajena sin contrato ni permiso del dueño.
+- **[predio dominante y sirviente](../../docs/glosarios/letra-p.md):** Son el predio que se beneficia de la servidumbre y el que la soporta.
+- **[prenda](../../docs/glosarios/letra-p.md):** Garantía sobre un bien mueble para asegurar una deuda.
+- **[prescripción adquisitiva](../../docs/glosarios/letra-p.md):** Ganar la propiedad de una cosa por poseerla durante mucho tiempo.
+- **[prescripción ordinaria y extraordinaria](../../docs/glosarios/letra-p.md):** Son dos tipos de prescripción para adquirir, con distintos requisitos.
+- **[prestaciones mutuas](../../docs/glosarios/letra-p.md):** Son las devoluciones recíprocas entre quien gana y quien pierde un juicio por la cosa.
+- **[propietario fiduciario](../../docs/glosarios/letra-p.md):** Es quien tiene un bien por ahora, pero deberá entregarlo cuando se cumpla una condición.
+- **[querella de amparo](../../docs/glosarios/letra-q.md):** Es la acción para frenar que molesten a alguien en su posesión.
+- **[querella de restablecimiento](../../docs/glosarios/letra-q.md):** Es la acción para recuperar la posesión perdida por actos violentos.
+- **[querella de restitución](../../docs/glosarios/letra-q.md):** Es la acción para recuperar la posesión que fue arrebatada.
+- **[responsabilidad por ruina de edificio](../../docs/glosarios/letra-r.md):** Es la responsabilidad del dueño por daños de un edificio que se cae por falta de cuidado.
+- **[servidumbre](../../docs/glosarios/letra-s.md):** Es un gravamen sobre un predio en favor de otro, como un derecho de paso.
+- **[servidumbre de tránsito](../../docs/glosarios/letra-s.md):** Es el derecho de pasar por un terreno ajeno para llegar al propio.
+- **[título](../../docs/glosarios/letra-t.md):** Es el acto que justifica adquirir el dominio, como un contrato de compraventa.
+- **[tradición](../../docs/glosarios/letra-t.md):** Entrega que transfiere el dominio de una cosa.
+- **[tradición de inmuebles](../../docs/glosarios/letra-t.md):** Es entregar un inmueble inscribiéndolo a nombre del comprador.
+- **[tradición de muebles](../../docs/glosarios/letra-t.md):** Es entregar un bien mueble de manera real o simbólica.
+- **[uso, goce y disposición](../../docs/glosarios/letra-u.md):** Son los poderes del dueño: usar, aprovechar y vender o regalar.
+- **[usucapión](../../docs/glosarios/letra-u.md):** Es otro nombre para adquirir un bien por haberlo poseído mucho tiempo.
+- **[usufructo](../../docs/glosarios/letra-u.md):** Derecho a usar y disfrutar una cosa ajena sin ser su dueño.
+- **[usufructuario](../../docs/glosarios/letra-u.md):** Es quien puede usar y aprovechar una cosa ajena sin ser dueño.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0409. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

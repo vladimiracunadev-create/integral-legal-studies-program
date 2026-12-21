@@ -233,6 +233,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1646 | Evaluación aplicada | cierre | planificada |
 | 1647 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[abogado](../../docs/glosarios/letra-a.md):** Profesional del Derecho habilitado para asesorar y representar a otros en asuntos legales.
+- **[abogado interno](../../docs/glosarios/letra-a.md):** Abogado que trabaja dentro de una empresa y asesora a su organización.
+- **[Academia Judicial](../../docs/glosarios/letra-a.md):** Institución que forma a quienes quieren ser jueces y capacita a los que ya lo son.
+- **[alta dirección pública](../../docs/glosarios/letra-a.md):** Sistema de concursos para nombrar a jefes y directivos del Estado según perfiles y evaluaciones.
+- **[asistencia jurídica gratuita](../../docs/glosarios/letra-a.md):** Ayuda legal sin costo para personas que no pueden pagar un abogado.
+- **[carrera judicial](../../docs/glosarios/letra-c.md):** Camino profesional de quienes trabajan como jueces, con ingreso, ascensos y evaluación.
+- **[Corte de Apelaciones](../../docs/glosarios/letra-c.md):** Tribunal que revisa lo resuelto por juzgados y ve ciertos recursos y acciones.
+- **[Corte Suprema](../../docs/glosarios/letra-c.md):** El tribunal más alto del país, que revisa recursos y supervigila a los demás tribunales.
+- **[escalafón judicial](../../docs/glosarios/letra-e.md):** Lista ordenada de los cargos y funcionarios del Poder Judicial, por categorías, en la que se asciende.
+- **[fiscal](../../docs/glosarios/letra-f.md):** Abogado del Ministerio Público que investiga delitos y sostiene la acusación.
+- **[inserción laboral del abogado](../../docs/glosarios/letra-i.md):** Forma en que un abogado consigue su primer trabajo o clientes.
+- **[juez](../../docs/glosarios/letra-j.md):** Persona a cargo de resolver conflictos y decidir casos aplicando la ley.
+- **[juramento de abogado](../../docs/glosarios/letra-j.md):** Promesa formal que hace quien se recibe de abogado de ejercer con honradez.
+- **[licenciado en ciencias jurídicas](../../docs/glosarios/letra-l.md):** Grado universitario en Derecho que se exige antes de pedir el título de abogado.
+- **[lista de méritos](../../docs/glosarios/letra-l.md):** Lista de funcionarios judiciales bien calificados, que sirve para ser considerados al nombrar o ascender a un cargo.
+- **[práctica profesional](../../docs/glosarios/letra-p.md):** Período de trabajo supervisado que se debe cumplir antes de recibir el título de abogado.
+- **[primera y segunda instancia](../../docs/glosarios/letra-p.md):** Las dos etapas en que un caso puede ser revisado: primero en el juzgado y luego en la Corte.
+- **[procurador](../../docs/glosarios/letra-p.md):** Persona que representa a otra ante un tribunal.
+- **[procurador del número](../../docs/glosarios/letra-p.md):** Oficial auxiliar de la justicia cuya función legal es representar a las partes en juicio. No es lo mismo que un abogado.
+- **[programa de formación judicial](../../docs/glosarios/letra-p.md):** Curso de la Academia Judicial que por regla general hay que aprobar para ser juez de letras.
+- **[prueba habilitante](../../docs/glosarios/letra-p.md):** Examen previo que algunas instituciones piden dentro de sus concursos; la Defensoría Penal Pública publica uno.
+- **[relación de la causa](../../docs/glosarios/letra-r.md):** Resumen oral o escrito del caso que hace un funcionario ante la Corte antes de los alegatos.
+- **[superintendencia directiva, correccional y económica](../../docs/glosarios/letra-s.md):** Facultad de la Corte Suprema de vigilar, corregir y administrar a los tribunales.
+- **[título de abogado](../../docs/glosarios/letra-t.md):** Habilitación para defender derechos ante los tribunales, que entrega la Corte Suprema.
+- **[trabajo pro bono](../../docs/glosarios/letra-t.md):** Trabajo jurídico voluntario y gratuito que realiza un abogado por interés público.
+- **[vista de la causa](../../docs/glosarios/letra-v.md):** Audiencia en que una Corte escucha a los abogados antes de resolver un recurso.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1645. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

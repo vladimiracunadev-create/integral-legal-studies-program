@@ -211,6 +211,52 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1486 | Evaluación aplicada | cierre | planificada |
 | 1487 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+41 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+
+- **[arancel](../../docs/glosarios/letra-a.md):** Impuesto que se paga al introducir un producto importado a un país.
+- **[arbitraje comercial internacional](../../docs/glosarios/letra-a.md):** Forma de resolver disputas comerciales entre empresas de distintos países ante árbitros privados.
+- **[arbitraje institucional y ad hoc](../../docs/glosarios/letra-a.md):** El arbitraje institucional lo administra una entidad con reglas fijas; el ad hoc lo organizan las partes por su cuenta.
+- **[arbitraje inversionista-Estado](../../docs/glosarios/letra-a.md):** Mecanismo para que un inversionista extranjero demande a un Estado ante árbitros internacionales.
+- **[árbitro (comercio internacional)](../../docs/glosarios/letra-a.md):** Persona particular elegida por las partes para resolver su disputa en lugar de un tribunal.
+- **[cadena de suministro](../../docs/glosarios/letra-c.md):** El recorrido completo de un producto, desde las materias primas hasta que llega al consumidor.
+- **[carta de crédito](../../docs/glosarios/letra-c.md):** Compromiso de un banco de pagar al vendedor cuando este cumple lo pactado y presenta los documentos.
+- **[CIADI](../../docs/glosarios/letra-c.md):** Centro del Banco Mundial donde se resuelven disputas entre inversionistas y Estados.
+- **[cláusula de elección de ley](../../docs/glosarios/letra-c.md):** Parte de un contrato en que las partes acuerdan qué ley regirá.
+- **[cláusula de nación más favorecida](../../docs/glosarios/letra-c.md):** Si un país da una ventaja comercial a otro, debe darla también a los demás miembros.
+- **[cláusula de sumisión a jurisdicción](../../docs/glosarios/letra-c.md):** Parte de un contrato en que las partes acuerdan qué tribunales resolverán sus disputas.
+- **[compraventa internacional de mercaderías](../../docs/glosarios/letra-c.md):** Una compra y venta en que comprador y vendedor están en países distintos.
+- **[Convención de Nueva York sobre reconocimiento de laudos](../../docs/glosarios/letra-c.md):** Tratado que permite hacer cumplir en otros países las decisiones arbitrales extranjeras.
+- **[Convención de Viena sobre compraventa internacional de mercaderías](../../docs/glosarios/letra-c.md):** Tratado que da reglas uniformes para contratos de venta de mercaderías entre empresas de distintos países.
+- **[convenio arbitral](../../docs/glosarios/letra-c.md):** Pacto por el cual las partes acuerdan que sus disputas las resolverán árbitros, no tribunales.
+- **[debida diligencia empresarial](../../docs/glosarios/letra-d.md):** Revisar con cuidado si la actividad de una empresa puede dañar derechos de otros y actuar para evitarlo.
+- **[debida diligencia en derechos humanos](../../docs/glosarios/letra-d.md):** Revisar con anticipación si la actividad de una empresa puede dañar derechos, y actuar para evitarlo.
+- **[dumping y subvenciones](../../docs/glosarios/letra-d.md):** Vender fuera a un precio menor al normal, o recibir ayudas del Estado que distorsionan la competencia.
+- **[expropiación indirecta](../../docs/glosarios/letra-e.md):** Cuando una medida del Estado reduce tanto el valor de una inversión que equivale a quitarla.
+- **[garantía a primer requerimiento](../../docs/glosarios/letra-g.md):** Garantía que el banco paga apenas el beneficiario la pide, sin discutir antes si hubo incumplimiento.
+- **[importación y exportación](../../docs/glosarios/letra-i.md):** Importar es traer productos de otro país; exportar es enviarlos a otro país.
+- **[Incoterms](../../docs/glosarios/letra-i.md):** Reglas internacionales que dicen quién paga el transporte y quién asume los riesgos en una venta internacional.
+- **[integración regional](../../docs/glosarios/letra-i.md):** Cuando varios países se unen para coordinar su economía o su política.
+- **[inversión extranjera](../../docs/glosarios/letra-i.md):** Dinero o bienes que una persona o empresa de otro país pone en un negocio dentro del país.
+- **[laudo arbitral (internacional)](../../docs/glosarios/letra-l.md):** Decisión final de los árbitros.
+- **[Lex mercatoria](../../docs/glosarios/letra-l.md):** Conjunto de usos y prácticas que los comerciantes de todo el mundo siguen en sus negocios.
+- **[medida cautelar arbitral](../../docs/glosarios/letra-m.md):** Orden urgente de un árbitro para proteger derechos mientras dura el arbitraje.
+- **[medidas de salvaguardia](../../docs/glosarios/letra-m.md):** Restricciones temporales a las importaciones cuando un aumento súbito daña a la industria local.
+- **[orden público internacional](../../docs/glosarios/letra-o.md):** Principios básicos del país que impiden aplicar una ley o sentencia extranjera contraria a ellos.
+- **[organización de comercio y sistema multilateral](../../docs/glosarios/letra-o.md):** El conjunto de reglas mundiales para que el comercio entre países sea previsible.
+- **[Organización Mundial del Comercio](../../docs/glosarios/letra-o.md):** Organismo internacional que fija reglas para el comercio entre países y resuelve sus disputas.
+- **[recurso de nulidad del laudo](../../docs/glosarios/letra-r.md):** Petición a un tribunal para anular el fallo arbitral por causas muy limitadas.
+- **[sede del arbitraje](../../docs/glosarios/letra-s.md):** El lugar legal en que se considera que ocurre el arbitraje, que determina qué tribunales lo controlan.
+- **[solución de diferencias de la Organización Mundial del Comercio](../../docs/glosarios/letra-s.md):** El procedimiento en que los países resuelven sus disputas comerciales ante la OMC.
+- **[sostenibilidad empresarial](../../docs/glosarios/letra-s.md):** Que una empresa cuide el ambiente, a las personas y su gobierno interno, además de ganar dinero.
+- **[transporte multimodal](../../docs/glosarios/letra-t.md):** Un transporte de mercancías que combina barco, tren, camión o avión bajo un solo contrato.
+- **[tratado de inversión](../../docs/glosarios/letra-t.md):** Acuerdo entre países que protege a los inversionistas de un país que invierten en el otro.
+- **[tratado de libre comercio](../../docs/glosarios/letra-t.md):** Acuerdo entre países para facilitar el comercio, por ejemplo bajando aranceles.
+- **[trato justo y equitativo](../../docs/glosarios/letra-t.md):** Estándar que exige al Estado tratar con equidad y estabilidad a los inversionistas extranjeros.
+- **[trato nacional](../../docs/glosarios/letra-t.md):** Los productos extranjeros, una vez dentro del país, no pueden ser tratados peor que los nacionales.
+- **[zona de libre comercio y unión aduanera](../../docs/glosarios/letra-z.md):** En la zona de libre comercio los países se rebajan impuestos entre sí; en la unión aduanera, además, cobran lo mismo a terceros.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1485. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

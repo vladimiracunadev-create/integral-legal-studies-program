@@ -239,6 +239,40 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 2014 | Evaluación aplicada | cierre | planificada |
 | 2015 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+29 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[alegato ante tribunal superior](../../docs/glosarios/letra-a.md):** Exposición oral de los abogados ante los jueces que revisan una resolución.
+- **[alegato de clausura](../../docs/glosarios/letra-a.md):** Discurso final del abogado, que resume por qué el tribunal debe darle la razón.
+- **[argumento de hombre de paja](../../docs/glosarios/letra-a.md):** Deformar la postura del contrario para atacarla más fácilmente.
+- **[auditorio](../../docs/glosarios/letra-a.md):** Personas a quienes se dirige un discurso.
+- **[concesión](../../docs/glosarios/letra-c.md):** Ceder algo en una negociación a cambio de otra cosa.
+- **[contraargumento](../../docs/glosarios/letra-c.md):** Argumento que se opone a otro para debilitarlo.
+- **[entrevista inicial](../../docs/glosarios/letra-e.md):** Primera conversación con el cliente para entender su problema.
+- **[ethos, pathos y logos](../../docs/glosarios/letra-e.md):** Tres formas de convencer: con credibilidad, con emoción y con razones.
+- **[exordio](../../docs/glosarios/letra-e.md):** Introducción de un discurso que capta la atención.
+- **[falacia ad hominem](../../docs/glosarios/letra-f.md):** Atacar a la persona que opina en vez de responder a lo que dice.
+- **[incidencia](../../docs/glosarios/letra-i.md):** Esfuerzo organizado para influir en leyes, políticas o decisiones públicas.
+- **[informe al cliente](../../docs/glosarios/letra-i.md):** Explicación escrita u oral al cliente sobre el estado y riesgos de su caso.
+- **[intereses y alternativas](../../docs/glosarios/letra-i.md):** Lo que importa a cada parte y lo que haría si no hay acuerdo.
+- **[litigio de alto impacto](../../docs/glosarios/letra-l.md):** Caso elegido para producir un cambio más allá de las partes.
+- **[manipulación](../../docs/glosarios/letra-m.md):** Influir en alguien engañándolo o aprovechándose de sus debilidades.
+- **[mejor alternativa a un acuerdo negociado](../../docs/glosarios/letra-m.md):** La mejor opción que tienes si la negociación fracasa.
+- **[narrativa del caso](../../docs/glosarios/letra-n.md):** Contar los hechos de un caso como una historia coherente y clara.
+- **[negociación basada en intereses](../../docs/glosarios/letra-n.md):** Negociar atendiendo a lo que cada parte realmente necesita, no solo a lo que pide.
+- **[negociación distributiva](../../docs/glosarios/letra-n.md):** Negociación donde lo que gana una parte lo pierde la otra, como discutir solo el precio.
+- **[negociación integrativa](../../docs/glosarios/letra-n.md):** Negociación que busca soluciones que beneficien a ambas partes, descubriendo qué le importa a cada una.
+- **[oratoria forense](../../docs/glosarios/letra-o.md):** Arte de hablar en juicios y audiencias de manera clara, ordenada y convincente.
+- **[peroración](../../docs/glosarios/letra-p.md):** Cierre de un discurso que resume y apela a la decisión.
+- **[posición e interés](../../docs/glosarios/letra-p.md):** La posición es lo que alguien exige; el interés es la necesidad o razón que hay detrás.
+- **[refutación](../../docs/glosarios/letra-r.md):** Mostrar con razones que un argumento es incorrecto.
+- **[refutación de argumentos](../../docs/glosarios/letra-r.md):** Responder punto por punto a lo que sostiene la parte contraria.
+- **[retórica](../../docs/glosarios/letra-r.md):** Arte de hablar o escribir para convencer.
+- **[retórica forense](../../docs/glosarios/letra-r.md):** Arte de persuadir en el ámbito judicial.
+- **[sesgo cognitivo](../../docs/glosarios/letra-s.md):** Error mental habitual que nos hace razonar o decidir con inclinaciones sin darnos cuenta.
+- **[vocería pública](../../docs/glosarios/letra-v.md):** Hablar a la prensa o al público sobre un caso con cuidado.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 2013. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -197,6 +197,118 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1974 | Evaluación aplicada | cierre | planificada |
 | 1975 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+107 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[anonimización](../../docs/glosarios/letra-a.md):** Quitar datos que identifican a las personas de una base de datos.
+- **[características de clase](../../docs/glosarios/letra-c.md):** Rasgos que comparten muchos objetos del mismo tipo.
+- **[características individuales](../../docs/glosarios/letra-c.md):** Marcas propias de un objeto que ayudan a distinguirlo de otros iguales.
+- **[causalidad inversa](../../docs/glosarios/letra-c.md):** Creer que una cosa provoca otra cuando en realidad es al revés.
+- **[clase de referencia](../../docs/glosarios/letra-c.md):** Grupo al que se decide que pertenece un caso para calcular su probabilidad.
+- **[conocimiento científicamente afianzado](../../docs/glosarios/letra-c.md):** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
+- **[correlación y causalidad](../../docs/glosarios/letra-c.md):** Que dos cosas ocurran juntas no significa que una cause la otra.
+- **[datos judiciales abiertos](../../docs/glosarios/letra-d.md):** Información de tribunales que se publica para que cualquiera la analice.
+- **[desviación estándar](../../docs/glosarios/letra-d.md):** Medida de cuánto se alejan los datos de su promedio.
+- **[distribución normal](../../docs/glosarios/letra-d.md):** Patrón en forma de campana: muchos casos al centro y pocos en los extremos.
+- **[efecto de anclaje](../../docs/glosarios/letra-e.md):** La primera cifra escuchada arrastra las estimaciones posteriores.
+- **[encuesta](../../docs/glosarios/letra-e.md):** Cuestionario aplicado a una muestra de personas para medir opiniones o hechos.
+- **[error aleatorio](../../docs/glosarios/letra-e.md):** Variación imprevisible entre mediciones de una misma cosa.
+- **[error de tipo I](../../docs/glosarios/letra-e.md):** Concluir que hay un efecto cuando en realidad no lo hay.
+- **[error de tipo II](../../docs/glosarios/letra-e.md):** No detectar un efecto que sí existe.
+- **[error sistemático](../../docs/glosarios/letra-e.md):** Desviación que empuja los resultados siempre hacia el mismo lado.
+- **[escala verbal de apoyo](../../docs/glosarios/letra-e.md):** Frases con que un perito describe cuánto respalda un hallazgo una versión frente a otra.
+- **[espacio muestral](../../docs/glosarios/letra-e.md):** Todos los resultados posibles de una situación incierta.
+- **[especificidad de una prueba](../../docs/glosarios/letra-e.md):** Capacidad de un examen para descartar lo que no está presente.
+- **[estadística descriptiva](../../docs/glosarios/letra-e.md):** Resume datos con promedios, porcentajes y gráficos.
+- **[estándar de prueba](../../docs/glosarios/letra-e.md):** Qué tan convencido debe estar el tribunal para dar por probado algo.
+- **[estudio observacional](../../docs/glosarios/letra-e.md):** Investigación que mira lo que ocurre sin intervenir.
+- **[evento](../../docs/glosarios/letra-e.md):** Un resultado o grupo de resultados de interés dentro de una situación incierta.
+- **[experimento aleatorio](../../docs/glosarios/letra-e.md):** Acción cuyo resultado no se puede saber de antemano, aunque sí se conocen los resultados posibles.
+- **[falacia](../../docs/glosarios/letra-f.md):** Razonamiento que parece bueno pero tiene un error que lo hace engañoso.
+- **[falacia de la conjunción](../../docs/glosarios/letra-f.md):** Creer que una historia con más detalles es más probable que una con menos.
+- **[falacia de la defensa](../../docs/glosarios/letra-f.md):** Error de restar importancia a una coincidencia de evidencia alegando que otras personas también podrían coincidir.
+- **[falacia del apostador](../../docs/glosarios/letra-f.md):** Creer que después de varios resultados iguales toca el contrario.
+- **[falacia del fiscal](../../docs/glosarios/letra-f.md):** Confundir la probabilidad de una coincidencia con la probabilidad de que el acusado sea culpable.
+- **[falacia del tirador de Texas](../../docs/glosarios/letra-f.md):** Elegir después de ver los datos solo los que forman un patrón y presentarlo como prueba.
+- **[falso negativo](../../docs/glosarios/letra-f.md):** Resultado que dice que algo no está presente cuando sí lo está.
+- **[falso positivo](../../docs/glosarios/letra-f.md):** Resultado que dice que algo está presente cuando en realidad no.
+- **[frecuencia relativa](../../docs/glosarios/letra-f.md):** Proporción de veces que algo aparece respecto del total observado.
+- **[frecuencias naturales](../../docs/glosarios/letra-f.md):** Explicar probabilidades con conteos de personas en vez de porcentajes.
+- **[gráfico engañoso](../../docs/glosarios/letra-g.md):** Gráfico que distorsiona la realidad, por ejemplo con ejes recortados.
+- **[grupo de control](../../docs/glosarios/letra-g.md):** Grupo que no recibe la intervención y sirve para comparar.
+- **[hipótesis alternativa forense](../../docs/glosarios/letra-h.md):** La otra explicación posible del hallazgo, normalmente la que sostiene la defensa.
+- **[hipótesis nula](../../docs/glosarios/letra-h.md):** Punto de partida estadístico que supone que no hay efecto ni diferencia.
+- **[incertidumbre de medición](../../docs/glosarios/letra-i.md):** Margen dentro del cual puede estar el valor real de algo medido.
+- **[independencia estadística](../../docs/glosarios/letra-i.md):** Dos hechos son independientes si saber uno no cambia la probabilidad del otro.
+- **[intervalo de confianza](../../docs/glosarios/letra-i.md):** Rango de valores dentro del cual se estima que está la cifra verdadera.
+- **[investigación cuantitativa](../../docs/glosarios/letra-i.md):** Estudio basado en datos numéricos y estadísticas.
+- **[jurimetría](../../docs/glosarios/letra-j.md):** Estudio con números y datos de cómo deciden los tribunales.
+- **[marcadores STR](../../docs/glosarios/letra-m.md):** Trozos repetidos del ADN que varían entre personas y sirven para identificar.
+- **[margen de error](../../docs/glosarios/letra-m.md):** Rango de imprecisión que acompaña a una cifra obtenida de una muestra.
+- **[mediana](../../docs/glosarios/letra-m.md):** Valor que queda en el centro al ordenar los datos de menor a mayor.
+- **[metaanálisis](../../docs/glosarios/letra-m.md):** Método que combina los resultados de varios estudios sobre lo mismo.
+- **[mezcla de ADN](../../docs/glosarios/letra-m.md):** Muestra con material genético de más de una persona.
+- **[moda](../../docs/glosarios/letra-m.md):** El valor que más se repite en un conjunto de datos.
+- **[muestra representativa](../../docs/glosarios/letra-m.md):** Parte de un grupo que se parece a él lo suficiente para sacar conclusiones.
+- **[muestreo](../../docs/glosarios/letra-m.md):** Elegir un grupo representativo de casos para estudiar en lugar de todos.
+- **[muestreo aleatorio](../../docs/glosarios/letra-m.md):** Elegir al azar, de modo que todos tengan posibilidad conocida de ser seleccionados.
+- **[muestreo por conveniencia](../../docs/glosarios/letra-m.md):** Estudiar a quienes resulta más fácil encontrar.
+- **[negligencia de la tasa base](../../docs/glosarios/letra-n.md):** Olvidar cuán frecuente es algo en general al valorar un indicio particular.
+- **[niveles de proposición](../../docs/glosarios/letra-n.md):** Distinción entre preguntar de quién es un rastro, cómo llegó allí y si hubo delito.
+- **[paradoja de Simpson](../../docs/glosarios/letra-p.md):** Una tendencia que se ve en cada grupo puede invertirse al juntar todos los datos.
+- **[percentil](../../docs/glosarios/letra-p.md):** Posición que indica qué parte de los datos queda por debajo de un valor.
+- **[peritaje estadístico](../../docs/glosarios/letra-p.md):** Opinión de un experto que usa estadística para aclarar un hecho en un juicio.
+- **[perito de parte](../../docs/glosarios/letra-p.md):** Experto que una de las partes presenta para que informe.
+- **[población de referencia](../../docs/glosarios/letra-p.md):** Grupo de personas u objetos con el que se compara un rastro para saber qué tan raro es.
+- **[población estadística](../../docs/glosarios/letra-p.md):** Total del grupo que se quiere estudiar.
+- **[potencia estadística](../../docs/glosarios/letra-p.md):** Capacidad de un estudio para detectar un efecto cuando existe.
+- **[probabilidad](../../docs/glosarios/letra-p.md):** Medida de qué tan posible es que algo ocurra.
+- **[probabilidad a posteriori](../../docs/glosarios/letra-p.md):** Qué tan probable resulta algo después de considerar una prueba nueva.
+- **[probabilidad a priori](../../docs/glosarios/letra-p.md):** Qué tan probable se consideraba algo antes de conocer una prueba determinada.
+- **[probabilidad condicional](../../docs/glosarios/letra-p.md):** Probabilidad de que algo ocurra sabiendo que otra cosa ya ocurrió.
+- **[probabilidad conjunta](../../docs/glosarios/letra-p.md):** Posibilidad de que dos o más hechos ocurran a la vez.
+- **[probabilidad de coincidencia](../../docs/glosarios/letra-p.md):** Probabilidad de que otra persona al azar tenga el mismo perfil que una muestra.
+- **[probabilidad marginal](../../docs/glosarios/letra-p.md):** Posibilidad de un hecho considerado por sí solo, sin fijarse en los demás.
+- **[probabilidad total](../../docs/glosarios/letra-p.md):** Cálculo de la posibilidad de un hecho sumando todos los caminos por los que puede darse.
+- **[promedio](../../docs/glosarios/letra-p.md):** Valor típico que resulta de sumar datos y dividir por la cantidad.
+- **[prueba de ADN](../../docs/glosarios/letra-p.md):** Examen del material genético para comparar muestras e identificar personas.
+- **[prueba pericial](../../docs/glosarios/letra-p.md):** Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina.
+- **[razón de probabilidades (odds ratio)](../../docs/glosarios/letra-r.md):** Comparación de cuán a favor está que algo ocurra en dos grupos.
+- **[razón de verosimilitud](../../docs/glosarios/letra-r.md):** Comparación entre qué tan esperable es una prueba si una versión es cierta y si lo es la otra.
+- **[razonamiento inductivo](../../docs/glosarios/letra-r.md):** Partir de casos particulares para sacar una regla general probable.
+- **[regla de la suma](../../docs/glosarios/letra-r.md):** Forma de calcular la probabilidad de que ocurra al menos uno de varios hechos.
+- **[regla del producto](../../docs/glosarios/letra-r.md):** Forma de calcular la probabilidad de que dos hechos ocurran juntos.
+- **[regresión a la media](../../docs/glosarios/letra-r.md):** Después de un resultado muy extremo suele venir uno más cercano a lo normal.
+- **[relación espuria](../../docs/glosarios/letra-r.md):** Dos cosas parecen ligadas sin que una cause la otra.
+- **[repetibilidad](../../docs/glosarios/letra-r.md):** Obtener lo mismo al repetir la medición en iguales condiciones.
+- **[reproducibilidad](../../docs/glosarios/letra-r.md):** Que otra persona o laboratorio llegue a un resultado equivalente.
+- **[riesgo absoluto](../../docs/glosarios/letra-r.md):** Posibilidad concreta de que algo le ocurra a un miembro de un grupo.
+- **[riesgo relativo](../../docs/glosarios/letra-r.md):** Cuántas veces es más probable algo en un grupo que en otro.
+- **[sensibilidad de una prueba](../../docs/glosarios/letra-s.md):** Capacidad de un examen para detectar lo que sí está presente.
+- **[sesgo de confirmación](../../docs/glosarios/letra-s.md):** Tendencia a buscar solo datos que apoyan lo que ya se cree.
+- **[sesgo de publicación](../../docs/glosarios/letra-s.md):** Se difunden más los estudios con resultados llamativos que los que no encuentran nada.
+- **[sesgo de respuesta](../../docs/glosarios/letra-s.md):** Las personas contestan distinto de lo que realmente piensan o hicieron.
+- **[sesgo de selección](../../docs/glosarios/letra-s.md):** Error por estudiar un grupo que no representa al total.
+- **[sesgo de supervivencia](../../docs/glosarios/letra-s.md):** Sacar conclusiones mirando solo los casos que llegaron al final.
+- **[sesgo retrospectivo](../../docs/glosarios/letra-s.md):** Ver algo como previsible solo porque ya se sabe cómo terminó.
+- **[significación estadística](../../docs/glosarios/letra-s.md):** Indicación de que un resultado sería raro si no existiera ningún efecto.
+- **[suceso complementario](../../docs/glosarios/letra-s.md):** Todo lo que puede ocurrir cuando no ocurre el hecho que interesa.
+- **[sucesos mutuamente excluyentes](../../docs/glosarios/letra-s.md):** Hechos que no pueden ocurrir a la vez.
+- **[tamaño del efecto](../../docs/glosarios/letra-t.md):** Cuán grande es la diferencia encontrada, más allá de si es detectable.
+- **[tasa base](../../docs/glosarios/letra-t.md):** Frecuencia general de algo en la población, que debe considerarse antes de interpretar un caso particular.
+- **[tasa de error del método](../../docs/glosarios/letra-t.md):** Cada cuánto se equivoca una técnica cuando se pone a prueba.
+- **[teorema de Bayes](../../docs/glosarios/letra-t.md):** Fórmula para actualizar qué tan probable es algo cuando aparece nueva información.
+- **[transposición del condicional](../../docs/glosarios/letra-t.md):** Confundir la probabilidad de la prueba si alguien es inocente con la de que sea inocente dada la prueba.
+- **[valor atípico](../../docs/glosarios/letra-v.md):** Dato que se aleja mucho de los demás.
+- **[valor p](../../docs/glosarios/letra-v.md):** Probabilidad de ver datos así o más extremos si no hubiera efecto.
+- **[valor predictivo negativo](../../docs/glosarios/letra-v.md):** Qué tan probable es que un resultado negativo sea correcto.
+- **[valor predictivo positivo](../../docs/glosarios/letra-v.md):** Qué tan probable es que un resultado positivo sea correcto.
+- **[valor probatorio](../../docs/glosarios/letra-v.md):** Fuerza con que una prueba convence al juez de un hecho.
+- **[variable de confusión](../../docs/glosarios/letra-v.md):** Factor oculto que hace parecer que dos cosas se relacionan sin que sea así.
+- **[varianza](../../docs/glosarios/letra-v.md):** Número que indica cuánto se dispersan los datos.
+- **[verificación ciega](../../docs/glosarios/letra-v.md):** Un segundo experto revisa sin saber qué concluyó el primero.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1973. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

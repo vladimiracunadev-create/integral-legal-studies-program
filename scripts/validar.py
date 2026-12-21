@@ -81,6 +81,7 @@ def validar_datos(err, mods):
             err.append(f"rutas: «{r['id']}» cita módulos inexistentes {malos}")
     import glosarios
     glosarios.validar(err)
+    glosarios.validar_extra(err)
     import catalogo
     catalogo.validar(err)
     import bloques

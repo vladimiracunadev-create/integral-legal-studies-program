@@ -180,6 +180,55 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0036 | Evaluación aplicada | cierre | planificada |
 | 0037 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+44 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+
+- **[actio romana](../../docs/glosarios/letra-a.md):** La herramienta procesal para reclamar un derecho ante la justicia romana.
+- **[Andrés Bello](../../docs/glosarios/letra-a.md):** Jurista y humanista venezolano que redactó el Código Civil de Chile.
+- **[codificación](../../docs/glosarios/letra-c.md):** Reunir las leyes de una materia en un solo cuerpo ordenado, llamado código.
+- **[Código Civil de Chile](../../docs/glosarios/letra-c.md):** Texto de 1855 que ordena el derecho privado chileno: personas, bienes, herencia y contratos.
+- **[Código Civil francés](../../docs/glosarios/letra-c.md):** Código de 1804 que sirvió de modelo a muchos códigos civiles del mundo.
+- **[comentaristas](../../docs/glosarios/letra-c.md):** Juristas medievales posteriores que aplicaron el Derecho romano a los problemas de su época.
+- **[Consejo de Indias](../../docs/glosarios/letra-c.md):** Organismo de la Corona que gobernaba los asuntos americanos desde España.
+- **[Constitución](../../docs/glosarios/letra-c.md):** La ley más importante del país: organiza el Estado y reconoce los derechos de las personas.
+- **[Constitución de 1833](../../docs/glosarios/letra-c.md):** Carta chilena del siglo XIX con un Ejecutivo fuerte y larga vigencia.
+- **[constitucionalismo](../../docs/glosarios/letra-c.md):** Movimiento y teoría que busca limitar el poder del Estado mediante una constitución.
+- **[Corpus Iuris Civilis](../../docs/glosarios/letra-c.md):** Gran recopilación de textos jurídicos romanos ordenada por el emperador Justiniano.
+- **[derecho canónico](../../docs/glosarios/letra-d.md):** Normas propias de la Iglesia Católica, que influyeron en el derecho de familia y de contratos.
+- **[derecho común](../../docs/glosarios/letra-d.md):** Derecho formado por el Derecho romano y el canónico que se aplicó en gran parte de Europa en la Edad Media.
+- **[derecho indiano](../../docs/glosarios/letra-d.md):** Derecho dictado por la Corona española para sus territorios de América.
+- **[derecho quiritario](../../docs/glosarios/letra-d.md):** La forma más antigua y formal de propiedad romana, reservada a ciudadanos.
+- **[Derecho romano](../../docs/glosarios/letra-d.md):** Sistema jurídico de la antigua Roma, base de gran parte del Derecho occidental.
+- **[Digesto](../../docs/glosarios/letra-d.md):** La gran selección de opiniones de juristas romanos ordenada por Justiniano.
+- **[edicto del pretor](../../docs/glosarios/letra-e.md):** Anuncio del magistrado sobre cómo resolvería los casos durante su cargo.
+- **[ensayos constitucionales](../../docs/glosarios/letra-e.md):** Los intentos de organizar el país en los primeros años republicanos.
+- **[escuela de la exégesis](../../docs/glosarios/letra-e.md):** Forma de estudiar el código artículo por artículo, apegada a su texto.
+- **[Escuela Histórica del Derecho](../../docs/glosarios/letra-e.md):** Corriente que ve el Derecho como fruto de la historia de cada pueblo.
+- **[Fuero Juzgo](../../docs/glosarios/letra-f.md):** Código de la tradición visigoda traducido al castellano.
+- **[fuero local](../../docs/glosarios/letra-f.md):** Conjunto de normas y privilegios propios de una villa o grupo.
+- **[glosadores](../../docs/glosarios/letra-g.md):** Juristas medievales que explicaban los textos romanos con notas al margen.
+- **[Ilustración jurídica](../../docs/glosarios/letra-i.md):** Ideas de razón, igualdad y leyes claras que inspiraron reformas.
+- **[Independencia de Chile](../../docs/glosarios/letra-i.md):** Proceso del siglo XIX por el cual Chile dejó de depender de la monarquía española.
+- **[Instituta de Justiniano](../../docs/glosarios/letra-i.md):** Manual de enseñanza incluido en la compilación de Justiniano.
+- **[ius civile](../../docs/glosarios/letra-i.md):** El Derecho propio de los ciudadanos romanos.
+- **[ius gentium](../../docs/glosarios/letra-i.md):** Reglas romanas aplicables también a extranjeros, consideradas comunes a los pueblos.
+- **[ius honorarium](../../docs/glosarios/letra-i.md):** El Derecho creado por los magistrados romanos, en especial el pretor.
+- **[iusnaturalismo racionalista](../../docs/glosarios/letra-i.md):** Corriente que buscaba deducir por la razón un Derecho válido para todos.
+- **[jurisconsultos romanos](../../docs/glosarios/letra-j.md):** Expertos que aconsejaban y explicaban el Derecho en Roma.
+- **[Las Siete Partidas](../../docs/glosarios/letra-l.md):** Gran obra jurídica castellana vinculada a Alfonso X.
+- **[Ley de las XII Tablas](../../docs/glosarios/letra-l.md):** Antiguo código romano que puso por escrito reglas básicas.
+- **[mancipatio](../../docs/glosarios/letra-m.md):** Acto solemne romano para transferir ciertas cosas.
+- **[pandectística](../../docs/glosarios/letra-p.md):** Escuela alemana que ordenó en sistema conceptual el Derecho romano.
+- **[paterfamilias](../../docs/glosarios/letra-p.md):** El jefe de la familia romana, con amplios poderes.
+- **[pretor](../../docs/glosarios/letra-p.md):** Magistrado romano que administraba justicia y podía crear soluciones nuevas.
+- **[procedimiento formulario](../../docs/glosarios/letra-p.md):** Sistema romano en que el magistrado fijaba por escrito qué debía resolver el juez.
+- **[Real Audiencia](../../docs/glosarios/letra-r.md):** Alto tribunal de la Corona en América, que además asesoraba al gobierno.
+- **[recepción del Derecho romano](../../docs/glosarios/letra-r.md):** La vuelta del Derecho romano a la enseñanza y práctica en Europa.
+- **[Recopilación de Leyes de Indias](../../docs/glosarios/letra-r.md):** Colección de normas de la Corona para sus territorios americanos.
+- **[Reglamento constitucional de la Patria Vieja](../../docs/glosarios/letra-r.md):** Uno de los primeros ensayos chilenos de ordenar el gobierno.
+- **[res mancipi](../../docs/glosarios/letra-r.md):** Cosas romanas más valiosas cuya transferencia exigía formalidades.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0035. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -195,6 +195,34 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1116 | Evaluación aplicada | cierre | planificada |
 | 1117 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+23 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[aduana](../../docs/glosarios/letra-a.md):** Servicio público que controla lo que entra y sale del país y cobra los derechos correspondientes.
+- **[arancel aduanero](../../docs/glosarios/letra-a.md):** Tabla de porcentajes de impuesto que se cobran a los productos importados.
+- **[citación tributaria](../../docs/glosarios/letra-c.md):** Aviso del Fisco que pide a un contribuyente aclarar o probar información de su declaración.
+- **[clasificación arancelaria](../../docs/glosarios/letra-c.md):** Asignar a cada producto importado un código para saber qué arancel le corresponde.
+- **[cobro ejecutivo tributario](../../docs/glosarios/letra-c.md):** Procedimiento con que la Tesorería cobra por la vía forzada los impuestos que no se pagaron.
+- **[declaración de ingreso](../../docs/glosarios/letra-d.md):** Documento que presenta el importador a la Aduana para declarar las mercancías que traen.
+- **[derechos de aduana](../../docs/glosarios/letra-d.md):** Impuesto que se paga al hacer entrar productos desde el extranjero.
+- **[despachador de aduanas](../../docs/glosarios/letra-d.md):** Profesional autorizado que tramita ante la Aduana la entrada o salida de mercancías.
+- **[exportación](../../docs/glosarios/letra-e.md):** Venta de bienes o servicios al extranjero.
+- **[giro de impuestos](../../docs/glosarios/letra-g.md):** Cobro formal que el Fisco emite cuando determina que se debe un impuesto.
+- **[importación](../../docs/glosarios/letra-i.md):** Entrada de productos del extranjero para consumo o uso dentro del país.
+- **[impuesto adicional](../../docs/glosarios/letra-i.md):** Impuesto que paga quien no vive ni tiene domicilio en Chile por rentas obtenidas en el país.
+- **[liquidación de impuestos](../../docs/glosarios/letra-l.md):** Cálculo que hace el Fisco de cuánto debe pagar un contribuyente tras revisar sus datos.
+- **[origen de las mercancías](../../docs/glosarios/letra-o.md):** País donde se produjo un bien, relevante para pagar menos arancel si hay un tratado.
+- **[prescripción tributaria](../../docs/glosarios/letra-p.md):** Pérdida del derecho del Fisco de cobrar o del contribuyente de pedir por el paso del tiempo.
+- **[querella por delito tributario](../../docs/glosarios/letra-q.md):** Acción penal que el Fisco presenta contra quien cometió un delito de impuestos.
+- **[reclamación tributaria](../../docs/glosarios/letra-r.md):** Demanda para discutir ante un tribunal una liquidación o cobro del Fisco.
+- **[recurso de apelación tributario](../../docs/glosarios/letra-r.md):** Petición de que un tribunal superior revise lo resuelto por el tribunal tributario.
+- **[recurso de protección tributario](../../docs/glosarios/letra-r.md):** Acción que se usa en casos excepcionales para pedir a una Corte que ampare derechos afectados por el Fisco.
+- **[Tesorería General de la República](../../docs/glosarios/letra-t.md):** Organismo del Estado que recauda impuestos y cobra las deudas con el Fisco.
+- **[Tribunal Tributario y Aduanero](../../docs/glosarios/letra-t.md):** Tribunal que resuelve los desacuerdos entre contribuyentes y el Fisco o la Aduana.
+- **[valor aduanero](../../docs/glosarios/letra-v.md):** Precio con que la Aduana mide un producto importado para cobrar los derechos.
+- **[zona franca](../../docs/glosarios/letra-z.md):** Área del país donde las mercancías pueden entrar sin pagar ciertos impuestos mientras estén allí.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1115. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

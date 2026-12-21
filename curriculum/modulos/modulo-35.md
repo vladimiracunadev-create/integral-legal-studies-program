@@ -205,6 +205,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0750 | Evaluación aplicada | cierre | planificada |
 | 0751 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+18 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[abogado defensor](../../docs/glosarios/letra-a.md):** Es el abogado que representa y protege los derechos de quien es investigado.
+- **[acción civil en el proceso penal](../../docs/glosarios/letra-a.md):** Es la demanda para exigir una indemnización por el daño causado por el delito, presentada dentro del juicio penal.
+- **[defensa técnica](../../docs/glosarios/letra-d.md):** Es el derecho a ser defendido por un abogado durante todo el proceso penal.
+- **[defensor penal público](../../docs/glosarios/letra-d.md):** Es el abogado del Estado que defiende gratuitamente a quienes no tienen defensor.
+- **[Defensoría Penal Pública](../../docs/glosarios/letra-d.md):** Es el servicio del Estado que ofrece defensa gratuita a quienes no pueden pagar un abogado en un proceso penal.
+- **[denuncia](../../docs/glosarios/letra-d.md):** Es avisar a la policía o a la fiscalía que ocurrió un delito.
+- **[derecho a guardar silencio](../../docs/glosarios/letra-d.md):** Es el derecho a no declarar si no se quiere, y que eso no pueda usarse en contra.
+- **[fiscal del Ministerio Público](../../docs/glosarios/letra-f.md):** Es el abogado del Estado que dirige la investigación de los delitos y acusa en el juicio.
+- **[Fiscal Nacional](../../docs/glosarios/letra-f.md):** Es la autoridad máxima del Ministerio Público en el país.
+- **[fiscalía regional](../../docs/glosarios/letra-f.md):** Es la oficina de la fiscalía que dirige las investigaciones en una región.
+- **[intervinientes](../../docs/glosarios/letra-i.md):** Son quienes participan en el proceso penal con derechos, como fiscal, imputado, defensor y víctima.
+- **[Ministerio Público](../../docs/glosarios/letra-m.md):** Es el organismo del Estado que investiga los delitos y acusa a los responsables ante los tribunales.
+- **[política de persecución penal](../../docs/glosarios/letra-p.md):** Son los criterios que fija la fiscalía para decidir en qué casos concentrar sus recursos.
+- **[principio de objetividad](../../docs/glosarios/letra-p.md):** Es el deber del fiscal de investigar con imparcialidad, buscando tanto lo que incrimina como lo que favorece al acusado.
+- **[prueba de descargo](../../docs/glosarios/letra-p.md):** Prueba que favorece al acusado.
+- **[querella](../../docs/glosarios/letra-q.md):** Es presentar un escrito ante el tribunal para acusar a alguien de un delito y actuar como parte en el proceso.
+- **[querellante particular](../../docs/glosarios/letra-q.md):** Es la víctima que decide participar activamente en el juicio, con sus propios abogados.
+- **[victimización secundaria](../../docs/glosarios/letra-v.md):** Es el daño extra que sufre una víctima por el trato que recibe en el sistema de justicia, además del delito.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0749. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

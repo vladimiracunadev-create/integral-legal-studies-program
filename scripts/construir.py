@@ -230,6 +230,7 @@ def modulo(n, area, clases, mods, estados, rm):
     else:
         previos = "Ninguno."
     explic = bloques.texto_modulo(n, clases)
+    glos = glosarios.seccion_modulo(n, glosarios.cargar()[0])
     return f"""# Módulo {n:02d} · {area}
 
 ![Módulo {n:02d}](../../assets/modulos/modulo-{n:02d}.svg)
@@ -255,7 +256,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 |:-:|---|---|---|
 {filas}
 
-## 🧪 Práctica y cierre
+{glos}## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase {lab:04d}. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
 - **Evaluación aplicada:** clase {cierre:04d}, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
@@ -371,7 +372,8 @@ def main(revisar=False):
         escribir(ruta, texto)
     reemplazar_bloque(R / "README.md", "bloques", bloques.tabla_readme(filas, c.leer_temario()[1]))
     terminos, vocab = glosarios.cargar()
-    escribir(R / "docs" / "GLOSARIO.md", glosarios.indice_md(terminos, vocab))
+    for ruta, texto in glosarios.adicionales(terminos, vocab).items():
+        escribir(ruta, texto)
     escribir(R / "docs" / "GLOSARIO_SIMPLE.md", glosarios.simple_md(terminos))
     escribir(R / "docs" / "GLOSARIO_JURIDICO.md", glosarios.juridico_md(terminos))
     escribir(R / "docs" / "VOCABULARIO_FORENSE.md", glosarios.vocabulario_md(vocab))

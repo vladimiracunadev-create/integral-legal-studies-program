@@ -166,20 +166,201 @@ def vocabulario_md(vocab):
     return "\n".join(out) + "\n"
 
 
-def indice_md(terminos, vocab):
-    areas = {}
-    for d in terminos:
-        areas[d["_area"]] = areas.get(d["_area"], 0) + 1
-    out = ["# 📖 Glosarios", "",
-           "Tres documentos para tres necesidades. **Elige según lo que buscas:**", "",
-           "| Documento | Para quién | Qué contiene | Entradas |", "|---|---|---|:-:|",
-           f"| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | {c.NUM(len(terminos))} |",
-           f"| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones frecuentes y módulos | {c.NUM(len(terminos))} |",
-           f"| 🗣️ [Vocabulario forense](VOCABULARIO_FORENSE.md) | Quien lee expedientes o asiste a audiencias | Latinismos, fórmulas, expresiones de audiencia, jerga y siglas | {c.NUM(len(vocab))} |",
-           "", AVISO, "",
-           "## Cómo se mantienen", "",
-           "Los términos viven en [`data/glosario/`](../data/glosario/) (un archivo por familia de materias) y estos documentos se **generan** con `python run.py construir`; no se editan a mano. "
-           "El validador rechaza términos repetidos, definiciones sin completar, módulos inexistentes y cualquier número de ley o de artículo.", "",
-           "Para añadir un término: agrégalo en el archivo de su materia con definición simple (hasta 45 palabras), definición técnica y módulos, y ejecuta `python run.py validar`. "
-           "Ver [cómo contribuir](../CONTRIBUTING.md)."]
-    return "\n".join(out) + "\n"
+# ── Entradas adicionales: portada, bloques, letras, temáticos, confusiones e inglés ──
+
+EXTRA = R / "data" / "glosario-extra"
+FUENTE_SVG = "font-family='Segoe UI, Helvetica, Arial, sans-serif'"
+AREA_PRUEBA = "g15-prueba-estadistica-forense"
+TEMATICOS = [("latinismos", "📜 Latinismos", ["latinismo"]),
+             ("siglas", "🔤 Siglas y abreviaturas", ["sigla", "abreviatura"]),
+             ("actores", "👥 Actores del proceso", ["actor del proceso"]),
+             ("audiencias", "🎙️ Audiencias y expresiones de sala", ["tipo de audiencia", "expresión de audiencia"]),
+             ("escritos", "✍️ Fórmulas de escritos, trámites y jerga", ["fórmula de escrito", "resolución o trámite", "jerga"])]
+
+
+def cargar_extra(nombre):
+    p = EXTRA / f"{nombre}.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+
+
+def _celda(s):
+    return s.replace("|", "\\|").replace("\n", " ")
+
+
+def _links_mods(ms, base="../../curriculum/modulos/"):
+    return ", ".join(f"[{m:02d}]({base}modulo-{m:02d}.md)" for m in sorted(ms))
+
+
+def _nav():
+    return "[📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)"
+
+
+def _slug_letra(l):
+    return "otros" if l == "#" else l.lower()
+
+
+def _diccionario(terminos):
+    grupos = {}
+    for d in sorted(terminos, key=lambda d: clave(d["termino"])):
+        grupos.setdefault(letra(d["termino"]), []).append(d)
+    letras = sorted(grupos)
+    barra = " · ".join(f"[{l}](letra-{_slug_letra(l)}.md)" for l in letras)
+    out = {}
+    for i, l in enumerate(letras):
+        ant = f"[← {letras[i-1]}](letra-{_slug_letra(letras[i-1])}.md)" if i else "⛔"
+        sig = f"[{letras[i+1]} →](letra-{_slug_letra(letras[i+1])}.md)" if i < len(letras) - 1 else "⛔"
+        o = [f"# 📖 Diccionario · letra {l}", "", f"{ant} · {_nav()} · {sig}", "", barra, "", AVISO, "",
+             f"**{c.NUM(len(grupos[l]))} términos**, con la versión simple y la técnica.", ""]
+        for d in grupos[l]:
+            o += [f"### {d['termino']}", "", d["tecnica"], "", f"- **En simple:** {d['simple']}"]
+            if d.get("confundir"):
+                o.append(f"- **No confundir con:** {d['confundir']}")
+            o += [f"- **Módulos:** {_links_mods(d['modulos'])}", ""]
+        out[f"letra-{_slug_letra(l)}.md"] = "\n".join(o) + "\n"
+    return out, barra
+
+
+def _bloques(terminos):
+    bl, mods = c.leer_temario()
+    letras = [b["letra"] for b in bl]
+    out, filas = {}, []
+    for i, b in enumerate(bl):
+        L = b["letra"]
+        ms = {n for n, v in mods.items() if v["bloque"] == L}
+        sub = sorted([d for d in terminos if ms & set(d["modulos"])], key=lambda d: clave(d["termino"]))
+        ant = f"[← {letras[i-1]}](bloque-{letras[i-1]}.md)" if i else "⛔"
+        sig = f"[{letras[i+1]} →](bloque-{letras[i+1]}.md)" if i < len(letras) - 1 else "⛔"
+        o = [f"# 📘 Glosario del bloque {L} — {b['nombre']}", "",
+             f"{ant} · [📘 Guía del bloque](../../curriculum/bloques/{L}/README.md) · {_nav()} · {sig}", "", AVISO, "",
+             f"**{c.NUM(len(sub))} términos** que se estudian en los módulos de este bloque.", "",
+             "| Término | En palabras simples | Módulos |", "|---|---|---|"]
+        o += [f"| **{_celda(d['termino'])}** | {_celda(d['simple'])} | {_links_mods(set(d['modulos']) & ms)} |" for d in sub]
+        out[f"bloque-{L}.md"] = "\n".join(o) + "\n"
+        filas.append(f"| [Bloque {L} · {b['nombre']}](glosarios/bloque-{L}.md) | {c.NUM(len(sub))} |")
+    return out, filas
+
+
+def _tabla_terminos(titulo, intro, sub):
+    o = [f"# {titulo}", "", _nav(), "", intro, "", AVISO, "",
+         "| Término | En palabras simples | Definición técnica | Módulos |", "|---|---|---|---|"]
+    o += [f"| **{_celda(d['termino'])}** | {_celda(d['simple'])} | {_celda(d['tecnica'])} | {_links_mods(d['modulos'])} |"
+          for d in sorted(sub, key=lambda d: clave(d["termino"]))]
+    return "\n".join(o) + "\n"
+
+
+def _figura(partes):
+    alto = 90 + ((len(partes) + 1) // 2) * 62
+    cuerpo = ""
+    for i, (t, n) in enumerate(partes):
+        x, y = 30 + (i % 2) * 456, 70 + (i // 2) * 62
+        cuerpo += (f"<rect x='{x}' y='{y}' width='444' height='50' rx='10' fill='#fff' stroke='#1d4ed8' stroke-width='1.6'/>"
+                   f"<text x='{x + 18}' y='{y + 31}' font-size='15' fill='#0f172a'>{t}</text>"
+                   f"<text x='{x + 426}' y='{y + 31}' text-anchor='end' font-size='15' font-weight='700' fill='#1d4ed8'>{c.NUM(n)}</text>")
+    return (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 {alto}' {FUENTE_SVG} role='img'>"
+            "<title>Los glosarios del programa</title><desc>Cada glosario y su número de entradas.</desc>"
+            f"<rect width='960' height='{alto}' rx='16' fill='#f8fafc'/>"
+            "<text x='30' y='44' font-size='21' font-weight='700' fill='#1d4ed8'>Los glosarios del programa</text>"
+            f"{cuerpo}</svg>\n")
+
+
+def adicionales(terminos, vocab):
+    """Devuelve {ruta: contenido} de la portada y todas las entradas adicionales a los glosarios."""
+    D = R / "docs" / "glosarios"
+    out = {}
+    dic, barra = _diccionario(terminos)
+    blq, filas_bloque = _bloques(terminos)
+    out.update({D / k: v for k, v in {**dic, **blq}.items()})
+    tem = []
+    for archivo, titulo, tipos in TEMATICOS:
+        sub = sorted([d for d in vocab if d["tipo"] in tipos], key=lambda d: clave(d["expresion"]))
+        o = [f"# {titulo}", "", _nav(), "", f"**{c.NUM(len(sub))} entradas.** Los ejemplos son **FICTICIOS**.", "", AVISO, "",
+             "| Expresión | Qué significa | Cómo se usa |", "|---|---|---|"]
+        o += [f"| **{_celda(d['expresion'])}** | {_celda(d['significado'])} | {_celda(d['uso'])} |" for d in sub]
+        out[D / f"{archivo}.md"] = "\n".join(o) + "\n"
+        tem.append((titulo, f"{archivo}.md", len(sub)))
+    notas = [d for d in terminos if d.get("confundir")]
+    o = ["# ⚖️ Términos que se suelen confundir", "", _nav(), "",
+         f"**{c.NUM(len(notas))} términos** con la advertencia de con qué no confundirlos. Los pares más habituales están en [conceptos frente a frente](pares.md).", "", AVISO, "",
+         "| Término | Con qué se confunde | Módulos |", "|---|---|---|"]
+    o += [f"| **{_celda(d['termino'])}** | {_celda(d['confundir'])} | {_links_mods(d['modulos'])} |" for d in sorted(notas, key=lambda d: clave(d["termino"]))]
+    out[D / "se-confunden.md"] = "\n".join(o) + "\n"
+    pares = cargar_extra("confusiones")
+    o = ["# 🔀 Conceptos frente a frente", "", _nav(), "",
+         f"**{c.NUM(len(pares))} pares** que se usan como si fueran lo mismo. Ver también [términos que se suelen confundir](se-confunden.md).", "", AVISO, "",
+         "| Concepto | Frente a | La diferencia | Módulos |", "|---|---|---|---|"]
+    o += [f"| **{_celda(d['a'])}** | **{_celda(d['b'])}** | {_celda(d['diferencia'])} | {_links_mods(d['modulos'])} |" for d in sorted(pares, key=lambda d: clave(d["a"]))]
+    out[D / "pares.md"] = "\n".join(o) + "\n"
+    ing = cargar_extra("ingles")
+    o = ["# 🌐 Inglés – español jurídico", "", _nav(), "",
+         f"**{c.NUM(len(ing))} equivalencias**, con advertencia de falsos amigos (⚠️). Las instituciones extranjeras no son aplicables en Chile. "
+         "Ver también el [glosario bilingüe del catálogo](../GLOSARIO_BILINGUE.md).", "", AVISO, "",
+         "| Inglés | Español | Nota |", "|---|---|---|"]
+    o += [f"| **{_celda(d['ingles'])}**{' ⚠️' if d.get('falso_amigo') else ''} | {_celda(d['espanol'])} | {_celda(d.get('nota', ''))} |" for d in sorted(ing, key=lambda d: clave(d["ingles"]))]
+    out[D / "ingles.md"] = "\n".join(o) + "\n"
+    prueba = [d for d in terminos if d["_area"] == AREA_PRUEBA]
+    out[D / "prueba-estadistica-forense.md"] = _tabla_terminos("🔬 Prueba, estadística y ciencias forenses",
+        f"**{c.NUM(len(prueba))} términos** para leer un informe pericial, discutir una cifra o valorar una prueba.", prueba)
+
+    partes = [("📘 Glosario simple", len(terminos)), ("📕 Glosario jurídico", len(terminos)), ("🗣️ Vocabulario forense", len(vocab)),
+              ("🔀 Conceptos frente a frente", len(pares)), ("⚖️ Se suelen confundir", len(notas)), ("🔬 Prueba y ciencias forenses", len(prueba)),
+              ("🌐 Inglés – español", len(ing))] + [(t, n) for t, _, n in tem]
+    out[R / "assets" / "glosarios.svg"] = _figura(partes)
+
+    p = ["# 📖 Glosarios", "", "![Los glosarios del programa](../assets/glosarios.svg)", "",
+         "El Derecho usa varios lenguajes a la vez: el de sus conceptos, el del foro, el de la prueba y el inglés de la literatura. **Elige según lo que buscas:**", "",
+         "| Glosario | Para quién | Qué contiene | Entradas |", "|---|---|---|:-:|",
+         f"| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | {c.NUM(len(terminos))} |",
+         f"| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones y módulos | {c.NUM(len(terminos))} |",
+         f"| 🗣️ [Vocabulario forense](VOCABULARIO_FORENSE.md) | Quien lee expedientes o asiste a audiencias | Todas las expresiones del foro | {c.NUM(len(vocab))} |",
+         f"| 🔀 [Conceptos frente a frente](glosarios/pares.md) | Quien repasa para una evaluación | Pares que se confunden y su diferencia | {c.NUM(len(pares))} |",
+         f"| ⚖️ [Se suelen confundir](glosarios/se-confunden.md) | Quien duda de un término | Con qué no confundir cada uno | {c.NUM(len(notas))} |",
+         f"| 🔬 [Prueba, estadística y forense](glosarios/prueba-estadistica-forense.md) | Quien lee pericias | Prueba, cifras y ciencias forenses | {c.NUM(len(prueba))} |",
+         f"| 🌐 [Inglés – español](glosarios/ingles.md) | Quien lee en inglés | Equivalencias y falsos amigos | {c.NUM(len(ing))} |"]
+    p += [f"| [{t}](glosarios/{a}) | Consulta rápida | Extracto del vocabulario forense | {c.NUM(n)} |" for t, a, n in tem]
+    p += ["", "## 🔎 Diccionario por letra", "", barra.replace("](letra-", "](glosarios/letra-"), "",
+          "## 🧱 Por bloque", "", "El mismo término puede cambiar de sentido según el área.", "",
+          "| Bloque | Términos |", "|---|:-:|", *filas_bloque, "", AVISO, "",
+          "## Cómo estudiar con los glosarios", "",
+          "1. Tapa la definición técnica y reconstruye el concepto desde la versión simple.",
+          "2. Escribe un ejemplo FICTICIO propio y un caso que quede fuera.",
+          "3. Revisa los [conceptos frente a frente](glosarios/pares.md).",
+          "4. Repasa a los 7 y a los 30 días.", "",
+          "## Cómo se mantienen", "",
+          "Se **generan** con `python run.py construir` desde [`data/glosario/`](../data/glosario/) y [`data/glosario-extra/`](../data/glosario-extra/); no se editan a mano. "
+          "El validador rechaza repetidos, campos vacíos, módulos inexistentes y números de ley o de artículo. Ver [cómo contribuir](../CONTRIBUTING.md)."]
+    out[R / "docs" / "GLOSARIO.md"] = "\n".join(p) + "\n"
+    return out
+
+
+def seccion_modulo(n, terminos):
+    """Sección «Términos de este módulo» para la página del módulo n."""
+    sub = sorted([d for d in terminos if n in d["modulos"]], key=lambda d: clave(d["termino"]))
+    if not sub:
+        return ""
+    L = c.leer_temario()[1][n]["bloque"]
+    filas = "\n".join(f"- **[{d['termino']}](../../docs/glosarios/letra-{_slug_letra(letra(d['termino']))}.md):** {d['simple']}" for d in sub)
+    return (f"## 📖 Términos de este módulo\n\n{c.NUM(len(sub))} términos en palabras simples. La definición técnica está en el diccionario por letra; "
+            f"ver también el [glosario del bloque {L}](../../docs/glosarios/bloque-{L}.md).\n\n{filas}\n\n")
+
+
+def validar_extra(err):
+    mods = set(c.leer_temario()[1])
+    for nombre, req in (("confusiones", ["a", "b", "diferencia", "modulos"]), ("ingles", ["ingles", "espanol"])):
+        datos = cargar_extra(nombre)
+        if not datos:
+            err.append(f"glosario-extra: falta {nombre}.json")
+        vistos = set()
+        for d in datos:
+            etq = d.get(req[0], "?")
+            for k in req:
+                if not d.get(k):
+                    err.append(f"glosario-extra {nombre}: «{etq}» sin {k}")
+            k = (clave(d.get(req[0], "")), clave(d.get(req[1], "")))
+            if k in vistos:
+                err.append(f"glosario-extra {nombre}: «{etq}» repetido")
+            vistos.add(k)
+            if any(m not in mods for m in d.get("modulos", [])):
+                err.append(f"glosario-extra {nombre}: «{etq}» módulo inexistente")
+            texto = " ".join(str(v) for v in d.values())
+            if LEY_NUM.search(texto) or ART_NUM.search(texto):
+                err.append(f"glosario-extra {nombre}: «{etq}» cita número de ley o artículo")

@@ -216,6 +216,36 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1075 | Evaluación aplicada | cierre | planificada |
 | 1076 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque E](../../docs/glosarios/bloque-E.md).
+
+- **[acción revocatoria concursal](../../docs/glosarios/letra-a.md):** Demanda para anular actos del deudor que dejaron sin bienes a los acreedores.
+- **[acuerdo de reorganización](../../docs/glosarios/letra-a.md):** Pacto entre deudor y acreedores para pagar de otra forma.
+- **[cobranza extrajudicial](../../docs/glosarios/letra-c.md):** Cobro de deudas sin ir a tribunales.
+- **[cobranza judicial](../../docs/glosarios/letra-c.md):** Cobro de una deuda mediante tribunales.
+- **[crédito privilegiado](../../docs/glosarios/letra-c.md):** Deuda que se paga antes que otras.
+- **[crédito valista](../../docs/glosarios/letra-c.md):** Deuda sin garantía ni privilegio.
+- **[delito concursal](../../docs/glosarios/letra-d.md):** Delito cometido en el contexto de una insolvencia.
+- **[fianza y aval](../../docs/glosarios/letra-f.md):** Garantía en que un tercero se obliga a pagar si el deudor no cumple.
+- **[formalidad por vía de prueba](../../docs/glosarios/letra-f.md):** Es una forma que sirve para probar el acto, pero que no lo hace nulo si falta.
+- **[insolvencia transfronteriza](../../docs/glosarios/letra-i.md):** Concurso con bienes o acreedores en varios países.
+- **[juicio ejecutivo](../../docs/glosarios/letra-j.md):** Juicio rápido para cobrar una deuda que consta en un documento con fuerza.
+- **[junta de acreedores](../../docs/glosarios/letra-j.md):** Reunión de acreedores para decidir sobre el concurso.
+- **[liquidación concursal](../../docs/glosarios/letra-l.md):** Venta de los bienes de un deudor para pagar a sus acreedores.
+- **[liquidador](../../docs/glosarios/letra-l.md):** Persona que vende los bienes del deudor en una liquidación.
+- **[oposición a la ejecución](../../docs/glosarios/letra-o.md):** Defensa del deudor contra el cobro.
+- **[persona deudora](../../docs/glosarios/letra-p.md):** Persona natural en situación de sobreendeudamiento.
+- **[preferencia de créditos](../../docs/glosarios/letra-p.md):** Orden en que se pagan las deudas cuando no alcanza para todos.
+- **[prenda general de los acreedores](../../docs/glosarios/letra-p.md):** Todos los bienes del deudor sirven para pagar sus deudas.
+- **[prenda sin desplazamiento](../../docs/glosarios/letra-p.md):** Garantía sobre un bien que el deudor sigue usando.
+- **[prescripción de la deuda](../../docs/glosarios/letra-p.md):** Pérdida del derecho a cobrar por el paso del tiempo.
+- **[renegociación de deudas](../../docs/glosarios/letra-r.md):** Nuevo acuerdo de pago para una persona endeudada.
+- **[reorganización de empresa deudora](../../docs/glosarios/letra-r.md):** Procedimiento para que una empresa en problemas llegue a acuerdo con sus acreedores y siga funcionando.
+- **[Superintendencia de Insolvencia y Reemprendimiento](../../docs/glosarios/letra-s.md):** Organismo que supervisa procesos de insolvencia.
+- **[veedor](../../docs/glosarios/letra-v.md):** Persona que supervisa el proceso de reorganización.
+- **[verificación de créditos](../../docs/glosarios/letra-v.md):** Acreditar ante el proceso la deuda que se tiene contra el deudor.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1074. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

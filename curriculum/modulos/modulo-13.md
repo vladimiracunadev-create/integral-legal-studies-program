@@ -226,6 +226,57 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0226 | Evaluación aplicada | cierre | planificada |
 | 0227 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+46 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+
+- **[acción de plena jurisdicción](../../docs/glosarios/letra-a.md):** Demanda que además de anular el acto administrativo busca reparar el daño que causó.
+- **[acto administrativo](../../docs/glosarios/letra-a.md):** Decisión de un organismo público que produce efectos jurídicos concretos, como otorgar un permiso o aplicar una multa.
+- **[acto administrativo terminal](../../docs/glosarios/letra-a.md):** La decisión final de la Administración que pone fin al procedimiento.
+- **[acto de trámite](../../docs/glosarios/letra-a.md):** Un paso intermedio dentro de un procedimiento, no la decisión final.
+- **[Administración del Estado](../../docs/glosarios/letra-a.md):** El conjunto de organismos públicos que ejecutan las políticas y prestan servicios.
+- **[alta dirección pública](../../docs/glosarios/letra-a.md):** Sistema de concursos para nombrar a jefes y directivos del Estado según perfiles y evaluaciones.
+- **[bienes fiscales](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa la Administración y que no están a disposición de todos.
+- **[competencia administrativa](../../docs/glosarios/letra-c.md):** La facultad de un organismo para decidir sobre ciertos asuntos y no otros.
+- **[concesión de obra pública](../../docs/glosarios/letra-c.md):** Que un privado construye y opera una obra pública y se paga con su uso.
+- **[concesión de servicio público](../../docs/glosarios/letra-c.md):** Autorización del Estado a un particular para prestar un servicio público bajo ciertas reglas.
+- **[concesionaria de servicio público](../../docs/glosarios/letra-c.md):** Empresa que presta un servicio público por encargo del Estado.
+- **[contencioso administrativo](../../docs/glosarios/letra-c.md):** Los juicios en que se discute la legalidad de lo que hace la Administración.
+- **[decreto con fuerza de ley](../../docs/glosarios/letra-d.md):** Norma dictada por el Presidente con autorización del Congreso, que tiene el mismo rango que una ley.
+- **[decreto supremo](../../docs/glosarios/letra-d.md):** Orden escrita del Presidente o de un ministro que da una instrucción sobre un asunto de gobierno.
+- **[Derecho administrativo](../../docs/glosarios/letra-d.md):** La rama del derecho que regula cómo funciona la Administración y su relación con las personas.
+- **[derecho de petición](../../docs/glosarios/letra-d.md):** El derecho a pedir algo a las autoridades y a recibir respuesta.
+- **[descargos](../../docs/glosarios/letra-d.md):** La respuesta con que la persona acusada se defiende de los cargos.
+- **[descentralización](../../docs/glosarios/letra-d.md):** Traspasar poder y recursos desde el gobierno central a gobiernos más cercanos a la gente.
+- **[discrecionalidad administrativa](../../docs/glosarios/letra-d.md):** Margen que la ley da a la autoridad para elegir entre varias decisiones válidas.
+- **[elementos del acto administrativo](../../docs/glosarios/letra-e.md):** Las partes que debe tener una decisión de la Administración para ser válida.
+- **[empresa del Estado](../../docs/glosarios/letra-e.md):** Empresa que pertenece al Estado y funciona como un negocio.
+- **[expropiación](../../docs/glosarios/letra-e.md):** Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.
+- **[fiscalización](../../docs/glosarios/letra-f.md):** Control que hace la autoridad para comprobar que se cumple la ley.
+- **[funcionario público](../../docs/glosarios/letra-f.md):** Persona que trabaja para el Estado y se rige por reglas especiales.
+- **[indemnización expropiatoria](../../docs/glosarios/letra-i.md):** El pago que recibe el dueño cuando el Estado le quita un bien por razones de interés público.
+- **[interesado en el procedimiento](../../docs/glosarios/letra-i.md):** La persona que tiene derechos o intereses que se ven afectados por una decisión administrativa.
+- **[invalidación de actos administrativos](../../docs/glosarios/letra-i.md):** Cuando la propia Administración deja sin efecto un acto suyo por ser ilegal.
+- **[jerarquía administrativa](../../docs/glosarios/letra-j.md):** La relación en que los funcionarios superiores dirigen y controlan a los inferiores.
+- **[limitación a la propiedad](../../docs/glosarios/letra-l.md):** Una restricción legal sobre lo que el dueño puede hacer con su bien, sin quitárselo.
+- **[nulidad de derecho público](../../docs/glosarios/letra-n.md):** Acción para declarar que un acto del Estado es nulo por vulnerar la Constitución o la ley.
+- **[organismo desconcentrado](../../docs/glosarios/letra-o.md):** Una oficina del Estado que tiene más autonomía de decisión pero sigue dependiendo de su jefe.
+- **[planta y contrata](../../docs/glosarios/letra-p.md):** Dos formas de empleo público: la planta es permanente y la contrata es por plazo limitado.
+- **[potestad administrativa](../../docs/glosarios/letra-p.md):** El poder que la ley da a un organismo público para decidir o actuar.
+- **[potestad reglada](../../docs/glosarios/letra-p.md):** El poder administrativo que la ley regula de forma tan detallada que la autoridad no tiene opciones.
+- **[potestad reglamentaria](../../docs/glosarios/letra-p.md):** La facultad del Presidente de dictar normas para ejecutar las leyes, de rango inferior a ellas.
+- **[principio de juridicidad](../../docs/glosarios/letra-p.md):** Los órganos del Estado solo pueden hacer lo que la ley les permite y deben actuar dentro de sus competencias.
+- **[procedimiento administrativo](../../docs/glosarios/letra-p.md):** La secuencia de pasos que sigue un organismo público para tomar una decisión.
+- **[reclamo de ilegalidad contra sanciones](../../docs/glosarios/letra-r.md):** Demanda para que un tribunal revise si una sanción de la Administración fue legal.
+- **[recurso de reposición](../../docs/glosarios/letra-r.md):** Pedir al mismo organismo que cambie su decisión.
+- **[recurso extraordinario de revisión](../../docs/glosarios/letra-r.md):** Recurso especial para pedir que se revise una decisión firme por causas muy limitadas.
+- **[recurso jerárquico](../../docs/glosarios/letra-r.md):** Pedir al jefe superior que revise la decisión de su subordinado.
+- **[servicio público](../../docs/glosarios/letra-s.md):** Organismo o actividad del Estado que satisface necesidades de la comunidad de manera regular.
+- **[silencio administrativo](../../docs/glosarios/letra-s.md):** Lo que ocurre cuando la autoridad no responde una solicitud dentro del plazo, con efectos que fija la ley.
+- **[subsecretario](../../docs/glosarios/letra-s.md):** Autoridad que sigue al ministro en un ministerio y lo subroga.
+- **[sumario administrativo](../../docs/glosarios/letra-s.md):** Investigación interna que averigua si un funcionario cometió una falta.
+- **[utilidad pública](../../docs/glosarios/letra-u.md):** El beneficio para toda la comunidad que justifica ciertas restricciones o expropiaciones.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0225. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

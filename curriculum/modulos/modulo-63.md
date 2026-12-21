@@ -235,6 +235,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1328 | Evaluación aplicada | cierre | planificada |
 | 1329 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+20 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+
+- **[autorregulación publicitaria](../../docs/glosarios/letra-a.md):** Normas éticas que se da el propio sector de la publicidad.
+- **[competencia desleal](../../docs/glosarios/letra-c.md):** Prácticas poco honestas para quitar clientes a otros comerciantes.
+- **[concesión de servicio público de telecomunicaciones](../../docs/glosarios/letra-c.md):** Autorización para ofrecer servicios como telefonía o internet al público.
+- **[contrato a distancia](../../docs/glosarios/letra-c.md):** Compra o contrato hecho por internet o teléfono sin presencia física.
+- **[derecho a la información](../../docs/glosarios/letra-d.md):** Derecho a recibir y buscar información de interés público.
+- **[derecho al olvido](../../docs/glosarios/letra-d.md):** Derecho a que información antigua sobre uno deje de aparecer en internet.
+- **[derecho de rectificación](../../docs/glosarios/letra-d.md):** Derecho a corregir en el mismo medio algo falso o agraviante.
+- **[derecho de retracto](../../docs/glosarios/letra-d.md):** Derecho a arrepentirse de una compra dentro de un plazo.
+- **[espectro radioeléctrico](../../docs/glosarios/letra-e.md):** Son las frecuencias del aire usadas por radios, televisión y telefonía móvil.
+- **[firma electrónica](../../docs/glosarios/letra-f.md):** Forma digital de firmar documentos.
+- **[intermediario digital](../../docs/glosarios/letra-i.md):** Plataforma que conecta a usuarios o aloja contenidos de terceros.
+- **[libertad de prensa](../../docs/glosarios/letra-l.md):** Libertad de los medios de comunicación para informar.
+- **[neutralidad de red](../../docs/glosarios/letra-n.md):** Es el principio de que los proveedores de internet no deben favorecer o bloquear contenidos sin justificación.
+- **[neutralidad de red (principio)](../../docs/glosarios/letra-n.md):** Principio de que los proveedores no deben discriminar contenidos en internet.
+- **[notificación y retirada](../../docs/glosarios/letra-n.md):** Aviso a una plataforma para que quite un contenido ilícito.
+- **[patrimonio cultural](../../docs/glosarios/letra-p.md):** Conjunto de bienes de valor histórico, artístico o identitario que el Estado protege.
+- **[portabilidad numérica](../../docs/glosarios/letra-p.md):** Derecho a cambiar de compañía manteniendo el mismo número de teléfono.
+- **[pregunta sugestiva](../../docs/glosarios/letra-p.md):** Pregunta que ya insinúa la respuesta esperada.
+- **[publicidad engañosa](../../docs/glosarios/letra-p.md):** Es un anuncio que induce a error sobre las características o el precio de un producto.
+- **[servicio de telecomunicaciones](../../docs/glosarios/letra-s.md):** Servicio de comunicación a distancia, como telefonía, radio o internet.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1327. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

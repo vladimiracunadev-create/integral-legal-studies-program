@@ -184,6 +184,38 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0281 | Evaluación aplicada | cierre | planificada |
 | 0282 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+27 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+
+- **[amparo del derecho de acceso a la información](../../docs/glosarios/letra-a.md):** Reclamo ante el Consejo para la Transparencia cuando te niegan información.
+- **[brecha de seguridad de datos](../../docs/glosarios/letra-b.md):** Cuando se filtran, pierden o roban datos personales.
+- **[causales de reserva](../../docs/glosarios/letra-c.md):** Razones legales por las que el Estado puede negarse a entregar cierta información.
+- **[Consejo para la Transparencia](../../docs/glosarios/letra-c.md):** El organismo que vela por el acceso a la información pública y resuelve reclamos.
+- **[consentimiento del titular](../../docs/glosarios/letra-c.md):** El permiso libre e informado de la persona para usar sus datos.
+- **[datos abiertos](../../docs/glosarios/letra-d.md):** Información pública publicada para que cualquiera pueda reutilizarla.
+- **[datos personales](../../docs/glosarios/letra-d.md):** Información que identifica o permite identificar a una persona, como nombre, RUT o dirección.
+- **[datos sensibles](../../docs/glosarios/letra-d.md):** Información muy íntima, como salud o creencias, que exige protección reforzada.
+- **[declaración de intereses y patrimonio](../../docs/glosarios/letra-d.md):** Documento donde una autoridad informa sus bienes y relaciones para prevenir conflictos.
+- **[derecho de acceso a la información pública](../../docs/glosarios/letra-d.md):** El derecho de pedir información a los organismos del Estado.
+- **[derechos ARCO](../../docs/glosarios/letra-d.md):** Los derechos de acceder a tus datos, corregirlos, cancelarlos y oponerte a su uso.
+- **[gobierno abierto](../../docs/glosarios/letra-g.md):** Forma de gobernar con información pública, participación ciudadana y rendición de cuentas.
+- **[habeas data](../../docs/glosarios/letra-h.md):** El derecho a conocer, corregir y borrar tus datos personales.
+- **[libertad de información](../../docs/glosarios/letra-l.md):** El derecho a buscar, recibir y difundir información y noticias.
+- **[lobby](../../docs/glosarios/letra-l.md):** La actividad de influir en decisiones públicas, que debe registrarse.
+- **[oposición de terceros](../../docs/glosarios/letra-o.md):** Cuando una persona que aparece en la información pedida se opone a que se entregue.
+- **[participación ciudadana](../../docs/glosarios/letra-p.md):** La posibilidad de que las personas opinen e incidan en decisiones públicas.
+- **[principio de publicidad](../../docs/glosarios/letra-p.md):** Que los actos del Estado deben ser públicos y se pueden conocer.
+- **[responsable de datos](../../docs/glosarios/letra-r.md):** La persona o empresa que decide cómo y para qué se usan los datos.
+- **[secreto o reserva legal](../../docs/glosarios/letra-s.md):** Información que solo se puede mantener reservada si una ley lo establece.
+- **[solicitud de acceso a la información](../../docs/glosarios/letra-s.md):** El pedido formal que presentas para obtener información de un organismo público.
+- **[sujeto pasivo de lobby](../../docs/glosarios/letra-s.md):** La autoridad con quien se reúnen quienes hacen lobby y cuya agenda debe ser pública.
+- **[titular de datos](../../docs/glosarios/letra-t.md):** La persona a quien pertenecen los datos personales.
+- **[transparencia](../../docs/glosarios/letra-t.md):** Que la información del Estado esté abierta y accesible para controlar a las autoridades.
+- **[transparencia activa](../../docs/glosarios/letra-t.md):** Obligación del Estado de publicar en línea, sin que se lo pidan, información sobre su gestión.
+- **[transparencia pasiva](../../docs/glosarios/letra-t.md):** El derecho de cualquier persona a pedir información al Estado y obtener respuesta.
+- **[tratamiento de datos](../../docs/glosarios/letra-t.md):** Cualquier uso que se haga de datos personales, como guardarlos o compartirlos.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0280. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

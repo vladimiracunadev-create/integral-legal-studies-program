@@ -204,6 +204,57 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1243 | Evaluación aplicada | cierre | planificada |
 | 1244 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+46 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque F](../../docs/glosarios/bloque-F.md).
+
+- **[administrador de condominio](../../docs/glosarios/letra-a.md):** Persona encargada de gestionar el edificio o condominio.
+- **[altura máxima y densidad](../../docs/glosarios/letra-a.md):** Reglas que limitan qué tan alto y con cuántas viviendas se puede construir.
+- **[antejardín](../../docs/glosarios/letra-a.md):** Espacio libre entre la calle y la fachada de la casa.
+- **[anteproyecto de edificación](../../docs/glosarios/letra-a.md):** Primer diseño de una obra que se somete a revisión antes del proyecto definitivo.
+- **[arquitecto proyectista](../../docs/glosarios/letra-a.md):** Profesional que diseña los planos de una obra.
+- **[arrendamiento de inmuebles urbanos](../../docs/glosarios/letra-a.md):** Contrato para usar una casa o departamento a cambio de un pago periódico.
+- **[bien común](../../docs/glosarios/letra-b.md):** Parte de un edificio o condominio que pertenece a todos los dueños.
+- **[bienes fiscales](../../docs/glosarios/letra-b.md):** Bienes del Estado que usa la Administración y que no están a disposición de todos.
+- **[cambio de uso de suelo rural](../../docs/glosarios/letra-c.md):** Autorización para usar un terreno rural en algo que no sea agrícola.
+- **[campamento](../../docs/glosarios/letra-c.md):** Asentamiento informal de viviendas en terrenos sin autorización.
+- **[certificado de informaciones previas](../../docs/glosarios/letra-c.md):** Documento municipal que informa qué se puede construir en un terreno.
+- **[comité de administración](../../docs/glosarios/letra-c.md):** Grupo de copropietarios que supervisa al administrador del edificio.
+- **[constructor](../../docs/glosarios/letra-c.md):** Persona o empresa que ejecuta la obra de construcción.
+- **[contrato a precios unitarios](../../docs/glosarios/letra-c.md):** Contrato de obra en que se paga según la cantidad de trabajo realizado.
+- **[contrato a suma alzada](../../docs/glosarios/letra-c.md):** Contrato de construcción donde el precio total se pacta de antemano, sin importar los cambios en la cantidad exacta de obra.
+- **[copropiedad inmobiliaria](../../docs/glosarios/letra-c.md):** Régimen que regula edificios y condominios con partes comunes y partes privadas.
+- **[derecho de propiedad](../../docs/glosarios/letra-d.md):** El derecho a ser dueño de bienes y a que no se los quiten sin una causa legal y compensación.
+- **[Dirección de Obras Municipales](../../docs/glosarios/letra-d.md):** Es la oficina de la municipalidad que revisa y autoriza las construcciones.
+- **[estado de pago](../../docs/glosarios/letra-e.md):** Cobro parcial de una obra según su avance.
+- **[expropiación](../../docs/glosarios/letra-e.md):** Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización.
+- **[gastos comunes](../../docs/glosarios/letra-g.md):** Son los pagos mensuales que hacen los dueños de un edificio para mantener las áreas compartidas.
+- **[inmueble de conservación histórica](../../docs/glosarios/letra-i.md):** Construcción que se protege por su valor histórico o arquitectónico.
+- **[inspección técnica de obra](../../docs/glosarios/letra-i.md):** Revisión independiente de que la obra se construya según lo proyectado.
+- **[límite urbano](../../docs/glosarios/letra-l.md):** Línea que separa la ciudad del campo para efectos de planificación.
+- **[línea oficial](../../docs/glosarios/letra-l.md):** Límite entre el terreno privado y la calle o espacio público.
+- **[loteo](../../docs/glosarios/letra-l.md):** Es dividir un terreno en varios sitios para venderlos, con calles y servicios.
+- **[monumento nacional](../../docs/glosarios/letra-m.md):** Bien histórico, natural o arqueológico protegido por el Estado.
+- **[ocupación de suelo](../../docs/glosarios/letra-o.md):** Parte del terreno que se puede cubrir con construcción.
+- **[ordenanza ambiental municipal](../../docs/glosarios/letra-o.md):** Norma que dicta una municipalidad para proteger el ambiente en su comuna.
+- **[Ordenanza General de Urbanismo y Construcciones](../../docs/glosarios/letra-o.md):** Reglamento detallado que dice cómo se debe construir y urbanizar.
+- **[permiso de edificación](../../docs/glosarios/letra-p.md):** Es la autorización de la municipalidad para construir.
+- **[plan regulador comunal](../../docs/glosarios/letra-p.md):** El plan que define cómo se pueden usar los terrenos de una comuna.
+- **[plan regulador intercomunal](../../docs/glosarios/letra-p.md):** Plan que ordena el uso del suelo de varias comunas que forman una unidad urbana.
+- **[plan regulador metropolitano](../../docs/glosarios/letra-p.md):** Plan que ordena el territorio de una gran área urbana compuesta de varias comunas.
+- **[recepción final](../../docs/glosarios/letra-r.md):** Es la aprobación de la municipalidad que certifica que la obra terminada cumple lo autorizado.
+- **[reglamento de copropiedad](../../docs/glosarios/letra-r.md):** Reglas internas que rigen la convivencia en un edificio o condominio.
+- **[restitución del inmueble arrendado](../../docs/glosarios/letra-r.md):** Devolver la propiedad al dueño cuando termina el arriendo.
+- **[retención de garantía](../../docs/glosarios/letra-r.md):** Parte del pago que el cliente guarda para asegurar la buena calidad de la obra.
+- **[seccional](../../docs/glosarios/letra-s.md):** Plan de detalle para una zona pequeña de una comuna.
+- **[servidumbre de utilidad pública](../../docs/glosarios/letra-s.md):** Restricción que se impone a un terreno por una necesidad colectiva.
+- **[subdivisión predial](../../docs/glosarios/letra-s.md):** Dividir un terreno en terrenos más pequeños.
+- **[subsidio habitacional](../../docs/glosarios/letra-s.md):** Ayuda económica del Estado para comprar, construir o arrendar una vivienda.
+- **[urbanización](../../docs/glosarios/letra-u.md):** Obras de calles, agua, luz y alcantarillado necesarias para que un terreno sea habitable.
+- **[uso de suelo](../../docs/glosarios/letra-u.md):** Para qué actividad está permitido usar un terreno: vivienda, comercio, industria.
+- **[vicios de construcción](../../docs/glosarios/letra-v.md):** Son defectos o fallas en una obra terminada que afectan su calidad o seguridad.
+- **[vivienda social](../../docs/glosarios/letra-v.md):** Casa o departamento de bajo costo para familias con menos recursos.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1242. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

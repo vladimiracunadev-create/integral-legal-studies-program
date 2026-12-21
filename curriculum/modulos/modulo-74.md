@@ -225,6 +225,36 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1593 | Evaluación aplicada | cierre | planificada |
 | 1594 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+25 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[alegato ante tribunal superior](../../docs/glosarios/letra-a.md):** Exposición oral de los abogados ante los jueces que revisan una resolución.
+- **[alegato de clausura](../../docs/glosarios/letra-a.md):** Discurso final del abogado, que resume por qué el tribunal debe darle la razón.
+- **[audiencia remota](../../docs/glosarios/letra-a.md):** Audiencia en que uno o más participantes intervienen por videoconferencia.
+- **[audiencia telemática](../../docs/glosarios/letra-a.md):** Audiencia realizada por videollamada, en que las personas participan desde distintos lugares.
+- **[ayudas visuales](../../docs/glosarios/letra-a.md):** Imágenes, esquemas o planos que se usan en una audiencia para explicar mejor lo que se dice.
+- **[contraexamen](../../docs/glosarios/letra-c.md):** Las preguntas que el abogado de la otra parte hace al testigo para ponerlo a prueba.
+- **[credibilidad del testigo](../../docs/glosarios/letra-c.md):** Qué tan confiable resulta lo que cuenta una persona que declara.
+- **[examen de testigos](../../docs/glosarios/letra-e.md):** Preguntas que las partes hacen a quien declara en el juicio para que cuente lo que sabe.
+- **[examen directo](../../docs/glosarios/letra-e.md):** Es el interrogatorio con que una parte pregunta a su propio testigo para que cuente lo que sabe.
+- **[facilitación de conflictos](../../docs/glosarios/letra-f.md):** Guiar una conversación difícil para que las personas se escuchen y avancen hacia acuerdos.
+- **[impugnación de credibilidad](../../docs/glosarios/letra-i.md):** Intento de mostrar que lo que dijo un testigo no es confiable, por ejemplo porque antes dijo otra cosa.
+- **[incomunicación del testigo](../../docs/glosarios/letra-i.md):** Impedir que un testigo hable con otros testigos o se entere de lo que pasa en la audiencia antes de declarar.
+- **[mediación comunitaria](../../docs/glosarios/letra-m.md):** Ayuda de un tercero neutral para que vecinos o grupos conversen y resuelvan un conflicto cotidiano.
+- **[narrativa del caso](../../docs/glosarios/letra-n.md):** Contar los hechos de un caso como una historia coherente y clara.
+- **[negociación basada en intereses](../../docs/glosarios/letra-n.md):** Negociar atendiendo a lo que cada parte realmente necesita, no solo a lo que pide.
+- **[negociación distributiva](../../docs/glosarios/letra-n.md):** Negociación donde lo que gana una parte lo pierde la otra, como discutir solo el precio.
+- **[negociación integrativa](../../docs/glosarios/letra-n.md):** Negociación que busca soluciones que beneficien a ambas partes, descubriendo qué le importa a cada una.
+- **[objeción](../../docs/glosarios/letra-o.md):** Reclamo que hace un abogado en pleno juicio para impedir una pregunta o prueba que considera indebida.
+- **[oratoria forense](../../docs/glosarios/letra-o.md):** Arte de hablar en juicios y audiencias de manera clara, ordenada y convincente.
+- **[posición e interés](../../docs/glosarios/letra-p.md):** La posición es lo que alguien exige; el interés es la necesidad o razón que hay detrás.
+- **[pregunta abierta](../../docs/glosarios/letra-p.md):** Pregunta que deja al testigo explicar con sus propias palabras, como «¿qué ocurrió luego?».
+- **[pregunta cerrada](../../docs/glosarios/letra-p.md):** Pregunta que se responde con pocas palabras, como sí, no o un dato exacto.
+- **[relación de la causa](../../docs/glosarios/letra-r.md):** Resumen oral o escrito del caso que hace un funcionario ante la Corte antes de los alegatos.
+- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
+- **[vista de la causa](../../docs/glosarios/letra-v.md):** Audiencia en que una Corte escucha a los abogados antes de resolver un recurso.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1592. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -245,6 +245,71 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0624 | Evaluación aplicada | cierre | planificada |
 | 0625 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+60 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[actos preparatorios](../../docs/glosarios/letra-a.md):** Son los pasos previos, como planear o conseguir herramientas, que normalmente no se castigan.
+- **[analogía in malam partem](../../docs/glosarios/letra-a.md):** Aplicar una ley penal a un caso parecido que la ley no menciona, perjudicando al acusado. Está prohibido.
+- **[antijuridicidad](../../docs/glosarios/letra-a.md):** Es que el hecho, además de calzar con un delito, sea contrario al derecho en general, es decir, que no exista un permiso que lo autorice.
+- **[autoría](../../docs/glosarios/letra-a.md):** Autor es quien realiza el delito y tiene dominio de lo que ocurre.
+- **[autoría mediata](../../docs/glosarios/letra-a.md):** Es cuando alguien comete un delito usando a otra persona como un instrumento.
+- **[bien jurídico](../../docs/glosarios/letra-b.md):** Es lo que la ley quiere proteger al castigar un delito, como la vida, la libertad, la propiedad o la fe pública.
+- **[causa de exculpación](../../docs/glosarios/letra-c.md):** Situaciones extremas en las que el hecho sigue siendo ilícito, pero no se puede exigir a la persona que actuara de otra forma.
+- **[causa de justificación](../../docs/glosarios/letra-c.md):** Es una situación en que la ley permite hacer algo que normalmente sería delito.
+- **[circunstancia eximente](../../docs/glosarios/letra-c.md):** Es una situación que impide que el acusado sea castigado, aunque haya realizado el hecho.
+- **[coautoría](../../docs/glosarios/letra-c.md):** Son varias personas que cometen juntas el delito, repartiéndose las tareas.
+- **[cómplice](../../docs/glosarios/letra-c.md):** Es quien ayuda a cometer el delito, pero sin ser su autor principal.
+- **[concurso aparente de leyes](../../docs/glosarios/letra-c.md):** Es cuando parece que varias leyes penales se aplican, pero en realidad solo una corresponde.
+- **[concurso de delitos](../../docs/glosarios/letra-c.md):** Es cuando una misma persona comete varios delitos y la ley decide cómo se suman o se combinan las penas.
+- **[concurso ideal](../../docs/glosarios/letra-c.md):** Es cuando un solo hecho constituye dos o más delitos a la vez.
+- **[concurso real](../../docs/glosarios/letra-c.md):** Son varios hechos distintos que constituyen varios delitos, juzgados juntos.
+- **[crimen, simple delito y falta](../../docs/glosarios/letra-c.md):** Son las tres categorías de gravedad de los hechos castigados: de más grave a menos grave.
+- **[cuasidelito](../../docs/glosarios/letra-c.md):** Es un delito cometido sin intención de causar el daño, por descuido o imprudencia.
+- **[culpa o imprudencia](../../docs/glosarios/letra-c.md):** Es causar un daño sin querer, pero por descuido: no tomar el cuidado que cualquier persona prudente habría tomado.
+- **[culpabilidad](../../docs/glosarios/letra-c.md):** Es la posibilidad de reprochar personalmente a alguien lo que hizo, porque pudo comportarse de otro modo.
+- **[cumplimiento de un deber](../../docs/glosarios/letra-c.md):** Es actuar porque la ley o una orden legítima lo exige, aunque se cause un daño.
+- **[delito](../../docs/glosarios/letra-d.md):** Es una conducta que la ley castiga con una pena, realizada de forma voluntaria y culpable.
+- **[delito continuado](../../docs/glosarios/letra-d.md):** Son varias acciones parecidas, con un mismo propósito, que se tratan como un solo delito.
+- **[delito de mera actividad](../../docs/glosarios/letra-d.md):** Es un delito que se comete con realizar la conducta, sin importar un resultado posterior.
+- **[delito de peligro](../../docs/glosarios/letra-d.md):** Se castiga aunque no ocurra daño, porque la conducta crea un riesgo para algo importante.
+- **[delito de resultado](../../docs/glosarios/letra-d.md):** Es un delito que se completa cuando ocurre un daño o efecto concreto.
+- **[delito frustrado](../../docs/glosarios/letra-d.md):** Es cuando la persona hizo todo lo necesario para cometer el delito, pero el resultado no ocurrió por causas ajenas.
+- **[desistimiento](../../docs/glosarios/letra-d.md):** Es abandonar voluntariamente un delito ya iniciado, antes de que se produzca el daño, sin que nada externo lo haya impedido.
+- **[dolo directo](../../docs/glosarios/letra-d.md):** Es cuando la persona quiere el resultado y actúa para lograrlo.
+- **[dolo eventual](../../docs/glosarios/letra-d.md):** Quien actúa sabe que su conducta puede producir un daño grave y, aun así, sigue adelante aceptando que ocurra.
+- **[dolo (penal)](../../docs/glosarios/letra-d.md):** Es hacer algo sabiendo lo que se hace y queriéndolo, o aceptando que pueda ocurrir el resultado dañino.
+- **[ejercicio legítimo de un derecho](../../docs/glosarios/letra-e.md):** Es hacer algo que normalmente sería delito pero que la ley reconoce como un derecho.
+- **[encubrimiento](../../docs/glosarios/letra-e.md):** Es ayudar a alguien después de un delito, por ejemplo escondiendo a la persona o las pruebas.
+- **[error de prohibición](../../docs/glosarios/letra-e.md):** Es creer por equivocación que lo que haces está permitido por la ley.
+- **[error de tipo](../../docs/glosarios/letra-e.md):** Es equivocarse sobre un hecho importante, como creer que se toma un objeto propio cuando en realidad es ajeno.
+- **[estado de necesidad](../../docs/glosarios/letra-e.md):** Es causar un daño menor para evitar uno mayor que amenaza a alguien.
+- **[extradición](../../docs/glosarios/letra-e.md):** Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.
+- **[fuerza irresistible y miedo insuperable](../../docs/glosarios/letra-f.md):** Son presiones tan fuertes que la persona no tuvo verdadera posibilidad de actuar de otro modo.
+- **[imputabilidad](../../docs/glosarios/letra-i.md):** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
+- **[imputación objetiva](../../docs/glosarios/letra-i.md):** Es una forma de decidir si un resultado le puede atribuir a quien actuó, según si creó un riesgo prohibido que terminó realmente en ese resultado.
+- **[inducción](../../docs/glosarios/letra-i.md):** Es convencer a otra persona de cometer un delito que antes no pensaba cometer.
+- **[inexigibilidad de otra conducta](../../docs/glosarios/letra-i.md):** Es cuando no se puede pedir razonablemente a alguien que actúe de otro modo.
+- **[inimputable](../../docs/glosarios/letra-i.md):** Persona que, por su edad o por una enfermedad mental, no puede ser sancionada con pena como lo sería una persona que comprende y controla sus actos.
+- **[iter criminis](../../docs/glosarios/letra-i.md):** Es el recorrido de un delito desde la idea hasta que se consuma, pasando por la preparación, el inicio de la ejecución y el resultado.
+- **[ius puniendi](../../docs/glosarios/letra-i.md):** Es el poder del Estado para castigar a quien comete un delito. Ese poder tiene límites que protegen a las personas.
+- **[legítima defensa](../../docs/glosarios/letra-l.md):** Es defenderse, o defender a otro, de un ataque ilegítimo usando un medio razonable para detenerlo.
+- **[ley penal en blanco](../../docs/glosarios/letra-l.md):** Es una ley penal que prohíbe algo pero deja a otra norma el detalle de qué conducta exacta se castiga.
+- **[modelo de prevención de delitos](../../docs/glosarios/letra-m.md):** Es el sistema que una empresa adopta para evitar que se cometan delitos dentro de ella.
+- **[nexo causal](../../docs/glosarios/letra-n.md):** Es el vínculo que muestra que el resultado dañoso fue producido por la conducta del acusado.
+- **[omisión impropia](../../docs/glosarios/letra-o.md):** Es cuando alguien que tenía el deber de proteger algo no actúa y por eso ocurre un daño grave.
+- **[omisión (penal)](../../docs/glosarios/letra-o.md):** Es no hacer algo que la ley esperaba que hicieras y que podías hacer.
+- **[posición de garante](../../docs/glosarios/letra-p.md):** Es el deber especial de una persona de evitar que ocurra un daño, por su rol o por haber creado el riesgo.
+- **[principio de legalidad (penal)](../../docs/glosarios/letra-p.md):** Nadie puede ser castigado por algo que la ley no había declarado delito ni con una pena que la ley no hubiera fijado antes de que ocurriera el hecho.
+- **[principio de lesividad](../../docs/glosarios/letra-p.md):** Solo debería castigarse lo que daña o pone en peligro algo importante para la sociedad.
+- **[responsabilidad penal de la persona jurídica](../../docs/glosarios/letra-r.md):** Es que una empresa u otra organización pueda ser castigada penalmente por delitos cometidos dentro de ella o en su beneficio.
+- **[retroactividad favorable](../../docs/glosarios/letra-r.md):** Si después del hecho se dicta una ley más beneficiosa para el acusado, esa ley nueva se le aplica aunque el delito sea anterior.
+- **[sujeto activo y sujeto pasivo](../../docs/glosarios/letra-s.md):** El activo es quien comete el delito y el pasivo es quien sufre el daño directo.
+- **[tentativa](../../docs/glosarios/letra-t.md):** Es intentar cometer un delito y empezar a ejecutarlo, pero sin completarlo por razones ajenas a la voluntad.
+- **[tipicidad (penal)](../../docs/glosarios/letra-t.md):** Es que lo que alguien hizo calce exactamente con la descripción de un delito que está en la ley.
+- **[tipo penal](../../docs/glosarios/letra-t.md):** Es la descripción que hace la ley de la conducta prohibida.
+- **[última ratio](../../docs/glosarios/letra-u.md):** El castigo penal debe ser el último recurso, cuando otras soluciones no bastan.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0623. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

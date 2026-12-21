@@ -224,6 +224,63 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1467 | Evaluación aplicada | cierre | planificada |
 | 1468 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+52 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque G](../../docs/glosarios/bloque-G.md).
+
+- **[combatiente y persona civil](../../docs/glosarios/letra-c.md):** El combatiente puede participar en las hostilidades; el civil no, y debe ser protegido.
+- **[comisión de la verdad](../../docs/glosarios/letra-c.md):** Grupo creado para investigar y contar lo ocurrido durante graves violaciones de derechos humanos.
+- **[Comité Internacional de la Cruz Roja](../../docs/glosarios/letra-c.md):** Organización humanitaria que protege a víctimas de conflictos y promueve el cumplimiento de las reglas de la guerra.
+- **[complementariedad](../../docs/glosarios/letra-c.md):** La justicia internacional actúa solo si el país no puede o no quiere juzgar de verdad.
+- **[Consejo de Seguridad](../../docs/glosarios/letra-c.md):** El órgano de la ONU encargado de mantener la paz y la seguridad internacionales.
+- **[Convenios de Ginebra](../../docs/glosarios/letra-c.md):** Tratados que protegen a heridos, prisioneros y civiles en tiempo de guerra.
+- **[Corte Penal Internacional](../../docs/glosarios/letra-c.md):** Tribunal permanente que juzga a personas por los crímenes internacionales más graves.
+- **[crimen de agresión](../../docs/glosarios/letra-c.md):** El uso ilegal de la fuerza armada por un Estado contra otro, cometido por sus máximos dirigentes.
+- **[crimen de guerra](../../docs/glosarios/letra-c.md):** Violación grave de las reglas que rigen los conflictos armados.
+- **[crimen de lesa humanidad](../../docs/glosarios/letra-c.md):** Delito gravísimo cometido como parte de un ataque amplio o sistemático contra la población civil.
+- **[crimen internacional](../../docs/glosarios/letra-c.md):** Delito tan grave que afecta a toda la comunidad internacional y que se puede juzgar en el plano internacional.
+- **[delito político (extradición)](../../docs/glosarios/letra-d.md):** Los delitos de motivación política suelen estar excluidos de la extradición.
+- **[derecho a la verdad](../../docs/glosarios/letra-d.md):** Derecho de las víctimas y de la sociedad a conocer lo que ocurrió en graves violaciones de derechos humanos.
+- **[Derecho internacional humanitario](../../docs/glosarios/letra-d.md):** Reglas que limitan la violencia en la guerra y protegen a civiles y heridos.
+- **[derecho internacional humanitario (conflicto armado internacional y no internacional)](../../docs/glosarios/letra-d.md):** Las reglas de la guerra distinguen entre conflictos entre Estados y conflictos dentro de un Estado.
+- **[desaparición forzada](../../docs/glosarios/letra-d.md):** Cuando agentes del Estado o personas con su apoyo privan de libertad a alguien y niegan saber dónde está.
+- **[ejecución extrajudicial](../../docs/glosarios/letra-e.md):** Matar a una persona por orden o con apoyo del Estado, sin juicio ni proceso legal.
+- **[emblema protector](../../docs/glosarios/letra-e.md):** Símbolos, como la cruz roja, que indican que una persona o lugar debe ser respetado en la guerra.
+- **[entrega (cooperación con la Corte Penal Internacional)](../../docs/glosarios/letra-e.md):** Enviar a una persona buscada a la Corte Penal Internacional.
+- **[Estatuto de Roma](../../docs/glosarios/letra-e.md):** Tratado que creó la Corte Penal Internacional y define los crímenes de su competencia.
+- **[extradición](../../docs/glosarios/letra-e.md):** Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.
+- **[extradición activa y pasiva](../../docs/glosarios/letra-e.md):** Pedir a otro país que entregue a una persona es extradición activa; recibir ese pedido es pasiva.
+- **[financiamiento transfronterizo del delito](../../docs/glosarios/letra-f.md):** Mover dinero entre países para pagar o esconder actividades criminales.
+- **[fiscalía de la Corte Penal Internacional](../../docs/glosarios/letra-f.md):** El órgano de la Corte encargado de investigar y acusar.
+- **[garantías de no repetición](../../docs/glosarios/letra-g.md):** Medidas para que lo ocurrido no vuelva a pasar.
+- **[genocidio](../../docs/glosarios/letra-g.md):** Actos destinados a destruir a un grupo nacional, étnico, racial o religioso, en todo o en parte.
+- **[imprescriptibilidad](../../docs/glosarios/letra-i.md):** Los crímenes más graves se pueden perseguir sin importar el tiempo que haya pasado.
+- **[indemnización compensatoria](../../docs/glosarios/letra-i.md):** Dinero que se paga a la víctima por los daños sufridos.
+- **[jurisdicción universal](../../docs/glosarios/letra-j.md):** Posibilidad de que un país juzgue ciertos crímenes gravísimos aunque no ocurrieran ahí ni los cometieran sus nacionales.
+- **[justicia transicional](../../docs/glosarios/letra-j.md):** Medidas para enfrentar violaciones masivas del pasado y ayudar a pasar de una dictadura o conflicto a la democracia.
+- **[ley de amnistía](../../docs/glosarios/letra-l.md):** Una ley que perdona delitos del pasado, de modo que no se castigue a sus autores.
+- **[medidas de satisfacción](../../docs/glosarios/letra-m.md):** Reparaciones no económicas que reconocen el daño, como disculpas públicas o recordatorios.
+- **[memoria histórica](../../docs/glosarios/letra-m.md):** El esfuerzo de una sociedad por recordar y comprender los hechos graves de su pasado.
+- **[obligación de investigar, juzgar y sancionar](../../docs/glosarios/letra-o.md):** Deber del Estado de investigar las violaciones graves y castigar a los responsables.
+- **[orden de detención internacional](../../docs/glosarios/letra-o.md):** Una orden de un tribunal para arrestar a una persona buscada, que otros países deben ayudar a cumplir.
+- **[principio de distinción](../../docs/glosarios/letra-p.md):** En una guerra hay que diferenciar siempre entre objetivos militares y personas o bienes civiles.
+- **[principio de especialidad (extradición)](../../docs/glosarios/letra-p.md):** A una persona extraditada solo se la puede juzgar por lo que se pidió al extraditarla.
+- **[principio de no devolución](../../docs/glosarios/letra-p.md):** Prohíbe enviar a una persona de vuelta a un país donde corre peligro de persecución o tortura.
+- **[principio de precaución en el ataque](../../docs/glosarios/letra-p.md):** Quien ataca debe tomar medidas para evitar o reducir los daños a civiles.
+- **[principio de proporcionalidad (humanitario)](../../docs/glosarios/letra-p.md):** Un ataque militar no puede causar daños a civiles excesivos frente a la ventaja militar buscada.
+- **[prisionero de guerra](../../docs/glosarios/letra-p.md):** Combatiente capturado por el enemigo, que debe ser tratado con humanidad.
+- **[reformas institucionales (justicia transicional)](../../docs/glosarios/letra-r.md):** Cambios en las instituciones para que los abusos del pasado no se repitan.
+- **[rehabilitación](../../docs/glosarios/letra-r.md):** Atención médica, psicológica o social para que las víctimas se recuperen del daño sufrido.
+- **[remisión de situación a la Corte Penal Internacional](../../docs/glosarios/letra-r.md):** La forma en que un caso llega a la Corte: por un Estado, por el Consejo de Seguridad o por iniciativa de la Fiscalía.
+- **[reparación integral](../../docs/glosarios/letra-r.md):** Conjunto de medidas para compensar y remediar el daño a una víctima, no solo con dinero.
+- **[responsabilidad del superior](../../docs/glosarios/letra-r.md):** Responsabilidad de un jefe por crímenes que cometen subordinados a quienes controla y no evita ni sanciona.
+- **[responsabilidad penal individual](../../docs/glosarios/letra-r.md):** Las personas, no solo los Estados, pueden ser juzgadas por crímenes internacionales.
+- **[restitución](../../docs/glosarios/letra-r.md):** Reparación que intenta devolver a la víctima a la situación en que estaba antes de la violación.
+- **[sanciones internacionales](../../docs/glosarios/letra-s.md):** Medidas, como bloqueos o restricciones, adoptadas contra Estados, empresas o personas para que cambien su conducta.
+- **[terrorismo (derecho internacional)](../../docs/glosarios/letra-t.md):** Actos violentos para infundir terror y presionar a gobiernos o poblaciones, cuyo combate se coordina entre países.
+- **[tribunal penal internacional ad hoc](../../docs/glosarios/letra-t.md):** Tribunal creado especialmente para juzgar crímenes graves de un conflicto concreto.
+- **[tribunales de Núremberg y Tokio](../../docs/glosarios/letra-t.md):** Los primeros tribunales internacionales que juzgaron a líderes por crímenes cometidos en la Segunda Guerra Mundial.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1466. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

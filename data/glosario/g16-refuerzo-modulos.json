@@ -1,0 +1,2027 @@
+[
+ {
+  "termino": "método del caso",
+  "simple": "Aprender estudiando un asunto concreto: qué pasó, qué se decidió y qué habría podido hacerse mejor.",
+  "tecnica": "Estrategia de estudio que analiza un asunto particular para extraer problemas, criterios de decisión y lecciones, cuidando no generalizar más allá de lo que el caso permite.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "visión de túnel",
+  "simple": "Aferrarse a un sospechoso o a una teoría y dejar de mirar otras posibilidades.",
+  "tecnica": "Fijación temprana de investigadores o juzgadores en una sola hipótesis, que orienta la búsqueda de antecedentes y lleva a descartar o minusvalorar la evidencia contraria.",
+  "confundir": "El sesgo de confirmación es el mecanismo mental; la visión de túnel es su efecto sostenido sobre toda una investigación.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "contaminación del testimonio",
+  "simple": "Cuando lo que el testigo oye o ve después termina metido en su recuerdo.",
+  "tecnica": "Alteración del relato de un testigo por información posterior al hecho, preguntas sugestivas, conversaciones con otros testigos o exposición a la prensa.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "rueda de reconocimiento",
+  "simple": "Mostrar al testigo varias personas parecidas para ver si identifica a alguna.",
+  "tecnica": "Diligencia de identificación en que se exhibe al testigo un conjunto de personas, entre ellas el sospechoso, con resguardos destinados a evitar sugerencias y falsas identificaciones.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "administración ciega del reconocimiento",
+  "simple": "Quien dirige el reconocimiento no sabe quién es el sospechoso, para no dar pistas.",
+  "tecnica": "Buena práctica en que el funcionario que conduce la identificación desconoce la identidad del sospechoso, evitando que su conducta influya en la elección del testigo.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "confianza del testigo",
+  "simple": "La seguridad con que alguien afirma algo no garantiza que sea cierto.",
+  "tecnica": "Grado de certeza que el declarante atribuye a su recuerdo; puede inflarse con la retroalimentación posterior y no debe tratarse por sí sola como prueba de exactitud.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "confesión inducida",
+  "simple": "Admitir un hecho porque la forma del interrogatorio empuja a hacerlo.",
+  "tecnica": "Reconocimiento de responsabilidad obtenido bajo presión, engaño, agotamiento, promesas o sugerencias, cuya veracidad y validez quedan seriamente comprometidas.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "entrevista investigativa no sugestiva",
+  "simple": "Preguntar de forma abierta para que la persona cuente, sin ponerle palabras en la boca.",
+  "tecnica": "Técnica de entrevista que privilegia el relato libre y las preguntas abiertas, registra íntegramente lo dicho y evita presiones o información que contamine la declaración.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "registro audiovisual del interrogatorio",
+  "simple": "Grabar el interrogatorio permite revisar después cómo se preguntó y qué se respondió.",
+  "tecnica": "Documentación en imagen y sonido de la toma de declaración, que permite controlar la voluntariedad, la sugestión y la fidelidad de lo consignado.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "evidencia exculpatoria",
+  "simple": "Antecedente que ayuda a mostrar que la persona no es responsable.",
+  "tecnica": "Información que tiende a excluir o atenuar la responsabilidad del imputado; su ocultamiento o descuido es una causa reconocida de condenas erróneas.",
+  "confundir": "La evidencia inculpatoria apunta en sentido contrario, a sostener la responsabilidad.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "contaminación de la muestra",
+  "simple": "Cuando a una muestra le llega material ajeno y el resultado deja de ser confiable.",
+  "tecnica": "Introducción de material o alteración externa en un indicio durante su recolección, traslado o análisis, que puede producir resultados falsos o ininterpretables.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "sobreafirmación pericial",
+  "simple": "Cuando el perito dice con más seguridad de lo que su método permite.",
+  "tecnica": "Presentación de conclusiones periciales con un alcance, certeza o exclusividad que no respaldan la validez del método ni los datos disponibles.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "incentivo del testigo",
+  "simple": "Beneficio que puede llevar a alguien a declarar lo que conviene.",
+  "tecnica": "Ventaja procesal, económica o personal que un declarante obtiene o espera, y que debe conocerse y ponderarse al evaluar la credibilidad de su testimonio.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "exoneración",
+  "simple": "Reconocer que una persona condenada o acusada no era responsable.",
+  "tecnica": "Declaración o resultado que libera de responsabilidad a quien había sido imputado o condenado, habitualmente tras antecedentes que desvirtúan la base de la decisión.",
+  "confundir": "El indulto perdona o rebaja la pena, pero no declara que la persona sea inocente.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "causa raíz",
+  "simple": "La razón de fondo por la que algo falló, no solo el último tropiezo.",
+  "tecnica": "Factor subyacente cuya corrección evitaría la repetición de un error; su identificación distingue el fallo individual de las deficiencias de procedimiento, recursos o cultura institucional.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "análisis de incidentes sin culpa",
+  "simple": "Revisar un error para aprender de él, sin partir buscando a quién castigar.",
+  "tecnica": "Método de revisión que examina la cadena de decisiones y condiciones de un fallo para corregir el sistema, sin perjuicio de las responsabilidades que correspondan por separado.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "crisis institucional",
+  "simple": "Momento en que una institución deja de funcionar o de ser creída como antes.",
+  "tecnica": "Situación en que un organismo ve gravemente afectados su funcionamiento, legitimidad o confianza pública, exigiendo respuestas extraordinarias de gestión o reforma.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "legitimidad judicial",
+  "simple": "La razón por la que la gente acepta las decisiones de los jueces.",
+  "tecnica": "Reconocimiento social y jurídico de la autoridad de los tribunales, apoyado en independencia, imparcialidad, motivación de las decisiones, transparencia e integridad.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "juicio paralelo",
+  "simple": "Cuando los medios o las redes «condenan» a alguien antes que el tribunal.",
+  "tecnica": "Valoración pública de un asunto pendiente, construida por medios o redes, que puede afectar la presunción de inocencia, la imparcialidad y la memoria de los testigos.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "populismo penal",
+  "simple": "Responder a un caso que causa conmoción endureciendo penas sin estudiar si sirve.",
+  "tecnica": "Orientación de la política criminal que privilegia respuestas punitivas de efecto simbólico frente a la alarma social, con escaso análisis de evidencia y consecuencias.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "reforma reactiva",
+  "simple": "Cambio de reglas impulsado por un caso que causó gran impacto.",
+  "tecnica": "Modificación normativa o institucional motivada por un acontecimiento emblemático; puede corregir fallas reales o generalizar a partir de una situación excepcional.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "memoria histórica judicial",
+  "simple": "Recordar cómo actuó la justicia en momentos graves para no repetir sus faltas.",
+  "tecnica": "Reconstrucción crítica de la actuación de los tribunales en episodios históricos, a partir de fuentes verificables, con fines de reconocimiento, aprendizaje y prevención.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "sesgo de resultado",
+  "simple": "Juzgar una decisión solo por cómo terminó, no por lo que se sabía al tomarla.",
+  "tecnica": "Distorsión que valora la calidad de una decisión según su desenlace, en lugar de la información y las razones disponibles cuando fue adoptada.",
+  "confundir": "El sesgo retrospectivo afecta la percepción de previsibilidad; el de resultado, el juicio sobre la calidad de la decisión.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "retroalimentación al testigo",
+  "simple": "Decirle al testigo que «acertó» y con eso inflar su seguridad.",
+  "tecnica": "Información o gesto posterior a una identificación que confirma la elección y puede aumentar artificialmente la confianza declarada y alterar el recuerdo de las condiciones de observación.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "foco en el arma",
+  "simple": "Ante un arma, la persona mira el arma y recuerda menos la cara.",
+  "tecnica": "Fenómeno descrito por la psicología del testimonio según el cual la atención concentrada en un elemento amenazante reduce la percepción de otros detalles, como el rostro del agresor.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "reapertura del caso",
+  "simple": "Volver a examinar un asunto porque aparecen antecedentes nuevos.",
+  "tecnica": "Nueva revisión de una investigación o decisión por las vías que el ordenamiento permite, ante hechos o pruebas relevantes, con respeto de la cosa juzgada y sus excepciones.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "revisión integral de condenas",
+  "simple": "Equipo o proceso que examina si una condena pudo ser errónea.",
+  "tecnica": "Examen sistemático de antecedentes, pruebas y actuaciones de condenas cuestionadas, por órganos u organizaciones dedicadas a detectar errores y promover las vías de corrección.",
+  "modulos": [
+   81
+  ]
+ },
+ {
+  "termino": "ciclo del conflicto",
+  "simple": "El recorrido completo de un problema: desde que nace hasta que se cumple la solución.",
+  "tecnica": "Secuencia que abarca el origen de la controversia, su prevención o negociación, el juicio, los recursos, la ejecución y el seguimiento posterior.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "acta de inicio del proyecto",
+  "simple": "Documento breve que fija qué se hará, con qué alcance, quién y cómo se revisará.",
+  "tecnica": "Instrumento de planificación que define objetivo, alcance, entregables, responsables, hitos y criterios de aceptación antes de comenzar un trabajo.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "hito del proyecto",
+  "simple": "Punto de control que marca que una etapa importante quedó terminada.",
+  "tecnica": "Momento verificable de un plan de trabajo, asociado a un entregable o decisión, que permite medir avance y corregir desviaciones.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "entregable",
+  "simple": "El producto concreto que hay que presentar al terminar una etapa.",
+  "tecnica": "Resultado identificable y revisable de una fase de trabajo, con formato y criterios de calidad definidos de antemano.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "criterios de aceptación",
+  "simple": "Las condiciones que un trabajo debe cumplir para darse por bueno.",
+  "tecnica": "Requisitos objetivos, fijados antes de ejecutar un encargo, contra los cuales se verifica si un entregable está completo y es adecuado.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "teoría del caso del proyecto",
+  "simple": "El relato que une hechos, pruebas y derecho para explicar por qué se pide algo.",
+  "tecnica": "Hipótesis coherente que integra la versión fáctica, el fundamento jurídico y los medios de prueba, y que orienta todas las decisiones del proyecto.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "mapa del proceso",
+  "simple": "Dibujo de las etapas del juicio, sus decisiones y sus salidas.",
+  "tecnica": "Representación ordenada de las fases, actos, alternativas, recursos y puntos de decisión de un procedimiento, usada para planificar y anticipar riesgos.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "análisis de la motivación",
+  "simple": "Revisar si la sentencia explica de verdad por qué decidió así.",
+  "tecnica": "Examen crítico de las razones de hecho y de derecho de un fallo, de su coherencia y suficiencia, y de la respuesta dada a las alegaciones de las partes.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "tabla de agravios",
+  "simple": "Cuadro que junta cada defecto del fallo con el perjuicio y lo que se pide.",
+  "tecnica": "Herramienta que relaciona cada decisión impugnada con el error atribuido, el perjuicio que causa, el recurso idóneo y la petición concreta.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "admisibilidad del recurso",
+  "simple": "Si el recurso cumple los requisitos para que el tribunal lo estudie.",
+  "tecnica": "Control previo de requisitos formales y de procedencia de un medio de impugnación, distinto de la decisión sobre si sus fundamentos son correctos.",
+  "confundir": "La procedencia o fondo del recurso se decide después: un recurso admisible puede ser rechazado.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "matriz de decisión de recurrir",
+  "simple": "Cuadro para comparar si conviene impugnar: probabilidades, costos, plazos y riesgos.",
+  "tecnica": "Instrumento que pondera fundamentos, posibilidades de éxito, costos, tiempo, riesgos y objetivos del cliente para aconsejar si recurrir o aceptar el fallo.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "consentimiento informado del cliente",
+  "simple": "El cliente decide después de entender opciones, riesgos y costos.",
+  "tecnica": "Autorización otorgada por quien ha recibido información suficiente y comprensible sobre alternativas, consecuencias, costos e incertidumbres de una decisión profesional.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "acta de acuerdo posterior al fallo",
+  "simple": "Escrito donde las partes fijan cómo cumplirán o ajustarán lo decidido.",
+  "tecnica": "Documento que registra los términos convenidos después de la sentencia sobre forma, plazos, garantías y consecuencias del incumplimiento, dentro de lo disponible para las partes.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "calendario de pagos",
+  "simple": "Lista de cuánto y cuándo debe pagarse según lo acordado.",
+  "tecnica": "Programación de prestaciones fraccionadas derivadas de un acuerdo o resolución, con montos, vencimientos, forma de acreditación y efectos de la mora.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "cláusula de incumplimiento",
+  "simple": "Parte del acuerdo que dice qué pasa si alguien no cumple.",
+  "tecnica": "Estipulación que define los supuestos de incumplimiento y sus consecuencias, como exigibilidad anticipada, intereses, garantías o término del acuerdo.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "estudio de solvencia",
+  "simple": "Averiguar si el deudor tiene con qué pagar antes de gastar en cobrarle.",
+  "tecnica": "Análisis lícito de los antecedentes patrimoniales de un obligado para estimar las posibilidades reales de cobro y elegir las medidas de ejecución.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "costo de cobranza",
+  "simple": "Lo que cuesta intentar cobrar, que puede superar lo recuperable.",
+  "tecnica": "Conjunto de gastos, honorarios, tiempo y riesgos asociados a obtener el cumplimiento forzado, que se contrasta con el valor esperado de recuperación.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "hoja de seguimiento del cumplimiento",
+  "simple": "Planilla donde se anota qué debe cumplirse, quién, cuándo y qué falta.",
+  "tecnica": "Registro de control de obligaciones derivadas de sentencias o acuerdos, con responsable, vencimiento, estado, respaldo de cumplimiento y acciones pendientes.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "recordatorio de vencimiento",
+  "simple": "Aviso anticipado para que ninguna fecha se pase.",
+  "tecnica": "Alerta programada antes de un hito o plazo, asignada a un responsable y con respaldo, para prevenir omisiones en la gestión de un asunto.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "matriz de responsables",
+  "simple": "Cuadro que dice quién hace, quién revisa y a quién se informa cada tarea.",
+  "tecnica": "Herramienta que asigna roles de ejecución, aprobación, consulta e información a cada actividad de un trabajo colectivo para evitar vacíos y duplicidades.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "bitácora del proyecto",
+  "simple": "Diario breve de decisiones, cambios y motivos durante el trabajo.",
+  "tecnica": "Registro cronológico de actividades, decisiones, fundamentos y modificaciones de un proyecto, que permite reconstruir el proceso y evaluar el desempeño.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "informe de actualización jurídica",
+  "simple": "Documento que avisa qué cambió en normas o fallos y cómo afecta el caso.",
+  "tecnica": "Reporte que identifica modificaciones normativas o jurisprudenciales pertinentes, su fuente y fecha de consulta, su alcance temporal y el efecto sobre el asunto.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "fecha de corte de la investigación",
+  "simple": "El día hasta el cual se revisaron las fuentes; lo posterior puede haber cambiado.",
+  "tecnica": "Indicación de la fecha límite de las consultas en que se apoya un trabajo, que delimita su vigencia y advierte la necesidad de revisión ulterior.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "registro de verificación de fuentes",
+  "simple": "Tabla que muestra cada cita, dónde se comprobó y cuándo.",
+  "tecnica": "Constancia del contraste de cada norma, fallo o cita con su fuente oficial, con fecha de consulta y estado; lo no comprobado queda señalado como pendiente.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "alucinación de la inteligencia artificial",
+  "simple": "Cuando una herramienta de IA inventa datos, citas o fallos que suenan reales.",
+  "tecnica": "Generación de contenido falso o no respaldado presentado con apariencia de certeza por un sistema automatizado, que obliga a verificar toda afirmación en fuentes auténticas.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "defensa oral del proyecto",
+  "simple": "Explicar el trabajo ante una comisión y responder sus preguntas.",
+  "tecnica": "Exposición seguida de interrogación en que el autor justifica métodos, decisiones y conclusiones, reconociendo límites y alternativas descartadas.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "retroalimentación entre pares",
+  "simple": "Comentarios de compañeros para mejorar el trabajo de cada uno.",
+  "tecnica": "Valoración recíproca, con criterios conocidos y observaciones específicas y respetuosas, orientada a identificar fortalezas y aspectos por mejorar.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "plan de desarrollo profesional",
+  "simple": "Metas concretas para seguir aprendiendo, con pasos y fechas.",
+  "tecnica": "Programa personal que fija objetivos de competencias, acciones, recursos y plazos de revisión a partir de una evaluación del desempeño.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "lecciones aprendidas",
+  "simple": "Lo que conviene repetir o cambiar la próxima vez.",
+  "tecnica": "Registro sistemático de aciertos, errores y ajustes identificados al cerrar un trabajo, para incorporarlos a prácticas y modelos posteriores.",
+  "modulos": [
+   83
+  ]
+ },
+ {
+  "termino": "aprendizaje experiencial",
+  "simple": "Aprender haciendo y luego pensando en lo que se hizo.",
+  "tecnica": "Modalidad formativa que combina la ejecución de tareas reales o simuladas con reflexión, retroalimentación y nueva práctica.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "supervisión clínica",
+  "simple": "Un abogado o docente con experiencia revisa y orienta lo que hace el estudiante.",
+  "tecnica": "Acompañamiento y control del trabajo del estudiante por un responsable habilitado, que cuida la calidad, la ética y los intereses de quienes son atendidos o simulados.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "escucha activa",
+  "simple": "Atender de verdad: preguntar, resumir y confirmar lo entendido.",
+  "tecnica": "Técnica de entrevista basada en atención, preguntas pertinentes, reformulación y verificación de la comprensión, sin anticipar juicios ni sugerir respuestas.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "pregunta de embudo",
+  "simple": "Partir con preguntas amplias y luego ir a los detalles.",
+  "tecnica": "Secuencia de interrogación que comienza con preguntas abiertas y avanza a precisiones y confirmaciones cerradas, para obtener un relato completo sin contaminarlo.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "hoja de hechos",
+  "simple": "Resumen ordenado de lo que pasó, con su fuente y lo que aún falta.",
+  "tecnica": "Documento de trabajo que sistematiza los hechos del caso distinguiendo los acreditados, los alegados, los controvertidos y los desconocidos, con su respaldo.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "cronología del caso",
+  "simple": "Los hechos ordenados por fecha para ver qué pasó primero.",
+  "tecnica": "Ordenación temporal de hechos, comunicaciones, documentos y actuaciones, con indicación de la fuente, que ayuda a detectar vacíos, contradicciones y vencimientos.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "índice de documentos",
+  "simple": "Lista numerada de papeles y archivos del caso para encontrarlos rápido.",
+  "tecnica": "Registro que identifica cada documento con código, fecha, origen, contenido, relevancia y reserva, facilitando su revisión y ofrecimiento.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "matriz de hechos y pruebas",
+  "simple": "Cuadro que une cada hecho con la prueba que lo demuestra.",
+  "tecnica": "Herramienta que vincula los elementos fácticos de la pretensión o defensa con los medios disponibles, sus debilidades y los vacíos por cubrir.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "árbol de decisión",
+  "simple": "Diagrama de opciones y consecuencias posibles para decidir mejor.",
+  "tecnica": "Representación ramificada de alternativas, eventos inciertos y resultados, que permite comparar estrategias explicitando supuestos y estimaciones.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "mejor alternativa al acuerdo negociado",
+  "simple": "Lo mejor que se puede hacer si no hay acuerdo; sirve de piso para negociar.",
+  "tecnica": "Curso de acción más conveniente disponible para una parte si la negociación fracasa, usado como referencia para aceptar o rechazar propuestas.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "preparación de testigos",
+  "simple": "Explicar al testigo cómo será la audiencia, sin decirle qué contar.",
+  "tecnica": "Orientación lícita sobre el procedimiento, el rol y la forma de declarar, que no puede alterar, ensayar contenidos falsos ni influir en la veracidad del relato.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "rol asignado",
+  "simple": "El papel que cada uno representa en la simulación.",
+  "tecnica": "Función procesal o profesional atribuida a un participante, con información, objetivos y límites propios, para practicar conductas desde esa posición.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "guion de simulación",
+  "simple": "Documento con los hechos, roles y reglas de un ejercicio.",
+  "tecnica": "Conjunto de antecedentes FICTICIOS, instrucciones reservadas, tiempos y objetivos de aprendizaje que estructura una actividad simulada.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "rúbrica de evaluación",
+  "simple": "Tabla con los criterios y niveles para calificar un desempeño.",
+  "tecnica": "Instrumento que describe dimensiones evaluadas y niveles de logro observables, para calificar y retroalimentar con consistencia.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "retroalimentación formativa",
+  "simple": "Comentarios concretos dados a tiempo para mejorar, no solo para poner nota.",
+  "tecnica": "Información específica sobre el desempeño observado, con recomendaciones accionables, entregada para orientar el aprendizaje posterior.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "sesión de cierre reflexivo",
+  "simple": "Conversación después del ejercicio sobre qué salió bien y qué cambiar.",
+  "tecnica": "Instancia estructurada posterior a una simulación en que participantes y observadores analizan decisiones, emociones, problemas éticos y mejoras.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "equipo adversarial",
+  "simple": "Grupo que ataca tu propio caso para encontrar sus puntos débiles antes que la contraparte.",
+  "tecnica": "Conjunto de revisores encargado deliberadamente de cuestionar hechos, prueba, argumentos y supuestos de una estrategia para anticipar respuestas.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "punto débil del caso",
+  "simple": "El aspecto donde la propia posición es más fácil de atacar.",
+  "tecnica": "Debilidad fáctica, probatoria o jurídica que conviene identificar, informar al cliente y abordar en la estrategia, sin ocultarla ni falsearla.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "conflicto de interés en la clínica",
+  "simple": "Cuando atender a alguien choca con deberes hacia otro o con intereses propios.",
+  "tecnica": "Situación en que la lealtad, la reserva o la independencia debidas a una persona atendida pueden verse comprometidas, y que debe revisarse antes de aceptar el asunto.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "carpeta del caso ficticio",
+  "simple": "El conjunto ordenado de antecedentes inventados para practicar.",
+  "tecnica": "Dossier de documentos, declaraciones y actuaciones FICTICIOS que reproduce la estructura de un expediente para ejercitar análisis, escritura y litigación.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "conferencia de preparación del juicio",
+  "simple": "Reunión previa para ordenar qué se discute y qué prueba se presentará.",
+  "tecnica": "Instancia anterior al juicio destinada a delimitar la controversia, resolver cuestiones de prueba y organizar el desarrollo del debate.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "memorando de análisis del caso",
+  "simple": "Informe interno que resume hechos, derecho, riesgos y camino recomendado.",
+  "tecnica": "Documento de trabajo que expone los hechos, las cuestiones jurídicas, las fuentes verificadas, el análisis, los riesgos y una recomendación para decidir la estrategia.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "encargo profesional simulado",
+  "simple": "Definir qué pide el cliente ficticio y hasta dónde llega el servicio.",
+  "tecnica": "Delimitación del objeto, alcance, exclusiones, responsables y condiciones de la asistencia prestada en un ejercicio clínico.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "derivación del caso",
+  "simple": "Enviar a la persona a quien sí puede atender su problema.",
+  "tecnica": "Remisión fundada de un consultante a otro servicio o profesional cuando el asunto excede la competencia, el alcance o las posibilidades de la clínica.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "observador de la simulación",
+  "simple": "Participante que no actúa: mira, anota y comenta.",
+  "tecnica": "Persona encargada de registrar conductas y decisiones según criterios previos, para aportar retroalimentación basada en lo observado.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "tribunal simulado",
+  "simple": "Personas que hacen de jueces en un ejercicio y resuelven o comentan.",
+  "tecnica": "Integrantes que dirigen un debate simulado, formulan preguntas, deciden y explican sus razones con fines de aprendizaje.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "dificultad progresiva",
+  "simple": "Empezar con casos simples y subir poco a poco.",
+  "tecnica": "Diseño formativo que ordena las actividades según la complejidad de hechos, prueba, derecho y destrezas exigidas, sumando desafíos a medida que se logran los anteriores.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "rotación de roles",
+  "simple": "Turnarse para hacer de demandante, demandado, testigo o juez.",
+  "tecnica": "Organización en que los participantes ejercen sucesivamente distintas posiciones, para comprender perspectivas y practicar destrezas diversas.",
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "termino": "exposición de motivos",
+  "simple": "La parte que cuenta por qué se quiso dictar una norma.",
+  "tecnica": "Explicación de los antecedentes, finalidades y líneas de un proyecto o texto normativo, útil para interpretar sin reemplazar el tenor de la norma.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "articulado",
+  "simple": "El cuerpo de una ley ordenado en disposiciones numeradas.",
+  "tecnica": "Conjunto sistemático de disposiciones de un texto normativo, agrupadas en libros, títulos, párrafos u otras divisiones que orientan su lectura.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "epígrafe",
+  "simple": "El título corto de una parte del texto que anuncia su contenido.",
+  "tecnica": "Encabezamiento de un libro, título, párrafo o disposición que identifica su materia y sirve de guía de ubicación e interpretación sistemática.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "vistos",
+  "simple": "Parte inicial de ciertos actos donde se listan los antecedentes considerados.",
+  "tecnica": "Sección de una resolución o acto que individualiza los antecedentes y normas tenidos a la vista antes de sus fundamentos y decisión.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "parte expositiva",
+  "simple": "La parte de la sentencia que resume quiénes litigan, qué piden y qué pasó en el juicio.",
+  "tecnica": "Sección del fallo que identifica a las partes y sintetiza sus pretensiones, defensas y las actuaciones relevantes del proceso.",
+  "confundir": "La parte considerativa razona; la expositiva solo relata.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "parte considerativa",
+  "simple": "La parte donde el tribunal explica sus razones.",
+  "tecnica": "Sección de la sentencia que contiene los fundamentos de hecho y de derecho, la valoración de la prueba y el razonamiento que sustenta la decisión.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "voto disidente",
+  "simple": "Opinión del juez que no está de acuerdo con la mayoría.",
+  "tecnica": "Parecer razonado de un integrante de un tribunal colegiado que discrepa de la decisión adoptada; ilustra alternativas, pero no constituye el fallo.",
+  "confundir": "El voto de prevención comparte la decisión, pero por razones distintas o adicionales.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "voto de prevención",
+  "simple": "Un juez concuerda con el resultado, pero agrega o cambia razones.",
+  "tecnica": "Parecer de un miembro de un tribunal colegiado que concurre a la decisión con fundamentos propios, adicionales o diferentes a los de la mayoría.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "ficha de sentencia",
+  "simple": "Resumen ordenado de un fallo: hechos, problema, decisión y razones.",
+  "tecnica": "Registro de estudio que consigna tribunal, rol, fecha, hechos, historia procesal, cuestión jurídica, decisión, razones y votos, con la fuente consultada.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "cuestión jurídica",
+  "simple": "La pregunta de Derecho que el caso obliga a responder.",
+  "tecnica": "Problema normativo concreto que el tribunal o el analista debe resolver a partir de los hechos relevantes y de las alegaciones planteadas.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "hechos relevantes",
+  "simple": "Los hechos que, si cambiaran, podrían cambiar la solución.",
+  "tecnica": "Circunstancias fácticas que inciden en la aplicación de una norma o en la decisión, distinguidas de los detalles meramente narrativos.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "historia procesal",
+  "simple": "El camino del caso: quién demandó, qué se resolvió y quién reclamó.",
+  "tecnica": "Relación sucinta de las actuaciones y resoluciones previas de un asunto y de los recursos que lo llevaron ante el tribunal que decide.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "lectura exploratoria",
+  "simple": "Mirada rápida inicial para saber de qué trata un texto y cómo está ordenado.",
+  "tecnica": "Primera aproximación a índice, títulos, resúmenes y conclusiones que permite fijar un propósito y planificar la lectura detallada.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "lectura analítica",
+  "simple": "Leer despacio separando ideas, condiciones, excepciones y efectos.",
+  "tecnica": "Lectura detenida que descompone un texto en sujetos, supuestos, excepciones, consecuencias y relaciones, verificando la comprensión.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "subvocalización",
+  "simple": "Pronunciar mentalmente cada palabra mientras se lee.",
+  "tecnica": "Articulación silenciosa del texto durante la lectura, que acompaña la comprensión y cuya supresión forzada puede perjudicarla en materiales complejos.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "metacognición",
+  "simple": "Darse cuenta de cuánto se entiende y ajustar la forma de estudiar.",
+  "tecnica": "Conocimiento y regulación de los propios procesos de aprendizaje, que permite planificar, supervisar la comprensión y corregir estrategias.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "práctica de recuperación",
+  "simple": "Intentar recordar sin mirar, porque eso fija mejor lo aprendido.",
+  "tecnica": "Estrategia de estudio que exige evocar información de memoria mediante preguntas, ejercicios o explicaciones, con posterior verificación.",
+  "confundir": "Releer da sensación de dominio, pero no comprueba que se pueda recordar.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "práctica intercalada",
+  "simple": "Mezclar tipos de problemas en vez de repetir siempre el mismo.",
+  "tecnica": "Organización del estudio que alterna materias o clases de ejercicios relacionados, obligando a distinguir cuál herramienta corresponde a cada caso.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "curva del olvido",
+  "simple": "Lo aprendido se va borrando con el tiempo si no se repasa.",
+  "tecnica": "Representación del decaimiento de la retención tras el aprendizaje, que justifica distribuir repasos en vez de concentrarlos.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "tarjetas de estudio",
+  "simple": "Fichas con pregunta por un lado y respuesta por otro.",
+  "tecnica": "Recurso de repaso basado en pares de pregunta y respuesta, apto para practicar recuperación de definiciones, requisitos y distinciones.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "nemotecnia",
+  "simple": "Trucos para recordar, como siglas o imágenes.",
+  "tecnica": "Procedimiento que asocia información con palabras clave, siglas, imágenes o secuencias para facilitar su evocación, sin sustituir la comprensión.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "palacio de la memoria",
+  "simple": "Imaginar un recorrido conocido y ubicar en él lo que hay que recordar.",
+  "tecnica": "Técnica nemotécnica que asocia elementos a lugares de un itinerario familiar para recuperarlos en un orden determinado.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "cuadro comparativo",
+  "simple": "Tabla que pone lado a lado instituciones parecidas.",
+  "tecnica": "Esquema que contrasta figuras según criterios comunes, como requisitos, efectos, titulares y extinción, para evitar confusiones.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "cronograma de estudio",
+  "simple": "Plan con qué estudiar cada día y cuándo repasar.",
+  "tecnica": "Distribución calendarizada de materias, repasos, simulaciones y descansos según el tiempo disponible y la dificultad estimada.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "cedulario",
+  "simple": "Lista de temas o preguntas que pueden salir en un examen oral.",
+  "tecnica": "Conjunto de materias agrupadas en cédulas que delimita los contenidos evaluables de un examen y orienta la preparación.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "concurso de antecedentes",
+  "simple": "Selección para un cargo comparando los méritos de los postulantes.",
+  "tecnica": "Proceso de provisión de cargos en que se evalúan formación, experiencia y otros méritos conforme a bases, que pueden complementarse con pruebas y entrevistas.",
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "termino": "semántica jurídica",
+  "simple": "El estudio de qué significan las palabras en el Derecho.",
+  "tecnica": "Análisis del significado de expresiones y enunciados jurídicos, de sus usos, referencias y problemas de indeterminación.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "polisemia jurídica",
+  "simple": "Una misma palabra con varios sentidos según la materia.",
+  "tecnica": "Pluralidad de significados de un término en distintas ramas o contextos normativos, que exige precisar la acepción empleada.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "término de arte",
+  "simple": "Palabra con un sentido propio del oficio, distinto del corriente.",
+  "tecnica": "Expresión cuyo significado está fijado por la técnica jurídica y que no debe reemplazarse por sinónimos aparentes sin alterar el sentido.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "sentido natural y obvio",
+  "simple": "El significado corriente que una palabra tiene para cualquiera.",
+  "tecnica": "Criterio interpretativo que atiende al uso general de las palabras cuando no existe definición legal ni acepción técnica aplicable.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "arcaísmo forense",
+  "simple": "Palabra o giro antiguo que se sigue usando en los escritos.",
+  "tecnica": "Expresión en desuso en el habla general que persiste en la práctica jurídica y puede dificultar la comprensión sin aportar precisión.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "muletilla jurídica",
+  "simple": "Frase de relleno que se repite sin agregar nada.",
+  "tecnica": "Fórmula reiterada por costumbre en escritos o resoluciones que alarga el texto y puede oscurecer la idea principal.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "anfibología",
+  "simple": "Frase que puede entenderse de dos maneras por cómo está armada.",
+  "tecnica": "Ambigüedad originada en la construcción sintáctica o la puntuación de un enunciado, que permite interpretaciones distintas.",
+  "confundir": "La ambigüedad léxica proviene de una palabra con varios significados; la anfibología, de la estructura de la frase.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "concepto jurídico indeterminado",
+  "simple": "Expresión abierta, como «buena fe», que se precisa en cada caso.",
+  "tecnica": "Término normativo cuyo contenido no está delimitado de antemano y que se concreta al aplicarlo, atendiendo a las circunstancias y a criterios jurídicos.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "cláusula general",
+  "simple": "Regla amplia que da al juez un criterio flexible.",
+  "tecnica": "Disposición formulada en términos abiertos que remite a estándares valorativos y permite adaptar la solución a supuestos diversos.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "estipulación de significado",
+  "simple": "Decir en un documento qué se entenderá por una palabra.",
+  "tecnica": "Definición que el autor de un texto fija para los efectos de ese instrumento, apartándose o precisando el uso corriente.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "nominalización",
+  "simple": "Convertir acciones en sustantivos, lo que vuelve pesada la frase.",
+  "tecnica": "Uso de sustantivos derivados de verbos en lugar de la forma verbal, que suele ocultar al agente y dificultar la lectura.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "voz pasiva encubridora",
+  "simple": "Frases en que no se sabe quién hizo la acción.",
+  "tecnica": "Construcción que omite o relega al agente y que en textos jurídicos puede dejar indeterminado quién debe actuar o responder.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "gerundio de posterioridad",
+  "simple": "Usar un gerundio para algo que ocurrió después, lo que es incorrecto.",
+  "tecnica": "Vicio que emplea el gerundio para expresar una acción posterior a la principal, generando confusión sobre la secuencia de los hechos.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "registro lingüístico",
+  "simple": "El nivel de formalidad que se elige según a quién se habla.",
+  "tecnica": "Variedad de lenguaje determinada por el contexto, el destinatario y el propósito comunicativo, desde lo coloquial hasta lo especializado.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "legibilidad",
+  "simple": "Qué tan fácil es leer un texto.",
+  "tecnica": "Cualidad de un documento que facilita su lectura mediante frases, vocabulario, organización y diseño adecuados a sus destinatarios.",
+  "confundir": "La comprensibilidad además exige que el lector entienda qué debe hacer y qué efectos tiene.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "dura lex sed lex",
+  "simple": "La ley es dura, pero es la ley.",
+  "tecnica": "Aforismo latino sobre la obligatoriedad de la norma aunque su resultado parezca severo, sin excluir los recursos interpretativos y de control disponibles.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "ubi lex non distinguit",
+  "simple": "Donde la ley no distingue, el intérprete tampoco debe hacerlo.",
+  "tecnica": "Máxima de interpretación que desaconseja introducir diferencias o excepciones no previstas en una norma formulada en términos generales.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "lex specialis",
+  "simple": "La regla especial prevalece sobre la general.",
+  "tecnica": "Criterio de solución de antinomias según el cual la norma que regula más específicamente un supuesto desplaza a la general en ese ámbito.",
+  "confundir": "La lex posterior atiende al momento en que se dictó la norma, no a su especialidad.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "lex posterior",
+  "simple": "La regla más nueva desplaza a la anterior del mismo nivel.",
+  "tecnica": "Criterio cronológico de solución de antinomias que prefiere la norma posterior frente a la anterior incompatible, con las salvedades de jerarquía y especialidad.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "ignorantia juris non excusat",
+  "simple": "No saber la ley no libera de cumplirla.",
+  "tecnica": "Máxima según la cual el desconocimiento del Derecho no exime, por regla general, de su cumplimiento, sin perjuicio de las figuras de error que el ordenamiento reconozca.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "accessorium sequitur principale",
+  "simple": "Lo accesorio sigue la suerte de lo principal.",
+  "tecnica": "Aforismo según el cual aquello que depende de otra cosa o relación sigue su régimen y destino, salvo regla distinta.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "nemo auditur",
+  "simple": "Nadie puede aprovecharse de su propia mala conducta para pedir algo.",
+  "tecnica": "Locución abreviada que alude al principio de que no se oye a quien invoca su propia torpeza para obtener una ventaja.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "consideration",
+  "simple": "En inglés jurídico, «consideration» es la contraprestación de un contrato, no una mera consideración.",
+  "tecnica": "Ejemplo de falso amigo: en la tradición del common law designa el valor intercambiado que sostiene una promesa, sin equivalente exacto en el Derecho chileno.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "doublet jurídico",
+  "simple": "Parejas de palabras casi iguales, típicas del inglés legal.",
+  "tecnica": "Fórmula del inglés jurídico que reúne dos o más términos de sentido muy próximo; al traducir conviene evaluar si aportan efectos distintos.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "traducción funcional",
+  "simple": "Traducir pensando en qué hace la figura, no palabra por palabra.",
+  "tecnica": "Método que busca el término o la explicación que cumpla una función jurídica comparable en el idioma de destino, advirtiendo las diferencias entre sistemas.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "calco lingüístico",
+  "simple": "Copiar la forma de una expresión extranjera y que suene raro o engañe.",
+  "tecnica": "Traducción que reproduce literalmente la estructura o el significado de otra lengua, con riesgo de atribuir a una institución un sentido inexistente.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "lectura fácil",
+  "simple": "Texto adaptado para personas con dificultades de comprensión.",
+  "tecnica": "Metodología de redacción y diseño, validada con sus destinatarios, que adapta contenidos para hacerlos accesibles a personas con dificultades lectoras.",
+  "confundir": "El lenguaje claro se dirige al público general; la lectura fácil, a necesidades específicas de accesibilidad.",
+  "modulos": [
+   5
+  ]
+ },
+ {
+  "termino": "Ley de las XII Tablas",
+  "simple": "Antiguo código romano que puso por escrito reglas básicas.",
+  "tecnica": "Recopilación del Derecho romano arcaico, conocida por testimonios posteriores, que fijó por escrito normas sobre proceso, familia, propiedad y delitos.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "ius civile",
+  "simple": "El Derecho propio de los ciudadanos romanos.",
+  "tecnica": "Conjunto de normas romanas aplicable a los ciudadanos, formado por costumbres, leyes e interpretación jurisprudencial.",
+  "confundir": "El ius gentium regía relaciones en que participaban extranjeros.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "ius gentium",
+  "simple": "Reglas romanas aplicables también a extranjeros, consideradas comunes a los pueblos.",
+  "tecnica": "Conjunto de instituciones que Roma reconoció como comunes a ciudadanos y extranjeros, antecedente remoto de ideas sobre el Derecho de gentes.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "ius honorarium",
+  "simple": "El Derecho creado por los magistrados romanos, en especial el pretor.",
+  "tecnica": "Derecho nacido de los edictos de los magistrados para ayudar, suplir o corregir el derecho civil romano.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "pretor",
+  "simple": "Magistrado romano que administraba justicia y podía crear soluciones nuevas.",
+  "tecnica": "Magistrado romano encargado de la jurisdicción, cuyo edicto anunciaba las acciones y defensas que concedería y fue fuente de innovación jurídica.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "edicto del pretor",
+  "simple": "Anuncio del magistrado sobre cómo resolvería los casos durante su cargo.",
+  "tecnica": "Declaración pública en que el pretor exponía los remedios procesales que otorgaría, vehículo principal del derecho honorario.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "jurisconsultos romanos",
+  "simple": "Expertos que aconsejaban y explicaban el Derecho en Roma.",
+  "tecnica": "Juristas cuya actividad de respuesta a consultas, asistencia y escritura doctrinal dio forma técnica al Derecho romano.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "derecho quiritario",
+  "simple": "La forma más antigua y formal de propiedad romana, reservada a ciudadanos.",
+  "tecnica": "Dominio reconocido por el derecho civil romano a los ciudadanos sobre determinados bienes, con modos de adquirir propios.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "paterfamilias",
+  "simple": "El jefe de la familia romana, con amplios poderes.",
+  "tecnica": "Cabeza independiente de la familia romana, titular de potestad sobre los sometidos y del patrimonio familiar.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "res mancipi",
+  "simple": "Cosas romanas más valiosas cuya transferencia exigía formalidades.",
+  "tecnica": "Categoría de bienes de especial importancia económica cuya transmisión plena requería actos solemnes, a diferencia de las res nec mancipi.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "mancipatio",
+  "simple": "Acto solemne romano para transferir ciertas cosas.",
+  "tecnica": "Negocio formal del derecho romano, realizado ante testigos, para transmitir bienes de la categoría más importante y ciertas potestades.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "actio romana",
+  "simple": "La herramienta procesal para reclamar un derecho ante la justicia romana.",
+  "tecnica": "Remedio procesal reconocido para un tipo determinado de reclamación, en torno al cual se estructuró buena parte del pensamiento jurídico romano.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "procedimiento formulario",
+  "simple": "Sistema romano en que el magistrado fijaba por escrito qué debía resolver el juez.",
+  "tecnica": "Forma de enjuiciamiento en que una fórmula redactada ante el magistrado delimitaba la controversia que decidía un juez privado.",
+  "confundir": "Las acciones de la ley, anteriores, se basaban en declaraciones solemnes y rígidas.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Digesto",
+  "simple": "La gran selección de opiniones de juristas romanos ordenada por Justiniano.",
+  "tecnica": "Parte del Corpus Iuris Civilis que reúne fragmentos de la jurisprudencia clásica, también conocida como Pandectas.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Instituta de Justiniano",
+  "simple": "Manual de enseñanza incluido en la compilación de Justiniano.",
+  "tecnica": "Obra elemental del Corpus Iuris Civilis, con fuerza normativa, que ordena las materias para la formación de los estudiantes.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "recepción del Derecho romano",
+  "simple": "La vuelta del Derecho romano a la enseñanza y práctica en Europa.",
+  "tecnica": "Proceso medieval y moderno por el cual el derecho justinianeo, estudiado en las universidades, se incorporó a la práctica y a los ordenamientos europeos.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Fuero Juzgo",
+  "simple": "Código de la tradición visigoda traducido al castellano.",
+  "tecnica": "Versión romance del Liber Iudiciorum visigodo, usada como fuero en territorios de la Corona de Castilla.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Las Siete Partidas",
+  "simple": "Gran obra jurídica castellana vinculada a Alfonso X.",
+  "tecnica": "Cuerpo normativo y doctrinal castellano de inspiración romano-canónica, de amplia influencia en España, América y en la formación del derecho privado.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "fuero local",
+  "simple": "Conjunto de normas y privilegios propios de una villa o grupo.",
+  "tecnica": "Estatuto jurídico medieval que regulaba la vida de una localidad o estamento, con normas y exenciones particulares.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Recopilación de Leyes de Indias",
+  "simple": "Colección de normas de la Corona para sus territorios americanos.",
+  "tecnica": "Compilación sistemática de disposiciones dictadas para las Indias, fuente principal del derecho indiano escrito.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Real Audiencia",
+  "simple": "Alto tribunal de la Corona en América, que además asesoraba al gobierno.",
+  "tecnica": "Órgano colegiado de justicia superior en el período hispano, con funciones judiciales y consultivas sobre su distrito.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Consejo de Indias",
+  "simple": "Organismo de la Corona que gobernaba los asuntos americanos desde España.",
+  "tecnica": "Cuerpo que asistía al monarca en materias legislativas, administrativas y judiciales relativas a las Indias.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Ilustración jurídica",
+  "simple": "Ideas de razón, igualdad y leyes claras que inspiraron reformas.",
+  "tecnica": "Movimiento intelectual que criticó la dispersión normativa y los privilegios, promoviendo leyes generales, sistemáticas y racionales.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "iusnaturalismo racionalista",
+  "simple": "Corriente que buscaba deducir por la razón un Derecho válido para todos.",
+  "tecnica": "Doctrina moderna que derivó principios jurídicos universales de la razón humana e influyó en las declaraciones de derechos y la codificación.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "pandectística",
+  "simple": "Escuela alemana que ordenó en sistema conceptual el Derecho romano.",
+  "tecnica": "Corriente doctrinal decimonónica que construyó conceptos y sistemas generales a partir del Digesto, con influencia en el derecho privado continental.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Escuela Histórica del Derecho",
+  "simple": "Corriente que ve el Derecho como fruto de la historia de cada pueblo.",
+  "tecnica": "Orientación asociada a Savigny que concibió el Derecho como producto histórico y cultural, desconfiando de una codificación apresurada.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "escuela de la exégesis",
+  "simple": "Forma de estudiar el código artículo por artículo, apegada a su texto.",
+  "tecnica": "Método interpretativo desarrollado en torno al Código Civil francés que privilegia el texto y la voluntad del legislador.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Reglamento constitucional de la Patria Vieja",
+  "simple": "Uno de los primeros ensayos chilenos de ordenar el gobierno.",
+  "tecnica": "Texto provisional dictado en los inicios del proceso de Independencia para organizar el poder, antecedente del constitucionalismo chileno.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "ensayos constitucionales",
+  "simple": "Los intentos de organizar el país en los primeros años republicanos.",
+  "tecnica": "Sucesión de reglamentos y constituciones dictados tras la Independencia mientras se definía la forma de gobierno de Chile.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "Constitución de 1833",
+  "simple": "Carta chilena del siglo XIX con un Ejecutivo fuerte y larga vigencia.",
+  "tecnica": "Constitución chilena que estructuró la república durante gran parte del siglo XIX, con predominio presidencial y sucesivas reformas.",
+  "modulos": [
+   2
+  ]
+ },
+ {
+  "termino": "redacción en orden de importancia",
+  "simple": "Poner primero lo principal y después los detalles.",
+  "tecnica": "Técnica que sitúa la conclusión o petición al comienzo y desarrolla luego fundamentos y antecedentes según su relevancia para el lector.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "párrafo de una sola idea",
+  "simple": "Cada párrafo trata un punto y lo desarrolla.",
+  "tecnica": "Regla de composición que asigna a cada párrafo una idea central, anunciada por una oración principal y desarrollada con coherencia.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "conector lógico",
+  "simple": "Palabra que une ideas mostrando causa, contraste o consecuencia.",
+  "tecnica": "Expresión que hace explícita la relación entre enunciados o párrafos y permite seguir el razonamiento del texto.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "suma del escrito",
+  "simple": "Resumen en la parte superior que dice qué se pide.",
+  "tecnica": "Encabezado breve de una presentación judicial que identifica la solicitud principal y las accesorias, facilitando su tramitación.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "individualización de las partes",
+  "simple": "Identificar con claridad quién pide y contra quién.",
+  "tecnica": "Consignación de los datos que permiten determinar sin equívocos a los intervinientes y a sus representantes en un documento.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "relato de hechos",
+  "simple": "La parte del escrito que cuenta lo sucedido de forma ordenada.",
+  "tecnica": "Exposición cronológica o temática de las circunstancias relevantes, precisa, verificable y separada de la argumentación jurídica.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "fundamentos de derecho",
+  "simple": "Las normas y razones jurídicas que apoyan lo que se pide.",
+  "tecnica": "Sección que identifica las reglas aplicables y explica su conexión con los hechos para sustentar las peticiones.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "petitorio",
+  "simple": "La parte final donde se pide concretamente lo que se quiere.",
+  "tecnica": "Formulación precisa de las decisiones solicitadas al tribunal o autoridad, que delimita el pronunciamiento pretendido.",
+  "confundir": "Los fundamentos explican por qué; el petitorio dice qué se pide.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "otrosí redactado",
+  "simple": "Petición adicional que se agrega después de la principal en un escrito.",
+  "tecnica": "Apartado que contiene solicitudes accesorias, cada una separada e identificable, para evitar que pasen inadvertidas.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "petición subsidiaria",
+  "simple": "Lo que se pide por si no se acoge lo principal.",
+  "tecnica": "Solicitud formulada para el evento de que otra anterior sea rechazada, que debe presentarse con orden y fundamento propios.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "nota al pie",
+  "simple": "Texto breve al final de la página para fuentes o aclaraciones.",
+  "tecnica": "Recurso editorial que ubica referencias o precisiones accesorias fuera del cuerpo, sin esconder en él argumentos esenciales.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "remisión interna",
+  "simple": "Decir «véase la cláusula tal» dentro del mismo texto.",
+  "tecnica": "Referencia a otra parte del propio documento, que debe ser exacta y revisarse cuando cambia la numeración.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "referencia circular",
+  "simple": "Dos partes que se remiten una a otra sin resolver nada.",
+  "tecnica": "Defecto de redacción en que las remisiones o definiciones se refieren recíprocamente y no permiten determinar el contenido.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "término definido",
+  "simple": "Palabra que el documento define y luego usa siempre igual.",
+  "tecnica": "Expresión cuyo significado se fija una vez en un instrumento y se emplea de modo uniforme, normalmente distinguida gráficamente.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "uniformidad terminológica",
+  "simple": "Usar la misma palabra para la misma cosa en todo el texto.",
+  "tecnica": "Criterio de redacción que evita alternar sinónimos para un mismo concepto, porque el lector puede suponer significados distintos.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "cláusula de divisibilidad",
+  "simple": "Si una parte del contrato no vale, el resto sigue.",
+  "tecnica": "Estipulación que procura preservar las demás cláusulas cuando alguna resulta inválida o inaplicable, dentro de los límites legales.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "cláusula de integridad",
+  "simple": "El contrato escrito reemplaza las conversaciones previas.",
+  "tecnica": "Estipulación según la cual el instrumento contiene el acuerdo completo sobre su objeto y sustituye tratativas anteriores.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "cláusula de solución de controversias",
+  "simple": "Dice cómo y ante quién se resolverán los conflictos.",
+  "tecnica": "Estipulación que fija la ley aplicable cuando procede, la sede o foro y los mecanismos de negociación, mediación, arbitraje o juicio.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "anteproyecto de ley",
+  "simple": "Borrador de una ley antes de presentarlo formalmente.",
+  "tecnica": "Texto preparatorio de una iniciativa legal, sujeto a consultas y revisiones previas a su ingreso al órgano legislativo.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "minuta de técnica legislativa",
+  "simple": "Documento que explica y revisa cómo está redactado un proyecto.",
+  "tecnica": "Informe interno que examina estructura, coherencia, remisiones, derogaciones, transitorios y efectos de una propuesta normativa.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "norma modificatoria",
+  "simple": "Regla que cambia el texto de otra.",
+  "tecnica": "Disposición que sustituye, intercala, agrega o suprime partes de un texto vigente mediante instrucciones precisas de edición normativa.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "control de versiones del documento",
+  "simple": "Saber cuál es el borrador vigente y qué cambió.",
+  "tecnica": "Procedimiento que identifica versiones, autores, fechas y modificaciones para evitar usar o firmar un texto superado.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "control de cambios",
+  "simple": "Función que muestra lo agregado o borrado en un borrador.",
+  "tecnica": "Marcación de las modificaciones introducidas a un texto para que las partes puedan revisarlas, aceptarlas o rechazarlas.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "metadatos del archivo",
+  "simple": "Datos ocultos de un documento, como autor o versiones anteriores.",
+  "tecnica": "Información asociada a un archivo digital que puede revelar autoría, historial o comentarios y que conviene revisar antes de enviarlo.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "lectura en frío",
+  "simple": "Releer el texto después de una pausa, como si fuera ajeno.",
+  "tecnica": "Revisión diferida que facilita detectar omisiones, ambigüedades y errores que el autor pasa por alto recién escrito.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "cuadro de coherencia de peticiones",
+  "simple": "Tabla que comprueba que cada petición tenga hechos y derecho que la apoyen.",
+  "tecnica": "Herramienta de revisión que relaciona hechos, fundamentos, prueba y peticiones de un escrito para detectar vacíos o contradicciones.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "interpretación contra el redactor",
+  "simple": "Si la cláusula es oscura, puede entenderse en contra de quien la redactó.",
+  "tecnica": "Regla interpretativa que, en los supuestos admitidos, resuelve la ambigüedad en perjuicio de la parte que propuso el texto.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "correo de envío profesional",
+  "simple": "Mensaje breve y claro que acompaña un documento.",
+  "tecnica": "Comunicación que identifica el adjunto, la versión, lo que se solicita al destinatario y los resguardos de reserva pertinentes.",
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "termino": "gobierno judicial",
+  "simple": "Quién decide y administra los recursos y personas de los tribunales.",
+  "tecnica": "Conjunto de órganos y funciones de dirección, administración, nombramientos, disciplina y presupuesto del sistema de tribunales.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "administrador de tribunal",
+  "simple": "Profesional que organiza recursos, agenda y personal del tribunal.",
+  "tecnica": "Funcionario encargado de la gestión administrativa de ciertos tribunales, separado de la función de juzgar.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "juez presidente",
+  "simple": "Juez que coordina el funcionamiento de un tribunal con varios jueces.",
+  "tecnica": "Magistrado que ejerce funciones de dirección y coordinación del tribunal, sin intervenir en las decisiones jurisdiccionales de sus pares.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "comité de jueces",
+  "simple": "Grupo de jueces que acuerda asuntos de organización interna.",
+  "tecnica": "Instancia colegiada de ciertos tribunales con atribuciones sobre gestión, distribución del trabajo y personal, según la regulación orgánica.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "unidad de atención de público",
+  "simple": "El lugar del tribunal donde se recibe y orienta a las personas.",
+  "tecnica": "Área encargada de informar, orientar y recibir presentaciones de usuarios, sin prestar asesoría jurídica sobre el fondo.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "unidad de sala",
+  "simple": "El equipo que asiste para que las audiencias funcionen.",
+  "tecnica": "Área que prepara la sala, verifica asistencia, registra audiencias y apoya al juez durante su desarrollo.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "unidad de causas",
+  "simple": "El equipo que lleva el orden de los expedientes.",
+  "tecnica": "Área responsable de ingresar, actualizar, controlar y archivar las causas y de gestionar su tramitación administrativa.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "rol de la causa",
+  "simple": "El número que identifica un juicio en el tribunal.",
+  "tecnica": "Identificador asignado a un asunto al ingresar, usado para su registro, consulta y seguimiento.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "ingreso de causas",
+  "simple": "Momento en que un asunto entra al sistema del tribunal.",
+  "tecnica": "Registro y distribución inicial de una presentación, con asignación de identificador y categoría de materia y procedimiento.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "término de causas",
+  "simple": "Asuntos que el tribunal cierra en un período.",
+  "tecnica": "Indicador y estado que refleja la conclusión de un asunto por sentencia, acuerdo u otra forma, según criterios de registro definidos.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "tasa de resolución",
+  "simple": "Cuántas causas se cierran en relación con las que entran.",
+  "tecnica": "Indicador que compara asuntos terminados con ingresados en un período, para observar si la carga acumulada aumenta o disminuye.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "tiempo de tramitación",
+  "simple": "Cuánto demora una causa desde que entra hasta que termina.",
+  "tecnica": "Medida de duración entre hitos definidos de un procedimiento, que debe interpretarse considerando materia, complejidad y distribución de casos.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "causas pendientes",
+  "simple": "Los asuntos que siguen abiertos.",
+  "tecnica": "Inventario de causas no concluidas a una fecha, cuyo análisis por antigüedad permite detectar rezagos.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "rezago judicial",
+  "simple": "Acumulación de causas que demoran más de lo razonable.",
+  "tecnica": "Conjunto de asuntos cuya resolución excede los tiempos esperables, por desequilibrio entre ingresos, capacidad y gestión.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "agendamiento de audiencias",
+  "simple": "Programar fechas, salas y jueces para las audiencias.",
+  "tecnica": "Planificación de audiencias que coordina disponibilidad de jueces, salas, intervinientes y duración estimada para reducir suspensiones.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "audiencia fallida",
+  "simple": "Audiencia citada que no se puede realizar.",
+  "tecnica": "Audiencia programada que se suspende o frustra por falta de notificación, inasistencia u otra causa, con costo para usuarios y tribunal.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "flujo de separación de usuarios",
+  "simple": "Rutas distintas en el edificio para que ciertas personas no se crucen.",
+  "tecnica": "Criterio de diseño que separa circulaciones de público, jueces y funcionarios, personas privadas de libertad y víctimas para proteger seguridad y dignidad.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "sala de testigos reservada",
+  "simple": "Espacio para que un testigo o víctima espere sin encontrarse con la otra parte.",
+  "tecnica": "Dependencia destinada a resguardar a declarantes antes y durante la audiencia, evitando presiones y contacto indebido.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "sala de entrevista especial",
+  "simple": "Lugar acondicionado para que niños o víctimas declaren con menos tensión.",
+  "tecnica": "Ambiente protegido que permite la declaración de personas vulnerables con intermediación y transmisión a la sala, según la regulación aplicable.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "ajuste de procedimiento",
+  "simple": "Cambio razonable para que una persona con discapacidad pueda participar.",
+  "tecnica": "Adaptación necesaria y proporcionada en plazos, comunicación, apoyos o entorno para asegurar participación efectiva en igualdad.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "brecha digital",
+  "simple": "La desventaja de quien no tiene internet, equipo o manejo digital.",
+  "tecnica": "Desigualdad en acceso o competencias tecnológicas que puede limitar el ejercicio de derechos en procesos digitalizados y exige alternativas.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "carpeta electrónica",
+  "simple": "El expediente de un juicio en formato digital.",
+  "tecnica": "Conjunto ordenado de escritos, resoluciones y actuaciones de una causa almacenado y consultable por medios electrónicos.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "autenticación del usuario",
+  "simple": "Comprobar que quien entra al sistema es quien dice ser.",
+  "tecnica": "Verificación de identidad mediante credenciales u otros factores antes de permitir acceso o actuaciones en un sistema electrónico.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "comprobante de ingreso electrónico",
+  "simple": "Constancia de que un escrito fue enviado y recibido.",
+  "tecnica": "Registro generado por el sistema que acredita fecha, hora e identificación de una presentación, que conviene conservar.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "caída del sistema",
+  "simple": "Cuando la plataforma no funciona y no se puede tramitar.",
+  "tecnica": "Indisponibilidad total o parcial de un sistema electrónico, cuyas consecuencias sobre actuaciones y plazos se verifican en la norma y en la constancia oficial.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "causa reservada en el sistema",
+  "simple": "Causa cuyos datos no puede ver cualquiera.",
+  "tecnica": "Asunto cuyo acceso electrónico está restringido a determinadas personas para proteger intimidad, seguridad o fines de la investigación.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "publicidad de las actuaciones",
+  "simple": "Por regla general, lo que hace un tribunal puede conocerse.",
+  "tecnica": "Principio que permite el control público de la actividad judicial, con las excepciones de reserva que establece el ordenamiento.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "transparencia judicial",
+  "simple": "Que se pueda saber cómo funcionan y deciden los tribunales.",
+  "tecnica": "Disponibilidad de información sobre decisiones, gestión y recursos judiciales, compatible con la protección de datos y las reservas legales.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "grabación de audiencia",
+  "simple": "El registro en audio o video de lo ocurrido en la sala.",
+  "tecnica": "Soporte que documenta el desarrollo de una audiencia y sirve de respaldo para actas, recursos y control.",
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "termino": "ius puniendi estatal",
+  "simple": "El poder del Estado para castigar, por delitos o infracciones.",
+  "tecnica": "Potestad punitiva del Estado que se manifiesta en el Derecho penal y en el administrativo sancionador, cada uno con sus órganos y garantías.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "principio de legalidad sancionadora",
+  "simple": "No hay sanción sin una norma que la permita.",
+  "tecnica": "Exigencia de que la potestad, las infracciones y las sanciones tengan cobertura normativa previa suficiente, limitando la discrecionalidad de la Administración.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "reserva legal sancionadora",
+  "simple": "La ley debe fijar lo esencial de lo que se castiga.",
+  "tecnica": "Exigencia de que los elementos esenciales de la conducta y la sanción se establezcan por ley, admitiendo con límites la colaboración reglamentaria.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "colaboración reglamentaria",
+  "simple": "El reglamento completa detalles de una infracción que la ley describe en lo esencial.",
+  "tecnica": "Intervención de la potestad reglamentaria para precisar aspectos de una infracción cuyo núcleo está definido por la ley.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "principio de tipicidad administrativa",
+  "simple": "La conducta prohibida debe estar descrita para saber qué no hacer.",
+  "tecnica": "Exigencia de descripción suficientemente determinada de las infracciones, que permita anticipar la conducta sancionable.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "presunción de inocencia administrativa",
+  "simple": "Nadie debe ser sancionado sin que se acredite la infracción.",
+  "tecnica": "Garantía que impone a la Administración justificar la infracción y la responsabilidad antes de sancionar, respetando la defensa del afectado.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "debido procedimiento sancionatorio",
+  "simple": "Antes de sancionar hay que seguir pasos que permitan defenderse.",
+  "tecnica": "Conjunto de garantías de notificación, conocimiento de cargos, descargos, prueba, decisión motivada e impugnación en el ejercicio de la potestad sancionadora.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "instructor del procedimiento",
+  "simple": "Quien investiga y propone, distinto idealmente de quien sanciona.",
+  "tecnica": "Funcionario encargado de dirigir la investigación y reunir antecedentes antes de la decisión sancionatoria.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "término probatorio administrativo",
+  "simple": "Etapa en que se presentan las pruebas dentro del procedimiento.",
+  "tecnica": "Fase destinada a rendir y ponderar los medios de prueba ofrecidos o dispuestos en un procedimiento administrativo, según su regulación.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "resolución sancionatoria",
+  "simple": "Decisión que declara la infracción e impone la sanción.",
+  "tecnica": "Acto administrativo que, concluido el procedimiento, establece hechos, infracción, responsable, sanción, fundamentos y recursos procedentes.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "circunstancias modificatorias de la sanción",
+  "simple": "Hechos que hacen más leve o más severa la sanción.",
+  "tecnica": "Factores que la norma manda considerar para atenuar o agravar, como intencionalidad, daño, reincidencia o colaboración.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "graduación de la sanción",
+  "simple": "Decidir cuánto castigar según la gravedad del caso.",
+  "tecnica": "Determinación motivada de la clase y cuantía de la sanción dentro del marco legal, atendiendo a criterios establecidos y a la proporcionalidad.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "reincidencia administrativa",
+  "simple": "Volver a cometer una infracción después de haber sido sancionado.",
+  "tecnica": "Reiteración de infracciones en las condiciones que la norma define, que puede agravar la respuesta sancionatoria.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "programa de cumplimiento ambiental o sectorial",
+  "simple": "Plan que el infractor propone para corregir la falta bajo supervisión.",
+  "tecnica": "Mecanismo previsto en ciertos regímenes por el cual se aprueban acciones y metas para volver al cumplimiento, con efectos sobre el procedimiento.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "acta de fiscalización",
+  "simple": "Documento donde el fiscalizador anota lo que constató.",
+  "tecnica": "Registro de una inspección que consigna fecha, lugar, hechos observados, personas presentes y observaciones, con el valor probatorio que la norma le asigne.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "ministro de fe fiscalizador",
+  "simple": "Funcionario cuyos hechos constatados gozan de especial credibilidad.",
+  "tecnica": "Calidad que algunas leyes atribuyen a ciertos funcionarios, cuyas constataciones se presumen ciertas salvo prueba en contrario.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "requerimiento de información",
+  "simple": "Pedido formal de datos o documentos que hace la autoridad.",
+  "tecnica": "Acto por el cual un órgano fiscalizador solicita antecedentes a un sujeto obligado, dentro de su competencia y con resguardo de la reserva.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "medida provisional sancionatoria",
+  "simple": "Medida urgente para evitar daños mientras se investiga.",
+  "tecnica": "Decisión cautelar, habilitada por ley, fundada y proporcionada, que protege el interés público o asegura la eficacia de la resolución final.",
+  "confundir": "No es una sanción: no presupone que la infracción esté acreditada.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "decaimiento del procedimiento",
+  "simple": "Cuando la demora excesiva vacía de sentido el procedimiento.",
+  "tecnica": "Construcción según la cual la dilación injustificada puede privar de eficacia a un procedimiento sancionatorio; su aplicación se verifica en jurisprudencia oficial vigente.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "agotamiento de la vía administrativa",
+  "simple": "Usar los recursos ante la Administración antes o en vez de ir al juez.",
+  "tecnica": "Situación en que se han resuelto o precluido los recursos administrativos pertinentes; si es requisito previo depende de la norma aplicable.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "daño antijurídico",
+  "simple": "Perjuicio que la persona no tiene el deber de soportar.",
+  "tecnica": "Lesión patrimonial o extrapatrimonial que carece de título jurídico que obligue a la víctima a tolerarla.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "nexo causal estatal",
+  "simple": "La conexión entre la actuación del Estado y el daño.",
+  "tecnica": "Relación de causalidad que debe acreditarse entre la acción u omisión atribuible al órgano público y el perjuicio reclamado.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "culpa del servicio",
+  "simple": "El servicio funcionó mal, tarde o no funcionó.",
+  "tecnica": "Criterio de imputación que atiende a la deficiencia objetiva del funcionamiento del servicio, sin exigir identificar un funcionario culpable.",
+  "confundir": "La falta personal se atribuye al funcionario y puede concurrir con la del servicio.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "falta personal del funcionario",
+  "simple": "Error o abuso propio del funcionario, más allá del mal funcionamiento del servicio.",
+  "tecnica": "Conducta reprochable imputable al agente, que puede generar su responsabilidad y, según las circunstancias, comprometer también la del Estado.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "responsabilidad por error judicial",
+  "simple": "El Estado puede tener que indemnizar condenas o medidas gravemente erradas.",
+  "tecnica": "Régimen excepcional de reparación por decisiones judiciales que cumplen las exigencias constitucionales y legales, verificables en la fuente oficial.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "eximente de fuerza mayor administrativa",
+  "simple": "Un hecho imprevisible e irresistible puede excluir la responsabilidad.",
+  "tecnica": "Acontecimiento externo que no pudo preverse ni resistirse y que interrumpe la imputación del incumplimiento o del daño.",
+  "modulos": [
+   14
+  ]
+ },
+ {
+  "termino": "medida disciplinaria",
+  "simple": "Sanción al funcionario por incumplir sus deberes.",
+  "tecnica": "Consecuencia prevista en el estatuto aplicable que se impone tras un procedimiento, como censura, multa, suspensión o destitución.",
+  "modulos": [
+   14
+  ]
+ }
+]

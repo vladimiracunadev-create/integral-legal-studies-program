@@ -198,6 +198,45 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0839 | Evaluación aplicada | cierre | planificada |
 | 0840 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[agente encubierto](../../docs/glosarios/letra-a.md):** Es un policía que se hace pasar por otra persona para infiltrarse en una banda criminal e investigar.
+- **[asistencia penal mutua](../../docs/glosarios/letra-a.md):** Ayuda entre países para investigar y juzgar delitos.
+- **[asociación ilícita](../../docs/glosarios/letra-a.md):** Es el acuerdo de varias personas para formar un grupo estable dedicado a cometer delitos.
+- **[banda criminal](../../docs/glosarios/letra-b.md):** Grupo que actúa en conjunto para delinquir.
+- **[blanqueo de capitales](../../docs/glosarios/letra-b.md):** Disimular el origen ilegal de dinero para hacerlo pasar como legítimo.
+- **[colaboración eficaz](../../docs/glosarios/letra-c.md):** Es cuando un imputado entrega información útil a la justicia, a cambio de una rebaja de pena.
+- **[comiso](../../docs/glosarios/letra-c.md):** Es la pérdida de los bienes o instrumentos usados en un delito o ganados con él, que pasan al Estado.
+- **[Convención de Palermo](../../docs/glosarios/letra-c.md):** Tratado internacional contra la delincuencia organizada.
+- **[cooperación policial internacional](../../docs/glosarios/letra-c.md):** Ayuda entre policías de varios países para investigar delitos.
+- **[crimen organizado](../../docs/glosarios/letra-c.md):** Es la actividad delictiva de grupos estructurados que se coordinan para cometer delitos de forma sostenida y con fines de lucro.
+- **[decomiso](../../docs/glosarios/letra-d.md):** Pérdida de bienes ligados a un delito a favor del Estado.
+- **[delación compensada](../../docs/glosarios/letra-d.md):** Rebaja de pena a quien colabora entregando información sobre otros.
+- **[entrega vigilada](../../docs/glosarios/letra-e.md):** Dejar que un envío ilegal avance bajo observación para descubrir a los responsables.
+- **[estupefacientes](../../docs/glosarios/letra-e.md):** Drogas que alteran el sistema nervioso y causan dependencia.
+- **[explotación de personas](../../docs/glosarios/letra-e.md):** Aprovecharse de alguien para obtener beneficios mediante trabajo o servicios forzados.
+- **[extradición](../../docs/glosarios/letra-e.md):** Es la entrega de una persona, que está en un país, a otro país que la busca para juzgarla o para que cumpla una condena.
+- **[incautación](../../docs/glosarios/letra-i.md):** Retención de bienes por la autoridad durante una investigación.
+- **[informante](../../docs/glosarios/letra-i.md):** Persona que entrega información reservada a la policía o fiscalía.
+- **[Interpol](../../docs/glosarios/letra-i.md):** Organización internacional que permite a las policías de distintos países intercambiar información sobre delitos.
+- **[lavado de activos](../../docs/glosarios/letra-l.md):** Es disfrazar dinero que viene de un delito para que parezca que se obtuvo legalmente.
+- **[medidas de protección a testigos](../../docs/glosarios/letra-m.md):** Resguardos para que quien declara no sea dañado.
+- **[microtráfico](../../docs/glosarios/letra-m.md):** Venta de drogas en pequeñas cantidades.
+- **[operación encubierta](../../docs/glosarios/letra-o.md):** Investigación en que un agente se infiltra para obtener información.
+- **[organización criminal](../../docs/glosarios/letra-o.md):** Grupo estable de personas que se unen para cometer delitos.
+- **[política criminal](../../docs/glosarios/letra-p.md):** Decisiones del Estado sobre cómo prevenir y responder al delito.
+- **[recuperación de activos](../../docs/glosarios/letra-r.md):** Proceso de ubicar y recobrar bienes obtenidos con el delito.
+- **[técnicas especiales de investigación](../../docs/glosarios/letra-t.md):** Son métodos especiales, como infiltrarse o interceptar comunicaciones, que se usan en delitos graves y complejos.
+- **[terrorismo](../../docs/glosarios/letra-t.md):** Violencia para sembrar miedo y presionar a la sociedad o al Estado.
+- **[testigo protegido](../../docs/glosarios/letra-t.md):** Testigo cuya identidad y seguridad se resguardan.
+- **[tráfico de armas](../../docs/glosarios/letra-t.md):** Venta o traslado ilegal de armas.
+- **[tráfico de drogas](../../docs/glosarios/letra-t.md):** Producción o comercio ilegal de sustancias prohibidas.
+- **[tráfico de migrantes](../../docs/glosarios/letra-t.md):** Facilitar que personas crucen fronteras ilegalmente a cambio de dinero.
+- **[tráfico ilícito de drogas](../../docs/glosarios/letra-t.md):** Es producir, vender o transportar sustancias prohibidas sin autorización.
+- **[trata de personas](../../docs/glosarios/letra-t.md):** Es captar, trasladar, acoger o recibir a personas, aprovechándose de ellas, para someterlas a explotación sexual, trabajos forzados, servidumbre, esclavitud o extracción de órganos.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0838. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -266,6 +266,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1748 | Evaluación aplicada | cierre | planificada |
 | 1749 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+16 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[alucinación de la IA](../../docs/glosarios/letra-a.md):** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
+- **[automatización de documentos](../../docs/glosarios/letra-a.md):** Crear contratos o escritos a partir de plantillas rellenando solo algunos datos.
+- **[cadena de bloques](../../docs/glosarios/letra-c.md):** Registro digital compartido y difícil de alterar.
+- **[ciberseguridad](../../docs/glosarios/letra-c.md):** Medidas para proteger sistemas y datos de ataques o filtraciones.
+- **[contrato inteligente](../../docs/glosarios/letra-c.md):** Programa que ejecuta automáticamente lo pactado cuando se cumple una condición.
+- **[declaración de uso de IA](../../docs/glosarios/letra-d.md):** Aviso que indica si se usó inteligencia artificial en un trabajo y cómo.
+- **[deepfake](../../docs/glosarios/letra-d.md):** Video, audio o imagen falsa creada con IA que parece real.
+- **[incidente de seguridad](../../docs/glosarios/letra-i.md):** Hecho que compromete la seguridad de los datos, como un hackeo o una filtración.
+- **[inteligencia artificial](../../docs/glosarios/letra-i.md):** Programas que hacen tareas que normalmente requieren inteligencia humana, como leer textos.
+- **[legal operations](../../docs/glosarios/letra-l.md):** Forma de organizar y mejorar la gestión del trabajo legal, con procesos y tecnología.
+- **[legaltech](../../docs/glosarios/letra-l.md):** Tecnología para hacer más eficiente el trabajo jurídico.
+- **[modelo de lenguaje](../../docs/glosarios/letra-m.md):** Programa que predice y genera texto a partir de grandes cantidades de datos.
+- **[protección de datos personales](../../docs/glosarios/letra-p.md):** Reglas para cuidar la información privada de las personas.
+- **[prueba electrónica](../../docs/glosarios/letra-p.md):** Prueba que consiste en información digital, como correos, mensajes, fotos o registros informáticos.
+- **[sesgo algorítmico](../../docs/glosarios/letra-s.md):** Error sistemático de un programa que perjudica a ciertos grupos.
+- **[verificación humana](../../docs/glosarios/letra-v.md):** Revisión que hace una persona de lo que produjo una IA antes de usarlo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1747. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

@@ -203,6 +203,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1887 | Evaluación aplicada | cierre | planificada |
 | 1888 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+18 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque I](../../docs/glosarios/bloque-I.md).
+
+- **[accidente del trabajo](../../docs/glosarios/letra-a.md):** Daño que sufre una persona por causa o con ocasión de su trabajo.
+- **[asignación familiar](../../docs/glosarios/letra-a.md):** Pago que reciben algunas personas, como trabajadores o pensionados, por cada persona a su cargo.
+- **[beneficiario de pensión](../../docs/glosarios/letra-b.md):** Persona con derecho a recibir una pensión por su relación con el afiliado.
+- **[comisión médica](../../docs/glosarios/letra-c.md):** Equipo de médicos que evalúa la capacidad de trabajo para pensiones de invalidez.
+- **[cuenta de capitalización individual](../../docs/glosarios/letra-c.md):** Cuenta personal donde se acumula el dinero ahorrado para la pensión.
+- **[fondo de cesantía solidario](../../docs/glosarios/letra-f.md):** Fondo que ayuda a trabajadores que pierden el empleo y no tienen suficientes ahorros.
+- **[pensión de vejez](../../docs/glosarios/letra-p.md):** Pago periódico que recibe una persona al llegar a la edad de retirarse.
+- **[pensión garantizada universal](../../docs/glosarios/letra-p.md):** Pensión básica que el Estado entrega a quienes cumplen ciertos requisitos.
+- **[pilar solidario](../../docs/glosarios/letra-p.md):** Parte del sistema de pensiones financiada por el Estado para ayudar a quienes tienen pensiones bajas.
+- **[plan de salud](../../docs/glosarios/letra-p.md):** Contrato en que la isapre o Fonasa define qué prestaciones cubre y a qué costo.
+- **[reclamación previsional](../../docs/glosarios/letra-r.md):** Reclamo para discutir una decisión de una entidad previsional.
+- **[renta vitalicia](../../docs/glosarios/letra-r.md):** Pensión pagada por una aseguradora de por vida a cambio del ahorro del afiliado.
+- **[retiro programado](../../docs/glosarios/letra-r.md):** Forma de pensión donde se va retirando el ahorro acumulado mes a mes.
+- **[seguridad social](../../docs/glosarios/letra-s.md):** Sistema que protege a las personas ante riesgos como enfermedad, vejez o desempleo.
+- **[seguro de cesantía](../../docs/glosarios/letra-s.md):** Seguro que da un ingreso temporal a quien pierde su empleo.
+- **[sistema de capitalización individual](../../docs/glosarios/letra-s.md):** Sistema de pensiones donde cada persona ahorra en su propia cuenta y su pensión depende de lo ahorrado.
+- **[subsidio familiar](../../docs/glosarios/letra-s.md):** Ayuda en dinero del Estado para familias de bajos ingresos con hijos u otras personas a cargo.
+- **[Superintendencia de Pensiones](../../docs/glosarios/letra-s.md):** Organismo que vigila a las administradoras de fondos de pensiones y los beneficios.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1886. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

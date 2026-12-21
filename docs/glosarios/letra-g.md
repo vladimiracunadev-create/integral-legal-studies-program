@@ -1,0 +1,366 @@
+<!-- cabecera:inicio -->
+<div align="center">
+
+# 📖 Diccionario · letra G
+
+**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+
+[🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
+
+</div>
+
+---
+<!-- cabecera:fin -->
+
+[← F](letra-f.md) · [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md) · [H →](letra-h.md)
+
+[A](letra-a.md) · [B](letra-b.md) · [C](letra-c.md) · [D](letra-d.md) · [E](letra-e.md) · [F](letra-f.md) · [G](letra-g.md) · [H](letra-h.md) · [I](letra-i.md) · [J](letra-j.md) · [L](letra-l.md) · [M](letra-m.md) · [N](letra-n.md) · [O](letra-o.md) · [P](letra-p.md) · [Q](letra-q.md) · [R](letra-r.md) · [S](letra-s.md) · [T](letra-t.md) · [U](letra-u.md) · [V](letra-v.md) · [Z](letra-z.md)
+
+> ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
+
+**45 términos**, con la versión simple y la técnica.
+
+### gananciales
+
+En el régimen de participación en los gananciales, diferencia de valor del patrimonio de cada cónyuge entre el inicio y el término del régimen, que da lugar a un crédito de participación.
+
+- **En simple:** Utilidades o ganancias que se obtienen durante el matrimonio.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md)
+
+### garantía
+
+Mecanismo destinado a asegurar el cumplimiento de una obligación, personal como la fianza o real como la prenda y la hipoteca.
+
+- **En simple:** Es algo que se da para asegurar que una deuda se pagará.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md), [20](../../curriculum/modulos/modulo-20.md)
+
+### garantía a primer requerimiento
+
+Garantía autónoma de un contrato base, cuyo pago procede ante el simple requerimiento conforme a sus términos, y que solo cede ante el abuso manifiesto. Su régimen en Chile debe verificarse.
+
+- **En simple:** Garantía que el banco paga apenas el beneficiario la pide, sin discutir antes si hubo incumplimiento.
+- **Módulos:** [71](../../curriculum/modulos/modulo-71.md)
+
+### garantía bancaria
+
+Instrumento por el cual un banco se obliga a pagar un monto determinado a un beneficiario ante el incumplimiento de su cliente, usado en contratos y licitaciones.
+
+- **En simple:** Compromiso del banco de pagar si su cliente no cumple una obligación.
+- **Módulos:** [54](../../curriculum/modulos/modulo-54.md)
+
+### garantía de fiel cumplimiento
+
+Caución destinada a asegurar el cumplimiento del contrato por el proveedor y el pago de obligaciones laborales y sociales, cuando proceda.
+
+- **En simple:** Un respaldo para asegurar que el contratista cumplirá lo prometido.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### garantía de seriedad de la oferta
+
+Caución que se exige a los oferentes para asegurar que mantendrán su propuesta hasta la adjudicación y firmarán el contrato.
+
+- **En simple:** Un respaldo que deja el oferente para asegurar que mantendrá su oferta.
+- **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
+
+### garantía legal del consumidor
+
+Derecho del consumidor, dentro del plazo legal, a exigir reparación, cambio del bien o devolución del dinero si el producto presenta fallas de fabricación o idoneidad.
+
+- **En simple:** Derecho a reparación, cambio o devolución cuando un producto nuevo viene defectuoso.
+- **Módulos:** [56](../../curriculum/modulos/modulo-56.md)
+
+### garantías constitucionales
+
+Instrumentos normativos e institucionales destinados a asegurar la eficacia de los derechos y de la propia Constitución, como las acciones jurisdiccionales, los controles de constitucionalidad y las reservas de ley.
+
+- **En simple:** Los mecanismos y protecciones que aseguran que los derechos de la Constitución se respeten.
+- **Módulos:** [09](../../curriculum/modulos/modulo-09.md), [10](../../curriculum/modulos/modulo-10.md)
+
+### garantías de no repetición
+
+Medidas de reparación orientadas a evitar nuevas violaciones, como reformas legales, capacitación de agentes estatales o cambios institucionales, ordenadas por tribunales o adoptadas en procesos de justicia transicional.
+
+- **En simple:** Medidas para que lo ocurrido no vuelva a pasar.
+- **Módulos:** [67](../../curriculum/modulos/modulo-67.md), [70](../../curriculum/modulos/modulo-70.md)
+
+### garantías explícitas en salud
+
+Régimen legal que asegura acceso, oportunidad, protección financiera y calidad para un listado de problemas de salud priorizados, exigible por los beneficiarios del sistema público y privado.
+
+- **En simple:** Es un conjunto de enfermedades con acceso, plazos y costos garantizados por ley.
+- **Módulos:** [60](../../curriculum/modulos/modulo-60.md)
+
+### garantías penales constitucionales
+
+Conjunto de principios de rango constitucional que limitan el poder punitivo, como la legalidad de delitos y penas, la irretroactividad desfavorable, el juez natural, la defensa y la presunción de inocencia.
+
+- **En simple:** Reglas básicas que protegen a quien es investigado o acusado de un delito, como la presunción de inocencia.
+- **Módulos:** [10](../../curriculum/modulos/modulo-10.md), [33](../../curriculum/modulos/modulo-33.md)
+
+### gastos comunes
+
+Costos de administración, conservación y reparación de bienes comunes de una copropiedad inmobiliaria, que deben ser solventados por los copropietarios en proporción a sus derechos, y cuyo cobro tiene vía de ejecución privilegiada.
+
+- **En simple:** Son los pagos mensuales que hacen los dueños de un edificio para mantener las áreas compartidas.
+- **Módulos:** [59](../../curriculum/modulos/modulo-59.md)
+
+### Gendarmería de Chile
+
+Servicio público a cargo de la custodia de los detenidos y presos y de la ejecución de las penas privativas de libertad y de las penas sustitutivas, así como de la atención y reinserción de las personas condenadas.
+
+- **En simple:** Es la institución que vigila y administra las cárceles y controla a quienes cumplen penas.
+- **Módulos:** [43](../../curriculum/modulos/modulo-43.md)
+
+### generación eléctrica
+
+Etapa del sistema eléctrico consistente en producir energía, realizada por empresas generadoras que pueden vender su producción en el mercado o mediante contratos de suministro.
+
+- **En simple:** Producción de electricidad en centrales, solares, eólicas, hidráulicas u otras.
+- **Módulos:** [58](../../curriculum/modulos/modulo-58.md)
+
+### género
+
+Construcción social de atributos y roles asociados a lo masculino y femenino, distinta del sexo biológico.
+
+- **En simple:** Roles y características que la sociedad asigna a hombres y mujeres.
+- **Módulos:** [86](../../curriculum/modulos/modulo-86.md)
+
+### genética forense
+
+Aplicación de la genética a la identificación de personas y al vínculo de muestras biológicas con individuos determinados.
+
+- **En simple:** Uso del ADN para identificar personas en una investigación.
+- **Módulos:** [38](../../curriculum/modulos/modulo-38.md)
+
+### genocidio
+
+Crimen internacional consistente en actos como la matanza o las lesiones graves cometidos con la intención específica de destruir total o parcialmente a un grupo protegido como tal.
+
+- **En simple:** Actos destinados a destruir a un grupo nacional, étnico, racial o religioso, en todo o en parte.
+- **Módulos:** [70](../../curriculum/modulos/modulo-70.md)
+
+### gerente
+
+Mandatario de la sociedad, nombrado por el directorio, que ejecuta los acuerdos y representa a la sociedad dentro de sus facultades.
+
+- **En simple:** Persona que administra el día a día de la empresa.
+- **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
+
+### gerundio de posterioridad
+
+Vicio que emplea el gerundio para expresar una acción posterior a la principal, generando confusión sobre la secuencia de los hechos.
+
+- **En simple:** Usar un gerundio para algo que ocurrió después, lo que es incorrecto.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
+### gestión de casos
+
+Sistema de seguimiento y control de expedientes, tareas y responsables dentro de un estudio.
+
+- **En simple:** Forma de organizar los datos, documentos y tareas de cada caso.
+- **Módulos:** [78](../../curriculum/modulos/modulo-78.md)
+
+### gestión de negocios ajenos
+
+Cuasicontrato en el que una persona administra sin mandato los negocios de otra, quedando ambas obligadas recíprocamente.
+
+- **En simple:** Es administrar sin permiso los asuntos de otro porque no puede hacerlo, y luego rendirle cuentas.
+- **Módulos:** [19](../../curriculum/modulos/modulo-19.md), [20](../../curriculum/modulos/modulo-20.md)
+
+### gestión de riesgos del estudio
+
+Prácticas de prevención de errores profesionales, conflictos de interés y pérdidas de plazo, mediante controles internos.
+
+- **En simple:** Medidas para evitar errores y reclamos en la oficina.
+- **Módulos:** [78](../../curriculum/modulos/modulo-78.md)
+
+### gestión del conocimiento
+
+Sistematización de plantillas, precedentes y experiencia interna para reutilizar y mejorar la calidad.
+
+- **En simple:** Forma de guardar y compartir lo que aprende el equipo.
+- **Módulos:** [78](../../curriculum/modulos/modulo-78.md)
+
+### gestión del riesgo de desastres
+
+Proceso de identificación, reducción y manejo de riesgos que incluye prevención, preparación, respuesta y recuperación.
+
+- **En simple:** Forma de prevenir y reducir daños por catástrofes.
+- **Módulos:** [94](../../curriculum/modulos/modulo-94.md)
+
+### giro de impuestos
+
+Orden de cobro de una suma determinada que emite la administración tributaria, por sí o previa liquidación, para exigir el pago de un tributo o multa.
+
+- **En simple:** Cobro formal que el Fisco emite cuando determina que se debe un impuesto.
+- **Módulos:** [51](../../curriculum/modulos/modulo-51.md), [52](../../curriculum/modulos/modulo-52.md)
+
+### glaciar
+
+Masa de hielo permanente con valor ecosistémico e hídrico, cuyo régimen de protección en el ordenamiento chileno es materia de debate y regulación en evolución. PENDIENTE DE VERIFICAR la norma vigente.
+
+- **En simple:** Gran masa de hielo en las montañas o zonas frías, que guarda agua dulce.
+- **Módulos:** [57](../../curriculum/modulos/modulo-57.md), [58](../../curriculum/modulos/modulo-58.md)
+
+### glosadores
+
+Escuela de juristas medievales de Bolonia que estudiaron el Corpus Iuris Civilis mediante glosas, es decir, explicaciones breves escritas junto al texto. Fueron seguidos por los comentaristas.
+
+- **En simple:** Juristas medievales que explicaban los textos romanos con notas al margen.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
+
+### gobernador regional
+
+Órgano ejecutivo del gobierno regional, elegido por sufragio universal, que preside el consejo regional y administra la región conforme a la ley.
+
+- **En simple:** La autoridad elegida por voto popular que dirige el gobierno de la región.
+- **No confundir con:** Se confunde con el delegado presidencial, que representa al Presidente y no es electo.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md)
+
+### gobierno abierto
+
+Enfoque de gestión pública basado en la transparencia, la participación y la colaboración, que promueve el acceso a datos abiertos y el control ciudadano de la gestión.
+
+- **En simple:** Forma de gobernar con información pública, participación ciudadana y rendición de cuentas.
+- **Módulos:** [16](../../curriculum/modulos/modulo-16.md)
+
+### gobierno corporativo
+
+Sistema de normas, órganos y prácticas mediante el cual se dirige y controla una sociedad, equilibrando los intereses de accionistas, administradores y otros interesados, con énfasis en transparencia y rendición de cuentas.
+
+- **En simple:** Reglas y prácticas con que se dirige y controla una empresa.
+- **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
+
+### gobierno judicial
+
+Conjunto de órganos y funciones de dirección, administración, nombramientos, disciplina y presupuesto del sistema de tribunales.
+
+- **En simple:** Quién decide y administra los recursos y personas de los tribunales.
+- **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+
+### gobierno regional
+
+Órgano encargado de la administración superior de cada región, con personalidad jurídica y patrimonio propio, integrado por un gobernador regional y un consejo regional.
+
+- **En simple:** El gobierno de una región, formado por el gobernador y el consejo regional.
+- **Módulos:** [12](../../curriculum/modulos/modulo-12.md), [15](../../curriculum/modulos/modulo-15.md)
+
+### grabación de audiencia
+
+Soporte que documenta el desarrollo de una audiencia y sirve de respaldo para actas, recursos y control.
+
+- **En simple:** El registro en audio o video de lo ocurrido en la sala.
+- **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+
+### grado de parentesco
+
+Cada generación que separa a dos parientes; sirve para determinar la proximidad del parentesco y sus efectos en materias como la sucesión intestada y los impedimentos.
+
+- **En simple:** Medida de la cercanía familiar entre dos personas.
+- **Módulos:** [23](../../curriculum/modulos/modulo-23.md), [25](../../curriculum/modulos/modulo-25.md)
+
+### graduación de la sanción
+
+Determinación motivada de la clase y cuantía de la sanción dentro del marco legal, atendiendo a criterios establecidos y a la proporcionalidad.
+
+- **En simple:** Decidir cuánto castigar según la gravedad del caso.
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+
+### gráfico engañoso
+
+Representación visual que induce a error por escalas manipuladas, omisiones o comparaciones inadecuadas.
+
+- **En simple:** Gráfico que distorsiona la realidad, por ejemplo con ejes recortados.
+- **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### grafotecnia
+
+Pericia que compara escrituras y firmas para determinar su autenticidad o autoría, analizando rasgos propios del trazo de cada persona.
+
+- **En simple:** Estudio de la letra y las firmas para saber quién las hizo.
+- **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
+
+### gratificación
+
+Participación del trabajador en utilidades o beneficio equivalente, pagada según las formas que establece el Código del Trabajo, con topes legales.
+
+- **En simple:** Parte de las utilidades o pago adicional que reciben los trabajadores.
+- **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
+
+### gratuidad en educación superior
+
+Política de financiamiento que cubre aranceles y matrícula para estudiantes que cumplen requisitos de acceso e instituciones adheridas.
+
+- **En simple:** Beneficio para que ciertos estudiantes no paguen su carrera.
+- **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
+
+### grooming
+
+Conducta de contacto con un menor mediante medios tecnológicos con propósito sexual.
+
+- **En simple:** Engaño de un adulto a un menor por internet con fines sexuales.
+- **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
+
+### grupo de control
+
+Conjunto de unidades no expuestas al tratamiento estudiado, usado para estimar qué habría ocurrido sin él.
+
+- **En simple:** Grupo que no recibe la intervención y sirve para comparar.
+- **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
+
+### grupo empresarial
+
+Conjunto de sociedades con relaciones de propiedad o de dirección común.
+
+- **En simple:** Conjunto de empresas bajo un mismo control.
+- **Módulos:** [47](../../curriculum/modulos/modulo-47.md)
+
+### guarda
+
+Institución que comprende tutelas y curadurías, destinada a la protección de la persona y bienes de quienes no pueden dirigirse por sí mismos ni están bajo patria potestad.
+
+- **En simple:** Es la institución legal para proteger a una persona incapaz y manejar sus asuntos.
+- **Módulos:** [17](../../curriculum/modulos/modulo-17.md), [23](../../curriculum/modulos/modulo-23.md)
+
+### guardia de seguridad
+
+Trabajador de seguridad privada autorizado para vigilar y proteger instalaciones.
+
+- **En simple:** Persona que vigila un lugar contratada por privados.
+- **Módulos:** [43](../../curriculum/modulos/modulo-43.md)
+
+### guion de simulación
+
+Conjunto de antecedentes FICTICIOS, instrucciones reservadas, tiempos y objetivos de aprendizaje que estructura una actividad simulada.
+
+- **En simple:** Documento con los hechos, roles y reglas de un ejercicio.
+- **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
+
+<!-- pie:inicio -->
+---
+
+<div align="center">
+
+**Fuente oficial · vigencia · jurisdicción · contraargumento · trazabilidad**
+
+**[Inicio](../../README.md)** · **[Índice](../../curriculum/INDEX.md)** · **[Rutas por rol](../../rutas/README.md)** ·
+**[Glosario](../../docs/GLOSARIO.md)** · **[Fuentes](../../docs/FUENTES-OFICIALES.md)** · **[Reuniones](../../docs/GESTION_DE_REUNIONES.md)** · **[Roadmap](../../ROADMAP.md)** ·
+**[Cambios](../../CHANGELOG.md)** · **[Contribuir](../../CONTRIBUTING.md)** · **[Seguridad](../../SECURITY.md)** ·
+**[Soporte](../../SUPPORT.md)** · **[Licencias](../../LICENSING_AUDIT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/integral-legal-studies-program?style=social)](https://github.com/vladimiracunadev-create/integral-legal-studies-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+<sub>Material de estudio: no sustituye carrera, habilitación ni asesoría jurídica.</sub>
+
+Hecho con ⚖️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
+
+</div>
+<!-- pie:fin -->

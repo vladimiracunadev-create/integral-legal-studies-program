@@ -189,6 +189,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0051 | Evaluación aplicada | cierre | planificada |
 | 0052 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+17 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque A](../../docs/glosarios/bloque-A.md).
+
+- **[desobediencia civil](../../docs/glosarios/letra-d.md):** Incumplir una ley públicamente y sin violencia para protestar contra su injusticia.
+- **[filosofía del Derecho](../../docs/glosarios/letra-f.md):** Rama que reflexiona sobre qué es el Derecho, qué lo hace justo y por qué obliga.
+- **[iusnaturalismo](../../docs/glosarios/letra-i.md):** Idea de que existen principios de justicia anteriores a las leyes humanas, que las leyes no deberían contradecir.
+- **[iuspositivismo normativista](../../docs/glosarios/letra-i.md):** Teoría que entiende el Derecho como un sistema de normas válidas por su origen y no por su contenido moral.
+- **[justicia](../../docs/glosarios/letra-j.md):** Dar a cada uno lo que le corresponde; valor que se espera del Derecho.
+- **[neoconstitucionalismo](../../docs/glosarios/letra-n.md):** Enfoque que da gran peso a la Constitución y sus principios en todas las áreas del Derecho.
+- **[norma fundamental](../../docs/glosarios/letra-n.md):** Idea de Kelsen de una norma básica que da validez a todo el sistema jurídico.
+- **[objeción de conciencia](../../docs/glosarios/letra-o.md):** Negarse a cumplir una norma por razones de conciencia, asumiendo las consecuencias.
+- **[ponderación](../../docs/glosarios/letra-p.md):** Pesar dos derechos o valores que chocan para decidir cuál debe ceder más en el caso concreto.
+- **[positivismo jurídico](../../docs/glosarios/letra-p.md):** Idea de que el Derecho es lo que las autoridades competentes dictan, sin importar si es justo.
+- **[principio jurídico](../../docs/glosarios/letra-p.md):** Mandato general y flexible que orienta cómo decidir, más amplio que una regla concreta.
+- **[realismo jurídico](../../docs/glosarios/letra-r.md):** Corriente que dice que el Derecho es lo que los jueces y los tribunales realmente hacen.
+- **[regla de reconocimiento](../../docs/glosarios/letra-r.md):** Regla que usan los jueces y funcionarios para identificar qué normas son parte del Derecho.
+- **[regla (norma)](../../docs/glosarios/letra-r.md):** Norma que se cumple o no se cumple, de forma todo o nada.
+- **[sociología del Derecho](../../docs/glosarios/letra-s.md):** Estudia cómo funciona el Derecho dentro de la sociedad.
+- **[textura abierta](../../docs/glosarios/letra-t.md):** Toda regla tiene zonas dudosas donde su aplicación no es obvia.
+- **[validez de la norma](../../docs/glosarios/letra-v.md):** Que la norma fue creada por quien podía y por el procedimiento correcto.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0050. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

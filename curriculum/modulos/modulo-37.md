@@ -205,6 +205,81 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 0787 | Evaluación aplicada | cierre | planificada |
 | 0788 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+70 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+
+- **[acreditación de laboratorio](../../docs/glosarios/letra-a.md):** Reconocimiento formal de que un laboratorio es competente para ciertos ensayos.
+- **[ADN de contacto](../../docs/glosarios/letra-a.md):** Rastro genético que queda al tocar algo.
+- **[autenticación de la prueba](../../docs/glosarios/letra-a.md):** Demostrar que un objeto o documento es lo que se dice que es.
+- **[balística](../../docs/glosarios/letra-b.md):** Estudio de las armas de fuego, sus proyectiles y los efectos que producen.
+- **[balística comparativa](../../docs/glosarios/letra-b.md):** Comparación de proyectiles o vainas para saber si salieron de una misma arma.
+- **[cadena de custodia](../../docs/glosarios/letra-c.md):** Es el registro de cada persona que tuvo una evidencia, para asegurar que no fue alterada desde que se encontró hasta el juicio.
+- **[calibración](../../docs/glosarios/letra-c.md):** Comprobar un instrumento contra una referencia conocida.
+- **[características de clase](../../docs/glosarios/letra-c.md):** Rasgos que comparten muchos objetos del mismo tipo.
+- **[características individuales](../../docs/glosarios/letra-c.md):** Marcas propias de un objeto que ayudan a distinguirlo de otros iguales.
+- **[contaminación de la escena](../../docs/glosarios/letra-c.md):** Alteración de un lugar del delito que hace perder o confundir los rastros.
+- **[contramuestra](../../docs/glosarios/letra-c.md):** Porción de la muestra que se guarda para un análisis posterior.
+- **[contramuestra de referencia](../../docs/glosarios/letra-c.md):** Muestra de origen conocido con la que se compara un rastro.
+- **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
+- **[cotejo dactilar](../../docs/glosarios/letra-c.md):** Comparación de una huella hallada con la de una persona conocida.
+- **[crestas papilares](../../docs/glosarios/letra-c.md):** Relieves de la piel de dedos, palmas y plantas que dejan huellas.
+- **[criminalística](../../docs/glosarios/letra-c.md):** Ciencia que usa métodos técnicos para estudiar los rastros de un delito y ayudar a esclarecerlo.
+- **[cromatografía](../../docs/glosarios/letra-c.md):** Técnica que separa los componentes de una mezcla para identificarlos.
+- **[croquis del sitio del suceso](../../docs/glosarios/letra-c.md):** Dibujo simple del lugar con la ubicación de los hallazgos.
+- **[dactiloscopía](../../docs/glosarios/letra-d.md):** Identificación de personas por sus huellas dactilares.
+- **[distancia de disparo](../../docs/glosarios/letra-d.md):** Estimación de cuán lejos estaba el arma al disparar.
+- **[documento dubitado](../../docs/glosarios/letra-d.md):** Documento cuya autenticidad o autoría se pone en duda.
+- **[embalaje de evidencia](../../docs/glosarios/letra-e.md):** Forma de guardar y sellar un rastro para que no se dañe ni se cambie.
+- **[ensayo de aptitud](../../docs/glosarios/letra-e.md):** Examen externo en que un laboratorio analiza muestras cuya respuesta no conoce.
+- **[escena del crimen](../../docs/glosarios/letra-e.md):** Lugar donde ocurrió un delito y donde pueden quedar huellas útiles.
+- **[estrías y marcas de percusión](../../docs/glosarios/letra-e.md):** Señales que un arma deja en balas y vainillas.
+- **[evidencia física](../../docs/glosarios/letra-e.md):** Objeto o rastro material que puede mostrar qué pasó en un hecho.
+- **[evidencia traza](../../docs/glosarios/letra-e.md):** Rastros muy pequeños, como fibras o pelos, que pueden vincular a personas con lugares.
+- **[fijación de la escena](../../docs/glosarios/letra-f.md):** Dejar registrada la escena por fotos, planos y descripción antes de moverla.
+- **[forensia digital](../../docs/glosarios/letra-f.md):** Es el análisis técnico de aparatos y redes para recuperar y preservar datos que sirvan como prueba.
+- **[fotografía métrica](../../docs/glosarios/letra-f.md):** Foto con una escala que permite medir lo fotografiado.
+- **[grafotecnia](../../docs/glosarios/letra-g.md):** Estudio de la letra y las firmas para saber quién las hizo.
+- **[huella latente](../../docs/glosarios/letra-h.md):** Huella dactilar casi invisible que se revela con técnicas especiales.
+- **[huella patente](../../docs/glosarios/letra-h.md):** Huella que se ve a simple vista.
+- **[indicio](../../docs/glosarios/letra-i.md):** Señal o rastro que sugiere que algo ocurrió, aunque por sí solo no lo prueba.
+- **[indicio material](../../docs/glosarios/letra-i.md):** Objeto o huella hallada que puede ayudar a entender lo ocurrido.
+- **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
+- **[levantamiento de evidencia](../../docs/glosarios/letra-l.md):** Retiro cuidadoso de un rastro del lugar para llevarlo a análisis.
+- **[levantamiento del cadáver](../../docs/glosarios/letra-l.md):** Retiro oficial del cuerpo desde el lugar del hallazgo.
+- **[luminol](../../docs/glosarios/letra-l.md):** Sustancia que brilla al contacto con restos que pueden ser sangre.
+- **[metadatos](../../docs/glosarios/letra-m.md):** Datos que acompañan a un archivo y dicen cuándo, cómo y con qué se creó.
+- **[minucias dactilares](../../docs/glosarios/letra-m.md):** Pequeños detalles de las líneas de los dedos que se comparan.
+- **[muestra biológica](../../docs/glosarios/letra-m.md):** Sangre, saliva u otro fluido del cuerpo que se analiza.
+- **[muestra dubitada](../../docs/glosarios/letra-m.md):** Rastro cuyo origen se desconoce y se quiere averiguar.
+- **[muestra indubitada](../../docs/glosarios/letra-m.md):** Muestra de la que se sabe con certeza de quién o de qué viene.
+- **[muestra testigo](../../docs/glosarios/letra-m.md):** Muestra tomada de una zona sin rastro para comparar y detectar contaminación.
+- **[niveles de proposición](../../docs/glosarios/letra-n.md):** Distinción entre preguntar de quién es un rastro, cómo llegó allí y si hubo delito.
+- **[patrón de manchas de sangre](../../docs/glosarios/letra-p.md):** Estudio de la forma de las manchas para reconstruir cómo se produjeron.
+- **[perímetro de seguridad](../../docs/glosarios/letra-p.md):** Zona acordonada para que nadie ingrese y altere la escena.
+- **[peritaje de accidentes de tránsito](../../docs/glosarios/letra-p.md):** Estudio técnico que explica cómo ocurrió un choque o atropello.
+- **[peritaje de incendios](../../docs/glosarios/letra-p.md):** Estudio para saber dónde y cómo empezó un incendio.
+- **[perito](../../docs/glosarios/letra-p.md):** Es un experto que, por su conocimiento especial, explica al tribunal asuntos técnicos de un caso.
+- **[planimetría forense](../../docs/glosarios/letra-p.md):** Plano que muestra dónde estaba cada cosa en la escena.
+- **[primer respondiente](../../docs/glosarios/letra-p.md):** Primer funcionario que llega a un hecho y cuida la escena.
+- **[principio de intercambio](../../docs/glosarios/letra-p.md):** Es la idea de que cuando dos cosas entran en contacto, siempre dejan algo una en la otra, y eso puede servir de pista.
+- **[prueba audiovisual](../../docs/glosarios/letra-p.md):** Imágenes, videos o grabaciones que se presentan para acreditar un hecho, como el registro de una cámara de seguridad.
+- **[prueba de certeza](../../docs/glosarios/letra-p.md):** Examen que confirma la identidad de una sustancia o rastro.
+- **[prueba de orientación](../../docs/glosarios/letra-p.md):** Examen rápido que sugiere qué puede ser algo, sin asegurarlo.
+- **[reconstrucción de hechos](../../docs/glosarios/letra-r.md):** Intento de reproducir cómo ocurrió un hecho a partir de las evidencias.
+- **[reconstrucción virtual de la escena](../../docs/glosarios/letra-r.md):** Modelo digital del lugar para analizar posiciones y trayectorias.
+- **[residuos de disparo](../../docs/glosarios/letra-r.md):** Partículas que pueden quedar en manos o ropa al disparar.
+- **[revelado de huellas](../../docs/glosarios/letra-r.md):** Hacer visible una huella que no se veía.
+- **[rótulo de evidencia](../../docs/glosarios/letra-r.md):** Etiqueta que identifica cada objeto recogido.
+- **[sello de seguridad](../../docs/glosarios/letra-s.md):** Precinto que muestra si alguien abrió un embalaje.
+- **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.
+- **[sitio del suceso](../../docs/glosarios/letra-s.md):** Es el lugar donde ocurrió un delito y donde pueden estar las pruebas, que debe protegerse sin alterarlo.
+- **[tasa de error del método](../../docs/glosarios/letra-t.md):** Cada cuánto se equivoca una técnica cuando se pone a prueba.
+- **[transferencia secundaria de ADN](../../docs/glosarios/letra-t.md):** Rastro genético que llega a un lugar a través de otra persona u objeto.
+- **[trasposición de evidencia](../../docs/glosarios/letra-t.md):** Traspaso de rastros de un objeto o persona a otro por contacto.
+- **[validación de método](../../docs/glosarios/letra-v.md):** Demostrar con pruebas que una técnica sirve para lo que se usa.
+- **[verificación ciega](../../docs/glosarios/letra-v.md):** Un segundo experto revisa sin saber qué concluyó el primero.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 0786. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

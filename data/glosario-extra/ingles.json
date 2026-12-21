@@ -1,0 +1,2498 @@
+[
+ {
+  "ingles": "Accord",
+  "espanol": "acuerdo",
+  "nota": "En contextos internacionales designa un acuerdo; su alcance jurídico depende del texto.",
+  "falso_amigo": false,
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "ingles": "Accrual",
+  "espanol": "devengo",
+  "nota": "Nacimiento contable o jurídico de un derecho o gasto, aunque aún no se pague.",
+  "falso_amigo": false,
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "ingles": "Accused",
+  "espanol": "acusado",
+  "nota": "Persona contra la que se formuló una acusación; en Chile, imputado es término más amplio.",
+  "falso_amigo": false,
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "ingles": "Acquittal",
+  "espanol": "absolución",
+  "nota": "Decisión que declara no responsable al acusado.",
+  "falso_amigo": false,
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "ingles": "Act",
+  "espanol": "ley; acto",
+  "nota": "Como norma, «Act» es una ley del parlamento; no traducir siempre por acto.",
+  "falso_amigo": false,
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "ingles": "Action",
+  "espanol": "acción judicial",
+  "nota": "En litigación, «action» suele ser un juicio o demanda.",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Actual",
+  "espanol": "real, efectivo",
+  "nota": "No significa actual. «Actual damages» son los daños efectivamente sufridos; actual en inglés es «current».",
+  "falso_amigo": true,
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "ingles": "Actually",
+  "espanol": "en realidad",
+  "nota": "No es actualmente; actualmente se dice «currently» o «at present».",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Actuary",
+  "espanol": "actuario (matemático de seguros)",
+  "nota": "El actuario chileno de un tribunal no es el «actuary», que calcula riesgos y primas.",
+  "falso_amigo": true,
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "ingles": "Adjournment",
+  "espanol": "suspensión o aplazamiento",
+  "nota": "Postergación de una audiencia o sesión.",
+  "falso_amigo": false,
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "ingles": "Adjudication",
+  "espanol": "resolución del asunto, fallo",
+  "nota": "No equivale a adjudicación de un bien en remate; es decidir una controversia.",
+  "falso_amigo": true,
+  "modulos": [
+   27,
+   28
+  ]
+ },
+ {
+  "ingles": "Affidavit",
+  "espanol": "declaración jurada escrita",
+  "nota": "Su forma y valor varían según la jurisdicción.",
+  "falso_amigo": false,
+  "modulos": [
+   29,
+   69
+  ]
+ },
+ {
+  "ingles": "Agenda",
+  "espanol": "orden del día",
+  "nota": "No es la agenda de citas personal; es la lista de materias de una reunión.",
+  "falso_amigo": false,
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "ingles": "Allegation",
+  "espanol": "alegación, imputación de hecho",
+  "nota": "Afirmación aún no probada.",
+  "falso_amigo": false,
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "ingles": "Answer",
+  "espanol": "contestación de la demanda",
+  "nota": "En litigación civil es el escrito de respuesta, no solo una respuesta verbal.",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Appeal",
+  "espanol": "apelación, recurso",
+  "nota": "En sentido amplio puede abarcar otras vías de impugnación, no solo la apelación chilena.",
+  "falso_amigo": false,
+  "modulos": [
+   27
+  ]
+ },
+ {
+  "ingles": "Appellant",
+  "espanol": "apelante",
+  "nota": "Quien interpone el recurso.",
+  "falso_amigo": false,
+  "modulos": [
+   27
+  ]
+ },
+ {
+  "ingles": "Application",
+  "espanol": "solicitud; aplicación de la norma",
+  "nota": "«Application» ante un tribunal es una solicitud, no un programa.",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Appointment",
+  "espanol": "nombramiento; cita",
+  "nota": "En corporaciones es un nombramiento en un cargo.",
+  "falso_amigo": false,
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "ingles": "Arraignment",
+  "espanol": "audiencia de lectura de cargos",
+  "nota": "Figura del sistema anglosajón sin equivalente exacto en Chile.",
+  "falso_amigo": false,
+  "modulos": [
+   33,
+   72
+  ]
+ },
+ {
+  "ingles": "Arrest",
+  "espanol": "detención",
+  "nota": "«Arrest» es detención; «arresto» chileno puede ser además una medida de apremio o sanción.",
+  "falso_amigo": true,
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "ingles": "Assault",
+  "espanol": "agresión o amenaza de agresión",
+  "nota": "No es siempre «asalto» en el sentido de robo; la definición depende de la jurisdicción.",
+  "falso_amigo": true,
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "ingles": "Assessment",
+  "espanol": "determinación, evaluación",
+  "nota": "En tributario es la determinación del impuesto por la autoridad.",
+  "falso_amigo": false,
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "ingles": "Assets",
+  "espanol": "activos, bienes",
+  "nota": "Conjunto de bienes y derechos con valor económico.",
+  "falso_amigo": false,
+  "modulos": [
+   53,
+   50
+  ]
+ },
+ {
+  "ingles": "Assignment",
+  "espanol": "cesión (de derechos o contrato)",
+  "nota": "No es «asignación» en general cuando se refiere a traspasar un crédito.",
+  "falso_amigo": true,
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "ingles": "Assist",
+  "espanol": "ayudar",
+  "nota": "Asistir a una reunión es «attend»; «assist» es prestar ayuda.",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Attend",
+  "espanol": "asistir",
+  "nota": "No significa atender a un cliente, que es «serve» o «assist».",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Attorney",
+  "espanol": "abogado",
+  "nota": "En Estados Unidos es el abogado en ejercicio; «attorney-in-fact» es un apoderado, sin necesidad de ser abogado.",
+  "falso_amigo": false,
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "ingles": "Audience",
+  "espanol": "público, auditorio",
+  "nota": "La audiencia judicial es «hearing»; «audience» es el público.",
+  "falso_amigo": true,
+  "modulos": [
+   74,
+   95
+  ]
+ },
+ {
+  "ingles": "Audit",
+  "espanol": "auditoría",
+  "nota": "Revisión de registros o procesos por un tercero o unidad independiente.",
+  "falso_amigo": false,
+  "modulos": [
+   53
+  ]
+ },
+ {
+  "ingles": "Award",
+  "espanol": "laudo; adjudicación de indemnización",
+  "nota": "El «arbitral award» es el laudo arbitral, no un premio.",
+  "falso_amigo": false,
+  "modulos": [
+   28,
+   71
+  ]
+ },
+ {
+  "ingles": "Bail",
+  "espanol": "libertad bajo fianza",
+  "nota": "Institución que no coincide con el régimen chileno de cautelares y cauciones.",
+  "falso_amigo": false,
+  "modulos": [
+   33,
+   72
+  ]
+ },
+ {
+  "ingles": "Bailiff",
+  "espanol": "alguacil, oficial de sala",
+  "nota": "Sus funciones varían; no equivale exactamente al receptor judicial.",
+  "falso_amigo": false,
+  "modulos": [
+   79,
+   72
+  ]
+ },
+ {
+  "ingles": "Bankruptcy",
+  "espanol": "quiebra, insolvencia",
+  "nota": "En el régimen chileno vigente se habla de reorganización o liquidación; el término inglés es más general.",
+  "falso_amigo": false,
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "ingles": "Bar",
+  "espanol": "colegio o cuerpo de abogados",
+  "nota": "«Admitted to the bar» es estar habilitado para ejercer, no un bar.",
+  "falso_amigo": false,
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "ingles": "Barrister",
+  "espanol": "abogado litigante (Reino Unido y otros)",
+  "nota": "Se especializa en alegar ante tribunales; distinto del «solicitor».",
+  "falso_amigo": false,
+  "modulos": [
+   72,
+   76
+  ]
+ },
+ {
+  "ingles": "Beneficiary",
+  "espanol": "beneficiario",
+  "nota": "En trusts y seguros, quien recibe el beneficio.",
+  "falso_amigo": false,
+  "modulos": [
+   55,
+   88
+  ]
+ },
+ {
+  "ingles": "Bench",
+  "espanol": "la judicatura; el estrado",
+  "nota": "«The bench» alude a los jueces o su asiento.",
+  "falso_amigo": false,
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "ingles": "Bill",
+  "espanol": "proyecto de ley; factura",
+  "nota": "Antes de aprobarse una ley es un «bill».",
+  "falso_amigo": false,
+  "modulos": [
+   12,
+   73
+  ]
+ },
+ {
+  "ingles": "Binding",
+  "espanol": "vinculante",
+  "nota": "Que obliga; «binding precedent» es el precedente vinculante.",
+  "falso_amigo": false,
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "ingles": "Bond",
+  "espanol": "bono; caución",
+  "nota": "Según el contexto es un título de deuda o una garantía.",
+  "falso_amigo": false,
+  "modulos": [
+   54,
+   33
+  ]
+ },
+ {
+  "ingles": "Breach",
+  "espanol": "incumplimiento, infracción",
+  "nota": "«Breach of contract» es incumplimiento contractual.",
+  "falso_amigo": false,
+  "modulos": [
+   19,
+   21
+  ]
+ },
+ {
+  "ingles": "Brief",
+  "espanol": "escrito, memorial",
+  "nota": "No es «breve» ni solo un resumen: es un escrito que argumenta ante el tribunal.",
+  "falso_amigo": false,
+  "modulos": [
+   73
+  ]
+ },
+ {
+  "ingles": "Burden of proof",
+  "espanol": "carga de la prueba",
+  "nota": "Determina quién debe acreditar un hecho.",
+  "falso_amigo": false,
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "ingles": "Bylaws",
+  "espanol": "estatutos; reglamento interno",
+  "nota": "En sociedades complementan el instrumento constitutivo.",
+  "falso_amigo": false,
+  "modulos": [
+   47,
+   88
+  ]
+ },
+ {
+  "ingles": "Capacity",
+  "espanol": "capacidad",
+  "nota": "«In his capacity as» significa en su calidad de.",
+  "falso_amigo": false,
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "ingles": "Case law",
+  "espanol": "jurisprudencia",
+  "nota": "En inglés «jurisprudence» es otra cosa: la filosofía del Derecho.",
+  "falso_amigo": false,
+  "modulos": [
+   72,
+   7
+  ]
+ },
+ {
+  "ingles": "Chambers",
+  "espanol": "despacho del juez; oficina de abogados",
+  "nota": "«In chambers» es en privado, fuera de sala.",
+  "falso_amigo": false,
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "ingles": "Charge",
+  "espanol": "cargo, imputación; gravamen",
+  "nota": "No es «carga» en sentido general; en penal es la imputación de un delito.",
+  "falso_amigo": false,
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "ingles": "Charter",
+  "espanol": "carta fundamental; estatuto constitutivo",
+  "nota": "En derecho internacional la «UN Charter» es la Carta; no es un «charter» de vuelo en este contexto.",
+  "falso_amigo": false,
+  "modulos": [
+   66,
+   88
+  ]
+ },
+ {
+  "ingles": "Chattel",
+  "espanol": "bien mueble",
+  "nota": "Término tradicional del common law.",
+  "falso_amigo": false,
+  "modulos": [
+   17,
+   72
+  ]
+ },
+ {
+  "ingles": "Claim",
+  "espanol": "pretensión, demanda, reclamo",
+  "nota": "«Claim» puede ser la pretensión, el derecho alegado o el siniestro reclamado.",
+  "falso_amigo": false,
+  "modulos": [
+   26,
+   55
+  ]
+ },
+ {
+  "ingles": "Claimant",
+  "espanol": "demandante, reclamante",
+  "nota": "Usado sobre todo en Reino Unido y en arbitraje.",
+  "falso_amigo": false,
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "ingles": "Class action",
+  "espanol": "acción colectiva",
+  "nota": "La regulación chilena de intereses colectivos difiere de la anglosajona.",
+  "falso_amigo": false,
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "ingles": "Clause",
+  "espanol": "cláusula",
+  "nota": "Disposición individual de un contrato o instrumento.",
+  "falso_amigo": false,
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "ingles": "Closing",
+  "espanol": "cierre de la transacción; alegato final",
+  "nota": "En fusiones es el acto en que se perfecciona la operación.",
+  "falso_amigo": false,
+  "modulos": [
+   48,
+   74
+  ]
+ },
+ {
+  "ingles": "Code of conduct",
+  "espanol": "código de conducta",
+  "nota": "Normas internas de comportamiento de una organización.",
+  "falso_amigo": false,
+  "modulos": [
+   77,
+   41
+  ]
+ },
+ {
+  "ingles": "Collateral",
+  "espanol": "garantía, bien dado en garantía",
+  "nota": "No es «colateral» de parentesco en finanzas.",
+  "falso_amigo": false,
+  "modulos": [
+   54
+  ]
+ },
+ {
+  "ingles": "Commitment",
+  "espanol": "compromiso",
+  "nota": "También puede significar internación en una institución.",
+  "falso_amigo": false,
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "ingles": "Common law",
+  "espanol": "common law, derecho consuetudinario de origen judicial",
+  "nota": "No confundir con derecho común chileno, que designa las reglas generales supletorias.",
+  "falso_amigo": true,
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "ingles": "Compensation",
+  "espanol": "indemnización; remuneración",
+  "nota": "«Compensation» no es la compensación de obligaciones, que en inglés es «set-off».",
+  "falso_amigo": true,
+  "modulos": [
+   19,
+   21
+  ]
+ },
+ {
+  "ingles": "Competence",
+  "espanol": "competencia (aptitud o atribución)",
+  "nota": "Para competencia de un tribunal suele usarse «jurisdiction»; «competition» es competencia económica.",
+  "falso_amigo": true,
+  "modulos": [
+   26,
+   56
+  ]
+ },
+ {
+  "ingles": "Competition law",
+  "espanol": "libre competencia",
+  "nota": "En Estados Unidos se habla de «antitrust».",
+  "falso_amigo": false,
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "ingles": "Complaint",
+  "espanol": "demanda o denuncia",
+  "nota": "No es solo una queja: en litigación estadounidense es el escrito de demanda.",
+  "falso_amigo": true,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Compliance",
+  "espanol": "cumplimiento normativo",
+  "nota": "Programa de prevención y control del cumplimiento.",
+  "falso_amigo": false,
+  "modulos": [
+   41
+  ]
+ },
+ {
+  "ingles": "Compromise",
+  "espanol": "transacción, concesión mutua",
+  "nota": "No significa compromiso en el sentido de obligarse, que es «commitment» o «undertaking».",
+  "falso_amigo": true,
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "ingles": "Confidence",
+  "espanol": "confianza; confidencialidad",
+  "nota": "«In confidence» es en reserva.",
+  "falso_amigo": true,
+  "modulos": [
+   77
+  ]
+ },
+ {
+  "ingles": "Consideration",
+  "espanol": "contraprestación",
+  "nota": "Elemento del contrato en common law; no es «consideración» como respeto.",
+  "falso_amigo": true,
+  "modulos": [
+   72,
+   20
+  ]
+ },
+ {
+  "ingles": "Conspiracy",
+  "espanol": "concierto para delinquir",
+  "nota": "No equivale a la conspiración chilena en todos sus alcances.",
+  "falso_amigo": false,
+  "modulos": [
+   40
+  ]
+ },
+ {
+  "ingles": "Consumer",
+  "espanol": "consumidor",
+  "nota": "Quien adquiere o usa bienes o servicios como destinatario final.",
+  "falso_amigo": false,
+  "modulos": [
+   56
+  ]
+ },
+ {
+  "ingles": "Contempt of court",
+  "espanol": "desacato",
+  "nota": "El alcance y sanciones difieren entre sistemas.",
+  "falso_amigo": false,
+  "modulos": [
+   72,
+   79
+  ]
+ },
+ {
+  "ingles": "Contest",
+  "espanol": "impugnar, disputar",
+  "nota": "No es «contestar» una demanda, que es «answer».",
+  "falso_amigo": true,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Conveyance",
+  "espanol": "traspaso o transferencia de inmuebles",
+  "nota": "No es «convenio».",
+  "falso_amigo": true,
+  "modulos": [
+   29,
+   59
+  ]
+ },
+ {
+  "ingles": "Conviction",
+  "espanol": "condena",
+  "nota": "No es solo convicción: en penal es el veredicto de culpabilidad.",
+  "falso_amigo": true,
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "ingles": "Copyright",
+  "espanol": "derecho de autor",
+  "nota": "La tradición anglosajona enfatiza la explotación; la continental incluye derechos morales.",
+  "falso_amigo": false,
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "ingles": "Corporation",
+  "espanol": "sociedad de capital, corporación",
+  "nota": "No equivale a la corporación chilena sin fines de lucro: en inglés suele ser una sociedad con fines comerciales.",
+  "falso_amigo": true,
+  "modulos": [
+   47,
+   88
+  ]
+ },
+ {
+  "ingles": "Count",
+  "espanol": "cargo de una acusación; recuento",
+  "nota": "«Three counts» son tres cargos.",
+  "falso_amigo": false,
+  "modulos": [
+   33
+  ]
+ },
+ {
+  "ingles": "Counsel",
+  "espanol": "abogado, asesor jurídico",
+  "nota": "«General counsel» es el jefe legal de una organización.",
+  "falso_amigo": false,
+  "modulos": [
+   76
+  ]
+ },
+ {
+  "ingles": "Court",
+  "espanol": "tribunal",
+  "nota": "«Courtyard» es patio; «court» judicial no es «corte» solo de alzada.",
+  "falso_amigo": false,
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "ingles": "Covenant",
+  "espanol": "pacto, compromiso contractual",
+  "nota": "Obligación asumida en un contrato o instrumento.",
+  "falso_amigo": false,
+  "modulos": [
+   20,
+   54
+  ]
+ },
+ {
+  "ingles": "Crime",
+  "espanol": "delito",
+  "nota": "En Chile «crimen» designa los delitos de mayor gravedad; «crime» en inglés es cualquier delito.",
+  "falso_amigo": true,
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "ingles": "Cross-examination",
+  "espanol": "contraexamen",
+  "nota": "Interrogatorio de la parte contraria.",
+  "falso_amigo": false,
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "ingles": "Custody",
+  "espanol": "custodia; privación de libertad; cuidado personal",
+  "nota": "Según el contexto. En familia, «child custody» se acerca al cuidado personal.",
+  "falso_amigo": false,
+  "modulos": [
+   23,
+   37
+  ]
+ },
+ {
+  "ingles": "Damage",
+  "espanol": "daño",
+  "nota": "Singular: el perjuicio sufrido.",
+  "falso_amigo": false,
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "ingles": "Damages",
+  "espanol": "indemnización de perjuicios",
+  "nota": "En plural es la suma reclamada o concedida, no solo «daños».",
+  "falso_amigo": true,
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "ingles": "Decree",
+  "espanol": "decreto; sentencia en ciertos ámbitos",
+  "nota": "Su sentido depende de la jurisdicción.",
+  "falso_amigo": false,
+  "modulos": [
+   13
+  ]
+ },
+ {
+  "ingles": "Deed",
+  "espanol": "escritura, instrumento solemne",
+  "nota": "También «hecho» o «hazaña» fuera del Derecho.",
+  "falso_amigo": false,
+  "modulos": [
+   29
+  ]
+ },
+ {
+  "ingles": "Default",
+  "espanol": "incumplimiento, mora; rebeldía",
+  "nota": "«Default judgment» es fallo dictado sin comparecencia del demandado.",
+  "falso_amigo": false,
+  "modulos": [
+   19,
+   27
+  ]
+ },
+ {
+  "ingles": "Defendant",
+  "espanol": "demandado o acusado",
+  "nota": "Se traduce según sea civil o penal.",
+  "falso_amigo": false,
+  "modulos": [
+   26,
+   33
+  ]
+ },
+ {
+  "ingles": "Demand",
+  "espanol": "requerimiento, exigencia",
+  "nota": "No es «demanda» judicial: esa es «lawsuit» o «complaint».",
+  "falso_amigo": true,
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "ingles": "Deposition",
+  "espanol": "declaración previa al juicio bajo juramento",
+  "nota": "Trámite anglosajón distinto de la deposición ordinaria en Chile.",
+  "falso_amigo": true,
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "ingles": "Deprivation",
+  "espanol": "privación",
+  "nota": "«Deprivation of liberty» es privación de libertad.",
+  "falso_amigo": false,
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "ingles": "Discovery",
+  "espanol": "exhibición y obtención de prueba previa al juicio",
+  "nota": "No es «descubrimiento» en general; en Chile no existe en igual amplitud.",
+  "falso_amigo": true,
+  "modulos": [
+   72,
+   75
+  ]
+ },
+ {
+  "ingles": "Dismiss",
+  "espanol": "desestimar; despedir",
+  "nota": "Según se trate de una demanda o de un trabajador.",
+  "falso_amigo": false,
+  "modulos": [
+   44,
+   26
+  ]
+ },
+ {
+  "ingles": "Dismissal",
+  "espanol": "desestimación; despido",
+  "nota": "Igual que «dismiss», depende del contexto.",
+  "falso_amigo": false,
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "ingles": "Disposal",
+  "espanol": "enajenación; eliminación",
+  "nota": "No es solo «disposición» o norma.",
+  "falso_amigo": true,
+  "modulos": [
+   17
+  ]
+ },
+ {
+  "ingles": "Dissenting opinion",
+  "espanol": "voto disidente",
+  "nota": "El juez que no comparte la decisión.",
+  "falso_amigo": false,
+  "modulos": [
+   72,
+   67
+  ]
+ },
+ {
+  "ingles": "Due diligence",
+  "espanol": "diligencia debida; auditoría previa",
+  "nota": "En transacciones es la revisión previa del objeto.",
+  "falso_amigo": false,
+  "modulos": [
+   48,
+   41
+  ]
+ },
+ {
+  "ingles": "Due process",
+  "espanol": "debido proceso",
+  "nota": "Conjunto de garantías de un procedimiento justo.",
+  "falso_amigo": false,
+  "modulos": [
+   10,
+   33
+  ]
+ },
+ {
+  "ingles": "Duty",
+  "espanol": "deber; arancel",
+  "nota": "«Customs duty» es derecho de aduana.",
+  "falso_amigo": false,
+  "modulos": [
+   52
+  ]
+ },
+ {
+  "ingles": "Easement",
+  "espanol": "servidumbre",
+  "nota": "Derecho de usar predio ajeno para un fin.",
+  "falso_amigo": false,
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "ingles": "Enactment",
+  "espanol": "promulgación o aprobación de una ley",
+  "nota": "El alcance exacto depende del sistema.",
+  "falso_amigo": false,
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "ingles": "Encumbrance",
+  "espanol": "gravamen",
+  "nota": "Carga que afecta un bien.",
+  "falso_amigo": false,
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "ingles": "Enforcement",
+  "espanol": "cumplimiento forzado, ejecución, fiscalización",
+  "nota": "No es «enforzar»; incluye la acción de la autoridad para hacer cumplir.",
+  "falso_amigo": false,
+  "modulos": [
+   27,
+   14
+  ]
+ },
+ {
+  "ingles": "Entity",
+  "espanol": "entidad, persona jurídica",
+  "nota": "Organización con existencia reconocida.",
+  "falso_amigo": false,
+  "modulos": [
+   17,
+   47
+  ]
+ },
+ {
+  "ingles": "Equity",
+  "espanol": "equidad; patrimonio o capital social",
+  "nota": "En common law es además un cuerpo de doctrinas y remedios; en finanzas es el patrimonio.",
+  "falso_amigo": true,
+  "modulos": [
+   72,
+   53
+  ]
+ },
+ {
+  "ingles": "Estate",
+  "espanol": "patrimonio sucesorio; derecho sobre inmuebles",
+  "nota": "No es «estado».",
+  "falso_amigo": true,
+  "modulos": [
+   25
+  ]
+ },
+ {
+  "ingles": "Estoppel",
+  "espanol": "doctrina de actos propios (aproximada)",
+  "nota": "Impide contradecir conducta previa en que otro confió; no es idéntica a la figura continental.",
+  "falso_amigo": false,
+  "modulos": [
+   72,
+   18
+  ]
+ },
+ {
+  "ingles": "Eventual",
+  "espanol": "final, que llega con el tiempo",
+  "nota": "No significa eventual, contingente; eso es «possible» o «contingent».",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Eventually",
+  "espanol": "finalmente",
+  "nota": "No es eventualmente en el sentido de quizá.",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Evidence",
+  "espanol": "prueba",
+  "nota": "No significa solo «evidencia» en el sentido de algo obvio; es el conjunto de medios de prueba. Singular e incontable.",
+  "falso_amigo": true,
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "ingles": "Execution",
+  "espanol": "firma u otorgamiento; ejecución",
+  "nota": "«Execution of a contract» es su suscripción, no su cumplimiento.",
+  "falso_amigo": true,
+  "modulos": [
+   20,
+   29
+  ]
+ },
+ {
+  "ingles": "Exhibit",
+  "espanol": "documento u objeto presentado como prueba",
+  "nota": "No es una exposición.",
+  "falso_amigo": true,
+  "modulos": [
+   74,
+   75
+  ]
+ },
+ {
+  "ingles": "Expert witness",
+  "espanol": "testigo experto, perito",
+  "nota": "Sus reglas difieren de las del perito chileno.",
+  "falso_amigo": false,
+  "modulos": [
+   75,
+   38
+  ]
+ },
+ {
+  "ingles": "Fabric",
+  "espanol": "tejido",
+  "nota": "No es fábrica, que es «factory».",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Fee",
+  "espanol": "honorario, arancel",
+  "nota": "No es «fe», que se traduce «faith».",
+  "falso_amigo": false,
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "ingles": "Felony",
+  "espanol": "delito grave",
+  "nota": "Aproximado a crimen; la clasificación de cada país no coincide.",
+  "falso_amigo": true,
+  "modulos": [
+   30,
+   72
+  ]
+ },
+ {
+  "ingles": "Fiduciary",
+  "espanol": "fiduciario",
+  "nota": "Quien actúa en interés de otro con deber de lealtad.",
+  "falso_amigo": false,
+  "modulos": [
+   47,
+   88
+  ]
+ },
+ {
+  "ingles": "File",
+  "espanol": "expediente; presentar un escrito",
+  "nota": "«To file» es ingresar ante el tribunal.",
+  "falso_amigo": false,
+  "modulos": [
+   73,
+   79
+  ]
+ },
+ {
+  "ingles": "Finding",
+  "espanol": "determinación, conclusión de hecho",
+  "nota": "No es «hallazgo» solo físico; es lo que el tribunal da por establecido.",
+  "falso_amigo": false,
+  "modulos": [
+   75
+  ]
+ },
+ {
+  "ingles": "Fiscal",
+  "espanol": "relativo a la hacienda pública",
+  "nota": "El fiscal del Ministerio Público es «prosecutor»; «fiscal year» es el año financiero.",
+  "falso_amigo": true,
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "ingles": "Force majeure",
+  "espanol": "fuerza mayor",
+  "nota": "Cláusula cuyo alcance depende de su redacción.",
+  "falso_amigo": false,
+  "modulos": [
+   19,
+   20
+  ]
+ },
+ {
+  "ingles": "Forensic",
+  "espanol": "forense, aplicado al proceso",
+  "nota": "Ciencia aplicada a cuestiones judiciales; «forensic accounting» es contabilidad pericial.",
+  "falso_amigo": false,
+  "modulos": [
+   37,
+   38
+  ]
+ },
+ {
+  "ingles": "Forfeiture",
+  "espanol": "comiso, pérdida de un derecho o bien",
+  "nota": "Privación como sanción o consecuencia.",
+  "falso_amigo": false,
+  "modulos": [
+   31,
+   41
+  ]
+ },
+ {
+  "ingles": "Foreclosure",
+  "espanol": "ejecución hipotecaria",
+  "nota": "Remate o realización del bien dado en garantía.",
+  "falso_amigo": false,
+  "modulos": [
+   27,
+   22
+  ]
+ },
+ {
+  "ingles": "Fraud",
+  "espanol": "fraude, engaño",
+  "nota": "No equivale siempre a estafa; su definición varía.",
+  "falso_amigo": false,
+  "modulos": [
+   32,
+   41
+  ]
+ },
+ {
+  "ingles": "Freedom of speech",
+  "espanol": "libertad de expresión",
+  "nota": "Las limitaciones y su alcance difieren entre sistemas.",
+  "falso_amigo": false,
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "ingles": "Garnishment",
+  "espanol": "retención o embargo de créditos en manos de tercero",
+  "nota": "Se aplica a sueldos o depósitos.",
+  "falso_amigo": false,
+  "modulos": [
+   27,
+   50
+  ]
+ },
+ {
+  "ingles": "Goodwill",
+  "espanol": "derecho de llaves, fondo de comercio",
+  "nota": "Valor intangible de una empresa en marcha.",
+  "falso_amigo": false,
+  "modulos": [
+   48,
+   53
+  ]
+ },
+ {
+  "ingles": "Grievance",
+  "espanol": "reclamo, queja formal",
+  "nota": "En relaciones laborales, procedimiento de reclamo interno.",
+  "falso_amigo": false,
+  "modulos": [
+   45
+  ]
+ },
+ {
+  "ingles": "Guarantee",
+  "espanol": "garantía, fianza",
+  "nota": "«Guarantor» es el garante o fiador.",
+  "falso_amigo": false,
+  "modulos": [
+   20,
+   54
+  ]
+ },
+ {
+  "ingles": "Guardian",
+  "espanol": "tutor o curador",
+  "nota": "No es «guardián»; designa a quien representa a un incapaz o menor.",
+  "falso_amigo": true,
+  "modulos": [
+   24,
+   61
+  ]
+ },
+ {
+  "ingles": "Guilty",
+  "espanol": "culpable",
+  "nota": "Veredicto o declaración de culpabilidad.",
+  "falso_amigo": false,
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "ingles": "Hearing",
+  "espanol": "audiencia",
+  "nota": "Acto ante un tribunal o autoridad.",
+  "falso_amigo": false,
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "ingles": "Hearsay",
+  "espanol": "prueba de oídas",
+  "nota": "Su admisibilidad varía entre sistemas.",
+  "falso_amigo": false,
+  "modulos": [
+   75,
+   72
+  ]
+ },
+ {
+  "ingles": "Heir",
+  "espanol": "heredero",
+  "nota": "Quien sucede al causante.",
+  "falso_amigo": false,
+  "modulos": [
+   25
+  ]
+ },
+ {
+  "ingles": "Holding",
+  "espanol": "decisión central del fallo; sociedad matriz",
+  "nota": "En jurisprudencia es la regla decidida; en sociedades, un holding.",
+  "falso_amigo": false,
+  "modulos": [
+   72,
+   47
+  ]
+ },
+ {
+  "ingles": "Homicide",
+  "espanol": "homicidio (muerte causada por otro)",
+  "nota": "Incluye categorías lícitas e ilícitas según el sistema.",
+  "falso_amigo": false,
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "ingles": "Indemnity",
+  "espanol": "indemnidad, obligación de mantener indemne",
+  "nota": "No es la indemnización judicial de perjuicios sin más.",
+  "falso_amigo": true,
+  "modulos": [
+   20,
+   55
+  ]
+ },
+ {
+  "ingles": "Indictment",
+  "espanol": "acusación formal ante el tribunal",
+  "nota": "Figura del sistema anglosajón; no equivale a la formalización chilena.",
+  "falso_amigo": false,
+  "modulos": [
+   33,
+   72
+  ]
+ },
+ {
+  "ingles": "Information",
+  "espanol": "denuncia o acusación (según sistema)",
+  "nota": "En algunos procesos penales es un tipo de acusación escrita.",
+  "falso_amigo": false,
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "ingles": "Injunction",
+  "espanol": "orden judicial de hacer o no hacer",
+  "nota": "No es «injunción»; se acerca a una medida cautelar o a una orden definitiva.",
+  "falso_amigo": false,
+  "modulos": [
+   26,
+   72
+  ]
+ },
+ {
+  "ingles": "Injury",
+  "espanol": "lesión, daño",
+  "nota": "No es injuria, que es «insult» o «slander».",
+  "falso_amigo": true,
+  "modulos": [
+   21
+  ]
+ },
+ {
+  "ingles": "Insolvency",
+  "espanol": "insolvencia",
+  "nota": "Incapacidad de pagar las obligaciones.",
+  "falso_amigo": false,
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "ingles": "Instrument",
+  "espanol": "instrumento, documento jurídico",
+  "nota": "Puede ser un título o un tratado.",
+  "falso_amigo": false,
+  "modulos": [
+   29,
+   68
+  ]
+ },
+ {
+  "ingles": "Insurance policy",
+  "espanol": "póliza de seguro",
+  "nota": "«Policy» sola puede ser póliza o política.",
+  "falso_amigo": true,
+  "modulos": [
+   55
+  ]
+ },
+ {
+  "ingles": "Intellectual property",
+  "espanol": "propiedad intelectual",
+  "nota": "En inglés abarca también patentes y marcas; en Chile se distingue de la propiedad industrial.",
+  "falso_amigo": true,
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "ingles": "Intent",
+  "espanol": "intención, dolo",
+  "nota": "En penal anglosajón «intent» se acerca al dolo, sin coincidencia plena.",
+  "falso_amigo": false,
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "ingles": "Interim measures",
+  "espanol": "medidas provisionales",
+  "nota": "Protegen mientras se decide el fondo.",
+  "falso_amigo": false,
+  "modulos": [
+   67,
+   71
+  ]
+ },
+ {
+  "ingles": "Intestate",
+  "espanol": "intestado",
+  "nota": "Fallecer sin testamento.",
+  "falso_amigo": false,
+  "modulos": [
+   25
+  ]
+ },
+ {
+  "ingles": "Joint and several liability",
+  "espanol": "responsabilidad solidaria",
+  "nota": "El acreedor puede exigir el total a cualquiera.",
+  "falso_amigo": false,
+  "modulos": [
+   19
+  ]
+ },
+ {
+  "ingles": "Joint venture",
+  "espanol": "empresa conjunta, asociación",
+  "nota": "Colaboración empresarial con formas jurídicas variables.",
+  "falso_amigo": false,
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "ingles": "Judgment",
+  "espanol": "sentencia, fallo",
+  "nota": "«Judgement» es una variante ortográfica británica fuera del Derecho.",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Judicial review",
+  "espanol": "control judicial de actos o leyes",
+  "nota": "Su alcance varía; puede ser de constitucionalidad o de legalidad.",
+  "falso_amigo": false,
+  "modulos": [
+   11,
+   14
+  ]
+ },
+ {
+  "ingles": "Judiciary",
+  "espanol": "Poder Judicial",
+  "nota": "No es «judiciario».",
+  "falso_amigo": false,
+  "modulos": [
+   12,
+   79
+  ]
+ },
+ {
+  "ingles": "Jurisdiction",
+  "espanol": "jurisdicción; competencia; país o territorio",
+  "nota": "En inglés cubre también lo que en Chile es competencia.",
+  "falso_amigo": false,
+  "modulos": [
+   26,
+   69
+  ]
+ },
+ {
+  "ingles": "Jurisprudence",
+  "espanol": "filosofía o teoría del Derecho",
+  "nota": "No es jurisprudencia en el sentido chileno, que es «case law».",
+  "falso_amigo": true,
+  "modulos": [
+   3,
+   72
+  ]
+ },
+ {
+  "ingles": "Jury",
+  "espanol": "jurado",
+  "nota": "El proceso penal chileno falla con jueces letrados, sin jurado.",
+  "falso_amigo": false,
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "ingles": "Lawsuit",
+  "espanol": "demanda, juicio",
+  "nota": "Proceso civil iniciado por una parte.",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Lease",
+  "espanol": "arrendamiento",
+  "nota": "«Lessor» es arrendador y «lessee» arrendatario.",
+  "falso_amigo": false,
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "ingles": "Lecture",
+  "espanol": "conferencia, clase",
+  "nota": "No es lectura, que es «reading».",
+  "falso_amigo": true,
+  "modulos": [
+   6
+  ]
+ },
+ {
+  "ingles": "Legacy",
+  "espanol": "legado",
+  "nota": "Disposición testamentaria de un bien específico; también herencia en sentido amplio.",
+  "falso_amigo": false,
+  "modulos": [
+   25
+  ]
+ },
+ {
+  "ingles": "Legal aid",
+  "espanol": "asistencia jurídica gratuita",
+  "nota": "Servicio para quien no puede costear defensa.",
+  "falso_amigo": false,
+  "modulos": [
+   82
+  ]
+ },
+ {
+  "ingles": "Legislation",
+  "espanol": "legislación",
+  "nota": "Conjunto de normas escritas; en inglés no es la «ley» singular.",
+  "falso_amigo": false,
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "ingles": "Legitimate",
+  "espanol": "legítimo; lícito",
+  "nota": "Fuera del Derecho puede significar auténtico.",
+  "falso_amigo": false,
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "ingles": "Liability",
+  "espanol": "responsabilidad; pasivo",
+  "nota": "En contabilidad «liabilities» son pasivos.",
+  "falso_amigo": false,
+  "modulos": [
+   21,
+   53
+  ]
+ },
+ {
+  "ingles": "Libel",
+  "espanol": "difamación escrita",
+  "nota": "No es libelo como escrito judicial en general.",
+  "falso_amigo": true,
+  "modulos": [
+   32,
+   63
+  ]
+ },
+ {
+  "ingles": "Library",
+  "espanol": "biblioteca",
+  "nota": "No es librería, que es «bookshop».",
+  "falso_amigo": true,
+  "modulos": [
+   7
+  ]
+ },
+ {
+  "ingles": "Lien",
+  "espanol": "derecho de retención o gravamen",
+  "nota": "Garantía sobre un bien para asegurar un crédito.",
+  "falso_amigo": false,
+  "modulos": [
+   22,
+   54
+  ]
+ },
+ {
+  "ingles": "Liquidation",
+  "espanol": "liquidación",
+  "nota": "Realización del patrimonio para pagar.",
+  "falso_amigo": false,
+  "modulos": [
+   50
+  ]
+ },
+ {
+  "ingles": "Litigation",
+  "espanol": "litigio, litigación",
+  "nota": "Actividad de resolver disputas ante tribunales.",
+  "falso_amigo": false,
+  "modulos": [
+   34,
+   26
+  ]
+ },
+ {
+  "ingles": "Magistrate",
+  "espanol": "juez de menor jerarquía",
+  "nota": "No equivale a «magistrado» de tribunal superior en el uso chileno.",
+  "falso_amigo": true,
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "ingles": "Malpractice",
+  "espanol": "negligencia profesional",
+  "nota": "Responsabilidad por mala práctica.",
+  "falso_amigo": false,
+  "modulos": [
+   60,
+   77
+  ]
+ },
+ {
+  "ingles": "Manslaughter",
+  "espanol": "homicidio sin las agravantes de «murder»",
+  "nota": "La clasificación difiere de la chilena.",
+  "falso_amigo": false,
+  "modulos": [
+   32,
+   72
+  ]
+ },
+ {
+  "ingles": "Merger",
+  "espanol": "fusión",
+  "nota": "En contratos, «merger clause» es la cláusula de integridad.",
+  "falso_amigo": false,
+  "modulos": [
+   48
+  ]
+ },
+ {
+  "ingles": "Minor",
+  "espanol": "menor de edad",
+  "nota": "Como adjetivo es «menor» en importancia.",
+  "falso_amigo": false,
+  "modulos": [
+   24
+  ]
+ },
+ {
+  "ingles": "Minutes",
+  "espanol": "acta de una reunión",
+  "nota": "No son «minutos» en este uso.",
+  "falso_amigo": true,
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "ingles": "Misdemeanor",
+  "espanol": "delito menor",
+  "nota": "No coincide exactamente con simple delito o falta.",
+  "falso_amigo": true,
+  "modulos": [
+   30,
+   72
+  ]
+ },
+ {
+  "ingles": "Misrepresentation",
+  "espanol": "declaración inexacta que induce a contratar",
+  "nota": "Sus efectos dependen del sistema.",
+  "falso_amigo": false,
+  "modulos": [
+   20,
+   72
+  ]
+ },
+ {
+  "ingles": "Mortgage",
+  "espanol": "hipoteca",
+  "nota": "Garantía sobre inmueble.",
+  "falso_amigo": false,
+  "modulos": [
+   22
+  ]
+ },
+ {
+  "ingles": "Motion",
+  "espanol": "solicitud o petición al tribunal; moción",
+  "nota": "En litigación es una petición; no solo moción parlamentaria.",
+  "falso_amigo": false,
+  "modulos": [
+   26,
+   12
+  ]
+ },
+ {
+  "ingles": "Murder",
+  "espanol": "asesinato; homicidio doloso grave",
+  "nota": "La equivalencia con homicidio calificado es aproximada.",
+  "falso_amigo": false,
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "ingles": "Negligence",
+  "espanol": "negligencia, culpa",
+  "nota": "En common law es además un tort específico.",
+  "falso_amigo": false,
+  "modulos": [
+   21,
+   30
+  ]
+ },
+ {
+  "ingles": "Notary public",
+  "espanol": "fedatario",
+  "nota": "El notary public anglosajón no tiene las funciones del notario chileno.",
+  "falso_amigo": true,
+  "modulos": [
+   29,
+   69
+  ]
+ },
+ {
+  "ingles": "Notice",
+  "espanol": "aviso, notificación, preaviso",
+  "nota": "No es «noticia», que es «news».",
+  "falso_amigo": true,
+  "modulos": [
+   26,
+   44
+  ]
+ },
+ {
+  "ingles": "Nuisance",
+  "espanol": "molestia ilícita (tort)",
+  "nota": "Categoría del common law sin equivalente exacto.",
+  "falso_amigo": false,
+  "modulos": [
+   72,
+   57
+  ]
+ },
+ {
+  "ingles": "Oath",
+  "espanol": "juramento",
+  "nota": "Declaración solemne de decir verdad.",
+  "falso_amigo": false,
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "ingles": "Objection",
+  "espanol": "objeción, oposición",
+  "nota": "En audiencia, se plantea contra una pregunta o una prueba.",
+  "falso_amigo": false,
+  "modulos": [
+   74
+  ]
+ },
+ {
+  "ingles": "Offence (offense)",
+  "espanol": "delito, infracción",
+  "nota": "Puede abarcar infracciones administrativas según el sistema.",
+  "falso_amigo": false,
+  "modulos": [
+   30
+  ]
+ },
+ {
+  "ingles": "Ombudsman",
+  "espanol": "defensor del pueblo o de usuarios",
+  "nota": "Figura cuyo alcance varía entre países.",
+  "falso_amigo": false,
+  "modulos": [
+   66
+  ]
+ },
+ {
+  "ingles": "Ordinance",
+  "espanol": "ordenanza",
+  "nota": "Norma local o de rango inferior.",
+  "falso_amigo": false,
+  "modulos": [
+   59,
+   13
+  ]
+ },
+ {
+  "ingles": "Overrule",
+  "espanol": "revocar un precedente; rechazar una objeción",
+  "nota": "Depende del contexto.",
+  "falso_amigo": false,
+  "modulos": [
+   72,
+   74
+  ]
+ },
+ {
+  "ingles": "Parole",
+  "espanol": "libertad condicional",
+  "nota": "No es «palabra».",
+  "falso_amigo": true,
+  "modulos": [
+   43
+  ]
+ },
+ {
+  "ingles": "Party",
+  "espanol": "parte",
+  "nota": "En un juicio o contrato; no es «fiesta» aquí.",
+  "falso_amigo": true,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Patent",
+  "espanol": "patente de invención",
+  "nota": "No es la patente municipal chilena, que es un permiso de funcionamiento.",
+  "falso_amigo": false,
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "ingles": "Penalty",
+  "espanol": "sanción, multa; cláusula penal",
+  "nota": "En contratos common law, «penalty» puede ser inexigible a diferencia de la cláusula penal.",
+  "falso_amigo": false,
+  "modulos": [
+   31,
+   20
+  ]
+ },
+ {
+  "ingles": "Perjury",
+  "espanol": "falso testimonio",
+  "nota": "Mentir bajo juramento; el tipo penal varía.",
+  "falso_amigo": false,
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "ingles": "Petition",
+  "espanol": "solicitud, recurso, demanda",
+  "nota": "Escrito que pide algo a un tribunal o autoridad.",
+  "falso_amigo": false,
+  "modulos": [
+   10
+  ]
+ },
+ {
+  "ingles": "Plaintiff",
+  "espanol": "demandante",
+  "nota": "Parte que inicia la demanda civil.",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Plea",
+  "espanol": "declaración de culpabilidad o inocencia; alegación",
+  "nota": "No es «pleito», que es «lawsuit».",
+  "falso_amigo": false,
+  "modulos": [
+   33,
+   72
+  ]
+ },
+ {
+  "ingles": "Pleadings",
+  "espanol": "escritos de alegaciones",
+  "nota": "Demanda, contestación y escritos afines.",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Policy",
+  "espanol": "política; póliza",
+  "nota": "No confundir con «police» (policía).",
+  "falso_amigo": false,
+  "modulos": [
+   55,
+   91
+  ]
+ },
+ {
+  "ingles": "Power of attorney",
+  "espanol": "poder, mandato",
+  "nota": "No es necesario que el apoderado sea abogado.",
+  "falso_amigo": false,
+  "modulos": [
+   20,
+   29
+  ]
+ },
+ {
+  "ingles": "Precedent",
+  "espanol": "precedente",
+  "nota": "Fallo anterior que orienta o vincula casos posteriores.",
+  "falso_amigo": false,
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "ingles": "Preliminary",
+  "espanol": "preliminar",
+  "nota": "«Preliminary hearing» es una audiencia previa.",
+  "falso_amigo": false,
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "ingles": "Prescription",
+  "espanol": "prescripción adquisitiva; receta médica",
+  "nota": "Para la prescripción extintiva se usa con frecuencia «statute of limitations».",
+  "falso_amigo": true,
+  "modulos": [
+   19,
+   60
+  ]
+ },
+ {
+  "ingles": "Pretend",
+  "espanol": "fingir",
+  "nota": "No es pretender, que es «intend» o «claim».",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Probation",
+  "espanol": "libertad vigilada, periodo de prueba",
+  "nota": "No es «probación».",
+  "falso_amigo": false,
+  "modulos": [
+   31,
+   43
+  ]
+ },
+ {
+  "ingles": "Probate",
+  "espanol": "validación judicial del testamento",
+  "nota": "No es «probar».",
+  "falso_amigo": true,
+  "modulos": [
+   25,
+   72
+  ]
+ },
+ {
+  "ingles": "Proceedings",
+  "espanol": "procedimiento, actuaciones",
+  "nota": "Conjunto de actos de un proceso.",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Prosecute",
+  "espanol": "perseguir penalmente",
+  "nota": "No es «proseguir», que es «continue».",
+  "falso_amigo": true,
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "ingles": "Prosecutor",
+  "espanol": "fiscal",
+  "nota": "Representa la acusación pública.",
+  "falso_amigo": false,
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "ingles": "Proxy",
+  "espanol": "apoderado para votar, poder",
+  "nota": "En juntas de accionistas.",
+  "falso_amigo": false,
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "ingles": "Public defender",
+  "espanol": "defensor público",
+  "nota": "Abogado que asume la defensa de imputados.",
+  "falso_amigo": false,
+  "modulos": [
+   35
+  ]
+ },
+ {
+  "ingles": "Public policy",
+  "espanol": "orden público; política pública",
+  "nota": "Según el contexto, «contrary to public policy» es contrario al orden público.",
+  "falso_amigo": true,
+  "modulos": [
+   69,
+   91
+  ]
+ },
+ {
+  "ingles": "Publication",
+  "espanol": "publicación",
+  "nota": "Difusión en el medio oficial o editorial.",
+  "falso_amigo": false,
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "ingles": "Punitive damages",
+  "espanol": "daños punitivos",
+  "nota": "No forman parte de la regla general chilena de reparación; se verifica en la fuente oficial.",
+  "falso_amigo": false,
+  "modulos": [
+   21,
+   72
+  ]
+ },
+ {
+  "ingles": "Realize",
+  "espanol": "darse cuenta; realizar (liquidar)",
+  "nota": "Fuera de finanzas casi nunca es «realizar».",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Record",
+  "espanol": "expediente, registro; antecedentes",
+  "nota": "No es «recordar».",
+  "falso_amigo": true,
+  "modulos": [
+   79
+  ]
+ },
+ {
+  "ingles": "Release",
+  "espanol": "liberación; finiquito o renuncia de acciones",
+  "nota": "Un «release» contractual libera de reclamos.",
+  "falso_amigo": false,
+  "modulos": [
+   20,
+   44
+  ]
+ },
+ {
+  "ingles": "Remedy",
+  "espanol": "remedio jurídico, vía de reparación",
+  "nota": "No es solo remedio médico.",
+  "falso_amigo": false,
+  "modulos": [
+   21,
+   72
+  ]
+ },
+ {
+  "ingles": "Remove",
+  "espanol": "retirar, destituir",
+  "nota": "No es «remover» siempre en sentido de agitar; en cargos significa destituir.",
+  "falso_amigo": false,
+  "modulos": [
+   12
+  ]
+ },
+ {
+  "ingles": "Repeal",
+  "espanol": "derogación",
+  "nota": "Pérdida de vigencia de una ley por otra.",
+  "falso_amigo": false,
+  "modulos": [
+   8
+  ]
+ },
+ {
+  "ingles": "Rescission",
+  "espanol": "rescisión, dejar sin efecto",
+  "nota": "Su alcance no coincide con la nulidad relativa chilena.",
+  "falso_amigo": true,
+  "modulos": [
+   18,
+   72
+  ]
+ },
+ {
+  "ingles": "Resignation",
+  "espanol": "renuncia",
+  "nota": "No es «resignación» de ánimo aquí.",
+  "falso_amigo": true,
+  "modulos": [
+   44
+  ]
+ },
+ {
+  "ingles": "Respondent",
+  "espanol": "demandado o recurrido",
+  "nota": "Depende del procedimiento.",
+  "falso_amigo": false,
+  "modulos": [
+   27,
+   28
+  ]
+ },
+ {
+  "ingles": "Restraining order",
+  "espanol": "orden de alejamiento o de abstención",
+  "nota": "Se acerca a ciertas medidas de protección.",
+  "falso_amigo": false,
+  "modulos": [
+   24,
+   86
+  ]
+ },
+ {
+  "ingles": "Resume",
+  "espanol": "reanudar",
+  "nota": "No es resumir, que es «summarize».",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Retainer",
+  "espanol": "anticipo o contrato de servicios del abogado",
+  "nota": "No es «retenedor» de impuestos.",
+  "falso_amigo": true,
+  "modulos": [
+   78
+  ]
+ },
+ {
+  "ingles": "Ruling",
+  "espanol": "resolución, decisión",
+  "nota": "Del tribunal o árbitro sobre un punto.",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Search warrant",
+  "espanol": "orden de entrada y registro",
+  "nota": "Autorización para registrar un lugar.",
+  "falso_amigo": false,
+  "modulos": [
+   36
+  ]
+ },
+ {
+  "ingles": "Sensible",
+  "espanol": "sensato",
+  "nota": "No es sensible, que es «sensitive».",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Sentence",
+  "espanol": "condena, pena; sentencia condenatoria",
+  "nota": "En penal es la pena impuesta, no toda sentencia, que es «judgment».",
+  "falso_amigo": true,
+  "modulos": [
+   31,
+   34
+  ]
+ },
+ {
+  "ingles": "Service of process",
+  "espanol": "notificación de la demanda",
+  "nota": "No es un «servicio» al cliente.",
+  "falso_amigo": false,
+  "modulos": [
+   26,
+   69
+  ]
+ },
+ {
+  "ingles": "Set aside",
+  "espanol": "anular, dejar sin efecto",
+  "nota": "No es «apartar».",
+  "falso_amigo": false,
+  "modulos": [
+   27
+  ]
+ },
+ {
+  "ingles": "Settlement",
+  "espanol": "acuerdo, transacción; liquidación",
+  "nota": "No es «asentamiento» en este contexto.",
+  "falso_amigo": false,
+  "modulos": [
+   28
+  ]
+ },
+ {
+  "ingles": "Shareholder",
+  "espanol": "accionista",
+  "nota": "Titular de acciones de una sociedad.",
+  "falso_amigo": false,
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "ingles": "Slander",
+  "espanol": "difamación oral",
+  "nota": "No coincide exactamente con injuria o calumnia.",
+  "falso_amigo": false,
+  "modulos": [
+   32
+  ]
+ },
+ {
+  "ingles": "Solicitor",
+  "espanol": "abogado asesor (Reino Unido)",
+  "nota": "No es un «solicitante».",
+  "falso_amigo": true,
+  "modulos": [
+   72,
+   76
+  ]
+ },
+ {
+  "ingles": "Statute",
+  "espanol": "ley escrita",
+  "nota": "No es «estatuto» de una sociedad, que es «bylaws» o «articles».",
+  "falso_amigo": true,
+  "modulos": [
+   72,
+   8
+  ]
+ },
+ {
+  "ingles": "Statute of limitations",
+  "espanol": "plazo de prescripción",
+  "nota": "Límite temporal para accionar, fijado por ley.",
+  "falso_amigo": false,
+  "modulos": [
+   19,
+   72
+  ]
+ },
+ {
+  "ingles": "Stay",
+  "espanol": "suspensión de un proceso o ejecución",
+  "nota": "No es «quedarse».",
+  "falso_amigo": false,
+  "modulos": [
+   27
+  ]
+ },
+ {
+  "ingles": "Subpoena",
+  "espanol": "citación bajo apercibimiento",
+  "nota": "Ordena comparecer o entregar documentos.",
+  "falso_amigo": false,
+  "modulos": [
+   72,
+   75
+  ]
+ },
+ {
+  "ingles": "Subsidiary",
+  "espanol": "filial; subsidiario",
+  "nota": "Como sustantivo es la filial.",
+  "falso_amigo": false,
+  "modulos": [
+   47
+  ]
+ },
+ {
+  "ingles": "Succession",
+  "espanol": "sucesión",
+  "nota": "Transmisión del patrimonio por causa de muerte; también sucesión de Estados.",
+  "falso_amigo": false,
+  "modulos": [
+   25,
+   68
+  ]
+ },
+ {
+  "ingles": "Sue",
+  "espanol": "demandar",
+  "nota": "Iniciar un juicio civil.",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Summons",
+  "espanol": "citación, emplazamiento",
+  "nota": "No es «sumario».",
+  "falso_amigo": false,
+  "modulos": [
+   26
+  ]
+ },
+ {
+  "ingles": "Surety",
+  "espanol": "fiador, caución",
+  "nota": "Quien garantiza la deuda ajena.",
+  "falso_amigo": false,
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "ingles": "Testimony",
+  "espanol": "testimonio, declaración",
+  "nota": "La declaración del testigo en juicio; no el testimonio de escritura chileno.",
+  "falso_amigo": true,
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "ingles": "Tort",
+  "espanol": "ilícito civil extracontractual",
+  "nota": "No es «tortura» ni «entuerto»; se acerca a delito y cuasidelito civil.",
+  "falso_amigo": false,
+  "modulos": [
+   21,
+   72
+  ]
+ },
+ {
+  "ingles": "Trade secret",
+  "espanol": "secreto empresarial",
+  "nota": "Información reservada con valor económico.",
+  "falso_amigo": false,
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "ingles": "Trademark",
+  "espanol": "marca comercial",
+  "nota": "Signo distintivo de productos o servicios.",
+  "falso_amigo": false,
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "ingles": "Treaty",
+  "espanol": "tratado",
+  "nota": "Acuerdo internacional; en algunos países «agreement» tiene tratamiento distinto.",
+  "falso_amigo": false,
+  "modulos": [
+   68
+  ]
+ },
+ {
+  "ingles": "Trial",
+  "espanol": "juicio oral; juicio en primera instancia",
+  "nota": "No es un «trial» de ensayo en este contexto.",
+  "falso_amigo": false,
+  "modulos": [
+   34,
+   74
+  ]
+ },
+ {
+  "ingles": "Trust",
+  "espanol": "fideicomiso anglosajón",
+  "nota": "No es el fideicomiso chileno ni solo confianza.",
+  "falso_amigo": false,
+  "modulos": [
+   72,
+   25
+  ]
+ },
+ {
+  "ingles": "Trustee",
+  "espanol": "administrador fiduciario",
+  "nota": "No es un simple «encargado de confianza».",
+  "falso_amigo": false,
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "ingles": "Ultimately",
+  "espanol": "en definitiva",
+  "nota": "No es «últimamente», que es «lately» o «recently».",
+  "falso_amigo": true
+ },
+ {
+  "ingles": "Undertaking",
+  "espanol": "compromiso; empresa",
+  "nota": "En litigación es una promesa formal ante el tribunal.",
+  "falso_amigo": false,
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "ingles": "Venue",
+  "espanol": "lugar o tribunal territorialmente competente",
+  "nota": "No es «venida».",
+  "falso_amigo": false,
+  "modulos": [
+   26,
+   69
+  ]
+ },
+ {
+  "ingles": "Verdict",
+  "espanol": "veredicto",
+  "nota": "Decisión sobre los hechos y la culpabilidad.",
+  "falso_amigo": false,
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "ingles": "Waiver",
+  "espanol": "renuncia a un derecho",
+  "nota": "No es «exención» tributaria en general.",
+  "falso_amigo": false,
+  "modulos": [
+   20
+  ]
+ },
+ {
+  "ingles": "Warrant",
+  "espanol": "orden judicial; garantía",
+  "nota": "«Arrest warrant» es orden de detención.",
+  "falso_amigo": false,
+  "modulos": [
+   33,
+   36
+  ]
+ },
+ {
+  "ingles": "Warranty",
+  "espanol": "garantía contractual",
+  "nota": "Afirmación o promesa sobre la cosa o el servicio.",
+  "falso_amigo": false,
+  "modulos": [
+   20,
+   56
+  ]
+ },
+ {
+  "ingles": "Whistleblower",
+  "espanol": "denunciante interno",
+  "nota": "Persona que informa irregularidades de una organización.",
+  "falso_amigo": false,
+  "modulos": [
+   41,
+   77
+  ]
+ },
+ {
+  "ingles": "Will",
+  "espanol": "testamento",
+  "nota": "Además de auxiliar de futuro, es sustantivo: testamento.",
+  "falso_amigo": false,
+  "modulos": [
+   25
+  ]
+ },
+ {
+  "ingles": "Withholding tax",
+  "espanol": "impuesto retenido en la fuente",
+  "nota": "Retención practicada por quien paga.",
+  "falso_amigo": false,
+  "modulos": [
+   51
+  ]
+ },
+ {
+  "ingles": "Witness",
+  "espanol": "testigo",
+  "nota": "También «presenciar».",
+  "falso_amigo": false,
+  "modulos": [
+   34
+  ]
+ },
+ {
+  "ingles": "Writ",
+  "espanol": "mandamiento u orden judicial",
+  "nota": "Forma tradicional del common law.",
+  "falso_amigo": false,
+  "modulos": [
+   72
+  ]
+ },
+ {
+  "ingles": "Wrongful dismissal",
+  "espanol": "despido injustificado",
+  "nota": "Los requisitos y remedios dependen del sistema.",
+  "falso_amigo": false,
+  "modulos": [
+   44
+  ]
+ }
+]

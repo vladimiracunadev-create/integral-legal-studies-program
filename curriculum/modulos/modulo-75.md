@@ -246,6 +246,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1621 | Evaluación aplicada | cierre | planificada |
 | 1622 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+26 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[cadena de custodia](../../docs/glosarios/letra-c.md):** Es el registro de cada persona que tuvo una evidencia, para asegurar que no fue alterada desde que se encontró hasta el juicio.
+- **[carga de la prueba](../../docs/glosarios/letra-c.md):** Quién debe demostrar los hechos, y quien no lo logra puede perder el punto.
+- **[confesión judicial](../../docs/glosarios/letra-c.md):** Cuando una parte reconoce ante el tribunal un hecho que le perjudica.
+- **[convicción del juez](../../docs/glosarios/letra-c.md):** Seguridad que alcanza el juez, después de revisar la prueba, de que algo ocurrió o no.
+- **[credibilidad del testigo](../../docs/glosarios/letra-c.md):** Qué tan confiable resulta lo que cuenta una persona que declara.
+- **[embalaje de evidencia](../../docs/glosarios/letra-e.md):** Forma de guardar y sellar un rastro para que no se dañe ni se cambie.
+- **[estándar de prueba](../../docs/glosarios/letra-e.md):** Qué tan convencido debe estar el tribunal para dar por probado algo.
+- **[estrategia probatoria](../../docs/glosarios/letra-e.md):** Plan de qué pruebas presentar y cómo, para demostrar lo que la parte necesita probar.
+- **[examen de testigos](../../docs/glosarios/letra-e.md):** Preguntas que las partes hacen a quien declara en el juicio para que cuente lo que sabe.
+- **[hecho controvertido](../../docs/glosarios/letra-h.md):** Hecho que las partes no están de acuerdo en si ocurrió o cómo ocurrió, y que por eso debe probarse.
+- **[hecho pertinente](../../docs/glosarios/letra-h.md):** Hecho que tiene relación directa con lo que se discute en el juicio.
+- **[libre valoración de la prueba](../../docs/glosarios/letra-l.md):** El juez evalúa la prueba según su convicción, explicando sus razones.
+- **[medio de prueba](../../docs/glosarios/letra-m.md):** Forma permitida por la ley de demostrar ante el tribunal que algo ocurrió, como un documento o un testigo.
+- **[ofrecimiento de prueba](../../docs/glosarios/letra-o.md):** Etapa en que las partes dicen qué pruebas quieren presentar en el juicio.
+- **[peritaje estadístico](../../docs/glosarios/letra-p.md):** Opinión de un experto que usa estadística para aclarar un hecho en un juicio.
+- **[presunción](../../docs/glosarios/letra-p.md):** Conclusión que se saca de un hecho conocido para dar por cierto otro hecho no probado directamente.
+- **[prueba directa](../../docs/glosarios/letra-p.md):** Prueba que muestra el hecho mismo, por ejemplo un testigo que lo vio.
+- **[prueba electrónica](../../docs/glosarios/letra-p.md):** Prueba que consiste en información digital, como correos, mensajes, fotos o registros informáticos.
+- **[prueba ilícita](../../docs/glosarios/letra-p.md):** Es una prueba conseguida violando derechos fundamentales, que no puede usarse en el juicio.
+- **[prueba indiciaria](../../docs/glosarios/letra-p.md):** Prueba que no muestra el hecho, sino otros hechos que permiten concluir que probablemente ocurrió.
+- **[prueba legal o tasada](../../docs/glosarios/letra-p.md):** Sistema donde la ley dice cuánto vale cada prueba, sin dejar que el juez lo decida a su criterio.
+- **[prueba pericial](../../docs/glosarios/letra-p.md):** Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina.
+- **[reconocimiento de personas](../../docs/glosarios/letra-r.md):** Cuando un testigo señala a alguien como autor, por ejemplo en una rueda.
+- **[sana crítica](../../docs/glosarios/letra-s.md):** Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué.
+- **[sesgo cognitivo](../../docs/glosarios/letra-s.md):** Error mental habitual que nos hace razonar o decidir con inclinaciones sin darnos cuenta.
+- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1620. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.

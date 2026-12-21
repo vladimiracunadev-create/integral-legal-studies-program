@@ -201,6 +201,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 1663 | Evaluación aplicada | cierre | planificada |
 | 1664 | Integración y control de vigencia | cierre | planificada |
 
+## 📖 Términos de este módulo
+
+19 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
+
+- **[abogado](../../docs/glosarios/letra-a.md):** Profesional del Derecho habilitado para asesorar y representar a otros en asuntos legales.
+- **[captación de clientes](../../docs/glosarios/letra-c.md):** Forma de conseguir nuevos clientes, que tiene límites éticos.
+- **[conflicto de interés](../../docs/glosarios/letra-c.md):** Situación en que un abogado no puede ayudar a una persona porque sus intereses chocan con los de otra a quien también representa o ayudó.
+- **[deber de información al cliente](../../docs/glosarios/letra-d.md):** Obligación de explicar al cliente cómo va su caso, sus riesgos y costos.
+- **[deber de reserva](../../docs/glosarios/letra-d.md):** Obligación de no revelar lo que el cliente cuenta, salvo excepciones.
+- **[deber de veracidad](../../docs/glosarios/letra-d.md):** Obligación de no mentir ni engañar al tribunal.
+- **[dilema ético](../../docs/glosarios/letra-d.md):** Situación donde dos deberes chocan y hay que decidir con criterio.
+- **[ética profesional](../../docs/glosarios/letra-e.md):** Conjunto de reglas y valores que guían cómo debe actuar un abogado.
+- **[honorarios](../../docs/glosarios/letra-h.md):** Pago que recibe un abogado por sus servicios.
+- **[inteligencia artificial](../../docs/glosarios/letra-i.md):** Programas que hacen tareas que normalmente requieren inteligencia humana, como leer textos.
+- **[manipulación](../../docs/glosarios/letra-m.md):** Influir en alguien engañándolo o aprovechándose de sus debilidades.
+- **[marketing jurídico](../../docs/glosarios/letra-m.md):** Forma de dar a conocer los servicios de un abogado respetando límites éticos.
+- **[negligencia profesional](../../docs/glosarios/letra-n.md):** Falta de cuidado de un profesional que causa un daño, como perder un plazo.
+- **[pacto de cuota litis](../../docs/glosarios/letra-p.md):** Acuerdo en que el abogado cobra solo un porcentaje de lo que se gane en el juicio.
+- **[responsabilidad civil del abogado](../../docs/glosarios/letra-r.md):** Obligación de indemnizar al cliente si el abogado causa un daño por negligencia.
+- **[responsabilidad disciplinaria](../../docs/glosarios/letra-r.md):** Sanción profesional que puede recibir un abogado por faltar a sus deberes éticos.
+- **[secreto profesional](../../docs/glosarios/letra-s.md):** Deber del abogado de no revelar lo que su cliente le confía.
+- **[trabajo pro bono](../../docs/glosarios/letra-t.md):** Trabajo jurídico voluntario y gratuito que realiza un abogado por interés público.
+- **[verificación humana](../../docs/glosarios/letra-v.md):** Revisión que hace una persona de lo que produjo una IA antes de usarlo.
+
 ## 🧪 Práctica y cierre
 
 - **Laboratorio adversarial:** clase 1662. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
