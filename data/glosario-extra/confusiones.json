@@ -332,7 +332,7 @@
  {
   "a": "Inexistencia",
   "b": "nulidad",
-  "diferencia": "La inexistencia supone que falta un elemento para que el acto nazca; la nulidad, que nació con un vicio y debe declararse.",
+  "diferencia": "Para quienes la admiten (es discutido en Chile), la inexistencia supone que falta un elemento para que el acto nazca; la nulidad, que nació con un vicio y debe declararse.",
   "modulos": [
    18
   ]
@@ -557,7 +557,7 @@
  {
   "a": "Herencia",
   "b": "legado",
-  "diferencia": "El heredero sucede en la universalidad o una cuota de ella; el legatario recibe una especie o cosa determinada.",
+  "diferencia": "El heredero sucede en la universalidad o una cuota de ella; el legatario sucede a título singular, en una especie o cuerpo cierto o en cosas de un género determinado.",
   "modulos": [
    25
   ]
@@ -710,7 +710,7 @@
  {
   "a": "Pena sustitutiva",
   "b": "medida de seguridad",
-  "diferencia": "La pena sustitutiva reemplaza el cumplimiento de una pena privativa de libertad; la de seguridad responde a la peligrosidad de quien no puede ser penado.",
+  "diferencia": "La pena sustitutiva reemplaza el cumplimiento de una pena privativa o restrictiva de libertad; la medida de seguridad responde a la peligrosidad de quien no puede ser penado.",
   "modulos": [
    31
   ]
@@ -735,7 +735,7 @@
  {
   "a": "Injuria",
   "b": "calumnia",
-  "diferencia": "La injuria expresa deshonra o menosprecio; la calumnia imputa un delito determinado y falso.",
+  "diferencia": "La injuria es una expresión o acción en deshonra, descrédito o menosprecio; la calumnia imputa un delito determinado, falso y perseguible de oficio.",
   "modulos": [
    32
   ]
@@ -751,7 +751,7 @@
  {
   "a": "Formalización",
   "b": "acusación",
-  "diferencia": "La formalización comunica que se investiga a una persona por hechos; la acusación la pide juzgar y señala penas.",
+  "diferencia": "La formalización comunica al imputado, ante el juez de garantía, que se le investiga por ciertos hechos; con la acusación el fiscal pide que sea juzgado y señala las penas.",
   "modulos": [
    33,
    34
@@ -776,7 +776,7 @@
  {
   "a": "Imputado",
   "b": "condenado",
-  "diferencia": "El imputado es aquel a quien se atribuye participación y goza de presunción de inocencia; condenado es quien tiene sentencia que lo declara responsable.",
+  "diferencia": "El imputado es aquel a quien se atribuye participación y goza de presunción de inocencia; condenado es quien tiene una sentencia firme que lo declara responsable.",
   "modulos": [
    33
   ]
@@ -1023,7 +1023,7 @@
  {
   "a": "Accidente del trabajo",
   "b": "enfermedad profesional",
-  "diferencia": "El accidente es una lesión súbita a causa o con ocasión del trabajo; la enfermedad se produce de manera directa por el ejercicio de la labor.",
+  "diferencia": "El accidente es una lesión sufrida a causa o con ocasión del trabajo; la enfermedad es la causada de manera directa por el ejercicio del trabajo; en ambos casos debe producir incapacidad o muerte.",
   "modulos": [
    46
   ]
@@ -1225,9 +1225,10 @@
  {
   "a": "Plan regulador",
   "b": "ordenanza",
-  "diferencia": "El plan fija usos y condiciones del suelo; la ordenanza contiene las reglas escritas que lo aplican o regulan otras materias locales.",
+  "diferencia": "El plan regulador comunal fija usos y condiciones del suelo; su ordenanza local es la parte escrita con esas normas. La ordenanza municipal general es otra cosa y regula materias comunales diversas.",
   "modulos": [
-   59
+   59,
+   15
   ]
  },
  {
@@ -1390,10 +1391,12 @@
  {
   "a": "Demanda",
   "b": "querella",
-  "diferencia": "La demanda inicia una pretensión en materias civiles, laborales o de familia; la querella se presenta por un delito.",
+  "diferencia": "La demanda inicia una pretensión en materias civiles, laborales o de familia; en materia penal, la querella se presenta por un delito; en lo civil, las querellas posesorias son otra cosa.",
   "modulos": [
    73,
-   26
+   26,
+   35,
+   22
   ]
  },
  {
@@ -1499,7 +1502,7 @@
  {
   "a": "Error judicial",
   "b": "falta de servicio judicial",
-  "diferencia": "El error judicial es la resolución injustificadamente errónea o arbitraria que da derecho a indemnizar en materia penal en los casos previstos; el mal funcionamiento del servicio se refiere a la actividad judicial en general.",
+  "diferencia": "El error judicial es el supuesto constitucional, limitado al proceso penal, en que la Corte Suprema declara una resolución injustificadamente errónea o arbitraria y nace derecho a indemnización; el mal funcionamiento de la justicia en general no queda cubierto por esa garantía y su régimen es discutido.",
   "modulos": [
    81,
    14

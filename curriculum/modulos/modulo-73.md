@@ -253,7 +253,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[motivación de la sentencia](../../docs/glosarios/letra-m.md):** Las razones que el juez explica por escrito para justificar su decisión, de modo que las partes entiendan por qué se resolvió así.
 - **[norma modificatoria](../../docs/glosarios/letra-n.md):** Regla que cambia el texto de otra.
 - **[nota al pie](../../docs/glosarios/letra-n.md):** Texto breve al final de la página para fuentes o aclaraciones.
-- **[otrosí redactado](../../docs/glosarios/letra-o.md):** Petición adicional que se agrega después de la principal en un escrito.
+- **[otrosí](../../docs/glosarios/letra-o.md):** Petición adicional que se agrega después de la principal en un escrito.
 - **[párrafo de una sola idea](../../docs/glosarios/letra-p.md):** Cada párrafo trata un punto y lo desarrolla.
 - **[petición subsidiaria](../../docs/glosarios/letra-p.md):** Lo que se pide por si no se acoge lo principal.
 - **[petitorio](../../docs/glosarios/letra-p.md):** La parte final donde se pide concretamente lo que se quiere.

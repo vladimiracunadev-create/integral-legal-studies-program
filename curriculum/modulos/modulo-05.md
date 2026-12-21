@@ -187,9 +187,9 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[calco lingüístico](../../docs/glosarios/letra-c.md):** Copiar la forma de una expresión extranjera y que suene raro o engañe.
 - **[cláusula general](../../docs/glosarios/letra-c.md):** Regla amplia que da al juez un criterio flexible.
 - **[concepto jurídico indeterminado](../../docs/glosarios/letra-c.md):** Expresión abierta, como «buena fe», que se precisa en cada caso.
-- **[consideration](../../docs/glosarios/letra-c.md):** En inglés jurídico, «consideration» es la contraprestación de un contrato, no una mera consideración.
+- **[consideration](../../docs/glosarios/letra-c.md):** En inglés jurídico contractual, «consideration» no suele significar «consideración»: es lo que cada parte entrega o promete a cambio, parecido a una contraprestación.
 - **[definición legal](../../docs/glosarios/letra-d.md):** Significado de una palabra que la propia ley establece para sus fines.
-- **[doublet jurídico](../../docs/glosarios/letra-d.md):** Parejas de palabras casi iguales, típicas del inglés legal.
+- **[doblete jurídico (legal doublet)](../../docs/glosarios/letra-d.md):** Parejas de palabras casi iguales, típicas del inglés legal.
 - **[dura lex sed lex](../../docs/glosarios/letra-d.md):** La ley es dura, pero es la ley.
 - **[estipulación de significado](../../docs/glosarios/letra-e.md):** Decir en un documento qué se entenderá por una palabra.
 - **[falsos amigos](../../docs/glosarios/letra-f.md):** Palabras de otro idioma que se parecen a una española pero significan otra cosa.
@@ -213,7 +213,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[semántica jurídica](../../docs/glosarios/letra-s.md):** El estudio de qué significan las palabras en el Derecho.
 - **[sentido natural y obvio](../../docs/glosarios/letra-s.md):** El significado corriente que una palabra tiene para cualquiera.
 - **[tecnicismo](../../docs/glosarios/letra-t.md):** Palabra propia de una disciplina, con un sentido preciso.
-- **[término de arte](../../docs/glosarios/letra-t.md):** Palabra con un sentido propio del oficio, distinto del corriente.
+- **[tecnicismo jurídico (term of art)](../../docs/glosarios/letra-t.md):** Palabra con un sentido propio del oficio, distinto del corriente.
 - **[textura abierta](../../docs/glosarios/letra-t.md):** Toda regla tiene zonas dudosas donde su aplicación no es obvia.
 - **[traducción funcional](../../docs/glosarios/letra-t.md):** Traducir pensando en qué hace la figura, no palabra por palabra.
 - **[ubi lex non distinguit](../../docs/glosarios/letra-u.md):** Donde la ley no distingue, el intérprete tampoco debe hacerlo.

@@ -226,7 +226,6 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[entrevista cognitiva](../../docs/glosarios/letra-e.md):** Forma de preguntar que ayuda a recordar sin sugerir respuestas.
 - **[flagrancia](../../docs/glosarios/letra-f.md):** Es la situación en que el delito se está cometiendo o acaba de cometerse y se sorprende a quien lo hace.
 - **[hipótesis de investigación](../../docs/glosarios/letra-h.md):** Es la explicación provisional que se maneja sobre cómo ocurrió un delito, para guiar las diligencias.
-- **[identificación por rueda de reconocimiento](../../docs/glosarios/letra-i.md):** Pedir al testigo que señale a la persona entre varias parecidas.
 - **[información posterior engañosa](../../docs/glosarios/letra-i.md):** Datos recibidos después del hecho que terminan alterando el recuerdo.
 - **[interceptación de comunicaciones](../../docs/glosarios/letra-i.md):** Es la autorización de un juez para que la policía escuche o capte las comunicaciones de una persona en una investigación.
 - **[interrogatorio policial](../../docs/glosarios/letra-i.md):** Es cuando la policía pregunta a un imputado sobre los hechos, con sus derechos garantizados.
@@ -237,6 +236,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[Policía de Investigaciones](../../docs/glosarios/letra-p.md):** Es la policía civil que investiga los delitos y ayuda a la fiscalía.
 - **[reconocimiento fotográfico](../../docs/glosarios/letra-r.md):** Identificar a una persona entre varias fotografías.
 - **[relato libre](../../docs/glosarios/letra-r.md):** Dejar que la persona cuente lo ocurrido con sus palabras.
+- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
 - **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
 - **[técnicas especiales de investigación](../../docs/glosarios/letra-t.md):** Son métodos especiales, como infiltrarse o interceptar comunicaciones, que se usan en delitos graves y complejos.
 

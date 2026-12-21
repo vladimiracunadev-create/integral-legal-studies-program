@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**491 términos**, con la versión simple y la técnica.
+**489 términos**, con la versión simple y la técnica.
 
 ### cadáver
 
@@ -465,7 +465,7 @@ Caso de alta relevancia pública que impulsa reformas o cambios de práctica.
 Imprevisto a que no es posible resistir; exime de responsabilidad cuando impide el cumplimiento.
 
 - **En simple:** Es un hecho imprevisible e imposible de resistir, como un terremoto.
-- **Módulos:** [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md)
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md), [19](../../curriculum/modulos/modulo-19.md), [21](../../curriculum/modulos/modulo-21.md)
 
 ### catastro público de aguas
 
@@ -1724,6 +1724,7 @@ Expresión que hace explícita la relación entre enunciados o párrafos y permi
 Instancia anterior al juicio destinada a delimitar la controversia, resolver cuestiones de prueba y organizar el desarrollo del debate.
 
 - **En simple:** Reunión previa para ordenar qué se discute y qué prueba se presentará.
+- **No confundir con:** Es un ejercicio de simulación. En los procesos chilenos las instancias legales se llaman audiencia de preparación del juicio oral o audiencia preparatoria, según la materia.
 - **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
 
 ### confesión
@@ -1745,6 +1746,7 @@ Reconocimiento de responsabilidad no veraz, a menudo por coacción, vulnerabilid
 Reconocimiento de responsabilidad obtenido bajo presión, engaño, agotamiento, promesas o sugerencias, cuya veracidad y validez quedan seriamente comprometidas.
 
 - **En simple:** Admitir un hecho porque la forma del interrogatorio empuja a hacerlo.
+- **No confundir con:** Una confesión falsa es la que no es veraz; la inducida se define por la presión con que se obtuvo, sea o no veraz.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
 
 ### confesión judicial
@@ -1815,7 +1817,7 @@ Gracia por la cual se sustituye una pena por otra más benigna.
 Límite de la sana crítica constituido por afirmaciones científicas suficientemente aceptadas y verificadas en su disciplina.
 
 - **En simple:** Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [93](../../curriculum/modulos/modulo-93.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md), [93](../../curriculum/modulos/modulo-93.md)
 
 ### conocimiento de embarque
 
@@ -1954,7 +1956,7 @@ Párrafo de la parte considerativa de una sentencia en que el tribunal expone he
 
 Ejemplo de falso amigo: en la tradición del common law designa el valor intercambiado que sostiene una promesa, sin equivalente exacto en el Derecho chileno.
 
-- **En simple:** En inglés jurídico, «consideration» es la contraprestación de un contrato, no una mera consideración.
+- **En simple:** En inglés jurídico contractual, «consideration» no suele significar «consideración»: es lo que cada parte entrega o promete a cambio, parecido a una contraprestación.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### consignación
@@ -2148,19 +2150,12 @@ Fracción reservada en condiciones de conservación que permite repetir o contro
 - **En simple:** Porción de la muestra que se guarda para un análisis posterior.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
 
-### contramuestra de referencia
-
-Muestra obtenida de una fuente identificada para cotejar características con la evidencia de origen desconocido.
-
-- **En simple:** Muestra de origen conocido con la que se compara un rastro.
-- **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
-
 ### contraperitaje
 
 Pericia encargada para controlar método, datos o conclusiones de otra, pudiendo repetir análisis si la muestra lo permite.
 
 - **En simple:** Segundo informe experto que revisa o rebate el primero.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [37](../../curriculum/modulos/modulo-37.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [37](../../curriculum/modulos/modulo-37.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### contratación electrónica
 
@@ -2778,7 +2773,7 @@ Entidad asociativa que busca el beneficio común de sus socios, con gestión dem
 Duplicación sector por sector que conserva espacio no asignado y remanentes de archivos.
 
 - **En simple:** Réplica completa de un soporte, incluidas las zonas que parecen vacías.
-- **No confundir con:** No es copiar archivos con el explorador.
+- **No confundir con:** La imagen forense es la copia así obtenida y verificable; copiar archivos con el explorador no es una copia bit a bit.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
 
 ### copropiedad inmobiliaria
@@ -2858,7 +2853,7 @@ Aporte de elementos autónomos que aumentan la confirmación de un enunciado fá
 
 - **En simple:** Apoyo que una prueba recibe de otra independiente.
 - **No confundir con:** No es repetir el mismo relato ante varias personas.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### corrupción
 
@@ -3380,14 +3375,6 @@ Exposición imprudente al daño de la víctima, que reduce la apreciación de la
 
 - **En simple:** Es cuando la propia víctima contribuyó al daño y por eso se rebaja lo que recibe.
 - **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
-
-### culpa del servicio
-
-Criterio de imputación que atiende a la deficiencia objetiva del funcionamiento del servicio, sin exigir identificar un funcionario culpable.
-
-- **En simple:** El servicio funcionó mal, tarde o no funcionó.
-- **No confundir con:** La falta personal se atribuye al funcionario y puede concurrir con la del servicio.
-- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### culpa grave, leve y levísima
 

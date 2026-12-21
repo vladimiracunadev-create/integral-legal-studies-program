@@ -274,7 +274,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[promedio](../../docs/glosarios/letra-p.md):** Valor típico que resulta de sumar datos y dividir por la cantidad.
 - **[prueba de ADN](../../docs/glosarios/letra-p.md):** Examen del material genético para comparar muestras e identificar personas.
 - **[prueba pericial](../../docs/glosarios/letra-p.md):** Informe de una persona experta que explica al tribunal aspectos técnicos que el juez no domina.
-- **[razón de probabilidades (odds ratio)](../../docs/glosarios/letra-r.md):** Comparación de cuán a favor está que algo ocurra en dos grupos.
+- **[razón de oportunidades (odds ratio)](../../docs/glosarios/letra-r.md):** Compara la ventaja de que algo ocurra frente a que no ocurra en dos grupos.
 - **[razón de verosimilitud](../../docs/glosarios/letra-r.md):** Comparación entre qué tan esperable es una prueba si una versión es cierta y si lo es la otra.
 - **[razonamiento inductivo](../../docs/glosarios/letra-r.md):** Partir de casos particulares para sacar una regla general probable.
 - **[regla de la suma](../../docs/glosarios/letra-r.md):** Forma de calcular la probabilidad de que ocurra al menos uno de varios hechos.

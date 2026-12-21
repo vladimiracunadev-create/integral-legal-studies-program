@@ -56,7 +56,7 @@ Afirmaciones sobre hechos relevantes y controvertidos respecto de las cuales las
 
 - **En simple:** Los hechos que hay que demostrar en un juicio.
 - **No confundir con:** No confundir con el medio de prueba.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### objeto del acto jurídico
 
@@ -670,7 +670,7 @@ Inteligencia de fuentes abiertas: recopilación y análisis de información disp
 - **En simple:** Es obtener información útil investigando solo fuentes públicas, como sitios web y redes sociales.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
 
-### otrosí redactado
+### otrosí
 
 Apartado que contiene solicitudes accesorias, cada una separada e identificable, para evitar que pasen inadvertidas.
 

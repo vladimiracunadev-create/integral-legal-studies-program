@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**65 términos**, con la versión simple y la técnica.
+**64 términos**, con la versión simple y la técnica.
 
 ### vacaciones
 
@@ -362,14 +362,6 @@ Permiso administrativo que habilita a un extranjero a residir en el país de man
 
 - **En simple:** Autorización para vivir en Chile por un tiempo.
 - **Módulos:** [61](../../curriculum/modulos/modulo-61.md)
-
-### visión de túnel
-
-Fijación temprana de investigadores o juzgadores en una sola hipótesis, que orienta la búsqueda de antecedentes y lleva a descartar o minusvalorar la evidencia contraria.
-
-- **En simple:** Aferrarse a un sospechoso o a una teoría y dejar de mirar otras posibilidades.
-- **No confundir con:** El sesgo de confirmación es el mecanismo mental; la visión de túnel es su efecto sostenido sobre toda una investigación.
-- **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
 
 ### vista de la causa
 

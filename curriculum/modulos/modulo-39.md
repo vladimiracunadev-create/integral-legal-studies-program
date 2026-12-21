@@ -224,7 +224,6 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[factores de riesgo](../../docs/glosarios/letra-f.md):** Circunstancias que aumentan la probabilidad de delinquir o de ser víctima.
 - **[factores protectores](../../docs/glosarios/letra-f.md):** Condiciones que reducen la probabilidad de delinquir.
 - **[falso recuerdo](../../docs/glosarios/letra-f.md):** Recordar con convicción algo que no ocurrió así.
-- **[identificación por rueda de reconocimiento](../../docs/glosarios/letra-i.md):** Pedir al testigo que señale a la persona entre varias parecidas.
 - **[imputabilidad](../../docs/glosarios/letra-i.md):** Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello.
 - **[información posterior engañosa](../../docs/glosarios/letra-i.md):** Datos recibidos después del hecho que terminan alterando el recuerdo.
 - **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
@@ -243,6 +242,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[reconocimiento fotográfico](../../docs/glosarios/letra-r.md):** Identificar a una persona entre varias fotografías.
 - **[reinserción social](../../docs/glosarios/letra-r.md):** Es el proceso para que una persona que cumplió una condena pueda volver a vivir en sociedad sin delinquir.
 - **[relato libre](../../docs/glosarios/letra-r.md):** Dejar que la persona cuente lo ocurrido con sus palabras.
+- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
 - **[salud mental](../../docs/glosarios/letra-s.md):** Estado de bienestar psicológico de una persona.
 - **[seguridad ciudadana](../../docs/glosarios/letra-s.md):** Condición de tranquilidad frente al delito en la vida diaria.
 - **[sesgo contextual](../../docs/glosarios/letra-s.md):** Información del caso que influye en la opinión de un experto sin que lo note.

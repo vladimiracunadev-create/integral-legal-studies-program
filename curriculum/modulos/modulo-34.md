@@ -256,7 +256,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[sentencia condenatoria y absolutoria](../../docs/glosarios/letra-s.md):** Es la sentencia que declara culpable al acusado o que lo declara inocente.
 - **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
 - **[testigo de oídas](../../docs/glosarios/letra-t.md):** Es un testigo que no vio los hechos, solo escuchó que otro se los contó.
-- **[testigo experto](../../docs/glosarios/letra-t.md):** Persona que presenció o entiende un hecho gracias a sus conocimientos especiales.
+- **[testigo experto](../../docs/glosarios/letra-t.md):** Testigo que presenció un hecho y, por sus conocimientos especiales, puede explicar mejor lo que vio.
 - **[testigo hostil](../../docs/glosarios/letra-t.md):** Testigo que responde en contra de quien lo presentó o evade sus preguntas.
 - **[veredicto](../../docs/glosarios/letra-v.md):** Es la decisión del tribunal sobre si el acusado es culpable o inocente.
 

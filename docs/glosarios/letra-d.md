@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**281 términos**, con la versión simple y la técnica.
+**280 términos**, con la versión simple y la técnica.
 
 ### dación en pago
 
@@ -1125,13 +1125,6 @@ Conjunto de normas que organizan el Estado y sus órganos y regulan sus relacion
 - **No confundir con:** No toda norma estatal es de derecho público: el Estado también puede actuar como un particular en ciertos actos.
 - **Módulos:** [01](../../curriculum/modulos/modulo-01.md)
 
-### derecho quiritario
-
-Dominio reconocido por el derecho civil romano a los ciudadanos sobre determinados bienes, con modos de adquirir propios.
-
-- **En simple:** La forma más antigua y formal de propiedad romana, reservada a ciudadanos.
-- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
-
 ### derecho real
 
 Derecho que se tiene sobre una cosa sin respecto a determinada persona; incluye el dominio, la herencia, el usufructo, las servidumbres, la prenda y la hipoteca.
@@ -1827,6 +1820,13 @@ Fenómeno por el cual una misma renta es gravada por dos Estados, a menudo por a
 - **En simple:** Que el mismo ingreso pague impuestos en dos países.
 - **Módulos:** [51](../../curriculum/modulos/modulo-51.md)
 
+### doblete jurídico (legal doublet)
+
+Fórmula del inglés jurídico que reúne dos o más términos de sentido muy próximo; al traducir conviene evaluar si aportan efectos distintos.
+
+- **En simple:** Parejas de palabras casi iguales, típicas del inglés legal.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### doctrina
 
 Conjunto de estudios y opiniones elaborados por juristas sobre las normas e instituciones. No es obligatoria, pero sirve para interpretar y para fundamentar argumentos y resoluciones.
@@ -1971,13 +1971,6 @@ Infracción deportiva por el uso o posesión de sustancias o métodos prohibidos
 
 - **En simple:** Uso de sustancias prohibidas para mejorar el rendimiento.
 - **Módulos:** [65](../../curriculum/modulos/modulo-65.md)
-
-### doublet jurídico
-
-Fórmula del inglés jurídico que reúne dos o más términos de sentido muy próximo; al traducir conviene evaluar si aportan efectos distintos.
-
-- **En simple:** Parejas de palabras casi iguales, típicas del inglés legal.
-- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### duda razonable
 

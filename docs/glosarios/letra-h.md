@@ -83,7 +83,7 @@ Acontecimiento, natural o humano, al que el ordenamiento atribuye consecuencias 
 Acontecimiento o circunstancia de conocimiento general en un lugar y época, cuya exoneración probatoria se aprecia según el procedimiento.
 
 - **En simple:** Hecho tan conocido que no requiere ser probado.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### hecho pertinente
 

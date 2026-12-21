@@ -18,7 +18,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**278 términos** que se estudian en los módulos de este bloque.
+**276 términos** que se estudian en los módulos de este bloque.
 
 | Término | En palabras simples | Módulos |
 |---|---|---|
@@ -36,7 +36,7 @@
 | **adjudicación** | La decisión de entregar el contrato a la oferta elegida. | [15](../../curriculum/modulos/modulo-15.md) |
 | **Administración del Estado** | El conjunto de organismos públicos que ejecutan las políticas y prestan servicios. | [13](../../curriculum/modulos/modulo-13.md) |
 | **admisibilidad del recurso de protección** | La revisión inicial de si el reclamo cumple los requisitos básicos para ser analizado. | [10](../../curriculum/modulos/modulo-10.md) |
-| **agotamiento de la vía administrativa** | Usar los recursos ante la Administración antes o en vez de ir al juez. | [14](../../curriculum/modulos/modulo-14.md) |
+| **agotamiento de la vía administrativa** | Terminar los recursos que se pueden o deben presentar ante la propia Administración antes de ir al juez. | [14](../../curriculum/modulos/modulo-14.md) |
 | **alcalde** | La autoridad máxima de la municipalidad, elegida por la comunidad. | [15](../../curriculum/modulos/modulo-15.md) |
 | **alta dirección pública** | Sistema de concursos para nombrar a jefes y directivos del Estado según perfiles y evaluaciones. | [13](../../curriculum/modulos/modulo-13.md) |
 | **amparo constitucional** | Acción para pedir que se detenga una privación ilegal de la libertad personal. | [10](../../curriculum/modulos/modulo-10.md) |
@@ -53,6 +53,7 @@
 | **brecha de seguridad de datos** | Cuando se filtran, pierden o roban datos personales. | [16](../../curriculum/modulos/modulo-16.md) |
 | **Cámara de Diputados** | La cámara del Congreso cuyos miembros son elegidos por distritos y que fiscaliza al gobierno. | [12](../../curriculum/modulos/modulo-12.md) |
 | **carta de nacionalización** | Documento que reconoce como chilena a una persona extranjera que cumplió los requisitos para ello. | [09](../../curriculum/modulos/modulo-09.md) |
+| **caso fortuito o fuerza mayor** | Es un hecho imprevisible e imposible de resistir, como un terremoto. | [14](../../curriculum/modulos/modulo-14.md) |
 | **causales de reserva** | Razones legales por las que el Estado puede negarse a entregar cierta información. | [16](../../curriculum/modulos/modulo-16.md) |
 | **censura previa** | Que una autoridad revise y prohíba un contenido antes de que se publique. | [10](../../curriculum/modulos/modulo-10.md) |
 | **circunstancias modificatorias de la sanción** | Hechos que hacen más leve o más severa la sanción. | [14](../../curriculum/modulos/modulo-14.md) |
@@ -90,7 +91,6 @@
 | **convenio marco** | Un acuerdo previo con proveedores para que los organismos compren de un catálogo. | [15](../../curriculum/modulos/modulo-15.md) |
 | **cosa juzgada constitucional** | Que lo resuelto por el tribunal constitucional ya no puede discutirse otra vez en los mismos términos. | [11](../../curriculum/modulos/modulo-11.md) |
 | **cuenta pública** | El discurso anual del Presidente al Congreso sobre el estado del país. | [12](../../curriculum/modulos/modulo-12.md) |
-| **culpa del servicio** | El servicio funcionó mal, tarde o no funcionó. | [14](../../curriculum/modulos/modulo-14.md) |
 | **datos abiertos** | Información pública publicada para que cualquiera pueda reutilizarla. | [16](../../curriculum/modulos/modulo-16.md) |
 | **datos personales** | Información que identifica o permite identificar a una persona, como nombre, RUT o dirección. | [16](../../curriculum/modulos/modulo-16.md) |
 | **datos sensibles** | Información muy íntima, como salud o creencias, que exige protección reforzada. | [16](../../curriculum/modulos/modulo-16.md) |
@@ -136,7 +136,6 @@
 | **Estado federal** | País formado por varias unidades con gobierno y leyes propias que comparten un gobierno nacional. | [09](../../curriculum/modulos/modulo-09.md) |
 | **Estado unitario** | País con un solo gobierno central que manda en todo el territorio, aunque delegue tareas a regiones y comunas. | [09](../../curriculum/modulos/modulo-09.md) |
 | **estados de excepción constitucional** | Situaciones graves, como guerra o catástrofe, en que la Constitución permite restringir temporalmente algunos derechos. | [10](../../curriculum/modulos/modulo-10.md) |
-| **eximente de fuerza mayor administrativa** | Un hecho imprevisible e irresistible puede excluir la responsabilidad. | [14](../../curriculum/modulos/modulo-14.md) |
 | **expropiación** | Cuando el Estado toma una propiedad privada por razones de interés público y debe pagar una indemnización. | [10](../../curriculum/modulos/modulo-10.md), [13](../../curriculum/modulos/modulo-13.md) |
 | **falta de servicio** | Cuando un organismo público no actuó, lo hizo mal o tarde, y eso causó daño. | [14](../../curriculum/modulos/modulo-14.md) |
 | **falta personal del funcionario** | Error o abuso propio del funcionario, más allá del mal funcionamiento del servicio. | [14](../../curriculum/modulos/modulo-14.md) |
@@ -174,7 +173,7 @@
 | **inviolabilidad del hogar** | Que nadie puede entrar a tu casa ni revisarla sin una causa legal. | [10](../../curriculum/modulos/modulo-10.md) |
 | **inviolabilidad parlamentaria** | Los parlamentarios no pueden ser perseguidos por lo que opinan o votan en el ejercicio de su cargo. | [12](../../curriculum/modulos/modulo-12.md) |
 | **irretroactividad de la sanción** | Que no se puede castigar con una norma dictada después de la conducta. | [14](../../curriculum/modulos/modulo-14.md) |
-| **ius puniendi estatal** | El poder del Estado para castigar, por delitos o infracciones. | [14](../../curriculum/modulos/modulo-14.md) |
+| **ius puniendi en sede administrativa** | El poder del Estado para castigar, por delitos o infracciones. | [14](../../curriculum/modulos/modulo-14.md) |
 | **jefe de Estado y jefe de gobierno** | El primero representa al país y el segundo dirige la acción de gobierno; en Chile ambos roles los cumple el Presidente. | [12](../../curriculum/modulos/modulo-12.md) |
 | **jerarquía administrativa** | La relación en que los funcionarios superiores dirigen y controlan a los inferiores. | [13](../../curriculum/modulos/modulo-13.md) |
 | **jerarquía de las normas** | El orden de importancia de las normas: si dos chocan, gana la de rango superior. | [09](../../curriculum/modulos/modulo-09.md), [12](../../curriculum/modulos/modulo-12.md) |
@@ -232,11 +231,10 @@
 | **principio de proporcionalidad** | Que una restricción de un derecho debe ser adecuada, necesaria y razonable frente al fin que busca. | [10](../../curriculum/modulos/modulo-10.md), [14](../../curriculum/modulos/modulo-14.md) |
 | **principio de publicidad** | Que los actos del Estado deben ser públicos y se pueden conocer. | [16](../../curriculum/modulos/modulo-16.md) |
 | **principio de subsidiariedad** | Idea de que el Estado debe intervenir sobre todo cuando las personas o grupos no pueden hacerlo por sí mismos. | [09](../../curriculum/modulos/modulo-09.md) |
-| **principio de tipicidad administrativa** | La conducta prohibida debe estar descrita para saber qué no hacer. | [14](../../curriculum/modulos/modulo-14.md) |
 | **probidad** | Actuar con honradez y anteponer el interés público al propio. | [15](../../curriculum/modulos/modulo-15.md) |
 | **probidad administrativa** | El deber de los funcionarios de actuar con honestidad, anteponiendo el interés general al personal. | [15](../../curriculum/modulos/modulo-15.md) |
 | **procedimiento administrativo** | La secuencia de pasos que sigue un organismo público para tomar una decisión. | [13](../../curriculum/modulos/modulo-13.md) |
-| **programa de cumplimiento ambiental o sectorial** | Plan que el infractor propone para corregir la falta bajo supervisión. | [14](../../curriculum/modulos/modulo-14.md) |
+| **programa de cumplimiento** | Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción. | [14](../../curriculum/modulos/modulo-14.md) |
 | **prohibición de tortura y tratos crueles** | Está prohibido torturar y dar tratos crueles o degradantes a cualquier persona, sin excepciones. | [10](../../curriculum/modulos/modulo-10.md) |
 | **promulgación y publicación de la ley** | La orden del Presidente de que una ley rige y su difusión oficial en el Diario Oficial. | [12](../../curriculum/modulos/modulo-12.md) |
 | **proyecto de acuerdo** | Una petición de la Cámara al Presidente, que no obliga pero expresa su postura. | [12](../../curriculum/modulos/modulo-12.md) |
@@ -260,10 +258,10 @@
 | **resolución sancionatoria** | Decisión que declara la infracción e impone la sanción. | [14](../../curriculum/modulos/modulo-14.md) |
 | **responsabilidad civil del Estado** | La obligación del Estado de indemnizar los daños que causa a las personas. | [14](../../curriculum/modulos/modulo-14.md) |
 | **responsabilidad constitucional de partidos** | La posibilidad de sancionar a un partido que atente contra los principios democráticos básicos. | [11](../../curriculum/modulos/modulo-11.md) |
+| **responsabilidad del Estado por error judicial** | Posibilidad de que el Estado indemnice a quien fue perjudicado por una decisión judicial errónea. | [14](../../curriculum/modulos/modulo-14.md) |
 | **responsabilidad del funcionario** | La obligación del funcionario de responder por sus faltas administrativas, civiles o penales. | [14](../../curriculum/modulos/modulo-14.md), [15](../../curriculum/modulos/modulo-15.md) |
 | **responsabilidad extracontractual del Estado** | La obligación del Estado de indemnizar daños que causa a las personas sin existir un contrato. | [14](../../curriculum/modulos/modulo-14.md) |
 | **responsabilidad objetiva** | Responsabilidad que existe aunque no haya culpa del causante, por el solo hecho del daño. | [14](../../curriculum/modulos/modulo-14.md) |
-| **responsabilidad por error judicial** | El Estado puede tener que indemnizar condenas o medidas gravemente erradas. | [14](../../curriculum/modulos/modulo-14.md) |
 | **responsable de datos** | La persona o empresa que decide cómo y para qué se usan los datos. | [16](../../curriculum/modulos/modulo-16.md) |
 | **sacrificio especial** | Cuando una actuación legítima del Estado perjudica de forma desigual a una persona y debe compensarla. | [14](../../curriculum/modulos/modulo-14.md) |
 | **sanción administrativa** | Un castigo que aplica un organismo público por infringir una norma, como una multa. | [14](../../curriculum/modulos/modulo-14.md) |

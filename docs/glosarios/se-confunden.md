@@ -16,7 +16,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**263 términos** con la advertencia de con qué no confundirlos. Los pares más habituales están en [conceptos frente a frente](pares.md).
+**272 términos** con la advertencia de con qué no confundirlos. Los pares más habituales están en [conceptos frente a frente](pares.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -25,7 +25,7 @@
 | **acción de reparación ambiental** | No es una indemnización: busca restaurar el ambiente, no compensar daños personales. | [57](../../curriculum/modulos/modulo-57.md) |
 | **acto arbitrario o ilegal** | Se confunde con inconstitucional: la protección requiere que se afecte un derecho protegido, no basta la mera ilegalidad. | [10](../../curriculum/modulos/modulo-10.md) |
 | **administración de la sociedad conyugal** | Es una materia con discusión de reforma: PENDIENTE DE VERIFICAR el texto vigente. | [23](../../curriculum/modulos/modulo-23.md) |
-| **admisibilidad del recurso** | La procedencia o fondo del recurso se decide después: un recurso admisible puede ser rechazado. | [83](../../curriculum/modulos/modulo-83.md) |
+| **admisibilidad del recurso** | El fondo (si el recurso debe ser acogido) se decide después: un recurso admisible puede ser rechazado. | [83](../../curriculum/modulos/modulo-83.md) |
 | **afinidad** | No es lo mismo que consanguinidad: aquí el vínculo nace del matrimonio, no de la sangre. | [23](../../curriculum/modulos/modulo-23.md) |
 | **ajustes razonables** | Se confunde con accesibilidad universal, que es general y no para un caso particular. | [61](../../curriculum/modulos/modulo-61.md) |
 | **alimentos** | Se confunde con la comida o el sustento básico; en Derecho de familia comprende lo necesario para la subsistencia, como habitación, vestido, salud y educación, según la posición social del alimentario. | [23](../../curriculum/modulos/modulo-23.md) |
@@ -63,6 +63,8 @@
 | **cómplice** | Se confunde con el encubridor, cuya ayuda ocurre después del delito. | [30](../../curriculum/modulos/modulo-30.md) |
 | **conciliación** | En el caso de la mediación, el mediador no propone soluciones como lo puede hacer el juez. | [23](../../curriculum/modulos/modulo-23.md), [26](../../curriculum/modulos/modulo-26.md), [28](../../curriculum/modulos/modulo-28.md) |
 | **concurso de delitos** | No es el concurso aparente de leyes, donde varias normas parecen aplicables pero solo una rige. | [30](../../curriculum/modulos/modulo-30.md), [31](../../curriculum/modulos/modulo-31.md) |
+| **conferencia de preparación del juicio** | Es un ejercicio de simulación. En los procesos chilenos las instancias legales se llaman audiencia de preparación del juicio oral o audiencia preparatoria, según la materia. | [82](../../curriculum/modulos/modulo-82.md) |
+| **confesión inducida** | Una confesión falsa es la que no es veraz; la inducida se define por la presión con que se obtuvo, sea o no veraz. | [81](../../curriculum/modulos/modulo-81.md) |
 | **consulta indígena** | No es lo mismo que la participación ciudadana general. | [57](../../curriculum/modulos/modulo-57.md), [90](../../curriculum/modulos/modulo-90.md) |
 | **contraexamen** | Es distinto del examen directo, que hace quien presentó al testigo. | [74](../../curriculum/modulos/modulo-74.md) |
 | **contrato a honorarios** | Se confunde con contrato de trabajo cuando hay horario, jefatura y control, pese al nombre. | [44](../../curriculum/modulos/modulo-44.md) |
@@ -74,13 +76,12 @@
 | **convención** | Se confunde con contrato, que es solo la convención que crea obligaciones. | [18](../../curriculum/modulos/modulo-18.md), [20](../../curriculum/modulos/modulo-20.md) |
 | **Convención de Viena sobre compraventa internacional de mercaderías** | Convención de Viena sobre el Derecho de los Tratados: otro texto distinto. | [71](../../curriculum/modulos/modulo-71.md) |
 | **convención probatoria** | No es un reconocimiento de culpabilidad. | [33](../../curriculum/modulos/modulo-33.md), [34](../../curriculum/modulos/modulo-34.md) |
-| **copia bit a bit** | No es copiar archivos con el explorador. | [42](../../curriculum/modulos/modulo-42.md) |
+| **copia bit a bit** | La imagen forense es la copia así obtenida y verificable; copiar archivos con el explorador no es una copia bit a bit. | [42](../../curriculum/modulos/modulo-42.md) |
 | **corporación** | Se diferencia de la fundación, que se basa en un patrimonio y no en las personas. | [17](../../curriculum/modulos/modulo-17.md), [88](../../curriculum/modulos/modulo-88.md) |
-| **corroboración** | No es repetir el mismo relato ante varias personas. | [34](../../curriculum/modulos/modulo-34.md) |
+| **corroboración** | No es repetir el mismo relato ante varias personas. | [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md) |
 | **Corte Penal Internacional** | Corte Internacional de Justicia: ésta juzga a Estados, no a personas. | [70](../../curriculum/modulos/modulo-70.md) |
 | **criminalística** | No es lo mismo que criminología, que estudia las causas sociales del delito. | [37](../../curriculum/modulos/modulo-37.md) |
 | **criterio de Kaldor-Hicks** | Se distingue del óptimo de Pareto, que no admite perjudicados. | [91](../../curriculum/modulos/modulo-91.md) |
-| **culpa del servicio** | La falta personal se atribuye al funcionario y puede concurrir con la del servicio. | [14](../../curriculum/modulos/modulo-14.md) |
 | **curador** | Se confunde con el tutor, que cuida a menores de edad. | [23](../../curriculum/modulos/modulo-23.md) |
 | **datos de tráfico** | No son el contenido. | [42](../../curriculum/modulos/modulo-42.md) |
 | **daño por caso fortuito** | Fuerza mayor, que se trata como equivalente en Chile. | [94](../../curriculum/modulos/modulo-94.md) |
@@ -124,14 +125,16 @@
 | **error de tipo I** | No confundir con el error de tipo penal. | [93](../../curriculum/modulos/modulo-93.md) |
 | **error sistemático** | No confundir con el error aleatorio. | [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md) |
 | **escena del crimen** | A veces el lugar del hallazgo no es el lugar donde ocurrió el hecho. | [37](../../curriculum/modulos/modulo-37.md) |
-| **especificidad de una prueba** | No es el principio de especialidad. | [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md) |
+| **especificidad de una prueba** | No confundir con la sensibilidad. | [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md) |
 | **Estado unitario** | Se confunde con centralismo: un Estado unitario puede estar descentralizado. | [09](../../curriculum/modulos/modulo-09.md) |
 | **evaluación ambiental estratégica** | Evaluación de un proyecto específico. | [57](../../curriculum/modulos/modulo-57.md) |
 | **evidencia exculpatoria** | La evidencia inculpatoria apunta en sentido contrario, a sostener la responsabilidad. | [81](../../curriculum/modulos/modulo-81.md) |
 | **exención tributaria** | No es lo mismo que no afectación, donde ni siquiera nace el hecho gravado. | [51](../../curriculum/modulos/modulo-51.md) |
-| **exoneración** | El indulto perdona o rebaja la pena, pero no declara que la persona sea inocente. | [81](../../curriculum/modulos/modulo-81.md) |
+| **exoneración** | No es el indulto, que perdona o rebaja la pena sin declarar inocencia. Tampoco es el sentido chileno de «exonerado político» (despedido por razones políticas). En materia penal chilena, ver sobreseimiento definitivo, absolución y revisión de la sentencia. | [81](../../curriculum/modulos/modulo-81.md) |
+| **exposición de motivos** | En Chile, los fundamentos de un proyecto de ley figuran en el mensaje (Presidente) o la moción (parlamentarios). | [06](../../curriculum/modulos/modulo-06.md) |
 | **factura** | No equivale a boleta: esta se entrega a consumidores finales. | [51](../../curriculum/modulos/modulo-51.md), [54](../../curriculum/modulos/modulo-54.md) |
 | **falso recuerdo** | No es lo mismo que mentir. | [39](../../curriculum/modulos/modulo-39.md) |
+| **falta de servicio** | La falta personal se atribuye al funcionario y puede concurrir con la del servicio. | [14](../../curriculum/modulos/modulo-14.md) |
 | **feriado anual** | No se pueden cambiar las vacaciones por dinero salvo término del contrato. | [44](../../curriculum/modulos/modulo-44.md) |
 | **firma electrónica simple** | No tiene el mismo valor que la firma electrónica avanzada. | [29](../../curriculum/modulos/modulo-29.md) |
 | **fuero parlamentario** | Se confunde con inviolabilidad, que protege las opiniones emitidas en el cargo. | [12](../../curriculum/modulos/modulo-12.md) |
@@ -157,13 +160,15 @@
 | **intervalo de confianza** | No es la probabilidad de que ese intervalo concreto contenga el valor. | [93](../../curriculum/modulos/modulo-93.md) |
 | **invalidación de actos administrativos** | Se confunde con la revocación, que se basa en razones de conveniencia. | [13](../../curriculum/modulos/modulo-13.md) |
 | **ius civile** | El ius gentium regía relaciones en que participaban extranjeros. | [02](../../curriculum/modulos/modulo-02.md) |
+| **ius puniendi en sede administrativa** | «Ius puniendi» a secas suele referirse a la potestad penal. | [14](../../curriculum/modulos/modulo-14.md) |
 | **junta de vigilancia (cuenca)** | No confundir con la junta de vecinos. | [58](../../curriculum/modulos/modulo-58.md) |
 | **laudo** | Corresponde al laudo arbitral definido en otros módulos. | [28](../../curriculum/modulos/modulo-28.md) |
 | **lectura fácil** | El lenguaje claro se dirige al público general; la lectura fácil, a necesidades específicas de accesibilidad. | [05](../../curriculum/modulos/modulo-05.md) |
 | **legado** | Se diferencia de la herencia, que abarca todo el patrimonio o una cuota. | [25](../../curriculum/modulos/modulo-25.md) |
 | **legatario** | El heredero recibe una cuota del todo; el legatario recibe algo específico. | [25](../../curriculum/modulos/modulo-25.md) |
 | **legibilidad** | La comprensibilidad además exige que el lector entienda qué debe hacer y qué efectos tiene. | [05](../../curriculum/modulos/modulo-05.md) |
-| **lex specialis** | La lex posterior atiende al momento en que se dictó la norma, no a su especialidad. | [05](../../curriculum/modulos/modulo-05.md) |
+| **lex posterior** | Es la forma latina del criterio cronológico; la lex specialis atiende a la especialidad. | [05](../../curriculum/modulos/modulo-05.md) |
+| **lex specialis** | Es la forma latina del criterio de especialidad. La lex posterior atiende al momento en que se dictó la norma, no a su especialidad. | [05](../../curriculum/modulos/modulo-05.md) |
 | **ley penal en blanco** | No es una ley incompleta o defectuosa: el complemento viene de otra norma. | [30](../../curriculum/modulos/modulo-30.md) |
 | **libertad de información** | Se confunde con la libertad de opinión, que protege las ideas y valoraciones y no la transmisión de hechos. | [10](../../curriculum/modulos/modulo-10.md), [16](../../curriculum/modulos/modulo-16.md) |
 | **licencia de uso** | No es una cesión, que transfiere el derecho. | [62](../../curriculum/modulos/modulo-62.md) |
@@ -175,11 +180,12 @@
 | **medida provisional sancionatoria** | No es una sanción: no presupone que la infracción esté acreditada. | [14](../../curriculum/modulos/modulo-14.md) |
 | **medidas de mitigación, reparación y compensación** | Mitigar, reparar y compensar no son sinónimos. | [57](../../curriculum/modulos/modulo-57.md) |
 | **medidas provisionales** | Las medidas cautelares las otorga la Comisión; las provisionales, la Corte. | [67](../../curriculum/modulos/modulo-67.md) |
-| **mejor alternativa a un acuerdo negociado** | Suele abreviarse como BATNA. | [95](../../curriculum/modulos/modulo-95.md) |
+| **mejor alternativa a un acuerdo negociado** | Suele abreviarse como BATNA. | [82](../../curriculum/modulos/modulo-82.md), [95](../../curriculum/modulos/modulo-95.md) |
 | **mera tenencia** | No es posesión, porque falta el ánimo de dueño. | [22](../../curriculum/modulos/modulo-22.md) |
 | **moral** | Una conducta inmoral no siempre es ilícita, ni toda conducta ilícita es inmoral. | [01](../../curriculum/modulos/modulo-01.md) |
 | **muerte presunta** | Se confunde con la muerte natural, que es el fallecimiento comprobado. | [17](../../curriculum/modulos/modulo-17.md), [25](../../curriculum/modulos/modulo-25.md) |
 | **muestra dubitada** | No confundir con muestra indubitada. | [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md) |
+| **muestra indubitada** | También llamada muestra de referencia; no es la contramuestra. | [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md) |
 | **mutuo** | Se diferencia del comodato, en que se devuelve la misma cosa. | [20](../../curriculum/modulos/modulo-20.md) |
 | **nacionalidad** | Se confunde con ciudadanía, que además exige edad y requisitos para votar y ser elegido. | [09](../../curriculum/modulos/modulo-09.md) |
 | **negociación distributiva** | Se confunde con la negociación integrativa, que busca ampliar el valor total en juego. | [74](../../curriculum/modulos/modulo-74.md), [95](../../curriculum/modulos/modulo-95.md) |
@@ -191,7 +197,7 @@
 | **norma supletoria** | No confundir con una norma «subsidiaria» de otra fuente. | [01](../../curriculum/modulos/modulo-01.md) |
 | **nulidad absoluta** | Se diferencia de la nulidad relativa, que sólo protege a ciertos afectados. | [18](../../curriculum/modulos/modulo-18.md) |
 | **nulidad matrimonial** | No es lo mismo que divorcio: la nulidad parte de un defecto original. | [23](../../curriculum/modulos/modulo-23.md) |
-| **objeto de la prueba** | No confundir con el medio de prueba. | [34](../../curriculum/modulos/modulo-34.md) |
+| **objeto de la prueba** | No confundir con el medio de prueba. | [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md) |
 | **obligación de medios** | Obligación de resultado. | [60](../../curriculum/modulos/modulo-60.md) |
 | **omisión impropia** | Se confunde con la omisión propia, que es un delito autónomo de no actuar. | [30](../../curriculum/modulos/modulo-30.md) |
 | **orientación sexual** | No es lo mismo que la identidad de género. | [86](../../curriculum/modulos/modulo-86.md) |
@@ -228,7 +234,9 @@
 | **prueba legal o tasada** | Se confunde con la sana crítica, donde el juez valora con reglas de lógica y experiencia. | [75](../../curriculum/modulos/modulo-75.md) |
 | **ratificación** | Firma: firmar un tratado no siempre obliga al Estado. | [68](../../curriculum/modulos/modulo-68.md) |
 | **ratio decidendi** | Se confunde con obiter dicta, comentarios laterales del tribunal. | [06](../../curriculum/modulos/modulo-06.md), [07](../../curriculum/modulos/modulo-07.md) |
+| **razón de oportunidades (odds ratio)** | No es el riesgo relativo ni la razón de verosimilitud. | [93](../../curriculum/modulos/modulo-93.md) |
 | **razón de verosimilitud** | No indica cuál hipótesis es más probable. | [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md) |
+| **reapertura del caso** | No es la reapertura de la investigación del proceso penal, que opera antes de la sentencia, ni la revisión de una sentencia firme, que tiene causales propias. | [81](../../curriculum/modulos/modulo-81.md) |
 | **reclamación ambiental** | Recurso administrativo ante la propia autoridad. | [57](../../curriculum/modulos/modulo-57.md) |
 | **reclusión nocturna y reclusión parcial** | No es el arresto domiciliario cautelar, que es una medida previa a la condena. | [31](../../curriculum/modulos/modulo-31.md) |
 | **recurso de amparo** | Se confunde con el recurso de protección, que ampara otros derechos distintos de la libertad personal. | [10](../../curriculum/modulos/modulo-10.md) |
@@ -249,9 +257,11 @@
 | **riesgo relativo** | No confundir con el riesgo absoluto. | [93](../../curriculum/modulos/modulo-93.md) |
 | **robo con intimidación** | Se confunde con el hurto, que no emplea fuerza ni intimidación. | [32](../../curriculum/modulos/modulo-32.md) |
 | **robo por sorpresa** | No es el robo con violencia, que emplea fuerza sobre la persona. | [32](../../curriculum/modulos/modulo-32.md) |
+| **rueda de reconocimiento** | Es una de las formas del reconocimiento de personas. | [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md), [81](../../curriculum/modulos/modulo-81.md) |
 | **separación judicial** | El matrimonio sigue vigente: no se pueden casar de nuevo. | [23](../../curriculum/modulos/modulo-23.md) |
 | **servidumbre de acueducto** | Servidumbre de tránsito, que permite pasar personas o vehículos. | [58](../../curriculum/modulos/modulo-58.md), [65](../../curriculum/modulos/modulo-65.md) |
 | **sesgo de resultado** | El sesgo retrospectivo afecta la percepción de previsibilidad; el de resultado, el juicio sobre la calidad de la decisión. | [81](../../curriculum/modulos/modulo-81.md) |
+| **sesgo de visión de túnel** | El sesgo de confirmación es el mecanismo mental; la visión de túnel es su efecto sostenido sobre toda una investigación. | [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md), [81](../../curriculum/modulos/modulo-81.md) |
 | **seudónimo** | No sustituye el nombre civil registrado. | [17](../../curriculum/modulos/modulo-17.md) |
 | **significación estadística** | No equivale a relevancia jurídica ni práctica. | [93](../../curriculum/modulos/modulo-93.md) |
 | **simulación tributaria** | Se confunde con elusión; la simulación implica ocultar la realidad del acto. | [51](../../curriculum/modulos/modulo-51.md) |
@@ -280,7 +290,6 @@
 | **valor p** | No es la probabilidad de que la hipótesis nula sea cierta. | [93](../../curriculum/modulos/modulo-93.md) |
 | **victimización primaria** | No es lo mismo que la secundaria, que causa la respuesta institucional. | [39](../../curriculum/modulos/modulo-39.md) |
 | **vigencia** | Se confunde con validez, que mira si la norma fue bien creada, y con eficacia, que mira si realmente se cumple. | [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md) |
-| **visión de túnel** | El sesgo de confirmación es el mecanismo mental; la visión de túnel es su efecto sostenido sobre toda una investigación. | [81](../../curriculum/modulos/modulo-81.md) |
 | **voto disidente** | El voto de prevención comparte la decisión, pero por razones distintas o adicionales. | [06](../../curriculum/modulos/modulo-06.md) |
 | **zona de catástrofe** | Estado de excepción constitucional de catástrofe. | [94](../../curriculum/modulos/modulo-94.md) |
 | **zona de sacrificio** | Zona saturada, que sí es una categoría legal. | [57](../../curriculum/modulos/modulo-57.md) |

@@ -207,7 +207,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-70 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+68 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
 - **[acreditación de laboratorio](../../docs/glosarios/letra-a.md):** Reconocimiento formal de que un laboratorio es competente para ciertos ensayos.
 - **[ADN de contacto](../../docs/glosarios/letra-a.md):** Rastro genético que queda al tocar algo.
@@ -220,7 +220,6 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[características individuales](../../docs/glosarios/letra-c.md):** Marcas propias de un objeto que ayudan a distinguirlo de otros iguales.
 - **[contaminación de la escena](../../docs/glosarios/letra-c.md):** Alteración de un lugar del delito que hace perder o confundir los rastros.
 - **[contramuestra](../../docs/glosarios/letra-c.md):** Porción de la muestra que se guarda para un análisis posterior.
-- **[contramuestra de referencia](../../docs/glosarios/letra-c.md):** Muestra de origen conocido con la que se compara un rastro.
 - **[contraperitaje](../../docs/glosarios/letra-c.md):** Segundo informe experto que revisa o rebate el primero.
 - **[cotejo dactilar](../../docs/glosarios/letra-c.md):** Comparación de una huella hallada con la de una persona conocida.
 - **[crestas papilares](../../docs/glosarios/letra-c.md):** Relieves de la piel de dedos, palmas y plantas que dejan huellas.
@@ -243,7 +242,6 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[huella latente](../../docs/glosarios/letra-h.md):** Huella dactilar casi invisible que se revela con técnicas especiales.
 - **[huella patente](../../docs/glosarios/letra-h.md):** Huella que se ve a simple vista.
 - **[indicio](../../docs/glosarios/letra-i.md):** Señal o rastro que sugiere que algo ocurrió, aunque por sí solo no lo prueba.
-- **[indicio material](../../docs/glosarios/letra-i.md):** Objeto o huella hallada que puede ayudar a entender lo ocurrido.
 - **[informe pericial](../../docs/glosarios/letra-i.md):** Documento escrito donde el perito explica su examen y conclusiones.
 - **[levantamiento de evidencia](../../docs/glosarios/letra-l.md):** Retiro cuidadoso de un rastro del lugar para llevarlo a análisis.
 - **[levantamiento del cadáver](../../docs/glosarios/letra-l.md):** Retiro oficial del cuerpo desde el lugar del hallazgo.

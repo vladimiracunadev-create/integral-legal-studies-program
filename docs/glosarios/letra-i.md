@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**188 términos**, con la versión simple y la técnica.
+**186 términos**, con la versión simple y la técnica.
 
 ### identidad de género
 
@@ -28,13 +28,6 @@ Experiencia personal del género, que puede o no corresponder con el sexo asigna
 
 - **En simple:** Vivencia interna de cada persona sobre su género.
 - **Módulos:** [86](../../curriculum/modulos/modulo-86.md)
-
-### identificación por rueda de reconocimiento
-
-Procedimiento de reconocimiento que requiere distractores adecuados, instrucciones neutras y registro de la seguridad expresada.
-
-- **En simple:** Pedir al testigo que señale a la persona entre varias parecidas.
-- **Módulos:** [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md)
 
 ### ignorantia juris non excusat
 
@@ -467,13 +460,6 @@ Elemento material o circunstancial que, mediante análisis y relacionado con otr
 
 - **En simple:** Señal o rastro que sugiere que algo ocurrió, aunque por sí solo no lo prueba.
 - **No confundir con:** Indicio y prueba no son sinónimos.
-- **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
-
-### indicio material
-
-Elemento físico vinculado posiblemente al hecho investigado, cuyo significado depende del análisis y del contexto.
-
-- **En simple:** Objeto o huella hallada que puede ayudar a entender lo ocurrido.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
 
 ### indicios de laboralidad
@@ -1071,7 +1057,7 @@ Conjunto de criterios y métodos (literal, sistemático, histórico, teleológic
 
 ### interpretación contra el redactor
 
-Regla interpretativa que, en los supuestos admitidos, resuelve la ambigüedad en perjuicio de la parte que propuso el texto.
+Regla que interpreta una cláusula ambigua contra la parte que la extendió o dictó; en el Código Civil exige que la ambigüedad provenga de la falta de una explicación que ella debió dar.
 
 - **En simple:** Si la cláusula es oscura, puede entenderse en contra de quien la redactó.
 - **Módulos:** [73](../../curriculum/modulos/modulo-73.md)
@@ -1317,11 +1303,12 @@ Facultad del Estado de crear delitos y aplicar penas. En un Estado de derecho es
 - **En simple:** Es el poder del Estado para castigar a quien comete un delito. Ese poder tiene límites que protegen a las personas.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
-### ius puniendi estatal
+### ius puniendi en sede administrativa
 
 Potestad punitiva del Estado que se manifiesta en el Derecho penal y en el administrativo sancionador, cada uno con sus órganos y garantías.
 
 - **En simple:** El poder del Estado para castigar, por delitos o infracciones.
+- **No confundir con:** «Ius puniendi» a secas suele referirse a la potestad penal.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### ius variandi

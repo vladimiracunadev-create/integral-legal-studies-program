@@ -20,12 +20,12 @@ El Derecho usa varios lenguajes a la vez: el de sus conceptos, el del foro, el d
 
 | Glosario | Para quién | Qué contiene | Entradas |
 |---|---|---|:-:|
-| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 3.287 |
-| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones y módulos | 3.287 |
+| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 3.273 |
+| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones y módulos | 3.273 |
 | 🗣️ [Vocabulario forense](VOCABULARIO_FORENSE.md) | Quien lee expedientes o asiste a audiencias | Todas las expresiones del foro | 590 |
 | 🔀 [Conceptos frente a frente](glosarios/pares.md) | Quien repasa para una evaluación | Pares que se confunden y su diferencia | 202 |
-| ⚖️ [Se suelen confundir](glosarios/se-confunden.md) | Quien duda de un término | Con qué no confundir cada uno | 263 |
-| 🔬 [Prueba, estadística y forense](glosarios/prueba-estadistica-forense.md) | Quien lee pericias | Prueba, cifras y ciencias forenses | 161 |
+| ⚖️ [Se suelen confundir](glosarios/se-confunden.md) | Quien duda de un término | Con qué no confundir cada uno | 272 |
+| 🔬 [Prueba, estadística y forense](glosarios/prueba-estadistica-forense.md) | Quien lee pericias | Prueba, cifras y ciencias forenses | 159 |
 | 🌐 [Inglés – español](glosarios/ingles.md) | Quien lee en inglés | Equivalencias y falsos amigos | 269 |
 | [📜 Latinismos](glosarios/latinismos.md) | Consulta rápida | Extracto del vocabulario forense | 98 |
 | [🔤 Siglas y abreviaturas](glosarios/siglas.md) | Consulta rápida | Extracto del vocabulario forense | 222 |
@@ -44,13 +44,13 @@ El mismo término puede cambiar de sentido según el área.
 | Bloque | Términos |
 |---|:-:|
 | [Bloque A · Fundamentos y método](glosarios/bloque-A.md) | 262 |
-| [Bloque B · Derecho público](glosarios/bloque-B.md) | 278 |
+| [Bloque B · Derecho público](glosarios/bloque-B.md) | 276 |
 | [Bloque C · Derecho privado y procesal civil](glosarios/bloque-C.md) | 588 |
-| [Bloque D · Penal, investigación y ciencias forenses](glosarios/bloque-D.md) | 511 |
+| [Bloque D · Penal, investigación y ciencias forenses](glosarios/bloque-D.md) | 509 |
 | [Bloque E · Laboral, empresa y finanzas](glosarios/bloque-E.md) | 490 |
 | [Bloque F · Sectores regulados y especiales](glosarios/bloque-F.md) | 346 |
 | [Bloque G · Internacional y comparado](glosarios/bloque-G.md) | 255 |
-| [Bloque H · Práctica profesional](glosarios/bloque-H.md) | 303 |
+| [Bloque H · Práctica profesional](glosarios/bloque-H.md) | 316 |
 | [Bloque I · Materias especiales y transversales](glosarios/bloque-I.md) | 421 |
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.

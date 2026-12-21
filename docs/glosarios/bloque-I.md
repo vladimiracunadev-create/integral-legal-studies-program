@@ -330,7 +330,7 @@
 | **quórum** | Número mínimo de asistentes para decidir. | [88](../../curriculum/modulos/modulo-88.md) |
 | **racionalidad económica** | Idea de que las personas eligen lo que más les conviene según costos y beneficios. | [91](../../curriculum/modulos/modulo-91.md) |
 | **Rapa Nui** | Nombre de la Isla de Pascua y de su pueblo originario, con un régimen legal especial para su territorio. | [85](../../curriculum/modulos/modulo-85.md) |
-| **razón de probabilidades (odds ratio)** | Comparación de cuán a favor está que algo ocurra en dos grupos. | [93](../../curriculum/modulos/modulo-93.md) |
+| **razón de oportunidades (odds ratio)** | Compara la ventaja de que algo ocurra frente a que no ocurra en dos grupos. | [93](../../curriculum/modulos/modulo-93.md) |
 | **razón de verosimilitud** | Comparación entre qué tan esperable es una prueba si una versión es cierta y si lo es la otra. | [93](../../curriculum/modulos/modulo-93.md) |
 | **razonamiento inductivo** | Partir de casos particulares para sacar una regla general probable. | [93](../../curriculum/modulos/modulo-93.md) |
 | **reclamación electoral** | Presentación para impugnar el resultado o el proceso de una elección. | [84](../../curriculum/modulos/modulo-84.md) |

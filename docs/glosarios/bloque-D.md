@@ -18,7 +18,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**511 términos** que se estudian en los módulos de este bloque.
+**509 términos** que se estudian en los módulos de este bloque.
 
 | Término | En palabras simples | Módulos |
 |---|---|---|
@@ -126,7 +126,6 @@
 | **contaminación de la escena** | Alteración de un lugar del delito que hace perder o confundir los rastros. | [37](../../curriculum/modulos/modulo-37.md) |
 | **contrabando** | Introducir o sacar mercancías del país evadiendo la aduana. | [41](../../curriculum/modulos/modulo-41.md) |
 | **contramuestra** | Porción de la muestra que se guarda para un análisis posterior. | [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md) |
-| **contramuestra de referencia** | Muestra de origen conocido con la que se compara un rastro. | [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md) |
 | **contraperitaje** | Segundo informe experto que revisa o rebate el primero. | [34](../../curriculum/modulos/modulo-34.md), [37](../../curriculum/modulos/modulo-37.md) |
 | **control de identidad** | Es cuando la policía pide a una persona que se identifique, en casos permitidos por la ley. | [36](../../curriculum/modulos/modulo-36.md) |
 | **Convención de Palermo** | Tratado internacional contra la delincuencia organizada. | [40](../../curriculum/modulos/modulo-40.md) |
@@ -274,7 +273,6 @@
 | **huella latente** | Huella dactilar casi invisible que se revela con técnicas especiales. | [37](../../curriculum/modulos/modulo-37.md) |
 | **huella patente** | Huella que se ve a simple vista. | [37](../../curriculum/modulos/modulo-37.md) |
 | **hurto** | Es llevarse algo que es de otra persona, sin su permiso, sin usar fuerza ni amenazas. | [32](../../curriculum/modulos/modulo-32.md) |
-| **identificación por rueda de reconocimiento** | Pedir al testigo que señale a la persona entre varias parecidas. | [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md) |
 | **imagen forense** | Copia exacta de un dispositivo digital para analizarla sin alterar el original. | [42](../../curriculum/modulos/modulo-42.md) |
 | **imputabilidad** | Es la capacidad de una persona para entender que lo que hace es ilícito y para controlar su conducta de acuerdo con ello. | [30](../../curriculum/modulos/modulo-30.md), [39](../../curriculum/modulos/modulo-39.md) |
 | **imputación objetiva** | Es una forma de decidir si un resultado le puede atribuir a quien actuó, según si creó un riesgo prohibido que terminó realmente en ese resultado. | [30](../../curriculum/modulos/modulo-30.md) |
@@ -284,7 +282,6 @@
 | **incertidumbre de medición** | Margen dentro del cual puede estar el valor real de algo medido. | [38](../../curriculum/modulos/modulo-38.md) |
 | **indemnidad sexual** | Es el derecho de niños y personas que no pueden consentir a no ser expuestos a conductas sexuales, para proteger su desarrollo. | [32](../../curriculum/modulos/modulo-32.md) |
 | **indicio** | Señal o rastro que sugiere que algo ocurrió, aunque por sí solo no lo prueba. | [37](../../curriculum/modulos/modulo-37.md) |
-| **indicio material** | Objeto o huella hallada que puede ayudar a entender lo ocurrido. | [37](../../curriculum/modulos/modulo-37.md) |
 | **inducción** | Es convencer a otra persona de cometer un delito que antes no pensaba cometer. | [30](../../curriculum/modulos/modulo-30.md) |
 | **indulto** | Es el perdón total o parcial de una pena concedido por la autoridad. | [31](../../curriculum/modulos/modulo-31.md) |
 | **indulto particular** | Perdón de la pena a una persona concreta. | [43](../../curriculum/modulos/modulo-43.md) |
@@ -469,6 +466,7 @@
 | **robo en lugar habitado** | Es entrar a una casa donde vive gente y llevarse cosas. | [32](../../curriculum/modulos/modulo-32.md) |
 | **robo por sorpresa** | Es quitar una cosa de las manos o del cuerpo de alguien de forma rápida e inesperada. | [32](../../curriculum/modulos/modulo-32.md) |
 | **rótulo de evidencia** | Etiqueta que identifica cada objeto recogido. | [37](../../curriculum/modulos/modulo-37.md) |
+| **rueda de reconocimiento** | Pedir al testigo que señale a la persona entre varias parecidas. | [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md) |
 | **sabotaje informático** | Dañar o inutilizar un sistema o sus datos. | [42](../../curriculum/modulos/modulo-42.md) |
 | **salida alternativa** | Es una forma de terminar un caso penal sin llegar a un juicio completo. | [33](../../curriculum/modulos/modulo-33.md) |
 | **salud mental** | Estado de bienestar psicológico de una persona. | [39](../../curriculum/modulos/modulo-39.md) |
@@ -504,7 +502,7 @@
 | **teoría del etiquetamiento** | Idea de que ser rotulado como delincuente puede reforzar esa conducta. | [39](../../curriculum/modulos/modulo-39.md) |
 | **terrorismo** | Violencia para sembrar miedo y presionar a la sociedad o al Estado. | [40](../../curriculum/modulos/modulo-40.md) |
 | **testigo de oídas** | Es un testigo que no vio los hechos, solo escuchó que otro se los contó. | [34](../../curriculum/modulos/modulo-34.md) |
-| **testigo experto** | Persona que presenció o entiende un hecho gracias a sus conocimientos especiales. | [34](../../curriculum/modulos/modulo-34.md) |
+| **testigo experto** | Testigo que presenció un hecho y, por sus conocimientos especiales, puede explicar mejor lo que vio. | [34](../../curriculum/modulos/modulo-34.md) |
 | **testigo hostil** | Testigo que responde en contra de quien lo presentó o evade sus preguntas. | [34](../../curriculum/modulos/modulo-34.md) |
 | **testigo protegido** | Testigo cuya identidad y seguridad se resguardan. | [40](../../curriculum/modulos/modulo-40.md) |
 | **tipicidad (penal)** | Es que lo que alguien hizo calce exactamente con la descripción de un delito que está en la ley. | [30](../../curriculum/modulos/modulo-30.md) |

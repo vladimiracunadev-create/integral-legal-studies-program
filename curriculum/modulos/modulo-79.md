@@ -243,8 +243,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[transparencia judicial](../../docs/glosarios/letra-t.md):** Que se pueda saber cómo funcionan y deciden los tribunales.
 - **[tribunal de primera instancia](../../docs/glosarios/letra-t.md):** Tribunal donde parte un juicio.
 - **[tribunal oral en lo penal](../../docs/glosarios/letra-t.md):** Tribunal de tres jueces que realiza el juicio oral y decide si hay condena.
+- **[unidad de administración de causas](../../docs/glosarios/letra-u.md):** El equipo que lleva el orden de las causas y sus registros.
 - **[unidad de atención de público](../../docs/glosarios/letra-u.md):** El lugar del tribunal donde se recibe y orienta a las personas.
-- **[unidad de causas](../../docs/glosarios/letra-u.md):** El equipo que lleva el orden de los expedientes.
 - **[unidad de sala](../../docs/glosarios/letra-u.md):** El equipo que asiste para que las audiencias funcionen.
 
 ## 🧪 Práctica y cierre

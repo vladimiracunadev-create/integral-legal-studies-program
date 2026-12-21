@@ -60,7 +60,7 @@
 | **consecuencia jurídica** | Lo que la regla ordena que suceda cuando se da la situación que describe, como una obligación, un permiso o una sanción. | [01](../../curriculum/modulos/modulo-01.md) |
 | **Consejo de Indias** | Organismo de la Corona que gobernaba los asuntos americanos desde España. | [02](../../curriculum/modulos/modulo-02.md) |
 | **considerando** | Cada razón o fundamento numerado que el juez expone en la sentencia. | [06](../../curriculum/modulos/modulo-06.md) |
-| **consideration** | En inglés jurídico, «consideration» es la contraprestación de un contrato, no una mera consideración. | [05](../../curriculum/modulos/modulo-05.md) |
+| **consideration** | En inglés jurídico contractual, «consideration» no suele significar «consideración»: es lo que cada parte entrega o promete a cambio, parecido a una contraprestación. | [05](../../curriculum/modulos/modulo-05.md) |
 | **Constitución** | La ley más importante del país: organiza el Estado y reconoce los derechos de las personas. | [01](../../curriculum/modulos/modulo-01.md), [02](../../curriculum/modulos/modulo-02.md) |
 | **Constitución de 1833** | Carta chilena del siglo XIX con un Ejecutivo fuerte y larga vigencia. | [02](../../curriculum/modulos/modulo-02.md) |
 | **constitucionalismo** | Movimiento y teoría que busca limitar el poder del Estado mediante una constitución. | [02](../../curriculum/modulos/modulo-02.md) |
@@ -83,7 +83,6 @@
 | **derecho indiano** | Derecho dictado por la Corona española para sus territorios de América. | [02](../../curriculum/modulos/modulo-02.md) |
 | **derecho privado** | Parte del Derecho que regula las relaciones entre particulares en condición de igualdad, como comprar, casarse o heredar. | [01](../../curriculum/modulos/modulo-01.md) |
 | **derecho público** | Parte del Derecho que regula al Estado y su relación con las personas, donde el Estado actúa con autoridad. | [01](../../curriculum/modulos/modulo-01.md) |
-| **derecho quiritario** | La forma más antigua y formal de propiedad romana, reservada a ciudadanos. | [02](../../curriculum/modulos/modulo-02.md) |
 | **Derecho romano** | Sistema jurídico de la antigua Roma, base de gran parte del Derecho occidental. | [02](../../curriculum/modulos/modulo-02.md) |
 | **derecho subjetivo** | Poder que una persona tiene, reconocido por la ley, para exigir algo o actuar de cierta manera. | [01](../../curriculum/modulos/modulo-01.md) |
 | **derecho sustantivo** | Normas que dicen qué derechos y deberes tienen las personas, no cómo se reclaman. | [01](../../curriculum/modulos/modulo-01.md) |
@@ -95,8 +94,8 @@
 | **Diario Oficial** | Publicación oficial donde se hacen públicas las leyes y otras normas para que empiecen a regir. | [08](../../curriculum/modulos/modulo-08.md) |
 | **Digesto** | La gran selección de opiniones de juristas romanos ordenada por Justiniano. | [02](../../curriculum/modulos/modulo-02.md) |
 | **disposición transitoria** | Regla que dice cómo pasar de la ley antigua a la nueva. | [08](../../curriculum/modulos/modulo-08.md) |
+| **doblete jurídico (legal doublet)** | Parejas de palabras casi iguales, típicas del inglés legal. | [05](../../curriculum/modulos/modulo-05.md) |
 | **doctrina** | Opiniones y estudios de los juristas sobre cómo entender y aplicar el Derecho. | [01](../../curriculum/modulos/modulo-01.md), [07](../../curriculum/modulos/modulo-07.md) |
-| **doublet jurídico** | Parejas de palabras casi iguales, típicas del inglés legal. | [05](../../curriculum/modulos/modulo-05.md) |
 | **dura lex sed lex** | La ley es dura, pero es la ley. | [05](../../curriculum/modulos/modulo-05.md) |
 | **edicto del pretor** | Anuncio del magistrado sobre cómo resolvería los casos durante su cargo. | [02](../../curriculum/modulos/modulo-02.md) |
 | **efecto inmediato de la ley** | Que una ley nueva rige desde que entra en vigencia para situaciones futuras y en curso. | [01](../../curriculum/modulos/modulo-01.md), [08](../../curriculum/modulos/modulo-08.md) |
@@ -228,6 +227,7 @@
 | **procedimiento formulario** | Sistema romano en que el magistrado fijaba por escrito qué debía resolver el juez. | [02](../../curriculum/modulos/modulo-02.md) |
 | **promulgación** | Acto del Presidente que declara que una ley existe y ordena publicarla. | [08](../../curriculum/modulos/modulo-08.md) |
 | **promulgación y publicación de la ley** | La orden del Presidente de que una ley rige y su difusión oficial en el Diario Oficial. | [01](../../curriculum/modulos/modulo-01.md) |
+| **propiedad quiritaria** | La forma más antigua y formal de propiedad romana, reservada a ciudadanos. | [02](../../curriculum/modulos/modulo-02.md) |
 | **proyecto de ley** | Propuesta de ley que se discute en el Congreso antes de ser aprobada. | [08](../../curriculum/modulos/modulo-08.md) |
 | **publicación de la ley** | Dar a conocer la ley en el Diario Oficial para que rija. | [08](../../curriculum/modulos/modulo-08.md) |
 | **rama del Derecho** | Cada gran área en que se ordena el estudio del Derecho, como el derecho civil, penal o laboral. | [01](../../curriculum/modulos/modulo-01.md) |
@@ -266,7 +266,7 @@
 | **tarjetas de estudio** | Fichas con pregunta por un lado y respuesta por otro. | [06](../../curriculum/modulos/modulo-06.md) |
 | **técnica legislativa** | Conjunto de reglas para redactar leyes de forma clara, ordenada y coherente. | [08](../../curriculum/modulos/modulo-08.md) |
 | **tecnicismo** | Palabra propia de una disciplina, con un sentido preciso. | [05](../../curriculum/modulos/modulo-05.md) |
-| **término de arte** | Palabra con un sentido propio del oficio, distinto del corriente. | [05](../../curriculum/modulos/modulo-05.md) |
+| **tecnicismo jurídico (term of art)** | Palabra con un sentido propio del oficio, distinto del corriente. | [05](../../curriculum/modulos/modulo-05.md) |
 | **territorialidad de la ley** | Principio según el cual la ley chilena rige en el territorio de Chile para todos los que están en él. | [01](../../curriculum/modulos/modulo-01.md) |
 | **texto refundido** | Versión que reúne en un solo texto una ley con sus modificaciones, ordenada oficialmente. | [08](../../curriculum/modulos/modulo-08.md) |
 | **textura abierta** | Toda regla tiene zonas dudosas donde su aplicación no es obvia. | [03](../../curriculum/modulos/modulo-03.md), [05](../../curriculum/modulos/modulo-05.md) |

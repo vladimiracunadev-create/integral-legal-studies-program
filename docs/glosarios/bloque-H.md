@@ -18,7 +18,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**303 términos** que se estudian en los módulos de este bloque.
+**316 términos** que se estudian en los módulos de este bloque.
 
 | Término | En palabras simples | Módulos |
 |---|---|---|
@@ -30,7 +30,7 @@
 | **acta de acuerdo posterior al fallo** | Escrito donde las partes fijan cómo cumplirán o ajustarán lo decidido. | [83](../../curriculum/modulos/modulo-83.md) |
 | **acta de inicio del proyecto** | Documento breve que fija qué se hará, con qué alcance, quién y cómo se revisará. | [83](../../curriculum/modulos/modulo-83.md) |
 | **actualización normativa** | Revisión de qué cambios en leyes o fallos afectan un tema. | [83](../../curriculum/modulos/modulo-83.md) |
-| **administración ciega del reconocimiento** | Quien dirige el reconocimiento no sabe quién es el sospechoso, para no dar pistas. | [81](../../curriculum/modulos/modulo-81.md) |
+| **administración doble ciego del reconocimiento** | Quien muestra las fotos tampoco sabe quién es el sospechoso. | [81](../../curriculum/modulos/modulo-81.md) |
 | **administrador de tribunal** | Profesional que organiza recursos, agenda y personal del tribunal. | [79](../../curriculum/modulos/modulo-79.md) |
 | **admisibilidad del recurso** | Si el recurso cumple los requisitos para que el tribunal lo estudie. | [83](../../curriculum/modulos/modulo-83.md) |
 | **agenda de vencimientos** | Calendario de fechas límite de los casos. | [78](../../curriculum/modulos/modulo-78.md) |
@@ -40,8 +40,7 @@
 | **alegato ante tribunal superior** | Exposición oral de los abogados ante los jueces que revisan una resolución. | [74](../../curriculum/modulos/modulo-74.md) |
 | **alegato de clausura** | Discurso final del abogado, que resume por qué el tribunal debe darle la razón. | [74](../../curriculum/modulos/modulo-74.md) |
 | **alta dirección pública** | Sistema de concursos para nombrar a jefes y directivos del Estado según perfiles y evaluaciones. | [76](../../curriculum/modulos/modulo-76.md) |
-| **alucinación de la IA** | Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen. | [80](../../curriculum/modulos/modulo-80.md) |
-| **alucinación de la inteligencia artificial** | Cuando una herramienta de IA inventa datos, citas o fallos que suenan reales. | [83](../../curriculum/modulos/modulo-83.md) |
+| **alucinación de la IA** | Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen. | [80](../../curriculum/modulos/modulo-80.md), [83](../../curriculum/modulos/modulo-83.md) |
 | **análisis de incidentes sin culpa** | Revisar un error para aprender de él, sin partir buscando a quién castigar. | [81](../../curriculum/modulos/modulo-81.md) |
 | **análisis de la motivación** | Revisar si la sentencia explica de verdad por qué decidió así. | [83](../../curriculum/modulos/modulo-83.md) |
 | **anteproyecto de ley** | Borrador de una ley antes de presentarlo formalmente. | [73](../../curriculum/modulos/modulo-73.md) |
@@ -51,6 +50,7 @@
 | **audiencia fallida** | Audiencia citada que no se puede realizar. | [79](../../curriculum/modulos/modulo-79.md) |
 | **audiencia remota** | Audiencia en que uno o más participantes intervienen por videoconferencia. | [74](../../curriculum/modulos/modulo-74.md), [79](../../curriculum/modulos/modulo-79.md) |
 | **audiencia telemática** | Audiencia realizada por videollamada, en que las personas participan desde distintos lugares. | [74](../../curriculum/modulos/modulo-74.md), [79](../../curriculum/modulos/modulo-79.md) |
+| **autenticación de la prueba** | Demostrar que un objeto o documento es lo que se dice que es. | [75](../../curriculum/modulos/modulo-75.md) |
 | **autenticación del usuario** | Comprobar que quien entra al sistema es quien dice ser. | [79](../../curriculum/modulos/modulo-79.md) |
 | **automatización de documentos** | Crear contratos o escritos a partir de plantillas rellenando solo algunos datos. | [80](../../curriculum/modulos/modulo-80.md) |
 | **ayudas visuales** | Imágenes, esquemas o planos que se usan en una audiencia para explicar mejor lo que se dice. | [74](../../curriculum/modulos/modulo-74.md) |
@@ -94,16 +94,19 @@
 | **confianza del testigo** | La seguridad con que alguien afirma algo no garantiza que sea cierto. | [81](../../curriculum/modulos/modulo-81.md) |
 | **conflicto de interés** | Situación en que un abogado no puede ayudar a una persona porque sus intereses chocan con los de otra a quien también representa o ayudó. | [77](../../curriculum/modulos/modulo-77.md), [78](../../curriculum/modulos/modulo-78.md) |
 | **conflicto de interés en la clínica** | Cuando atender a alguien choca con deberes hacia otro o con intereses propios. | [82](../../curriculum/modulos/modulo-82.md) |
+| **conocimiento científicamente afianzado** | Saber respaldado por la ciencia que el tribunal no puede contradecir al valorar la prueba. | [75](../../curriculum/modulos/modulo-75.md) |
 | **consentimiento informado del cliente** | El cliente decide después de entender opciones, riesgos y costos. | [83](../../curriculum/modulos/modulo-83.md) |
 | **contaminación de la muestra** | Cuando a una muestra le llega material ajeno y el resultado deja de ser confiable. | [81](../../curriculum/modulos/modulo-81.md) |
 | **contaminación del testimonio** | Cuando lo que el testigo oye o ve después termina metido en su recuerdo. | [81](../../curriculum/modulos/modulo-81.md) |
 | **contraexamen** | Las preguntas que el abogado de la otra parte hace al testigo para ponerlo a prueba. | [74](../../curriculum/modulos/modulo-74.md) |
+| **contraperitaje** | Segundo informe experto que revisa o rebate el primero. | [75](../../curriculum/modulos/modulo-75.md) |
 | **contrato inteligente** | Programa que ejecuta automáticamente lo pactado cuando se cumple una condición. | [80](../../curriculum/modulos/modulo-80.md) |
 | **control de calidad del texto jurídico** | Revisión final de un escrito para corregir errores, citas y claridad antes de presentarlo. | [73](../../curriculum/modulos/modulo-73.md) |
 | **control de cambios** | Función que muestra lo agregado o borrado en un borrador. | [73](../../curriculum/modulos/modulo-73.md) |
 | **control de versiones del documento** | Saber cuál es el borrador vigente y qué cambió. | [73](../../curriculum/modulos/modulo-73.md) |
 | **convicción del juez** | Seguridad que alcanza el juez, después de revisar la prueba, de que algo ocurrió o no. | [75](../../curriculum/modulos/modulo-75.md) |
 | **correo de envío profesional** | Mensaje breve y claro que acompaña un documento. | [73](../../curriculum/modulos/modulo-73.md) |
+| **corroboración** | Apoyo que una prueba recibe de otra independiente. | [75](../../curriculum/modulos/modulo-75.md) |
 | **Corte de Apelaciones** | Tribunal que revisa lo resuelto por juzgados y ve ciertos recursos y acciones. | [76](../../curriculum/modulos/modulo-76.md) |
 | **Corte Suprema** | El tribunal más alto del país, que revisa recursos y supervigila a los demás tribunales. | [76](../../curriculum/modulos/modulo-76.md) |
 | **costo de cobranza** | Lo que cuesta intentar cobrar, que puede superar lo recuperable. | [83](../../curriculum/modulos/modulo-83.md) |
@@ -125,6 +128,8 @@
 | **dificultad progresiva** | Empezar con casos simples y subir poco a poco. | [82](../../curriculum/modulos/modulo-82.md) |
 | **dilema ético** | Situación donde dos deberes chocan y hay que decidir con criterio. | [77](../../curriculum/modulos/modulo-77.md) |
 | **distribución de causas** | Forma en que se asigna cada caso al juez que lo verá. | [79](../../curriculum/modulos/modulo-79.md) |
+| **efecto de anclaje** | La primera cifra escuchada arrastra las estimaciones posteriores. | [75](../../curriculum/modulos/modulo-75.md) |
+| **efecto de focalización en el arma** | Un arma acapara la atención y se recuerdan peor otros detalles. | [81](../../curriculum/modulos/modulo-81.md) |
 | **embalaje de evidencia** | Forma de guardar y sellar un rastro para que no se dañe ni se cambie. | [75](../../curriculum/modulos/modulo-75.md) |
 | **encargo profesional simulado** | Definir qué pide el cliente ficticio y hasta dónde llega el servicio. | [82](../../curriculum/modulos/modulo-82.md) |
 | **entregable** | El producto concreto que hay que presentar al terminar una etapa. | [83](../../curriculum/modulos/modulo-83.md) |
@@ -153,7 +158,7 @@
 | **fiscal** | Abogado del Ministerio Público que investiga delitos y sostiene la acusación. | [76](../../curriculum/modulos/modulo-76.md) |
 | **fiscalía interna de empresa** | Equipo legal de una empresa. | [78](../../curriculum/modulos/modulo-78.md) |
 | **flujo de separación de usuarios** | Rutas distintas en el edificio para que ciertas personas no se crucen. | [79](../../curriculum/modulos/modulo-79.md) |
-| **foco en el arma** | Ante un arma, la persona mira el arma y recuerda menos la cara. | [81](../../curriculum/modulos/modulo-81.md) |
+| **fuente de prueba** | La persona o cosa que ya contiene la información antes del juicio. | [75](../../curriculum/modulos/modulo-75.md) |
 | **fundamentación de agravios** | Explicación que da quien recurre sobre qué le perjudica de la resolución y por qué está equivocada. | [73](../../curriculum/modulos/modulo-73.md) |
 | **fundamentos de derecho** | Las normas y razones jurídicas que apoyan lo que se pide. | [73](../../curriculum/modulos/modulo-73.md) |
 | **gestión de casos** | Forma de organizar los datos, documentos y tareas de cada caso. | [78](../../curriculum/modulos/modulo-78.md) |
@@ -163,6 +168,7 @@
 | **grabación de audiencia** | El registro en audio o video de lo ocurrido en la sala. | [79](../../curriculum/modulos/modulo-79.md) |
 | **guion de simulación** | Documento con los hechos, roles y reglas de un ejercicio. | [82](../../curriculum/modulos/modulo-82.md) |
 | **hecho controvertido** | Hecho que las partes no están de acuerdo en si ocurrió o cómo ocurrió, y que por eso debe probarse. | [75](../../curriculum/modulos/modulo-75.md) |
+| **hecho notorio** | Hecho tan conocido que no requiere ser probado. | [75](../../curriculum/modulos/modulo-75.md) |
 | **hecho pertinente** | Hecho que tiene relación directa con lo que se discute en el juicio. | [75](../../curriculum/modulos/modulo-75.md) |
 | **hito del proyecto** | Punto de control que marca que una etapa importante quedó terminada. | [83](../../curriculum/modulos/modulo-83.md) |
 | **hoja de hechos** | Resumen ordenado de lo que pasó, con su fuente y lo que aún falta. | [82](../../curriculum/modulos/modulo-82.md) |
@@ -205,13 +211,15 @@
 | **matriz de decisión de recurrir** | Cuadro para comparar si conviene impugnar: probabilidades, costos, plazos y riesgos. | [83](../../curriculum/modulos/modulo-83.md) |
 | **matriz de hechos y pruebas** | Cuadro que une cada hecho con la prueba que lo demuestra. | [82](../../curriculum/modulos/modulo-82.md) |
 | **matriz de responsables** | Cuadro que dice quién hace, quién revisa y a quién se informa cada tarea. | [83](../../curriculum/modulos/modulo-83.md) |
+| **máximas de la experiencia** | Enseñanzas generales de la vida usadas para razonar sobre la prueba. | [75](../../curriculum/modulos/modulo-75.md) |
 | **mediación comunitaria** | Ayuda de un tercero neutral para que vecinos o grupos conversen y resuelvan un conflicto cotidiano. | [74](../../curriculum/modulos/modulo-74.md) |
 | **medio de prueba** | Forma permitida por la ley de demostrar ante el tribunal que algo ocurrió, como un documento o un testigo. | [75](../../curriculum/modulos/modulo-75.md) |
-| **mejor alternativa al acuerdo negociado** | Lo mejor que se puede hacer si no hay acuerdo; sirve de piso para negociar. | [82](../../curriculum/modulos/modulo-82.md) |
+| **mejor alternativa a un acuerdo negociado** | La mejor opción que tienes si la negociación fracasa. | [82](../../curriculum/modulos/modulo-82.md) |
 | **memorando de análisis del caso** | Informe interno que resume hechos, derecho, riesgos y camino recomendado. | [82](../../curriculum/modulos/modulo-82.md) |
 | **memorando jurídico** | Nota interna que resume un problema legal, las normas y los riesgos para que otro abogado decida. | [73](../../curriculum/modulos/modulo-73.md) |
 | **memoria histórica judicial** | Recordar cómo actuó la justicia en momentos graves para no repetir sus faltas. | [81](../../curriculum/modulos/modulo-81.md) |
 | **metadatos del archivo** | Datos ocultos de un documento, como autor o versiones anteriores. | [73](../../curriculum/modulos/modulo-73.md) |
+| **metapericia** | Informe que evalúa cómo se hizo otra pericia. | [75](../../curriculum/modulos/modulo-75.md) |
 | **método del caso** | Aprender estudiando un asunto concreto: qué pasó, qué se decidió y qué habría podido hacerse mejor. | [81](../../curriculum/modulos/modulo-81.md) |
 | **minuta de técnica legislativa** | Documento que explica y revisa cómo está redactado un proyecto. | [73](../../curriculum/modulos/modulo-73.md) |
 | **modelo de cobro** | Forma en que se calculan los honorarios, por hora, tarifa fija o por resultado. | [78](../../curriculum/modulos/modulo-78.md) |
@@ -226,14 +234,16 @@
 | **nota al pie** | Texto breve al final de la página para fuentes o aclaraciones. | [73](../../curriculum/modulos/modulo-73.md) |
 | **notificación electrónica** | Aviso oficial de una resolución enviado por correo o sistema digital. | [79](../../curriculum/modulos/modulo-79.md) |
 | **objeción** | Reclamo que hace un abogado en pleno juicio para impedir una pregunta o prueba que considera indebida. | [74](../../curriculum/modulos/modulo-74.md) |
+| **objeto de la prueba** | Los hechos que hay que demostrar en un juicio. | [75](../../curriculum/modulos/modulo-75.md) |
 | **observador de la simulación** | Participante que no actúa: mira, anota y comenta. | [82](../../curriculum/modulos/modulo-82.md) |
 | **Oficina Judicial Virtual** | Plataforma web del Poder Judicial para seguir causas y presentar escritos por internet. | [79](../../curriculum/modulos/modulo-79.md) |
 | **ofrecimiento de prueba** | Etapa en que las partes dicen qué pruebas quieren presentar en el juicio. | [75](../../curriculum/modulos/modulo-75.md), [82](../../curriculum/modulos/modulo-82.md) |
 | **oratoria forense** | Arte de hablar en juicios y audiencias de manera clara, ordenada y convincente. | [74](../../curriculum/modulos/modulo-74.md) |
-| **otrosí redactado** | Petición adicional que se agrega después de la principal en un escrito. | [73](../../curriculum/modulos/modulo-73.md) |
+| **otrosí** | Petición adicional que se agrega después de la principal en un escrito. | [73](../../curriculum/modulos/modulo-73.md) |
 | **pacto de cuota litis** | Acuerdo en que el abogado cobra solo un porcentaje de lo que se gane en el juicio. | [77](../../curriculum/modulos/modulo-77.md), [78](../../curriculum/modulos/modulo-78.md) |
 | **párrafo de una sola idea** | Cada párrafo trata un punto y lo desarrolla. | [73](../../curriculum/modulos/modulo-73.md) |
 | **peritaje estadístico** | Opinión de un experto que usa estadística para aclarar un hecho en un juicio. | [75](../../curriculum/modulos/modulo-75.md) |
+| **perito de parte** | Experto que una de las partes presenta para que informe. | [75](../../curriculum/modulos/modulo-75.md) |
 | **petición subsidiaria** | Lo que se pide por si no se acoge lo principal. | [73](../../curriculum/modulos/modulo-73.md) |
 | **petitorio** | La parte final donde se pide concretamente lo que se quiere. | [73](../../curriculum/modulos/modulo-73.md) |
 | **plan de desarrollo profesional** | Metas concretas para seguir aprendiendo, con pasos y fechas. | [83](../../curriculum/modulos/modulo-83.md) |
@@ -253,6 +263,8 @@
 | **procurador del número** | Oficial auxiliar de la justicia cuya función legal es representar a las partes en juicio. No es lo mismo que un abogado. | [76](../../curriculum/modulos/modulo-76.md) |
 | **programa de formación judicial** | Curso de la Academia Judicial que por regla general hay que aprobar para ser juez de letras. | [76](../../curriculum/modulos/modulo-76.md) |
 | **protección de datos personales** | Reglas para cuidar la información privada de las personas. | [80](../../curriculum/modulos/modulo-80.md) |
+| **prueba de cargo** | Prueba que apoya la acusación. | [75](../../curriculum/modulos/modulo-75.md) |
+| **prueba de descargo** | Prueba que favorece al acusado. | [75](../../curriculum/modulos/modulo-75.md) |
 | **prueba directa** | Prueba que muestra el hecho mismo, por ejemplo un testigo que lo vio. | [75](../../curriculum/modulos/modulo-75.md) |
 | **prueba electrónica** | Prueba que consiste en información digital, como correos, mensajes, fotos o registros informáticos. | [75](../../curriculum/modulos/modulo-75.md), [80](../../curriculum/modulos/modulo-80.md) |
 | **prueba habilitante** | Examen previo que algunas instituciones piden dentro de sus concursos; la Defensoría Penal Pública publica uno. | [76](../../curriculum/modulos/modulo-76.md) |
@@ -287,14 +299,17 @@
 | **rol de la causa** | El número que identifica un juicio en el tribunal. | [79](../../curriculum/modulos/modulo-79.md) |
 | **rotación de roles** | Turnarse para hacer de demandante, demandado, testigo o juez. | [82](../../curriculum/modulos/modulo-82.md) |
 | **rúbrica de evaluación** | Tabla con los criterios y niveles para calificar un desempeño. | [82](../../curriculum/modulos/modulo-82.md) |
-| **rueda de reconocimiento** | Mostrar al testigo varias personas parecidas para ver si identifica a alguna. | [81](../../curriculum/modulos/modulo-81.md) |
+| **rueda de reconocimiento** | Pedir al testigo que señale a la persona entre varias parecidas. | [81](../../curriculum/modulos/modulo-81.md) |
 | **sala de entrevista especial** | Lugar acondicionado para que niños o víctimas declaren con menos tensión. | [79](../../curriculum/modulos/modulo-79.md) |
 | **sala de testigos reservada** | Espacio para que un testigo o víctima espere sin encontrarse con la otra parte. | [79](../../curriculum/modulos/modulo-79.md) |
 | **sana crítica** | Es la forma en que los jueces valoran la prueba: usando la lógica, la experiencia y el conocimiento científico, y explicando por qué. | [75](../../curriculum/modulos/modulo-75.md) |
 | **secreto profesional** | Deber del abogado de no revelar lo que su cliente le confía. | [77](../../curriculum/modulos/modulo-77.md) |
 | **sesgo algorítmico** | Error sistemático de un programa que perjudica a ciertos grupos. | [80](../../curriculum/modulos/modulo-80.md) |
 | **sesgo cognitivo** | Error mental habitual que nos hace razonar o decidir con inclinaciones sin darnos cuenta. | [75](../../curriculum/modulos/modulo-75.md) |
+| **sesgo contextual** | Información del caso que influye en la opinión de un experto sin que lo note. | [75](../../curriculum/modulos/modulo-75.md) |
 | **sesgo de resultado** | Juzgar una decisión solo por cómo terminó, no por lo que se sabía al tomarla. | [81](../../curriculum/modulos/modulo-81.md) |
+| **sesgo de visión de túnel** | Aferrarse a una sola explicación y dejar de mirar las demás. | [81](../../curriculum/modulos/modulo-81.md) |
+| **sesgo retrospectivo** | Ver algo como previsible solo porque ya se sabe cómo terminó. | [75](../../curriculum/modulos/modulo-75.md) |
 | **sesión de cierre reflexivo** | Conversación después del ejercicio sobre qué salió bien y qué cambiar. | [82](../../curriculum/modulos/modulo-82.md) |
 | **simulación de audiencia** | Práctica en que estudiantes actúan una audiencia como si fuera real. | [82](../../curriculum/modulos/modulo-82.md) |
 | **sobreafirmación pericial** | Cuando el perito dice con más seguridad de lo que su método permite. | [81](../../curriculum/modulos/modulo-81.md) |
@@ -305,8 +320,7 @@
 | **tabla de agravios** | Cuadro que junta cada defecto del fallo con el perjuicio y lo que se pide. | [83](../../curriculum/modulos/modulo-83.md) |
 | **tasa de resolución** | Cuántas causas se cierran en relación con las que entran. | [79](../../curriculum/modulos/modulo-79.md) |
 | **técnica legislativa** | Conjunto de reglas para redactar leyes de forma clara, ordenada y coherente. | [73](../../curriculum/modulos/modulo-73.md) |
-| **teoría del caso** | Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley. | [74](../../curriculum/modulos/modulo-74.md), [75](../../curriculum/modulos/modulo-75.md) |
-| **teoría del caso del proyecto** | El relato que une hechos, pruebas y derecho para explicar por qué se pide algo. | [83](../../curriculum/modulos/modulo-83.md) |
+| **teoría del caso** | Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley. | [74](../../curriculum/modulos/modulo-74.md), [75](../../curriculum/modulos/modulo-75.md), [83](../../curriculum/modulos/modulo-83.md) |
 | **término de causas** | Asuntos que el tribunal cierra en un período. | [79](../../curriculum/modulos/modulo-79.md) |
 | **término definido** | Palabra que el documento define y luego usa siempre igual. | [73](../../curriculum/modulos/modulo-73.md) |
 | **tiempo de tramitación** | Cuánto demora una causa desde que entra hasta que termina. | [79](../../curriculum/modulos/modulo-79.md) |
@@ -317,13 +331,12 @@
 | **tribunal de primera instancia** | Tribunal donde parte un juicio. | [79](../../curriculum/modulos/modulo-79.md) |
 | **tribunal oral en lo penal** | Tribunal de tres jueces que realiza el juicio oral y decide si hay condena. | [79](../../curriculum/modulos/modulo-79.md) |
 | **tribunal simulado** | Personas que hacen de jueces en un ejercicio y resuelven o comentan. | [82](../../curriculum/modulos/modulo-82.md) |
+| **unidad de administración de causas** | El equipo que lleva el orden de las causas y sus registros. | [79](../../curriculum/modulos/modulo-79.md) |
 | **unidad de atención de público** | El lugar del tribunal donde se recibe y orienta a las personas. | [79](../../curriculum/modulos/modulo-79.md) |
-| **unidad de causas** | El equipo que lleva el orden de los expedientes. | [79](../../curriculum/modulos/modulo-79.md) |
 | **unidad de sala** | El equipo que asiste para que las audiencias funcionen. | [79](../../curriculum/modulos/modulo-79.md) |
 | **uniformidad terminológica** | Usar la misma palabra para la misma cosa en todo el texto. | [73](../../curriculum/modulos/modulo-73.md) |
 | **verificación humana** | Revisión que hace una persona de lo que produjo una IA antes de usarlo. | [77](../../curriculum/modulos/modulo-77.md), [80](../../curriculum/modulos/modulo-80.md) |
 | **vicios del lenguaje forense** | Defectos comunes al escribir en Derecho, como frases enredadas, palabras innecesarias o expresiones antiguas. | [73](../../curriculum/modulos/modulo-73.md) |
-| **visión de túnel** | Aferrarse a un sospechoso o a una teoría y dejar de mirar otras posibilidades. | [81](../../curriculum/modulos/modulo-81.md) |
 | **vista de la causa** | Audiencia en que una Corte escucha a los abogados antes de resolver un recurso. | [74](../../curriculum/modulos/modulo-74.md), [76](../../curriculum/modulos/modulo-76.md) |
 
 <!-- pie:inicio -->

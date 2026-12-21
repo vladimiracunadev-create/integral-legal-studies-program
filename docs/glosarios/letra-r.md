@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**251 términos**, con la versión simple y la técnica.
+**250 términos**, con la versión simple y la técnica.
 
 ### racionalidad económica
 
@@ -80,11 +80,12 @@ Distinción de la técnica del precedente: la ratio decidendi es el fundamento j
 - **En simple:** La razón central de un fallo y los comentarios laterales que contiene.
 - **Módulos:** [72](../../curriculum/modulos/modulo-72.md)
 
-### razón de probabilidades (odds ratio)
+### razón de oportunidades (odds ratio)
 
-Cociente entre las odds de un resultado en grupos expuestos y no expuestos; difiere del riesgo relativo cuando el resultado es frecuente.
+Cociente entre las oportunidades (odds: probabilidad de que ocurra dividida por la de que no ocurra) de un resultado en expuestos y no expuestos; difiere del riesgo relativo cuando el resultado es frecuente.
 
-- **En simple:** Comparación de cuán a favor está que algo ocurra en dos grupos.
+- **En simple:** Compara la ventaja de que algo ocurra frente a que no ocurra en dos grupos.
+- **No confundir con:** No es el riesgo relativo ni la razón de verosimilitud.
 - **Módulos:** [93](../../curriculum/modulos/modulo-93.md)
 
 ### razón de verosimilitud
@@ -149,6 +150,7 @@ Corriente que estudia el Derecho a partir de su aplicación efectiva por tribuna
 Nueva revisión de una investigación o decisión por las vías que el ordenamiento permite, ante hechos o pruebas relevantes, con respeto de la cosa juzgada y sus excepciones.
 
 - **En simple:** Volver a examinar un asunto porque aparecen antecedentes nuevos.
+- **No confundir con:** No es la reapertura de la investigación del proceso penal, que opera antes de la sentencia, ni la revisión de una sentencia firme, que tiene causales propias.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
 
 ### rebeldía
@@ -756,7 +758,7 @@ Inscripción obligatoria de productos farmacéuticos y otros ante la autoridad s
 
 ### registros de actividad (logs)
 
-Ficheros que consignan eventos con marcas de tiempo, útiles para reconstruir accesos si se preservan íntegros.
+Archivos que consignan eventos con marcas de tiempo, útiles para reconstruir accesos si se preservan íntegros.
 
 - **En simple:** Anotaciones automáticas de lo que ocurre en un sistema.
 - **Módulos:** [42](../../curriculum/modulos/modulo-42.md)
@@ -1337,7 +1339,7 @@ Responsabilidad por hecho ajeno de quien tiene la dirección de la actividad por
 Obligación del Estado de reparar daños por errores judiciales graves, en los términos de la Constitución y la ley.
 
 - **En simple:** Posibilidad de que el Estado indemnice a quien fue perjudicado por una decisión judicial errónea.
-- **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md), [81](../../curriculum/modulos/modulo-81.md)
 
 ### responsabilidad del funcionario
 
@@ -1431,13 +1433,6 @@ Responsabilidad de una persona por los daños causados por otros que están bajo
 
 - **En simple:** Es responder por daños causados por otra persona bajo nuestro cuidado, como un hijo.
 - **Módulos:** [21](../../curriculum/modulos/modulo-21.md)
-
-### responsabilidad por error judicial
-
-Régimen excepcional de reparación por decisiones judiciales que cumplen las exigencias constitucionales y legales, verificables en la fuente oficial.
-
-- **En simple:** El Estado puede tener que indemnizar condenas o medidas gravemente erradas.
-- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### responsabilidad por hecho propio
 
@@ -1797,10 +1792,11 @@ Instrumento que describe dimensiones evaluadas y niveles de logro observables, p
 
 ### rueda de reconocimiento
 
-Diligencia de identificación en que se exhibe al testigo un conjunto de personas, entre ellas el sospechoso, con resguardos destinados a evitar sugerencias y falsas identificaciones.
+Procedimiento de reconocimiento que requiere distractores adecuados, instrucciones neutras y registro de la seguridad expresada.
 
-- **En simple:** Mostrar al testigo varias personas parecidas para ver si identifica a alguna.
-- **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
+- **En simple:** Pedir al testigo que señale a la persona entre varias parecidas.
+- **No confundir con:** Es una de las formas del reconocimiento de personas.
+- **Módulos:** [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md), [81](../../curriculum/modulos/modulo-81.md)
 
 <!-- pie:inicio -->
 ---

@@ -319,7 +319,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[litigio de alto impacto](../../docs/glosarios/letra-l.md):** Caso elegido para producir un cambio más allá de las partes.
 - **[litigio estratégico](../../docs/glosarios/letra-l.md):** Llevar un caso a tribunales para lograr cambios que beneficien a muchas personas.
 - **[matriz de hechos y pruebas](../../docs/glosarios/letra-m.md):** Cuadro que une cada hecho con la prueba que lo demuestra.
-- **[mejor alternativa al acuerdo negociado](../../docs/glosarios/letra-m.md):** Lo mejor que se puede hacer si no hay acuerdo; sirve de piso para negociar.
+- **[mejor alternativa a un acuerdo negociado](../../docs/glosarios/letra-m.md):** La mejor opción que tienes si la negociación fracasa.
 - **[memorando de análisis del caso](../../docs/glosarios/letra-m.md):** Informe interno que resume hechos, derecho, riesgos y camino recomendado.
 - **[observador de la simulación](../../docs/glosarios/letra-o.md):** Participante que no actúa: mira, anota y comenta.
 - **[ofrecimiento de prueba](../../docs/glosarios/letra-o.md):** Etapa en que las partes dicen qué pruebas quieren presentar en el juicio.

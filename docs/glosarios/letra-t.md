@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**149 términos**, con la versión simple y la técnica.
+**148 términos**, con la versión simple y la técnica.
 
 ### tabla de agravios
 
@@ -143,6 +143,13 @@ Término de significado específico en el ámbito jurídico, que puede diferir d
 - **En simple:** Palabra propia de una disciplina, con un sentido preciso.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
+### tecnicismo jurídico (term of art)
+
+Expresión cuyo significado está fijado por la técnica jurídica y que no debe reemplazarse por sinónimos aparentes sin alterar el sentido.
+
+- **En simple:** Palabra con un sentido propio del oficio, distinto del corriente.
+- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
+
 ### teletrabajo
 
 Prestación de servicios laborales, total o parcialmente, fuera de las instalaciones de la empresa mediante tecnologías de la información y comunicación. Se asocia a reglas especiales sobre jornada, acuerdo escrito y derecho a desconexión.
@@ -204,14 +211,7 @@ Doctrina que admite revisar un contrato ante hechos sobrevinientes e imprevisibl
 Visión unitaria y estratégica que cada parte construye sobre los hechos, la prueba y el derecho aplicable, que guía su actuación en el juicio. Integra una dimensión fáctica, una jurídica y una probatoria.
 
 - **En simple:** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [74](../../curriculum/modulos/modulo-74.md), [75](../../curriculum/modulos/modulo-75.md)
-
-### teoría del caso del proyecto
-
-Hipótesis coherente que integra la versión fáctica, el fundamento jurídico y los medios de prueba, y que orienta todas las decisiones del proyecto.
-
-- **En simple:** El relato que une hechos, pruebas y derecho para explicar por qué se pide algo.
-- **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [74](../../curriculum/modulos/modulo-74.md), [75](../../curriculum/modulos/modulo-75.md), [83](../../curriculum/modulos/modulo-83.md)
 
 ### teoría del etiquetamiento
 
@@ -240,13 +240,6 @@ Término del contrato antes de su vencimiento por mutuo acuerdo, incumplimiento 
 
 - **En simple:** El fin de un contrato público antes de lo previsto, por una causa específica.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
-
-### término de arte
-
-Expresión cuyo significado está fijado por la técnica jurídica y que no debe reemplazarse por sinónimos aparentes sin alterar el sentido.
-
-- **En simple:** Palabra con un sentido propio del oficio, distinto del corriente.
-- **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### término de causas
 
@@ -378,13 +371,13 @@ Testigo cuyo conocimiento proviene de lo que le informó un tercero, no de su pe
 
 Declarante que, además de relatar lo percibido, aporta apreciaciones apoyadas en su formación; su régimen se distingue del perito.
 
-- **En simple:** Persona que presenció o entiende un hecho gracias a sus conocimientos especiales.
+- **En simple:** Testigo que presenció un hecho y, por sus conocimientos especiales, puede explicar mejor lo que vio.
 - **No confundir con:** No confundir con perito.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
 
 ### testigo hostil
 
-Declarante cuya actitud adversa permite, según las reglas aplicables, usar preguntas más dirigidas.
+Declarante cuya actitud adversa dificulta el examen de quien lo presentó. Figura de la doctrina de litigación comparada; el permiso para hacerle preguntas sugestivas en Chile se verifica en la fuente oficial.
 
 - **En simple:** Testigo que responde en contra de quien lo presentó o evade sus preguntas.
 - **Módulos:** [34](../../curriculum/modulos/modulo-34.md)

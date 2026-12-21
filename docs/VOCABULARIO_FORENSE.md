@@ -27,8 +27,8 @@
 | actor del proceso | 37 |
 | tipo de audiencia | 37 |
 | jerga | 37 |
-| sigla | 186 |
-| abreviatura | 36 |
+| sigla | 185 |
+| abreviatura | 37 |
 
 ## Latinismo
 
@@ -454,7 +454,7 @@
 | **CA** | Corte de Apelaciones. | Tribunal que revisa resoluciones de primera instancia. |
 | **CADH** | Convención Americana sobre Derechos Humanos. | Argumentación de derechos humanos. |
 | **CAJ** | Corporación de Asistencia Judicial. | Servicio de asistencia jurídica gratuita. |
-| **CAPJ** | Corporación Administrativa del Poder Judicial. | Gestión y peritos o recursos del Poder Judicial. |
+| **CAPJ** | Corporación Administrativa del Poder Judicial. | Administración de recursos, personal e informática del Poder Judicial. |
 | **CBR** | Conservador de Bienes Raíces. | Oficina de registro de inmuebles. |
 | **CC** | Código Civil. | Se cita en materias de derecho civil. |
 | **CCI** | Cámara de Comercio Internacional. | Arbitraje y usos del comercio. |
@@ -474,7 +474,7 @@
 | **CODIS** | Combined DNA Index System, sistema de índice de perfiles de ADN del FBI. | Literatura de genética forense. |
 | **COMPIN** | Comisión de Medicina Preventiva e Invalidez. | Licencias médicas. |
 | **CONADI** | Corporación Nacional de Desarrollo Indígena. | Derecho indígena. |
-| **CONAF** | Corporación Nacional Forestal. | Bosques e incendios forestales. |
+| **CONAF** | Corporación Nacional Forestal (se prevé su reemplazo por el Servicio Nacional Forestal; verificar en la fuente oficial su entrada en funcionamiento). | Bosques e incendios forestales. |
 | **Corte IDH** | Corte Interamericana de Derechos Humanos. | Citas de sentencias y opiniones consultivas. |
 | **COT** | Código Orgánico de Tribunales. | Se cita al hablar de organización y competencia de tribunales. |
 | **CP** | Código Penal. | Se cita en materias penales. |
@@ -525,7 +525,7 @@
 | **ISO** | Organización Internacional de Normalización. | Normas técnicas y certificaciones. |
 | **ISP** | Instituto de Salud Pública. | Análisis de laboratorio y medicamentos. |
 | **IVA** | Impuesto al Valor Agregado. | Facturación y Derecho tributario. |
-| **JG** | Juzgado de Garantía. | Carpetas y resoluciones penales. |
+| **JG** | Juzgado de Garantía. | Resoluciones y audiencias penales. |
 | **JPL** | Juzgado de Policía Local. | Infracciones y consumo. |
 | **LABOCAR** | Laboratorio de Criminalística de Carabineros. | Informes periciales. |
 | **LACRIM** | Laboratorio de Criminalística de la Policía de Investigaciones. | Informes periciales. |
@@ -539,7 +539,6 @@
 | **MOP** | Ministerio de Obras Públicas. | Obras, concesiones y aguas. |
 | **MP** | Ministerio Público. | Organismo que dirige la investigación penal. |
 | **MPD** | Modelo de prevención de delitos. | Cumplimiento penal empresarial. |
-| **N.º** | Número. | Citas y expedientes. |
 | **NNA** | Niños, niñas y adolescentes. | Informes y resoluciones de familia y penales. |
 | **OACI** | Organización de Aviación Civil Internacional. | Derecho aeronáutico. |
 | **OCDE** | Organización para la Cooperación y el Desarrollo Económicos. | Estándares de gobernanza, tributación y anticorrupción. |
@@ -573,7 +572,7 @@
 | **SEIA** | Sistema de Evaluación de Impacto Ambiental. | Tramitación ambiental de proyectos. |
 | **SENADIS** | Servicio Nacional de la Discapacidad. | Inclusión y discapacidad. |
 | **SENAMA** | Servicio Nacional del Adulto Mayor. | Personas mayores. |
-| **SENAME** | Servicio Nacional de Menores (institución reemplazada en sus funciones por nuevos servicios). | Antecedentes y causas anteriores. |
+| **SENAME** | Servicio Nacional de Menores (institución reemplazada; sus funciones pasaron al Servicio Nacional de Protección Especializada a la Niñez y Adolescencia y al Servicio Nacional de Reinserción Social Juvenil). | Antecedentes y causas anteriores. |
 | **SENAPRED** | Servicio Nacional de Prevención y Respuesta ante Desastres. | Emergencias. |
 | **SENCE** | Servicio Nacional de Capacitación y Empleo. | Capacitación y franquicias. |
 | **SENDA** | Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol. | Programas y tratamiento. |
@@ -649,6 +648,7 @@
 | **inc.** | Inciso, parte de un artículo. | Se usa al citar normas. |
 | **lit.** | Letra de un artículo o literal. | Se usa al citar normas. |
 | **Ltda.** | Limitada: sociedad de responsabilidad limitada. | Nombre social. |
+| **N.º** | Número. | Citas y expedientes. |
 | **ob. cit.** | Obra citada. | Se usa en notas al pie. |
 | **Of. Ord.** | Oficio ordinario. | Comunicaciones entre organismos. |
 | **op. cit.** | Obra citada, forma latina (opere citato); equivale a «ob. cit.». | Se usa en notas al pie. |

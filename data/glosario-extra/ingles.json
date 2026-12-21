@@ -449,7 +449,7 @@
  {
   "ingles": "Charter",
   "espanol": "carta fundamental; estatuto constitutivo",
-  "nota": "En derecho internacional la «UN Charter» es la Carta; no es un «charter» de vuelo en este contexto.",
+  "nota": "En derecho internacional, «UN Charter» es la Carta de las Naciones Unidas.",
   "falso_amigo": false,
   "modulos": [
    66,
@@ -721,7 +721,7 @@
  {
   "ingles": "Court",
   "espanol": "tribunal",
-  "nota": "«Courtyard» es patio; «court» judicial no es «corte» solo de alzada.",
+  "nota": "«Court» designa cualquier tribunal, no solo una corte de alzada.",
   "falso_amigo": false,
   "modulos": [
    79
@@ -833,7 +833,7 @@
  {
   "ingles": "Deposition",
   "espanol": "declaración previa al juicio bajo juramento",
-  "nota": "Trámite anglosajón distinto de la deposición ordinaria en Chile.",
+  "nota": "Interrogatorio bajo juramento fuera del tribunal y antes del juicio; no es la simple declaración de un testigo en la audiencia chilena.",
   "falso_amigo": true,
   "modulos": [
    72
@@ -874,7 +874,8 @@
   "nota": "Igual que «dismiss», depende del contexto.",
   "falso_amigo": false,
   "modulos": [
-   44
+   44,
+   26
   ]
  },
  {
@@ -1349,8 +1350,8 @@
  {
   "ingles": "Insurance policy",
   "espanol": "póliza de seguro",
-  "nota": "«Policy» sola puede ser póliza o política.",
-  "falso_amigo": true,
+  "nota": "En seguros, «policy» es la póliza.",
+  "falso_amigo": false,
   "modulos": [
    55
   ]
@@ -1610,8 +1611,8 @@
  },
  {
   "ingles": "Manslaughter",
-  "espanol": "homicidio sin las agravantes de «murder»",
-  "nota": "La clasificación difiere de la chilena.",
+  "espanol": "homicidio sin la intención o malicia propia de «murder»",
+  "nota": "Puede ser voluntario o involuntario; no equivale a una figura chilena única.",
   "falso_amigo": false,
   "modulos": [
    32,
@@ -1792,8 +1793,8 @@
  {
   "ingles": "Parole",
   "espanol": "libertad condicional",
-  "nota": "No es «palabra».",
-  "falso_amigo": true,
+  "nota": "Libertad anticipada bajo condiciones tras cumplir parte de la pena; distinta de «probation», que sustituye o evita el encierro.",
+  "falso_amigo": false,
   "modulos": [
    43
   ]
@@ -1875,8 +1876,8 @@
  {
   "ingles": "Policy",
   "espanol": "política; póliza",
-  "nota": "No confundir con «police» (policía).",
-  "falso_amigo": false,
+  "nota": "No es «policía» (police).",
+  "falso_amigo": true,
   "modulos": [
    55,
    91
@@ -1913,10 +1914,11 @@
  {
   "ingles": "Prescription",
   "espanol": "prescripción adquisitiva; receta médica",
-  "nota": "Para la prescripción extintiva se usa con frecuencia «statute of limitations».",
+  "nota": "En common law se usa sobre todo para derechos adquiridos por uso prolongado, como servidumbres; la extintiva suele ser «statute of limitations».",
   "falso_amigo": true,
   "modulos": [
    19,
+   22,
    60
   ]
  },
@@ -2013,7 +2015,7 @@
  {
   "ingles": "Punitive damages",
   "espanol": "daños punitivos",
-  "nota": "No forman parte de la regla general chilena de reparación; se verifica en la fuente oficial.",
+  "nota": "Sanción civil adicional propia del common law; no forma parte de la regla general chilena de reparación.",
   "falso_amigo": false,
   "modulos": [
    21,
@@ -2351,7 +2353,7 @@
  {
   "ingles": "Trial",
   "espanol": "juicio oral; juicio en primera instancia",
-  "nota": "No es un «trial» de ensayo en este contexto.",
+  "nota": "En otros contextos «trial» significa ensayo o prueba (clinical trial).",
   "falso_amigo": false,
   "modulos": [
    34,

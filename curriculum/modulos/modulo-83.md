@@ -216,7 +216,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[acta de inicio del proyecto](../../docs/glosarios/letra-a.md):** Documento breve que fija qué se hará, con qué alcance, quién y cómo se revisará.
 - **[actualización normativa](../../docs/glosarios/letra-a.md):** Revisión de qué cambios en leyes o fallos afectan un tema.
 - **[admisibilidad del recurso](../../docs/glosarios/letra-a.md):** Si el recurso cumple los requisitos para que el tribunal lo estudie.
-- **[alucinación de la inteligencia artificial](../../docs/glosarios/letra-a.md):** Cuando una herramienta de IA inventa datos, citas o fallos que suenan reales.
+- **[alucinación de la IA](../../docs/glosarios/letra-a.md):** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
 - **[análisis de la motivación](../../docs/glosarios/letra-a.md):** Revisar si la sentencia explica de verdad por qué decidió así.
 - **[bitácora del proyecto](../../docs/glosarios/letra-b.md):** Diario breve de decisiones, cambios y motivos durante el trabajo.
 - **[calendario de pagos](../../docs/glosarios/letra-c.md):** Lista de cuánto y cuándo debe pagarse según lo acordado.
@@ -247,7 +247,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[registro de verificación de fuentes](../../docs/glosarios/letra-r.md):** Tabla que muestra cada cita, dónde se comprobó y cuándo.
 - **[retroalimentación entre pares](../../docs/glosarios/letra-r.md):** Comentarios de compañeros para mejorar el trabajo de cada uno.
 - **[tabla de agravios](../../docs/glosarios/letra-t.md):** Cuadro que junta cada defecto del fallo con el perjuicio y lo que se pide.
-- **[teoría del caso del proyecto](../../docs/glosarios/letra-t.md):** El relato que une hechos, pruebas y derecho para explicar por qué se pide algo.
+- **[teoría del caso](../../docs/glosarios/letra-t.md):** Es la historia coherente que cada parte presenta en el juicio sobre qué pasó, apoyada en las pruebas y en la ley.
 
 ## 🧪 Práctica y cierre
 

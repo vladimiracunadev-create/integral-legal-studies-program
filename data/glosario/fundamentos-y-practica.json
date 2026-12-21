@@ -446,7 +446,8 @@
   "tecnica": "Salida de un modelo de lenguaje que presenta información falsa como si fuera cierta, incluyendo normas, fallos o citas inexistentes, razón por la cual toda cita producida con IA debe verificarse en fuentes oficiales.",
   "modulos": [
    80,
-   7
+   7,
+   83
   ]
  },
  {
@@ -554,7 +555,8 @@
   "simple": "La mejor opción que tienes si la negociación fracasa.",
   "tecnica": "Concepto de negociación que designa el curso de acción más favorable disponible si no se alcanza acuerdo, y que determina el límite hasta donde conviene ceder.",
   "modulos": [
-   95
+   95,
+   82
   ],
   "confundir": "Suele abreviarse como BATNA."
  },

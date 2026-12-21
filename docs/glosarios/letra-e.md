@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**202 términos**, con la versión simple y la técnica.
+**201 términos**, con la versión simple y la técnica.
 
 ### ecosistema
 
@@ -55,14 +55,14 @@ Nivel educativo previo a la enseñanza básica, con regulación y reconocimiento
 Sesgo cognitivo por el que un valor inicial condiciona el juicio numérico aunque sea arbitrario.
 
 - **En simple:** La primera cifra escuchada arrastra las estimaciones posteriores.
-- **Módulos:** [39](../../curriculum/modulos/modulo-39.md), [93](../../curriculum/modulos/modulo-93.md)
+- **Módulos:** [39](../../curriculum/modulos/modulo-39.md), [75](../../curriculum/modulos/modulo-75.md), [93](../../curriculum/modulos/modulo-93.md)
 
 ### efecto de focalización en el arma
 
 Fenómeno descrito en psicología del testimonio por el que un objeto amenazante reduce la codificación de rasgos periféricos.
 
 - **En simple:** Un arma acapara la atención y se recuerdan peor otros detalles.
-- **Módulos:** [39](../../curriculum/modulos/modulo-39.md)
+- **Módulos:** [39](../../curriculum/modulos/modulo-39.md), [81](../../curriculum/modulos/modulo-81.md)
 
 ### efecto inmediato de la ley
 
@@ -702,7 +702,7 @@ Categoría de conservación que se aplica a especies con riesgo alto de desapare
 Proporción de casos verdaderamente negativos que el método identifica como negativos.
 
 - **En simple:** Capacidad de un examen para descartar lo que no está presente.
-- **No confundir con:** No es el principio de especialidad.
+- **No confundir con:** No confundir con la sensibilidad.
 - **Módulos:** [38](../../curriculum/modulos/modulo-38.md), [93](../../curriculum/modulos/modulo-93.md)
 
 ### espectro radioeléctrico
@@ -1304,13 +1304,6 @@ Comunicación de cooperación judicial por la que un tribunal solicita a una aut
 - **En simple:** Solicitud de un tribunal a otro de otro país para que realice una diligencia, como notificar o tomar declaración.
 - **Módulos:** [69](../../curriculum/modulos/modulo-69.md)
 
-### eximente de fuerza mayor administrativa
-
-Acontecimiento externo que no pudo preverse ni resistirse y que interrumpe la imputación del incumplimiento o del daño.
-
-- **En simple:** Un hecho imprevisible e irresistible puede excluir la responsabilidad.
-- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
-
 ### eximente de responsabilidad
 
 Circunstancia que excluye o limita la responsabilidad, como el caso fortuito o la culpa de la víctima.
@@ -1330,7 +1323,7 @@ Comienzo de la personalidad de la persona natural, que la ley fija en el nacimie
 Declaración o resultado que libera de responsabilidad a quien había sido imputado o condenado, habitualmente tras antecedentes que desvirtúan la base de la decisión.
 
 - **En simple:** Reconocer que una persona condenada o acusada no era responsable.
-- **No confundir con:** El indulto perdona o rebaja la pena, pero no declara que la persona sea inocente.
+- **No confundir con:** No es el indulto, que perdona o rebaja la pena sin declarar inocencia. Tampoco es el sentido chileno de «exonerado político» (despedido por razones políticas). En materia penal chilena, ver sobreseimiento definitivo, absolución y revisión de la sentencia.
 - **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
 
 ### exordio
@@ -1373,6 +1366,7 @@ Operación de salida de bienes o prestación de servicios a personas fuera del t
 Explicación de los antecedentes, finalidades y líneas de un proyecto o texto normativo, útil para interpretar sin reemplazar el tenor de la norma.
 
 - **En simple:** La parte que cuenta por qué se quiso dictar una norma.
+- **No confundir con:** En Chile, los fundamentos de un proyecto de ley figuran en el mensaje (Presidente) o la moción (parlamentarios).
 - **Módulos:** [06](../../curriculum/modulos/modulo-06.md)
 
 ### expropiación

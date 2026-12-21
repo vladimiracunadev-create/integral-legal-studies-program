@@ -71,7 +71,7 @@
 | **Case law** | jurisprudencia | En inglés «jurisprudence» es otra cosa: la filosofía del Derecho. |
 | **Chambers** | despacho del juez; oficina de abogados | «In chambers» es en privado, fuera de sala. |
 | **Charge** | cargo, imputación; gravamen | No es «carga» en sentido general; en penal es la imputación de un delito. |
-| **Charter** | carta fundamental; estatuto constitutivo | En derecho internacional la «UN Charter» es la Carta; no es un «charter» de vuelo en este contexto. |
+| **Charter** | carta fundamental; estatuto constitutivo | En derecho internacional, «UN Charter» es la Carta de las Naciones Unidas. |
 | **Chattel** | bien mueble | Término tradicional del common law. |
 | **Claim** | pretensión, demanda, reclamo | «Claim» puede ser la pretensión, el derecho alegado o el siniestro reclamado. |
 | **Claimant** | demandante, reclamante | Usado sobre todo en Reino Unido y en arbitraje. |
@@ -100,7 +100,7 @@
 | **Corporation** ⚠️ | sociedad de capital, corporación | No equivale a la corporación chilena sin fines de lucro: en inglés suele ser una sociedad con fines comerciales. |
 | **Counsel** | abogado, asesor jurídico | «General counsel» es el jefe legal de una organización. |
 | **Count** | cargo de una acusación; recuento | «Three counts» son tres cargos. |
-| **Court** | tribunal | «Courtyard» es patio; «court» judicial no es «corte» solo de alzada. |
+| **Court** | tribunal | «Court» designa cualquier tribunal, no solo una corte de alzada. |
 | **Covenant** | pacto, compromiso contractual | Obligación asumida en un contrato o instrumento. |
 | **Crime** ⚠️ | delito | En Chile «crimen» designa los delitos de mayor gravedad; «crime» en inglés es cualquier delito. |
 | **Cross-examination** | contraexamen | Interrogatorio de la parte contraria. |
@@ -112,7 +112,7 @@
 | **Default** | incumplimiento, mora; rebeldía | «Default judgment» es fallo dictado sin comparecencia del demandado. |
 | **Defendant** | demandado o acusado | Se traduce según sea civil o penal. |
 | **Demand** ⚠️ | requerimiento, exigencia | No es «demanda» judicial: esa es «lawsuit» o «complaint». |
-| **Deposition** ⚠️ | declaración previa al juicio bajo juramento | Trámite anglosajón distinto de la deposición ordinaria en Chile. |
+| **Deposition** ⚠️ | declaración previa al juicio bajo juramento | Interrogatorio bajo juramento fuera del tribunal y antes del juicio; no es la simple declaración de un testigo en la audiencia chilena. |
 | **Deprivation** | privación | «Deprivation of liberty» es privación de libertad. |
 | **Discovery** ⚠️ | exhibición y obtención de prueba previa al juicio | No es «descubrimiento» en general; en Chile no existe en igual amplitud. |
 | **Dismiss** | desestimar; despedir | Según se trate de una demanda o de un trabajador. |
@@ -167,7 +167,7 @@
 | **Injury** ⚠️ | lesión, daño | No es injuria, que es «insult» o «slander». |
 | **Insolvency** | insolvencia | Incapacidad de pagar las obligaciones. |
 | **Instrument** | instrumento, documento jurídico | Puede ser un título o un tratado. |
-| **Insurance policy** ⚠️ | póliza de seguro | «Policy» sola puede ser póliza o política. |
+| **Insurance policy** | póliza de seguro | En seguros, «policy» es la póliza. |
 | **Intellectual property** ⚠️ | propiedad intelectual | En inglés abarca también patentes y marcas; en Chile se distingue de la propiedad industrial. |
 | **Intent** | intención, dolo | En penal anglosajón «intent» se acerca al dolo, sin coincidencia plena. |
 | **Interim measures** | medidas provisionales | Protegen mientras se decide el fondo. |
@@ -195,7 +195,7 @@
 | **Litigation** | litigio, litigación | Actividad de resolver disputas ante tribunales. |
 | **Magistrate** ⚠️ | juez de menor jerarquía | No equivale a «magistrado» de tribunal superior en el uso chileno. |
 | **Malpractice** | negligencia profesional | Responsabilidad por mala práctica. |
-| **Manslaughter** | homicidio sin las agravantes de «murder» | La clasificación difiere de la chilena. |
+| **Manslaughter** | homicidio sin la intención o malicia propia de «murder» | Puede ser voluntario o involuntario; no equivale a una figura chilena única. |
 | **Merger** | fusión | En contratos, «merger clause» es la cláusula de integridad. |
 | **Minor** | menor de edad | Como adjetivo es «menor» en importancia. |
 | **Minutes** ⚠️ | acta de una reunión | No son «minutos» en este uso. |
@@ -214,7 +214,7 @@
 | **Ombudsman** | defensor del pueblo o de usuarios | Figura cuyo alcance varía entre países. |
 | **Ordinance** | ordenanza | Norma local o de rango inferior. |
 | **Overrule** | revocar un precedente; rechazar una objeción | Depende del contexto. |
-| **Parole** ⚠️ | libertad condicional | No es «palabra». |
+| **Parole** | libertad condicional | Libertad anticipada bajo condiciones tras cumplir parte de la pena; distinta de «probation», que sustituye o evita el encierro. |
 | **Party** ⚠️ | parte | En un juicio o contrato; no es «fiesta» aquí. |
 | **Patent** | patente de invención | No es la patente municipal chilena, que es un permiso de funcionamiento. |
 | **Penalty** | sanción, multa; cláusula penal | En contratos common law, «penalty» puede ser inexigible a diferencia de la cláusula penal. |
@@ -223,11 +223,11 @@
 | **Plaintiff** | demandante | Parte que inicia la demanda civil. |
 | **Plea** | declaración de culpabilidad o inocencia; alegación | No es «pleito», que es «lawsuit». |
 | **Pleadings** | escritos de alegaciones | Demanda, contestación y escritos afines. |
-| **Policy** | política; póliza | No confundir con «police» (policía). |
+| **Policy** ⚠️ | política; póliza | No es «policía» (police). |
 | **Power of attorney** | poder, mandato | No es necesario que el apoderado sea abogado. |
 | **Precedent** | precedente | Fallo anterior que orienta o vincula casos posteriores. |
 | **Preliminary** | preliminar | «Preliminary hearing» es una audiencia previa. |
-| **Prescription** ⚠️ | prescripción adquisitiva; receta médica | Para la prescripción extintiva se usa con frecuencia «statute of limitations». |
+| **Prescription** ⚠️ | prescripción adquisitiva; receta médica | En common law se usa sobre todo para derechos adquiridos por uso prolongado, como servidumbres; la extintiva suele ser «statute of limitations». |
 | **Pretend** ⚠️ | fingir | No es pretender, que es «intend» o «claim». |
 | **Probate** ⚠️ | validación judicial del testamento | No es «probar». |
 | **Probation** | libertad vigilada, periodo de prueba | No es «probación». |
@@ -238,7 +238,7 @@
 | **Public defender** | defensor público | Abogado que asume la defensa de imputados. |
 | **Public policy** ⚠️ | orden público; política pública | Según el contexto, «contrary to public policy» es contrario al orden público. |
 | **Publication** | publicación | Difusión en el medio oficial o editorial. |
-| **Punitive damages** | daños punitivos | No forman parte de la regla general chilena de reparación; se verifica en la fuente oficial. |
+| **Punitive damages** | daños punitivos | Sanción civil adicional propia del common law; no forma parte de la regla general chilena de reparación. |
 | **Realize** ⚠️ | darse cuenta; realizar (liquidar) | Fuera de finanzas casi nunca es «realizar». |
 | **Record** ⚠️ | expediente, registro; antecedentes | No es «recordar». |
 | **Release** | liberación; finiquito o renuncia de acciones | Un «release» contractual libera de reclamos. |
@@ -275,7 +275,7 @@
 | **Trade secret** | secreto empresarial | Información reservada con valor económico. |
 | **Trademark** | marca comercial | Signo distintivo de productos o servicios. |
 | **Treaty** | tratado | Acuerdo internacional; en algunos países «agreement» tiene tratamiento distinto. |
-| **Trial** | juicio oral; juicio en primera instancia | No es un «trial» de ensayo en este contexto. |
+| **Trial** | juicio oral; juicio en primera instancia | En otros contextos «trial» significa ensayo o prueba (clinical trial). |
 | **Trust** | fideicomiso anglosajón | No es el fideicomiso chileno ni solo confianza. |
 | **Trustee** | administrador fiduciario | No es un simple «encargado de confianza». |
 | **Ultimately** ⚠️ | en definitiva | No es «últimamente», que es «lately» o «recently». |

@@ -198,7 +198,6 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[derecho canónico](../../docs/glosarios/letra-d.md):** Normas propias de la Iglesia Católica, que influyeron en el derecho de familia y de contratos.
 - **[derecho común](../../docs/glosarios/letra-d.md):** Derecho formado por el Derecho romano y el canónico que se aplicó en gran parte de Europa en la Edad Media.
 - **[derecho indiano](../../docs/glosarios/letra-d.md):** Derecho dictado por la Corona española para sus territorios de América.
-- **[derecho quiritario](../../docs/glosarios/letra-d.md):** La forma más antigua y formal de propiedad romana, reservada a ciudadanos.
 - **[Derecho romano](../../docs/glosarios/letra-d.md):** Sistema jurídico de la antigua Roma, base de gran parte del Derecho occidental.
 - **[Digesto](../../docs/glosarios/letra-d.md):** La gran selección de opiniones de juristas romanos ordenada por Justiniano.
 - **[edicto del pretor](../../docs/glosarios/letra-e.md):** Anuncio del magistrado sobre cómo resolvería los casos durante su cargo.
@@ -223,6 +222,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[paterfamilias](../../docs/glosarios/letra-p.md):** El jefe de la familia romana, con amplios poderes.
 - **[pretor](../../docs/glosarios/letra-p.md):** Magistrado romano que administraba justicia y podía crear soluciones nuevas.
 - **[procedimiento formulario](../../docs/glosarios/letra-p.md):** Sistema romano en que el magistrado fijaba por escrito qué debía resolver el juez.
+- **[propiedad quiritaria](../../docs/glosarios/letra-p.md):** La forma más antigua y formal de propiedad romana, reservada a ciudadanos.
 - **[Real Audiencia](../../docs/glosarios/letra-r.md):** Alto tribunal de la Corona en América, que además asesoraba al gobierno.
 - **[recepción del Derecho romano](../../docs/glosarios/letra-r.md):** La vuelta del Derecho romano a la enseñanza y práctica en Europa.
 - **[Recopilación de Leyes de Indias](../../docs/glosarios/letra-r.md):** Colección de normas de la Corona para sus territorios americanos.

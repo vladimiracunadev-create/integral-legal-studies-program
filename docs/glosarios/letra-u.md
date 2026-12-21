@@ -43,18 +43,18 @@ Idea de que el derecho penal es subsidiario y fragmentario: solo debe intervenir
 - **En simple:** El castigo penal debe ser el último recurso, cuando otras soluciones no bastan.
 - **Módulos:** [30](../../curriculum/modulos/modulo-30.md)
 
+### unidad de administración de causas
+
+Área responsable de ingresar, actualizar, controlar, notificar y archivar las causas y sus registros y de gestionar su tramitación administrativa.
+
+- **En simple:** El equipo que lleva el orden de las causas y sus registros.
+- **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
+
 ### unidad de atención de público
 
 Área encargada de informar, orientar y recibir presentaciones de usuarios, sin prestar asesoría jurídica sobre el fondo.
 
 - **En simple:** El lugar del tribunal donde se recibe y orienta a las personas.
-- **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
-
-### unidad de causas
-
-Área responsable de ingresar, actualizar, controlar y archivar las causas y de gestionar su tramitación administrativa.
-
-- **En simple:** El equipo que lleva el orden de los expedientes.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
 
 ### unidad de sala

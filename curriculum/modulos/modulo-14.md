@@ -206,21 +206,20 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-52 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
+50 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque B](../../docs/glosarios/bloque-B.md).
 
 - **[acción de repetición](../../docs/glosarios/letra-a.md):** El derecho del Estado a cobrar al funcionario lo que pagó por un daño que causó.
 - **[acta de fiscalización](../../docs/glosarios/letra-a.md):** Documento donde el fiscalizador anota lo que constató.
-- **[agotamiento de la vía administrativa](../../docs/glosarios/letra-a.md):** Usar los recursos ante la Administración antes o en vez de ir al juez.
+- **[agotamiento de la vía administrativa](../../docs/glosarios/letra-a.md):** Terminar los recursos que se pueden o deben presentar ante la propia Administración antes de ir al juez.
+- **[caso fortuito o fuerza mayor](../../docs/glosarios/letra-c.md):** Es un hecho imprevisible e imposible de resistir, como un terremoto.
 - **[circunstancias modificatorias de la sanción](../../docs/glosarios/letra-c.md):** Hechos que hacen más leve o más severa la sanción.
 - **[clausura](../../docs/glosarios/letra-c.md):** El cierre de un local o actividad por incumplir normas.
 - **[colaboración reglamentaria](../../docs/glosarios/letra-c.md):** El reglamento completa detalles de una infracción que la ley describe en lo esencial.
-- **[culpa del servicio](../../docs/glosarios/letra-c.md):** El servicio funcionó mal, tarde o no funcionó.
 - **[daño antijurídico](../../docs/glosarios/letra-d.md):** Perjuicio que la persona no tiene el deber de soportar.
 - **[debido procedimiento sancionatorio](../../docs/glosarios/letra-d.md):** Antes de sancionar hay que seguir pasos que permitan defenderse.
 - **[decaimiento del procedimiento](../../docs/glosarios/letra-d.md):** Cuando la demora excesiva vacía de sentido el procedimiento.
 - **[demanda de indemnización contra el Fisco](../../docs/glosarios/letra-d.md):** Juicio para pedir al Estado compensación por un daño.
 - **[descargos](../../docs/glosarios/letra-d.md):** La respuesta con que la persona acusada se defiende de los cargos.
-- **[eximente de fuerza mayor administrativa](../../docs/glosarios/letra-e.md):** Un hecho imprevisible e irresistible puede excluir la responsabilidad.
 - **[falta de servicio](../../docs/glosarios/letra-f.md):** Cuando un organismo público no actuó, lo hizo mal o tarde, y eso causó daño.
 - **[falta personal del funcionario](../../docs/glosarios/letra-f.md):** Error o abuso propio del funcionario, más allá del mal funcionamiento del servicio.
 - **[fiscalización](../../docs/glosarios/letra-f.md):** Control que hace la autoridad para comprobar que se cumple la ley.
@@ -229,7 +228,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[infracción administrativa](../../docs/glosarios/letra-i.md):** Una falta a la ley que se castiga por un organismo público y no por un tribunal penal.
 - **[instructor del procedimiento](../../docs/glosarios/letra-i.md):** Quien investiga y propone, distinto idealmente de quien sanciona.
 - **[irretroactividad de la sanción](../../docs/glosarios/letra-i.md):** Que no se puede castigar con una norma dictada después de la conducta.
-- **[ius puniendi estatal](../../docs/glosarios/letra-i.md):** El poder del Estado para castigar, por delitos o infracciones.
+- **[ius puniendi en sede administrativa](../../docs/glosarios/letra-i.md):** El poder del Estado para castigar, por delitos o infracciones.
 - **[medida disciplinaria](../../docs/glosarios/letra-m.md):** Sanción al funcionario por incumplir sus deberes.
 - **[medida provisional sancionatoria](../../docs/glosarios/letra-m.md):** Medida urgente para evitar daños mientras se investiga.
 - **[ministro de fe fiscalizador](../../docs/glosarios/letra-m.md):** Funcionario cuyos hechos constatados gozan de especial credibilidad.
@@ -242,18 +241,17 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[principio de culpabilidad](../../docs/glosarios/letra-p.md):** Que solo se puede sancionar a quien actuó con dolo o culpa, no por el mero resultado.
 - **[principio de legalidad sancionadora](../../docs/glosarios/letra-p.md):** No hay sanción sin una norma que la permita.
 - **[principio de proporcionalidad](../../docs/glosarios/letra-p.md):** Que una restricción de un derecho debe ser adecuada, necesaria y razonable frente al fin que busca.
-- **[principio de tipicidad administrativa](../../docs/glosarios/letra-p.md):** La conducta prohibida debe estar descrita para saber qué no hacer.
-- **[programa de cumplimiento ambiental o sectorial](../../docs/glosarios/letra-p.md):** Plan que el infractor propone para corregir la falta bajo supervisión.
+- **[programa de cumplimiento](../../docs/glosarios/letra-p.md):** Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción.
 - **[reclamo de ilegalidad contra sanciones](../../docs/glosarios/letra-r.md):** Demanda para que un tribunal revise si una sanción de la Administración fue legal.
 - **[reincidencia administrativa](../../docs/glosarios/letra-r.md):** Volver a cometer una infracción después de haber sido sancionado.
 - **[requerimiento de información](../../docs/glosarios/letra-r.md):** Pedido formal de datos o documentos que hace la autoridad.
 - **[reserva legal sancionadora](../../docs/glosarios/letra-r.md):** La ley debe fijar lo esencial de lo que se castiga.
 - **[resolución sancionatoria](../../docs/glosarios/letra-r.md):** Decisión que declara la infracción e impone la sanción.
 - **[responsabilidad civil del Estado](../../docs/glosarios/letra-r.md):** La obligación del Estado de indemnizar los daños que causa a las personas.
+- **[responsabilidad del Estado por error judicial](../../docs/glosarios/letra-r.md):** Posibilidad de que el Estado indemnice a quien fue perjudicado por una decisión judicial errónea.
 - **[responsabilidad del funcionario](../../docs/glosarios/letra-r.md):** La obligación del funcionario de responder por sus faltas administrativas, civiles o penales.
 - **[responsabilidad extracontractual del Estado](../../docs/glosarios/letra-r.md):** La obligación del Estado de indemnizar daños que causa a las personas sin existir un contrato.
 - **[responsabilidad objetiva](../../docs/glosarios/letra-r.md):** Responsabilidad que existe aunque no haya culpa del causante, por el solo hecho del daño.
-- **[responsabilidad por error judicial](../../docs/glosarios/letra-r.md):** El Estado puede tener que indemnizar condenas o medidas gravemente erradas.
 - **[sacrificio especial](../../docs/glosarios/letra-s.md):** Cuando una actuación legítima del Estado perjudica de forma desigual a una persona y debe compensarla.
 - **[sanción administrativa](../../docs/glosarios/letra-s.md):** Un castigo que aplica un organismo público por infringir una norma, como una multa.
 - **[sumario administrativo](../../docs/glosarios/letra-s.md):** Investigación interna que averigua si un funcionario cometió una falta.

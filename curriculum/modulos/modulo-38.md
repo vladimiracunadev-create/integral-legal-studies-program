@@ -207,7 +207,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 📖 Términos de este módulo
 
-81 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
+80 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque D](../../docs/glosarios/bloque-D.md).
 
 - **[acreditación de laboratorio](../../docs/glosarios/letra-a.md):** Reconocimiento formal de que un laboratorio es competente para ciertos ensayos.
 - **[ADN](../../docs/glosarios/letra-a.md):** Material genético propio de cada persona, que sirve para identificarla.
@@ -225,7 +225,6 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[causa de muerte](../../docs/glosarios/letra-c.md):** Lo que originó la muerte, como una enfermedad o una herida.
 - **[constatación de lesiones](../../docs/glosarios/letra-c.md):** Examen médico que deja constancia de las heridas de una persona.
 - **[contramuestra](../../docs/glosarios/letra-c.md):** Porción de la muestra que se guarda para un análisis posterior.
-- **[contramuestra de referencia](../../docs/glosarios/letra-c.md):** Muestra de origen conocido con la que se compara un rastro.
 - **[cotejo genético](../../docs/glosarios/letra-c.md):** Comparación del ADN de una muestra con el de una persona.
 - **[cromatografía](../../docs/glosarios/letra-c.md):** Técnica que separa los componentes de una mezcla para identificarlos.
 - **[cromosoma Y en análisis forense](../../docs/glosarios/letra-c.md):** Análisis del ADN que pasa de padre a hijo.

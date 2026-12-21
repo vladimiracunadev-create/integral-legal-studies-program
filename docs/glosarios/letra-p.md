@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**351 términos**, con la versión simple y la técnica.
+**350 términos**, con la versión simple y la técnica.
 
 ### pacta sunt servanda
 
@@ -617,7 +617,7 @@ Persona con conocimientos especiales en una ciencia, arte u oficio, llamada a in
 Especialista ofrecido por un interviniente, cuya idoneidad e imparcialidad pueden examinarse en juicio.
 
 - **En simple:** Experto que una de las partes presenta para que informe.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [93](../../curriculum/modulos/modulo-93.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md), [93](../../curriculum/modulos/modulo-93.md)
 
 ### permanencia definitiva
 
@@ -1839,13 +1839,6 @@ Criterio de organización según el cual el Estado apoya o suple la actuación d
 - **En simple:** Idea de que el Estado debe intervenir sobre todo cuando las personas o grupos no pueden hacerlo por sí mismos.
 - **Módulos:** [09](../../curriculum/modulos/modulo-09.md)
 
-### principio de tipicidad administrativa
-
-Exigencia de descripción suficientemente determinada de las infracciones, que permita anticipar la conducta sancionable.
-
-- **En simple:** La conducta prohibida debe estar descrita para saber qué no hacer.
-- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
-
 ### principio jurídico
 
 Norma de carácter general que ordena realizar algo en la mayor medida posible según las circunstancias, y que se pondera con otros principios, a diferencia de las reglas, que se aplican por todo o nada.
@@ -2077,14 +2070,7 @@ Ocupaciones especializadas en el ejercicio del Derecho, objeto de estudio de la 
 Instrumento por el cual el infractor, ante un procedimiento sancionatorio ambiental, propone acciones para cumplir la normativa, corregir los efectos de la infracción y reducir riesgos. Si se aprueba y ejecuta satisfactoriamente, se pone término al procedimiento sin sanción.
 
 - **En simple:** Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción.
-- **Módulos:** [57](../../curriculum/modulos/modulo-57.md)
-
-### programa de cumplimiento ambiental o sectorial
-
-Mecanismo previsto en ciertos regímenes por el cual se aprueban acciones y metas para volver al cumplimiento, con efectos sobre el procedimiento.
-
-- **En simple:** Plan que el infractor propone para corregir la falta bajo supervisión.
-- **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
+- **Módulos:** [14](../../curriculum/modulos/modulo-14.md), [57](../../curriculum/modulos/modulo-57.md)
 
 ### programa de formación judicial
 
@@ -2170,6 +2156,13 @@ Conjunto de derechos de creadores sobre obras literarias, artísticas y científ
 
 - **En simple:** Derechos del autor sobre sus obras.
 - **Módulos:** [41](../../curriculum/modulos/modulo-41.md)
+
+### propiedad quiritaria
+
+Dominio reconocido por el derecho civil romano a los ciudadanos sobre determinados bienes, con modos de adquirir propios.
+
+- **En simple:** La forma más antigua y formal de propiedad romana, reservada a ciudadanos.
+- **Módulos:** [02](../../curriculum/modulos/modulo-02.md)
 
 ### propietario fiduciario
 
@@ -2323,7 +2316,7 @@ Pericia biológica que compara perfiles genéticos. Su valor depende de la caden
 Elementos destinados a acreditar el hecho punible y la participación, que deben superar el estándar exigido para condenar.
 
 - **En simple:** Prueba que apoya la acusación.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### prueba de certeza
 
@@ -2337,7 +2330,7 @@ Ensayo confirmatorio de mayor especificidad que verifica un resultado presuntivo
 Elementos ofrecidos o disponibles que niegan la imputación, apoyan una explicación alternativa o atenúan la responsabilidad.
 
 - **En simple:** Prueba que favorece al acusado.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [35](../../curriculum/modulos/modulo-35.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [35](../../curriculum/modulos/modulo-35.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### prueba de orientación
 

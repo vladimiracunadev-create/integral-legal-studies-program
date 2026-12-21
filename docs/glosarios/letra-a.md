@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**311 términos**, con la versión simple y la técnica.
+**309 términos**, con la versión simple y la técnica.
 
 ### abandono de personas mayores
 
@@ -752,13 +752,6 @@ Acto administrativo que selecciona al oferente ganador de una licitación según
 - **En simple:** La decisión de entregar el contrato a la oferta elegida.
 - **Módulos:** [15](../../curriculum/modulos/modulo-15.md)
 
-### administración ciega del reconocimiento
-
-Buena práctica en que el funcionario que conduce la identificación desconoce la identidad del sospechoso, evitando que su conducta influya en la elección del testigo.
-
-- **En simple:** Quien dirige el reconocimiento no sabe quién es el sospechoso, para no dar pistas.
-- **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
-
 ### administración de la sociedad conyugal
 
 Facultad que la ley entrega, por regla general, al marido para administrar los bienes sociales y los de la mujer, con limitaciones y autorizaciones; su régimen está en revisión normativa, por lo que debe consultarse el texto vigente.
@@ -793,7 +786,7 @@ Perjuicio patrimonial causado abusando de facultades de administración sobre bi
 Protocolo que evita señales involuntarias del funcionario al testigo durante la identificación.
 
 - **En simple:** Quien muestra las fotos tampoco sabe quién es el sospechoso.
-- **Módulos:** [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md)
+- **Módulos:** [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md), [81](../../curriculum/modulos/modulo-81.md)
 
 ### administrador de condominio
 
@@ -821,7 +814,7 @@ Entidad que gestiona cuentas individuales de afiliados y otorga prestaciones, ba
 Control previo de requisitos formales y de procedencia de un medio de impugnación, distinto de la decisión sobre si sus fundamentos son correctos.
 
 - **En simple:** Si el recurso cumple los requisitos para que el tribunal lo estudie.
-- **No confundir con:** La procedencia o fondo del recurso se decide después: un recurso admisible puede ser rechazado.
+- **No confundir con:** El fondo (si el recurso debe ser acogido) se decide después: un recurso admisible puede ser rechazado.
 - **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
 
 ### admisibilidad del recurso de protección
@@ -960,9 +953,9 @@ Funcionario policial que, con autorización, oculta su identidad y se infiltra e
 
 ### agotamiento de la vía administrativa
 
-Situación en que se han resuelto o precluido los recursos administrativos pertinentes; si es requisito previo depende de la norma aplicable.
+Situación en que se han resuelto o precluido los recursos administrativos pertinentes; si es requisito previo depende de la norma aplicable. Si se opta por reclamar ante la Administración, hay reglas sobre cuándo puede recurrirse a tribunales, que se verifican en la fuente oficial.
 
-- **En simple:** Usar los recursos ante la Administración antes o en vez de ir al juez.
+- **En simple:** Terminar los recursos que se pueden o deben presentar ante la propia Administración antes de ir al juez.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### agotamiento de los recursos internos
@@ -1168,14 +1161,7 @@ Normas urbanísticas contenidas en los instrumentos de planificación que fijan 
 Salida de un modelo de lenguaje que presenta información falsa como si fuera cierta, incluyendo normas, fallos o citas inexistentes, razón por la cual toda cita producida con IA debe verificarse en fuentes oficiales.
 
 - **En simple:** Cuando una inteligencia artificial inventa con seguridad datos, citas o sentencias que no existen.
-- **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [80](../../curriculum/modulos/modulo-80.md)
-
-### alucinación de la inteligencia artificial
-
-Generación de contenido falso o no respaldado presentado con apariencia de certeza por un sistema automatizado, que obliga a verificar toda afirmación en fuentes auténticas.
-
-- **En simple:** Cuando una herramienta de IA inventa datos, citas o fallos que suenan reales.
-- **Módulos:** [83](../../curriculum/modulos/modulo-83.md)
+- **Módulos:** [07](../../curriculum/modulos/modulo-07.md), [80](../../curriculum/modulos/modulo-80.md), [83](../../curriculum/modulos/modulo-83.md)
 
 ### aluvión
 
@@ -2022,7 +2008,7 @@ Destinatario del discurso persuasivo, cuyas características condicionan la form
 Acreditación previa del origen, identidad e integridad de una pieza antes de atribuirle valor.
 
 - **En simple:** Demostrar que un objeto o documento es lo que se dice que es.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [37](../../curriculum/modulos/modulo-37.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [37](../../curriculum/modulos/modulo-37.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### autenticación del usuario
 

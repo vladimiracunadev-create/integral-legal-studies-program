@@ -326,6 +326,7 @@ Denominación de usos, costumbres y reglas comerciales transnacionales aplicable
 Criterio cronológico de solución de antinomias que prefiere la norma posterior frente a la anterior incompatible, con las salvedades de jerarquía y especialidad.
 
 - **En simple:** La regla más nueva desplaza a la anterior del mismo nivel.
+- **No confundir con:** Es la forma latina del criterio cronológico; la lex specialis atiende a la especialidad.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### lex specialis
@@ -333,7 +334,7 @@ Criterio cronológico de solución de antinomias que prefiere la norma posterior
 Criterio de solución de antinomias según el cual la norma que regula más específicamente un supuesto desplaza a la general en ese ámbito.
 
 - **En simple:** La regla especial prevalece sobre la general.
-- **No confundir con:** La lex posterior atiende al momento en que se dictó la norma, no a su especialidad.
+- **No confundir con:** Es la forma latina del criterio de especialidad. La lex posterior atiende al momento en que se dictó la norma, no a su especialidad.
 - **Módulos:** [05](../../curriculum/modulos/modulo-05.md)
 
 ### Ley Chile

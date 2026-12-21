@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**120 términos**, con la versión simple y la técnica.
+**119 términos**, con la versión simple y la técnica.
 
 ### facilitación de conflictos
 
@@ -190,6 +190,7 @@ Términos de apariencia similar entre dos idiomas con significado distinto, frec
 Criterio de imputación de responsabilidad al Estado basado en que el servicio no funcionó, funcionó mal o lo hizo tardíamente, causando un daño a un particular.
 
 - **En simple:** Cuando un organismo público no actuó, lo hizo mal o tarde, y eso causó daño.
+- **No confundir con:** La falta personal se atribuye al funcionario y puede concurrir con la del servicio.
 - **Módulos:** [14](../../curriculum/modulos/modulo-14.md)
 
 ### falta de servicio sanitario
@@ -523,13 +524,6 @@ Criterio de diseño que separa circulaciones de público, jueces y funcionarios,
 - **En simple:** Rutas distintas en el edificio para que ciertas personas no se crucen.
 - **Módulos:** [79](../../curriculum/modulos/modulo-79.md)
 
-### foco en el arma
-
-Fenómeno descrito por la psicología del testimonio según el cual la atención concentrada en un elemento amenazante reduce la percepción de otros detalles, como el rostro del agresor.
-
-- **En simple:** Ante un arma, la persona mira el arma y recuerda menos la cara.
-- **Módulos:** [81](../../curriculum/modulos/modulo-81.md)
-
 ### Fonasa
 
 Fondo Nacional de Salud, organismo público que administra el seguro público de salud, otorgando cobertura a sus afiliados en la modalidad de atención institucional o de libre elección.
@@ -682,7 +676,7 @@ Hecho jurídico que da nacimiento a una obligación; el Código reconoce contrat
 Realidad extraprocesal que posee datos sobre los hechos y que se incorpora al proceso mediante un medio de prueba.
 
 - **En simple:** La persona o cosa que ya contiene la información antes del juicio.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### fuente formal del Derecho
 

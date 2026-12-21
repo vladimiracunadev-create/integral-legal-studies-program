@@ -190,7 +190,7 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 34 términos en palabras simples. La definición técnica está en el diccionario por letra; ver también el [glosario del bloque H](../../docs/glosarios/bloque-H.md).
 
-- **[administración ciega del reconocimiento](../../docs/glosarios/letra-a.md):** Quien dirige el reconocimiento no sabe quién es el sospechoso, para no dar pistas.
+- **[administración doble ciego del reconocimiento](../../docs/glosarios/letra-a.md):** Quien muestra las fotos tampoco sabe quién es el sospechoso.
 - **[análisis de incidentes sin culpa](../../docs/glosarios/letra-a.md):** Revisar un error para aprender de él, sin partir buscando a quién castigar.
 - **[caso emblemático](../../docs/glosarios/letra-c.md):** Caso muy conocido que provocó cambios o debates en el sistema.
 - **[causa raíz](../../docs/glosarios/letra-c.md):** La razón de fondo por la que algo falló, no solo el último tropiezo.
@@ -202,11 +202,11 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[contaminación de la muestra](../../docs/glosarios/letra-c.md):** Cuando a una muestra le llega material ajeno y el resultado deja de ser confiable.
 - **[contaminación del testimonio](../../docs/glosarios/letra-c.md):** Cuando lo que el testigo oye o ve después termina metido en su recuerdo.
 - **[crisis institucional](../../docs/glosarios/letra-c.md):** Momento en que una institución deja de funcionar o de ser creída como antes.
+- **[efecto de focalización en el arma](../../docs/glosarios/letra-e.md):** Un arma acapara la atención y se recuerdan peor otros detalles.
 - **[entrevista investigativa no sugestiva](../../docs/glosarios/letra-e.md):** Preguntar de forma abierta para que la persona cuente, sin ponerle palabras en la boca.
 - **[error judicial](../../docs/glosarios/letra-e.md):** Decisión de un tribunal que resulta equivocada. Solo en casos graves y declarados por la Corte Suprema, como una condena injustificada en lo penal, da derecho a indemnización del Estado.
 - **[evidencia exculpatoria](../../docs/glosarios/letra-e.md):** Antecedente que ayuda a mostrar que la persona no es responsable.
 - **[exoneración](../../docs/glosarios/letra-e.md):** Reconocer que una persona condenada o acusada no era responsable.
-- **[foco en el arma](../../docs/glosarios/letra-f.md):** Ante un arma, la persona mira el arma y recuerda menos la cara.
 - **[incentivo del testigo](../../docs/glosarios/letra-i.md):** Beneficio que puede llevar a alguien a declarar lo que conviene.
 - **[juicio paralelo](../../docs/glosarios/letra-j.md):** Cuando los medios o las redes «condenan» a alguien antes que el tribunal.
 - **[legitimidad judicial](../../docs/glosarios/letra-l.md):** La razón por la que la gente acepta las decisiones de los jueces.
@@ -220,10 +220,10 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 - **[responsabilidad del Estado por error judicial](../../docs/glosarios/letra-r.md):** Posibilidad de que el Estado indemnice a quien fue perjudicado por una decisión judicial errónea.
 - **[retroalimentación al testigo](../../docs/glosarios/letra-r.md):** Decirle al testigo que «acertó» y con eso inflar su seguridad.
 - **[revisión integral de condenas](../../docs/glosarios/letra-r.md):** Equipo o proceso que examina si una condena pudo ser errónea.
-- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Mostrar al testigo varias personas parecidas para ver si identifica a alguna.
+- **[rueda de reconocimiento](../../docs/glosarios/letra-r.md):** Pedir al testigo que señale a la persona entre varias parecidas.
 - **[sesgo de resultado](../../docs/glosarios/letra-s.md):** Juzgar una decisión solo por cómo terminó, no por lo que se sabía al tomarla.
+- **[sesgo de visión de túnel](../../docs/glosarios/letra-s.md):** Aferrarse a una sola explicación y dejar de mirar las demás.
 - **[sobreafirmación pericial](../../docs/glosarios/letra-s.md):** Cuando el perito dice con más seguridad de lo que su método permite.
-- **[visión de túnel](../../docs/glosarios/letra-v.md):** Aferrarse a un sospechoso o a una teoría y dejar de mirar otras posibilidades.
 
 ## 🧪 Práctica y cierre
 

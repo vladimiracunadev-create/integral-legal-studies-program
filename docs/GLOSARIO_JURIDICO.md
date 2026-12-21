@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**3.287 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
+**3.273 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -648,12 +648,6 @@ Acto administrativo que selecciona al oferente ganador de una licitación según
 
 - **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
 
-### administración ciega del reconocimiento
-
-Buena práctica en que el funcionario que conduce la identificación desconoce la identidad del sospechoso, evitando que su conducta influya en la elección del testigo.
-
-- **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
-
 ### administración de la sociedad conyugal
 
 Facultad que la ley entrega, por regla general, al marido para administrar los bienes sociales y los de la mujer, con limitaciones y autorizaciones; su régimen está en revisión normativa, por lo que debe consultarse el texto vigente.
@@ -683,7 +677,7 @@ Perjuicio patrimonial causado abusando de facultades de administración sobre bi
 
 Protocolo que evita señales involuntarias del funcionario al testigo durante la identificación.
 
-- **Se estudia en:** [36](../curriculum/modulos/modulo-36.md), [39](../curriculum/modulos/modulo-39.md)
+- **Se estudia en:** [36](../curriculum/modulos/modulo-36.md), [39](../curriculum/modulos/modulo-39.md), [81](../curriculum/modulos/modulo-81.md)
 
 ### administrador de condominio
 
@@ -707,7 +701,7 @@ Entidad que gestiona cuentas individuales de afiliados y otorga prestaciones, ba
 
 Control previo de requisitos formales y de procedencia de un medio de impugnación, distinto de la decisión sobre si sus fundamentos son correctos.
 
-- **No confundir con:** La procedencia o fondo del recurso se decide después: un recurso admisible puede ser rechazado.
+- **No confundir con:** El fondo (si el recurso debe ser acogido) se decide después: un recurso admisible puede ser rechazado.
 - **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
 
 ### admisibilidad del recurso de protección
@@ -827,7 +821,7 @@ Funcionario policial que, con autorización, oculta su identidad y se infiltra e
 
 ### agotamiento de la vía administrativa
 
-Situación en que se han resuelto o precluido los recursos administrativos pertinentes; si es requisito previo depende de la norma aplicable.
+Situación en que se han resuelto o precluido los recursos administrativos pertinentes; si es requisito previo depende de la norma aplicable. Si se opta por reclamar ante la Administración, hay reglas sobre cuándo puede recurrirse a tribunales, que se verifican en la fuente oficial.
 
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
@@ -1005,13 +999,7 @@ Normas urbanísticas contenidas en los instrumentos de planificación que fijan 
 
 Salida de un modelo de lenguaje que presenta información falsa como si fuera cierta, incluyendo normas, fallos o citas inexistentes, razón por la cual toda cita producida con IA debe verificarse en fuentes oficiales.
 
-- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md), [80](../curriculum/modulos/modulo-80.md)
-
-### alucinación de la inteligencia artificial
-
-Generación de contenido falso o no respaldado presentado con apariencia de certeza por un sistema automatizado, que obliga a verificar toda afirmación en fuentes auténticas.
-
-- **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
+- **Se estudia en:** [07](../curriculum/modulos/modulo-07.md), [80](../curriculum/modulos/modulo-80.md), [83](../curriculum/modulos/modulo-83.md)
 
 ### aluvión
 
@@ -1738,7 +1726,7 @@ Destinatario del discurso persuasivo, cuyas características condicionan la form
 
 Acreditación previa del origen, identidad e integridad de una pieza antes de atribuirle valor.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [37](../curriculum/modulos/modulo-37.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [37](../curriculum/modulos/modulo-37.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### autenticación del usuario
 
@@ -2706,7 +2694,7 @@ Caso de alta relevancia pública que impulsa reformas o cambios de práctica.
 
 Imprevisto a que no es posible resistir; exime de responsabilidad cuando impide el cumplimiento.
 
-- **Se estudia en:** [19](../curriculum/modulos/modulo-19.md), [21](../curriculum/modulos/modulo-21.md)
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md), [19](../curriculum/modulos/modulo-19.md), [21](../curriculum/modulos/modulo-21.md)
 
 ### catastro público de aguas
 
@@ -3787,6 +3775,7 @@ Expresión que hace explícita la relación entre enunciados o párrafos y permi
 
 Instancia anterior al juicio destinada a delimitar la controversia, resolver cuestiones de prueba y organizar el desarrollo del debate.
 
+- **No confundir con:** Es un ejercicio de simulación. En los procesos chilenos las instancias legales se llaman audiencia de preparación del juicio oral o audiencia preparatoria, según la materia.
 - **Se estudia en:** [82](../curriculum/modulos/modulo-82.md)
 
 ### confesión
@@ -3805,6 +3794,7 @@ Reconocimiento de responsabilidad no veraz, a menudo por coacción, vulnerabilid
 
 Reconocimiento de responsabilidad obtenido bajo presión, engaño, agotamiento, promesas o sugerencias, cuya veracidad y validez quedan seriamente comprometidas.
 
+- **No confundir con:** Una confesión falsa es la que no es veraz; la inducida se define por la presión con que se obtuvo, sea o no veraz.
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
 
 ### confesión judicial
@@ -3865,7 +3855,7 @@ Gracia por la cual se sustituye una pena por otra más benigna.
 
 Límite de la sana crítica constituido por afirmaciones científicas suficientemente aceptadas y verificadas en su disciplina.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [93](../curriculum/modulos/modulo-93.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md), [93](../curriculum/modulos/modulo-93.md)
 
 ### conocimiento de embarque
 
@@ -4151,17 +4141,11 @@ Fracción reservada en condiciones de conservación que permite repetir o contro
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [38](../curriculum/modulos/modulo-38.md)
 
-### contramuestra de referencia
-
-Muestra obtenida de una fuente identificada para cotejar características con la evidencia de origen desconocido.
-
-- **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [38](../curriculum/modulos/modulo-38.md)
-
 ### contraperitaje
 
 Pericia encargada para controlar método, datos o conclusiones de otra, pudiendo repetir análisis si la muestra lo permite.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [37](../curriculum/modulos/modulo-37.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [37](../curriculum/modulos/modulo-37.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### contratación electrónica
 
@@ -4692,7 +4676,7 @@ Entidad asociativa que busca el beneficio común de sus socios, con gestión dem
 
 Duplicación sector por sector que conserva espacio no asignado y remanentes de archivos.
 
-- **No confundir con:** No es copiar archivos con el explorador.
+- **No confundir con:** La imagen forense es la copia así obtenida y verificable; copiar archivos con el explorador no es una copia bit a bit.
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
 
 ### copropiedad inmobiliaria
@@ -4761,7 +4745,7 @@ Comunicación que identifica el adjunto, la versión, lo que se solicita al dest
 Aporte de elementos autónomos que aumentan la confirmación de un enunciado fáctico ya sostenido por otra fuente.
 
 - **No confundir con:** No es repetir el mismo relato ante varias personas.
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### corrupción
 
@@ -5209,13 +5193,6 @@ Falta de la diligencia debida en la ejecución de una obligación o en el actuar
 Exposición imprudente al daño de la víctima, que reduce la apreciación de la indemnización.
 
 - **Se estudia en:** [21](../curriculum/modulos/modulo-21.md)
-
-### culpa del servicio
-
-Criterio de imputación que atiende a la deficiencia objetiva del funcionamiento del servicio, sin exigir identificar un funcionario culpable.
-
-- **No confundir con:** La falta personal se atribuye al funcionario y puede concurrir con la del servicio.
-- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
 ### culpa grave, leve y levísima
 
@@ -6259,12 +6236,6 @@ Conjunto de normas que organizan el Estado y sus órganos y regulan sus relacion
 - **No confundir con:** No toda norma estatal es de derecho público: el Estado también puede actuar como un particular en ciertos actos.
 - **Se estudia en:** [01](../curriculum/modulos/modulo-01.md)
 
-### derecho quiritario
-
-Dominio reconocido por el derecho civil romano a los ciudadanos sobre determinados bienes, con modos de adquirir propios.
-
-- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
-
 ### derecho real
 
 Derecho que se tiene sobre una cosa sin respecto a determinada persona; incluye el dominio, la herencia, el usufructo, las servidumbres, la prenda y la hipoteca.
@@ -6862,6 +6833,12 @@ Fenómeno por el cual una misma renta es gravada por dos Estados, a menudo por a
 
 - **Se estudia en:** [51](../curriculum/modulos/modulo-51.md)
 
+### doblete jurídico (legal doublet)
+
+Fórmula del inglés jurídico que reúne dos o más términos de sentido muy próximo; al traducir conviene evaluar si aportan efectos distintos.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### doctrina
 
 Conjunto de estudios y opiniones elaborados por juristas sobre las normas e instituciones. No es obligatoria, pero sirve para interpretar y para fundamentar argumentos y resoluciones.
@@ -6987,12 +6964,6 @@ Infracción deportiva por el uso o posesión de sustancias o métodos prohibidos
 
 - **Se estudia en:** [65](../curriculum/modulos/modulo-65.md)
 
-### doublet jurídico
-
-Fórmula del inglés jurídico que reúne dos o más términos de sentido muy próximo; al traducir conviene evaluar si aportan efectos distintos.
-
-- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
-
 ### duda razonable
 
 Estándar de convicción para condenar: el tribunal debe adquirir certeza, más allá de toda duda razonable, de que se cometió el delito y de que el acusado tuvo participación en él. La duda razonable favorece al acusado.
@@ -7060,13 +7031,13 @@ Nivel educativo previo a la enseñanza básica, con regulación y reconocimiento
 
 Sesgo cognitivo por el que un valor inicial condiciona el juicio numérico aunque sea arbitrario.
 
-- **Se estudia en:** [39](../curriculum/modulos/modulo-39.md), [93](../curriculum/modulos/modulo-93.md)
+- **Se estudia en:** [39](../curriculum/modulos/modulo-39.md), [75](../curriculum/modulos/modulo-75.md), [93](../curriculum/modulos/modulo-93.md)
 
 ### efecto de focalización en el arma
 
 Fenómeno descrito en psicología del testimonio por el que un objeto amenazante reduce la codificación de rasgos periféricos.
 
-- **Se estudia en:** [39](../curriculum/modulos/modulo-39.md)
+- **Se estudia en:** [39](../curriculum/modulos/modulo-39.md), [81](../curriculum/modulos/modulo-81.md)
 
 ### efecto inmediato de la ley
 
@@ -7616,7 +7587,7 @@ Categoría de conservación que se aplica a especies con riesgo alto de desapare
 
 Proporción de casos verdaderamente negativos que el método identifica como negativos.
 
-- **No confundir con:** No es el principio de especialidad.
+- **No confundir con:** No confundir con la sensibilidad.
 - **Se estudia en:** [38](../curriculum/modulos/modulo-38.md), [93](../curriculum/modulos/modulo-93.md)
 
 ### espectro radioeléctrico
@@ -8133,12 +8104,6 @@ Comunicación de cooperación judicial por la que un tribunal solicita a una aut
 
 - **Se estudia en:** [69](../curriculum/modulos/modulo-69.md)
 
-### eximente de fuerza mayor administrativa
-
-Acontecimiento externo que no pudo preverse ni resistirse y que interrumpe la imputación del incumplimiento o del daño.
-
-- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
-
 ### eximente de responsabilidad
 
 Circunstancia que excluye o limita la responsabilidad, como el caso fortuito o la culpa de la víctima.
@@ -8155,7 +8120,7 @@ Comienzo de la personalidad de la persona natural, que la ley fija en el nacimie
 
 Declaración o resultado que libera de responsabilidad a quien había sido imputado o condenado, habitualmente tras antecedentes que desvirtúan la base de la decisión.
 
-- **No confundir con:** El indulto perdona o rebaja la pena, pero no declara que la persona sea inocente.
+- **No confundir con:** No es el indulto, que perdona o rebaja la pena sin declarar inocencia. Tampoco es el sentido chileno de «exonerado político» (despedido por razones políticas). En materia penal chilena, ver sobreseimiento definitivo, absolución y revisión de la sentencia.
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
 
 ### exordio
@@ -8192,6 +8157,7 @@ Operación de salida de bienes o prestación de servicios a personas fuera del t
 
 Explicación de los antecedentes, finalidades y líneas de un proyecto o texto normativo, útil para interpretar sin reemplazar el tenor de la norma.
 
+- **No confundir con:** En Chile, los fundamentos de un proyecto de ley figuran en el mensaje (Presidente) o la moción (parlamentarios).
 - **Se estudia en:** [06](../curriculum/modulos/modulo-06.md)
 
 ### expropiación
@@ -8407,6 +8373,7 @@ Términos de apariencia similar entre dos idiomas con significado distinto, frec
 
 Criterio de imputación de responsabilidad al Estado basado en que el servicio no funcionó, funcionó mal o lo hizo tardíamente, causando un daño a un particular.
 
+- **No confundir con:** La falta personal se atribuye al funcionario y puede concurrir con la del servicio.
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
 ### falta de servicio sanitario
@@ -8693,12 +8660,6 @@ Criterio de diseño que separa circulaciones de público, jueces y funcionarios,
 
 - **Se estudia en:** [79](../curriculum/modulos/modulo-79.md)
 
-### foco en el arma
-
-Fenómeno descrito por la psicología del testimonio según el cual la atención concentrada en un elemento amenazante reduce la percepción de otros detalles, como el rostro del agresor.
-
-- **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
-
 ### Fonasa
 
 Fondo Nacional de Salud, organismo público que administra el seguro público de salud, otorgando cobertura a sus afiliados en la modalidad de atención institucional o de libre elección.
@@ -8829,7 +8790,7 @@ Hecho jurídico que da nacimiento a una obligación; el Código reconoce contrat
 
 Realidad extraprocesal que posee datos sobre los hechos y que se incorpora al proceso mediante un medio de prueba.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### fuente formal del Derecho
 
@@ -9319,7 +9280,7 @@ Acontecimiento, natural o humano, al que el ordenamiento atribuye consecuencias 
 
 Acontecimiento o circunstancia de conocimiento general en un lugar y época, cuya exoneración probatoria se aprecia según el procedimiento.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### hecho pertinente
 
@@ -9532,12 +9493,6 @@ Delito contra la propiedad que consiste en apropiarse de cosa mueble ajena, sin 
 Experiencia personal del género, que puede o no corresponder con el sexo asignado al nacer.
 
 - **Se estudia en:** [86](../curriculum/modulos/modulo-86.md)
-
-### identificación por rueda de reconocimiento
-
-Procedimiento de reconocimiento que requiere distractores adecuados, instrucciones neutras y registro de la seguridad expresada.
-
-- **Se estudia en:** [36](../curriculum/modulos/modulo-36.md), [39](../curriculum/modulos/modulo-39.md)
 
 ### ignorantia juris non excusat
 
@@ -9909,12 +9864,6 @@ Registro que identifica cada documento con código, fecha, origen, contenido, re
 Elemento material o circunstancial que, mediante análisis y relacionado con otros datos, puede conducir a establecer un hecho. Se distingue de la prueba, que es el indicio ya incorporado y valorado en el proceso.
 
 - **No confundir con:** Indicio y prueba no son sinónimos.
-- **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
-
-### indicio material
-
-Elemento físico vinculado posiblemente al hecho investigado, cuyo significado depende del análisis y del contexto.
-
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
 
 ### indicios de laboralidad
@@ -10428,7 +10377,7 @@ Conjunto de criterios y métodos (literal, sistemático, histórico, teleológic
 
 ### interpretación contra el redactor
 
-Regla interpretativa que, en los supuestos admitidos, resuelve la ambigüedad en perjuicio de la parte que propuso el texto.
+Regla que interpreta una cláusula ambigua contra la parte que la extendió o dictó; en el Código Civil exige que la ambigüedad provenga de la falta de una explicación que ella debió dar.
 
 - **Se estudia en:** [73](../curriculum/modulos/modulo-73.md)
 
@@ -10639,10 +10588,11 @@ Facultad del Estado de crear delitos y aplicar penas. En un Estado de derecho es
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
 
-### ius puniendi estatal
+### ius puniendi en sede administrativa
 
 Potestad punitiva del Estado que se manifiesta en el Derecho penal y en el administrativo sancionador, cada uno con sus órganos y garantías.
 
+- **No confundir con:** «Ius puniendi» a secas suele referirse a la potestad penal.
 - **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
 ### ius variandi
@@ -11237,13 +11187,14 @@ Denominación de usos, costumbres y reglas comerciales transnacionales aplicable
 
 Criterio cronológico de solución de antinomias que prefiere la norma posterior frente a la anterior incompatible, con las salvedades de jerarquía y especialidad.
 
+- **No confundir con:** Es la forma latina del criterio cronológico; la lex specialis atiende a la especialidad.
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### lex specialis
 
 Criterio de solución de antinomias según el cual la norma que regula más específicamente un supuesto desplaza a la general en ese ámbito.
 
-- **No confundir con:** La lex posterior atiende al momento en que se dictó la norma, no a su especialidad.
+- **No confundir con:** Es la forma latina del criterio de especialidad. La lex posterior atiende al momento en que se dictó la norma, no a su especialidad.
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### Ley Chile
@@ -11818,7 +11769,7 @@ Autor clásico que analizó el Derecho moderno como racional y formal y tipific�
 
 Generalizaciones obtenidas de la observación común, que junto a la lógica y el conocimiento científico limitan la valoración judicial.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### mayoría de edad
 
@@ -12021,13 +11972,7 @@ Instrumentos que la ley reconoce para acreditar hechos en juicio, como documento
 Concepto de negociación que designa el curso de acción más favorable disponible si no se alcanza acuerdo, y que determina el límite hasta donde conviene ceder.
 
 - **No confundir con:** Suele abreviarse como BATNA.
-- **Se estudia en:** [95](../curriculum/modulos/modulo-95.md)
-
-### mejor alternativa al acuerdo negociado
-
-Curso de acción más conveniente disponible para una parte si la negociación fracasa, usado como referencia para aceptar o rechazar propuestas.
-
-- **Se estudia en:** [82](../curriculum/modulos/modulo-82.md)
+- **Se estudia en:** [82](../curriculum/modulos/modulo-82.md), [95](../curriculum/modulos/modulo-95.md)
 
 ### mejoras
 
@@ -12160,7 +12105,7 @@ Información asociada a un archivo digital que puede revelar autoría, historial
 
 Análisis experto del método, la coherencia y el respaldo de un peritaje ajeno, sin examinar necesariamente al sujeto o la muestra.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [39](../curriculum/modulos/modulo-39.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [39](../curriculum/modulos/modulo-39.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### método comparativo
 
@@ -12385,6 +12330,7 @@ Material de procedencia no establecida que se somete a comparación con muestras
 
 Material de origen acreditado que sirve de patrón en un cotejo pericial.
 
+- **No confundir con:** También llamada muestra de referencia; no es la contramuestra.
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [38](../curriculum/modulos/modulo-38.md)
 
 ### muestra representativa
@@ -12907,7 +12853,7 @@ Rechazo a cumplir un deber jurídico por convicciones morales o religiosas profu
 Afirmaciones sobre hechos relevantes y controvertidos respecto de las cuales las partes deben aportar elementos de convicción.
 
 - **No confundir con:** No confundir con el medio de prueba.
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### objeto del acto jurídico
 
@@ -13434,7 +13380,7 @@ Inteligencia de fuentes abiertas: recopilación y análisis de información disp
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
 
-### otrosí redactado
+### otrosí
 
 Apartado que contiene solicitudes accesorias, cada una separada e identificable, para evitar que pasen inadvertidas.
 
@@ -13953,7 +13899,7 @@ Persona con conocimientos especiales en una ciencia, arte u oficio, llamada a in
 
 Especialista ofrecido por un interviniente, cuya idoneidad e imparcialidad pueden examinarse en juicio.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [93](../curriculum/modulos/modulo-93.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md), [93](../curriculum/modulos/modulo-93.md)
 
 ### permanencia definitiva
 
@@ -15003,12 +14949,6 @@ Criterio de organización según el cual el Estado apoya o suple la actuación d
 
 - **Se estudia en:** [09](../curriculum/modulos/modulo-09.md)
 
-### principio de tipicidad administrativa
-
-Exigencia de descripción suficientemente determinada de las infracciones, que permita anticipar la conducta sancionable.
-
-- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
-
 ### principio jurídico
 
 Norma de carácter general que ordena realizar algo en la mayor medida posible según las circunstancias, y que se pondera con otros principios, a diferencia de las reglas, que se aplican por todo o nada.
@@ -15208,13 +15148,7 @@ Ocupaciones especializadas en el ejercicio del Derecho, objeto de estudio de la 
 
 Instrumento por el cual el infractor, ante un procedimiento sancionatorio ambiental, propone acciones para cumplir la normativa, corregir los efectos de la infracción y reducir riesgos. Si se aprueba y ejecuta satisfactoriamente, se pone término al procedimiento sin sanción.
 
-- **Se estudia en:** [57](../curriculum/modulos/modulo-57.md)
-
-### programa de cumplimiento ambiental o sectorial
-
-Mecanismo previsto en ciertos regímenes por el cual se aprueban acciones y metas para volver al cumplimiento, con efectos sobre el procedimiento.
-
-- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md), [57](../curriculum/modulos/modulo-57.md)
 
 ### programa de formación judicial
 
@@ -15288,6 +15222,12 @@ Régimen de protección de marcas, patentes, modelos y otros signos distintivos.
 Conjunto de derechos de creadores sobre obras literarias, artísticas y científicas.
 
 - **Se estudia en:** [41](../curriculum/modulos/modulo-41.md)
+
+### propiedad quiritaria
+
+Dominio reconocido por el derecho civil romano a los ciudadanos sobre determinados bienes, con modos de adquirir propios.
+
+- **Se estudia en:** [02](../curriculum/modulos/modulo-02.md)
 
 ### propietario fiduciario
 
@@ -15419,7 +15359,7 @@ Pericia biológica que compara perfiles genéticos. Su valor depende de la caden
 
 Elementos destinados a acreditar el hecho punible y la participación, que deben superar el estándar exigido para condenar.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### prueba de certeza
 
@@ -15431,7 +15371,7 @@ Ensayo confirmatorio de mayor especificidad que verifica un resultado presuntivo
 
 Elementos ofrecidos o disponibles que niegan la imputación, apoyan una explicación alternativa o atenúan la responsabilidad.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [35](../curriculum/modulos/modulo-35.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [35](../curriculum/modulos/modulo-35.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### prueba de orientación
 
@@ -15690,10 +15630,11 @@ Distinción de la técnica del precedente: la ratio decidendi es el fundamento j
 
 - **Se estudia en:** [72](../curriculum/modulos/modulo-72.md)
 
-### razón de probabilidades (odds ratio)
+### razón de oportunidades (odds ratio)
 
-Cociente entre las odds de un resultado en grupos expuestos y no expuestos; difiere del riesgo relativo cuando el resultado es frecuente.
+Cociente entre las oportunidades (odds: probabilidad de que ocurra dividida por la de que no ocurra) de un resultado en expuestos y no expuestos; difiere del riesgo relativo cuando el resultado es frecuente.
 
+- **No confundir con:** No es el riesgo relativo ni la razón de verosimilitud.
 - **Se estudia en:** [93](../curriculum/modulos/modulo-93.md)
 
 ### razón de verosimilitud
@@ -15749,6 +15690,7 @@ Corriente que estudia el Derecho a partir de su aplicación efectiva por tribuna
 
 Nueva revisión de una investigación o decisión por las vías que el ordenamiento permite, ante hechos o pruebas relevantes, con respeto de la cosa juzgada y sus excepciones.
 
+- **No confundir con:** No es la reapertura de la investigación del proceso penal, que opera antes de la sentencia, ni la revisión de una sentencia firme, que tiene causales propias.
 - **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
 
 ### rebeldía
@@ -16271,7 +16213,7 @@ Inscripción obligatoria de productos farmacéuticos y otros ante la autoridad s
 
 ### registros de actividad (logs)
 
-Ficheros que consignan eventos con marcas de tiempo, útiles para reconstruir accesos si se preservan íntegros.
+Archivos que consignan eventos con marcas de tiempo, útiles para reconstruir accesos si se preservan íntegros.
 
 - **Se estudia en:** [42](../curriculum/modulos/modulo-42.md)
 
@@ -16769,7 +16711,7 @@ Responsabilidad por hecho ajeno de quien tiene la dirección de la actividad por
 
 Obligación del Estado de reparar daños por errores judiciales graves, en los términos de la Constitución y la ley.
 
-- **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
+- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md), [81](../curriculum/modulos/modulo-81.md)
 
 ### responsabilidad del funcionario
 
@@ -16850,12 +16792,6 @@ Principio por el cual los individuos responden directamente ante el derecho inte
 Responsabilidad de una persona por los daños causados por otros que están bajo su cuidado o dependencia.
 
 - **Se estudia en:** [21](../curriculum/modulos/modulo-21.md)
-
-### responsabilidad por error judicial
-
-Régimen excepcional de reparación por decisiones judiciales que cumplen las exigencias constitucionales y legales, verificables en la fuente oficial.
-
-- **Se estudia en:** [14](../curriculum/modulos/modulo-14.md)
 
 ### responsabilidad por hecho propio
 
@@ -17165,9 +17101,10 @@ Instrumento que describe dimensiones evaluadas y niveles de logro observables, p
 
 ### rueda de reconocimiento
 
-Diligencia de identificación en que se exhibe al testigo un conjunto de personas, entre ellas el sospechoso, con resguardos destinados a evitar sugerencias y falsas identificaciones.
+Procedimiento de reconocimiento que requiere distractores adecuados, instrucciones neutras y registro de la seguridad expresada.
 
-- **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
+- **No confundir con:** Es una de las formas del reconocimiento de personas.
+- **Se estudia en:** [36](../curriculum/modulos/modulo-36.md), [39](../curriculum/modulos/modulo-39.md), [81](../curriculum/modulos/modulo-81.md)
 
 
 ## S
@@ -17468,7 +17405,7 @@ Fenómeno originado en asimetrías de información previas al contrato, que llev
 
 ### sello de seguridad
 
-Elemento inviolable o de evidencia de apertura que protege la integridad de una especie custodiada.
+Precinto que deja señales visibles si se abre o manipula el embalaje y contribuye a resguardar la integridad de la especie custodiada.
 
 - **Se estudia en:** [37](../curriculum/modulos/modulo-37.md)
 
@@ -17718,7 +17655,7 @@ Tendencia sistemática de juicio, como el sesgo de confirmación, que afecta la 
 
 Influencia de datos irrelevantes para el análisis técnico, como confesiones o sospechas, sobre la interpretación de la evidencia.
 
-- **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [39](../curriculum/modulos/modulo-39.md)
+- **Se estudia en:** [37](../curriculum/modulos/modulo-37.md), [39](../curriculum/modulos/modulo-39.md), [75](../curriculum/modulos/modulo-75.md)
 
 ### sesgo de confirmación
 
@@ -17767,13 +17704,14 @@ Distorsión por analizar únicamente las unidades que superaron un filtro, ignor
 
 Tendencia de investigadores u operadores a seleccionar y valorar información que confirma la hipótesis inicial.
 
-- **Se estudia en:** [36](../curriculum/modulos/modulo-36.md), [39](../curriculum/modulos/modulo-39.md)
+- **No confundir con:** El sesgo de confirmación es el mecanismo mental; la visión de túnel es su efecto sostenido sobre toda una investigación.
+- **Se estudia en:** [36](../curriculum/modulos/modulo-36.md), [39](../curriculum/modulos/modulo-39.md), [81](../curriculum/modulos/modulo-81.md)
 
 ### sesgo retrospectivo
 
 Distorsión que lleva a sobrestimar la previsibilidad de un resultado una vez conocido, relevante al juzgar conductas pasadas.
 
-- **Se estudia en:** [39](../curriculum/modulos/modulo-39.md), [93](../curriculum/modulos/modulo-93.md)
+- **Se estudia en:** [39](../curriculum/modulos/modulo-39.md), [75](../curriculum/modulos/modulo-75.md), [93](../curriculum/modulos/modulo-93.md)
 
 ### sesión de cierre reflexivo
 
@@ -18648,6 +18586,12 @@ Término de significado específico en el ámbito jurídico, que puede diferir d
 
 - **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
+### tecnicismo jurídico (term of art)
+
+Expresión cuyo significado está fijado por la técnica jurídica y que no debe reemplazarse por sinónimos aparentes sin alterar el sentido.
+
+- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
+
 ### teletrabajo
 
 Prestación de servicios laborales, total o parcialmente, fuera de las instalaciones de la empresa mediante tecnologías de la información y comunicación. Se asocia a reglas especiales sobre jornada, acuerdo escrito y derecho a desconexión.
@@ -18700,13 +18644,7 @@ Doctrina que admite revisar un contrato ante hechos sobrevinientes e imprevisibl
 
 Visión unitaria y estratégica que cada parte construye sobre los hechos, la prueba y el derecho aplicable, que guía su actuación en el juicio. Integra una dimensión fáctica, una jurídica y una probatoria.
 
-- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [74](../curriculum/modulos/modulo-74.md), [75](../curriculum/modulos/modulo-75.md)
-
-### teoría del caso del proyecto
-
-Hipótesis coherente que integra la versión fáctica, el fundamento jurídico y los medios de prueba, y que orienta todas las decisiones del proyecto.
-
-- **Se estudia en:** [83](../curriculum/modulos/modulo-83.md)
+- **Se estudia en:** [34](../curriculum/modulos/modulo-34.md), [74](../curriculum/modulos/modulo-74.md), [75](../curriculum/modulos/modulo-75.md), [83](../curriculum/modulos/modulo-83.md)
 
 ### teoría del etiquetamiento
 
@@ -18731,12 +18669,6 @@ Documento previo con términos básicos de una ronda. Suele regular valorizació
 Término del contrato antes de su vencimiento por mutuo acuerdo, incumplimiento grave u otras causales que fijen las bases y la ley.
 
 - **Se estudia en:** [15](../curriculum/modulos/modulo-15.md)
-
-### término de arte
-
-Expresión cuyo significado está fijado por la técnica jurídica y que no debe reemplazarse por sinónimos aparentes sin alterar el sentido.
-
-- **Se estudia en:** [05](../curriculum/modulos/modulo-05.md)
 
 ### término de causas
 
@@ -18855,7 +18787,7 @@ Declarante que, además de relatar lo percibido, aporta apreciaciones apoyadas e
 
 ### testigo hostil
 
-Declarante cuya actitud adversa permite, según las reglas aplicables, usar preguntas más dirigidas.
+Declarante cuya actitud adversa dificulta el examen de quien lo presentó. Figura de la doctrina de litigación comparada; el permiso para hacerle preguntas sugestivas en Chile se verifica en la fuente oficial.
 
 - **Se estudia en:** [34](../curriculum/modulos/modulo-34.md)
 
@@ -19472,15 +19404,15 @@ Idea de que el derecho penal es subsidiario y fragmentario: solo debe intervenir
 
 - **Se estudia en:** [30](../curriculum/modulos/modulo-30.md)
 
-### unidad de atención de público
+### unidad de administración de causas
 
-Área encargada de informar, orientar y recibir presentaciones de usuarios, sin prestar asesoría jurídica sobre el fondo.
+Área responsable de ingresar, actualizar, controlar, notificar y archivar las causas y sus registros y de gestionar su tramitación administrativa.
 
 - **Se estudia en:** [79](../curriculum/modulos/modulo-79.md)
 
-### unidad de causas
+### unidad de atención de público
 
-Área responsable de ingresar, actualizar, controlar y archivar las causas y de gestionar su tramitación administrativa.
+Área encargada de informar, orientar y recibir presentaciones de usuarios, sin prestar asesoría jurídica sobre el fondo.
 
 - **Se estudia en:** [79](../curriculum/modulos/modulo-79.md)
 
@@ -19899,13 +19831,6 @@ Actos de naturaleza sexual cometidos sin consentimiento, mediante fuerza, coacci
 Permiso administrativo que habilita a un extranjero a residir en el país de manera temporal o definitiva, bajo los requisitos y categorías vigentes.
 
 - **Se estudia en:** [61](../curriculum/modulos/modulo-61.md)
-
-### visión de túnel
-
-Fijación temprana de investigadores o juzgadores en una sola hipótesis, que orienta la búsqueda de antecedentes y lleva a descartar o minusvalorar la evidencia contraria.
-
-- **No confundir con:** El sesgo de confirmación es el mecanismo mental; la visión de túnel es su efecto sostenido sobre toda una investigación.
-- **Se estudia en:** [81](../curriculum/modulos/modulo-81.md)
 
 ### vista de la causa
 

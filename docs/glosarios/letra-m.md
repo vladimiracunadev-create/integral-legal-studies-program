@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**140 términos**, con la versión simple y la técnica.
+**139 términos**, con la versión simple y la técnica.
 
 ### maltrato animal
 
@@ -258,7 +258,7 @@ Autor clásico que analizó el Derecho moderno como racional y formal y tipific�
 Generalizaciones obtenidas de la observación común, que junto a la lógica y el conocimiento científico limitan la valoración judicial.
 
 - **En simple:** Enseñanzas generales de la vida usadas para razonar sobre la prueba.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### mayoría de edad
 
@@ -494,14 +494,7 @@ Concepto de negociación que designa el curso de acción más favorable disponib
 
 - **En simple:** La mejor opción que tienes si la negociación fracasa.
 - **No confundir con:** Suele abreviarse como BATNA.
-- **Módulos:** [95](../../curriculum/modulos/modulo-95.md)
-
-### mejor alternativa al acuerdo negociado
-
-Curso de acción más conveniente disponible para una parte si la negociación fracasa, usado como referencia para aceptar o rechazar propuestas.
-
-- **En simple:** Lo mejor que se puede hacer si no hay acuerdo; sirve de piso para negociar.
-- **Módulos:** [82](../../curriculum/modulos/modulo-82.md)
+- **Módulos:** [82](../../curriculum/modulos/modulo-82.md), [95](../../curriculum/modulos/modulo-95.md)
 
 ### mejoras
 
@@ -656,7 +649,7 @@ Información asociada a un archivo digital que puede revelar autoría, historial
 Análisis experto del método, la coherencia y el respaldo de un peritaje ajeno, sin examinar necesariamente al sujeto o la muestra.
 
 - **En simple:** Informe que evalúa cómo se hizo otra pericia.
-- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [39](../../curriculum/modulos/modulo-39.md)
+- **Módulos:** [34](../../curriculum/modulos/modulo-34.md), [39](../../curriculum/modulos/modulo-39.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### método comparativo
 
@@ -918,6 +911,7 @@ Material de procedencia no establecida que se somete a comparación con muestras
 Material de origen acreditado que sirve de patrón en un cotejo pericial.
 
 - **En simple:** Muestra de la que se sabe con certeza de quién o de qué viene.
+- **No confundir con:** También llamada muestra de referencia; no es la contramuestra.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [38](../../curriculum/modulos/modulo-38.md)
 
 ### muestra representativa

@@ -367,7 +367,7 @@ Fenómeno originado en asimetrías de información previas al contrato, que llev
 
 ### sello de seguridad
 
-Elemento inviolable o de evidencia de apertura que protege la integridad de una especie custodiada.
+Precinto que deja señales visibles si se abre o manipula el embalaje y contribuye a resguardar la integridad de la especie custodiada.
 
 - **En simple:** Precinto que muestra si alguien abrió un embalaje.
 - **Módulos:** [37](../../curriculum/modulos/modulo-37.md)
@@ -659,7 +659,7 @@ Tendencia sistemática de juicio, como el sesgo de confirmación, que afecta la 
 Influencia de datos irrelevantes para el análisis técnico, como confesiones o sospechas, sobre la interpretación de la evidencia.
 
 - **En simple:** Información del caso que influye en la opinión de un experto sin que lo note.
-- **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [39](../../curriculum/modulos/modulo-39.md)
+- **Módulos:** [37](../../curriculum/modulos/modulo-37.md), [39](../../curriculum/modulos/modulo-39.md), [75](../../curriculum/modulos/modulo-75.md)
 
 ### sesgo de confirmación
 
@@ -716,14 +716,15 @@ Distorsión por analizar únicamente las unidades que superaron un filtro, ignor
 Tendencia de investigadores u operadores a seleccionar y valorar información que confirma la hipótesis inicial.
 
 - **En simple:** Aferrarse a una sola explicación y dejar de mirar las demás.
-- **Módulos:** [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md)
+- **No confundir con:** El sesgo de confirmación es el mecanismo mental; la visión de túnel es su efecto sostenido sobre toda una investigación.
+- **Módulos:** [36](../../curriculum/modulos/modulo-36.md), [39](../../curriculum/modulos/modulo-39.md), [81](../../curriculum/modulos/modulo-81.md)
 
 ### sesgo retrospectivo
 
 Distorsión que lleva a sobrestimar la previsibilidad de un resultado una vez conocido, relevante al juzgar conductas pasadas.
 
 - **En simple:** Ver algo como previsible solo porque ya se sabe cómo terminó.
-- **Módulos:** [39](../../curriculum/modulos/modulo-39.md), [93](../../curriculum/modulos/modulo-93.md)
+- **Módulos:** [39](../../curriculum/modulos/modulo-39.md), [75](../../curriculum/modulos/modulo-75.md), [93](../../curriculum/modulos/modulo-93.md)
 
 ### sesión de cierre reflexivo
 
