@@ -1682,5 +1682,29 @@
   "modulos": [
    95
   ]
+ },
+ {
+  "a": "Licencia de software",
+  "b": "Cesión de derechos",
+  "diferencia": "La licencia autoriza usos bajo condiciones y el titular conserva su derecho; la cesión transfiere derechos patrimoniales a otra persona.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "a": "Software libre",
+  "b": "Software gratuito",
+  "diferencia": "Libre se refiere a lo que se puede hacer con el programa; gratuito, a que no se paga. Un programa puede ser gratuito sin permitir modificarlo.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "a": "Licencia permisiva",
+  "b": "Copyleft",
+  "diferencia": "La permisiva deja integrar el código en proyectos cerrados conservando avisos; el copyleft exige que las obras derivadas distribuidas mantengan condiciones equivalentes.",
+  "modulos": [
+   62
+  ]
  }
 ]

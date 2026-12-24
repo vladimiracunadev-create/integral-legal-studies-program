@@ -3,9 +3,9 @@
 
 # 🔀 Conceptos frente a frente
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**202 pares** que se usan como si fueran lo mismo. Ver también [términos que se suelen confundir](se-confunden.md).
+**205 pares** que se usan como si fueran lo mismo. Ver también [términos que se suelen confundir](se-confunden.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -148,6 +148,8 @@
 | **Legítima defensa** | **estado de necesidad** | En la defensa se repele una agresión ilegítima; en la necesidad se sacrifica un bien para salvar otro ante un peligro. | [30](../../curriculum/modulos/modulo-30.md) |
 | **Ley** | **reglamento** | La ley nace del procedimiento legislativo; el reglamento lo dicta una autoridad administrativa y queda subordinado a la Constitución y a la ley. | [12](../../curriculum/modulos/modulo-12.md), [13](../../curriculum/modulos/modulo-13.md) |
 | **Ley aplicable** | **tribunal competente** | La ley aplicable dice qué Derecho rige el fondo; la competencia, qué juez conoce. Pueden pertenecer a países distintos. | [69](../../curriculum/modulos/modulo-69.md) |
+| **Licencia de software** | **Cesión de derechos** | La licencia autoriza usos bajo condiciones y el titular conserva su derecho; la cesión transfiere derechos patrimoniales a otra persona. | [62](../../curriculum/modulos/modulo-62.md) |
+| **Licencia permisiva** | **Copyleft** | La permisiva deja integrar el código en proyectos cerrados conservando avisos; el copyleft exige que las obras derivadas distribuidas mantengan condiciones equivalentes. | [62](../../curriculum/modulos/modulo-62.md) |
 | **Licitación pública** | **trato directo** | La licitación pública convoca abiertamente a ofertar; el trato directo contrata sin concurso, solo en los casos que la normativa permite y con fundamento. | [15](../../curriculum/modulos/modulo-15.md) |
 | **Mandato** | **representación** | El mandato es un contrato que encarga gestiones; la representación es el efecto de que lo actuado obligue directamente a otro, y puede existir sin mandato. | [18](../../curriculum/modulos/modulo-18.md), [20](../../curriculum/modulos/modulo-20.md) |
 | **Matrimonio** | **acuerdo de unión civil** | Ambos crean vínculos familiares reconocidos, pero difieren en requisitos, efectos, régimen patrimonial y forma de terminar. | [23](../../curriculum/modulos/modulo-23.md) |
@@ -210,6 +212,7 @@
 | **Sobreseimiento definitivo** | **sobreseimiento temporal** | El definitivo termina el proceso con efecto de cosa juzgada; el temporal lo suspende hasta que desaparezca el motivo. | [33](../../curriculum/modulos/modulo-33.md) |
 | **Sociedad anónima** | **sociedad por acciones** | Ambas dividen el capital en acciones; la por acciones admite un solo accionista y mayor libertad estatutaria. | [47](../../curriculum/modulos/modulo-47.md) |
 | **Sociedad conyugal** | **participación en los gananciales** | En la sociedad conyugal se forma un haber común; en la participación cada cónyuge administra lo suyo y al término se compensan las ganancias. | [23](../../curriculum/modulos/modulo-23.md) |
+| **Software libre** | **Software gratuito** | Libre se refiere a lo que se puede hacer con el programa; gratuito, a que no se paga. Un programa puede ser gratuito sin permitir modificarlo. | [62](../../curriculum/modulos/modulo-62.md) |
 | **Solidaridad** | **indivisibilidad** | En la solidaridad cada deudor debe el total por ley, contrato o testamento; en la indivisibilidad el total se exige porque el objeto no admite cumplirse por partes. | [19](../../curriculum/modulos/modulo-19.md) |
 | **Suspensión condicional del procedimiento** | **acuerdo reparatorio** | La suspensión impone condiciones al imputado por un periodo; el acuerdo reparatorio pacta una reparación con la víctima, aprobada por el juez. | [33](../../curriculum/modulos/modulo-33.md), [35](../../curriculum/modulos/modulo-35.md) |
 | **Tentativa** | **delito frustrado** | En la tentativa se inicia la ejecución sin completarla; en el frustrado se hace todo lo necesario y el resultado no ocurre por causas ajenas. | [30](../../curriculum/modulos/modulo-30.md) |

@@ -3,9 +3,9 @@
 
 # Módulo 69 · Derecho internacional privado y cooperación judicial
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 69](../../assets/modulos/modulo-69.svg)
 
-**Bloque G · Internacional y comparado** · 23 clases (20 de contenido y 3 de cierre) · Clases 1424–1446 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 23 clases (20 de contenido y 3 de cierre) · Clases 1435–1457 · Jurisdicción principal: Chile
 
 [← Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 70 →](modulo-70.md)
 
@@ -56,75 +56,75 @@ Otro hábito: verificar para cada país si es parte del convenio que se invoca. 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1424"></a>
-- **1424 · Objeto y método del derecho internacional privado** — Explica qué problema resuelve esta rama y con qué métodos, y en qué se diferencia del Derecho internacional público.  
-  <sub>[← 1423](modulo-68.md#clase-1423) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1425 →](#clase-1425)</sub>
-<a id="clase-1425"></a>
-- **1425 · Conflictos de leyes y puntos de conexión** — Enseña qué es un conflicto de leyes y cómo los puntos de conexión, como el domicilio o el lugar del contrato, orientan la ley aplicable.  
-  <sub>[← 1424](#clase-1424) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1426 →](#clase-1426)</sub>
-<a id="clase-1426"></a>
-- **1426 · Código de Bustamante y su aplicación en Chile** — Presenta este tratado regional, su función y su lugar frente a las reglas internas de Chile. Se verifica la fuente oficial para su vigencia y reservas.  
-  <sub>[← 1425](#clase-1425) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1427 →](#clase-1427)</sub>
-<a id="clase-1427"></a>
-- **1427 · Jurisdicción internacional y competencia de tribunales chilenos** — Explica cuándo un tribunal chileno puede conocer un caso con elementos extranjeros y qué reglas lo permiten o lo limitan.  
-  <sub>[← 1426](#clase-1426) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1428 →](#clase-1428)</sub>
-<a id="clase-1428"></a>
-- **1428 · Prueba y aplicación del derecho extranjero** — Enseña cómo se alega y se prueba el derecho de otro país en un proceso en Chile y cuál es el papel del tribunal.  
-  <sub>[← 1427](#clase-1427) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1429 →](#clase-1429)</sub>
-<a id="clase-1429"></a>
-- **1429 · Exhorto internacional y cartas rogatorias** — Explica qué son los exhortos y cartas rogatorias, que permiten que un tribunal pida ayuda a otro país, y cómo se tramitan.  
-  <sub>[← 1428](#clase-1428) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1430 →](#clase-1430)</sub>
-<a id="clase-1430"></a>
-- **1430 · Notificación y obtención de pruebas en el extranjero** — Describe cómo se notifica a una persona que está en el extranjero y qué requisitos importan; la parte probatoria se profundiza en la clase sobre el Convenio de La Haya.  
-  <sub>[← 1429](#clase-1429) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1431 →](#clase-1431)</sub>
-<a id="clase-1431"></a>
-- **1431 · Transferencia internacional de datos personales y jurisdicción digital** — Explica cómo se aplican las reglas de datos cuando se transfieren a otro país y qué tribunal conoce de conflictos en el entorno digital.  
-  <sub>[← 1430](#clase-1430) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1432 →](#clase-1432)</sub>
-<a id="clase-1432"></a>
-- **1432 · Reconocimiento y ejecución de sentencias extranjeras (exequátur)** — Enseña cuándo una sentencia dictada en otro país puede cumplirse en Chile y con qué requisitos legales, que se verifican en la fuente oficial al desarrollar la clase. Es la visión de conjunto del tema.  
-  <sub>[← 1431](#clase-1431) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1433 →](#clase-1433)</sub>
-<a id="clase-1433"></a>
-- **1433 · Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros** — Explica qué ocurre con una empresa deudora que tiene bienes en varios países y cómo se coordinan los procedimientos.  
-  <sub>[← 1432](#clase-1432) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1434 →](#clase-1434)</sub>
-<a id="clase-1434"></a>
-- **1434 · Apostilla y legalización de documentos públicos** — Describe cómo se da validez formal a un documento público otorgado en el extranjero y qué simplifica el trámite de apostilla.  
-  <sub>[← 1433](#clase-1433) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1435 →](#clase-1435)</sub>
 <a id="clase-1435"></a>
-- **1435 · Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección** — Enseña a redactar y negociar cláusulas de ley aplicable y de tribunal competente, y qué límites tiene la autonomía de las partes.  
-  <sub>[← 1434](#clase-1434) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1436 →](#clase-1436)</sub>
+- **1435 · Objeto y método del derecho internacional privado** — Explica qué problema resuelve esta rama y con qué métodos, y en qué se diferencia del Derecho internacional público.  
+  <sub>[← 1434](modulo-68.md#clase-1434) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1436 →](#clase-1436)</sub>
 <a id="clase-1436"></a>
-- **1436 · Sustracción internacional de menores y cooperación familiar** — Explica cómo se protege a un niño trasladado o retenido sin autorización entre países y cómo cooperan las autoridades. Sensibiliza sobre el interés superior del niño.  
+- **1436 · Conflictos de leyes y puntos de conexión** — Enseña qué es un conflicto de leyes y cómo los puntos de conexión, como el domicilio o el lugar del contrato, orientan la ley aplicable.  
   <sub>[← 1435](#clase-1435) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1437 →](#clase-1437)</sub>
 <a id="clase-1437"></a>
-- **1437 · Alimentos, adopción y matrimonio con elemento extranjero** — Presenta los problemas de pensiones alimenticias, adopciones y matrimonios cuando hay personas de distintos países.  
+- **1437 · Código de Bustamante y su aplicación en Chile** — Presenta este tratado regional, su función y su lugar frente a las reglas internas de Chile. Se verifica la fuente oficial para su vigencia y reservas.  
   <sub>[← 1436](#clase-1436) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1438 →](#clase-1438)</sub>
 <a id="clase-1438"></a>
-- **1438 · Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo** — Se centra en la prueba: compara el mecanismo de cooperación probatoria entre Estados con el sistema estadounidense de descubrimiento y explica sus tensiones.  
+- **1438 · Jurisdicción internacional y competencia de tribunales chilenos** — Explica cuándo un tribunal chileno puede conocer un caso con elementos extranjeros y qué reglas lo permiten o lo limitan.  
   <sub>[← 1437](#clase-1437) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1439 →](#clase-1439)</sub>
 <a id="clase-1439"></a>
-- **1439 · Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia** — Se centra en el trámite: enseña paso a paso cómo se tramita en Chile el reconocimiento de una sentencia extranjera y qué se discute en la audiencia.  
+- **1439 · Prueba y aplicación del derecho extranjero** — Enseña cómo se alega y se prueba el derecho de otro país en un proceso en Chile y cuál es el papel del tribunal.  
   <sub>[← 1438](#clase-1438) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1440 →](#clase-1440)</sub>
 <a id="clase-1440"></a>
-- **1440 · Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros** — Ofrece un esquema de decisión para analizar un caso ficticio con elementos extranjeros: primero la jurisdicción y luego la ley aplicable.  
+- **1440 · Exhorto internacional y cartas rogatorias** — Explica qué son los exhortos y cartas rogatorias, que permiten que un tribunal pida ayuda a otro país, y cómo se tramitan.  
   <sub>[← 1439](#clase-1439) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1441 →](#clase-1441)</sub>
 <a id="clase-1441"></a>
-- **1441 · Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada** — Explica qué pasa cuando el mismo asunto se inicia en dos países y cómo el sistema estadounidense usa la idea de foro más conveniente.  
+- **1441 · Notificación y obtención de pruebas en el extranjero** — Describe cómo se notifica a una persona que está en el extranjero y qué requisitos importan; la parte probatoria se profundiza en la clase sobre el Convenio de La Haya.  
   <sub>[← 1440](#clase-1440) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1442 →](#clase-1442)</sub>
 <a id="clase-1442"></a>
-- **1442 · Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile** — Se centra en la valoración: enseña cómo se aprecia como prueba un documento otorgado en el extranjero ya apostillado o legalizado, y cómo se traduce para un tribunal chileno.  
+- **1442 · Transferencia internacional de datos personales y jurisdicción digital** — Explica cómo se aplican las reglas de datos cuando se transfieren a otro país y qué tribunal conoce de conflictos en el entorno digital.  
   <sub>[← 1441](#clase-1441) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1443 →](#clase-1443)</sub>
 <a id="clase-1443"></a>
-- **1443 · Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero** — Explica quién puede hacer traducciones oficiales y cómo se usan intérpretes en audiencias y trámites, para evitar errores que afecten derechos.  
+- **1443 · Reconocimiento y ejecución de sentencias extranjeras (exequátur)** — Enseña cuándo una sentencia dictada en otro país puede cumplirse en Chile y con qué requisitos legales, que se verifican en la fuente oficial al desarrollar la clase. Es la visión de conjunto del tema.  
   <sub>[← 1442](#clase-1442) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1444 →](#clase-1444)</sub>
 <a id="clase-1444"></a>
-- **1444 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1444 · Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros** — Explica qué ocurre con una empresa deudora que tiene bienes en varios países y cómo se coordinan los procedimientos.  
   <sub>[← 1443](#clase-1443) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1445 →](#clase-1445)</sub>
 <a id="clase-1445"></a>
-- **1445 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1445 · Apostilla y legalización de documentos públicos** — Describe cómo se da validez formal a un documento público otorgado en el extranjero y qué simplifica el trámite de apostilla.  
   <sub>[← 1444](#clase-1444) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1446 →](#clase-1446)</sub>
 <a id="clase-1446"></a>
-- **1446 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1445](#clase-1445) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1447 →](modulo-70.md#clase-1447)</sub>
+- **1446 · Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección** — Enseña a redactar y negociar cláusulas de ley aplicable y de tribunal competente, y qué límites tiene la autonomía de las partes.  
+  <sub>[← 1445](#clase-1445) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1447 →](#clase-1447)</sub>
+<a id="clase-1447"></a>
+- **1447 · Sustracción internacional de menores y cooperación familiar** — Explica cómo se protege a un niño trasladado o retenido sin autorización entre países y cómo cooperan las autoridades. Sensibiliza sobre el interés superior del niño.  
+  <sub>[← 1446](#clase-1446) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1448 →](#clase-1448)</sub>
+<a id="clase-1448"></a>
+- **1448 · Alimentos, adopción y matrimonio con elemento extranjero** — Presenta los problemas de pensiones alimenticias, adopciones y matrimonios cuando hay personas de distintos países.  
+  <sub>[← 1447](#clase-1447) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1449 →](#clase-1449)</sub>
+<a id="clase-1449"></a>
+- **1449 · Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo** — Se centra en la prueba: compara el mecanismo de cooperación probatoria entre Estados con el sistema estadounidense de descubrimiento y explica sus tensiones.  
+  <sub>[← 1448](#clase-1448) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1450 →](#clase-1450)</sub>
+<a id="clase-1450"></a>
+- **1450 · Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia** — Se centra en el trámite: enseña paso a paso cómo se tramita en Chile el reconocimiento de una sentencia extranjera y qué se discute en la audiencia.  
+  <sub>[← 1449](#clase-1449) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1451 →](#clase-1451)</sub>
+<a id="clase-1451"></a>
+- **1451 · Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros** — Ofrece un esquema de decisión para analizar un caso ficticio con elementos extranjeros: primero la jurisdicción y luego la ley aplicable.  
+  <sub>[← 1450](#clase-1450) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1452 →](#clase-1452)</sub>
+<a id="clase-1452"></a>
+- **1452 · Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada** — Explica qué pasa cuando el mismo asunto se inicia en dos países y cómo el sistema estadounidense usa la idea de foro más conveniente.  
+  <sub>[← 1451](#clase-1451) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1453 →](#clase-1453)</sub>
+<a id="clase-1453"></a>
+- **1453 · Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile** — Se centra en la valoración: enseña cómo se aprecia como prueba un documento otorgado en el extranjero ya apostillado o legalizado, y cómo se traduce para un tribunal chileno.  
+  <sub>[← 1452](#clase-1452) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1454 →](#clase-1454)</sub>
+<a id="clase-1454"></a>
+- **1454 · Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero** — Explica quién puede hacer traducciones oficiales y cómo se usan intérpretes en audiencias y trámites, para evitar errores que afecten derechos.  
+  <sub>[← 1453](#clase-1453) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1455 →](#clase-1455)</sub>
+<a id="clase-1455"></a>
+- **1455 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1454](#clase-1454) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1456 →](#clase-1456)</sub>
+<a id="clase-1456"></a>
+- **1456 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1455](#clase-1455) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1457 →](#clase-1457)</sub>
+<a id="clase-1457"></a>
+- **1457 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1456](#clase-1456) · [⬆ Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [1458 →](modulo-70.md#clase-1458)</sub>
 
 ## 💡 Conceptos clave
 
@@ -202,29 +202,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1424 | Objeto y método del derecho internacional privado | contenido | planificada |
-| 1425 | Conflictos de leyes y puntos de conexión | contenido | planificada |
-| 1426 | Código de Bustamante y su aplicación en Chile | contenido | planificada |
-| 1427 | Jurisdicción internacional y competencia de tribunales chilenos | contenido | planificada |
-| 1428 | Prueba y aplicación del derecho extranjero | contenido | planificada |
-| 1429 | Exhorto internacional y cartas rogatorias | contenido | planificada |
-| 1430 | Notificación y obtención de pruebas en el extranjero | contenido | planificada |
-| 1431 | Transferencia internacional de datos personales y jurisdicción digital | contenido | planificada |
-| 1432 | Reconocimiento y ejecución de sentencias extranjeras (exequátur) | contenido | planificada |
-| 1433 | Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros | contenido | planificada |
-| 1434 | Apostilla y legalización de documentos públicos | contenido | planificada |
-| 1435 | Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección | contenido | planificada |
-| 1436 | Sustracción internacional de menores y cooperación familiar | contenido | planificada |
-| 1437 | Alimentos, adopción y matrimonio con elemento extranjero | contenido | planificada |
-| 1438 | Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo | contenido | planificada |
-| 1439 | Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia | contenido | planificada |
-| 1440 | Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros | contenido | planificada |
-| 1441 | Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada | contenido | planificada |
-| 1442 | Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile | contenido | planificada |
-| 1443 | Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero | contenido | planificada |
-| 1444 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1445 | Evaluación aplicada | cierre | planificada |
-| 1446 | Integración y control de vigencia | cierre | planificada |
+| 1435 | Objeto y método del derecho internacional privado | contenido | planificada |
+| 1436 | Conflictos de leyes y puntos de conexión | contenido | planificada |
+| 1437 | Código de Bustamante y su aplicación en Chile | contenido | planificada |
+| 1438 | Jurisdicción internacional y competencia de tribunales chilenos | contenido | planificada |
+| 1439 | Prueba y aplicación del derecho extranjero | contenido | planificada |
+| 1440 | Exhorto internacional y cartas rogatorias | contenido | planificada |
+| 1441 | Notificación y obtención de pruebas en el extranjero | contenido | planificada |
+| 1442 | Transferencia internacional de datos personales y jurisdicción digital | contenido | planificada |
+| 1443 | Reconocimiento y ejecución de sentencias extranjeras (exequátur) | contenido | planificada |
+| 1444 | Insolvencia transfronteriza y reconocimiento de procedimientos extranjeros | contenido | planificada |
+| 1445 | Apostilla y legalización de documentos públicos | contenido | planificada |
+| 1446 | Contratos internacionales: ley aplicable, jurisdicción y cláusulas de elección | contenido | planificada |
+| 1447 | Sustracción internacional de menores y cooperación familiar | contenido | planificada |
+| 1448 | Alimentos, adopción y matrimonio con elemento extranjero | contenido | planificada |
+| 1449 | Obtención de pruebas en el extranjero: Convenio de La Haya y discovery transfronterizo | contenido | planificada |
+| 1450 | Exequátur y ejecución de sentencias extranjeras: tramitación y audiencia | contenido | planificada |
+| 1451 | Guía de decisión: jurisdicción y ley aplicable en un caso con elementos extranjeros | contenido | planificada |
+| 1452 | Litispendencia internacional y conflictos de jurisdicción; forum non conveniens en perspectiva comparada | contenido | planificada |
+| 1453 | Valor probatorio de los instrumentos otorgados en el extranjero y su traducción en Chile | contenido | planificada |
+| 1454 | Traducción oficial e intérpretes en documentos y actuaciones con elemento extranjero | contenido | planificada |
+| 1455 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1456 | Evaluación aplicada | cierre | planificada |
+| 1457 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -259,8 +259,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1444. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1445, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1455. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1456, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

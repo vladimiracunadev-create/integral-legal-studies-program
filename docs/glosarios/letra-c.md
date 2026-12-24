@@ -3,9 +3,9 @@
 
 # 📖 Diccionario · letra C
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**489 términos**, con la versión simple y la técnica.
+**493 términos**, con la versión simple y la técnica.
 
 ### cadáver
 
@@ -1124,6 +1124,20 @@ Cuerpo normativo chileno que regula las relaciones individuales y colectivas ent
 - **En simple:** Ley que reúne las reglas principales sobre contratos de trabajo, jornada, sueldos y despidos.
 - **Módulos:** [44](../../curriculum/modulos/modulo-44.md)
 
+### código fuente
+
+Forma de expresión del programa escrita en un lenguaje de programación, anterior a su conversión en instrucciones ejecutables.
+
+- **En simple:** El texto del programa que las personas pueden leer y modificar.
+- **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
+### código objeto
+
+Forma ejecutable del programa obtenida a partir del código fuente, también protegida como obra.
+
+- **En simple:** La versión del programa que entiende la máquina.
+- **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
 ### coercibilidad
 
 Característica del Derecho consistente en la posibilidad de imponer el cumplimiento de las normas, o sus consecuencias, mediante el aparato coactivo del Estado. Distingue al Derecho de otros órdenes normativos como la moral.
@@ -1343,6 +1357,13 @@ Contrato real y gratuito en que una parte entrega a otra una especie para que la
 
 - **En simple:** Préstamo de una cosa para usarla y devolver la misma cosa.
 - **Módulos:** [20](../../curriculum/modulos/modulo-20.md)
+
+### compatibilidad de licencias
+
+Posibilidad de cumplir simultáneamente las condiciones de dos o más licencias al integrar o distribuir componentes.
+
+- **En simple:** Si dos licencias permiten combinar su código.
+- **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
 
 ### compensación
 
@@ -2789,6 +2810,13 @@ Persona que comparte la titularidad de un bien con otras, con una cuota sobre el
 
 - **En simple:** Es cada uno de los dueños de una cosa en común.
 - **Módulos:** [22](../../curriculum/modulos/modulo-22.md)
+
+### copyleft
+
+Cláusula por la que las obras derivadas que se distribuyan deben licenciarse en términos equivalentes a los de la obra original.
+
+- **En simple:** Condición que obliga a compartir las obras derivadas con la misma libertad.
+- **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
 
 ### corporación
 

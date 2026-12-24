@@ -3,9 +3,9 @@
 
 # 📘 Glosario simple
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**3.273 términos** explicados sin tecnicismos, para quien empieza o necesita entender una palabra del Derecho sin leer un tratado. Cada término remite a los módulos donde se estudia. Para la definición técnica, ver el [glosario jurídico](GLOSARIO_JURIDICO.md); para las expresiones del foro, el [vocabulario forense](VOCABULARIO_FORENSE.md).
+**3.286 términos** explicados sin tecnicismos, para quien empieza o necesita entender una palabra del Derecho sin leer un tratado. Cada término remite a los módulos donde se estudia. Para la definición técnica, ver el [glosario jurídico](GLOSARIO_JURIDICO.md); para las expresiones del foro, el [vocabulario forense](VOCABULARIO_FORENSE.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -114,6 +114,9 @@
 - **actualización normativa:** Revisión de qué cambios en leyes o fallos afectan un tema. · *Módulos:* [83](../curriculum/modulos/modulo-83.md)
 - **acuerdo completo y suficiente:** Acuerdo que regula bien todo lo importante tras la separación. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
 - **acuerdo de confidencialidad:** Pacto de no revelar información reservada. · *Módulos:* [48](../curriculum/modulos/modulo-48.md)
+- **acuerdo de contribución:** Documento con el que alguien aporta código a un proyecto. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
+- **acuerdo de licencia de usuario final:** El contrato que se acepta para usar un programa. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
+- **acuerdo de nivel de servicio:** La promesa de disponibilidad y atención de un servicio. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **acuerdo de reorganización:** Pacto entre deudor y acreedores para pagar de otra forma. · *Módulos:* [50](../curriculum/modulos/modulo-50.md)
 - **acuerdo de unión civil:** Contrato que regula la vida en común de dos personas sin casarse. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
 - **acuerdo reparatorio:** Es un trato entre quien cometió ciertos delitos, como algunos patrimoniales o lesiones menos graves, y la víctima: se repara el daño, el juez lo aprueba y el caso termina. · *Módulos:* [33](../curriculum/modulos/modulo-33.md)
@@ -561,6 +564,8 @@
 - **Código Civil francés (influencia):** El código napoleónico, que sirvió de modelo a muchos códigos de América Latina. · *Módulos:* [72](../curriculum/modulos/modulo-72.md)
 - **Código de Bustamante:** Tratado americano antiguo con reglas para resolver conflictos entre leyes de distintos países. · *Módulos:* [69](../curriculum/modulos/modulo-69.md)
 - **Código del Trabajo:** Ley que reúne las reglas principales sobre contratos de trabajo, jornada, sueldos y despidos. · *Módulos:* [44](../curriculum/modulos/modulo-44.md)
+- **código fuente:** El texto del programa que las personas pueden leer y modificar. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
+- **código objeto:** La versión del programa que entiende la máquina. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **coercibilidad:** Posibilidad de que el Estado obligue por la fuerza a cumplir una norma o aplique una sanción. · *Módulos:* [01](../curriculum/modulos/modulo-01.md)
 - **cohecho:** Es ofrecer, pedir o recibir dinero u otro beneficio indebido para que un funcionario haga o deje de hacer algo propio de su cargo. · *Módulos:* [32](../curriculum/modulos/modulo-32.md), [41](../curriculum/modulos/modulo-41.md)
 - **cohecho electoral:** Comprar o vender votos u ofrecer beneficios para influir en el voto. · *Módulos:* [34](../curriculum/modulos/modulo-34.md), [84](../curriculum/modulos/modulo-84.md)
@@ -592,6 +597,7 @@
 - **comité paritario:** Grupo de trabajadores y empresa que cuida la seguridad en el trabajo. · *Módulos:* [46](../curriculum/modulos/modulo-46.md)
 - **common law:** Tradición jurídica de países como Inglaterra y Estados Unidos, donde los jueces crean derecho con sus sentencias. · *Módulos:* [72](../curriculum/modulos/modulo-72.md)
 - **comodato:** Préstamo de una cosa para usarla y devolver la misma cosa. · *Módulos:* [20](../curriculum/modulos/modulo-20.md)
+- **compatibilidad de licencias:** Si dos licencias permiten combinar su código. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **compensación:** Cuando dos personas se deben cosas similares y las deudas se descuentan hasta donde alcancen. · *Módulos:* [19](../curriculum/modulos/modulo-19.md)
 - **compensación económica:** Pago que un cónyuge puede exigir al otro tras terminar el matrimonio por haberse dedicado a la casa o a los hijos. · *Módulos:* [23](../curriculum/modulos/modulo-23.md)
 - **competencia:** Facultad de un tribunal para conocer un asunto concreto. · *Módulos:* [26](../curriculum/modulos/modulo-26.md)
@@ -796,6 +802,7 @@
 - **copia bit a bit:** Réplica completa de un soporte, incluidas las zonas que parecen vacías. · *Módulos:* [42](../curriculum/modulos/modulo-42.md)
 - **copropiedad inmobiliaria:** Régimen que regula edificios y condominios con partes comunes y partes privadas. · *Módulos:* [59](../curriculum/modulos/modulo-59.md)
 - **copropietario o comunero:** Es cada uno de los dueños de una cosa en común. · *Módulos:* [22](../curriculum/modulos/modulo-22.md)
+- **copyleft:** Condición que obliga a compartir las obras derivadas con la misma libertad. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **corporación:** Grupo de personas que se une de manera estable para un fin común que no es ganar dinero. · *Módulos:* [17](../curriculum/modulos/modulo-17.md), [88](../curriculum/modulos/modulo-88.md)
 - **Corporación Nacional de Desarrollo Indígena:** Organismo del Estado encargado de políticas para pueblos indígenas. · *Módulos:* [85](../curriculum/modulos/modulo-85.md)
 - **Corpus Iuris Civilis:** Gran recopilación de textos jurídicos romanos ordenada por el emperador Justiniano. · *Módulos:* [02](../curriculum/modulos/modulo-02.md)
@@ -994,6 +1001,7 @@
 - **depositario judicial:** Persona que guarda los bienes embargados. · *Módulos:* [27](../curriculum/modulos/modulo-27.md)
 - **depósito:** Es entregar una cosa a otro para que la guarde y la devuelva. · *Módulos:* [20](../curriculum/modulos/modulo-20.md)
 - **depósito a plazo:** Dinero que se deja en el banco por un tiempo fijo a cambio de intereses. · *Módulos:* [54](../curriculum/modulos/modulo-54.md)
+- **depósito de código fuente:** Guardar el código con un tercero por si el proveedor falla. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **depreciación:** Pérdida de valor de un bien físico por el uso o el paso del tiempo. · *Módulos:* [53](../curriculum/modulos/modulo-53.md)
 - **derecho a desconexión:** Derecho a no contestar mensajes ni llamadas del trabajo durante el descanso. · *Módulos:* [44](../curriculum/modulos/modulo-44.md)
 - **derecho a guardar silencio:** Es el derecho a no declarar si no se quiere, y que eso no pueda usarse en contra. · *Módulos:* [33](../curriculum/modulos/modulo-33.md), [35](../curriculum/modulos/modulo-35.md)
@@ -1685,6 +1693,7 @@
 - **infracción de tránsito:** Falta cometida al manejar o circular. · *Módulos:* [64](../curriculum/modulos/modulo-64.md)
 - **infracción tributaria:** Incumplimiento de una norma tributaria que puede ser sancionado con multa. · *Módulos:* [51](../curriculum/modulos/modulo-51.md)
 - **infraseguro:** Cuando se asegura un bien por menos de lo que vale y el seguro paga proporcionalmente menos. · *Módulos:* [55](../curriculum/modulos/modulo-55.md)
+- **ingeniería inversa de programas:** Estudiar un programa para entender cómo funciona. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **ingeniería social:** Engañar a una persona para que entregue datos o permita un acceso. · *Módulos:* [42](../curriculum/modulos/modulo-42.md)
 - **ingreso al sistema de evaluación:** Momento en que el titular presenta formalmente su proyecto para que sea revisado ambientalmente. · *Módulos:* [57](../curriculum/modulos/modulo-57.md)
 - **ingreso de causas:** Momento en que un asunto entra al sistema del tribunal. · *Módulos:* [79](../curriculum/modulos/modulo-79.md)
@@ -1756,6 +1765,7 @@
 - **intervalo posmortem:** Tiempo transcurrido desde la muerte. · *Módulos:* [38](../curriculum/modulos/modulo-38.md)
 - **intervinientes:** Son quienes participan en el proceso penal con derechos, como fiscal, imputado, defensor y víctima. · *Módulos:* [33](../curriculum/modulos/modulo-33.md), [35](../curriculum/modulos/modulo-35.md)
 - **invalidación de actos administrativos:** Cuando la propia Administración deja sin efecto un acto suyo por ser ilegal. · *Módulos:* [13](../curriculum/modulos/modulo-13.md)
+- **inventario de componentes de software:** Lista de las piezas de terceros que usa un programa. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **inventario solemne:** Lista oficial de los bienes de la herencia. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)
 - **inversión extranjera:** Dinero o bienes que una persona o empresa de otro país pone en un negocio dentro del país. · *Módulos:* [71](../curriculum/modulos/modulo-71.md)
 - **inversionista ángel:** Persona que invierte su dinero en emprendimientos tempranos. · *Módulos:* [49](../curriculum/modulos/modulo-49.md)
@@ -1913,6 +1923,7 @@
 - **licencia de software libre:** Permiso que deja usar, copiar y modificar un programa. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **licencia de uso:** Es un permiso para usar una obra o invento bajo ciertas condiciones, sin transferir su propiedad. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **licencia médica:** Autorización de reposo del trabajador por enfermedad. · *Módulos:* [46](../curriculum/modulos/modulo-46.md)
+- **licencia permisiva:** Licencia abierta con pocas exigencias al redistribuir. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **licenciado en ciencias jurídicas:** Grado universitario en Derecho que se exige antes de pedir el título de abogado. · *Módulos:* [76](../curriculum/modulos/modulo-76.md)
 - **licitación privada:** Concurso restringido a algunos invitados para contratar con el Estado. · *Módulos:* [15](../curriculum/modulos/modulo-15.md)
 - **licitación pública:** Procedimiento abierto en que el Estado invita a competir para contratar al mejor oferente. · *Módulos:* [15](../curriculum/modulos/modulo-15.md)
@@ -2543,6 +2554,7 @@
 - **procurador:** Persona que representa a otra ante un tribunal. · *Módulos:* [76](../curriculum/modulos/modulo-76.md)
 - **procurador del número:** Oficial auxiliar de la justicia cuya función legal es representar a las partes en juicio. No es lo mismo que un abogado. · *Módulos:* [76](../curriculum/modulos/modulo-76.md)
 - **profesiones jurídicas:** Oficios del Derecho como la abogacía, la judicatura y el notariado. · *Módulos:* [92](../curriculum/modulos/modulo-92.md)
+- **programa computacional:** El software: las instrucciones que hacen funcionar un equipo, con su documentación. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **programa de cumplimiento:** Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción. · *Módulos:* [14](../curriculum/modulos/modulo-14.md), [57](../curriculum/modulos/modulo-57.md)
 - **programa de formación judicial:** Curso de la Academia Judicial que por regla general hay que aprobar para ser juez de letras. · *Módulos:* [76](../curriculum/modulos/modulo-76.md)
 - **progresividad y no regresividad:** Los derechos deben ir mejorando con el tiempo, y el Estado no puede quitar sin buenas razones lo que ya se logró. · *Módulos:* [66](../curriculum/modulos/modulo-66.md)
@@ -3033,6 +3045,7 @@
 - **sociología del Derecho:** Estudia cómo funciona el Derecho dentro de la sociedad. · *Módulos:* [03](../curriculum/modulos/modulo-03.md), [92](../curriculum/modulos/modulo-92.md)
 - **soft law:** Reglas o recomendaciones internacionales que no obligan jurídicamente, pero orientan la conducta de los países. · *Módulos:* [66](../curriculum/modulos/modulo-66.md), [68](../curriculum/modulos/modulo-68.md)
 - **software:** Programas de computador. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
+- **software como servicio:** Usar un programa por internet sin instalarlo. · *Módulos:* [62](../curriculum/modulos/modulo-62.md)
 - **solemnidad:** Un requisito de forma que la ley exige para que un acto valga, como una escritura pública. · *Módulos:* [18](../curriculum/modulos/modulo-18.md)
 - **solemnidad (acto):** Es un requisito de forma que la ley exige para que el acto exista, como una escritura pública. · *Módulos:* [18](../curriculum/modulos/modulo-18.md)
 - **solemnidades del testamento:** Formalidades que el testamento debe cumplir para ser válido. · *Módulos:* [25](../curriculum/modulos/modulo-25.md)

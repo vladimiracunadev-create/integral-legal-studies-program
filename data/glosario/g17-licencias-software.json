@@ -1,0 +1,106 @@
+[
+ {
+  "termino": "programa computacional",
+  "simple": "El software: las instrucciones que hacen funcionar un equipo, con su documentación.",
+  "tecnica": "Obra protegida por el derecho de autor en cualquier forma de expresión, como programa fuente u objeto, con su documentación preparatoria, descripción técnica y manuales.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "código fuente",
+  "simple": "El texto del programa que las personas pueden leer y modificar.",
+  "tecnica": "Forma de expresión del programa escrita en un lenguaje de programación, anterior a su conversión en instrucciones ejecutables.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "código objeto",
+  "simple": "La versión del programa que entiende la máquina.",
+  "tecnica": "Forma ejecutable del programa obtenida a partir del código fuente, también protegida como obra.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "acuerdo de licencia de usuario final",
+  "simple": "El contrato que se acepta para usar un programa.",
+  "tecnica": "Documento por el que el titular autoriza a la persona usuaria a utilizar el programa bajo condiciones, habitualmente de adhesión y aceptado en línea.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "licencia permisiva",
+  "simple": "Licencia abierta con pocas exigencias al redistribuir.",
+  "tecnica": "Licencia de código abierto que permite reutilizar e incorporar el código en otros proyectos conservando, en lo esencial, los avisos de autoría y sus condiciones.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "copyleft",
+  "simple": "Condición que obliga a compartir las obras derivadas con la misma libertad.",
+  "tecnica": "Cláusula por la que las obras derivadas que se distribuyan deben licenciarse en términos equivalentes a los de la obra original.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "compatibilidad de licencias",
+  "simple": "Si dos licencias permiten combinar su código.",
+  "tecnica": "Posibilidad de cumplir simultáneamente las condiciones de dos o más licencias al integrar o distribuir componentes.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "inventario de componentes de software",
+  "simple": "Lista de las piezas de terceros que usa un programa.",
+  "tecnica": "Registro de dependencias, versiones y licencias de un proyecto, que permite auditar obligaciones y vulnerabilidades.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "depósito de código fuente",
+  "simple": "Guardar el código con un tercero por si el proveedor falla.",
+  "tecnica": "Acuerdo por el que el código fuente se entrega en custodia a un tercero para liberarlo al licenciatario si ocurren las condiciones pactadas.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "software como servicio",
+  "simple": "Usar un programa por internet sin instalarlo.",
+  "tecnica": "Modalidad en que el proveedor ejecuta el programa en su infraestructura y el cliente accede a sus funciones como servicio, regulado por contrato.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "acuerdo de nivel de servicio",
+  "simple": "La promesa de disponibilidad y atención de un servicio.",
+  "tecnica": "Estipulación que fija parámetros medibles de un servicio, su forma de medición y las consecuencias de incumplirlos.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "ingeniería inversa de programas",
+  "simple": "Estudiar un programa para entender cómo funciona.",
+  "tecnica": "Análisis de una copia obtenida legalmente para conocer su funcionamiento, permitido solo para las finalidades y con los límites que la ley señala.",
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "termino": "acuerdo de contribución",
+  "simple": "Documento con el que alguien aporta código a un proyecto.",
+  "tecnica": "Acuerdo que regula los derechos sobre los aportes a un proyecto, mediante cesión o licencia del contribuyente.",
+  "modulos": [
+   62
+  ]
+ }
+]

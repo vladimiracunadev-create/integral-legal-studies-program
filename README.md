@@ -5,9 +5,9 @@
 ![Portada del programa: módulos, clases, rutas y laboratorios](assets/portada.svg)
 
 <!-- cifras:inicio -->
-## **2.015 clases · 95 módulos · 9 bloques**
+## **2.026 clases · 95 módulos · 9 bloques**
 
-[![Clases](https://img.shields.io/badge/clases-2.015%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
+[![Clases](https://img.shields.io/badge/clases-2.026%20·%2095%20módulos-1d4ed8?style=for-the-badge)](curriculum/INDEX.md)
 <!-- cifras:fin -->
 
 **Programa integral de Derecho, justicia y práctica jurídica, con Chile como jurisdicción principal.**
@@ -94,7 +94,7 @@ flowchart LR
 | **C** · Derecho privado y procesal civil | 17–29 | 314 | [📘 Bloque C](curriculum/bloques/C/README.md) |
 | **D** · Penal, investigación y ciencias forenses | 30–43 | 319 | [📘 Bloque D](curriculum/bloques/D/README.md) |
 | **E** · Laboral, empresa y finanzas | 44–56 | 271 | [📘 Bloque E](curriculum/bloques/E/README.md) |
-| **F** · Sectores regulados y especiales | 57–65 | 174 | [📘 Bloque F](curriculum/bloques/F/README.md) |
+| **F** · Sectores regulados y especiales | 57–65 | 185 | [📘 Bloque F](curriculum/bloques/F/README.md) |
 | **G** · Internacional y comparado | 66–72 | 189 | [📘 Bloque G](curriculum/bloques/G/README.md) |
 | **H** · Práctica profesional | 73–83 | 271 | [📘 Bloque H](curriculum/bloques/H/README.md) |
 | **I** · Materias especiales y transversales | 84–95 | 195 | [📘 Bloque I](curriculum/bloques/I/README.md) |
@@ -166,7 +166,7 @@ flowchart LR
 | 59 | [Urbanismo, construcción e inmobiliario](curriculum/modulos/modulo-59.md) | F | 17 | 0/17 en redacción o más |
 | 60 | [Salud, farmacia, bioética y responsabilidad médica](curriculum/modulos/modulo-60.md) | F | 23 | 0/23 en redacción o más |
 | 61 | [Educación, discapacidad, personas mayores y migración](curriculum/modulos/modulo-61.md) | F | 18 | 0/18 en redacción o más |
-| 62 | [Propiedad intelectual e industrial](curriculum/modulos/modulo-62.md) | F | 20 | 0/20 en redacción o más |
+| 62 | [Propiedad intelectual e industrial](curriculum/modulos/modulo-62.md) | F | 31 | 0/31 en redacción o más |
 | 63 | [Telecomunicaciones, medios, publicidad y plataformas](curriculum/modulos/modulo-63.md) | F | 24 | 0/24 en redacción o más |
 | 64 | [Transporte, marítimo, aeronáutico y espacial](curriculum/modulos/modulo-64.md) | F | 14 | 0/14 en redacción o más |
 | 65 | [Deporte, alimentos, agricultura y turismo](curriculum/modulos/modulo-65.md) | F | 17 | 0/17 en redacción o más |
@@ -313,7 +313,8 @@ El método completo está en la [guía del estudiante](docs/GUIA_DEL_ESTUDIANTE.
 | 🗣️ [Espacios y lenguaje en audiencias](docs/ESPACIOS_Y_LENGUAJE_EN_AUDIENCIAS.md) | Cómo usar el espacio, la voz y las palabras en reuniones, audiencias, juicios, interrogatorios y actuaciones remotas; reglas concretas, `PENDIENTE DE VERIFICAR` |
 | 🧭 [Carreras jurídicas](docs/CARRERAS_JURIDICAS.md) | Cómo llegar a ser abogado y a los cargos del Poder Judicial, con requisitos verificados en el Código Orgánico de Tribunales; el resto, `PENDIENTE DE VERIFICAR` |
 | 🤝 [Gestión de reuniones](docs/GESTION_DE_REUNIONES.md) | Tipos de reuniones del abogado (cliente, contraparte, peritos, testigos, equipo, previas a audiencia), con agenda, preparación, acta y seguimiento |
-| 📖 [Glosarios](docs/GLOSARIO.md) | 3.273 términos y 590 expresiones: [simple](docs/GLOSARIO_SIMPLE.md), [jurídico](docs/GLOSARIO_JURIDICO.md), [vocabulario forense](docs/VOCABULARIO_FORENSE.md), diccionario por letra, por bloque, [conceptos frente a frente](docs/glosarios/pares.md), [inglés–español](docs/glosarios/ingles.md) y [prueba y ciencias forenses](docs/glosarios/prueba-estadistica-forense.md) |
+| 🧾 [Licencias de software](docs/LICENCIAS_DE_SOFTWARE.md) | Los documentos legales de un programa, lo que dice la ley leída en Ley Chile y una lista de revisión |
+| 📖 [Glosarios](docs/GLOSARIO.md) | 3.286 términos y 590 expresiones: [simple](docs/GLOSARIO_SIMPLE.md), [jurídico](docs/GLOSARIO_JURIDICO.md), [vocabulario forense](docs/VOCABULARIO_FORENSE.md), diccionario por letra, por bloque, [conceptos frente a frente](docs/glosarios/pares.md), [inglés–español](docs/glosarios/ingles.md) y [prueba y ciencias forenses](docs/glosarios/prueba-estadistica-forense.md) |
 | 🧾 [Plantillas](templates/) | Clase, ficha de norma, ficha de sentencia, expediente, acta de reunión y declaración de uso de IA |
 | 👥 [Roles del sistema](data/roles.json) | Competencias, límites, documentos y fuentes de cada actor del sistema |
 | 🤖 [Agentes de apoyo](agents/README.md) | Ocho perfiles de texto, opcionales, para estudiar con IA con controles |

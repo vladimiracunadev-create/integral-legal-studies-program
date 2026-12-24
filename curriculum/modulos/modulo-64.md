@@ -3,9 +3,9 @@
 
 # Módulo 64 · Transporte, marítimo, aeronáutico y espacial
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 64](../../assets/modulos/modulo-64.svg)
 
-**Bloque F · Sectores regulados y especiales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1330–1343 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1341–1354 · Jurisdicción principal: Chile
 
 [← Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 65 →](modulo-65.md)
 
@@ -56,48 +56,48 @@ Para cada modo de transporte, completa una ficha con cuatro datos: el contrato, 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1330"></a>
-- **1330 · Contrato de transporte terrestre de personas y mercaderías** — Explica el contrato por el que alguien traslada personas o cosas por tierra a cambio de un precio, y las obligaciones del porteador, como entregar a salvo y a tiempo.  
-  <sub>[← 1329](modulo-63.md#clase-1329) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1331 →](#clase-1331)</sub>
-<a id="clase-1331"></a>
-- **1331 · Ley de Tránsito, licencias y responsabilidad por accidentes** — Presenta las reglas del tránsito y de las licencias de conducir y cuándo quien conduce responde por un accidente.  
-  <sub>[← 1330](#clase-1330) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1332 →](#clase-1332)</sub>
-<a id="clase-1332"></a>
-- **1332 · Transporte público y regulación de servicios** — Estudia cómo se regulan los buses, taxis y otros servicios públicos de pasajeros, y qué derechos tiene quien los usa.  
-  <sub>[← 1331](#clase-1331) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1333 →](#clase-1333)</sub>
-<a id="clase-1333"></a>
-- **1333 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo** — Introduce las ideas básicas del derecho del mar: qué es una nave, quién la explota como armador y qué hace la autoridad marítima.  
-  <sub>[← 1332](#clase-1332) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1334 →](#clase-1334)</sub>
-<a id="clase-1334"></a>
-- **1334 · Contrato de fletamento, conocimiento de embarque y avería gruesa** — Compara el contrato para usar un buque, el documento que acredita la carga embarcada y la avería gruesa, que reparte entre los interesados los sacrificios hechos para salvar la expedición.  
-  <sub>[← 1333](#clase-1333) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1335 →](#clase-1335)</sub>
-<a id="clase-1335"></a>
-- **1335 · Abordaje, salvamento y contaminación marina** — Estudia tres hechos del mar: el choque entre naves, el rescate de una nave o de su carga y la contaminación marina, con sus responsabilidades.  
-  <sub>[← 1334](#clase-1334) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1336 →](#clase-1336)</sub>
-<a id="clase-1336"></a>
-- **1336 · Código Aeronáutico y Dirección General de Aeronáutica Civil** — Explica el código que ordena la aviación civil y qué organismo autoriza aeronaves, aeropuertos y personal.  
-  <sub>[← 1335](#clase-1335) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1337 →](#clase-1337)</sub>
-<a id="clase-1337"></a>
-- **1337 · Transporte aéreo: Convenio de Montreal y derechos del pasajero** — Estudia el transporte aéreo de pasajeros, el convenio internacional que fija la responsabilidad por daños y retrasos y los derechos ante una cancelación. Los límites se verifican en la fuente oficial.  
-  <sub>[← 1336](#clase-1336) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1338 →](#clase-1338)</sub>
-<a id="clase-1338"></a>
-- **1338 · Seguros del transporte y responsabilidad del porteador** — Presenta los seguros que cubren daños en el transporte y cuándo responde el porteador o su aseguradora, comparando el caso terrestre, el marítimo y el aéreo.  
-  <sub>[← 1337](#clase-1337) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1339 →](#clase-1339)</sub>
-<a id="clase-1339"></a>
-- **1339 · Derecho espacial: tratados y responsabilidad internacional** — Explica los tratados que ordenan el uso del espacio y qué Estado responde internacionalmente por los objetos que lanza.  
-  <sub>[← 1338](#clase-1338) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1340 →](#clase-1340)</sub>
-<a id="clase-1340"></a>
-- **1340 · Régimen portuario: puertos, empresas portuarias y concesiones** — Estudia cómo se organizan los puertos, qué hacen las empresas portuarias y cómo se otorgan concesiones para operarlos.  
-  <sub>[← 1339](#clase-1339) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1341 →](#clase-1341)</sub>
 <a id="clase-1341"></a>
-- **1341 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1340](#clase-1340) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1342 →](#clase-1342)</sub>
+- **1341 · Contrato de transporte terrestre de personas y mercaderías** — Explica el contrato por el que alguien traslada personas o cosas por tierra a cambio de un precio, y las obligaciones del porteador, como entregar a salvo y a tiempo.  
+  <sub>[← 1340](modulo-63.md#clase-1340) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1342 →](#clase-1342)</sub>
 <a id="clase-1342"></a>
-- **1342 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1342 · Ley de Tránsito, licencias y responsabilidad por accidentes** — Presenta las reglas del tránsito y de las licencias de conducir y cuándo quien conduce responde por un accidente.  
   <sub>[← 1341](#clase-1341) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1343 →](#clase-1343)</sub>
 <a id="clase-1343"></a>
-- **1343 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1342](#clase-1342) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1344 →](modulo-65.md#clase-1344)</sub>
+- **1343 · Transporte público y regulación de servicios** — Estudia cómo se regulan los buses, taxis y otros servicios públicos de pasajeros, y qué derechos tiene quien los usa.  
+  <sub>[← 1342](#clase-1342) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1344 →](#clase-1344)</sub>
+<a id="clase-1344"></a>
+- **1344 · Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo** — Introduce las ideas básicas del derecho del mar: qué es una nave, quién la explota como armador y qué hace la autoridad marítima.  
+  <sub>[← 1343](#clase-1343) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1345 →](#clase-1345)</sub>
+<a id="clase-1345"></a>
+- **1345 · Contrato de fletamento, conocimiento de embarque y avería gruesa** — Compara el contrato para usar un buque, el documento que acredita la carga embarcada y la avería gruesa, que reparte entre los interesados los sacrificios hechos para salvar la expedición.  
+  <sub>[← 1344](#clase-1344) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1346 →](#clase-1346)</sub>
+<a id="clase-1346"></a>
+- **1346 · Abordaje, salvamento y contaminación marina** — Estudia tres hechos del mar: el choque entre naves, el rescate de una nave o de su carga y la contaminación marina, con sus responsabilidades.  
+  <sub>[← 1345](#clase-1345) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1347 →](#clase-1347)</sub>
+<a id="clase-1347"></a>
+- **1347 · Código Aeronáutico y Dirección General de Aeronáutica Civil** — Explica el código que ordena la aviación civil y qué organismo autoriza aeronaves, aeropuertos y personal.  
+  <sub>[← 1346](#clase-1346) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1348 →](#clase-1348)</sub>
+<a id="clase-1348"></a>
+- **1348 · Transporte aéreo: Convenio de Montreal y derechos del pasajero** — Estudia el transporte aéreo de pasajeros, el convenio internacional que fija la responsabilidad por daños y retrasos y los derechos ante una cancelación. Los límites se verifican en la fuente oficial.  
+  <sub>[← 1347](#clase-1347) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1349 →](#clase-1349)</sub>
+<a id="clase-1349"></a>
+- **1349 · Seguros del transporte y responsabilidad del porteador** — Presenta los seguros que cubren daños en el transporte y cuándo responde el porteador o su aseguradora, comparando el caso terrestre, el marítimo y el aéreo.  
+  <sub>[← 1348](#clase-1348) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1350 →](#clase-1350)</sub>
+<a id="clase-1350"></a>
+- **1350 · Derecho espacial: tratados y responsabilidad internacional** — Explica los tratados que ordenan el uso del espacio y qué Estado responde internacionalmente por los objetos que lanza.  
+  <sub>[← 1349](#clase-1349) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1351 →](#clase-1351)</sub>
+<a id="clase-1351"></a>
+- **1351 · Régimen portuario: puertos, empresas portuarias y concesiones** — Estudia cómo se organizan los puertos, qué hacen las empresas portuarias y cómo se otorgan concesiones para operarlos.  
+  <sub>[← 1350](#clase-1350) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1352 →](#clase-1352)</sub>
+<a id="clase-1352"></a>
+- **1352 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1351](#clase-1351) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1353 →](#clase-1353)</sub>
+<a id="clase-1353"></a>
+- **1353 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1352](#clase-1352) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1354 →](#clase-1354)</sub>
+<a id="clase-1354"></a>
+- **1354 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1353](#clase-1353) · [⬆ Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [1355 →](modulo-65.md#clase-1355)</sub>
 
 ## 💡 Conceptos clave
 
@@ -178,20 +178,20 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1330 | Contrato de transporte terrestre de personas y mercaderías | contenido | planificada |
-| 1331 | Ley de Tránsito, licencias y responsabilidad por accidentes | contenido | planificada |
-| 1332 | Transporte público y regulación de servicios | contenido | planificada |
-| 1333 | Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo | contenido | planificada |
-| 1334 | Contrato de fletamento, conocimiento de embarque y avería gruesa | contenido | planificada |
-| 1335 | Abordaje, salvamento y contaminación marina | contenido | planificada |
-| 1336 | Código Aeronáutico y Dirección General de Aeronáutica Civil | contenido | planificada |
-| 1337 | Transporte aéreo: Convenio de Montreal y derechos del pasajero | contenido | planificada |
-| 1338 | Seguros del transporte y responsabilidad del porteador | contenido | planificada |
-| 1339 | Derecho espacial: tratados y responsabilidad internacional | contenido | planificada |
-| 1340 | Régimen portuario: puertos, empresas portuarias y concesiones | contenido | planificada |
-| 1341 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1342 | Evaluación aplicada | cierre | planificada |
-| 1343 | Integración y control de vigencia | cierre | planificada |
+| 1341 | Contrato de transporte terrestre de personas y mercaderías | contenido | planificada |
+| 1342 | Ley de Tránsito, licencias y responsabilidad por accidentes | contenido | planificada |
+| 1343 | Transporte público y regulación de servicios | contenido | planificada |
+| 1344 | Derecho marítimo: nave, armador y Dirección General del Territorio Marítimo | contenido | planificada |
+| 1345 | Contrato de fletamento, conocimiento de embarque y avería gruesa | contenido | planificada |
+| 1346 | Abordaje, salvamento y contaminación marina | contenido | planificada |
+| 1347 | Código Aeronáutico y Dirección General de Aeronáutica Civil | contenido | planificada |
+| 1348 | Transporte aéreo: Convenio de Montreal y derechos del pasajero | contenido | planificada |
+| 1349 | Seguros del transporte y responsabilidad del porteador | contenido | planificada |
+| 1350 | Derecho espacial: tratados y responsabilidad internacional | contenido | planificada |
+| 1351 | Régimen portuario: puertos, empresas portuarias y concesiones | contenido | planificada |
+| 1352 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1353 | Evaluación aplicada | cierre | planificada |
+| 1354 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -227,8 +227,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1341. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1342, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1352. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1353, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

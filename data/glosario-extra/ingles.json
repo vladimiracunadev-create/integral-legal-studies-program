@@ -2496,5 +2496,50 @@
   "modulos": [
    44
   ]
+ },
+ {
+  "ingles": "end user license agreement (EULA)",
+  "espanol": "acuerdo de licencia de usuario final",
+  "nota": "Se acepta normalmente en línea.",
+  "falso_amigo": false,
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "ingles": "source code escrow",
+  "espanol": "depósito de código fuente",
+  "nota": "Custodia por un tercero.",
+  "falso_amigo": false,
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "ingles": "service level agreement (SLA)",
+  "espanol": "acuerdo de nivel de servicio",
+  "nota": "Fija parámetros medibles.",
+  "falso_amigo": false,
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "ingles": "work made for hire",
+  "espanol": "obra hecha por encargo",
+  "nota": "Figura del derecho estadounidense; no equivale sin más a las reglas chilenas.",
+  "falso_amigo": false,
+  "modulos": [
+   62
+  ]
+ },
+ {
+  "ingles": "free software",
+  "espanol": "software libre",
+  "nota": "«Free» alude a libertad, no necesariamente a gratuidad.",
+  "falso_amigo": true,
+  "modulos": [
+   62
+  ]
  }
 ]

@@ -3,9 +3,9 @@
 
 # Módulo 78 · Gestión de estudio, clientes y legal operations
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 78](../../assets/modulos/modulo-78.svg)
 
-**Bloque H · Práctica profesional** · 36 clases (33 de contenido y 3 de cierre) · Clases 1665–1700 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 36 clases (33 de contenido y 3 de cierre) · Clases 1676–1711 · Jurisdicción principal: Chile
 
 [← Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 79 →](modulo-79.md)
 
@@ -56,114 +56,114 @@ Si se citan reglas sobre honorarios, publicidad o conservación de documentos, s
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1665"></a>
-- **1665 · Modelos de organización de un estudio jurídico** — Compara formas de organizarse, como estudio individual, sociedad de socios o departamento interno.  
-  <sub>[← 1664](modulo-77.md#clase-1664) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1666 →](#clase-1666)</sub>
-<a id="clase-1666"></a>
-- **1666 · Captación, entrevista inicial y relación con el cliente** — Explica cómo recibir a un cliente, escuchar su problema y comenzar la relación profesional con confianza. Se centra en la conversación inicial, no en el control de conflictos.  
-  <sub>[← 1665](#clase-1665) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1667 →](#clase-1667)</sub>
-<a id="clase-1667"></a>
-- **1667 · Cartas de encargo y definición del alcance del servicio** — Enseña a definir por escrito qué se hará y qué no, y a evitar malentendidos.  
-  <sub>[← 1666](#clase-1666) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1668 →](#clase-1668)</sub>
-<a id="clase-1668"></a>
-- **1668 · Fijación de honorarios y modelos de cobro** — Presenta las formas de cobrar y cómo informarlas con transparencia.  
-  <sub>[← 1667](#clase-1667) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1669 →](#clase-1669)</sub>
-<a id="clase-1669"></a>
-- **1669 · Gestión de plazos, agenda y vencimientos** — Explica cómo llevar el control de plazos y evitar vencimientos.  
-  <sub>[← 1668](#clase-1668) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1670 →](#clase-1670)</sub>
-<a id="clase-1670"></a>
-- **1670 · Gestión de casos y expedientes** — Enseña cómo mantener ordenados los antecedentes y el avance de cada caso.  
-  <sub>[← 1669](#clase-1669) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1671 →](#clase-1671)</sub>
-<a id="clase-1671"></a>
-- **1671 · Control de conflictos y gestión de riesgos del estudio** — Describe cómo el estudio previene de forma permanente los conflictos y otros riesgos. Las reuniones y comités concretos se ven en otras clases del módulo.  
-  <sub>[← 1670](#clase-1670) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1672 →](#clase-1672)</sub>
-<a id="clase-1672"></a>
-- **1672 · Gestión del conocimiento y plantillas** — Explica cómo guardar y reutilizar el aprendizaje del estudio de manera organizada.  
-  <sub>[← 1671](#clase-1671) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1673 →](#clase-1673)</sub>
-<a id="clase-1673"></a>
-- **1673 · Indicadores de desempeño y rentabilidad** — Enseña qué medir en un estudio y cómo interpretar esos indicadores sin perder el foco ético.  
-  <sub>[← 1672](#clase-1672) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1674 →](#clase-1674)</sub>
-<a id="clase-1674"></a>
-- **1674 · Legal operations en el departamento jurídico de una empresa** — Describe las funciones del área jurídica interna de una empresa y su relación con los abogados externos.  
-  <sub>[← 1673](#clase-1673) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1675 →](#clase-1675)</sub>
-<a id="clase-1675"></a>
-- **1675 · Contratación y supervisión de abogados externos** — Explica cómo elegir, instruir y supervisar a abogados externos.  
-  <sub>[← 1674](#clase-1674) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1676 →](#clase-1676)</sub>
 <a id="clase-1676"></a>
-- **1676 · Marketing jurídico responsable y reputación profesional** — Presenta cómo promover el trabajo sin infringir las reglas de publicidad.  
-  <sub>[← 1675](#clase-1675) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1677 →](#clase-1677)</sub>
+- **1676 · Modelos de organización de un estudio jurídico** — Compara formas de organizarse, como estudio individual, sociedad de socios o departamento interno.  
+  <sub>[← 1675](modulo-77.md#clase-1675) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1677 →](#clase-1677)</sub>
 <a id="clase-1677"></a>
-- **1677 · Consulta jurídica inicial: preparación, estructura y cierre** — Enseña a preparar la primera consulta como una reunión con agenda: qué preguntar, cómo ordenar la información y cómo cerrar con acuerdos claros. Se distingue de la captación porque se centra en la estructura de la reunión.  
+- **1677 · Captación, entrevista inicial y relación con el cliente** — Explica cómo recibir a un cliente, escuchar su problema y comenzar la relación profesional con confianza. Se centra en la conversación inicial, no en el control de conflictos.  
   <sub>[← 1676](#clase-1676) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1678 →](#clase-1678)</sub>
 <a id="clase-1678"></a>
-- **1678 · Reunión de admisión del caso y apertura del expediente del cliente** — Describe qué se hace al aceptar un caso: documentos, datos y apertura del expediente.  
+- **1678 · Cartas de encargo y definición del alcance del servicio** — Enseña a definir por escrito qué se hará y qué no, y a evitar malentendidos.  
   <sub>[← 1677](#clase-1677) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1679 →](#clase-1679)</sub>
 <a id="clase-1679"></a>
-- **1679 · Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos** — Explica cómo estimar con honestidad las posibilidades del caso y los riesgos.  
+- **1679 · Fijación de honorarios y modelos de cobro** — Presenta las formas de cobrar y cómo informarlas con transparencia.  
   <sub>[← 1678](#clase-1678) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1680 →](#clase-1680)</sub>
 <a id="clase-1680"></a>
-- **1680 · Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo** — Enseña a conducir la reunión en que se revisa un posible conflicto de un caso concreto, qué decisiones se toman (dispensa o rechazo) y cómo se documentan.  
+- **1680 · Gestión de plazos, agenda y vencimientos** — Explica cómo llevar el control de plazos y evitar vencimientos.  
   <sub>[← 1679](#clase-1679) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1681 →](#clase-1681)</sub>
 <a id="clase-1681"></a>
-- **1681 · Matriz de riesgos jurídicos y reunión de evaluación con el cliente** — Presenta cómo ordenar los riesgos de un asunto y conversarlos con el cliente.  
+- **1681 · Gestión de casos y expedientes** — Enseña cómo mantener ordenados los antecedentes y el avance de cada caso.  
   <sub>[← 1680](#clase-1680) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1682 →](#clase-1682)</sub>
 <a id="clase-1682"></a>
-- **1682 · Presupuesto y control de costos de un litigio** — Explica cómo calcular y controlar los costos de un litigio y comunicarlos.  
+- **1682 · Control de conflictos y gestión de riesgos del estudio** — Describe cómo el estudio previene de forma permanente los conflictos y otros riesgos. Las reuniones y comités concretos se ven en otras clases del módulo.  
   <sub>[← 1681](#clase-1681) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1683 →](#clase-1683)</sub>
 <a id="clase-1683"></a>
-- **1683 · Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso** — Describe cómo trabajar con peritos y otros asesores sin perder el control del caso.  
+- **1683 · Gestión del conocimiento y plantillas** — Explica cómo guardar y reutilizar el aprendizaje del estudio de manera organizada.  
   <sub>[← 1682](#clase-1682) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1684 →](#clase-1684)</sub>
 <a id="clase-1684"></a>
-- **1684 · Reuniones de socios y gobierno interno del estudio jurídico** — Presenta cómo se toman decisiones en un estudio y cómo se resuelven los desacuerdos entre socios.  
+- **1684 · Indicadores de desempeño y rentabilidad** — Enseña qué medir en un estudio y cómo interpretar esos indicadores sin perder el foco ético.  
   <sub>[← 1683](#clase-1683) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1685 →](#clase-1685)</sub>
 <a id="clase-1685"></a>
-- **1685 · Comité de admisión de clientes y de conflictos de interés del estudio** — Explica cómo funciona el órgano permanente del estudio que decide la admisión de clientes y revisa conflictos de forma colectiva. Se distingue de la reunión de un caso concreto.  
+- **1685 · Legal operations en el departamento jurídico de una empresa** — Describe las funciones del área jurídica interna de una empresa y su relación con los abogados externos.  
   <sub>[← 1684](#clase-1684) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1686 →](#clase-1686)</sub>
 <a id="clase-1686"></a>
-- **1686 · Asignación de casos, coordinación y supervisión de equipos jurídicos** — Enseña cómo repartir el trabajo y supervisar para mantener la calidad.  
+- **1686 · Contratación y supervisión de abogados externos** — Explica cómo elegir, instruir y supervisar a abogados externos.  
   <sub>[← 1685](#clase-1685) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1687 →](#clase-1687)</sub>
 <a id="clase-1687"></a>
-- **1687 · Evaluación del desempeño, carrera y promoción de socios** — Describe criterios de evaluación y desarrollo de la carrera dentro de un estudio.  
+- **1687 · Marketing jurídico responsable y reputación profesional** — Presenta cómo promover el trabajo sin infringir las reglas de publicidad.  
   <sub>[← 1686](#clase-1686) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1688 →](#clase-1688)</sub>
 <a id="clase-1688"></a>
-- **1688 · Facturación, cobranza y distribución de ingresos en el estudio** — Presenta cómo se cobran los servicios y cómo se reparten los ingresos.  
+- **1688 · Consulta jurídica inicial: preparación, estructura y cierre** — Enseña a preparar la primera consulta como una reunión con agenda: qué preguntar, cómo ordenar la información y cómo cerrar con acuerdos claros. Se distingue de la captación porque se centra en la estructura de la reunión.  
   <sub>[← 1687](#clase-1687) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1689 →](#clase-1689)</sub>
 <a id="clase-1689"></a>
-- **1689 · Planificación estratégica y captación de clientes del estudio** — Explica cómo planificar el crecimiento del estudio y buscar nuevos clientes dentro de las reglas.  
+- **1689 · Reunión de admisión del caso y apertura del expediente del cliente** — Describe qué se hace al aceptar un caso: documentos, datos y apertura del expediente.  
   <sub>[← 1688](#clase-1688) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1690 →](#clase-1690)</sub>
 <a id="clase-1690"></a>
-- **1690 · Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión** — Compara modelos de estudios según su tamaño y alcance y sus formas de gestión.  
+- **1690 · Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos** — Explica cómo estimar con honestidad las posibilidades del caso y los riesgos.  
   <sub>[← 1689](#clase-1689) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1691 →](#clase-1691)</sub>
 <a id="clase-1691"></a>
-- **1691 · Cierre del caso: informe final y devolución de documentos** — Enseña cómo cerrar un caso con un informe y la devolución de documentos.  
+- **1691 · Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo** — Enseña a conducir la reunión en que se revisa un posible conflicto de un caso concreto, qué decisiones se toman (dispensa o rechazo) y cómo se documentan.  
   <sub>[← 1690](#clase-1690) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1692 →](#clase-1692)</sub>
 <a id="clase-1692"></a>
-- **1692 · Evaluación retrospectiva del desempeño y lecciones aprendidas** — Describe cómo revisar un caso concluido para aprender de aciertos y errores.  
+- **1692 · Matriz de riesgos jurídicos y reunión de evaluación con el cliente** — Presenta cómo ordenar los riesgos de un asunto y conversarlos con el cliente.  
   <sub>[← 1691](#clase-1691) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1693 →](#clase-1693)</sub>
 <a id="clase-1693"></a>
-- **1693 · Archivo, custodia y conservación del expediente y de la documentación del cliente** — Explica cómo guardar y proteger documentos del cliente. El plazo de conservación se verifica en la fuente oficial al desarrollar la clase.  
+- **1693 · Presupuesto y control de costos de un litigio** — Explica cómo calcular y controlar los costos de un litigio y comunicarlos.  
   <sub>[← 1692](#clase-1692) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1694 →](#clase-1694)</sub>
 <a id="clase-1694"></a>
-- **1694 · Informes periódicos al cliente y bitácora de actuaciones** — Enseña cómo informar al cliente de forma regular y registrar las actuaciones.  
+- **1694 · Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso** — Describe cómo trabajar con peritos y otros asesores sin perder el control del caso.  
   <sub>[← 1693](#clase-1693) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1695 →](#clase-1695)</sub>
 <a id="clase-1695"></a>
-- **1695 · Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad** — Presenta cómo preparar un currículum y una entrevista respetando las reglas sobre publicidad profesional.  
+- **1695 · Reuniones de socios y gobierno interno del estudio jurídico** — Presenta cómo se toman decisiones en un estudio y cómo se resuelven los desacuerdos entre socios.  
   <sub>[← 1694](#clase-1694) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1696 →](#clase-1696)</sub>
 <a id="clase-1696"></a>
-- **1696 · Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente** — Explica cómo iniciar una práctica propia, qué forma de organización elegir y qué obligaciones tributarias y de seguridad social existen. Se verifican en las fuentes oficiales.  
+- **1696 · Comité de admisión de clientes y de conflictos de interés del estudio** — Explica cómo funciona el órgano permanente del estudio que decide la admisión de clientes y revisa conflictos de forma colectiva. Se distingue de la reunión de un caso concreto.  
   <sub>[← 1695](#clase-1695) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1697 →](#clase-1697)</sub>
 <a id="clase-1697"></a>
-- **1697 · Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad** — Enseña cómo elegir el lugar y el medio de una reunión con el cliente protegiendo la privacidad, incluidas las videoconferencias y las visitas a personas privadas de libertad.  
+- **1697 · Asignación de casos, coordinación y supervisión de equipos jurídicos** — Enseña cómo repartir el trabajo y supervisar para mantener la calidad.  
   <sub>[← 1696](#clase-1696) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1698 →](#clase-1698)</sub>
 <a id="clase-1698"></a>
-- **1698 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1698 · Evaluación del desempeño, carrera y promoción de socios** — Describe criterios de evaluación y desarrollo de la carrera dentro de un estudio.  
   <sub>[← 1697](#clase-1697) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1699 →](#clase-1699)</sub>
 <a id="clase-1699"></a>
-- **1699 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1699 · Facturación, cobranza y distribución de ingresos en el estudio** — Presenta cómo se cobran los servicios y cómo se reparten los ingresos.  
   <sub>[← 1698](#clase-1698) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1700 →](#clase-1700)</sub>
 <a id="clase-1700"></a>
-- **1700 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1699](#clase-1699) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1701 →](modulo-79.md#clase-1701)</sub>
+- **1700 · Planificación estratégica y captación de clientes del estudio** — Explica cómo planificar el crecimiento del estudio y buscar nuevos clientes dentro de las reglas.  
+  <sub>[← 1699](#clase-1699) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1701 →](#clase-1701)</sub>
+<a id="clase-1701"></a>
+- **1701 · Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión** — Compara modelos de estudios según su tamaño y alcance y sus formas de gestión.  
+  <sub>[← 1700](#clase-1700) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1702 →](#clase-1702)</sub>
+<a id="clase-1702"></a>
+- **1702 · Cierre del caso: informe final y devolución de documentos** — Enseña cómo cerrar un caso con un informe y la devolución de documentos.  
+  <sub>[← 1701](#clase-1701) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1703 →](#clase-1703)</sub>
+<a id="clase-1703"></a>
+- **1703 · Evaluación retrospectiva del desempeño y lecciones aprendidas** — Describe cómo revisar un caso concluido para aprender de aciertos y errores.  
+  <sub>[← 1702](#clase-1702) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1704 →](#clase-1704)</sub>
+<a id="clase-1704"></a>
+- **1704 · Archivo, custodia y conservación del expediente y de la documentación del cliente** — Explica cómo guardar y proteger documentos del cliente. El plazo de conservación se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 1703](#clase-1703) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1705 →](#clase-1705)</sub>
+<a id="clase-1705"></a>
+- **1705 · Informes periódicos al cliente y bitácora de actuaciones** — Enseña cómo informar al cliente de forma regular y registrar las actuaciones.  
+  <sub>[← 1704](#clase-1704) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1706 →](#clase-1706)</sub>
+<a id="clase-1706"></a>
+- **1706 · Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad** — Presenta cómo preparar un currículum y una entrevista respetando las reglas sobre publicidad profesional.  
+  <sub>[← 1705](#clase-1705) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1707 →](#clase-1707)</sub>
+<a id="clase-1707"></a>
+- **1707 · Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente** — Explica cómo iniciar una práctica propia, qué forma de organización elegir y qué obligaciones tributarias y de seguridad social existen. Se verifican en las fuentes oficiales.  
+  <sub>[← 1706](#clase-1706) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1708 →](#clase-1708)</sub>
+<a id="clase-1708"></a>
+- **1708 · Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad** — Enseña cómo elegir el lugar y el medio de una reunión con el cliente protegiendo la privacidad, incluidas las videoconferencias y las visitas a personas privadas de libertad.  
+  <sub>[← 1707](#clase-1707) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1709 →](#clase-1709)</sub>
+<a id="clase-1709"></a>
+- **1709 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1708](#clase-1708) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1710 →](#clase-1710)</sub>
+<a id="clase-1710"></a>
+- **1710 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1709](#clase-1709) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1711 →](#clase-1711)</sub>
+<a id="clase-1711"></a>
+- **1711 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1710](#clase-1710) · [⬆ Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [1712 →](modulo-79.md#clase-1712)</sub>
 
 ## 💡 Conceptos clave
 
@@ -240,42 +240,42 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1665 | Modelos de organización de un estudio jurídico | contenido | planificada |
-| 1666 | Captación, entrevista inicial y relación con el cliente | contenido | planificada |
-| 1667 | Cartas de encargo y definición del alcance del servicio | contenido | planificada |
-| 1668 | Fijación de honorarios y modelos de cobro | contenido | planificada |
-| 1669 | Gestión de plazos, agenda y vencimientos | contenido | planificada |
-| 1670 | Gestión de casos y expedientes | contenido | planificada |
-| 1671 | Control de conflictos y gestión de riesgos del estudio | contenido | planificada |
-| 1672 | Gestión del conocimiento y plantillas | contenido | planificada |
-| 1673 | Indicadores de desempeño y rentabilidad | contenido | planificada |
-| 1674 | Legal operations en el departamento jurídico de una empresa | contenido | planificada |
-| 1675 | Contratación y supervisión de abogados externos | contenido | planificada |
-| 1676 | Marketing jurídico responsable y reputación profesional | contenido | planificada |
-| 1677 | Consulta jurídica inicial: preparación, estructura y cierre | contenido | planificada |
-| 1678 | Reunión de admisión del caso y apertura del expediente del cliente | contenido | planificada |
-| 1679 | Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos | contenido | planificada |
-| 1680 | Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo | contenido | planificada |
-| 1681 | Matriz de riesgos jurídicos y reunión de evaluación con el cliente | contenido | planificada |
-| 1682 | Presupuesto y control de costos de un litigio | contenido | planificada |
-| 1683 | Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso | contenido | planificada |
-| 1684 | Reuniones de socios y gobierno interno del estudio jurídico | contenido | planificada |
-| 1685 | Comité de admisión de clientes y de conflictos de interés del estudio | contenido | planificada |
-| 1686 | Asignación de casos, coordinación y supervisión de equipos jurídicos | contenido | planificada |
-| 1687 | Evaluación del desempeño, carrera y promoción de socios | contenido | planificada |
-| 1688 | Facturación, cobranza y distribución de ingresos en el estudio | contenido | planificada |
-| 1689 | Planificación estratégica y captación de clientes del estudio | contenido | planificada |
-| 1690 | Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión | contenido | planificada |
-| 1691 | Cierre del caso: informe final y devolución de documentos | contenido | planificada |
-| 1692 | Evaluación retrospectiva del desempeño y lecciones aprendidas | contenido | planificada |
-| 1693 | Archivo, custodia y conservación del expediente y de la documentación del cliente | contenido | planificada |
-| 1694 | Informes periódicos al cliente y bitácora de actuaciones | contenido | planificada |
-| 1695 | Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad | contenido | planificada |
-| 1696 | Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente | contenido | planificada |
-| 1697 | Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad | contenido | planificada |
-| 1698 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1699 | Evaluación aplicada | cierre | planificada |
-| 1700 | Integración y control de vigencia | cierre | planificada |
+| 1676 | Modelos de organización de un estudio jurídico | contenido | planificada |
+| 1677 | Captación, entrevista inicial y relación con el cliente | contenido | planificada |
+| 1678 | Cartas de encargo y definición del alcance del servicio | contenido | planificada |
+| 1679 | Fijación de honorarios y modelos de cobro | contenido | planificada |
+| 1680 | Gestión de plazos, agenda y vencimientos | contenido | planificada |
+| 1681 | Gestión de casos y expedientes | contenido | planificada |
+| 1682 | Control de conflictos y gestión de riesgos del estudio | contenido | planificada |
+| 1683 | Gestión del conocimiento y plantillas | contenido | planificada |
+| 1684 | Indicadores de desempeño y rentabilidad | contenido | planificada |
+| 1685 | Legal operations en el departamento jurídico de una empresa | contenido | planificada |
+| 1686 | Contratación y supervisión de abogados externos | contenido | planificada |
+| 1687 | Marketing jurídico responsable y reputación profesional | contenido | planificada |
+| 1688 | Consulta jurídica inicial: preparación, estructura y cierre | contenido | planificada |
+| 1689 | Reunión de admisión del caso y apertura del expediente del cliente | contenido | planificada |
+| 1690 | Evaluación preliminar del caso: viabilidad, alternativas y estimación de riesgos | contenido | planificada |
+| 1691 | Reunión de conflictos de interés: verificación, dispensas y rechazo del encargo | contenido | planificada |
+| 1692 | Matriz de riesgos jurídicos y reunión de evaluación con el cliente | contenido | planificada |
+| 1693 | Presupuesto y control de costos de un litigio | contenido | planificada |
+| 1694 | Coordinación entre abogados, equipos interdisciplinarios y asesores externos en un caso | contenido | planificada |
+| 1695 | Reuniones de socios y gobierno interno del estudio jurídico | contenido | planificada |
+| 1696 | Comité de admisión de clientes y de conflictos de interés del estudio | contenido | planificada |
+| 1697 | Asignación de casos, coordinación y supervisión de equipos jurídicos | contenido | planificada |
+| 1698 | Evaluación del desempeño, carrera y promoción de socios | contenido | planificada |
+| 1699 | Facturación, cobranza y distribución de ingresos en el estudio | contenido | planificada |
+| 1700 | Planificación estratégica y captación de clientes del estudio | contenido | planificada |
+| 1701 | Estudios pequeños, medianos, grandes e internacionales: modelos de organización y gestión | contenido | planificada |
+| 1702 | Cierre del caso: informe final y devolución de documentos | contenido | planificada |
+| 1703 | Evaluación retrospectiva del desempeño y lecciones aprendidas | contenido | planificada |
+| 1704 | Archivo, custodia y conservación del expediente y de la documentación del cliente | contenido | planificada |
+| 1705 | Informes periódicos al cliente y bitácora de actuaciones | contenido | planificada |
+| 1706 | Empleabilidad del abogado: currículum, entrevista y presentación profesional dentro de los límites éticos de la publicidad | contenido | planificada |
+| 1707 | Puesta en marcha de un estudio propio: forma de organización, tributación y seguridad social del profesional independiente | contenido | planificada |
+| 1708 | Lugar y medios de la reunión con el cliente: privacidad, secreto profesional y reuniones por videoconferencia o con personas privadas de libertad | contenido | planificada |
+| 1709 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1710 | Evaluación aplicada | cierre | planificada |
+| 1711 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -307,8 +307,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1698. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1699, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1709. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1710, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

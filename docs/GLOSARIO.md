@@ -3,9 +3,9 @@
 
 # 📖 Glosarios
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,13 +20,13 @@ El Derecho usa varios lenguajes a la vez: el de sus conceptos, el del foro, el d
 
 | Glosario | Para quién | Qué contiene | Entradas |
 |---|---|---|:-:|
-| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 3.273 |
-| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones y módulos | 3.273 |
+| 📘 [Glosario simple](GLOSARIO_SIMPLE.md) | Quien empieza o es ajeno al Derecho | Definiciones en lenguaje cotidiano | 3.286 |
+| 📕 [Glosario jurídico](GLOSARIO_JURIDICO.md) | Estudiantes avanzados y profesionales | Definición técnica, confusiones y módulos | 3.286 |
 | 🗣️ [Vocabulario forense](VOCABULARIO_FORENSE.md) | Quien lee expedientes o asiste a audiencias | Todas las expresiones del foro | 590 |
-| 🔀 [Conceptos frente a frente](glosarios/pares.md) | Quien repasa para una evaluación | Pares que se confunden y su diferencia | 202 |
+| 🔀 [Conceptos frente a frente](glosarios/pares.md) | Quien repasa para una evaluación | Pares que se confunden y su diferencia | 205 |
 | ⚖️ [Se suelen confundir](glosarios/se-confunden.md) | Quien duda de un término | Con qué no confundir cada uno | 272 |
 | 🔬 [Prueba, estadística y forense](glosarios/prueba-estadistica-forense.md) | Quien lee pericias | Prueba, cifras y ciencias forenses | 159 |
-| 🌐 [Inglés – español](glosarios/ingles.md) | Quien lee en inglés | Equivalencias y falsos amigos | 269 |
+| 🌐 [Inglés – español](glosarios/ingles.md) | Quien lee en inglés | Equivalencias y falsos amigos | 274 |
 | [📜 Latinismos](glosarios/latinismos.md) | Consulta rápida | Extracto del vocabulario forense | 98 |
 | [🔤 Siglas y abreviaturas](glosarios/siglas.md) | Consulta rápida | Extracto del vocabulario forense | 222 |
 | [👥 Actores del proceso](glosarios/actores.md) | Consulta rápida | Extracto del vocabulario forense | 37 |
@@ -48,7 +48,7 @@ El mismo término puede cambiar de sentido según el área.
 | [Bloque C · Derecho privado y procesal civil](glosarios/bloque-C.md) | 588 |
 | [Bloque D · Penal, investigación y ciencias forenses](glosarios/bloque-D.md) | 509 |
 | [Bloque E · Laboral, empresa y finanzas](glosarios/bloque-E.md) | 490 |
-| [Bloque F · Sectores regulados y especiales](glosarios/bloque-F.md) | 346 |
+| [Bloque F · Sectores regulados y especiales](glosarios/bloque-F.md) | 359 |
 | [Bloque G · Internacional y comparado](glosarios/bloque-G.md) | 255 |
 | [Bloque H · Práctica profesional](glosarios/bloque-H.md) | 316 |
 | [Bloque I · Materias especiales y transversales](glosarios/bloque-I.md) | 421 |

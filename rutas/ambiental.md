@@ -3,9 +3,9 @@
 
 # 🌿 Ambiental
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -78,10 +78,10 @@ Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [
    Clases clave: [1209 · Código de Aguas: dominio público y derechos de aprovechamiento](../curriculum/modulos/modulo-58.md), [1212 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso](../curriculum/modulos/modulo-58.md), [1218 · Cierre de faenas mineras y pasivos ambientales](../curriculum/modulos/modulo-58.md)
 5. 📚 [**Módulo 59 — Urbanismo, construcción e inmobiliario**](../curriculum/modulos/modulo-59.md) (clases 1228–1244). El territorio se ordena con planes y permisos; muchos proyectos pasan por aquí.
    Clases clave: [1229 · Instrumentos de planificación territorial: regional, intercomunal y comunal](../curriculum/modulos/modulo-59.md), [1235 · Loteo, subdivisión y urbanización](../curriculum/modulos/modulo-59.md), [1239 · Expropiación y servidumbres de utilidad pública](../curriculum/modulos/modulo-59.md)
-6. 📚 [**Módulo 90 — Pesca, acuicultura, recursos forestales y del mar**](../curriculum/modulos/modulo-90.md) (clases 1916–1930). Amplía la regulación de los recursos naturales al mar, la pesca y el bosque nativo.
-   Clases clave: [1917 · Dominio y uso de los recursos hidrobiológicos](../curriculum/modulos/modulo-90.md), [1922 · Fiscalización pesquera, infracciones y delitos](../curriculum/modulos/modulo-90.md), [1925 · Régimen forestal y manejo de bosque nativo](../curriculum/modulos/modulo-90.md)
-7. 📚 [**Módulo 94 — Emergencias, catástrofes y protección civil**](../curriculum/modulos/modulo-94.md) (clases 1976–1989). Cubre emergencias, responsabilidad por incendios y desastres, y litigio climático.
-   Clases clave: [1978 · Zona de catástrofe y atribuciones extraordinarias](../curriculum/modulos/modulo-94.md), [1980 · Responsabilidad del Estado por omisión en emergencias](../curriculum/modulos/modulo-94.md), [1984 · Cambio climático, adaptación y litigio climático](../curriculum/modulos/modulo-94.md)
+6. 📚 [**Módulo 90 — Pesca, acuicultura, recursos forestales y del mar**](../curriculum/modulos/modulo-90.md) (clases 1927–1941). Amplía la regulación de los recursos naturales al mar, la pesca y el bosque nativo.
+   Clases clave: [1928 · Dominio y uso de los recursos hidrobiológicos](../curriculum/modulos/modulo-90.md), [1933 · Fiscalización pesquera, infracciones y delitos](../curriculum/modulos/modulo-90.md), [1936 · Régimen forestal y manejo de bosque nativo](../curriculum/modulos/modulo-90.md)
+7. 📚 [**Módulo 94 — Emergencias, catástrofes y protección civil**](../curriculum/modulos/modulo-94.md) (clases 1987–2000). Cubre emergencias, responsabilidad por incendios y desastres, y litigio climático.
+   Clases clave: [1989 · Zona de catástrofe y atribuciones extraordinarias](../curriculum/modulos/modulo-94.md), [1991 · Responsabilidad del Estado por omisión en emergencias](../curriculum/modulos/modulo-94.md), [1995 · Cambio climático, adaptación y litigio climático](../curriculum/modulos/modulo-94.md)
 
 ### Ampliación
 

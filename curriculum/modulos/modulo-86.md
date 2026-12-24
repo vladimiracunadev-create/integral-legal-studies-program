@@ -3,9 +3,9 @@
 
 # Módulo 86 · Género, no discriminación y violencia contra las mujeres
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 86](../../assets/modulos/modulo-86.svg)
 
-**Bloque I · Materias especiales y transversales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1855–1871 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1866–1882 · Jurisdicción principal: Chile
 
 [← Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 87 →](modulo-87.md)
 
@@ -56,57 +56,57 @@ Las reglas sobre medidas de protección, tipos penales y reconocimiento legal se
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1855"></a>
-- **1855 · Igualdad formal, sustantiva y no discriminación** — Distingue la igualdad ante la ley de la igualdad real y explica qué es discriminar. Sirve para reconocer cuándo una diferencia de trato es justificada.  
-  <sub>[← 1854](modulo-85.md#clase-1854) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1856 →](#clase-1856)</sub>
-<a id="clase-1856"></a>
-- **1856 · Categorías sospechosas y discriminación indirecta** — Explica qué rasgos obligan a un examen más estricto y qué es la discriminación que no se nota en el texto de la norma. Se ven ejemplos FICTICIOS.  
-  <sub>[← 1855](#clase-1855) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1857 →](#clase-1857)</sub>
-<a id="clase-1857"></a>
-- **1857 · Sexo, género y construcción jurídica de la diferencia** — Aclara los términos sexo y género y cómo los usa el Derecho. Sirve para leer normas y sentencias con un vocabulario preciso.  
-  <sub>[← 1856](#clase-1856) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1858 →](#clase-1858)</sub>
-<a id="clase-1858"></a>
-- **1858 · Perspectiva de género en el razonamiento judicial** — Enseña a revisar un caso preguntando si hay desigualdades o prejuicios que afectan los hechos o la decisión. Se practica con casos FICTICIOS.  
-  <sub>[← 1857](#clase-1857) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1859 →](#clase-1859)</sub>
-<a id="clase-1859"></a>
-- **1859 · Estereotipos de género y sesgos en la decisión judicial** — Explica qué es un estereotipo, cómo sesga una decisión y cómo detectarlo en una resolución. Sirve para escribir y argumentar con más cuidado.  
-  <sub>[← 1858](#clase-1858) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1860 →](#clase-1860)</sub>
-<a id="clase-1860"></a>
-- **1860 · Convención sobre eliminación de la discriminación contra la mujer** — Presenta este tratado internacional y sus obligaciones para los Estados. Sirve para entender la base de muchas políticas de igualdad.  
-  <sub>[← 1859](#clase-1859) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1861 →](#clase-1861)</sub>
-<a id="clase-1861"></a>
-- **1861 · Convención de Belém do Pará y debida diligencia reforzada** — Explica este tratado regional y qué significa actuar con debida diligencia reforzada frente a la violencia. Se verifica el texto en la fuente oficial.  
-  <sub>[← 1860](#clase-1860) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1862 →](#clase-1862)</sub>
-<a id="clase-1862"></a>
-- **1862 · Violencia de género: tipos y ámbitos de manifestación** — Distingue las formas de violencia de género y los ámbitos donde se manifiestan. Sirve para identificar el problema jurídico de cada caso.  
-  <sub>[← 1861](#clase-1861) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1863 →](#clase-1863)</sub>
-<a id="clase-1863"></a>
-- **1863 · Violencia en el ámbito de la pareja y medidas de protección** — Explica qué medidas protegen a una persona en riesgo dentro de una relación de pareja y cómo se tramitan. Los plazos se verifican en la fuente oficial.  
-  <sub>[← 1862](#clase-1862) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1864 →](#clase-1864)</sub>
-<a id="clase-1864"></a>
-- **1864 · Femicidio y tratamiento penal de la violencia sexual** — Presenta cómo el Derecho penal trata estas conductas y qué principios guían su aplicación. Se estudian los tipos penales sin referir casos reales.  
-  <sub>[← 1863](#clase-1863) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1865 →](#clase-1865)</sub>
-<a id="clase-1865"></a>
-- **1865 · Acoso sexual y acoso laboral en el trabajo** — Distingue estas conductas, sus consecuencias y los deberes del empleador. Se analizan ejemplos FICTICIOS y las vías de reclamo.  
-  <sub>[← 1864](#clase-1864) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1866 →](#clase-1866)</sub>
 <a id="clase-1866"></a>
-- **1866 · Derechos sexuales y reproductivos en el derecho chileno** — Explica el marco jurídico vigente sobre estos derechos y los debates asociados. Se contrasta con fuentes oficiales y se evita tomar partido.  
-  <sub>[← 1865](#clase-1865) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1867 →](#clase-1867)</sub>
+- **1866 · Igualdad formal, sustantiva y no discriminación** — Distingue la igualdad ante la ley de la igualdad real y explica qué es discriminar. Sirve para reconocer cuándo una diferencia de trato es justificada.  
+  <sub>[← 1865](modulo-85.md#clase-1865) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1867 →](#clase-1867)</sub>
 <a id="clase-1867"></a>
-- **1867 · Diversidad sexual, identidad de género y reconocimiento legal** — Describe cómo reconoce el Derecho la diversidad sexual y de identidad de género y qué trámites existen. Los requisitos se verifican en la fuente oficial.  
+- **1867 · Categorías sospechosas y discriminación indirecta** — Explica qué rasgos obligan a un examen más estricto y qué es la discriminación que no se nota en el texto de la norma. Se ven ejemplos FICTICIOS.  
   <sub>[← 1866](#clase-1866) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1868 →](#clase-1868)</sub>
 <a id="clase-1868"></a>
-- **1868 · Institucionalidad de género y políticas públicas de igualdad** — Presenta los órganos y programas que impulsan la igualdad y cómo se evalúan. Sirve para conocer qué instituciones existen; sus competencias se verifican en su portal oficial al desarrollar la clase.  
+- **1868 · Sexo, género y construcción jurídica de la diferencia** — Aclara los términos sexo y género y cómo los usa el Derecho. Sirve para leer normas y sentencias con un vocabulario preciso.  
   <sub>[← 1867](#clase-1867) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1869 →](#clase-1869)</sub>
 <a id="clase-1869"></a>
-- **1869 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1869 · Perspectiva de género en el razonamiento judicial** — Enseña a revisar un caso preguntando si hay desigualdades o prejuicios que afectan los hechos o la decisión. Se practica con casos FICTICIOS.  
   <sub>[← 1868](#clase-1868) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1870 →](#clase-1870)</sub>
 <a id="clase-1870"></a>
-- **1870 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1870 · Estereotipos de género y sesgos en la decisión judicial** — Explica qué es un estereotipo, cómo sesga una decisión y cómo detectarlo en una resolución. Sirve para escribir y argumentar con más cuidado.  
   <sub>[← 1869](#clase-1869) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1871 →](#clase-1871)</sub>
 <a id="clase-1871"></a>
-- **1871 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1870](#clase-1870) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1872 →](modulo-87.md#clase-1872)</sub>
+- **1871 · Convención sobre eliminación de la discriminación contra la mujer** — Presenta este tratado internacional y sus obligaciones para los Estados. Sirve para entender la base de muchas políticas de igualdad.  
+  <sub>[← 1870](#clase-1870) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1872 →](#clase-1872)</sub>
+<a id="clase-1872"></a>
+- **1872 · Convención de Belém do Pará y debida diligencia reforzada** — Explica este tratado regional y qué significa actuar con debida diligencia reforzada frente a la violencia. Se verifica el texto en la fuente oficial.  
+  <sub>[← 1871](#clase-1871) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1873 →](#clase-1873)</sub>
+<a id="clase-1873"></a>
+- **1873 · Violencia de género: tipos y ámbitos de manifestación** — Distingue las formas de violencia de género y los ámbitos donde se manifiestan. Sirve para identificar el problema jurídico de cada caso.  
+  <sub>[← 1872](#clase-1872) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1874 →](#clase-1874)</sub>
+<a id="clase-1874"></a>
+- **1874 · Violencia en el ámbito de la pareja y medidas de protección** — Explica qué medidas protegen a una persona en riesgo dentro de una relación de pareja y cómo se tramitan. Los plazos se verifican en la fuente oficial.  
+  <sub>[← 1873](#clase-1873) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1875 →](#clase-1875)</sub>
+<a id="clase-1875"></a>
+- **1875 · Femicidio y tratamiento penal de la violencia sexual** — Presenta cómo el Derecho penal trata estas conductas y qué principios guían su aplicación. Se estudian los tipos penales sin referir casos reales.  
+  <sub>[← 1874](#clase-1874) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1876 →](#clase-1876)</sub>
+<a id="clase-1876"></a>
+- **1876 · Acoso sexual y acoso laboral en el trabajo** — Distingue estas conductas, sus consecuencias y los deberes del empleador. Se analizan ejemplos FICTICIOS y las vías de reclamo.  
+  <sub>[← 1875](#clase-1875) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1877 →](#clase-1877)</sub>
+<a id="clase-1877"></a>
+- **1877 · Derechos sexuales y reproductivos en el derecho chileno** — Explica el marco jurídico vigente sobre estos derechos y los debates asociados. Se contrasta con fuentes oficiales y se evita tomar partido.  
+  <sub>[← 1876](#clase-1876) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1878 →](#clase-1878)</sub>
+<a id="clase-1878"></a>
+- **1878 · Diversidad sexual, identidad de género y reconocimiento legal** — Describe cómo reconoce el Derecho la diversidad sexual y de identidad de género y qué trámites existen. Los requisitos se verifican en la fuente oficial.  
+  <sub>[← 1877](#clase-1877) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1879 →](#clase-1879)</sub>
+<a id="clase-1879"></a>
+- **1879 · Institucionalidad de género y políticas públicas de igualdad** — Presenta los órganos y programas que impulsan la igualdad y cómo se evalúan. Sirve para conocer qué instituciones existen; sus competencias se verifican en su portal oficial al desarrollar la clase.  
+  <sub>[← 1878](#clase-1878) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1880 →](#clase-1880)</sub>
+<a id="clase-1880"></a>
+- **1880 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1879](#clase-1879) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1881 →](#clase-1881)</sub>
+<a id="clase-1881"></a>
+- **1881 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1880](#clase-1880) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1882 →](#clase-1882)</sub>
+<a id="clase-1882"></a>
+- **1882 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1881](#clase-1881) · [⬆ Módulo 86](modulo-86.md) · [📘 Bloque I](../bloques/I/README.md) · [1883 →](modulo-87.md#clase-1883)</sub>
 
 ## 💡 Conceptos clave
 
@@ -186,23 +186,23 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1855 | Igualdad formal, sustantiva y no discriminación | contenido | planificada |
-| 1856 | Categorías sospechosas y discriminación indirecta | contenido | planificada |
-| 1857 | Sexo, género y construcción jurídica de la diferencia | contenido | planificada |
-| 1858 | Perspectiva de género en el razonamiento judicial | contenido | planificada |
-| 1859 | Estereotipos de género y sesgos en la decisión judicial | contenido | planificada |
-| 1860 | Convención sobre eliminación de la discriminación contra la mujer | contenido | planificada |
-| 1861 | Convención de Belém do Pará y debida diligencia reforzada | contenido | planificada |
-| 1862 | Violencia de género: tipos y ámbitos de manifestación | contenido | planificada |
-| 1863 | Violencia en el ámbito de la pareja y medidas de protección | contenido | planificada |
-| 1864 | Femicidio y tratamiento penal de la violencia sexual | contenido | planificada |
-| 1865 | Acoso sexual y acoso laboral en el trabajo | contenido | planificada |
-| 1866 | Derechos sexuales y reproductivos en el derecho chileno | contenido | planificada |
-| 1867 | Diversidad sexual, identidad de género y reconocimiento legal | contenido | planificada |
-| 1868 | Institucionalidad de género y políticas públicas de igualdad | contenido | planificada |
-| 1869 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1870 | Evaluación aplicada | cierre | planificada |
-| 1871 | Integración y control de vigencia | cierre | planificada |
+| 1866 | Igualdad formal, sustantiva y no discriminación | contenido | planificada |
+| 1867 | Categorías sospechosas y discriminación indirecta | contenido | planificada |
+| 1868 | Sexo, género y construcción jurídica de la diferencia | contenido | planificada |
+| 1869 | Perspectiva de género en el razonamiento judicial | contenido | planificada |
+| 1870 | Estereotipos de género y sesgos en la decisión judicial | contenido | planificada |
+| 1871 | Convención sobre eliminación de la discriminación contra la mujer | contenido | planificada |
+| 1872 | Convención de Belém do Pará y debida diligencia reforzada | contenido | planificada |
+| 1873 | Violencia de género: tipos y ámbitos de manifestación | contenido | planificada |
+| 1874 | Violencia en el ámbito de la pareja y medidas de protección | contenido | planificada |
+| 1875 | Femicidio y tratamiento penal de la violencia sexual | contenido | planificada |
+| 1876 | Acoso sexual y acoso laboral en el trabajo | contenido | planificada |
+| 1877 | Derechos sexuales y reproductivos en el derecho chileno | contenido | planificada |
+| 1878 | Diversidad sexual, identidad de género y reconocimiento legal | contenido | planificada |
+| 1879 | Institucionalidad de género y políticas públicas de igualdad | contenido | planificada |
+| 1880 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1881 | Evaluación aplicada | cierre | planificada |
+| 1882 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -246,8 +246,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1869. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1870, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1880. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1881, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

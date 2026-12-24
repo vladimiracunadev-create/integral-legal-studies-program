@@ -3,9 +3,9 @@
 
 # Módulo 80 · LegalTech, datos, ciberseguridad e inteligencia artificial jurídica
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 80](../../assets/modulos/modulo-80.svg)
 
-**Bloque H · Práctica profesional** · 33 clases (30 de contenido y 3 de cierre) · Clases 1717–1749 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 33 clases (30 de contenido y 3 de cierre) · Clases 1728–1760 · Jurisdicción principal: Chile
 
 [← Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 81 →](modulo-81.md)
 
@@ -56,105 +56,105 @@ Cada regla sobre datos personales, ciberseguridad o regulación de IA se verific
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1717"></a>
-- **1717 · Panorama del LegalTech y su ecosistema** — Ofrece un mapa de las herramientas y empresas que aplican tecnología al trabajo jurídico.  
-  <sub>[← 1716](modulo-79.md#clase-1716) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1718 →](#clase-1718)</sub>
-<a id="clase-1718"></a>
-- **1718 · Automatización de documentos y flujos de trabajo** — Explica cómo se automatizan documentos y tareas repetitivas y qué cuidados se necesitan.  
-  <sub>[← 1717](#clase-1717) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1719 →](#clase-1719)</sub>
-<a id="clase-1719"></a>
-- **1719 · Bases de datos jurídicas y búsqueda de información legal** — Enseña cómo buscar con eficacia en bases oficiales y comerciales y cómo contrastar resultados.  
-  <sub>[← 1718](#clase-1718) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1720 →](#clase-1720)</sub>
-<a id="clase-1720"></a>
-- **1720 · Analítica de datos y jurisprudencia cuantitativa** — Presenta cómo se analiza la jurisprudencia con datos y qué límites tiene esa información.  
-  <sub>[← 1719](#clase-1719) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1721 →](#clase-1721)</sub>
-<a id="clase-1721"></a>
-- **1721 · Fundamentos de la inteligencia artificial aplicada al Derecho** — Explica en términos simples qué es la inteligencia artificial y cómo se relaciona con el Derecho.  
-  <sub>[← 1720](#clase-1720) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1722 →](#clase-1722)</sub>
-<a id="clase-1722"></a>
-- **1722 · Modelos de lenguaje en el trabajo jurídico** — Describe qué pueden y qué no pueden hacer estos modelos al apoyar un trabajo jurídico.  
-  <sub>[← 1721](#clase-1721) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1723 →](#clase-1723)</sub>
-<a id="clase-1723"></a>
-- **1723 · Alucinaciones de la IA y citas inexistentes** — Explica por qué una IA puede inventar normas o sentencias y cómo detectarlo.  
-  <sub>[← 1722](#clase-1722) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1724 →](#clase-1724)</sub>
-<a id="clase-1724"></a>
-- **1724 · Verificación humana y responsabilidad por el uso de IA** — Enseña por qué la persona que firma el trabajo sigue siendo responsable y cómo documentar la revisión.  
-  <sub>[← 1723](#clase-1723) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1725 →](#clase-1725)</sub>
-<a id="clase-1725"></a>
-- **1725 · Sesgos algorítmicos y decisiones automatizadas** — Explica cómo los algoritmos pueden reproducir prejuicios y qué derechos se afectan en decisiones automatizadas.  
-  <sub>[← 1724](#clase-1724) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1726 →](#clase-1726)</sub>
-<a id="clase-1726"></a>
-- **1726 · Regulación de la inteligencia artificial en perspectiva comparada** — Compara cómo distintos países regulan la inteligencia artificial y qué enseñan sus modelos.  
-  <sub>[← 1725](#clase-1725) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1727 →](#clase-1727)</sub>
-<a id="clase-1727"></a>
-- **1727 · Flujos transfronterizos de datos y estándares globales de privacidad** — Describe cómo se mueven los datos entre países y qué estándares existen.  
-  <sub>[← 1726](#clase-1726) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1728 →](#clase-1728)</sub>
 <a id="clase-1728"></a>
-- **1728 · Protección de datos personales y privacidad en el estudio jurídico** — Explica los deberes del estudio como responsable de datos de sus clientes.  
-  <sub>[← 1727](#clase-1727) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1729 →](#clase-1729)</sub>
+- **1728 · Panorama del LegalTech y su ecosistema** — Ofrece un mapa de las herramientas y empresas que aplican tecnología al trabajo jurídico.  
+  <sub>[← 1727](modulo-79.md#clase-1727) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1729 →](#clase-1729)</sub>
 <a id="clase-1729"></a>
-- **1729 · Ciberseguridad y protección de la información del cliente** — Presenta medidas básicas para proteger la información del cliente de accesos no autorizados.  
+- **1729 · Automatización de documentos y flujos de trabajo** — Explica cómo se automatizan documentos y tareas repetitivas y qué cuidados se necesitan.  
   <sub>[← 1728](#clase-1728) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1730 →](#clase-1730)</sub>
 <a id="clase-1730"></a>
-- **1730 · Delitos informáticos y respuesta a incidentes** — Describe tipos generales de delitos informáticos y cómo se responde de forma ordenada ante un incidente.  
+- **1730 · Bases de datos jurídicas y búsqueda de información legal** — Enseña cómo buscar con eficacia en bases oficiales y comerciales y cómo contrastar resultados.  
   <sub>[← 1729](#clase-1729) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1731 →](#clase-1731)</sub>
 <a id="clase-1731"></a>
-- **1731 · Evidencia digital y su preservación** — Explica cómo se preserva un dato digital para que pueda usarse como prueba.  
+- **1731 · Analítica de datos y jurisprudencia cuantitativa** — Presenta cómo se analiza la jurisprudencia con datos y qué límites tiene esa información.  
   <sub>[← 1730](#clase-1730) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1732 →](#clase-1732)</sub>
 <a id="clase-1732"></a>
-- **1732 · Deepfakes y pruebas manipuladas** — Presenta cómo se identifican contenidos falsos creados por medios digitales y cómo afectan a la prueba.  
+- **1732 · Fundamentos de la inteligencia artificial aplicada al Derecho** — Explica en términos simples qué es la inteligencia artificial y cómo se relaciona con el Derecho.  
   <sub>[← 1731](#clase-1731) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1733 →](#clase-1733)</sub>
 <a id="clase-1733"></a>
-- **1733 · Peritaje informático y autenticidad de documentos digitales** — Explica cómo se determina si un documento digital es auténtico y qué hace el perito informático.  
+- **1733 · Modelos de lenguaje en el trabajo jurídico** — Describe qué pueden y qué no pueden hacer estos modelos al apoyar un trabajo jurídico.  
   <sub>[← 1732](#clase-1732) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1734 →](#clase-1734)</sub>
 <a id="clase-1734"></a>
-- **1734 · Blockchain, contratos inteligentes y su valor jurídico** — Describe qué son estos conceptos y qué valor jurídico se les reconoce.  
+- **1734 · Alucinaciones de la IA y citas inexistentes** — Explica por qué una IA puede inventar normas o sentencias y cómo detectarlo.  
   <sub>[← 1733](#clase-1733) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1735 →](#clase-1735)</sub>
 <a id="clase-1735"></a>
-- **1735 · Criptoactivos y activos digitales ante el Derecho** — Explica qué son los activos digitales y cómo los trata el Derecho.  
+- **1735 · Verificación humana y responsabilidad por el uso de IA** — Enseña por qué la persona que firma el trabajo sigue siendo responsable y cómo documentar la revisión.  
   <sub>[← 1734](#clase-1734) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1736 →](#clase-1736)</sub>
 <a id="clase-1736"></a>
-- **1736 · Comité de protección de datos y de ciberseguridad en la empresa** — Describe cómo se organiza una instancia interna que supervisa la protección de datos y la seguridad.  
+- **1736 · Sesgos algorítmicos y decisiones automatizadas** — Explica cómo los algoritmos pueden reproducir prejuicios y qué derechos se afectan en decisiones automatizadas.  
   <sub>[← 1735](#clase-1735) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1737 →](#clase-1737)</sub>
 <a id="clase-1737"></a>
-- **1737 · Innovación y LegalTech: comités de tecnología y adopción en el estudio** — Explica cómo un estudio decide adoptar nuevas tecnologías de manera responsable.  
+- **1737 · Regulación de la inteligencia artificial en perspectiva comparada** — Compara cómo distintos países regulan la inteligencia artificial y qué enseñan sus modelos.  
   <sub>[← 1736](#clase-1736) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1738 →](#clase-1738)</sub>
 <a id="clase-1738"></a>
-- **1738 · Seguridad y confidencialidad de la información: políticas y comités del estudio** — Presenta políticas internas que protegen la información y las personas a cargo de supervisarlas.  
+- **1738 · Flujos transfronterizos de datos y estándares globales de privacidad** — Describe cómo se mueven los datos entre países y qué estándares existen.  
   <sub>[← 1737](#clase-1737) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1739 →](#clase-1739)</sub>
 <a id="clase-1739"></a>
-- **1739 · Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites** — Analiza qué garantías y límites deben aplicarse cuando los organismos del sistema usan estas herramientas.  
+- **1739 · Protección de datos personales y privacidad en el estudio jurídico** — Explica los deberes del estudio como responsable de datos de sus clientes.  
   <sub>[← 1738](#clase-1738) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1740 →](#clase-1740)</sub>
 <a id="clase-1740"></a>
-- **1740 · Tipología de errores de la inteligencia artificial en el trabajo jurídico** — Presenta una clasificación de los errores típicos de la IA aplicada al Derecho y cómo reconocerlos.  
+- **1740 · Ciberseguridad y protección de la información del cliente** — Presenta medidas básicas para proteger la información del cliente de accesos no autorizados.  
   <sub>[← 1739](#clase-1739) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1741 →](#clase-1741)</sub>
 <a id="clase-1741"></a>
-- **1741 · Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción** — Enseña a comprobar una respuesta de IA en fuentes oficiales: norma, cita, vigencia y jurisdicción.  
+- **1741 · Delitos informáticos y respuesta a incidentes** — Describe tipos generales de delitos informáticos y cómo se responde de forma ordenada ante un incidente.  
   <sub>[← 1740](#clase-1740) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1742 →](#clase-1742)</sub>
 <a id="clase-1742"></a>
-- **1742 · Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial** — Explica qué información del cliente no debe ingresarse en una herramienta y qué medidas tomar.  
+- **1742 · Evidencia digital y su preservación** — Explica cómo se preserva un dato digital para que pueda usarse como prueba.  
   <sub>[← 1741](#clase-1741) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1743 →](#clase-1743)</sub>
 <a id="clase-1743"></a>
-- **1743 · Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido** — Describe cómo declarar el uso de IA, qué registros llevar y cómo revisar un trabajo apoyado en ella.  
+- **1743 · Deepfakes y pruebas manipuladas** — Presenta cómo se identifican contenidos falsos creados por medios digitales y cómo afectan a la prueba.  
   <sub>[← 1742](#clase-1742) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1744 →](#clase-1744)</sub>
 <a id="clase-1744"></a>
-- **1744 · Taller de detección de errores en textos jurídicos ficticios generados por IA** — Propone un ejercicio con textos ficticios con errores para entrenar la revisión crítica.  
+- **1744 · Peritaje informático y autenticidad de documentos digitales** — Explica cómo se determina si un documento digital es auténtico y qué hace el perito informático.  
   <sub>[← 1743](#clase-1743) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1745 →](#clase-1745)</sub>
 <a id="clase-1745"></a>
-- **1745 · Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial** — Presenta los criterios para establecer quién responde cuando un sistema causa un daño.  
+- **1745 · Blockchain, contratos inteligentes y su valor jurídico** — Describe qué son estos conceptos y qué valor jurídico se les reconoce.  
   <sub>[← 1744](#clase-1744) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1746 →](#clase-1746)</sub>
 <a id="clase-1746"></a>
-- **1746 · Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas** — Explica cómo se revisan de manera independiente los algoritmos usados en la justicia y qué experiencias existen.  
+- **1746 · Criptoactivos y activos digitales ante el Derecho** — Explica qué son los activos digitales y cómo los trata el Derecho.  
   <sub>[← 1745](#clase-1745) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1747 →](#clase-1747)</sub>
 <a id="clase-1747"></a>
-- **1747 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1747 · Comité de protección de datos y de ciberseguridad en la empresa** — Describe cómo se organiza una instancia interna que supervisa la protección de datos y la seguridad.  
   <sub>[← 1746](#clase-1746) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1748 →](#clase-1748)</sub>
 <a id="clase-1748"></a>
-- **1748 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1748 · Innovación y LegalTech: comités de tecnología y adopción en el estudio** — Explica cómo un estudio decide adoptar nuevas tecnologías de manera responsable.  
   <sub>[← 1747](#clase-1747) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1749 →](#clase-1749)</sub>
 <a id="clase-1749"></a>
-- **1749 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1748](#clase-1748) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1750 →](modulo-81.md#clase-1750)</sub>
+- **1749 · Seguridad y confidencialidad de la información: políticas y comités del estudio** — Presenta políticas internas que protegen la información y las personas a cargo de supervisarlas.  
+  <sub>[← 1748](#clase-1748) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1750 →](#clase-1750)</sub>
+<a id="clase-1750"></a>
+- **1750 · Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites** — Analiza qué garantías y límites deben aplicarse cuando los organismos del sistema usan estas herramientas.  
+  <sub>[← 1749](#clase-1749) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1751 →](#clase-1751)</sub>
+<a id="clase-1751"></a>
+- **1751 · Tipología de errores de la inteligencia artificial en el trabajo jurídico** — Presenta una clasificación de los errores típicos de la IA aplicada al Derecho y cómo reconocerlos.  
+  <sub>[← 1750](#clase-1750) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1752 →](#clase-1752)</sub>
+<a id="clase-1752"></a>
+- **1752 · Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción** — Enseña a comprobar una respuesta de IA en fuentes oficiales: norma, cita, vigencia y jurisdicción.  
+  <sub>[← 1751](#clase-1751) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1753 →](#clase-1753)</sub>
+<a id="clase-1753"></a>
+- **1753 · Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial** — Explica qué información del cliente no debe ingresarse en una herramienta y qué medidas tomar.  
+  <sub>[← 1752](#clase-1752) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1754 →](#clase-1754)</sub>
+<a id="clase-1754"></a>
+- **1754 · Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido** — Describe cómo declarar el uso de IA, qué registros llevar y cómo revisar un trabajo apoyado en ella.  
+  <sub>[← 1753](#clase-1753) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1755 →](#clase-1755)</sub>
+<a id="clase-1755"></a>
+- **1755 · Taller de detección de errores en textos jurídicos ficticios generados por IA** — Propone un ejercicio con textos ficticios con errores para entrenar la revisión crítica.  
+  <sub>[← 1754](#clase-1754) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1756 →](#clase-1756)</sub>
+<a id="clase-1756"></a>
+- **1756 · Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial** — Presenta los criterios para establecer quién responde cuando un sistema causa un daño.  
+  <sub>[← 1755](#clase-1755) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1757 →](#clase-1757)</sub>
+<a id="clase-1757"></a>
+- **1757 · Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas** — Explica cómo se revisan de manera independiente los algoritmos usados en la justicia y qué experiencias existen.  
+  <sub>[← 1756](#clase-1756) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1758 →](#clase-1758)</sub>
+<a id="clase-1758"></a>
+- **1758 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1757](#clase-1757) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1759 →](#clase-1759)</sub>
+<a id="clase-1759"></a>
+- **1759 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1758](#clase-1758) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1760 →](#clase-1760)</sub>
+<a id="clase-1760"></a>
+- **1760 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1759](#clase-1759) · [⬆ Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [1761 →](modulo-81.md#clase-1761)</sub>
 
 ## 💡 Conceptos clave
 
@@ -232,39 +232,39 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1717 | Panorama del LegalTech y su ecosistema | contenido | planificada |
-| 1718 | Automatización de documentos y flujos de trabajo | contenido | planificada |
-| 1719 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
-| 1720 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
-| 1721 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
-| 1722 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
-| 1723 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
-| 1724 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
-| 1725 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
-| 1726 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
-| 1727 | Flujos transfronterizos de datos y estándares globales de privacidad | contenido | planificada |
-| 1728 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
-| 1729 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
-| 1730 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
-| 1731 | Evidencia digital y su preservación | contenido | planificada |
-| 1732 | Deepfakes y pruebas manipuladas | contenido | planificada |
-| 1733 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
-| 1734 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
-| 1735 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
-| 1736 | Comité de protección de datos y de ciberseguridad en la empresa | contenido | planificada |
-| 1737 | Innovación y LegalTech: comités de tecnología y adopción en el estudio | contenido | planificada |
-| 1738 | Seguridad y confidencialidad de la información: políticas y comités del estudio | contenido | planificada |
-| 1739 | Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites | contenido | planificada |
-| 1740 | Tipología de errores de la inteligencia artificial en el trabajo jurídico | contenido | planificada |
-| 1741 | Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción | contenido | planificada |
-| 1742 | Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial | contenido | planificada |
-| 1743 | Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido | contenido | planificada |
-| 1744 | Taller de detección de errores en textos jurídicos ficticios generados por IA | contenido | planificada |
-| 1745 | Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial | contenido | planificada |
-| 1746 | Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas | contenido | planificada |
-| 1747 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1748 | Evaluación aplicada | cierre | planificada |
-| 1749 | Integración y control de vigencia | cierre | planificada |
+| 1728 | Panorama del LegalTech y su ecosistema | contenido | planificada |
+| 1729 | Automatización de documentos y flujos de trabajo | contenido | planificada |
+| 1730 | Bases de datos jurídicas y búsqueda de información legal | contenido | planificada |
+| 1731 | Analítica de datos y jurisprudencia cuantitativa | contenido | planificada |
+| 1732 | Fundamentos de la inteligencia artificial aplicada al Derecho | contenido | planificada |
+| 1733 | Modelos de lenguaje en el trabajo jurídico | contenido | planificada |
+| 1734 | Alucinaciones de la IA y citas inexistentes | contenido | planificada |
+| 1735 | Verificación humana y responsabilidad por el uso de IA | contenido | planificada |
+| 1736 | Sesgos algorítmicos y decisiones automatizadas | contenido | planificada |
+| 1737 | Regulación de la inteligencia artificial en perspectiva comparada | contenido | planificada |
+| 1738 | Flujos transfronterizos de datos y estándares globales de privacidad | contenido | planificada |
+| 1739 | Protección de datos personales y privacidad en el estudio jurídico | contenido | planificada |
+| 1740 | Ciberseguridad y protección de la información del cliente | contenido | planificada |
+| 1741 | Delitos informáticos y respuesta a incidentes | contenido | planificada |
+| 1742 | Evidencia digital y su preservación | contenido | planificada |
+| 1743 | Deepfakes y pruebas manipuladas | contenido | planificada |
+| 1744 | Peritaje informático y autenticidad de documentos digitales | contenido | planificada |
+| 1745 | Blockchain, contratos inteligentes y su valor jurídico | contenido | planificada |
+| 1746 | Criptoactivos y activos digitales ante el Derecho | contenido | planificada |
+| 1747 | Comité de protección de datos y de ciberseguridad en la empresa | contenido | planificada |
+| 1748 | Innovación y LegalTech: comités de tecnología y adopción en el estudio | contenido | planificada |
+| 1749 | Seguridad y confidencialidad de la información: políticas y comités del estudio | contenido | planificada |
+| 1750 | Uso de inteligencia artificial por tribunales, fiscalías y policías: garantías, transparencia y límites | contenido | planificada |
+| 1751 | Tipología de errores de la inteligencia artificial en el trabajo jurídico | contenido | planificada |
+| 1752 | Protocolo de verificación de una respuesta de IA: normas, citas, vigencia y jurisdicción | contenido | planificada |
+| 1753 | Confidencialidad y datos del cliente al usar herramientas de inteligencia artificial | contenido | planificada |
+| 1754 | Declaración de uso de IA, trazabilidad, registro de instrucciones y versiones y revisión del trabajo asistido | contenido | planificada |
+| 1755 | Taller de detección de errores en textos jurídicos ficticios generados por IA | contenido | planificada |
+| 1756 | Responsabilidad penal y civil por daños causados por sistemas de inteligencia artificial | contenido | planificada |
+| 1757 | Auditoría independiente de algoritmos en la justicia: modelos y experiencias comparadas | contenido | planificada |
+| 1758 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1759 | Evaluación aplicada | cierre | planificada |
+| 1760 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -289,8 +289,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1747. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1748, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1758. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1759, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

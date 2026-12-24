@@ -1,5 +1,5 @@
 {
- "de_que_trata": "Este módulo trata de proteger lo que la mente produce. Comienza con los fundamentos de la propiedad intelectual e industrial, y con su gran división: el derecho de autor y los derechos conexos, por un lado, y las marcas, patentes, diseños y otros registros industriales, por el otro. La primera parte recorre el derecho de autor: obra y autoría, derechos patrimoniales y morales, limitaciones y excepciones, gestión colectiva, contratos de cesión y licencia, derechos conexos de artistas, productores y organismos de radiodifusión, y la protección del software y de las bases de datos, con licencias abiertas.\n\nLa segunda parte estudia la propiedad industrial y el Instituto Nacional de Propiedad Industrial: registro, oposición y uso de marcas, marcas notorias y conflictos entre signos, patentes de invención, modelos de utilidad, diseños industriales, secretos comerciales, indicaciones geográficas y denominaciones de origen, obtenciones vegetales y conocimientos tradicionales.\n\nLa tercera parte trata de cómo se defienden estos derechos: infracciones, medidas cautelares, acciones civiles y penales; tratados internacionales; comparación con otros sistemas; y la gran pregunta actual de las obras y contenidos generados con inteligencia artificial.\n\nSe usan casos FICTICIOS: una canción, un logotipo, una receta, un invento.",
+ "de_que_trata": "Este módulo trata de proteger lo que la mente produce. Comienza con los fundamentos de la propiedad intelectual e industrial, y con su gran división: el derecho de autor y los derechos conexos, por un lado, y las marcas, patentes, diseños y otros registros industriales, por el otro. La primera parte recorre el derecho de autor: obra y autoría, derechos patrimoniales y morales, limitaciones y excepciones, gestión colectiva, contratos de cesión y licencia, derechos conexos de artistas, productores y organismos de radiodifusión, y la protección del software y de las bases de datos, con licencias abiertas.\n\nLa segunda parte estudia la propiedad industrial y el Instituto Nacional de Propiedad Industrial: registro, oposición y uso de marcas, marcas notorias y conflictos entre signos, patentes de invención, modelos de utilidad, diseños industriales, secretos comerciales, indicaciones geográficas y denominaciones de origen, obtenciones vegetales y conocimientos tradicionales.\n\nLa tercera parte trata de cómo se defienden estos derechos: infracciones, medidas cautelares, acciones civiles y penales; tratados internacionales; comparación con otros sistemas; y la gran pregunta actual de las obras y contenidos generados con inteligencia artificial.\n\nSe usan casos FICTICIOS: una canción, un logotipo, una receta, un invento.\n\nEl módulo dedica además un recorrido completo al software y a sus documentos: quién es titular de un programa, qué dice una licencia cláusula por cláusula, cómo funcionan las licencias abiertas, qué usos permite la ley sin autorización y cómo se prueba una infracción. Cierra con un taller de redacción sobre un caso FICTICIO.",
  "por_que_aqui": "Este módulo requiere Derecho administrativo general, Derecho administrativo sancionador, Contratos civiles y Responsabilidad civil. Del derecho administrativo toma la lógica de registro y de procedimientos ante un servicio público; de los contratos, la cesión y la licencia; de la responsabilidad civil, las acciones por infracción.\n\nSe conecta con Startups, venture capital y emprendimiento, donde los activos intangibles son el centro del valor; con Telecomunicaciones, medios, publicidad y plataformas, por contenidos y remoción por infracción; con Delitos económicos, por los delitos contra la propiedad intelectual e industrial; con Comercio internacional, inversión y arbitraje internacional, por tratados; con LegalTech, datos y inteligencia artificial jurídica; y con Pueblos indígenas y derecho, por los conocimientos tradicionales.\n\nAl cerrarlo, quien estudia puede decidir, ante una creación FICTICIA, si le corresponde derecho de autor, marca, patente u otro registro, y qué vía de defensa existe si alguien la copia.",
  "antes_de_empezar": "No se necesita saber de arte ni de ingeniería. Para cada tema conviene pensar en una creación FICTICIA concreta: una melodía, una marca de panadería, un invento mecánico. Observa a qué régimen pertenece cada una.\n\nPara cada creación FICTICIA arma una tabla de cuatro columnas: titular, duración, si exige registro y usos permitidos sin autorización. Los plazos y requisitos se verifican en la norma vigente y en el sitio del Instituto Nacional de Propiedad Industrial; el organismo que lleva el registro del derecho de autor también se verifica en su sitio oficial al desarrollar la clase. El módulo no ofrece asesoría para un caso real.",
  "conceptos_clave": [
@@ -20,8 +20,8 @@
    "texto": "Protege una invención nueva, con nivel inventivo y aplicación industrial, a cambio de divulgarla. Es un monopolio temporal."
   },
   {
-   "titulo": "Obras generadas con IA",
-   "texto": "Plantean preguntas abiertas sobre autoría, titularidad y datos de entrenamiento. Se estudian sin dar respuestas definitivas, con la regla de verificar cada fuente."
+   "titulo": "La licencia autoriza, no vende",
+   "texto": "Licenciar un programa es permitir ciertos usos bajo condiciones; la titularidad de la obra no pasa a quien la usa salvo que se ceda. Lo que no aparece autorizado no se presume concedido. Ejemplo FICTICIO: una empresa compra una licencia para diez puestos y la instala en cuarenta."
   }
  ],
  "errores_frecuentes": [
@@ -46,8 +46,12 @@
    "correccion": "Se otorgan permisos bajo condiciones que se deben cumplir."
   },
   {
-   "error": "Dar por cierta una regla sobre IA y autoría.",
-   "correccion": "El tema está en discusión; se verifica la fuente y se presenta como debate."
+   "error": "Creer que el código publicado en internet se puede usar libremente.",
+   "correccion": "Que se pueda ver no significa que se pueda copiar o distribuir: hay que leer su licencia; sin licencia, no se presume permiso."
+  },
+  {
+   "error": "Suponer que quien paga un desarrollo siempre recibe todo sin escrito.",
+   "correccion": "La regla depende del vínculo y de lo pactado; se revisa la norma vigente y se deja la titularidad por escrito."
   }
  ],
  "al_terminar": [
@@ -85,6 +89,16 @@
    "nombre": "Organización Mundial de la Propiedad Intelectual",
    "descripcion": "Tratados internacionales de propiedad intelectual e industrial, para la comparación con otros sistemas.",
    "url": "https://www.wipo.int"
+  },
+  {
+   "nombre": "Departamento de Derechos Intelectuales",
+   "descripcion": "Registro de derechos de autor, incluidos los programas computacionales.",
+   "url": "https://www.propiedadintelectual.gob.cl"
+  },
+  {
+   "nombre": "SPDX · lista de licencias",
+   "descripcion": "Identificadores y textos de licencias de software; referencia técnica, no oficial del Estado.",
+   "url": "https://spdx.org/licenses/"
   }
  ]
 }

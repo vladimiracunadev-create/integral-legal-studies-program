@@ -3,9 +3,9 @@
 
 # 🎓 Académico
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -78,14 +78,14 @@ Módulos núcleo de este rol, en orden numérico:
    Clases clave: [0082 · Lectura profunda de una norma](../curriculum/modulos/modulo-06.md), [0083 · Lectura de una sentencia: hechos, cuestión y decisión](../curriculum/modulos/modulo-06.md), [0088 · Estudio espaciado y repaso activo](../curriculum/modulos/modulo-06.md)
 6. 📚 [**Módulo 07 — Investigación jurídica, doctrina y citación**](../curriculum/modulos/modulo-07.md) (clases 95–109). Es el método propio del rol: problema, fuentes, citación e integridad.
    Clases clave: [0096 · Formulación del problema y de la pregunta de investigación](../curriculum/modulos/modulo-07.md), [0103 · Citación de normas, sentencias y doctrina](../curriculum/modulos/modulo-07.md), [0105 · Plagio, atribución y ética de la investigación](../curriculum/modulos/modulo-07.md)
-7. 📚 [**Módulo 72 — Derecho comparado: civil law y common law**](../curriculum/modulos/modulo-72.md) (clases 1488–1549). Introduce el comparado, que sostiene gran parte de la investigación de calidad.
-   Clases clave: [1488 · Objeto y método del derecho comparado](../curriculum/modulos/modulo-72.md), [1494 · Precedente y jurisprudencia en civil law y common law](../curriculum/modulos/modulo-72.md), [1499 · Uso responsable del derecho extranjero en argumentación jurídica](../curriculum/modulos/modulo-72.md)
-8. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1550–1571). Lleva el método a la escritura: informes, dictámenes y técnica legislativa.
-   Clases clave: [1552 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-73.md), [1558 · Redacción de dictámenes y memorandos jurídicos](../curriculum/modulos/modulo-73.md), [1564 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-73.md)
-9. 📚 [**Módulo 81 — Casos históricos, errores judiciales y crisis**](../curriculum/modulos/modulo-81.md) (clases 1750–1762). Ofrece casos históricos para el estudio crítico de errores y crisis del sistema judicial.
-   Clases clave: [1752 · Condenas erróneas y revisión de sentencias](../curriculum/modulos/modulo-81.md), [1753 · Reconocimiento de testigos y confesiones falsas](../curriculum/modulos/modulo-81.md), [1759 · Lecciones de prevención y buenas prácticas](../curriculum/modulos/modulo-81.md)
-10. 📚 [**Módulo 92 — Sociología jurídica y ciencias sociales del Derecho**](../curriculum/modulos/modulo-92.md) (clases 1946–1959). Aporta métodos empíricos y jurimetría para investigar cómo opera el Derecho.
-   Clases clave: [1947 · Eficacia social de la norma y brecha entre ley y práctica](../curriculum/modulos/modulo-92.md), [1953 · Métodos cualitativos de investigación jurídica empírica](../curriculum/modulos/modulo-92.md), [1955 · Jurimetría y estudio cuantitativo de la jurisprudencia](../curriculum/modulos/modulo-92.md)
+7. 📚 [**Módulo 72 — Derecho comparado: civil law y common law**](../curriculum/modulos/modulo-72.md) (clases 1499–1560). Introduce el comparado, que sostiene gran parte de la investigación de calidad.
+   Clases clave: [1499 · Objeto y método del derecho comparado](../curriculum/modulos/modulo-72.md), [1505 · Precedente y jurisprudencia en civil law y common law](../curriculum/modulos/modulo-72.md), [1510 · Uso responsable del derecho extranjero en argumentación jurídica](../curriculum/modulos/modulo-72.md)
+8. 📚 [**Módulo 73 — Escritura jurídica y técnica legislativa**](../curriculum/modulos/modulo-73.md) (clases 1561–1582). Lleva el método a la escritura: informes, dictámenes y técnica legislativa.
+   Clases clave: [1563 · Estructura lógica de un texto jurídico](../curriculum/modulos/modulo-73.md), [1569 · Redacción de dictámenes y memorandos jurídicos](../curriculum/modulos/modulo-73.md), [1575 · Revisión, edición y control de calidad de textos jurídicos](../curriculum/modulos/modulo-73.md)
+9. 📚 [**Módulo 81 — Casos históricos, errores judiciales y crisis**](../curriculum/modulos/modulo-81.md) (clases 1761–1773). Ofrece casos históricos para el estudio crítico de errores y crisis del sistema judicial.
+   Clases clave: [1763 · Condenas erróneas y revisión de sentencias](../curriculum/modulos/modulo-81.md), [1764 · Reconocimiento de testigos y confesiones falsas](../curriculum/modulos/modulo-81.md), [1770 · Lecciones de prevención y buenas prácticas](../curriculum/modulos/modulo-81.md)
+10. 📚 [**Módulo 92 — Sociología jurídica y ciencias sociales del Derecho**](../curriculum/modulos/modulo-92.md) (clases 1957–1970). Aporta métodos empíricos y jurimetría para investigar cómo opera el Derecho.
+   Clases clave: [1958 · Eficacia social de la norma y brecha entre ley y práctica](../curriculum/modulos/modulo-92.md), [1964 · Métodos cualitativos de investigación jurídica empírica](../curriculum/modulos/modulo-92.md), [1966 · Jurimetría y estudio cuantitativo de la jurisprudencia](../curriculum/modulos/modulo-92.md)
 
 ### Ampliación
 

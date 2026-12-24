@@ -3,9 +3,9 @@
 
 # 📘 Glosario del bloque F — Sectores regulados y especiales
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -18,7 +18,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**346 términos** que se estudian en los módulos de este bloque.
+**359 términos** que se estudian en los módulos de este bloque.
 
 | Término | En palabras simples | Módulos |
 |---|---|---|
@@ -30,6 +30,9 @@
 | **acoso escolar** | Maltrato repetido hacia un estudiante por parte de otros. | [61](../../curriculum/modulos/modulo-61.md) |
 | **acreditación de prestadores** | Certificación de que un centro de salud cumple estándares de calidad. | [60](../../curriculum/modulos/modulo-60.md) |
 | **acreditación institucional** | Certificación de que una universidad o instituto cumple estándares de calidad. | [61](../../curriculum/modulos/modulo-61.md) |
+| **acuerdo de contribución** | Documento con el que alguien aporta código a un proyecto. | [62](../../curriculum/modulos/modulo-62.md) |
+| **acuerdo de licencia de usuario final** | El contrato que se acepta para usar un programa. | [62](../../curriculum/modulos/modulo-62.md) |
+| **acuerdo de nivel de servicio** | La promesa de disponibilidad y atención de un servicio. | [62](../../curriculum/modulos/modulo-62.md) |
 | **adenda ambiental** | Documento donde el titular responde las dudas y observaciones que le hacen los organismos durante la evaluación. | [57](../../curriculum/modulos/modulo-57.md) |
 | **administrador de condominio** | Persona encargada de gestionar el edificio o condominio. | [59](../../curriculum/modulos/modulo-59.md) |
 | **aeronave** | Vehículo que vuela, como avión o helicóptero. | [64](../../curriculum/modulos/modulo-64.md) |
@@ -81,10 +84,13 @@
 | **cliente libre** | Consumidor grande que negocia directamente el precio de su electricidad. | [58](../../curriculum/modulos/modulo-58.md) |
 | **cliente regulado** | Consumidor de electricidad que paga una tarifa fijada por la autoridad. | [58](../../curriculum/modulos/modulo-58.md) |
 | **club deportivo** | Organización que agrupa a personas para practicar un deporte. | [65](../../curriculum/modulos/modulo-65.md) |
+| **código fuente** | El texto del programa que las personas pueden leer y modificar. | [62](../../curriculum/modulos/modulo-62.md) |
+| **código objeto** | La versión del programa que entiende la máquina. | [62](../../curriculum/modulos/modulo-62.md) |
 | **colegio particular pagado** | Colegio financiado solo por las familias. | [61](../../curriculum/modulos/modulo-61.md) |
 | **combustible líquido** | Producto como bencina o diésel que se usa para mover motores. | [58](../../curriculum/modulos/modulo-58.md) |
 | **comité de administración** | Grupo de copropietarios que supervisa al administrador del edificio. | [59](../../curriculum/modulos/modulo-59.md) |
 | **comité ético científico** | Grupo que revisa si una investigación con personas es ética. | [60](../../curriculum/modulos/modulo-60.md) |
+| **compatibilidad de licencias** | Si dos licencias permiten combinar su código. | [62](../../curriculum/modulos/modulo-62.md) |
 | **competencia desleal** | Prácticas poco honestas para quitar clientes a otros comerciantes. | [62](../../curriculum/modulos/modulo-62.md), [63](../../curriculum/modulos/modulo-63.md) |
 | **comunidad de aguas** | Grupo de personas que comparten un mismo canal o fuente de agua. | [58](../../curriculum/modulos/modulo-58.md) |
 | **concesión de exploración** | Permiso para buscar minerales en un terreno. | [58](../../curriculum/modulos/modulo-58.md) |
@@ -107,6 +113,7 @@
 | **contrato especial de operación petrolera** | Acuerdo entre el Estado y una empresa para explorar o explotar petróleo. | [58](../../curriculum/modulos/modulo-58.md) |
 | **convivencia escolar** | Forma en que se relacionan estudiantes, familias y docentes en un colegio. | [61](../../curriculum/modulos/modulo-61.md) |
 | **copropiedad inmobiliaria** | Régimen que regula edificios y condominios con partes comunes y partes privadas. | [59](../../curriculum/modulos/modulo-59.md) |
+| **copyleft** | Condición que obliga a compartir las obras derivadas con la misma libertad. | [62](../../curriculum/modulos/modulo-62.md) |
 | **cotización de salud** | Parte del sueldo que se destina a financiar la salud del trabajador. | [60](../../curriculum/modulos/modulo-60.md) |
 | **crédito con garantía estatal** | Préstamo para estudios superiores que el Estado respalda. | [61](../../curriculum/modulos/modulo-61.md) |
 | **cuarentena agrícola** | Aislamiento para evitar que entren o se propaguen plagas. | [65](../../curriculum/modulos/modulo-65.md) |
@@ -118,6 +125,7 @@
 | **denegación de embarque** | Cuando la aerolínea no deja subir a un pasajero que tenía pasaje. | [64](../../curriculum/modulos/modulo-64.md) |
 | **denominación de origen** | Nombre de un lugar que vincula la calidad de un producto con ese territorio. | [62](../../curriculum/modulos/modulo-62.md) |
 | **deportista profesional** | Persona que vive de practicar un deporte. | [65](../../curriculum/modulos/modulo-65.md) |
+| **depósito de código fuente** | Guardar el código con un tercero por si el proveedor falla. | [62](../../curriculum/modulos/modulo-62.md) |
 | **derecho a la información** | Derecho a recibir y buscar información de interés público. | [63](../../curriculum/modulos/modulo-63.md) |
 | **derecho al olvido** | Derecho a que información antigua sobre uno deje de aparecer en internet. | [63](../../curriculum/modulos/modulo-63.md) |
 | **derecho de aprovechamiento consuntivo** | Derecho a usar el agua gastándola, sin devolverla a su cauce. | [58](../../curriculum/modulos/modulo-58.md) |
@@ -186,6 +194,7 @@
 | **incendio forestal** | Fuego que se propaga en bosques o campos. | [57](../../curriculum/modulos/modulo-57.md) |
 | **indicación geográfica** | Nombre que identifica un producto por el lugar de donde viene. | [62](../../curriculum/modulos/modulo-62.md) |
 | **infracción de tránsito** | Falta cometida al manejar o circular. | [64](../../curriculum/modulos/modulo-64.md) |
+| **ingeniería inversa de programas** | Estudiar un programa para entender cómo funciona. | [62](../../curriculum/modulos/modulo-62.md) |
 | **ingreso al sistema de evaluación** | Momento en que el titular presenta formalmente su proyecto para que sea revisado ambientalmente. | [57](../../curriculum/modulos/modulo-57.md) |
 | **inmueble de conservación histórica** | Construcción que se protege por su valor histórico o arquitectónico. | [59](../../curriculum/modulos/modulo-59.md) |
 | **inocuidad alimentaria** | Garantía de que un alimento no hace daño a quien lo consume. | [65](../../curriculum/modulos/modulo-65.md) |
@@ -194,6 +203,7 @@
 | **intermediario digital** | Plataforma que conecta a usuarios o aloja contenidos de terceros. | [63](../../curriculum/modulos/modulo-63.md) |
 | **internación involuntaria** | Hospitalización psiquiátrica que se hace sin que la persona la acepte. | [60](../../curriculum/modulos/modulo-60.md) |
 | **interrupción del embarazo** | Término voluntario de un embarazo en las situaciones que la ley permite. | [60](../../curriculum/modulos/modulo-60.md) |
+| **inventario de componentes de software** | Lista de las piezas de terceros que usa un programa. | [62](../../curriculum/modulos/modulo-62.md) |
 | **Isapre** | Es una empresa privada de salud donde las personas pueden afiliarse y pagar su plan. | [60](../../curriculum/modulos/modulo-60.md) |
 | **juicio de oposición minero** | Pleito para impugnar una solicitud minera que afecta derechos propios. | [58](../../curriculum/modulos/modulo-58.md) |
 | **junta de vigilancia** | Es la organización de los usuarios de un mismo río que reparte y cuida el agua entre ellos. | [58](../../curriculum/modulos/modulo-58.md), [65](../../curriculum/modulos/modulo-65.md) |
@@ -206,6 +216,7 @@
 | **licencia de conducir** | Permiso para manejar vehículos. | [64](../../curriculum/modulos/modulo-64.md) |
 | **licencia de software libre** | Permiso que deja usar, copiar y modificar un programa. | [62](../../curriculum/modulos/modulo-62.md) |
 | **licencia de uso** | Es un permiso para usar una obra o invento bajo ciertas condiciones, sin transferir su propiedad. | [62](../../curriculum/modulos/modulo-62.md) |
+| **licencia permisiva** | Licencia abierta con pocas exigencias al redistribuir. | [62](../../curriculum/modulos/modulo-62.md) |
 | **límite de responsabilidad del porteador** | Tope de dinero que el transportista debe pagar si hay daño a la carga. | [64](../../curriculum/modulos/modulo-64.md) |
 | **límite urbano** | Línea que separa la ciudad del campo para efectos de planificación. | [59](../../curriculum/modulos/modulo-59.md) |
 | **línea de base** | Es la fotografía del estado del ambiente en una zona antes de que un proyecto se instale. | [57](../../curriculum/modulos/modulo-57.md) |
@@ -280,6 +291,7 @@
 | **principio precautorio** | Si hay una duda seria sobre si una actividad puede dañar gravemente el ambiente, se actúa con cautela aunque no haya certeza científica. | [57](../../curriculum/modulos/modulo-57.md) |
 | **principio preventivo** | Es la idea de que conviene evitar el daño al ambiente antes de que ocurra, cuando ya se conocen sus riesgos. | [57](../../curriculum/modulos/modulo-57.md) |
 | **procedimiento sancionatorio ambiental** | Proceso administrativo en que se investiga si una empresa incumplió y se decide su castigo. | [57](../../curriculum/modulos/modulo-57.md) |
+| **programa computacional** | El software: las instrucciones que hacen funcionar un equipo, con su documentación. | [62](../../curriculum/modulos/modulo-62.md) |
 | **programa de cumplimiento** | Es un plan que presenta una empresa infractora para corregir sus incumplimientos y evitar una sanción. | [57](../../curriculum/modulos/modulo-57.md) |
 | **publicidad engañosa** | Es un anuncio que induce a error sobre las características o el precio de un producto. | [63](../../curriculum/modulos/modulo-63.md) |
 | **recepción final** | Es la aprobación de la municipalidad que certifica que la obra terminada cumple lo autorizado. | [59](../../curriculum/modulos/modulo-59.md) |
@@ -336,6 +348,7 @@
 | **sobreventa de pasajes** | Venta de más pasajes que asientos disponibles. | [64](../../curriculum/modulos/modulo-64.md) |
 | **sociedad de gestión colectiva** | Organización que cobra y reparte pagos por el uso de obras. | [62](../../curriculum/modulos/modulo-62.md) |
 | **software** | Programas de computador. | [62](../../curriculum/modulos/modulo-62.md) |
+| **software como servicio** | Usar un programa por internet sin instalarlo. | [62](../../curriculum/modulos/modulo-62.md) |
 | **solicitante de asilo** | Persona que pide protección porque no puede volver a su país. | [61](../../curriculum/modulos/modulo-61.md) |
 | **sostenedor educacional** | Persona o entidad que mantiene y administra un colegio. | [61](../../curriculum/modulos/modulo-61.md) |
 | **subdivisión predial** | Dividir un terreno en terrenos más pequeños. | [59](../../curriculum/modulos/modulo-59.md) |

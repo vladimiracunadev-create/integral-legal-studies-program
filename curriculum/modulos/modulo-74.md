@@ -3,9 +3,9 @@
 
 # Módulo 74 · Oratoria, alegatos e interrogatorios
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 74](../../assets/modulos/modulo-74.svg)
 
-**Bloque H · Práctica profesional** · 23 clases (20 de contenido y 3 de cierre) · Clases 1572–1594 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 23 clases (20 de contenido y 3 de cierre) · Clases 1583–1605 · Jurisdicción principal: Chile
 
 [← Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 75 →](modulo-75.md)
 
@@ -56,75 +56,75 @@ Advertencia ética: preparar a un testigo es explicarle el procedimiento y ayuda
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1572"></a>
-- **1572 · Fundamentos de la oratoria forense** — Explica qué es la oratoria forense y qué la diferencia de un discurso común.  
-  <sub>[← 1571](modulo-73.md#clase-1571) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1573 →](#clase-1573)</sub>
-<a id="clase-1573"></a>
-- **1573 · Voz, lenguaje corporal y presencia en la audiencia** — Enseña a cuidar la voz, la postura y la mirada para transmitir seguridad y respeto.  
-  <sub>[← 1572](#clase-1572) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1574 →](#clase-1574)</sub>
-<a id="clase-1574"></a>
-- **1574 · Preparación de la audiencia y teoría del caso oral** — Muestra cómo se prepara una audiencia a partir de una historia coherente y una lista de objetivos.  
-  <sub>[← 1573](#clase-1573) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1575 →](#clase-1575)</sub>
-<a id="clase-1575"></a>
-- **1575 · Técnica del alegato de apertura** — Enseña cómo abrir un juicio presentando la historia, qué prometer y qué evitar.  
-  <sub>[← 1574](#clase-1574) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1576 →](#clase-1576)</sub>
-<a id="clase-1576"></a>
-- **1576 · Examen directo del testigo** — Explica cómo hacer preguntas abiertas y claras para que el testigo cuente su relato.  
-  <sub>[← 1575](#clase-1575) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1577 →](#clase-1577)</sub>
-<a id="clase-1577"></a>
-- **1577 · Contraexamen y técnicas de confrontación** — Presenta cómo cuestionar un testimonio de forma respetuosa y eficaz, sin acosar al testigo.  
-  <sub>[← 1576](#clase-1576) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1578 →](#clase-1578)</sub>
-<a id="clase-1578"></a>
-- **1578 · Objeciones durante el interrogatorio** — Explica qué son las objeciones, cuándo proceden y cómo se formulan con brevedad.  
-  <sub>[← 1577](#clase-1577) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1579 →](#clase-1579)</sub>
-<a id="clase-1579"></a>
-- **1579 · Interrogatorio de peritos y contraexamen pericial** — Enseña cómo preguntar a un perito y cómo cuestionar su informe de manera técnica.  
-  <sub>[← 1578](#clase-1578) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1580 →](#clase-1580)</sub>
-<a id="clase-1580"></a>
-- **1580 · Técnica del alegato de clausura** — Explica cómo cerrar el juicio resumiendo la prueba y vinculándola con la norma.  
-  <sub>[← 1579](#clase-1579) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1581 →](#clase-1581)</sub>
-<a id="clase-1581"></a>
-- **1581 · Alegatos ante tribunales superiores y vista de la causa** — Enseña cómo se alega ante una corte y cómo se prepara un alegato breve y preciso.  
-  <sub>[← 1580](#clase-1580) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1582 →](#clase-1582)</sub>
-<a id="clase-1582"></a>
-- **1582 · Negociación y conversación con la contraparte** — Presenta cómo conversar y negociar con la contraparte de forma honesta y eficaz.  
-  <sub>[← 1581](#clase-1581) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1583 →](#clase-1583)</sub>
 <a id="clase-1583"></a>
-- **1583 · Mediación comunitaria y facilitación de conflictos vecinales** — Describe cómo facilitar el diálogo en conflictos entre vecinos sin imponer soluciones.  
-  <sub>[← 1582](#clase-1582) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1584 →](#clase-1584)</sub>
+- **1583 · Fundamentos de la oratoria forense** — Explica qué es la oratoria forense y qué la diferencia de un discurso común.  
+  <sub>[← 1582](modulo-73.md#clase-1582) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1584 →](#clase-1584)</sub>
 <a id="clase-1584"></a>
-- **1584 · Intervención en audiencias telemáticas** — Enseña buenas prácticas en audiencias por videoconferencia, desde la conexión hasta la presentación de documentos.  
+- **1584 · Voz, lenguaje corporal y presencia en la audiencia** — Enseña a cuidar la voz, la postura y la mirada para transmitir seguridad y respeto.  
   <sub>[← 1583](#clase-1583) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1585 →](#clase-1585)</sub>
 <a id="clase-1585"></a>
-- **1585 · Deposición en la práctica: preparación del deponente y defensa de la deposición** — Describe, con fines comparados, cómo se prepara a una persona para declarar en una deposición (institución del sistema estadounidense, no chilena) y cómo se la defiende en esa instancia.  
+- **1585 · Preparación de la audiencia y teoría del caso oral** — Muestra cómo se prepara una audiencia a partir de una historia coherente y una lista de objetivos.  
   <sub>[← 1584](#clase-1584) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1586 →](#clase-1586)</sub>
 <a id="clase-1586"></a>
-- **1586 · Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones** — Explica qué es legítimo al preparar un testigo y qué sería inducir o fabricar una declaración.  
+- **1586 · Técnica del alegato de apertura** — Enseña cómo abrir un juicio presentando la historia, qué prometer y qué evitar.  
   <sub>[← 1585](#clase-1585) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1587 →](#clase-1587)</sub>
 <a id="clase-1587"></a>
-- **1587 · Preparación de peritos: informe, exposición y contraexamen** — Enseña cómo preparar a un perito para exponer su informe y responder preguntas desafiantes.  
+- **1587 · Examen directo del testigo** — Explica cómo hacer preguntas abiertas y claras para que el testigo cuente su relato.  
   <sub>[← 1586](#clase-1586) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1588 →](#clase-1588)</sub>
 <a id="clase-1588"></a>
-- **1588 · Taller de interrogatorio directo y contrainterrogatorio con retroalimentación** — Propone ejercicios guiados de preguntas a un testigo, con retroalimentación sobre qué mejorar.  
+- **1588 · Contraexamen y técnicas de confrontación** — Presenta cómo cuestionar un testimonio de forma respetuosa y eficaz, sin acosar al testigo.  
   <sub>[← 1587](#clase-1587) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1589 →](#clase-1589)</sub>
 <a id="clase-1589"></a>
-- **1589 · Ensayo de alegatos de apertura y de clausura con retroalimentación** — Propone ensayos de alegatos con observación de claridad, estructura y tiempo.  
+- **1589 · Objeciones durante el interrogatorio** — Explica qué son las objeciones, cuándo proceden y cómo se formulan con brevedad.  
   <sub>[← 1588](#clase-1588) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1590 →](#clase-1590)</sub>
 <a id="clase-1590"></a>
-- **1590 · Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones** — Enseña a usar imágenes, planos y documentos en la audiencia y cómo se incorporan y se objetan.  
+- **1590 · Interrogatorio de peritos y contraexamen pericial** — Enseña cómo preguntar a un perito y cómo cuestionar su informe de manera técnica.  
   <sub>[← 1589](#clase-1589) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1591 →](#clase-1591)</sub>
 <a id="clase-1591"></a>
-- **1591 · Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica** — Enseña cómo explicar actuaciones a personas sin formación jurídica con palabras sencillas y trato respetuoso.  
+- **1591 · Técnica del alegato de clausura** — Explica cómo cerrar el juicio resumiendo la prueba y vinculándola con la norma.  
   <sub>[← 1590](#clase-1590) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1592 →](#clase-1592)</sub>
 <a id="clase-1592"></a>
-- **1592 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1592 · Alegatos ante tribunales superiores y vista de la causa** — Enseña cómo se alega ante una corte y cómo se prepara un alegato breve y preciso.  
   <sub>[← 1591](#clase-1591) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1593 →](#clase-1593)</sub>
 <a id="clase-1593"></a>
-- **1593 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1593 · Negociación y conversación con la contraparte** — Presenta cómo conversar y negociar con la contraparte de forma honesta y eficaz.  
   <sub>[← 1592](#clase-1592) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1594 →](#clase-1594)</sub>
 <a id="clase-1594"></a>
-- **1594 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1593](#clase-1593) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1595 →](modulo-75.md#clase-1595)</sub>
+- **1594 · Mediación comunitaria y facilitación de conflictos vecinales** — Describe cómo facilitar el diálogo en conflictos entre vecinos sin imponer soluciones.  
+  <sub>[← 1593](#clase-1593) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1595 →](#clase-1595)</sub>
+<a id="clase-1595"></a>
+- **1595 · Intervención en audiencias telemáticas** — Enseña buenas prácticas en audiencias por videoconferencia, desde la conexión hasta la presentación de documentos.  
+  <sub>[← 1594](#clase-1594) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1596 →](#clase-1596)</sub>
+<a id="clase-1596"></a>
+- **1596 · Deposición en la práctica: preparación del deponente y defensa de la deposición** — Describe, con fines comparados, cómo se prepara a una persona para declarar en una deposición (institución del sistema estadounidense, no chilena) y cómo se la defiende en esa instancia.  
+  <sub>[← 1595](#clase-1595) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1597 →](#clase-1597)</sub>
+<a id="clase-1597"></a>
+- **1597 · Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones** — Explica qué es legítimo al preparar un testigo y qué sería inducir o fabricar una declaración.  
+  <sub>[← 1596](#clase-1596) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1598 →](#clase-1598)</sub>
+<a id="clase-1598"></a>
+- **1598 · Preparación de peritos: informe, exposición y contraexamen** — Enseña cómo preparar a un perito para exponer su informe y responder preguntas desafiantes.  
+  <sub>[← 1597](#clase-1597) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1599 →](#clase-1599)</sub>
+<a id="clase-1599"></a>
+- **1599 · Taller de interrogatorio directo y contrainterrogatorio con retroalimentación** — Propone ejercicios guiados de preguntas a un testigo, con retroalimentación sobre qué mejorar.  
+  <sub>[← 1598](#clase-1598) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1600 →](#clase-1600)</sub>
+<a id="clase-1600"></a>
+- **1600 · Ensayo de alegatos de apertura y de clausura con retroalimentación** — Propone ensayos de alegatos con observación de claridad, estructura y tiempo.  
+  <sub>[← 1599](#clase-1599) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1601 →](#clase-1601)</sub>
+<a id="clase-1601"></a>
+- **1601 · Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones** — Enseña a usar imágenes, planos y documentos en la audiencia y cómo se incorporan y se objetan.  
+  <sub>[← 1600](#clase-1600) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1602 →](#clase-1602)</sub>
+<a id="clase-1602"></a>
+- **1602 · Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica** — Enseña cómo explicar actuaciones a personas sin formación jurídica con palabras sencillas y trato respetuoso.  
+  <sub>[← 1601](#clase-1601) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1603 →](#clase-1603)</sub>
+<a id="clase-1603"></a>
+- **1603 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1602](#clase-1602) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1604 →](#clase-1604)</sub>
+<a id="clase-1604"></a>
+- **1604 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1603](#clase-1603) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1605 →](#clase-1605)</sub>
+<a id="clase-1605"></a>
+- **1605 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1604](#clase-1604) · [⬆ Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [1606 →](modulo-75.md#clase-1606)</sub>
 
 ## 💡 Conceptos clave
 
@@ -201,29 +201,29 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1572 | Fundamentos de la oratoria forense | contenido | planificada |
-| 1573 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
-| 1574 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
-| 1575 | Técnica del alegato de apertura | contenido | planificada |
-| 1576 | Examen directo del testigo | contenido | planificada |
-| 1577 | Contraexamen y técnicas de confrontación | contenido | planificada |
-| 1578 | Objeciones durante el interrogatorio | contenido | planificada |
-| 1579 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
-| 1580 | Técnica del alegato de clausura | contenido | planificada |
-| 1581 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
-| 1582 | Negociación y conversación con la contraparte | contenido | planificada |
-| 1583 | Mediación comunitaria y facilitación de conflictos vecinales | contenido | planificada |
-| 1584 | Intervención en audiencias telemáticas | contenido | planificada |
-| 1585 | Deposición en la práctica: preparación del deponente y defensa de la deposición | contenido | planificada |
-| 1586 | Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones | contenido | planificada |
-| 1587 | Preparación de peritos: informe, exposición y contraexamen | contenido | planificada |
-| 1588 | Taller de interrogatorio directo y contrainterrogatorio con retroalimentación | contenido | planificada |
-| 1589 | Ensayo de alegatos de apertura y de clausura con retroalimentación | contenido | planificada |
-| 1590 | Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones | contenido | planificada |
-| 1591 | Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica | contenido | planificada |
-| 1592 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1593 | Evaluación aplicada | cierre | planificada |
-| 1594 | Integración y control de vigencia | cierre | planificada |
+| 1583 | Fundamentos de la oratoria forense | contenido | planificada |
+| 1584 | Voz, lenguaje corporal y presencia en la audiencia | contenido | planificada |
+| 1585 | Preparación de la audiencia y teoría del caso oral | contenido | planificada |
+| 1586 | Técnica del alegato de apertura | contenido | planificada |
+| 1587 | Examen directo del testigo | contenido | planificada |
+| 1588 | Contraexamen y técnicas de confrontación | contenido | planificada |
+| 1589 | Objeciones durante el interrogatorio | contenido | planificada |
+| 1590 | Interrogatorio de peritos y contraexamen pericial | contenido | planificada |
+| 1591 | Técnica del alegato de clausura | contenido | planificada |
+| 1592 | Alegatos ante tribunales superiores y vista de la causa | contenido | planificada |
+| 1593 | Negociación y conversación con la contraparte | contenido | planificada |
+| 1594 | Mediación comunitaria y facilitación de conflictos vecinales | contenido | planificada |
+| 1595 | Intervención en audiencias telemáticas | contenido | planificada |
+| 1596 | Deposición en la práctica: preparación del deponente y defensa de la deposición | contenido | planificada |
+| 1597 | Preparación legítima de testigos y límites frente a la inducción o fabricación de declaraciones | contenido | planificada |
+| 1598 | Preparación de peritos: informe, exposición y contraexamen | contenido | planificada |
+| 1599 | Taller de interrogatorio directo y contrainterrogatorio con retroalimentación | contenido | planificada |
+| 1600 | Ensayo de alegatos de apertura y de clausura con retroalimentación | contenido | planificada |
+| 1601 | Ayudas visuales y exhibición de prueba en la audiencia: preparación, uso y objeciones | contenido | planificada |
+| 1602 | Lenguaje claro oral en la audiencia: explicar actuaciones a víctimas, testigos e imputados sin formación jurídica | contenido | planificada |
+| 1603 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1604 | Evaluación aplicada | cierre | planificada |
+| 1605 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -257,8 +257,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1592. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1593, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1603. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1604, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # 📝 Cambios
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](LICENSE-CONTENT.md)
 
 [🏠 Inicio](README.md) · [📋 Clases](curriculum/INDEX.md) · [🧭 Rutas por rol](rutas/README.md) · [📖 Docs](docs/README.md) · [🏛️ Fuentes](docs/FUENTES-OFICIALES.md) · [❓ FAQ](docs/PREGUNTAS_FRECUENTES.md)
 
@@ -21,6 +21,7 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 ## [0.2.0] — 2026-12-18
 
 ### Agregado
+- **Licencias de software (módulo 62):** la clase «Software, bases de datos y licencias abiertas» se amplía a 12 clases (titularidad, estructura de la licencia, contratos de usuario final, licencias abiertas, compatibilidad, desarrollo y servicio en línea, excepciones legales, infracciones, registro, creación de una licencia propia ante SPDX y OSI, y taller). Guía `docs/LICENCIAS_DE_SOFTWARE.md` con los artículos de la ley de propiedad intelectual leídos en Ley Chile, documentos, lista de revisión y caso FICTICIO. Glosarios: 13 términos, 3 pares y 5 equivalencias. El programa suma 11 clases.
 - **Revisión independiente de los glosarios nuevos (71 hallazgos) aplicada:** se corrigieron definiciones y pares dudosos, traducciones y marcas de falso amigo, se asignó el módulo de teoría de la prueba a sus términos y se eliminaron 14 duplicados. Quedan 3.273 términos, 590 expresiones, 202 pares y 269 equivalencias. Varios contrastes se hicieron de memoria y no se cotejaron en Ley Chile.
 - **Glosarios ampliados:** portada con guía de uso y figura, diccionario por letra, un glosario por cada bloque (`docs/glosarios/`), 202 conceptos frente a frente, 263 términos con «no confundir», 269 equivalencias inglés–español con falsos amigos, glosario de prueba, estadística y ciencias forenses, páginas de latinismos, siglas, actores, audiencias y escritos, y la sección «Términos de este módulo» en los 95 módulos. Suben a 3.287 términos (+161 de prueba y forense, +251 en los módulos con menos términos) y 590 expresiones (+173 siglas). Contenido escrito con apoyo de IA, sin contraste con fuente oficial ni revisión experta.
 - **Fuentes sectoriales en `docs/FUENTES-OFICIALES.md`:** 16 organismos chilenos (aguas, obras públicas, salud, vivienda, agricultura, turismo, autoridad marítima y aeronáutica, telecomunicaciones, insolvencia, educación, forestal, mujer y equidad, previsión social, televisión, culturas), el Colegio de Abogados (gremial, rotulado como tal), la Cruz Roja y UNODC; se usan en las guías de los módulos 50, 57–65, 70, 77, 86, 87 y 90 y en los bloques E, F, G, H e I. Los dominios respondieron el 20 de diciembre de 2026; qué publica cada uno se verifica al desarrollar cada clase.

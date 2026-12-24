@@ -3,9 +3,9 @@
 
 # 👷 Laboral
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -70,8 +70,8 @@ Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/mod
    Clases clave: [0967 · Procedimiento monitorio](../curriculum/modulos/modulo-46.md), [0969 · Prueba en el proceso laboral](../curriculum/modulos/modulo-46.md), [0977 · Accidentes del trabajo y enfermedades profesionales](../curriculum/modulos/modulo-46.md)
 1. 📚 [**Módulo 61 — Educación, discapacidad, personas mayores y migración**](../curriculum/modulos/modulo-61.md) (clases 1268–1285). Discapacidad, personas mayores y migración: grupos con protección especial en el trabajo.
    Clases clave: [1272 · Convención sobre los Derechos de las Personas con Discapacidad](../curriculum/modulos/modulo-61.md), [1274 · Accesibilidad universal y no discriminación](../curriculum/modulos/modulo-61.md), [1276 · Maltrato, cuidados y mandato de salvaguarda en la vejez](../curriculum/modulos/modulo-61.md)
-1. 📚 [**Módulo 87 — Previsión social y sistema de pensiones**](../curriculum/modulos/modulo-87.md) (clases 1872–1888). Cubre pensiones, salud previsional, cesantía y reclamaciones previsionales que acompañan la relación laboral.
-   Clases clave: [1874 · Sistema de capitalización individual y administradoras de fondos](../curriculum/modulos/modulo-87.md), [1876 · Pensión de vejez: requisitos, modalidades y retiro programado](../curriculum/modulos/modulo-87.md), [1883 · Reclamaciones previsionales y litigación ante tribunales](../curriculum/modulos/modulo-87.md)
+1. 📚 [**Módulo 87 — Previsión social y sistema de pensiones**](../curriculum/modulos/modulo-87.md) (clases 1883–1899). Cubre pensiones, salud previsional, cesantía y reclamaciones previsionales que acompañan la relación laboral.
+   Clases clave: [1885 · Sistema de capitalización individual y administradoras de fondos](../curriculum/modulos/modulo-87.md), [1887 · Pensión de vejez: requisitos, modalidades y retiro programado](../curriculum/modulos/modulo-87.md), [1894 · Reclamaciones previsionales y litigación ante tribunales](../curriculum/modulos/modulo-87.md)
 
 ### Ampliación
 

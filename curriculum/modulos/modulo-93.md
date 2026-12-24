@@ -3,9 +3,9 @@
 
 # Módulo 93 · Estadística, probabilidad y razonamiento cuantitativo en la prueba
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 93](../../assets/modulos/modulo-93.svg)
 
-**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1960–1975 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1971–1986 · Jurisdicción principal: Chile
 
 [← Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 94 →](modulo-94.md)
 
@@ -56,54 +56,54 @@ Todas las cifras de ejemplo son FICTICIAS. Cuando se mencionen estadísticas ofi
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1960"></a>
-- **1960 · Probabilidad básica: eventos, espacio muestral y reglas** — Explica qué es un evento, un espacio muestral y las reglas elementales de probabilidad. Se usan monedas y dados antes de pasar a ejemplos FICTICIOS.  
-  <sub>[← 1959](modulo-92.md#clase-1959) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1961 →](#clase-1961)</sub>
-<a id="clase-1961"></a>
-- **1961 · Probabilidad condicional e independencia** — Enseña qué cambia cuando se sabe que ocurrió otro hecho y qué significa que dos hechos sean independientes. Sirve para razonar sobre indicios.  
-  <sub>[← 1960](#clase-1960) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1962 →](#clase-1962)</sub>
-<a id="clase-1962"></a>
-- **1962 · Teorema de Bayes aplicado a la prueba** — Presenta cómo actualizar una probabilidad con nueva información. Se resuelve con números sencillos y un caso FICTICIO.  
-  <sub>[← 1961](#clase-1961) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1963 →](#clase-1963)</sub>
-<a id="clase-1963"></a>
-- **1963 · Tasas base y errores de interpretación** — Explica por qué ignorar cuán común es un hecho lleva a errores graves. Sirve para interpretar pruebas con resultados «positivos».  
-  <sub>[← 1962](#clase-1962) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1964 →](#clase-1964)</sub>
-<a id="clase-1964"></a>
-- **1964 · Falacia del fiscal y falacia de la defensa** — Explica dos errores clásicos al leer una probabilidad de coincidencia. Sirve para detectar su uso incorrecto en alegatos.  
-  <sub>[← 1963](#clase-1963) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1965 →](#clase-1965)</sub>
-<a id="clase-1965"></a>
-- **1965 · Otras falacias probabilísticas en el razonamiento judicial** — Presenta errores como confundir probabilidad con certeza o ignorar pruebas repetidas. Sirve para revisar escritos con ojo crítico.  
-  <sub>[← 1964](#clase-1964) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1966 →](#clase-1966)</sub>
-<a id="clase-1966"></a>
-- **1966 · Evidencia de ADN y probabilidad de coincidencia** — Explica qué significa una coincidencia genética y cómo se comunica. Se cuida no afirmar más de lo que dicen los datos.  
-  <sub>[← 1965](#clase-1965) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1967 →](#clase-1967)</sub>
-<a id="clase-1967"></a>
-- **1967 · Estadística forense: huellas, balística y cotejos** — Presenta cómo se comparan huellas y marcas y qué márgenes de error existen. Se verifican las fuentes técnicas al desarrollar la clase.  
-  <sub>[← 1966](#clase-1966) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1968 →](#clase-1968)</sub>
-<a id="clase-1968"></a>
-- **1968 · Valor probatorio de las pruebas científicas** — Enseña a evaluar si una prueba científica es confiable y cómo se explica a un juez. Sirve para preparar y controvertir peritajes.  
-  <sub>[← 1967](#clase-1967) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1969 →](#clase-1969)</sub>
-<a id="clase-1969"></a>
-- **1969 · Estudios, muestreo y sesgos de selección** — Explica cómo se elige una muestra y por qué los sesgos de selección distorsionan conclusiones. Sirve para leer estudios con criterio.  
-  <sub>[← 1968](#clase-1968) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1970 →](#clase-1970)</sub>
-<a id="clase-1970"></a>
-- **1970 · Correlación, causalidad y variables de confusión** — Aclara por qué dos cosas pueden ir juntas sin que una cause la otra. Se usan ejemplos FICTICIOS cotidianos.  
-  <sub>[← 1969](#clase-1969) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1971 →](#clase-1971)</sub>
 <a id="clase-1971"></a>
-- **1971 · Visualización crítica de datos y gráficos engañosos** — Enseña a detectar gráficos que exageran o esconden información. Sirve para presentar y cuestionar datos con honestidad.  
-  <sub>[← 1970](#clase-1970) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1972 →](#clase-1972)</sub>
+- **1971 · Probabilidad básica: eventos, espacio muestral y reglas** — Explica qué es un evento, un espacio muestral y las reglas elementales de probabilidad. Se usan monedas y dados antes de pasar a ejemplos FICTICIOS.  
+  <sub>[← 1970](modulo-92.md#clase-1970) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1972 →](#clase-1972)</sub>
 <a id="clase-1972"></a>
-- **1972 · Estadísticas oficiales y datos judiciales abiertos** — Muestra dónde encontrar datos oficiales y cómo interpretarlos. Se anota siempre fuente, fecha y definición de cada indicador.  
+- **1972 · Probabilidad condicional e independencia** — Enseña qué cambia cuando se sabe que ocurrió otro hecho y qué significa que dos hechos sean independientes. Sirve para razonar sobre indicios.  
   <sub>[← 1971](#clase-1971) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1973 →](#clase-1973)</sub>
 <a id="clase-1973"></a>
-- **1973 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1973 · Teorema de Bayes aplicado a la prueba** — Presenta cómo actualizar una probabilidad con nueva información. Se resuelve con números sencillos y un caso FICTICIO.  
   <sub>[← 1972](#clase-1972) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1974 →](#clase-1974)</sub>
 <a id="clase-1974"></a>
-- **1974 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1974 · Tasas base y errores de interpretación** — Explica por qué ignorar cuán común es un hecho lleva a errores graves. Sirve para interpretar pruebas con resultados «positivos».  
   <sub>[← 1973](#clase-1973) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1975 →](#clase-1975)</sub>
 <a id="clase-1975"></a>
-- **1975 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1974](#clase-1974) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1976 →](modulo-94.md#clase-1976)</sub>
+- **1975 · Falacia del fiscal y falacia de la defensa** — Explica dos errores clásicos al leer una probabilidad de coincidencia. Sirve para detectar su uso incorrecto en alegatos.  
+  <sub>[← 1974](#clase-1974) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1976 →](#clase-1976)</sub>
+<a id="clase-1976"></a>
+- **1976 · Otras falacias probabilísticas en el razonamiento judicial** — Presenta errores como confundir probabilidad con certeza o ignorar pruebas repetidas. Sirve para revisar escritos con ojo crítico.  
+  <sub>[← 1975](#clase-1975) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1977 →](#clase-1977)</sub>
+<a id="clase-1977"></a>
+- **1977 · Evidencia de ADN y probabilidad de coincidencia** — Explica qué significa una coincidencia genética y cómo se comunica. Se cuida no afirmar más de lo que dicen los datos.  
+  <sub>[← 1976](#clase-1976) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1978 →](#clase-1978)</sub>
+<a id="clase-1978"></a>
+- **1978 · Estadística forense: huellas, balística y cotejos** — Presenta cómo se comparan huellas y marcas y qué márgenes de error existen. Se verifican las fuentes técnicas al desarrollar la clase.  
+  <sub>[← 1977](#clase-1977) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1979 →](#clase-1979)</sub>
+<a id="clase-1979"></a>
+- **1979 · Valor probatorio de las pruebas científicas** — Enseña a evaluar si una prueba científica es confiable y cómo se explica a un juez. Sirve para preparar y controvertir peritajes.  
+  <sub>[← 1978](#clase-1978) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1980 →](#clase-1980)</sub>
+<a id="clase-1980"></a>
+- **1980 · Estudios, muestreo y sesgos de selección** — Explica cómo se elige una muestra y por qué los sesgos de selección distorsionan conclusiones. Sirve para leer estudios con criterio.  
+  <sub>[← 1979](#clase-1979) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1981 →](#clase-1981)</sub>
+<a id="clase-1981"></a>
+- **1981 · Correlación, causalidad y variables de confusión** — Aclara por qué dos cosas pueden ir juntas sin que una cause la otra. Se usan ejemplos FICTICIOS cotidianos.  
+  <sub>[← 1980](#clase-1980) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1982 →](#clase-1982)</sub>
+<a id="clase-1982"></a>
+- **1982 · Visualización crítica de datos y gráficos engañosos** — Enseña a detectar gráficos que exageran o esconden información. Sirve para presentar y cuestionar datos con honestidad.  
+  <sub>[← 1981](#clase-1981) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1983 →](#clase-1983)</sub>
+<a id="clase-1983"></a>
+- **1983 · Estadísticas oficiales y datos judiciales abiertos** — Muestra dónde encontrar datos oficiales y cómo interpretarlos. Se anota siempre fuente, fecha y definición de cada indicador.  
+  <sub>[← 1982](#clase-1982) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1984 →](#clase-1984)</sub>
+<a id="clase-1984"></a>
+- **1984 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1983](#clase-1983) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1985 →](#clase-1985)</sub>
+<a id="clase-1985"></a>
+- **1985 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1984](#clase-1984) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1986 →](#clase-1986)</sub>
+<a id="clase-1986"></a>
+- **1986 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1985](#clase-1985) · [⬆ Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [1987 →](modulo-94.md#clase-1987)</sub>
 
 ## 💡 Conceptos clave
 
@@ -180,22 +180,22 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1960 | Probabilidad básica: eventos, espacio muestral y reglas | contenido | planificada |
-| 1961 | Probabilidad condicional e independencia | contenido | planificada |
-| 1962 | Teorema de Bayes aplicado a la prueba | contenido | planificada |
-| 1963 | Tasas base y errores de interpretación | contenido | planificada |
-| 1964 | Falacia del fiscal y falacia de la defensa | contenido | planificada |
-| 1965 | Otras falacias probabilísticas en el razonamiento judicial | contenido | planificada |
-| 1966 | Evidencia de ADN y probabilidad de coincidencia | contenido | planificada |
-| 1967 | Estadística forense: huellas, balística y cotejos | contenido | planificada |
-| 1968 | Valor probatorio de las pruebas científicas | contenido | planificada |
-| 1969 | Estudios, muestreo y sesgos de selección | contenido | planificada |
-| 1970 | Correlación, causalidad y variables de confusión | contenido | planificada |
-| 1971 | Visualización crítica de datos y gráficos engañosos | contenido | planificada |
-| 1972 | Estadísticas oficiales y datos judiciales abiertos | contenido | planificada |
-| 1973 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1974 | Evaluación aplicada | cierre | planificada |
-| 1975 | Integración y control de vigencia | cierre | planificada |
+| 1971 | Probabilidad básica: eventos, espacio muestral y reglas | contenido | planificada |
+| 1972 | Probabilidad condicional e independencia | contenido | planificada |
+| 1973 | Teorema de Bayes aplicado a la prueba | contenido | planificada |
+| 1974 | Tasas base y errores de interpretación | contenido | planificada |
+| 1975 | Falacia del fiscal y falacia de la defensa | contenido | planificada |
+| 1976 | Otras falacias probabilísticas en el razonamiento judicial | contenido | planificada |
+| 1977 | Evidencia de ADN y probabilidad de coincidencia | contenido | planificada |
+| 1978 | Estadística forense: huellas, balística y cotejos | contenido | planificada |
+| 1979 | Valor probatorio de las pruebas científicas | contenido | planificada |
+| 1980 | Estudios, muestreo y sesgos de selección | contenido | planificada |
+| 1981 | Correlación, causalidad y variables de confusión | contenido | planificada |
+| 1982 | Visualización crítica de datos y gráficos engañosos | contenido | planificada |
+| 1983 | Estadísticas oficiales y datos judiciales abiertos | contenido | planificada |
+| 1984 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1985 | Evaluación aplicada | cierre | planificada |
+| 1986 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -311,8 +311,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1973. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1974, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1984. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1985, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

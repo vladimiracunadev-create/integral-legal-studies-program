@@ -3,9 +3,9 @@
 
 # Módulo 94 · Emergencias, catástrofes y protección civil
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 94](../../assets/modulos/modulo-94.svg)
 
-**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1976–1989 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1987–2000 · Jurisdicción principal: Chile
 
 [← Módulo 93](modulo-93.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 95 →](modulo-95.md)
 
@@ -56,48 +56,48 @@ Las atribuciones concretas, los plazos y las reglas de seguros y reconstrucción
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1976"></a>
-- **1976 · Sistema nacional de protección civil y gestión del riesgo** — Explica cómo se organiza el país para prevenir y enfrentar desastres. Sirve para ubicar funciones y coordinaciones.  
-  <sub>[← 1975](modulo-93.md#clase-1975) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1977 →](#clase-1977)</sub>
-<a id="clase-1977"></a>
-- **1977 · Servicio nacional de prevención y respuesta ante desastres** — Describe las funciones del servicio y cómo se relaciona con otros organismos. Los detalles se verifican en la fuente oficial.  
-  <sub>[← 1976](#clase-1976) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1978 →](#clase-1978)</sub>
-<a id="clase-1978"></a>
-- **1978 · Zona de catástrofe y atribuciones extraordinarias** — Explica qué cambia cuando se declara una zona de catástrofe y qué atribuciones se otorgan. Los alcances exactos se verifican en la fuente oficial.  
-  <sub>[← 1977](#clase-1977) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1979 →](#clase-1979)</sub>
-<a id="clase-1979"></a>
-- **1979 · Estado de excepción por catástrofe y sus límites** — Presenta los límites constitucionales y el control de estas medidas. Sirve para evaluar si una restricción de derechos fue proporcional.  
-  <sub>[← 1978](#clase-1978) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1980 →](#clase-1980)</sub>
-<a id="clase-1980"></a>
-- **1980 · Responsabilidad del Estado por omisión en emergencias** — Explica cuándo puede responder el Estado por no actuar ante un riesgo. Se estudia con ejemplos FICTICIOS y criterios generales.  
-  <sub>[← 1979](#clase-1979) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1981 →](#clase-1981)</sub>
-<a id="clase-1981"></a>
-- **1981 · Responsabilidad de privados en incendios y desastres** — Analiza cuándo particulares pueden responder por daños en estos eventos. Se estudian requisitos y prueba.  
-  <sub>[← 1980](#clase-1980) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1982 →](#clase-1982)</sub>
-<a id="clase-1982"></a>
-- **1982 · Seguros catastróficos y mecanismos de reparación** — Presenta qué cubren los seguros ante desastres y qué otros mecanismos existen. Sirve para comprender qué opciones existen para personas afectadas.  
-  <sub>[← 1981](#clase-1981) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1983 →](#clase-1983)</sub>
-<a id="clase-1983"></a>
-- **1983 · Reconstrucción, propiedad y ordenamiento territorial** — Explica cómo se maneja la propiedad y el territorio tras un desastre y qué reglas se aplican. Se verifican en la fuente oficial.  
-  <sub>[← 1982](#clase-1982) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1984 →](#clase-1984)</sub>
-<a id="clase-1984"></a>
-- **1984 · Cambio climático, adaptación y litigio climático** — Presenta el cambio climático como problema jurídico y las vías de litigio. Se citan solo fuentes oficiales.  
-  <sub>[← 1983](#clase-1983) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1985 →](#clase-1985)</sub>
-<a id="clase-1985"></a>
-- **1985 · Desplazamiento, migración climática y protección internacional** — Explica la situación de personas que se desplazan por causas climáticas y qué protección existe. Se analiza el vacío de los tratados.  
-  <sub>[← 1984](#clase-1984) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1986 →](#clase-1986)</sub>
-<a id="clase-1986"></a>
-- **1986 · Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad** — Describe el estatuto de los bomberos, su carácter voluntario y qué responsabilidades se les atribuyen. Se verifica en la fuente oficial.  
-  <sub>[← 1985](#clase-1985) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1987 →](#clase-1987)</sub>
 <a id="clase-1987"></a>
-- **1987 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1986](#clase-1986) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1988 →](#clase-1988)</sub>
+- **1987 · Sistema nacional de protección civil y gestión del riesgo** — Explica cómo se organiza el país para prevenir y enfrentar desastres. Sirve para ubicar funciones y coordinaciones.  
+  <sub>[← 1986](modulo-93.md#clase-1986) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1988 →](#clase-1988)</sub>
 <a id="clase-1988"></a>
-- **1988 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1988 · Servicio nacional de prevención y respuesta ante desastres** — Describe las funciones del servicio y cómo se relaciona con otros organismos. Los detalles se verifican en la fuente oficial.  
   <sub>[← 1987](#clase-1987) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1989 →](#clase-1989)</sub>
 <a id="clase-1989"></a>
-- **1989 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1988](#clase-1988) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1990 →](modulo-95.md#clase-1990)</sub>
+- **1989 · Zona de catástrofe y atribuciones extraordinarias** — Explica qué cambia cuando se declara una zona de catástrofe y qué atribuciones se otorgan. Los alcances exactos se verifican en la fuente oficial.  
+  <sub>[← 1988](#clase-1988) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1990 →](#clase-1990)</sub>
+<a id="clase-1990"></a>
+- **1990 · Estado de excepción por catástrofe y sus límites** — Presenta los límites constitucionales y el control de estas medidas. Sirve para evaluar si una restricción de derechos fue proporcional.  
+  <sub>[← 1989](#clase-1989) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1991 →](#clase-1991)</sub>
+<a id="clase-1991"></a>
+- **1991 · Responsabilidad del Estado por omisión en emergencias** — Explica cuándo puede responder el Estado por no actuar ante un riesgo. Se estudia con ejemplos FICTICIOS y criterios generales.  
+  <sub>[← 1990](#clase-1990) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1992 →](#clase-1992)</sub>
+<a id="clase-1992"></a>
+- **1992 · Responsabilidad de privados en incendios y desastres** — Analiza cuándo particulares pueden responder por daños en estos eventos. Se estudian requisitos y prueba.  
+  <sub>[← 1991](#clase-1991) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1993 →](#clase-1993)</sub>
+<a id="clase-1993"></a>
+- **1993 · Seguros catastróficos y mecanismos de reparación** — Presenta qué cubren los seguros ante desastres y qué otros mecanismos existen. Sirve para comprender qué opciones existen para personas afectadas.  
+  <sub>[← 1992](#clase-1992) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1994 →](#clase-1994)</sub>
+<a id="clase-1994"></a>
+- **1994 · Reconstrucción, propiedad y ordenamiento territorial** — Explica cómo se maneja la propiedad y el territorio tras un desastre y qué reglas se aplican. Se verifican en la fuente oficial.  
+  <sub>[← 1993](#clase-1993) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1995 →](#clase-1995)</sub>
+<a id="clase-1995"></a>
+- **1995 · Cambio climático, adaptación y litigio climático** — Presenta el cambio climático como problema jurídico y las vías de litigio. Se citan solo fuentes oficiales.  
+  <sub>[← 1994](#clase-1994) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1996 →](#clase-1996)</sub>
+<a id="clase-1996"></a>
+- **1996 · Desplazamiento, migración climática y protección internacional** — Explica la situación de personas que se desplazan por causas climáticas y qué protección existe. Se analiza el vacío de los tratados.  
+  <sub>[← 1995](#clase-1995) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1997 →](#clase-1997)</sub>
+<a id="clase-1997"></a>
+- **1997 · Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad** — Describe el estatuto de los bomberos, su carácter voluntario y qué responsabilidades se les atribuyen. Se verifica en la fuente oficial.  
+  <sub>[← 1996](#clase-1996) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1998 →](#clase-1998)</sub>
+<a id="clase-1998"></a>
+- **1998 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1997](#clase-1997) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [1999 →](#clase-1999)</sub>
+<a id="clase-1999"></a>
+- **1999 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1998](#clase-1998) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [2000 →](#clase-2000)</sub>
+<a id="clase-2000"></a>
+- **2000 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1999](#clase-1999) · [⬆ Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [2001 →](modulo-95.md#clase-2001)</sub>
 
 ## 💡 Conceptos clave
 
@@ -176,20 +176,20 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1976 | Sistema nacional de protección civil y gestión del riesgo | contenido | planificada |
-| 1977 | Servicio nacional de prevención y respuesta ante desastres | contenido | planificada |
-| 1978 | Zona de catástrofe y atribuciones extraordinarias | contenido | planificada |
-| 1979 | Estado de excepción por catástrofe y sus límites | contenido | planificada |
-| 1980 | Responsabilidad del Estado por omisión en emergencias | contenido | planificada |
-| 1981 | Responsabilidad de privados en incendios y desastres | contenido | planificada |
-| 1982 | Seguros catastróficos y mecanismos de reparación | contenido | planificada |
-| 1983 | Reconstrucción, propiedad y ordenamiento territorial | contenido | planificada |
-| 1984 | Cambio climático, adaptación y litigio climático | contenido | planificada |
-| 1985 | Desplazamiento, migración climática y protección internacional | contenido | planificada |
-| 1986 | Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad | contenido | planificada |
-| 1987 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1988 | Evaluación aplicada | cierre | planificada |
-| 1989 | Integración y control de vigencia | cierre | planificada |
+| 1987 | Sistema nacional de protección civil y gestión del riesgo | contenido | planificada |
+| 1988 | Servicio nacional de prevención y respuesta ante desastres | contenido | planificada |
+| 1989 | Zona de catástrofe y atribuciones extraordinarias | contenido | planificada |
+| 1990 | Estado de excepción por catástrofe y sus límites | contenido | planificada |
+| 1991 | Responsabilidad del Estado por omisión en emergencias | contenido | planificada |
+| 1992 | Responsabilidad de privados en incendios y desastres | contenido | planificada |
+| 1993 | Seguros catastróficos y mecanismos de reparación | contenido | planificada |
+| 1994 | Reconstrucción, propiedad y ordenamiento territorial | contenido | planificada |
+| 1995 | Cambio climático, adaptación y litigio climático | contenido | planificada |
+| 1996 | Desplazamiento, migración climática y protección internacional | contenido | planificada |
+| 1997 | Cuerpo de Bomberos: naturaleza jurídica, voluntariado y responsabilidad | contenido | planificada |
+| 1998 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1999 | Evaluación aplicada | cierre | planificada |
+| 2000 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -223,8 +223,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1987. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1988, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1998. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1999, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

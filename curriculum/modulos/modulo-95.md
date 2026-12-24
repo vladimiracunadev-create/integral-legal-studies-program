@@ -3,9 +3,9 @@
 
 # Módulo 95 · Persuasión, retórica y comunicación jurídica
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 95](../../assets/modulos/modulo-95.svg)
 
-**Bloque I · Materias especiales y transversales** · 26 clases (23 de contenido y 3 de cierre) · Clases 1990–2015 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 26 clases (23 de contenido y 3 de cierre) · Clases 2001–2026 · Jurisdicción principal: Chile
 
 [← Módulo 94](modulo-94.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · último módulo ⛔
 
@@ -56,84 +56,84 @@ La regla ética es central: la persuasión legítima apela a razones y emociones
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1990"></a>
-- **1990 · Retórica clásica y su vigencia en el Derecho** — Presenta las ideas de la retórica antigua y su uso actual. Sirve para estructurar un discurso desde cero.  
-  <sub>[← 1989](modulo-94.md#clase-1989) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [1991 →](#clase-1991)</sub>
-<a id="clase-1991"></a>
-- **1991 · Ethos, pathos y logos en el discurso jurídico** — Explica los tres modos clásicos de persuadir: credibilidad, emoción y razón. Se analizan con ejemplos FICTICIOS.  
-  <sub>[← 1990](#clase-1990) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [1992 →](#clase-1992)</sub>
-<a id="clase-1992"></a>
-- **1992 · Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente** — Enseña a adaptar un mensaje a quien lo escucha. Sirve para no decir lo mismo a un juez y a un cliente.  
-  <sub>[← 1991](#clase-1991) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [1993 →](#clase-1993)</sub>
-<a id="clase-1993"></a>
-- **1993 · Narrativa del caso: hechos, personajes y coherencia** — Explica cómo ordenar los hechos para que el relato sea claro y creíble. Se practica con un caso FICTICIO.  
-  <sub>[← 1992](#clase-1992) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [1994 →](#clase-1994)</sub>
-<a id="clase-1994"></a>
-- **1994 · Estructura persuasiva del escrito y del alegato** — Presenta la estructura de un escrito y de un alegato, de la apertura al petitorio. Sirve para dar orden y fuerza a la presentación.  
-  <sub>[← 1993](#clase-1993) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [1995 →](#clase-1995)</sub>
-<a id="clase-1995"></a>
-- **1995 · Persuasión escrita: claridad, énfasis y economía del lenguaje** — Enseña a escribir con frases breves, énfasis bien puesto y sin relleno. Se practica con la reescritura de un párrafo FICTICIO.  
-  <sub>[← 1994](#clase-1994) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [1996 →](#clase-1996)</sub>
-<a id="clase-1996"></a>
-- **1996 · Presencia bajo presión: nervios, tiempo e imprevistos en audiencia** — Presenta técnicas para respirar, ordenar ideas y adaptarse si algo sale mal. Sirve para audiencias reales con mayor calma.  
-  <sub>[← 1995](#clase-1995) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [1997 →](#clase-1997)</sub>
-<a id="clase-1997"></a>
-- **1997 · Entrevista inicial con el cliente: escucha, preguntas y expectativas** — Enseña a escuchar, preguntar y fijar expectativas realistas en la primera reunión, como ejercicio de comunicación persuasiva distinto de la admisión del cliente que se ve en la gestión del estudio. Se practica con simulaciones FICTICIAS.  
-  <sub>[← 1996](#clase-1996) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [1998 →](#clase-1998)</sub>
-<a id="clase-1998"></a>
-- **1998 · Explicar riesgos y alternativas al cliente en lenguaje claro** — Explica cómo exponer riesgos y opciones sin tecnicismos y sin prometer resultados. Sirve para que el cliente decida informado.  
-  <sub>[← 1997](#clase-1997) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [1999 →](#clase-1999)</sub>
-<a id="clase-1999"></a>
-- **1999 · Negociación avanzada: intereses, alternativas y concesiones** — Presenta cómo preparar una negociación identificando intereses y alternativas. Sirve para negociar sin perder de vista el objetivo.  
-  <sub>[← 1998](#clase-1998) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2000 →](#clase-2000)</sub>
-<a id="clase-2000"></a>
-- **2000 · Negociar con asimetría de poder y con partes difíciles** — Enseña estrategias cuando una parte tiene más poder o actúa con dureza. Se estudian límites éticos y legales.  
-  <sub>[← 1999](#clase-1999) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2001 →](#clase-2001)</sub>
 <a id="clase-2001"></a>
-- **2001 · Comunicación pública y medios: hablar de un caso sin comprometerlo** — Explica cómo informar sobre un caso sin afectar a las partes ni el proceso. Sirve para evitar errores frente a la prensa.  
-  <sub>[← 2000](#clase-2000) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2002 →](#clase-2002)</sub>
+- **2001 · Retórica clásica y su vigencia en el Derecho** — Presenta las ideas de la retórica antigua y su uso actual. Sirve para estructurar un discurso desde cero.  
+  <sub>[← 2000](modulo-94.md#clase-2000) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2002 →](#clase-2002)</sub>
 <a id="clase-2002"></a>
-- **2002 · Escalar un caso: recursos, instancias superiores y litigio estratégico** — Presenta las opciones de recurrir a instancias superiores y la lógica del litigio estratégico. Se verifican las reglas procesales en la fuente oficial.  
+- **2002 · Ethos, pathos y logos en el discurso jurídico** — Explica los tres modos clásicos de persuadir: credibilidad, emoción y razón. Se analizan con ejemplos FICTICIOS.  
   <sub>[← 2001](#clase-2001) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2003 →](#clase-2003)</sub>
 <a id="clase-2003"></a>
-- **2003 · Incidencia, campañas y trabajo con comunidades y legisladores** — Explica cómo se trabaja con comunidades y legisladores para impulsar cambios. Se enfatiza el respeto y la transparencia.  
+- **2003 · Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente** — Enseña a adaptar un mensaje a quien lo escucha. Sirve para no decir lo mismo a un juez y a un cliente.  
   <sub>[← 2002](#clase-2002) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2004 →](#clase-2004)</sub>
 <a id="clase-2004"></a>
-- **2004 · Sesgos cognitivos y emociones de quien decide** — Presenta sesgos frecuentes y cómo influyen en quien decide. Sirve para anticipar objeciones y cuidar el propio juicio.  
+- **2004 · Narrativa del caso: hechos, personajes y coherencia** — Explica cómo ordenar los hechos para que el relato sea claro y creíble. Se practica con un caso FICTICIO.  
   <sub>[← 2003](#clase-2003) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2005 →](#clase-2005)</sub>
 <a id="clase-2005"></a>
-- **2005 · Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal** — Explica por qué no se puede engañar al tribunal ni manipular al cliente y dónde está la frontera. Se verifican los deberes en la fuente oficial.  
+- **2005 · Estructura persuasiva del escrito y del alegato** — Presenta la estructura de un escrito y de un alegato, de la apertura al petitorio. Sirve para dar orden y fuerza a la presentación.  
   <sub>[← 2004](#clase-2004) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2006 →](#clase-2006)</sub>
 <a id="clase-2006"></a>
-- **2006 · Grupos focales jurídicos y pruebas de mensaje con público lego** — Enseña a probar un mensaje con personas legas antes de usarlo. Se advierte sobre la confidencialidad de los casos.  
+- **2006 · Persuasión escrita: claridad, énfasis y economía del lenguaje** — Enseña a escribir con frases breves, énfasis bien puesto y sin relleno. Se practica con la reescritura de un párrafo FICTICIO.  
   <sub>[← 2005](#clase-2005) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2007 →](#clase-2007)</sub>
 <a id="clase-2007"></a>
-- **2007 · Lluvia de ideas jurídica y planificación de escenarios** — Presenta técnicas para generar ideas y anticipar escenarios posibles, antes de fijar los argumentos. Sirve para preparar un caso sin quedarse en una sola línea.  
+- **2007 · Presencia bajo presión: nervios, tiempo e imprevistos en audiencia** — Presenta técnicas para respirar, ordenar ideas y adaptarse si algo sale mal. Sirve para audiencias reales con mayor calma.  
   <sub>[← 2006](#clase-2006) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2008 →](#clase-2008)</sub>
 <a id="clase-2008"></a>
-- **2008 · Revisión de los argumentos de la contraparte y de las vulnerabilidades propias** — Enseña a examinar con ojo crítico el planteamiento ajeno y el propio para hallar vacíos, una vez formulados. Sirve para llegar mejor preparado a una audiencia.  
+- **2008 · Entrevista inicial con el cliente: escucha, preguntas y expectativas** — Enseña a escuchar, preguntar y fijar expectativas realistas en la primera reunión, como ejercicio de comunicación persuasiva distinto de la admisión del cliente que se ve en la gestión del estudio. Se practica con simulaciones FICTICIAS.  
   <sub>[← 2007](#clase-2007) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2009 →](#clase-2009)</sub>
 <a id="clase-2009"></a>
-- **2009 · Preparación de argumentos y respuesta a escenarios inesperados** — Explica cómo ensayar la presentación final de los argumentos y cómo reaccionar a un giro inesperado en la audiencia. Se practica con simulaciones FICTICIAS.  
+- **2009 · Explicar riesgos y alternativas al cliente en lenguaje claro** — Explica cómo exponer riesgos y opciones sin tecnicismos y sin prometer resultados. Sirve para que el cliente decida informado.  
   <sub>[← 2008](#clase-2008) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2010 →](#clase-2010)</sub>
 <a id="clase-2010"></a>
-- **2010 · Gestión de crisis reputacional y comunicación corporativa** — Presenta cómo responder ante un hecho que daña la imagen de una organización. Se destaca la coordinación con asesores jurídicos y la veracidad.  
+- **2010 · Negociación avanzada: intereses, alternativas y concesiones** — Presenta cómo preparar una negociación identificando intereses y alternativas. Sirve para negociar sin perder de vista el objetivo.  
   <sub>[← 2009](#clase-2009) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2011 →](#clase-2011)</sub>
 <a id="clase-2011"></a>
-- **2011 · Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no** — Explica qué información pueden entregar los voceros de estas instituciones y qué debe quedar reservada. Se verifican las reglas en la fuente oficial.  
+- **2011 · Negociar con asimetría de poder y con partes difíciles** — Enseña estrategias cuando una parte tiene más poder o actúa con dureza. Se estudian límites éticos y legales.  
   <sub>[← 2010](#clase-2010) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2012 →](#clase-2012)</sub>
 <a id="clase-2012"></a>
-- **2012 · Redes sociales y causas en curso: conducta del abogado y del cliente** — Presenta la prudencia al hablar de causas en redes sociales y los riesgos para el cliente y el proceso. Se analizan ejemplos FICTICIOS.  
+- **2012 · Comunicación pública y medios: hablar de un caso sin comprometerlo** — Explica cómo informar sobre un caso sin afectar a las partes ni el proceso. Sirve para evitar errores frente a la prensa.  
   <sub>[← 2011](#clase-2011) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2013 →](#clase-2013)</sub>
 <a id="clase-2013"></a>
-- **2013 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **2013 · Escalar un caso: recursos, instancias superiores y litigio estratégico** — Presenta las opciones de recurrir a instancias superiores y la lógica del litigio estratégico. Se verifican las reglas procesales en la fuente oficial.  
   <sub>[← 2012](#clase-2012) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2014 →](#clase-2014)</sub>
 <a id="clase-2014"></a>
-- **2014 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **2014 · Incidencia, campañas y trabajo con comunidades y legisladores** — Explica cómo se trabaja con comunidades y legisladores para impulsar cambios. Se enfatiza el respeto y la transparencia.  
   <sub>[← 2013](#clase-2013) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2015 →](#clase-2015)</sub>
 <a id="clase-2015"></a>
-- **2015 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 2014](#clase-2014) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · última clase ⛔</sub>
+- **2015 · Sesgos cognitivos y emociones de quien decide** — Presenta sesgos frecuentes y cómo influyen en quien decide. Sirve para anticipar objeciones y cuidar el propio juicio.  
+  <sub>[← 2014](#clase-2014) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2016 →](#clase-2016)</sub>
+<a id="clase-2016"></a>
+- **2016 · Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal** — Explica por qué no se puede engañar al tribunal ni manipular al cliente y dónde está la frontera. Se verifican los deberes en la fuente oficial.  
+  <sub>[← 2015](#clase-2015) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2017 →](#clase-2017)</sub>
+<a id="clase-2017"></a>
+- **2017 · Grupos focales jurídicos y pruebas de mensaje con público lego** — Enseña a probar un mensaje con personas legas antes de usarlo. Se advierte sobre la confidencialidad de los casos.  
+  <sub>[← 2016](#clase-2016) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2018 →](#clase-2018)</sub>
+<a id="clase-2018"></a>
+- **2018 · Lluvia de ideas jurídica y planificación de escenarios** — Presenta técnicas para generar ideas y anticipar escenarios posibles, antes de fijar los argumentos. Sirve para preparar un caso sin quedarse en una sola línea.  
+  <sub>[← 2017](#clase-2017) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2019 →](#clase-2019)</sub>
+<a id="clase-2019"></a>
+- **2019 · Revisión de los argumentos de la contraparte y de las vulnerabilidades propias** — Enseña a examinar con ojo crítico el planteamiento ajeno y el propio para hallar vacíos, una vez formulados. Sirve para llegar mejor preparado a una audiencia.  
+  <sub>[← 2018](#clase-2018) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2020 →](#clase-2020)</sub>
+<a id="clase-2020"></a>
+- **2020 · Preparación de argumentos y respuesta a escenarios inesperados** — Explica cómo ensayar la presentación final de los argumentos y cómo reaccionar a un giro inesperado en la audiencia. Se practica con simulaciones FICTICIAS.  
+  <sub>[← 2019](#clase-2019) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2021 →](#clase-2021)</sub>
+<a id="clase-2021"></a>
+- **2021 · Gestión de crisis reputacional y comunicación corporativa** — Presenta cómo responder ante un hecho que daña la imagen de una organización. Se destaca la coordinación con asesores jurídicos y la veracidad.  
+  <sub>[← 2020](#clase-2020) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2022 →](#clase-2022)</sub>
+<a id="clase-2022"></a>
+- **2022 · Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no** — Explica qué información pueden entregar los voceros de estas instituciones y qué debe quedar reservada. Se verifican las reglas en la fuente oficial.  
+  <sub>[← 2021](#clase-2021) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2023 →](#clase-2023)</sub>
+<a id="clase-2023"></a>
+- **2023 · Redes sociales y causas en curso: conducta del abogado y del cliente** — Presenta la prudencia al hablar de causas en redes sociales y los riesgos para el cliente y el proceso. Se analizan ejemplos FICTICIOS.  
+  <sub>[← 2022](#clase-2022) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2024 →](#clase-2024)</sub>
+<a id="clase-2024"></a>
+- **2024 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 2023](#clase-2023) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2025 →](#clase-2025)</sub>
+<a id="clase-2025"></a>
+- **2025 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 2024](#clase-2024) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · [2026 →](#clase-2026)</sub>
+<a id="clase-2026"></a>
+- **2026 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 2025](#clase-2025) · [⬆ Módulo 95](modulo-95.md) · [📘 Bloque I](../bloques/I/README.md) · última clase ⛔</sub>
 
 ## 💡 Conceptos clave
 
@@ -212,32 +212,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1990 | Retórica clásica y su vigencia en el Derecho | contenido | planificada |
-| 1991 | Ethos, pathos y logos en el discurso jurídico | contenido | planificada |
-| 1992 | Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente | contenido | planificada |
-| 1993 | Narrativa del caso: hechos, personajes y coherencia | contenido | planificada |
-| 1994 | Estructura persuasiva del escrito y del alegato | contenido | planificada |
-| 1995 | Persuasión escrita: claridad, énfasis y economía del lenguaje | contenido | planificada |
-| 1996 | Presencia bajo presión: nervios, tiempo e imprevistos en audiencia | contenido | planificada |
-| 1997 | Entrevista inicial con el cliente: escucha, preguntas y expectativas | contenido | planificada |
-| 1998 | Explicar riesgos y alternativas al cliente en lenguaje claro | contenido | planificada |
-| 1999 | Negociación avanzada: intereses, alternativas y concesiones | contenido | planificada |
-| 2000 | Negociar con asimetría de poder y con partes difíciles | contenido | planificada |
-| 2001 | Comunicación pública y medios: hablar de un caso sin comprometerlo | contenido | planificada |
-| 2002 | Escalar un caso: recursos, instancias superiores y litigio estratégico | contenido | planificada |
-| 2003 | Incidencia, campañas y trabajo con comunidades y legisladores | contenido | planificada |
-| 2004 | Sesgos cognitivos y emociones de quien decide | contenido | planificada |
-| 2005 | Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal | contenido | planificada |
-| 2006 | Grupos focales jurídicos y pruebas de mensaje con público lego | contenido | planificada |
-| 2007 | Lluvia de ideas jurídica y planificación de escenarios | contenido | planificada |
-| 2008 | Revisión de los argumentos de la contraparte y de las vulnerabilidades propias | contenido | planificada |
-| 2009 | Preparación de argumentos y respuesta a escenarios inesperados | contenido | planificada |
-| 2010 | Gestión de crisis reputacional y comunicación corporativa | contenido | planificada |
-| 2011 | Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no | contenido | planificada |
-| 2012 | Redes sociales y causas en curso: conducta del abogado y del cliente | contenido | planificada |
-| 2013 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 2014 | Evaluación aplicada | cierre | planificada |
-| 2015 | Integración y control de vigencia | cierre | planificada |
+| 2001 | Retórica clásica y su vigencia en el Derecho | contenido | planificada |
+| 2002 | Ethos, pathos y logos en el discurso jurídico | contenido | planificada |
+| 2003 | Auditorio y contexto: persuadir al juez, al tribunal oral, a la contraparte y al cliente | contenido | planificada |
+| 2004 | Narrativa del caso: hechos, personajes y coherencia | contenido | planificada |
+| 2005 | Estructura persuasiva del escrito y del alegato | contenido | planificada |
+| 2006 | Persuasión escrita: claridad, énfasis y economía del lenguaje | contenido | planificada |
+| 2007 | Presencia bajo presión: nervios, tiempo e imprevistos en audiencia | contenido | planificada |
+| 2008 | Entrevista inicial con el cliente: escucha, preguntas y expectativas | contenido | planificada |
+| 2009 | Explicar riesgos y alternativas al cliente en lenguaje claro | contenido | planificada |
+| 2010 | Negociación avanzada: intereses, alternativas y concesiones | contenido | planificada |
+| 2011 | Negociar con asimetría de poder y con partes difíciles | contenido | planificada |
+| 2012 | Comunicación pública y medios: hablar de un caso sin comprometerlo | contenido | planificada |
+| 2013 | Escalar un caso: recursos, instancias superiores y litigio estratégico | contenido | planificada |
+| 2014 | Incidencia, campañas y trabajo con comunidades y legisladores | contenido | planificada |
+| 2015 | Sesgos cognitivos y emociones de quien decide | contenido | planificada |
+| 2016 | Límites éticos de la persuasión: veracidad, manipulación y respeto al tribunal | contenido | planificada |
+| 2017 | Grupos focales jurídicos y pruebas de mensaje con público lego | contenido | planificada |
+| 2018 | Lluvia de ideas jurídica y planificación de escenarios | contenido | planificada |
+| 2019 | Revisión de los argumentos de la contraparte y de las vulnerabilidades propias | contenido | planificada |
+| 2020 | Preparación de argumentos y respuesta a escenarios inesperados | contenido | planificada |
+| 2021 | Gestión de crisis reputacional y comunicación corporativa | contenido | planificada |
+| 2022 | Vocería institucional de fiscalías, defensorías y tribunales: qué se informa y qué no | contenido | planificada |
+| 2023 | Redes sociales y causas en curso: conducta del abogado y del cliente | contenido | planificada |
+| 2024 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 2025 | Evaluación aplicada | cierre | planificada |
+| 2026 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -275,8 +275,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 2013. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 2014, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 2024. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 2025, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

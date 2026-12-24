@@ -3,9 +3,9 @@
 
 # Módulo 68 · Derecho internacional público y tratados
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 68](../../assets/modulos/modulo-68.svg)
 
-**Bloque G · Internacional y comparado** · 25 clases (22 de contenido y 3 de cierre) · Clases 1399–1423 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 25 clases (22 de contenido y 3 de cierre) · Clases 1410–1434 · Jurisdicción principal: Chile
 
 [← Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 69 →](modulo-69.md)
 
@@ -56,81 +56,81 @@ Cuando una clase mencione plazos, mayorías o procedimientos internos de aprobac
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1399"></a>
-- **1399 · Concepto y evolución del derecho internacional público** — Explica qué es el Derecho internacional público, cómo ha evolucionado y en qué se diferencia del Derecho interno. Sirve para fijar las ideas de base.  
-  <sub>[← 1398](modulo-67.md#clase-1398) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1400 →](#clase-1400)</sub>
-<a id="clase-1400"></a>
-- **1400 · Fuentes: tratado, costumbre y principios generales** — Presenta las tres grandes fuentes, qué las distingue y cómo se prueba cada una. Enseña a identificar la fuente adecuada ante un caso.  
-  <sub>[← 1399](#clase-1399) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1401 →](#clase-1401)</sub>
-<a id="clase-1401"></a>
-- **1401 · Jerarquía de normas y normas imperativas de derecho internacional** — Explica cómo se ordenan las normas internacionales y qué son las normas imperativas que ningún acuerdo puede desconocer.  
-  <sub>[← 1400](#clase-1400) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1402 →](#clase-1402)</sub>
-<a id="clase-1402"></a>
-- **1402 · Sujetos del derecho internacional: Estados y organizaciones** — Describe quiénes tienen personalidad internacional y qué diferencia a un Estado de una organización. Aclara el lugar de las personas y las empresas.  
-  <sub>[← 1401](#clase-1401) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1403 →](#clase-1403)</sub>
-<a id="clase-1403"></a>
-- **1403 · Convención de Viena sobre el Derecho de los Tratados** — Enseña la estructura básica de esta convención y las reglas que ordenan cómo se hacen y se aplican los tratados. Se verifica la fuente oficial.  
-  <sub>[← 1402](#clase-1402) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1404 →](#clase-1404)</sub>
-<a id="clase-1404"></a>
-- **1404 · Celebración, reservas y entrada en vigor de tratados** — Explica cómo se pasa de la negociación a la entrada en vigor, y qué son las reservas, que ajustan el efecto de un tratado para un Estado.  
-  <sub>[← 1403](#clase-1403) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1405 →](#clase-1405)</sub>
-<a id="clase-1405"></a>
-- **1405 · Interpretación y terminación de tratados** — Enseña las reglas de interpretación de buena fe y las causas por las que un tratado termina o se suspende. Sirve para argumentar el sentido de un texto.  
-  <sub>[← 1404](#clase-1404) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1406 →](#clase-1406)</sub>
-<a id="clase-1406"></a>
-- **1406 · Soft law, resoluciones y fuentes no vinculantes en la práctica** — Distingue lo que obliga de lo que solo orienta, como resoluciones y declaraciones, y explica por qué influyen en la práctica.  
-  <sub>[← 1405](#clase-1405) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1407 →](#clase-1407)</sub>
-<a id="clase-1407"></a>
-- **1407 · Procedimiento de aprobación y ratificación de tratados en Chile** — Explica el camino que sigue un tratado en Chile desde su firma hasta su vigencia interna, con las instituciones que intervienen. Se verifica la fuente oficial.  
-  <sub>[← 1406](#clase-1406) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1408 →](#clase-1408)</sub>
-<a id="clase-1408"></a>
-- **1408 · Rango de los tratados en el ordenamiento interno chileno** — Explica qué lugar ocupan los tratados en la jerarquía normativa chilena y cómo se discute ese rango. Sirve para argumentar con prudencia.  
-  <sub>[← 1407](#clase-1407) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1409 →](#clase-1409)</sub>
-<a id="clase-1409"></a>
-- **1409 · Responsabilidad internacional del Estado** — Enseña cuándo un hecho se atribuye a un Estado, qué es un hecho ilícito y qué consecuencias tiene, como cesar y reparar.  
-  <sub>[← 1408](#clase-1408) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1410 →](#clase-1410)</sub>
 <a id="clase-1410"></a>
-- **1410 · Inmunidades de jurisdicción y de ejecución de Estados y agentes** — Explica por qué un Estado y sus agentes pueden no ser juzgados o ejecutados en otro país, y cuáles son las excepciones. Sirve para casos con Estados extranjeros.  
-  <sub>[← 1409](#clase-1409) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1411 →](#clase-1411)</sub>
+- **1410 · Concepto y evolución del derecho internacional público** — Explica qué es el Derecho internacional público, cómo ha evolucionado y en qué se diferencia del Derecho interno. Sirve para fijar las ideas de base.  
+  <sub>[← 1409](modulo-67.md#clase-1409) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1411 →](#clase-1411)</sub>
 <a id="clase-1411"></a>
-- **1411 · Solución pacífica de controversias internacionales** — Describe los medios pacíficos, como la negociación, la mediación, el arbitraje y la vía judicial, para resolver una controversia entre Estados.  
+- **1411 · Fuentes: tratado, costumbre y principios generales** — Presenta las tres grandes fuentes, qué las distingue y cómo se prueba cada una. Enseña a identificar la fuente adecuada ante un caso.  
   <sub>[← 1410](#clase-1410) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1412 →](#clase-1412)</sub>
 <a id="clase-1412"></a>
-- **1412 · Corte Internacional de Justicia y tribunales internacionales** — Presenta la principal corte entre Estados y otros tribunales, su competencia y cómo se accede a ellos.  
+- **1412 · Jerarquía de normas y normas imperativas de derecho internacional** — Explica cómo se ordenan las normas internacionales y qué son las normas imperativas que ningún acuerdo puede desconocer.  
   <sub>[← 1411](#clase-1411) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1413 →](#clase-1413)</sub>
 <a id="clase-1413"></a>
-- **1413 · Territorio, mar y espacios internacionales** — Explica cómo se distribuyen y ejercen las competencias estatales sobre territorio, mar y otros espacios, como el aéreo y el ultraterrestre.  
+- **1413 · Sujetos del derecho internacional: Estados y organizaciones** — Describe quiénes tienen personalidad internacional y qué diferencia a un Estado de una organización. Aclara el lugar de las personas y las empresas.  
   <sub>[← 1412](#clase-1412) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1414 →](#clase-1414)</sub>
 <a id="clase-1414"></a>
-- **1414 · Derecho del mar: zonas marítimas, delimitación y recursos** — Describe las zonas marítimas, cómo se delimitan entre países y qué derechos tienen los Estados sobre sus recursos. Tiene especial interés para Chile.  
+- **1414 · Convención de Viena sobre el Derecho de los Tratados** — Enseña la estructura básica de esta convención y las reglas que ordenan cómo se hacen y se aplican los tratados. Se verifica la fuente oficial.  
   <sub>[← 1413](#clase-1413) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1415 →](#clase-1415)</sub>
 <a id="clase-1415"></a>
-- **1415 · Derecho internacional del medio ambiente y cambio climático** — Presenta los principios y tratados sobre ambiente y clima, y cómo se pasa de compromisos políticos a obligaciones jurídicas.  
+- **1415 · Celebración, reservas y entrada en vigor de tratados** — Explica cómo se pasa de la negociación a la entrada en vigor, y qué son las reservas, que ajustan el efecto de un tratado para un Estado.  
   <sub>[← 1414](#clase-1414) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1416 →](#clase-1416)</sub>
 <a id="clase-1416"></a>
-- **1416 · Antártica y espacios polares en el derecho internacional** — Explica el régimen especial de la Antártica y de las regiones polares y por qué interesa a Chile. Se verifica el texto oficial de los instrumentos.  
+- **1416 · Interpretación y terminación de tratados** — Enseña las reglas de interpretación de buena fe y las causas por las que un tratado termina o se suspende. Sirve para argumentar el sentido de un texto.  
   <sub>[← 1415](#clase-1415) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1417 →](#clase-1417)</sub>
 <a id="clase-1417"></a>
-- **1417 · Organizaciones internacionales y Naciones Unidas** — Describe cómo están organizadas las Naciones Unidas y otras organizaciones, y qué tipo de decisiones pueden tomar.  
+- **1417 · Soft law, resoluciones y fuentes no vinculantes en la práctica** — Distingue lo que obliga de lo que solo orienta, como resoluciones y declaraciones, y explica por qué influyen en la práctica.  
   <sub>[← 1416](#clase-1416) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1418 →](#clase-1418)</sub>
 <a id="clase-1418"></a>
-- **1418 · Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR** — Compara los esquemas de integración de la región, sus objetivos y sus diferencias. Se verifica la situación vigente en la fuente oficial.  
+- **1418 · Procedimiento de aprobación y ratificación de tratados en Chile** — Explica el camino que sigue un tratado en Chile desde su firma hasta su vigencia interna, con las instituciones que intervienen. Se verifica la fuente oficial.  
   <sub>[← 1417](#clase-1417) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1419 →](#clase-1419)</sub>
 <a id="clase-1419"></a>
-- **1419 · Organismos internacionales especializados y funcionariado internacional** — Explica cómo funcionan los organismos especializados y qué reglas rigen a su personal. Sirve para conocer carreras en el ámbito internacional.  
+- **1419 · Rango de los tratados en el ordenamiento interno chileno** — Explica qué lugar ocupan los tratados en la jerarquía normativa chilena y cómo se discute ese rango. Sirve para argumentar con prudencia.  
   <sub>[← 1418](#clase-1418) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1420 →](#clase-1420)</sub>
 <a id="clase-1420"></a>
-- **1420 · Audiencias orales ante tribunales internacionales: fase escrita y fase oral** — Enseña a preparar la fase escrita y la oral ante un tribunal internacional, con orden de los argumentos y uso de la prueba. Usa casos ficticios.  
+- **1420 · Responsabilidad internacional del Estado** — Enseña cuándo un hecho se atribuye a un Estado, qué es un hecho ilícito y qué consecuencias tiene, como cesar y reparar.  
   <sub>[← 1419](#clase-1419) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1421 →](#clase-1421)</sub>
 <a id="clase-1421"></a>
-- **1421 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1421 · Inmunidades de jurisdicción y de ejecución de Estados y agentes** — Explica por qué un Estado y sus agentes pueden no ser juzgados o ejecutados en otro país, y cuáles son las excepciones. Sirve para casos con Estados extranjeros.  
   <sub>[← 1420](#clase-1420) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1422 →](#clase-1422)</sub>
 <a id="clase-1422"></a>
-- **1422 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1422 · Solución pacífica de controversias internacionales** — Describe los medios pacíficos, como la negociación, la mediación, el arbitraje y la vía judicial, para resolver una controversia entre Estados.  
   <sub>[← 1421](#clase-1421) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1423 →](#clase-1423)</sub>
 <a id="clase-1423"></a>
-- **1423 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1422](#clase-1422) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1424 →](modulo-69.md#clase-1424)</sub>
+- **1423 · Corte Internacional de Justicia y tribunales internacionales** — Presenta la principal corte entre Estados y otros tribunales, su competencia y cómo se accede a ellos.  
+  <sub>[← 1422](#clase-1422) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1424 →](#clase-1424)</sub>
+<a id="clase-1424"></a>
+- **1424 · Territorio, mar y espacios internacionales** — Explica cómo se distribuyen y ejercen las competencias estatales sobre territorio, mar y otros espacios, como el aéreo y el ultraterrestre.  
+  <sub>[← 1423](#clase-1423) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1425 →](#clase-1425)</sub>
+<a id="clase-1425"></a>
+- **1425 · Derecho del mar: zonas marítimas, delimitación y recursos** — Describe las zonas marítimas, cómo se delimitan entre países y qué derechos tienen los Estados sobre sus recursos. Tiene especial interés para Chile.  
+  <sub>[← 1424](#clase-1424) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1426 →](#clase-1426)</sub>
+<a id="clase-1426"></a>
+- **1426 · Derecho internacional del medio ambiente y cambio climático** — Presenta los principios y tratados sobre ambiente y clima, y cómo se pasa de compromisos políticos a obligaciones jurídicas.  
+  <sub>[← 1425](#clase-1425) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1427 →](#clase-1427)</sub>
+<a id="clase-1427"></a>
+- **1427 · Antártica y espacios polares en el derecho internacional** — Explica el régimen especial de la Antártica y de las regiones polares y por qué interesa a Chile. Se verifica el texto oficial de los instrumentos.  
+  <sub>[← 1426](#clase-1426) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1428 →](#clase-1428)</sub>
+<a id="clase-1428"></a>
+- **1428 · Organizaciones internacionales y Naciones Unidas** — Describe cómo están organizadas las Naciones Unidas y otras organizaciones, y qué tipo de decisiones pueden tomar.  
+  <sub>[← 1427](#clase-1427) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1429 →](#clase-1429)</sub>
+<a id="clase-1429"></a>
+- **1429 · Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR** — Compara los esquemas de integración de la región, sus objetivos y sus diferencias. Se verifica la situación vigente en la fuente oficial.  
+  <sub>[← 1428](#clase-1428) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1430 →](#clase-1430)</sub>
+<a id="clase-1430"></a>
+- **1430 · Organismos internacionales especializados y funcionariado internacional** — Explica cómo funcionan los organismos especializados y qué reglas rigen a su personal. Sirve para conocer carreras en el ámbito internacional.  
+  <sub>[← 1429](#clase-1429) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1431 →](#clase-1431)</sub>
+<a id="clase-1431"></a>
+- **1431 · Audiencias orales ante tribunales internacionales: fase escrita y fase oral** — Enseña a preparar la fase escrita y la oral ante un tribunal internacional, con orden de los argumentos y uso de la prueba. Usa casos ficticios.  
+  <sub>[← 1430](#clase-1430) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1432 →](#clase-1432)</sub>
+<a id="clase-1432"></a>
+- **1432 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1431](#clase-1431) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1433 →](#clase-1433)</sub>
+<a id="clase-1433"></a>
+- **1433 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1432](#clase-1432) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1434 →](#clase-1434)</sub>
+<a id="clase-1434"></a>
+- **1434 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1433](#clase-1433) · [⬆ Módulo 68](modulo-68.md) · [📘 Bloque G](../bloques/G/README.md) · [1435 →](modulo-69.md#clase-1435)</sub>
 
 ## 💡 Conceptos clave
 
@@ -210,31 +210,31 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1399 | Concepto y evolución del derecho internacional público | contenido | planificada |
-| 1400 | Fuentes: tratado, costumbre y principios generales | contenido | planificada |
-| 1401 | Jerarquía de normas y normas imperativas de derecho internacional | contenido | planificada |
-| 1402 | Sujetos del derecho internacional: Estados y organizaciones | contenido | planificada |
-| 1403 | Convención de Viena sobre el Derecho de los Tratados | contenido | planificada |
-| 1404 | Celebración, reservas y entrada en vigor de tratados | contenido | planificada |
-| 1405 | Interpretación y terminación de tratados | contenido | planificada |
-| 1406 | Soft law, resoluciones y fuentes no vinculantes en la práctica | contenido | planificada |
-| 1407 | Procedimiento de aprobación y ratificación de tratados en Chile | contenido | planificada |
-| 1408 | Rango de los tratados en el ordenamiento interno chileno | contenido | planificada |
-| 1409 | Responsabilidad internacional del Estado | contenido | planificada |
-| 1410 | Inmunidades de jurisdicción y de ejecución de Estados y agentes | contenido | planificada |
-| 1411 | Solución pacífica de controversias internacionales | contenido | planificada |
-| 1412 | Corte Internacional de Justicia y tribunales internacionales | contenido | planificada |
-| 1413 | Territorio, mar y espacios internacionales | contenido | planificada |
-| 1414 | Derecho del mar: zonas marítimas, delimitación y recursos | contenido | planificada |
-| 1415 | Derecho internacional del medio ambiente y cambio climático | contenido | planificada |
-| 1416 | Antártica y espacios polares en el derecho internacional | contenido | planificada |
-| 1417 | Organizaciones internacionales y Naciones Unidas | contenido | planificada |
-| 1418 | Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR | contenido | planificada |
-| 1419 | Organismos internacionales especializados y funcionariado internacional | contenido | planificada |
-| 1420 | Audiencias orales ante tribunales internacionales: fase escrita y fase oral | contenido | planificada |
-| 1421 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1422 | Evaluación aplicada | cierre | planificada |
-| 1423 | Integración y control de vigencia | cierre | planificada |
+| 1410 | Concepto y evolución del derecho internacional público | contenido | planificada |
+| 1411 | Fuentes: tratado, costumbre y principios generales | contenido | planificada |
+| 1412 | Jerarquía de normas y normas imperativas de derecho internacional | contenido | planificada |
+| 1413 | Sujetos del derecho internacional: Estados y organizaciones | contenido | planificada |
+| 1414 | Convención de Viena sobre el Derecho de los Tratados | contenido | planificada |
+| 1415 | Celebración, reservas y entrada en vigor de tratados | contenido | planificada |
+| 1416 | Interpretación y terminación de tratados | contenido | planificada |
+| 1417 | Soft law, resoluciones y fuentes no vinculantes en la práctica | contenido | planificada |
+| 1418 | Procedimiento de aprobación y ratificación de tratados en Chile | contenido | planificada |
+| 1419 | Rango de los tratados en el ordenamiento interno chileno | contenido | planificada |
+| 1420 | Responsabilidad internacional del Estado | contenido | planificada |
+| 1421 | Inmunidades de jurisdicción y de ejecución de Estados y agentes | contenido | planificada |
+| 1422 | Solución pacífica de controversias internacionales | contenido | planificada |
+| 1423 | Corte Internacional de Justicia y tribunales internacionales | contenido | planificada |
+| 1424 | Territorio, mar y espacios internacionales | contenido | planificada |
+| 1425 | Derecho del mar: zonas marítimas, delimitación y recursos | contenido | planificada |
+| 1426 | Derecho internacional del medio ambiente y cambio climático | contenido | planificada |
+| 1427 | Antártica y espacios polares en el derecho internacional | contenido | planificada |
+| 1428 | Organizaciones internacionales y Naciones Unidas | contenido | planificada |
+| 1429 | Derecho de la integración regional: Mercosur, Alianza del Pacífico y UNASUR | contenido | planificada |
+| 1430 | Organismos internacionales especializados y funcionariado internacional | contenido | planificada |
+| 1431 | Audiencias orales ante tribunales internacionales: fase escrita y fase oral | contenido | planificada |
+| 1432 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1433 | Evaluación aplicada | cierre | planificada |
+| 1434 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -302,8 +302,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1421. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1422, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1432. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1433, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

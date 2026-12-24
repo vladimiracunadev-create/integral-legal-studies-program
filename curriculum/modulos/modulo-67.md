@@ -3,9 +3,9 @@
 
 # Módulo 67 · Derechos humanos: sistema interamericano
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 67](../../assets/modulos/modulo-67.svg)
 
-**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1380–1398 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1391–1409 · Jurisdicción principal: Chile
 
 [← Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 68 →](modulo-68.md)
 
@@ -56,63 +56,63 @@ No se citan aquí artículos ni sentencias concretas desde la memoria. Cada vez 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1380"></a>
-- **1380 · Organización de los Estados Americanos y su sistema de protección** — Explica qué es la organización regional y cómo se organiza su sistema de protección de derechos. Sirve para ubicar a la Comisión y a la Corte dentro de ella.  
-  <sub>[← 1379](modulo-66.md#clase-1379) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1381 →](#clase-1381)</sub>
-<a id="clase-1381"></a>
-- **1381 · Declaración Americana de los Derechos y Deberes del Hombre** — Presenta este texto previo a la Convención, qué derechos reconoce y cuál es su valor actual. Enseña cuándo se invoca.  
-  <sub>[← 1380](#clase-1380) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1382 →](#clase-1382)</sub>
-<a id="clase-1382"></a>
-- **1382 · Convención Americana sobre Derechos Humanos: estructura y derechos** — Explica cómo está ordenado el tratado principal del sistema, qué derechos reconoce y cómo se leen sus partes. Verifica el texto en la fuente oficial.  
-  <sub>[← 1381](#clase-1381) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1383 →](#clase-1383)</sub>
-<a id="clase-1383"></a>
-- **1383 · Obligaciones de respeto y garantía** — Enseña qué significan los deberes de respetar y de garantizar los derechos, y por qué el Estado puede responder incluso por actos de particulares en ciertos casos.  
-  <sub>[← 1382](#clase-1382) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1384 →](#clase-1384)</sub>
-<a id="clase-1384"></a>
-- **1384 · Comisión Interamericana de Derechos Humanos y sus funciones** — Describe las funciones de la Comisión, como recibir peticiones, hacer visitas y preparar informes. Sirve para saber cuándo se acude a ella.  
-  <sub>[← 1383](#clase-1383) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1385 →](#clase-1385)</sub>
-<a id="clase-1385"></a>
-- **1385 · Procedimiento de petición individual ante la Comisión** — Explica los requisitos y las etapas de una petición, como agotar los recursos internos y respetar los plazos. Se verifican las reglas vigentes en la fuente oficial.  
-  <sub>[← 1384](#clase-1384) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1386 →](#clase-1386)</sub>
-<a id="clase-1386"></a>
-- **1386 · Medidas cautelares y soluciones amistosas** — Distingue las medidas cautelares, que buscan evitar un daño grave e irreparable, de las soluciones amistosas, que buscan un acuerdo con el Estado.  
-  <sub>[← 1385](#clase-1385) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1387 →](#clase-1387)</sub>
-<a id="clase-1387"></a>
-- **1387 · Corte Interamericana de Derechos Humanos: composición y competencia** — Explica cómo está formada la Corte, quién puede acudir a ella y qué casos puede conocer. Sirve para entender su alcance.  
-  <sub>[← 1386](#clase-1386) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1388 →](#clase-1388)</sub>
-<a id="clase-1388"></a>
-- **1388 · Opiniones consultivas de la Corte Interamericana** — Enseña qué son las opiniones consultivas, quién puede pedirlas y cómo orientan la interpretación de los tratados sin ser un caso contra un Estado.  
-  <sub>[← 1387](#clase-1387) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1389 →](#clase-1389)</sub>
-<a id="clase-1389"></a>
-- **1389 · Procedimiento contencioso ante la Corte** — Describe las etapas del caso ante la Corte, desde la presentación hasta la sentencia, para saber qué se hace en cada fase.  
-  <sub>[← 1388](#clase-1388) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1390 →](#clase-1390)</sub>
-<a id="clase-1390"></a>
-- **1390 · Reparaciones integrales y garantías de no repetición** — Explica qué incluyen las reparaciones: indemnización, rehabilitación, satisfacción y medidas para que el hecho no se repita. Muestra cómo se diseñan con la víctima.  
-  <sub>[← 1389](#clase-1389) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1391 →](#clase-1391)</sub>
 <a id="clase-1391"></a>
-- **1391 · Control de convencionalidad** — Explica qué es revisar las normas internas a la luz de la Convención y qué deben hacer jueces y autoridades. Sirve para argumentar en la práctica.  
-  <sub>[← 1390](#clase-1390) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1392 →](#clase-1392)</sub>
+- **1391 · Organización de los Estados Americanos y su sistema de protección** — Explica qué es la organización regional y cómo se organiza su sistema de protección de derechos. Sirve para ubicar a la Comisión y a la Corte dentro de ella.  
+  <sub>[← 1390](modulo-66.md#clase-1390) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1392 →](#clase-1392)</sub>
 <a id="clase-1392"></a>
-- **1392 · Supervisión de cumplimiento de sentencias** — Enseña cómo la Corte vigila que sus sentencias se cumplan y qué ocurre cuando un Estado no cumple.  
+- **1392 · Declaración Americana de los Derechos y Deberes del Hombre** — Presenta este texto previo a la Convención, qué derechos reconoce y cuál es su valor actual. Enseña cuándo se invoca.  
   <sub>[← 1391](#clase-1391) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1393 →](#clase-1393)</sub>
 <a id="clase-1393"></a>
-- **1393 · Cumplimiento de decisiones interamericanas por el Estado de Chile** — Describe cómo Chile ha de cumplir lo que decida el sistema interamericano y qué órganos internos intervienen. Se verifica en las fuentes oficiales.  
+- **1393 · Convención Americana sobre Derechos Humanos: estructura y derechos** — Explica cómo está ordenado el tratado principal del sistema, qué derechos reconoce y cómo se leen sus partes. Verifica el texto en la fuente oficial.  
   <sub>[← 1392](#clase-1392) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1394 →](#clase-1394)</sub>
 <a id="clase-1394"></a>
-- **1394 · Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano** — Explica el derecho a un ambiente sano y su relación con el cambio climático en este sistema, y por qué es un tema creciente.  
+- **1394 · Obligaciones de respeto y garantía** — Enseña qué significan los deberes de respetar y de garantizar los derechos, y por qué el Estado puede responder incluso por actos de particulares en ciertos casos.  
   <sub>[← 1393](#clase-1393) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1395 →](#clase-1395)</sub>
 <a id="clase-1395"></a>
-- **1395 · Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato** — Enseña a preparar una audiencia ante la Comisión o la Corte: teoría del caso, orden de la exposición, pruebas y alegato. Usa casos ficticios.  
+- **1395 · Comisión Interamericana de Derechos Humanos y sus funciones** — Describe las funciones de la Comisión, como recibir peticiones, hacer visitas y preparar informes. Sirve para saber cuándo se acude a ella.  
   <sub>[← 1394](#clase-1394) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1396 →](#clase-1396)</sub>
 <a id="clase-1396"></a>
-- **1396 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1396 · Procedimiento de petición individual ante la Comisión** — Explica los requisitos y las etapas de una petición, como agotar los recursos internos y respetar los plazos. Se verifican las reglas vigentes en la fuente oficial.  
   <sub>[← 1395](#clase-1395) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1397 →](#clase-1397)</sub>
 <a id="clase-1397"></a>
-- **1397 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1397 · Medidas cautelares y soluciones amistosas** — Distingue las medidas cautelares, que buscan evitar un daño grave e irreparable, de las soluciones amistosas, que buscan un acuerdo con el Estado.  
   <sub>[← 1396](#clase-1396) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1398 →](#clase-1398)</sub>
 <a id="clase-1398"></a>
-- **1398 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1397](#clase-1397) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1399 →](modulo-68.md#clase-1399)</sub>
+- **1398 · Corte Interamericana de Derechos Humanos: composición y competencia** — Explica cómo está formada la Corte, quién puede acudir a ella y qué casos puede conocer. Sirve para entender su alcance.  
+  <sub>[← 1397](#clase-1397) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1399 →](#clase-1399)</sub>
+<a id="clase-1399"></a>
+- **1399 · Opiniones consultivas de la Corte Interamericana** — Enseña qué son las opiniones consultivas, quién puede pedirlas y cómo orientan la interpretación de los tratados sin ser un caso contra un Estado.  
+  <sub>[← 1398](#clase-1398) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1400 →](#clase-1400)</sub>
+<a id="clase-1400"></a>
+- **1400 · Procedimiento contencioso ante la Corte** — Describe las etapas del caso ante la Corte, desde la presentación hasta la sentencia, para saber qué se hace en cada fase.  
+  <sub>[← 1399](#clase-1399) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1401 →](#clase-1401)</sub>
+<a id="clase-1401"></a>
+- **1401 · Reparaciones integrales y garantías de no repetición** — Explica qué incluyen las reparaciones: indemnización, rehabilitación, satisfacción y medidas para que el hecho no se repita. Muestra cómo se diseñan con la víctima.  
+  <sub>[← 1400](#clase-1400) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1402 →](#clase-1402)</sub>
+<a id="clase-1402"></a>
+- **1402 · Control de convencionalidad** — Explica qué es revisar las normas internas a la luz de la Convención y qué deben hacer jueces y autoridades. Sirve para argumentar en la práctica.  
+  <sub>[← 1401](#clase-1401) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1403 →](#clase-1403)</sub>
+<a id="clase-1403"></a>
+- **1403 · Supervisión de cumplimiento de sentencias** — Enseña cómo la Corte vigila que sus sentencias se cumplan y qué ocurre cuando un Estado no cumple.  
+  <sub>[← 1402](#clase-1402) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1404 →](#clase-1404)</sub>
+<a id="clase-1404"></a>
+- **1404 · Cumplimiento de decisiones interamericanas por el Estado de Chile** — Describe cómo Chile ha de cumplir lo que decida el sistema interamericano y qué órganos internos intervienen. Se verifica en las fuentes oficiales.  
+  <sub>[← 1403](#clase-1403) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1405 →](#clase-1405)</sub>
+<a id="clase-1405"></a>
+- **1405 · Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano** — Explica el derecho a un ambiente sano y su relación con el cambio climático en este sistema, y por qué es un tema creciente.  
+  <sub>[← 1404](#clase-1404) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1406 →](#clase-1406)</sub>
+<a id="clase-1406"></a>
+- **1406 · Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato** — Enseña a preparar una audiencia ante la Comisión o la Corte: teoría del caso, orden de la exposición, pruebas y alegato. Usa casos ficticios.  
+  <sub>[← 1405](#clase-1405) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1407 →](#clase-1407)</sub>
+<a id="clase-1407"></a>
+- **1407 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1406](#clase-1406) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1408 →](#clase-1408)</sub>
+<a id="clase-1408"></a>
+- **1408 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1407](#clase-1407) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1409 →](#clase-1409)</sub>
+<a id="clase-1409"></a>
+- **1409 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1408](#clase-1408) · [⬆ Módulo 67](modulo-67.md) · [📘 Bloque G](../bloques/G/README.md) · [1410 →](modulo-68.md#clase-1410)</sub>
 
 ## 💡 Conceptos clave
 
@@ -191,25 +191,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1380 | Organización de los Estados Americanos y su sistema de protección | contenido | planificada |
-| 1381 | Declaración Americana de los Derechos y Deberes del Hombre | contenido | planificada |
-| 1382 | Convención Americana sobre Derechos Humanos: estructura y derechos | contenido | planificada |
-| 1383 | Obligaciones de respeto y garantía | contenido | planificada |
-| 1384 | Comisión Interamericana de Derechos Humanos y sus funciones | contenido | planificada |
-| 1385 | Procedimiento de petición individual ante la Comisión | contenido | planificada |
-| 1386 | Medidas cautelares y soluciones amistosas | contenido | planificada |
-| 1387 | Corte Interamericana de Derechos Humanos: composición y competencia | contenido | planificada |
-| 1388 | Opiniones consultivas de la Corte Interamericana | contenido | planificada |
-| 1389 | Procedimiento contencioso ante la Corte | contenido | planificada |
-| 1390 | Reparaciones integrales y garantías de no repetición | contenido | planificada |
-| 1391 | Control de convencionalidad | contenido | planificada |
-| 1392 | Supervisión de cumplimiento de sentencias | contenido | planificada |
-| 1393 | Cumplimiento de decisiones interamericanas por el Estado de Chile | contenido | planificada |
-| 1394 | Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano | contenido | planificada |
-| 1395 | Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato | contenido | planificada |
-| 1396 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1397 | Evaluación aplicada | cierre | planificada |
-| 1398 | Integración y control de vigencia | cierre | planificada |
+| 1391 | Organización de los Estados Americanos y su sistema de protección | contenido | planificada |
+| 1392 | Declaración Americana de los Derechos y Deberes del Hombre | contenido | planificada |
+| 1393 | Convención Americana sobre Derechos Humanos: estructura y derechos | contenido | planificada |
+| 1394 | Obligaciones de respeto y garantía | contenido | planificada |
+| 1395 | Comisión Interamericana de Derechos Humanos y sus funciones | contenido | planificada |
+| 1396 | Procedimiento de petición individual ante la Comisión | contenido | planificada |
+| 1397 | Medidas cautelares y soluciones amistosas | contenido | planificada |
+| 1398 | Corte Interamericana de Derechos Humanos: composición y competencia | contenido | planificada |
+| 1399 | Opiniones consultivas de la Corte Interamericana | contenido | planificada |
+| 1400 | Procedimiento contencioso ante la Corte | contenido | planificada |
+| 1401 | Reparaciones integrales y garantías de no repetición | contenido | planificada |
+| 1402 | Control de convencionalidad | contenido | planificada |
+| 1403 | Supervisión de cumplimiento de sentencias | contenido | planificada |
+| 1404 | Cumplimiento de decisiones interamericanas por el Estado de Chile | contenido | planificada |
+| 1405 | Derecho a un medio ambiente sano y emergencia climática en el sistema interamericano | contenido | planificada |
+| 1406 | Audiencias ante la Comisión y la Corte Interamericanas: preparación y alegato | contenido | planificada |
+| 1407 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1408 | Evaluación aplicada | cierre | planificada |
+| 1409 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -261,8 +261,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1396. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1397, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1407. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1408, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

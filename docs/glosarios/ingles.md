@@ -3,9 +3,9 @@
 
 # 🌐 Inglés – español jurídico
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 [📖 Todos los glosarios](../GLOSARIO.md) · [🏠 README principal](../../README.md)
 
-**269 equivalencias**, con advertencia de falsos amigos (⚠️). Las instituciones extranjeras no son aplicables en Chile. Ver también el [glosario bilingüe del catálogo](../GLOSARIO_BILINGUE.md).
+**274 equivalencias**, con advertencia de falsos amigos (⚠️). Las instituciones extranjeras no son aplicables en Chile. Ver también el [glosario bilingüe del catálogo](../GLOSARIO_BILINGUE.md).
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -125,6 +125,7 @@
 | **Easement** | servidumbre | Derecho de usar predio ajeno para un fin. |
 | **Enactment** | promulgación o aprobación de una ley | El alcance exacto depende del sistema. |
 | **Encumbrance** | gravamen | Carga que afecta un bien. |
+| **end user license agreement (EULA)** | acuerdo de licencia de usuario final | Se acepta normalmente en línea. |
 | **Enforcement** | cumplimiento forzado, ejecución, fiscalización | No es «enforzar»; incluye la acción de la autoridad para hacer cumplir. |
 | **Entity** | entidad, persona jurídica | Organización con existencia reconocida. |
 | **Equity** ⚠️ | equidad; patrimonio o capital social | En common law es además un cuerpo de doctrinas y remedios; en finanzas es el patrimonio. |
@@ -148,6 +149,7 @@
 | **Forensic** | forense, aplicado al proceso | Ciencia aplicada a cuestiones judiciales; «forensic accounting» es contabilidad pericial. |
 | **Forfeiture** | comiso, pérdida de un derecho o bien | Privación como sanción o consecuencia. |
 | **Fraud** | fraude, engaño | No equivale siempre a estafa; su definición varía. |
+| **free software** ⚠️ | software libre | «Free» alude a libertad, no necesariamente a gratuidad. |
 | **Freedom of speech** | libertad de expresión | Las limitaciones y su alcance difieren entre sistemas. |
 | **Garnishment** | retención o embargo de créditos en manos de tercero | Se aplica a sueldos o depósitos. |
 | **Goodwill** | derecho de llaves, fondo de comercio | Valor intangible de una empresa en marcha. |
@@ -255,12 +257,14 @@
 | **Search warrant** | orden de entrada y registro | Autorización para registrar un lugar. |
 | **Sensible** ⚠️ | sensato | No es sensible, que es «sensitive». |
 | **Sentence** ⚠️ | condena, pena; sentencia condenatoria | En penal es la pena impuesta, no toda sentencia, que es «judgment». |
+| **service level agreement (SLA)** | acuerdo de nivel de servicio | Fija parámetros medibles. |
 | **Service of process** | notificación de la demanda | No es un «servicio» al cliente. |
 | **Set aside** | anular, dejar sin efecto | No es «apartar». |
 | **Settlement** | acuerdo, transacción; liquidación | No es «asentamiento» en este contexto. |
 | **Shareholder** | accionista | Titular de acciones de una sociedad. |
 | **Slander** | difamación oral | No coincide exactamente con injuria o calumnia. |
 | **Solicitor** ⚠️ | abogado asesor (Reino Unido) | No es un «solicitante». |
+| **source code escrow** | depósito de código fuente | Custodia por un tercero. |
 | **Statute** ⚠️ | ley escrita | No es «estatuto» de una sociedad, que es «bylaws» o «articles». |
 | **Statute of limitations** | plazo de prescripción | Límite temporal para accionar, fijado por ley. |
 | **Stay** | suspensión de un proceso o ejecución | No es «quedarse». |
@@ -289,6 +293,7 @@
 | **Will** | testamento | Además de auxiliar de futuro, es sustantivo: testamento. |
 | **Withholding tax** | impuesto retenido en la fuente | Retención practicada por quien paga. |
 | **Witness** | testigo | También «presenciar». |
+| **work made for hire** | obra hecha por encargo | Figura del derecho estadounidense; no equivale sin más a las reglas chilenas. |
 | **Writ** | mandamiento u orden judicial | Forma tradicional del common law. |
 | **Wrongful dismissal** | despido injustificado | Los requisitos y remedios dependen del sistema. |
 

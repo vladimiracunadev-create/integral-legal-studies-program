@@ -3,9 +3,9 @@
 
 # Módulo 90 · Pesca, acuicultura, recursos forestales y del mar
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 90](../../assets/modulos/modulo-90.svg)
 
-**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1916–1930 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1927–1941 · Jurisdicción principal: Chile
 
 [← Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 91 →](modulo-91.md)
 
@@ -56,51 +56,51 @@ Las cuotas, vedas, zonas y requisitos se actualizan; se verifican en la fuente o
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1916"></a>
-- **1916 · Convención sobre el Derecho del Mar y zonas marítimas** — Explica cómo se divide el mar en zonas y qué derechos tiene el Estado en cada una. Sirve para ubicar la competencia sobre un hecho en el océano.  
-  <sub>[← 1915](modulo-89.md#clase-1915) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1917 →](#clase-1917)</sub>
-<a id="clase-1917"></a>
-- **1917 · Dominio y uso de los recursos hidrobiológicos** — Presenta quién es dueño de los recursos del mar y cómo se autoriza su uso. Se verifican las reglas en la fuente oficial.  
-  <sub>[← 1916](#clase-1916) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1918 →](#clase-1918)</sub>
-<a id="clase-1918"></a>
-- **1918 · Autoridad pesquera y Subsecretaría de Pesca y Acuicultura** — Describe las funciones de la autoridad pesquera y cómo se coordina con otros servicios. Sirve para saber ante quién tramitar.  
-  <sub>[← 1917](#clase-1917) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1919 →](#clase-1919)</sub>
-<a id="clase-1919"></a>
-- **1919 · Pesca industrial, cuotas y límites de captura** — Explica cómo se reparten las capturas y qué controles existen. Los valores vigentes se verifican en la fuente oficial.  
-  <sub>[← 1918](#clase-1918) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1920 →](#clase-1920)</sub>
-<a id="clase-1920"></a>
-- **1920 · Pesca artesanal y áreas de manejo** — Presenta el régimen de la pesca artesanal y de las áreas donde las organizaciones manejan recursos. Sirve para analizar casos de caletas FICTICIAS con las fuentes oficiales.  
-  <sub>[← 1919](#clase-1919) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1921 →](#clase-1921)</sub>
-<a id="clase-1921"></a>
-- **1921 · Acuicultura y concesiones acuícolas** — Explica qué es una concesión acuícola, cómo se solicita y qué obligaciones implica. Los requisitos se verifican en la fuente oficial.  
-  <sub>[← 1920](#clase-1920) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1922 →](#clase-1922)</sub>
-<a id="clase-1922"></a>
-- **1922 · Fiscalización pesquera, infracciones y delitos** — Distingue infracciones administrativas de delitos y presenta el rol de los fiscalizadores. Sirve para analizar defensas y denuncias en casos FICTICIOS.  
-  <sub>[← 1921](#clase-1921) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1923 →](#clase-1923)</sub>
-<a id="clase-1923"></a>
-- **1923 · Concesiones marítimas y borde costero** — Explica cómo se autoriza el uso de la costa y el mar territorial y por qué hay conflictos de uso. Se ve un ejemplo FICTICIO.  
-  <sub>[← 1922](#clase-1922) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1924 →](#clase-1924)</sub>
-<a id="clase-1924"></a>
-- **1924 · Espacios costeros marinos de pueblos originarios** — Describe el régimen que protege el uso tradicional del mar por comunidades indígenas. Se verifican los detalles en la fuente oficial.  
-  <sub>[← 1923](#clase-1923) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1925 →](#clase-1925)</sub>
-<a id="clase-1925"></a>
-- **1925 · Régimen forestal y manejo de bosque nativo** — Presenta el régimen del bosque nativo y cómo se autoriza su manejo. Sirve para entender los deberes de propietarios y empresas.  
-  <sub>[← 1924](#clase-1924) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1926 →](#clase-1926)</sub>
-<a id="clase-1926"></a>
-- **1926 · Áreas protegidas, conservación y biodiversidad marina** — Explica cómo se protegen áreas naturales y especies marinas y qué instrumentos se usan. Se verifica el estado de cada figura en la fuente oficial.  
-  <sub>[← 1925](#clase-1925) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1927 →](#clase-1927)</sub>
 <a id="clase-1927"></a>
-- **1927 · Pesca ilegal y cooperación internacional** — Describe la pesca ilegal y cómo cooperan los países para enfrentarla. Sirve para ver cómo el Derecho interno y el internacional se conectan.  
-  <sub>[← 1926](#clase-1926) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1928 →](#clase-1928)</sub>
+- **1927 · Convención sobre el Derecho del Mar y zonas marítimas** — Explica cómo se divide el mar en zonas y qué derechos tiene el Estado en cada una. Sirve para ubicar la competencia sobre un hecho en el océano.  
+  <sub>[← 1926](modulo-89.md#clase-1926) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1928 →](#clase-1928)</sub>
 <a id="clase-1928"></a>
-- **1928 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1928 · Dominio y uso de los recursos hidrobiológicos** — Presenta quién es dueño de los recursos del mar y cómo se autoriza su uso. Se verifican las reglas en la fuente oficial.  
   <sub>[← 1927](#clase-1927) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1929 →](#clase-1929)</sub>
 <a id="clase-1929"></a>
-- **1929 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1929 · Autoridad pesquera y Subsecretaría de Pesca y Acuicultura** — Describe las funciones de la autoridad pesquera y cómo se coordina con otros servicios. Sirve para saber ante quién tramitar.  
   <sub>[← 1928](#clase-1928) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1930 →](#clase-1930)</sub>
 <a id="clase-1930"></a>
-- **1930 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1929](#clase-1929) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1931 →](modulo-91.md#clase-1931)</sub>
+- **1930 · Pesca industrial, cuotas y límites de captura** — Explica cómo se reparten las capturas y qué controles existen. Los valores vigentes se verifican en la fuente oficial.  
+  <sub>[← 1929](#clase-1929) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1931 →](#clase-1931)</sub>
+<a id="clase-1931"></a>
+- **1931 · Pesca artesanal y áreas de manejo** — Presenta el régimen de la pesca artesanal y de las áreas donde las organizaciones manejan recursos. Sirve para analizar casos de caletas FICTICIAS con las fuentes oficiales.  
+  <sub>[← 1930](#clase-1930) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1932 →](#clase-1932)</sub>
+<a id="clase-1932"></a>
+- **1932 · Acuicultura y concesiones acuícolas** — Explica qué es una concesión acuícola, cómo se solicita y qué obligaciones implica. Los requisitos se verifican en la fuente oficial.  
+  <sub>[← 1931](#clase-1931) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1933 →](#clase-1933)</sub>
+<a id="clase-1933"></a>
+- **1933 · Fiscalización pesquera, infracciones y delitos** — Distingue infracciones administrativas de delitos y presenta el rol de los fiscalizadores. Sirve para analizar defensas y denuncias en casos FICTICIOS.  
+  <sub>[← 1932](#clase-1932) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1934 →](#clase-1934)</sub>
+<a id="clase-1934"></a>
+- **1934 · Concesiones marítimas y borde costero** — Explica cómo se autoriza el uso de la costa y el mar territorial y por qué hay conflictos de uso. Se ve un ejemplo FICTICIO.  
+  <sub>[← 1933](#clase-1933) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1935 →](#clase-1935)</sub>
+<a id="clase-1935"></a>
+- **1935 · Espacios costeros marinos de pueblos originarios** — Describe el régimen que protege el uso tradicional del mar por comunidades indígenas. Se verifican los detalles en la fuente oficial.  
+  <sub>[← 1934](#clase-1934) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1936 →](#clase-1936)</sub>
+<a id="clase-1936"></a>
+- **1936 · Régimen forestal y manejo de bosque nativo** — Presenta el régimen del bosque nativo y cómo se autoriza su manejo. Sirve para entender los deberes de propietarios y empresas.  
+  <sub>[← 1935](#clase-1935) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1937 →](#clase-1937)</sub>
+<a id="clase-1937"></a>
+- **1937 · Áreas protegidas, conservación y biodiversidad marina** — Explica cómo se protegen áreas naturales y especies marinas y qué instrumentos se usan. Se verifica el estado de cada figura en la fuente oficial.  
+  <sub>[← 1936](#clase-1936) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1938 →](#clase-1938)</sub>
+<a id="clase-1938"></a>
+- **1938 · Pesca ilegal y cooperación internacional** — Describe la pesca ilegal y cómo cooperan los países para enfrentarla. Sirve para ver cómo el Derecho interno y el internacional se conectan.  
+  <sub>[← 1937](#clase-1937) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1939 →](#clase-1939)</sub>
+<a id="clase-1939"></a>
+- **1939 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1938](#clase-1938) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1940 →](#clase-1940)</sub>
+<a id="clase-1940"></a>
+- **1940 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1939](#clase-1939) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1941 →](#clase-1941)</sub>
+<a id="clase-1941"></a>
+- **1941 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1940](#clase-1940) · [⬆ Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [1942 →](modulo-91.md#clase-1942)</sub>
 
 ## 💡 Conceptos clave
 
@@ -181,21 +181,21 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1916 | Convención sobre el Derecho del Mar y zonas marítimas | contenido | planificada |
-| 1917 | Dominio y uso de los recursos hidrobiológicos | contenido | planificada |
-| 1918 | Autoridad pesquera y Subsecretaría de Pesca y Acuicultura | contenido | planificada |
-| 1919 | Pesca industrial, cuotas y límites de captura | contenido | planificada |
-| 1920 | Pesca artesanal y áreas de manejo | contenido | planificada |
-| 1921 | Acuicultura y concesiones acuícolas | contenido | planificada |
-| 1922 | Fiscalización pesquera, infracciones y delitos | contenido | planificada |
-| 1923 | Concesiones marítimas y borde costero | contenido | planificada |
-| 1924 | Espacios costeros marinos de pueblos originarios | contenido | planificada |
-| 1925 | Régimen forestal y manejo de bosque nativo | contenido | planificada |
-| 1926 | Áreas protegidas, conservación y biodiversidad marina | contenido | planificada |
-| 1927 | Pesca ilegal y cooperación internacional | contenido | planificada |
-| 1928 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1929 | Evaluación aplicada | cierre | planificada |
-| 1930 | Integración y control de vigencia | cierre | planificada |
+| 1927 | Convención sobre el Derecho del Mar y zonas marítimas | contenido | planificada |
+| 1928 | Dominio y uso de los recursos hidrobiológicos | contenido | planificada |
+| 1929 | Autoridad pesquera y Subsecretaría de Pesca y Acuicultura | contenido | planificada |
+| 1930 | Pesca industrial, cuotas y límites de captura | contenido | planificada |
+| 1931 | Pesca artesanal y áreas de manejo | contenido | planificada |
+| 1932 | Acuicultura y concesiones acuícolas | contenido | planificada |
+| 1933 | Fiscalización pesquera, infracciones y delitos | contenido | planificada |
+| 1934 | Concesiones marítimas y borde costero | contenido | planificada |
+| 1935 | Espacios costeros marinos de pueblos originarios | contenido | planificada |
+| 1936 | Régimen forestal y manejo de bosque nativo | contenido | planificada |
+| 1937 | Áreas protegidas, conservación y biodiversidad marina | contenido | planificada |
+| 1938 | Pesca ilegal y cooperación internacional | contenido | planificada |
+| 1939 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1940 | Evaluación aplicada | cierre | planificada |
+| 1941 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -242,8 +242,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1928. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1929, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1939. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1940, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -3,9 +3,9 @@
 
 # Módulo 91 · Análisis económico del Derecho y políticas públicas
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 91](../../assets/modulos/modulo-91.svg)
 
-**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1931–1945 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 15 clases (12 de contenido y 3 de cierre) · Clases 1942–1956 · Jurisdicción principal: Chile
 
 [← Módulo 90](modulo-90.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 92 →](modulo-92.md)
 
@@ -56,51 +56,51 @@ Si se mencionan normas o políticas chilenas reales, sus datos se verifican en l
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1931"></a>
-- **1931 · Fundamentos del análisis económico del Derecho** — Presenta qué estudia esta disciplina y cómo se puede usar para entender normas. Sirve como introducción al método.  
-  <sub>[← 1930](modulo-90.md#clase-1930) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1932 →](#clase-1932)</sub>
-<a id="clase-1932"></a>
-- **1932 · Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks** — Explica estas ideas con ejemplos FICTICIOS sencillos. Sirve para comparar el efecto de dos reglas posibles.  
-  <sub>[← 1931](#clase-1931) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1933 →](#clase-1933)</sub>
-<a id="clase-1933"></a>
-- **1933 · Costos de transacción y teorema de Coase** — Explica por qué cuesta ponerse de acuerdo y cómo las reglas pueden reducir esos costos. Sirve para entender el diseño de muchas normas.  
-  <sub>[← 1932](#clase-1932) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1934 →](#clase-1934)</sub>
-<a id="clase-1934"></a>
-- **1934 · Incentivos, riesgo moral y selección adversa** — Presenta cómo la información desigual y los incentivos afectan las decisiones. Sirve para ver por qué se regulan seguros, contratos y mercados.  
-  <sub>[← 1933](#clase-1933) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1935 →](#clase-1935)</sub>
-<a id="clase-1935"></a>
-- **1935 · Externalidades y bienes públicos** — Explica cuándo una actividad afecta a terceros y qué hace el Derecho al respecto. Sirve para entender la regulación ambiental y de bienes comunes.  
-  <sub>[← 1934](#clase-1934) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1936 →](#clase-1936)</sub>
-<a id="clase-1936"></a>
-- **1936 · Derechos de propiedad y su asignación eficiente** — Explica cómo se reparten los derechos sobre bienes y qué efecto tiene en su uso. Sirve para analizar la propiedad desde otro ángulo.  
-  <sub>[← 1935](#clase-1935) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1937 →](#clase-1937)</sub>
-<a id="clase-1937"></a>
-- **1937 · Análisis económico de contratos y responsabilidad civil** — Examina cómo se pueden evaluar reglas de contratos y de responsabilidad por sus efectos. Sirve para argumentar sobre qué regla es mejor.  
-  <sub>[← 1936](#clase-1936) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1938 →](#clase-1938)</sub>
-<a id="clase-1938"></a>
-- **1938 · Análisis económico del delito y la disuasión** — Presenta cómo se explican las penas como incentivos y cuáles son sus límites. Se contrasta con otras teorías de la pena.  
-  <sub>[← 1937](#clase-1937) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1939 →](#clase-1939)</sub>
-<a id="clase-1939"></a>
-- **1939 · Análisis costo-beneficio de normas y proyectos** — Enseña a comparar costos y beneficios de una norma o proyecto con un método ordenado. Se practica con un caso FICTICIO.  
-  <sub>[← 1938](#clase-1938) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1940 →](#clase-1940)</sub>
-<a id="clase-1940"></a>
-- **1940 · Evaluación de impacto regulatorio y mejora regulatoria** — Explica cómo se evalúa el efecto de una regulación antes y después de dictarla. Sirve para entender la mejora regulatoria.  
-  <sub>[← 1939](#clase-1939) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1941 →](#clase-1941)</sub>
-<a id="clase-1941"></a>
-- **1941 · Diseño de políticas públicas y litigio estratégico** — Enseña cómo se plantea un problema público, qué opciones hay y cómo litigar para cambiar una práctica. Se practica con ejemplos FICTICIOS.  
-  <sub>[← 1940](#clase-1940) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1942 →](#clase-1942)</sub>
 <a id="clase-1942"></a>
-- **1942 · Límites éticos y críticas al análisis económico** — Presenta las críticas a este enfoque y los dilemas éticos que plantea. Sirve para usarlo con cuidado y sin dogmatismo.  
-  <sub>[← 1941](#clase-1941) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1943 →](#clase-1943)</sub>
+- **1942 · Fundamentos del análisis económico del Derecho** — Presenta qué estudia esta disciplina y cómo se puede usar para entender normas. Sirve como introducción al método.  
+  <sub>[← 1941](modulo-90.md#clase-1941) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1943 →](#clase-1943)</sub>
 <a id="clase-1943"></a>
-- **1943 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1943 · Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks** — Explica estas ideas con ejemplos FICTICIOS sencillos. Sirve para comparar el efecto de dos reglas posibles.  
   <sub>[← 1942](#clase-1942) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1944 →](#clase-1944)</sub>
 <a id="clase-1944"></a>
-- **1944 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1944 · Costos de transacción y teorema de Coase** — Explica por qué cuesta ponerse de acuerdo y cómo las reglas pueden reducir esos costos. Sirve para entender el diseño de muchas normas.  
   <sub>[← 1943](#clase-1943) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1945 →](#clase-1945)</sub>
 <a id="clase-1945"></a>
-- **1945 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1944](#clase-1944) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1946 →](modulo-92.md#clase-1946)</sub>
+- **1945 · Incentivos, riesgo moral y selección adversa** — Presenta cómo la información desigual y los incentivos afectan las decisiones. Sirve para ver por qué se regulan seguros, contratos y mercados.  
+  <sub>[← 1944](#clase-1944) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1946 →](#clase-1946)</sub>
+<a id="clase-1946"></a>
+- **1946 · Externalidades y bienes públicos** — Explica cuándo una actividad afecta a terceros y qué hace el Derecho al respecto. Sirve para entender la regulación ambiental y de bienes comunes.  
+  <sub>[← 1945](#clase-1945) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1947 →](#clase-1947)</sub>
+<a id="clase-1947"></a>
+- **1947 · Derechos de propiedad y su asignación eficiente** — Explica cómo se reparten los derechos sobre bienes y qué efecto tiene en su uso. Sirve para analizar la propiedad desde otro ángulo.  
+  <sub>[← 1946](#clase-1946) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1948 →](#clase-1948)</sub>
+<a id="clase-1948"></a>
+- **1948 · Análisis económico de contratos y responsabilidad civil** — Examina cómo se pueden evaluar reglas de contratos y de responsabilidad por sus efectos. Sirve para argumentar sobre qué regla es mejor.  
+  <sub>[← 1947](#clase-1947) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1949 →](#clase-1949)</sub>
+<a id="clase-1949"></a>
+- **1949 · Análisis económico del delito y la disuasión** — Presenta cómo se explican las penas como incentivos y cuáles son sus límites. Se contrasta con otras teorías de la pena.  
+  <sub>[← 1948](#clase-1948) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1950 →](#clase-1950)</sub>
+<a id="clase-1950"></a>
+- **1950 · Análisis costo-beneficio de normas y proyectos** — Enseña a comparar costos y beneficios de una norma o proyecto con un método ordenado. Se practica con un caso FICTICIO.  
+  <sub>[← 1949](#clase-1949) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1951 →](#clase-1951)</sub>
+<a id="clase-1951"></a>
+- **1951 · Evaluación de impacto regulatorio y mejora regulatoria** — Explica cómo se evalúa el efecto de una regulación antes y después de dictarla. Sirve para entender la mejora regulatoria.  
+  <sub>[← 1950](#clase-1950) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1952 →](#clase-1952)</sub>
+<a id="clase-1952"></a>
+- **1952 · Diseño de políticas públicas y litigio estratégico** — Enseña cómo se plantea un problema público, qué opciones hay y cómo litigar para cambiar una práctica. Se practica con ejemplos FICTICIOS.  
+  <sub>[← 1951](#clase-1951) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1953 →](#clase-1953)</sub>
+<a id="clase-1953"></a>
+- **1953 · Límites éticos y críticas al análisis económico** — Presenta las críticas a este enfoque y los dilemas éticos que plantea. Sirve para usarlo con cuidado y sin dogmatismo.  
+  <sub>[← 1952](#clase-1952) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1954 →](#clase-1954)</sub>
+<a id="clase-1954"></a>
+- **1954 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1953](#clase-1953) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1955 →](#clase-1955)</sub>
+<a id="clase-1955"></a>
+- **1955 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1954](#clase-1954) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1956 →](#clase-1956)</sub>
+<a id="clase-1956"></a>
+- **1956 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1955](#clase-1955) · [⬆ Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [1957 →](modulo-92.md#clase-1957)</sub>
 
 ## 💡 Conceptos clave
 
@@ -177,21 +177,21 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1931 | Fundamentos del análisis económico del Derecho | contenido | planificada |
-| 1932 | Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks | contenido | planificada |
-| 1933 | Costos de transacción y teorema de Coase | contenido | planificada |
-| 1934 | Incentivos, riesgo moral y selección adversa | contenido | planificada |
-| 1935 | Externalidades y bienes públicos | contenido | planificada |
-| 1936 | Derechos de propiedad y su asignación eficiente | contenido | planificada |
-| 1937 | Análisis económico de contratos y responsabilidad civil | contenido | planificada |
-| 1938 | Análisis económico del delito y la disuasión | contenido | planificada |
-| 1939 | Análisis costo-beneficio de normas y proyectos | contenido | planificada |
-| 1940 | Evaluación de impacto regulatorio y mejora regulatoria | contenido | planificada |
-| 1941 | Diseño de políticas públicas y litigio estratégico | contenido | planificada |
-| 1942 | Límites éticos y críticas al análisis económico | contenido | planificada |
-| 1943 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1944 | Evaluación aplicada | cierre | planificada |
-| 1945 | Integración y control de vigencia | cierre | planificada |
+| 1942 | Fundamentos del análisis económico del Derecho | contenido | planificada |
+| 1943 | Eficiencia, óptimo de Pareto y criterio de Kaldor-Hicks | contenido | planificada |
+| 1944 | Costos de transacción y teorema de Coase | contenido | planificada |
+| 1945 | Incentivos, riesgo moral y selección adversa | contenido | planificada |
+| 1946 | Externalidades y bienes públicos | contenido | planificada |
+| 1947 | Derechos de propiedad y su asignación eficiente | contenido | planificada |
+| 1948 | Análisis económico de contratos y responsabilidad civil | contenido | planificada |
+| 1949 | Análisis económico del delito y la disuasión | contenido | planificada |
+| 1950 | Análisis costo-beneficio de normas y proyectos | contenido | planificada |
+| 1951 | Evaluación de impacto regulatorio y mejora regulatoria | contenido | planificada |
+| 1952 | Diseño de políticas públicas y litigio estratégico | contenido | planificada |
+| 1953 | Límites éticos y críticas al análisis económico | contenido | planificada |
+| 1954 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1955 | Evaluación aplicada | cierre | planificada |
+| 1956 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -218,8 +218,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1943. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1944, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1954. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1955, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

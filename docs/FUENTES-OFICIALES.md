@@ -3,9 +3,9 @@
 
 # 🏛️ Fuentes oficiales
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -67,6 +67,8 @@ Directorio de dónde verificar. Se cita la fuente oficial, no una copia. **Regis
 | Servicio de Evaluación Ambiental | <https://www.sea.gob.cl> |
 | INAPI (propiedad industrial) | <https://www.inapi.cl> |
 | Consejo para la Transparencia | <https://www.consejotransparencia.cl> |
+| Departamento de Derechos Intelectuales (registro de derechos de autor) | <https://www.propiedadintelectual.gob.cl> |
+| BCN · Ley 17.336 de propiedad intelectual, versión de 2017, consultada el 24 de diciembre de 2026 ([guía de licencias](LICENCIAS_DE_SOFTWARE.md)) | <https://www.bcn.cl/leychile/navegar?idNorma=28933> |
 | Consejo de Defensa del Estado | <https://www.cde.cl> |
 | Instituto Nacional de Derechos Humanos | <https://www.indh.cl> |
 | Ministerio de Justicia y Derechos Humanos | <https://www.minjusticia.gob.cl> |

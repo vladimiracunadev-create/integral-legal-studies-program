@@ -3,9 +3,9 @@
 
 # 📕 Glosario jurídico
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../README.md) · [📋 Clases](../curriculum/INDEX.md) · [🧭 Rutas por rol](../rutas/README.md) · [📖 Docs](../docs/README.md) · [🏛️ Fuentes](../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -14,7 +14,7 @@
 ---
 <!-- cabecera:fin -->
 
-**3.273 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
+**3.286 términos** con definición técnica, advertencia de confusiones frecuentes y los módulos donde se estudian. Pensado para quien ya conoce los fundamentos. Jurisdicción: Chile, salvo que se indique otra. Si algo no tiene fuente oficial verificada se marca `PENDIENTE DE VERIFICAR`.
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
@@ -575,6 +575,24 @@ Convenio entre los cónyuges que regula de manera equitativa sus relaciones mutu
 Contrato por el cual las partes protegen información sensible compartida en una negociación.
 
 - **Se estudia en:** [48](../curriculum/modulos/modulo-48.md)
+
+### acuerdo de contribución
+
+Acuerdo que regula los derechos sobre los aportes a un proyecto, mediante cesión o licencia del contribuyente.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
+### acuerdo de licencia de usuario final
+
+Documento por el que el titular autoriza a la persona usuaria a utilizar el programa bajo condiciones, habitualmente de adhesión y aceptado en línea.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
+### acuerdo de nivel de servicio
+
+Estipulación que fija parámetros medibles de un servicio, su forma de medición y las consecuencias de incumplirlos.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
 
 ### acuerdo de reorganización
 
@@ -3260,6 +3278,18 @@ Cuerpo normativo chileno que regula las relaciones individuales y colectivas ent
 
 - **Se estudia en:** [44](../curriculum/modulos/modulo-44.md)
 
+### código fuente
+
+Forma de expresión del programa escrita en un lenguaje de programación, anterior a su conversión en instrucciones ejecutables.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
+### código objeto
+
+Forma ejecutable del programa obtenida a partir del código fuente, también protegida como obra.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
 ### coercibilidad
 
 Característica del Derecho consistente en la posibilidad de imponer el cumplimiento de las normas, o sus consecuencias, mediante el aparato coactivo del Estado. Distingue al Derecho de otros órdenes normativos como la moral.
@@ -3448,6 +3478,12 @@ Tradición de origen inglés basada en el precedente judicial y desarrollada por
 Contrato real y gratuito en que una parte entrega a otra una especie para que la use y la restituya después.
 
 - **Se estudia en:** [20](../curriculum/modulos/modulo-20.md)
+
+### compatibilidad de licencias
+
+Posibilidad de cumplir simultáneamente las condiciones de dos o más licencias al integrar o distribuir componentes.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
 
 ### compensación
 
@@ -4691,6 +4727,12 @@ Persona que comparte la titularidad de un bien con otras, con una cuota sobre el
 
 - **Se estudia en:** [22](../curriculum/modulos/modulo-22.md)
 
+### copyleft
+
+Cláusula por la que las obras derivadas que se distribuyan deben licenciarse en términos equivalentes a los de la obra original.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
 ### corporación
 
 Persona jurídica de Derecho privado sin fines de lucro, formada por la asociación de personas en torno a un fin común, con estatutos y órganos de gobierno propios, como la asamblea y el directorio.
@@ -5881,6 +5923,12 @@ Contrato real en que se confía una cosa corporal a una persona que se encarga d
 Contrato bancario por el cual el cliente entrega una suma al banco, que la restituirá con intereses en una fecha determinada.
 
 - **Se estudia en:** [54](../curriculum/modulos/modulo-54.md)
+
+### depósito de código fuente
+
+Acuerdo por el que el código fuente se entrega en custodia a un tercero para liberarlo al licenciatario si ocurren las condiciones pactadas.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
 
 ### depreciación
 
@@ -10013,6 +10061,12 @@ Situación en que la suma asegurada es inferior al valor del interés asegurado,
 
 - **Se estudia en:** [55](../curriculum/modulos/modulo-55.md)
 
+### ingeniería inversa de programas
+
+Análisis de una copia obtenida legalmente para conocer su funcionamiento, permitido solo para las finalidades y con los límites que la ley señala.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
 ### ingeniería social
 
 Manipulación psicológica orientada a obtener información o acciones que vulneran la seguridad de un sistema.
@@ -10442,6 +10496,12 @@ Facultad de la Administración de dejar sin efecto, previa audiencia del interes
 
 - **No confundir con:** Se confunde con la revocación, que se basa en razones de conveniencia.
 - **Se estudia en:** [13](../curriculum/modulos/modulo-13.md)
+
+### inventario de componentes de software
+
+Registro de dependencias, versiones y licencias de un proyecto, que permite auditar obligaciones y vulnerabilidades.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
 
 ### inventario solemne
 
@@ -11367,6 +11427,12 @@ Contrato por el cual el titular de un derecho de propiedad intelectual o industr
 Documento médico que autoriza ausentarse del trabajo y da derecho a subsidio por incapacidad laboral.
 
 - **Se estudia en:** [46](../curriculum/modulos/modulo-46.md)
+
+### licencia permisiva
+
+Licencia de código abierto que permite reutilizar e incorporar el código en otros proyectos conservando, en lo esencial, los avisos de autoría y sus condiciones.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
 
 ### licenciado en ciencias jurídicas
 
@@ -15144,6 +15210,12 @@ Ocupaciones especializadas en el ejercicio del Derecho, objeto de estudio de la 
 
 - **Se estudia en:** [92](../curriculum/modulos/modulo-92.md)
 
+### programa computacional
+
+Obra protegida por el derecho de autor en cualquier forma de expresión, como programa fuente u objeto, con su documentación preparatoria, descripción técnica y manuales.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
 ### programa de cumplimiento
 
 Instrumento por el cual el infractor, ante un procedimiento sancionatorio ambiental, propone acciones para cumplir la normativa, corregir los efectos de la infracción y reducir riesgos. Si se aprueba y ejecuta satisfactoriamente, se pone término al procedimiento sin sanción.
@@ -18076,6 +18148,12 @@ Instrumentos como declaraciones, directrices y resoluciones no vinculantes que, 
 ### software
 
 Conjunto de instrucciones que hace funcionar un computador, protegido como obra por el derecho de autor.
+
+- **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
+
+### software como servicio
+
+Modalidad en que el proveedor ejecuta el programa en su infraestructura y el cliente accede a sus funciones como servicio, regulado por contrato.
 
 - **Se estudia en:** [62](../curriculum/modulos/modulo-62.md)
 

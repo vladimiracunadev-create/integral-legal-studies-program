@@ -3,9 +3,9 @@
 
 # Módulo 75 · Teoría y estrategia de la prueba
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -16,7 +16,7 @@
 
 ![Módulo 75](../../assets/modulos/modulo-75.svg)
 
-**Bloque H · Práctica profesional** · 28 clases (25 de contenido y 3 de cierre) · Clases 1595–1622 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 28 clases (25 de contenido y 3 de cierre) · Clases 1606–1633 · Jurisdicción principal: Chile
 
 [← Módulo 74](modulo-74.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 76 →](modulo-76.md)
 
@@ -56,90 +56,90 @@ Si usas IA para ordenar una cronología, verifica cada fecha contra el documento
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1595"></a>
-- **1595 · Concepto y función de la prueba en el proceso** — Explica para qué sirve la prueba y cómo se relaciona con la decisión del juez.  
-  <sub>[← 1594](modulo-74.md#clase-1594) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1596 →](#clase-1596)</sub>
-<a id="clase-1596"></a>
-- **1596 · Objeto de la prueba y hechos controvertidos** — Enseña a distinguir los hechos que importan al caso de los que no, y los que están en discusión.  
-  <sub>[← 1595](#clase-1595) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1597 →](#clase-1597)</sub>
-<a id="clase-1597"></a>
-- **1597 · Carga de la prueba y su distribución** — Explica quién debe probar cada hecho en un juicio y qué ocurre con el resultado si esa parte no logra hacerlo.  
-  <sub>[← 1596](#clase-1596) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1598 →](#clase-1598)</sub>
-<a id="clase-1598"></a>
-- **1598 · Sistemas de valoración: prueba legal, libre y sana crítica** — Compara los modos de valorar la prueba y qué libertad tiene el juez en cada uno.  
-  <sub>[← 1597](#clase-1597) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1599 →](#clase-1599)</sub>
-<a id="clase-1599"></a>
-- **1599 · Estándares de prueba en materia civil y penal** — Explica cuánta certeza se necesita para decidir en distintas materias.  
-  <sub>[← 1598](#clase-1598) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1600 →](#clase-1600)</sub>
-<a id="clase-1600"></a>
-- **1600 · Presunciones, indicios y prueba indirecta** — Presenta cómo se razona a partir de hechos conocidos para concluir otros no probados directamente.  
-  <sub>[← 1599](#clase-1599) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1601 →](#clase-1601)</sub>
-<a id="clase-1601"></a>
-- **1601 · Prueba documental e instrumentos públicos y privados** — Explica el valor de los documentos y qué diferencia hay entre los públicos y los privados.  
-  <sub>[← 1600](#clase-1600) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1602 →](#clase-1602)</sub>
-<a id="clase-1602"></a>
-- **1602 · Prueba testimonial y psicología del testimonio** — Presenta cómo se prueba con testigos y qué dicen los estudios sobre la memoria y su fiabilidad.  
-  <sub>[← 1601](#clase-1601) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1603 →](#clase-1603)</sub>
-<a id="clase-1603"></a>
-- **1603 · Confesión y declaración de parte** — Explica el valor de las declaraciones de las partes y sus límites.  
-  <sub>[← 1602](#clase-1602) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1604 →](#clase-1604)</sub>
-<a id="clase-1604"></a>
-- **1604 · Prueba pericial y valoración de informes técnicos** — Enseña qué es un informe pericial y cómo se evalúa su calidad y su método.  
-  <sub>[← 1603](#clase-1603) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1605 →](#clase-1605)</sub>
-<a id="clase-1605"></a>
-- **1605 · Inspección personal del tribunal y otros medios** — Describe cuándo el tribunal puede observar directamente y otros medios de prueba.  
-  <sub>[← 1604](#clase-1604) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1606 →](#clase-1606)</sub>
 <a id="clase-1606"></a>
-- **1606 · Prueba ilícita y exclusión de prueba** — Explica cuándo una prueba obtenida con infracción de derechos puede excluirse y por qué.  
-  <sub>[← 1605](#clase-1605) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1607 →](#clase-1607)</sub>
+- **1606 · Concepto y función de la prueba en el proceso** — Explica para qué sirve la prueba y cómo se relaciona con la decisión del juez.  
+  <sub>[← 1605](modulo-74.md#clase-1605) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1607 →](#clase-1607)</sub>
 <a id="clase-1607"></a>
-- **1607 · Cadena de custodia y conservación de la evidencia** — Enseña cómo se documenta el recorrido de una evidencia para asegurar su integridad.  
+- **1607 · Objeto de la prueba y hechos controvertidos** — Enseña a distinguir los hechos que importan al caso de los que no, y los que están en discusión.  
   <sub>[← 1606](#clase-1606) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1608 →](#clase-1608)</sub>
 <a id="clase-1608"></a>
-- **1608 · Prueba electrónica y su incorporación al proceso** — Explica cómo se presentan correos, mensajes y otros datos digitales y qué problemas de autenticidad pueden surgir.  
+- **1608 · Carga de la prueba y su distribución** — Explica quién debe probar cada hecho en un juicio y qué ocurre con el resultado si esa parte no logra hacerlo.  
   <sub>[← 1607](#clase-1607) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1609 →](#clase-1609)</sub>
 <a id="clase-1609"></a>
-- **1609 · Sesgos cognitivos y errores en la valoración de la prueba** — Presenta los errores de pensamiento que afectan a quien valora la prueba y cómo reducirlos.  
+- **1609 · Sistemas de valoración: prueba legal, libre y sana crítica** — Compara los modos de valorar la prueba y qué libertad tiene el juez en cada uno.  
   <sub>[← 1608](#clase-1608) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1610 →](#clase-1610)</sub>
 <a id="clase-1610"></a>
-- **1610 · Diseño de una estrategia probatoria a partir de la teoría del caso** — Enseña a seleccionar las pruebas según la historia que se quiere demostrar.  
+- **1610 · Estándares de prueba en materia civil y penal** — Explica cuánta certeza se necesita para decidir en distintas materias.  
   <sub>[← 1609](#clase-1609) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1611 →](#clase-1611)</sub>
 <a id="clase-1611"></a>
-- **1611 · Consulta con peritos: selección, encargo, comunicaciones y límites** — Describe cómo elegir y encargar el trabajo a un perito y qué comunicaciones son adecuadas.  
+- **1611 · Presunciones, indicios y prueba indirecta** — Presenta cómo se razona a partir de hechos conocidos para concluir otros no probados directamente.  
   <sub>[← 1610](#clase-1610) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1612 →](#clase-1612)</sub>
 <a id="clase-1612"></a>
-- **1612 · Revisión crítica de informes periciales y de evidencia forense** — Enseña a leer críticamente un informe pericial y a detectar sus debilidades.  
+- **1612 · Prueba documental e instrumentos públicos y privados** — Explica el valor de los documentos y qué diferencia hay entre los públicos y los privados.  
   <sub>[← 1611](#clase-1611) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1613 →](#clase-1613)</sub>
 <a id="clase-1613"></a>
-- **1613 · Declaraciones juradas y declaraciones escritas como material probatorio** — Explica cuándo y cómo se usan declaraciones escritas o juradas como prueba y cuáles son sus límites.  
+- **1613 · Prueba testimonial y psicología del testimonio** — Presenta cómo se prueba con testigos y qué dicen los estudios sobre la memoria y su fiabilidad.  
   <sub>[← 1612](#clase-1612) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1614 →](#clase-1614)</sub>
 <a id="clase-1614"></a>
-- **1614 · Exhibición de documentos, oficios y citación de terceros en el proceso chileno** — Presenta cómo se pide a la otra parte o a terceros que entreguen documentos o información en un juicio chileno.  
+- **1614 · Confesión y declaración de parte** — Explica el valor de las declaraciones de las partes y sus límites.  
   <sub>[← 1613](#clase-1613) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1615 →](#clase-1615)</sub>
 <a id="clase-1615"></a>
-- **1615 · Preservación de evidencia y deber de conservación en litigios** — Explica si existe en Chile un deber de conservar información cuando se prevé un litigio (PENDIENTE DE VERIFICAR en la fuente oficial) y lo contrasta con el legal hold del sistema estadounidense visto en derecho comparado.  
+- **1615 · Prueba pericial y valoración de informes técnicos** — Enseña qué es un informe pericial y cómo se evalúa su calidad y su método.  
   <sub>[← 1614](#clase-1614) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1616 →](#clase-1616)</sub>
 <a id="clase-1616"></a>
-- **1616 · Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial** — Enseña cómo cuestionar la credibilidad de un testigo, un documento o un perito dentro de las reglas.  
+- **1616 · Inspección personal del tribunal y otros medios** — Describe cuándo el tribunal puede observar directamente y otros medios de prueba.  
   <sub>[← 1615](#clase-1615) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1617 →](#clase-1617)</sub>
 <a id="clase-1617"></a>
-- **1617 · Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad** — Describe cómo se inventaría, registra y protege la evidencia, incluida la digital, durante el caso.  
+- **1617 · Prueba ilícita y exclusión de prueba** — Explica cuándo una prueba obtenida con infracción de derechos puede excluirse y por qué.  
   <sub>[← 1616](#clase-1616) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1618 →](#clase-1618)</sub>
 <a id="clase-1618"></a>
-- **1618 · Líneas de tiempo y mapas de actores en la preparación del caso** — Enseña a ordenar los hechos en el tiempo y a mapear a las personas que intervienen para preparar el caso.  
+- **1618 · Cadena de custodia y conservación de la evidencia** — Enseña cómo se documenta el recorrido de una evidencia para asegurar su integridad.  
   <sub>[← 1617](#clase-1617) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1619 →](#clase-1619)</sub>
 <a id="clase-1619"></a>
-- **1619 · Careo, reconstitución de hechos y diligencias de contrastación de versiones** — Explica cómo se contrastan versiones distintas mediante careos y reconstrucciones y cuáles son sus límites.  
+- **1619 · Prueba electrónica y su incorporación al proceso** — Explica cómo se presentan correos, mensajes y otros datos digitales y qué problemas de autenticidad pueden surgir.  
   <sub>[← 1618](#clase-1618) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1620 →](#clase-1620)</sub>
 <a id="clase-1620"></a>
-- **1620 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **1620 · Sesgos cognitivos y errores en la valoración de la prueba** — Presenta los errores de pensamiento que afectan a quien valora la prueba y cómo reducirlos.  
   <sub>[← 1619](#clase-1619) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1621 →](#clase-1621)</sub>
 <a id="clase-1621"></a>
-- **1621 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **1621 · Diseño de una estrategia probatoria a partir de la teoría del caso** — Enseña a seleccionar las pruebas según la historia que se quiere demostrar.  
   <sub>[← 1620](#clase-1620) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1622 →](#clase-1622)</sub>
 <a id="clase-1622"></a>
-- **1622 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1621](#clase-1621) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1623 →](modulo-76.md#clase-1623)</sub>
+- **1622 · Consulta con peritos: selección, encargo, comunicaciones y límites** — Describe cómo elegir y encargar el trabajo a un perito y qué comunicaciones son adecuadas.  
+  <sub>[← 1621](#clase-1621) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1623 →](#clase-1623)</sub>
+<a id="clase-1623"></a>
+- **1623 · Revisión crítica de informes periciales y de evidencia forense** — Enseña a leer críticamente un informe pericial y a detectar sus debilidades.  
+  <sub>[← 1622](#clase-1622) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1624 →](#clase-1624)</sub>
+<a id="clase-1624"></a>
+- **1624 · Declaraciones juradas y declaraciones escritas como material probatorio** — Explica cuándo y cómo se usan declaraciones escritas o juradas como prueba y cuáles son sus límites.  
+  <sub>[← 1623](#clase-1623) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1625 →](#clase-1625)</sub>
+<a id="clase-1625"></a>
+- **1625 · Exhibición de documentos, oficios y citación de terceros en el proceso chileno** — Presenta cómo se pide a la otra parte o a terceros que entreguen documentos o información en un juicio chileno.  
+  <sub>[← 1624](#clase-1624) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1626 →](#clase-1626)</sub>
+<a id="clase-1626"></a>
+- **1626 · Preservación de evidencia y deber de conservación en litigios** — Explica si existe en Chile un deber de conservar información cuando se prevé un litigio (PENDIENTE DE VERIFICAR en la fuente oficial) y lo contrasta con el legal hold del sistema estadounidense visto en derecho comparado.  
+  <sub>[← 1625](#clase-1625) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1627 →](#clase-1627)</sub>
+<a id="clase-1627"></a>
+- **1627 · Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial** — Enseña cómo cuestionar la credibilidad de un testigo, un documento o un perito dentro de las reglas.  
+  <sub>[← 1626](#clase-1626) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1628 →](#clase-1628)</sub>
+<a id="clase-1628"></a>
+- **1628 · Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad** — Describe cómo se inventaría, registra y protege la evidencia, incluida la digital, durante el caso.  
+  <sub>[← 1627](#clase-1627) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1629 →](#clase-1629)</sub>
+<a id="clase-1629"></a>
+- **1629 · Líneas de tiempo y mapas de actores en la preparación del caso** — Enseña a ordenar los hechos en el tiempo y a mapear a las personas que intervienen para preparar el caso.  
+  <sub>[← 1628](#clase-1628) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1630 →](#clase-1630)</sub>
+<a id="clase-1630"></a>
+- **1630 · Careo, reconstitución de hechos y diligencias de contrastación de versiones** — Explica cómo se contrastan versiones distintas mediante careos y reconstrucciones y cuáles son sus límites.  
+  <sub>[← 1629](#clase-1629) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1631 →](#clase-1631)</sub>
+<a id="clase-1631"></a>
+- **1631 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 1630](#clase-1630) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1632 →](#clase-1632)</sub>
+<a id="clase-1632"></a>
+- **1632 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 1631](#clase-1631) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1633 →](#clase-1633)</sub>
+<a id="clase-1633"></a>
+- **1633 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 1632](#clase-1632) · [⬆ Módulo 75](modulo-75.md) · [📘 Bloque H](../bloques/H/README.md) · [1634 →](modulo-76.md#clase-1634)</sub>
 
 ## 💡 Conceptos clave
 
@@ -217,34 +217,34 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1595 | Concepto y función de la prueba en el proceso | contenido | planificada |
-| 1596 | Objeto de la prueba y hechos controvertidos | contenido | planificada |
-| 1597 | Carga de la prueba y su distribución | contenido | planificada |
-| 1598 | Sistemas de valoración: prueba legal, libre y sana crítica | contenido | planificada |
-| 1599 | Estándares de prueba en materia civil y penal | contenido | planificada |
-| 1600 | Presunciones, indicios y prueba indirecta | contenido | planificada |
-| 1601 | Prueba documental e instrumentos públicos y privados | contenido | planificada |
-| 1602 | Prueba testimonial y psicología del testimonio | contenido | planificada |
-| 1603 | Confesión y declaración de parte | contenido | planificada |
-| 1604 | Prueba pericial y valoración de informes técnicos | contenido | planificada |
-| 1605 | Inspección personal del tribunal y otros medios | contenido | planificada |
-| 1606 | Prueba ilícita y exclusión de prueba | contenido | planificada |
-| 1607 | Cadena de custodia y conservación de la evidencia | contenido | planificada |
-| 1608 | Prueba electrónica y su incorporación al proceso | contenido | planificada |
-| 1609 | Sesgos cognitivos y errores en la valoración de la prueba | contenido | planificada |
-| 1610 | Diseño de una estrategia probatoria a partir de la teoría del caso | contenido | planificada |
-| 1611 | Consulta con peritos: selección, encargo, comunicaciones y límites | contenido | planificada |
-| 1612 | Revisión crítica de informes periciales y de evidencia forense | contenido | planificada |
-| 1613 | Declaraciones juradas y declaraciones escritas como material probatorio | contenido | planificada |
-| 1614 | Exhibición de documentos, oficios y citación de terceros en el proceso chileno | contenido | planificada |
-| 1615 | Preservación de evidencia y deber de conservación en litigios | contenido | planificada |
-| 1616 | Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial | contenido | planificada |
-| 1617 | Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad | contenido | planificada |
-| 1618 | Líneas de tiempo y mapas de actores en la preparación del caso | contenido | planificada |
-| 1619 | Careo, reconstitución de hechos y diligencias de contrastación de versiones | contenido | planificada |
-| 1620 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1621 | Evaluación aplicada | cierre | planificada |
-| 1622 | Integración y control de vigencia | cierre | planificada |
+| 1606 | Concepto y función de la prueba en el proceso | contenido | planificada |
+| 1607 | Objeto de la prueba y hechos controvertidos | contenido | planificada |
+| 1608 | Carga de la prueba y su distribución | contenido | planificada |
+| 1609 | Sistemas de valoración: prueba legal, libre y sana crítica | contenido | planificada |
+| 1610 | Estándares de prueba en materia civil y penal | contenido | planificada |
+| 1611 | Presunciones, indicios y prueba indirecta | contenido | planificada |
+| 1612 | Prueba documental e instrumentos públicos y privados | contenido | planificada |
+| 1613 | Prueba testimonial y psicología del testimonio | contenido | planificada |
+| 1614 | Confesión y declaración de parte | contenido | planificada |
+| 1615 | Prueba pericial y valoración de informes técnicos | contenido | planificada |
+| 1616 | Inspección personal del tribunal y otros medios | contenido | planificada |
+| 1617 | Prueba ilícita y exclusión de prueba | contenido | planificada |
+| 1618 | Cadena de custodia y conservación de la evidencia | contenido | planificada |
+| 1619 | Prueba electrónica y su incorporación al proceso | contenido | planificada |
+| 1620 | Sesgos cognitivos y errores en la valoración de la prueba | contenido | planificada |
+| 1621 | Diseño de una estrategia probatoria a partir de la teoría del caso | contenido | planificada |
+| 1622 | Consulta con peritos: selección, encargo, comunicaciones y límites | contenido | planificada |
+| 1623 | Revisión crítica de informes periciales y de evidencia forense | contenido | planificada |
+| 1624 | Declaraciones juradas y declaraciones escritas como material probatorio | contenido | planificada |
+| 1625 | Exhibición de documentos, oficios y citación de terceros en el proceso chileno | contenido | planificada |
+| 1626 | Preservación de evidencia y deber de conservación en litigios | contenido | planificada |
+| 1627 | Impugnación de pruebas: tacha de testigos, objeción de documentos y desacreditación pericial | contenido | planificada |
+| 1628 | Gestión de evidencia física y electrónica durante el caso: inventario, registro y trazabilidad | contenido | planificada |
+| 1629 | Líneas de tiempo y mapas de actores en la preparación del caso | contenido | planificada |
+| 1630 | Careo, reconstitución de hechos y diligencias de contrastación de versiones | contenido | planificada |
+| 1631 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 1632 | Evaluación aplicada | cierre | planificada |
+| 1633 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -294,8 +294,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1620. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1621, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 1631. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 1632, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

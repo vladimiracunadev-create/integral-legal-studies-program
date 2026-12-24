@@ -3,9 +3,9 @@
 
 # 📖 Diccionario · letra I
 
-**Integral Legal Studies Program · 95 módulos · 2.015 clases · Chile**
+**Integral Legal Studies Program · 95 módulos · 2.026 clases · Chile**
 
-[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.015-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.2.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![clases](https://img.shields.io/badge/clases-2.026-1d4ed8?style=flat-square)](../../curriculum/INDEX.md) [![módulos](https://img.shields.io/badge/módulos-95-7c3aed?style=flat-square)](../../curriculum/INDEX.md) [![jurisdicción](https://img.shields.io/badge/jurisdicción-Chile-b91c1c?style=flat-square)](../../docs/ALCANCE.md) [![contenido](https://img.shields.io/badge/contenido-CC%20BY--NC--SA%204.0-3fb950?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) · [📋 Clases](../../curriculum/INDEX.md) · [🧭 Rutas por rol](../../rutas/README.md) · [📖 Docs](../../docs/README.md) · [🏛️ Fuentes](../../docs/FUENTES-OFICIALES.md) · [❓ FAQ](../../docs/PREGUNTAS_FRECUENTES.md)
 
@@ -20,7 +20,7 @@
 
 > ⚠️ **Material de estudio, no es fuente.** Las definiciones orientan la lectura; para citar, verifica en la norma, la sentencia o la doctrina oficial vigente. Aún no las ha revisado una persona experta del área.
 
-**186 términos**, con la versión simple y la técnica.
+**188 términos**, con la versión simple y la técnica.
 
 ### identidad de género
 
@@ -633,6 +633,13 @@ Situación en que la suma asegurada es inferior al valor del interés asegurado,
 - **En simple:** Cuando se asegura un bien por menos de lo que vale y el seguro paga proporcionalmente menos.
 - **Módulos:** [55](../../curriculum/modulos/modulo-55.md)
 
+### ingeniería inversa de programas
+
+Análisis de una copia obtenida legalmente para conocer su funcionamiento, permitido solo para las finalidades y con los límites que la ley señala.
+
+- **En simple:** Estudiar un programa para entender cómo funciona.
+- **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
+
 ### ingeniería social
 
 Manipulación psicológica orientada a obtener información o acciones que vulneran la seguridad de un sistema.
@@ -1133,6 +1140,13 @@ Facultad de la Administración de dejar sin efecto, previa audiencia del interes
 - **En simple:** Cuando la propia Administración deja sin efecto un acto suyo por ser ilegal.
 - **No confundir con:** Se confunde con la revocación, que se basa en razones de conveniencia.
 - **Módulos:** [13](../../curriculum/modulos/modulo-13.md)
+
+### inventario de componentes de software
+
+Registro de dependencias, versiones y licencias de un proyecto, que permite auditar obligaciones y vulnerabilidades.
+
+- **En simple:** Lista de las piezas de terceros que usa un programa.
+- **Módulos:** [62](../../curriculum/modulos/modulo-62.md)
 
 ### inventario solemne
 
