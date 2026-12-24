@@ -16,7 +16,7 @@
 
 ![Módulo 05](../../assets/modulos/modulo-05.svg)
 
-**Bloque A · Fundamentos y método** · 12 clases (9 de contenido y 3 de cierre) · Clases 0069–0080 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 12 clases (9 de contenido y 3 de cierre) · Clases 05-01–05-12 · Jurisdicción principal: Chile
 
 [← Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 06 →](modulo-06.md)
 
@@ -52,42 +52,42 @@ Cuida el hábito de no «traducir» una expresión latina por lo que crees que s
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0069"></a>
-- **0069 · Características del lenguaje jurídico** — Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.  
-  <sub>[← 0068](modulo-04.md#clase-0068) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0070 →](#clase-0070)</sub>
-<a id="clase-0070"></a>
-- **0070 · Ambigüedad, vaguedad y textura abierta** — Explica por qué las palabras de la ley pueden tener más de un sentido o límites borrosos. Enseña a detectar el problema y a explicarlo antes de interpretarlo.  
-  <sub>[← 0069](#clase-0069) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0071 →](#clase-0071)</sub>
-<a id="clase-0071"></a>
-- **0071 · Definiciones legales y términos técnicos** — Enseña a diferenciar una definición que da la propia norma de una palabra usada en su sentido corriente. Sirve para no atribuir a un término un significado que no tiene.  
-  <sub>[← 0070](#clase-0070) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0072 →](#clase-0072)</sub>
-<a id="clase-0072"></a>
-- **0072 · Claridad y precisión en la redacción jurídica** — Presenta criterios para redactar sin ambigüedades: frases breves, términos consistentes y orden lógico. Se practica con la corrección de textos FICTICIOS.  
-  <sub>[← 0071](#clase-0071) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0073 →](#clase-0073)</sub>
-<a id="clase-0073"></a>
-- **0073 · Brocardos y máximas latinas de uso corriente** — Explica máximas latinas de uso corriente con su sentido actual y su origen. Sirve para reconocerlas en textos y evitar usarlas fuera de lugar.  
-  <sub>[← 0072](#clase-0072) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0074 →](#clase-0074)</sub>
-<a id="clase-0074"></a>
-- **0074 · Locuciones latinas procesales** — Presenta expresiones latinas del lenguaje procesal y su significado práctico. Sirve para leer resoluciones y escritos sin perder el hilo.  
-  <sub>[← 0073](#clase-0073) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0075 →](#clase-0075)</sub>
-<a id="clase-0075"></a>
-- **0075 · Expresiones latinas de uso en el Derecho civil** — Explica expresiones latinas propias del Derecho civil y cuándo se usan. Sirve para entender los manuales y comentarios de contratos y obligaciones.  
-  <sub>[← 0074](#clase-0074) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0076 →](#clase-0076)</sub>
-<a id="clase-0076"></a>
-- **0076 · Lenguaje claro y su aplicación a documentos jurídicos** — Enseña a transformar un documento oscuro en uno comprensible para cualquier persona, sin perder precisión jurídica. Se practica con ejemplos FICTICIOS.  
-  <sub>[← 0075](#clase-0075) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0077 →](#clase-0077)</sub>
-<a id="clase-0077"></a>
-- **0077 · Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico** — Introduce el vocabulario jurídico básico en inglés y los falsos amigos que confunden a quien lee en español. Sirve para leer fuentes extranjeras con cuidado.  
-  <sub>[← 0076](#clase-0076) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0078 →](#clase-0078)</sub>
-<a id="clase-0078"></a>
-- **0078 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0077](#clase-0077) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0079 →](#clase-0079)</sub>
-<a id="clase-0079"></a>
-- **0079 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0078](#clase-0078) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0080 →](#clase-0080)</sub>
-<a id="clase-0080"></a>
-- **0080 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0079](#clase-0079) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [0081 →](modulo-06.md#clase-0081)</sub>
+<a id="clase-05-01"></a>
+- **05-01 · Características del lenguaje jurídico** — Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.  
+  <sub>[← 04-16](modulo-04.md#clase-04-16) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-02 →](#clase-05-02)</sub>
+<a id="clase-05-02"></a>
+- **05-02 · Ambigüedad, vaguedad y textura abierta** — Explica por qué las palabras de la ley pueden tener más de un sentido o límites borrosos. Enseña a detectar el problema y a explicarlo antes de interpretarlo.  
+  <sub>[← 05-01](#clase-05-01) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-03 →](#clase-05-03)</sub>
+<a id="clase-05-03"></a>
+- **05-03 · Definiciones legales y términos técnicos** — Enseña a diferenciar una definición que da la propia norma de una palabra usada en su sentido corriente. Sirve para no atribuir a un término un significado que no tiene.  
+  <sub>[← 05-02](#clase-05-02) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-04 →](#clase-05-04)</sub>
+<a id="clase-05-04"></a>
+- **05-04 · Claridad y precisión en la redacción jurídica** — Presenta criterios para redactar sin ambigüedades: frases breves, términos consistentes y orden lógico. Se practica con la corrección de textos FICTICIOS.  
+  <sub>[← 05-03](#clase-05-03) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-05 →](#clase-05-05)</sub>
+<a id="clase-05-05"></a>
+- **05-05 · Brocardos y máximas latinas de uso corriente** — Explica máximas latinas de uso corriente con su sentido actual y su origen. Sirve para reconocerlas en textos y evitar usarlas fuera de lugar.  
+  <sub>[← 05-04](#clase-05-04) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-06 →](#clase-05-06)</sub>
+<a id="clase-05-06"></a>
+- **05-06 · Locuciones latinas procesales** — Presenta expresiones latinas del lenguaje procesal y su significado práctico. Sirve para leer resoluciones y escritos sin perder el hilo.  
+  <sub>[← 05-05](#clase-05-05) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-07 →](#clase-05-07)</sub>
+<a id="clase-05-07"></a>
+- **05-07 · Expresiones latinas de uso en el Derecho civil** — Explica expresiones latinas propias del Derecho civil y cuándo se usan. Sirve para entender los manuales y comentarios de contratos y obligaciones.  
+  <sub>[← 05-06](#clase-05-06) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-08 →](#clase-05-08)</sub>
+<a id="clase-05-08"></a>
+- **05-08 · Lenguaje claro y su aplicación a documentos jurídicos** — Enseña a transformar un documento oscuro en uno comprensible para cualquier persona, sin perder precisión jurídica. Se practica con ejemplos FICTICIOS.  
+  <sub>[← 05-07](#clase-05-07) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-09 →](#clase-05-09)</sub>
+<a id="clase-05-09"></a>
+- **05-09 · Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico** — Introduce el vocabulario jurídico básico en inglés y los falsos amigos que confunden a quien lee en español. Sirve para leer fuentes extranjeras con cuidado.  
+  <sub>[← 05-08](#clase-05-08) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-10 →](#clase-05-10)</sub>
+<a id="clase-05-10"></a>
+- **05-10 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 05-09](#clase-05-09) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-11 →](#clase-05-11)</sub>
+<a id="clase-05-11"></a>
+- **05-11 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 05-10](#clase-05-10) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-12 →](#clase-05-12)</sub>
+<a id="clase-05-12"></a>
+- **05-12 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 05-11](#clase-05-11) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [06-01 →](modulo-06.md#clase-06-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -162,18 +162,18 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0069 | Características del lenguaje jurídico | contenido | planificada |
-| 0070 | Ambigüedad, vaguedad y textura abierta | contenido | planificada |
-| 0071 | Definiciones legales y términos técnicos | contenido | planificada |
-| 0072 | Claridad y precisión en la redacción jurídica | contenido | planificada |
-| 0073 | Brocardos y máximas latinas de uso corriente | contenido | planificada |
-| 0074 | Locuciones latinas procesales | contenido | planificada |
-| 0075 | Expresiones latinas de uso en el Derecho civil | contenido | planificada |
-| 0076 | Lenguaje claro y su aplicación a documentos jurídicos | contenido | planificada |
-| 0077 | Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico | contenido | planificada |
-| 0078 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0079 | Evaluación aplicada | cierre | planificada |
-| 0080 | Integración y control de vigencia | cierre | planificada |
+| 05-01 | Características del lenguaje jurídico | contenido | planificada |
+| 05-02 | Ambigüedad, vaguedad y textura abierta | contenido | planificada |
+| 05-03 | Definiciones legales y términos técnicos | contenido | planificada |
+| 05-04 | Claridad y precisión en la redacción jurídica | contenido | planificada |
+| 05-05 | Brocardos y máximas latinas de uso corriente | contenido | planificada |
+| 05-06 | Locuciones latinas procesales | contenido | planificada |
+| 05-07 | Expresiones latinas de uso en el Derecho civil | contenido | planificada |
+| 05-08 | Lenguaje claro y su aplicación a documentos jurídicos | contenido | planificada |
+| 05-09 | Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico | contenido | planificada |
+| 05-10 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 05-11 | Evaluación aplicada | cierre | planificada |
+| 05-12 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -222,8 +222,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0078. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0079, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 05-10. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 05-11, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

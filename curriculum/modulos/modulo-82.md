@@ -16,7 +16,7 @@
 
 ![Módulo 82](../../assets/modulos/modulo-82.svg)
 
-**Bloque H · Práctica profesional** · 39 clases (36 de contenido y 3 de cierre) · Clases 1774–1812 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 39 clases (36 de contenido y 3 de cierre) · Clases 82-01–82-39 · Jurisdicción principal: Chile
 
 [← Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 83 →](modulo-83.md)
 
@@ -56,123 +56,123 @@ Ningún caso usa personas ni expedientes reales; todos son FICTICIOS. Las reglas
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1774"></a>
-- **1774 · Metodología de la clínica jurídica** — Explica cómo funciona una clínica jurídica y qué se aprende al trabajar con casos simulados.  
-  <sub>[← 1773](modulo-81.md#clase-1773) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1775 →](#clase-1775)</sub>
-<a id="clase-1775"></a>
-- **1775 · Entrevista al cliente y levantamiento de hechos** — Enseña a conversar con un cliente ficticio, ordenar los hechos y detectar lo importante. Es la práctica con casos ficticios de lo que el módulo de gestión del estudio explica como relación con el cliente.  
-  <sub>[← 1774](#clase-1774) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1776 →](#clase-1776)</sub>
-<a id="clase-1776"></a>
-- **1776 · Análisis del caso y calificación jurídica** — Explica cómo transformar hechos en categorías jurídicas y escoger una calificación adecuada.  
-  <sub>[← 1775](#clase-1775) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1777 →](#clase-1777)</sub>
-<a id="clase-1777"></a>
-- **1777 · Investigación de normas y jurisprudencia aplicable** — Enseña a buscar normas y sentencias en fuentes oficiales y a registrar lo hallado.  
-  <sub>[← 1776](#clase-1776) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1778 →](#clase-1778)</sub>
-<a id="clase-1778"></a>
-- **1778 · Diseño de la estrategia procesal** — Muestra cómo fijar objetivos, elegir vías y planificar las etapas del caso.  
-  <sub>[← 1777](#clase-1777) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1779 →](#clase-1779)</sub>
-<a id="clase-1779"></a>
-- **1779 · Elaboración del expediente ficticio** — Enseña a armar un expediente simulado completo con sus documentos.  
-  <sub>[← 1778](#clase-1778) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1780 →](#clase-1780)</sub>
-<a id="clase-1780"></a>
-- **1780 · Redacción de la demanda o acusación del caso** — Guía la redacción del escrito inicial con base en los hechos y la norma.  
-  <sub>[← 1779](#clase-1779) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1781 →](#clase-1781)</sub>
-<a id="clase-1781"></a>
-- **1781 · Gestión de la prueba del caso** — Enseña a seleccionar, ordenar y presentar las pruebas de un caso simulado.  
-  <sub>[← 1780](#clase-1780) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1782 →](#clase-1782)</sub>
-<a id="clase-1782"></a>
-- **1782 · Simulación de audiencia** — Propone un ensayo de audiencia con roles y retroalimentación.  
-  <sub>[← 1781](#clase-1781) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1783 →](#clase-1783)</sub>
-<a id="clase-1783"></a>
-- **1783 · Negociación y salida alternativa del conflicto** — Explica cómo buscar un acuerdo o una salida distinta al juicio y cómo documentarla.  
-  <sub>[← 1782](#clase-1782) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1784 →](#clase-1784)</sub>
-<a id="clase-1784"></a>
-- **1784 · Informe al cliente y evaluación de riesgos** — Enseña cómo informar al cliente sobre opciones, probabilidades y riesgos.  
-  <sub>[← 1783](#clase-1783) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1785 →](#clase-1785)</sub>
-<a id="clase-1785"></a>
-- **1785 · Reflexión crítica sobre el desempeño** — Guía un ejercicio de autoevaluación para identificar logros y mejoras.  
-  <sub>[← 1784](#clase-1784) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1786 →](#clase-1786)</sub>
-<a id="clase-1786"></a>
-- **1786 · Clínica de interés público: litigio estratégico y trabajo con comunidades** — Presenta cómo se trabaja con comunidades y casos de impacto colectivo, con respeto y límites.  
-  <sub>[← 1785](#clase-1785) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1787 →](#clase-1787)</sub>
-<a id="clase-1787"></a>
-- **1787 · Investigación de hechos: plan de trabajo y reunión de fact-finding** — Enseña cómo planificar la búsqueda de hechos y conducir una reunión para reunirlos.  
-  <sub>[← 1786](#clase-1786) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1788 →](#clase-1788)</sub>
-<a id="clase-1788"></a>
-- **1788 · Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos** — Explica cómo contactar y entrevistar a testigos dentro de los límites éticos y cómo registrar lo dicho.  
-  <sub>[← 1787](#clase-1787) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1789 →](#clase-1789)</sub>
-<a id="clase-1789"></a>
-- **1789 · Revisión documental sistemática: índices, cronologías y hallazgos** — Enseña a ordenar documentos con índices, cronologías y conclusiones.  
-  <sub>[← 1788](#clase-1788) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1790 →](#clase-1790)</sub>
-<a id="clase-1790"></a>
-- **1790 · Simulación de conferencia previa y de deposición** — Propone una práctica con roles de reuniones previas y declaraciones fuera de la sala, instituciones del sistema estadounidense con fines comparados.  
-  <sub>[← 1789](#clase-1789) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1791 →](#clase-1791)</sub>
-<a id="clase-1791"></a>
-- **1791 · Juicio simulado completo (mock trial): diseño, roles y evaluación** — Guía el diseño, la ejecución y la evaluación de un juicio simulado de principio a fin.  
-  <sub>[← 1790](#clase-1790) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1792 →](#clase-1792)</sub>
-<a id="clase-1792"></a>
-- **1792 · Diseño de casos simulados de complejidad progresiva y rotación de roles** — Explica cómo construir casos de dificultad creciente y cómo rotar los roles.  
-  <sub>[← 1791](#clase-1791) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1793 →](#clase-1793)</sub>
-<a id="clase-1793"></a>
-- **1793 · Tribunal simulado de argumentación (moot court): escrito y alegato oral** — Enseña a preparar un escrito y a presentar un alegato en un torneo simulado.  
-  <sub>[← 1792](#clase-1792) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1794 →](#clase-1794)</sub>
-<a id="clase-1794"></a>
-- **1794 · Deposición simulada: preparación, examen y objeciones** — Propone una práctica de declaración simulada, institución del sistema estadounidense con fines comparados, con preparación, preguntas y objeciones.  
-  <sub>[← 1793](#clase-1793) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1795 →](#clase-1795)</sub>
-<a id="clase-1795"></a>
-- **1795 · Simulaciones de negociación, mediación y arbitraje con roles** — Guía ejercicios de negociación, mediación y arbitraje con roles diferenciados.  
-  <sub>[← 1794](#clase-1794) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1796 →](#clase-1796)</sub>
-<a id="clase-1796"></a>
-- **1796 · Audiencias simuladas progresivas: de la audiencia simple al juicio completo** — Presenta una secuencia de audiencias simuladas desde las más simples a las más complejas.  
-  <sub>[← 1795](#clase-1795) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1797 →](#clase-1797)</sub>
-<a id="clase-1797"></a>
-- **1797 · Revisión crítica por equipo contrario (red team) del caso** — Explica cómo un equipo revisa críticamente el caso desde el punto de vista contrario.  
-  <sub>[← 1796](#clase-1796) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1798 →](#clase-1798)</sub>
-<a id="clase-1798"></a>
-- **1798 · Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación** — Enseña cómo evaluar una simulación con rúbricas, observadores y retroalimentación útil.  
-  <sub>[← 1797](#clase-1797) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1799 →](#clase-1799)</sub>
-<a id="clase-1799"></a>
-- **1799 · Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo** — Guía reuniones para fijar objetivos, teoría del caso y plan de trabajo.  
-  <sub>[← 1798](#clase-1798) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1800 →](#clase-1800)</sub>
-<a id="clase-1800"></a>
-- **1800 · Estrategia de defensa y de acusación: decisiones clave y límites legítimos** — Presenta decisiones estratégicas de defensa y acusación y sus límites éticos.  
-  <sub>[← 1799](#clase-1799) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1801 →](#clase-1801)</sub>
-<a id="clase-1801"></a>
-- **1801 · Evaluación de la fortaleza del caso y análisis de riesgos procesales** — Enseña a estimar las fortalezas del caso y los riesgos de proceso.  
-  <sub>[← 1800](#clase-1800) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1802 →](#clase-1802)</sub>
-<a id="clase-1802"></a>
-- **1802 · Revisión de precedentes y de escritos antes de su presentación** — Explica cómo revisar escritos y antecedentes antes de presentarlos.  
-  <sub>[← 1801](#clase-1801) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1803 →](#clase-1803)</sub>
-<a id="clase-1803"></a>
-- **1803 · Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso** — Propone una reunión de decisión con un cliente ficticio ante una situación jurídica grave.  
-  <sub>[← 1802](#clase-1802) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1804 →](#clase-1804)</sub>
-<a id="clase-1804"></a>
-- **1804 · Matrices y árboles de decisión y análisis de costos y beneficios en la litigación** — Presenta herramientas gráficas para comparar opciones y calcular costos y beneficios.  
-  <sub>[← 1803](#clase-1803) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1805 →](#clase-1805)</sub>
-<a id="clase-1805"></a>
-- **1805 · Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire** — Propone una práctica comparada de audiencias penales estadounidenses con roles y objetivos.  
-  <sub>[← 1804](#clase-1804) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1806 →](#clase-1806)</sub>
-<a id="clase-1806"></a>
-- **1806 · Simulación de audiencias penales chilenas: control de detención y formalización** — Propone una práctica de audiencias penales chilenas, centrada en control de detención y formalización.  
-  <sub>[← 1805](#clase-1805) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1807 →](#clase-1807)</sub>
-<a id="clase-1807"></a>
-- **1807 · Simulación de audiencia laboral: preparatoria, conciliación y juicio** — Propone una práctica de audiencia laboral con sus etapas principales.  
-  <sub>[← 1806](#clase-1806) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1808 →](#clase-1808)</sub>
-<a id="clase-1808"></a>
-- **1808 · Simulación de comparendo civil: conciliación y prueba testimonial** — Propone una práctica de audiencia civil con conciliación y prueba de testigos.  
-  <sub>[← 1807](#clase-1807) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1809 →](#clase-1809)</sub>
-<a id="clase-1809"></a>
-- **1809 · Simulación de audiencia de familia: alimentos y cuidado personal** — Propone una práctica de audiencia de familia sobre alimentos y cuidado personal con casos ficticios.  
-  <sub>[← 1808](#clase-1808) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1810 →](#clase-1810)</sub>
-<a id="clase-1810"></a>
-- **1810 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1809](#clase-1809) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1811 →](#clase-1811)</sub>
-<a id="clase-1811"></a>
-- **1811 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1810](#clase-1810) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1812 →](#clase-1812)</sub>
-<a id="clase-1812"></a>
-- **1812 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1811](#clase-1811) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [1813 →](modulo-83.md#clase-1813)</sub>
+<a id="clase-82-01"></a>
+- **82-01 · Metodología de la clínica jurídica** — Explica cómo funciona una clínica jurídica y qué se aprende al trabajar con casos simulados.  
+  <sub>[← 81-13](modulo-81.md#clase-81-13) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-02 →](#clase-82-02)</sub>
+<a id="clase-82-02"></a>
+- **82-02 · Entrevista al cliente y levantamiento de hechos** — Enseña a conversar con un cliente ficticio, ordenar los hechos y detectar lo importante. Es la práctica con casos ficticios de lo que el módulo de gestión del estudio explica como relación con el cliente.  
+  <sub>[← 82-01](#clase-82-01) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-03 →](#clase-82-03)</sub>
+<a id="clase-82-03"></a>
+- **82-03 · Análisis del caso y calificación jurídica** — Explica cómo transformar hechos en categorías jurídicas y escoger una calificación adecuada.  
+  <sub>[← 82-02](#clase-82-02) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-04 →](#clase-82-04)</sub>
+<a id="clase-82-04"></a>
+- **82-04 · Investigación de normas y jurisprudencia aplicable** — Enseña a buscar normas y sentencias en fuentes oficiales y a registrar lo hallado.  
+  <sub>[← 82-03](#clase-82-03) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-05 →](#clase-82-05)</sub>
+<a id="clase-82-05"></a>
+- **82-05 · Diseño de la estrategia procesal** — Muestra cómo fijar objetivos, elegir vías y planificar las etapas del caso.  
+  <sub>[← 82-04](#clase-82-04) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-06 →](#clase-82-06)</sub>
+<a id="clase-82-06"></a>
+- **82-06 · Elaboración del expediente ficticio** — Enseña a armar un expediente simulado completo con sus documentos.  
+  <sub>[← 82-05](#clase-82-05) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-07 →](#clase-82-07)</sub>
+<a id="clase-82-07"></a>
+- **82-07 · Redacción de la demanda o acusación del caso** — Guía la redacción del escrito inicial con base en los hechos y la norma.  
+  <sub>[← 82-06](#clase-82-06) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-08 →](#clase-82-08)</sub>
+<a id="clase-82-08"></a>
+- **82-08 · Gestión de la prueba del caso** — Enseña a seleccionar, ordenar y presentar las pruebas de un caso simulado.  
+  <sub>[← 82-07](#clase-82-07) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-09 →](#clase-82-09)</sub>
+<a id="clase-82-09"></a>
+- **82-09 · Simulación de audiencia** — Propone un ensayo de audiencia con roles y retroalimentación.  
+  <sub>[← 82-08](#clase-82-08) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-10 →](#clase-82-10)</sub>
+<a id="clase-82-10"></a>
+- **82-10 · Negociación y salida alternativa del conflicto** — Explica cómo buscar un acuerdo o una salida distinta al juicio y cómo documentarla.  
+  <sub>[← 82-09](#clase-82-09) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-11 →](#clase-82-11)</sub>
+<a id="clase-82-11"></a>
+- **82-11 · Informe al cliente y evaluación de riesgos** — Enseña cómo informar al cliente sobre opciones, probabilidades y riesgos.  
+  <sub>[← 82-10](#clase-82-10) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-12 →](#clase-82-12)</sub>
+<a id="clase-82-12"></a>
+- **82-12 · Reflexión crítica sobre el desempeño** — Guía un ejercicio de autoevaluación para identificar logros y mejoras.  
+  <sub>[← 82-11](#clase-82-11) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-13 →](#clase-82-13)</sub>
+<a id="clase-82-13"></a>
+- **82-13 · Clínica de interés público: litigio estratégico y trabajo con comunidades** — Presenta cómo se trabaja con comunidades y casos de impacto colectivo, con respeto y límites.  
+  <sub>[← 82-12](#clase-82-12) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-14 →](#clase-82-14)</sub>
+<a id="clase-82-14"></a>
+- **82-14 · Investigación de hechos: plan de trabajo y reunión de fact-finding** — Enseña cómo planificar la búsqueda de hechos y conducir una reunión para reunirlos.  
+  <sub>[← 82-13](#clase-82-13) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-15 →](#clase-82-15)</sub>
+<a id="clase-82-15"></a>
+- **82-15 · Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos** — Explica cómo contactar y entrevistar a testigos dentro de los límites éticos y cómo registrar lo dicho.  
+  <sub>[← 82-14](#clase-82-14) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-16 →](#clase-82-16)</sub>
+<a id="clase-82-16"></a>
+- **82-16 · Revisión documental sistemática: índices, cronologías y hallazgos** — Enseña a ordenar documentos con índices, cronologías y conclusiones.  
+  <sub>[← 82-15](#clase-82-15) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-17 →](#clase-82-17)</sub>
+<a id="clase-82-17"></a>
+- **82-17 · Simulación de conferencia previa y de deposición** — Propone una práctica con roles de reuniones previas y declaraciones fuera de la sala, instituciones del sistema estadounidense con fines comparados.  
+  <sub>[← 82-16](#clase-82-16) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-18 →](#clase-82-18)</sub>
+<a id="clase-82-18"></a>
+- **82-18 · Juicio simulado completo (mock trial): diseño, roles y evaluación** — Guía el diseño, la ejecución y la evaluación de un juicio simulado de principio a fin.  
+  <sub>[← 82-17](#clase-82-17) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-19 →](#clase-82-19)</sub>
+<a id="clase-82-19"></a>
+- **82-19 · Diseño de casos simulados de complejidad progresiva y rotación de roles** — Explica cómo construir casos de dificultad creciente y cómo rotar los roles.  
+  <sub>[← 82-18](#clase-82-18) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-20 →](#clase-82-20)</sub>
+<a id="clase-82-20"></a>
+- **82-20 · Tribunal simulado de argumentación (moot court): escrito y alegato oral** — Enseña a preparar un escrito y a presentar un alegato en un torneo simulado.  
+  <sub>[← 82-19](#clase-82-19) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-21 →](#clase-82-21)</sub>
+<a id="clase-82-21"></a>
+- **82-21 · Deposición simulada: preparación, examen y objeciones** — Propone una práctica de declaración simulada, institución del sistema estadounidense con fines comparados, con preparación, preguntas y objeciones.  
+  <sub>[← 82-20](#clase-82-20) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-22 →](#clase-82-22)</sub>
+<a id="clase-82-22"></a>
+- **82-22 · Simulaciones de negociación, mediación y arbitraje con roles** — Guía ejercicios de negociación, mediación y arbitraje con roles diferenciados.  
+  <sub>[← 82-21](#clase-82-21) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-23 →](#clase-82-23)</sub>
+<a id="clase-82-23"></a>
+- **82-23 · Audiencias simuladas progresivas: de la audiencia simple al juicio completo** — Presenta una secuencia de audiencias simuladas desde las más simples a las más complejas.  
+  <sub>[← 82-22](#clase-82-22) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-24 →](#clase-82-24)</sub>
+<a id="clase-82-24"></a>
+- **82-24 · Revisión crítica por equipo contrario (red team) del caso** — Explica cómo un equipo revisa críticamente el caso desde el punto de vista contrario.  
+  <sub>[← 82-23](#clase-82-23) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-25 →](#clase-82-25)</sub>
+<a id="clase-82-25"></a>
+- **82-25 · Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación** — Enseña cómo evaluar una simulación con rúbricas, observadores y retroalimentación útil.  
+  <sub>[← 82-24](#clase-82-24) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-26 →](#clase-82-26)</sub>
+<a id="clase-82-26"></a>
+- **82-26 · Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo** — Guía reuniones para fijar objetivos, teoría del caso y plan de trabajo.  
+  <sub>[← 82-25](#clase-82-25) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-27 →](#clase-82-27)</sub>
+<a id="clase-82-27"></a>
+- **82-27 · Estrategia de defensa y de acusación: decisiones clave y límites legítimos** — Presenta decisiones estratégicas de defensa y acusación y sus límites éticos.  
+  <sub>[← 82-26](#clase-82-26) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-28 →](#clase-82-28)</sub>
+<a id="clase-82-28"></a>
+- **82-28 · Evaluación de la fortaleza del caso y análisis de riesgos procesales** — Enseña a estimar las fortalezas del caso y los riesgos de proceso.  
+  <sub>[← 82-27](#clase-82-27) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-29 →](#clase-82-29)</sub>
+<a id="clase-82-29"></a>
+- **82-29 · Revisión de precedentes y de escritos antes de su presentación** — Explica cómo revisar escritos y antecedentes antes de presentarlos.  
+  <sub>[← 82-28](#clase-82-28) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-30 →](#clase-82-30)</sub>
+<a id="clase-82-30"></a>
+- **82-30 · Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso** — Propone una reunión de decisión con un cliente ficticio ante una situación jurídica grave.  
+  <sub>[← 82-29](#clase-82-29) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-31 →](#clase-82-31)</sub>
+<a id="clase-82-31"></a>
+- **82-31 · Matrices y árboles de decisión y análisis de costos y beneficios en la litigación** — Presenta herramientas gráficas para comparar opciones y calcular costos y beneficios.  
+  <sub>[← 82-30](#clase-82-30) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-32 →](#clase-82-32)</sub>
+<a id="clase-82-32"></a>
+- **82-32 · Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire** — Propone una práctica comparada de audiencias penales estadounidenses con roles y objetivos.  
+  <sub>[← 82-31](#clase-82-31) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-33 →](#clase-82-33)</sub>
+<a id="clase-82-33"></a>
+- **82-33 · Simulación de audiencias penales chilenas: control de detención y formalización** — Propone una práctica de audiencias penales chilenas, centrada en control de detención y formalización.  
+  <sub>[← 82-32](#clase-82-32) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-34 →](#clase-82-34)</sub>
+<a id="clase-82-34"></a>
+- **82-34 · Simulación de audiencia laboral: preparatoria, conciliación y juicio** — Propone una práctica de audiencia laboral con sus etapas principales.  
+  <sub>[← 82-33](#clase-82-33) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-35 →](#clase-82-35)</sub>
+<a id="clase-82-35"></a>
+- **82-35 · Simulación de comparendo civil: conciliación y prueba testimonial** — Propone una práctica de audiencia civil con conciliación y prueba de testigos.  
+  <sub>[← 82-34](#clase-82-34) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-36 →](#clase-82-36)</sub>
+<a id="clase-82-36"></a>
+- **82-36 · Simulación de audiencia de familia: alimentos y cuidado personal** — Propone una práctica de audiencia de familia sobre alimentos y cuidado personal con casos ficticios.  
+  <sub>[← 82-35](#clase-82-35) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-37 →](#clase-82-37)</sub>
+<a id="clase-82-37"></a>
+- **82-37 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 82-36](#clase-82-36) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-38 →](#clase-82-38)</sub>
+<a id="clase-82-38"></a>
+- **82-38 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 82-37](#clase-82-37) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [82-39 →](#clase-82-39)</sub>
+<a id="clase-82-39"></a>
+- **82-39 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 82-38](#clase-82-38) · [⬆ Módulo 82](modulo-82.md) · [📘 Bloque H](../bloques/H/README.md) · [83-01 →](modulo-83.md#clase-83-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -251,45 +251,45 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1774 | Metodología de la clínica jurídica | contenido | planificada |
-| 1775 | Entrevista al cliente y levantamiento de hechos | contenido | planificada |
-| 1776 | Análisis del caso y calificación jurídica | contenido | planificada |
-| 1777 | Investigación de normas y jurisprudencia aplicable | contenido | planificada |
-| 1778 | Diseño de la estrategia procesal | contenido | planificada |
-| 1779 | Elaboración del expediente ficticio | contenido | planificada |
-| 1780 | Redacción de la demanda o acusación del caso | contenido | planificada |
-| 1781 | Gestión de la prueba del caso | contenido | planificada |
-| 1782 | Simulación de audiencia | contenido | planificada |
-| 1783 | Negociación y salida alternativa del conflicto | contenido | planificada |
-| 1784 | Informe al cliente y evaluación de riesgos | contenido | planificada |
-| 1785 | Reflexión crítica sobre el desempeño | contenido | planificada |
-| 1786 | Clínica de interés público: litigio estratégico y trabajo con comunidades | contenido | planificada |
-| 1787 | Investigación de hechos: plan de trabajo y reunión de fact-finding | contenido | planificada |
-| 1788 | Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos | contenido | planificada |
-| 1789 | Revisión documental sistemática: índices, cronologías y hallazgos | contenido | planificada |
-| 1790 | Simulación de conferencia previa y de deposición | contenido | planificada |
-| 1791 | Juicio simulado completo (mock trial): diseño, roles y evaluación | contenido | planificada |
-| 1792 | Diseño de casos simulados de complejidad progresiva y rotación de roles | contenido | planificada |
-| 1793 | Tribunal simulado de argumentación (moot court): escrito y alegato oral | contenido | planificada |
-| 1794 | Deposición simulada: preparación, examen y objeciones | contenido | planificada |
-| 1795 | Simulaciones de negociación, mediación y arbitraje con roles | contenido | planificada |
-| 1796 | Audiencias simuladas progresivas: de la audiencia simple al juicio completo | contenido | planificada |
-| 1797 | Revisión crítica por equipo contrario (red team) del caso | contenido | planificada |
-| 1798 | Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación | contenido | planificada |
-| 1799 | Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo | contenido | planificada |
-| 1800 | Estrategia de defensa y de acusación: decisiones clave y límites legítimos | contenido | planificada |
-| 1801 | Evaluación de la fortaleza del caso y análisis de riesgos procesales | contenido | planificada |
-| 1802 | Revisión de precedentes y de escritos antes de su presentación | contenido | planificada |
-| 1803 | Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso | contenido | planificada |
-| 1804 | Matrices y árboles de decisión y análisis de costos y beneficios en la litigación | contenido | planificada |
-| 1805 | Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire | contenido | planificada |
-| 1806 | Simulación de audiencias penales chilenas: control de detención y formalización | contenido | planificada |
-| 1807 | Simulación de audiencia laboral: preparatoria, conciliación y juicio | contenido | planificada |
-| 1808 | Simulación de comparendo civil: conciliación y prueba testimonial | contenido | planificada |
-| 1809 | Simulación de audiencia de familia: alimentos y cuidado personal | contenido | planificada |
-| 1810 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1811 | Evaluación aplicada | cierre | planificada |
-| 1812 | Integración y control de vigencia | cierre | planificada |
+| 82-01 | Metodología de la clínica jurídica | contenido | planificada |
+| 82-02 | Entrevista al cliente y levantamiento de hechos | contenido | planificada |
+| 82-03 | Análisis del caso y calificación jurídica | contenido | planificada |
+| 82-04 | Investigación de normas y jurisprudencia aplicable | contenido | planificada |
+| 82-05 | Diseño de la estrategia procesal | contenido | planificada |
+| 82-06 | Elaboración del expediente ficticio | contenido | planificada |
+| 82-07 | Redacción de la demanda o acusación del caso | contenido | planificada |
+| 82-08 | Gestión de la prueba del caso | contenido | planificada |
+| 82-09 | Simulación de audiencia | contenido | planificada |
+| 82-10 | Negociación y salida alternativa del conflicto | contenido | planificada |
+| 82-11 | Informe al cliente y evaluación de riesgos | contenido | planificada |
+| 82-12 | Reflexión crítica sobre el desempeño | contenido | planificada |
+| 82-13 | Clínica de interés público: litigio estratégico y trabajo con comunidades | contenido | planificada |
+| 82-14 | Investigación de hechos: plan de trabajo y reunión de fact-finding | contenido | planificada |
+| 82-15 | Entrevista a testigos en la preparación del caso: contacto, registro y límites éticos | contenido | planificada |
+| 82-16 | Revisión documental sistemática: índices, cronologías y hallazgos | contenido | planificada |
+| 82-17 | Simulación de conferencia previa y de deposición | contenido | planificada |
+| 82-18 | Juicio simulado completo (mock trial): diseño, roles y evaluación | contenido | planificada |
+| 82-19 | Diseño de casos simulados de complejidad progresiva y rotación de roles | contenido | planificada |
+| 82-20 | Tribunal simulado de argumentación (moot court): escrito y alegato oral | contenido | planificada |
+| 82-21 | Deposición simulada: preparación, examen y objeciones | contenido | planificada |
+| 82-22 | Simulaciones de negociación, mediación y arbitraje con roles | contenido | planificada |
+| 82-23 | Audiencias simuladas progresivas: de la audiencia simple al juicio completo | contenido | planificada |
+| 82-24 | Revisión crítica por equipo contrario (red team) del caso | contenido | planificada |
+| 82-25 | Evaluación objetiva de simulaciones: rúbricas, observadores y retroalimentación | contenido | planificada |
+| 82-26 | Reuniones de estrategia del caso y de litigación: objetivos, teoría y plan de trabajo | contenido | planificada |
+| 82-27 | Estrategia de defensa y de acusación: decisiones clave y límites legítimos | contenido | planificada |
+| 82-28 | Evaluación de la fortaleza del caso y análisis de riesgos procesales | contenido | planificada |
+| 82-29 | Revisión de precedentes y de escritos antes de su presentación | contenido | planificada |
+| 82-30 | Reunión de crisis jurídica y decisión con el cliente sobre el curso del caso | contenido | planificada |
+| 82-31 | Matrices y árboles de decisión y análisis de costos y beneficios en la litigación | contenido | planificada |
+| 82-32 | Simulación de audiencias penales estadounidenses: arraignment, fianza y voir dire | contenido | planificada |
+| 82-33 | Simulación de audiencias penales chilenas: control de detención y formalización | contenido | planificada |
+| 82-34 | Simulación de audiencia laboral: preparatoria, conciliación y juicio | contenido | planificada |
+| 82-35 | Simulación de comparendo civil: conciliación y prueba testimonial | contenido | planificada |
+| 82-36 | Simulación de audiencia de familia: alimentos y cuidado personal | contenido | planificada |
+| 82-37 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 82-38 | Evaluación aplicada | cierre | planificada |
+| 82-39 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -337,8 +337,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1810. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1811, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 82-37. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 82-38, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

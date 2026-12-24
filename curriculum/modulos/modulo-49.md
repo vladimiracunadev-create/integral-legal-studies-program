@@ -16,7 +16,7 @@
 
 ![Módulo 49](../../assets/modulos/modulo-49.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 11 clases (8 de contenido y 3 de cierre) · Clases 1046–1056 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 11 clases (8 de contenido y 3 de cierre) · Clases 49-01–49-11 · Jurisdicción principal: Chile
 
 [← Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 50 →](modulo-50.md)
 
@@ -56,39 +56,39 @@ Un hábito que ayuda es preguntar, ante cada documento, quién cede control, qui
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1046"></a>
-- **1046 · Elección de vehículo jurídico para emprender** — Compara las formas jurídicas posibles para un emprendimiento y muestra cómo cambian la responsabilidad, la entrada de inversionistas y la administración.  
-  <sub>[← 1045](modulo-48.md#clase-1045) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1047 →](#clase-1047)</sub>
-<a id="clase-1047"></a>
-- **1047 · Pacto de socios y fundadores** — Explica qué debe incluir un acuerdo entre fundadores, como roles, aportes y reglas de salida, y qué ocurre si uno de ellos se retira temprano.  
-  <sub>[← 1046](#clase-1046) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1048 →](#clase-1048)</sub>
-<a id="clase-1048"></a>
-- **1048 · Propiedad intelectual y cesión de activos al emprendimiento** — Enseña cómo asegurar que la empresa sea dueña de lo que crea y cómo se ceden válidamente los derechos de quien lo desarrolló antes.  
-  <sub>[← 1047](#clase-1047) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1049 →](#clase-1049)</sub>
-<a id="clase-1049"></a>
-- **1049 · Rondas de financiamiento y capital de riesgo** — Describe cómo se estructuran las rondas de inversión, qué etapas tienen y qué papel cumple cada inversionista.  
-  <sub>[← 1048](#clase-1048) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1050 →](#clase-1050)</sub>
-<a id="clase-1050"></a>
-- **1050 · Instrumentos de inversión: convertibles y acciones preferentes** — Explica dos instrumentos usados al invertir, los convertibles y las acciones preferentes, qué derechos dan y cómo se comparan.  
-  <sub>[← 1049](#clase-1049) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1051 →](#clase-1051)</sub>
-<a id="clase-1051"></a>
-- **1051 · Planes de opciones y compensación a equipos** — Presenta cómo se ofrece participación futura a quienes trabajan en el proyecto y qué debe cuidarse al diseñar esos planes.  
-  <sub>[← 1050](#clase-1050) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1052 →](#clase-1052)</sub>
-<a id="clase-1052"></a>
-- **1052 · Valorización y cláusulas de protección del inversionista** — Explica cómo se valora una empresa joven y qué cláusulas, como las preferencias de pago, buscan proteger al inversionista.  
-  <sub>[← 1051](#clase-1051) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1053 →](#clase-1053)</sub>
-<a id="clase-1053"></a>
-- **1053 · Salidas del emprendimiento y financiamiento colectivo** — Describe las formas de salir de una inversión, como la venta o la fusión, y cómo funciona el financiamiento colectivo entre muchas personas.  
-  <sub>[← 1052](#clase-1052) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1054 →](#clase-1054)</sub>
-<a id="clase-1054"></a>
-- **1054 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1053](#clase-1053) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1055 →](#clase-1055)</sub>
-<a id="clase-1055"></a>
-- **1055 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1054](#clase-1054) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1056 →](#clase-1056)</sub>
-<a id="clase-1056"></a>
-- **1056 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1055](#clase-1055) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [1057 →](modulo-50.md#clase-1057)</sub>
+<a id="clase-49-01"></a>
+- **49-01 · Elección de vehículo jurídico para emprender** — Compara las formas jurídicas posibles para un emprendimiento y muestra cómo cambian la responsabilidad, la entrada de inversionistas y la administración.  
+  <sub>[← 48-29](modulo-48.md#clase-48-29) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [49-02 →](#clase-49-02)</sub>
+<a id="clase-49-02"></a>
+- **49-02 · Pacto de socios y fundadores** — Explica qué debe incluir un acuerdo entre fundadores, como roles, aportes y reglas de salida, y qué ocurre si uno de ellos se retira temprano.  
+  <sub>[← 49-01](#clase-49-01) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [49-03 →](#clase-49-03)</sub>
+<a id="clase-49-03"></a>
+- **49-03 · Propiedad intelectual y cesión de activos al emprendimiento** — Enseña cómo asegurar que la empresa sea dueña de lo que crea y cómo se ceden válidamente los derechos de quien lo desarrolló antes.  
+  <sub>[← 49-02](#clase-49-02) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [49-04 →](#clase-49-04)</sub>
+<a id="clase-49-04"></a>
+- **49-04 · Rondas de financiamiento y capital de riesgo** — Describe cómo se estructuran las rondas de inversión, qué etapas tienen y qué papel cumple cada inversionista.  
+  <sub>[← 49-03](#clase-49-03) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [49-05 →](#clase-49-05)</sub>
+<a id="clase-49-05"></a>
+- **49-05 · Instrumentos de inversión: convertibles y acciones preferentes** — Explica dos instrumentos usados al invertir, los convertibles y las acciones preferentes, qué derechos dan y cómo se comparan.  
+  <sub>[← 49-04](#clase-49-04) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [49-06 →](#clase-49-06)</sub>
+<a id="clase-49-06"></a>
+- **49-06 · Planes de opciones y compensación a equipos** — Presenta cómo se ofrece participación futura a quienes trabajan en el proyecto y qué debe cuidarse al diseñar esos planes.  
+  <sub>[← 49-05](#clase-49-05) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [49-07 →](#clase-49-07)</sub>
+<a id="clase-49-07"></a>
+- **49-07 · Valorización y cláusulas de protección del inversionista** — Explica cómo se valora una empresa joven y qué cláusulas, como las preferencias de pago, buscan proteger al inversionista.  
+  <sub>[← 49-06](#clase-49-06) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [49-08 →](#clase-49-08)</sub>
+<a id="clase-49-08"></a>
+- **49-08 · Salidas del emprendimiento y financiamiento colectivo** — Describe las formas de salir de una inversión, como la venta o la fusión, y cómo funciona el financiamiento colectivo entre muchas personas.  
+  <sub>[← 49-07](#clase-49-07) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [49-09 →](#clase-49-09)</sub>
+<a id="clase-49-09"></a>
+- **49-09 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 49-08](#clase-49-08) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [49-10 →](#clase-49-10)</sub>
+<a id="clase-49-10"></a>
+- **49-10 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 49-09](#clase-49-09) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [49-11 →](#clase-49-11)</sub>
+<a id="clase-49-11"></a>
+- **49-11 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 49-10](#clase-49-10) · [⬆ Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [50-01 →](modulo-50.md#clase-50-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -164,17 +164,17 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1046 | Elección de vehículo jurídico para emprender | contenido | planificada |
-| 1047 | Pacto de socios y fundadores | contenido | planificada |
-| 1048 | Propiedad intelectual y cesión de activos al emprendimiento | contenido | planificada |
-| 1049 | Rondas de financiamiento y capital de riesgo | contenido | planificada |
-| 1050 | Instrumentos de inversión: convertibles y acciones preferentes | contenido | planificada |
-| 1051 | Planes de opciones y compensación a equipos | contenido | planificada |
-| 1052 | Valorización y cláusulas de protección del inversionista | contenido | planificada |
-| 1053 | Salidas del emprendimiento y financiamiento colectivo | contenido | planificada |
-| 1054 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1055 | Evaluación aplicada | cierre | planificada |
-| 1056 | Integración y control de vigencia | cierre | planificada |
+| 49-01 | Elección de vehículo jurídico para emprender | contenido | planificada |
+| 49-02 | Pacto de socios y fundadores | contenido | planificada |
+| 49-03 | Propiedad intelectual y cesión de activos al emprendimiento | contenido | planificada |
+| 49-04 | Rondas de financiamiento y capital de riesgo | contenido | planificada |
+| 49-05 | Instrumentos de inversión: convertibles y acciones preferentes | contenido | planificada |
+| 49-06 | Planes de opciones y compensación a equipos | contenido | planificada |
+| 49-07 | Valorización y cláusulas de protección del inversionista | contenido | planificada |
+| 49-08 | Salidas del emprendimiento y financiamiento colectivo | contenido | planificada |
+| 49-09 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 49-10 | Evaluación aplicada | cierre | planificada |
+| 49-11 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -208,8 +208,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1054. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1055, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 49-09. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 49-10, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -16,7 +16,7 @@
 
 ![Módulo 06](../../assets/modulos/modulo-06.svg)
 
-**Bloque A · Fundamentos y método** · 14 clases (11 de contenido y 3 de cierre) · Clases 0081–0094 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 14 clases (11 de contenido y 3 de cierre) · Clases 06-01–06-14 · Jurisdicción principal: Chile
 
 [← Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 07 →](modulo-07.md)
 
@@ -52,48 +52,48 @@ Prepárate para probar métodos y quedarte con los que te sirvan; no todas las t
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0081"></a>
-- **0081 · Cómo se estructura un texto jurídico: ley, sentencia y manual** — Explica cómo se organizan una ley, una sentencia y un manual, y qué busca el lector en cada uno. Sirve para no leer los tres de la misma forma.  
-  <sub>[← 0080](modulo-05.md#clase-0080) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0082 →](#clase-0082)</sub>
-<a id="clase-0082"></a>
-- **0082 · Lectura profunda de una norma** — Enseña a leer una norma con calma: identificar sujetos, verbos y condiciones, y releer lo difícil. Se practica con una norma FICTICIA sencilla.  
-  <sub>[← 0081](#clase-0081) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0083 →](#clase-0083)</sub>
-<a id="clase-0083"></a>
-- **0083 · Lectura de una sentencia: hechos, cuestión y decisión** — Enseña a separar en una sentencia los hechos, la pregunta jurídica y la decisión. Sirve para resumirla sin perder lo esencial.  
-  <sub>[← 0082](#clase-0082) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0084 →](#clase-0084)</sub>
-<a id="clase-0084"></a>
-- **0084 · Lectura acelerada con control de comprensión** — Presenta técnicas para leer más rápido sin dejar de entender, con preguntas de control. Sirve para repasar textos largos con criterio.  
-  <sub>[← 0083](#clase-0083) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0085 →](#clase-0085)</sub>
-<a id="clase-0085"></a>
-- **0085 · Anotación activa y subrayado útil** — Enseña a marcar lo importante y a escribir notas al margen que luego sirvan. Sirve para dejar de subrayar todo y empezar a leer con una pregunta en mente.  
-  <sub>[← 0084](#clase-0084) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0086 →](#clase-0086)</sub>
-<a id="clase-0086"></a>
-- **0086 · Mapas conceptuales y esquemas de instituciones** — Enseña a representar una institución jurídica en un esquema claro, con sus requisitos y efectos. Sirve para estudiar y para explicar a otros.  
-  <sub>[← 0085](#clase-0085) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0087 →](#clase-0087)</sub>
-<a id="clase-0087"></a>
-- **0087 · Notas de estudio y fichas jurídicas** — Muestra cómo hacer fichas con concepto, ejemplo, fuente y dudas. Sirve para tener un archivo propio y confiable de estudio.  
-  <sub>[← 0086](#clase-0086) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0088 →](#clase-0088)</sub>
-<a id="clase-0088"></a>
-- **0088 · Estudio espaciado y repaso activo** — Explica por qué repasar a intervalos funciona mejor que repetir de corrido y cómo organizarlo en la semana. Sirve para recordar durante meses y no solo la víspera.  
-  <sub>[← 0087](#clase-0087) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0089 →](#clase-0089)</sub>
-<a id="clase-0089"></a>
-- **0089 · Técnicas de memoria aplicadas a normas y conceptos** — Presenta técnicas como asociación, historias e imágenes aplicadas a listas de requisitos y conceptos. Se advierte que la memoria no reemplaza la comprensión.  
-  <sub>[← 0088](#clase-0088) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0090 →](#clase-0090)</sub>
-<a id="clase-0090"></a>
-- **0090 · Planificación del estudio y preparación de evaluaciones** — Enseña a repartir el tiempo, fijar metas semanales y practicar con preguntas de examen. Sirve para llegar con orden y calma a una prueba.  
-  <sub>[← 0089](#clase-0089) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0091 →](#clase-0091)</sub>
-<a id="clase-0091"></a>
-- **0091 · Preparación del examen de grado, la memoria y los concursos de ingreso** — Orienta sobre cómo prepararse para las instancias finales de la carrera y para concursos de ingreso. Se remite a las bases oficiales de cada proceso, que se verifican al desarrollar la clase.  
-  <sub>[← 0090](#clase-0090) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0092 →](#clase-0092)</sub>
-<a id="clase-0092"></a>
-- **0092 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0091](#clase-0091) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0093 →](#clase-0093)</sub>
-<a id="clase-0093"></a>
-- **0093 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0092](#clase-0092) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0094 →](#clase-0094)</sub>
-<a id="clase-0094"></a>
-- **0094 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0093](#clase-0093) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [0095 →](modulo-07.md#clase-0095)</sub>
+<a id="clase-06-01"></a>
+- **06-01 · Cómo se estructura un texto jurídico: ley, sentencia y manual** — Explica cómo se organizan una ley, una sentencia y un manual, y qué busca el lector en cada uno. Sirve para no leer los tres de la misma forma.  
+  <sub>[← 05-12](modulo-05.md#clase-05-12) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-02 →](#clase-06-02)</sub>
+<a id="clase-06-02"></a>
+- **06-02 · Lectura profunda de una norma** — Enseña a leer una norma con calma: identificar sujetos, verbos y condiciones, y releer lo difícil. Se practica con una norma FICTICIA sencilla.  
+  <sub>[← 06-01](#clase-06-01) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-03 →](#clase-06-03)</sub>
+<a id="clase-06-03"></a>
+- **06-03 · Lectura de una sentencia: hechos, cuestión y decisión** — Enseña a separar en una sentencia los hechos, la pregunta jurídica y la decisión. Sirve para resumirla sin perder lo esencial.  
+  <sub>[← 06-02](#clase-06-02) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-04 →](#clase-06-04)</sub>
+<a id="clase-06-04"></a>
+- **06-04 · Lectura acelerada con control de comprensión** — Presenta técnicas para leer más rápido sin dejar de entender, con preguntas de control. Sirve para repasar textos largos con criterio.  
+  <sub>[← 06-03](#clase-06-03) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-05 →](#clase-06-05)</sub>
+<a id="clase-06-05"></a>
+- **06-05 · Anotación activa y subrayado útil** — Enseña a marcar lo importante y a escribir notas al margen que luego sirvan. Sirve para dejar de subrayar todo y empezar a leer con una pregunta en mente.  
+  <sub>[← 06-04](#clase-06-04) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-06 →](#clase-06-06)</sub>
+<a id="clase-06-06"></a>
+- **06-06 · Mapas conceptuales y esquemas de instituciones** — Enseña a representar una institución jurídica en un esquema claro, con sus requisitos y efectos. Sirve para estudiar y para explicar a otros.  
+  <sub>[← 06-05](#clase-06-05) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-07 →](#clase-06-07)</sub>
+<a id="clase-06-07"></a>
+- **06-07 · Notas de estudio y fichas jurídicas** — Muestra cómo hacer fichas con concepto, ejemplo, fuente y dudas. Sirve para tener un archivo propio y confiable de estudio.  
+  <sub>[← 06-06](#clase-06-06) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-08 →](#clase-06-08)</sub>
+<a id="clase-06-08"></a>
+- **06-08 · Estudio espaciado y repaso activo** — Explica por qué repasar a intervalos funciona mejor que repetir de corrido y cómo organizarlo en la semana. Sirve para recordar durante meses y no solo la víspera.  
+  <sub>[← 06-07](#clase-06-07) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-09 →](#clase-06-09)</sub>
+<a id="clase-06-09"></a>
+- **06-09 · Técnicas de memoria aplicadas a normas y conceptos** — Presenta técnicas como asociación, historias e imágenes aplicadas a listas de requisitos y conceptos. Se advierte que la memoria no reemplaza la comprensión.  
+  <sub>[← 06-08](#clase-06-08) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-10 →](#clase-06-10)</sub>
+<a id="clase-06-10"></a>
+- **06-10 · Planificación del estudio y preparación de evaluaciones** — Enseña a repartir el tiempo, fijar metas semanales y practicar con preguntas de examen. Sirve para llegar con orden y calma a una prueba.  
+  <sub>[← 06-09](#clase-06-09) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-11 →](#clase-06-11)</sub>
+<a id="clase-06-11"></a>
+- **06-11 · Preparación del examen de grado, la memoria y los concursos de ingreso** — Orienta sobre cómo prepararse para las instancias finales de la carrera y para concursos de ingreso. Se remite a las bases oficiales de cada proceso, que se verifican al desarrollar la clase.  
+  <sub>[← 06-10](#clase-06-10) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-12 →](#clase-06-12)</sub>
+<a id="clase-06-12"></a>
+- **06-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 06-11](#clase-06-11) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-13 →](#clase-06-13)</sub>
+<a id="clase-06-13"></a>
+- **06-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 06-12](#clase-06-12) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [06-14 →](#clase-06-14)</sub>
+<a id="clase-06-14"></a>
+- **06-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 06-13](#clase-06-13) · [⬆ Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [07-01 →](modulo-07.md#clase-07-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -168,20 +168,20 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0081 | Cómo se estructura un texto jurídico: ley, sentencia y manual | contenido | planificada |
-| 0082 | Lectura profunda de una norma | contenido | planificada |
-| 0083 | Lectura de una sentencia: hechos, cuestión y decisión | contenido | planificada |
-| 0084 | Lectura acelerada con control de comprensión | contenido | planificada |
-| 0085 | Anotación activa y subrayado útil | contenido | planificada |
-| 0086 | Mapas conceptuales y esquemas de instituciones | contenido | planificada |
-| 0087 | Notas de estudio y fichas jurídicas | contenido | planificada |
-| 0088 | Estudio espaciado y repaso activo | contenido | planificada |
-| 0089 | Técnicas de memoria aplicadas a normas y conceptos | contenido | planificada |
-| 0090 | Planificación del estudio y preparación de evaluaciones | contenido | planificada |
-| 0091 | Preparación del examen de grado, la memoria y los concursos de ingreso | contenido | planificada |
-| 0092 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0093 | Evaluación aplicada | cierre | planificada |
-| 0094 | Integración y control de vigencia | cierre | planificada |
+| 06-01 | Cómo se estructura un texto jurídico: ley, sentencia y manual | contenido | planificada |
+| 06-02 | Lectura profunda de una norma | contenido | planificada |
+| 06-03 | Lectura de una sentencia: hechos, cuestión y decisión | contenido | planificada |
+| 06-04 | Lectura acelerada con control de comprensión | contenido | planificada |
+| 06-05 | Anotación activa y subrayado útil | contenido | planificada |
+| 06-06 | Mapas conceptuales y esquemas de instituciones | contenido | planificada |
+| 06-07 | Notas de estudio y fichas jurídicas | contenido | planificada |
+| 06-08 | Estudio espaciado y repaso activo | contenido | planificada |
+| 06-09 | Técnicas de memoria aplicadas a normas y conceptos | contenido | planificada |
+| 06-10 | Planificación del estudio y preparación de evaluaciones | contenido | planificada |
+| 06-11 | Preparación del examen de grado, la memoria y los concursos de ingreso | contenido | planificada |
+| 06-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 06-13 | Evaluación aplicada | cierre | planificada |
+| 06-14 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -228,8 +228,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0092. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0093, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 06-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 06-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

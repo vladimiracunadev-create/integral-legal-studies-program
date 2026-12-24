@@ -16,7 +16,7 @@
 
 ![Módulo 29](../../assets/modulos/modulo-29.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 0579–0596 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 18 clases (15 de contenido y 3 de cierre) · Clases 29-01–29-18 · Jurisdicción principal: Chile
 
 [← Módulo 28](modulo-28.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 30 →](modulo-30.md)
 
@@ -52,60 +52,60 @@ Mantén una disciplina de verificación: los aranceles, requisitos y procedimien
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0579"></a>
-- **0579 · Fe pública y su fundamento** — Explica por qué el Derecho da especial valor a ciertos documentos y por qué sirven.  
-  <sub>[← 0578](modulo-28.md#clase-0578) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0580 →](#clase-0580)</sub>
-<a id="clase-0580"></a>
-- **0580 · El Código Orgánico de Tribunales y los auxiliares de la administración de justicia** — Presenta qué cuerpo legal organiza a los tribunales y a sus auxiliares y qué hace cada uno de ellos; los textos se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0579](#clase-0579) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0581 →](#clase-0581)</sub>
-<a id="clase-0581"></a>
-- **0581 · Notarios: nombramiento y funciones** — Explica cómo se llega a ser notario y qué actos pueden autorizar; las reglas se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0580](#clase-0580) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0582 →](#clase-0582)</sub>
-<a id="clase-0582"></a>
-- **0582 · Escrituras públicas e instrumentos privados autorizados** — Distingue la escritura pública del instrumento privado autorizado por un notario y qué valor probatorio tiene cada uno.  
-  <sub>[← 0581](#clase-0581) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0583 →](#clase-0583)</sub>
-<a id="clase-0583"></a>
-- **0583 · Protocolización y firma electrónica** — Explica qué es la protocolización de un documento y qué efecto tiene, y menciona la firma electrónica solo como idea general; sus niveles y prestadores se estudian en la clase de firma electrónica avanzada.  
-  <sub>[← 0582](#clase-0582) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0584 →](#clase-0584)</sub>
-<a id="clase-0584"></a>
-- **0584 · Conservadores de Bienes Raíces** — Presenta el papel del registro de propiedad y cómo se hacen las inscripciones.  
-  <sub>[← 0583](#clase-0583) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0585 →](#clase-0585)</sub>
-<a id="clase-0585"></a>
-- **0585 · Registro de propiedad, hipotecas y prohibiciones** — Explica los registros que se llevan en el conservador y qué efectos tienen. Sirve para saber qué se puede comprobar con ellos.  
-  <sub>[← 0584](#clase-0584) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0586 →](#clase-0586)</sub>
-<a id="clase-0586"></a>
-- **0586 · Registro de comercio y otros registros públicos** — Presenta registros que dan publicidad a actos de empresas y otras materias.  
-  <sub>[← 0585](#clase-0585) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0587 →](#clase-0587)</sub>
-<a id="clase-0587"></a>
-- **0587 · Registro Civil: inscripciones de nacimiento, matrimonio y defunción** — Explica cómo se inscriben los hechos vitales y cómo se obtienen certificados.  
-  <sub>[← 0586](#clase-0586) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0588 →](#clase-0588)</sub>
-<a id="clase-0588"></a>
-- **0588 · Archivero judicial y funcionarios auxiliares** — Presenta el rol del archivero y de otros funcionarios que asisten a los tribunales.  
-  <sub>[← 0587](#clase-0587) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0589 →](#clase-0589)</sub>
-<a id="clase-0589"></a>
-- **0589 · Responsabilidad y fiscalización de la función notarial** — Explica cómo se controla a los notarios y cuándo responden por sus actos; los órganos competentes se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0588](#clase-0588) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0590 →](#clase-0590)</sub>
-<a id="clase-0590"></a>
-- **0590 · Firma electrónica avanzada, certificación y documento electrónico** — Detalla los niveles de firma electrónica, la certificación y el valor del documento electrónico como prueba; los prestadores y las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0589](#clase-0589) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0591 →](#clase-0591)</sub>
-<a id="clase-0591"></a>
-- **0591 · Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible** — Explica qué hace que un documento pruebe su fecha, su origen y sus efectos frente a terceros.  
-  <sub>[← 0590](#clase-0590) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0592 →](#clase-0592)</sub>
-<a id="clase-0592"></a>
-- **0592 · Poderes y mandatos notariales: otorgamiento, alcance y revocación** — Explica cómo se otorga un poder ante notario, qué alcance puede darse y cómo se revoca, con ejemplos FICTICIOS.  
-  <sub>[← 0591](#clase-0591) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0593 →](#clase-0593)</sub>
-<a id="clase-0593"></a>
-- **0593 · Legalización, apostilla y documentos destinados al extranjero** — Explica cómo se prepara un documento chileno para usarse en otro país y qué trámites de legalización o apostilla se requieren; se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0592](#clase-0592) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0594 →](#clase-0594)</sub>
-<a id="clase-0594"></a>
-- **0594 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0593](#clase-0593) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0595 →](#clase-0595)</sub>
-<a id="clase-0595"></a>
-- **0595 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0594](#clase-0594) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0596 →](#clase-0596)</sub>
-<a id="clase-0596"></a>
-- **0596 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0595](#clase-0595) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [0597 →](modulo-30.md#clase-0597)</sub>
+<a id="clase-29-01"></a>
+- **29-01 · Fe pública y su fundamento** — Explica por qué el Derecho da especial valor a ciertos documentos y por qué sirven.  
+  <sub>[← 28-36](modulo-28.md#clase-28-36) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-02 →](#clase-29-02)</sub>
+<a id="clase-29-02"></a>
+- **29-02 · El Código Orgánico de Tribunales y los auxiliares de la administración de justicia** — Presenta qué cuerpo legal organiza a los tribunales y a sus auxiliares y qué hace cada uno de ellos; los textos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 29-01](#clase-29-01) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-03 →](#clase-29-03)</sub>
+<a id="clase-29-03"></a>
+- **29-03 · Notarios: nombramiento y funciones** — Explica cómo se llega a ser notario y qué actos pueden autorizar; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 29-02](#clase-29-02) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-04 →](#clase-29-04)</sub>
+<a id="clase-29-04"></a>
+- **29-04 · Escrituras públicas e instrumentos privados autorizados** — Distingue la escritura pública del instrumento privado autorizado por un notario y qué valor probatorio tiene cada uno.  
+  <sub>[← 29-03](#clase-29-03) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-05 →](#clase-29-05)</sub>
+<a id="clase-29-05"></a>
+- **29-05 · Protocolización y firma electrónica** — Explica qué es la protocolización de un documento y qué efecto tiene, y menciona la firma electrónica solo como idea general; sus niveles y prestadores se estudian en la clase de firma electrónica avanzada.  
+  <sub>[← 29-04](#clase-29-04) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-06 →](#clase-29-06)</sub>
+<a id="clase-29-06"></a>
+- **29-06 · Conservadores de Bienes Raíces** — Presenta el papel del registro de propiedad y cómo se hacen las inscripciones.  
+  <sub>[← 29-05](#clase-29-05) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-07 →](#clase-29-07)</sub>
+<a id="clase-29-07"></a>
+- **29-07 · Registro de propiedad, hipotecas y prohibiciones** — Explica los registros que se llevan en el conservador y qué efectos tienen. Sirve para saber qué se puede comprobar con ellos.  
+  <sub>[← 29-06](#clase-29-06) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-08 →](#clase-29-08)</sub>
+<a id="clase-29-08"></a>
+- **29-08 · Registro de comercio y otros registros públicos** — Presenta registros que dan publicidad a actos de empresas y otras materias.  
+  <sub>[← 29-07](#clase-29-07) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-09 →](#clase-29-09)</sub>
+<a id="clase-29-09"></a>
+- **29-09 · Registro Civil: inscripciones de nacimiento, matrimonio y defunción** — Explica cómo se inscriben los hechos vitales y cómo se obtienen certificados.  
+  <sub>[← 29-08](#clase-29-08) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-10 →](#clase-29-10)</sub>
+<a id="clase-29-10"></a>
+- **29-10 · Archivero judicial y funcionarios auxiliares** — Presenta el rol del archivero y de otros funcionarios que asisten a los tribunales.  
+  <sub>[← 29-09](#clase-29-09) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-11 →](#clase-29-11)</sub>
+<a id="clase-29-11"></a>
+- **29-11 · Responsabilidad y fiscalización de la función notarial** — Explica cómo se controla a los notarios y cuándo responden por sus actos; los órganos competentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 29-10](#clase-29-10) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-12 →](#clase-29-12)</sub>
+<a id="clase-29-12"></a>
+- **29-12 · Firma electrónica avanzada, certificación y documento electrónico** — Detalla los niveles de firma electrónica, la certificación y el valor del documento electrónico como prueba; los prestadores y las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 29-11](#clase-29-11) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-13 →](#clase-29-13)</sub>
+<a id="clase-29-13"></a>
+- **29-13 · Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible** — Explica qué hace que un documento pruebe su fecha, su origen y sus efectos frente a terceros.  
+  <sub>[← 29-12](#clase-29-12) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-14 →](#clase-29-14)</sub>
+<a id="clase-29-14"></a>
+- **29-14 · Poderes y mandatos notariales: otorgamiento, alcance y revocación** — Explica cómo se otorga un poder ante notario, qué alcance puede darse y cómo se revoca, con ejemplos FICTICIOS.  
+  <sub>[← 29-13](#clase-29-13) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-15 →](#clase-29-15)</sub>
+<a id="clase-29-15"></a>
+- **29-15 · Legalización, apostilla y documentos destinados al extranjero** — Explica cómo se prepara un documento chileno para usarse en otro país y qué trámites de legalización o apostilla se requieren; se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 29-14](#clase-29-14) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-16 →](#clase-29-16)</sub>
+<a id="clase-29-16"></a>
+- **29-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 29-15](#clase-29-15) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-17 →](#clase-29-17)</sub>
+<a id="clase-29-17"></a>
+- **29-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 29-16](#clase-29-16) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [29-18 →](#clase-29-18)</sub>
+<a id="clase-29-18"></a>
+- **29-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 29-17](#clase-29-17) · [⬆ Módulo 29](modulo-29.md) · [📘 Bloque C](../bloques/C/README.md) · [30-01 →](modulo-30.md#clase-30-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -182,24 +182,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0579 | Fe pública y su fundamento | contenido | planificada |
-| 0580 | El Código Orgánico de Tribunales y los auxiliares de la administración de justicia | contenido | planificada |
-| 0581 | Notarios: nombramiento y funciones | contenido | planificada |
-| 0582 | Escrituras públicas e instrumentos privados autorizados | contenido | planificada |
-| 0583 | Protocolización y firma electrónica | contenido | planificada |
-| 0584 | Conservadores de Bienes Raíces | contenido | planificada |
-| 0585 | Registro de propiedad, hipotecas y prohibiciones | contenido | planificada |
-| 0586 | Registro de comercio y otros registros públicos | contenido | planificada |
-| 0587 | Registro Civil: inscripciones de nacimiento, matrimonio y defunción | contenido | planificada |
-| 0588 | Archivero judicial y funcionarios auxiliares | contenido | planificada |
-| 0589 | Responsabilidad y fiscalización de la función notarial | contenido | planificada |
-| 0590 | Firma electrónica avanzada, certificación y documento electrónico | contenido | planificada |
-| 0591 | Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible | contenido | planificada |
-| 0592 | Poderes y mandatos notariales: otorgamiento, alcance y revocación | contenido | planificada |
-| 0593 | Legalización, apostilla y documentos destinados al extranjero | contenido | planificada |
-| 0594 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0595 | Evaluación aplicada | cierre | planificada |
-| 0596 | Integración y control de vigencia | cierre | planificada |
+| 29-01 | Fe pública y su fundamento | contenido | planificada |
+| 29-02 | El Código Orgánico de Tribunales y los auxiliares de la administración de justicia | contenido | planificada |
+| 29-03 | Notarios: nombramiento y funciones | contenido | planificada |
+| 29-04 | Escrituras públicas e instrumentos privados autorizados | contenido | planificada |
+| 29-05 | Protocolización y firma electrónica | contenido | planificada |
+| 29-06 | Conservadores de Bienes Raíces | contenido | planificada |
+| 29-07 | Registro de propiedad, hipotecas y prohibiciones | contenido | planificada |
+| 29-08 | Registro de comercio y otros registros públicos | contenido | planificada |
+| 29-09 | Registro Civil: inscripciones de nacimiento, matrimonio y defunción | contenido | planificada |
+| 29-10 | Archivero judicial y funcionarios auxiliares | contenido | planificada |
+| 29-11 | Responsabilidad y fiscalización de la función notarial | contenido | planificada |
+| 29-12 | Firma electrónica avanzada, certificación y documento electrónico | contenido | planificada |
+| 29-13 | Autenticidad, fecha cierta y formalidad de un documento jurídico: qué lo hace válido y oponible | contenido | planificada |
+| 29-14 | Poderes y mandatos notariales: otorgamiento, alcance y revocación | contenido | planificada |
+| 29-15 | Legalización, apostilla y documentos destinados al extranjero | contenido | planificada |
+| 29-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 29-17 | Evaluación aplicada | cierre | planificada |
+| 29-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -230,8 +230,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0594. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0595, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 29-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 29-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

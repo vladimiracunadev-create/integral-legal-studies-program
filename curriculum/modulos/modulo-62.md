@@ -16,7 +16,7 @@
 
 ![Módulo 62](../../assets/modulos/modulo-62.svg)
 
-**Bloque F · Sectores regulados y especiales** · 31 clases (28 de contenido y 3 de cierre) · Clases 1286–1316 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 31 clases (28 de contenido y 3 de cierre) · Clases 62-01–62-31 · Jurisdicción principal: Chile
 
 [← Módulo 61](modulo-61.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 63 →](modulo-63.md)
 
@@ -58,99 +58,99 @@ Para cada creación FICTICIA arma una tabla de cuatro columnas: titular, duraci�
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1286"></a>
-- **1286 · Fundamentos de la propiedad intelectual e industrial** — Distingue el derecho de autor de la propiedad industrial: qué protege cada uno, cómo nacen y por qué una misma creación puede tocar ambos.  
-  <sub>[← 1285](modulo-61.md#clase-1285) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1287 →](#clase-1287)</sub>
-<a id="clase-1287"></a>
-- **1287 · Ley de propiedad intelectual: obra y autoría** — Explica qué es una obra protegida, quién es su autor y qué ocurre cuando hay varios autores.  
-  <sub>[← 1286](#clase-1286) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1288 →](#clase-1288)</sub>
-<a id="clase-1288"></a>
-- **1288 · Derechos patrimoniales y morales del autor** — Distingue los derechos que permiten explotar económicamente una obra de los derechos personales del autor, como ser reconocido, y cuáles pueden transferirse.  
-  <sub>[← 1287](#clase-1287) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1289 →](#clase-1289)</sub>
-<a id="clase-1289"></a>
-- **1289 · Limitaciones y excepciones al derecho de autor** — Explica en qué casos se puede usar una obra sin permiso, como la cita, la enseñanza o la información, y dónde están los límites.  
-  <sub>[← 1288](#clase-1288) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1290 →](#clase-1290)</sub>
-<a id="clase-1290"></a>
-- **1290 · Gestión colectiva y contratos de cesión y licencia** — Enseña cómo las sociedades de gestión cobran en nombre de muchos autores y cómo se redacta una cesión o una licencia, con la diferencia entre ceder y licenciar.  
-  <sub>[← 1289](#clase-1289) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1291 →](#clase-1291)</sub>
-<a id="clase-1291"></a>
-- **1291 · Derechos conexos de artistas, productores y organismos de radiodifusión** — Presenta los derechos de quienes interpretan, graban o transmiten una obra, que son distintos de los del autor.  
-  <sub>[← 1290](#clase-1290) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1292 →](#clase-1292)</sub>
-<a id="clase-1292"></a>
-- **1292 · Protección del software y de las bases de datos en el derecho de autor** — Explica que el programa computacional se protege como obra, incluidos el código fuente, el código objeto, la documentación preparatoria y los manuales, y distingue esa protección de la que recibe una base de datos.  
-  <sub>[← 1291](#clase-1291) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1293 →](#clase-1293)</sub>
-<a id="clase-1293"></a>
-- **1293 · Titularidad del software: creación por trabajadores, por encargo y por contratistas** — Compara a quién pertenece el programa según quién lo creó y bajo qué vínculo, y enseña por qué conviene dejar por escrito cualquier estipulación distinta de la regla legal.  
-  <sub>[← 1292](#clase-1292) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1294 →](#clase-1294)</sub>
-<a id="clase-1294"></a>
-- **1294 · Licencia de software como documento legal: estructura y cláusulas** — Recorre las partes de una licencia: partes, programa, derechos concedidos, plazo, territorio, remuneración, límites, garantías, responsabilidad y término, y qué pasa con lo que no se autoriza.  
-  <sub>[← 1293](#clase-1293) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1295 →](#clase-1295)</sub>
-<a id="clase-1295"></a>
-- **1295 · Licencias propietarias y contratos de usuario final: aceptación en línea y cláusulas abusivas** — Analiza los contratos que se aceptan con un clic, qué prueba queda de la aceptación y cómo se cruzan con la protección del consumidor y los contratos de adhesión.  
-  <sub>[← 1294](#clase-1294) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1296 →](#clase-1296)</sub>
-<a id="clase-1296"></a>
-- **1296 · Software libre y de código abierto: licencias permisivas y copyleft** — Compara las familias de licencias abiertas, qué obliga cada una a conservar o publicar al redistribuir y por qué que el código sea visible no significa que no tenga condiciones.  
-  <sub>[← 1295](#clase-1295) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1297 →](#clase-1297)</sub>
-<a id="clase-1297"></a>
-- **1297 · Compatibilidad de licencias y revisión de componentes de terceros en un proyecto** — Enseña a inventariar las dependencias de un proyecto, leer sus licencias, detectar combinaciones incompatibles y dejar un registro que se pueda auditar.  
-  <sub>[← 1296](#clase-1296) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1298 →](#clase-1298)</sub>
-<a id="clase-1298"></a>
-- **1298 · Contratos de desarrollo, software como servicio y depósito de código fuente** — Explica qué regula un contrato de desarrollo, uno de servicio en línea y un depósito de código fuente: entregables, propiedad, niveles de servicio, datos, continuidad y salida.  
-  <sub>[← 1297](#clase-1297) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1299 →](#clase-1299)</sub>
-<a id="clase-1299"></a>
-- **1299 · Usos del programa permitidos sin autorización: respaldo, ingeniería inversa y pruebas de seguridad** — Estudia las excepciones legales para quien tiene una copia legítima, sus finalidades y sus límites, y por qué no autorizan a comercializar un programa similar.  
-  <sub>[← 1298](#clase-1298) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1300 →](#clase-1300)</sub>
-<a id="clase-1300"></a>
-- **1300 · Infracciones de licencia de software: prueba pericial, medidas y vías civiles y penales** — Revisa cómo se acredita un uso no autorizado, qué aporta el peritaje informático, qué medidas pueden pedirse y cómo se distinguen la vía contractual, la civil y la penal.  
-  <sub>[← 1299](#clase-1299) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1301 →](#clase-1301)</sub>
-<a id="clase-1301"></a>
-- **1301 · Registro del programa computacional y documentos que se acompañan** — Enseña para qué sirve inscribir un programa en el registro de derechos de autor, qué no prueba la inscripción y qué documentos conviene tener ordenados.  
-  <sub>[← 1300](#clase-1300) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1302 →](#clase-1302)</sub>
-<a id="clase-1302"></a>
-- **1302 · Crear una licencia propia: texto, identificador, versión y presentación a SPDX y a la Open Source Initiative** — Explica qué antecedentes se preparan para proponer una licencia propia, en qué se diferencian la lista de identificadores de SPDX y la aprobación de la Open Source Initiative, y por qué ninguna equivale a registrar derechos ni a validar el texto ante la ley chilena.  
-  <sub>[← 1301](#clase-1301) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1303 →](#clase-1303)</sub>
-<a id="clase-1303"></a>
-- **1303 · Taller: redactar y revisar una licencia de software a partir de un caso FICTICIO** — Se redacta y revisa una licencia para un caso inventado, se buscan vacíos y cláusulas contradictorias y se deja constancia de lo que queda por verificar en la fuente oficial.  
-  <sub>[← 1302](#clase-1302) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1304 →](#clase-1304)</sub>
-<a id="clase-1304"></a>
-- **1304 · Ley de propiedad industrial y el INAPI** — Presenta el sistema de propiedad industrial, el organismo que registra y revisa las solicitudes y los pasos generales de un registro.  
-  <sub>[← 1303](#clase-1303) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1305 →](#clase-1305)</sub>
-<a id="clase-1305"></a>
-- **1305 · Marcas: registro, oposición y uso** — Explica el recorrido de una marca: cómo se solicita, cómo un tercero puede oponerse y por qué usarla en el mercado ayuda a conservarla. Los plazos se verifican en la fuente oficial.  
-  <sub>[← 1304](#clase-1304) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1306 →](#clase-1306)</sub>
-<a id="clase-1306"></a>
-- **1306 · Marcas notorias y conflictos entre signos** — Estudia cuándo una marca es muy conocida y recibe una protección ampliada, y cómo se resuelve el choque entre dos signos que se parecen, con ejemplos FICTICIO.  
-  <sub>[← 1305](#clase-1305) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1307 →](#clase-1307)</sub>
-<a id="clase-1307"></a>
-- **1307 · Patentes de invención: requisitos y procedimiento** — Enseña qué debe cumplir una invención para poder patentarse, como ser nueva, y cómo se tramita la solicitud.  
-  <sub>[← 1306](#clase-1306) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1308 →](#clase-1308)</sub>
-<a id="clase-1308"></a>
-- **1308 · Modelos de utilidad, diseños industriales y secretos comerciales** — Compara tres protecciones distintas: el modelo de utilidad, para mejoras de un objeto; el diseño industrial, para su apariencia; y el secreto comercial, que protege información no divulgada.  
-  <sub>[← 1307](#clase-1307) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1309 →](#clase-1309)</sub>
-<a id="clase-1309"></a>
-- **1309 · Indicaciones geográficas y denominaciones de origen** — Explica cómo el nombre de un lugar puede proteger productos ligados a ese origen, como un vino o un queso FICTICIOS, y qué diferencia hay entre indicación geográfica y denominación de origen.  
-  <sub>[← 1308](#clase-1308) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1310 →](#clase-1310)</sub>
-<a id="clase-1310"></a>
-- **1310 · Obtenciones vegetales y conocimientos tradicionales** — Presenta cómo se protege a quien crea una nueva variedad vegetal y cómo se reconoce el saber de comunidades sobre plantas, medicina o artesanía.  
-  <sub>[← 1309](#clase-1309) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1311 →](#clase-1311)</sub>
-<a id="clase-1311"></a>
-- **1311 · Infracciones, medidas cautelares y acciones civiles y penales** — Estudia qué se puede hacer cuando alguien copia o usa sin permiso: medidas urgentes, demanda de indemnización y la vía penal cuando corresponde.  
-  <sub>[← 1310](#clase-1310) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1312 →](#clase-1312)</sub>
-<a id="clase-1312"></a>
-- **1312 · Tratados internacionales y comparación con otros sistemas** — Compara cómo los tratados internacionales ordenan la protección entre países y cómo la resuelven otros sistemas, rotulando siempre lo extranjero.  
-  <sub>[← 1311](#clase-1311) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1313 →](#clase-1313)</sub>
-<a id="clase-1313"></a>
-- **1313 · Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento** — Analiza quién es autor y titular de lo que genera una inteligencia artificial y presenta los debates sobre los datos de entrenamiento, sin dar por resuelto lo que sigue en discusión.  
-  <sub>[← 1312](#clase-1312) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1314 →](#clase-1314)</sub>
-<a id="clase-1314"></a>
-- **1314 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1313](#clase-1313) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1315 →](#clase-1315)</sub>
-<a id="clase-1315"></a>
-- **1315 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1314](#clase-1314) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1316 →](#clase-1316)</sub>
-<a id="clase-1316"></a>
-- **1316 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1315](#clase-1315) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [1317 →](modulo-63.md#clase-1317)</sub>
+<a id="clase-62-01"></a>
+- **62-01 · Fundamentos de la propiedad intelectual e industrial** — Distingue el derecho de autor de la propiedad industrial: qué protege cada uno, cómo nacen y por qué una misma creación puede tocar ambos.  
+  <sub>[← 61-18](modulo-61.md#clase-61-18) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-02 →](#clase-62-02)</sub>
+<a id="clase-62-02"></a>
+- **62-02 · Ley de propiedad intelectual: obra y autoría** — Explica qué es una obra protegida, quién es su autor y qué ocurre cuando hay varios autores.  
+  <sub>[← 62-01](#clase-62-01) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-03 →](#clase-62-03)</sub>
+<a id="clase-62-03"></a>
+- **62-03 · Derechos patrimoniales y morales del autor** — Distingue los derechos que permiten explotar económicamente una obra de los derechos personales del autor, como ser reconocido, y cuáles pueden transferirse.  
+  <sub>[← 62-02](#clase-62-02) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-04 →](#clase-62-04)</sub>
+<a id="clase-62-04"></a>
+- **62-04 · Limitaciones y excepciones al derecho de autor** — Explica en qué casos se puede usar una obra sin permiso, como la cita, la enseñanza o la información, y dónde están los límites.  
+  <sub>[← 62-03](#clase-62-03) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-05 →](#clase-62-05)</sub>
+<a id="clase-62-05"></a>
+- **62-05 · Gestión colectiva y contratos de cesión y licencia** — Enseña cómo las sociedades de gestión cobran en nombre de muchos autores y cómo se redacta una cesión o una licencia, con la diferencia entre ceder y licenciar.  
+  <sub>[← 62-04](#clase-62-04) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-06 →](#clase-62-06)</sub>
+<a id="clase-62-06"></a>
+- **62-06 · Derechos conexos de artistas, productores y organismos de radiodifusión** — Presenta los derechos de quienes interpretan, graban o transmiten una obra, que son distintos de los del autor.  
+  <sub>[← 62-05](#clase-62-05) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-07 →](#clase-62-07)</sub>
+<a id="clase-62-07"></a>
+- **62-07 · Protección del software y de las bases de datos en el derecho de autor** — Explica que el programa computacional se protege como obra, incluidos el código fuente, el código objeto, la documentación preparatoria y los manuales, y distingue esa protección de la que recibe una base de datos.  
+  <sub>[← 62-06](#clase-62-06) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-08 →](#clase-62-08)</sub>
+<a id="clase-62-08"></a>
+- **62-08 · Titularidad del software: creación por trabajadores, por encargo y por contratistas** — Compara a quién pertenece el programa según quién lo creó y bajo qué vínculo, y enseña por qué conviene dejar por escrito cualquier estipulación distinta de la regla legal.  
+  <sub>[← 62-07](#clase-62-07) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-09 →](#clase-62-09)</sub>
+<a id="clase-62-09"></a>
+- **62-09 · Licencia de software como documento legal: estructura y cláusulas** — Recorre las partes de una licencia: partes, programa, derechos concedidos, plazo, territorio, remuneración, límites, garantías, responsabilidad y término, y qué pasa con lo que no se autoriza.  
+  <sub>[← 62-08](#clase-62-08) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-10 →](#clase-62-10)</sub>
+<a id="clase-62-10"></a>
+- **62-10 · Licencias propietarias y contratos de usuario final: aceptación en línea y cláusulas abusivas** — Analiza los contratos que se aceptan con un clic, qué prueba queda de la aceptación y cómo se cruzan con la protección del consumidor y los contratos de adhesión.  
+  <sub>[← 62-09](#clase-62-09) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-11 →](#clase-62-11)</sub>
+<a id="clase-62-11"></a>
+- **62-11 · Software libre y de código abierto: licencias permisivas y copyleft** — Compara las familias de licencias abiertas, qué obliga cada una a conservar o publicar al redistribuir y por qué que el código sea visible no significa que no tenga condiciones.  
+  <sub>[← 62-10](#clase-62-10) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-12 →](#clase-62-12)</sub>
+<a id="clase-62-12"></a>
+- **62-12 · Compatibilidad de licencias y revisión de componentes de terceros en un proyecto** — Enseña a inventariar las dependencias de un proyecto, leer sus licencias, detectar combinaciones incompatibles y dejar un registro que se pueda auditar.  
+  <sub>[← 62-11](#clase-62-11) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-13 →](#clase-62-13)</sub>
+<a id="clase-62-13"></a>
+- **62-13 · Contratos de desarrollo, software como servicio y depósito de código fuente** — Explica qué regula un contrato de desarrollo, uno de servicio en línea y un depósito de código fuente: entregables, propiedad, niveles de servicio, datos, continuidad y salida.  
+  <sub>[← 62-12](#clase-62-12) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-14 →](#clase-62-14)</sub>
+<a id="clase-62-14"></a>
+- **62-14 · Usos del programa permitidos sin autorización: respaldo, ingeniería inversa y pruebas de seguridad** — Estudia las excepciones legales para quien tiene una copia legítima, sus finalidades y sus límites, y por qué no autorizan a comercializar un programa similar.  
+  <sub>[← 62-13](#clase-62-13) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-15 →](#clase-62-15)</sub>
+<a id="clase-62-15"></a>
+- **62-15 · Infracciones de licencia de software: prueba pericial, medidas y vías civiles y penales** — Revisa cómo se acredita un uso no autorizado, qué aporta el peritaje informático, qué medidas pueden pedirse y cómo se distinguen la vía contractual, la civil y la penal.  
+  <sub>[← 62-14](#clase-62-14) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-16 →](#clase-62-16)</sub>
+<a id="clase-62-16"></a>
+- **62-16 · Registro del programa computacional y documentos que se acompañan** — Enseña para qué sirve inscribir un programa en el registro de derechos de autor, qué no prueba la inscripción y qué documentos conviene tener ordenados.  
+  <sub>[← 62-15](#clase-62-15) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-17 →](#clase-62-17)</sub>
+<a id="clase-62-17"></a>
+- **62-17 · Crear una licencia propia: texto, identificador, versión y presentación a SPDX y a la Open Source Initiative** — Explica qué antecedentes se preparan para proponer una licencia propia, en qué se diferencian la lista de identificadores de SPDX y la aprobación de la Open Source Initiative, y por qué ninguna equivale a registrar derechos ni a validar el texto ante la ley chilena.  
+  <sub>[← 62-16](#clase-62-16) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-18 →](#clase-62-18)</sub>
+<a id="clase-62-18"></a>
+- **62-18 · Taller: redactar y revisar una licencia de software a partir de un caso FICTICIO** — Se redacta y revisa una licencia para un caso inventado, se buscan vacíos y cláusulas contradictorias y se deja constancia de lo que queda por verificar en la fuente oficial.  
+  <sub>[← 62-17](#clase-62-17) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-19 →](#clase-62-19)</sub>
+<a id="clase-62-19"></a>
+- **62-19 · Ley de propiedad industrial y el INAPI** — Presenta el sistema de propiedad industrial, el organismo que registra y revisa las solicitudes y los pasos generales de un registro.  
+  <sub>[← 62-18](#clase-62-18) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-20 →](#clase-62-20)</sub>
+<a id="clase-62-20"></a>
+- **62-20 · Marcas: registro, oposición y uso** — Explica el recorrido de una marca: cómo se solicita, cómo un tercero puede oponerse y por qué usarla en el mercado ayuda a conservarla. Los plazos se verifican en la fuente oficial.  
+  <sub>[← 62-19](#clase-62-19) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-21 →](#clase-62-21)</sub>
+<a id="clase-62-21"></a>
+- **62-21 · Marcas notorias y conflictos entre signos** — Estudia cuándo una marca es muy conocida y recibe una protección ampliada, y cómo se resuelve el choque entre dos signos que se parecen, con ejemplos FICTICIO.  
+  <sub>[← 62-20](#clase-62-20) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-22 →](#clase-62-22)</sub>
+<a id="clase-62-22"></a>
+- **62-22 · Patentes de invención: requisitos y procedimiento** — Enseña qué debe cumplir una invención para poder patentarse, como ser nueva, y cómo se tramita la solicitud.  
+  <sub>[← 62-21](#clase-62-21) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-23 →](#clase-62-23)</sub>
+<a id="clase-62-23"></a>
+- **62-23 · Modelos de utilidad, diseños industriales y secretos comerciales** — Compara tres protecciones distintas: el modelo de utilidad, para mejoras de un objeto; el diseño industrial, para su apariencia; y el secreto comercial, que protege información no divulgada.  
+  <sub>[← 62-22](#clase-62-22) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-24 →](#clase-62-24)</sub>
+<a id="clase-62-24"></a>
+- **62-24 · Indicaciones geográficas y denominaciones de origen** — Explica cómo el nombre de un lugar puede proteger productos ligados a ese origen, como un vino o un queso FICTICIOS, y qué diferencia hay entre indicación geográfica y denominación de origen.  
+  <sub>[← 62-23](#clase-62-23) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-25 →](#clase-62-25)</sub>
+<a id="clase-62-25"></a>
+- **62-25 · Obtenciones vegetales y conocimientos tradicionales** — Presenta cómo se protege a quien crea una nueva variedad vegetal y cómo se reconoce el saber de comunidades sobre plantas, medicina o artesanía.  
+  <sub>[← 62-24](#clase-62-24) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-26 →](#clase-62-26)</sub>
+<a id="clase-62-26"></a>
+- **62-26 · Infracciones, medidas cautelares y acciones civiles y penales** — Estudia qué se puede hacer cuando alguien copia o usa sin permiso: medidas urgentes, demanda de indemnización y la vía penal cuando corresponde.  
+  <sub>[← 62-25](#clase-62-25) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-27 →](#clase-62-27)</sub>
+<a id="clase-62-27"></a>
+- **62-27 · Tratados internacionales y comparación con otros sistemas** — Compara cómo los tratados internacionales ordenan la protección entre países y cómo la resuelven otros sistemas, rotulando siempre lo extranjero.  
+  <sub>[← 62-26](#clase-62-26) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-28 →](#clase-62-28)</sub>
+<a id="clase-62-28"></a>
+- **62-28 · Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento** — Analiza quién es autor y titular de lo que genera una inteligencia artificial y presenta los debates sobre los datos de entrenamiento, sin dar por resuelto lo que sigue en discusión.  
+  <sub>[← 62-27](#clase-62-27) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-29 →](#clase-62-29)</sub>
+<a id="clase-62-29"></a>
+- **62-29 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 62-28](#clase-62-28) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-30 →](#clase-62-30)</sub>
+<a id="clase-62-30"></a>
+- **62-30 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 62-29](#clase-62-29) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [62-31 →](#clase-62-31)</sub>
+<a id="clase-62-31"></a>
+- **62-31 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 62-30](#clase-62-30) · [⬆ Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [63-01 →](modulo-63.md#clase-63-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -233,37 +233,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1286 | Fundamentos de la propiedad intelectual e industrial | contenido | planificada |
-| 1287 | Ley de propiedad intelectual: obra y autoría | contenido | planificada |
-| 1288 | Derechos patrimoniales y morales del autor | contenido | planificada |
-| 1289 | Limitaciones y excepciones al derecho de autor | contenido | planificada |
-| 1290 | Gestión colectiva y contratos de cesión y licencia | contenido | planificada |
-| 1291 | Derechos conexos de artistas, productores y organismos de radiodifusión | contenido | planificada |
-| 1292 | Protección del software y de las bases de datos en el derecho de autor | contenido | planificada |
-| 1293 | Titularidad del software: creación por trabajadores, por encargo y por contratistas | contenido | planificada |
-| 1294 | Licencia de software como documento legal: estructura y cláusulas | contenido | planificada |
-| 1295 | Licencias propietarias y contratos de usuario final: aceptación en línea y cláusulas abusivas | contenido | planificada |
-| 1296 | Software libre y de código abierto: licencias permisivas y copyleft | contenido | planificada |
-| 1297 | Compatibilidad de licencias y revisión de componentes de terceros en un proyecto | contenido | planificada |
-| 1298 | Contratos de desarrollo, software como servicio y depósito de código fuente | contenido | planificada |
-| 1299 | Usos del programa permitidos sin autorización: respaldo, ingeniería inversa y pruebas de seguridad | contenido | planificada |
-| 1300 | Infracciones de licencia de software: prueba pericial, medidas y vías civiles y penales | contenido | planificada |
-| 1301 | Registro del programa computacional y documentos que se acompañan | contenido | planificada |
-| 1302 | Crear una licencia propia: texto, identificador, versión y presentación a SPDX y a la Open Source Initiative | contenido | planificada |
-| 1303 | Taller: redactar y revisar una licencia de software a partir de un caso FICTICIO | contenido | planificada |
-| 1304 | Ley de propiedad industrial y el INAPI | contenido | planificada |
-| 1305 | Marcas: registro, oposición y uso | contenido | planificada |
-| 1306 | Marcas notorias y conflictos entre signos | contenido | planificada |
-| 1307 | Patentes de invención: requisitos y procedimiento | contenido | planificada |
-| 1308 | Modelos de utilidad, diseños industriales y secretos comerciales | contenido | planificada |
-| 1309 | Indicaciones geográficas y denominaciones de origen | contenido | planificada |
-| 1310 | Obtenciones vegetales y conocimientos tradicionales | contenido | planificada |
-| 1311 | Infracciones, medidas cautelares y acciones civiles y penales | contenido | planificada |
-| 1312 | Tratados internacionales y comparación con otros sistemas | contenido | planificada |
-| 1313 | Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento | contenido | planificada |
-| 1314 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1315 | Evaluación aplicada | cierre | planificada |
-| 1316 | Integración y control de vigencia | cierre | planificada |
+| 62-01 | Fundamentos de la propiedad intelectual e industrial | contenido | planificada |
+| 62-02 | Ley de propiedad intelectual: obra y autoría | contenido | planificada |
+| 62-03 | Derechos patrimoniales y morales del autor | contenido | planificada |
+| 62-04 | Limitaciones y excepciones al derecho de autor | contenido | planificada |
+| 62-05 | Gestión colectiva y contratos de cesión y licencia | contenido | planificada |
+| 62-06 | Derechos conexos de artistas, productores y organismos de radiodifusión | contenido | planificada |
+| 62-07 | Protección del software y de las bases de datos en el derecho de autor | contenido | planificada |
+| 62-08 | Titularidad del software: creación por trabajadores, por encargo y por contratistas | contenido | planificada |
+| 62-09 | Licencia de software como documento legal: estructura y cláusulas | contenido | planificada |
+| 62-10 | Licencias propietarias y contratos de usuario final: aceptación en línea y cláusulas abusivas | contenido | planificada |
+| 62-11 | Software libre y de código abierto: licencias permisivas y copyleft | contenido | planificada |
+| 62-12 | Compatibilidad de licencias y revisión de componentes de terceros en un proyecto | contenido | planificada |
+| 62-13 | Contratos de desarrollo, software como servicio y depósito de código fuente | contenido | planificada |
+| 62-14 | Usos del programa permitidos sin autorización: respaldo, ingeniería inversa y pruebas de seguridad | contenido | planificada |
+| 62-15 | Infracciones de licencia de software: prueba pericial, medidas y vías civiles y penales | contenido | planificada |
+| 62-16 | Registro del programa computacional y documentos que se acompañan | contenido | planificada |
+| 62-17 | Crear una licencia propia: texto, identificador, versión y presentación a SPDX y a la Open Source Initiative | contenido | planificada |
+| 62-18 | Taller: redactar y revisar una licencia de software a partir de un caso FICTICIO | contenido | planificada |
+| 62-19 | Ley de propiedad industrial y el INAPI | contenido | planificada |
+| 62-20 | Marcas: registro, oposición y uso | contenido | planificada |
+| 62-21 | Marcas notorias y conflictos entre signos | contenido | planificada |
+| 62-22 | Patentes de invención: requisitos y procedimiento | contenido | planificada |
+| 62-23 | Modelos de utilidad, diseños industriales y secretos comerciales | contenido | planificada |
+| 62-24 | Indicaciones geográficas y denominaciones de origen | contenido | planificada |
+| 62-25 | Obtenciones vegetales y conocimientos tradicionales | contenido | planificada |
+| 62-26 | Infracciones, medidas cautelares y acciones civiles y penales | contenido | planificada |
+| 62-27 | Tratados internacionales y comparación con otros sistemas | contenido | planificada |
+| 62-28 | Obras y contenidos generados con inteligencia artificial: autoría, titularidad y datos de entrenamiento | contenido | planificada |
+| 62-29 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 62-30 | Evaluación aplicada | cierre | planificada |
+| 62-31 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -318,8 +318,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1314. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1315, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 62-29. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 62-30, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

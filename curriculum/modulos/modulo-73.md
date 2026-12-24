@@ -16,7 +16,7 @@
 
 ![Módulo 73](../../assets/modulos/modulo-73.svg)
 
-**Bloque H · Práctica profesional** · 22 clases (19 de contenido y 3 de cierre) · Clases 1561–1582 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 22 clases (19 de contenido y 3 de cierre) · Clases 73-01–73-22 · Jurisdicción principal: Chile
 
 [← Módulo 72](modulo-72.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 74 →](modulo-74.md)
 
@@ -56,72 +56,72 @@ Si se trabaja con una herramienta de IA para redactar, se declara su uso y se ve
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1561"></a>
-- **1561 · Claridad, precisión y concisión en el lenguaje jurídico** — Explica por qué la claridad, la precisión y la brevedad son virtudes y cómo se logran con frases cortas y palabras exactas.  
-  <sub>[← 1560](modulo-72.md#clase-1560) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1562 →](#clase-1562)</sub>
-<a id="clase-1562"></a>
-- **1562 · Errores frecuentes de redacción y vicios del lenguaje forense** — Presenta los vicios más comunes del estilo forense, como el exceso de fórmulas, y enseña a corregirlos.  
-  <sub>[← 1561](#clase-1561) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1563 →](#clase-1563)</sub>
-<a id="clase-1563"></a>
-- **1563 · Estructura lógica de un texto jurídico** — Enseña a ordenar un texto con introducción, desarrollo y conclusión, y a encadenar argumentos de manera lógica.  
-  <sub>[← 1562](#clase-1562) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1564 →](#clase-1564)</sub>
-<a id="clase-1564"></a>
-- **1564 · Citación de normas, jurisprudencia y doctrina** — Explica cómo citar normas, sentencias y libros para que el lector los encuentre, siempre desde la fuente oficial.  
-  <sub>[← 1563](#clase-1563) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1565 →](#clase-1565)</sub>
-<a id="clase-1565"></a>
-- **1565 · Redacción de demandas y contestaciones** — Enseña la estructura de los escritos con que se inicia y se responde un juicio, con casos ficticios.  
-  <sub>[← 1564](#clase-1564) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1566 →](#clase-1566)</sub>
-<a id="clase-1566"></a>
-- **1566 · Redacción de escritos de trámite y presentaciones breves** — Describe cómo redactar presentaciones breves durante el juicio y qué debe contener cada una.  
-  <sub>[← 1565](#clase-1565) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1567 →](#clase-1567)</sub>
-<a id="clase-1567"></a>
-- **1567 · Redacción de recursos y fundamentación de agravios** — Explica cómo se redacta un recurso y cómo se identifican y fundamentan los errores que se reclaman.  
-  <sub>[← 1566](#clase-1566) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1568 →](#clase-1568)</sub>
-<a id="clase-1568"></a>
-- **1568 · Redacción de sentencias y motivación de las decisiones** — Enseña cómo se estructura una decisión judicial y qué significa motivarla de modo comprensible.  
-  <sub>[← 1567](#clase-1567) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1569 →](#clase-1569)</sub>
-<a id="clase-1569"></a>
-- **1569 · Redacción de dictámenes y memorandos jurídicos** — Explica cómo se redacta una opinión jurídica para un cliente o un superior y cuál es su estructura.  
-  <sub>[← 1568](#clase-1568) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1570 →](#clase-1570)</sub>
-<a id="clase-1570"></a>
-- **1570 · Redacción de contratos y cláusulas** — Introduce el contrato como escrito: sus partes esenciales y las cláusulas de término, con un ejemplo FICTICIO.  
-  <sub>[← 1569](#clase-1569) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1571 →](#clase-1571)</sub>
-<a id="clase-1571"></a>
-- **1571 · Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo** — Profundiza, a diferencia de la clase introductoria, en cómo definir términos, ordenar un contrato y reconocer las cláusulas que concentran el riesgo.  
-  <sub>[← 1570](#clase-1570) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1572 →](#clase-1572)</sub>
-<a id="clase-1572"></a>
-- **1572 · Plain language y lenguaje claro en documentos públicos** — Presenta el lenguaje claro como derecho de la ciudadanía y enseña a aplicarlo en documentos públicos.  
-  <sub>[← 1571](#clase-1571) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1573 →](#clase-1573)</sub>
-<a id="clase-1573"></a>
-- **1573 · Técnica legislativa: estructura de un proyecto de ley** — Explica cómo se organiza un proyecto de ley y cuáles son sus partes principales.  
-  <sub>[← 1572](#clase-1572) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1574 →](#clase-1574)</sub>
-<a id="clase-1574"></a>
-- **1574 · Definiciones, remisiones y coherencia normativa en la redacción de leyes** — Enseña a definir términos, usar remisiones y mantener la coherencia entre las normas de un texto.  
-  <sub>[← 1573](#clase-1573) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1575 →](#clase-1575)</sub>
-<a id="clase-1575"></a>
-- **1575 · Revisión, edición y control de calidad de textos jurídicos** — Presenta un método de revisión por etapas: fondo, estructura, estilo y verificación de citas.  
-  <sub>[← 1574](#clase-1574) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1576 →](#clase-1576)</sub>
-<a id="clase-1576"></a>
-- **1576 · Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades** — Ofrece una lista de comprobación antes de firmar o presentar un documento, que incluye fechas, firmas y autorizaciones.  
-  <sub>[← 1575](#clase-1575) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1577 →](#clase-1577)</sub>
-<a id="clase-1577"></a>
-- **1577 · Modelos y formularios jurídicos: uso, adaptación y límites** — Explica cómo usar modelos sin copiarlos a ciegas y cuáles son sus límites.  
-  <sub>[← 1576](#clase-1576) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1578 →](#clase-1578)</sub>
-<a id="clase-1578"></a>
-- **1578 · Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria** — Enseña cómo trabajar un texto cuando la norma es incompleta, ambigua o contradictoria, y a explicar la elección de interpretación.  
-  <sub>[← 1577](#clase-1577) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1579 →](#clase-1579)</sub>
-<a id="clase-1579"></a>
-- **1579 · Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros** — Presenta fórmulas y cuidados para comunicarse por escrito en inglés jurídico con colegas y clientes extranjeros.  
-  <sub>[← 1578](#clase-1578) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1580 →](#clase-1580)</sub>
-<a id="clase-1580"></a>
-- **1580 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1579](#clase-1579) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1581 →](#clase-1581)</sub>
-<a id="clase-1581"></a>
-- **1581 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1580](#clase-1580) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1582 →](#clase-1582)</sub>
-<a id="clase-1582"></a>
-- **1582 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1581](#clase-1581) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [1583 →](modulo-74.md#clase-1583)</sub>
+<a id="clase-73-01"></a>
+- **73-01 · Claridad, precisión y concisión en el lenguaje jurídico** — Explica por qué la claridad, la precisión y la brevedad son virtudes y cómo se logran con frases cortas y palabras exactas.  
+  <sub>[← 72-62](modulo-72.md#clase-72-62) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-02 →](#clase-73-02)</sub>
+<a id="clase-73-02"></a>
+- **73-02 · Errores frecuentes de redacción y vicios del lenguaje forense** — Presenta los vicios más comunes del estilo forense, como el exceso de fórmulas, y enseña a corregirlos.  
+  <sub>[← 73-01](#clase-73-01) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-03 →](#clase-73-03)</sub>
+<a id="clase-73-03"></a>
+- **73-03 · Estructura lógica de un texto jurídico** — Enseña a ordenar un texto con introducción, desarrollo y conclusión, y a encadenar argumentos de manera lógica.  
+  <sub>[← 73-02](#clase-73-02) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-04 →](#clase-73-04)</sub>
+<a id="clase-73-04"></a>
+- **73-04 · Citación de normas, jurisprudencia y doctrina** — Explica cómo citar normas, sentencias y libros para que el lector los encuentre, siempre desde la fuente oficial.  
+  <sub>[← 73-03](#clase-73-03) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-05 →](#clase-73-05)</sub>
+<a id="clase-73-05"></a>
+- **73-05 · Redacción de demandas y contestaciones** — Enseña la estructura de los escritos con que se inicia y se responde un juicio, con casos ficticios.  
+  <sub>[← 73-04](#clase-73-04) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-06 →](#clase-73-06)</sub>
+<a id="clase-73-06"></a>
+- **73-06 · Redacción de escritos de trámite y presentaciones breves** — Describe cómo redactar presentaciones breves durante el juicio y qué debe contener cada una.  
+  <sub>[← 73-05](#clase-73-05) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-07 →](#clase-73-07)</sub>
+<a id="clase-73-07"></a>
+- **73-07 · Redacción de recursos y fundamentación de agravios** — Explica cómo se redacta un recurso y cómo se identifican y fundamentan los errores que se reclaman.  
+  <sub>[← 73-06](#clase-73-06) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-08 →](#clase-73-08)</sub>
+<a id="clase-73-08"></a>
+- **73-08 · Redacción de sentencias y motivación de las decisiones** — Enseña cómo se estructura una decisión judicial y qué significa motivarla de modo comprensible.  
+  <sub>[← 73-07](#clase-73-07) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-09 →](#clase-73-09)</sub>
+<a id="clase-73-09"></a>
+- **73-09 · Redacción de dictámenes y memorandos jurídicos** — Explica cómo se redacta una opinión jurídica para un cliente o un superior y cuál es su estructura.  
+  <sub>[← 73-08](#clase-73-08) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-10 →](#clase-73-10)</sub>
+<a id="clase-73-10"></a>
+- **73-10 · Redacción de contratos y cláusulas** — Introduce el contrato como escrito: sus partes esenciales y las cláusulas de término, con un ejemplo FICTICIO.  
+  <sub>[← 73-09](#clase-73-09) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-11 →](#clase-73-11)</sub>
+<a id="clase-73-11"></a>
+- **73-11 · Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo** — Profundiza, a diferencia de la clase introductoria, en cómo definir términos, ordenar un contrato y reconocer las cláusulas que concentran el riesgo.  
+  <sub>[← 73-10](#clase-73-10) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-12 →](#clase-73-12)</sub>
+<a id="clase-73-12"></a>
+- **73-12 · Plain language y lenguaje claro en documentos públicos** — Presenta el lenguaje claro como derecho de la ciudadanía y enseña a aplicarlo en documentos públicos.  
+  <sub>[← 73-11](#clase-73-11) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-13 →](#clase-73-13)</sub>
+<a id="clase-73-13"></a>
+- **73-13 · Técnica legislativa: estructura de un proyecto de ley** — Explica cómo se organiza un proyecto de ley y cuáles son sus partes principales.  
+  <sub>[← 73-12](#clase-73-12) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-14 →](#clase-73-14)</sub>
+<a id="clase-73-14"></a>
+- **73-14 · Definiciones, remisiones y coherencia normativa en la redacción de leyes** — Enseña a definir términos, usar remisiones y mantener la coherencia entre las normas de un texto.  
+  <sub>[← 73-13](#clase-73-13) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-15 →](#clase-73-15)</sub>
+<a id="clase-73-15"></a>
+- **73-15 · Revisión, edición y control de calidad de textos jurídicos** — Presenta un método de revisión por etapas: fondo, estructura, estilo y verificación de citas.  
+  <sub>[← 73-14](#clase-73-14) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-16 →](#clase-73-16)</sub>
+<a id="clase-73-16"></a>
+- **73-16 · Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades** — Ofrece una lista de comprobación antes de firmar o presentar un documento, que incluye fechas, firmas y autorizaciones.  
+  <sub>[← 73-15](#clase-73-15) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-17 →](#clase-73-17)</sub>
+<a id="clase-73-17"></a>
+- **73-17 · Modelos y formularios jurídicos: uso, adaptación y límites** — Explica cómo usar modelos sin copiarlos a ciegas y cuáles son sus límites.  
+  <sub>[← 73-16](#clase-73-16) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-18 →](#clase-73-18)</sub>
+<a id="clase-73-18"></a>
+- **73-18 · Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria** — Enseña cómo trabajar un texto cuando la norma es incompleta, ambigua o contradictoria, y a explicar la elección de interpretación.  
+  <sub>[← 73-17](#clase-73-17) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-19 →](#clase-73-19)</sub>
+<a id="clase-73-19"></a>
+- **73-19 · Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros** — Presenta fórmulas y cuidados para comunicarse por escrito en inglés jurídico con colegas y clientes extranjeros.  
+  <sub>[← 73-18](#clase-73-18) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-20 →](#clase-73-20)</sub>
+<a id="clase-73-20"></a>
+- **73-20 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 73-19](#clase-73-19) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-21 →](#clase-73-21)</sub>
+<a id="clase-73-21"></a>
+- **73-21 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 73-20](#clase-73-20) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [73-22 →](#clase-73-22)</sub>
+<a id="clase-73-22"></a>
+- **73-22 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 73-21](#clase-73-21) · [⬆ Módulo 73](modulo-73.md) · [📘 Bloque H](../bloques/H/README.md) · [74-01 →](modulo-74.md#clase-74-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -198,28 +198,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1561 | Claridad, precisión y concisión en el lenguaje jurídico | contenido | planificada |
-| 1562 | Errores frecuentes de redacción y vicios del lenguaje forense | contenido | planificada |
-| 1563 | Estructura lógica de un texto jurídico | contenido | planificada |
-| 1564 | Citación de normas, jurisprudencia y doctrina | contenido | planificada |
-| 1565 | Redacción de demandas y contestaciones | contenido | planificada |
-| 1566 | Redacción de escritos de trámite y presentaciones breves | contenido | planificada |
-| 1567 | Redacción de recursos y fundamentación de agravios | contenido | planificada |
-| 1568 | Redacción de sentencias y motivación de las decisiones | contenido | planificada |
-| 1569 | Redacción de dictámenes y memorandos jurídicos | contenido | planificada |
-| 1570 | Redacción de contratos y cláusulas | contenido | planificada |
-| 1571 | Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo | contenido | planificada |
-| 1572 | Plain language y lenguaje claro en documentos públicos | contenido | planificada |
-| 1573 | Técnica legislativa: estructura de un proyecto de ley | contenido | planificada |
-| 1574 | Definiciones, remisiones y coherencia normativa en la redacción de leyes | contenido | planificada |
-| 1575 | Revisión, edición y control de calidad de textos jurídicos | contenido | planificada |
-| 1576 | Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades | contenido | planificada |
-| 1577 | Modelos y formularios jurídicos: uso, adaptación y límites | contenido | planificada |
-| 1578 | Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria | contenido | planificada |
-| 1579 | Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros | contenido | planificada |
-| 1580 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1581 | Evaluación aplicada | cierre | planificada |
-| 1582 | Integración y control de vigencia | cierre | planificada |
+| 73-01 | Claridad, precisión y concisión en el lenguaje jurídico | contenido | planificada |
+| 73-02 | Errores frecuentes de redacción y vicios del lenguaje forense | contenido | planificada |
+| 73-03 | Estructura lógica de un texto jurídico | contenido | planificada |
+| 73-04 | Citación de normas, jurisprudencia y doctrina | contenido | planificada |
+| 73-05 | Redacción de demandas y contestaciones | contenido | planificada |
+| 73-06 | Redacción de escritos de trámite y presentaciones breves | contenido | planificada |
+| 73-07 | Redacción de recursos y fundamentación de agravios | contenido | planificada |
+| 73-08 | Redacción de sentencias y motivación de las decisiones | contenido | planificada |
+| 73-09 | Redacción de dictámenes y memorandos jurídicos | contenido | planificada |
+| 73-10 | Redacción de contratos y cláusulas | contenido | planificada |
+| 73-11 | Redacción de contratos: estructura, definiciones y cláusulas críticas de riesgo | contenido | planificada |
+| 73-12 | Plain language y lenguaje claro en documentos públicos | contenido | planificada |
+| 73-13 | Técnica legislativa: estructura de un proyecto de ley | contenido | planificada |
+| 73-14 | Definiciones, remisiones y coherencia normativa en la redacción de leyes | contenido | planificada |
+| 73-15 | Revisión, edición y control de calidad de textos jurídicos | contenido | planificada |
+| 73-16 | Lista de control previa a firmar o presentar un documento: validez, vigencia y formalidades | contenido | planificada |
+| 73-17 | Modelos y formularios jurídicos: uso, adaptación y límites | contenido | planificada |
+| 73-18 | Redactar un escrito o dictamen cuando la norma es incompleta, oscura o contradictoria | contenido | planificada |
+| 73-19 | Escritura en inglés jurídico: correspondencia, cláusulas y resúmenes para colegas y clientes extranjeros | contenido | planificada |
+| 73-20 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 73-21 | Evaluación aplicada | cierre | planificada |
+| 73-22 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -270,8 +270,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1580. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1581, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 73-20. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 73-21, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

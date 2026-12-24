@@ -16,7 +16,7 @@
 
 ![Módulo 30](../../assets/modulos/modulo-30.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 29 clases (26 de contenido y 3 de cierre) · Clases 0597–0625 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 29 clases (26 de contenido y 3 de cierre) · Clases 30-01–30-29 · Jurisdicción principal: Chile
 
 [← Módulo 29](modulo-29.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 31 →](modulo-31.md)
 
@@ -52,93 +52,93 @@ Los casos son FICTICIOS y no describen hechos reales. Se tratan con la serenidad
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0597"></a>
-- **0597 · Función y fines del derecho penal** — Explica para qué existe el derecho penal y qué fines persigue, y por qué se lo considera la última herramienta del Estado. Sirve para entender por qué no todo conflicto debe terminar en una sanción penal.  
-  <sub>[← 0596](modulo-29.md#clase-0596) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0598 →](#clase-0598)</sub>
-<a id="clase-0598"></a>
-- **0598 · Principios limitadores del ius puniendi** — Presenta los límites que debe respetar el Estado cuando castiga, como la proporcionalidad, la última ratio y la dignidad de la persona. Sirve para evaluar si una respuesta penal es excesiva.  
-  <sub>[← 0597](#clase-0597) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0599 →](#clase-0599)</sub>
-<a id="clase-0599"></a>
-- **0599 · Principio de legalidad y sus garantías** — Enseña qué exige el principio de legalidad: que la conducta y su sanción estén descritas en una ley previa, escrita y precisa. Sirve para detectar castigos que no tienen base legal.  
-  <sub>[← 0598](#clase-0598) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0600 →](#clase-0600)</sub>
-<a id="clase-0600"></a>
-- **0600 · Ley penal en el tiempo y retroactividad favorable** — Explica qué ley se aplica cuando cambia entre el hecho y el juicio, y por qué una ley posterior más favorable puede beneficiar a quien ya cometió el hecho. Sirve para resolver casos con normas que se modifican.  
-  <sub>[← 0599](#clase-0599) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0601 →](#clase-0601)</sub>
-<a id="clase-0601"></a>
-- **0601 · Ley penal en el espacio y extradición** — Estudia hasta dónde llega la ley penal chilena cuando el hecho ocurre en parte o del todo fuera del país, y qué es la extradición entre Estados. Sirve para ubicar qué tribunal y qué país pueden actuar.  
-  <sub>[← 0600](#clase-0600) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0602 →](#clase-0602)</sub>
-<a id="clase-0602"></a>
-- **0602 · Interpretación de la ley penal y analogía** — Enseña cómo se interpreta una norma penal y por qué la analogía que perjudica a la persona está prohibida. Sirve para distinguir una interpretación válida de una ampliación indebida del delito.  
-  <sub>[← 0601](#clase-0601) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0603 →](#clase-0603)</sub>
-<a id="clase-0603"></a>
-- **0603 · Concepto analítico de delito y escuelas dogmáticas** — Presenta los pasos con que se analiza un delito (conducta, tipicidad, antijuridicidad y culpabilidad) y cómo las escuelas dogmáticas los ordenan de distinta manera. Sirve para tener un método de análisis de casos.  
-  <sub>[← 0602](#clase-0602) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0604 →](#clase-0604)</sub>
-<a id="clase-0604"></a>
-- **0604 · La conducta: acción, omisión y voluntad** — Explica qué conductas importan al derecho penal y por qué los pensamientos, los reflejos o la fuerza irresistible no cuentan como acción. Incluye cuándo no hacer algo equivale a una conducta penal.  
-  <sub>[← 0603](#clase-0603) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0605 →](#clase-0605)</sub>
-<a id="clase-0605"></a>
-- **0605 · Tipicidad: elementos objetivos y subjetivos del tipo** — Enseña a separar lo que el tipo penal describe (autor, acción, resultado, objeto) de lo que la persona sabía y quería. Sirve para comprobar si un hecho calza con la descripción legal.  
-  <sub>[← 0604](#clase-0604) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0606 →](#clase-0606)</sub>
-<a id="clase-0606"></a>
-- **0606 · Causalidad e imputación objetiva** — Estudia cuándo un resultado puede atribuirse a una conducta: primero el vínculo causal y luego el riesgo jurídicamente relevante creado. Sirve para no culpar a alguien por resultados que no le son atribuibles.  
-  <sub>[← 0605](#clase-0605) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0607 →](#clase-0607)</sub>
-<a id="clase-0607"></a>
-- **0607 · Dolo: clases y prueba** — Explica qué es actuar con dolo, es decir, conociendo y queriendo el hecho, y cuáles son sus clases. Enseña cómo se infiere desde lo que la persona hizo y dijo, porque la mente no se ve.  
-  <sub>[← 0606](#clase-0606) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0608 →](#clase-0608)</sub>
-<a id="clase-0608"></a>
-- **0608 · Culpa o imprudencia y cuasidelito** — Compara la culpa o imprudencia (infringir un deber de cuidado sin querer el daño) con el dolo, y explica el cuasidelito. Sirve para entender por qué un accidente puede ser o no punible.  
-  <sub>[← 0607](#clase-0607) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0609 →](#clase-0609)</sub>
-<a id="clase-0609"></a>
-- **0609 · Error de tipo y error de prohibición** — Compara el error sobre los elementos del hecho con el error sobre si la conducta está prohibida y explica qué efecto tiene cada uno. Sirve para saber cuándo desconocer algo elimina o rebaja la responsabilidad.  
-  <sub>[← 0608](#clase-0608) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0610 →](#clase-0610)</sub>
-<a id="clase-0610"></a>
-- **0610 · Antijuridicidad y causas de justificación** — Explica qué significa que una conducta típica sea contraria a Derecho y cómo las causas de justificación la vuelven permitida. Sirve para entender la lógica común de todas ellas antes de verlas una por una.  
-  <sub>[← 0609](#clase-0609) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0611 →](#clase-0611)</sub>
-<a id="clase-0611"></a>
-- **0611 · Legítima defensa y estado de necesidad** — Estudia los requisitos de la legítima defensa y del estado de necesidad, y cómo se diferencian: una responde a una agresión, la otra a un peligro. Sirve para evaluar con rigor casos de reacción frente a un riesgo.  
-  <sub>[← 0610](#clase-0610) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0612 →](#clase-0612)</sub>
-<a id="clase-0612"></a>
-- **0612 · Cumplimiento de un deber y ejercicio legítimo de un derecho** — Explica cuándo obrar en cumplimiento de un deber o en ejercicio de un derecho deja de ser delito, y dónde están sus límites. Sirve para analizar, por ejemplo, la actuación de funcionarios, siempre con casos FICTICIO.  
-  <sub>[← 0611](#clase-0611) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0613 →](#clase-0613)</sub>
-<a id="clase-0613"></a>
-- **0613 · Culpabilidad e imputabilidad** — Enseña qué es el reproche personal al autor y qué condiciones lo hacen posible, como la capacidad de comprender y de decidir. Sirve para entender por qué algunas personas no pueden ser penadas por un hecho típico.  
-  <sub>[← 0612](#clase-0612) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0614 →](#clase-0614)</sub>
-<a id="clase-0614"></a>
-- **0614 · Exigibilidad de otra conducta y causales de exculpación** — Estudia los casos en que, aunque el hecho sea típico y antijurídico, no se puede exigir a la persona otra conducta, como en ciertas situaciones de miedo insuperable. Sirve para distinguir exculpar de justificar.  
-  <sub>[← 0613](#clase-0613) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0615 →](#clase-0615)</sub>
-<a id="clase-0615"></a>
-- **0615 · Iter criminis: tentativa y delito frustrado** — Explica las etapas de un delito desde la idea hasta su consumación, y cómo el castigo varía entre tentativa, delito frustrado y delito consumado. Sirve para saber desde cuándo interviene el derecho penal.  
-  <sub>[← 0614](#clase-0614) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0616 →](#clase-0616)</sub>
-<a id="clase-0616"></a>
-- **0616 · Desistimiento y actos preparatorios** — Estudia cuándo los actos preparatorios no se castigan y cuándo la ley los sanciona de forma excepcional, y qué efecto tiene que la persona abandone voluntariamente el intento. Sirve para ubicar el límite de la intervención penal.  
-  <sub>[← 0615](#clase-0615) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0617 →](#clase-0617)</sub>
-<a id="clase-0617"></a>
-- **0617 · Autoría, coautoría y autoría mediata** — Distingue a quien realiza el hecho, a quienes lo realizan juntos y a quien se vale de otra persona como instrumento. Sirve para atribuir responsabilidad principal en hechos con varias personas.  
-  <sub>[← 0616](#clase-0616) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0618 →](#clase-0618)</sub>
-<a id="clase-0618"></a>
-- **0618 · Participación: inducción, cooperación y encubrimiento** — Estudia las formas de participar en un hecho ajeno, como inducir, cooperar o encubrir, y por qué se distinguen de la autoría. Sirve para medir el grado de responsabilidad de cada interviniente.  
-  <sub>[← 0617](#clase-0617) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0619 →](#clase-0619)</sub>
-<a id="clase-0619"></a>
-- **0619 · Concurso de delitos y concurso aparente de leyes** — Explica qué ocurre cuando un hecho o varios hechos pueden encajar en más de una norma penal. Enseña a decidir si hay uno o varios delitos y cuántas penas se consideran, sin sancionar dos veces lo mismo.  
-  <sub>[← 0618](#clase-0618) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0620 →](#clase-0620)</sub>
-<a id="clase-0620"></a>
-- **0620 · Responsabilidad penal de las personas jurídicas** — Presenta cuándo una empresa u otra persona jurídica puede responder penalmente y por qué delitos, con ejemplos FICTICIO. Sirve para comprender la responsabilidad de la organización y no solo la de sus integrantes; el catálogo exacto se verifica en la fuente oficial.  
-  <sub>[← 0619](#clase-0619) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0621 →](#clase-0621)</sub>
-<a id="clase-0621"></a>
-- **0621 · Delitos de omisión, de peligro y de resultado: clasificación** — Clasifica los delitos según se castigue no hacer algo, poner en riesgo o producir un daño efectivo, y explica por qué esa clasificación cambia la prueba. Sirve para elegir las preguntas correctas al analizar un caso.  
-  <sub>[← 0620](#clase-0620) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0622 →](#clase-0622)</sub>
-<a id="clase-0622"></a>
-- **0622 · Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía** — Estudia las normas penales que dejan parte de la descripción a otra norma de menor rango o a otra regulación, y los límites que impone la legalidad. Sirve para saber cuándo esa remisión es admisible y cuándo se acerca a la analogía prohibida.  
-  <sub>[← 0621](#clase-0621) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0623 →](#clase-0623)</sub>
-<a id="clase-0623"></a>
-- **0623 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0622](#clase-0622) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0624 →](#clase-0624)</sub>
-<a id="clase-0624"></a>
-- **0624 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0623](#clase-0623) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0625 →](#clase-0625)</sub>
-<a id="clase-0625"></a>
-- **0625 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0624](#clase-0624) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [0626 →](modulo-31.md#clase-0626)</sub>
+<a id="clase-30-01"></a>
+- **30-01 · Función y fines del derecho penal** — Explica para qué existe el derecho penal y qué fines persigue, y por qué se lo considera la última herramienta del Estado. Sirve para entender por qué no todo conflicto debe terminar en una sanción penal.  
+  <sub>[← 29-18](modulo-29.md#clase-29-18) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-02 →](#clase-30-02)</sub>
+<a id="clase-30-02"></a>
+- **30-02 · Principios limitadores del ius puniendi** — Presenta los límites que debe respetar el Estado cuando castiga, como la proporcionalidad, la última ratio y la dignidad de la persona. Sirve para evaluar si una respuesta penal es excesiva.  
+  <sub>[← 30-01](#clase-30-01) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-03 →](#clase-30-03)</sub>
+<a id="clase-30-03"></a>
+- **30-03 · Principio de legalidad y sus garantías** — Enseña qué exige el principio de legalidad: que la conducta y su sanción estén descritas en una ley previa, escrita y precisa. Sirve para detectar castigos que no tienen base legal.  
+  <sub>[← 30-02](#clase-30-02) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-04 →](#clase-30-04)</sub>
+<a id="clase-30-04"></a>
+- **30-04 · Ley penal en el tiempo y retroactividad favorable** — Explica qué ley se aplica cuando cambia entre el hecho y el juicio, y por qué una ley posterior más favorable puede beneficiar a quien ya cometió el hecho. Sirve para resolver casos con normas que se modifican.  
+  <sub>[← 30-03](#clase-30-03) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-05 →](#clase-30-05)</sub>
+<a id="clase-30-05"></a>
+- **30-05 · Ley penal en el espacio y extradición** — Estudia hasta dónde llega la ley penal chilena cuando el hecho ocurre en parte o del todo fuera del país, y qué es la extradición entre Estados. Sirve para ubicar qué tribunal y qué país pueden actuar.  
+  <sub>[← 30-04](#clase-30-04) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-06 →](#clase-30-06)</sub>
+<a id="clase-30-06"></a>
+- **30-06 · Interpretación de la ley penal y analogía** — Enseña cómo se interpreta una norma penal y por qué la analogía que perjudica a la persona está prohibida. Sirve para distinguir una interpretación válida de una ampliación indebida del delito.  
+  <sub>[← 30-05](#clase-30-05) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-07 →](#clase-30-07)</sub>
+<a id="clase-30-07"></a>
+- **30-07 · Concepto analítico de delito y escuelas dogmáticas** — Presenta los pasos con que se analiza un delito (conducta, tipicidad, antijuridicidad y culpabilidad) y cómo las escuelas dogmáticas los ordenan de distinta manera. Sirve para tener un método de análisis de casos.  
+  <sub>[← 30-06](#clase-30-06) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-08 →](#clase-30-08)</sub>
+<a id="clase-30-08"></a>
+- **30-08 · La conducta: acción, omisión y voluntad** — Explica qué conductas importan al derecho penal y por qué los pensamientos, los reflejos o la fuerza irresistible no cuentan como acción. Incluye cuándo no hacer algo equivale a una conducta penal.  
+  <sub>[← 30-07](#clase-30-07) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-09 →](#clase-30-09)</sub>
+<a id="clase-30-09"></a>
+- **30-09 · Tipicidad: elementos objetivos y subjetivos del tipo** — Enseña a separar lo que el tipo penal describe (autor, acción, resultado, objeto) de lo que la persona sabía y quería. Sirve para comprobar si un hecho calza con la descripción legal.  
+  <sub>[← 30-08](#clase-30-08) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-10 →](#clase-30-10)</sub>
+<a id="clase-30-10"></a>
+- **30-10 · Causalidad e imputación objetiva** — Estudia cuándo un resultado puede atribuirse a una conducta: primero el vínculo causal y luego el riesgo jurídicamente relevante creado. Sirve para no culpar a alguien por resultados que no le son atribuibles.  
+  <sub>[← 30-09](#clase-30-09) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-11 →](#clase-30-11)</sub>
+<a id="clase-30-11"></a>
+- **30-11 · Dolo: clases y prueba** — Explica qué es actuar con dolo, es decir, conociendo y queriendo el hecho, y cuáles son sus clases. Enseña cómo se infiere desde lo que la persona hizo y dijo, porque la mente no se ve.  
+  <sub>[← 30-10](#clase-30-10) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-12 →](#clase-30-12)</sub>
+<a id="clase-30-12"></a>
+- **30-12 · Culpa o imprudencia y cuasidelito** — Compara la culpa o imprudencia (infringir un deber de cuidado sin querer el daño) con el dolo, y explica el cuasidelito. Sirve para entender por qué un accidente puede ser o no punible.  
+  <sub>[← 30-11](#clase-30-11) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-13 →](#clase-30-13)</sub>
+<a id="clase-30-13"></a>
+- **30-13 · Error de tipo y error de prohibición** — Compara el error sobre los elementos del hecho con el error sobre si la conducta está prohibida y explica qué efecto tiene cada uno. Sirve para saber cuándo desconocer algo elimina o rebaja la responsabilidad.  
+  <sub>[← 30-12](#clase-30-12) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-14 →](#clase-30-14)</sub>
+<a id="clase-30-14"></a>
+- **30-14 · Antijuridicidad y causas de justificación** — Explica qué significa que una conducta típica sea contraria a Derecho y cómo las causas de justificación la vuelven permitida. Sirve para entender la lógica común de todas ellas antes de verlas una por una.  
+  <sub>[← 30-13](#clase-30-13) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-15 →](#clase-30-15)</sub>
+<a id="clase-30-15"></a>
+- **30-15 · Legítima defensa y estado de necesidad** — Estudia los requisitos de la legítima defensa y del estado de necesidad, y cómo se diferencian: una responde a una agresión, la otra a un peligro. Sirve para evaluar con rigor casos de reacción frente a un riesgo.  
+  <sub>[← 30-14](#clase-30-14) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-16 →](#clase-30-16)</sub>
+<a id="clase-30-16"></a>
+- **30-16 · Cumplimiento de un deber y ejercicio legítimo de un derecho** — Explica cuándo obrar en cumplimiento de un deber o en ejercicio de un derecho deja de ser delito, y dónde están sus límites. Sirve para analizar, por ejemplo, la actuación de funcionarios, siempre con casos FICTICIO.  
+  <sub>[← 30-15](#clase-30-15) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-17 →](#clase-30-17)</sub>
+<a id="clase-30-17"></a>
+- **30-17 · Culpabilidad e imputabilidad** — Enseña qué es el reproche personal al autor y qué condiciones lo hacen posible, como la capacidad de comprender y de decidir. Sirve para entender por qué algunas personas no pueden ser penadas por un hecho típico.  
+  <sub>[← 30-16](#clase-30-16) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-18 →](#clase-30-18)</sub>
+<a id="clase-30-18"></a>
+- **30-18 · Exigibilidad de otra conducta y causales de exculpación** — Estudia los casos en que, aunque el hecho sea típico y antijurídico, no se puede exigir a la persona otra conducta, como en ciertas situaciones de miedo insuperable. Sirve para distinguir exculpar de justificar.  
+  <sub>[← 30-17](#clase-30-17) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-19 →](#clase-30-19)</sub>
+<a id="clase-30-19"></a>
+- **30-19 · Iter criminis: tentativa y delito frustrado** — Explica las etapas de un delito desde la idea hasta su consumación, y cómo el castigo varía entre tentativa, delito frustrado y delito consumado. Sirve para saber desde cuándo interviene el derecho penal.  
+  <sub>[← 30-18](#clase-30-18) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-20 →](#clase-30-20)</sub>
+<a id="clase-30-20"></a>
+- **30-20 · Desistimiento y actos preparatorios** — Estudia cuándo los actos preparatorios no se castigan y cuándo la ley los sanciona de forma excepcional, y qué efecto tiene que la persona abandone voluntariamente el intento. Sirve para ubicar el límite de la intervención penal.  
+  <sub>[← 30-19](#clase-30-19) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-21 →](#clase-30-21)</sub>
+<a id="clase-30-21"></a>
+- **30-21 · Autoría, coautoría y autoría mediata** — Distingue a quien realiza el hecho, a quienes lo realizan juntos y a quien se vale de otra persona como instrumento. Sirve para atribuir responsabilidad principal en hechos con varias personas.  
+  <sub>[← 30-20](#clase-30-20) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-22 →](#clase-30-22)</sub>
+<a id="clase-30-22"></a>
+- **30-22 · Participación: inducción, cooperación y encubrimiento** — Estudia las formas de participar en un hecho ajeno, como inducir, cooperar o encubrir, y por qué se distinguen de la autoría. Sirve para medir el grado de responsabilidad de cada interviniente.  
+  <sub>[← 30-21](#clase-30-21) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-23 →](#clase-30-23)</sub>
+<a id="clase-30-23"></a>
+- **30-23 · Concurso de delitos y concurso aparente de leyes** — Explica qué ocurre cuando un hecho o varios hechos pueden encajar en más de una norma penal. Enseña a decidir si hay uno o varios delitos y cuántas penas se consideran, sin sancionar dos veces lo mismo.  
+  <sub>[← 30-22](#clase-30-22) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-24 →](#clase-30-24)</sub>
+<a id="clase-30-24"></a>
+- **30-24 · Responsabilidad penal de las personas jurídicas** — Presenta cuándo una empresa u otra persona jurídica puede responder penalmente y por qué delitos, con ejemplos FICTICIO. Sirve para comprender la responsabilidad de la organización y no solo la de sus integrantes; el catálogo exacto se verifica en la fuente oficial.  
+  <sub>[← 30-23](#clase-30-23) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-25 →](#clase-30-25)</sub>
+<a id="clase-30-25"></a>
+- **30-25 · Delitos de omisión, de peligro y de resultado: clasificación** — Clasifica los delitos según se castigue no hacer algo, poner en riesgo o producir un daño efectivo, y explica por qué esa clasificación cambia la prueba. Sirve para elegir las preguntas correctas al analizar un caso.  
+  <sub>[← 30-24](#clase-30-24) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-26 →](#clase-30-26)</sub>
+<a id="clase-30-26"></a>
+- **30-26 · Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía** — Estudia las normas penales que dejan parte de la descripción a otra norma de menor rango o a otra regulación, y los límites que impone la legalidad. Sirve para saber cuándo esa remisión es admisible y cuándo se acerca a la analogía prohibida.  
+  <sub>[← 30-25](#clase-30-25) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-27 →](#clase-30-27)</sub>
+<a id="clase-30-27"></a>
+- **30-27 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 30-26](#clase-30-26) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-28 →](#clase-30-28)</sub>
+<a id="clase-30-28"></a>
+- **30-28 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 30-27](#clase-30-27) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [30-29 →](#clase-30-29)</sub>
+<a id="clase-30-29"></a>
+- **30-29 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 30-28](#clase-30-28) · [⬆ Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [31-01 →](modulo-31.md#clase-31-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -215,35 +215,35 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0597 | Función y fines del derecho penal | contenido | planificada |
-| 0598 | Principios limitadores del ius puniendi | contenido | planificada |
-| 0599 | Principio de legalidad y sus garantías | contenido | planificada |
-| 0600 | Ley penal en el tiempo y retroactividad favorable | contenido | planificada |
-| 0601 | Ley penal en el espacio y extradición | contenido | planificada |
-| 0602 | Interpretación de la ley penal y analogía | contenido | planificada |
-| 0603 | Concepto analítico de delito y escuelas dogmáticas | contenido | planificada |
-| 0604 | La conducta: acción, omisión y voluntad | contenido | planificada |
-| 0605 | Tipicidad: elementos objetivos y subjetivos del tipo | contenido | planificada |
-| 0606 | Causalidad e imputación objetiva | contenido | planificada |
-| 0607 | Dolo: clases y prueba | contenido | planificada |
-| 0608 | Culpa o imprudencia y cuasidelito | contenido | planificada |
-| 0609 | Error de tipo y error de prohibición | contenido | planificada |
-| 0610 | Antijuridicidad y causas de justificación | contenido | planificada |
-| 0611 | Legítima defensa y estado de necesidad | contenido | planificada |
-| 0612 | Cumplimiento de un deber y ejercicio legítimo de un derecho | contenido | planificada |
-| 0613 | Culpabilidad e imputabilidad | contenido | planificada |
-| 0614 | Exigibilidad de otra conducta y causales de exculpación | contenido | planificada |
-| 0615 | Iter criminis: tentativa y delito frustrado | contenido | planificada |
-| 0616 | Desistimiento y actos preparatorios | contenido | planificada |
-| 0617 | Autoría, coautoría y autoría mediata | contenido | planificada |
-| 0618 | Participación: inducción, cooperación y encubrimiento | contenido | planificada |
-| 0619 | Concurso de delitos y concurso aparente de leyes | contenido | planificada |
-| 0620 | Responsabilidad penal de las personas jurídicas | contenido | planificada |
-| 0621 | Delitos de omisión, de peligro y de resultado: clasificación | contenido | planificada |
-| 0622 | Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía | contenido | planificada |
-| 0623 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0624 | Evaluación aplicada | cierre | planificada |
-| 0625 | Integración y control de vigencia | cierre | planificada |
+| 30-01 | Función y fines del derecho penal | contenido | planificada |
+| 30-02 | Principios limitadores del ius puniendi | contenido | planificada |
+| 30-03 | Principio de legalidad y sus garantías | contenido | planificada |
+| 30-04 | Ley penal en el tiempo y retroactividad favorable | contenido | planificada |
+| 30-05 | Ley penal en el espacio y extradición | contenido | planificada |
+| 30-06 | Interpretación de la ley penal y analogía | contenido | planificada |
+| 30-07 | Concepto analítico de delito y escuelas dogmáticas | contenido | planificada |
+| 30-08 | La conducta: acción, omisión y voluntad | contenido | planificada |
+| 30-09 | Tipicidad: elementos objetivos y subjetivos del tipo | contenido | planificada |
+| 30-10 | Causalidad e imputación objetiva | contenido | planificada |
+| 30-11 | Dolo: clases y prueba | contenido | planificada |
+| 30-12 | Culpa o imprudencia y cuasidelito | contenido | planificada |
+| 30-13 | Error de tipo y error de prohibición | contenido | planificada |
+| 30-14 | Antijuridicidad y causas de justificación | contenido | planificada |
+| 30-15 | Legítima defensa y estado de necesidad | contenido | planificada |
+| 30-16 | Cumplimiento de un deber y ejercicio legítimo de un derecho | contenido | planificada |
+| 30-17 | Culpabilidad e imputabilidad | contenido | planificada |
+| 30-18 | Exigibilidad de otra conducta y causales de exculpación | contenido | planificada |
+| 30-19 | Iter criminis: tentativa y delito frustrado | contenido | planificada |
+| 30-20 | Desistimiento y actos preparatorios | contenido | planificada |
+| 30-21 | Autoría, coautoría y autoría mediata | contenido | planificada |
+| 30-22 | Participación: inducción, cooperación y encubrimiento | contenido | planificada |
+| 30-23 | Concurso de delitos y concurso aparente de leyes | contenido | planificada |
+| 30-24 | Responsabilidad penal de las personas jurídicas | contenido | planificada |
+| 30-25 | Delitos de omisión, de peligro y de resultado: clasificación | contenido | planificada |
+| 30-26 | Normas penales en blanco, remisiones y completación de tipos: límites frente a la analogía | contenido | planificada |
+| 30-27 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 30-28 | Evaluación aplicada | cierre | planificada |
+| 30-29 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -312,8 +312,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0623. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0624, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 30-27. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 30-28, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

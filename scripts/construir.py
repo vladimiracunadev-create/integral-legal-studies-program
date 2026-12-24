@@ -222,7 +222,7 @@ def modulo(n, area, clases, mods, estados, rm):
     nxt = f"[Módulo {n + 1:02d} →](modulo-{n + 1:02d}.md)" if n < len(mods) else "último módulo ⛔"
     nav = f"{prev} · [📘 Bloque {letra}](../bloques/{letra}/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · {nxt}"
     rs = "\n".join(f"- [{r['nombre']}](../../rutas/{r['id']}.md)" for r in rm.get(n, [])) or "- Ninguna ruta lo incluye todavía."
-    filas = "\n".join(f"| {k['clase']:04d} | {k['titulo']} | {'cierre' if k['tipo'] == 'cierre' else 'contenido'} | {c.estado_de(k['clase'], estados)} |" for k in clases)
+    filas = "\n".join(f"| {k['clase']} | {k['titulo']} | {'cierre' if k['tipo'] == 'cierre' else 'contenido'} | {c.estado_de(k['clase'], estados)} |" for k in clases)
     cierre = [k for k in clases if k["titulo"] == "Evaluación aplicada"][0]["clase"]
     lab = [k for k in clases if k["titulo"].startswith("Laboratorio")][0]["clase"]
     if m["prereqs"]:
@@ -235,7 +235,7 @@ def modulo(n, area, clases, mods, estados, rm):
 
 ![Módulo {n:02d}](../../assets/modulos/modulo-{n:02d}.svg)
 
-**Bloque {letra} · {bnombre}** · {len(clases)} clases ({len(clases) - 3} de contenido y 3 de cierre) · Clases {clases[0]['clase']:04d}–{clases[-1]['clase']:04d} · Jurisdicción principal: Chile
+**Bloque {letra} · {bnombre}** · {len(clases)} clases ({len(clases) - 3} de contenido y 3 de cierre) · Clases {clases[0]['clase']}–{clases[-1]['clase']} · Jurisdicción principal: Chile
 
 {nav}
 
@@ -258,8 +258,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 {glos}## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase {lab:04d}. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase {cierre:04d}, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase {lab}. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase {cierre}, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo
@@ -322,7 +322,7 @@ def plan_md(mods):
            "Generado desde [`temario/`](temario/). Para editar el temario, cambia los archivos de `temario/` y ejecuta `python run.py construir`.", ""]
     for n, area, clases in mods:
         out += [f"## {n:02d}. {area}", ""]
-        out += [f"- **Clase {k['clase']:04d}:** {k['titulo']}" for k in clases]
+        out += [f"- **Clase {k['clase']}:** {k['titulo']}" for k in clases]
         out.append("")
     return "\n".join(out)
 

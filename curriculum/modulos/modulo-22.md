@@ -16,7 +16,7 @@
 
 ![Módulo 22](../../assets/modulos/modulo-22.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 20 clases (17 de contenido y 3 de cierre) · Clases 0392–0411 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 20 clases (17 de contenido y 3 de cierre) · Clases 22-01–22-20 · Jurisdicción principal: Chile
 
 [← Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 23 →](modulo-23.md)
 
@@ -52,66 +52,66 @@ Cuida el uso de las palabras: propietario, poseedor y mero tenedor no son lo mis
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0392"></a>
-- **0392 · Derechos reales y derechos personales** — Distingue el poder directo sobre una cosa del derecho a exigir algo a otra persona. Sirve para clasificar derechos y entender sus efectos.  
-  <sub>[← 0391](modulo-21.md#clase-0391) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0393 →](#clase-0393)</sub>
-<a id="clase-0393"></a>
-- **0393 · La posesión: concepto, elementos y clases** — Explica qué es poseer, qué se necesita y qué tipos de posesión existen. Se ilustra con ejemplos FICTICIOS de poseedores.  
-  <sub>[← 0392](#clase-0392) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0394 →](#clase-0394)</sub>
-<a id="clase-0394"></a>
-- **0394 · Posesión regular e irregular** — Distingue la posesión que nace de un título adecuado de la que no. Sirve para entender sus consecuencias en la prescripción.  
-  <sub>[← 0393](#clase-0393) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0395 →](#clase-0395)</sub>
-<a id="clase-0395"></a>
-- **0395 · La inscripción conservatoria y la posesión inscrita** — Explica el papel del registro de propiedad en la posesión de inmuebles. Los detalles se verifican en la fuente oficial.  
-  <sub>[← 0394](#clase-0394) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0396 →](#clase-0396)</sub>
-<a id="clase-0396"></a>
-- **0396 · Acciones posesorias** — Presenta las acciones para proteger o recuperar la posesión, quién puede ejercerlas y contra qué actos; los plazos se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0395](#clase-0395) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0397 →](#clase-0397)</sub>
-<a id="clase-0397"></a>
-- **0397 · Precario, denuncia de obra nueva y obra ruinosa** — Explica estas figuras que protegen frente a ocupaciones, obras vecinas y construcciones en riesgo. Se ven ejemplos FICTICIOS entre vecinos.  
-  <sub>[← 0396](#clase-0396) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0398 →](#clase-0398)</sub>
-<a id="clase-0398"></a>
-- **0398 · El derecho de propiedad y sus atributos** — Explica qué facultades da el dominio y qué límites tiene. Sirve para entender qué puede hacer y qué no un dueño.  
-  <sub>[← 0397](#clase-0397) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0399 →](#clase-0399)</sub>
-<a id="clase-0399"></a>
-- **0399 · Modos de adquirir el dominio** — Presenta las formas en que se adquiere el dominio y cómo se clasifican. Sirve para ver cuál aplica en cada caso.  
-  <sub>[← 0398](#clase-0398) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0400 →](#clase-0400)</sub>
-<a id="clase-0400"></a>
-- **0400 · Ocupación y accesión** — Explica cómo se adquieren cosas sin dueño y cómo una cosa se une a otra principal.  
-  <sub>[← 0399](#clase-0399) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0401 →](#clase-0401)</sub>
-<a id="clase-0401"></a>
-- **0401 · Tradición** — Explica cómo se transfiere el dominio tras un contrato. Sirve para distinguir el contrato de la transferencia.  
-  <sub>[← 0400](#clase-0400) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0402 →](#clase-0402)</sub>
-<a id="clase-0402"></a>
-- **0402 · Prescripción adquisitiva** — Explica cómo se adquiere el dominio por poseer una cosa durante un tiempo y qué requisitos se exigen; los plazos se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0401](#clase-0401) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0403 →](#clase-0403)</sub>
-<a id="clase-0403"></a>
-- **0403 · Acción reivindicatoria y prestaciones mutuas** — Explica cómo el dueño recupera lo que posee otro y qué debe devolverse. Sirve para entender frutos, mejoras y gastos.  
-  <sub>[← 0402](#clase-0402) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0404 →](#clase-0404)</sub>
-<a id="clase-0404"></a>
-- **0404 · Copropiedad o comunidad** — Presenta cómo se usan y administran bienes entre varios dueños. Se explica cómo se sale de la comunidad.  
-  <sub>[← 0403](#clase-0403) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0405 →](#clase-0405)</sub>
-<a id="clase-0405"></a>
-- **0405 · Usufructo, uso y habitación** — Presenta estos derechos de goce sobre cosa ajena, sus requisitos y su duración.  
-  <sub>[← 0404](#clase-0404) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0406 →](#clase-0406)</sub>
-<a id="clase-0406"></a>
-- **0406 · Servidumbres y propiedad fiduciaria** — Explica las servidumbres, cargas que benefician a un predio sobre otro, y cómo se constituyen y se extinguen. Nombra la propiedad fiduciaria, cuyo funcionamiento se desarrolla en la clase de fideicomiso.  
-  <sub>[← 0405](#clase-0405) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0407 →](#clase-0407)</sub>
-<a id="clase-0407"></a>
-- **0407 · Derechos reales de garantía: prenda e hipoteca** — Estudia la prenda y la hipoteca como derechos reales: la preferencia y la persecución del bien que otorgan al acreedor y cómo se hacen valer frente a terceros. Su celebración como contrato está en el módulo de contratos civiles.  
-  <sub>[← 0406](#clase-0406) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0408 →](#clase-0408)</sub>
-<a id="clase-0408"></a>
-- **0408 · Fideicomiso y propiedad fiduciaria** — Explica el fideicomiso: un bien pasa a un propietario fiduciario con la condición de entregarse a otra persona si se cumple un hecho futuro, y qué facultades tiene cada uno mientras tanto.  
-  <sub>[← 0407](#clase-0407) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0409 →](#clase-0409)</sub>
-<a id="clase-0409"></a>
-- **0409 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0408](#clase-0408) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0410 →](#clase-0410)</sub>
-<a id="clase-0410"></a>
-- **0410 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0409](#clase-0409) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0411 →](#clase-0411)</sub>
-<a id="clase-0411"></a>
-- **0411 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0410](#clase-0410) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [0412 →](modulo-23.md#clase-0412)</sub>
+<a id="clase-22-01"></a>
+- **22-01 · Derechos reales y derechos personales** — Distingue el poder directo sobre una cosa del derecho a exigir algo a otra persona. Sirve para clasificar derechos y entender sus efectos.  
+  <sub>[← 21-15](modulo-21.md#clase-21-15) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-02 →](#clase-22-02)</sub>
+<a id="clase-22-02"></a>
+- **22-02 · La posesión: concepto, elementos y clases** — Explica qué es poseer, qué se necesita y qué tipos de posesión existen. Se ilustra con ejemplos FICTICIOS de poseedores.  
+  <sub>[← 22-01](#clase-22-01) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-03 →](#clase-22-03)</sub>
+<a id="clase-22-03"></a>
+- **22-03 · Posesión regular e irregular** — Distingue la posesión que nace de un título adecuado de la que no. Sirve para entender sus consecuencias en la prescripción.  
+  <sub>[← 22-02](#clase-22-02) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-04 →](#clase-22-04)</sub>
+<a id="clase-22-04"></a>
+- **22-04 · La inscripción conservatoria y la posesión inscrita** — Explica el papel del registro de propiedad en la posesión de inmuebles. Los detalles se verifican en la fuente oficial.  
+  <sub>[← 22-03](#clase-22-03) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-05 →](#clase-22-05)</sub>
+<a id="clase-22-05"></a>
+- **22-05 · Acciones posesorias** — Presenta las acciones para proteger o recuperar la posesión, quién puede ejercerlas y contra qué actos; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 22-04](#clase-22-04) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-06 →](#clase-22-06)</sub>
+<a id="clase-22-06"></a>
+- **22-06 · Precario, denuncia de obra nueva y obra ruinosa** — Explica estas figuras que protegen frente a ocupaciones, obras vecinas y construcciones en riesgo. Se ven ejemplos FICTICIOS entre vecinos.  
+  <sub>[← 22-05](#clase-22-05) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-07 →](#clase-22-07)</sub>
+<a id="clase-22-07"></a>
+- **22-07 · El derecho de propiedad y sus atributos** — Explica qué facultades da el dominio y qué límites tiene. Sirve para entender qué puede hacer y qué no un dueño.  
+  <sub>[← 22-06](#clase-22-06) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-08 →](#clase-22-08)</sub>
+<a id="clase-22-08"></a>
+- **22-08 · Modos de adquirir el dominio** — Presenta las formas en que se adquiere el dominio y cómo se clasifican. Sirve para ver cuál aplica en cada caso.  
+  <sub>[← 22-07](#clase-22-07) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-09 →](#clase-22-09)</sub>
+<a id="clase-22-09"></a>
+- **22-09 · Ocupación y accesión** — Explica cómo se adquieren cosas sin dueño y cómo una cosa se une a otra principal.  
+  <sub>[← 22-08](#clase-22-08) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-10 →](#clase-22-10)</sub>
+<a id="clase-22-10"></a>
+- **22-10 · Tradición** — Explica cómo se transfiere el dominio tras un contrato. Sirve para distinguir el contrato de la transferencia.  
+  <sub>[← 22-09](#clase-22-09) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-11 →](#clase-22-11)</sub>
+<a id="clase-22-11"></a>
+- **22-11 · Prescripción adquisitiva** — Explica cómo se adquiere el dominio por poseer una cosa durante un tiempo y qué requisitos se exigen; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 22-10](#clase-22-10) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-12 →](#clase-22-12)</sub>
+<a id="clase-22-12"></a>
+- **22-12 · Acción reivindicatoria y prestaciones mutuas** — Explica cómo el dueño recupera lo que posee otro y qué debe devolverse. Sirve para entender frutos, mejoras y gastos.  
+  <sub>[← 22-11](#clase-22-11) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-13 →](#clase-22-13)</sub>
+<a id="clase-22-13"></a>
+- **22-13 · Copropiedad o comunidad** — Presenta cómo se usan y administran bienes entre varios dueños. Se explica cómo se sale de la comunidad.  
+  <sub>[← 22-12](#clase-22-12) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-14 →](#clase-22-14)</sub>
+<a id="clase-22-14"></a>
+- **22-14 · Usufructo, uso y habitación** — Presenta estos derechos de goce sobre cosa ajena, sus requisitos y su duración.  
+  <sub>[← 22-13](#clase-22-13) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-15 →](#clase-22-15)</sub>
+<a id="clase-22-15"></a>
+- **22-15 · Servidumbres y propiedad fiduciaria** — Explica las servidumbres, cargas que benefician a un predio sobre otro, y cómo se constituyen y se extinguen. Nombra la propiedad fiduciaria, cuyo funcionamiento se desarrolla en la clase de fideicomiso.  
+  <sub>[← 22-14](#clase-22-14) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-16 →](#clase-22-16)</sub>
+<a id="clase-22-16"></a>
+- **22-16 · Derechos reales de garantía: prenda e hipoteca** — Estudia la prenda y la hipoteca como derechos reales: la preferencia y la persecución del bien que otorgan al acreedor y cómo se hacen valer frente a terceros. Su celebración como contrato está en el módulo de contratos civiles.  
+  <sub>[← 22-15](#clase-22-15) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-17 →](#clase-22-17)</sub>
+<a id="clase-22-17"></a>
+- **22-17 · Fideicomiso y propiedad fiduciaria** — Explica el fideicomiso: un bien pasa a un propietario fiduciario con la condición de entregarse a otra persona si se cumple un hecho futuro, y qué facultades tiene cada uno mientras tanto.  
+  <sub>[← 22-16](#clase-22-16) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-18 →](#clase-22-18)</sub>
+<a id="clase-22-18"></a>
+- **22-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 22-17](#clase-22-17) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-19 →](#clase-22-19)</sub>
+<a id="clase-22-19"></a>
+- **22-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 22-18](#clase-22-18) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [22-20 →](#clase-22-20)</sub>
+<a id="clase-22-20"></a>
+- **22-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 22-19](#clase-22-19) · [⬆ Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [23-01 →](modulo-23.md#clase-23-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -186,26 +186,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0392 | Derechos reales y derechos personales | contenido | planificada |
-| 0393 | La posesión: concepto, elementos y clases | contenido | planificada |
-| 0394 | Posesión regular e irregular | contenido | planificada |
-| 0395 | La inscripción conservatoria y la posesión inscrita | contenido | planificada |
-| 0396 | Acciones posesorias | contenido | planificada |
-| 0397 | Precario, denuncia de obra nueva y obra ruinosa | contenido | planificada |
-| 0398 | El derecho de propiedad y sus atributos | contenido | planificada |
-| 0399 | Modos de adquirir el dominio | contenido | planificada |
-| 0400 | Ocupación y accesión | contenido | planificada |
-| 0401 | Tradición | contenido | planificada |
-| 0402 | Prescripción adquisitiva | contenido | planificada |
-| 0403 | Acción reivindicatoria y prestaciones mutuas | contenido | planificada |
-| 0404 | Copropiedad o comunidad | contenido | planificada |
-| 0405 | Usufructo, uso y habitación | contenido | planificada |
-| 0406 | Servidumbres y propiedad fiduciaria | contenido | planificada |
-| 0407 | Derechos reales de garantía: prenda e hipoteca | contenido | planificada |
-| 0408 | Fideicomiso y propiedad fiduciaria | contenido | planificada |
-| 0409 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0410 | Evaluación aplicada | cierre | planificada |
-| 0411 | Integración y control de vigencia | cierre | planificada |
+| 22-01 | Derechos reales y derechos personales | contenido | planificada |
+| 22-02 | La posesión: concepto, elementos y clases | contenido | planificada |
+| 22-03 | Posesión regular e irregular | contenido | planificada |
+| 22-04 | La inscripción conservatoria y la posesión inscrita | contenido | planificada |
+| 22-05 | Acciones posesorias | contenido | planificada |
+| 22-06 | Precario, denuncia de obra nueva y obra ruinosa | contenido | planificada |
+| 22-07 | El derecho de propiedad y sus atributos | contenido | planificada |
+| 22-08 | Modos de adquirir el dominio | contenido | planificada |
+| 22-09 | Ocupación y accesión | contenido | planificada |
+| 22-10 | Tradición | contenido | planificada |
+| 22-11 | Prescripción adquisitiva | contenido | planificada |
+| 22-12 | Acción reivindicatoria y prestaciones mutuas | contenido | planificada |
+| 22-13 | Copropiedad o comunidad | contenido | planificada |
+| 22-14 | Usufructo, uso y habitación | contenido | planificada |
+| 22-15 | Servidumbres y propiedad fiduciaria | contenido | planificada |
+| 22-16 | Derechos reales de garantía: prenda e hipoteca | contenido | planificada |
+| 22-17 | Fideicomiso y propiedad fiduciaria | contenido | planificada |
+| 22-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 22-19 | Evaluación aplicada | cierre | planificada |
+| 22-20 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -275,8 +275,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0409. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0410, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 22-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 22-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

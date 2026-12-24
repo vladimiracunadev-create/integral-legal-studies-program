@@ -16,7 +16,7 @@
 
 ![Módulo 54](../../assets/modulos/modulo-54.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 1133–1153 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 54-01–54-21 · Jurisdicción principal: Chile
 
 [← Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 55 →](modulo-55.md)
 
@@ -56,69 +56,69 @@ Las normas financieras cambian con frecuencia y cada reguladora publica sus crit
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1133"></a>
-- **1133 · Sistema financiero chileno y sus reguladores** — Presenta los actores del sistema financiero, como bancos, aseguradoras y bolsas, y qué autoridad supervisa a cada uno.  
-  <sub>[← 1132](modulo-53.md#clase-1132) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1134 →](#clase-1134)</sub>
-<a id="clase-1134"></a>
-- **1134 · Ley General de Bancos y supervisión bancaria** — Explica cómo se supervisa a los bancos y qué cubre la normativa general bancaria; el texto vigente se consulta en la fuente oficial.  
-  <sub>[← 1133](#clase-1133) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1135 →](#clase-1135)</sub>
-<a id="clase-1135"></a>
-- **1135 · Operaciones de crédito de dinero y contratos bancarios** — Describe contratos como el crédito de dinero y las reglas sobre intereses, plazos y cobro.  
-  <sub>[← 1134](#clase-1134) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1136 →](#clase-1136)</sub>
-<a id="clase-1136"></a>
-- **1136 · Tarjetas de crédito, factoring y créditos al consumo** — Explica tres formas de crédito muy usadas, la tarjeta, el factoring y el crédito de consumo, y los riesgos que presenta cada una para quien las usa.  
-  <sub>[← 1135](#clase-1135) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1137 →](#clase-1137)</sub>
-<a id="clase-1137"></a>
-- **1137 · Cuenta corriente, cheques y medios de pago** — Describe cómo se usan la cuenta corriente y el cheque y cómo funcionan los medios de pago más modernos.  
-  <sub>[← 1136](#clase-1136) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1138 →](#clase-1138)</sub>
-<a id="clase-1138"></a>
-- **1138 · Títulos de crédito: letra de cambio, pagaré y factura** — Explica qué es la letra de cambio, el pagaré y la factura como títulos de crédito, y qué requisitos deben cumplir para servir al cobro de una deuda.  
-  <sub>[← 1137](#clase-1137) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1139 →](#clase-1139)</sub>
-<a id="clase-1139"></a>
-- **1139 · Garantías bancarias y financiamiento estructurado** — Presenta las garantías que otorgan los bancos y los financiamientos en que participan varios acreedores a la vez.  
-  <sub>[← 1138](#clase-1138) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1140 →](#clase-1140)</sub>
-<a id="clase-1140"></a>
-- **1140 · Mercado de valores: oferta pública y emisores** — Explica qué significa ofrecer valores al público y qué obligaciones de información tienen quienes los emiten.  
-  <sub>[← 1139](#clase-1139) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1141 →](#clase-1141)</sub>
-<a id="clase-1141"></a>
-- **1141 · Intermediarios de valores y bolsas** — Describe el rol de corredores, agentes y bolsas en la compra y venta de valores y cómo se supervisa su actividad.  
-  <sub>[← 1140](#clase-1140) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1142 →](#clase-1142)</sub>
-<a id="clase-1142"></a>
-- **1142 · Fondos de inversión y administración de fondos** — Presenta cómo funcionan los fondos de inversión y quiénes los administran en nombre de los aportantes.  
-  <sub>[← 1141](#clase-1141) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1143 →](#clase-1143)</sub>
-<a id="clase-1143"></a>
-- **1143 · Mercado de capitales: emisión de acciones, bonos y securitización** — Explica cómo una empresa obtiene recursos emitiendo acciones o bonos y qué es titulizar un conjunto de derechos de cobro.  
-  <sub>[← 1142](#clase-1142) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1144 →](#clase-1144)</sub>
-<a id="clase-1144"></a>
-- **1144 · Información privilegiada y manipulación de mercado** — Define qué es información privilegiada y cuándo resulta ilícito usarla o manipular precios en el mercado.  
-  <sub>[← 1143](#clase-1143) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1145 →](#clase-1145)</sub>
-<a id="clase-1145"></a>
-- **1145 · Comisión para el Mercado Financiero: facultades sancionatorias** — Describe las facultades con que el organismo supervisor investiga y sanciona infracciones en el mercado financiero.  
-  <sub>[← 1144](#clase-1144) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1146 →](#clase-1146)</sub>
-<a id="clase-1146"></a>
-- **1146 · Prevención de lavado de activos y financiamiento del terrorismo** — Explica cómo el sistema detecta operaciones sospechosas, a quién deben reportarlas los sujetos obligados y qué papel cumple la unidad de análisis financiero.  
-  <sub>[← 1145](#clase-1145) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1147 →](#clase-1147)</sub>
-<a id="clase-1147"></a>
-- **1147 · Ley Fintec y servicios financieros tecnológicos** — Presenta el marco que regula los servicios financieros que usan tecnología, como las plataformas de financiamiento; su estado actual se consulta en la fuente oficial.  
-  <sub>[← 1146](#clase-1146) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1148 →](#clase-1148)</sub>
-<a id="clase-1148"></a>
-- **1148 · Criptoactivos y regulación comparada** — Compara cómo distintos países regulan los activos digitales, sin afirmar un régimen único.  
-  <sub>[← 1147](#clase-1147) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1149 →](#clase-1149)</sub>
-<a id="clase-1149"></a>
-- **1149 · Protección de datos y finanzas abiertas** — Explica cómo se comparten datos financieros con el consentimiento de la persona y qué resguardos se requieren.  
-  <sub>[← 1148](#clase-1148) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1150 →](#clase-1150)</sub>
-<a id="clase-1150"></a>
-- **1150 · Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información** — Enseña qué hechos debe informar una empresa que cotiza en bolsa y en qué casos puede reservar temporalmente una información.  
-  <sub>[← 1149](#clase-1149) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1151 →](#clase-1151)</sub>
-<a id="clase-1151"></a>
-- **1151 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1150](#clase-1150) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1152 →](#clase-1152)</sub>
-<a id="clase-1152"></a>
-- **1152 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1151](#clase-1151) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1153 →](#clase-1153)</sub>
-<a id="clase-1153"></a>
-- **1153 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1152](#clase-1152) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [1154 →](modulo-55.md#clase-1154)</sub>
+<a id="clase-54-01"></a>
+- **54-01 · Sistema financiero chileno y sus reguladores** — Presenta los actores del sistema financiero, como bancos, aseguradoras y bolsas, y qué autoridad supervisa a cada uno.  
+  <sub>[← 53-15](modulo-53.md#clase-53-15) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-02 →](#clase-54-02)</sub>
+<a id="clase-54-02"></a>
+- **54-02 · Ley General de Bancos y supervisión bancaria** — Explica cómo se supervisa a los bancos y qué cubre la normativa general bancaria; el texto vigente se consulta en la fuente oficial.  
+  <sub>[← 54-01](#clase-54-01) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-03 →](#clase-54-03)</sub>
+<a id="clase-54-03"></a>
+- **54-03 · Operaciones de crédito de dinero y contratos bancarios** — Describe contratos como el crédito de dinero y las reglas sobre intereses, plazos y cobro.  
+  <sub>[← 54-02](#clase-54-02) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-04 →](#clase-54-04)</sub>
+<a id="clase-54-04"></a>
+- **54-04 · Tarjetas de crédito, factoring y créditos al consumo** — Explica tres formas de crédito muy usadas, la tarjeta, el factoring y el crédito de consumo, y los riesgos que presenta cada una para quien las usa.  
+  <sub>[← 54-03](#clase-54-03) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-05 →](#clase-54-05)</sub>
+<a id="clase-54-05"></a>
+- **54-05 · Cuenta corriente, cheques y medios de pago** — Describe cómo se usan la cuenta corriente y el cheque y cómo funcionan los medios de pago más modernos.  
+  <sub>[← 54-04](#clase-54-04) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-06 →](#clase-54-06)</sub>
+<a id="clase-54-06"></a>
+- **54-06 · Títulos de crédito: letra de cambio, pagaré y factura** — Explica qué es la letra de cambio, el pagaré y la factura como títulos de crédito, y qué requisitos deben cumplir para servir al cobro de una deuda.  
+  <sub>[← 54-05](#clase-54-05) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-07 →](#clase-54-07)</sub>
+<a id="clase-54-07"></a>
+- **54-07 · Garantías bancarias y financiamiento estructurado** — Presenta las garantías que otorgan los bancos y los financiamientos en que participan varios acreedores a la vez.  
+  <sub>[← 54-06](#clase-54-06) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-08 →](#clase-54-08)</sub>
+<a id="clase-54-08"></a>
+- **54-08 · Mercado de valores: oferta pública y emisores** — Explica qué significa ofrecer valores al público y qué obligaciones de información tienen quienes los emiten.  
+  <sub>[← 54-07](#clase-54-07) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-09 →](#clase-54-09)</sub>
+<a id="clase-54-09"></a>
+- **54-09 · Intermediarios de valores y bolsas** — Describe el rol de corredores, agentes y bolsas en la compra y venta de valores y cómo se supervisa su actividad.  
+  <sub>[← 54-08](#clase-54-08) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-10 →](#clase-54-10)</sub>
+<a id="clase-54-10"></a>
+- **54-10 · Fondos de inversión y administración de fondos** — Presenta cómo funcionan los fondos de inversión y quiénes los administran en nombre de los aportantes.  
+  <sub>[← 54-09](#clase-54-09) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-11 →](#clase-54-11)</sub>
+<a id="clase-54-11"></a>
+- **54-11 · Mercado de capitales: emisión de acciones, bonos y securitización** — Explica cómo una empresa obtiene recursos emitiendo acciones o bonos y qué es titulizar un conjunto de derechos de cobro.  
+  <sub>[← 54-10](#clase-54-10) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-12 →](#clase-54-12)</sub>
+<a id="clase-54-12"></a>
+- **54-12 · Información privilegiada y manipulación de mercado** — Define qué es información privilegiada y cuándo resulta ilícito usarla o manipular precios en el mercado.  
+  <sub>[← 54-11](#clase-54-11) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-13 →](#clase-54-13)</sub>
+<a id="clase-54-13"></a>
+- **54-13 · Comisión para el Mercado Financiero: facultades sancionatorias** — Describe las facultades con que el organismo supervisor investiga y sanciona infracciones en el mercado financiero.  
+  <sub>[← 54-12](#clase-54-12) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-14 →](#clase-54-14)</sub>
+<a id="clase-54-14"></a>
+- **54-14 · Prevención de lavado de activos y financiamiento del terrorismo** — Explica cómo el sistema detecta operaciones sospechosas, a quién deben reportarlas los sujetos obligados y qué papel cumple la unidad de análisis financiero.  
+  <sub>[← 54-13](#clase-54-13) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-15 →](#clase-54-15)</sub>
+<a id="clase-54-15"></a>
+- **54-15 · Ley Fintec y servicios financieros tecnológicos** — Presenta el marco que regula los servicios financieros que usan tecnología, como las plataformas de financiamiento; su estado actual se consulta en la fuente oficial.  
+  <sub>[← 54-14](#clase-54-14) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-16 →](#clase-54-16)</sub>
+<a id="clase-54-16"></a>
+- **54-16 · Criptoactivos y regulación comparada** — Compara cómo distintos países regulan los activos digitales, sin afirmar un régimen único.  
+  <sub>[← 54-15](#clase-54-15) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-17 →](#clase-54-17)</sub>
+<a id="clase-54-17"></a>
+- **54-17 · Protección de datos y finanzas abiertas** — Explica cómo se comparten datos financieros con el consentimiento de la persona y qué resguardos se requieren.  
+  <sub>[← 54-16](#clase-54-16) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-18 →](#clase-54-18)</sub>
+<a id="clase-54-18"></a>
+- **54-18 · Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información** — Enseña qué hechos debe informar una empresa que cotiza en bolsa y en qué casos puede reservar temporalmente una información.  
+  <sub>[← 54-17](#clase-54-17) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-19 →](#clase-54-19)</sub>
+<a id="clase-54-19"></a>
+- **54-19 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 54-18](#clase-54-18) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-20 →](#clase-54-20)</sub>
+<a id="clase-54-20"></a>
+- **54-20 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 54-19](#clase-54-19) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [54-21 →](#clase-54-21)</sub>
+<a id="clase-54-21"></a>
+- **54-21 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 54-20](#clase-54-20) · [⬆ Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [55-01 →](modulo-55.md#clase-55-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -199,27 +199,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1133 | Sistema financiero chileno y sus reguladores | contenido | planificada |
-| 1134 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
-| 1135 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
-| 1136 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
-| 1137 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
-| 1138 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
-| 1139 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
-| 1140 | Mercado de valores: oferta pública y emisores | contenido | planificada |
-| 1141 | Intermediarios de valores y bolsas | contenido | planificada |
-| 1142 | Fondos de inversión y administración de fondos | contenido | planificada |
-| 1143 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
-| 1144 | Información privilegiada y manipulación de mercado | contenido | planificada |
-| 1145 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
-| 1146 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
-| 1147 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
-| 1148 | Criptoactivos y regulación comparada | contenido | planificada |
-| 1149 | Protección de datos y finanzas abiertas | contenido | planificada |
-| 1150 | Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información | contenido | planificada |
-| 1151 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1152 | Evaluación aplicada | cierre | planificada |
-| 1153 | Integración y control de vigencia | cierre | planificada |
+| 54-01 | Sistema financiero chileno y sus reguladores | contenido | planificada |
+| 54-02 | Ley General de Bancos y supervisión bancaria | contenido | planificada |
+| 54-03 | Operaciones de crédito de dinero y contratos bancarios | contenido | planificada |
+| 54-04 | Tarjetas de crédito, factoring y créditos al consumo | contenido | planificada |
+| 54-05 | Cuenta corriente, cheques y medios de pago | contenido | planificada |
+| 54-06 | Títulos de crédito: letra de cambio, pagaré y factura | contenido | planificada |
+| 54-07 | Garantías bancarias y financiamiento estructurado | contenido | planificada |
+| 54-08 | Mercado de valores: oferta pública y emisores | contenido | planificada |
+| 54-09 | Intermediarios de valores y bolsas | contenido | planificada |
+| 54-10 | Fondos de inversión y administración de fondos | contenido | planificada |
+| 54-11 | Mercado de capitales: emisión de acciones, bonos y securitización | contenido | planificada |
+| 54-12 | Información privilegiada y manipulación de mercado | contenido | planificada |
+| 54-13 | Comisión para el Mercado Financiero: facultades sancionatorias | contenido | planificada |
+| 54-14 | Prevención de lavado de activos y financiamiento del terrorismo | contenido | planificada |
+| 54-15 | Ley Fintec y servicios financieros tecnológicos | contenido | planificada |
+| 54-16 | Criptoactivos y regulación comparada | contenido | planificada |
+| 54-17 | Protección de datos y finanzas abiertas | contenido | planificada |
+| 54-18 | Hechos esenciales y deber de revelación en el mercado de valores: reserva y omisión de información | contenido | planificada |
+| 54-19 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 54-20 | Evaluación aplicada | cierre | planificada |
+| 54-21 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -266,8 +266,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1151. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1152, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 54-19. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 54-20, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

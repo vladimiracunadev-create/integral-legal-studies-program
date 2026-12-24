@@ -128,20 +128,20 @@ def pagina(b, d, filas, mods_info):
         primera.setdefault(f["modulo"], f["clase"])
     for n in mods:
         cl = [f for f in filas if f["modulo"] == n]
-        a(f"| [{n:02d}](../../modulos/modulo-{n:02d}.md) | **{mods_info[n]['titulo']}** — {d['modulos'][f'{n:02d}']['resumen']} | {cl[0]['clase']:04d}–{cl[-1]['clase']:04d} ({len(cl)}) |")
+        a(f"| [{n:02d}](../../modulos/modulo-{n:02d}.md) | **{mods_info[n]['titulo']}** — {d['modulos'][f'{n:02d}']['resumen']} | {cl[0]['clase']}–{cl[-1]['clase']} ({len(cl)}) |")
     a("")
     a(f"![Clases por módulo del bloque {L}](../../../assets/bloques/{L}-clases.svg)\n")
     a("## Cómo se conectan los módulos\n")
     a(_parrafos(d["hilo"]) + "\n")
     a("## Clase por clase\n")
-    a("Cada clase tiene su número global, el enlace al módulo y una explicación breve de lo que enseñará. Las tres últimas clases de cada módulo son de cierre y se repiten en todos.\n")
+    a("Cada clase tiene su número de módulo y clase (MM-NN), el enlace al módulo y una explicación breve de lo que enseñará. Las tres últimas clases de cada módulo son de cierre y se repiten en todos.\n")
     for n in mods:
         e = d["modulos"][f"{n:02d}"]
         a(f"### Módulo {n:02d} — {mods_info[n]['titulo']}\n")
         a(_parrafos(e["resumen"]) + "\n")
         for f in (x for x in filas if x["modulo"] == n):
             txt = e["clases"].get(f["titulo"]) if f["tipo"] == "contenido" else CIERRE_TEXTO.get(f["titulo"], "")
-            a(f"- **[{f['clase']:04d} · {f['titulo']}](../../modulos/modulo-{n:02d}.md#clase-{f['clase']:04d})** — {txt}")
+            a(f"- **[{f['clase']} · {f['titulo']}](../../modulos/modulo-{n:02d}.md#clase-{f['clase']})** — {txt}")
         a("")
     a("## Conceptos clave\n")
     for k in d["conceptos_clave"]:
@@ -252,7 +252,7 @@ def svg_recorrido(n, titulo, color, clases):
         etq = _escape(textwrap.shorten(k["titulo"], 36, placeholder="…"))
         cuerpo += (f"<rect x='{x}' y='{y}' width='{ancho_caja}' height='46' rx='9' fill='{fill}' stroke='{borde}' stroke-width='1.6'/>"
                    f"<rect x='{x}' y='{y}' width='54' height='46' rx='9' fill='{borde}'/>"
-                   f"<text x='{x + 27}' y='{y + 28}' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>{k['clase']:04d}</text>"
+                   f"<text x='{x + 27}' y='{y + 28}' text-anchor='middle' font-size='14' font-weight='700' fill='#fff'>{k['clase']}</text>"
                    f"<text x='{x + 62}' y='{y + 28}' font-size='12.5' fill='#0f172a'>{etq}</text>")
     return (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 {alto}' {FUENTE} role='img'>"
             f"<title>Recorrido del módulo {n:02d}</title>"
@@ -283,20 +283,20 @@ def explicacion_modulo(n, clases):
     for i, k in enumerate(clases):
         txt = e["clases"].get(k["titulo"]) if k["tipo"] == "contenido" else CIERRE_TEXTO.get(k["titulo"], "")
         if i > 0:
-            ant = f"[← {clases[i-1]['clase']:04d}](#clase-{clases[i-1]['clase']:04d})"
+            ant = f"[← {clases[i-1]['clase']}](#clase-{clases[i-1]['clase']})"
         elif n > 1:
             pc = [f for f in todas if f["modulo"] == n - 1][-1]["clase"]
-            ant = f"[← {pc:04d}](modulo-{n-1:02d}.md#clase-{pc:04d})"
+            ant = f"[← {pc}](modulo-{n-1:02d}.md#clase-{pc})"
         else:
             ant = "⛔ primera clase"
         if i < len(clases) - 1:
-            sig = f"[{clases[i+1]['clase']:04d} →](#clase-{clases[i+1]['clase']:04d})"
+            sig = f"[{clases[i+1]['clase']} →](#clase-{clases[i+1]['clase']})"
         elif n < mods_total:
             nc = [f for f in todas if f["modulo"] == n + 1][0]["clase"]
-            sig = f"[{nc:04d} →](modulo-{n+1:02d}.md#clase-{nc:04d})"
+            sig = f"[{nc} →](modulo-{n+1:02d}.md#clase-{nc})"
         else:
             sig = "última clase ⛔"
-        lineas.append(f"<a id=\"clase-{k['clase']:04d}\"></a>\n- **{k['clase']:04d} · {k['titulo']}** — {txt}  \n  <sub>{ant} · [⬆ Módulo {n:02d}](modulo-{n:02d}.md) · [📘 Bloque {letra}](../bloques/{letra}/README.md) · {sig}</sub>")
+        lineas.append(f"<a id=\"clase-{k['clase']}\"></a>\n- **{k['clase']} · {k['titulo']}** — {txt}  \n  <sub>{ant} · [⬆ Módulo {n:02d}](modulo-{n:02d}.md) · [📘 Bloque {letra}](../bloques/{letra}/README.md) · {sig}</sub>")
     return e["resumen"], "\n".join(lineas), letra
 
 

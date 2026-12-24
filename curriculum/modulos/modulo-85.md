@@ -16,7 +16,7 @@
 
 ![Módulo 85](../../assets/modulos/modulo-85.svg)
 
-**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 1850–1865 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 16 clases (13 de contenido y 3 de cierre) · Clases 85-01–85-16 · Jurisdicción principal: Chile
 
 [← Módulo 84](modulo-84.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 86 →](modulo-86.md)
 
@@ -56,54 +56,54 @@ Todo dato sobre reconocimiento, tierras, aguas o consulta se verifica en la fuen
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1850"></a>
-- **1850 · Reconocimiento constitucional y legal de los pueblos originarios** — Explica cómo se reconoce a los pueblos originarios en las normas chilenas y qué efectos tiene ese reconocimiento. Se verifica el estado vigente en la fuente oficial.  
-  <sub>[← 1849](modulo-84.md#clase-1849) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1851 →](#clase-1851)</sub>
-<a id="clase-1851"></a>
-- **1851 · Convenio 169 de la OIT y su aplicación interna** — Presenta este tratado internacional, qué reconoce y cómo se aplica dentro del país. Sirve para entender la base de la consulta y de otros derechos.  
-  <sub>[← 1850](#clase-1850) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1852 →](#clase-1852)</sub>
-<a id="clase-1852"></a>
-- **1852 · Declaración de la ONU sobre derechos de los pueblos indígenas** — Explica el contenido de esta declaración y su valor como orientación internacional. Sirve para comparar derechos reconocidos con la práctica nacional.  
-  <sub>[← 1851](#clase-1851) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1853 →](#clase-1853)</sub>
-<a id="clase-1853"></a>
-- **1853 · Jurisprudencia interamericana sobre pueblos indígenas y tribales** — Presenta cómo la Corte y la Comisión interamericanas han tratado los derechos de pueblos indígenas y tribales. Se citan casos solo desde fuentes oficiales.  
-  <sub>[← 1852](#clase-1852) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1854 →](#clase-1854)</sub>
-<a id="clase-1854"></a>
-- **1854 · Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena** — Describe qué órganos del Estado se ocupan de los asuntos indígenas y qué hace la Corporación. Sirve para saber ante quién acudir.  
-  <sub>[← 1853](#clase-1853) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1855 →](#clase-1855)</sub>
-<a id="clase-1855"></a>
-- **1855 · Tierras indígenas, comunidades y su protección registral** — Explica cómo se protegen las tierras indígenas y qué papel tienen los registros. Sirve para entender los límites a su venta y su uso.  
-  <sub>[← 1854](#clase-1854) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1856 →](#clase-1856)</sub>
-<a id="clase-1856"></a>
-- **1856 · Aguas indígenas y territorios en el derecho chileno** — Presenta la relación entre aguas y territorios indígenas en el derecho chileno y los conflictos más comunes. Los detalles se verifican en la fuente oficial.  
-  <sub>[← 1855](#clase-1855) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1857 →](#clase-1857)</sub>
-<a id="clase-1857"></a>
-- **1857 · Consulta previa libre e informada: contenido y procedimiento** — Explica en qué consiste el deber de consultar, quiénes participan y cómo se organiza el proceso. Sirve para evaluar si una consulta cumplió su finalidad.  
-  <sub>[← 1856](#clase-1856) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1858 →](#clase-1858)</sub>
-<a id="clase-1858"></a>
-- **1858 · Derecho propio y costumbre indígena como fuente** — Examina cuándo la costumbre indígena es reconocida por el Derecho estatal y cómo se prueba. Sirve para argumentar en casos concretos.  
-  <sub>[← 1857](#clase-1857) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1859 →](#clase-1859)</sub>
-<a id="clase-1859"></a>
-- **1859 · Pluralismo jurídico y jurisdicción indígena comparada** — Compara cómo otros países reconocen sistemas propios de justicia indígena. Sirve para ver alternativas y los debates que generan.  
-  <sub>[← 1858](#clase-1858) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1860 →](#clase-1860)</sub>
-<a id="clase-1860"></a>
-- **1860 · Interculturalidad en justicia penal y familiar indígena** — Explica cómo tomar en cuenta la cultura de una persona indígena en procesos penales y de familia. Se estudian garantías y precauciones.  
-  <sub>[← 1859](#clase-1859) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1861 →](#clase-1861)</sub>
-<a id="clase-1861"></a>
-- **1861 · Peritajes culturales e informes antropológicos en juicio** — Enseña qué son estos informes, quién los elabora y cómo se usan como prueba. Se enfatiza la evaluación crítica y respetuosa.  
-  <sub>[← 1860](#clase-1860) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1862 →](#clase-1862)</sub>
-<a id="clase-1862"></a>
-- **1862 · Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui** — Describe el régimen especial de la isla y los derechos de su pueblo. Los detalles se verifican en fuentes oficiales al desarrollar la clase.  
-  <sub>[← 1861](#clase-1861) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1863 →](#clase-1863)</sub>
-<a id="clase-1863"></a>
-- **1863 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1862](#clase-1862) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1864 →](#clase-1864)</sub>
-<a id="clase-1864"></a>
-- **1864 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1863](#clase-1863) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1865 →](#clase-1865)</sub>
-<a id="clase-1865"></a>
-- **1865 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1864](#clase-1864) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [1866 →](modulo-86.md#clase-1866)</sub>
+<a id="clase-85-01"></a>
+- **85-01 · Reconocimiento constitucional y legal de los pueblos originarios** — Explica cómo se reconoce a los pueblos originarios en las normas chilenas y qué efectos tiene ese reconocimiento. Se verifica el estado vigente en la fuente oficial.  
+  <sub>[← 84-18](modulo-84.md#clase-84-18) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-02 →](#clase-85-02)</sub>
+<a id="clase-85-02"></a>
+- **85-02 · Convenio 169 de la OIT y su aplicación interna** — Presenta este tratado internacional, qué reconoce y cómo se aplica dentro del país. Sirve para entender la base de la consulta y de otros derechos.  
+  <sub>[← 85-01](#clase-85-01) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-03 →](#clase-85-03)</sub>
+<a id="clase-85-03"></a>
+- **85-03 · Declaración de la ONU sobre derechos de los pueblos indígenas** — Explica el contenido de esta declaración y su valor como orientación internacional. Sirve para comparar derechos reconocidos con la práctica nacional.  
+  <sub>[← 85-02](#clase-85-02) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-04 →](#clase-85-04)</sub>
+<a id="clase-85-04"></a>
+- **85-04 · Jurisprudencia interamericana sobre pueblos indígenas y tribales** — Presenta cómo la Corte y la Comisión interamericanas han tratado los derechos de pueblos indígenas y tribales. Se citan casos solo desde fuentes oficiales.  
+  <sub>[← 85-03](#clase-85-03) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-05 →](#clase-85-05)</sub>
+<a id="clase-85-05"></a>
+- **85-05 · Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena** — Describe qué órganos del Estado se ocupan de los asuntos indígenas y qué hace la Corporación. Sirve para saber ante quién acudir.  
+  <sub>[← 85-04](#clase-85-04) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-06 →](#clase-85-06)</sub>
+<a id="clase-85-06"></a>
+- **85-06 · Tierras indígenas, comunidades y su protección registral** — Explica cómo se protegen las tierras indígenas y qué papel tienen los registros. Sirve para entender los límites a su venta y su uso.  
+  <sub>[← 85-05](#clase-85-05) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-07 →](#clase-85-07)</sub>
+<a id="clase-85-07"></a>
+- **85-07 · Aguas indígenas y territorios en el derecho chileno** — Presenta la relación entre aguas y territorios indígenas en el derecho chileno y los conflictos más comunes. Los detalles se verifican en la fuente oficial.  
+  <sub>[← 85-06](#clase-85-06) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-08 →](#clase-85-08)</sub>
+<a id="clase-85-08"></a>
+- **85-08 · Consulta previa libre e informada: contenido y procedimiento** — Explica en qué consiste el deber de consultar, quiénes participan y cómo se organiza el proceso. Sirve para evaluar si una consulta cumplió su finalidad.  
+  <sub>[← 85-07](#clase-85-07) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-09 →](#clase-85-09)</sub>
+<a id="clase-85-09"></a>
+- **85-09 · Derecho propio y costumbre indígena como fuente** — Examina cuándo la costumbre indígena es reconocida por el Derecho estatal y cómo se prueba. Sirve para argumentar en casos concretos.  
+  <sub>[← 85-08](#clase-85-08) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-10 →](#clase-85-10)</sub>
+<a id="clase-85-10"></a>
+- **85-10 · Pluralismo jurídico y jurisdicción indígena comparada** — Compara cómo otros países reconocen sistemas propios de justicia indígena. Sirve para ver alternativas y los debates que generan.  
+  <sub>[← 85-09](#clase-85-09) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-11 →](#clase-85-11)</sub>
+<a id="clase-85-11"></a>
+- **85-11 · Interculturalidad en justicia penal y familiar indígena** — Explica cómo tomar en cuenta la cultura de una persona indígena en procesos penales y de familia. Se estudian garantías y precauciones.  
+  <sub>[← 85-10](#clase-85-10) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-12 →](#clase-85-12)</sub>
+<a id="clase-85-12"></a>
+- **85-12 · Peritajes culturales e informes antropológicos en juicio** — Enseña qué son estos informes, quién los elabora y cómo se usan como prueba. Se enfatiza la evaluación crítica y respetuosa.  
+  <sub>[← 85-11](#clase-85-11) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-13 →](#clase-85-13)</sub>
+<a id="clase-85-13"></a>
+- **85-13 · Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui** — Describe el régimen especial de la isla y los derechos de su pueblo. Los detalles se verifican en fuentes oficiales al desarrollar la clase.  
+  <sub>[← 85-12](#clase-85-12) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-14 →](#clase-85-14)</sub>
+<a id="clase-85-14"></a>
+- **85-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 85-13](#clase-85-13) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-15 →](#clase-85-15)</sub>
+<a id="clase-85-15"></a>
+- **85-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 85-14](#clase-85-14) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [85-16 →](#clase-85-16)</sub>
+<a id="clase-85-16"></a>
+- **85-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 85-15](#clase-85-15) · [⬆ Módulo 85](modulo-85.md) · [📘 Bloque I](../bloques/I/README.md) · [86-01 →](modulo-86.md#clase-86-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -182,22 +182,22 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1850 | Reconocimiento constitucional y legal de los pueblos originarios | contenido | planificada |
-| 1851 | Convenio 169 de la OIT y su aplicación interna | contenido | planificada |
-| 1852 | Declaración de la ONU sobre derechos de los pueblos indígenas | contenido | planificada |
-| 1853 | Jurisprudencia interamericana sobre pueblos indígenas y tribales | contenido | planificada |
-| 1854 | Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena | contenido | planificada |
-| 1855 | Tierras indígenas, comunidades y su protección registral | contenido | planificada |
-| 1856 | Aguas indígenas y territorios en el derecho chileno | contenido | planificada |
-| 1857 | Consulta previa libre e informada: contenido y procedimiento | contenido | planificada |
-| 1858 | Derecho propio y costumbre indígena como fuente | contenido | planificada |
-| 1859 | Pluralismo jurídico y jurisdicción indígena comparada | contenido | planificada |
-| 1860 | Interculturalidad en justicia penal y familiar indígena | contenido | planificada |
-| 1861 | Peritajes culturales e informes antropológicos en juicio | contenido | planificada |
-| 1862 | Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui | contenido | planificada |
-| 1863 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1864 | Evaluación aplicada | cierre | planificada |
-| 1865 | Integración y control de vigencia | cierre | planificada |
+| 85-01 | Reconocimiento constitucional y legal de los pueblos originarios | contenido | planificada |
+| 85-02 | Convenio 169 de la OIT y su aplicación interna | contenido | planificada |
+| 85-03 | Declaración de la ONU sobre derechos de los pueblos indígenas | contenido | planificada |
+| 85-04 | Jurisprudencia interamericana sobre pueblos indígenas y tribales | contenido | planificada |
+| 85-05 | Institucionalidad indígena y la Corporación Nacional de Desarrollo Indígena | contenido | planificada |
+| 85-06 | Tierras indígenas, comunidades y su protección registral | contenido | planificada |
+| 85-07 | Aguas indígenas y territorios en el derecho chileno | contenido | planificada |
+| 85-08 | Consulta previa libre e informada: contenido y procedimiento | contenido | planificada |
+| 85-09 | Derecho propio y costumbre indígena como fuente | contenido | planificada |
+| 85-10 | Pluralismo jurídico y jurisdicción indígena comparada | contenido | planificada |
+| 85-11 | Interculturalidad en justicia penal y familiar indígena | contenido | planificada |
+| 85-12 | Peritajes culturales e informes antropológicos en juicio | contenido | planificada |
+| 85-13 | Rapa Nui: régimen jurídico especial y derechos del pueblo rapanui | contenido | planificada |
+| 85-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 85-15 | Evaluación aplicada | cierre | planificada |
+| 85-16 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -233,8 +233,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1863. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1864, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 85-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 85-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

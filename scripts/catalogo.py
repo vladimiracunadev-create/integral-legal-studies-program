@@ -121,7 +121,7 @@ def catalogo_md(regs):
             continue
         o += [f"## {s} · {t}", "", "| ID | Español | Inglés | Jurisdicción | Etapa | Clases |", "|---|---|---|---|---|---|"]
         for d in por[s]:
-            cl = "<br>".join(f"{nums[(x['modulo'], x['titulo'])]:04d} · {c.escapar(x['titulo'])} (m.{x['modulo']})" for x in d["clases"] if (x["modulo"], x["titulo"]) in nums)
+            cl = "<br>".join(f"{nums[(x['modulo'], x['titulo'])]} · {c.escapar(x['titulo'])} (m.{x['modulo']})" for x in d["clases"] if (x["modulo"], x["titulo"]) in nums)
             o.append(f"| {d['id']} | **{c.escapar(d['es'])}** | {c.escapar(d['en'])} | {' '.join(d['jurisdiccion'])} | {c.escapar(d['etapa'])} | {cl} |")
         o.append("")
     return "\n".join(o) + "\n"
@@ -142,7 +142,7 @@ def trazabilidad_md(regs):
     for d in regs:
         mods = sorted({x["modulo"] for x in d["clases"]})
         bl = sorted({_bloque(m) for m in mods})
-        cl = ", ".join(f"{nums[(x['modulo'], x['titulo'])]:04d}" for x in d["clases"] if (x["modulo"], x["titulo"]) in nums)
+        cl = ", ".join(f"{nums[(x['modulo'], x['titulo'])]}" for x in d["clases"] if (x["modulo"], x["titulo"]) in nums)
         o.append(f"| {d['id']} | {c.escapar(d['es'])} | {'/'.join(bl)} | {', '.join(map(str, mods))} | {cl} | {d['estado']} |")
     return "\n".join(o) + "\n"
 

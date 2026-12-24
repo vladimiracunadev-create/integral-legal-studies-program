@@ -16,7 +16,7 @@
 
 ![Módulo 48](../../assets/modulos/modulo-48.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 29 clases (26 de contenido y 3 de cierre) · Clases 1017–1045 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 29 clases (26 de contenido y 3 de cierre) · Clases 48-01–48-29 · Jurisdicción principal: Chile
 
 [← Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 49 →](modulo-49.md)
 
@@ -56,93 +56,93 @@ Hábito recomendado: ante cualquier cláusula pregunta qué riesgo reparte, a qu
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1017"></a>
-- **1017 · Teoría general del contrato mercantil** — Explica en qué se diferencia el contrato mercantil del civil, por ejemplo en la rapidez y la costumbre comercial, y qué principios lo guían.  
-  <sub>[← 1016](modulo-47.md#clase-1016) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1018 →](#clase-1018)</sub>
-<a id="clase-1018"></a>
-- **1018 · Compraventa mercantil y suministro** — Describe las reglas de la compraventa entre comerciantes y del contrato de suministro, que obliga a entregar bienes de manera continuada.  
-  <sub>[← 1017](#clase-1017) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1019 →](#clase-1019)</sub>
-<a id="clase-1019"></a>
-- **1019 · Mandato y comisión mercantil** — Explica estas dos figuras de representación y cómo se distinguen según quién queda obligado frente al tercero.  
-  <sub>[← 1018](#clase-1018) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1020 →](#clase-1020)</sub>
-<a id="clase-1020"></a>
-- **1020 · Agencia, distribución y franquicia** — Compara los contratos de agencia, distribución y franquicia, qué relación crea cada uno y qué riesgos tiene para cada parte.  
-  <sub>[← 1019](#clase-1019) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1021 →](#clase-1021)</sub>
-<a id="clase-1021"></a>
-- **1021 · Contratos de transporte y logística** — Describe los contratos para trasladar mercaderías, quiénes participan y cómo se reparte la responsabilidad si la carga se daña o se retrasa.  
-  <sub>[← 1020](#clase-1020) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1022 →](#clase-1022)</sub>
-<a id="clase-1022"></a>
-- **1022 · Leasing, arrendamiento y contratos de colaboración** — Explica el leasing y el arriendo comercial como formas de usar un bien sin comprarlo de inmediato y otros contratos de colaboración entre empresas.  
-  <sub>[← 1021](#clase-1021) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1023 →](#clase-1023)</sub>
-<a id="clase-1023"></a>
-- **1023 · Cuentas en participación y joint ventures** — Presenta formas de asociarse para un proyecto sin crear necesariamente una sociedad, y quién responde frente a terceros en cada una.  
-  <sub>[← 1022](#clase-1022) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1024 →](#clase-1024)</sub>
-<a id="clase-1024"></a>
-- **1024 · Garantías mercantiles y prendas sin desplazamiento** — Explica cómo se garantiza un crédito con bienes que el deudor sigue usando, como la prenda sin desplazamiento, y qué registro y requisitos se revisan en la fuente oficial.  
-  <sub>[← 1023](#clase-1023) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1025 →](#clase-1025)</sub>
-<a id="clase-1025"></a>
-- **1025 · Cláusulas de resolución de conflictos y arbitraje comercial** — Enseña a redactar cláusulas que fijen cómo se resolverán las controversias y a elegir entre tribunal ordinario y arbitraje.  
-  <sub>[← 1024](#clase-1024) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1026 →](#clase-1026)</sub>
-<a id="clase-1026"></a>
-- **1026 · Operaciones de M&A: etapas y estructuración** — Explica cómo se planifica una compra o fusión de empresas, qué etapas tiene y qué estructuras son posibles.  
-  <sub>[← 1025](#clase-1025) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1027 →](#clase-1027)</sub>
-<a id="clase-1027"></a>
-- **1027 · Cartas de intención y acuerdos de confidencialidad** — Describe para qué sirven los acuerdos previos a una negociación, como la carta de intención y la confidencialidad, y qué obligan y qué no.  
-  <sub>[← 1026](#clase-1026) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1028 →](#clase-1028)</sub>
-<a id="clase-1028"></a>
-- **1028 · Due diligence legal** — Enseña el método de la revisión legal de una empresa antes de comprarla: qué documentos se piden, cómo se clasifican los hallazgos y cómo se informan.  
-  <sub>[← 1027](#clase-1027) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1029 →](#clase-1029)</sub>
-<a id="clase-1029"></a>
-- **1029 · Contrato de compraventa de acciones o de activos** — Compara comprar las acciones de una sociedad con comprar sus activos, y qué cambia en riesgos, impuestos y autorizaciones en cada caso.  
-  <sub>[← 1028](#clase-1028) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1030 →](#clase-1030)</sub>
-<a id="clase-1030"></a>
-- **1030 · Declaraciones, garantías e indemnizaciones** — Explica cómo se reparte el riesgo entre vendedor y comprador mediante las declaraciones sobre la empresa, las garantías y la indemnización si resultan falsas.  
-  <sub>[← 1029](#clase-1029) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1031 →](#clase-1031)</sub>
-<a id="clase-1031"></a>
-- **1031 · Ofertas públicas de adquisición de acciones** — Presenta el mecanismo mediante el cual alguien ofrece comprar acciones a todos los accionistas de una sociedad abierta; los requisitos se revisan en la fuente oficial.  
-  <sub>[← 1030](#clase-1030) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1032 →](#clase-1032)</sub>
-<a id="clase-1032"></a>
-- **1032 · Integración posterior y cierre de la operación** — Describe cómo se firma y cierra la operación y cómo se unen las empresas después, con los pagos y ajustes que quedan pendientes.  
-  <sub>[← 1031](#clase-1031) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1033 →](#clase-1033)</sub>
-<a id="clase-1033"></a>
-- **1033 · Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos** — Se centra en la organización de la revisión: su alcance, la sala de documentos virtual y cómo se presentan los hallazgos en una reunión. Complementa la clase de método jurídico.  
-  <sub>[← 1032](#clase-1032) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1034 →](#clase-1034)</sub>
-<a id="clase-1034"></a>
-- **1034 · Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards** — Presenta mecanismos graduales de solución de conflictos, como negociar, mediar y arbitrar, y los paneles de expertos que acompañan proyectos largos.  
-  <sub>[← 1033](#clase-1033) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1035 →](#clase-1035)</sub>
-<a id="clase-1035"></a>
-- **1035 · Negociación contractual: borradores, cláusulas críticas y cierre** — Enseña a manejar las versiones sucesivas de un contrato, identificar las cláusulas críticas y llegar al cierre. Trata la técnica de redacción y de revisión de borradores.  
-  <sub>[← 1034](#clase-1034) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1036 →](#clase-1036)</sub>
-<a id="clase-1036"></a>
-- **1036 · Negociación contractual comercial: preparación, mesa y cierre** — Aplica la negociación a contratos con proveedores y clientes: cómo se prepara, cómo se conduce la mesa y qué concesiones conviene intercambiar.  
-  <sub>[← 1035](#clase-1035) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1037 →](#clase-1037)</sub>
-<a id="clase-1037"></a>
-- **1037 · Revisión contractual y matriz de riesgos del contrato** — Explica cómo se identifican los riesgos de un contrato y se ordenan en una matriz según su probabilidad y su impacto.  
-  <sub>[← 1036](#clase-1036) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1038 →](#clase-1038)</sub>
-<a id="clase-1038"></a>
-- **1038 · Reuniones de M&A: term sheet, negociación y cierre** — Detalla las reuniones de una operación de compra: la hoja de términos, la negociación y la firma, con el rol de cada participante.  
-  <sub>[← 1037](#clase-1037) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1039 →](#clase-1039)</sub>
-<a id="clase-1039"></a>
-- **1039 · Franquicias, distribución, licencias y transferencia tecnológica: negociación** — Presenta los modelos de franquicia, distribución, licencia y transferencia de tecnología y las cláusulas que más se negocian en ellos.  
-  <sub>[← 1038](#clase-1038) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1040 →](#clase-1040)</sub>
-<a id="clase-1040"></a>
-- **1040 · Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras** — Explica cómo se negocian rondas de inversión y créditos y qué busca cada parte, el inversionista o el banco y la empresa.  
-  <sub>[← 1039](#clase-1039) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1041 →](#clase-1041)</sub>
-<a id="clase-1041"></a>
-- **1041 · Licitaciones privadas y procesos competitivos de contratación** — Describe cómo se organiza un proceso competitivo de contratación entre empresas y cómo se cuida el trato igualitario entre los oferentes.  
-  <sub>[← 1040](#clase-1040) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1042 →](#clase-1042)</sub>
-<a id="clase-1042"></a>
-- **1042 · Contratación comercial nacional e internacional: negociación con proveedores y clientes** — Enseña lo que cambia al negociar con proveedores y clientes en el extranjero, como el idioma, la ley aplicable y el cobro, y cómo prevenir conflictos.  
-  <sub>[← 1041](#clase-1041) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1043 →](#clase-1043)</sub>
-<a id="clase-1043"></a>
-- **1043 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1042](#clase-1042) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1044 →](#clase-1044)</sub>
-<a id="clase-1044"></a>
-- **1044 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1043](#clase-1043) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1045 →](#clase-1045)</sub>
-<a id="clase-1045"></a>
-- **1045 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1044](#clase-1044) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [1046 →](modulo-49.md#clase-1046)</sub>
+<a id="clase-48-01"></a>
+- **48-01 · Teoría general del contrato mercantil** — Explica en qué se diferencia el contrato mercantil del civil, por ejemplo en la rapidez y la costumbre comercial, y qué principios lo guían.  
+  <sub>[← 47-26](modulo-47.md#clase-47-26) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-02 →](#clase-48-02)</sub>
+<a id="clase-48-02"></a>
+- **48-02 · Compraventa mercantil y suministro** — Describe las reglas de la compraventa entre comerciantes y del contrato de suministro, que obliga a entregar bienes de manera continuada.  
+  <sub>[← 48-01](#clase-48-01) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-03 →](#clase-48-03)</sub>
+<a id="clase-48-03"></a>
+- **48-03 · Mandato y comisión mercantil** — Explica estas dos figuras de representación y cómo se distinguen según quién queda obligado frente al tercero.  
+  <sub>[← 48-02](#clase-48-02) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-04 →](#clase-48-04)</sub>
+<a id="clase-48-04"></a>
+- **48-04 · Agencia, distribución y franquicia** — Compara los contratos de agencia, distribución y franquicia, qué relación crea cada uno y qué riesgos tiene para cada parte.  
+  <sub>[← 48-03](#clase-48-03) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-05 →](#clase-48-05)</sub>
+<a id="clase-48-05"></a>
+- **48-05 · Contratos de transporte y logística** — Describe los contratos para trasladar mercaderías, quiénes participan y cómo se reparte la responsabilidad si la carga se daña o se retrasa.  
+  <sub>[← 48-04](#clase-48-04) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-06 →](#clase-48-06)</sub>
+<a id="clase-48-06"></a>
+- **48-06 · Leasing, arrendamiento y contratos de colaboración** — Explica el leasing y el arriendo comercial como formas de usar un bien sin comprarlo de inmediato y otros contratos de colaboración entre empresas.  
+  <sub>[← 48-05](#clase-48-05) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-07 →](#clase-48-07)</sub>
+<a id="clase-48-07"></a>
+- **48-07 · Cuentas en participación y joint ventures** — Presenta formas de asociarse para un proyecto sin crear necesariamente una sociedad, y quién responde frente a terceros en cada una.  
+  <sub>[← 48-06](#clase-48-06) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-08 →](#clase-48-08)</sub>
+<a id="clase-48-08"></a>
+- **48-08 · Garantías mercantiles y prendas sin desplazamiento** — Explica cómo se garantiza un crédito con bienes que el deudor sigue usando, como la prenda sin desplazamiento, y qué registro y requisitos se revisan en la fuente oficial.  
+  <sub>[← 48-07](#clase-48-07) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-09 →](#clase-48-09)</sub>
+<a id="clase-48-09"></a>
+- **48-09 · Cláusulas de resolución de conflictos y arbitraje comercial** — Enseña a redactar cláusulas que fijen cómo se resolverán las controversias y a elegir entre tribunal ordinario y arbitraje.  
+  <sub>[← 48-08](#clase-48-08) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-10 →](#clase-48-10)</sub>
+<a id="clase-48-10"></a>
+- **48-10 · Operaciones de M&A: etapas y estructuración** — Explica cómo se planifica una compra o fusión de empresas, qué etapas tiene y qué estructuras son posibles.  
+  <sub>[← 48-09](#clase-48-09) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-11 →](#clase-48-11)</sub>
+<a id="clase-48-11"></a>
+- **48-11 · Cartas de intención y acuerdos de confidencialidad** — Describe para qué sirven los acuerdos previos a una negociación, como la carta de intención y la confidencialidad, y qué obligan y qué no.  
+  <sub>[← 48-10](#clase-48-10) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-12 →](#clase-48-12)</sub>
+<a id="clase-48-12"></a>
+- **48-12 · Due diligence legal** — Enseña el método de la revisión legal de una empresa antes de comprarla: qué documentos se piden, cómo se clasifican los hallazgos y cómo se informan.  
+  <sub>[← 48-11](#clase-48-11) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-13 →](#clase-48-13)</sub>
+<a id="clase-48-13"></a>
+- **48-13 · Contrato de compraventa de acciones o de activos** — Compara comprar las acciones de una sociedad con comprar sus activos, y qué cambia en riesgos, impuestos y autorizaciones en cada caso.  
+  <sub>[← 48-12](#clase-48-12) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-14 →](#clase-48-14)</sub>
+<a id="clase-48-14"></a>
+- **48-14 · Declaraciones, garantías e indemnizaciones** — Explica cómo se reparte el riesgo entre vendedor y comprador mediante las declaraciones sobre la empresa, las garantías y la indemnización si resultan falsas.  
+  <sub>[← 48-13](#clase-48-13) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-15 →](#clase-48-15)</sub>
+<a id="clase-48-15"></a>
+- **48-15 · Ofertas públicas de adquisición de acciones** — Presenta el mecanismo mediante el cual alguien ofrece comprar acciones a todos los accionistas de una sociedad abierta; los requisitos se revisan en la fuente oficial.  
+  <sub>[← 48-14](#clase-48-14) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-16 →](#clase-48-16)</sub>
+<a id="clase-48-16"></a>
+- **48-16 · Integración posterior y cierre de la operación** — Describe cómo se firma y cierra la operación y cómo se unen las empresas después, con los pagos y ajustes que quedan pendientes.  
+  <sub>[← 48-15](#clase-48-15) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-17 →](#clase-48-17)</sub>
+<a id="clase-48-17"></a>
+- **48-17 · Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos** — Se centra en la organización de la revisión: su alcance, la sala de documentos virtual y cómo se presentan los hallazgos en una reunión. Complementa la clase de método jurídico.  
+  <sub>[← 48-16](#clase-48-16) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-18 →](#clase-48-18)</sub>
+<a id="clase-48-18"></a>
+- **48-18 · Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards** — Presenta mecanismos graduales de solución de conflictos, como negociar, mediar y arbitrar, y los paneles de expertos que acompañan proyectos largos.  
+  <sub>[← 48-17](#clase-48-17) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-19 →](#clase-48-19)</sub>
+<a id="clase-48-19"></a>
+- **48-19 · Negociación contractual: borradores, cláusulas críticas y cierre** — Enseña a manejar las versiones sucesivas de un contrato, identificar las cláusulas críticas y llegar al cierre. Trata la técnica de redacción y de revisión de borradores.  
+  <sub>[← 48-18](#clase-48-18) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-20 →](#clase-48-20)</sub>
+<a id="clase-48-20"></a>
+- **48-20 · Negociación contractual comercial: preparación, mesa y cierre** — Aplica la negociación a contratos con proveedores y clientes: cómo se prepara, cómo se conduce la mesa y qué concesiones conviene intercambiar.  
+  <sub>[← 48-19](#clase-48-19) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-21 →](#clase-48-21)</sub>
+<a id="clase-48-21"></a>
+- **48-21 · Revisión contractual y matriz de riesgos del contrato** — Explica cómo se identifican los riesgos de un contrato y se ordenan en una matriz según su probabilidad y su impacto.  
+  <sub>[← 48-20](#clase-48-20) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-22 →](#clase-48-22)</sub>
+<a id="clase-48-22"></a>
+- **48-22 · Reuniones de M&A: term sheet, negociación y cierre** — Detalla las reuniones de una operación de compra: la hoja de términos, la negociación y la firma, con el rol de cada participante.  
+  <sub>[← 48-21](#clase-48-21) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-23 →](#clase-48-23)</sub>
+<a id="clase-48-23"></a>
+- **48-23 · Franquicias, distribución, licencias y transferencia tecnológica: negociación** — Presenta los modelos de franquicia, distribución, licencia y transferencia de tecnología y las cláusulas que más se negocian en ellos.  
+  <sub>[← 48-22](#clase-48-22) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-24 →](#clase-48-24)</sub>
+<a id="clase-48-24"></a>
+- **48-24 · Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras** — Explica cómo se negocian rondas de inversión y créditos y qué busca cada parte, el inversionista o el banco y la empresa.  
+  <sub>[← 48-23](#clase-48-23) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-25 →](#clase-48-25)</sub>
+<a id="clase-48-25"></a>
+- **48-25 · Licitaciones privadas y procesos competitivos de contratación** — Describe cómo se organiza un proceso competitivo de contratación entre empresas y cómo se cuida el trato igualitario entre los oferentes.  
+  <sub>[← 48-24](#clase-48-24) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-26 →](#clase-48-26)</sub>
+<a id="clase-48-26"></a>
+- **48-26 · Contratación comercial nacional e internacional: negociación con proveedores y clientes** — Enseña lo que cambia al negociar con proveedores y clientes en el extranjero, como el idioma, la ley aplicable y el cobro, y cómo prevenir conflictos.  
+  <sub>[← 48-25](#clase-48-25) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-27 →](#clase-48-27)</sub>
+<a id="clase-48-27"></a>
+- **48-27 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 48-26](#clase-48-26) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-28 →](#clase-48-28)</sub>
+<a id="clase-48-28"></a>
+- **48-28 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 48-27](#clase-48-27) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [48-29 →](#clase-48-29)</sub>
+<a id="clase-48-29"></a>
+- **48-29 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 48-28](#clase-48-28) · [⬆ Módulo 48](modulo-48.md) · [📘 Bloque E](../bloques/E/README.md) · [49-01 →](modulo-49.md#clase-49-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -220,35 +220,35 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1017 | Teoría general del contrato mercantil | contenido | planificada |
-| 1018 | Compraventa mercantil y suministro | contenido | planificada |
-| 1019 | Mandato y comisión mercantil | contenido | planificada |
-| 1020 | Agencia, distribución y franquicia | contenido | planificada |
-| 1021 | Contratos de transporte y logística | contenido | planificada |
-| 1022 | Leasing, arrendamiento y contratos de colaboración | contenido | planificada |
-| 1023 | Cuentas en participación y joint ventures | contenido | planificada |
-| 1024 | Garantías mercantiles y prendas sin desplazamiento | contenido | planificada |
-| 1025 | Cláusulas de resolución de conflictos y arbitraje comercial | contenido | planificada |
-| 1026 | Operaciones de M&A: etapas y estructuración | contenido | planificada |
-| 1027 | Cartas de intención y acuerdos de confidencialidad | contenido | planificada |
-| 1028 | Due diligence legal | contenido | planificada |
-| 1029 | Contrato de compraventa de acciones o de activos | contenido | planificada |
-| 1030 | Declaraciones, garantías e indemnizaciones | contenido | planificada |
-| 1031 | Ofertas públicas de adquisición de acciones | contenido | planificada |
-| 1032 | Integración posterior y cierre de la operación | contenido | planificada |
-| 1033 | Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos | contenido | planificada |
-| 1034 | Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards | contenido | planificada |
-| 1035 | Negociación contractual: borradores, cláusulas críticas y cierre | contenido | planificada |
-| 1036 | Negociación contractual comercial: preparación, mesa y cierre | contenido | planificada |
-| 1037 | Revisión contractual y matriz de riesgos del contrato | contenido | planificada |
-| 1038 | Reuniones de M&A: term sheet, negociación y cierre | contenido | planificada |
-| 1039 | Franquicias, distribución, licencias y transferencia tecnológica: negociación | contenido | planificada |
-| 1040 | Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras | contenido | planificada |
-| 1041 | Licitaciones privadas y procesos competitivos de contratación | contenido | planificada |
-| 1042 | Contratación comercial nacional e internacional: negociación con proveedores y clientes | contenido | planificada |
-| 1043 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1044 | Evaluación aplicada | cierre | planificada |
-| 1045 | Integración y control de vigencia | cierre | planificada |
+| 48-01 | Teoría general del contrato mercantil | contenido | planificada |
+| 48-02 | Compraventa mercantil y suministro | contenido | planificada |
+| 48-03 | Mandato y comisión mercantil | contenido | planificada |
+| 48-04 | Agencia, distribución y franquicia | contenido | planificada |
+| 48-05 | Contratos de transporte y logística | contenido | planificada |
+| 48-06 | Leasing, arrendamiento y contratos de colaboración | contenido | planificada |
+| 48-07 | Cuentas en participación y joint ventures | contenido | planificada |
+| 48-08 | Garantías mercantiles y prendas sin desplazamiento | contenido | planificada |
+| 48-09 | Cláusulas de resolución de conflictos y arbitraje comercial | contenido | planificada |
+| 48-10 | Operaciones de M&A: etapas y estructuración | contenido | planificada |
+| 48-11 | Cartas de intención y acuerdos de confidencialidad | contenido | planificada |
+| 48-12 | Due diligence legal | contenido | planificada |
+| 48-13 | Contrato de compraventa de acciones o de activos | contenido | planificada |
+| 48-14 | Declaraciones, garantías e indemnizaciones | contenido | planificada |
+| 48-15 | Ofertas públicas de adquisición de acciones | contenido | planificada |
+| 48-16 | Integración posterior y cierre de la operación | contenido | planificada |
+| 48-17 | Debida diligencia en operaciones corporativas: alcance, data room y reunión de hallazgos | contenido | planificada |
+| 48-18 | Cláusulas escalonadas y mecanismos contractuales de solución de controversias: negociación, mediación, arbitraje y dispute boards | contenido | planificada |
+| 48-19 | Negociación contractual: borradores, cláusulas críticas y cierre | contenido | planificada |
+| 48-20 | Negociación contractual comercial: preparación, mesa y cierre | contenido | planificada |
+| 48-21 | Revisión contractual y matriz de riesgos del contrato | contenido | planificada |
+| 48-22 | Reuniones de M&A: term sheet, negociación y cierre | contenido | planificada |
+| 48-23 | Franquicias, distribución, licencias y transferencia tecnológica: negociación | contenido | planificada |
+| 48-24 | Inversiones y financiamiento empresarial: negociación con inversionistas y entidades financieras | contenido | planificada |
+| 48-25 | Licitaciones privadas y procesos competitivos de contratación | contenido | planificada |
+| 48-26 | Contratación comercial nacional e internacional: negociación con proveedores y clientes | contenido | planificada |
+| 48-27 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 48-28 | Evaluación aplicada | cierre | planificada |
+| 48-29 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -287,8 +287,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1043. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1044, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 48-27. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 48-28, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

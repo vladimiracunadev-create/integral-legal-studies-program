@@ -16,7 +16,7 @@
 
 ![Módulo 38](../../assets/modulos/modulo-38.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0789–0806 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 38-01–38-18 · Jurisdicción principal: Chile
 
 [← Módulo 37](modulo-37.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 39 →](modulo-39.md)
 
@@ -56,60 +56,60 @@ Ante cualquier informe, pregúntate dos cosas: qué afirma y qué no puede afirm
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0789"></a>
-- **0789 · Servicio Médico Legal: organización y funciones** — Presenta qué hace el Servicio Médico Legal, cómo se organiza y qué tipos de informes entrega a fiscales y tribunales. Sirve para saber a quién se le pide cada peritaje y qué valor tiene su respuesta.  
-  <sub>[← 0788](modulo-37.md#clase-0788) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0790 →](#clase-0790)</sub>
-<a id="clase-0790"></a>
-- **0790 · Tanatología: diagnóstico de muerte y fenómenos cadavéricos** — Explica cómo se constata científicamente la muerte y qué cambios aparecen en el cuerpo con el paso del tiempo. Enseña por qué esos fenómenos ayudan a estimar la hora de la muerte, pero solo con un margen de incertidumbre.  
-  <sub>[← 0789](#clase-0789) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0791 →](#clase-0791)</sub>
-<a id="clase-0791"></a>
-- **0791 · Autopsia médico legal y su protocolo** — Describe las etapas de una autopsia médico legal, desde el examen externo hasta el interno y la toma de muestras. Enseña a leer el protocolo de autopsia y a entender para qué sirve cada parte del informe.  
-  <sub>[← 0790](#clase-0790) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0792 →](#clase-0792)</sub>
-<a id="clase-0792"></a>
-- **0792 · Causas y mecanismos de muerte** — Distingue la causa de la muerte, que es la lesión o enfermedad que la origina, del mecanismo, que es el modo en que el cuerpo deja de funcionar. Con un ejemplo FICTICIO muestra por qué esa diferencia importa al leer un informe.  
-  <sub>[← 0791](#clase-0791) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0793 →](#clase-0793)</sub>
-<a id="clase-0793"></a>
-- **0793 · Lesionología y mecanismos de lesión** — Explica cómo se clasifican las lesiones según el objeto que las produce, como golpes, cortes o proyectiles, y qué rasgos permiten reconocer cada tipo. Enseña a describir una lesión con precisión y a inferir con cautela cómo se produjo.  
-  <sub>[← 0792](#clase-0792) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0794 →](#clase-0794)</sub>
-<a id="clase-0794"></a>
-- **0794 · Asfixias y muertes violentas** — Presenta las distintas formas de asfixia y los hallazgos que las caracterizan, junto con el examen de muertes violentas. Enseña a distinguir lo que el examen médico puede indicar de lo que depende de la investigación del lugar.  
-  <sub>[← 0793](#clase-0793) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0795 →](#clase-0795)</sub>
-<a id="clase-0795"></a>
-- **0795 · Toxicología forense** — Explica cómo se buscan y se miden sustancias, como alcohol, drogas o venenos, en muestras de una persona. Enseña a leer un resultado: qué significa una cantidad detectada y por qué no siempre prueba que la sustancia causó el hecho.  
-  <sub>[← 0794](#clase-0794) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0796 →](#clase-0796)</sub>
-<a id="clase-0796"></a>
-- **0796 · Genética forense y perfiles de ADN** — Explica cómo se obtiene un perfil genético a partir de una muestra biológica y cómo se compara con el de una persona. Enseña a interpretar una coincidencia y a distinguir una muestra bien tomada de una contaminada.  
-  <sub>[← 0795](#clase-0795) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0797 →](#clase-0797)</sub>
-<a id="clase-0797"></a>
-- **0797 · Bases de datos genéticas y su regulación** — Explica para qué se almacenan perfiles genéticos, qué clases de registros existen y por qué su uso exige reglas claras sobre quién accede y cuánto se conservan. Con un ejemplo FICTICIO muestra el equilibrio entre la investigación y la privacidad; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0796](#clase-0796) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0798 →](#clase-0798)</sub>
-<a id="clase-0798"></a>
-- **0798 · Antropología forense e identificación de restos** — Explica cómo se identifica a una persona a partir de huesos o restos, estimando sexo, edad, estatura y rasgos individuales. Enseña por qué es clave en hallazgos antiguos o en catástrofes con muchas víctimas.  
-  <sub>[← 0797](#clase-0797) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0799 →](#clase-0799)</sub>
-<a id="clase-0799"></a>
-- **0799 · Odontología forense** — Explica cómo la dentadura, que resiste al tiempo y al fuego, permite identificar a una persona comparando registros dentales. Enseña también para qué sirve en la estimación de la edad.  
-  <sub>[← 0798](#clase-0798) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0800 →](#clase-0800)</sub>
-<a id="clase-0800"></a>
-- **0800 · Peritaje sexológico y examen de víctimas de delitos sexuales** — Presenta cómo se examina a una víctima de un delito sexual con respeto y sin revictimizar, y qué constataciones puede hacer el perito. Enseña que la ausencia de lesiones no desmiente un relato y que el examen se hace con consentimiento y protocolos de cuidado.  
-  <sub>[← 0799](#clase-0799) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0801 →](#clase-0801)</sub>
-<a id="clase-0801"></a>
-- **0801 · Peritaje de lesiones y examen de detenidos** — Explica cómo se constatan y describen las lesiones de una persona, incluidas las de quien ha sido detenido, y para qué sirve esa constatación. Enseña a distinguir una lesión previa de una posterior y a relacionarla con la versión de los hechos.  
-  <sub>[← 0800](#clase-0800) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0802 →](#clase-0802)</sub>
-<a id="clase-0802"></a>
-- **0802 · Protocolo de Estambul y documentación de la tortura** — Explica qué es el Protocolo de Estambul, la guía internacional para investigar y documentar la tortura y otros malos tratos. Enseña qué signos físicos y psicológicos se registran y por qué la documentación cuidadosa es la base de cualquier denuncia posterior.  
-  <sub>[← 0801](#clase-0801) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0803 →](#clase-0803)</sub>
-<a id="clase-0803"></a>
-- **0803 · Investigación médico-legal de la muerte y comparación con el coroner y el inquest** — Compara cómo se investiga la muerte sospechosa en un sistema con médico legista y fiscal, como el chileno, con el coroner y el inquest de otros países. Sirve para entender de dónde viene cada modelo y qué ventajas y límites tiene.  
-  <sub>[← 0802](#clase-0802) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0804 →](#clase-0804)</sub>
-<a id="clase-0804"></a>
-- **0804 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0803](#clase-0803) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0805 →](#clase-0805)</sub>
-<a id="clase-0805"></a>
-- **0805 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0804](#clase-0804) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0806 →](#clase-0806)</sub>
-<a id="clase-0806"></a>
-- **0806 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0805](#clase-0805) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [0807 →](modulo-39.md#clase-0807)</sub>
+<a id="clase-38-01"></a>
+- **38-01 · Servicio Médico Legal: organización y funciones** — Presenta qué hace el Servicio Médico Legal, cómo se organiza y qué tipos de informes entrega a fiscales y tribunales. Sirve para saber a quién se le pide cada peritaje y qué valor tiene su respuesta.  
+  <sub>[← 37-18](modulo-37.md#clase-37-18) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-02 →](#clase-38-02)</sub>
+<a id="clase-38-02"></a>
+- **38-02 · Tanatología: diagnóstico de muerte y fenómenos cadavéricos** — Explica cómo se constata científicamente la muerte y qué cambios aparecen en el cuerpo con el paso del tiempo. Enseña por qué esos fenómenos ayudan a estimar la hora de la muerte, pero solo con un margen de incertidumbre.  
+  <sub>[← 38-01](#clase-38-01) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-03 →](#clase-38-03)</sub>
+<a id="clase-38-03"></a>
+- **38-03 · Autopsia médico legal y su protocolo** — Describe las etapas de una autopsia médico legal, desde el examen externo hasta el interno y la toma de muestras. Enseña a leer el protocolo de autopsia y a entender para qué sirve cada parte del informe.  
+  <sub>[← 38-02](#clase-38-02) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-04 →](#clase-38-04)</sub>
+<a id="clase-38-04"></a>
+- **38-04 · Causas y mecanismos de muerte** — Distingue la causa de la muerte, que es la lesión o enfermedad que la origina, del mecanismo, que es el modo en que el cuerpo deja de funcionar. Con un ejemplo FICTICIO muestra por qué esa diferencia importa al leer un informe.  
+  <sub>[← 38-03](#clase-38-03) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-05 →](#clase-38-05)</sub>
+<a id="clase-38-05"></a>
+- **38-05 · Lesionología y mecanismos de lesión** — Explica cómo se clasifican las lesiones según el objeto que las produce, como golpes, cortes o proyectiles, y qué rasgos permiten reconocer cada tipo. Enseña a describir una lesión con precisión y a inferir con cautela cómo se produjo.  
+  <sub>[← 38-04](#clase-38-04) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-06 →](#clase-38-06)</sub>
+<a id="clase-38-06"></a>
+- **38-06 · Asfixias y muertes violentas** — Presenta las distintas formas de asfixia y los hallazgos que las caracterizan, junto con el examen de muertes violentas. Enseña a distinguir lo que el examen médico puede indicar de lo que depende de la investigación del lugar.  
+  <sub>[← 38-05](#clase-38-05) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-07 →](#clase-38-07)</sub>
+<a id="clase-38-07"></a>
+- **38-07 · Toxicología forense** — Explica cómo se buscan y se miden sustancias, como alcohol, drogas o venenos, en muestras de una persona. Enseña a leer un resultado: qué significa una cantidad detectada y por qué no siempre prueba que la sustancia causó el hecho.  
+  <sub>[← 38-06](#clase-38-06) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-08 →](#clase-38-08)</sub>
+<a id="clase-38-08"></a>
+- **38-08 · Genética forense y perfiles de ADN** — Explica cómo se obtiene un perfil genético a partir de una muestra biológica y cómo se compara con el de una persona. Enseña a interpretar una coincidencia y a distinguir una muestra bien tomada de una contaminada.  
+  <sub>[← 38-07](#clase-38-07) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-09 →](#clase-38-09)</sub>
+<a id="clase-38-09"></a>
+- **38-09 · Bases de datos genéticas y su regulación** — Explica para qué se almacenan perfiles genéticos, qué clases de registros existen y por qué su uso exige reglas claras sobre quién accede y cuánto se conservan. Con un ejemplo FICTICIO muestra el equilibrio entre la investigación y la privacidad; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 38-08](#clase-38-08) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-10 →](#clase-38-10)</sub>
+<a id="clase-38-10"></a>
+- **38-10 · Antropología forense e identificación de restos** — Explica cómo se identifica a una persona a partir de huesos o restos, estimando sexo, edad, estatura y rasgos individuales. Enseña por qué es clave en hallazgos antiguos o en catástrofes con muchas víctimas.  
+  <sub>[← 38-09](#clase-38-09) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-11 →](#clase-38-11)</sub>
+<a id="clase-38-11"></a>
+- **38-11 · Odontología forense** — Explica cómo la dentadura, que resiste al tiempo y al fuego, permite identificar a una persona comparando registros dentales. Enseña también para qué sirve en la estimación de la edad.  
+  <sub>[← 38-10](#clase-38-10) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-12 →](#clase-38-12)</sub>
+<a id="clase-38-12"></a>
+- **38-12 · Peritaje sexológico y examen de víctimas de delitos sexuales** — Presenta cómo se examina a una víctima de un delito sexual con respeto y sin revictimizar, y qué constataciones puede hacer el perito. Enseña que la ausencia de lesiones no desmiente un relato y que el examen se hace con consentimiento y protocolos de cuidado.  
+  <sub>[← 38-11](#clase-38-11) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-13 →](#clase-38-13)</sub>
+<a id="clase-38-13"></a>
+- **38-13 · Peritaje de lesiones y examen de detenidos** — Explica cómo se constatan y describen las lesiones de una persona, incluidas las de quien ha sido detenido, y para qué sirve esa constatación. Enseña a distinguir una lesión previa de una posterior y a relacionarla con la versión de los hechos.  
+  <sub>[← 38-12](#clase-38-12) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-14 →](#clase-38-14)</sub>
+<a id="clase-38-14"></a>
+- **38-14 · Protocolo de Estambul y documentación de la tortura** — Explica qué es el Protocolo de Estambul, la guía internacional para investigar y documentar la tortura y otros malos tratos. Enseña qué signos físicos y psicológicos se registran y por qué la documentación cuidadosa es la base de cualquier denuncia posterior.  
+  <sub>[← 38-13](#clase-38-13) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-15 →](#clase-38-15)</sub>
+<a id="clase-38-15"></a>
+- **38-15 · Investigación médico-legal de la muerte y comparación con el coroner y el inquest** — Compara cómo se investiga la muerte sospechosa en un sistema con médico legista y fiscal, como el chileno, con el coroner y el inquest de otros países. Sirve para entender de dónde viene cada modelo y qué ventajas y límites tiene.  
+  <sub>[← 38-14](#clase-38-14) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-16 →](#clase-38-16)</sub>
+<a id="clase-38-16"></a>
+- **38-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 38-15](#clase-38-15) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-17 →](#clase-38-17)</sub>
+<a id="clase-38-17"></a>
+- **38-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 38-16](#clase-38-16) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [38-18 →](#clase-38-18)</sub>
+<a id="clase-38-18"></a>
+- **38-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 38-17](#clase-38-17) · [⬆ Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [39-01 →](modulo-39.md#clase-39-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -186,24 +186,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0789 | Servicio Médico Legal: organización y funciones | contenido | planificada |
-| 0790 | Tanatología: diagnóstico de muerte y fenómenos cadavéricos | contenido | planificada |
-| 0791 | Autopsia médico legal y su protocolo | contenido | planificada |
-| 0792 | Causas y mecanismos de muerte | contenido | planificada |
-| 0793 | Lesionología y mecanismos de lesión | contenido | planificada |
-| 0794 | Asfixias y muertes violentas | contenido | planificada |
-| 0795 | Toxicología forense | contenido | planificada |
-| 0796 | Genética forense y perfiles de ADN | contenido | planificada |
-| 0797 | Bases de datos genéticas y su regulación | contenido | planificada |
-| 0798 | Antropología forense e identificación de restos | contenido | planificada |
-| 0799 | Odontología forense | contenido | planificada |
-| 0800 | Peritaje sexológico y examen de víctimas de delitos sexuales | contenido | planificada |
-| 0801 | Peritaje de lesiones y examen de detenidos | contenido | planificada |
-| 0802 | Protocolo de Estambul y documentación de la tortura | contenido | planificada |
-| 0803 | Investigación médico-legal de la muerte y comparación con el coroner y el inquest | contenido | planificada |
-| 0804 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0805 | Evaluación aplicada | cierre | planificada |
-| 0806 | Integración y control de vigencia | cierre | planificada |
+| 38-01 | Servicio Médico Legal: organización y funciones | contenido | planificada |
+| 38-02 | Tanatología: diagnóstico de muerte y fenómenos cadavéricos | contenido | planificada |
+| 38-03 | Autopsia médico legal y su protocolo | contenido | planificada |
+| 38-04 | Causas y mecanismos de muerte | contenido | planificada |
+| 38-05 | Lesionología y mecanismos de lesión | contenido | planificada |
+| 38-06 | Asfixias y muertes violentas | contenido | planificada |
+| 38-07 | Toxicología forense | contenido | planificada |
+| 38-08 | Genética forense y perfiles de ADN | contenido | planificada |
+| 38-09 | Bases de datos genéticas y su regulación | contenido | planificada |
+| 38-10 | Antropología forense e identificación de restos | contenido | planificada |
+| 38-11 | Odontología forense | contenido | planificada |
+| 38-12 | Peritaje sexológico y examen de víctimas de delitos sexuales | contenido | planificada |
+| 38-13 | Peritaje de lesiones y examen de detenidos | contenido | planificada |
+| 38-14 | Protocolo de Estambul y documentación de la tortura | contenido | planificada |
+| 38-15 | Investigación médico-legal de la muerte y comparación con el coroner y el inquest | contenido | planificada |
+| 38-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 38-17 | Evaluación aplicada | cierre | planificada |
+| 38-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -292,8 +292,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0804. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0805, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 38-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 38-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

@@ -72,11 +72,10 @@ def bloque_de(modulo: int):
 def leer_plan():
     """Una fila por clase: los temas de cada módulo y tres clases de cierre."""
     _, mods = leer_temario()
-    filas, k = [], 0
+    filas = []
     for n, m in mods.items():
         for i, tema in enumerate(list(m["temas"]) + list(CIERRE)):
-            k += 1
-            filas.append({"clase": k, "modulo": n, "bloque": m["bloque"], "area": m["titulo"],
+            filas.append({"clase": f"{n:02d}-{i + 1:02d}", "modulo": n, "bloque": m["bloque"], "area": m["titulo"],
                           "titulo": tema, "etapa": tema, "tipo": "cierre" if i >= len(m["temas"]) else "contenido"})
     return filas
 
@@ -98,9 +97,9 @@ def leer_estados():
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
-def estado_de(clase: int, estados=None):
+def estado_de(clase: str, estados=None):
     estados = leer_estados() if estados is None else estados
-    return estados.get(str(clase), "planificada")
+    return estados.get(clase, "planificada")
 
 
 def escapar(t: str) -> str:

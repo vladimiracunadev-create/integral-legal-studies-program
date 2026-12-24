@@ -16,7 +16,7 @@
 
 ![Módulo 77](../../assets/modulos/modulo-77.svg)
 
-**Bloque H · Práctica profesional** · 17 clases (14 de contenido y 3 de cierre) · Clases 1659–1675 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 17 clases (14 de contenido y 3 de cierre) · Clases 77-01–77-17 · Jurisdicción principal: Chile
 
 [← Módulo 76](modulo-76.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 78 →](modulo-78.md)
 
@@ -56,57 +56,57 @@ Se citan los códigos y las reglas por su nombre; el contenido exacto de deberes
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1659"></a>
-- **1659 · Fundamentos filosóficos de la ética profesional** — Presenta las ideas filosóficas que sustentan la ética profesional y por qué importa para quien ejerce el Derecho.  
-  <sub>[← 1658](modulo-76.md#clase-1658) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1660 →](#clase-1660)</sub>
-<a id="clase-1660"></a>
-- **1660 · Código de Ética profesional del Colegio de Abogados** — Explica el contenido general del código de ética del colegio profesional y cómo se aplica.  
-  <sub>[← 1659](#clase-1659) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1661 →](#clase-1661)</sub>
-<a id="clase-1661"></a>
-- **1661 · Probidad, lealtad y veracidad ante el tribunal** — Describe los deberes de decir la verdad, actuar con lealtad y comportarse con honestidad ante los tribunales.  
-  <sub>[← 1660](#clase-1660) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1662 →](#clase-1662)</sub>
-<a id="clase-1662"></a>
-- **1662 · Secreto profesional y confidencialidad** — Explica qué se debe mantener reservado y cuáles son las excepciones. Se verifican las reglas en las fuentes oficiales.  
-  <sub>[← 1661](#clase-1661) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1663 →](#clase-1663)</sub>
-<a id="clase-1663"></a>
-- **1663 · Conflictos de interés** — Enseña cómo reconocer cuando los intereses de un cliente chocan con los de otro y qué hacer.  
-  <sub>[← 1662](#clase-1662) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1664 →](#clase-1664)</sub>
-<a id="clase-1664"></a>
-- **1664 · Honorarios, transparencia y relación con el cliente** — Explica cómo informar honorarios con transparencia y cómo cuidar la relación con el cliente.  
-  <sub>[← 1663](#clase-1663) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1665 →](#clase-1665)</sub>
-<a id="clase-1665"></a>
-- **1665 · Publicidad y captación de clientela** — Describe los límites éticos a la publicidad de los servicios jurídicos.  
-  <sub>[← 1664](#clase-1664) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1666 →](#clase-1666)</sub>
-<a id="clase-1666"></a>
-- **1666 · Responsabilidad disciplinaria y control ético** — Explica cómo se investigan y sancionan las faltas éticas del abogado y qué instancias intervienen en ese control.  
-  <sub>[← 1665](#clase-1665) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1667 →](#clase-1667)</sub>
-<a id="clase-1667"></a>
-- **1667 · Responsabilidad civil y penal del abogado** — Describe cuándo el abogado responde por errores o conductas dañinas.  
-  <sub>[← 1666](#clase-1666) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1668 →](#clase-1668)</sub>
-<a id="clase-1668"></a>
-- **1668 · Dilemas éticos de la práctica y toma de decisiones** — Propone dilemas ficticios para razonar con criterio ético y justificar la decisión tomada.  
-  <sub>[← 1667](#clase-1667) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1669 →](#clase-1669)</sub>
-<a id="clase-1669"></a>
-- **1669 · Ética del uso de inteligencia artificial en la práctica jurídica** — Explica cómo usar inteligencia artificial con responsabilidad, verificando resultados y protegiendo datos.  
-  <sub>[← 1668](#clase-1668) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1670 →](#clase-1670)</sub>
-<a id="clase-1670"></a>
-- **1670 · Comité de ética profesional y régimen disciplinario interno del estudio** — Describe cómo un estudio puede crear instancias internas para resolver dudas éticas y aplicar sanciones.  
-  <sub>[← 1669](#clase-1669) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1671 →](#clase-1671)</sub>
-<a id="clase-1671"></a>
-- **1671 · Secreto profesional y deber de revelar: cuándo callar y cuándo informar** — Distingue las situaciones en que debe callarse y aquellas en que se debe informar, con ejemplos ficticios.  
-  <sub>[← 1670](#clase-1670) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1672 →](#clase-1672)</sub>
-<a id="clase-1672"></a>
-- **1672 · Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar** — Explica que presentar textos generados por IA con citas no comprobadas puede acarrear responsabilidad disciplinaria o civil según las normas vigentes, que se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 1671](#clase-1671) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1673 →](#clase-1673)</sub>
-<a id="clase-1673"></a>
-- **1673 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1672](#clase-1672) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1674 →](#clase-1674)</sub>
-<a id="clase-1674"></a>
-- **1674 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1673](#clase-1673) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1675 →](#clase-1675)</sub>
-<a id="clase-1675"></a>
-- **1675 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1674](#clase-1674) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [1676 →](modulo-78.md#clase-1676)</sub>
+<a id="clase-77-01"></a>
+- **77-01 · Fundamentos filosóficos de la ética profesional** — Presenta las ideas filosóficas que sustentan la ética profesional y por qué importa para quien ejerce el Derecho.  
+  <sub>[← 76-25](modulo-76.md#clase-76-25) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-02 →](#clase-77-02)</sub>
+<a id="clase-77-02"></a>
+- **77-02 · Código de Ética profesional del Colegio de Abogados** — Explica el contenido general del código de ética del colegio profesional y cómo se aplica.  
+  <sub>[← 77-01](#clase-77-01) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-03 →](#clase-77-03)</sub>
+<a id="clase-77-03"></a>
+- **77-03 · Probidad, lealtad y veracidad ante el tribunal** — Describe los deberes de decir la verdad, actuar con lealtad y comportarse con honestidad ante los tribunales.  
+  <sub>[← 77-02](#clase-77-02) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-04 →](#clase-77-04)</sub>
+<a id="clase-77-04"></a>
+- **77-04 · Secreto profesional y confidencialidad** — Explica qué se debe mantener reservado y cuáles son las excepciones. Se verifican las reglas en las fuentes oficiales.  
+  <sub>[← 77-03](#clase-77-03) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-05 →](#clase-77-05)</sub>
+<a id="clase-77-05"></a>
+- **77-05 · Conflictos de interés** — Enseña cómo reconocer cuando los intereses de un cliente chocan con los de otro y qué hacer.  
+  <sub>[← 77-04](#clase-77-04) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-06 →](#clase-77-06)</sub>
+<a id="clase-77-06"></a>
+- **77-06 · Honorarios, transparencia y relación con el cliente** — Explica cómo informar honorarios con transparencia y cómo cuidar la relación con el cliente.  
+  <sub>[← 77-05](#clase-77-05) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-07 →](#clase-77-07)</sub>
+<a id="clase-77-07"></a>
+- **77-07 · Publicidad y captación de clientela** — Describe los límites éticos a la publicidad de los servicios jurídicos.  
+  <sub>[← 77-06](#clase-77-06) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-08 →](#clase-77-08)</sub>
+<a id="clase-77-08"></a>
+- **77-08 · Responsabilidad disciplinaria y control ético** — Explica cómo se investigan y sancionan las faltas éticas del abogado y qué instancias intervienen en ese control.  
+  <sub>[← 77-07](#clase-77-07) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-09 →](#clase-77-09)</sub>
+<a id="clase-77-09"></a>
+- **77-09 · Responsabilidad civil y penal del abogado** — Describe cuándo el abogado responde por errores o conductas dañinas.  
+  <sub>[← 77-08](#clase-77-08) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-10 →](#clase-77-10)</sub>
+<a id="clase-77-10"></a>
+- **77-10 · Dilemas éticos de la práctica y toma de decisiones** — Propone dilemas ficticios para razonar con criterio ético y justificar la decisión tomada.  
+  <sub>[← 77-09](#clase-77-09) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-11 →](#clase-77-11)</sub>
+<a id="clase-77-11"></a>
+- **77-11 · Ética del uso de inteligencia artificial en la práctica jurídica** — Explica cómo usar inteligencia artificial con responsabilidad, verificando resultados y protegiendo datos.  
+  <sub>[← 77-10](#clase-77-10) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-12 →](#clase-77-12)</sub>
+<a id="clase-77-12"></a>
+- **77-12 · Comité de ética profesional y régimen disciplinario interno del estudio** — Describe cómo un estudio puede crear instancias internas para resolver dudas éticas y aplicar sanciones.  
+  <sub>[← 77-11](#clase-77-11) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-13 →](#clase-77-13)</sub>
+<a id="clase-77-13"></a>
+- **77-13 · Secreto profesional y deber de revelar: cuándo callar y cuándo informar** — Distingue las situaciones en que debe callarse y aquellas en que se debe informar, con ejemplos ficticios.  
+  <sub>[← 77-12](#clase-77-12) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-14 →](#clase-77-14)</sub>
+<a id="clase-77-14"></a>
+- **77-14 · Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar** — Explica que presentar textos generados por IA con citas no comprobadas puede acarrear responsabilidad disciplinaria o civil según las normas vigentes, que se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 77-13](#clase-77-13) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-15 →](#clase-77-15)</sub>
+<a id="clase-77-15"></a>
+- **77-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 77-14](#clase-77-14) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-16 →](#clase-77-16)</sub>
+<a id="clase-77-16"></a>
+- **77-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 77-15](#clase-77-15) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [77-17 →](#clase-77-17)</sub>
+<a id="clase-77-17"></a>
+- **77-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 77-16](#clase-77-16) · [⬆ Módulo 77](modulo-77.md) · [📘 Bloque H](../bloques/H/README.md) · [78-01 →](modulo-78.md#clase-78-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -183,23 +183,23 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1659 | Fundamentos filosóficos de la ética profesional | contenido | planificada |
-| 1660 | Código de Ética profesional del Colegio de Abogados | contenido | planificada |
-| 1661 | Probidad, lealtad y veracidad ante el tribunal | contenido | planificada |
-| 1662 | Secreto profesional y confidencialidad | contenido | planificada |
-| 1663 | Conflictos de interés | contenido | planificada |
-| 1664 | Honorarios, transparencia y relación con el cliente | contenido | planificada |
-| 1665 | Publicidad y captación de clientela | contenido | planificada |
-| 1666 | Responsabilidad disciplinaria y control ético | contenido | planificada |
-| 1667 | Responsabilidad civil y penal del abogado | contenido | planificada |
-| 1668 | Dilemas éticos de la práctica y toma de decisiones | contenido | planificada |
-| 1669 | Ética del uso de inteligencia artificial en la práctica jurídica | contenido | planificada |
-| 1670 | Comité de ética profesional y régimen disciplinario interno del estudio | contenido | planificada |
-| 1671 | Secreto profesional y deber de revelar: cuándo callar y cuándo informar | contenido | planificada |
-| 1672 | Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar | contenido | planificada |
-| 1673 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1674 | Evaluación aplicada | cierre | planificada |
-| 1675 | Integración y control de vigencia | cierre | planificada |
+| 77-01 | Fundamentos filosóficos de la ética profesional | contenido | planificada |
+| 77-02 | Código de Ética profesional del Colegio de Abogados | contenido | planificada |
+| 77-03 | Probidad, lealtad y veracidad ante el tribunal | contenido | planificada |
+| 77-04 | Secreto profesional y confidencialidad | contenido | planificada |
+| 77-05 | Conflictos de interés | contenido | planificada |
+| 77-06 | Honorarios, transparencia y relación con el cliente | contenido | planificada |
+| 77-07 | Publicidad y captación de clientela | contenido | planificada |
+| 77-08 | Responsabilidad disciplinaria y control ético | contenido | planificada |
+| 77-09 | Responsabilidad civil y penal del abogado | contenido | planificada |
+| 77-10 | Dilemas éticos de la práctica y toma de decisiones | contenido | planificada |
+| 77-11 | Ética del uso de inteligencia artificial en la práctica jurídica | contenido | planificada |
+| 77-12 | Comité de ética profesional y régimen disciplinario interno del estudio | contenido | planificada |
+| 77-13 | Secreto profesional y deber de revelar: cuándo callar y cuándo informar | contenido | planificada |
+| 77-14 | Sanciones disciplinarias y civiles por presentar contenido generado por IA sin verificar | contenido | planificada |
+| 77-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 77-16 | Evaluación aplicada | cierre | planificada |
+| 77-17 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -227,8 +227,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1673. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1674, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 77-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 77-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

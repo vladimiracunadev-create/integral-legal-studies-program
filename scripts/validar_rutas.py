@@ -34,15 +34,15 @@ def validar(ids=None, err=None):
         for m in r["modulos"]:
             if f"modulo-{m:02d}.md" not in t:
                 err.append(f"{pre}: no enlaza el módulo núcleo {m:02d}")
-        for m in re.finditer(r"\[(\d{4}) · ([^\]]+)\]\(([^)]*modulo-(\d+)\.md)\)", t):
-            n, titulo, _, mod = int(m[1]), m[2].strip(), m[3], int(m[4])
+        for m in re.finditer(r"\[(\d{2}-\d{2}) · ([^\]]+)\]\(([^)]*modulo-(\d+)\.md[^)]*)\)", t):
+            n, titulo, _, mod = m[1], m[2].strip(), m[3], int(m[4])
             f = filas.get(n)
             if not f:
-                err.append(f"{pre}: la clase {n:04d} no existe")
+                err.append(f"{pre}: la clase {n} no existe")
             elif f["modulo"] != mod:
-                err.append(f"{pre}: la clase {n:04d} es del módulo {f['modulo']:02d}, no del {mod:02d}")
+                err.append(f"{pre}: la clase {n} es del módulo {f['modulo']:02d}, no del {mod:02d}")
             elif f["titulo"] != titulo:
-                err.append(f"{pre}: la clase {n:04d} se llama «{f['titulo']}», no «{titulo}»")
+                err.append(f"{pre}: la clase {n} se llama «{f['titulo']}», no «{titulo}»")
         for m in re.finditer(r"\]\(([^)\s]+)\)", re.sub(r"```.*?```", "", t, flags=re.S)):
             d = m[1]
             if re.match(r"([a-z]+:|#)", d):

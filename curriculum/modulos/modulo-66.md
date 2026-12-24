@@ -16,7 +16,7 @@
 
 ![Módulo 66](../../assets/modulos/modulo-66.svg)
 
-**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 1372–1390 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 19 clases (16 de contenido y 3 de cierre) · Clases 66-01–66-19 · Jurisdicción principal: Chile
 
 [← Módulo 65](modulo-65.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 67 →](modulo-67.md)
 
@@ -56,63 +56,63 @@ Otro hábito: nunca atribuyas a un tratado lo que no dice. Cada vez que una clas
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1372"></a>
-- **1372 · Concepto y fundamentos de los derechos humanos** — Explica en lenguaje simple qué son los derechos humanos, en qué se fundan y por qué se dicen universales. Sirve de base para todo el módulo.  
-  <sub>[← 1371](modulo-65.md#clase-1371) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1373 →](#clase-1373)</sub>
-<a id="clase-1373"></a>
-- **1373 · Origen histórico y la Declaración Universal de Derechos Humanos** — Cuenta cómo surgió el sistema de derechos humanos tras la Segunda Guerra Mundial y qué significó la Declaración Universal, para entender su valor y sus límites.  
-  <sub>[← 1372](#clase-1372) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1374 →](#clase-1374)</sub>
-<a id="clase-1374"></a>
-- **1374 · Pacto Internacional de Derechos Civiles y Políticos** — Explica qué derechos de libertad y participación protege este pacto y cómo se vigila su cumplimiento. Sirve para identificar qué derecho se invoca en un caso.  
-  <sub>[← 1373](#clase-1373) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1375 →](#clase-1375)</sub>
-<a id="clase-1375"></a>
-- **1375 · Pacto Internacional de Derechos Económicos, Sociales y Culturales** — Describe los derechos a la salud, la educación, el trabajo y la vivienda en este pacto y su cumplimiento progresivo. Enseña a distinguir obligaciones inmediatas de graduales.  
-  <sub>[← 1374](#clase-1374) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1376 →](#clase-1376)</sub>
-<a id="clase-1376"></a>
-- **1376 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez** — Compara las convenciones especializadas contra la tortura, la discriminación racial, la discriminación de la mujer y por los derechos de la niñez. Sirve para elegir el tratado que corresponde.  
-  <sub>[← 1375](#clase-1375) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1377 →](#clase-1377)</sub>
-<a id="clase-1377"></a>
-- **1377 · Protección internacional de personas migrantes, refugiadas y apátridas** — Explica qué protección internacional tienen quienes migran, piden refugio o carecen de nacionalidad, y cómo se diferencian esas categorías. Es base para casos con personas extranjeras.  
-  <sub>[← 1376](#clase-1376) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1378 →](#clase-1378)</sub>
-<a id="clase-1378"></a>
-- **1378 · Convención sobre los Derechos de las Personas con Discapacidad: sistema universal** — Presenta cómo este tratado cambió la forma de entender la discapacidad, pasando de la caridad a los derechos, y qué ajustes exige a los Estados.  
-  <sub>[← 1377](#clase-1377) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1379 →](#clase-1379)</sub>
-<a id="clase-1379"></a>
-- **1379 · Comités de tratados y observaciones generales** — Explica qué son los comités que vigilan cada tratado y qué valor tienen sus observaciones generales, que interpretan los derechos. Sirve para citarlas con prudencia.  
-  <sub>[← 1378](#clase-1378) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1380 →](#clase-1380)</sub>
-<a id="clase-1380"></a>
-- **1380 · Comunicaciones individuales ante los comités** — Enseña cómo una persona puede denunciar ante un comité la violación de un derecho, qué requisitos exige y qué efecto tiene su dictamen.  
-  <sub>[← 1379](#clase-1379) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1381 →](#clase-1381)</sub>
-<a id="clase-1381"></a>
-- **1381 · Consejo de Derechos Humanos y examen periódico universal** — Describe el Consejo de Derechos Humanos y el examen periódico, en que cada Estado es revisado por los demás. Sirve para entender la presión política internacional.  
-  <sub>[← 1380](#clase-1380) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1382 →](#clase-1382)</sub>
-<a id="clase-1382"></a>
-- **1382 · Procedimientos especiales y relatores temáticos** — Explica quiénes son los relatores y los expertos independientes, qué informes producen y cómo se usan para documentar problemas de derechos humanos.  
-  <sub>[← 1381](#clase-1381) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1383 →](#clase-1383)</sub>
-<a id="clase-1383"></a>
-- **1383 · Empresas y derechos humanos: principios rectores y debida diligencia** — Presenta los estándares que piden a las empresas respetar los derechos humanos y hacer una evaluación de riesgos. Enseña a distinguir deberes de las empresas de deberes del Estado.  
-  <sub>[← 1382](#clase-1382) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1384 →](#clase-1384)</sub>
-<a id="clase-1384"></a>
-- **1384 · Incorporación de tratados de derechos humanos en Chile** — Explica por qué y cómo los tratados de derechos humanos se incorporan al Derecho chileno y qué dice la Constitución sobre ellos. Se verifica en la fuente oficial al desarrollar la clase.  
-  <sub>[← 1383](#clase-1383) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1385 →](#clase-1385)</sub>
-<a id="clase-1385"></a>
-- **1385 · Informes periódicos de Chile y recomendaciones de los órganos** — Enseña a leer los informes que Chile presenta y las recomendaciones que recibe de los órganos internacionales, y cómo se usan en la práctica profesional.  
-  <sub>[← 1384](#clase-1384) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1386 →](#clase-1386)</sub>
-<a id="clase-1386"></a>
-- **1386 · Litigación estratégica de derechos humanos y causas de interés público** — Explica qué es litigar estratégicamente para cambiar una situación general y no solo un caso, y cómo se eligen casos, aliados y vías. Incluye límites éticos.  
-  <sub>[← 1385](#clase-1385) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1387 →](#clase-1387)</sub>
-<a id="clase-1387"></a>
-- **1387 · Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias** — Compara con el sistema europeo y otros sistemas regionales, y enseña cómo se prepara un caso y una audiencia ante un tribunal regional de derechos humanos.  
-  <sub>[← 1386](#clase-1386) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1388 →](#clase-1388)</sub>
-<a id="clase-1388"></a>
-- **1388 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1387](#clase-1387) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1389 →](#clase-1389)</sub>
-<a id="clase-1389"></a>
-- **1389 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1388](#clase-1388) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1390 →](#clase-1390)</sub>
-<a id="clase-1390"></a>
-- **1390 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1389](#clase-1389) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [1391 →](modulo-67.md#clase-1391)</sub>
+<a id="clase-66-01"></a>
+- **66-01 · Concepto y fundamentos de los derechos humanos** — Explica en lenguaje simple qué son los derechos humanos, en qué se fundan y por qué se dicen universales. Sirve de base para todo el módulo.  
+  <sub>[← 65-17](modulo-65.md#clase-65-17) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-02 →](#clase-66-02)</sub>
+<a id="clase-66-02"></a>
+- **66-02 · Origen histórico y la Declaración Universal de Derechos Humanos** — Cuenta cómo surgió el sistema de derechos humanos tras la Segunda Guerra Mundial y qué significó la Declaración Universal, para entender su valor y sus límites.  
+  <sub>[← 66-01](#clase-66-01) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-03 →](#clase-66-03)</sub>
+<a id="clase-66-03"></a>
+- **66-03 · Pacto Internacional de Derechos Civiles y Políticos** — Explica qué derechos de libertad y participación protege este pacto y cómo se vigila su cumplimiento. Sirve para identificar qué derecho se invoca en un caso.  
+  <sub>[← 66-02](#clase-66-02) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-04 →](#clase-66-04)</sub>
+<a id="clase-66-04"></a>
+- **66-04 · Pacto Internacional de Derechos Económicos, Sociales y Culturales** — Describe los derechos a la salud, la educación, el trabajo y la vivienda en este pacto y su cumplimiento progresivo. Enseña a distinguir obligaciones inmediatas de graduales.  
+  <sub>[← 66-03](#clase-66-03) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-05 →](#clase-66-05)</sub>
+<a id="clase-66-05"></a>
+- **66-05 · Convenciones temáticas: tortura, discriminación racial, mujer, niñez** — Compara las convenciones especializadas contra la tortura, la discriminación racial, la discriminación de la mujer y por los derechos de la niñez. Sirve para elegir el tratado que corresponde.  
+  <sub>[← 66-04](#clase-66-04) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-06 →](#clase-66-06)</sub>
+<a id="clase-66-06"></a>
+- **66-06 · Protección internacional de personas migrantes, refugiadas y apátridas** — Explica qué protección internacional tienen quienes migran, piden refugio o carecen de nacionalidad, y cómo se diferencian esas categorías. Es base para casos con personas extranjeras.  
+  <sub>[← 66-05](#clase-66-05) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-07 →](#clase-66-07)</sub>
+<a id="clase-66-07"></a>
+- **66-07 · Convención sobre los Derechos de las Personas con Discapacidad: sistema universal** — Presenta cómo este tratado cambió la forma de entender la discapacidad, pasando de la caridad a los derechos, y qué ajustes exige a los Estados.  
+  <sub>[← 66-06](#clase-66-06) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-08 →](#clase-66-08)</sub>
+<a id="clase-66-08"></a>
+- **66-08 · Comités de tratados y observaciones generales** — Explica qué son los comités que vigilan cada tratado y qué valor tienen sus observaciones generales, que interpretan los derechos. Sirve para citarlas con prudencia.  
+  <sub>[← 66-07](#clase-66-07) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-09 →](#clase-66-09)</sub>
+<a id="clase-66-09"></a>
+- **66-09 · Comunicaciones individuales ante los comités** — Enseña cómo una persona puede denunciar ante un comité la violación de un derecho, qué requisitos exige y qué efecto tiene su dictamen.  
+  <sub>[← 66-08](#clase-66-08) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-10 →](#clase-66-10)</sub>
+<a id="clase-66-10"></a>
+- **66-10 · Consejo de Derechos Humanos y examen periódico universal** — Describe el Consejo de Derechos Humanos y el examen periódico, en que cada Estado es revisado por los demás. Sirve para entender la presión política internacional.  
+  <sub>[← 66-09](#clase-66-09) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-11 →](#clase-66-11)</sub>
+<a id="clase-66-11"></a>
+- **66-11 · Procedimientos especiales y relatores temáticos** — Explica quiénes son los relatores y los expertos independientes, qué informes producen y cómo se usan para documentar problemas de derechos humanos.  
+  <sub>[← 66-10](#clase-66-10) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-12 →](#clase-66-12)</sub>
+<a id="clase-66-12"></a>
+- **66-12 · Empresas y derechos humanos: principios rectores y debida diligencia** — Presenta los estándares que piden a las empresas respetar los derechos humanos y hacer una evaluación de riesgos. Enseña a distinguir deberes de las empresas de deberes del Estado.  
+  <sub>[← 66-11](#clase-66-11) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-13 →](#clase-66-13)</sub>
+<a id="clase-66-13"></a>
+- **66-13 · Incorporación de tratados de derechos humanos en Chile** — Explica por qué y cómo los tratados de derechos humanos se incorporan al Derecho chileno y qué dice la Constitución sobre ellos. Se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 66-12](#clase-66-12) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-14 →](#clase-66-14)</sub>
+<a id="clase-66-14"></a>
+- **66-14 · Informes periódicos de Chile y recomendaciones de los órganos** — Enseña a leer los informes que Chile presenta y las recomendaciones que recibe de los órganos internacionales, y cómo se usan en la práctica profesional.  
+  <sub>[← 66-13](#clase-66-13) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-15 →](#clase-66-15)</sub>
+<a id="clase-66-15"></a>
+- **66-15 · Litigación estratégica de derechos humanos y causas de interés público** — Explica qué es litigar estratégicamente para cambiar una situación general y no solo un caso, y cómo se eligen casos, aliados y vías. Incluye límites éticos.  
+  <sub>[← 66-14](#clase-66-14) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-16 →](#clase-66-16)</sub>
+<a id="clase-66-16"></a>
+- **66-16 · Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias** — Compara con el sistema europeo y otros sistemas regionales, y enseña cómo se prepara un caso y una audiencia ante un tribunal regional de derechos humanos.  
+  <sub>[← 66-15](#clase-66-15) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-17 →](#clase-66-17)</sub>
+<a id="clase-66-17"></a>
+- **66-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 66-16](#clase-66-16) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-18 →](#clase-66-18)</sub>
+<a id="clase-66-18"></a>
+- **66-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 66-17](#clase-66-17) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [66-19 →](#clase-66-19)</sub>
+<a id="clase-66-19"></a>
+- **66-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 66-18](#clase-66-18) · [⬆ Módulo 66](modulo-66.md) · [📘 Bloque G](../bloques/G/README.md) · [67-01 →](modulo-67.md#clase-67-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -191,25 +191,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1372 | Concepto y fundamentos de los derechos humanos | contenido | planificada |
-| 1373 | Origen histórico y la Declaración Universal de Derechos Humanos | contenido | planificada |
-| 1374 | Pacto Internacional de Derechos Civiles y Políticos | contenido | planificada |
-| 1375 | Pacto Internacional de Derechos Económicos, Sociales y Culturales | contenido | planificada |
-| 1376 | Convenciones temáticas: tortura, discriminación racial, mujer, niñez | contenido | planificada |
-| 1377 | Protección internacional de personas migrantes, refugiadas y apátridas | contenido | planificada |
-| 1378 | Convención sobre los Derechos de las Personas con Discapacidad: sistema universal | contenido | planificada |
-| 1379 | Comités de tratados y observaciones generales | contenido | planificada |
-| 1380 | Comunicaciones individuales ante los comités | contenido | planificada |
-| 1381 | Consejo de Derechos Humanos y examen periódico universal | contenido | planificada |
-| 1382 | Procedimientos especiales y relatores temáticos | contenido | planificada |
-| 1383 | Empresas y derechos humanos: principios rectores y debida diligencia | contenido | planificada |
-| 1384 | Incorporación de tratados de derechos humanos en Chile | contenido | planificada |
-| 1385 | Informes periódicos de Chile y recomendaciones de los órganos | contenido | planificada |
-| 1386 | Litigación estratégica de derechos humanos y causas de interés público | contenido | planificada |
-| 1387 | Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias | contenido | planificada |
-| 1388 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1389 | Evaluación aplicada | cierre | planificada |
-| 1390 | Integración y control de vigencia | cierre | planificada |
+| 66-01 | Concepto y fundamentos de los derechos humanos | contenido | planificada |
+| 66-02 | Origen histórico y la Declaración Universal de Derechos Humanos | contenido | planificada |
+| 66-03 | Pacto Internacional de Derechos Civiles y Políticos | contenido | planificada |
+| 66-04 | Pacto Internacional de Derechos Económicos, Sociales y Culturales | contenido | planificada |
+| 66-05 | Convenciones temáticas: tortura, discriminación racial, mujer, niñez | contenido | planificada |
+| 66-06 | Protección internacional de personas migrantes, refugiadas y apátridas | contenido | planificada |
+| 66-07 | Convención sobre los Derechos de las Personas con Discapacidad: sistema universal | contenido | planificada |
+| 66-08 | Comités de tratados y observaciones generales | contenido | planificada |
+| 66-09 | Comunicaciones individuales ante los comités | contenido | planificada |
+| 66-10 | Consejo de Derechos Humanos y examen periódico universal | contenido | planificada |
+| 66-11 | Procedimientos especiales y relatores temáticos | contenido | planificada |
+| 66-12 | Empresas y derechos humanos: principios rectores y debida diligencia | contenido | planificada |
+| 66-13 | Incorporación de tratados de derechos humanos en Chile | contenido | planificada |
+| 66-14 | Informes periódicos de Chile y recomendaciones de los órganos | contenido | planificada |
+| 66-15 | Litigación estratégica de derechos humanos y causas de interés público | contenido | planificada |
+| 66-16 | Tribunal Europeo de Derechos Humanos y otros sistemas regionales: procedimiento y audiencias | contenido | planificada |
+| 66-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 66-18 | Evaluación aplicada | cierre | planificada |
+| 66-19 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -264,8 +264,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1388. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1389, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 66-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 66-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

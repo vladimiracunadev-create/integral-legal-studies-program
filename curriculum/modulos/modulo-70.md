@@ -16,7 +16,7 @@
 
 ![Módulo 70](../../assets/modulos/modulo-70.svg)
 
-**Bloque G · Internacional y comparado** · 22 clases (19 de contenido y 3 de cierre) · Clases 1458–1479 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 22 clases (19 de contenido y 3 de cierre) · Clases 70-01–70-22 · Jurisdicción principal: Chile
 
 [← Módulo 69](modulo-69.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 71 →](modulo-71.md)
 
@@ -56,72 +56,72 @@ Cada referencia a la ley chilena sobre estos crímenes se verifica en la fuente 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1458"></a>
-- **1458 · Origen del derecho penal internacional y tribunales ad hoc** — Cuenta cómo nació la justicia penal internacional y cómo funcionaron los tribunales creados para casos específicos.  
-  <sub>[← 1457](modulo-69.md#clase-1457) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1459 →](#clase-1459)</sub>
-<a id="clase-1459"></a>
-- **1459 · Estatuto de Roma y la Corte Penal Internacional** — Explica cómo está organizada la Corte, qué crímenes juzga y quiénes pueden acudir a ella. Se verifica el texto en la fuente oficial.  
-  <sub>[← 1458](#clase-1458) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1460 →](#clase-1460)</sub>
-<a id="clase-1460"></a>
-- **1460 · Genocidio y crímenes de lesa humanidad** — Define estos crímenes y explica qué los distingue de un delito común. Sirve para identificar sus elementos.  
-  <sub>[← 1459](#clase-1459) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1461 →](#clase-1461)</sub>
-<a id="clase-1461"></a>
-- **1461 · Crímenes de guerra y crimen de agresión** — Presenta los crímenes de guerra y el de agresión y la forma en que se definen y se persiguen.  
-  <sub>[← 1460](#clase-1460) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1462 →](#clase-1462)</sub>
-<a id="clase-1462"></a>
-- **1462 · Responsabilidad penal individual y del superior** — Enseña cómo se atribuye responsabilidad a quien comete, ordena o no impide un crimen, incluyendo a quienes mandan.  
-  <sub>[← 1461](#clase-1461) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1463 →](#clase-1463)</sub>
-<a id="clase-1463"></a>
-- **1463 · Principio de complementariedad y jurisdicción universal** — Explica que la Corte actúa solo cuando los Estados no investigan de verdad, y qué es la jurisdicción universal.  
-  <sub>[← 1462](#clase-1462) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1464 →](#clase-1464)</sub>
-<a id="clase-1464"></a>
-- **1464 · Cooperación con la Corte Penal Internacional y entrega de personas** — Describe cómo colaboran los Estados con la Corte para detener y entregar personas, y qué dice Chile al respecto.  
-  <sub>[← 1463](#clase-1463) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1465 →](#clase-1465)</sub>
-<a id="clase-1465"></a>
-- **1465 · Extradición, asistencia penal mutua y cooperación penal transnacional** — Explica cómo un país pide a otro la entrega de una persona o ayuda en una investigación y qué requisitos se exigen.  
-  <sub>[← 1464](#clase-1464) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1466 →](#clase-1466)</sub>
-<a id="clase-1466"></a>
-- **1466 · Convenios de Ginebra y protocolos adicionales** — Presenta los tratados básicos que protegen a las personas en la guerra y su estructura general.  
-  <sub>[← 1465](#clase-1465) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1467 →](#clase-1467)</sub>
-<a id="clase-1467"></a>
-- **1467 · Principios del derecho internacional humanitario** — Explica reglas como distinción, proporcionalidad y necesidad militar, y por qué existen.  
-  <sub>[← 1466](#clase-1466) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1468 →](#clase-1468)</sub>
-<a id="clase-1468"></a>
-- **1468 · Protección de civiles, heridos y prisioneros de guerra** — Enseña quiénes están protegidos durante un conflicto y qué obligaciones tienen los combatientes.  
-  <sub>[← 1467](#clase-1467) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1469 →](#clase-1469)</sub>
-<a id="clase-1469"></a>
-- **1469 · Sanciones internacionales, terrorismo y financiamiento transfronterizo** — Explica cómo operan las sanciones y qué reglas buscan frenar el terrorismo y su financiamiento, y qué riesgos existen para los derechos.  
-  <sub>[← 1468](#clase-1468) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1470 →](#clase-1470)</sub>
-<a id="clase-1470"></a>
-- **1470 · Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general** — Presenta de manera general cómo Chile tipifica y persigue estos crímenes. Se verifica la norma en la fuente oficial.  
-  <sub>[← 1469](#clase-1469) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1471 →](#clase-1471)</sub>
-<a id="clase-1471"></a>
-- **1471 · Justicia transicional y memoria en Chile** — Explica cómo un país enfrenta un pasado de violaciones graves y cuál es el papel de la memoria. Se trata con respeto y rigor.  
-  <sub>[← 1470](#clase-1470) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1472 →](#clase-1472)</sub>
-<a id="clase-1472"></a>
-- **1472 · Verdad, reparación y garantías de no repetición: comisiones y programas** — Describe qué son las comisiones de verdad y los programas de reparación y cuál fue su rol en Chile.  
-  <sub>[← 1471](#clase-1471) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1473 →](#clase-1473)</sub>
-<a id="clase-1473"></a>
-- **1473 · Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones** — Enseña las etapas de confirmación de cargos, juicio y reparaciones en la Corte y cómo se participa como parte o víctima.  
-  <sub>[← 1472](#clase-1472) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1474 →](#clase-1474)</sub>
-<a id="clase-1474"></a>
-- **1474 · Procedimiento de extradición: audiencia, decisión y entrega** — Explica cómo funciona la audiencia judicial de extradición, qué se discute y cómo se decide la entrega.  
-  <sub>[← 1473](#clase-1473) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1475 →](#clase-1475)</sub>
-<a id="clase-1475"></a>
-- **1475 · Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción** — Explica qué ocurre cuando dos Estados pueden perseguir el mismo hecho y cómo se evita juzgar a una persona dos veces.  
-  <sub>[← 1474](#clase-1474) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1476 →](#clase-1476)</sub>
-<a id="clase-1476"></a>
-- **1476 · Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad)** — Propone un caso inventado para analizar si la Corte puede intervenir o si debe perseguir Chile, aplicando la idea de complementariedad.  
-  <sub>[← 1475](#clase-1475) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1477 →](#clase-1477)</sub>
-<a id="clase-1477"></a>
-- **1477 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1476](#clase-1476) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1478 →](#clase-1478)</sub>
-<a id="clase-1478"></a>
-- **1478 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1477](#clase-1477) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1479 →](#clase-1479)</sub>
-<a id="clase-1479"></a>
-- **1479 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1478](#clase-1478) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [1480 →](modulo-71.md#clase-1480)</sub>
+<a id="clase-70-01"></a>
+- **70-01 · Origen del derecho penal internacional y tribunales ad hoc** — Cuenta cómo nació la justicia penal internacional y cómo funcionaron los tribunales creados para casos específicos.  
+  <sub>[← 69-23](modulo-69.md#clase-69-23) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-02 →](#clase-70-02)</sub>
+<a id="clase-70-02"></a>
+- **70-02 · Estatuto de Roma y la Corte Penal Internacional** — Explica cómo está organizada la Corte, qué crímenes juzga y quiénes pueden acudir a ella. Se verifica el texto en la fuente oficial.  
+  <sub>[← 70-01](#clase-70-01) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-03 →](#clase-70-03)</sub>
+<a id="clase-70-03"></a>
+- **70-03 · Genocidio y crímenes de lesa humanidad** — Define estos crímenes y explica qué los distingue de un delito común. Sirve para identificar sus elementos.  
+  <sub>[← 70-02](#clase-70-02) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-04 →](#clase-70-04)</sub>
+<a id="clase-70-04"></a>
+- **70-04 · Crímenes de guerra y crimen de agresión** — Presenta los crímenes de guerra y el de agresión y la forma en que se definen y se persiguen.  
+  <sub>[← 70-03](#clase-70-03) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-05 →](#clase-70-05)</sub>
+<a id="clase-70-05"></a>
+- **70-05 · Responsabilidad penal individual y del superior** — Enseña cómo se atribuye responsabilidad a quien comete, ordena o no impide un crimen, incluyendo a quienes mandan.  
+  <sub>[← 70-04](#clase-70-04) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-06 →](#clase-70-06)</sub>
+<a id="clase-70-06"></a>
+- **70-06 · Principio de complementariedad y jurisdicción universal** — Explica que la Corte actúa solo cuando los Estados no investigan de verdad, y qué es la jurisdicción universal.  
+  <sub>[← 70-05](#clase-70-05) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-07 →](#clase-70-07)</sub>
+<a id="clase-70-07"></a>
+- **70-07 · Cooperación con la Corte Penal Internacional y entrega de personas** — Describe cómo colaboran los Estados con la Corte para detener y entregar personas, y qué dice Chile al respecto.  
+  <sub>[← 70-06](#clase-70-06) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-08 →](#clase-70-08)</sub>
+<a id="clase-70-08"></a>
+- **70-08 · Extradición, asistencia penal mutua y cooperación penal transnacional** — Explica cómo un país pide a otro la entrega de una persona o ayuda en una investigación y qué requisitos se exigen.  
+  <sub>[← 70-07](#clase-70-07) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-09 →](#clase-70-09)</sub>
+<a id="clase-70-09"></a>
+- **70-09 · Convenios de Ginebra y protocolos adicionales** — Presenta los tratados básicos que protegen a las personas en la guerra y su estructura general.  
+  <sub>[← 70-08](#clase-70-08) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-10 →](#clase-70-10)</sub>
+<a id="clase-70-10"></a>
+- **70-10 · Principios del derecho internacional humanitario** — Explica reglas como distinción, proporcionalidad y necesidad militar, y por qué existen.  
+  <sub>[← 70-09](#clase-70-09) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-11 →](#clase-70-11)</sub>
+<a id="clase-70-11"></a>
+- **70-11 · Protección de civiles, heridos y prisioneros de guerra** — Enseña quiénes están protegidos durante un conflicto y qué obligaciones tienen los combatientes.  
+  <sub>[← 70-10](#clase-70-10) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-12 →](#clase-70-12)</sub>
+<a id="clase-70-12"></a>
+- **70-12 · Sanciones internacionales, terrorismo y financiamiento transfronterizo** — Explica cómo operan las sanciones y qué reglas buscan frenar el terrorismo y su financiamiento, y qué riesgos existen para los derechos.  
+  <sub>[← 70-11](#clase-70-11) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-13 →](#clase-70-13)</sub>
+<a id="clase-70-13"></a>
+- **70-13 · Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general** — Presenta de manera general cómo Chile tipifica y persigue estos crímenes. Se verifica la norma en la fuente oficial.  
+  <sub>[← 70-12](#clase-70-12) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-14 →](#clase-70-14)</sub>
+<a id="clase-70-14"></a>
+- **70-14 · Justicia transicional y memoria en Chile** — Explica cómo un país enfrenta un pasado de violaciones graves y cuál es el papel de la memoria. Se trata con respeto y rigor.  
+  <sub>[← 70-13](#clase-70-13) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-15 →](#clase-70-15)</sub>
+<a id="clase-70-15"></a>
+- **70-15 · Verdad, reparación y garantías de no repetición: comisiones y programas** — Describe qué son las comisiones de verdad y los programas de reparación y cuál fue su rol en Chile.  
+  <sub>[← 70-14](#clase-70-14) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-16 →](#clase-70-16)</sub>
+<a id="clase-70-16"></a>
+- **70-16 · Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones** — Enseña las etapas de confirmación de cargos, juicio y reparaciones en la Corte y cómo se participa como parte o víctima.  
+  <sub>[← 70-15](#clase-70-15) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-17 →](#clase-70-17)</sub>
+<a id="clase-70-17"></a>
+- **70-17 · Procedimiento de extradición: audiencia, decisión y entrega** — Explica cómo funciona la audiencia judicial de extradición, qué se discute y cómo se decide la entrega.  
+  <sub>[← 70-16](#clase-70-16) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-18 →](#clase-70-18)</sub>
+<a id="clase-70-18"></a>
+- **70-18 · Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción** — Explica qué ocurre cuando dos Estados pueden perseguir el mismo hecho y cómo se evita juzgar a una persona dos veces.  
+  <sub>[← 70-17](#clase-70-17) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-19 →](#clase-70-19)</sub>
+<a id="clase-70-19"></a>
+- **70-19 · Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad)** — Propone un caso inventado para analizar si la Corte puede intervenir o si debe perseguir Chile, aplicando la idea de complementariedad.  
+  <sub>[← 70-18](#clase-70-18) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-20 →](#clase-70-20)</sub>
+<a id="clase-70-20"></a>
+- **70-20 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 70-19](#clase-70-19) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-21 →](#clase-70-21)</sub>
+<a id="clase-70-21"></a>
+- **70-21 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 70-20](#clase-70-20) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [70-22 →](#clase-70-22)</sub>
+<a id="clase-70-22"></a>
+- **70-22 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 70-21](#clase-70-21) · [⬆ Módulo 70](modulo-70.md) · [📘 Bloque G](../bloques/G/README.md) · [71-01 →](modulo-71.md#clase-71-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -201,28 +201,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1458 | Origen del derecho penal internacional y tribunales ad hoc | contenido | planificada |
-| 1459 | Estatuto de Roma y la Corte Penal Internacional | contenido | planificada |
-| 1460 | Genocidio y crímenes de lesa humanidad | contenido | planificada |
-| 1461 | Crímenes de guerra y crimen de agresión | contenido | planificada |
-| 1462 | Responsabilidad penal individual y del superior | contenido | planificada |
-| 1463 | Principio de complementariedad y jurisdicción universal | contenido | planificada |
-| 1464 | Cooperación con la Corte Penal Internacional y entrega de personas | contenido | planificada |
-| 1465 | Extradición, asistencia penal mutua y cooperación penal transnacional | contenido | planificada |
-| 1466 | Convenios de Ginebra y protocolos adicionales | contenido | planificada |
-| 1467 | Principios del derecho internacional humanitario | contenido | planificada |
-| 1468 | Protección de civiles, heridos y prisioneros de guerra | contenido | planificada |
-| 1469 | Sanciones internacionales, terrorismo y financiamiento transfronterizo | contenido | planificada |
-| 1470 | Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general | contenido | planificada |
-| 1471 | Justicia transicional y memoria en Chile | contenido | planificada |
-| 1472 | Verdad, reparación y garantías de no repetición: comisiones y programas | contenido | planificada |
-| 1473 | Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones | contenido | planificada |
-| 1474 | Procedimiento de extradición: audiencia, decisión y entrega | contenido | planificada |
-| 1475 | Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción | contenido | planificada |
-| 1476 | Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad) | contenido | planificada |
-| 1477 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1478 | Evaluación aplicada | cierre | planificada |
-| 1479 | Integración y control de vigencia | cierre | planificada |
+| 70-01 | Origen del derecho penal internacional y tribunales ad hoc | contenido | planificada |
+| 70-02 | Estatuto de Roma y la Corte Penal Internacional | contenido | planificada |
+| 70-03 | Genocidio y crímenes de lesa humanidad | contenido | planificada |
+| 70-04 | Crímenes de guerra y crimen de agresión | contenido | planificada |
+| 70-05 | Responsabilidad penal individual y del superior | contenido | planificada |
+| 70-06 | Principio de complementariedad y jurisdicción universal | contenido | planificada |
+| 70-07 | Cooperación con la Corte Penal Internacional y entrega de personas | contenido | planificada |
+| 70-08 | Extradición, asistencia penal mutua y cooperación penal transnacional | contenido | planificada |
+| 70-09 | Convenios de Ginebra y protocolos adicionales | contenido | planificada |
+| 70-10 | Principios del derecho internacional humanitario | contenido | planificada |
+| 70-11 | Protección de civiles, heridos y prisioneros de guerra | contenido | planificada |
+| 70-12 | Sanciones internacionales, terrorismo y financiamiento transfronterizo | contenido | planificada |
+| 70-13 | Ley chilena sobre crímenes de lesa humanidad y genocidio: marco general | contenido | planificada |
+| 70-14 | Justicia transicional y memoria en Chile | contenido | planificada |
+| 70-15 | Verdad, reparación y garantías de no repetición: comisiones y programas | contenido | planificada |
+| 70-16 | Audiencias ante la Corte Penal Internacional: confirmación de cargos, juicio y reparaciones | contenido | planificada |
+| 70-17 | Procedimiento de extradición: audiencia, decisión y entrega | contenido | planificada |
+| 70-18 | Concurrencia de jurisdicciones penales entre Estados: ne bis in idem transnacional y cesión de jurisdicción | contenido | planificada |
+| 70-19 | Caso práctico FICTICIO: admisibilidad ante la Corte Penal Internacional y persecución en Chile (complementariedad) | contenido | planificada |
+| 70-20 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 70-21 | Evaluación aplicada | cierre | planificada |
+| 70-22 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -283,8 +283,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1477. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1478, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 70-20. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 70-21, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

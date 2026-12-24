@@ -16,7 +16,7 @@
 
 ![Módulo 47](../../assets/modulos/modulo-47.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 0991–1016 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 47-01–47-26 · Jurisdicción principal: Chile
 
 [← Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 48 →](modulo-48.md)
 
@@ -56,84 +56,84 @@ Para cada tipo societario, completa un cuadro con quiénes son los socios, qué 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0991"></a>
-- **0991 · Contrato de sociedad y personalidad jurídica** — Explica cómo se forma una sociedad por contrato y qué significa que tenga personalidad propia, con bienes, deudas y derechos distintos de los de sus socios.  
-  <sub>[← 0990](modulo-46.md#clase-0990) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [0992 →](#clase-0992)</sub>
-<a id="clase-0992"></a>
-- **0992 · Clasificación de las sociedades y sus elementos** — Presenta los elementos comunes de toda sociedad y los criterios con que se clasifican, para ordenar los tipos que se estudian después.  
-  <sub>[← 0991](#clase-0991) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [0993 →](#clase-0993)</sub>
-<a id="clase-0993"></a>
-- **0993 · Sociedad colectiva y sociedad en comandita** — Describe dos formas en que los socios responden de manera más amplia, quiénes administran en cada una y qué ventajas y riesgos tienen frente a otros tipos.  
-  <sub>[← 0992](#clase-0992) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [0994 →](#clase-0994)</sub>
-<a id="clase-0994"></a>
-- **0994 · Sociedad de responsabilidad limitada** — Explica cómo funciona esta sociedad, hasta dónde responden los socios por las deudas y para qué tipo de proyectos pequeños suele elegirse.  
-  <sub>[← 0993](#clase-0993) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [0995 →](#clase-0995)</sub>
-<a id="clase-0995"></a>
-- **0995 · Sociedad por acciones** — Presenta esta forma flexible de sociedad, donde los estatutos tienen amplio margen de libertad, y por qué es popular entre quienes emprenden.  
-  <sub>[← 0994](#clase-0994) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [0996 →](#clase-0996)</sub>
-<a id="clase-0996"></a>
-- **0996 · Empresa individual de responsabilidad limitada y empresas de menor tamaño** — Describe la empresa de una sola persona con responsabilidad limitada y los regímenes simplificados pensados para empresas de menor tamaño.  
-  <sub>[← 0995](#clase-0995) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [0997 →](#clase-0997)</sub>
-<a id="clase-0997"></a>
-- **0997 · Sociedad anónima: constitución y capital** — Explica cómo se constituye una sociedad anónima, cómo se forma su capital y qué órganos la gobiernan.  
-  <sub>[← 0996](#clase-0996) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [0998 →](#clase-0998)</sub>
-<a id="clase-0998"></a>
-- **0998 · Sociedades anónimas abiertas y cerradas** — Distingue las sociedades anónimas abiertas de las cerradas y explica por qué las primeras, al captar ahorro del público, están más reguladas.  
-  <sub>[← 0997](#clase-0997) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [0999 →](#clase-0999)</sub>
-<a id="clase-0999"></a>
-- **0999 · Acciones, series y derechos de los accionistas** — Enseña qué es una acción, cómo se agrupan en series con derechos distintos y qué derechos políticos y económicos entrega a su titular.  
-  <sub>[← 0998](#clase-0998) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1000 →](#clase-1000)</sub>
-<a id="clase-1000"></a>
-- **1000 · Junta de accionistas y quórum** — Explica cómo se convoca y decide la junta de accionistas y qué es el quórum, con un ejemplo ficticio de votación.  
-  <sub>[← 0999](#clase-0999) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1001 →](#clase-1001)</sub>
-<a id="clase-1001"></a>
-- **1001 · Directorio: deberes, responsabilidad y comités** — Describe los deberes de quienes integran el directorio, cuándo responden por sus decisiones y para qué sirven los comités.  
-  <sub>[← 1000](#clase-1000) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1002 →](#clase-1002)</sub>
-<a id="clase-1002"></a>
-- **1002 · Gerencia y administración de la sociedad** — Explica el papel de la gerencia y de otros administradores y cómo se delimitan sus poderes frente a los del directorio.  
-  <sub>[← 1001](#clase-1001) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1003 →](#clase-1003)</sub>
-<a id="clase-1003"></a>
-- **1003 · Derechos de minorías y derecho a retiro** — Presenta cómo se protege a quienes tienen poca participación y en qué casos pueden retirarse de la sociedad recibiendo el valor de sus acciones.  
-  <sub>[← 1002](#clase-1002) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1004 →](#clase-1004)</sub>
-<a id="clase-1004"></a>
-- **1004 · Transformación, fusión y división de sociedades** — Explica tres formas de reorganizar una sociedad: cambiar de tipo, unirse con otra o dividirse, y cómo se cuidan los intereses de socios y acreedores.  
-  <sub>[← 1003](#clase-1003) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1005 →](#clase-1005)</sub>
-<a id="clase-1005"></a>
-- **1005 · Disolución y liquidación societaria** — Describe las causas por las que termina una sociedad y cómo se paga a los acreedores y se reparte lo que queda entre los socios.  
-  <sub>[← 1004](#clase-1004) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1006 →](#clase-1006)</sub>
-<a id="clase-1006"></a>
-- **1006 · Cooperativas y otras organizaciones de la economía social** — Presenta las cooperativas y otras organizaciones de economía social, que se rigen por principios de ayuda mutua y participación y no solo por el capital aportado.  
-  <sub>[← 1005](#clase-1005) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1007 →](#clase-1007)</sub>
-<a id="clase-1007"></a>
-- **1007 · Grupos empresariales y sociedades relacionadas** — Explica qué es un grupo de empresas, cuándo hay sociedades relacionadas y por qué las operaciones entre ellas exigen resguardos.  
-  <sub>[← 1006](#clase-1006) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1008 →](#clase-1008)</sub>
-<a id="clase-1008"></a>
-- **1008 · Empresa familiar: protocolo, sucesión y gobierno** — Enseña cómo una familia propietaria puede ordenar con un protocolo las reglas de gobierno, la sucesión y la salida de familiares de la empresa.  
-  <sub>[← 1007](#clase-1007) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1009 →](#clase-1009)</sub>
-<a id="clase-1009"></a>
-- **1009 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica** — Explica qué son los programas de cumplimiento y en qué casos una empresa puede responder penalmente, para entender por qué el directorio se interesa en ellos.  
-  <sub>[← 1008](#clase-1008) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1010 →](#clase-1010)</sub>
-<a id="clase-1010"></a>
-- **1010 · Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta** — Se centra en la parte práctica de una junta: cómo se prepara la citación, qué debe decir, cómo se celebra y cómo se redacta el acta. Complementa la clase teórica sobre juntas y quórum.  
-  <sub>[← 1009](#clase-1009) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1011 →](#clase-1011)</sub>
-<a id="clase-1011"></a>
-- **1011 · Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento** — Describe cómo funcionan las sesiones del directorio y de sus comités de auditoría, riesgos y cumplimiento, y qué registros se llevan de ellas.  
-  <sub>[← 1010](#clase-1010) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1012 →](#clase-1012)</sub>
-<a id="clase-1012"></a>
-- **1012 · Conflictos societarios y de administración: vías de solución** — Presenta las vías para resolver conflictos entre socios y administradores, como la negociación, la mediación, el arbitraje y el juicio, y cuándo conviene cada una.  
-  <sub>[← 1011](#clase-1011) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1013 →](#clase-1013)</sub>
-<a id="clase-1013"></a>
-- **1013 · Constitución de sociedades y entrada y salida de socios: negociación y acuerdos** — Enseña a analizar la entrada o salida de un socio: cómo se valora su participación, qué se negocia y cómo se redacta el acuerdo.  
-  <sub>[← 1012](#clase-1012) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1014 →](#clase-1014)</sub>
-<a id="clase-1014"></a>
-- **1014 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1013](#clase-1013) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1015 →](#clase-1015)</sub>
-<a id="clase-1015"></a>
-- **1015 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1014](#clase-1014) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1016 →](#clase-1016)</sub>
-<a id="clase-1016"></a>
-- **1016 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1015](#clase-1015) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [1017 →](modulo-48.md#clase-1017)</sub>
+<a id="clase-47-01"></a>
+- **47-01 · Contrato de sociedad y personalidad jurídica** — Explica cómo se forma una sociedad por contrato y qué significa que tenga personalidad propia, con bienes, deudas y derechos distintos de los de sus socios.  
+  <sub>[← 46-26](modulo-46.md#clase-46-26) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-02 →](#clase-47-02)</sub>
+<a id="clase-47-02"></a>
+- **47-02 · Clasificación de las sociedades y sus elementos** — Presenta los elementos comunes de toda sociedad y los criterios con que se clasifican, para ordenar los tipos que se estudian después.  
+  <sub>[← 47-01](#clase-47-01) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-03 →](#clase-47-03)</sub>
+<a id="clase-47-03"></a>
+- **47-03 · Sociedad colectiva y sociedad en comandita** — Describe dos formas en que los socios responden de manera más amplia, quiénes administran en cada una y qué ventajas y riesgos tienen frente a otros tipos.  
+  <sub>[← 47-02](#clase-47-02) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-04 →](#clase-47-04)</sub>
+<a id="clase-47-04"></a>
+- **47-04 · Sociedad de responsabilidad limitada** — Explica cómo funciona esta sociedad, hasta dónde responden los socios por las deudas y para qué tipo de proyectos pequeños suele elegirse.  
+  <sub>[← 47-03](#clase-47-03) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-05 →](#clase-47-05)</sub>
+<a id="clase-47-05"></a>
+- **47-05 · Sociedad por acciones** — Presenta esta forma flexible de sociedad, donde los estatutos tienen amplio margen de libertad, y por qué es popular entre quienes emprenden.  
+  <sub>[← 47-04](#clase-47-04) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-06 →](#clase-47-06)</sub>
+<a id="clase-47-06"></a>
+- **47-06 · Empresa individual de responsabilidad limitada y empresas de menor tamaño** — Describe la empresa de una sola persona con responsabilidad limitada y los regímenes simplificados pensados para empresas de menor tamaño.  
+  <sub>[← 47-05](#clase-47-05) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-07 →](#clase-47-07)</sub>
+<a id="clase-47-07"></a>
+- **47-07 · Sociedad anónima: constitución y capital** — Explica cómo se constituye una sociedad anónima, cómo se forma su capital y qué órganos la gobiernan.  
+  <sub>[← 47-06](#clase-47-06) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-08 →](#clase-47-08)</sub>
+<a id="clase-47-08"></a>
+- **47-08 · Sociedades anónimas abiertas y cerradas** — Distingue las sociedades anónimas abiertas de las cerradas y explica por qué las primeras, al captar ahorro del público, están más reguladas.  
+  <sub>[← 47-07](#clase-47-07) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-09 →](#clase-47-09)</sub>
+<a id="clase-47-09"></a>
+- **47-09 · Acciones, series y derechos de los accionistas** — Enseña qué es una acción, cómo se agrupan en series con derechos distintos y qué derechos políticos y económicos entrega a su titular.  
+  <sub>[← 47-08](#clase-47-08) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-10 →](#clase-47-10)</sub>
+<a id="clase-47-10"></a>
+- **47-10 · Junta de accionistas y quórum** — Explica cómo se convoca y decide la junta de accionistas y qué es el quórum, con un ejemplo ficticio de votación.  
+  <sub>[← 47-09](#clase-47-09) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-11 →](#clase-47-11)</sub>
+<a id="clase-47-11"></a>
+- **47-11 · Directorio: deberes, responsabilidad y comités** — Describe los deberes de quienes integran el directorio, cuándo responden por sus decisiones y para qué sirven los comités.  
+  <sub>[← 47-10](#clase-47-10) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-12 →](#clase-47-12)</sub>
+<a id="clase-47-12"></a>
+- **47-12 · Gerencia y administración de la sociedad** — Explica el papel de la gerencia y de otros administradores y cómo se delimitan sus poderes frente a los del directorio.  
+  <sub>[← 47-11](#clase-47-11) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-13 →](#clase-47-13)</sub>
+<a id="clase-47-13"></a>
+- **47-13 · Derechos de minorías y derecho a retiro** — Presenta cómo se protege a quienes tienen poca participación y en qué casos pueden retirarse de la sociedad recibiendo el valor de sus acciones.  
+  <sub>[← 47-12](#clase-47-12) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-14 →](#clase-47-14)</sub>
+<a id="clase-47-14"></a>
+- **47-14 · Transformación, fusión y división de sociedades** — Explica tres formas de reorganizar una sociedad: cambiar de tipo, unirse con otra o dividirse, y cómo se cuidan los intereses de socios y acreedores.  
+  <sub>[← 47-13](#clase-47-13) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-15 →](#clase-47-15)</sub>
+<a id="clase-47-15"></a>
+- **47-15 · Disolución y liquidación societaria** — Describe las causas por las que termina una sociedad y cómo se paga a los acreedores y se reparte lo que queda entre los socios.  
+  <sub>[← 47-14](#clase-47-14) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-16 →](#clase-47-16)</sub>
+<a id="clase-47-16"></a>
+- **47-16 · Cooperativas y otras organizaciones de la economía social** — Presenta las cooperativas y otras organizaciones de economía social, que se rigen por principios de ayuda mutua y participación y no solo por el capital aportado.  
+  <sub>[← 47-15](#clase-47-15) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-17 →](#clase-47-17)</sub>
+<a id="clase-47-17"></a>
+- **47-17 · Grupos empresariales y sociedades relacionadas** — Explica qué es un grupo de empresas, cuándo hay sociedades relacionadas y por qué las operaciones entre ellas exigen resguardos.  
+  <sub>[← 47-16](#clase-47-16) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-18 →](#clase-47-18)</sub>
+<a id="clase-47-18"></a>
+- **47-18 · Empresa familiar: protocolo, sucesión y gobierno** — Enseña cómo una familia propietaria puede ordenar con un protocolo las reglas de gobierno, la sucesión y la salida de familiares de la empresa.  
+  <sub>[← 47-17](#clase-47-17) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-19 →](#clase-47-19)</sub>
+<a id="clase-47-19"></a>
+- **47-19 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica** — Explica qué son los programas de cumplimiento y en qué casos una empresa puede responder penalmente, para entender por qué el directorio se interesa en ellos.  
+  <sub>[← 47-18](#clase-47-18) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-20 →](#clase-47-20)</sub>
+<a id="clase-47-20"></a>
+- **47-20 · Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta** — Se centra en la parte práctica de una junta: cómo se prepara la citación, qué debe decir, cómo se celebra y cómo se redacta el acta. Complementa la clase teórica sobre juntas y quórum.  
+  <sub>[← 47-19](#clase-47-19) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-21 →](#clase-47-21)</sub>
+<a id="clase-47-21"></a>
+- **47-21 · Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento** — Describe cómo funcionan las sesiones del directorio y de sus comités de auditoría, riesgos y cumplimiento, y qué registros se llevan de ellas.  
+  <sub>[← 47-20](#clase-47-20) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-22 →](#clase-47-22)</sub>
+<a id="clase-47-22"></a>
+- **47-22 · Conflictos societarios y de administración: vías de solución** — Presenta las vías para resolver conflictos entre socios y administradores, como la negociación, la mediación, el arbitraje y el juicio, y cuándo conviene cada una.  
+  <sub>[← 47-21](#clase-47-21) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-23 →](#clase-47-23)</sub>
+<a id="clase-47-23"></a>
+- **47-23 · Constitución de sociedades y entrada y salida de socios: negociación y acuerdos** — Enseña a analizar la entrada o salida de un socio: cómo se valora su participación, qué se negocia y cómo se redacta el acuerdo.  
+  <sub>[← 47-22](#clase-47-22) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-24 →](#clase-47-24)</sub>
+<a id="clase-47-24"></a>
+- **47-24 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 47-23](#clase-47-23) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-25 →](#clase-47-25)</sub>
+<a id="clase-47-25"></a>
+- **47-25 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 47-24](#clase-47-24) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [47-26 →](#clase-47-26)</sub>
+<a id="clase-47-26"></a>
+- **47-26 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 47-25](#clase-47-25) · [⬆ Módulo 47](modulo-47.md) · [📘 Bloque E](../bloques/E/README.md) · [48-01 →](modulo-48.md#clase-48-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -210,32 +210,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0991 | Contrato de sociedad y personalidad jurídica | contenido | planificada |
-| 0992 | Clasificación de las sociedades y sus elementos | contenido | planificada |
-| 0993 | Sociedad colectiva y sociedad en comandita | contenido | planificada |
-| 0994 | Sociedad de responsabilidad limitada | contenido | planificada |
-| 0995 | Sociedad por acciones | contenido | planificada |
-| 0996 | Empresa individual de responsabilidad limitada y empresas de menor tamaño | contenido | planificada |
-| 0997 | Sociedad anónima: constitución y capital | contenido | planificada |
-| 0998 | Sociedades anónimas abiertas y cerradas | contenido | planificada |
-| 0999 | Acciones, series y derechos de los accionistas | contenido | planificada |
-| 1000 | Junta de accionistas y quórum | contenido | planificada |
-| 1001 | Directorio: deberes, responsabilidad y comités | contenido | planificada |
-| 1002 | Gerencia y administración de la sociedad | contenido | planificada |
-| 1003 | Derechos de minorías y derecho a retiro | contenido | planificada |
-| 1004 | Transformación, fusión y división de sociedades | contenido | planificada |
-| 1005 | Disolución y liquidación societaria | contenido | planificada |
-| 1006 | Cooperativas y otras organizaciones de la economía social | contenido | planificada |
-| 1007 | Grupos empresariales y sociedades relacionadas | contenido | planificada |
-| 1008 | Empresa familiar: protocolo, sucesión y gobierno | contenido | planificada |
-| 1009 | Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica | contenido | planificada |
-| 1010 | Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta | contenido | planificada |
-| 1011 | Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento | contenido | planificada |
-| 1012 | Conflictos societarios y de administración: vías de solución | contenido | planificada |
-| 1013 | Constitución de sociedades y entrada y salida de socios: negociación y acuerdos | contenido | planificada |
-| 1014 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1015 | Evaluación aplicada | cierre | planificada |
-| 1016 | Integración y control de vigencia | cierre | planificada |
+| 47-01 | Contrato de sociedad y personalidad jurídica | contenido | planificada |
+| 47-02 | Clasificación de las sociedades y sus elementos | contenido | planificada |
+| 47-03 | Sociedad colectiva y sociedad en comandita | contenido | planificada |
+| 47-04 | Sociedad de responsabilidad limitada | contenido | planificada |
+| 47-05 | Sociedad por acciones | contenido | planificada |
+| 47-06 | Empresa individual de responsabilidad limitada y empresas de menor tamaño | contenido | planificada |
+| 47-07 | Sociedad anónima: constitución y capital | contenido | planificada |
+| 47-08 | Sociedades anónimas abiertas y cerradas | contenido | planificada |
+| 47-09 | Acciones, series y derechos de los accionistas | contenido | planificada |
+| 47-10 | Junta de accionistas y quórum | contenido | planificada |
+| 47-11 | Directorio: deberes, responsabilidad y comités | contenido | planificada |
+| 47-12 | Gerencia y administración de la sociedad | contenido | planificada |
+| 47-13 | Derechos de minorías y derecho a retiro | contenido | planificada |
+| 47-14 | Transformación, fusión y división de sociedades | contenido | planificada |
+| 47-15 | Disolución y liquidación societaria | contenido | planificada |
+| 47-16 | Cooperativas y otras organizaciones de la economía social | contenido | planificada |
+| 47-17 | Grupos empresariales y sociedades relacionadas | contenido | planificada |
+| 47-18 | Empresa familiar: protocolo, sucesión y gobierno | contenido | planificada |
+| 47-19 | Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica | contenido | planificada |
+| 47-20 | Juntas ordinarias y extraordinarias de accionistas: citación, celebración y acta | contenido | planificada |
+| 47-21 | Sesiones del directorio y de sus comités: auditoría, riesgos y cumplimiento | contenido | planificada |
+| 47-22 | Conflictos societarios y de administración: vías de solución | contenido | planificada |
+| 47-23 | Constitución de sociedades y entrada y salida de socios: negociación y acuerdos | contenido | planificada |
+| 47-24 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 47-25 | Evaluación aplicada | cierre | planificada |
+| 47-26 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -295,8 +295,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1014. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1015, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 47-24. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 47-25, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

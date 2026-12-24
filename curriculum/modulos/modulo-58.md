@@ -16,7 +16,7 @@
 
 ![Módulo 58](../../assets/modulos/modulo-58.svg)
 
-**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 1208–1227 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 20 clases (17 de contenido y 3 de cierre) · Clases 58-01–58-20 · Jurisdicción principal: Chile
 
 [← Módulo 57](modulo-57.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 59 →](modulo-59.md)
 
@@ -56,66 +56,66 @@ Un hábito que rinde: ante cada recurso, responde quién es el dueño, quién ot
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1208"></a>
-- **1208 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales** — Enseña qué son los bienes nacionales de uso público y qué significa que el Estado tenga dominio sobre ciertos recursos, como el agua o los minerales. Es la base para entender por qué los particulares reciben derechos de uso o de explotación y no la propiedad del recurso.  
-  <sub>[← 1207](modulo-57.md#clase-1207) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1209 →](#clase-1209)</sub>
-<a id="clase-1209"></a>
-- **1209 · Código de Aguas: dominio público y derechos de aprovechamiento** — Explica que el agua es un bien nacional de uso público y qué es el derecho de aprovechamiento: un derecho para usarla, que se estudia como derecho real. Su alcance, su duración y su término se verifican en el Código vigente.  
-  <sub>[← 1208](#clase-1208) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1210 →](#clase-1210)</sub>
-<a id="clase-1210"></a>
-- **1210 · Constitución, tramitación y regularización de derechos de aguas** — Sigue el camino de un derecho de aguas, desde su solicitud hasta su registro, y cómo se regulariza un uso antiguo que no tiene título. Enseña a revisar un título y a detectar sus fallas más comunes.  
-  <sub>[← 1209](#clase-1209) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1211 →](#clase-1211)</sub>
-<a id="clase-1211"></a>
-- **1211 · Organizaciones de usuarios y Dirección General de Aguas** — Presenta las comunidades y juntas de usuarios que reparten el agua y el organismo estatal que administra el recurso y lleva su información. Sirve para saber ante quién se pide un derecho y ante quién se reclama un reparto.  
-  <sub>[← 1210](#clase-1210) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1212 →](#clase-1212)</sub>
-<a id="clase-1212"></a>
-- **1212 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso** — Analiza conflictos entre quien extrae agua, quien necesita que el río conserve un caudal mínimo y quien tiene un uso prioritario, como el consumo humano. Se trabaja con un caso FICTICIO de un valle con poca agua.  
-  <sub>[← 1211](#clase-1211) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1213 →](#clase-1213)</sub>
-<a id="clase-1213"></a>
-- **1213 · Servicios sanitarios: agua potable y alcantarillado regulados** — Explica cómo se regulan el agua potable y el alcantarillado como servicios públicos: quién los presta, qué derechos tiene la persona usuaria y ante quién reclama. Se distingue de los derechos de aprovechamiento del agua.  
-  <sub>[← 1212](#clase-1212) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1214 →](#clase-1214)</sub>
-<a id="clase-1214"></a>
-- **1214 · Concesión minera: constitución de la pertenencia y amparo** — Enseña cómo se obtiene una concesión minera, qué significa que la pertenencia quede constituida y qué debe hacer su titular para mantenerla amparada. Sirve para entender por qué una concesión se puede perder.  
-  <sub>[← 1213](#clase-1213) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1215 →](#clase-1215)</sub>
-<a id="clase-1215"></a>
-- **1215 · Código de Minería y dominio minero** — Presenta el código del sector y la idea de dominio minero: el Estado conserva el dominio de los minerales y el particular obtiene el derecho a explorarlos y explotarlos. Aclara la diferencia entre ser dueño del suelo y tener una concesión.  
-  <sub>[← 1214](#clase-1214) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1216 →](#clase-1216)</sub>
-<a id="clase-1216"></a>
-- **1216 · Exploración y explotación minera y contratos mineros** — Recorre las etapas de una operación minera, de la búsqueda de yacimientos a la extracción, y los contratos habituales entre quien tiene la concesión y quien la trabaja. Enseña qué suelen pactar las partes en cada etapa.  
-  <sub>[← 1215](#clase-1215) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1217 →](#clase-1217)</sub>
-<a id="clase-1217"></a>
-- **1217 · Pequeña minería y seguridad minera** — Explica qué distingue a la pequeña minería de la grande y qué reglas de seguridad protegen a quienes trabajan en faenas, con la autoridad que las fiscaliza. Sirve para ver cómo cambia la carga regulatoria según el tamaño.  
-  <sub>[← 1216](#clase-1216) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1218 →](#clase-1218)</sub>
-<a id="clase-1218"></a>
-- **1218 · Cierre de faenas mineras y pasivos ambientales** — Enseña qué debe hacer una empresa al terminar una faena, cómo se asegura que el cierre se cumpla y quién responde por el daño que queda. Las reglas vigentes se verifican en la fuente oficial.  
-  <sub>[← 1217](#clase-1217) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1219 →](#clase-1219)</sub>
-<a id="clase-1219"></a>
-- **1219 · Litio y minerales estratégicos en la discusión regulatoria** — Presenta, sin tomar partido, las distintas posiciones sobre quién debe explotar el litio y los minerales considerados estratégicos. Enseña a separar lo que está vigente de lo que es solo propuesta política.  
-  <sub>[← 1218](#clase-1218) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1220 →](#clase-1220)</sub>
-<a id="clase-1220"></a>
-- **1220 · Régimen eléctrico: generación, transmisión y distribución** — Describe las tres etapas del sistema eléctrico: producir la energía, transportarla por líneas de alta tensión y llevarla a hogares y empresas. Sirve para saber qué reglas y qué actores corresponden a cada etapa.  
-  <sub>[← 1219](#clase-1219) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1221 →](#clase-1221)</sub>
-<a id="clase-1221"></a>
-- **1221 · Hidrocarburos: exploración, combustibles y distribución** — Explica cómo se busca y se produce petróleo y gas, y cómo se regula la distribución de combustibles hasta el consumidor. Enseña qué autoridades intervienen en cada tramo.  
-  <sub>[← 1220](#clase-1220) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1222 →](#clase-1222)</sub>
-<a id="clase-1222"></a>
-- **1222 · Coordinador Eléctrico Nacional y Comisión Nacional de Energía** — Distingue el organismo que coordina la operación del sistema eléctrico día a día de aquel que define normas y precios del sector. Sirve para saber a quién acudir según el problema.  
-  <sub>[← 1221](#clase-1221) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1223 →](#clase-1223)</sub>
-<a id="clase-1223"></a>
-- **1223 · Energías renovables, servidumbres eléctricas y contratos de suministro** — Estudia cómo se desarrollan proyectos de energía solar, eólica y otras renovables, qué servidumbres necesitan para pasar líneas por terrenos ajenos y cómo se pactan los contratos de suministro.  
-  <sub>[← 1222](#clase-1222) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1224 →](#clase-1224)</sub>
-<a id="clase-1224"></a>
-- **1224 · Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes** — Explica quién autoriza y vigila las instalaciones y los materiales nucleares y radiactivos y qué reglas de seguridad radiológica se aplican. Cada dato se verifica en la fuente oficial.  
-  <sub>[← 1223](#clase-1223) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1225 →](#clase-1225)</sub>
-<a id="clase-1225"></a>
-- **1225 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1224](#clase-1224) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1226 →](#clase-1226)</sub>
-<a id="clase-1226"></a>
-- **1226 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1225](#clase-1225) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1227 →](#clase-1227)</sub>
-<a id="clase-1227"></a>
-- **1227 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1226](#clase-1226) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [1228 →](modulo-59.md#clase-1228)</sub>
+<a id="clase-58-01"></a>
+- **58-01 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales** — Enseña qué son los bienes nacionales de uso público y qué significa que el Estado tenga dominio sobre ciertos recursos, como el agua o los minerales. Es la base para entender por qué los particulares reciben derechos de uso o de explotación y no la propiedad del recurso.  
+  <sub>[← 57-21](modulo-57.md#clase-57-21) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-02 →](#clase-58-02)</sub>
+<a id="clase-58-02"></a>
+- **58-02 · Código de Aguas: dominio público y derechos de aprovechamiento** — Explica que el agua es un bien nacional de uso público y qué es el derecho de aprovechamiento: un derecho para usarla, que se estudia como derecho real. Su alcance, su duración y su término se verifican en el Código vigente.  
+  <sub>[← 58-01](#clase-58-01) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-03 →](#clase-58-03)</sub>
+<a id="clase-58-03"></a>
+- **58-03 · Constitución, tramitación y regularización de derechos de aguas** — Sigue el camino de un derecho de aguas, desde su solicitud hasta su registro, y cómo se regulariza un uso antiguo que no tiene título. Enseña a revisar un título y a detectar sus fallas más comunes.  
+  <sub>[← 58-02](#clase-58-02) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-04 →](#clase-58-04)</sub>
+<a id="clase-58-04"></a>
+- **58-04 · Organizaciones de usuarios y Dirección General de Aguas** — Presenta las comunidades y juntas de usuarios que reparten el agua y el organismo estatal que administra el recurso y lleva su información. Sirve para saber ante quién se pide un derecho y ante quién se reclama un reparto.  
+  <sub>[← 58-03](#clase-58-03) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-05 →](#clase-58-05)</sub>
+<a id="clase-58-05"></a>
+- **58-05 · Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso** — Analiza conflictos entre quien extrae agua, quien necesita que el río conserve un caudal mínimo y quien tiene un uso prioritario, como el consumo humano. Se trabaja con un caso FICTICIO de un valle con poca agua.  
+  <sub>[← 58-04](#clase-58-04) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-06 →](#clase-58-06)</sub>
+<a id="clase-58-06"></a>
+- **58-06 · Servicios sanitarios: agua potable y alcantarillado regulados** — Explica cómo se regulan el agua potable y el alcantarillado como servicios públicos: quién los presta, qué derechos tiene la persona usuaria y ante quién reclama. Se distingue de los derechos de aprovechamiento del agua.  
+  <sub>[← 58-05](#clase-58-05) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-07 →](#clase-58-07)</sub>
+<a id="clase-58-07"></a>
+- **58-07 · Concesión minera: constitución de la pertenencia y amparo** — Enseña cómo se obtiene una concesión minera, qué significa que la pertenencia quede constituida y qué debe hacer su titular para mantenerla amparada. Sirve para entender por qué una concesión se puede perder.  
+  <sub>[← 58-06](#clase-58-06) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-08 →](#clase-58-08)</sub>
+<a id="clase-58-08"></a>
+- **58-08 · Código de Minería y dominio minero** — Presenta el código del sector y la idea de dominio minero: el Estado conserva el dominio de los minerales y el particular obtiene el derecho a explorarlos y explotarlos. Aclara la diferencia entre ser dueño del suelo y tener una concesión.  
+  <sub>[← 58-07](#clase-58-07) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-09 →](#clase-58-09)</sub>
+<a id="clase-58-09"></a>
+- **58-09 · Exploración y explotación minera y contratos mineros** — Recorre las etapas de una operación minera, de la búsqueda de yacimientos a la extracción, y los contratos habituales entre quien tiene la concesión y quien la trabaja. Enseña qué suelen pactar las partes en cada etapa.  
+  <sub>[← 58-08](#clase-58-08) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-10 →](#clase-58-10)</sub>
+<a id="clase-58-10"></a>
+- **58-10 · Pequeña minería y seguridad minera** — Explica qué distingue a la pequeña minería de la grande y qué reglas de seguridad protegen a quienes trabajan en faenas, con la autoridad que las fiscaliza. Sirve para ver cómo cambia la carga regulatoria según el tamaño.  
+  <sub>[← 58-09](#clase-58-09) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-11 →](#clase-58-11)</sub>
+<a id="clase-58-11"></a>
+- **58-11 · Cierre de faenas mineras y pasivos ambientales** — Enseña qué debe hacer una empresa al terminar una faena, cómo se asegura que el cierre se cumpla y quién responde por el daño que queda. Las reglas vigentes se verifican en la fuente oficial.  
+  <sub>[← 58-10](#clase-58-10) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-12 →](#clase-58-12)</sub>
+<a id="clase-58-12"></a>
+- **58-12 · Litio y minerales estratégicos en la discusión regulatoria** — Presenta, sin tomar partido, las distintas posiciones sobre quién debe explotar el litio y los minerales considerados estratégicos. Enseña a separar lo que está vigente de lo que es solo propuesta política.  
+  <sub>[← 58-11](#clase-58-11) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-13 →](#clase-58-13)</sub>
+<a id="clase-58-13"></a>
+- **58-13 · Régimen eléctrico: generación, transmisión y distribución** — Describe las tres etapas del sistema eléctrico: producir la energía, transportarla por líneas de alta tensión y llevarla a hogares y empresas. Sirve para saber qué reglas y qué actores corresponden a cada etapa.  
+  <sub>[← 58-12](#clase-58-12) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-14 →](#clase-58-14)</sub>
+<a id="clase-58-14"></a>
+- **58-14 · Hidrocarburos: exploración, combustibles y distribución** — Explica cómo se busca y se produce petróleo y gas, y cómo se regula la distribución de combustibles hasta el consumidor. Enseña qué autoridades intervienen en cada tramo.  
+  <sub>[← 58-13](#clase-58-13) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-15 →](#clase-58-15)</sub>
+<a id="clase-58-15"></a>
+- **58-15 · Coordinador Eléctrico Nacional y Comisión Nacional de Energía** — Distingue el organismo que coordina la operación del sistema eléctrico día a día de aquel que define normas y precios del sector. Sirve para saber a quién acudir según el problema.  
+  <sub>[← 58-14](#clase-58-14) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-16 →](#clase-58-16)</sub>
+<a id="clase-58-16"></a>
+- **58-16 · Energías renovables, servidumbres eléctricas y contratos de suministro** — Estudia cómo se desarrollan proyectos de energía solar, eólica y otras renovables, qué servidumbres necesitan para pasar líneas por terrenos ajenos y cómo se pactan los contratos de suministro.  
+  <sub>[← 58-15](#clase-58-15) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-17 →](#clase-58-17)</sub>
+<a id="clase-58-17"></a>
+- **58-17 · Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes** — Explica quién autoriza y vigila las instalaciones y los materiales nucleares y radiactivos y qué reglas de seguridad radiológica se aplican. Cada dato se verifica en la fuente oficial.  
+  <sub>[← 58-16](#clase-58-16) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-18 →](#clase-58-18)</sub>
+<a id="clase-58-18"></a>
+- **58-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 58-17](#clase-58-17) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-19 →](#clase-58-19)</sub>
+<a id="clase-58-19"></a>
+- **58-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 58-18](#clase-58-18) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [58-20 →](#clase-58-20)</sub>
+<a id="clase-58-20"></a>
+- **58-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 58-19](#clase-58-19) · [⬆ Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [59-01 →](modulo-59.md#clase-59-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -195,26 +195,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1208 | Bienes nacionales de uso público y dominio del Estado sobre recursos naturales | contenido | planificada |
-| 1209 | Código de Aguas: dominio público y derechos de aprovechamiento | contenido | planificada |
-| 1210 | Constitución, tramitación y regularización de derechos de aguas | contenido | planificada |
-| 1211 | Organizaciones de usuarios y Dirección General de Aguas | contenido | planificada |
-| 1212 | Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso | contenido | planificada |
-| 1213 | Servicios sanitarios: agua potable y alcantarillado regulados | contenido | planificada |
-| 1214 | Concesión minera: constitución de la pertenencia y amparo | contenido | planificada |
-| 1215 | Código de Minería y dominio minero | contenido | planificada |
-| 1216 | Exploración y explotación minera y contratos mineros | contenido | planificada |
-| 1217 | Pequeña minería y seguridad minera | contenido | planificada |
-| 1218 | Cierre de faenas mineras y pasivos ambientales | contenido | planificada |
-| 1219 | Litio y minerales estratégicos en la discusión regulatoria | contenido | planificada |
-| 1220 | Régimen eléctrico: generación, transmisión y distribución | contenido | planificada |
-| 1221 | Hidrocarburos: exploración, combustibles y distribución | contenido | planificada |
-| 1222 | Coordinador Eléctrico Nacional y Comisión Nacional de Energía | contenido | planificada |
-| 1223 | Energías renovables, servidumbres eléctricas y contratos de suministro | contenido | planificada |
-| 1224 | Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes | contenido | planificada |
-| 1225 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1226 | Evaluación aplicada | cierre | planificada |
-| 1227 | Integración y control de vigencia | cierre | planificada |
+| 58-01 | Bienes nacionales de uso público y dominio del Estado sobre recursos naturales | contenido | planificada |
+| 58-02 | Código de Aguas: dominio público y derechos de aprovechamiento | contenido | planificada |
+| 58-03 | Constitución, tramitación y regularización de derechos de aguas | contenido | planificada |
+| 58-04 | Organizaciones de usuarios y Dirección General de Aguas | contenido | planificada |
+| 58-05 | Conflictos por aguas: extracción, caudales ecológicos y prioridades de uso | contenido | planificada |
+| 58-06 | Servicios sanitarios: agua potable y alcantarillado regulados | contenido | planificada |
+| 58-07 | Concesión minera: constitución de la pertenencia y amparo | contenido | planificada |
+| 58-08 | Código de Minería y dominio minero | contenido | planificada |
+| 58-09 | Exploración y explotación minera y contratos mineros | contenido | planificada |
+| 58-10 | Pequeña minería y seguridad minera | contenido | planificada |
+| 58-11 | Cierre de faenas mineras y pasivos ambientales | contenido | planificada |
+| 58-12 | Litio y minerales estratégicos en la discusión regulatoria | contenido | planificada |
+| 58-13 | Régimen eléctrico: generación, transmisión y distribución | contenido | planificada |
+| 58-14 | Hidrocarburos: exploración, combustibles y distribución | contenido | planificada |
+| 58-15 | Coordinador Eléctrico Nacional y Comisión Nacional de Energía | contenido | planificada |
+| 58-16 | Energías renovables, servidumbres eléctricas y contratos de suministro | contenido | planificada |
+| 58-17 | Energía nuclear: régimen jurídico, seguridad radiológica y autoridades competentes | contenido | planificada |
+| 58-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 58-19 | Evaluación aplicada | cierre | planificada |
+| 58-20 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -286,8 +286,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1225. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1226, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 58-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 58-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

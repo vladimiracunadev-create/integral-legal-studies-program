@@ -16,7 +16,7 @@
 
 ![Módulo 88](../../assets/modulos/modulo-88.svg)
 
-**Bloque I · Materias especiales y transversales** · 13 clases (10 de contenido y 3 de cierre) · Clases 1900–1912 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 13 clases (10 de contenido y 3 de cierre) · Clases 88-01–88-13 · Jurisdicción principal: Chile
 
 [← Módulo 87](modulo-87.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 89 →](modulo-89.md)
 
@@ -56,45 +56,45 @@ Los requisitos exactos de constitución, registro, beneficios tributarios y plaz
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1900"></a>
-- **1900 · Personas jurídicas sin fines de lucro: concepto y clasificación** — Distingue las clases de personas jurídicas sin fines de lucro y sus rasgos comunes. Sirve para elegir la figura que mejor calza con un proyecto.  
-  <sub>[← 1899](modulo-87.md#clase-1899) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1901 →](#clase-1901)</sub>
-<a id="clase-1901"></a>
-- **1901 · Constitución, estatutos y otorgamiento de personalidad jurídica** — Explica cómo se redactan los estatutos y cómo se obtiene personalidad jurídica. Los requisitos y plazos se verifican en la fuente oficial.  
-  <sub>[← 1900](#clase-1900) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1902 →](#clase-1902)</sub>
-<a id="clase-1902"></a>
-- **1902 · Registro nacional de personas jurídicas sin fines de lucro** — Describe para qué sirve el registro y qué datos contiene. Sirve para comprobar la existencia y el estado de una organización.  
-  <sub>[← 1901](#clase-1901) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1903 →](#clase-1903)</sub>
-<a id="clase-1903"></a>
-- **1903 · Gobierno interno: asambleas, directorio y responsabilidad de directores** — Explica cómo se toman las decisiones internas y qué responsabilidad tienen quienes dirigen. Se usan ejemplos FICTICIOS.  
-  <sub>[← 1902](#clase-1902) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1904 →](#clase-1904)</sub>
-<a id="clase-1904"></a>
-- **1904 · Fundaciones: patrimonio afecto a un fin** — Presenta la fundación como un patrimonio destinado a un fin y cómo se administra. Sirve para distinguirla de la corporación.  
-  <sub>[← 1903](#clase-1903) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1905 →](#clase-1905)</sub>
-<a id="clase-1905"></a>
-- **1905 · Organizaciones comunitarias, juntas de vecinos y asociaciones** — Describe estas organizaciones y su regulación propia. Sirve para comprender la vida diaria de estas organizaciones.  
-  <sub>[← 1904](#clase-1904) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1906 →](#clase-1906)</sub>
-<a id="clase-1906"></a>
-- **1906 · Donaciones, beneficios tributarios y fines de interés público** — Explica cómo se financian estas organizaciones y qué beneficios existen para quienes aportan. Los detalles tributarios se verifican en la fuente oficial.  
-  <sub>[← 1905](#clase-1905) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1907 →](#clase-1907)</sub>
-<a id="clase-1907"></a>
-- **1907 · Fiscalización, disolución y destino de los bienes** — Describe quién controla a las organizaciones, cuándo se disuelven y qué ocurre con sus bienes. Sirve para planificar con anticipación.  
-  <sub>[← 1906](#clase-1906) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1908 →](#clase-1908)</sub>
-<a id="clase-1908"></a>
-- **1908 · Voluntariado y trabajo en organizaciones sociales** — Explica el régimen del trabajo voluntario y sus diferencias con el trabajo remunerado. Sirve para evitar confusiones y conflictos.  
-  <sub>[← 1907](#clase-1907) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1909 →](#clase-1909)</sub>
-<a id="clase-1909"></a>
-- **1909 · Cumplimiento, transparencia y prevención de lavado en el tercer sector** — Presenta las obligaciones de información y de prevención de lavado de activos. Se explican las buenas prácticas para organizaciones pequeñas.  
-  <sub>[← 1908](#clase-1908) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1910 →](#clase-1910)</sub>
-<a id="clase-1910"></a>
-- **1910 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1909](#clase-1909) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1911 →](#clase-1911)</sub>
-<a id="clase-1911"></a>
-- **1911 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1910](#clase-1910) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1912 →](#clase-1912)</sub>
-<a id="clase-1912"></a>
-- **1912 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1911](#clase-1911) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [1913 →](modulo-89.md#clase-1913)</sub>
+<a id="clase-88-01"></a>
+- **88-01 · Personas jurídicas sin fines de lucro: concepto y clasificación** — Distingue las clases de personas jurídicas sin fines de lucro y sus rasgos comunes. Sirve para elegir la figura que mejor calza con un proyecto.  
+  <sub>[← 87-17](modulo-87.md#clase-87-17) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-02 →](#clase-88-02)</sub>
+<a id="clase-88-02"></a>
+- **88-02 · Constitución, estatutos y otorgamiento de personalidad jurídica** — Explica cómo se redactan los estatutos y cómo se obtiene personalidad jurídica. Los requisitos y plazos se verifican en la fuente oficial.  
+  <sub>[← 88-01](#clase-88-01) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-03 →](#clase-88-03)</sub>
+<a id="clase-88-03"></a>
+- **88-03 · Registro nacional de personas jurídicas sin fines de lucro** — Describe para qué sirve el registro y qué datos contiene. Sirve para comprobar la existencia y el estado de una organización.  
+  <sub>[← 88-02](#clase-88-02) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-04 →](#clase-88-04)</sub>
+<a id="clase-88-04"></a>
+- **88-04 · Gobierno interno: asambleas, directorio y responsabilidad de directores** — Explica cómo se toman las decisiones internas y qué responsabilidad tienen quienes dirigen. Se usan ejemplos FICTICIOS.  
+  <sub>[← 88-03](#clase-88-03) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-05 →](#clase-88-05)</sub>
+<a id="clase-88-05"></a>
+- **88-05 · Fundaciones: patrimonio afecto a un fin** — Presenta la fundación como un patrimonio destinado a un fin y cómo se administra. Sirve para distinguirla de la corporación.  
+  <sub>[← 88-04](#clase-88-04) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-06 →](#clase-88-06)</sub>
+<a id="clase-88-06"></a>
+- **88-06 · Organizaciones comunitarias, juntas de vecinos y asociaciones** — Describe estas organizaciones y su regulación propia. Sirve para comprender la vida diaria de estas organizaciones.  
+  <sub>[← 88-05](#clase-88-05) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-07 →](#clase-88-07)</sub>
+<a id="clase-88-07"></a>
+- **88-07 · Donaciones, beneficios tributarios y fines de interés público** — Explica cómo se financian estas organizaciones y qué beneficios existen para quienes aportan. Los detalles tributarios se verifican en la fuente oficial.  
+  <sub>[← 88-06](#clase-88-06) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-08 →](#clase-88-08)</sub>
+<a id="clase-88-08"></a>
+- **88-08 · Fiscalización, disolución y destino de los bienes** — Describe quién controla a las organizaciones, cuándo se disuelven y qué ocurre con sus bienes. Sirve para planificar con anticipación.  
+  <sub>[← 88-07](#clase-88-07) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-09 →](#clase-88-09)</sub>
+<a id="clase-88-09"></a>
+- **88-09 · Voluntariado y trabajo en organizaciones sociales** — Explica el régimen del trabajo voluntario y sus diferencias con el trabajo remunerado. Sirve para evitar confusiones y conflictos.  
+  <sub>[← 88-08](#clase-88-08) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-10 →](#clase-88-10)</sub>
+<a id="clase-88-10"></a>
+- **88-10 · Cumplimiento, transparencia y prevención de lavado en el tercer sector** — Presenta las obligaciones de información y de prevención de lavado de activos. Se explican las buenas prácticas para organizaciones pequeñas.  
+  <sub>[← 88-09](#clase-88-09) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-11 →](#clase-88-11)</sub>
+<a id="clase-88-11"></a>
+- **88-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 88-10](#clase-88-10) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-12 →](#clase-88-12)</sub>
+<a id="clase-88-12"></a>
+- **88-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 88-11](#clase-88-11) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [88-13 →](#clase-88-13)</sub>
+<a id="clase-88-13"></a>
+- **88-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 88-12](#clase-88-12) · [⬆ Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [89-01 →](modulo-89.md#clase-89-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -172,19 +172,19 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1900 | Personas jurídicas sin fines de lucro: concepto y clasificación | contenido | planificada |
-| 1901 | Constitución, estatutos y otorgamiento de personalidad jurídica | contenido | planificada |
-| 1902 | Registro nacional de personas jurídicas sin fines de lucro | contenido | planificada |
-| 1903 | Gobierno interno: asambleas, directorio y responsabilidad de directores | contenido | planificada |
-| 1904 | Fundaciones: patrimonio afecto a un fin | contenido | planificada |
-| 1905 | Organizaciones comunitarias, juntas de vecinos y asociaciones | contenido | planificada |
-| 1906 | Donaciones, beneficios tributarios y fines de interés público | contenido | planificada |
-| 1907 | Fiscalización, disolución y destino de los bienes | contenido | planificada |
-| 1908 | Voluntariado y trabajo en organizaciones sociales | contenido | planificada |
-| 1909 | Cumplimiento, transparencia y prevención de lavado en el tercer sector | contenido | planificada |
-| 1910 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1911 | Evaluación aplicada | cierre | planificada |
-| 1912 | Integración y control de vigencia | cierre | planificada |
+| 88-01 | Personas jurídicas sin fines de lucro: concepto y clasificación | contenido | planificada |
+| 88-02 | Constitución, estatutos y otorgamiento de personalidad jurídica | contenido | planificada |
+| 88-03 | Registro nacional de personas jurídicas sin fines de lucro | contenido | planificada |
+| 88-04 | Gobierno interno: asambleas, directorio y responsabilidad de directores | contenido | planificada |
+| 88-05 | Fundaciones: patrimonio afecto a un fin | contenido | planificada |
+| 88-06 | Organizaciones comunitarias, juntas de vecinos y asociaciones | contenido | planificada |
+| 88-07 | Donaciones, beneficios tributarios y fines de interés público | contenido | planificada |
+| 88-08 | Fiscalización, disolución y destino de los bienes | contenido | planificada |
+| 88-09 | Voluntariado y trabajo en organizaciones sociales | contenido | planificada |
+| 88-10 | Cumplimiento, transparencia y prevención de lavado en el tercer sector | contenido | planificada |
+| 88-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 88-12 | Evaluación aplicada | cierre | planificada |
+| 88-13 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -227,8 +227,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1910. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1911, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 88-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 88-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

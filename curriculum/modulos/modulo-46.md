@@ -16,7 +16,7 @@
 
 ![Módulo 46](../../assets/modulos/modulo-46.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 0965–0990 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 26 clases (23 de contenido y 3 de cierre) · Clases 46-01–46-26 · Jurisdicción principal: Chile
 
 [← Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 47 →](modulo-47.md)
 
@@ -56,84 +56,84 @@ Un buen ejercicio de partida es dibujar, para cada procedimiento, una línea con
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0965"></a>
-- **0965 · Justicia laboral: tribunales y principios del proceso** — Presenta los tribunales laborales y los principios que guían el proceso, como la oralidad, la inmediación y la concentración, para entender cómo se organiza un juicio.  
-  <sub>[← 0964](modulo-45.md#clase-0964) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0966 →](#clase-0966)</sub>
-<a id="clase-0966"></a>
-- **0966 · Procedimiento de aplicación general** — Explica las etapas del juicio laboral común, cuándo se usa y qué se hace en cada una, desde la demanda hasta la sentencia.  
-  <sub>[← 0965](#clase-0965) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0967 →](#clase-0967)</sub>
-<a id="clase-0967"></a>
-- **0967 · Procedimiento monitorio** — Describe el procedimiento breve para ciertos reclamos de menor cuantía, sus ventajas y los límites que obligan a usar otra vía.  
-  <sub>[← 0966](#clase-0966) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0968 →](#clase-0968)</sub>
-<a id="clase-0968"></a>
-- **0968 · Procedimiento de tutela de derechos fundamentales** — Explica cómo se protege a una persona trabajadora cuando se afectan sus derechos fundamentales en la relación laboral y por qué basta con aportar indicios.  
-  <sub>[← 0967](#clase-0967) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0969 →](#clase-0969)</sub>
-<a id="clase-0969"></a>
-- **0969 · Prueba en el proceso laboral** — Enseña cómo se ofrece y se valora la prueba en el juicio laboral, qué papel tienen los indicios y cuál es el efecto de no presentarla a tiempo.  
-  <sub>[← 0968](#clase-0968) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0970 →](#clase-0970)</sub>
-<a id="clase-0970"></a>
-- **0970 · Recursos en materia laboral** — Presenta los recursos disponibles contra las decisiones laborales, qué resuelve cada uno y cómo se cuentan sus plazos generales.  
-  <sub>[← 0969](#clase-0969) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0971 →](#clase-0971)</sub>
-<a id="clase-0971"></a>
-- **0971 · Cobranza laboral y previsional** — Explica cómo se cobran deudas de remuneraciones y cotizaciones una vez que existe un título que lo permite.  
-  <sub>[← 0970](#clase-0970) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0972 →](#clase-0972)</sub>
-<a id="clase-0972"></a>
-- **0972 · Dirección del Trabajo: fiscalización y multas administrativas** — Describe cómo fiscaliza la Dirección del Trabajo, cómo se cursan las multas administrativas y de qué forma pueden reclamarse.  
-  <sub>[← 0971](#clase-0971) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0973 →](#clase-0973)</sub>
-<a id="clase-0973"></a>
-- **0973 · Principios y estructura de la seguridad social** — Explica por qué existe la seguridad social, qué principios la guían y cómo se reparten sus funciones entre cotizaciones, aportes y Estado.  
-  <sub>[← 0972](#clase-0972) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0974 →](#clase-0974)</sub>
-<a id="clase-0974"></a>
-- **0974 · Sistema de pensiones: capitalización individual y pilar solidario** — Compara el ahorro individual con el pilar solidario y explica en términos generales quién recibe qué; las cifras y requisitos se consultan en la fuente oficial.  
-  <sub>[← 0973](#clase-0973) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0975 →](#clase-0975)</sub>
-<a id="clase-0975"></a>
-- **0975 · Seguro de cesantía** — Describe qué protege este seguro, quién puede usarlo y cómo funciona cuando se pierde el empleo.  
-  <sub>[← 0974](#clase-0974) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0976 →](#clase-0976)</sub>
-<a id="clase-0976"></a>
-- **0976 · Salud y licencias médicas** — Explica cómo funcionan las licencias médicas, quién paga el subsidio asociado y qué controles existen sobre su uso.  
-  <sub>[← 0975](#clase-0975) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0977 →](#clase-0977)</sub>
-<a id="clase-0977"></a>
-- **0977 · Accidentes del trabajo y enfermedades profesionales** — Enseña qué es un accidente del trabajo, qué prestaciones entrega el seguro y cómo se califican las enfermedades profesionales.  
-  <sub>[← 0976](#clase-0976) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0978 →](#clase-0978)</sub>
-<a id="clase-0978"></a>
-- **0978 · Prevención de riesgos y responsabilidad civil del empleador** — Explica los deberes de prevención que tiene la empresa y en qué casos el empleador responde civilmente, además del seguro, por un accidente.  
-  <sub>[← 0977](#clase-0977) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0979 →](#clase-0979)</sub>
-<a id="clase-0979"></a>
-- **0979 · Recurso de unificación de jurisprudencia laboral** — Describe este recurso, que busca uniformar los criterios de los tribunales cuando hay decisiones contradictorias, y sus requisitos generales.  
-  <sub>[← 0978](#clase-0978) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0980 →](#clase-0980)</sub>
-<a id="clase-0980"></a>
-- **0980 · Audiencias preparatoria y de juicio en el procedimiento laboral** — Explica el propósito de las dos audiencias centrales del juicio laboral, qué se decide en cada una y cómo se prepara quien litiga. Aquí interesa la visión general; el desarrollo detallado está en la clase siguiente.  
-  <sub>[← 0979](#clase-0979) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0981 →](#clase-0981)</sub>
-<a id="clase-0981"></a>
-- **0981 · Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio** — Recorre paso a paso el desarrollo de las audiencias del procedimiento común, con foco en cómo se intenta la conciliación y se fijan los hechos por probar.  
-  <sub>[← 0980](#clase-0980) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0982 →](#clase-0982)</sub>
-<a id="clase-0982"></a>
-- **0982 · Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba** — Explica cómo se desarrolla la audiencia única del procedimiento breve, donde en un solo acto se contesta, se intenta conciliar y se rinde la prueba.  
-  <sub>[← 0981](#clase-0981) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0983 →](#clase-0983)</sub>
-<a id="clase-0983"></a>
-- **0983 · Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta** — Enseña cómo se conduce un comparendo ante la Inspección del Trabajo, qué es la mediación laboral en ese ámbito administrativo y qué contiene el acta final.  
-  <sub>[← 0982](#clase-0982) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0984 →](#clase-0984)</sub>
-<a id="clase-0984"></a>
-- **0984 · Fiscalización laboral: visita inspectiva, descargos y reconsideración** — Describe lo que ocurre en una visita inspectiva, cómo se presentan descargos frente a lo observado y cuándo se puede pedir reconsideración de una multa.  
-  <sub>[← 0983](#clase-0983) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0985 →](#clase-0985)</sub>
-<a id="clase-0985"></a>
-- **0985 · Reuniones y diligencias tras un accidente del trabajo** — Detalla las diligencias posteriores a un accidente del trabajo, como el reporte, la investigación de causas y las reuniones con los organismos del seguro.  
-  <sub>[← 0984](#clase-0984) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0986 →](#clase-0986)</sub>
-<a id="clase-0986"></a>
-- **0986 · Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza** — Explica cómo se cobran las cotizaciones adeudadas, primero mediante gestiones amistosas y luego por la vía judicial, y qué audiencias pueden darse.  
-  <sub>[← 0985](#clase-0985) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0987 →](#clase-0987)</sub>
-<a id="clase-0987"></a>
-- **0987 · Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares** — Aplica el procedimiento de tutela a un caso ficticio: cómo se reúnen indicios, qué se discute en las audiencias y cuándo se piden medidas cautelares.  
-  <sub>[← 0986](#clase-0986) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0988 →](#clase-0988)</sub>
-<a id="clase-0988"></a>
-- **0988 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0987](#clase-0987) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0989 →](#clase-0989)</sub>
-<a id="clase-0989"></a>
-- **0989 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0988](#clase-0988) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0990 →](#clase-0990)</sub>
-<a id="clase-0990"></a>
-- **0990 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0989](#clase-0989) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [0991 →](modulo-47.md#clase-0991)</sub>
+<a id="clase-46-01"></a>
+- **46-01 · Justicia laboral: tribunales y principios del proceso** — Presenta los tribunales laborales y los principios que guían el proceso, como la oralidad, la inmediación y la concentración, para entender cómo se organiza un juicio.  
+  <sub>[← 45-17](modulo-45.md#clase-45-17) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-02 →](#clase-46-02)</sub>
+<a id="clase-46-02"></a>
+- **46-02 · Procedimiento de aplicación general** — Explica las etapas del juicio laboral común, cuándo se usa y qué se hace en cada una, desde la demanda hasta la sentencia.  
+  <sub>[← 46-01](#clase-46-01) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-03 →](#clase-46-03)</sub>
+<a id="clase-46-03"></a>
+- **46-03 · Procedimiento monitorio** — Describe el procedimiento breve para ciertos reclamos de menor cuantía, sus ventajas y los límites que obligan a usar otra vía.  
+  <sub>[← 46-02](#clase-46-02) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-04 →](#clase-46-04)</sub>
+<a id="clase-46-04"></a>
+- **46-04 · Procedimiento de tutela de derechos fundamentales** — Explica cómo se protege a una persona trabajadora cuando se afectan sus derechos fundamentales en la relación laboral y por qué basta con aportar indicios.  
+  <sub>[← 46-03](#clase-46-03) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-05 →](#clase-46-05)</sub>
+<a id="clase-46-05"></a>
+- **46-05 · Prueba en el proceso laboral** — Enseña cómo se ofrece y se valora la prueba en el juicio laboral, qué papel tienen los indicios y cuál es el efecto de no presentarla a tiempo.  
+  <sub>[← 46-04](#clase-46-04) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-06 →](#clase-46-06)</sub>
+<a id="clase-46-06"></a>
+- **46-06 · Recursos en materia laboral** — Presenta los recursos disponibles contra las decisiones laborales, qué resuelve cada uno y cómo se cuentan sus plazos generales.  
+  <sub>[← 46-05](#clase-46-05) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-07 →](#clase-46-07)</sub>
+<a id="clase-46-07"></a>
+- **46-07 · Cobranza laboral y previsional** — Explica cómo se cobran deudas de remuneraciones y cotizaciones una vez que existe un título que lo permite.  
+  <sub>[← 46-06](#clase-46-06) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-08 →](#clase-46-08)</sub>
+<a id="clase-46-08"></a>
+- **46-08 · Dirección del Trabajo: fiscalización y multas administrativas** — Describe cómo fiscaliza la Dirección del Trabajo, cómo se cursan las multas administrativas y de qué forma pueden reclamarse.  
+  <sub>[← 46-07](#clase-46-07) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-09 →](#clase-46-09)</sub>
+<a id="clase-46-09"></a>
+- **46-09 · Principios y estructura de la seguridad social** — Explica por qué existe la seguridad social, qué principios la guían y cómo se reparten sus funciones entre cotizaciones, aportes y Estado.  
+  <sub>[← 46-08](#clase-46-08) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-10 →](#clase-46-10)</sub>
+<a id="clase-46-10"></a>
+- **46-10 · Sistema de pensiones: capitalización individual y pilar solidario** — Compara el ahorro individual con el pilar solidario y explica en términos generales quién recibe qué; las cifras y requisitos se consultan en la fuente oficial.  
+  <sub>[← 46-09](#clase-46-09) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-11 →](#clase-46-11)</sub>
+<a id="clase-46-11"></a>
+- **46-11 · Seguro de cesantía** — Describe qué protege este seguro, quién puede usarlo y cómo funciona cuando se pierde el empleo.  
+  <sub>[← 46-10](#clase-46-10) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-12 →](#clase-46-12)</sub>
+<a id="clase-46-12"></a>
+- **46-12 · Salud y licencias médicas** — Explica cómo funcionan las licencias médicas, quién paga el subsidio asociado y qué controles existen sobre su uso.  
+  <sub>[← 46-11](#clase-46-11) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-13 →](#clase-46-13)</sub>
+<a id="clase-46-13"></a>
+- **46-13 · Accidentes del trabajo y enfermedades profesionales** — Enseña qué es un accidente del trabajo, qué prestaciones entrega el seguro y cómo se califican las enfermedades profesionales.  
+  <sub>[← 46-12](#clase-46-12) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-14 →](#clase-46-14)</sub>
+<a id="clase-46-14"></a>
+- **46-14 · Prevención de riesgos y responsabilidad civil del empleador** — Explica los deberes de prevención que tiene la empresa y en qué casos el empleador responde civilmente, además del seguro, por un accidente.  
+  <sub>[← 46-13](#clase-46-13) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-15 →](#clase-46-15)</sub>
+<a id="clase-46-15"></a>
+- **46-15 · Recurso de unificación de jurisprudencia laboral** — Describe este recurso, que busca uniformar los criterios de los tribunales cuando hay decisiones contradictorias, y sus requisitos generales.  
+  <sub>[← 46-14](#clase-46-14) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-16 →](#clase-46-16)</sub>
+<a id="clase-46-16"></a>
+- **46-16 · Audiencias preparatoria y de juicio en el procedimiento laboral** — Explica el propósito de las dos audiencias centrales del juicio laboral, qué se decide en cada una y cómo se prepara quien litiga. Aquí interesa la visión general; el desarrollo detallado está en la clase siguiente.  
+  <sub>[← 46-15](#clase-46-15) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-17 →](#clase-46-17)</sub>
+<a id="clase-46-17"></a>
+- **46-17 · Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio** — Recorre paso a paso el desarrollo de las audiencias del procedimiento común, con foco en cómo se intenta la conciliación y se fijan los hechos por probar.  
+  <sub>[← 46-16](#clase-46-16) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-18 →](#clase-46-18)</sub>
+<a id="clase-46-18"></a>
+- **46-18 · Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba** — Explica cómo se desarrolla la audiencia única del procedimiento breve, donde en un solo acto se contesta, se intenta conciliar y se rinde la prueba.  
+  <sub>[← 46-17](#clase-46-17) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-19 →](#clase-46-19)</sub>
+<a id="clase-46-19"></a>
+- **46-19 · Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta** — Enseña cómo se conduce un comparendo ante la Inspección del Trabajo, qué es la mediación laboral en ese ámbito administrativo y qué contiene el acta final.  
+  <sub>[← 46-18](#clase-46-18) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-20 →](#clase-46-20)</sub>
+<a id="clase-46-20"></a>
+- **46-20 · Fiscalización laboral: visita inspectiva, descargos y reconsideración** — Describe lo que ocurre en una visita inspectiva, cómo se presentan descargos frente a lo observado y cuándo se puede pedir reconsideración de una multa.  
+  <sub>[← 46-19](#clase-46-19) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-21 →](#clase-46-21)</sub>
+<a id="clase-46-21"></a>
+- **46-21 · Reuniones y diligencias tras un accidente del trabajo** — Detalla las diligencias posteriores a un accidente del trabajo, como el reporte, la investigación de causas y las reuniones con los organismos del seguro.  
+  <sub>[← 46-20](#clase-46-20) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-22 →](#clase-46-22)</sub>
+<a id="clase-46-22"></a>
+- **46-22 · Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza** — Explica cómo se cobran las cotizaciones adeudadas, primero mediante gestiones amistosas y luego por la vía judicial, y qué audiencias pueden darse.  
+  <sub>[← 46-21](#clase-46-21) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-23 →](#clase-46-23)</sub>
+<a id="clase-46-23"></a>
+- **46-23 · Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares** — Aplica el procedimiento de tutela a un caso ficticio: cómo se reúnen indicios, qué se discute en las audiencias y cuándo se piden medidas cautelares.  
+  <sub>[← 46-22](#clase-46-22) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-24 →](#clase-46-24)</sub>
+<a id="clase-46-24"></a>
+- **46-24 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 46-23](#clase-46-23) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-25 →](#clase-46-25)</sub>
+<a id="clase-46-25"></a>
+- **46-25 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 46-24](#clase-46-24) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [46-26 →](#clase-46-26)</sub>
+<a id="clase-46-26"></a>
+- **46-26 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 46-25](#clase-46-25) · [⬆ Módulo 46](modulo-46.md) · [📘 Bloque E](../bloques/E/README.md) · [47-01 →](modulo-47.md#clase-47-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -211,32 +211,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0965 | Justicia laboral: tribunales y principios del proceso | contenido | planificada |
-| 0966 | Procedimiento de aplicación general | contenido | planificada |
-| 0967 | Procedimiento monitorio | contenido | planificada |
-| 0968 | Procedimiento de tutela de derechos fundamentales | contenido | planificada |
-| 0969 | Prueba en el proceso laboral | contenido | planificada |
-| 0970 | Recursos en materia laboral | contenido | planificada |
-| 0971 | Cobranza laboral y previsional | contenido | planificada |
-| 0972 | Dirección del Trabajo: fiscalización y multas administrativas | contenido | planificada |
-| 0973 | Principios y estructura de la seguridad social | contenido | planificada |
-| 0974 | Sistema de pensiones: capitalización individual y pilar solidario | contenido | planificada |
-| 0975 | Seguro de cesantía | contenido | planificada |
-| 0976 | Salud y licencias médicas | contenido | planificada |
-| 0977 | Accidentes del trabajo y enfermedades profesionales | contenido | planificada |
-| 0978 | Prevención de riesgos y responsabilidad civil del empleador | contenido | planificada |
-| 0979 | Recurso de unificación de jurisprudencia laboral | contenido | planificada |
-| 0980 | Audiencias preparatoria y de juicio en el procedimiento laboral | contenido | planificada |
-| 0981 | Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio | contenido | planificada |
-| 0982 | Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba | contenido | planificada |
-| 0983 | Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta | contenido | planificada |
-| 0984 | Fiscalización laboral: visita inspectiva, descargos y reconsideración | contenido | planificada |
-| 0985 | Reuniones y diligencias tras un accidente del trabajo | contenido | planificada |
-| 0986 | Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza | contenido | planificada |
-| 0987 | Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares | contenido | planificada |
-| 0988 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0989 | Evaluación aplicada | cierre | planificada |
-| 0990 | Integración y control de vigencia | cierre | planificada |
+| 46-01 | Justicia laboral: tribunales y principios del proceso | contenido | planificada |
+| 46-02 | Procedimiento de aplicación general | contenido | planificada |
+| 46-03 | Procedimiento monitorio | contenido | planificada |
+| 46-04 | Procedimiento de tutela de derechos fundamentales | contenido | planificada |
+| 46-05 | Prueba en el proceso laboral | contenido | planificada |
+| 46-06 | Recursos en materia laboral | contenido | planificada |
+| 46-07 | Cobranza laboral y previsional | contenido | planificada |
+| 46-08 | Dirección del Trabajo: fiscalización y multas administrativas | contenido | planificada |
+| 46-09 | Principios y estructura de la seguridad social | contenido | planificada |
+| 46-10 | Sistema de pensiones: capitalización individual y pilar solidario | contenido | planificada |
+| 46-11 | Seguro de cesantía | contenido | planificada |
+| 46-12 | Salud y licencias médicas | contenido | planificada |
+| 46-13 | Accidentes del trabajo y enfermedades profesionales | contenido | planificada |
+| 46-14 | Prevención de riesgos y responsabilidad civil del empleador | contenido | planificada |
+| 46-15 | Recurso de unificación de jurisprudencia laboral | contenido | planificada |
+| 46-16 | Audiencias preparatoria y de juicio en el procedimiento laboral | contenido | planificada |
+| 46-17 | Audiencias del procedimiento laboral de aplicación general: preparatoria, conciliación y juicio | contenido | planificada |
+| 46-18 | Audiencia única del procedimiento monitorio laboral: contestación, conciliación y prueba | contenido | planificada |
+| 46-19 | Comparendo ante la Inspección del Trabajo y mediación laboral: conducción y acta | contenido | planificada |
+| 46-20 | Fiscalización laboral: visita inspectiva, descargos y reconsideración | contenido | planificada |
+| 46-21 | Reuniones y diligencias tras un accidente del trabajo | contenido | planificada |
+| 46-22 | Cobro de cotizaciones previsionales: gestión extrajudicial y audiencias de cobranza | contenido | planificada |
+| 46-23 | Procedimiento de tutela laboral en la práctica: indicios, audiencias y medidas cautelares | contenido | planificada |
+| 46-24 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 46-25 | Evaluación aplicada | cierre | planificada |
+| 46-26 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -294,8 +294,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0988. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0989, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 46-24. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 46-25, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

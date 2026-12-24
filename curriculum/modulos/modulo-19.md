@@ -16,7 +16,7 @@
 
 ![Módulo 19](../../assets/modulos/modulo-19.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 27 clases (24 de contenido y 3 de cierre) · Clases 0320–0346 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 27 clases (24 de contenido y 3 de cierre) · Clases 19-01–19-27 · Jurisdicción principal: Chile
 
 [← Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 20 →](modulo-20.md)
 
@@ -52,87 +52,87 @@ Cuida el vocabulario: «cumplir», «extinguir» y «incumplir» tienen signific
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0320"></a>
-- **0320 · Concepto y elementos de la obligación** — Explica qué es una obligación y quiénes intervienen en ella. Se ilustra con una deuda FICTICIA entre dos personas.  
-  <sub>[← 0319](modulo-18.md#clase-0319) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0321 →](#clase-0321)</sub>
-<a id="clase-0321"></a>
-- **0321 · Fuentes de las obligaciones** — Presenta de dónde nacen las obligaciones: contrato, hecho ilícito, ley y otras fuentes. Sirve para clasificar un caso desde el principio.  
-  <sub>[← 0320](#clase-0320) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0322 →](#clase-0322)</sub>
-<a id="clase-0322"></a>
-- **0322 · Cuasicontratos: gestión de negocios ajenos y pago de lo no debido** — Explica estas figuras en que nace una obligación sin acuerdo previo. Se analizan con ejemplos FICTICIOS de ayuda a un vecino o de pagos hechos por error.  
-  <sub>[← 0321](#clase-0321) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0323 →](#clase-0323)</sub>
-<a id="clase-0323"></a>
-- **0323 · Obligaciones civiles y naturales** — Distingue la obligación que se puede exigir de la que solo permite retener lo pagado. Se explican las razones de esta diferencia.  
-  <sub>[← 0322](#clase-0322) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0324 →](#clase-0324)</sub>
-<a id="clase-0324"></a>
-- **0324 · Enriquecimiento sin causa y su acción de restitución** — Explica cuándo una persona debe devolver lo que obtuvo a costa de otra sin una causa que lo justifique. Se aclaran sus requisitos.  
-  <sub>[← 0323](#clase-0323) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0325 →](#clase-0325)</sub>
-<a id="clase-0325"></a>
-- **0325 · Obligaciones de dar, hacer y no hacer** — Distingue las obligaciones según lo que se debe. Sirve para saber qué se puede exigir y cómo se cumple cada una.  
-  <sub>[← 0324](#clase-0324) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0326 →](#clase-0326)</sub>
-<a id="clase-0326"></a>
-- **0326 · Obligaciones de especie o cuerpo cierto y de género** — Explica la diferencia entre deber una cosa determinada y deber una cantidad de cosas de cierta clase. Sirve para entender quién soporta el riesgo.  
-  <sub>[← 0325](#clase-0325) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0327 →](#clase-0327)</sub>
-<a id="clase-0327"></a>
-- **0327 · Obligaciones condicionales, a plazo y modales** — Explica cómo cambian los efectos de una obligación según los hechos futuros o las cargas que la afectan. Se comparan con las modalidades del acto jurídico.  
-  <sub>[← 0326](#clase-0326) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0328 →](#clase-0328)</sub>
-<a id="clase-0328"></a>
-- **0328 · Obligaciones solidarias** — Explica qué pasa cuando varias personas deben o son acreedoras de lo mismo y cada una puede exigir o ser exigida por el total.  
-  <sub>[← 0327](#clase-0327) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0329 →](#clase-0329)</sub>
-<a id="clase-0329"></a>
-- **0329 · Obligaciones indivisibles y divisibles** — Explica cómo se reparte una deuda entre varios deudores y cuándo no puede dividirse. Sirve para ver quién debe cuánto.  
-  <sub>[← 0328](#clase-0328) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0330 →](#clase-0330)</sub>
-<a id="clase-0330"></a>
-- **0330 · Obligaciones alternativas y facultativas** — Presenta estas obligaciones con pluralidad de objetos y cómo se escoge qué cumplir. Se contrastan en ejemplos FICTICIOS.  
-  <sub>[← 0329](#clase-0329) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0331 →](#clase-0331)</sub>
-<a id="clase-0331"></a>
-- **0331 · Cumplimiento voluntario: el pago** — Explica quién debe pagar, quién puede recibir, dónde, cuándo y cómo. Sirve como esquema de la forma normal de extinguir una obligación.  
-  <sub>[← 0330](#clase-0330) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0332 →](#clase-0332)</sub>
-<a id="clase-0332"></a>
-- **0332 · Prueba de las obligaciones y de su extinción** — Explica quién debe probar qué y con qué medios. Se revisan las reglas de prueba que cada materia exige, verificadas en la fuente oficial.  
-  <sub>[← 0331](#clase-0331) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0333 →](#clase-0333)</sub>
-<a id="clase-0333"></a>
-- **0333 · Pago con subrogación y pago por consignación** — Presenta estas formas especiales de pago y sus efectos para el deudor y el acreedor. Se ven situaciones FICTICIAS de pago por un tercero o de acreedor que se niega a recibir.  
-  <sub>[← 0332](#clase-0332) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0334 →](#clase-0334)</sub>
-<a id="clase-0334"></a>
-- **0334 · Dación en pago y novación** — Explica cómo se extingue una deuda con algo distinto de lo pactado o reemplazándola por otra. Sirve para distinguir figuras parecidas.  
-  <sub>[← 0333](#clase-0333) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0335 →](#clase-0335)</sub>
-<a id="clase-0335"></a>
-- **0335 · Remisión, compensación y confusión** — Explica estas tres formas de extinguir obligaciones sin cumplirlas del todo.  
-  <sub>[← 0334](#clase-0334) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0336 →](#clase-0336)</sub>
-<a id="clase-0336"></a>
-- **0336 · Pérdida de la cosa debida e imposibilidad de cumplimiento** — Explica cuándo el deudor queda liberado porque la cosa se destruyó o ya no puede cumplir. Sirve para ver quién soporta el riesgo.  
-  <sub>[← 0335](#clase-0335) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0337 →](#clase-0337)</sub>
-<a id="clase-0337"></a>
-- **0337 · Prescripción extintiva** — Explica cómo el paso del tiempo y la inactividad del acreedor extinguen la acción.  
-  <sub>[← 0336](#clase-0336) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0338 →](#clase-0338)</sub>
-<a id="clase-0338"></a>
-- **0338 · Cumplimiento forzado y derechos del acreedor** — Presenta cómo el acreedor puede exigir lo debido y qué opciones tiene. Sirve para ver el vínculo con el proceso.  
-  <sub>[← 0337](#clase-0337) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0339 →](#clase-0339)</sub>
-<a id="clase-0339"></a>
-- **0339 · Mora del deudor: requisitos y efectos** — Explica desde cuándo se considera retrasado al deudor y qué efectos produce. Sirve para saber cuándo se pueden exigir indemnizaciones.  
-  <sub>[← 0338](#clase-0338) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0340 →](#clase-0340)</sub>
-<a id="clase-0340"></a>
-- **0340 · Indemnización de perjuicios por incumplimiento** — Explica cuándo y cómo se repara el daño causado por incumplir y qué se incluye. Sirve de base para la responsabilidad contractual.  
-  <sub>[← 0339](#clase-0339) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0341 →](#clase-0341)</sub>
-<a id="clase-0341"></a>
-- **0341 · Cláusula penal y estipulaciones sobre la indemnización** — Explica cómo las partes pueden fijar de antemano el monto de la indemnización y qué efectos tiene. Se analiza con un ejemplo FICTICIO.  
-  <sub>[← 0340](#clase-0340) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0342 →](#clase-0342)</sub>
-<a id="clase-0342"></a>
-- **0342 · Garantías y prelación de créditos** — Presenta, en términos generales, los medios que aseguran el pago (el patrimonio del deudor, las garantías personales y las reales) y el orden en que se pagan los acreedores cuando los bienes no alcanzan. La prenda y la hipoteca se estudian después, como contrato y como derecho real.  
-  <sub>[← 0341](#clase-0341) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0343 →](#clase-0343)</sub>
-<a id="clase-0343"></a>
-- **0343 · Acción oblicua, acción pauliana y medidas conservativas del acreedor** — Explica cómo el acreedor puede proteger su crédito cuando el deudor no actúa o disminuye su patrimonio.  
-  <sub>[← 0342](#clase-0342) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0344 →](#clase-0344)</sub>
-<a id="clase-0344"></a>
-- **0344 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0343](#clase-0343) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0345 →](#clase-0345)</sub>
-<a id="clase-0345"></a>
-- **0345 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0344](#clase-0344) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0346 →](#clase-0346)</sub>
-<a id="clase-0346"></a>
-- **0346 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0345](#clase-0345) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [0347 →](modulo-20.md#clase-0347)</sub>
+<a id="clase-19-01"></a>
+- **19-01 · Concepto y elementos de la obligación** — Explica qué es una obligación y quiénes intervienen en ella. Se ilustra con una deuda FICTICIA entre dos personas.  
+  <sub>[← 18-18](modulo-18.md#clase-18-18) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-02 →](#clase-19-02)</sub>
+<a id="clase-19-02"></a>
+- **19-02 · Fuentes de las obligaciones** — Presenta de dónde nacen las obligaciones: contrato, hecho ilícito, ley y otras fuentes. Sirve para clasificar un caso desde el principio.  
+  <sub>[← 19-01](#clase-19-01) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-03 →](#clase-19-03)</sub>
+<a id="clase-19-03"></a>
+- **19-03 · Cuasicontratos: gestión de negocios ajenos y pago de lo no debido** — Explica estas figuras en que nace una obligación sin acuerdo previo. Se analizan con ejemplos FICTICIOS de ayuda a un vecino o de pagos hechos por error.  
+  <sub>[← 19-02](#clase-19-02) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-04 →](#clase-19-04)</sub>
+<a id="clase-19-04"></a>
+- **19-04 · Obligaciones civiles y naturales** — Distingue la obligación que se puede exigir de la que solo permite retener lo pagado. Se explican las razones de esta diferencia.  
+  <sub>[← 19-03](#clase-19-03) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-05 →](#clase-19-05)</sub>
+<a id="clase-19-05"></a>
+- **19-05 · Enriquecimiento sin causa y su acción de restitución** — Explica cuándo una persona debe devolver lo que obtuvo a costa de otra sin una causa que lo justifique. Se aclaran sus requisitos.  
+  <sub>[← 19-04](#clase-19-04) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-06 →](#clase-19-06)</sub>
+<a id="clase-19-06"></a>
+- **19-06 · Obligaciones de dar, hacer y no hacer** — Distingue las obligaciones según lo que se debe. Sirve para saber qué se puede exigir y cómo se cumple cada una.  
+  <sub>[← 19-05](#clase-19-05) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-07 →](#clase-19-07)</sub>
+<a id="clase-19-07"></a>
+- **19-07 · Obligaciones de especie o cuerpo cierto y de género** — Explica la diferencia entre deber una cosa determinada y deber una cantidad de cosas de cierta clase. Sirve para entender quién soporta el riesgo.  
+  <sub>[← 19-06](#clase-19-06) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-08 →](#clase-19-08)</sub>
+<a id="clase-19-08"></a>
+- **19-08 · Obligaciones condicionales, a plazo y modales** — Explica cómo cambian los efectos de una obligación según los hechos futuros o las cargas que la afectan. Se comparan con las modalidades del acto jurídico.  
+  <sub>[← 19-07](#clase-19-07) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-09 →](#clase-19-09)</sub>
+<a id="clase-19-09"></a>
+- **19-09 · Obligaciones solidarias** — Explica qué pasa cuando varias personas deben o son acreedoras de lo mismo y cada una puede exigir o ser exigida por el total.  
+  <sub>[← 19-08](#clase-19-08) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-10 →](#clase-19-10)</sub>
+<a id="clase-19-10"></a>
+- **19-10 · Obligaciones indivisibles y divisibles** — Explica cómo se reparte una deuda entre varios deudores y cuándo no puede dividirse. Sirve para ver quién debe cuánto.  
+  <sub>[← 19-09](#clase-19-09) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-11 →](#clase-19-11)</sub>
+<a id="clase-19-11"></a>
+- **19-11 · Obligaciones alternativas y facultativas** — Presenta estas obligaciones con pluralidad de objetos y cómo se escoge qué cumplir. Se contrastan en ejemplos FICTICIOS.  
+  <sub>[← 19-10](#clase-19-10) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-12 →](#clase-19-12)</sub>
+<a id="clase-19-12"></a>
+- **19-12 · Cumplimiento voluntario: el pago** — Explica quién debe pagar, quién puede recibir, dónde, cuándo y cómo. Sirve como esquema de la forma normal de extinguir una obligación.  
+  <sub>[← 19-11](#clase-19-11) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-13 →](#clase-19-13)</sub>
+<a id="clase-19-13"></a>
+- **19-13 · Prueba de las obligaciones y de su extinción** — Explica quién debe probar qué y con qué medios. Se revisan las reglas de prueba que cada materia exige, verificadas en la fuente oficial.  
+  <sub>[← 19-12](#clase-19-12) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-14 →](#clase-19-14)</sub>
+<a id="clase-19-14"></a>
+- **19-14 · Pago con subrogación y pago por consignación** — Presenta estas formas especiales de pago y sus efectos para el deudor y el acreedor. Se ven situaciones FICTICIAS de pago por un tercero o de acreedor que se niega a recibir.  
+  <sub>[← 19-13](#clase-19-13) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-15 →](#clase-19-15)</sub>
+<a id="clase-19-15"></a>
+- **19-15 · Dación en pago y novación** — Explica cómo se extingue una deuda con algo distinto de lo pactado o reemplazándola por otra. Sirve para distinguir figuras parecidas.  
+  <sub>[← 19-14](#clase-19-14) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-16 →](#clase-19-16)</sub>
+<a id="clase-19-16"></a>
+- **19-16 · Remisión, compensación y confusión** — Explica estas tres formas de extinguir obligaciones sin cumplirlas del todo.  
+  <sub>[← 19-15](#clase-19-15) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-17 →](#clase-19-17)</sub>
+<a id="clase-19-17"></a>
+- **19-17 · Pérdida de la cosa debida e imposibilidad de cumplimiento** — Explica cuándo el deudor queda liberado porque la cosa se destruyó o ya no puede cumplir. Sirve para ver quién soporta el riesgo.  
+  <sub>[← 19-16](#clase-19-16) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-18 →](#clase-19-18)</sub>
+<a id="clase-19-18"></a>
+- **19-18 · Prescripción extintiva** — Explica cómo el paso del tiempo y la inactividad del acreedor extinguen la acción.  
+  <sub>[← 19-17](#clase-19-17) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-19 →](#clase-19-19)</sub>
+<a id="clase-19-19"></a>
+- **19-19 · Cumplimiento forzado y derechos del acreedor** — Presenta cómo el acreedor puede exigir lo debido y qué opciones tiene. Sirve para ver el vínculo con el proceso.  
+  <sub>[← 19-18](#clase-19-18) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-20 →](#clase-19-20)</sub>
+<a id="clase-19-20"></a>
+- **19-20 · Mora del deudor: requisitos y efectos** — Explica desde cuándo se considera retrasado al deudor y qué efectos produce. Sirve para saber cuándo se pueden exigir indemnizaciones.  
+  <sub>[← 19-19](#clase-19-19) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-21 →](#clase-19-21)</sub>
+<a id="clase-19-21"></a>
+- **19-21 · Indemnización de perjuicios por incumplimiento** — Explica cuándo y cómo se repara el daño causado por incumplir y qué se incluye. Sirve de base para la responsabilidad contractual.  
+  <sub>[← 19-20](#clase-19-20) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-22 →](#clase-19-22)</sub>
+<a id="clase-19-22"></a>
+- **19-22 · Cláusula penal y estipulaciones sobre la indemnización** — Explica cómo las partes pueden fijar de antemano el monto de la indemnización y qué efectos tiene. Se analiza con un ejemplo FICTICIO.  
+  <sub>[← 19-21](#clase-19-21) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-23 →](#clase-19-23)</sub>
+<a id="clase-19-23"></a>
+- **19-23 · Garantías y prelación de créditos** — Presenta, en términos generales, los medios que aseguran el pago (el patrimonio del deudor, las garantías personales y las reales) y el orden en que se pagan los acreedores cuando los bienes no alcanzan. La prenda y la hipoteca se estudian después, como contrato y como derecho real.  
+  <sub>[← 19-22](#clase-19-22) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-24 →](#clase-19-24)</sub>
+<a id="clase-19-24"></a>
+- **19-24 · Acción oblicua, acción pauliana y medidas conservativas del acreedor** — Explica cómo el acreedor puede proteger su crédito cuando el deudor no actúa o disminuye su patrimonio.  
+  <sub>[← 19-23](#clase-19-23) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-25 →](#clase-19-25)</sub>
+<a id="clase-19-25"></a>
+- **19-25 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 19-24](#clase-19-24) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-26 →](#clase-19-26)</sub>
+<a id="clase-19-26"></a>
+- **19-26 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 19-25](#clase-19-25) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-27 →](#clase-19-27)</sub>
+<a id="clase-19-27"></a>
+- **19-27 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 19-26](#clase-19-26) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [20-01 →](modulo-20.md#clase-20-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -210,33 +210,33 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0320 | Concepto y elementos de la obligación | contenido | planificada |
-| 0321 | Fuentes de las obligaciones | contenido | planificada |
-| 0322 | Cuasicontratos: gestión de negocios ajenos y pago de lo no debido | contenido | planificada |
-| 0323 | Obligaciones civiles y naturales | contenido | planificada |
-| 0324 | Enriquecimiento sin causa y su acción de restitución | contenido | planificada |
-| 0325 | Obligaciones de dar, hacer y no hacer | contenido | planificada |
-| 0326 | Obligaciones de especie o cuerpo cierto y de género | contenido | planificada |
-| 0327 | Obligaciones condicionales, a plazo y modales | contenido | planificada |
-| 0328 | Obligaciones solidarias | contenido | planificada |
-| 0329 | Obligaciones indivisibles y divisibles | contenido | planificada |
-| 0330 | Obligaciones alternativas y facultativas | contenido | planificada |
-| 0331 | Cumplimiento voluntario: el pago | contenido | planificada |
-| 0332 | Prueba de las obligaciones y de su extinción | contenido | planificada |
-| 0333 | Pago con subrogación y pago por consignación | contenido | planificada |
-| 0334 | Dación en pago y novación | contenido | planificada |
-| 0335 | Remisión, compensación y confusión | contenido | planificada |
-| 0336 | Pérdida de la cosa debida e imposibilidad de cumplimiento | contenido | planificada |
-| 0337 | Prescripción extintiva | contenido | planificada |
-| 0338 | Cumplimiento forzado y derechos del acreedor | contenido | planificada |
-| 0339 | Mora del deudor: requisitos y efectos | contenido | planificada |
-| 0340 | Indemnización de perjuicios por incumplimiento | contenido | planificada |
-| 0341 | Cláusula penal y estipulaciones sobre la indemnización | contenido | planificada |
-| 0342 | Garantías y prelación de créditos | contenido | planificada |
-| 0343 | Acción oblicua, acción pauliana y medidas conservativas del acreedor | contenido | planificada |
-| 0344 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0345 | Evaluación aplicada | cierre | planificada |
-| 0346 | Integración y control de vigencia | cierre | planificada |
+| 19-01 | Concepto y elementos de la obligación | contenido | planificada |
+| 19-02 | Fuentes de las obligaciones | contenido | planificada |
+| 19-03 | Cuasicontratos: gestión de negocios ajenos y pago de lo no debido | contenido | planificada |
+| 19-04 | Obligaciones civiles y naturales | contenido | planificada |
+| 19-05 | Enriquecimiento sin causa y su acción de restitución | contenido | planificada |
+| 19-06 | Obligaciones de dar, hacer y no hacer | contenido | planificada |
+| 19-07 | Obligaciones de especie o cuerpo cierto y de género | contenido | planificada |
+| 19-08 | Obligaciones condicionales, a plazo y modales | contenido | planificada |
+| 19-09 | Obligaciones solidarias | contenido | planificada |
+| 19-10 | Obligaciones indivisibles y divisibles | contenido | planificada |
+| 19-11 | Obligaciones alternativas y facultativas | contenido | planificada |
+| 19-12 | Cumplimiento voluntario: el pago | contenido | planificada |
+| 19-13 | Prueba de las obligaciones y de su extinción | contenido | planificada |
+| 19-14 | Pago con subrogación y pago por consignación | contenido | planificada |
+| 19-15 | Dación en pago y novación | contenido | planificada |
+| 19-16 | Remisión, compensación y confusión | contenido | planificada |
+| 19-17 | Pérdida de la cosa debida e imposibilidad de cumplimiento | contenido | planificada |
+| 19-18 | Prescripción extintiva | contenido | planificada |
+| 19-19 | Cumplimiento forzado y derechos del acreedor | contenido | planificada |
+| 19-20 | Mora del deudor: requisitos y efectos | contenido | planificada |
+| 19-21 | Indemnización de perjuicios por incumplimiento | contenido | planificada |
+| 19-22 | Cláusula penal y estipulaciones sobre la indemnización | contenido | planificada |
+| 19-23 | Garantías y prelación de créditos | contenido | planificada |
+| 19-24 | Acción oblicua, acción pauliana y medidas conservativas del acreedor | contenido | planificada |
+| 19-25 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 19-26 | Evaluación aplicada | cierre | planificada |
+| 19-27 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -310,8 +310,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0344. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0345, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 19-25. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 19-26, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

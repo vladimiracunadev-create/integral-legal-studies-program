@@ -16,7 +16,7 @@
 
 ![Módulo 53](../../assets/modulos/modulo-53.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 1118–1132 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 53-01–53-15 · Jurisdicción principal: Chile
 
 [← Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 54 →](modulo-54.md)
 
@@ -56,51 +56,51 @@ Un hábito que rinde: ante cualquier cifra, pregunta qué mide, de qué período
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1118"></a>
-- **1118 · Principios contables y normas de información financiera** — Explica qué son las normas contables y por qué las empresas las usan para presentar su información de forma comparable.  
-  <sub>[← 1117](modulo-52.md#clase-1117) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1119 →](#clase-1119)</sub>
-<a id="clase-1119"></a>
-- **1119 · Balance general y estado de resultados** — Enseña a leer los dos informes principales de una empresa: el balance, que muestra lo que tiene y debe, y el estado de resultados, que muestra lo que ganó o perdió.  
-  <sub>[← 1118](#clase-1118) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1120 →](#clase-1120)</sub>
-<a id="clase-1120"></a>
-- **1120 · Flujo de efectivo y patrimonio** — Explica cómo entra y sale el dinero de la empresa y qué representa el patrimonio en sus estados financieros.  
-  <sub>[← 1119](#clase-1119) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1121 →](#clase-1121)</sub>
-<a id="clase-1121"></a>
-- **1121 · Análisis de estados financieros e indicadores** — Presenta indicadores simples y cómo se interpretan sin sacar conclusiones apresuradas de una sola cifra.  
-  <sub>[← 1120](#clase-1120) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1122 →](#clase-1122)</sub>
-<a id="clase-1122"></a>
-- **1122 · Auditoría externa y control interno** — Describe cómo una persona independiente revisa la información financiera y para qué sirve el control interno de la empresa.  
-  <sub>[← 1121](#clase-1121) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1123 →](#clase-1123)</sub>
-<a id="clase-1123"></a>
-- **1123 · Valor del dinero en el tiempo** — Explica por qué una suma recibida hoy vale distinto que la misma suma recibida más adelante, con un ejemplo numérico ficticio.  
-  <sub>[← 1122](#clase-1122) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1124 →](#clase-1124)</sub>
-<a id="clase-1124"></a>
-- **1124 · Valoración de empresas y de activos** — Presenta métodos para fijar el valor de una empresa o de un bien y qué supuestos hay detrás de cada uno.  
-  <sub>[← 1123](#clase-1123) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1125 →](#clase-1125)</sub>
-<a id="clase-1125"></a>
-- **1125 · Costo de capital y estructura de financiamiento** — Explica cuánto cuesta financiarse y cómo se combinan deuda y capital propio al decidir cómo pagar un proyecto.  
-  <sub>[← 1124](#clase-1124) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1126 →](#clase-1126)</sub>
-<a id="clase-1126"></a>
-- **1126 · Cálculo de daños y lucro cesante** — Enseña cómo se calculan los daños y las ganancias dejadas de percibir en un juicio y qué datos se necesitan para hacerlo.  
-  <sub>[← 1125](#clase-1125) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1127 →](#clase-1127)</sub>
-<a id="clase-1127"></a>
-- **1127 · Peritaje contable y económico en juicio** — Describe el rol de la persona perita en juicio y cómo se presenta su trabajo ante el tribunal.  
-  <sub>[← 1126](#clase-1126) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1128 →](#clase-1128)</sub>
-<a id="clase-1128"></a>
-- **1128 · Informe pericial: contenido y valoración probatoria** — Explica qué debe contener un informe pericial y cómo lo valora un tribunal frente a las demás pruebas.  
-  <sub>[← 1127](#clase-1127) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1129 →](#clase-1129)</sub>
-<a id="clase-1129"></a>
-- **1129 · Detección de fraudes y análisis forense financiero** — Presenta señales de alerta de fraude financiero y métodos para analizarlas con cuidado, sin acusar sin pruebas.  
-  <sub>[← 1128](#clase-1128) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1130 →](#clase-1130)</sub>
-<a id="clase-1130"></a>
-- **1130 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1129](#clase-1129) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1131 →](#clase-1131)</sub>
-<a id="clase-1131"></a>
-- **1131 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1130](#clase-1130) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1132 →](#clase-1132)</sub>
-<a id="clase-1132"></a>
-- **1132 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1131](#clase-1131) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [1133 →](modulo-54.md#clase-1133)</sub>
+<a id="clase-53-01"></a>
+- **53-01 · Principios contables y normas de información financiera** — Explica qué son las normas contables y por qué las empresas las usan para presentar su información de forma comparable.  
+  <sub>[← 52-15](modulo-52.md#clase-52-15) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-02 →](#clase-53-02)</sub>
+<a id="clase-53-02"></a>
+- **53-02 · Balance general y estado de resultados** — Enseña a leer los dos informes principales de una empresa: el balance, que muestra lo que tiene y debe, y el estado de resultados, que muestra lo que ganó o perdió.  
+  <sub>[← 53-01](#clase-53-01) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-03 →](#clase-53-03)</sub>
+<a id="clase-53-03"></a>
+- **53-03 · Flujo de efectivo y patrimonio** — Explica cómo entra y sale el dinero de la empresa y qué representa el patrimonio en sus estados financieros.  
+  <sub>[← 53-02](#clase-53-02) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-04 →](#clase-53-04)</sub>
+<a id="clase-53-04"></a>
+- **53-04 · Análisis de estados financieros e indicadores** — Presenta indicadores simples y cómo se interpretan sin sacar conclusiones apresuradas de una sola cifra.  
+  <sub>[← 53-03](#clase-53-03) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-05 →](#clase-53-05)</sub>
+<a id="clase-53-05"></a>
+- **53-05 · Auditoría externa y control interno** — Describe cómo una persona independiente revisa la información financiera y para qué sirve el control interno de la empresa.  
+  <sub>[← 53-04](#clase-53-04) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-06 →](#clase-53-06)</sub>
+<a id="clase-53-06"></a>
+- **53-06 · Valor del dinero en el tiempo** — Explica por qué una suma recibida hoy vale distinto que la misma suma recibida más adelante, con un ejemplo numérico ficticio.  
+  <sub>[← 53-05](#clase-53-05) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-07 →](#clase-53-07)</sub>
+<a id="clase-53-07"></a>
+- **53-07 · Valoración de empresas y de activos** — Presenta métodos para fijar el valor de una empresa o de un bien y qué supuestos hay detrás de cada uno.  
+  <sub>[← 53-06](#clase-53-06) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-08 →](#clase-53-08)</sub>
+<a id="clase-53-08"></a>
+- **53-08 · Costo de capital y estructura de financiamiento** — Explica cuánto cuesta financiarse y cómo se combinan deuda y capital propio al decidir cómo pagar un proyecto.  
+  <sub>[← 53-07](#clase-53-07) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-09 →](#clase-53-09)</sub>
+<a id="clase-53-09"></a>
+- **53-09 · Cálculo de daños y lucro cesante** — Enseña cómo se calculan los daños y las ganancias dejadas de percibir en un juicio y qué datos se necesitan para hacerlo.  
+  <sub>[← 53-08](#clase-53-08) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-10 →](#clase-53-10)</sub>
+<a id="clase-53-10"></a>
+- **53-10 · Peritaje contable y económico en juicio** — Describe el rol de la persona perita en juicio y cómo se presenta su trabajo ante el tribunal.  
+  <sub>[← 53-09](#clase-53-09) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-11 →](#clase-53-11)</sub>
+<a id="clase-53-11"></a>
+- **53-11 · Informe pericial: contenido y valoración probatoria** — Explica qué debe contener un informe pericial y cómo lo valora un tribunal frente a las demás pruebas.  
+  <sub>[← 53-10](#clase-53-10) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-12 →](#clase-53-12)</sub>
+<a id="clase-53-12"></a>
+- **53-12 · Detección de fraudes y análisis forense financiero** — Presenta señales de alerta de fraude financiero y métodos para analizarlas con cuidado, sin acusar sin pruebas.  
+  <sub>[← 53-11](#clase-53-11) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-13 →](#clase-53-13)</sub>
+<a id="clase-53-13"></a>
+- **53-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 53-12](#clase-53-12) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-14 →](#clase-53-14)</sub>
+<a id="clase-53-14"></a>
+- **53-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 53-13](#clase-53-13) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [53-15 →](#clase-53-15)</sub>
+<a id="clase-53-15"></a>
+- **53-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 53-14](#clase-53-14) · [⬆ Módulo 53](modulo-53.md) · [📘 Bloque E](../bloques/E/README.md) · [54-01 →](modulo-54.md#clase-54-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -176,21 +176,21 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1118 | Principios contables y normas de información financiera | contenido | planificada |
-| 1119 | Balance general y estado de resultados | contenido | planificada |
-| 1120 | Flujo de efectivo y patrimonio | contenido | planificada |
-| 1121 | Análisis de estados financieros e indicadores | contenido | planificada |
-| 1122 | Auditoría externa y control interno | contenido | planificada |
-| 1123 | Valor del dinero en el tiempo | contenido | planificada |
-| 1124 | Valoración de empresas y de activos | contenido | planificada |
-| 1125 | Costo de capital y estructura de financiamiento | contenido | planificada |
-| 1126 | Cálculo de daños y lucro cesante | contenido | planificada |
-| 1127 | Peritaje contable y económico en juicio | contenido | planificada |
-| 1128 | Informe pericial: contenido y valoración probatoria | contenido | planificada |
-| 1129 | Detección de fraudes y análisis forense financiero | contenido | planificada |
-| 1130 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1131 | Evaluación aplicada | cierre | planificada |
-| 1132 | Integración y control de vigencia | cierre | planificada |
+| 53-01 | Principios contables y normas de información financiera | contenido | planificada |
+| 53-02 | Balance general y estado de resultados | contenido | planificada |
+| 53-03 | Flujo de efectivo y patrimonio | contenido | planificada |
+| 53-04 | Análisis de estados financieros e indicadores | contenido | planificada |
+| 53-05 | Auditoría externa y control interno | contenido | planificada |
+| 53-06 | Valor del dinero en el tiempo | contenido | planificada |
+| 53-07 | Valoración de empresas y de activos | contenido | planificada |
+| 53-08 | Costo de capital y estructura de financiamiento | contenido | planificada |
+| 53-09 | Cálculo de daños y lucro cesante | contenido | planificada |
+| 53-10 | Peritaje contable y económico en juicio | contenido | planificada |
+| 53-11 | Informe pericial: contenido y valoración probatoria | contenido | planificada |
+| 53-12 | Detección de fraudes y análisis forense financiero | contenido | planificada |
+| 53-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 53-14 | Evaluación aplicada | cierre | planificada |
+| 53-15 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -231,8 +231,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1130. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1131, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 53-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 53-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

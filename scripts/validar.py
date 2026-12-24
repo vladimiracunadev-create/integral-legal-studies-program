@@ -22,8 +22,9 @@ def validar_plan(err):
     filas = c.leer_plan()
     if not filas:
         err.append("plan: vacío")
-    if [f["clase"] for f in filas] != list(range(1, len(filas) + 1)):
-        err.append("plan: la numeración no es 1..N sin saltos")
+    for n, _, clases in c.modulos(filas):
+        if [f["clase"] for f in clases] != [f"{n:02d}-{i:02d}" for i in range(1, len(clases) + 1)]:
+            err.append(f"plan: la numeración del módulo {n:02d} no es consecutiva")
     mods = c.modulos(filas)
     if [m[0] for m in mods] != list(range(1, len(mods) + 1)):
         err.append("temario: los módulos no son 1..N sin saltos")
@@ -87,9 +88,24 @@ def validar_datos(err, mods):
     import bloques
     bloques.validar(err)
     bloques.validar_modulos(err)
+    codigos = {f["clase"] for f in c.leer_plan()}
     for k, v in c.leer_estados().items():
-        if v not in c.ESTADOS or not k.isdigit() or not 1 <= int(k) <= len(c.leer_plan()):
+        if v not in c.ESTADOS or k not in codigos:
             err.append(f"estado.json: entrada inválida {k}: {v}")
+
+
+def validar_anclas(err):
+    """Todo enlace a una clase (#clase-MM-NN) debe apuntar a un ancla que exista en el archivo de destino."""
+    anclas = {}
+    for p in c.RAIZ.rglob("*.md"):
+        if {".git", ".revision", "node_modules"} & set(p.parts):
+            continue
+        for m in re.finditer(r"\]\(([^)\s#]*)#(clase-[\w-]+)\)", p.read_text(encoding="utf-8")):
+            destino = (p.parent / m[1]).resolve() if m[1] else p
+            if destino not in anclas:
+                anclas[destino] = set(re.findall(r'id="(clase-[\w-]+)"', destino.read_text(encoding="utf-8"))) if destino.is_file() else set()
+            if m[2] not in anclas[destino]:
+                err.append(f"ancla rota: {p.relative_to(c.RAIZ)} -> {m[1]}#{m[2]}")
 
 
 COHERENCIA_EXCLUIR = ("CHANGELOG.md", "docs/LICENSING_HISTORY.md", "PROMPT-MAESTRO.md")
@@ -151,6 +167,7 @@ def main():
     mods = validar_plan(err)
     validar_datos(err, mods)
     validar_coherencia(err)
+    validar_anclas(err)
     validar_enlaces(err)
     import validar_rutas
     validar_rutas.validar(None, err)

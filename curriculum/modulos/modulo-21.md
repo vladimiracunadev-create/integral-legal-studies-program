@@ -16,7 +16,7 @@
 
 ![Módulo 21](../../assets/modulos/modulo-21.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 15 clases (12 de contenido y 3 de cierre) · Clases 0377–0391 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 15 clases (12 de contenido y 3 de cierre) · Clases 21-01–21-15 · Jurisdicción principal: Chile
 
 [← Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 22 →](modulo-22.md)
 
@@ -52,51 +52,51 @@ Ten claro que no todo daño da derecho a indemnización: es necesario probar los
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0377"></a>
-- **0377 · Fundamentos de la responsabilidad civil** — Explica por qué el Derecho exige reparar ciertos daños y cuáles son sus funciones. Sirve para entender las dos grandes vías de responsabilidad.  
-  <sub>[← 0376](modulo-20.md#clase-0376) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0378 →](#clase-0378)</sub>
-<a id="clase-0378"></a>
-- **0378 · Responsabilidad contractual: requisitos** — Presenta los requisitos para responder por incumplir un contrato. Se contrasta con la responsabilidad fuera de él.  
-  <sub>[← 0377](#clase-0377) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0379 →](#clase-0379)</sub>
-<a id="clase-0379"></a>
-- **0379 · Incumplimiento, culpa y dolo contractual** — Explica cuándo el incumplimiento es imputable al deudor y qué grados de cuidado se exigen.  
-  <sub>[← 0378](#clase-0378) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0380 →](#clase-0380)</sub>
-<a id="clase-0380"></a>
-- **0380 · Responsabilidad extracontractual: delito y cuasidelito civil** — Presenta la responsabilidad por daños sin relación contractual, cuando hay intención o descuido. Sirve para analizar accidentes y daños entre desconocidos.  
-  <sub>[← 0379](#clase-0379) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0381 →](#clase-0381)</sub>
-<a id="clase-0381"></a>
-- **0381 · Elementos: hecho, culpa o dolo, daño y causalidad** — Explica cada elemento y cómo se prueba. Se aplica a un caso FICTICIO paso a paso.  
-  <sub>[← 0380](#clase-0380) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0382 →](#clase-0382)</sub>
-<a id="clase-0382"></a>
-- **0382 · El daño: patrimonial y moral** — Distingue el daño económico del que afecta bienes personales y cómo se acredita cada uno. Se estudia la reparación con criterios verificables.  
-  <sub>[← 0381](#clase-0381) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0383 →](#clase-0383)</sub>
-<a id="clase-0383"></a>
-- **0383 · Relación de causalidad** — Explica cómo se vincula el hecho con el daño y qué pasa con las causas múltiples. Sirve para decidir qué daños se atribuyen a quién.  
-  <sub>[← 0382](#clase-0382) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0384 →](#clase-0384)</sub>
-<a id="clase-0384"></a>
-- **0384 · Responsabilidad por el hecho ajeno** — Presenta cuándo se responde por quienes están bajo cuidado o dependencia. Se estudian ejemplos FICTICIOS de padres, empleadores y establecimientos.  
-  <sub>[← 0383](#clase-0383) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0385 →](#clase-0385)</sub>
-<a id="clase-0385"></a>
-- **0385 · Responsabilidad por el hecho de las cosas y de los animales** — Explica quién responde cuando una cosa o un animal causan daños y por qué. Se ven ejemplos FICTICIOS de caídas y mascotas.  
-  <sub>[← 0384](#clase-0384) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0386 →](#clase-0386)</sub>
-<a id="clase-0386"></a>
-- **0386 · Responsabilidad por daños en materia de consumo y productos** — Presenta cuándo los fabricantes y proveedores responden por daños y el papel del régimen de consumo.  
-  <sub>[← 0385](#clase-0385) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0387 →](#clase-0387)</sub>
-<a id="clase-0387"></a>
-- **0387 · Causales de exoneración y eximentes** — Explica qué circunstancias liberan o reducen la responsabilidad y cómo se alegan. Sirve para preparar defensas.  
-  <sub>[← 0386](#clase-0386) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0388 →](#clase-0388)</sub>
-<a id="clase-0388"></a>
-- **0388 · Acción indemnizatoria, prescripción y avaluación del daño** — Enseña cómo se reclama, en qué plazo prescribe y cómo se cuantifica el daño.  
-  <sub>[← 0387](#clase-0387) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0389 →](#clase-0389)</sub>
-<a id="clase-0389"></a>
-- **0389 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0388](#clase-0388) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0390 →](#clase-0390)</sub>
-<a id="clase-0390"></a>
-- **0390 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0389](#clase-0389) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0391 →](#clase-0391)</sub>
-<a id="clase-0391"></a>
-- **0391 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0390](#clase-0390) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [0392 →](modulo-22.md#clase-0392)</sub>
+<a id="clase-21-01"></a>
+- **21-01 · Fundamentos de la responsabilidad civil** — Explica por qué el Derecho exige reparar ciertos daños y cuáles son sus funciones. Sirve para entender las dos grandes vías de responsabilidad.  
+  <sub>[← 20-30](modulo-20.md#clase-20-30) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-02 →](#clase-21-02)</sub>
+<a id="clase-21-02"></a>
+- **21-02 · Responsabilidad contractual: requisitos** — Presenta los requisitos para responder por incumplir un contrato. Se contrasta con la responsabilidad fuera de él.  
+  <sub>[← 21-01](#clase-21-01) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-03 →](#clase-21-03)</sub>
+<a id="clase-21-03"></a>
+- **21-03 · Incumplimiento, culpa y dolo contractual** — Explica cuándo el incumplimiento es imputable al deudor y qué grados de cuidado se exigen.  
+  <sub>[← 21-02](#clase-21-02) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-04 →](#clase-21-04)</sub>
+<a id="clase-21-04"></a>
+- **21-04 · Responsabilidad extracontractual: delito y cuasidelito civil** — Presenta la responsabilidad por daños sin relación contractual, cuando hay intención o descuido. Sirve para analizar accidentes y daños entre desconocidos.  
+  <sub>[← 21-03](#clase-21-03) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-05 →](#clase-21-05)</sub>
+<a id="clase-21-05"></a>
+- **21-05 · Elementos: hecho, culpa o dolo, daño y causalidad** — Explica cada elemento y cómo se prueba. Se aplica a un caso FICTICIO paso a paso.  
+  <sub>[← 21-04](#clase-21-04) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-06 →](#clase-21-06)</sub>
+<a id="clase-21-06"></a>
+- **21-06 · El daño: patrimonial y moral** — Distingue el daño económico del que afecta bienes personales y cómo se acredita cada uno. Se estudia la reparación con criterios verificables.  
+  <sub>[← 21-05](#clase-21-05) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-07 →](#clase-21-07)</sub>
+<a id="clase-21-07"></a>
+- **21-07 · Relación de causalidad** — Explica cómo se vincula el hecho con el daño y qué pasa con las causas múltiples. Sirve para decidir qué daños se atribuyen a quién.  
+  <sub>[← 21-06](#clase-21-06) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-08 →](#clase-21-08)</sub>
+<a id="clase-21-08"></a>
+- **21-08 · Responsabilidad por el hecho ajeno** — Presenta cuándo se responde por quienes están bajo cuidado o dependencia. Se estudian ejemplos FICTICIOS de padres, empleadores y establecimientos.  
+  <sub>[← 21-07](#clase-21-07) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-09 →](#clase-21-09)</sub>
+<a id="clase-21-09"></a>
+- **21-09 · Responsabilidad por el hecho de las cosas y de los animales** — Explica quién responde cuando una cosa o un animal causan daños y por qué. Se ven ejemplos FICTICIOS de caídas y mascotas.  
+  <sub>[← 21-08](#clase-21-08) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-10 →](#clase-21-10)</sub>
+<a id="clase-21-10"></a>
+- **21-10 · Responsabilidad por daños en materia de consumo y productos** — Presenta cuándo los fabricantes y proveedores responden por daños y el papel del régimen de consumo.  
+  <sub>[← 21-09](#clase-21-09) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-11 →](#clase-21-11)</sub>
+<a id="clase-21-11"></a>
+- **21-11 · Causales de exoneración y eximentes** — Explica qué circunstancias liberan o reducen la responsabilidad y cómo se alegan. Sirve para preparar defensas.  
+  <sub>[← 21-10](#clase-21-10) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-12 →](#clase-21-12)</sub>
+<a id="clase-21-12"></a>
+- **21-12 · Acción indemnizatoria, prescripción y avaluación del daño** — Enseña cómo se reclama, en qué plazo prescribe y cómo se cuantifica el daño.  
+  <sub>[← 21-11](#clase-21-11) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-13 →](#clase-21-13)</sub>
+<a id="clase-21-13"></a>
+- **21-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 21-12](#clase-21-12) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-14 →](#clase-21-14)</sub>
+<a id="clase-21-14"></a>
+- **21-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 21-13](#clase-21-13) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [21-15 →](#clase-21-15)</sub>
+<a id="clase-21-15"></a>
+- **21-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 21-14](#clase-21-14) · [⬆ Módulo 21](modulo-21.md) · [📘 Bloque C](../bloques/C/README.md) · [22-01 →](modulo-22.md#clase-22-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -174,21 +174,21 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0377 | Fundamentos de la responsabilidad civil | contenido | planificada |
-| 0378 | Responsabilidad contractual: requisitos | contenido | planificada |
-| 0379 | Incumplimiento, culpa y dolo contractual | contenido | planificada |
-| 0380 | Responsabilidad extracontractual: delito y cuasidelito civil | contenido | planificada |
-| 0381 | Elementos: hecho, culpa o dolo, daño y causalidad | contenido | planificada |
-| 0382 | El daño: patrimonial y moral | contenido | planificada |
-| 0383 | Relación de causalidad | contenido | planificada |
-| 0384 | Responsabilidad por el hecho ajeno | contenido | planificada |
-| 0385 | Responsabilidad por el hecho de las cosas y de los animales | contenido | planificada |
-| 0386 | Responsabilidad por daños en materia de consumo y productos | contenido | planificada |
-| 0387 | Causales de exoneración y eximentes | contenido | planificada |
-| 0388 | Acción indemnizatoria, prescripción y avaluación del daño | contenido | planificada |
-| 0389 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0390 | Evaluación aplicada | cierre | planificada |
-| 0391 | Integración y control de vigencia | cierre | planificada |
+| 21-01 | Fundamentos de la responsabilidad civil | contenido | planificada |
+| 21-02 | Responsabilidad contractual: requisitos | contenido | planificada |
+| 21-03 | Incumplimiento, culpa y dolo contractual | contenido | planificada |
+| 21-04 | Responsabilidad extracontractual: delito y cuasidelito civil | contenido | planificada |
+| 21-05 | Elementos: hecho, culpa o dolo, daño y causalidad | contenido | planificada |
+| 21-06 | El daño: patrimonial y moral | contenido | planificada |
+| 21-07 | Relación de causalidad | contenido | planificada |
+| 21-08 | Responsabilidad por el hecho ajeno | contenido | planificada |
+| 21-09 | Responsabilidad por el hecho de las cosas y de los animales | contenido | planificada |
+| 21-10 | Responsabilidad por daños en materia de consumo y productos | contenido | planificada |
+| 21-11 | Causales de exoneración y eximentes | contenido | planificada |
+| 21-12 | Acción indemnizatoria, prescripción y avaluación del daño | contenido | planificada |
+| 21-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 21-14 | Evaluación aplicada | cierre | planificada |
+| 21-15 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -233,8 +233,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0389. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0390, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 21-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 21-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

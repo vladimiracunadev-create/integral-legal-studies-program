@@ -16,7 +16,7 @@
 
 ![Módulo 09](../../assets/modulos/modulo-09.svg)
 
-**Bloque B · Derecho público** · 17 clases (14 de contenido y 3 de cierre) · Clases 0123–0139 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 17 clases (14 de contenido y 3 de cierre) · Clases 09-01–09-17 · Jurisdicción principal: Chile
 
 [← Módulo 08](modulo-08.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 10 →](modulo-10.md)
 
@@ -52,57 +52,57 @@ Lee las normas constitucionales en su texto vigente y anota la fecha de consulta
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0123"></a>
-- **0123 · Concepto y clases de Constitución** — Define qué es una Constitución y presenta sus clases según distintos criterios (escrita o no escrita, rígida o flexible), para que sepas con qué criterios se la describe y se la compara.  
-  <sub>[← 0122](modulo-08.md#clase-0122) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0124 →](#clase-0124)</sub>
-<a id="clase-0124"></a>
-- **0124 · Poder constituyente originario y derivado** — Enseña la diferencia entre el poder que crea una Constitución y el que la reforma, y por qué ese origen importa para su legitimidad.  
-  <sub>[← 0123](#clase-0123) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0125 →](#clase-0125)</sub>
-<a id="clase-0125"></a>
-- **0125 · Supremacía constitucional y fuerza normativa** — Explica por qué la Constitución está sobre las demás normas y obliga a jueces y autoridades, y qué significa que tenga fuerza normativa directa.  
-  <sub>[← 0124](#clase-0124) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0126 →](#clase-0126)</sub>
-<a id="clase-0126"></a>
-- **0126 · Historia constitucional de Chile** — Recorre las principales etapas constitucionales de Chile para entender de dónde viene el texto actual y por qué se discute tanto.  
-  <sub>[← 0125](#clase-0125) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0127 →](#clase-0127)</sub>
-<a id="clase-0127"></a>
-- **0127 · Proceso constituyente reciente y sus lecciones** — Revisa el proceso constituyente reciente de forma neutral y extrae lecciones sobre cómo se diseña, se debate y se vota una Constitución.  
-  <sub>[← 0126](#clase-0126) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0128 →](#clase-0128)</sub>
-<a id="clase-0128"></a>
-- **0128 · Interpretación constitucional y sus métodos** — Compara los métodos para interpretar la Constitución y enseña a usarlos al analizar un problema concreto, con ejemplos FICTICIOS.  
-  <sub>[← 0127](#clase-0127) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0129 →](#clase-0129)</sub>
-<a id="clase-0129"></a>
-- **0129 · Bases de la institucionalidad** — Explica las bases de la institucionalidad que fija el texto constitucional: el Estado al servicio de la persona, la familia como núcleo de la sociedad, la soberanía y el deber de actuar dentro de la ley.  
-  <sub>[← 0128](#clase-0128) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0130 →](#clase-0130)</sub>
-<a id="clase-0130"></a>
-- **0130 · Principio de subsidiariedad y Estado social: modelos y debates** — Presenta de forma neutral los modelos y debates sobre el rol del Estado, entre subsidiariedad y Estado social, para que puedas razonar cada posición.  
-  <sub>[← 0129](#clase-0129) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0131 →](#clase-0131)</sub>
-<a id="clase-0131"></a>
-- **0131 · Dignidad de la persona y servicio del Estado** — Explica la dignidad de la persona como punto de partida y el mandato de que el Estado esté al servicio de las personas.  
-  <sub>[← 0130](#clase-0130) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0132 →](#clase-0132)</sub>
-<a id="clase-0132"></a>
-- **0132 · Estado de Derecho y principio de juridicidad** — Enseña que las autoridades deben actuar dentro de su competencia y con las formas legales, y cómo se aplica la juridicidad en casos cotidianos.  
-  <sub>[← 0131](#clase-0131) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0133 →](#clase-0133)</sub>
-<a id="clase-0133"></a>
-- **0133 · Forma de Estado unitario y descentralización** — Compara el Estado unitario con otras formas, explica la descentralización y muestra cómo se reparte el poder entre lo nacional y lo regional.  
-  <sub>[← 0132](#clase-0132) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0134 →](#clase-0134)</sub>
-<a id="clase-0134"></a>
-- **0134 · Soberanía, nacionalidad y ciudadanía** — Distingue soberanía, nacionalidad y ciudadanía, que suelen confundirse, y explica quién tiene cada condición y qué derechos conlleva.  
-  <sub>[← 0133](#clase-0133) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0135 →](#clase-0135)</sub>
-<a id="clase-0135"></a>
-- **0135 · Adquisición y pérdida de la nacionalidad: acción de reclamación** — Enseña cómo se adquiere y se pierde la nacionalidad y cómo funciona la acción para reclamar cuando se la desconoce.  
-  <sub>[← 0134](#clase-0134) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0136 →](#clase-0136)</sub>
-<a id="clase-0136"></a>
-- **0136 · Reforma constitucional y sus límites** — Explica cómo y por qué se reforma la Constitución y qué límites tiene ese cambio, para distinguir una reforma válida de una que no lo es.  
-  <sub>[← 0135](#clase-0135) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0137 →](#clase-0137)</sub>
-<a id="clase-0137"></a>
-- **0137 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0136](#clase-0136) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0138 →](#clase-0138)</sub>
-<a id="clase-0138"></a>
-- **0138 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0137](#clase-0137) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0139 →](#clase-0139)</sub>
-<a id="clase-0139"></a>
-- **0139 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0138](#clase-0138) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [0140 →](modulo-10.md#clase-0140)</sub>
+<a id="clase-09-01"></a>
+- **09-01 · Concepto y clases de Constitución** — Define qué es una Constitución y presenta sus clases según distintos criterios (escrita o no escrita, rígida o flexible), para que sepas con qué criterios se la describe y se la compara.  
+  <sub>[← 08-13](modulo-08.md#clase-08-13) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-02 →](#clase-09-02)</sub>
+<a id="clase-09-02"></a>
+- **09-02 · Poder constituyente originario y derivado** — Enseña la diferencia entre el poder que crea una Constitución y el que la reforma, y por qué ese origen importa para su legitimidad.  
+  <sub>[← 09-01](#clase-09-01) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-03 →](#clase-09-03)</sub>
+<a id="clase-09-03"></a>
+- **09-03 · Supremacía constitucional y fuerza normativa** — Explica por qué la Constitución está sobre las demás normas y obliga a jueces y autoridades, y qué significa que tenga fuerza normativa directa.  
+  <sub>[← 09-02](#clase-09-02) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-04 →](#clase-09-04)</sub>
+<a id="clase-09-04"></a>
+- **09-04 · Historia constitucional de Chile** — Recorre las principales etapas constitucionales de Chile para entender de dónde viene el texto actual y por qué se discute tanto.  
+  <sub>[← 09-03](#clase-09-03) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-05 →](#clase-09-05)</sub>
+<a id="clase-09-05"></a>
+- **09-05 · Proceso constituyente reciente y sus lecciones** — Revisa el proceso constituyente reciente de forma neutral y extrae lecciones sobre cómo se diseña, se debate y se vota una Constitución.  
+  <sub>[← 09-04](#clase-09-04) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-06 →](#clase-09-06)</sub>
+<a id="clase-09-06"></a>
+- **09-06 · Interpretación constitucional y sus métodos** — Compara los métodos para interpretar la Constitución y enseña a usarlos al analizar un problema concreto, con ejemplos FICTICIOS.  
+  <sub>[← 09-05](#clase-09-05) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-07 →](#clase-09-07)</sub>
+<a id="clase-09-07"></a>
+- **09-07 · Bases de la institucionalidad** — Explica las bases de la institucionalidad que fija el texto constitucional: el Estado al servicio de la persona, la familia como núcleo de la sociedad, la soberanía y el deber de actuar dentro de la ley.  
+  <sub>[← 09-06](#clase-09-06) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-08 →](#clase-09-08)</sub>
+<a id="clase-09-08"></a>
+- **09-08 · Principio de subsidiariedad y Estado social: modelos y debates** — Presenta de forma neutral los modelos y debates sobre el rol del Estado, entre subsidiariedad y Estado social, para que puedas razonar cada posición.  
+  <sub>[← 09-07](#clase-09-07) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-09 →](#clase-09-09)</sub>
+<a id="clase-09-09"></a>
+- **09-09 · Dignidad de la persona y servicio del Estado** — Explica la dignidad de la persona como punto de partida y el mandato de que el Estado esté al servicio de las personas.  
+  <sub>[← 09-08](#clase-09-08) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-10 →](#clase-09-10)</sub>
+<a id="clase-09-10"></a>
+- **09-10 · Estado de Derecho y principio de juridicidad** — Enseña que las autoridades deben actuar dentro de su competencia y con las formas legales, y cómo se aplica la juridicidad en casos cotidianos.  
+  <sub>[← 09-09](#clase-09-09) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-11 →](#clase-09-11)</sub>
+<a id="clase-09-11"></a>
+- **09-11 · Forma de Estado unitario y descentralización** — Compara el Estado unitario con otras formas, explica la descentralización y muestra cómo se reparte el poder entre lo nacional y lo regional.  
+  <sub>[← 09-10](#clase-09-10) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-12 →](#clase-09-12)</sub>
+<a id="clase-09-12"></a>
+- **09-12 · Soberanía, nacionalidad y ciudadanía** — Distingue soberanía, nacionalidad y ciudadanía, que suelen confundirse, y explica quién tiene cada condición y qué derechos conlleva.  
+  <sub>[← 09-11](#clase-09-11) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-13 →](#clase-09-13)</sub>
+<a id="clase-09-13"></a>
+- **09-13 · Adquisición y pérdida de la nacionalidad: acción de reclamación** — Enseña cómo se adquiere y se pierde la nacionalidad y cómo funciona la acción para reclamar cuando se la desconoce.  
+  <sub>[← 09-12](#clase-09-12) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-14 →](#clase-09-14)</sub>
+<a id="clase-09-14"></a>
+- **09-14 · Reforma constitucional y sus límites** — Explica cómo y por qué se reforma la Constitución y qué límites tiene ese cambio, para distinguir una reforma válida de una que no lo es.  
+  <sub>[← 09-13](#clase-09-13) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-15 →](#clase-09-15)</sub>
+<a id="clase-09-15"></a>
+- **09-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 09-14](#clase-09-14) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-16 →](#clase-09-16)</sub>
+<a id="clase-09-16"></a>
+- **09-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 09-15](#clase-09-15) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [09-17 →](#clase-09-17)</sub>
+<a id="clase-09-17"></a>
+- **09-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 09-16](#clase-09-16) · [⬆ Módulo 09](modulo-09.md) · [📘 Bloque B](../bloques/B/README.md) · [10-01 →](modulo-10.md#clase-10-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -179,23 +179,23 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0123 | Concepto y clases de Constitución | contenido | planificada |
-| 0124 | Poder constituyente originario y derivado | contenido | planificada |
-| 0125 | Supremacía constitucional y fuerza normativa | contenido | planificada |
-| 0126 | Historia constitucional de Chile | contenido | planificada |
-| 0127 | Proceso constituyente reciente y sus lecciones | contenido | planificada |
-| 0128 | Interpretación constitucional y sus métodos | contenido | planificada |
-| 0129 | Bases de la institucionalidad | contenido | planificada |
-| 0130 | Principio de subsidiariedad y Estado social: modelos y debates | contenido | planificada |
-| 0131 | Dignidad de la persona y servicio del Estado | contenido | planificada |
-| 0132 | Estado de Derecho y principio de juridicidad | contenido | planificada |
-| 0133 | Forma de Estado unitario y descentralización | contenido | planificada |
-| 0134 | Soberanía, nacionalidad y ciudadanía | contenido | planificada |
-| 0135 | Adquisición y pérdida de la nacionalidad: acción de reclamación | contenido | planificada |
-| 0136 | Reforma constitucional y sus límites | contenido | planificada |
-| 0137 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0138 | Evaluación aplicada | cierre | planificada |
-| 0139 | Integración y control de vigencia | cierre | planificada |
+| 09-01 | Concepto y clases de Constitución | contenido | planificada |
+| 09-02 | Poder constituyente originario y derivado | contenido | planificada |
+| 09-03 | Supremacía constitucional y fuerza normativa | contenido | planificada |
+| 09-04 | Historia constitucional de Chile | contenido | planificada |
+| 09-05 | Proceso constituyente reciente y sus lecciones | contenido | planificada |
+| 09-06 | Interpretación constitucional y sus métodos | contenido | planificada |
+| 09-07 | Bases de la institucionalidad | contenido | planificada |
+| 09-08 | Principio de subsidiariedad y Estado social: modelos y debates | contenido | planificada |
+| 09-09 | Dignidad de la persona y servicio del Estado | contenido | planificada |
+| 09-10 | Estado de Derecho y principio de juridicidad | contenido | planificada |
+| 09-11 | Forma de Estado unitario y descentralización | contenido | planificada |
+| 09-12 | Soberanía, nacionalidad y ciudadanía | contenido | planificada |
+| 09-13 | Adquisición y pérdida de la nacionalidad: acción de reclamación | contenido | planificada |
+| 09-14 | Reforma constitucional y sus límites | contenido | planificada |
+| 09-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 09-16 | Evaluación aplicada | cierre | planificada |
+| 09-17 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -235,8 +235,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0137. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0138, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 09-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 09-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

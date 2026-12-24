@@ -16,7 +16,7 @@
 
 ![Módulo 08](../../assets/modulos/modulo-08.svg)
 
-**Bloque A · Fundamentos y método** · 13 clases (10 de contenido y 3 de cierre) · Clases 0110–0122 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 13 clases (10 de contenido y 3 de cierre) · Clases 08-01–08-13 · Jurisdicción principal: Chile
 
 [← Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 09 →](modulo-09.md)
 
@@ -52,45 +52,45 @@ Habitúate a escribir siempre, junto a una norma, su jurisdicción, su fecha de 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0110"></a>
-- **0110 · La Biblioteca del Congreso Nacional y la Ley Chile** — Explica qué ofrece cada servicio y cómo se busca una norma en la base oficial. Sirve para acceder a la fuente y no a una copia.  
-  <sub>[← 0109](modulo-07.md#clase-0109) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0111 →](#clase-0111)</sub>
-<a id="clase-0111"></a>
-- **0111 · El Diario Oficial como medio de publicación** — Explica qué es la publicación oficial y por qué importa la fecha. Sirve para saber desde cuándo una norma existe.  
-  <sub>[← 0110](#clase-0110) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0112 →](#clase-0112)</sub>
-<a id="clase-0112"></a>
-- **0112 · Texto actualizado, versiones y fecha de consulta** — Enseña a distinguir el texto original del actualizado, a leer las versiones y a anotar la fecha de consulta. Es un hábito básico de todo trabajo serio.  
-  <sub>[← 0111](#clase-0111) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0113 →](#clase-0113)</sub>
-<a id="clase-0113"></a>
-- **0113 · Modificación, derogación expresa y derogación tácita** — Distingue las formas en que una norma deja de regir total o parcialmente. Sirve para no aplicar reglas que ya no están en vigor.  
-  <sub>[← 0112](#clase-0112) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0114 →](#clase-0114)</sub>
-<a id="clase-0114"></a>
-- **0114 · Disposiciones transitorias y vigencia diferida** — Explica por qué algunas normas rigen de inmediato y otras se aplican después o por etapas. Sirve para saber qué regla corresponde a una fecha concreta.  
-  <sub>[← 0113](#clase-0113) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0115 →](#clase-0115)</sub>
-<a id="clase-0115"></a>
-- **0115 · Textos refundidos, coordinados y sistematizados** — Distingue estas tres clases de textos que reúnen normas y cuándo tienen valor oficial. Se verifica en la fuente de cada caso.  
-  <sub>[← 0114](#clase-0114) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0116 →](#clase-0116)</sub>
-<a id="clase-0116"></a>
-- **0116 · Historia fidedigna del establecimiento de la ley** — Explica qué es y cómo se reúne el material para entender qué quiso hacer el legislador. Sirve para sustentar una interpretación histórica.  
-  <sub>[← 0115](#clase-0115) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0117 →](#clase-0117)</sub>
-<a id="clase-0117"></a>
-- **0117 · Tramitación legislativa y sus documentos** — Describe las etapas de un proyecto de ley y los documentos que se generan. Sirve para encontrar informes, debates e indicaciones.  
-  <sub>[← 0116](#clase-0116) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0118 →](#clase-0118)</sub>
-<a id="clase-0118"></a>
-- **0118 · Oficina Judicial Virtual y bases de jurisprudencia oficiales** — Muestra cómo buscar causas y sentencias en las plataformas oficiales y qué se puede ver. Sirve para ubicar jurisprudencia con rol, tribunal y fecha.  
-  <sub>[← 0117](#clase-0117) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0119 →](#clase-0119)</sub>
-<a id="clase-0119"></a>
-- **0119 · Verificación de una norma antes de citarla** — Entrega una lista de comprobación: fuente, versión, fecha, vigencia y modificaciones. Sirve para cerrar cada trabajo con una verificación ordenada.  
-  <sub>[← 0118](#clase-0118) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0120 →](#clase-0120)</sub>
-<a id="clase-0120"></a>
-- **0120 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0119](#clase-0119) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0121 →](#clase-0121)</sub>
-<a id="clase-0121"></a>
-- **0121 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0120](#clase-0120) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0122 →](#clase-0122)</sub>
-<a id="clase-0122"></a>
-- **0122 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0121](#clase-0121) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [0123 →](modulo-09.md#clase-0123)</sub>
+<a id="clase-08-01"></a>
+- **08-01 · La Biblioteca del Congreso Nacional y la Ley Chile** — Explica qué ofrece cada servicio y cómo se busca una norma en la base oficial. Sirve para acceder a la fuente y no a una copia.  
+  <sub>[← 07-15](modulo-07.md#clase-07-15) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-02 →](#clase-08-02)</sub>
+<a id="clase-08-02"></a>
+- **08-02 · El Diario Oficial como medio de publicación** — Explica qué es la publicación oficial y por qué importa la fecha. Sirve para saber desde cuándo una norma existe.  
+  <sub>[← 08-01](#clase-08-01) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-03 →](#clase-08-03)</sub>
+<a id="clase-08-03"></a>
+- **08-03 · Texto actualizado, versiones y fecha de consulta** — Enseña a distinguir el texto original del actualizado, a leer las versiones y a anotar la fecha de consulta. Es un hábito básico de todo trabajo serio.  
+  <sub>[← 08-02](#clase-08-02) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-04 →](#clase-08-04)</sub>
+<a id="clase-08-04"></a>
+- **08-04 · Modificación, derogación expresa y derogación tácita** — Distingue las formas en que una norma deja de regir total o parcialmente. Sirve para no aplicar reglas que ya no están en vigor.  
+  <sub>[← 08-03](#clase-08-03) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-05 →](#clase-08-05)</sub>
+<a id="clase-08-05"></a>
+- **08-05 · Disposiciones transitorias y vigencia diferida** — Explica por qué algunas normas rigen de inmediato y otras se aplican después o por etapas. Sirve para saber qué regla corresponde a una fecha concreta.  
+  <sub>[← 08-04](#clase-08-04) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-06 →](#clase-08-06)</sub>
+<a id="clase-08-06"></a>
+- **08-06 · Textos refundidos, coordinados y sistematizados** — Distingue estas tres clases de textos que reúnen normas y cuándo tienen valor oficial. Se verifica en la fuente de cada caso.  
+  <sub>[← 08-05](#clase-08-05) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-07 →](#clase-08-07)</sub>
+<a id="clase-08-07"></a>
+- **08-07 · Historia fidedigna del establecimiento de la ley** — Explica qué es y cómo se reúne el material para entender qué quiso hacer el legislador. Sirve para sustentar una interpretación histórica.  
+  <sub>[← 08-06](#clase-08-06) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-08 →](#clase-08-08)</sub>
+<a id="clase-08-08"></a>
+- **08-08 · Tramitación legislativa y sus documentos** — Describe las etapas de un proyecto de ley y los documentos que se generan. Sirve para encontrar informes, debates e indicaciones.  
+  <sub>[← 08-07](#clase-08-07) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-09 →](#clase-08-09)</sub>
+<a id="clase-08-09"></a>
+- **08-09 · Oficina Judicial Virtual y bases de jurisprudencia oficiales** — Muestra cómo buscar causas y sentencias en las plataformas oficiales y qué se puede ver. Sirve para ubicar jurisprudencia con rol, tribunal y fecha.  
+  <sub>[← 08-08](#clase-08-08) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-10 →](#clase-08-10)</sub>
+<a id="clase-08-10"></a>
+- **08-10 · Verificación de una norma antes de citarla** — Entrega una lista de comprobación: fuente, versión, fecha, vigencia y modificaciones. Sirve para cerrar cada trabajo con una verificación ordenada.  
+  <sub>[← 08-09](#clase-08-09) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-11 →](#clase-08-11)</sub>
+<a id="clase-08-11"></a>
+- **08-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 08-10](#clase-08-10) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-12 →](#clase-08-12)</sub>
+<a id="clase-08-12"></a>
+- **08-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 08-11](#clase-08-11) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-13 →](#clase-08-13)</sub>
+<a id="clase-08-13"></a>
+- **08-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 08-12](#clase-08-12) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [09-01 →](modulo-09.md#clase-09-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -167,19 +167,19 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0110 | La Biblioteca del Congreso Nacional y la Ley Chile | contenido | planificada |
-| 0111 | El Diario Oficial como medio de publicación | contenido | planificada |
-| 0112 | Texto actualizado, versiones y fecha de consulta | contenido | planificada |
-| 0113 | Modificación, derogación expresa y derogación tácita | contenido | planificada |
-| 0114 | Disposiciones transitorias y vigencia diferida | contenido | planificada |
-| 0115 | Textos refundidos, coordinados y sistematizados | contenido | planificada |
-| 0116 | Historia fidedigna del establecimiento de la ley | contenido | planificada |
-| 0117 | Tramitación legislativa y sus documentos | contenido | planificada |
-| 0118 | Oficina Judicial Virtual y bases de jurisprudencia oficiales | contenido | planificada |
-| 0119 | Verificación de una norma antes de citarla | contenido | planificada |
-| 0120 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0121 | Evaluación aplicada | cierre | planificada |
-| 0122 | Integración y control de vigencia | cierre | planificada |
+| 08-01 | La Biblioteca del Congreso Nacional y la Ley Chile | contenido | planificada |
+| 08-02 | El Diario Oficial como medio de publicación | contenido | planificada |
+| 08-03 | Texto actualizado, versiones y fecha de consulta | contenido | planificada |
+| 08-04 | Modificación, derogación expresa y derogación tácita | contenido | planificada |
+| 08-05 | Disposiciones transitorias y vigencia diferida | contenido | planificada |
+| 08-06 | Textos refundidos, coordinados y sistematizados | contenido | planificada |
+| 08-07 | Historia fidedigna del establecimiento de la ley | contenido | planificada |
+| 08-08 | Tramitación legislativa y sus documentos | contenido | planificada |
+| 08-09 | Oficina Judicial Virtual y bases de jurisprudencia oficiales | contenido | planificada |
+| 08-10 | Verificación de una norma antes de citarla | contenido | planificada |
+| 08-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 08-12 | Evaluación aplicada | cierre | planificada |
+| 08-13 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -218,8 +218,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0120. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0121, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 08-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 08-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

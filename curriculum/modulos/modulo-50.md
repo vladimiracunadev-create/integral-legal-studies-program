@@ -16,7 +16,7 @@
 
 ![Módulo 50](../../assets/modulos/modulo-50.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 1057–1076 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 20 clases (17 de contenido y 3 de cierre) · Clases 50-01–50-20 · Jurisdicción principal: Chile
 
 [← Módulo 49](modulo-49.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 51 →](modulo-51.md)
 
@@ -56,66 +56,66 @@ Los plazos, quórums de votación y montos mínimos se verifican en la norma vig
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1057"></a>
-- **1057 · Derecho de prenda general y preferencias de créditos** — Explica que los bienes del deudor responden por todas sus deudas y cómo se ordena el pago cuando hay varios acreedores con preferencias distintas.  
-  <sub>[← 1056](modulo-49.md#clase-1056) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1058 →](#clase-1058)</sub>
-<a id="clase-1058"></a>
-- **1058 · Cobranza extrajudicial y prescripción de deudas** — Enseña cómo se cobra sin juicio, qué conductas de cobro son lícitas y cómo opera la prescripción de la deuda.  
-  <sub>[← 1057](#clase-1057) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1059 →](#clase-1059)</sub>
-<a id="clase-1059"></a>
-- **1059 · Juicio ejecutivo y cumplimiento de títulos** — Describe cómo se demanda ejecutivamente, qué títulos lo permiten y por qué la defensa del deudor está limitada a ciertas excepciones.  
-  <sub>[← 1058](#clase-1058) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1060 →](#clase-1060)</sub>
-<a id="clase-1060"></a>
-- **1060 · Embargo, remate y tercerías** — Explica cómo se embargan bienes, cómo se rematan para pagar y cuándo una persona ajena a la deuda puede reclamar derechos sobre ellos.  
-  <sub>[← 1059](#clase-1059) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1061 →](#clase-1061)</sub>
-<a id="clase-1061"></a>
-- **1061 · Ley de reorganización y liquidación de empresas y personas** — Presenta el marco general de los procedimientos concursales y a quiénes se aplica; el texto vigente se consulta en la fuente oficial.  
-  <sub>[← 1060](#clase-1060) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1062 →](#clase-1062)</sub>
-<a id="clase-1062"></a>
-- **1062 · Procedimiento concursal de reorganización de la empresa deudora** — Describe cómo una empresa en problemas puede buscar con sus acreedores un acuerdo para seguir funcionando.  
-  <sub>[← 1061](#clase-1061) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1063 →](#clase-1063)</sub>
-<a id="clase-1063"></a>
-- **1063 · Acuerdo de reorganización judicial y extrajudicial** — Compara el acuerdo judicial con el extrajudicial, qué exige cada uno y qué ventajas ofrece.  
-  <sub>[← 1062](#clase-1062) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1064 →](#clase-1064)</sub>
-<a id="clase-1064"></a>
-- **1064 · Procedimiento concursal de liquidación de la empresa deudora** — Explica cómo se liquida una empresa y qué efectos tiene sobre los contratos y sobre los trabajadores.  
-  <sub>[← 1063](#clase-1063) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1065 →](#clase-1065)</sub>
-<a id="clase-1065"></a>
-- **1065 · Verificación de créditos y junta de acreedores** — Enseña cómo los acreedores acreditan lo que se les debe y cómo funciona la junta en que se decide.  
-  <sub>[← 1064](#clase-1064) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1066 →](#clase-1066)</sub>
-<a id="clase-1066"></a>
-- **1066 · Realización de bienes y pago a los acreedores** — Describe cómo se venden los bienes del deudor y cómo se reparte lo obtenido según el orden que corresponde.  
-  <sub>[← 1065](#clase-1065) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1067 →](#clase-1067)</sub>
-<a id="clase-1067"></a>
-- **1067 · Acciones revocatorias y responsabilidad concursal** — Explica cuándo se pueden dejar sin efecto ciertos actos del deudor anteriores al concurso y quién puede ser responsable por ellos.  
-  <sub>[← 1066](#clase-1066) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1068 →](#clase-1068)</sub>
-<a id="clase-1068"></a>
-- **1068 · Procedimientos para personas deudoras** — Presenta las vías de ayuda a personas con sobreendeudamiento, distintas de las de una empresa, y qué buscan lograr.  
-  <sub>[← 1067](#clase-1067) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1069 →](#clase-1069)</sub>
-<a id="clase-1069"></a>
-- **1069 · Delitos concursales** — Describe los delitos que pueden asociarse a la insolvencia, como ocultar bienes, y por qué se sancionan.  
-  <sub>[← 1068](#clase-1068) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1070 →](#clase-1070)</sub>
-<a id="clase-1070"></a>
-- **1070 · Insolvencia transfronteriza y derecho comparado** — Presenta qué ocurre cuando un deudor tiene bienes o acreedores en varios países y cómo se compara el tratamiento con el de otros sistemas.  
-  <sub>[← 1069](#clase-1069) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1071 →](#clase-1071)</sub>
-<a id="clase-1071"></a>
-- **1071 · Reuniones de acreedores y negociación de acuerdos de reorganización** — Enseña a preparar una reunión con acreedores y a plantear las propuestas de un acuerdo de reorganización. Se trata de la estrategia de negociación, no de la votación formal.  
-  <sub>[← 1070](#clase-1070) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1072 →](#clase-1072)</sub>
-<a id="clase-1072"></a>
-- **1072 · Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores** — Explica cómo se coordina la crisis de una empresa entre sus administradores y sus acreedores antes y durante la liquidación.  
-  <sub>[← 1071](#clase-1071) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1073 →](#clase-1073)</sub>
-<a id="clase-1073"></a>
-- **1073 · Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores** — Detalla cómo se desarrollan las audiencias y reuniones formales del concurso, con foco en la votación y en cómo se registran los acuerdos.  
-  <sub>[← 1072](#clase-1072) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1074 →](#clase-1074)</sub>
-<a id="clase-1074"></a>
-- **1074 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1073](#clase-1073) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1075 →](#clase-1075)</sub>
-<a id="clase-1075"></a>
-- **1075 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1074](#clase-1074) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1076 →](#clase-1076)</sub>
-<a id="clase-1076"></a>
-- **1076 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1075](#clase-1075) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [1077 →](modulo-51.md#clase-1077)</sub>
+<a id="clase-50-01"></a>
+- **50-01 · Derecho de prenda general y preferencias de créditos** — Explica que los bienes del deudor responden por todas sus deudas y cómo se ordena el pago cuando hay varios acreedores con preferencias distintas.  
+  <sub>[← 49-11](modulo-49.md#clase-49-11) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-02 →](#clase-50-02)</sub>
+<a id="clase-50-02"></a>
+- **50-02 · Cobranza extrajudicial y prescripción de deudas** — Enseña cómo se cobra sin juicio, qué conductas de cobro son lícitas y cómo opera la prescripción de la deuda.  
+  <sub>[← 50-01](#clase-50-01) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-03 →](#clase-50-03)</sub>
+<a id="clase-50-03"></a>
+- **50-03 · Juicio ejecutivo y cumplimiento de títulos** — Describe cómo se demanda ejecutivamente, qué títulos lo permiten y por qué la defensa del deudor está limitada a ciertas excepciones.  
+  <sub>[← 50-02](#clase-50-02) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-04 →](#clase-50-04)</sub>
+<a id="clase-50-04"></a>
+- **50-04 · Embargo, remate y tercerías** — Explica cómo se embargan bienes, cómo se rematan para pagar y cuándo una persona ajena a la deuda puede reclamar derechos sobre ellos.  
+  <sub>[← 50-03](#clase-50-03) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-05 →](#clase-50-05)</sub>
+<a id="clase-50-05"></a>
+- **50-05 · Ley de reorganización y liquidación de empresas y personas** — Presenta el marco general de los procedimientos concursales y a quiénes se aplica; el texto vigente se consulta en la fuente oficial.  
+  <sub>[← 50-04](#clase-50-04) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-06 →](#clase-50-06)</sub>
+<a id="clase-50-06"></a>
+- **50-06 · Procedimiento concursal de reorganización de la empresa deudora** — Describe cómo una empresa en problemas puede buscar con sus acreedores un acuerdo para seguir funcionando.  
+  <sub>[← 50-05](#clase-50-05) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-07 →](#clase-50-07)</sub>
+<a id="clase-50-07"></a>
+- **50-07 · Acuerdo de reorganización judicial y extrajudicial** — Compara el acuerdo judicial con el extrajudicial, qué exige cada uno y qué ventajas ofrece.  
+  <sub>[← 50-06](#clase-50-06) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-08 →](#clase-50-08)</sub>
+<a id="clase-50-08"></a>
+- **50-08 · Procedimiento concursal de liquidación de la empresa deudora** — Explica cómo se liquida una empresa y qué efectos tiene sobre los contratos y sobre los trabajadores.  
+  <sub>[← 50-07](#clase-50-07) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-09 →](#clase-50-09)</sub>
+<a id="clase-50-09"></a>
+- **50-09 · Verificación de créditos y junta de acreedores** — Enseña cómo los acreedores acreditan lo que se les debe y cómo funciona la junta en que se decide.  
+  <sub>[← 50-08](#clase-50-08) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-10 →](#clase-50-10)</sub>
+<a id="clase-50-10"></a>
+- **50-10 · Realización de bienes y pago a los acreedores** — Describe cómo se venden los bienes del deudor y cómo se reparte lo obtenido según el orden que corresponde.  
+  <sub>[← 50-09](#clase-50-09) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-11 →](#clase-50-11)</sub>
+<a id="clase-50-11"></a>
+- **50-11 · Acciones revocatorias y responsabilidad concursal** — Explica cuándo se pueden dejar sin efecto ciertos actos del deudor anteriores al concurso y quién puede ser responsable por ellos.  
+  <sub>[← 50-10](#clase-50-10) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-12 →](#clase-50-12)</sub>
+<a id="clase-50-12"></a>
+- **50-12 · Procedimientos para personas deudoras** — Presenta las vías de ayuda a personas con sobreendeudamiento, distintas de las de una empresa, y qué buscan lograr.  
+  <sub>[← 50-11](#clase-50-11) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-13 →](#clase-50-13)</sub>
+<a id="clase-50-13"></a>
+- **50-13 · Delitos concursales** — Describe los delitos que pueden asociarse a la insolvencia, como ocultar bienes, y por qué se sancionan.  
+  <sub>[← 50-12](#clase-50-12) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-14 →](#clase-50-14)</sub>
+<a id="clase-50-14"></a>
+- **50-14 · Insolvencia transfronteriza y derecho comparado** — Presenta qué ocurre cuando un deudor tiene bienes o acreedores en varios países y cómo se compara el tratamiento con el de otros sistemas.  
+  <sub>[← 50-13](#clase-50-13) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-15 →](#clase-50-15)</sub>
+<a id="clase-50-15"></a>
+- **50-15 · Reuniones de acreedores y negociación de acuerdos de reorganización** — Enseña a preparar una reunión con acreedores y a plantear las propuestas de un acuerdo de reorganización. Se trata de la estrategia de negociación, no de la votación formal.  
+  <sub>[← 50-14](#clase-50-14) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-16 →](#clase-50-16)</sub>
+<a id="clase-50-16"></a>
+- **50-16 · Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores** — Explica cómo se coordina la crisis de una empresa entre sus administradores y sus acreedores antes y durante la liquidación.  
+  <sub>[← 50-15](#clase-50-15) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-17 →](#clase-50-17)</sub>
+<a id="clase-50-17"></a>
+- **50-17 · Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores** — Detalla cómo se desarrollan las audiencias y reuniones formales del concurso, con foco en la votación y en cómo se registran los acuerdos.  
+  <sub>[← 50-16](#clase-50-16) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-18 →](#clase-50-18)</sub>
+<a id="clase-50-18"></a>
+- **50-18 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 50-17](#clase-50-17) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-19 →](#clase-50-19)</sub>
+<a id="clase-50-19"></a>
+- **50-19 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 50-18](#clase-50-18) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [50-20 →](#clase-50-20)</sub>
+<a id="clase-50-20"></a>
+- **50-20 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 50-19](#clase-50-19) · [⬆ Módulo 50](modulo-50.md) · [📘 Bloque E](../bloques/E/README.md) · [51-01 →](modulo-51.md#clase-51-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -195,26 +195,26 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1057 | Derecho de prenda general y preferencias de créditos | contenido | planificada |
-| 1058 | Cobranza extrajudicial y prescripción de deudas | contenido | planificada |
-| 1059 | Juicio ejecutivo y cumplimiento de títulos | contenido | planificada |
-| 1060 | Embargo, remate y tercerías | contenido | planificada |
-| 1061 | Ley de reorganización y liquidación de empresas y personas | contenido | planificada |
-| 1062 | Procedimiento concursal de reorganización de la empresa deudora | contenido | planificada |
-| 1063 | Acuerdo de reorganización judicial y extrajudicial | contenido | planificada |
-| 1064 | Procedimiento concursal de liquidación de la empresa deudora | contenido | planificada |
-| 1065 | Verificación de créditos y junta de acreedores | contenido | planificada |
-| 1066 | Realización de bienes y pago a los acreedores | contenido | planificada |
-| 1067 | Acciones revocatorias y responsabilidad concursal | contenido | planificada |
-| 1068 | Procedimientos para personas deudoras | contenido | planificada |
-| 1069 | Delitos concursales | contenido | planificada |
-| 1070 | Insolvencia transfronteriza y derecho comparado | contenido | planificada |
-| 1071 | Reuniones de acreedores y negociación de acuerdos de reorganización | contenido | planificada |
-| 1072 | Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores | contenido | planificada |
-| 1073 | Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores | contenido | planificada |
-| 1074 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1075 | Evaluación aplicada | cierre | planificada |
-| 1076 | Integración y control de vigencia | cierre | planificada |
+| 50-01 | Derecho de prenda general y preferencias de créditos | contenido | planificada |
+| 50-02 | Cobranza extrajudicial y prescripción de deudas | contenido | planificada |
+| 50-03 | Juicio ejecutivo y cumplimiento de títulos | contenido | planificada |
+| 50-04 | Embargo, remate y tercerías | contenido | planificada |
+| 50-05 | Ley de reorganización y liquidación de empresas y personas | contenido | planificada |
+| 50-06 | Procedimiento concursal de reorganización de la empresa deudora | contenido | planificada |
+| 50-07 | Acuerdo de reorganización judicial y extrajudicial | contenido | planificada |
+| 50-08 | Procedimiento concursal de liquidación de la empresa deudora | contenido | planificada |
+| 50-09 | Verificación de créditos y junta de acreedores | contenido | planificada |
+| 50-10 | Realización de bienes y pago a los acreedores | contenido | planificada |
+| 50-11 | Acciones revocatorias y responsabilidad concursal | contenido | planificada |
+| 50-12 | Procedimientos para personas deudoras | contenido | planificada |
+| 50-13 | Delitos concursales | contenido | planificada |
+| 50-14 | Insolvencia transfronteriza y derecho comparado | contenido | planificada |
+| 50-15 | Reuniones de acreedores y negociación de acuerdos de reorganización | contenido | planificada |
+| 50-16 | Insolvencia y liquidación empresarial: coordinación de crisis con administradores y acreedores | contenido | planificada |
+| 50-17 | Audiencias y reuniones del procedimiento concursal: votación y acuerdos de acreedores | contenido | planificada |
+| 50-18 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 50-19 | Evaluación aplicada | cierre | planificada |
+| 50-20 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -248,8 +248,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1074. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1075, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 50-18. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 50-19, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

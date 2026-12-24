@@ -16,7 +16,7 @@
 
 ![Módulo 27](../../assets/modulos/modulo-27.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 30 clases (27 de contenido y 3 de cierre) · Clases 0513–0542 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 30 clases (27 de contenido y 3 de cierre) · Clases 27-01–27-30 · Jurisdicción principal: Chile
 
 [← Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 28 →](modulo-28.md)
 
@@ -52,96 +52,96 @@ Piensa el módulo como una pregunta práctica: «si alguien no paga lo que debe,
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0513"></a>
-- **0513 · Procedimiento sumario** — Explica cuándo se usa este procedimiento más breve que el ordinario y cómo se tramita; las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0512](modulo-26.md#clase-0512) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0514 →](#clase-0514)</sub>
-<a id="clase-0514"></a>
-- **0514 · Procedimiento de menor cuantía y de mínima cuantía** — Presenta los procedimientos para asuntos de menor monto y cómo se diferencian.  
-  <sub>[← 0513](#clase-0513) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0515 →](#clase-0515)</sub>
-<a id="clase-0515"></a>
-- **0515 · Juzgados de policía local: competencia y procedimiento** — Explica qué asuntos conocen estos juzgados y cómo funciona su procedimiento.  
-  <sub>[← 0514](#clase-0514) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0516 →](#clase-0516)</sub>
-<a id="clase-0516"></a>
-- **0516 · Procedimientos especiales en materia de arrendamiento** — Presenta los procedimientos para reclamar por contratos de arrendamiento. Sirve para saber qué vía usar.  
-  <sub>[← 0515](#clase-0515) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0517 →](#clase-0517)</sub>
-<a id="clase-0517"></a>
-- **0517 · Juicios de partición** — Explica cómo se dividen los bienes comunes por vía judicial. Se ilustra con una partición FICTICIA.  
-  <sub>[← 0516](#clase-0516) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0518 →](#clase-0518)</sub>
-<a id="clase-0518"></a>
-- **0518 · Procedimientos no contenciosos o actos judiciales no contenciosos** — Presenta los trámites en que no hay conflicto entre partes y el juez interviene a petición de una persona.  
-  <sub>[← 0517](#clase-0517) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0519 →](#clase-0519)</sub>
-<a id="clase-0519"></a>
-- **0519 · Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda** — Presenta estas figuras especiales y para qué sirve cada una; su vigencia se verifica en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0518](#clase-0518) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0520 →](#clase-0520)</sub>
-<a id="clase-0520"></a>
-- **0520 · Recurso de reposición** — Explica qué resoluciones puede pedirse reconsiderar al mismo juez y en qué plazo.  
-  <sub>[← 0519](#clase-0519) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0521 →](#clase-0521)</sub>
-<a id="clase-0521"></a>
-- **0521 · Recurso de apelación** — Explica cómo se pide revisión a un tribunal superior y qué se puede discutir.  
-  <sub>[← 0520](#clase-0520) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0522 →](#clase-0522)</sub>
-<a id="clase-0522"></a>
-- **0522 · Recurso de casación en la forma** — Presenta los vicios de forma que permiten anular una sentencia. Sirve para entender los límites de este recurso.  
-  <sub>[← 0521](#clase-0521) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0523 →](#clase-0523)</sub>
-<a id="clase-0523"></a>
-- **0523 · Recurso de casación en el fondo** — Presenta cómo se impugna una sentencia por error de derecho. Se explican su finalidad y sus requisitos.  
-  <sub>[← 0522](#clase-0522) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0524 →](#clase-0524)</sub>
-<a id="clase-0524"></a>
-- **0524 · Recurso de queja y de revisión** — Explica el recurso de queja, que se dirige contra faltas o abusos graves de los jueces, y nombra el de revisión solo como idea general; el de revisión se estudia con detalle en su propia clase.  
-  <sub>[← 0523](#clase-0523) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0525 →](#clase-0525)</sub>
-<a id="clase-0525"></a>
-- **0525 · Juicio ejecutivo: título ejecutivo y requerimiento** — Explica qué es un título que permite cobrar y cómo se inicia el cobro. Se ve un ejemplo FICTICIO.  
-  <sub>[← 0524](#clase-0524) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0526 →](#clase-0526)</sub>
-<a id="clase-0526"></a>
-- **0526 · Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas** — Presenta trámites previos para preparar un cobro ejecutivo y asegurar bienes.  
-  <sub>[← 0525](#clase-0525) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0527 →](#clase-0527)</sub>
-<a id="clase-0527"></a>
-- **0527 · Excepciones del juicio ejecutivo** — Presenta las defensas con que puede oponerse el deudor ejecutado y el plazo para hacerlo; se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0526](#clase-0526) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0528 →](#clase-0528)</sub>
-<a id="clase-0528"></a>
-- **0528 · Embargo y bienes inembargables** — Explica cómo se afectan bienes del deudor para asegurar el pago y cuáles la ley no permite embargar, con ejemplos FICTICIOS.  
-  <sub>[← 0527](#clase-0527) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0529 →](#clase-0529)</sub>
-<a id="clase-0529"></a>
-- **0529 · Realización de bienes embargados** — Presenta las formas generales de convertir en dinero los bienes embargados y quiénes intervienen, antes de entrar al detalle de la subasta.  
-  <sub>[← 0528](#clase-0528) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0530 →](#clase-0530)</sub>
-<a id="clase-0530"></a>
-- **0530 · Tercerías** — Explica cómo un tercero ajeno a la deuda reclama derechos sobre los bienes embargados y qué tipos de tercería existen; se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0529](#clase-0529) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0531 →](#clase-0531)</sub>
-<a id="clase-0531"></a>
-- **0531 · Cumplimiento incidental de la sentencia** — Explica cómo se hace cumplir una sentencia civil dentro del mismo proceso. Sirve para ver el paso del fallo a su cumplimiento.  
-  <sub>[← 0530](#clase-0530) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0532 →](#clase-0532)</sub>
-<a id="clase-0532"></a>
-- **0532 · Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer** — Presenta las medidas con que se exige cumplir obligaciones que no consisten en pagar dinero y qué puede pedir el acreedor si el deudor no cumple.  
-  <sub>[← 0531](#clase-0531) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0533 →](#clase-0533)</sub>
-<a id="clase-0533"></a>
-- **0533 · Recurso de hecho** — Explica este recurso para el caso en que el tribunal niega otro recurso que la parte considera procedente; las reglas se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0532](#clase-0532) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0534 →](#clase-0534)</sub>
-<a id="clase-0534"></a>
-- **0534 · Recurso de revisión de sentencias firmes: causales y tramitación** — Estudia en detalle cuándo puede pedirse revisar una sentencia ya firme, qué causales lo permiten y cómo se tramita; las causales exactas se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0533](#clase-0533) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0535 →](#clase-0535)</sub>
-<a id="clase-0535"></a>
-- **0535 · Remate judicial: bases, subasta y adjudicación como actuación procesal** — Se centra en la subasta como actuación procesal: elaboración de las bases, publicidad, desarrollo del remate y adjudicación, con un ejemplo FICTICIO.  
-  <sub>[← 0534](#clase-0534) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0536 →](#clase-0536)</sub>
-<a id="clase-0536"></a>
-- **0536 · Apremios y desacato en la ejecución: comparación con el contempt estadounidense** — Compara cómo se sanciona el incumplimiento de una orden judicial en Chile con el desacato (contempt) del sistema estadounidense, aclarando que la comparación no importa reglas ajenas al Derecho chileno.  
-  <sub>[← 0535](#clase-0535) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0537 →](#clase-0537)</sub>
-<a id="clase-0537"></a>
-- **0537 · Tasación y cobro de costas procesales** — Explica cómo se determinan y se cobran los gastos del proceso; los criterios se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0536](#clase-0536) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0538 →](#clase-0538)</sub>
-<a id="clase-0538"></a>
-- **0538 · Liquidación de obligaciones, reajustes e intereses en la ejecución** — Explica cómo se calculan las deudas al momento de cobrar. Se hace un cálculo FICTICIO simple.  
-  <sub>[← 0537](#clase-0537) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0539 →](#clase-0539)</sub>
-<a id="clase-0539"></a>
-- **0539 · Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes** — Enseña las actuaciones materiales de la ejecución (embargo, retiro de bienes, lanzamiento) y quiénes intervienen en cada una, con un caso FICTICIO; el remate tiene su propia clase.  
-  <sub>[← 0538](#clase-0538) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0540 →](#clase-0540)</sub>
-<a id="clase-0540"></a>
-- **0540 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0539](#clase-0539) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0541 →](#clase-0541)</sub>
-<a id="clase-0541"></a>
-- **0541 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0540](#clase-0540) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0542 →](#clase-0542)</sub>
-<a id="clase-0542"></a>
-- **0542 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0541](#clase-0541) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [0543 →](modulo-28.md#clase-0543)</sub>
+<a id="clase-27-01"></a>
+- **27-01 · Procedimiento sumario** — Explica cuándo se usa este procedimiento más breve que el ordinario y cómo se tramita; las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 26-32](modulo-26.md#clase-26-32) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-02 →](#clase-27-02)</sub>
+<a id="clase-27-02"></a>
+- **27-02 · Procedimiento de menor cuantía y de mínima cuantía** — Presenta los procedimientos para asuntos de menor monto y cómo se diferencian.  
+  <sub>[← 27-01](#clase-27-01) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-03 →](#clase-27-03)</sub>
+<a id="clase-27-03"></a>
+- **27-03 · Juzgados de policía local: competencia y procedimiento** — Explica qué asuntos conocen estos juzgados y cómo funciona su procedimiento.  
+  <sub>[← 27-02](#clase-27-02) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-04 →](#clase-27-04)</sub>
+<a id="clase-27-04"></a>
+- **27-04 · Procedimientos especiales en materia de arrendamiento** — Presenta los procedimientos para reclamar por contratos de arrendamiento. Sirve para saber qué vía usar.  
+  <sub>[← 27-03](#clase-27-03) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-05 →](#clase-27-05)</sub>
+<a id="clase-27-05"></a>
+- **27-05 · Juicios de partición** — Explica cómo se dividen los bienes comunes por vía judicial. Se ilustra con una partición FICTICIA.  
+  <sub>[← 27-04](#clase-27-04) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-06 →](#clase-27-06)</sub>
+<a id="clase-27-06"></a>
+- **27-06 · Procedimientos no contenciosos o actos judiciales no contenciosos** — Presenta los trámites en que no hay conflicto entre partes y el juez interviene a petición de una persona.  
+  <sub>[← 27-05](#clase-27-05) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-07 →](#clase-27-07)</sub>
+<a id="clase-27-07"></a>
+- **27-07 · Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda** — Presenta estas figuras especiales y para qué sirve cada una; su vigencia se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 27-06](#clase-27-06) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-08 →](#clase-27-08)</sub>
+<a id="clase-27-08"></a>
+- **27-08 · Recurso de reposición** — Explica qué resoluciones puede pedirse reconsiderar al mismo juez y en qué plazo.  
+  <sub>[← 27-07](#clase-27-07) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-09 →](#clase-27-09)</sub>
+<a id="clase-27-09"></a>
+- **27-09 · Recurso de apelación** — Explica cómo se pide revisión a un tribunal superior y qué se puede discutir.  
+  <sub>[← 27-08](#clase-27-08) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-10 →](#clase-27-10)</sub>
+<a id="clase-27-10"></a>
+- **27-10 · Recurso de casación en la forma** — Presenta los vicios de forma que permiten anular una sentencia. Sirve para entender los límites de este recurso.  
+  <sub>[← 27-09](#clase-27-09) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-11 →](#clase-27-11)</sub>
+<a id="clase-27-11"></a>
+- **27-11 · Recurso de casación en el fondo** — Presenta cómo se impugna una sentencia por error de derecho. Se explican su finalidad y sus requisitos.  
+  <sub>[← 27-10](#clase-27-10) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-12 →](#clase-27-12)</sub>
+<a id="clase-27-12"></a>
+- **27-12 · Recurso de queja y de revisión** — Explica el recurso de queja, que se dirige contra faltas o abusos graves de los jueces, y nombra el de revisión solo como idea general; el de revisión se estudia con detalle en su propia clase.  
+  <sub>[← 27-11](#clase-27-11) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-13 →](#clase-27-13)</sub>
+<a id="clase-27-13"></a>
+- **27-13 · Juicio ejecutivo: título ejecutivo y requerimiento** — Explica qué es un título que permite cobrar y cómo se inicia el cobro. Se ve un ejemplo FICTICIO.  
+  <sub>[← 27-12](#clase-27-12) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-14 →](#clase-27-14)</sub>
+<a id="clase-27-14"></a>
+- **27-14 · Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas** — Presenta trámites previos para preparar un cobro ejecutivo y asegurar bienes.  
+  <sub>[← 27-13](#clase-27-13) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-15 →](#clase-27-15)</sub>
+<a id="clase-27-15"></a>
+- **27-15 · Excepciones del juicio ejecutivo** — Presenta las defensas con que puede oponerse el deudor ejecutado y el plazo para hacerlo; se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 27-14](#clase-27-14) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-16 →](#clase-27-16)</sub>
+<a id="clase-27-16"></a>
+- **27-16 · Embargo y bienes inembargables** — Explica cómo se afectan bienes del deudor para asegurar el pago y cuáles la ley no permite embargar, con ejemplos FICTICIOS.  
+  <sub>[← 27-15](#clase-27-15) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-17 →](#clase-27-17)</sub>
+<a id="clase-27-17"></a>
+- **27-17 · Realización de bienes embargados** — Presenta las formas generales de convertir en dinero los bienes embargados y quiénes intervienen, antes de entrar al detalle de la subasta.  
+  <sub>[← 27-16](#clase-27-16) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-18 →](#clase-27-18)</sub>
+<a id="clase-27-18"></a>
+- **27-18 · Tercerías** — Explica cómo un tercero ajeno a la deuda reclama derechos sobre los bienes embargados y qué tipos de tercería existen; se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 27-17](#clase-27-17) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-19 →](#clase-27-19)</sub>
+<a id="clase-27-19"></a>
+- **27-19 · Cumplimiento incidental de la sentencia** — Explica cómo se hace cumplir una sentencia civil dentro del mismo proceso. Sirve para ver el paso del fallo a su cumplimiento.  
+  <sub>[← 27-18](#clase-27-18) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-20 →](#clase-27-20)</sub>
+<a id="clase-27-20"></a>
+- **27-20 · Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer** — Presenta las medidas con que se exige cumplir obligaciones que no consisten en pagar dinero y qué puede pedir el acreedor si el deudor no cumple.  
+  <sub>[← 27-19](#clase-27-19) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-21 →](#clase-27-21)</sub>
+<a id="clase-27-21"></a>
+- **27-21 · Recurso de hecho** — Explica este recurso para el caso en que el tribunal niega otro recurso que la parte considera procedente; las reglas se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 27-20](#clase-27-20) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-22 →](#clase-27-22)</sub>
+<a id="clase-27-22"></a>
+- **27-22 · Recurso de revisión de sentencias firmes: causales y tramitación** — Estudia en detalle cuándo puede pedirse revisar una sentencia ya firme, qué causales lo permiten y cómo se tramita; las causales exactas se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 27-21](#clase-27-21) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-23 →](#clase-27-23)</sub>
+<a id="clase-27-23"></a>
+- **27-23 · Remate judicial: bases, subasta y adjudicación como actuación procesal** — Se centra en la subasta como actuación procesal: elaboración de las bases, publicidad, desarrollo del remate y adjudicación, con un ejemplo FICTICIO.  
+  <sub>[← 27-22](#clase-27-22) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-24 →](#clase-27-24)</sub>
+<a id="clase-27-24"></a>
+- **27-24 · Apremios y desacato en la ejecución: comparación con el contempt estadounidense** — Compara cómo se sanciona el incumplimiento de una orden judicial en Chile con el desacato (contempt) del sistema estadounidense, aclarando que la comparación no importa reglas ajenas al Derecho chileno.  
+  <sub>[← 27-23](#clase-27-23) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-25 →](#clase-27-25)</sub>
+<a id="clase-27-25"></a>
+- **27-25 · Tasación y cobro de costas procesales** — Explica cómo se determinan y se cobran los gastos del proceso; los criterios se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 27-24](#clase-27-24) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-26 →](#clase-27-26)</sub>
+<a id="clase-27-26"></a>
+- **27-26 · Liquidación de obligaciones, reajustes e intereses en la ejecución** — Explica cómo se calculan las deudas al momento de cobrar. Se hace un cálculo FICTICIO simple.  
+  <sub>[← 27-25](#clase-27-25) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-27 →](#clase-27-27)</sub>
+<a id="clase-27-27"></a>
+- **27-27 · Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes** — Enseña las actuaciones materiales de la ejecución (embargo, retiro de bienes, lanzamiento) y quiénes intervienen en cada una, con un caso FICTICIO; el remate tiene su propia clase.  
+  <sub>[← 27-26](#clase-27-26) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-28 →](#clase-27-28)</sub>
+<a id="clase-27-28"></a>
+- **27-28 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 27-27](#clase-27-27) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-29 →](#clase-27-29)</sub>
+<a id="clase-27-29"></a>
+- **27-29 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 27-28](#clase-27-28) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [27-30 →](#clase-27-30)</sub>
+<a id="clase-27-30"></a>
+- **27-30 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 27-29](#clase-27-29) · [⬆ Módulo 27](modulo-27.md) · [📘 Bloque C](../bloques/C/README.md) · [28-01 →](modulo-28.md#clase-28-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -216,36 +216,36 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0513 | Procedimiento sumario | contenido | planificada |
-| 0514 | Procedimiento de menor cuantía y de mínima cuantía | contenido | planificada |
-| 0515 | Juzgados de policía local: competencia y procedimiento | contenido | planificada |
-| 0516 | Procedimientos especiales en materia de arrendamiento | contenido | planificada |
-| 0517 | Juicios de partición | contenido | planificada |
-| 0518 | Procedimientos no contenciosos o actos judiciales no contenciosos | contenido | planificada |
-| 0519 | Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda | contenido | planificada |
-| 0520 | Recurso de reposición | contenido | planificada |
-| 0521 | Recurso de apelación | contenido | planificada |
-| 0522 | Recurso de casación en la forma | contenido | planificada |
-| 0523 | Recurso de casación en el fondo | contenido | planificada |
-| 0524 | Recurso de queja y de revisión | contenido | planificada |
-| 0525 | Juicio ejecutivo: título ejecutivo y requerimiento | contenido | planificada |
-| 0526 | Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas | contenido | planificada |
-| 0527 | Excepciones del juicio ejecutivo | contenido | planificada |
-| 0528 | Embargo y bienes inembargables | contenido | planificada |
-| 0529 | Realización de bienes embargados | contenido | planificada |
-| 0530 | Tercerías | contenido | planificada |
-| 0531 | Cumplimiento incidental de la sentencia | contenido | planificada |
-| 0532 | Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer | contenido | planificada |
-| 0533 | Recurso de hecho | contenido | planificada |
-| 0534 | Recurso de revisión de sentencias firmes: causales y tramitación | contenido | planificada |
-| 0535 | Remate judicial: bases, subasta y adjudicación como actuación procesal | contenido | planificada |
-| 0536 | Apremios y desacato en la ejecución: comparación con el contempt estadounidense | contenido | planificada |
-| 0537 | Tasación y cobro de costas procesales | contenido | planificada |
-| 0538 | Liquidación de obligaciones, reajustes e intereses en la ejecución | contenido | planificada |
-| 0539 | Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes | contenido | planificada |
-| 0540 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0541 | Evaluación aplicada | cierre | planificada |
-| 0542 | Integración y control de vigencia | cierre | planificada |
+| 27-01 | Procedimiento sumario | contenido | planificada |
+| 27-02 | Procedimiento de menor cuantía y de mínima cuantía | contenido | planificada |
+| 27-03 | Juzgados de policía local: competencia y procedimiento | contenido | planificada |
+| 27-04 | Procedimientos especiales en materia de arrendamiento | contenido | planificada |
+| 27-05 | Juicios de partición | contenido | planificada |
+| 27-06 | Procedimientos no contenciosos o actos judiciales no contenciosos | contenido | planificada |
+| 27-07 | Procedimientos especiales: interdictos, jactancia, juicio de cuentas y juicio de hacienda | contenido | planificada |
+| 27-08 | Recurso de reposición | contenido | planificada |
+| 27-09 | Recurso de apelación | contenido | planificada |
+| 27-10 | Recurso de casación en la forma | contenido | planificada |
+| 27-11 | Recurso de casación en el fondo | contenido | planificada |
+| 27-12 | Recurso de queja y de revisión | contenido | planificada |
+| 27-13 | Juicio ejecutivo: título ejecutivo y requerimiento | contenido | planificada |
+| 27-14 | Preparación de la vía ejecutiva y medidas prejudiciales ejecutivas | contenido | planificada |
+| 27-15 | Excepciones del juicio ejecutivo | contenido | planificada |
+| 27-16 | Embargo y bienes inembargables | contenido | planificada |
+| 27-17 | Realización de bienes embargados | contenido | planificada |
+| 27-18 | Tercerías | contenido | planificada |
+| 27-19 | Cumplimiento incidental de la sentencia | contenido | planificada |
+| 27-20 | Apremios y cumplimiento forzado de obligaciones de hacer y de no hacer | contenido | planificada |
+| 27-21 | Recurso de hecho | contenido | planificada |
+| 27-22 | Recurso de revisión de sentencias firmes: causales y tramitación | contenido | planificada |
+| 27-23 | Remate judicial: bases, subasta y adjudicación como actuación procesal | contenido | planificada |
+| 27-24 | Apremios y desacato en la ejecución: comparación con el contempt estadounidense | contenido | planificada |
+| 27-25 | Tasación y cobro de costas procesales | contenido | planificada |
+| 27-26 | Liquidación de obligaciones, reajustes e intereses en la ejecución | contenido | planificada |
+| 27-27 | Diligencias de ejecución: remate, lanzamiento, embargo y retiro de bienes | contenido | planificada |
+| 27-28 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 27-29 | Evaluación aplicada | cierre | planificada |
+| 27-30 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -286,8 +286,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0540. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0541, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 27-28. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 27-29, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

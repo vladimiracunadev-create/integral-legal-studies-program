@@ -16,7 +16,7 @@
 
 ![Módulo 03](../../assets/modulos/modulo-03.svg)
 
-**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 0038–0052 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 03-01–03-15 · Jurisdicción principal: Chile
 
 [← Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 04 →](modulo-04.md)
 
@@ -52,51 +52,51 @@ Cuidado con dos hábitos: citar autores de memoria sin entender qué defendían,
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0038"></a>
-- **0038 · Iusnaturalismo clásico y moderno** — Presenta la idea de que existe un orden de justicia anterior a la ley y cómo se ha defendido en sus versiones clásica y moderna. Sirve para entender los debates sobre derechos humanos.  
-  <sub>[← 0037](modulo-02.md#clase-0037) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0039 →](#clase-0039)</sub>
-<a id="clase-0039"></a>
-- **0039 · Positivismo jurídico: origen y tesis centrales** — Explica la tesis de que el Derecho depende de lo que las autoridades disponen, sin referirse a la moral. Sirve para entender por qué se separan «lo que es» y «lo que debería ser».  
-  <sub>[← 0038](#clase-0038) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0040 →](#clase-0040)</sub>
-<a id="clase-0040"></a>
-- **0040 · Kelsen y la teoría pura del Derecho** — Introduce la idea de un sistema de normas ordenado en niveles que se apoyan unos en otros. Enseña a leer el Derecho como estructura, sin entrar en la política.  
-  <sub>[← 0039](#clase-0039) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0041 →](#clase-0041)</sub>
-<a id="clase-0041"></a>
-- **0041 · Hart y el concepto de Derecho como reglas** — Presenta la visión del Derecho como combinación de reglas y la práctica de quienes las aplican. Sirve para entender cómo se reconoce qué es Derecho en una sociedad.  
-  <sub>[← 0040](#clase-0040) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0042 →](#clase-0042)</sub>
-<a id="clase-0042"></a>
-- **0042 · Realismo jurídico y estudio empírico del Derecho** — Muestra cómo el realismo estudia lo que realmente hacen los jueces y los funcionarios. Sirve para ver que el Derecho también se observa en la práctica.  
-  <sub>[← 0041](#clase-0041) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0043 →](#clase-0043)</sub>
-<a id="clase-0043"></a>
-- **0043 · El problema de la justicia en el Derecho** — Compara algunas concepciones de justicia y su relación con el Derecho. Enseña a identificar qué idea de justicia está detrás de una norma o de una decisión.  
-  <sub>[← 0042](#clase-0042) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0044 →](#clase-0044)</sub>
-<a id="clase-0044"></a>
-- **0044 · Neoconstitucionalismo y la teoría de Dworkin** — Explica cómo la Constitución pasó a ser fuente directa de principios y cómo Dworkin los distingue de las reglas. Sirve para entender el razonamiento con derechos.  
-  <sub>[← 0043](#clase-0043) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0045 →](#clase-0045)</sub>
-<a id="clase-0045"></a>
-- **0045 · Principios y reglas: la teoría de Alexy** — Presenta la idea de los principios como mandatos de optimización y la ponderación de derechos. Enseña a explicar por qué un derecho cede ante otro en un caso concreto.  
-  <sub>[← 0044](#clase-0044) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0046 →](#clase-0046)</sub>
-<a id="clase-0046"></a>
-- **0046 · Teorías del fundamento de los derechos humanos** — Compara las explicaciones sobre por qué existen los derechos humanos: naturaleza, convención, dignidad o consenso. Sirve para entender los debates sobre su fundamento.  
-  <sub>[← 0045](#clase-0045) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0047 →](#clase-0047)</sub>
-<a id="clase-0047"></a>
-- **0047 · Derecho y poder: perspectivas críticas** — Presenta enfoques críticos que preguntan quién se beneficia del Derecho y cómo se vincula con el poder. Enseña a leer una norma preguntando por sus efectos sociales.  
-  <sub>[← 0046](#clase-0046) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0048 →](#clase-0048)</sub>
-<a id="clase-0048"></a>
-- **0048 · Derecho y sociedad: enfoque sociológico del Derecho** — Introduce el estudio del Derecho como fenómeno social y su relación con la economía, la cultura y las costumbres. Prepara el trabajo empírico de otros módulos.  
-  <sub>[← 0047](#clase-0047) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0049 →](#clase-0049)</sub>
-<a id="clase-0049"></a>
-- **0049 · Eficacia, obediencia al Derecho y objeción de conciencia** — Explica por qué se cumple o no se cumple una norma y qué lugar tiene la objeción de conciencia. Se discuten ejemplos FICTICIOS sin tomar partido político.  
-  <sub>[← 0048](#clase-0048) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0050 →](#clase-0050)</sub>
-<a id="clase-0050"></a>
-- **0050 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0049](#clase-0049) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0051 →](#clase-0051)</sub>
-<a id="clase-0051"></a>
-- **0051 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0050](#clase-0050) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0052 →](#clase-0052)</sub>
-<a id="clase-0052"></a>
-- **0052 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0051](#clase-0051) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [0053 →](modulo-04.md#clase-0053)</sub>
+<a id="clase-03-01"></a>
+- **03-01 · Iusnaturalismo clásico y moderno** — Presenta la idea de que existe un orden de justicia anterior a la ley y cómo se ha defendido en sus versiones clásica y moderna. Sirve para entender los debates sobre derechos humanos.  
+  <sub>[← 02-13](modulo-02.md#clase-02-13) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-02 →](#clase-03-02)</sub>
+<a id="clase-03-02"></a>
+- **03-02 · Positivismo jurídico: origen y tesis centrales** — Explica la tesis de que el Derecho depende de lo que las autoridades disponen, sin referirse a la moral. Sirve para entender por qué se separan «lo que es» y «lo que debería ser».  
+  <sub>[← 03-01](#clase-03-01) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-03 →](#clase-03-03)</sub>
+<a id="clase-03-03"></a>
+- **03-03 · Kelsen y la teoría pura del Derecho** — Introduce la idea de un sistema de normas ordenado en niveles que se apoyan unos en otros. Enseña a leer el Derecho como estructura, sin entrar en la política.  
+  <sub>[← 03-02](#clase-03-02) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-04 →](#clase-03-04)</sub>
+<a id="clase-03-04"></a>
+- **03-04 · Hart y el concepto de Derecho como reglas** — Presenta la visión del Derecho como combinación de reglas y la práctica de quienes las aplican. Sirve para entender cómo se reconoce qué es Derecho en una sociedad.  
+  <sub>[← 03-03](#clase-03-03) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-05 →](#clase-03-05)</sub>
+<a id="clase-03-05"></a>
+- **03-05 · Realismo jurídico y estudio empírico del Derecho** — Muestra cómo el realismo estudia lo que realmente hacen los jueces y los funcionarios. Sirve para ver que el Derecho también se observa en la práctica.  
+  <sub>[← 03-04](#clase-03-04) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-06 →](#clase-03-06)</sub>
+<a id="clase-03-06"></a>
+- **03-06 · El problema de la justicia en el Derecho** — Compara algunas concepciones de justicia y su relación con el Derecho. Enseña a identificar qué idea de justicia está detrás de una norma o de una decisión.  
+  <sub>[← 03-05](#clase-03-05) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-07 →](#clase-03-07)</sub>
+<a id="clase-03-07"></a>
+- **03-07 · Neoconstitucionalismo y la teoría de Dworkin** — Explica cómo la Constitución pasó a ser fuente directa de principios y cómo Dworkin los distingue de las reglas. Sirve para entender el razonamiento con derechos.  
+  <sub>[← 03-06](#clase-03-06) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-08 →](#clase-03-08)</sub>
+<a id="clase-03-08"></a>
+- **03-08 · Principios y reglas: la teoría de Alexy** — Presenta la idea de los principios como mandatos de optimización y la ponderación de derechos. Enseña a explicar por qué un derecho cede ante otro en un caso concreto.  
+  <sub>[← 03-07](#clase-03-07) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-09 →](#clase-03-09)</sub>
+<a id="clase-03-09"></a>
+- **03-09 · Teorías del fundamento de los derechos humanos** — Compara las explicaciones sobre por qué existen los derechos humanos: naturaleza, convención, dignidad o consenso. Sirve para entender los debates sobre su fundamento.  
+  <sub>[← 03-08](#clase-03-08) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-10 →](#clase-03-10)</sub>
+<a id="clase-03-10"></a>
+- **03-10 · Derecho y poder: perspectivas críticas** — Presenta enfoques críticos que preguntan quién se beneficia del Derecho y cómo se vincula con el poder. Enseña a leer una norma preguntando por sus efectos sociales.  
+  <sub>[← 03-09](#clase-03-09) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-11 →](#clase-03-11)</sub>
+<a id="clase-03-11"></a>
+- **03-11 · Derecho y sociedad: enfoque sociológico del Derecho** — Introduce el estudio del Derecho como fenómeno social y su relación con la economía, la cultura y las costumbres. Prepara el trabajo empírico de otros módulos.  
+  <sub>[← 03-10](#clase-03-10) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-12 →](#clase-03-12)</sub>
+<a id="clase-03-12"></a>
+- **03-12 · Eficacia, obediencia al Derecho y objeción de conciencia** — Explica por qué se cumple o no se cumple una norma y qué lugar tiene la objeción de conciencia. Se discuten ejemplos FICTICIOS sin tomar partido político.  
+  <sub>[← 03-11](#clase-03-11) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-13 →](#clase-03-13)</sub>
+<a id="clase-03-13"></a>
+- **03-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 03-12](#clase-03-12) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-14 →](#clase-03-14)</sub>
+<a id="clase-03-14"></a>
+- **03-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 03-13](#clase-03-13) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [03-15 →](#clase-03-15)</sub>
+<a id="clase-03-15"></a>
+- **03-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 03-14](#clase-03-14) · [⬆ Módulo 03](modulo-03.md) · [📘 Bloque A](../bloques/A/README.md) · [04-01 →](modulo-04.md#clase-04-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -173,21 +173,21 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0038 | Iusnaturalismo clásico y moderno | contenido | planificada |
-| 0039 | Positivismo jurídico: origen y tesis centrales | contenido | planificada |
-| 0040 | Kelsen y la teoría pura del Derecho | contenido | planificada |
-| 0041 | Hart y el concepto de Derecho como reglas | contenido | planificada |
-| 0042 | Realismo jurídico y estudio empírico del Derecho | contenido | planificada |
-| 0043 | El problema de la justicia en el Derecho | contenido | planificada |
-| 0044 | Neoconstitucionalismo y la teoría de Dworkin | contenido | planificada |
-| 0045 | Principios y reglas: la teoría de Alexy | contenido | planificada |
-| 0046 | Teorías del fundamento de los derechos humanos | contenido | planificada |
-| 0047 | Derecho y poder: perspectivas críticas | contenido | planificada |
-| 0048 | Derecho y sociedad: enfoque sociológico del Derecho | contenido | planificada |
-| 0049 | Eficacia, obediencia al Derecho y objeción de conciencia | contenido | planificada |
-| 0050 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0051 | Evaluación aplicada | cierre | planificada |
-| 0052 | Integración y control de vigencia | cierre | planificada |
+| 03-01 | Iusnaturalismo clásico y moderno | contenido | planificada |
+| 03-02 | Positivismo jurídico: origen y tesis centrales | contenido | planificada |
+| 03-03 | Kelsen y la teoría pura del Derecho | contenido | planificada |
+| 03-04 | Hart y el concepto de Derecho como reglas | contenido | planificada |
+| 03-05 | Realismo jurídico y estudio empírico del Derecho | contenido | planificada |
+| 03-06 | El problema de la justicia en el Derecho | contenido | planificada |
+| 03-07 | Neoconstitucionalismo y la teoría de Dworkin | contenido | planificada |
+| 03-08 | Principios y reglas: la teoría de Alexy | contenido | planificada |
+| 03-09 | Teorías del fundamento de los derechos humanos | contenido | planificada |
+| 03-10 | Derecho y poder: perspectivas críticas | contenido | planificada |
+| 03-11 | Derecho y sociedad: enfoque sociológico del Derecho | contenido | planificada |
+| 03-12 | Eficacia, obediencia al Derecho y objeción de conciencia | contenido | planificada |
+| 03-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 03-14 | Evaluación aplicada | cierre | planificada |
+| 03-15 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -213,8 +213,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0050. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0051, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 03-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 03-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

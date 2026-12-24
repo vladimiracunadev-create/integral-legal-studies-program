@@ -16,7 +16,7 @@
 
 ![Módulo 12](../../assets/modulos/modulo-12.svg)
 
-**Bloque B · Derecho público** · 24 clases (21 de contenido y 3 de cierre) · Clases 0180–0203 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 24 clases (21 de contenido y 3 de cierre) · Clases 12-01–12-24 · Jurisdicción principal: Chile
 
 [← Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 13 →](modulo-13.md)
 
@@ -52,78 +52,78 @@ Ten un esquema simple a mano con los tres poderes y sus relaciones. Cuando se me
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0180"></a>
-- **0180 · Separación de funciones y órganos del Estado** — Explica cómo se reparten las funciones de gobernar, legislar y juzgar y qué es un órgano del Estado.  
-  <sub>[← 0179](modulo-11.md#clase-0179) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0181 →](#clase-0181)</sub>
-<a id="clase-0181"></a>
-- **0181 · Presidente de la República: elección y atribuciones** — Estudia cómo se elige al Presidente y cuáles son sus atribuciones como jefe de Estado y de Gobierno.  
-  <sub>[← 0180](#clase-0180) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0182 →](#clase-0182)</sub>
-<a id="clase-0182"></a>
-- **0182 · Ministros de Estado y gabinete** — Explica qué son los ministros, cómo se organiza el gabinete y qué responsabilidades asumen.  
-  <sub>[← 0181](#clase-0181) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0183 →](#clase-0183)</sub>
-<a id="clase-0183"></a>
-- **0183 · Potestad reglamentaria y decretos** — Enseña la potestad reglamentaria y cómo se dictan decretos, con la diferencia entre ley y reglamento.  
-  <sub>[← 0182](#clase-0182) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0184 →](#clase-0184)</sub>
-<a id="clase-0184"></a>
-- **0184 · Composición y funcionamiento del Congreso Nacional** — Describe cómo se compone el Congreso Nacional y cómo funcionan sus dos cámaras, comisiones y sesiones.  
-  <sub>[← 0183](#clase-0183) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0185 →](#clase-0185)</sub>
-<a id="clase-0185"></a>
-- **0185 · Estatuto parlamentario: inviolabilidad y fuero** — Estudia las garantías parlamentarias como la inviolabilidad y el fuero, y por qué existen y qué límites tienen.  
-  <sub>[← 0184](#clase-0184) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0186 →](#clase-0186)</sub>
-<a id="clase-0186"></a>
-- **0186 · Atribuciones exclusivas de la Cámara y del Senado** — Compara las atribuciones exclusivas de la Cámara de Diputadas y Diputados y las del Senado.  
-  <sub>[← 0185](#clase-0185) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0187 →](#clase-0187)</sub>
-<a id="clase-0187"></a>
-- **0187 · Fiscalización parlamentaria y comisiones investigadoras** — Explica la fiscalización parlamentaria y el funcionamiento de las comisiones investigadoras, y qué pueden y qué no pueden hacer.  
-  <sub>[← 0186](#clase-0186) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0188 →](#clase-0188)</sub>
-<a id="clase-0188"></a>
-- **0188 · Materias de ley y jerarquía de las leyes** — Enseña qué materias deben regularse por ley y cómo se ordenan los distintos tipos de leyes por jerarquía.  
-  <sub>[← 0187](#clase-0187) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0189 →](#clase-0189)</sub>
-<a id="clase-0189"></a>
-- **0189 · Iniciativa, tramitación y urgencias legislativas** — Recorre el camino de un proyecto: quién puede presentarlo, cómo se tramita y qué significan las urgencias.  
-  <sub>[← 0188](#clase-0188) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0190 →](#clase-0190)</sub>
-<a id="clase-0190"></a>
-- **0190 · Ley de Presupuestos y administración financiera del Estado** — Explica cómo se prepara y aprueba la ley de presupuestos y cómo se administran los recursos del Estado.  
-  <sub>[← 0189](#clase-0189) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0191 →](#clase-0191)</sub>
-<a id="clase-0191"></a>
-- **0191 · Veto y promulgación de la ley** — Estudia el veto presidencial y la promulgación, y cómo termina el camino de una ley.  
-  <sub>[← 0190](#clase-0190) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0192 →](#clase-0192)</sub>
-<a id="clase-0192"></a>
-- **0192 · Acusación constitucional** — Explica la acusación constitucional, a quién se dirige, qué trámite sigue y qué consecuencias puede tener.  
-  <sub>[← 0191](#clase-0191) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0193 →](#clase-0193)</sub>
-<a id="clase-0193"></a>
-- **0193 · Poder Judicial y órganos autónomos del Estado** — Presenta el Poder Judicial y los órganos autónomos del Estado, y explica por qué se les protege de la influencia política.  
-  <sub>[← 0192](#clase-0192) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0194 →](#clase-0194)</sub>
-<a id="clase-0194"></a>
-- **0194 · Gobierno y administración regional** — Describe el gobierno y la administración regional, y cómo se reparten las tareas entre las autoridades regionales.  
-  <sub>[← 0193](#clase-0193) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0195 →](#clase-0195)</sub>
-<a id="clase-0195"></a>
-- **0195 · Audiencias en comisiones legislativas: exposición de expertos y comparecencias** — Enseña a exponer ante comisiones legislativas y a comparecer ante ellas, con cuidado en el lenguaje y en el uso de las fuentes.  
-  <sub>[← 0194](#clase-0194) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0196 →](#clase-0196)</sub>
-<a id="clase-0196"></a>
-- **0196 · Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción** — Compara las vías de remoción de magistrados, incluida la acusación constitucional, y las garantías de la independencia judicial.  
-  <sub>[← 0195](#clase-0195) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0197 →](#clase-0197)</sub>
-<a id="clase-0197"></a>
-- **0197 · Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades** — Explica qué es el abuso de atribuciones, qué controles existen y qué responsabilidades puede acarrear para autoridades.  
-  <sub>[← 0196](#clase-0196) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0198 →](#clase-0198)</sub>
-<a id="clase-0198"></a>
-- **0198 · Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional** — Compara modelos de juicio político con la acusación constitucional chilena para entender semejanzas y diferencias.  
-  <sub>[← 0197](#clase-0197) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0199 →](#clase-0199)</sub>
-<a id="clase-0199"></a>
-- **0199 · Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor** — Estudia el rol del Senado en los nombramientos de alto nivel y cómo ese control equilibra el poder del Presidente.  
-  <sub>[← 0198](#clase-0198) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0200 →](#clase-0200)</sub>
-<a id="clase-0200"></a>
-- **0200 · Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas** — Revisa los regímenes especiales para zonas extremas, insulares y rezagadas y por qué se justifica un trato territorial distinto.  
-  <sub>[← 0199](#clase-0199) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0201 →](#clase-0201)</sub>
-<a id="clase-0201"></a>
-- **0201 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0200](#clase-0200) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0202 →](#clase-0202)</sub>
-<a id="clase-0202"></a>
-- **0202 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0201](#clase-0201) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0203 →](#clase-0203)</sub>
-<a id="clase-0203"></a>
-- **0203 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0202](#clase-0202) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [0204 →](modulo-13.md#clase-0204)</sub>
+<a id="clase-12-01"></a>
+- **12-01 · Separación de funciones y órganos del Estado** — Explica cómo se reparten las funciones de gobernar, legislar y juzgar y qué es un órgano del Estado.  
+  <sub>[← 11-14](modulo-11.md#clase-11-14) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-02 →](#clase-12-02)</sub>
+<a id="clase-12-02"></a>
+- **12-02 · Presidente de la República: elección y atribuciones** — Estudia cómo se elige al Presidente y cuáles son sus atribuciones como jefe de Estado y de Gobierno.  
+  <sub>[← 12-01](#clase-12-01) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-03 →](#clase-12-03)</sub>
+<a id="clase-12-03"></a>
+- **12-03 · Ministros de Estado y gabinete** — Explica qué son los ministros, cómo se organiza el gabinete y qué responsabilidades asumen.  
+  <sub>[← 12-02](#clase-12-02) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-04 →](#clase-12-04)</sub>
+<a id="clase-12-04"></a>
+- **12-04 · Potestad reglamentaria y decretos** — Enseña la potestad reglamentaria y cómo se dictan decretos, con la diferencia entre ley y reglamento.  
+  <sub>[← 12-03](#clase-12-03) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-05 →](#clase-12-05)</sub>
+<a id="clase-12-05"></a>
+- **12-05 · Composición y funcionamiento del Congreso Nacional** — Describe cómo se compone el Congreso Nacional y cómo funcionan sus dos cámaras, comisiones y sesiones.  
+  <sub>[← 12-04](#clase-12-04) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-06 →](#clase-12-06)</sub>
+<a id="clase-12-06"></a>
+- **12-06 · Estatuto parlamentario: inviolabilidad y fuero** — Estudia las garantías parlamentarias como la inviolabilidad y el fuero, y por qué existen y qué límites tienen.  
+  <sub>[← 12-05](#clase-12-05) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-07 →](#clase-12-07)</sub>
+<a id="clase-12-07"></a>
+- **12-07 · Atribuciones exclusivas de la Cámara y del Senado** — Compara las atribuciones exclusivas de la Cámara de Diputadas y Diputados y las del Senado.  
+  <sub>[← 12-06](#clase-12-06) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-08 →](#clase-12-08)</sub>
+<a id="clase-12-08"></a>
+- **12-08 · Fiscalización parlamentaria y comisiones investigadoras** — Explica la fiscalización parlamentaria y el funcionamiento de las comisiones investigadoras, y qué pueden y qué no pueden hacer.  
+  <sub>[← 12-07](#clase-12-07) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-09 →](#clase-12-09)</sub>
+<a id="clase-12-09"></a>
+- **12-09 · Materias de ley y jerarquía de las leyes** — Enseña qué materias deben regularse por ley y cómo se ordenan los distintos tipos de leyes por jerarquía.  
+  <sub>[← 12-08](#clase-12-08) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-10 →](#clase-12-10)</sub>
+<a id="clase-12-10"></a>
+- **12-10 · Iniciativa, tramitación y urgencias legislativas** — Recorre el camino de un proyecto: quién puede presentarlo, cómo se tramita y qué significan las urgencias.  
+  <sub>[← 12-09](#clase-12-09) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-11 →](#clase-12-11)</sub>
+<a id="clase-12-11"></a>
+- **12-11 · Ley de Presupuestos y administración financiera del Estado** — Explica cómo se prepara y aprueba la ley de presupuestos y cómo se administran los recursos del Estado.  
+  <sub>[← 12-10](#clase-12-10) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-12 →](#clase-12-12)</sub>
+<a id="clase-12-12"></a>
+- **12-12 · Veto y promulgación de la ley** — Estudia el veto presidencial y la promulgación, y cómo termina el camino de una ley.  
+  <sub>[← 12-11](#clase-12-11) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-13 →](#clase-12-13)</sub>
+<a id="clase-12-13"></a>
+- **12-13 · Acusación constitucional** — Explica la acusación constitucional, a quién se dirige, qué trámite sigue y qué consecuencias puede tener.  
+  <sub>[← 12-12](#clase-12-12) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-14 →](#clase-12-14)</sub>
+<a id="clase-12-14"></a>
+- **12-14 · Poder Judicial y órganos autónomos del Estado** — Presenta el Poder Judicial y los órganos autónomos del Estado, y explica por qué se les protege de la influencia política.  
+  <sub>[← 12-13](#clase-12-13) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-15 →](#clase-12-15)</sub>
+<a id="clase-12-15"></a>
+- **12-15 · Gobierno y administración regional** — Describe el gobierno y la administración regional, y cómo se reparten las tareas entre las autoridades regionales.  
+  <sub>[← 12-14](#clase-12-14) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-16 →](#clase-12-16)</sub>
+<a id="clase-12-16"></a>
+- **12-16 · Audiencias en comisiones legislativas: exposición de expertos y comparecencias** — Enseña a exponer ante comisiones legislativas y a comparecer ante ellas, con cuidado en el lenguaje y en el uso de las fuentes.  
+  <sub>[← 12-15](#clase-12-15) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-17 →](#clase-12-17)</sub>
+<a id="clase-12-17"></a>
+- **12-17 · Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción** — Compara las vías de remoción de magistrados, incluida la acusación constitucional, y las garantías de la independencia judicial.  
+  <sub>[← 12-16](#clase-12-16) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-18 →](#clase-12-18)</sub>
+<a id="clase-12-18"></a>
+- **12-18 · Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades** — Explica qué es el abuso de atribuciones, qué controles existen y qué responsabilidades puede acarrear para autoridades.  
+  <sub>[← 12-17](#clase-12-17) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-19 →](#clase-12-19)</sub>
+<a id="clase-12-19"></a>
+- **12-19 · Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional** — Compara modelos de juicio político con la acusación constitucional chilena para entender semejanzas y diferencias.  
+  <sub>[← 12-18](#clase-12-18) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-20 →](#clase-12-20)</sub>
+<a id="clase-12-20"></a>
+- **12-20 · Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor** — Estudia el rol del Senado en los nombramientos de alto nivel y cómo ese control equilibra el poder del Presidente.  
+  <sub>[← 12-19](#clase-12-19) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-21 →](#clase-12-21)</sub>
+<a id="clase-12-21"></a>
+- **12-21 · Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas** — Revisa los regímenes especiales para zonas extremas, insulares y rezagadas y por qué se justifica un trato territorial distinto.  
+  <sub>[← 12-20](#clase-12-20) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-22 →](#clase-12-22)</sub>
+<a id="clase-12-22"></a>
+- **12-22 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 12-21](#clase-12-21) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-23 →](#clase-12-23)</sub>
+<a id="clase-12-23"></a>
+- **12-23 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 12-22](#clase-12-22) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [12-24 →](#clase-12-24)</sub>
+<a id="clase-12-24"></a>
+- **12-24 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 12-23](#clase-12-23) · [⬆ Módulo 12](modulo-12.md) · [📘 Bloque B](../bloques/B/README.md) · [13-01 →](modulo-13.md#clase-13-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -200,30 +200,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0180 | Separación de funciones y órganos del Estado | contenido | planificada |
-| 0181 | Presidente de la República: elección y atribuciones | contenido | planificada |
-| 0182 | Ministros de Estado y gabinete | contenido | planificada |
-| 0183 | Potestad reglamentaria y decretos | contenido | planificada |
-| 0184 | Composición y funcionamiento del Congreso Nacional | contenido | planificada |
-| 0185 | Estatuto parlamentario: inviolabilidad y fuero | contenido | planificada |
-| 0186 | Atribuciones exclusivas de la Cámara y del Senado | contenido | planificada |
-| 0187 | Fiscalización parlamentaria y comisiones investigadoras | contenido | planificada |
-| 0188 | Materias de ley y jerarquía de las leyes | contenido | planificada |
-| 0189 | Iniciativa, tramitación y urgencias legislativas | contenido | planificada |
-| 0190 | Ley de Presupuestos y administración financiera del Estado | contenido | planificada |
-| 0191 | Veto y promulgación de la ley | contenido | planificada |
-| 0192 | Acusación constitucional | contenido | planificada |
-| 0193 | Poder Judicial y órganos autónomos del Estado | contenido | planificada |
-| 0194 | Gobierno y administración regional | contenido | planificada |
-| 0195 | Audiencias en comisiones legislativas: exposición de expertos y comparecencias | contenido | planificada |
-| 0196 | Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción | contenido | planificada |
-| 0197 | Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades | contenido | planificada |
-| 0198 | Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional | contenido | planificada |
-| 0199 | Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor | contenido | planificada |
-| 0200 | Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas | contenido | planificada |
-| 0201 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0202 | Evaluación aplicada | cierre | planificada |
-| 0203 | Integración y control de vigencia | cierre | planificada |
+| 12-01 | Separación de funciones y órganos del Estado | contenido | planificada |
+| 12-02 | Presidente de la República: elección y atribuciones | contenido | planificada |
+| 12-03 | Ministros de Estado y gabinete | contenido | planificada |
+| 12-04 | Potestad reglamentaria y decretos | contenido | planificada |
+| 12-05 | Composición y funcionamiento del Congreso Nacional | contenido | planificada |
+| 12-06 | Estatuto parlamentario: inviolabilidad y fuero | contenido | planificada |
+| 12-07 | Atribuciones exclusivas de la Cámara y del Senado | contenido | planificada |
+| 12-08 | Fiscalización parlamentaria y comisiones investigadoras | contenido | planificada |
+| 12-09 | Materias de ley y jerarquía de las leyes | contenido | planificada |
+| 12-10 | Iniciativa, tramitación y urgencias legislativas | contenido | planificada |
+| 12-11 | Ley de Presupuestos y administración financiera del Estado | contenido | planificada |
+| 12-12 | Veto y promulgación de la ley | contenido | planificada |
+| 12-13 | Acusación constitucional | contenido | planificada |
+| 12-14 | Poder Judicial y órganos autónomos del Estado | contenido | planificada |
+| 12-15 | Gobierno y administración regional | contenido | planificada |
+| 12-16 | Audiencias en comisiones legislativas: exposición de expertos y comparecencias | contenido | planificada |
+| 12-17 | Responsabilidad de los magistrados: acusación constitucional y otras vías de remoción | contenido | planificada |
+| 12-18 | Abuso de atribuciones de autoridades del Ejecutivo y del Congreso: controles y responsabilidades | contenido | planificada |
+| 12-19 | Juicio político y responsabilidad política de ministros: modelos comparados y contraste con la acusación constitucional | contenido | planificada |
+| 12-20 | Control político de los nombramientos de alto nivel por el Senado: tribunales superiores, Fiscal Nacional y Contralor | contenido | planificada |
+| 12-21 | Regímenes territoriales especiales: zonas extremas, territorios insulares y zonas rezagadas | contenido | planificada |
+| 12-22 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 12-23 | Evaluación aplicada | cierre | planificada |
+| 12-24 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -272,8 +272,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0201. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0202, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 12-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 12-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

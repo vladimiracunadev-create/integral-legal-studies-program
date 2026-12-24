@@ -16,7 +16,7 @@
 
 ![Módulo 20](../../assets/modulos/modulo-20.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 30 clases (27 de contenido y 3 de cierre) · Clases 0347–0376 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 30 clases (27 de contenido y 3 de cierre) · Clases 20-01–20-30 · Jurisdicción principal: Chile
 
 [← Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 21 →](modulo-21.md)
 
@@ -52,96 +52,96 @@ Un hábito útil: lee cualquier contrato FICTICIO que se te entregue con tres co
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0347"></a>
-- **0347 · Concepto y clasificación de los contratos** — Presenta qué es un contrato y cómo se clasifican. Sirve como mapa para ubicar cada figura posterior.  
-  <sub>[← 0346](modulo-19.md#clase-0346) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0348 →](#clase-0348)</sub>
-<a id="clase-0348"></a>
-- **0348 · Contratos atípicos, mixtos y buena fe contractual** — Explica los contratos no regulados expresamente y los que combinan elementos. Se explica el papel de la buena fe al interpretarlos.  
-  <sub>[← 0347](#clase-0347) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0349 →](#clase-0349)</sub>
-<a id="clase-0349"></a>
-- **0349 · Principios: autonomía de la voluntad y fuerza obligatoria** — Presenta los principios que guían los contratos y sus límites. Sirve para entender por qué el contrato obliga como ley entre las partes, salvo excepciones.  
-  <sub>[← 0348](#clase-0348) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0350 →](#clase-0350)</sub>
-<a id="clase-0350"></a>
-- **0350 · Formación del consentimiento: oferta y aceptación** — Explica cómo se perfecciona el acuerdo, y qué papel cumplen la propuesta y la aceptación. Se ven ejemplos FICTICIOS de acuerdos por escrito y por mensajes.  
-  <sub>[← 0349](#clase-0349) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0351 →](#clase-0351)</sub>
-<a id="clase-0351"></a>
-- **0351 · Responsabilidad precontractual y contratación electrónica** — Explica cuándo se responde por romper una negociación y cómo se contrata por medios electrónicos.  
-  <sub>[← 0350](#clase-0350) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0352 →](#clase-0352)</sub>
-<a id="clase-0352"></a>
-- **0352 · Efectos del contrato y efecto relativo** — Explica quiénes quedan obligados por un contrato y cómo los terceros pueden verse afectados. Sirve para ver los límites del contrato.  
-  <sub>[← 0351](#clase-0351) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0353 →](#clase-0353)</sub>
-<a id="clase-0353"></a>
-- **0353 · Imprevisión y revisión del contrato por cambio de circunstancias** — Presenta cuándo puede modificarse un contrato por hechos sobrevenidos. Se analizan las posiciones doctrinarias, citadas desde fuentes verificables.  
-  <sub>[← 0352](#clase-0352) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0354 →](#clase-0354)</sub>
-<a id="clase-0354"></a>
-- **0354 · Contratos preparatorios: la promesa** — Explica el compromiso previo de celebrar un contrato futuro y sus requisitos. Se ilustra con una promesa FICTICIA de compraventa.  
-  <sub>[← 0353](#clase-0353) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0355 →](#clase-0355)</sub>
-<a id="clase-0355"></a>
-- **0355 · Resolución por incumplimiento y excepción de contrato no cumplido** — Explica cuándo una parte puede dar por terminado el contrato por incumplimiento ajeno y cuándo puede negarse a cumplir. Sirve para estructurar reclamos.  
-  <sub>[← 0354](#clase-0354) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0356 →](#clase-0356)</sub>
-<a id="clase-0356"></a>
-- **0356 · Compraventa: elementos y obligaciones de las partes** — Presenta cómo se compra y se vende, qué debe cada parte y cómo se transfiere la propiedad. Se ve un ejemplo FICTICIO de venta de un bien mueble.  
-  <sub>[← 0355](#clase-0355) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0357 →](#clase-0357)</sub>
-<a id="clase-0357"></a>
-- **0357 · Compraventa: saneamiento y vicios redhibitorios** — Explica cuándo responde el vendedor por defectos ocultos de la cosa o por perder el comprador la cosa vendida, y qué acciones tiene el comprador.  
-  <sub>[← 0356](#clase-0356) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0358 →](#clase-0358)</sub>
-<a id="clase-0358"></a>
-- **0358 · Pactos accesorios a la compraventa** — Presenta cláusulas que pueden agregarse a la venta y sus efectos. Se analizan con ejemplos FICTICIOS de pactos comunes.  
-  <sub>[← 0357](#clase-0357) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0359 →](#clase-0359)</sub>
-<a id="clase-0359"></a>
-- **0359 · Lesión enorme y rescisión por lesión** — Explica la desproporción grave de precio y cuáles son sus consecuencias. Los umbrales se verifican en la fuente oficial.  
-  <sub>[← 0358](#clase-0358) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0360 →](#clase-0360)</sub>
-<a id="clase-0360"></a>
-- **0360 · Permuta y cesión de derechos** — Explica el intercambio de cosas y la transmisión de derechos y sus reglas. Sirve para distinguirlos de la compraventa.  
-  <sub>[← 0359](#clase-0359) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0361 →](#clase-0361)</sub>
-<a id="clase-0361"></a>
-- **0361 · Arrendamiento de cosas** — Presenta el contrato por el cual se usa una cosa a cambio de renta y las obligaciones de ambas partes.  
-  <sub>[← 0360](#clase-0360) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0362 →](#clase-0362)</sub>
-<a id="clase-0362"></a>
-- **0362 · Arrendamiento de predios urbanos: renta, plazo y término** — Explica las reglas especiales sobre renta, duración y término del arrendamiento de inmuebles urbanos.  
-  <sub>[← 0361](#clase-0361) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0363 →](#clase-0363)</sub>
-<a id="clase-0363"></a>
-- **0363 · Arrendamiento de servicios y contrato de obra** — Presenta el contrato de servicios y el de obra, y cómo se diferencian. Sirve para encuadrar acuerdos con proveedores y contratistas.  
-  <sub>[← 0362](#clase-0362) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0364 →](#clase-0364)</sub>
-<a id="clase-0364"></a>
-- **0364 · Mandato civil** — Explica cómo una persona encarga a otra gestionar asuntos en su nombre y qué responsabilidades surgen. Se compara con la representación.  
-  <sub>[← 0363](#clase-0363) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0365 →](#clase-0365)</sub>
-<a id="clase-0365"></a>
-- **0365 · Mutuo y comodato** — Distingue el préstamo de dinero u otras cosas consumibles del préstamo de uso.  
-  <sub>[← 0364](#clase-0364) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0366 →](#clase-0366)</sub>
-<a id="clase-0366"></a>
-- **0366 · Depósito y secuestro** — Presenta los contratos en que se guarda algo ajeno y cuándo interviene la justicia. Se explican las obligaciones de custodia.  
-  <sub>[← 0365](#clase-0365) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0367 →](#clase-0367)</sub>
-<a id="clase-0367"></a>
-- **0367 · Fianza** — Explica cómo una persona garantiza la deuda de otra, qué derechos y obligaciones tienen fiador, deudor y acreedor y cómo se extingue la fianza. Se distingue del aval de los documentos de crédito, que es otra figura.  
-  <sub>[← 0366](#clase-0366) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0368 →](#clase-0368)</sub>
-<a id="clase-0368"></a>
-- **0368 · Prenda e hipoteca** — Estudia la prenda y la hipoteca como contratos: cómo se celebran, qué formalidades exigen y qué obligaciones generan entre quien da la garantía y el acreedor. Su efecto como derecho real sobre el bien se estudia en el módulo de derechos reales.  
-  <sub>[← 0367](#clase-0367) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0369 →](#clase-0369)</sub>
-<a id="clase-0369"></a>
-- **0369 · Contrato de transacción** — Explica cómo las partes terminan o evitan un conflicto con concesiones mutuas. Sirve para entender sus efectos y límites.  
-  <sub>[← 0368](#clase-0368) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0370 →](#clase-0370)</sub>
-<a id="clase-0370"></a>
-- **0370 · Sociedad civil** — Presenta el contrato por el cual varias personas aportan algo para obtener provecho común. Sirve para distinguirlo de figuras comerciales.  
-  <sub>[← 0369](#clase-0369) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0371 →](#clase-0371)</sub>
-<a id="clase-0371"></a>
-- **0371 · Renta vitalicia y juegos de azar** — Explica estos contratos aleatorios y las limitaciones que impone el Derecho. Se muestran ejemplos FICTICIOS sencillos.  
-  <sub>[← 0370](#clase-0370) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0372 →](#clase-0372)</sub>
-<a id="clase-0372"></a>
-- **0372 · Donación entre vivos** — Explica el regalo en vida, sus formalidades y sus reglas de revocación. Los requisitos se verifican en la fuente oficial.  
-  <sub>[← 0371](#clase-0371) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0373 →](#clase-0373)</sub>
-<a id="clase-0373"></a>
-- **0373 · Contratos de adhesión y protección del consumidor** — Presenta contratos con cláusulas predispuestas y cómo se protege a quien contrata.  
-  <sub>[← 0372](#clase-0372) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0374 →](#clase-0374)</sub>
-<a id="clase-0374"></a>
-- **0374 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0373](#clase-0373) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0375 →](#clase-0375)</sub>
-<a id="clase-0375"></a>
-- **0375 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0374](#clase-0374) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0376 →](#clase-0376)</sub>
-<a id="clase-0376"></a>
-- **0376 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0375](#clase-0375) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [0377 →](modulo-21.md#clase-0377)</sub>
+<a id="clase-20-01"></a>
+- **20-01 · Concepto y clasificación de los contratos** — Presenta qué es un contrato y cómo se clasifican. Sirve como mapa para ubicar cada figura posterior.  
+  <sub>[← 19-27](modulo-19.md#clase-19-27) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-02 →](#clase-20-02)</sub>
+<a id="clase-20-02"></a>
+- **20-02 · Contratos atípicos, mixtos y buena fe contractual** — Explica los contratos no regulados expresamente y los que combinan elementos. Se explica el papel de la buena fe al interpretarlos.  
+  <sub>[← 20-01](#clase-20-01) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-03 →](#clase-20-03)</sub>
+<a id="clase-20-03"></a>
+- **20-03 · Principios: autonomía de la voluntad y fuerza obligatoria** — Presenta los principios que guían los contratos y sus límites. Sirve para entender por qué el contrato obliga como ley entre las partes, salvo excepciones.  
+  <sub>[← 20-02](#clase-20-02) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-04 →](#clase-20-04)</sub>
+<a id="clase-20-04"></a>
+- **20-04 · Formación del consentimiento: oferta y aceptación** — Explica cómo se perfecciona el acuerdo, y qué papel cumplen la propuesta y la aceptación. Se ven ejemplos FICTICIOS de acuerdos por escrito y por mensajes.  
+  <sub>[← 20-03](#clase-20-03) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-05 →](#clase-20-05)</sub>
+<a id="clase-20-05"></a>
+- **20-05 · Responsabilidad precontractual y contratación electrónica** — Explica cuándo se responde por romper una negociación y cómo se contrata por medios electrónicos.  
+  <sub>[← 20-04](#clase-20-04) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-06 →](#clase-20-06)</sub>
+<a id="clase-20-06"></a>
+- **20-06 · Efectos del contrato y efecto relativo** — Explica quiénes quedan obligados por un contrato y cómo los terceros pueden verse afectados. Sirve para ver los límites del contrato.  
+  <sub>[← 20-05](#clase-20-05) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-07 →](#clase-20-07)</sub>
+<a id="clase-20-07"></a>
+- **20-07 · Imprevisión y revisión del contrato por cambio de circunstancias** — Presenta cuándo puede modificarse un contrato por hechos sobrevenidos. Se analizan las posiciones doctrinarias, citadas desde fuentes verificables.  
+  <sub>[← 20-06](#clase-20-06) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-08 →](#clase-20-08)</sub>
+<a id="clase-20-08"></a>
+- **20-08 · Contratos preparatorios: la promesa** — Explica el compromiso previo de celebrar un contrato futuro y sus requisitos. Se ilustra con una promesa FICTICIA de compraventa.  
+  <sub>[← 20-07](#clase-20-07) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-09 →](#clase-20-09)</sub>
+<a id="clase-20-09"></a>
+- **20-09 · Resolución por incumplimiento y excepción de contrato no cumplido** — Explica cuándo una parte puede dar por terminado el contrato por incumplimiento ajeno y cuándo puede negarse a cumplir. Sirve para estructurar reclamos.  
+  <sub>[← 20-08](#clase-20-08) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-10 →](#clase-20-10)</sub>
+<a id="clase-20-10"></a>
+- **20-10 · Compraventa: elementos y obligaciones de las partes** — Presenta cómo se compra y se vende, qué debe cada parte y cómo se transfiere la propiedad. Se ve un ejemplo FICTICIO de venta de un bien mueble.  
+  <sub>[← 20-09](#clase-20-09) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-11 →](#clase-20-11)</sub>
+<a id="clase-20-11"></a>
+- **20-11 · Compraventa: saneamiento y vicios redhibitorios** — Explica cuándo responde el vendedor por defectos ocultos de la cosa o por perder el comprador la cosa vendida, y qué acciones tiene el comprador.  
+  <sub>[← 20-10](#clase-20-10) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-12 →](#clase-20-12)</sub>
+<a id="clase-20-12"></a>
+- **20-12 · Pactos accesorios a la compraventa** — Presenta cláusulas que pueden agregarse a la venta y sus efectos. Se analizan con ejemplos FICTICIOS de pactos comunes.  
+  <sub>[← 20-11](#clase-20-11) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-13 →](#clase-20-13)</sub>
+<a id="clase-20-13"></a>
+- **20-13 · Lesión enorme y rescisión por lesión** — Explica la desproporción grave de precio y cuáles son sus consecuencias. Los umbrales se verifican en la fuente oficial.  
+  <sub>[← 20-12](#clase-20-12) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-14 →](#clase-20-14)</sub>
+<a id="clase-20-14"></a>
+- **20-14 · Permuta y cesión de derechos** — Explica el intercambio de cosas y la transmisión de derechos y sus reglas. Sirve para distinguirlos de la compraventa.  
+  <sub>[← 20-13](#clase-20-13) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-15 →](#clase-20-15)</sub>
+<a id="clase-20-15"></a>
+- **20-15 · Arrendamiento de cosas** — Presenta el contrato por el cual se usa una cosa a cambio de renta y las obligaciones de ambas partes.  
+  <sub>[← 20-14](#clase-20-14) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-16 →](#clase-20-16)</sub>
+<a id="clase-20-16"></a>
+- **20-16 · Arrendamiento de predios urbanos: renta, plazo y término** — Explica las reglas especiales sobre renta, duración y término del arrendamiento de inmuebles urbanos.  
+  <sub>[← 20-15](#clase-20-15) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-17 →](#clase-20-17)</sub>
+<a id="clase-20-17"></a>
+- **20-17 · Arrendamiento de servicios y contrato de obra** — Presenta el contrato de servicios y el de obra, y cómo se diferencian. Sirve para encuadrar acuerdos con proveedores y contratistas.  
+  <sub>[← 20-16](#clase-20-16) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-18 →](#clase-20-18)</sub>
+<a id="clase-20-18"></a>
+- **20-18 · Mandato civil** — Explica cómo una persona encarga a otra gestionar asuntos en su nombre y qué responsabilidades surgen. Se compara con la representación.  
+  <sub>[← 20-17](#clase-20-17) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-19 →](#clase-20-19)</sub>
+<a id="clase-20-19"></a>
+- **20-19 · Mutuo y comodato** — Distingue el préstamo de dinero u otras cosas consumibles del préstamo de uso.  
+  <sub>[← 20-18](#clase-20-18) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-20 →](#clase-20-20)</sub>
+<a id="clase-20-20"></a>
+- **20-20 · Depósito y secuestro** — Presenta los contratos en que se guarda algo ajeno y cuándo interviene la justicia. Se explican las obligaciones de custodia.  
+  <sub>[← 20-19](#clase-20-19) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-21 →](#clase-20-21)</sub>
+<a id="clase-20-21"></a>
+- **20-21 · Fianza** — Explica cómo una persona garantiza la deuda de otra, qué derechos y obligaciones tienen fiador, deudor y acreedor y cómo se extingue la fianza. Se distingue del aval de los documentos de crédito, que es otra figura.  
+  <sub>[← 20-20](#clase-20-20) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-22 →](#clase-20-22)</sub>
+<a id="clase-20-22"></a>
+- **20-22 · Prenda e hipoteca** — Estudia la prenda y la hipoteca como contratos: cómo se celebran, qué formalidades exigen y qué obligaciones generan entre quien da la garantía y el acreedor. Su efecto como derecho real sobre el bien se estudia en el módulo de derechos reales.  
+  <sub>[← 20-21](#clase-20-21) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-23 →](#clase-20-23)</sub>
+<a id="clase-20-23"></a>
+- **20-23 · Contrato de transacción** — Explica cómo las partes terminan o evitan un conflicto con concesiones mutuas. Sirve para entender sus efectos y límites.  
+  <sub>[← 20-22](#clase-20-22) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-24 →](#clase-20-24)</sub>
+<a id="clase-20-24"></a>
+- **20-24 · Sociedad civil** — Presenta el contrato por el cual varias personas aportan algo para obtener provecho común. Sirve para distinguirlo de figuras comerciales.  
+  <sub>[← 20-23](#clase-20-23) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-25 →](#clase-20-25)</sub>
+<a id="clase-20-25"></a>
+- **20-25 · Renta vitalicia y juegos de azar** — Explica estos contratos aleatorios y las limitaciones que impone el Derecho. Se muestran ejemplos FICTICIOS sencillos.  
+  <sub>[← 20-24](#clase-20-24) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-26 →](#clase-20-26)</sub>
+<a id="clase-20-26"></a>
+- **20-26 · Donación entre vivos** — Explica el regalo en vida, sus formalidades y sus reglas de revocación. Los requisitos se verifican en la fuente oficial.  
+  <sub>[← 20-25](#clase-20-25) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-27 →](#clase-20-27)</sub>
+<a id="clase-20-27"></a>
+- **20-27 · Contratos de adhesión y protección del consumidor** — Presenta contratos con cláusulas predispuestas y cómo se protege a quien contrata.  
+  <sub>[← 20-26](#clase-20-26) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-28 →](#clase-20-28)</sub>
+<a id="clase-20-28"></a>
+- **20-28 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 20-27](#clase-20-27) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-29 →](#clase-20-29)</sub>
+<a id="clase-20-29"></a>
+- **20-29 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 20-28](#clase-20-28) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-30 →](#clase-20-30)</sub>
+<a id="clase-20-30"></a>
+- **20-30 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 20-29](#clase-20-29) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [21-01 →](modulo-21.md#clase-21-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -218,36 +218,36 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0347 | Concepto y clasificación de los contratos | contenido | planificada |
-| 0348 | Contratos atípicos, mixtos y buena fe contractual | contenido | planificada |
-| 0349 | Principios: autonomía de la voluntad y fuerza obligatoria | contenido | planificada |
-| 0350 | Formación del consentimiento: oferta y aceptación | contenido | planificada |
-| 0351 | Responsabilidad precontractual y contratación electrónica | contenido | planificada |
-| 0352 | Efectos del contrato y efecto relativo | contenido | planificada |
-| 0353 | Imprevisión y revisión del contrato por cambio de circunstancias | contenido | planificada |
-| 0354 | Contratos preparatorios: la promesa | contenido | planificada |
-| 0355 | Resolución por incumplimiento y excepción de contrato no cumplido | contenido | planificada |
-| 0356 | Compraventa: elementos y obligaciones de las partes | contenido | planificada |
-| 0357 | Compraventa: saneamiento y vicios redhibitorios | contenido | planificada |
-| 0358 | Pactos accesorios a la compraventa | contenido | planificada |
-| 0359 | Lesión enorme y rescisión por lesión | contenido | planificada |
-| 0360 | Permuta y cesión de derechos | contenido | planificada |
-| 0361 | Arrendamiento de cosas | contenido | planificada |
-| 0362 | Arrendamiento de predios urbanos: renta, plazo y término | contenido | planificada |
-| 0363 | Arrendamiento de servicios y contrato de obra | contenido | planificada |
-| 0364 | Mandato civil | contenido | planificada |
-| 0365 | Mutuo y comodato | contenido | planificada |
-| 0366 | Depósito y secuestro | contenido | planificada |
-| 0367 | Fianza | contenido | planificada |
-| 0368 | Prenda e hipoteca | contenido | planificada |
-| 0369 | Contrato de transacción | contenido | planificada |
-| 0370 | Sociedad civil | contenido | planificada |
-| 0371 | Renta vitalicia y juegos de azar | contenido | planificada |
-| 0372 | Donación entre vivos | contenido | planificada |
-| 0373 | Contratos de adhesión y protección del consumidor | contenido | planificada |
-| 0374 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0375 | Evaluación aplicada | cierre | planificada |
-| 0376 | Integración y control de vigencia | cierre | planificada |
+| 20-01 | Concepto y clasificación de los contratos | contenido | planificada |
+| 20-02 | Contratos atípicos, mixtos y buena fe contractual | contenido | planificada |
+| 20-03 | Principios: autonomía de la voluntad y fuerza obligatoria | contenido | planificada |
+| 20-04 | Formación del consentimiento: oferta y aceptación | contenido | planificada |
+| 20-05 | Responsabilidad precontractual y contratación electrónica | contenido | planificada |
+| 20-06 | Efectos del contrato y efecto relativo | contenido | planificada |
+| 20-07 | Imprevisión y revisión del contrato por cambio de circunstancias | contenido | planificada |
+| 20-08 | Contratos preparatorios: la promesa | contenido | planificada |
+| 20-09 | Resolución por incumplimiento y excepción de contrato no cumplido | contenido | planificada |
+| 20-10 | Compraventa: elementos y obligaciones de las partes | contenido | planificada |
+| 20-11 | Compraventa: saneamiento y vicios redhibitorios | contenido | planificada |
+| 20-12 | Pactos accesorios a la compraventa | contenido | planificada |
+| 20-13 | Lesión enorme y rescisión por lesión | contenido | planificada |
+| 20-14 | Permuta y cesión de derechos | contenido | planificada |
+| 20-15 | Arrendamiento de cosas | contenido | planificada |
+| 20-16 | Arrendamiento de predios urbanos: renta, plazo y término | contenido | planificada |
+| 20-17 | Arrendamiento de servicios y contrato de obra | contenido | planificada |
+| 20-18 | Mandato civil | contenido | planificada |
+| 20-19 | Mutuo y comodato | contenido | planificada |
+| 20-20 | Depósito y secuestro | contenido | planificada |
+| 20-21 | Fianza | contenido | planificada |
+| 20-22 | Prenda e hipoteca | contenido | planificada |
+| 20-23 | Contrato de transacción | contenido | planificada |
+| 20-24 | Sociedad civil | contenido | planificada |
+| 20-25 | Renta vitalicia y juegos de azar | contenido | planificada |
+| 20-26 | Donación entre vivos | contenido | planificada |
+| 20-27 | Contratos de adhesión y protección del consumidor | contenido | planificada |
+| 20-28 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 20-29 | Evaluación aplicada | cierre | planificada |
+| 20-30 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -339,8 +339,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0374. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0375, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 20-28. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 20-29, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

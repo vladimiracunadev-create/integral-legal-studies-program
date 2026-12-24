@@ -1,5 +1,5 @@
 ---
-clase: 0000
+clase: 00-00   # módulo-clase
 modulo: 00
 titulo: ""
 estado: planificada   # planificada | borrador | verificada | vigente

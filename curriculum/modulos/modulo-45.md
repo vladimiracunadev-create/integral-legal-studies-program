@@ -16,7 +16,7 @@
 
 ![Módulo 45](../../assets/modulos/modulo-45.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 0948–0964 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 17 clases (14 de contenido y 3 de cierre) · Clases 45-01–45-17 · Jurisdicción principal: Chile
 
 [← Módulo 44](modulo-44.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 46 →](modulo-46.md)
 
@@ -56,57 +56,57 @@ Los plazos, quórums y porcentajes exactos se verifican siempre en la norma vige
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0948"></a>
-- **0948 · Libertad sindical y estándares de la OIT** — Explica qué es la libertad sindical, qué estándares internacionales de la OIT la respaldan y por qué son la base de todo el derecho colectivo.  
-  <sub>[← 0947](modulo-44.md#clase-0947) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0949 →](#clase-0949)</sub>
-<a id="clase-0949"></a>
-- **0949 · Organizaciones sindicales: constitución y tipos** — Describe cómo se constituye un sindicato, qué tipos existen y qué funciones cumple cada uno en la empresa y fuera de ella.  
-  <sub>[← 0948](#clase-0948) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0950 →](#clase-0950)</sub>
-<a id="clase-0950"></a>
-- **0950 · Fuero sindical y protección de dirigentes** — Explica por qué ciertos dirigentes y trabajadores tienen protección especial frente al despido y cuáles son los límites de esa protección.  
-  <sub>[← 0949](#clase-0949) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0951 →](#clase-0951)</sub>
-<a id="clase-0951"></a>
-- **0951 · Prácticas antisindicales y desleales** — Enseña qué conductas del empleador o de otras personas atentan contra la libertad sindical o la buena fe de la negociación y cómo se denuncian.  
-  <sub>[← 0950](#clase-0950) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0952 →](#clase-0952)</sub>
-<a id="clase-0952"></a>
-- **0952 · Negociación colectiva: titulares y procedimiento reglado** — Presenta las reglas de la negociación colectiva reglada: quiénes pueden negociar, qué etapas tiene y qué ocurre si una parte se salta una de ellas.  
-  <sub>[← 0951](#clase-0951) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0953 →](#clase-0953)</sub>
-<a id="clase-0953"></a>
-- **0953 · Instrumento colectivo: contenido y efectos** — Explica qué contiene un contrato o convenio colectivo, a quiénes alcanza, cuánto dura y en qué se diferencia de un acuerdo individual.  
-  <sub>[← 0952](#clase-0952) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0954 →](#clase-0954)</sub>
-<a id="clase-0954"></a>
-- **0954 · Servicios mínimos y equipos de emergencia** — Describe qué son los servicios mínimos y los equipos de emergencia durante una huelga y por qué existen para proteger bienes y servicios esenciales.  
-  <sub>[← 0953](#clase-0953) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0955 →](#clase-0955)</sub>
-<a id="clase-0955"></a>
-- **0955 · Huelga: concepto, efectos y reemplazo** — Explica qué es la huelga, qué efectos tiene sobre los contratos y qué reglas existen sobre el reemplazo de trabajadores durante ella.  
-  <sub>[← 0954](#clase-0954) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0956 →](#clase-0956)</sub>
-<a id="clase-0956"></a>
-- **0956 · Negociación colectiva en el sector público y sus límites** — Enseña por qué el sector público negocia de manera distinta, qué límites impone el presupuesto y qué vías se usan en lugar de la negociación reglada.  
-  <sub>[← 0955](#clase-0955) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0957 →](#clase-0957)</sub>
-<a id="clase-0957"></a>
-- **0957 · Derecho colectivo comparado y diálogo social** — Presenta cómo otros países organizan el diálogo entre trabajadores, empleadores y Estado, para contrastar modelos con el chileno.  
-  <sub>[← 0956](#clase-0956) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0958 →](#clase-0958)</sub>
-<a id="clase-0958"></a>
-- **0958 · Mediación y conciliación en conflictos laborales** — Describe las vías de acuerdo que buscan evitar el conflicto abierto y el papel de quien facilita o propone bases de arreglo.  
-  <sub>[← 0957](#clase-0957) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0959 →](#clase-0959)</sub>
-<a id="clase-0959"></a>
-- **0959 · Negociación con organizaciones sindicales: preparación, mesa y acuerdos** — Enseña a preparar una negociación con un sindicato: definir objetivos, reunir información, estudiar la posición de la otra parte y registrar los acuerdos.  
-  <sub>[← 0958](#clase-0958) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0960 →](#clase-0960)</sub>
-<a id="clase-0960"></a>
-- **0960 · Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo** — Se enfoca en la conducción de las sesiones: orden de las propuestas, manejo de los tiempos y cierre del instrumento colectivo. Se distingue de la clase anterior, que trata la preparación estratégica.  
-  <sub>[← 0959](#clase-0959) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0961 →](#clase-0961)</sub>
-<a id="clase-0961"></a>
-- **0961 · Asambleas y reuniones sindicales: convocatoria, quórum y acta** — Explica cómo se convoca una asamblea sindical, qué quórum se requiere para decidir y cómo se levanta un acta que respalde lo acordado.  
-  <sub>[← 0960](#clase-0960) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0962 →](#clase-0962)</sub>
-<a id="clase-0962"></a>
-- **0962 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0961](#clase-0961) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0963 →](#clase-0963)</sub>
-<a id="clase-0963"></a>
-- **0963 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0962](#clase-0962) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0964 →](#clase-0964)</sub>
-<a id="clase-0964"></a>
-- **0964 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0963](#clase-0963) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [0965 →](modulo-46.md#clase-0965)</sub>
+<a id="clase-45-01"></a>
+- **45-01 · Libertad sindical y estándares de la OIT** — Explica qué es la libertad sindical, qué estándares internacionales de la OIT la respaldan y por qué son la base de todo el derecho colectivo.  
+  <sub>[← 44-32](modulo-44.md#clase-44-32) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-02 →](#clase-45-02)</sub>
+<a id="clase-45-02"></a>
+- **45-02 · Organizaciones sindicales: constitución y tipos** — Describe cómo se constituye un sindicato, qué tipos existen y qué funciones cumple cada uno en la empresa y fuera de ella.  
+  <sub>[← 45-01](#clase-45-01) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-03 →](#clase-45-03)</sub>
+<a id="clase-45-03"></a>
+- **45-03 · Fuero sindical y protección de dirigentes** — Explica por qué ciertos dirigentes y trabajadores tienen protección especial frente al despido y cuáles son los límites de esa protección.  
+  <sub>[← 45-02](#clase-45-02) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-04 →](#clase-45-04)</sub>
+<a id="clase-45-04"></a>
+- **45-04 · Prácticas antisindicales y desleales** — Enseña qué conductas del empleador o de otras personas atentan contra la libertad sindical o la buena fe de la negociación y cómo se denuncian.  
+  <sub>[← 45-03](#clase-45-03) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-05 →](#clase-45-05)</sub>
+<a id="clase-45-05"></a>
+- **45-05 · Negociación colectiva: titulares y procedimiento reglado** — Presenta las reglas de la negociación colectiva reglada: quiénes pueden negociar, qué etapas tiene y qué ocurre si una parte se salta una de ellas.  
+  <sub>[← 45-04](#clase-45-04) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-06 →](#clase-45-06)</sub>
+<a id="clase-45-06"></a>
+- **45-06 · Instrumento colectivo: contenido y efectos** — Explica qué contiene un contrato o convenio colectivo, a quiénes alcanza, cuánto dura y en qué se diferencia de un acuerdo individual.  
+  <sub>[← 45-05](#clase-45-05) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-07 →](#clase-45-07)</sub>
+<a id="clase-45-07"></a>
+- **45-07 · Servicios mínimos y equipos de emergencia** — Describe qué son los servicios mínimos y los equipos de emergencia durante una huelga y por qué existen para proteger bienes y servicios esenciales.  
+  <sub>[← 45-06](#clase-45-06) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-08 →](#clase-45-08)</sub>
+<a id="clase-45-08"></a>
+- **45-08 · Huelga: concepto, efectos y reemplazo** — Explica qué es la huelga, qué efectos tiene sobre los contratos y qué reglas existen sobre el reemplazo de trabajadores durante ella.  
+  <sub>[← 45-07](#clase-45-07) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-09 →](#clase-45-09)</sub>
+<a id="clase-45-09"></a>
+- **45-09 · Negociación colectiva en el sector público y sus límites** — Enseña por qué el sector público negocia de manera distinta, qué límites impone el presupuesto y qué vías se usan en lugar de la negociación reglada.  
+  <sub>[← 45-08](#clase-45-08) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-10 →](#clase-45-10)</sub>
+<a id="clase-45-10"></a>
+- **45-10 · Derecho colectivo comparado y diálogo social** — Presenta cómo otros países organizan el diálogo entre trabajadores, empleadores y Estado, para contrastar modelos con el chileno.  
+  <sub>[← 45-09](#clase-45-09) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-11 →](#clase-45-11)</sub>
+<a id="clase-45-11"></a>
+- **45-11 · Mediación y conciliación en conflictos laborales** — Describe las vías de acuerdo que buscan evitar el conflicto abierto y el papel de quien facilita o propone bases de arreglo.  
+  <sub>[← 45-10](#clase-45-10) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-12 →](#clase-45-12)</sub>
+<a id="clase-45-12"></a>
+- **45-12 · Negociación con organizaciones sindicales: preparación, mesa y acuerdos** — Enseña a preparar una negociación con un sindicato: definir objetivos, reunir información, estudiar la posición de la otra parte y registrar los acuerdos.  
+  <sub>[← 45-11](#clase-45-11) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-13 →](#clase-45-13)</sub>
+<a id="clase-45-13"></a>
+- **45-13 · Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo** — Se enfoca en la conducción de las sesiones: orden de las propuestas, manejo de los tiempos y cierre del instrumento colectivo. Se distingue de la clase anterior, que trata la preparación estratégica.  
+  <sub>[← 45-12](#clase-45-12) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-14 →](#clase-45-14)</sub>
+<a id="clase-45-14"></a>
+- **45-14 · Asambleas y reuniones sindicales: convocatoria, quórum y acta** — Explica cómo se convoca una asamblea sindical, qué quórum se requiere para decidir y cómo se levanta un acta que respalde lo acordado.  
+  <sub>[← 45-13](#clase-45-13) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-15 →](#clase-45-15)</sub>
+<a id="clase-45-15"></a>
+- **45-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 45-14](#clase-45-14) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-16 →](#clase-45-16)</sub>
+<a id="clase-45-16"></a>
+- **45-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 45-15](#clase-45-15) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [45-17 →](#clase-45-17)</sub>
+<a id="clase-45-17"></a>
+- **45-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 45-16](#clase-45-16) · [⬆ Módulo 45](modulo-45.md) · [📘 Bloque E](../bloques/E/README.md) · [46-01 →](modulo-46.md#clase-46-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -182,23 +182,23 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0948 | Libertad sindical y estándares de la OIT | contenido | planificada |
-| 0949 | Organizaciones sindicales: constitución y tipos | contenido | planificada |
-| 0950 | Fuero sindical y protección de dirigentes | contenido | planificada |
-| 0951 | Prácticas antisindicales y desleales | contenido | planificada |
-| 0952 | Negociación colectiva: titulares y procedimiento reglado | contenido | planificada |
-| 0953 | Instrumento colectivo: contenido y efectos | contenido | planificada |
-| 0954 | Servicios mínimos y equipos de emergencia | contenido | planificada |
-| 0955 | Huelga: concepto, efectos y reemplazo | contenido | planificada |
-| 0956 | Negociación colectiva en el sector público y sus límites | contenido | planificada |
-| 0957 | Derecho colectivo comparado y diálogo social | contenido | planificada |
-| 0958 | Mediación y conciliación en conflictos laborales | contenido | planificada |
-| 0959 | Negociación con organizaciones sindicales: preparación, mesa y acuerdos | contenido | planificada |
-| 0960 | Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo | contenido | planificada |
-| 0961 | Asambleas y reuniones sindicales: convocatoria, quórum y acta | contenido | planificada |
-| 0962 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0963 | Evaluación aplicada | cierre | planificada |
-| 0964 | Integración y control de vigencia | cierre | planificada |
+| 45-01 | Libertad sindical y estándares de la OIT | contenido | planificada |
+| 45-02 | Organizaciones sindicales: constitución y tipos | contenido | planificada |
+| 45-03 | Fuero sindical y protección de dirigentes | contenido | planificada |
+| 45-04 | Prácticas antisindicales y desleales | contenido | planificada |
+| 45-05 | Negociación colectiva: titulares y procedimiento reglado | contenido | planificada |
+| 45-06 | Instrumento colectivo: contenido y efectos | contenido | planificada |
+| 45-07 | Servicios mínimos y equipos de emergencia | contenido | planificada |
+| 45-08 | Huelga: concepto, efectos y reemplazo | contenido | planificada |
+| 45-09 | Negociación colectiva en el sector público y sus límites | contenido | planificada |
+| 45-10 | Derecho colectivo comparado y diálogo social | contenido | planificada |
+| 45-11 | Mediación y conciliación en conflictos laborales | contenido | planificada |
+| 45-12 | Negociación con organizaciones sindicales: preparación, mesa y acuerdos | contenido | planificada |
+| 45-13 | Reuniones de negociación colectiva: preparación, mesa y cierre del instrumento colectivo | contenido | planificada |
+| 45-14 | Asambleas y reuniones sindicales: convocatoria, quórum y acta | contenido | planificada |
+| 45-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 45-16 | Evaluación aplicada | cierre | planificada |
+| 45-17 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -251,8 +251,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0962. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0963, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 45-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 45-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

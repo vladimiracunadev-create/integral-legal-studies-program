@@ -16,7 +16,7 @@
 
 ![Módulo 63](../../assets/modulos/modulo-63.svg)
 
-**Bloque F · Sectores regulados y especiales** · 24 clases (21 de contenido y 3 de cierre) · Clases 1317–1340 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 24 clases (21 de contenido y 3 de cierre) · Clases 63-01–63-24 · Jurisdicción principal: Chile
 
 [← Módulo 62](modulo-62.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 64 →](modulo-64.md)
 
@@ -58,78 +58,78 @@ Para ordenar cada conflicto FICTICIO, responde cuatro preguntas: quién habla, q
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1317"></a>
-- **1317 · Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones** — Presenta la ley que ordena el sector de las telecomunicaciones y qué hace la Subsecretaría que lo dirige. Sirve para ubicar quién regula la telefonía, internet y la radio.  
-  <sub>[← 1316](modulo-62.md#clase-1316) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1318 →](#clase-1318)</sub>
-<a id="clase-1318"></a>
-- **1318 · Concesiones, permisos y espectro radioeléctrico** — Explica cómo se autoriza operar una radio o una red, y por qué las frecuencias del espectro, que son limitadas, se asignan de forma ordenada.  
-  <sub>[← 1317](#clase-1317) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1319 →](#clase-1319)</sub>
-<a id="clase-1319"></a>
-- **1319 · Derechos del usuario de servicios de telecomunicaciones** — Estudia los derechos de quien contrata telefonía o internet, como recibir información y un servicio de calidad, y cómo se reclama.  
-  <sub>[← 1318](#clase-1318) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1320 →](#clase-1320)</sub>
-<a id="clase-1320"></a>
-- **1320 · Neutralidad de red y libre competencia en el sector** — Explica la idea de que el tráfico de internet se trate sin favorecer a algunos, y cómo se vincula con evitar abusos entre empresas.  
-  <sub>[← 1319](#clase-1319) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1321 →](#clase-1321)</sub>
-<a id="clase-1321"></a>
-- **1321 · Libertad de expresión, prensa y derecho a la información** — Compara la libertad de decir y publicar, la labor de la prensa y el derecho de las personas a recibir información, y cuándo se limitan.  
-  <sub>[← 1320](#clase-1320) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1322 →](#clase-1322)</sub>
-<a id="clase-1322"></a>
-- **1322 · Consejo Nacional de Televisión y regulación de contenidos** — Presenta el organismo que supervisa la televisión y cómo regula contenidos, por ejemplo para proteger a la infancia.  
-  <sub>[← 1321](#clase-1321) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1323 →](#clase-1323)</sub>
-<a id="clase-1323"></a>
-- **1323 · Publicidad: límites, publicidad engañosa y autorregulación** — Estudia qué publicidad es engañosa, cuándo se puede reclamar y qué papel tienen los códigos de autorregulación de la propia industria.  
-  <sub>[← 1322](#clase-1322) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1324 →](#clase-1324)</sub>
-<a id="clase-1324"></a>
-- **1324 · Derecho a la honra, rectificación y responsabilidad de medios** — Explica cuándo un medio responde por dañar la honra de alguien y cómo se pide rectificar una información.  
-  <sub>[← 1323](#clase-1323) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1325 →](#clase-1325)</sub>
-<a id="clase-1325"></a>
-- **1325 · Comercio electrónico y contratación a distancia** — Presenta cómo se compra por internet: qué información debe dar el vendedor, qué derechos tiene el comprador y cómo se reclama.  
-  <sub>[← 1324](#clase-1324) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1326 →](#clase-1326)</sub>
-<a id="clase-1326"></a>
-- **1326 · Responsabilidad de plataformas e intermediarios digitales** — Estudia cuándo una red social o un buscador responde por lo que publica un tercero, y de qué depende esa responsabilidad.  
-  <sub>[← 1325](#clase-1325) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1327 →](#clase-1327)</sub>
-<a id="clase-1327"></a>
-- **1327 · Moderación de contenidos y remoción por infracción de derechos** — Explica cómo y por qué una plataforma retira un contenido cuando se alega infracción de derechos, y qué defensas tiene quien lo publicó.  
-  <sub>[← 1326](#clase-1326) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1328 →](#clase-1328)</sub>
-<a id="clase-1328"></a>
-- **1328 · Inteligencia artificial y regulación de servicios digitales: comparación internacional** — Compara con neutralidad cómo distintos países regulan la inteligencia artificial y los servicios digitales, sin dar por vigente lo que es solo propuesta.  
-  <sub>[← 1327](#clase-1327) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1329 →](#clase-1329)</sub>
-<a id="clase-1329"></a>
-- **1329 · Cobertura de audiencias, grabación y acceso de la prensa a los tribunales** — Explica qué puede hacer la prensa dentro de un tribunal: entrar a una audiencia, grabarla o transmitirla, y cuándo el juez lo limita.  
-  <sub>[← 1328](#clase-1328) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1330 →](#clase-1330)</sub>
-<a id="clase-1330"></a>
-- **1330 · Reserva de la investigación y relación con la prensa en el proceso penal** — Estudia hasta dónde llega el secreto de la investigación que lleva el fiscal y cómo se informa a la prensa sin comprometer el caso.  
-  <sub>[← 1329](#clase-1329) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1331 →](#clase-1331)</sub>
-<a id="clase-1331"></a>
-- **1331 · Derechos de víctimas, imputados y menores frente a la exposición mediática** — Analiza cómo proteger a víctimas, imputados y menores de edad cuando la prensa difunde su identidad o su caso, y cómo se equilibra con el interés público.  
-  <sub>[← 1330](#clase-1330) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1332 →](#clase-1332)</sub>
-<a id="clase-1332"></a>
-- **1332 · Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos** — Aplica el protocolo de la clase de vacío legal del módulo de Introducción al Derecho: comprobar el vacío, revisar las fuentes en orden y justificar la solución. Se usa con casos FICTICIO de plataformas, criptoactivos y datos.  
-  <sub>[← 1331](#clase-1331) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1333 →](#clase-1333)</sub>
-<a id="clase-1333"></a>
-- **1333 · Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales** — Estudia cómo la cobertura masiva de un caso penal puede presionar a jueces y a la opinión pública, y cómo protege la presunción de inocencia.  
-  <sub>[← 1332](#clase-1332) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1334 →](#clase-1334)</sub>
-<a id="clase-1334"></a>
-- **1334 · Secreto de las fuentes periodísticas: alcance y límites** — Explica por qué se protege a quien entrega información a un periodista, cuándo ese secreto cede y qué ocurre si un fiscal o un juez lo pide.  
-  <sub>[← 1333](#clase-1333) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1335 →](#clase-1335)</sub>
-<a id="clase-1335"></a>
-- **1335 · Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación** — Presenta las acciones rápidas ante un tribunal para bajar contenido dañino, como la difusión de imágenes íntimas o una difamación en línea, y cuándo conviene cada una.  
-  <sub>[← 1334](#clase-1334) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1336 →](#clase-1336)</sub>
-<a id="clase-1336"></a>
-- **1336 · Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP)** — Analiza cómo se defiende un periodista que investiga corrupción frente a amenazas, querellas y demandas pensadas para silenciarlo.  
-  <sub>[← 1335](#clase-1335) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1337 →](#clase-1337)</sub>
-<a id="clase-1337"></a>
-- **1337 · Actividad audiovisual y cinematográfica: fomento, calificación y exhibición** — Estudia cómo el Estado fomenta el cine y lo audiovisual, cómo se califican las películas según la edad del público y cómo se regula su exhibición.  
-  <sub>[← 1336](#clase-1336) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1338 →](#clase-1338)</sub>
-<a id="clase-1338"></a>
-- **1338 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1337](#clase-1337) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1339 →](#clase-1339)</sub>
-<a id="clase-1339"></a>
-- **1339 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1338](#clase-1338) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1340 →](#clase-1340)</sub>
-<a id="clase-1340"></a>
-- **1340 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1339](#clase-1339) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [1341 →](modulo-64.md#clase-1341)</sub>
+<a id="clase-63-01"></a>
+- **63-01 · Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones** — Presenta la ley que ordena el sector de las telecomunicaciones y qué hace la Subsecretaría que lo dirige. Sirve para ubicar quién regula la telefonía, internet y la radio.  
+  <sub>[← 62-31](modulo-62.md#clase-62-31) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-02 →](#clase-63-02)</sub>
+<a id="clase-63-02"></a>
+- **63-02 · Concesiones, permisos y espectro radioeléctrico** — Explica cómo se autoriza operar una radio o una red, y por qué las frecuencias del espectro, que son limitadas, se asignan de forma ordenada.  
+  <sub>[← 63-01](#clase-63-01) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-03 →](#clase-63-03)</sub>
+<a id="clase-63-03"></a>
+- **63-03 · Derechos del usuario de servicios de telecomunicaciones** — Estudia los derechos de quien contrata telefonía o internet, como recibir información y un servicio de calidad, y cómo se reclama.  
+  <sub>[← 63-02](#clase-63-02) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-04 →](#clase-63-04)</sub>
+<a id="clase-63-04"></a>
+- **63-04 · Neutralidad de red y libre competencia en el sector** — Explica la idea de que el tráfico de internet se trate sin favorecer a algunos, y cómo se vincula con evitar abusos entre empresas.  
+  <sub>[← 63-03](#clase-63-03) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-05 →](#clase-63-05)</sub>
+<a id="clase-63-05"></a>
+- **63-05 · Libertad de expresión, prensa y derecho a la información** — Compara la libertad de decir y publicar, la labor de la prensa y el derecho de las personas a recibir información, y cuándo se limitan.  
+  <sub>[← 63-04](#clase-63-04) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-06 →](#clase-63-06)</sub>
+<a id="clase-63-06"></a>
+- **63-06 · Consejo Nacional de Televisión y regulación de contenidos** — Presenta el organismo que supervisa la televisión y cómo regula contenidos, por ejemplo para proteger a la infancia.  
+  <sub>[← 63-05](#clase-63-05) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-07 →](#clase-63-07)</sub>
+<a id="clase-63-07"></a>
+- **63-07 · Publicidad: límites, publicidad engañosa y autorregulación** — Estudia qué publicidad es engañosa, cuándo se puede reclamar y qué papel tienen los códigos de autorregulación de la propia industria.  
+  <sub>[← 63-06](#clase-63-06) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-08 →](#clase-63-08)</sub>
+<a id="clase-63-08"></a>
+- **63-08 · Derecho a la honra, rectificación y responsabilidad de medios** — Explica cuándo un medio responde por dañar la honra de alguien y cómo se pide rectificar una información.  
+  <sub>[← 63-07](#clase-63-07) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-09 →](#clase-63-09)</sub>
+<a id="clase-63-09"></a>
+- **63-09 · Comercio electrónico y contratación a distancia** — Presenta cómo se compra por internet: qué información debe dar el vendedor, qué derechos tiene el comprador y cómo se reclama.  
+  <sub>[← 63-08](#clase-63-08) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-10 →](#clase-63-10)</sub>
+<a id="clase-63-10"></a>
+- **63-10 · Responsabilidad de plataformas e intermediarios digitales** — Estudia cuándo una red social o un buscador responde por lo que publica un tercero, y de qué depende esa responsabilidad.  
+  <sub>[← 63-09](#clase-63-09) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-11 →](#clase-63-11)</sub>
+<a id="clase-63-11"></a>
+- **63-11 · Moderación de contenidos y remoción por infracción de derechos** — Explica cómo y por qué una plataforma retira un contenido cuando se alega infracción de derechos, y qué defensas tiene quien lo publicó.  
+  <sub>[← 63-10](#clase-63-10) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-12 →](#clase-63-12)</sub>
+<a id="clase-63-12"></a>
+- **63-12 · Inteligencia artificial y regulación de servicios digitales: comparación internacional** — Compara con neutralidad cómo distintos países regulan la inteligencia artificial y los servicios digitales, sin dar por vigente lo que es solo propuesta.  
+  <sub>[← 63-11](#clase-63-11) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-13 →](#clase-63-13)</sub>
+<a id="clase-63-13"></a>
+- **63-13 · Cobertura de audiencias, grabación y acceso de la prensa a los tribunales** — Explica qué puede hacer la prensa dentro de un tribunal: entrar a una audiencia, grabarla o transmitirla, y cuándo el juez lo limita.  
+  <sub>[← 63-12](#clase-63-12) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-14 →](#clase-63-14)</sub>
+<a id="clase-63-14"></a>
+- **63-14 · Reserva de la investigación y relación con la prensa en el proceso penal** — Estudia hasta dónde llega el secreto de la investigación que lleva el fiscal y cómo se informa a la prensa sin comprometer el caso.  
+  <sub>[← 63-13](#clase-63-13) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-15 →](#clase-63-15)</sub>
+<a id="clase-63-15"></a>
+- **63-15 · Derechos de víctimas, imputados y menores frente a la exposición mediática** — Analiza cómo proteger a víctimas, imputados y menores de edad cuando la prensa difunde su identidad o su caso, y cómo se equilibra con el interés público.  
+  <sub>[← 63-14](#clase-63-14) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-16 →](#clase-63-16)</sub>
+<a id="clase-63-16"></a>
+- **63-16 · Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos** — Aplica el protocolo de la clase de vacío legal del módulo de Introducción al Derecho: comprobar el vacío, revisar las fuentes en orden y justificar la solución. Se usa con casos FICTICIO de plataformas, criptoactivos y datos.  
+  <sub>[← 63-15](#clase-63-15) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-17 →](#clase-63-17)</sub>
+<a id="clase-63-17"></a>
+- **63-17 · Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales** — Estudia cómo la cobertura masiva de un caso penal puede presionar a jueces y a la opinión pública, y cómo protege la presunción de inocencia.  
+  <sub>[← 63-16](#clase-63-16) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-18 →](#clase-63-18)</sub>
+<a id="clase-63-18"></a>
+- **63-18 · Secreto de las fuentes periodísticas: alcance y límites** — Explica por qué se protege a quien entrega información a un periodista, cuándo ese secreto cede y qué ocurre si un fiscal o un juez lo pide.  
+  <sub>[← 63-17](#clase-63-17) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-19 →](#clase-63-19)</sub>
+<a id="clase-63-19"></a>
+- **63-19 · Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación** — Presenta las acciones rápidas ante un tribunal para bajar contenido dañino, como la difusión de imágenes íntimas o una difamación en línea, y cuándo conviene cada una.  
+  <sub>[← 63-18](#clase-63-18) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-20 →](#clase-63-20)</sub>
+<a id="clase-63-20"></a>
+- **63-20 · Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP)** — Analiza cómo se defiende un periodista que investiga corrupción frente a amenazas, querellas y demandas pensadas para silenciarlo.  
+  <sub>[← 63-19](#clase-63-19) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-21 →](#clase-63-21)</sub>
+<a id="clase-63-21"></a>
+- **63-21 · Actividad audiovisual y cinematográfica: fomento, calificación y exhibición** — Estudia cómo el Estado fomenta el cine y lo audiovisual, cómo se califican las películas según la edad del público y cómo se regula su exhibición.  
+  <sub>[← 63-20](#clase-63-20) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-22 →](#clase-63-22)</sub>
+<a id="clase-63-22"></a>
+- **63-22 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 63-21](#clase-63-21) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-23 →](#clase-63-23)</sub>
+<a id="clase-63-23"></a>
+- **63-23 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 63-22](#clase-63-22) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [63-24 →](#clase-63-24)</sub>
+<a id="clase-63-24"></a>
+- **63-24 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 63-23](#clase-63-23) · [⬆ Módulo 63](modulo-63.md) · [📘 Bloque F](../bloques/F/README.md) · [64-01 →](modulo-64.md#clase-64-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -210,30 +210,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1317 | Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones | contenido | planificada |
-| 1318 | Concesiones, permisos y espectro radioeléctrico | contenido | planificada |
-| 1319 | Derechos del usuario de servicios de telecomunicaciones | contenido | planificada |
-| 1320 | Neutralidad de red y libre competencia en el sector | contenido | planificada |
-| 1321 | Libertad de expresión, prensa y derecho a la información | contenido | planificada |
-| 1322 | Consejo Nacional de Televisión y regulación de contenidos | contenido | planificada |
-| 1323 | Publicidad: límites, publicidad engañosa y autorregulación | contenido | planificada |
-| 1324 | Derecho a la honra, rectificación y responsabilidad de medios | contenido | planificada |
-| 1325 | Comercio electrónico y contratación a distancia | contenido | planificada |
-| 1326 | Responsabilidad de plataformas e intermediarios digitales | contenido | planificada |
-| 1327 | Moderación de contenidos y remoción por infracción de derechos | contenido | planificada |
-| 1328 | Inteligencia artificial y regulación de servicios digitales: comparación internacional | contenido | planificada |
-| 1329 | Cobertura de audiencias, grabación y acceso de la prensa a los tribunales | contenido | planificada |
-| 1330 | Reserva de la investigación y relación con la prensa en el proceso penal | contenido | planificada |
-| 1331 | Derechos de víctimas, imputados y menores frente a la exposición mediática | contenido | planificada |
-| 1332 | Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos | contenido | planificada |
-| 1333 | Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales | contenido | planificada |
-| 1334 | Secreto de las fuentes periodísticas: alcance y límites | contenido | planificada |
-| 1335 | Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación | contenido | planificada |
-| 1336 | Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP) | contenido | planificada |
-| 1337 | Actividad audiovisual y cinematográfica: fomento, calificación y exhibición | contenido | planificada |
-| 1338 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1339 | Evaluación aplicada | cierre | planificada |
-| 1340 | Integración y control de vigencia | cierre | planificada |
+| 63-01 | Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones | contenido | planificada |
+| 63-02 | Concesiones, permisos y espectro radioeléctrico | contenido | planificada |
+| 63-03 | Derechos del usuario de servicios de telecomunicaciones | contenido | planificada |
+| 63-04 | Neutralidad de red y libre competencia en el sector | contenido | planificada |
+| 63-05 | Libertad de expresión, prensa y derecho a la información | contenido | planificada |
+| 63-06 | Consejo Nacional de Televisión y regulación de contenidos | contenido | planificada |
+| 63-07 | Publicidad: límites, publicidad engañosa y autorregulación | contenido | planificada |
+| 63-08 | Derecho a la honra, rectificación y responsabilidad de medios | contenido | planificada |
+| 63-09 | Comercio electrónico y contratación a distancia | contenido | planificada |
+| 63-10 | Responsabilidad de plataformas e intermediarios digitales | contenido | planificada |
+| 63-11 | Moderación de contenidos y remoción por infracción de derechos | contenido | planificada |
+| 63-12 | Inteligencia artificial y regulación de servicios digitales: comparación internacional | contenido | planificada |
+| 63-13 | Cobertura de audiencias, grabación y acceso de la prensa a los tribunales | contenido | planificada |
+| 63-14 | Reserva de la investigación y relación con la prensa en el proceso penal | contenido | planificada |
+| 63-15 | Derechos de víctimas, imputados y menores frente a la exposición mediática | contenido | planificada |
+| 63-16 | Aplicación del protocolo de vacío legal a plataformas, criptoactivos y datos: casos | contenido | planificada |
+| 63-17 | Juicios paralelos y presunción de inocencia: cobertura mediática de causas penales | contenido | planificada |
+| 63-18 | Secreto de las fuentes periodísticas: alcance y límites | contenido | planificada |
+| 63-19 | Vías judiciales urgentes contra contenido en línea: cautelares y recurso de protección frente a imágenes íntimas y difamación | contenido | planificada |
+| 63-20 | Protección de periodistas en casos de corrupción: amenazas, querellas por injurias y acoso judicial (SLAPP) | contenido | planificada |
+| 63-21 | Actividad audiovisual y cinematográfica: fomento, calificación y exhibición | contenido | planificada |
+| 63-22 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 63-23 | Evaluación aplicada | cierre | planificada |
+| 63-24 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -262,8 +262,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1338. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1339, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 63-22. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 63-23, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

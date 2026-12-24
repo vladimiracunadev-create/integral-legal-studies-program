@@ -18,7 +18,7 @@
 
 | Control | Regla |
 |---|---|
-| Plan | Clases numeradas 1 a N sin saltos, derivadas del temario |
+| Plan | Clases numeradas por módulo (MM-NN) sin saltos, derivadas del temario, y enlaces a clases sin anclas rotas |
 | Módulos | Numerados 1 a N, agrupados en bloques en orden, con objetivo y al menos 5 clases de contenido |
 | Temario | Sin clases repetidas, sin números de ley ni de artículo en los títulos, prerrequisitos que apuntan a módulos anteriores |
 | Manifest | Cifras de `manifest.json` coinciden con el temario |

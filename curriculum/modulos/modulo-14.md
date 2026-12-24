@@ -16,7 +16,7 @@
 
 ![Módulo 14](../../assets/modulos/modulo-14.svg)
 
-**Bloque B · Derecho público** · 19 clases (16 de contenido y 3 de cierre) · Clases 0228–0246 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 19 clases (16 de contenido y 3 de cierre) · Clases 14-01–14-19 · Jurisdicción principal: Chile
 
 [← Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 15 →](modulo-15.md)
 
@@ -52,63 +52,63 @@ Para las clases prácticas sobre inspecciones y reuniones, el módulo enseña co
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0228"></a>
-- **0228 · Potestad sancionadora de la Administración** — Presenta la potestad de la Administración para sancionar y por qué requiere una habilitación legal expresa.  
-  <sub>[← 0227](modulo-13.md#clase-0227) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0229 →](#clase-0229)</sub>
-<a id="clase-0229"></a>
-- **0229 · Principios del Derecho administrativo sancionador** — Explica los principios que limitan la sanción administrativa, como proporcionalidad y debido proceso, y su relación con los principios penales.  
-  <sub>[← 0228](#clase-0228) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0230 →](#clase-0230)</sub>
-<a id="clase-0230"></a>
-- **0230 · Tipicidad y legalidad de las infracciones** — Enseña qué significan la tipicidad y la legalidad en las infracciones y por qué una sanción debe estar claramente prevista.  
-  <sub>[← 0229](#clase-0229) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0231 →](#clase-0231)</sub>
-<a id="clase-0231"></a>
-- **0231 · Procedimiento sancionatorio y garantías** — Recorre el procedimiento sancionatorio, sus etapas y garantías de defensa, con un caso FICTICIO.  
-  <sub>[← 0230](#clase-0230) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0232 →](#clase-0232)</sub>
-<a id="clase-0232"></a>
-- **0232 · Superintendencias y órganos fiscalizadores** — Presenta las superintendencias y otros órganos fiscalizadores, qué controlan y cómo actúan.  
-  <sub>[← 0231](#clase-0231) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0233 →](#clase-0233)</sub>
-<a id="clase-0233"></a>
-- **0233 · Control judicial de las sanciones** — Explica cómo se revisan judicialmente las sanciones administrativas y qué alcance tiene ese control.  
-  <sub>[← 0232](#clase-0232) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0234 →](#clase-0234)</sub>
-<a id="clase-0234"></a>
-- **0234 · Responsabilidad extracontractual del Estado** — Introduce la responsabilidad extracontractual del Estado y los criterios para exigir una indemnización.  
-  <sub>[← 0233](#clase-0233) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0235 →](#clase-0235)</sub>
-<a id="clase-0235"></a>
-- **0235 · Falta de servicio** — Estudia la falta de servicio como fundamento de responsabilidad y cómo se prueba, con ejemplos FICTICIOS.  
-  <sub>[← 0234](#clase-0234) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0236 →](#clase-0236)</sub>
-<a id="clase-0236"></a>
-- **0236 · Responsabilidad del Estado por actividad lícita y sacrificio especial** — Explica la responsabilidad por actividad lícita y el sacrificio especial, cuando el daño ocurre aunque el Estado actúe bien.  
-  <sub>[← 0235](#clase-0235) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0237 →](#clase-0237)</sub>
-<a id="clase-0237"></a>
-- **0237 · Responsabilidad del Estado legislador y juez** — Revisa la posible responsabilidad del Estado por actos del legislador o de los jueces y los debates que plantea.  
-  <sub>[← 0236](#clase-0236) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0238 →](#clase-0238)</sub>
-<a id="clase-0238"></a>
-- **0238 · Responsabilidad administrativa de funcionarios** — Enseña la responsabilidad administrativa de funcionarios y los procedimientos para exigirla.  
-  <sub>[← 0237](#clase-0237) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0239 →](#clase-0239)</sub>
-<a id="clase-0239"></a>
-- **0239 · Reuniones y negociación con organismos reguladores y fiscalizadores** — Enseña a prepararse para una reunión con un organismo regulador o fiscalizador: qué pedir, qué documentar y cómo conducir una negociación dentro de la ley, con un caso FICTICIO.  
-  <sub>[← 0238](#clase-0238) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0240 →](#clase-0240)</sub>
-<a id="clase-0240"></a>
-- **0240 · Inspecciones, visitas y reuniones de fiscalización administrativa** — Explica cómo se desarrollan las inspecciones y visitas de fiscalización y qué derechos tiene la persona fiscalizada.  
-  <sub>[← 0239](#clase-0239) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0241 →](#clase-0241)</sub>
-<a id="clase-0241"></a>
-- **0241 · Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos** — Estudia la investigación sumaria y el sumario administrativo, con declaraciones, cargos y descargos, y cómo defenderse.  
-  <sub>[← 0240](#clase-0240) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0242 →](#clase-0242)</sub>
-<a id="clase-0242"></a>
-- **0242 · Reuniones con organismos reguladores: registro, transparencia y límites** — Se centra en el registro y la transparencia de esas reuniones y en los límites que existen, como la probidad; las reglas aplicables se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0241](#clase-0241) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0243 →](#clase-0243)</sub>
-<a id="clase-0243"></a>
-- **0243 · Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización** — Analiza qué estándar de responsabilidad se aplica por la actuación del Ministerio Público, cómo se relaciona con la falta de servicio y cuándo puede corresponder una indemnización; el estándar se verifica en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0242](#clase-0242) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0244 →](#clase-0244)</sub>
-<a id="clase-0244"></a>
-- **0244 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0243](#clase-0243) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0245 →](#clase-0245)</sub>
-<a id="clase-0245"></a>
-- **0245 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0244](#clase-0244) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0246 →](#clase-0246)</sub>
-<a id="clase-0246"></a>
-- **0246 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0245](#clase-0245) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [0247 →](modulo-15.md#clase-0247)</sub>
+<a id="clase-14-01"></a>
+- **14-01 · Potestad sancionadora de la Administración** — Presenta la potestad de la Administración para sancionar y por qué requiere una habilitación legal expresa.  
+  <sub>[← 13-24](modulo-13.md#clase-13-24) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-02 →](#clase-14-02)</sub>
+<a id="clase-14-02"></a>
+- **14-02 · Principios del Derecho administrativo sancionador** — Explica los principios que limitan la sanción administrativa, como proporcionalidad y debido proceso, y su relación con los principios penales.  
+  <sub>[← 14-01](#clase-14-01) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-03 →](#clase-14-03)</sub>
+<a id="clase-14-03"></a>
+- **14-03 · Tipicidad y legalidad de las infracciones** — Enseña qué significan la tipicidad y la legalidad en las infracciones y por qué una sanción debe estar claramente prevista.  
+  <sub>[← 14-02](#clase-14-02) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-04 →](#clase-14-04)</sub>
+<a id="clase-14-04"></a>
+- **14-04 · Procedimiento sancionatorio y garantías** — Recorre el procedimiento sancionatorio, sus etapas y garantías de defensa, con un caso FICTICIO.  
+  <sub>[← 14-03](#clase-14-03) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-05 →](#clase-14-05)</sub>
+<a id="clase-14-05"></a>
+- **14-05 · Superintendencias y órganos fiscalizadores** — Presenta las superintendencias y otros órganos fiscalizadores, qué controlan y cómo actúan.  
+  <sub>[← 14-04](#clase-14-04) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-06 →](#clase-14-06)</sub>
+<a id="clase-14-06"></a>
+- **14-06 · Control judicial de las sanciones** — Explica cómo se revisan judicialmente las sanciones administrativas y qué alcance tiene ese control.  
+  <sub>[← 14-05](#clase-14-05) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-07 →](#clase-14-07)</sub>
+<a id="clase-14-07"></a>
+- **14-07 · Responsabilidad extracontractual del Estado** — Introduce la responsabilidad extracontractual del Estado y los criterios para exigir una indemnización.  
+  <sub>[← 14-06](#clase-14-06) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-08 →](#clase-14-08)</sub>
+<a id="clase-14-08"></a>
+- **14-08 · Falta de servicio** — Estudia la falta de servicio como fundamento de responsabilidad y cómo se prueba, con ejemplos FICTICIOS.  
+  <sub>[← 14-07](#clase-14-07) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-09 →](#clase-14-09)</sub>
+<a id="clase-14-09"></a>
+- **14-09 · Responsabilidad del Estado por actividad lícita y sacrificio especial** — Explica la responsabilidad por actividad lícita y el sacrificio especial, cuando el daño ocurre aunque el Estado actúe bien.  
+  <sub>[← 14-08](#clase-14-08) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-10 →](#clase-14-10)</sub>
+<a id="clase-14-10"></a>
+- **14-10 · Responsabilidad del Estado legislador y juez** — Revisa la posible responsabilidad del Estado por actos del legislador o de los jueces y los debates que plantea.  
+  <sub>[← 14-09](#clase-14-09) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-11 →](#clase-14-11)</sub>
+<a id="clase-14-11"></a>
+- **14-11 · Responsabilidad administrativa de funcionarios** — Enseña la responsabilidad administrativa de funcionarios y los procedimientos para exigirla.  
+  <sub>[← 14-10](#clase-14-10) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-12 →](#clase-14-12)</sub>
+<a id="clase-14-12"></a>
+- **14-12 · Reuniones y negociación con organismos reguladores y fiscalizadores** — Enseña a prepararse para una reunión con un organismo regulador o fiscalizador: qué pedir, qué documentar y cómo conducir una negociación dentro de la ley, con un caso FICTICIO.  
+  <sub>[← 14-11](#clase-14-11) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-13 →](#clase-14-13)</sub>
+<a id="clase-14-13"></a>
+- **14-13 · Inspecciones, visitas y reuniones de fiscalización administrativa** — Explica cómo se desarrollan las inspecciones y visitas de fiscalización y qué derechos tiene la persona fiscalizada.  
+  <sub>[← 14-12](#clase-14-12) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-14 →](#clase-14-14)</sub>
+<a id="clase-14-14"></a>
+- **14-14 · Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos** — Estudia la investigación sumaria y el sumario administrativo, con declaraciones, cargos y descargos, y cómo defenderse.  
+  <sub>[← 14-13](#clase-14-13) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-15 →](#clase-14-15)</sub>
+<a id="clase-14-15"></a>
+- **14-15 · Reuniones con organismos reguladores: registro, transparencia y límites** — Se centra en el registro y la transparencia de esas reuniones y en los límites que existen, como la probidad; las reglas aplicables se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 14-14](#clase-14-14) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-16 →](#clase-14-16)</sub>
+<a id="clase-14-16"></a>
+- **14-16 · Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización** — Analiza qué estándar de responsabilidad se aplica por la actuación del Ministerio Público, cómo se relaciona con la falta de servicio y cuándo puede corresponder una indemnización; el estándar se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 14-15](#clase-14-15) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-17 →](#clase-14-17)</sub>
+<a id="clase-14-17"></a>
+- **14-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 14-16](#clase-14-16) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-18 →](#clase-14-18)</sub>
+<a id="clase-14-18"></a>
+- **14-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 14-17](#clase-14-17) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-19 →](#clase-14-19)</sub>
+<a id="clase-14-19"></a>
+- **14-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 14-18](#clase-14-18) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [15-01 →](modulo-15.md#clase-15-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -184,25 +184,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0228 | Potestad sancionadora de la Administración | contenido | planificada |
-| 0229 | Principios del Derecho administrativo sancionador | contenido | planificada |
-| 0230 | Tipicidad y legalidad de las infracciones | contenido | planificada |
-| 0231 | Procedimiento sancionatorio y garantías | contenido | planificada |
-| 0232 | Superintendencias y órganos fiscalizadores | contenido | planificada |
-| 0233 | Control judicial de las sanciones | contenido | planificada |
-| 0234 | Responsabilidad extracontractual del Estado | contenido | planificada |
-| 0235 | Falta de servicio | contenido | planificada |
-| 0236 | Responsabilidad del Estado por actividad lícita y sacrificio especial | contenido | planificada |
-| 0237 | Responsabilidad del Estado legislador y juez | contenido | planificada |
-| 0238 | Responsabilidad administrativa de funcionarios | contenido | planificada |
-| 0239 | Reuniones y negociación con organismos reguladores y fiscalizadores | contenido | planificada |
-| 0240 | Inspecciones, visitas y reuniones de fiscalización administrativa | contenido | planificada |
-| 0241 | Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos | contenido | planificada |
-| 0242 | Reuniones con organismos reguladores: registro, transparencia y límites | contenido | planificada |
-| 0243 | Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización | contenido | planificada |
-| 0244 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0245 | Evaluación aplicada | cierre | planificada |
-| 0246 | Integración y control de vigencia | cierre | planificada |
+| 14-01 | Potestad sancionadora de la Administración | contenido | planificada |
+| 14-02 | Principios del Derecho administrativo sancionador | contenido | planificada |
+| 14-03 | Tipicidad y legalidad de las infracciones | contenido | planificada |
+| 14-04 | Procedimiento sancionatorio y garantías | contenido | planificada |
+| 14-05 | Superintendencias y órganos fiscalizadores | contenido | planificada |
+| 14-06 | Control judicial de las sanciones | contenido | planificada |
+| 14-07 | Responsabilidad extracontractual del Estado | contenido | planificada |
+| 14-08 | Falta de servicio | contenido | planificada |
+| 14-09 | Responsabilidad del Estado por actividad lícita y sacrificio especial | contenido | planificada |
+| 14-10 | Responsabilidad del Estado legislador y juez | contenido | planificada |
+| 14-11 | Responsabilidad administrativa de funcionarios | contenido | planificada |
+| 14-12 | Reuniones y negociación con organismos reguladores y fiscalizadores | contenido | planificada |
+| 14-13 | Inspecciones, visitas y reuniones de fiscalización administrativa | contenido | planificada |
+| 14-14 | Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos | contenido | planificada |
+| 14-15 | Reuniones con organismos reguladores: registro, transparencia y límites | contenido | planificada |
+| 14-16 | Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización | contenido | planificada |
+| 14-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 14-18 | Evaluación aplicada | cierre | planificada |
+| 14-19 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -261,8 +261,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0244. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0245, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 14-17. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 14-18, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

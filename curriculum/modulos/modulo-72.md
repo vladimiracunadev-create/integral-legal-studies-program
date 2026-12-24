@@ -16,7 +16,7 @@
 
 ![Módulo 72](../../assets/modulos/modulo-72.svg)
 
-**Bloque G · Internacional y comparado** · 62 clases (59 de contenido y 3 de cierre) · Clases 1499–1560 · Jurisdicción principal: Chile
+**Bloque G · Internacional y comparado** · 62 clases (59 de contenido y 3 de cierre) · Clases 72-01–72-62 · Jurisdicción principal: Chile
 
 [← Módulo 71](modulo-71.md) · [📘 Bloque G](../bloques/G/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 73 →](modulo-73.md)
 
@@ -56,192 +56,192 @@ Los datos de cada país, y de cada estado dentro de Estados Unidos, cambian; se 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1499"></a>
-- **1499 · Objeto y método del derecho comparado** — Explica qué es comparar sistemas jurídicos, para qué sirve y cuáles son los cuidados del método, como evitar traducir mal las instituciones.  
-  <sub>[← 1498](modulo-71.md#clase-1498) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1500 →](#clase-1500)</sub>
-<a id="clase-1500"></a>
-- **1500 · Familias jurídicas y sus clasificaciones** — Presenta las clasificaciones más usadas de familias jurídicas y las críticas que reciben. Enseña a no tomarlas como etiquetas rígidas.  
-  <sub>[← 1499](#clase-1499) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1501 →](#clase-1501)</sub>
-<a id="clase-1501"></a>
-- **1501 · Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada** — Describe brevemente sistemas basados en religión, costumbre o mezcla y por qué importan en un mundo con migración y comercio.  
-  <sub>[← 1500](#clase-1500) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1502 →](#clase-1502)</sub>
-<a id="clase-1502"></a>
-- **1502 · Tradición romano-germánica y codificación** — Explica el origen romano y germano del sistema chileno y la importancia de los códigos en la forma de pensar el Derecho.  
-  <sub>[← 1501](#clase-1501) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1503 →](#clase-1503)</sub>
-<a id="clase-1503"></a>
-- **1503 · Influencia del Código Civil francés y del derecho español en Chile** — Cuenta cómo el Código Civil francés y la tradición española influyeron en el Derecho chileno y qué quedó de esa herencia.  
-  <sub>[← 1502](#clase-1502) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1504 →](#clase-1504)</sub>
-<a id="clase-1504"></a>
-- **1504 · Tradición del common law y su evolución histórica** — Presenta cómo nació el common law en Inglaterra y por qué el juez tuvo un lugar central en la creación del Derecho.  
-  <sub>[← 1503](#clase-1503) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1505 →](#clase-1505)</sub>
-<a id="clase-1505"></a>
-- **1505 · Precedente y jurisprudencia en civil law y common law** — Compara cómo se usan las decisiones judiciales anteriores en ambos sistemas y qué significa obligar o solo orientar.  
-  <sub>[← 1504](#clase-1504) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1506 →](#clase-1506)</sub>
-<a id="clase-1506"></a>
-- **1506 · Fuentes del derecho en ambos sistemas** — Enseña cómo se ordenan las fuentes en cada sistema y qué lugar ocupan la ley, la costumbre y la doctrina.  
-  <sub>[← 1505](#clase-1505) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1507 →](#clase-1507)</sub>
-<a id="clase-1507"></a>
-- **1507 · Procesos y roles del juez: sistema inquisitivo y adversarial** — Compara el rol del juez en un sistema donde investiga y en uno donde arbitra entre las partes, y sus consecuencias.  
-  <sub>[← 1506](#clase-1506) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1508 →](#clase-1508)</sub>
-<a id="clase-1508"></a>
-- **1508 · Convergencias contemporáneas entre sistemas** — Explica cómo los sistemas se acercan, con más leyes en el common law y más jurisprudencia en el civil law.  
-  <sub>[← 1507](#clase-1507) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1509 →](#clase-1509)</sub>
-<a id="clase-1509"></a>
-- **1509 · Derecho comparado latinoamericano y circulación de modelos jurídicos** — Describe cómo los modelos jurídicos viajan entre países de la región y qué se gana y qué se pierde al copiarlos.  
-  <sub>[← 1508](#clase-1508) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1510 →](#clase-1510)</sub>
-<a id="clase-1510"></a>
-- **1510 · Uso responsable del derecho extranjero en argumentación jurídica** — Enseña a citar y usar el derecho extranjero sin distorsionarlo, indicando sus límites y verificando la fuente.  
-  <sub>[← 1509](#clase-1509) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1511 →](#clase-1511)</sub>
-<a id="clase-1511"></a>
-- **1511 · Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status** — Explica cómo se organizan las conferencias iniciales y de seguimiento en el proceso civil federal estadounidense y qué se decide en ellas.  
-  <sub>[← 1510](#clase-1510) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1512 →](#clase-1512)</sub>
-<a id="clase-1512"></a>
-- **1512 · Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento** — Compara las audiencias que preparan el juicio en Europa y Latinoamérica y qué buscan ordenar o depurar antes del debate.  
-  <sub>[← 1511](#clase-1511) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1513 →](#clase-1513)</sub>
-<a id="clase-1513"></a>
-- **1513 · Final pretrial conference y orden previa al juicio en Estados Unidos** — Explica la conferencia final previa al juicio, qué se define allí y cómo se compara con las etapas finales de un proceso chileno.  
-  <sub>[← 1512](#clase-1512) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1514 →](#clase-1514)</sub>
-<a id="clase-1514"></a>
-- **1514 · Case management y litigación compleja en tribunales estadounidenses** — Describe cómo el juez dirige activamente casos complejos y qué herramientas usa para controlar tiempos y costos.  
-  <sub>[← 1513](#clase-1513) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1515 →](#clase-1515)</sub>
-<a id="clase-1515"></a>
-- **1515 · Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada** — Compara cómo los tribunales vigilan el cumplimiento de sus órdenes y qué audiencias se usan para ello.  
-  <sub>[← 1514](#clase-1514) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1516 →](#clase-1516)</sub>
-<a id="clase-1516"></a>
-- **1516 · Meet and confer y conferencias de descubrimiento en Estados Unidos** — Enseña qué es la conversación previa entre abogados para delimitar el descubrimiento de pruebas y por qué evita conflictos.  
-  <sub>[← 1515](#clase-1515) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1517 →](#clase-1517)</sub>
-<a id="clase-1517"></a>
-- **1517 · Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas** — Explica qué es el descubrimiento de información entre las partes, qué límites tiene y cómo se compara con el sistema chileno.  
-  <sub>[← 1516](#clase-1516) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1518 →](#clase-1518)</sub>
-<a id="clase-1518"></a>
-- **1518 · E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos** — Describe el manejo de información digital en juicio, los protocolos de búsqueda y los problemas de costos y privacidad.  
-  <sub>[← 1517](#clase-1517) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1519 →](#clase-1519)</sub>
-<a id="clase-1519"></a>
-- **1519 · Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings** — Explica cómo se debaten los hechos y la admisibilidad de la prueba antes del juicio en este sistema.  
-  <sub>[← 1518](#clase-1518) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1520 →](#clase-1520)</sub>
-<a id="clase-1520"></a>
-- **1520 · Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing** — Describe las audiencias en que se discuten mociones, como la de juicio sumario, y qué decide el juez en cada caso.  
-  <sub>[← 1519](#clase-1519) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1521 →](#clase-1521)</sub>
-<a id="clase-1521"></a>
-- **1521 · Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction** — Explica cómo funcionan las órdenes temporales y las medidas previas, y las compara con las medidas cautelares chilenas.  
-  <sub>[← 1520](#clase-1520) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1522 →](#clase-1522)</sub>
-<a id="clase-1522"></a>
-- **1522 · Mociones in limine y audiencias Daubert** — Enseña a pedir que se excluyan pruebas o expertos antes del juicio y cómo el juez filtra la prueba científica.  
-  <sub>[← 1521](#clase-1521) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1523 →](#clase-1523)</sub>
-<a id="clase-1523"></a>
-- **1523 · Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada** — Compara los acuerdos de las partes sobre hechos o trámites y los efectos que tienen en distintos sistemas.  
-  <sub>[← 1522](#clase-1522) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1524 →](#clase-1524)</sub>
-<a id="clase-1524"></a>
-- **1524 · Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria** — Describe cómo se toman declaraciones de testigos y peritos fuera del tribunal y cómo se compara con la prueba testimonial chilena.  
-  <sub>[← 1523](#clase-1523) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1525 →](#clase-1525)</sub>
-<a id="clase-1525"></a>
-- **1525 · Privilegio abogado-cliente, work product y protección de información confidencial en el discovery** — Explica qué información queda protegida por la confidencialidad del abogado y del trabajo del abogado y cómo se defiende en el descubrimiento.  
-  <sub>[← 1524](#clase-1524) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1526 →](#clase-1526)</sub>
-<a id="clase-1526"></a>
-- **1526 · Inspección de bienes y lugares en el discovery estadounidense** — Describe cómo se inspeccionan lugares y objetos en el proceso de este sistema y qué reglas rigen.  
-  <sub>[← 1525](#clase-1525) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1527 →](#clase-1527)</sub>
-<a id="clase-1527"></a>
-- **1527 · Legal hold y litigation hold: deber de preservación en Estados Unidos** — Explica el deber de conservar información cuando se prevé un litigio y qué ocurre si se destruye, y lo compara con Chile.  
-  <sub>[← 1526](#clase-1526) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1528 →](#clase-1528)</sub>
-<a id="clase-1528"></a>
-- **1528 · Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión** — Presenta las reglas sobre relevancia, testimonio de oídas y autenticación y por qué se excluyen ciertas pruebas.  
-  <sub>[← 1527](#clase-1527) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1529 →](#clase-1529)</sub>
-<a id="clase-1529"></a>
-- **1529 · Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos** — Describe herramientas de preguntas escritas y de pedido de documentos y de reconocimiento de hechos, y cómo ayudan a delimitar el conflicto.  
-  <sub>[← 1528](#clase-1528) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1530 →](#clase-1530)</sub>
-<a id="clase-1530"></a>
-- **1530 · Subpoenas y citaciones a terceros en el discovery estadounidense** — Explica cómo se obliga a terceros a entregar información o declarar y qué límites tienen esas órdenes.  
-  <sub>[← 1529](#clase-1529) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1531 →](#clase-1531)</sub>
-<a id="clase-1531"></a>
-- **1531 · Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena** — Compara la reunión de acuerdo dirigida por un juez estadounidense con la conciliación judicial en Chile y sus alcances.  
-  <sub>[← 1530](#clase-1530) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1532 →](#clase-1532)</sub>
-<a id="clase-1532"></a>
-- **1532 · Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas** — Compara la negociación entre fiscalía y acusado en Estados Unidos con el procedimiento abreviado y las salidas alternativas chilenas, y sus garantías.  
-  <sub>[← 1531](#clase-1531) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1533 →](#clase-1533)</sub>
-<a id="clase-1533"></a>
-- **1533 · Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines** — Explica cómo una oferta formal de pago puede traer consecuencias en costas y qué figuras chilenas se le parecen.  
-  <sub>[← 1532](#clase-1532) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1534 →](#clase-1534)</sub>
-<a id="clase-1534"></a>
-- **1534 · Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense** — Presenta cómo se ensayan juicios con jurados simulados y la selección simulada de jurados, con sus usos y límites en la preparación.  
-  <sub>[← 1533](#clase-1533) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1535 →](#clase-1535)</sub>
-<a id="clase-1535"></a>
-- **1535 · Proceso penal estadounidense: panorama federal y estatal y fases del caso** — Da un panorama de los sistemas federal y estatal, las fases de un caso penal y las diferencias con el procedimiento chileno.  
-  <sub>[← 1534](#clase-1534) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1536 →](#clase-1536)</sub>
-<a id="clase-1536"></a>
-- **1536 · Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas** — Explica las garantías que la Constitución de ese país reconoce a una persona acusada y cómo se comparan con las chilenas.  
-  <sub>[← 1535](#clase-1535) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1537 →](#clase-1537)</sub>
-<a id="clase-1537"></a>
-- **1537 · Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense** — Describe las primeras actuaciones ante el juez, el control del caso y la lectura de cargos, y su paralelo con el control de detención.  
-  <sub>[← 1536](#clase-1536) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1538 →](#clase-1538)</sub>
-<a id="clase-1538"></a>
-- **1538 · Gran jurado en Estados Unidos: función, secreto y acusación formal** — Explica qué es este órgano que decide si hay motivo para acusar, por qué funciona en secreto y qué lo diferencia de la formalización chilena.  
-  <sub>[← 1537](#clase-1537) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1539 →](#clase-1539)</sub>
-<a id="clase-1539"></a>
-- **1539 · Fianza y detención previa al juicio en Estados Unidos** — Describe cómo se decide la libertad o la prisión antes del juicio y se compara con la prisión preventiva en Chile.  
-  <sub>[← 1538](#clase-1538) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1540 →](#clase-1540)</sub>
-<a id="clase-1540"></a>
-- **1540 · Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos** — Explica cómo se evalúa si una persona entiende el proceso y qué implican los acuerdos de culpabilidad.  
-  <sub>[← 1539](#clase-1539) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1541 →](#clase-1541)</sub>
-<a id="clase-1541"></a>
-- **1541 · Selección del jurado y juicio por jurado o ante juez en Estados Unidos** — Enseña cómo se elige a las personas del jurado, qué se decide ante jurado o ante juez y cómo se organiza el juicio.  
-  <sub>[← 1540](#clase-1540) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1542 →](#clase-1542)</sub>
-<a id="clase-1542"></a>
-- **1542 · Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos** — Describe cómo se determina la pena, la reparación y qué ocurre si se incumple la libertad vigilada.  
-  <sub>[← 1541](#clase-1541) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1543 →](#clase-1543)</sub>
-<a id="clase-1543"></a>
-- **1543 · Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos** — Explica cómo se pide libertad condicional, cómo funciona la apelación y qué es el recurso de habeas corpus después de una condena.  
-  <sub>[← 1542](#clase-1542) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1544 →](#clase-1544)</sub>
-<a id="clase-1544"></a>
-- **1544 · Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment** — Presenta las mociones para pedir un nuevo juicio o la revisión de lo resuelto y las compara con los recursos chilenos.  
-  <sub>[← 1543](#clase-1543) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1545 →](#clase-1545)</sub>
-<a id="clase-1545"></a>
-- **1545 · Apelación y alegato oral en tribunales federales y de Nueva York** — Describe cómo se presenta una apelación y cómo es el alegato oral en estos tribunales.  
-  <sub>[← 1544](#clase-1544) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1546 →](#clase-1546)</sub>
-<a id="clase-1546"></a>
-- **1546 · Audiencias de supervisión y confirmación en el Congreso de EE. UU.** — Explica las audiencias de control y de confirmación del Congreso y cómo se comparan con el control parlamentario chileno.  
-  <sub>[← 1545](#clase-1545) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1547 →](#clase-1547)</sub>
-<a id="clase-1547"></a>
-- **1547 · Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges** — Describe cómo las agencias resuelven conflictos mediante jueces administrativos y qué recursos hay después.  
-  <sub>[← 1546](#clase-1546) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1548 →](#clase-1548)</sub>
-<a id="clase-1548"></a>
-- **1548 · Juicios de menor cuantía y small claims: comparación con la justicia de policía local** — Compara cómo se resuelven asuntos de pequeña cuantía en Estados Unidos y en Chile, con especial atención a la justicia de policía local.  
-  <sub>[← 1547](#clase-1547) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1549 →](#clase-1549)</sub>
-<a id="clase-1549"></a>
-- **1549 · Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias** — Explica cómo funcionan los tribunales administrativos y de primera instancia del Reino Unido y en qué se parecen a los chilenos.  
-  <sub>[← 1548](#clase-1548) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1550 →](#clase-1550)</sub>
-<a id="clase-1550"></a>
-- **1550 · Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense** — Aclara los conceptos de jurisdicción sobre personas, sobre la materia y el lugar donde se tramita el juicio en Estados Unidos.  
-  <sub>[← 1549](#clase-1549) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1551 →](#clase-1551)</sub>
-<a id="clase-1551"></a>
-- **1551 · Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte** — Compara cómo se organizan los tribunales en cada parte del Reino Unido y qué competencia tienen.  
-  <sub>[← 1550](#clase-1550) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1552 →](#clase-1552)</sub>
-<a id="clase-1552"></a>
-- **1552 · Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes** — Describe la organización judicial de España y Francia y cómo trata la jurisdicción administrativa, en comparación con Chile.  
-  <sub>[← 1551](#clase-1551) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1553 →](#clase-1553)</sub>
-<a id="clase-1553"></a>
-- **1553 · Organización judicial y competencia en Alemania: jurisdicciones especializadas** — Explica cómo se reparten las competencias en los tribunales alemanes y por qué existen jurisdicciones especializadas.  
-  <sub>[← 1552](#clase-1552) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1554 →](#clase-1554)</sub>
-<a id="clase-1554"></a>
-- **1554 · Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial** — Compara la jurisdicción federal y la estatal o provincial en estos dos países y qué efectos tiene para quien litiga.  
-  <sub>[← 1553](#clase-1553) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1555 →](#clase-1555)</sub>
-<a id="clase-1555"></a>
-- **1555 · Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional** — Explica cómo estos países protegen derechos mediante acciones como el amparo o la tutela y las compara con las acciones constitucionales chilenas de protección de derechos, que se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 1554](#clase-1554) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1556 →](#clase-1556)</sub>
-<a id="clase-1556"></a>
-- **1556 · Tribunal de Justicia de la Unión Europea: competencia y acceso** — Describe cómo funciona el tribunal de la Unión Europea, qué tipo de causas conoce y quién puede acudir a él.  
-  <sub>[← 1555](#clase-1555) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1557 →](#clase-1557)</sub>
-<a id="clase-1557"></a>
-- **1557 · Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido** — Compara el uso del precedente en estos países con el de Estados Unidos y el Reino Unido, para ver variaciones dentro del common law.  
-  <sub>[← 1556](#clase-1556) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1558 →](#clase-1558)</sub>
-<a id="clase-1558"></a>
-- **1558 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1557](#clase-1557) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1559 →](#clase-1559)</sub>
-<a id="clase-1559"></a>
-- **1559 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1558](#clase-1558) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1560 →](#clase-1560)</sub>
-<a id="clase-1560"></a>
-- **1560 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1559](#clase-1559) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [1561 →](modulo-73.md#clase-1561)</sub>
+<a id="clase-72-01"></a>
+- **72-01 · Objeto y método del derecho comparado** — Explica qué es comparar sistemas jurídicos, para qué sirve y cuáles son los cuidados del método, como evitar traducir mal las instituciones.  
+  <sub>[← 71-19](modulo-71.md#clase-71-19) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-02 →](#clase-72-02)</sub>
+<a id="clase-72-02"></a>
+- **72-02 · Familias jurídicas y sus clasificaciones** — Presenta las clasificaciones más usadas de familias jurídicas y las críticas que reciben. Enseña a no tomarlas como etiquetas rígidas.  
+  <sub>[← 72-01](#clase-72-01) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-03 →](#clase-72-03)</sub>
+<a id="clase-72-03"></a>
+- **72-03 · Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada** — Describe brevemente sistemas basados en religión, costumbre o mezcla y por qué importan en un mundo con migración y comercio.  
+  <sub>[← 72-02](#clase-72-02) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-04 →](#clase-72-04)</sub>
+<a id="clase-72-04"></a>
+- **72-04 · Tradición romano-germánica y codificación** — Explica el origen romano y germano del sistema chileno y la importancia de los códigos en la forma de pensar el Derecho.  
+  <sub>[← 72-03](#clase-72-03) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-05 →](#clase-72-05)</sub>
+<a id="clase-72-05"></a>
+- **72-05 · Influencia del Código Civil francés y del derecho español en Chile** — Cuenta cómo el Código Civil francés y la tradición española influyeron en el Derecho chileno y qué quedó de esa herencia.  
+  <sub>[← 72-04](#clase-72-04) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-06 →](#clase-72-06)</sub>
+<a id="clase-72-06"></a>
+- **72-06 · Tradición del common law y su evolución histórica** — Presenta cómo nació el common law en Inglaterra y por qué el juez tuvo un lugar central en la creación del Derecho.  
+  <sub>[← 72-05](#clase-72-05) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-07 →](#clase-72-07)</sub>
+<a id="clase-72-07"></a>
+- **72-07 · Precedente y jurisprudencia en civil law y common law** — Compara cómo se usan las decisiones judiciales anteriores en ambos sistemas y qué significa obligar o solo orientar.  
+  <sub>[← 72-06](#clase-72-06) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-08 →](#clase-72-08)</sub>
+<a id="clase-72-08"></a>
+- **72-08 · Fuentes del derecho en ambos sistemas** — Enseña cómo se ordenan las fuentes en cada sistema y qué lugar ocupan la ley, la costumbre y la doctrina.  
+  <sub>[← 72-07](#clase-72-07) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-09 →](#clase-72-09)</sub>
+<a id="clase-72-09"></a>
+- **72-09 · Procesos y roles del juez: sistema inquisitivo y adversarial** — Compara el rol del juez en un sistema donde investiga y en uno donde arbitra entre las partes, y sus consecuencias.  
+  <sub>[← 72-08](#clase-72-08) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-10 →](#clase-72-10)</sub>
+<a id="clase-72-10"></a>
+- **72-10 · Convergencias contemporáneas entre sistemas** — Explica cómo los sistemas se acercan, con más leyes en el common law y más jurisprudencia en el civil law.  
+  <sub>[← 72-09](#clase-72-09) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-11 →](#clase-72-11)</sub>
+<a id="clase-72-11"></a>
+- **72-11 · Derecho comparado latinoamericano y circulación de modelos jurídicos** — Describe cómo los modelos jurídicos viajan entre países de la región y qué se gana y qué se pierde al copiarlos.  
+  <sub>[← 72-10](#clase-72-10) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-12 →](#clase-72-12)</sub>
+<a id="clase-72-12"></a>
+- **72-12 · Uso responsable del derecho extranjero en argumentación jurídica** — Enseña a citar y usar el derecho extranjero sin distorsionarlo, indicando sus límites y verificando la fuente.  
+  <sub>[← 72-11](#clase-72-11) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-13 →](#clase-72-13)</sub>
+<a id="clase-72-13"></a>
+- **72-13 · Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status** — Explica cómo se organizan las conferencias iniciales y de seguimiento en el proceso civil federal estadounidense y qué se decide en ellas.  
+  <sub>[← 72-12](#clase-72-12) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-14 →](#clase-72-14)</sub>
+<a id="clase-72-14"></a>
+- **72-14 · Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento** — Compara las audiencias que preparan el juicio en Europa y Latinoamérica y qué buscan ordenar o depurar antes del debate.  
+  <sub>[← 72-13](#clase-72-13) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-15 →](#clase-72-15)</sub>
+<a id="clase-72-15"></a>
+- **72-15 · Final pretrial conference y orden previa al juicio en Estados Unidos** — Explica la conferencia final previa al juicio, qué se define allí y cómo se compara con las etapas finales de un proceso chileno.  
+  <sub>[← 72-14](#clase-72-14) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-16 →](#clase-72-16)</sub>
+<a id="clase-72-16"></a>
+- **72-16 · Case management y litigación compleja en tribunales estadounidenses** — Describe cómo el juez dirige activamente casos complejos y qué herramientas usa para controlar tiempos y costos.  
+  <sub>[← 72-15](#clase-72-15) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-17 →](#clase-72-17)</sub>
+<a id="clase-72-17"></a>
+- **72-17 · Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada** — Compara cómo los tribunales vigilan el cumplimiento de sus órdenes y qué audiencias se usan para ello.  
+  <sub>[← 72-16](#clase-72-16) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-18 →](#clase-72-18)</sub>
+<a id="clase-72-18"></a>
+- **72-18 · Meet and confer y conferencias de descubrimiento en Estados Unidos** — Enseña qué es la conversación previa entre abogados para delimitar el descubrimiento de pruebas y por qué evita conflictos.  
+  <sub>[← 72-17](#clase-72-17) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-19 →](#clase-72-19)</sub>
+<a id="clase-72-19"></a>
+- **72-19 · Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas** — Explica qué es el descubrimiento de información entre las partes, qué límites tiene y cómo se compara con el sistema chileno.  
+  <sub>[← 72-18](#clase-72-18) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-20 →](#clase-72-20)</sub>
+<a id="clase-72-20"></a>
+- **72-20 · E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos** — Describe el manejo de información digital en juicio, los protocolos de búsqueda y los problemas de costos y privacidad.  
+  <sub>[← 72-19](#clase-72-19) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-21 →](#clase-72-21)</sub>
+<a id="clase-72-21"></a>
+- **72-21 · Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings** — Explica cómo se debaten los hechos y la admisibilidad de la prueba antes del juicio en este sistema.  
+  <sub>[← 72-20](#clase-72-20) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-22 →](#clase-72-22)</sub>
+<a id="clase-72-22"></a>
+- **72-22 · Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing** — Describe las audiencias en que se discuten mociones, como la de juicio sumario, y qué decide el juez en cada caso.  
+  <sub>[← 72-21](#clase-72-21) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-23 →](#clase-72-23)</sub>
+<a id="clase-72-23"></a>
+- **72-23 · Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction** — Explica cómo funcionan las órdenes temporales y las medidas previas, y las compara con las medidas cautelares chilenas.  
+  <sub>[← 72-22](#clase-72-22) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-24 →](#clase-72-24)</sub>
+<a id="clase-72-24"></a>
+- **72-24 · Mociones in limine y audiencias Daubert** — Enseña a pedir que se excluyan pruebas o expertos antes del juicio y cómo el juez filtra la prueba científica.  
+  <sub>[← 72-23](#clase-72-23) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-25 →](#clase-72-25)</sub>
+<a id="clase-72-25"></a>
+- **72-25 · Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada** — Compara los acuerdos de las partes sobre hechos o trámites y los efectos que tienen en distintos sistemas.  
+  <sub>[← 72-24](#clase-72-24) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-26 →](#clase-72-26)</sub>
+<a id="clase-72-26"></a>
+- **72-26 · Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria** — Describe cómo se toman declaraciones de testigos y peritos fuera del tribunal y cómo se compara con la prueba testimonial chilena.  
+  <sub>[← 72-25](#clase-72-25) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-27 →](#clase-72-27)</sub>
+<a id="clase-72-27"></a>
+- **72-27 · Privilegio abogado-cliente, work product y protección de información confidencial en el discovery** — Explica qué información queda protegida por la confidencialidad del abogado y del trabajo del abogado y cómo se defiende en el descubrimiento.  
+  <sub>[← 72-26](#clase-72-26) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-28 →](#clase-72-28)</sub>
+<a id="clase-72-28"></a>
+- **72-28 · Inspección de bienes y lugares en el discovery estadounidense** — Describe cómo se inspeccionan lugares y objetos en el proceso de este sistema y qué reglas rigen.  
+  <sub>[← 72-27](#clase-72-27) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-29 →](#clase-72-29)</sub>
+<a id="clase-72-29"></a>
+- **72-29 · Legal hold y litigation hold: deber de preservación en Estados Unidos** — Explica el deber de conservar información cuando se prevé un litigio y qué ocurre si se destruye, y lo compara con Chile.  
+  <sub>[← 72-28](#clase-72-28) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-30 →](#clase-72-30)</sub>
+<a id="clase-72-30"></a>
+- **72-30 · Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión** — Presenta las reglas sobre relevancia, testimonio de oídas y autenticación y por qué se excluyen ciertas pruebas.  
+  <sub>[← 72-29](#clase-72-29) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-31 →](#clase-72-31)</sub>
+<a id="clase-72-31"></a>
+- **72-31 · Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos** — Describe herramientas de preguntas escritas y de pedido de documentos y de reconocimiento de hechos, y cómo ayudan a delimitar el conflicto.  
+  <sub>[← 72-30](#clase-72-30) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-32 →](#clase-72-32)</sub>
+<a id="clase-72-32"></a>
+- **72-32 · Subpoenas y citaciones a terceros en el discovery estadounidense** — Explica cómo se obliga a terceros a entregar información o declarar y qué límites tienen esas órdenes.  
+  <sub>[← 72-31](#clase-72-31) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-33 →](#clase-72-33)</sub>
+<a id="clase-72-33"></a>
+- **72-33 · Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena** — Compara la reunión de acuerdo dirigida por un juez estadounidense con la conciliación judicial en Chile y sus alcances.  
+  <sub>[← 72-32](#clase-72-32) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-34 →](#clase-72-34)</sub>
+<a id="clase-72-34"></a>
+- **72-34 · Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas** — Compara la negociación entre fiscalía y acusado en Estados Unidos con el procedimiento abreviado y las salidas alternativas chilenas, y sus garantías.  
+  <sub>[← 72-33](#clase-72-33) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-35 →](#clase-72-35)</sub>
+<a id="clase-72-35"></a>
+- **72-35 · Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines** — Explica cómo una oferta formal de pago puede traer consecuencias en costas y qué figuras chilenas se le parecen.  
+  <sub>[← 72-34](#clase-72-34) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-36 →](#clase-72-36)</sub>
+<a id="clase-72-36"></a>
+- **72-36 · Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense** — Presenta cómo se ensayan juicios con jurados simulados y la selección simulada de jurados, con sus usos y límites en la preparación.  
+  <sub>[← 72-35](#clase-72-35) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-37 →](#clase-72-37)</sub>
+<a id="clase-72-37"></a>
+- **72-37 · Proceso penal estadounidense: panorama federal y estatal y fases del caso** — Da un panorama de los sistemas federal y estatal, las fases de un caso penal y las diferencias con el procedimiento chileno.  
+  <sub>[← 72-36](#clase-72-36) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-38 →](#clase-72-38)</sub>
+<a id="clase-72-38"></a>
+- **72-38 · Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas** — Explica las garantías que la Constitución de ese país reconoce a una persona acusada y cómo se comparan con las chilenas.  
+  <sub>[← 72-37](#clase-72-37) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-39 →](#clase-72-39)</sub>
+<a id="clase-72-39"></a>
+- **72-39 · Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense** — Describe las primeras actuaciones ante el juez, el control del caso y la lectura de cargos, y su paralelo con el control de detención.  
+  <sub>[← 72-38](#clase-72-38) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-40 →](#clase-72-40)</sub>
+<a id="clase-72-40"></a>
+- **72-40 · Gran jurado en Estados Unidos: función, secreto y acusación formal** — Explica qué es este órgano que decide si hay motivo para acusar, por qué funciona en secreto y qué lo diferencia de la formalización chilena.  
+  <sub>[← 72-39](#clase-72-39) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-41 →](#clase-72-41)</sub>
+<a id="clase-72-41"></a>
+- **72-41 · Fianza y detención previa al juicio en Estados Unidos** — Describe cómo se decide la libertad o la prisión antes del juicio y se compara con la prisión preventiva en Chile.  
+  <sub>[← 72-40](#clase-72-40) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-42 →](#clase-72-42)</sub>
+<a id="clase-72-42"></a>
+- **72-42 · Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos** — Explica cómo se evalúa si una persona entiende el proceso y qué implican los acuerdos de culpabilidad.  
+  <sub>[← 72-41](#clase-72-41) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-43 →](#clase-72-43)</sub>
+<a id="clase-72-43"></a>
+- **72-43 · Selección del jurado y juicio por jurado o ante juez en Estados Unidos** — Enseña cómo se elige a las personas del jurado, qué se decide ante jurado o ante juez y cómo se organiza el juicio.  
+  <sub>[← 72-42](#clase-72-42) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-44 →](#clase-72-44)</sub>
+<a id="clase-72-44"></a>
+- **72-44 · Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos** — Describe cómo se determina la pena, la reparación y qué ocurre si se incumple la libertad vigilada.  
+  <sub>[← 72-43](#clase-72-43) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-45 →](#clase-72-45)</sub>
+<a id="clase-72-45"></a>
+- **72-45 · Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos** — Explica cómo se pide libertad condicional, cómo funciona la apelación y qué es el recurso de habeas corpus después de una condena.  
+  <sub>[← 72-44](#clase-72-44) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-46 →](#clase-72-46)</sub>
+<a id="clase-72-46"></a>
+- **72-46 · Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment** — Presenta las mociones para pedir un nuevo juicio o la revisión de lo resuelto y las compara con los recursos chilenos.  
+  <sub>[← 72-45](#clase-72-45) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-47 →](#clase-72-47)</sub>
+<a id="clase-72-47"></a>
+- **72-47 · Apelación y alegato oral en tribunales federales y de Nueva York** — Describe cómo se presenta una apelación y cómo es el alegato oral en estos tribunales.  
+  <sub>[← 72-46](#clase-72-46) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-48 →](#clase-72-48)</sub>
+<a id="clase-72-48"></a>
+- **72-48 · Audiencias de supervisión y confirmación en el Congreso de EE. UU.** — Explica las audiencias de control y de confirmación del Congreso y cómo se comparan con el control parlamentario chileno.  
+  <sub>[← 72-47](#clase-72-47) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-49 →](#clase-72-49)</sub>
+<a id="clase-72-49"></a>
+- **72-49 · Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges** — Describe cómo las agencias resuelven conflictos mediante jueces administrativos y qué recursos hay después.  
+  <sub>[← 72-48](#clase-72-48) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-50 →](#clase-72-50)</sub>
+<a id="clase-72-50"></a>
+- **72-50 · Juicios de menor cuantía y small claims: comparación con la justicia de policía local** — Compara cómo se resuelven asuntos de pequeña cuantía en Estados Unidos y en Chile, con especial atención a la justicia de policía local.  
+  <sub>[← 72-49](#clase-72-49) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-51 →](#clase-72-51)</sub>
+<a id="clase-72-51"></a>
+- **72-51 · Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias** — Explica cómo funcionan los tribunales administrativos y de primera instancia del Reino Unido y en qué se parecen a los chilenos.  
+  <sub>[← 72-50](#clase-72-50) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-52 →](#clase-72-52)</sub>
+<a id="clase-72-52"></a>
+- **72-52 · Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense** — Aclara los conceptos de jurisdicción sobre personas, sobre la materia y el lugar donde se tramita el juicio en Estados Unidos.  
+  <sub>[← 72-51](#clase-72-51) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-53 →](#clase-72-53)</sub>
+<a id="clase-72-53"></a>
+- **72-53 · Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte** — Compara cómo se organizan los tribunales en cada parte del Reino Unido y qué competencia tienen.  
+  <sub>[← 72-52](#clase-72-52) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-54 →](#clase-72-54)</sub>
+<a id="clase-72-54"></a>
+- **72-54 · Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes** — Describe la organización judicial de España y Francia y cómo trata la jurisdicción administrativa, en comparación con Chile.  
+  <sub>[← 72-53](#clase-72-53) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-55 →](#clase-72-55)</sub>
+<a id="clase-72-55"></a>
+- **72-55 · Organización judicial y competencia en Alemania: jurisdicciones especializadas** — Explica cómo se reparten las competencias en los tribunales alemanes y por qué existen jurisdicciones especializadas.  
+  <sub>[← 72-54](#clase-72-54) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-56 →](#clase-72-56)</sub>
+<a id="clase-72-56"></a>
+- **72-56 · Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial** — Compara la jurisdicción federal y la estatal o provincial en estos dos países y qué efectos tiene para quien litiga.  
+  <sub>[← 72-55](#clase-72-55) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-57 →](#clase-72-57)</sub>
+<a id="clase-72-57"></a>
+- **72-57 · Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional** — Explica cómo estos países protegen derechos mediante acciones como el amparo o la tutela y las compara con las acciones constitucionales chilenas de protección de derechos, que se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 72-56](#clase-72-56) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-58 →](#clase-72-58)</sub>
+<a id="clase-72-58"></a>
+- **72-58 · Tribunal de Justicia de la Unión Europea: competencia y acceso** — Describe cómo funciona el tribunal de la Unión Europea, qué tipo de causas conoce y quién puede acudir a él.  
+  <sub>[← 72-57](#clase-72-57) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-59 →](#clase-72-59)</sub>
+<a id="clase-72-59"></a>
+- **72-59 · Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido** — Compara el uso del precedente en estos países con el de Estados Unidos y el Reino Unido, para ver variaciones dentro del common law.  
+  <sub>[← 72-58](#clase-72-58) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-60 →](#clase-72-60)</sub>
+<a id="clase-72-60"></a>
+- **72-60 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 72-59](#clase-72-59) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-61 →](#clase-72-61)</sub>
+<a id="clase-72-61"></a>
+- **72-61 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 72-60](#clase-72-60) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [72-62 →](#clase-72-62)</sub>
+<a id="clase-72-62"></a>
+- **72-62 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 72-61](#clase-72-61) · [⬆ Módulo 72](modulo-72.md) · [📘 Bloque G](../bloques/G/README.md) · [73-01 →](modulo-73.md#clase-73-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -320,68 +320,68 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1499 | Objeto y método del derecho comparado | contenido | planificada |
-| 1500 | Familias jurídicas y sus clasificaciones | contenido | planificada |
-| 1501 | Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada | contenido | planificada |
-| 1502 | Tradición romano-germánica y codificación | contenido | planificada |
-| 1503 | Influencia del Código Civil francés y del derecho español en Chile | contenido | planificada |
-| 1504 | Tradición del common law y su evolución histórica | contenido | planificada |
-| 1505 | Precedente y jurisprudencia en civil law y common law | contenido | planificada |
-| 1506 | Fuentes del derecho en ambos sistemas | contenido | planificada |
-| 1507 | Procesos y roles del juez: sistema inquisitivo y adversarial | contenido | planificada |
-| 1508 | Convergencias contemporáneas entre sistemas | contenido | planificada |
-| 1509 | Derecho comparado latinoamericano y circulación de modelos jurídicos | contenido | planificada |
-| 1510 | Uso responsable del derecho extranjero en argumentación jurídica | contenido | planificada |
-| 1511 | Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status | contenido | planificada |
-| 1512 | Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento | contenido | planificada |
-| 1513 | Final pretrial conference y orden previa al juicio en Estados Unidos | contenido | planificada |
-| 1514 | Case management y litigación compleja en tribunales estadounidenses | contenido | planificada |
-| 1515 | Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada | contenido | planificada |
-| 1516 | Meet and confer y conferencias de descubrimiento en Estados Unidos | contenido | planificada |
-| 1517 | Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas | contenido | planificada |
-| 1518 | E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos | contenido | planificada |
-| 1519 | Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings | contenido | planificada |
-| 1520 | Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing | contenido | planificada |
-| 1521 | Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction | contenido | planificada |
-| 1522 | Mociones in limine y audiencias Daubert | contenido | planificada |
-| 1523 | Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada | contenido | planificada |
-| 1524 | Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria | contenido | planificada |
-| 1525 | Privilegio abogado-cliente, work product y protección de información confidencial en el discovery | contenido | planificada |
-| 1526 | Inspección de bienes y lugares en el discovery estadounidense | contenido | planificada |
-| 1527 | Legal hold y litigation hold: deber de preservación en Estados Unidos | contenido | planificada |
-| 1528 | Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión | contenido | planificada |
-| 1529 | Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos | contenido | planificada |
-| 1530 | Subpoenas y citaciones a terceros en el discovery estadounidense | contenido | planificada |
-| 1531 | Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena | contenido | planificada |
-| 1532 | Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas | contenido | planificada |
-| 1533 | Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines | contenido | planificada |
-| 1534 | Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense | contenido | planificada |
-| 1535 | Proceso penal estadounidense: panorama federal y estatal y fases del caso | contenido | planificada |
-| 1536 | Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas | contenido | planificada |
-| 1537 | Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense | contenido | planificada |
-| 1538 | Gran jurado en Estados Unidos: función, secreto y acusación formal | contenido | planificada |
-| 1539 | Fianza y detención previa al juicio en Estados Unidos | contenido | planificada |
-| 1540 | Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos | contenido | planificada |
-| 1541 | Selección del jurado y juicio por jurado o ante juez en Estados Unidos | contenido | planificada |
-| 1542 | Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos | contenido | planificada |
-| 1543 | Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos | contenido | planificada |
-| 1544 | Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment | contenido | planificada |
-| 1545 | Apelación y alegato oral en tribunales federales y de Nueva York | contenido | planificada |
-| 1546 | Audiencias de supervisión y confirmación en el Congreso de EE. UU. | contenido | planificada |
-| 1547 | Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges | contenido | planificada |
-| 1548 | Juicios de menor cuantía y small claims: comparación con la justicia de policía local | contenido | planificada |
-| 1549 | Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias | contenido | planificada |
-| 1550 | Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense | contenido | planificada |
-| 1551 | Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte | contenido | planificada |
-| 1552 | Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes | contenido | planificada |
-| 1553 | Organización judicial y competencia en Alemania: jurisdicciones especializadas | contenido | planificada |
-| 1554 | Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial | contenido | planificada |
-| 1555 | Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional | contenido | planificada |
-| 1556 | Tribunal de Justicia de la Unión Europea: competencia y acceso | contenido | planificada |
-| 1557 | Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido | contenido | planificada |
-| 1558 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1559 | Evaluación aplicada | cierre | planificada |
-| 1560 | Integración y control de vigencia | cierre | planificada |
+| 72-01 | Objeto y método del derecho comparado | contenido | planificada |
+| 72-02 | Familias jurídicas y sus clasificaciones | contenido | planificada |
+| 72-03 | Sistemas religiosos, consuetudinarios y mixtos en perspectiva comparada | contenido | planificada |
+| 72-04 | Tradición romano-germánica y codificación | contenido | planificada |
+| 72-05 | Influencia del Código Civil francés y del derecho español en Chile | contenido | planificada |
+| 72-06 | Tradición del common law y su evolución histórica | contenido | planificada |
+| 72-07 | Precedente y jurisprudencia en civil law y common law | contenido | planificada |
+| 72-08 | Fuentes del derecho en ambos sistemas | contenido | planificada |
+| 72-09 | Procesos y roles del juez: sistema inquisitivo y adversarial | contenido | planificada |
+| 72-10 | Convergencias contemporáneas entre sistemas | contenido | planificada |
+| 72-11 | Derecho comparado latinoamericano y circulación de modelos jurídicos | contenido | planificada |
+| 72-12 | Uso responsable del derecho extranjero en argumentación jurídica | contenido | planificada |
+| 72-13 | Conferencias previas al juicio en el proceso civil federal estadounidense: initial, scheduling y status | contenido | planificada |
+| 72-14 | Audiencias preparatorias en sistemas europeos y latinoamericanos: audiencia previa, audiencia preliminar y saneamiento | contenido | planificada |
+| 72-15 | Final pretrial conference y orden previa al juicio en Estados Unidos | contenido | planificada |
+| 72-16 | Case management y litigación compleja en tribunales estadounidenses | contenido | planificada |
+| 72-17 | Conferencias de cumplimiento y supervisión de órdenes judiciales en perspectiva comparada | contenido | planificada |
+| 72-18 | Meet and confer y conferencias de descubrimiento en Estados Unidos | contenido | planificada |
+| 72-19 | Discovery en el proceso civil estadounidense: alcance, proporcionalidad y etapas | contenido | planificada |
+| 72-20 | E-Discovery en Estados Unidos: información almacenada electrónicamente, fuentes y protocolos | contenido | planificada |
+| 72-21 | Audiencias probatorias en Estados Unidos: evidentiary y suppression hearings | contenido | planificada |
+| 72-22 | Audiencias de mociones en Estados Unidos: motion hearing, summary judgment y jurisdictional hearing | contenido | planificada |
+| 72-23 | Medidas cautelares en Estados Unidos: temporary restraining order y preliminary injunction | contenido | planificada |
+| 72-24 | Mociones in limine y audiencias Daubert | contenido | planificada |
+| 72-25 | Estipulaciones y conferencias de acuerdo procesal en perspectiva comparada | contenido | planificada |
+| 72-26 | Deposiciones en Estados Unidos: testigos, peritos, representantes corporativos y parte contraria | contenido | planificada |
+| 72-27 | Privilegio abogado-cliente, work product y protección de información confidencial en el discovery | contenido | planificada |
+| 72-28 | Inspección de bienes y lugares en el discovery estadounidense | contenido | planificada |
+| 72-29 | Legal hold y litigation hold: deber de preservación en Estados Unidos | contenido | planificada |
+| 72-30 | Reglas de evidencia estadounidenses: relevancia, hearsay, autenticación y exclusión | contenido | planificada |
+| 72-31 | Interrogatorios escritos, solicitudes de producción y solicitudes de admisión de hechos | contenido | planificada |
+| 72-32 | Subpoenas y citaciones a terceros en el discovery estadounidense | contenido | planificada |
+| 72-33 | Conferencia de acuerdo (settlement conference) estadounidense frente a la conciliación judicial chilena | contenido | planificada |
+| 72-34 | Negociación en el proceso penal: plea bargaining estadounidense frente al procedimiento abreviado y las salidas alternativas chilenas | contenido | planificada |
+| 72-35 | Oferta formal de transacción en el proceso civil estadounidense (offer of judgment) y figuras chilenas afines | contenido | planificada |
+| 72-36 | Jurado simulado y selección simulada de jurado (mock voir dire) en la tradición estadounidense | contenido | planificada |
+| 72-37 | Proceso penal estadounidense: panorama federal y estatal y fases del caso | contenido | planificada |
+| 72-38 | Garantías constitucionales del acusado en Estados Unidos: Cuarta, Quinta, Sexta y Octava Enmiendas | contenido | planificada |
+| 72-39 | Primera comparecencia, audiencia preliminar y lectura de cargos en el proceso penal estadounidense | contenido | planificada |
+| 72-40 | Gran jurado en Estados Unidos: función, secreto y acusación formal | contenido | planificada |
+| 72-41 | Fianza y detención previa al juicio en Estados Unidos | contenido | planificada |
+| 72-42 | Competencia mental para ser juzgado y acuerdos de culpabilidad en Estados Unidos | contenido | planificada |
+| 72-43 | Selección del jurado y juicio por jurado o ante juez en Estados Unidos | contenido | planificada |
+| 72-44 | Sentencia, restitución y revocación de la libertad vigilada en Estados Unidos | contenido | planificada |
+| 72-45 | Libertad condicional, apelación y habeas corpus tras la condena en Estados Unidos | contenido | planificada |
+| 72-46 | Mociones posteriores al juicio en el sistema federal estadounidense: new trial y relief from judgment | contenido | planificada |
+| 72-47 | Apelación y alegato oral en tribunales federales y de Nueva York | contenido | planificada |
+| 72-48 | Audiencias de supervisión y confirmación en el Congreso de EE. UU. | contenido | planificada |
+| 72-49 | Audiencias administrativas ante agencias federales estadounidenses y Administrative Law Judges | contenido | planificada |
+| 72-50 | Juicios de menor cuantía y small claims: comparación con la justicia de policía local | contenido | planificada |
+| 72-51 | Tribunales administrativos y tribunales de primera instancia del Reino Unido: audiencias | contenido | planificada |
+| 72-52 | Jurisdicción personal, jurisdicción material y venue en el sistema estadounidense | contenido | planificada |
+| 72-53 | Organización judicial y competencia en el Reino Unido: Inglaterra y Gales, Escocia e Irlanda del Norte | contenido | planificada |
+| 72-54 | Organización judicial en España y Francia: contencioso-administrativo integrado y dualidad de órdenes | contenido | planificada |
+| 72-55 | Organización judicial y competencia en Alemania: jurisdicciones especializadas | contenido | planificada |
+| 72-56 | Organización judicial y competencia en Argentina y Brasil: jurisdicción federal y estatal o provincial | contenido | planificada |
+| 72-57 | Organización judicial y competencia en México, Colombia y Perú: amparo, tutela y jurisdicción constitucional | contenido | planificada |
+| 72-58 | Tribunal de Justicia de la Unión Europea: competencia y acceso | contenido | planificada |
+| 72-59 | Precedente en el common law de Canadá, Australia e India: contrastes con Estados Unidos y el Reino Unido | contenido | planificada |
+| 72-60 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 72-61 | Evaluación aplicada | cierre | planificada |
+| 72-62 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -416,8 +416,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1558. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1559, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 72-60. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 72-61, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

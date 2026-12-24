@@ -16,7 +16,7 @@
 
 ![Módulo 89](../../assets/modulos/modulo-89.svg)
 
-**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1913–1926 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 89-01–89-14 · Jurisdicción principal: Chile
 
 [← Módulo 88](modulo-88.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 90 →](modulo-90.md)
 
@@ -56,48 +56,48 @@ Los textos y límites de la jurisdicción militar y de los estados de excepción
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1913"></a>
-- **1913 · Defensa nacional y Fuerzas Armadas en la Constitución** — Explica qué dice la Constitución sobre la defensa y las Fuerzas Armadas. Sirve para ubicar sus funciones y límites.  
-  <sub>[← 1912](modulo-88.md#clase-1912) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1914 →](#clase-1914)</sub>
-<a id="clase-1914"></a>
-- **1914 · Subordinación al poder civil y control civil de la defensa** — Presenta cómo la autoridad civil conduce la defensa y por qué esto importa para la democracia. Sirve para comprender los controles.  
-  <sub>[← 1913](#clase-1913) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1915 →](#clase-1915)</sub>
-<a id="clase-1915"></a>
-- **1915 · Estados de excepción constitucional y empleo de las Fuerzas Armadas** — Explica cuándo y cómo se declaran estos estados y qué pueden hacer las fuerzas durante ellos. Los requisitos se verifican en la fuente oficial.  
-  <sub>[← 1914](#clase-1914) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1916 →](#clase-1916)</sub>
-<a id="clase-1916"></a>
-- **1916 · Jurisdicción militar: competencia y límites** — Describe qué asuntos conoce la justicia militar y cuáles quedan fuera. Sirve para identificar qué tribunal corresponde.  
-  <sub>[← 1915](#clase-1915) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1917 →](#clase-1917)</sub>
-<a id="clase-1917"></a>
-- **1917 · Estándares interamericanos sobre justicia militar y civiles** — Presenta lo que los tribunales internacionales han dicho sobre juzgar a civiles en la justicia militar. Se citan solo fuentes oficiales.  
-  <sub>[← 1916](#clase-1916) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1918 →](#clase-1918)</sub>
-<a id="clase-1918"></a>
-- **1918 · Delitos militares y Código de Justicia Militar** — Explica qué conductas se consideran delitos militares y cómo se diferencian de los comunes. Se estudia sin referirse a casos reales.  
-  <sub>[← 1917](#clase-1917) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1919 →](#clase-1919)</sub>
-<a id="clase-1919"></a>
-- **1919 · Derecho de los conflictos armados aplicado a las fuerzas chilenas** — Presenta las reglas del derecho internacional humanitario y cómo obligan a las fuerzas chilenas. Sirve para entender los límites en un conflicto.  
-  <sub>[← 1918](#clase-1918) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1920 →](#clase-1920)</sub>
-<a id="clase-1920"></a>
-- **1920 · Carrera militar, disciplina y régimen sancionatorio interno** — Describe cómo se organiza la carrera militar y qué sanciones internas existen. Sirve para entender la disciplina y los recursos del personal.  
-  <sub>[← 1919](#clase-1919) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1921 →](#clase-1921)</sub>
-<a id="clase-1921"></a>
-- **1921 · Derechos fundamentales del personal uniformado** — Explica qué derechos conserva quien viste uniforme y cuáles se restringen. Sirve para evaluar reclamos y defensas.  
-  <sub>[← 1920](#clase-1920) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1922 →](#clase-1922)</sub>
-<a id="clase-1922"></a>
-- **1922 · Seguridad pública, orden público y uso de la fuerza** — Distingue la defensa nacional de la seguridad pública y explica los principios de necesidad y proporcionalidad. Se analiza con ejemplos FICTICIOS.  
-  <sub>[← 1921](#clase-1921) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1923 →](#clase-1923)</sub>
-<a id="clase-1923"></a>
-- **1923 · Audiencias y diligencias ante la justicia militar y la Corte Marcial** — Explica cómo se desarrollan las audiencias en la justicia militar y ante la Corte Marcial. Se practica con un caso FICTICIO.  
-  <sub>[← 1922](#clase-1922) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1924 →](#clase-1924)</sub>
-<a id="clase-1924"></a>
-- **1924 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1923](#clase-1923) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1925 →](#clase-1925)</sub>
-<a id="clase-1925"></a>
-- **1925 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1924](#clase-1924) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1926 →](#clase-1926)</sub>
-<a id="clase-1926"></a>
-- **1926 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1925](#clase-1925) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [1927 →](modulo-90.md#clase-1927)</sub>
+<a id="clase-89-01"></a>
+- **89-01 · Defensa nacional y Fuerzas Armadas en la Constitución** — Explica qué dice la Constitución sobre la defensa y las Fuerzas Armadas. Sirve para ubicar sus funciones y límites.  
+  <sub>[← 88-13](modulo-88.md#clase-88-13) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-02 →](#clase-89-02)</sub>
+<a id="clase-89-02"></a>
+- **89-02 · Subordinación al poder civil y control civil de la defensa** — Presenta cómo la autoridad civil conduce la defensa y por qué esto importa para la democracia. Sirve para comprender los controles.  
+  <sub>[← 89-01](#clase-89-01) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-03 →](#clase-89-03)</sub>
+<a id="clase-89-03"></a>
+- **89-03 · Estados de excepción constitucional y empleo de las Fuerzas Armadas** — Explica cuándo y cómo se declaran estos estados y qué pueden hacer las fuerzas durante ellos. Los requisitos se verifican en la fuente oficial.  
+  <sub>[← 89-02](#clase-89-02) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-04 →](#clase-89-04)</sub>
+<a id="clase-89-04"></a>
+- **89-04 · Jurisdicción militar: competencia y límites** — Describe qué asuntos conoce la justicia militar y cuáles quedan fuera. Sirve para identificar qué tribunal corresponde.  
+  <sub>[← 89-03](#clase-89-03) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-05 →](#clase-89-05)</sub>
+<a id="clase-89-05"></a>
+- **89-05 · Estándares interamericanos sobre justicia militar y civiles** — Presenta lo que los tribunales internacionales han dicho sobre juzgar a civiles en la justicia militar. Se citan solo fuentes oficiales.  
+  <sub>[← 89-04](#clase-89-04) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-06 →](#clase-89-06)</sub>
+<a id="clase-89-06"></a>
+- **89-06 · Delitos militares y Código de Justicia Militar** — Explica qué conductas se consideran delitos militares y cómo se diferencian de los comunes. Se estudia sin referirse a casos reales.  
+  <sub>[← 89-05](#clase-89-05) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-07 →](#clase-89-07)</sub>
+<a id="clase-89-07"></a>
+- **89-07 · Derecho de los conflictos armados aplicado a las fuerzas chilenas** — Presenta las reglas del derecho internacional humanitario y cómo obligan a las fuerzas chilenas. Sirve para entender los límites en un conflicto.  
+  <sub>[← 89-06](#clase-89-06) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-08 →](#clase-89-08)</sub>
+<a id="clase-89-08"></a>
+- **89-08 · Carrera militar, disciplina y régimen sancionatorio interno** — Describe cómo se organiza la carrera militar y qué sanciones internas existen. Sirve para entender la disciplina y los recursos del personal.  
+  <sub>[← 89-07](#clase-89-07) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-09 →](#clase-89-09)</sub>
+<a id="clase-89-09"></a>
+- **89-09 · Derechos fundamentales del personal uniformado** — Explica qué derechos conserva quien viste uniforme y cuáles se restringen. Sirve para evaluar reclamos y defensas.  
+  <sub>[← 89-08](#clase-89-08) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-10 →](#clase-89-10)</sub>
+<a id="clase-89-10"></a>
+- **89-10 · Seguridad pública, orden público y uso de la fuerza** — Distingue la defensa nacional de la seguridad pública y explica los principios de necesidad y proporcionalidad. Se analiza con ejemplos FICTICIOS.  
+  <sub>[← 89-09](#clase-89-09) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-11 →](#clase-89-11)</sub>
+<a id="clase-89-11"></a>
+- **89-11 · Audiencias y diligencias ante la justicia militar y la Corte Marcial** — Explica cómo se desarrollan las audiencias en la justicia militar y ante la Corte Marcial. Se practica con un caso FICTICIO.  
+  <sub>[← 89-10](#clase-89-10) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-12 →](#clase-89-12)</sub>
+<a id="clase-89-12"></a>
+- **89-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 89-11](#clase-89-11) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-13 →](#clase-89-13)</sub>
+<a id="clase-89-13"></a>
+- **89-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 89-12](#clase-89-12) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [89-14 →](#clase-89-14)</sub>
+<a id="clase-89-14"></a>
+- **89-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 89-13](#clase-89-13) · [⬆ Módulo 89](modulo-89.md) · [📘 Bloque I](../bloques/I/README.md) · [90-01 →](modulo-90.md#clase-90-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -176,20 +176,20 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1913 | Defensa nacional y Fuerzas Armadas en la Constitución | contenido | planificada |
-| 1914 | Subordinación al poder civil y control civil de la defensa | contenido | planificada |
-| 1915 | Estados de excepción constitucional y empleo de las Fuerzas Armadas | contenido | planificada |
-| 1916 | Jurisdicción militar: competencia y límites | contenido | planificada |
-| 1917 | Estándares interamericanos sobre justicia militar y civiles | contenido | planificada |
-| 1918 | Delitos militares y Código de Justicia Militar | contenido | planificada |
-| 1919 | Derecho de los conflictos armados aplicado a las fuerzas chilenas | contenido | planificada |
-| 1920 | Carrera militar, disciplina y régimen sancionatorio interno | contenido | planificada |
-| 1921 | Derechos fundamentales del personal uniformado | contenido | planificada |
-| 1922 | Seguridad pública, orden público y uso de la fuerza | contenido | planificada |
-| 1923 | Audiencias y diligencias ante la justicia militar y la Corte Marcial | contenido | planificada |
-| 1924 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1925 | Evaluación aplicada | cierre | planificada |
-| 1926 | Integración y control de vigencia | cierre | planificada |
+| 89-01 | Defensa nacional y Fuerzas Armadas en la Constitución | contenido | planificada |
+| 89-02 | Subordinación al poder civil y control civil de la defensa | contenido | planificada |
+| 89-03 | Estados de excepción constitucional y empleo de las Fuerzas Armadas | contenido | planificada |
+| 89-04 | Jurisdicción militar: competencia y límites | contenido | planificada |
+| 89-05 | Estándares interamericanos sobre justicia militar y civiles | contenido | planificada |
+| 89-06 | Delitos militares y Código de Justicia Militar | contenido | planificada |
+| 89-07 | Derecho de los conflictos armados aplicado a las fuerzas chilenas | contenido | planificada |
+| 89-08 | Carrera militar, disciplina y régimen sancionatorio interno | contenido | planificada |
+| 89-09 | Derechos fundamentales del personal uniformado | contenido | planificada |
+| 89-10 | Seguridad pública, orden público y uso de la fuerza | contenido | planificada |
+| 89-11 | Audiencias y diligencias ante la justicia militar y la Corte Marcial | contenido | planificada |
+| 89-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 89-13 | Evaluación aplicada | cierre | planificada |
+| 89-14 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -234,8 +234,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1924. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1925, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 89-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 89-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

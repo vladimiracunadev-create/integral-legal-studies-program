@@ -16,7 +16,7 @@
 
 ![Módulo 55](../../assets/modulos/modulo-55.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 12 clases (9 de contenido y 3 de cierre) · Clases 1154–1165 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 12 clases (9 de contenido y 3 de cierre) · Clases 55-01–55-12 · Jurisdicción principal: Chile
 
 [← Módulo 54](modulo-54.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 56 →](modulo-56.md)
 
@@ -56,42 +56,42 @@ Un hábito que rinde: ante cada póliza o siniestro, pregunta si el riesgo estab
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1154"></a>
-- **1154 · Contrato de seguro: elementos y clasificación** — Explica qué es un seguro, qué elementos lo componen y cómo se clasifican los distintos tipos.  
-  <sub>[← 1153](modulo-54.md#clase-1153) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1155 →](#clase-1155)</sub>
-<a id="clase-1155"></a>
-- **1155 · Póliza, riesgo asegurable y declaración del riesgo** — Describe qué contiene la póliza, qué riesgos pueden asegurarse y por qué una declaración inexacta del riesgo puede afectar la cobertura.  
-  <sub>[← 1154](#clase-1154) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1156 →](#clase-1156)</sub>
-<a id="clase-1156"></a>
-- **1156 · Interés asegurable y prima** — Explica por qué quien contrata un seguro debe tener interés en el bien o la persona asegurada y qué es la prima que paga a cambio.  
-  <sub>[← 1155](#clase-1155) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1157 →](#clase-1157)</sub>
-<a id="clase-1157"></a>
-- **1157 · Obligaciones del asegurado y del asegurador** — Describe los deberes de cada parte, como informar el riesgo, pagar la prima y pagar la indemnización cuando corresponde.  
-  <sub>[← 1156](#clase-1156) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1158 →](#clase-1158)</sub>
-<a id="clase-1158"></a>
-- **1158 · Seguros de daños y seguros de personas** — Distingue los seguros que cubren bienes de los que cubren a las personas y qué cambia en la indemnización.  
-  <sub>[← 1157](#clase-1157) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1159 →](#clase-1159)</sub>
-<a id="clase-1159"></a>
-- **1159 · Seguro de responsabilidad civil** — Explica cómo un seguro puede cubrir los daños que el asegurado cause a terceros y qué límites y exclusiones suelen existir.  
-  <sub>[← 1158](#clase-1158) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1160 →](#clase-1160)</sub>
-<a id="clase-1160"></a>
-- **1160 · Siniestro, liquidación y pago de indemnización** — Enseña cómo se avisa un siniestro, cómo se liquida el daño y cómo se paga la indemnización.  
-  <sub>[← 1159](#clase-1159) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1161 →](#clase-1161)</sub>
-<a id="clase-1161"></a>
-- **1161 · Corredores, liquidadores y supervisión de aseguradoras** — Presenta el papel de los corredores de seguros, de los liquidadores y de la autoridad que vigila a las aseguradoras, para saber a quién acudir en cada etapa.  
-  <sub>[← 1160](#clase-1160) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1162 →](#clase-1162)</sub>
-<a id="clase-1162"></a>
-- **1162 · Seguros obligatorios y liquidadores de siniestros** — Explica qué seguros la ley exige, a quiénes se exige y cómo se resuelven los siniestros que los activan.  
-  <sub>[← 1161](#clase-1161) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1163 →](#clase-1163)</sub>
-<a id="clase-1163"></a>
-- **1163 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1162](#clase-1162) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1164 →](#clase-1164)</sub>
-<a id="clase-1164"></a>
-- **1164 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1163](#clase-1163) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1165 →](#clase-1165)</sub>
-<a id="clase-1165"></a>
-- **1165 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1164](#clase-1164) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [1166 →](modulo-56.md#clase-1166)</sub>
+<a id="clase-55-01"></a>
+- **55-01 · Contrato de seguro: elementos y clasificación** — Explica qué es un seguro, qué elementos lo componen y cómo se clasifican los distintos tipos.  
+  <sub>[← 54-21](modulo-54.md#clase-54-21) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-02 →](#clase-55-02)</sub>
+<a id="clase-55-02"></a>
+- **55-02 · Póliza, riesgo asegurable y declaración del riesgo** — Describe qué contiene la póliza, qué riesgos pueden asegurarse y por qué una declaración inexacta del riesgo puede afectar la cobertura.  
+  <sub>[← 55-01](#clase-55-01) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-03 →](#clase-55-03)</sub>
+<a id="clase-55-03"></a>
+- **55-03 · Interés asegurable y prima** — Explica por qué quien contrata un seguro debe tener interés en el bien o la persona asegurada y qué es la prima que paga a cambio.  
+  <sub>[← 55-02](#clase-55-02) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-04 →](#clase-55-04)</sub>
+<a id="clase-55-04"></a>
+- **55-04 · Obligaciones del asegurado y del asegurador** — Describe los deberes de cada parte, como informar el riesgo, pagar la prima y pagar la indemnización cuando corresponde.  
+  <sub>[← 55-03](#clase-55-03) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-05 →](#clase-55-05)</sub>
+<a id="clase-55-05"></a>
+- **55-05 · Seguros de daños y seguros de personas** — Distingue los seguros que cubren bienes de los que cubren a las personas y qué cambia en la indemnización.  
+  <sub>[← 55-04](#clase-55-04) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-06 →](#clase-55-06)</sub>
+<a id="clase-55-06"></a>
+- **55-06 · Seguro de responsabilidad civil** — Explica cómo un seguro puede cubrir los daños que el asegurado cause a terceros y qué límites y exclusiones suelen existir.  
+  <sub>[← 55-05](#clase-55-05) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-07 →](#clase-55-07)</sub>
+<a id="clase-55-07"></a>
+- **55-07 · Siniestro, liquidación y pago de indemnización** — Enseña cómo se avisa un siniestro, cómo se liquida el daño y cómo se paga la indemnización.  
+  <sub>[← 55-06](#clase-55-06) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-08 →](#clase-55-08)</sub>
+<a id="clase-55-08"></a>
+- **55-08 · Corredores, liquidadores y supervisión de aseguradoras** — Presenta el papel de los corredores de seguros, de los liquidadores y de la autoridad que vigila a las aseguradoras, para saber a quién acudir en cada etapa.  
+  <sub>[← 55-07](#clase-55-07) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-09 →](#clase-55-09)</sub>
+<a id="clase-55-09"></a>
+- **55-09 · Seguros obligatorios y liquidadores de siniestros** — Explica qué seguros la ley exige, a quiénes se exige y cómo se resuelven los siniestros que los activan.  
+  <sub>[← 55-08](#clase-55-08) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-10 →](#clase-55-10)</sub>
+<a id="clase-55-10"></a>
+- **55-10 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 55-09](#clase-55-09) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-11 →](#clase-55-11)</sub>
+<a id="clase-55-11"></a>
+- **55-11 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 55-10](#clase-55-10) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [55-12 →](#clase-55-12)</sub>
+<a id="clase-55-12"></a>
+- **55-12 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 55-11](#clase-55-11) · [⬆ Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [56-01 →](modulo-56.md#clase-56-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -168,18 +168,18 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1154 | Contrato de seguro: elementos y clasificación | contenido | planificada |
-| 1155 | Póliza, riesgo asegurable y declaración del riesgo | contenido | planificada |
-| 1156 | Interés asegurable y prima | contenido | planificada |
-| 1157 | Obligaciones del asegurado y del asegurador | contenido | planificada |
-| 1158 | Seguros de daños y seguros de personas | contenido | planificada |
-| 1159 | Seguro de responsabilidad civil | contenido | planificada |
-| 1160 | Siniestro, liquidación y pago de indemnización | contenido | planificada |
-| 1161 | Corredores, liquidadores y supervisión de aseguradoras | contenido | planificada |
-| 1162 | Seguros obligatorios y liquidadores de siniestros | contenido | planificada |
-| 1163 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1164 | Evaluación aplicada | cierre | planificada |
-| 1165 | Integración y control de vigencia | cierre | planificada |
+| 55-01 | Contrato de seguro: elementos y clasificación | contenido | planificada |
+| 55-02 | Póliza, riesgo asegurable y declaración del riesgo | contenido | planificada |
+| 55-03 | Interés asegurable y prima | contenido | planificada |
+| 55-04 | Obligaciones del asegurado y del asegurador | contenido | planificada |
+| 55-05 | Seguros de daños y seguros de personas | contenido | planificada |
+| 55-06 | Seguro de responsabilidad civil | contenido | planificada |
+| 55-07 | Siniestro, liquidación y pago de indemnización | contenido | planificada |
+| 55-08 | Corredores, liquidadores y supervisión de aseguradoras | contenido | planificada |
+| 55-09 | Seguros obligatorios y liquidadores de siniestros | contenido | planificada |
+| 55-10 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 55-11 | Evaluación aplicada | cierre | planificada |
+| 55-12 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -216,8 +216,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1163. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1164, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 55-10. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 55-11, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

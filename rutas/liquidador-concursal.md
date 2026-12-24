@@ -65,18 +65,18 @@ El programa **no** te habilita para ejercer ningún cargo concursal ni sustituye
 
 Módulos núcleo de este rol, en orden numérico:
 
-1. 📚 [**Módulo 19 — Obligaciones**](../curriculum/modulos/modulo-19.md) (clases 320–346). Es la base de todo crédito: cumplimiento, garantías y derechos del acreedor.
-   Clases clave: [0338 · Cumplimiento forzado y derechos del acreedor](../curriculum/modulos/modulo-19.md), [0342 · Garantías y prelación de créditos](../curriculum/modulos/modulo-19.md), [0343 · Acción oblicua, acción pauliana y medidas conservativas del acreedor](../curriculum/modulos/modulo-19.md)
-2. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 481–512). Da el lenguaje procesal: partes, plazos, prueba y sentencia.
-   Clases clave: [0486 · Las partes y el patrocinio](../curriculum/modulos/modulo-26.md), [0489 · Actos procesales, plazos y notificaciones](../curriculum/modulos/modulo-26.md), [0495 · Prueba: carga y medios de prueba](../curriculum/modulos/modulo-26.md)
-3. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 513–542). Cubre la ejecución, el embargo y los recursos que luego se ven en un concurso.
-   Clases clave: [0525 · Juicio ejecutivo: título ejecutivo y requerimiento](../curriculum/modulos/modulo-27.md), [0528 · Embargo y bienes inembargables](../curriculum/modulos/modulo-27.md), [0530 · Tercerías](../curriculum/modulos/modulo-27.md)
-4. 📚 [**Módulo 47 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-47.md) (clases 991–1016). Explica la empresa que cae en insolvencia: administración, responsabilidad y disolución.
-   Clases clave: [1001 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-47.md), [1005 · Disolución y liquidación societaria](../curriculum/modulos/modulo-47.md), [1009 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-47.md)
-5. 📚 [**Módulo 50 — Insolvencia, reorganización y cobranza**](../curriculum/modulos/modulo-50.md) (clases 1057–1076). Es el módulo propio del rol: reorganización, liquidación y verificación de créditos.
-   Clases clave: [1057 · Derecho de prenda general y preferencias de créditos](../curriculum/modulos/modulo-50.md), [1062 · Procedimiento concursal de reorganización de la empresa deudora](../curriculum/modulos/modulo-50.md), [1064 · Procedimiento concursal de liquidación de la empresa deudora](../curriculum/modulos/modulo-50.md), [1065 · Verificación de créditos y junta de acreedores](../curriculum/modulos/modulo-50.md)
-6. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 1118–1132). Aporta los números: estados financieros, valoración y peritaje.
-   Clases clave: [1119 · Balance general y estado de resultados](../curriculum/modulos/modulo-53.md), [1121 · Análisis de estados financieros e indicadores](../curriculum/modulos/modulo-53.md), [1124 · Valoración de empresas y de activos](../curriculum/modulos/modulo-53.md)
+1. 📚 [**Módulo 19 — Obligaciones**](../curriculum/modulos/modulo-19.md) (clases 19-01 a 19-27). Es la base de todo crédito: cumplimiento, garantías y derechos del acreedor.
+   Clases clave: [19-19 · Cumplimiento forzado y derechos del acreedor](../curriculum/modulos/modulo-19.md), [19-23 · Garantías y prelación de créditos](../curriculum/modulos/modulo-19.md), [19-24 · Acción oblicua, acción pauliana y medidas conservativas del acreedor](../curriculum/modulos/modulo-19.md)
+2. 📚 [**Módulo 26 — Procesal civil: teoría general y juicio ordinario**](../curriculum/modulos/modulo-26.md) (clases 26-01 a 26-32). Da el lenguaje procesal: partes, plazos, prueba y sentencia.
+   Clases clave: [26-06 · Las partes y el patrocinio](../curriculum/modulos/modulo-26.md), [26-09 · Actos procesales, plazos y notificaciones](../curriculum/modulos/modulo-26.md), [26-15 · Prueba: carga y medios de prueba](../curriculum/modulos/modulo-26.md)
+3. 📚 [**Módulo 27 — Procesos especiales, recursos y ejecución**](../curriculum/modulos/modulo-27.md) (clases 27-01 a 27-30). Cubre la ejecución, el embargo y los recursos que luego se ven en un concurso.
+   Clases clave: [27-13 · Juicio ejecutivo: título ejecutivo y requerimiento](../curriculum/modulos/modulo-27.md), [27-16 · Embargo y bienes inembargables](../curriculum/modulos/modulo-27.md), [27-18 · Tercerías](../curriculum/modulos/modulo-27.md)
+4. 📚 [**Módulo 47 — Sociedades y gobierno corporativo**](../curriculum/modulos/modulo-47.md) (clases 47-01 a 47-26). Explica la empresa que cae en insolvencia: administración, responsabilidad y disolución.
+   Clases clave: [47-11 · Directorio: deberes, responsabilidad y comités](../curriculum/modulos/modulo-47.md), [47-15 · Disolución y liquidación societaria](../curriculum/modulos/modulo-47.md), [47-19 · Gobierno corporativo, cumplimiento y responsabilidad penal de la persona jurídica](../curriculum/modulos/modulo-47.md)
+5. 📚 [**Módulo 50 — Insolvencia, reorganización y cobranza**](../curriculum/modulos/modulo-50.md) (clases 50-01 a 50-20). Es el módulo propio del rol: reorganización, liquidación y verificación de créditos.
+   Clases clave: [50-01 · Derecho de prenda general y preferencias de créditos](../curriculum/modulos/modulo-50.md), [50-06 · Procedimiento concursal de reorganización de la empresa deudora](../curriculum/modulos/modulo-50.md), [50-08 · Procedimiento concursal de liquidación de la empresa deudora](../curriculum/modulos/modulo-50.md), [50-09 · Verificación de créditos y junta de acreedores](../curriculum/modulos/modulo-50.md)
+6. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 53-01 a 53-15). Aporta los números: estados financieros, valoración y peritaje.
+   Clases clave: [53-02 · Balance general y estado de resultados](../curriculum/modulos/modulo-53.md), [53-04 · Análisis de estados financieros e indicadores](../curriculum/modulos/modulo-53.md), [53-07 · Valoración de empresas y de activos](../curriculum/modulos/modulo-53.md)
 
 ### Ampliación
 

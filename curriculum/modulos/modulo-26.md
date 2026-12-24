@@ -16,7 +16,7 @@
 
 ![Módulo 26](../../assets/modulos/modulo-26.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 32 clases (29 de contenido y 3 de cierre) · Clases 0481–0512 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 32 clases (29 de contenido y 3 de cierre) · Clases 26-01–26-32 · Jurisdicción principal: Chile
 
 [← Módulo 25](modulo-25.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 27 →](modulo-27.md)
 
@@ -52,102 +52,102 @@ Anota siempre en tu esquema los plazos y las notificaciones como parte esencial:
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0481"></a>
-- **0481 · Jurisdicción: concepto, características y límites** — Explica qué es la facultad de resolver conflictos y sus límites. Sirve para distinguir el rol del juez del de otras autoridades.  
-  <sub>[← 0480](modulo-25.md#clase-0480) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0482 →](#clase-0482)</sub>
-<a id="clase-0482"></a>
-- **0482 · Acción, pretensión y proceso** — Distingue el derecho a pedir justicia, lo que se pide y el procedimiento. Se ilustra con una demanda FICTICIA.  
-  <sub>[← 0481](#clase-0481) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0483 →](#clase-0483)</sub>
-<a id="clase-0483"></a>
-- **0483 · Organización de los tribunales civiles** — Presenta los tribunales que conocen asuntos civiles y cómo se relacionan entre sí; su estructura se verifica en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0482](#clase-0482) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0484 →](#clase-0484)</sub>
-<a id="clase-0484"></a>
-- **0484 · Competencia absoluta y relativa** — Explica cómo se determina qué tribunal debe conocer un caso, por materia y cuantía (absoluta) y por territorio (relativa); los criterios se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0483](#clase-0483) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0485 →](#clase-0485)</sub>
-<a id="clase-0485"></a>
-- **0485 · Prórroga de competencia e incompetencia** — Explica cuándo las partes pueden acordar el tribunal y qué ocurre si uno no es competente.  
-  <sub>[← 0484](#clase-0484) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0486 →](#clase-0486)</sub>
-<a id="clase-0486"></a>
-- **0486 · Las partes y el patrocinio** — Presenta quiénes intervienen en el proceso y por qué se exige un abogado patrocinante; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0485](#clase-0485) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0487 →](#clase-0487)</sub>
-<a id="clase-0487"></a>
-- **0487 · Capacidad procesal y representación en juicio** — Explica quién puede actuar en juicio por sí y quién necesita representante, y cómo se acredita la representación, con ejemplos FICTICIOS.  
-  <sub>[← 0486](#clase-0486) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0488 →](#clase-0488)</sub>
-<a id="clase-0488"></a>
-- **0488 · Principios formativos del procedimiento** — Presenta los principios que ordenan el procedimiento y qué consecuencias tienen. Sirve para interpretar las reglas procesales.  
-  <sub>[← 0487](#clase-0487) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0489 →](#clase-0489)</sub>
-<a id="clase-0489"></a>
-- **0489 · Actos procesales, plazos y notificaciones** — Explica cómo se cuentan los plazos y cómo se avisa a las partes de las resoluciones.  
-  <sub>[← 0488](#clase-0488) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0490 →](#clase-0490)</sub>
-<a id="clase-0490"></a>
-- **0490 · Demanda y requisitos** — Explica qué debe contener la demanda y cómo se presenta. Se revisa una demanda FICTICIA.  
-  <sub>[← 0489](#clase-0489) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0491 →](#clase-0491)</sub>
-<a id="clase-0491"></a>
-- **0491 · Emplazamiento y contestación de la demanda** — Explica cómo se notifica la demanda al demandado y cómo responde. Se muestran los efectos de no contestar.  
-  <sub>[← 0490](#clase-0490) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0492 →](#clase-0492)</sub>
-<a id="clase-0492"></a>
-- **0492 · Excepciones dilatorias y perentorias** — Distingue estas defensas por su objeto y por el momento en que se plantean.  
-  <sub>[← 0491](#clase-0491) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0493 →](#clase-0493)</sub>
-<a id="clase-0493"></a>
-- **0493 · Incidentes, nulidad procesal y abandono del procedimiento** — Presenta cómo se resuelven cuestiones accesorias, se declaran nulidades y se termina un proceso por inactividad.  
-  <sub>[← 0492](#clase-0492) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0494 →](#clase-0494)</sub>
-<a id="clase-0494"></a>
-- **0494 · Réplica, dúplica y conciliación** — Explica los escritos que siguen a la contestación y cómo se intenta un acuerdo en el juicio. Sirve para ver las etapas siguientes.  
-  <sub>[← 0493](#clase-0493) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0495 →](#clase-0495)</sub>
-<a id="clase-0495"></a>
-- **0495 · Prueba: carga y medios de prueba** — Explica quién debe probar qué (carga de la prueba) y cuáles son los medios de prueba que admite la ley; la regulación vigente se verifica en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0494](#clase-0494) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0496 →](#clase-0496)</sub>
-<a id="clase-0496"></a>
-- **0496 · Prueba instrumental, testimonial y confesional** — Presenta estos tres medios de prueba, cómo se ofrecen y cómo se practican, con ejemplos FICTICIOS.  
-  <sub>[← 0495](#clase-0495) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0497 →](#clase-0497)</sub>
-<a id="clase-0497"></a>
-- **0497 · Presunciones, inspección personal e informe de peritos** — Presenta las presunciones, la inspección del tribunal y el informe de peritos, y cómo se valoran como medios de prueba.  
-  <sub>[← 0496](#clase-0496) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0498 →](#clase-0498)</sub>
-<a id="clase-0498"></a>
-- **0498 · Apreciación de la prueba** — Explica cómo el juez evalúa la prueba y qué sistemas existen. Sirve para ver cómo se estructura un argumento sobre los hechos.  
-  <sub>[← 0497](#clase-0497) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0499 →](#clase-0499)</sub>
-<a id="clase-0499"></a>
-- **0499 · Medidas prejudiciales y cautelares** — Presenta medidas para asegurar un derecho antes o durante el juicio. Se explican sus requisitos y su control.  
-  <sub>[← 0498](#clase-0498) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0500 →](#clase-0500)</sub>
-<a id="clase-0500"></a>
-- **0500 · La sentencia: requisitos y clases** — Explica el contenido de la sentencia y las formas en que puede terminar el juicio. Se revisa una sentencia FICTICIA.  
-  <sub>[← 0499](#clase-0499) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0501 →](#clase-0501)</sub>
-<a id="clase-0501"></a>
-- **0501 · Cosa juzgada y costas** — Explica cuándo una sentencia ya no puede discutirse y quién paga los gastos.  
-  <sub>[← 0500](#clase-0500) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0502 →](#clase-0502)</sub>
-<a id="clase-0502"></a>
-- **0502 · Implicancias y recusaciones de los jueces** — Presenta las causas por las que un juez no puede conocer un caso y cómo se piden.  
-  <sub>[← 0501](#clase-0501) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0503 →](#clase-0503)</sub>
-<a id="clase-0503"></a>
-- **0503 · Acumulación de autos y de acciones** — Explica cómo reunir varios procesos o varias demandas para resolverlos juntos.  
-  <sub>[← 0502](#clase-0502) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0504 →](#clase-0504)</sub>
-<a id="clase-0504"></a>
-- **0504 · Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba** — Enseña a preparar y conducir los comparendos en que se intenta la conciliación y se rinde la prueba, con un caso FICTICIO.  
-  <sub>[← 0503](#clase-0503) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0505 →](#clase-0505)</sub>
-<a id="clase-0505"></a>
-- **0505 · Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba** — Compara cómo se ordenan las actuaciones según la etapa (contestación, conciliación y prueba) y qué consecuencias puede tener no comparecer o no probar a tiempo; las reglas exactas se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0504](#clase-0504) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0506 →](#clase-0506)</sub>
-<a id="clase-0506"></a>
-- **0506 · Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos** — Presenta cómo se practican la absolución de posiciones, la declaración de testigos y la exhibición de documentos, y qué efectos pueden tener, con ejemplos FICTICIOS.  
-  <sub>[← 0505](#clase-0505) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0507 →](#clase-0507)</sub>
-<a id="clase-0507"></a>
-- **0507 · Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución** — Explica las actuaciones que se piden antes del juicio, como solicitar una diligencia, citar a la contraparte y rendir caución; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0506](#clase-0506) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0508 →](#clase-0508)</sub>
-<a id="clase-0508"></a>
-- **0508 · Reforma procesal civil y su efecto en las audiencias: estado de la reforma** — Explica el estado de la reforma de la justicia civil y cómo podría cambiar el proceso.  
-  <sub>[← 0507](#clase-0507) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0509 →](#clase-0509)</sub>
-<a id="clase-0509"></a>
-- **0509 · Lagunas procesales y supletoriedad entre procedimientos** — Explica qué se hace cuando el procedimiento no regula un asunto y qué normas se aplican por supletoriedad. Sirve para razonar con fundamento.  
-  <sub>[← 0508](#clase-0508) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0510 →](#clase-0510)</sub>
-<a id="clase-0510"></a>
-- **0510 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0509](#clase-0509) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0511 →](#clase-0511)</sub>
-<a id="clase-0511"></a>
-- **0511 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0510](#clase-0510) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0512 →](#clase-0512)</sub>
-<a id="clase-0512"></a>
-- **0512 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0511](#clase-0511) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [0513 →](modulo-27.md#clase-0513)</sub>
+<a id="clase-26-01"></a>
+- **26-01 · Jurisdicción: concepto, características y límites** — Explica qué es la facultad de resolver conflictos y sus límites. Sirve para distinguir el rol del juez del de otras autoridades.  
+  <sub>[← 25-19](modulo-25.md#clase-25-19) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-02 →](#clase-26-02)</sub>
+<a id="clase-26-02"></a>
+- **26-02 · Acción, pretensión y proceso** — Distingue el derecho a pedir justicia, lo que se pide y el procedimiento. Se ilustra con una demanda FICTICIA.  
+  <sub>[← 26-01](#clase-26-01) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-03 →](#clase-26-03)</sub>
+<a id="clase-26-03"></a>
+- **26-03 · Organización de los tribunales civiles** — Presenta los tribunales que conocen asuntos civiles y cómo se relacionan entre sí; su estructura se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 26-02](#clase-26-02) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-04 →](#clase-26-04)</sub>
+<a id="clase-26-04"></a>
+- **26-04 · Competencia absoluta y relativa** — Explica cómo se determina qué tribunal debe conocer un caso, por materia y cuantía (absoluta) y por territorio (relativa); los criterios se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 26-03](#clase-26-03) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-05 →](#clase-26-05)</sub>
+<a id="clase-26-05"></a>
+- **26-05 · Prórroga de competencia e incompetencia** — Explica cuándo las partes pueden acordar el tribunal y qué ocurre si uno no es competente.  
+  <sub>[← 26-04](#clase-26-04) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-06 →](#clase-26-06)</sub>
+<a id="clase-26-06"></a>
+- **26-06 · Las partes y el patrocinio** — Presenta quiénes intervienen en el proceso y por qué se exige un abogado patrocinante; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 26-05](#clase-26-05) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-07 →](#clase-26-07)</sub>
+<a id="clase-26-07"></a>
+- **26-07 · Capacidad procesal y representación en juicio** — Explica quién puede actuar en juicio por sí y quién necesita representante, y cómo se acredita la representación, con ejemplos FICTICIOS.  
+  <sub>[← 26-06](#clase-26-06) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-08 →](#clase-26-08)</sub>
+<a id="clase-26-08"></a>
+- **26-08 · Principios formativos del procedimiento** — Presenta los principios que ordenan el procedimiento y qué consecuencias tienen. Sirve para interpretar las reglas procesales.  
+  <sub>[← 26-07](#clase-26-07) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-09 →](#clase-26-09)</sub>
+<a id="clase-26-09"></a>
+- **26-09 · Actos procesales, plazos y notificaciones** — Explica cómo se cuentan los plazos y cómo se avisa a las partes de las resoluciones.  
+  <sub>[← 26-08](#clase-26-08) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-10 →](#clase-26-10)</sub>
+<a id="clase-26-10"></a>
+- **26-10 · Demanda y requisitos** — Explica qué debe contener la demanda y cómo se presenta. Se revisa una demanda FICTICIA.  
+  <sub>[← 26-09](#clase-26-09) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-11 →](#clase-26-11)</sub>
+<a id="clase-26-11"></a>
+- **26-11 · Emplazamiento y contestación de la demanda** — Explica cómo se notifica la demanda al demandado y cómo responde. Se muestran los efectos de no contestar.  
+  <sub>[← 26-10](#clase-26-10) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-12 →](#clase-26-12)</sub>
+<a id="clase-26-12"></a>
+- **26-12 · Excepciones dilatorias y perentorias** — Distingue estas defensas por su objeto y por el momento en que se plantean.  
+  <sub>[← 26-11](#clase-26-11) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-13 →](#clase-26-13)</sub>
+<a id="clase-26-13"></a>
+- **26-13 · Incidentes, nulidad procesal y abandono del procedimiento** — Presenta cómo se resuelven cuestiones accesorias, se declaran nulidades y se termina un proceso por inactividad.  
+  <sub>[← 26-12](#clase-26-12) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-14 →](#clase-26-14)</sub>
+<a id="clase-26-14"></a>
+- **26-14 · Réplica, dúplica y conciliación** — Explica los escritos que siguen a la contestación y cómo se intenta un acuerdo en el juicio. Sirve para ver las etapas siguientes.  
+  <sub>[← 26-13](#clase-26-13) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-15 →](#clase-26-15)</sub>
+<a id="clase-26-15"></a>
+- **26-15 · Prueba: carga y medios de prueba** — Explica quién debe probar qué (carga de la prueba) y cuáles son los medios de prueba que admite la ley; la regulación vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 26-14](#clase-26-14) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-16 →](#clase-26-16)</sub>
+<a id="clase-26-16"></a>
+- **26-16 · Prueba instrumental, testimonial y confesional** — Presenta estos tres medios de prueba, cómo se ofrecen y cómo se practican, con ejemplos FICTICIOS.  
+  <sub>[← 26-15](#clase-26-15) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-17 →](#clase-26-17)</sub>
+<a id="clase-26-17"></a>
+- **26-17 · Presunciones, inspección personal e informe de peritos** — Presenta las presunciones, la inspección del tribunal y el informe de peritos, y cómo se valoran como medios de prueba.  
+  <sub>[← 26-16](#clase-26-16) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-18 →](#clase-26-18)</sub>
+<a id="clase-26-18"></a>
+- **26-18 · Apreciación de la prueba** — Explica cómo el juez evalúa la prueba y qué sistemas existen. Sirve para ver cómo se estructura un argumento sobre los hechos.  
+  <sub>[← 26-17](#clase-26-17) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-19 →](#clase-26-19)</sub>
+<a id="clase-26-19"></a>
+- **26-19 · Medidas prejudiciales y cautelares** — Presenta medidas para asegurar un derecho antes o durante el juicio. Se explican sus requisitos y su control.  
+  <sub>[← 26-18](#clase-26-18) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-20 →](#clase-26-20)</sub>
+<a id="clase-26-20"></a>
+- **26-20 · La sentencia: requisitos y clases** — Explica el contenido de la sentencia y las formas en que puede terminar el juicio. Se revisa una sentencia FICTICIA.  
+  <sub>[← 26-19](#clase-26-19) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-21 →](#clase-26-21)</sub>
+<a id="clase-26-21"></a>
+- **26-21 · Cosa juzgada y costas** — Explica cuándo una sentencia ya no puede discutirse y quién paga los gastos.  
+  <sub>[← 26-20](#clase-26-20) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-22 →](#clase-26-22)</sub>
+<a id="clase-26-22"></a>
+- **26-22 · Implicancias y recusaciones de los jueces** — Presenta las causas por las que un juez no puede conocer un caso y cómo se piden.  
+  <sub>[← 26-21](#clase-26-21) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-23 →](#clase-26-23)</sub>
+<a id="clase-26-23"></a>
+- **26-23 · Acumulación de autos y de acciones** — Explica cómo reunir varios procesos o varias demandas para resolverlos juntos.  
+  <sub>[← 26-22](#clase-26-22) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-24 →](#clase-26-24)</sub>
+<a id="clase-26-24"></a>
+- **26-24 · Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba** — Enseña a preparar y conducir los comparendos en que se intenta la conciliación y se rinde la prueba, con un caso FICTICIO.  
+  <sub>[← 26-23](#clase-26-23) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-25 →](#clase-26-25)</sub>
+<a id="clase-26-25"></a>
+- **26-25 · Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba** — Compara cómo se ordenan las actuaciones según la etapa (contestación, conciliación y prueba) y qué consecuencias puede tener no comparecer o no probar a tiempo; las reglas exactas se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 26-24](#clase-26-24) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-26 →](#clase-26-26)</sub>
+<a id="clase-26-26"></a>
+- **26-26 · Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos** — Presenta cómo se practican la absolución de posiciones, la declaración de testigos y la exhibición de documentos, y qué efectos pueden tener, con ejemplos FICTICIOS.  
+  <sub>[← 26-25](#clase-26-25) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-27 →](#clase-26-27)</sub>
+<a id="clase-26-27"></a>
+- **26-27 · Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución** — Explica las actuaciones que se piden antes del juicio, como solicitar una diligencia, citar a la contraparte y rendir caución; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 26-26](#clase-26-26) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-28 →](#clase-26-28)</sub>
+<a id="clase-26-28"></a>
+- **26-28 · Reforma procesal civil y su efecto en las audiencias: estado de la reforma** — Explica el estado de la reforma de la justicia civil y cómo podría cambiar el proceso.  
+  <sub>[← 26-27](#clase-26-27) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-29 →](#clase-26-29)</sub>
+<a id="clase-26-29"></a>
+- **26-29 · Lagunas procesales y supletoriedad entre procedimientos** — Explica qué se hace cuando el procedimiento no regula un asunto y qué normas se aplican por supletoriedad. Sirve para razonar con fundamento.  
+  <sub>[← 26-28](#clase-26-28) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-30 →](#clase-26-30)</sub>
+<a id="clase-26-30"></a>
+- **26-30 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 26-29](#clase-26-29) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-31 →](#clase-26-31)</sub>
+<a id="clase-26-31"></a>
+- **26-31 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 26-30](#clase-26-30) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [26-32 →](#clase-26-32)</sub>
+<a id="clase-26-32"></a>
+- **26-32 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 26-31](#clase-26-31) · [⬆ Módulo 26](modulo-26.md) · [📘 Bloque C](../bloques/C/README.md) · [27-01 →](modulo-27.md#clase-27-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -226,38 +226,38 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0481 | Jurisdicción: concepto, características y límites | contenido | planificada |
-| 0482 | Acción, pretensión y proceso | contenido | planificada |
-| 0483 | Organización de los tribunales civiles | contenido | planificada |
-| 0484 | Competencia absoluta y relativa | contenido | planificada |
-| 0485 | Prórroga de competencia e incompetencia | contenido | planificada |
-| 0486 | Las partes y el patrocinio | contenido | planificada |
-| 0487 | Capacidad procesal y representación en juicio | contenido | planificada |
-| 0488 | Principios formativos del procedimiento | contenido | planificada |
-| 0489 | Actos procesales, plazos y notificaciones | contenido | planificada |
-| 0490 | Demanda y requisitos | contenido | planificada |
-| 0491 | Emplazamiento y contestación de la demanda | contenido | planificada |
-| 0492 | Excepciones dilatorias y perentorias | contenido | planificada |
-| 0493 | Incidentes, nulidad procesal y abandono del procedimiento | contenido | planificada |
-| 0494 | Réplica, dúplica y conciliación | contenido | planificada |
-| 0495 | Prueba: carga y medios de prueba | contenido | planificada |
-| 0496 | Prueba instrumental, testimonial y confesional | contenido | planificada |
-| 0497 | Presunciones, inspección personal e informe de peritos | contenido | planificada |
-| 0498 | Apreciación de la prueba | contenido | planificada |
-| 0499 | Medidas prejudiciales y cautelares | contenido | planificada |
-| 0500 | La sentencia: requisitos y clases | contenido | planificada |
-| 0501 | Cosa juzgada y costas | contenido | planificada |
-| 0502 | Implicancias y recusaciones de los jueces | contenido | planificada |
-| 0503 | Acumulación de autos y de acciones | contenido | planificada |
-| 0504 | Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba | contenido | planificada |
-| 0505 | Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba | contenido | planificada |
-| 0506 | Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos | contenido | planificada |
-| 0507 | Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución | contenido | planificada |
-| 0508 | Reforma procesal civil y su efecto en las audiencias: estado de la reforma | contenido | planificada |
-| 0509 | Lagunas procesales y supletoriedad entre procedimientos | contenido | planificada |
-| 0510 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0511 | Evaluación aplicada | cierre | planificada |
-| 0512 | Integración y control de vigencia | cierre | planificada |
+| 26-01 | Jurisdicción: concepto, características y límites | contenido | planificada |
+| 26-02 | Acción, pretensión y proceso | contenido | planificada |
+| 26-03 | Organización de los tribunales civiles | contenido | planificada |
+| 26-04 | Competencia absoluta y relativa | contenido | planificada |
+| 26-05 | Prórroga de competencia e incompetencia | contenido | planificada |
+| 26-06 | Las partes y el patrocinio | contenido | planificada |
+| 26-07 | Capacidad procesal y representación en juicio | contenido | planificada |
+| 26-08 | Principios formativos del procedimiento | contenido | planificada |
+| 26-09 | Actos procesales, plazos y notificaciones | contenido | planificada |
+| 26-10 | Demanda y requisitos | contenido | planificada |
+| 26-11 | Emplazamiento y contestación de la demanda | contenido | planificada |
+| 26-12 | Excepciones dilatorias y perentorias | contenido | planificada |
+| 26-13 | Incidentes, nulidad procesal y abandono del procedimiento | contenido | planificada |
+| 26-14 | Réplica, dúplica y conciliación | contenido | planificada |
+| 26-15 | Prueba: carga y medios de prueba | contenido | planificada |
+| 26-16 | Prueba instrumental, testimonial y confesional | contenido | planificada |
+| 26-17 | Presunciones, inspección personal e informe de peritos | contenido | planificada |
+| 26-18 | Apreciación de la prueba | contenido | planificada |
+| 26-19 | Medidas prejudiciales y cautelares | contenido | planificada |
+| 26-20 | La sentencia: requisitos y clases | contenido | planificada |
+| 26-21 | Cosa juzgada y costas | contenido | planificada |
+| 26-22 | Implicancias y recusaciones de los jueces | contenido | planificada |
+| 26-23 | Acumulación de autos y de acciones | contenido | planificada |
+| 26-24 | Comparendos y audiencias del procedimiento civil chileno: conciliación y rendición de prueba | contenido | planificada |
+| 26-25 | Comparendos y audiencias del procedimiento civil: conciliación, contestación y prueba | contenido | planificada |
+| 26-26 | Diligencias probatorias civiles: absolución de posiciones, declaración de testigos y exhibición de documentos | contenido | planificada |
+| 26-27 | Diligencias prejudiciales y gestiones preparatorias: solicitud, citación y rendición de caución | contenido | planificada |
+| 26-28 | Reforma procesal civil y su efecto en las audiencias: estado de la reforma | contenido | planificada |
+| 26-29 | Lagunas procesales y supletoriedad entre procedimientos | contenido | planificada |
+| 26-30 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 26-31 | Evaluación aplicada | cierre | planificada |
+| 26-32 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -331,8 +331,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0510. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0511, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 26-30. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 26-31, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

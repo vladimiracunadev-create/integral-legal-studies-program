@@ -16,7 +16,8 @@ class TestPlan(unittest.TestCase):
         self.assertGreater(len(self.mods), 60)
 
     def test_numeracion_continua(self):
-        self.assertEqual([f["clase"] for f in self.filas], list(range(1, len(self.filas) + 1)))
+        for n, _, clases in c.modulos(self.filas):
+            self.assertEqual([f["clase"] for f in clases], [f"{n:02d}-{i:02d}" for i in range(1, len(clases) + 1)])
 
     def test_cada_modulo_termina_con_tres_clases_de_cierre(self):
         for n, _, clases in self.mods:
@@ -38,8 +39,8 @@ class TestPlan(unittest.TestCase):
             c.bloque_de(len(self.mods) + 1)
 
     def test_estado_por_defecto(self):
-        self.assertEqual(c.estado_de(1, {}), "planificada")
-        self.assertEqual(c.estado_de(1, {"1": "borrador"}), "borrador")
+        self.assertEqual(c.estado_de("01-01", {}), "planificada")
+        self.assertEqual(c.estado_de("01-01", {"01-01": "borrador"}), "borrador")
 
 
 if __name__ == "__main__":

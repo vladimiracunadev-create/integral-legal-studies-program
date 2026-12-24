@@ -16,7 +16,7 @@
 
 ![Módulo 31](../../assets/modulos/modulo-31.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 13 clases (10 de contenido y 3 de cierre) · Clases 0626–0638 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 13 clases (10 de contenido y 3 de cierre) · Clases 31-01–31-13 · Jurisdicción principal: Chile
 
 [← Módulo 30](modulo-30.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 32 →](modulo-32.md)
 
@@ -52,45 +52,45 @@ Las penas concretas, sus rangos y los plazos de prescripción se verifican en la
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0626"></a>
-- **0626 · Teorías de la pena y fines de la sanción** — Compara las teorías que justifican la pena, como retribución, prevención y reinserción, y qué fines se atribuyen hoy a la sanción. Sirve para entender qué se busca con cada pena y cómo criticarla.  
-  <sub>[← 0625](modulo-30.md#clase-0625) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0627 →](#clase-0627)</sub>
-<a id="clase-0627"></a>
-- **0627 · Catálogo de penas en el Código Penal chileno** — Presenta cómo se ordena el catálogo de penas del Código Penal chileno, según su naturaleza y su gravedad. Sirve para ubicar una pena concreta dentro del sistema; los textos se verifican en la fuente oficial.  
-  <sub>[← 0626](#clase-0626) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0628 →](#clase-0628)</sub>
-<a id="clase-0628"></a>
-- **0628 · Penas privativas y restrictivas de libertad** — Explica la diferencia entre las penas que encierran a una persona y las que solo limitan dónde puede estar o a dónde ir. Sirve para entender qué restricciones de libertad existen y cómo se cumplen.  
-  <sub>[← 0627](#clase-0627) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0629 →](#clase-0629)</sub>
-<a id="clase-0629"></a>
-- **0629 · Penas pecuniarias y multas** — Estudia las penas que consisten en dinero, como la multa, y cómo se fijan y se hacen efectivas. Sirve para distinguir la sanción económica de la reparación del daño a la víctima.  
-  <sub>[← 0628](#clase-0628) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0630 →](#clase-0630)</sub>
-<a id="clase-0630"></a>
-- **0630 · Penas accesorias e inhabilitaciones** — Presenta las penas que se agregan a la principal, como las inhabilitaciones y suspensiones, y qué efectos tienen en la vida de la persona condenada. Sirve para ver consecuencias que no aparecen al leer solo la pena principal.  
-  <sub>[← 0629](#clase-0629) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0631 →](#clase-0631)</sub>
-<a id="clase-0631"></a>
-- **0631 · Circunstancias atenuantes y agravantes** — Explica cómo los hechos que rodean un delito pueden rebajar o aumentar la pena, y cuáles son las más conocidas. Sirve para entender por qué dos delitos del mismo tipo pueden tener penas distintas.  
-  <sub>[← 0630](#clase-0630) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0632 →](#clase-0632)</sub>
-<a id="clase-0632"></a>
-- **0632 · Determinación judicial de la pena** — Enseña la secuencia con que el tribunal pasa de la pena que fija la ley a la pena concreta de un caso, considerando grado del delito, participación y circunstancias. Sirve para reconstruir paso a paso una determinación de pena FICTICIA.  
-  <sub>[← 0631](#clase-0631) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0633 →](#clase-0633)</sub>
-<a id="clase-0633"></a>
-- **0633 · Penas sustitutivas a la privación de libertad** — Presenta las penas que permiten cumplir una condena en libertad, con controles, y cuándo proceden. Sirve para comprender qué alternativas a la cárcel existen y qué condiciones se exigen.  
-  <sub>[← 0632](#clase-0632) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0634 →](#clase-0634)</sub>
-<a id="clase-0634"></a>
-- **0634 · Extinción de la responsabilidad penal y prescripción** — Estudia cómo se termina la responsabilidad penal, por ejemplo por muerte, cumplimiento o paso del tiempo, y qué distingue prescripción de la acción y de la pena. Sirve para saber cuándo ya no se puede perseguir ni ejecutar una sanción.  
-  <sub>[← 0633](#clase-0633) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0635 →](#clase-0635)</sub>
-<a id="clase-0635"></a>
-- **0635 · Responsabilidad civil derivada del delito y comiso** — Distingue la reparación civil del daño causado por el delito de las consecuencias propiamente penales, y explica el comiso de los bienes vinculados al hecho. En qué categoría legal se ubica el comiso se verifica en el texto oficial al desarrollar la clase.  
-  <sub>[← 0634](#clase-0634) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0636 →](#clase-0636)</sub>
-<a id="clase-0636"></a>
-- **0636 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0635](#clase-0635) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0637 →](#clase-0637)</sub>
-<a id="clase-0637"></a>
-- **0637 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0636](#clase-0636) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0638 →](#clase-0638)</sub>
-<a id="clase-0638"></a>
-- **0638 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0637](#clase-0637) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [0639 →](modulo-32.md#clase-0639)</sub>
+<a id="clase-31-01"></a>
+- **31-01 · Teorías de la pena y fines de la sanción** — Compara las teorías que justifican la pena, como retribución, prevención y reinserción, y qué fines se atribuyen hoy a la sanción. Sirve para entender qué se busca con cada pena y cómo criticarla.  
+  <sub>[← 30-29](modulo-30.md#clase-30-29) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-02 →](#clase-31-02)</sub>
+<a id="clase-31-02"></a>
+- **31-02 · Catálogo de penas en el Código Penal chileno** — Presenta cómo se ordena el catálogo de penas del Código Penal chileno, según su naturaleza y su gravedad. Sirve para ubicar una pena concreta dentro del sistema; los textos se verifican en la fuente oficial.  
+  <sub>[← 31-01](#clase-31-01) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-03 →](#clase-31-03)</sub>
+<a id="clase-31-03"></a>
+- **31-03 · Penas privativas y restrictivas de libertad** — Explica la diferencia entre las penas que encierran a una persona y las que solo limitan dónde puede estar o a dónde ir. Sirve para entender qué restricciones de libertad existen y cómo se cumplen.  
+  <sub>[← 31-02](#clase-31-02) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-04 →](#clase-31-04)</sub>
+<a id="clase-31-04"></a>
+- **31-04 · Penas pecuniarias y multas** — Estudia las penas que consisten en dinero, como la multa, y cómo se fijan y se hacen efectivas. Sirve para distinguir la sanción económica de la reparación del daño a la víctima.  
+  <sub>[← 31-03](#clase-31-03) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-05 →](#clase-31-05)</sub>
+<a id="clase-31-05"></a>
+- **31-05 · Penas accesorias e inhabilitaciones** — Presenta las penas que se agregan a la principal, como las inhabilitaciones y suspensiones, y qué efectos tienen en la vida de la persona condenada. Sirve para ver consecuencias que no aparecen al leer solo la pena principal.  
+  <sub>[← 31-04](#clase-31-04) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-06 →](#clase-31-06)</sub>
+<a id="clase-31-06"></a>
+- **31-06 · Circunstancias atenuantes y agravantes** — Explica cómo los hechos que rodean un delito pueden rebajar o aumentar la pena, y cuáles son las más conocidas. Sirve para entender por qué dos delitos del mismo tipo pueden tener penas distintas.  
+  <sub>[← 31-05](#clase-31-05) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-07 →](#clase-31-07)</sub>
+<a id="clase-31-07"></a>
+- **31-07 · Determinación judicial de la pena** — Enseña la secuencia con que el tribunal pasa de la pena que fija la ley a la pena concreta de un caso, considerando grado del delito, participación y circunstancias. Sirve para reconstruir paso a paso una determinación de pena FICTICIA.  
+  <sub>[← 31-06](#clase-31-06) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-08 →](#clase-31-08)</sub>
+<a id="clase-31-08"></a>
+- **31-08 · Penas sustitutivas a la privación de libertad** — Presenta las penas que permiten cumplir una condena en libertad, con controles, y cuándo proceden. Sirve para comprender qué alternativas a la cárcel existen y qué condiciones se exigen.  
+  <sub>[← 31-07](#clase-31-07) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-09 →](#clase-31-09)</sub>
+<a id="clase-31-09"></a>
+- **31-09 · Extinción de la responsabilidad penal y prescripción** — Estudia cómo se termina la responsabilidad penal, por ejemplo por muerte, cumplimiento o paso del tiempo, y qué distingue prescripción de la acción y de la pena. Sirve para saber cuándo ya no se puede perseguir ni ejecutar una sanción.  
+  <sub>[← 31-08](#clase-31-08) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-10 →](#clase-31-10)</sub>
+<a id="clase-31-10"></a>
+- **31-10 · Responsabilidad civil derivada del delito y comiso** — Distingue la reparación civil del daño causado por el delito de las consecuencias propiamente penales, y explica el comiso de los bienes vinculados al hecho. En qué categoría legal se ubica el comiso se verifica en el texto oficial al desarrollar la clase.  
+  <sub>[← 31-09](#clase-31-09) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-11 →](#clase-31-11)</sub>
+<a id="clase-31-11"></a>
+- **31-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 31-10](#clase-31-10) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-12 →](#clase-31-12)</sub>
+<a id="clase-31-12"></a>
+- **31-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 31-11](#clase-31-11) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [31-13 →](#clase-31-13)</sub>
+<a id="clase-31-13"></a>
+- **31-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 31-12](#clase-31-12) · [⬆ Módulo 31](modulo-31.md) · [📘 Bloque D](../bloques/D/README.md) · [32-01 →](modulo-32.md#clase-32-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -166,19 +166,19 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0626 | Teorías de la pena y fines de la sanción | contenido | planificada |
-| 0627 | Catálogo de penas en el Código Penal chileno | contenido | planificada |
-| 0628 | Penas privativas y restrictivas de libertad | contenido | planificada |
-| 0629 | Penas pecuniarias y multas | contenido | planificada |
-| 0630 | Penas accesorias e inhabilitaciones | contenido | planificada |
-| 0631 | Circunstancias atenuantes y agravantes | contenido | planificada |
-| 0632 | Determinación judicial de la pena | contenido | planificada |
-| 0633 | Penas sustitutivas a la privación de libertad | contenido | planificada |
-| 0634 | Extinción de la responsabilidad penal y prescripción | contenido | planificada |
-| 0635 | Responsabilidad civil derivada del delito y comiso | contenido | planificada |
-| 0636 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0637 | Evaluación aplicada | cierre | planificada |
-| 0638 | Integración y control de vigencia | cierre | planificada |
+| 31-01 | Teorías de la pena y fines de la sanción | contenido | planificada |
+| 31-02 | Catálogo de penas en el Código Penal chileno | contenido | planificada |
+| 31-03 | Penas privativas y restrictivas de libertad | contenido | planificada |
+| 31-04 | Penas pecuniarias y multas | contenido | planificada |
+| 31-05 | Penas accesorias e inhabilitaciones | contenido | planificada |
+| 31-06 | Circunstancias atenuantes y agravantes | contenido | planificada |
+| 31-07 | Determinación judicial de la pena | contenido | planificada |
+| 31-08 | Penas sustitutivas a la privación de libertad | contenido | planificada |
+| 31-09 | Extinción de la responsabilidad penal y prescripción | contenido | planificada |
+| 31-10 | Responsabilidad civil derivada del delito y comiso | contenido | planificada |
+| 31-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 31-12 | Evaluación aplicada | cierre | planificada |
+| 31-13 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -216,8 +216,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0636. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0637, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 31-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 31-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

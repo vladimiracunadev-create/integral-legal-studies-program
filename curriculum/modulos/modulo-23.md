@@ -16,7 +16,7 @@
 
 ![Módulo 23](../../assets/modulos/modulo-23.svg)
 
-**Bloque C · Derecho privado y procesal civil** · 31 clases (28 de contenido y 3 de cierre) · Clases 0412–0442 · Jurisdicción principal: Chile
+**Bloque C · Derecho privado y procesal civil** · 31 clases (28 de contenido y 3 de cierre) · Clases 23-01–23-31 · Jurisdicción principal: Chile
 
 [← Módulo 22](modulo-22.md) · [📘 Bloque C](../bloques/C/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 24 →](modulo-24.md)
 
@@ -52,99 +52,99 @@ Anota siempre, para cada institución, qué objetivo protege (la familia, los hi
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0412"></a>
-- **0412 · Principios y fuentes del Derecho de familia** — Explica cómo el Derecho entiende la familia y qué principios la guían. Se indican las fuentes que se consultan y verifican en la fuente oficial.  
-  <sub>[← 0411](modulo-22.md#clase-0411) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0413 →](#clase-0413)</sub>
-<a id="clase-0413"></a>
-- **0413 · Parentesco y sus efectos** — Explica el vínculo entre personas por sangre o por afinidad y para qué sirve.  
-  <sub>[← 0412](#clase-0412) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0414 →](#clase-0414)</sub>
-<a id="clase-0414"></a>
-- **0414 · Esponsales y requisitos del matrimonio** — Explica qué son los esponsales (la promesa de matrimonio) y qué requisitos se exigen para casarse válidamente; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0413](#clase-0413) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0415 →](#clase-0415)</sub>
-<a id="clase-0415"></a>
-- **0415 · Celebración del matrimonio y su prueba** — Explica cómo se celebra el matrimonio y cómo se acredita. Sirve para entender qué documentos se necesitan.  
-  <sub>[← 0414](#clase-0414) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0416 →](#clase-0416)</sub>
-<a id="clase-0416"></a>
-- **0416 · Derechos y deberes entre los cónyuges** — Presenta los deberes personales entre cónyuges, como respeto, fidelidad, socorro y ayuda mutua, y qué consecuencias tiene incumplirlos, con ejemplos FICTICIOS.  
-  <sub>[← 0415](#clase-0415) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0417 →](#clase-0417)</sub>
-<a id="clase-0417"></a>
-- **0417 · Régimen de sociedad conyugal** — Explica el régimen en que se forma un patrimonio común administrado por el marido. Se verifican en la fuente oficial los cambios de la materia.  
-  <sub>[← 0416](#clase-0416) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0418 →](#clase-0418)</sub>
-<a id="clase-0418"></a>
-- **0418 · Patrimonio reservado de la mujer casada en sociedad conyugal** — Explica cómo se protegen los bienes obtenidos por el trabajo de la cónyuge en este régimen. Se contrasta con los demás regímenes.  
-  <sub>[← 0417](#clase-0417) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0419 →](#clase-0419)</sub>
-<a id="clase-0419"></a>
-- **0419 · Régimen de separación de bienes** — Explica el régimen en que cada cónyuge conserva y administra sus bienes. Se compara con los otros regímenes.  
-  <sub>[← 0418](#clase-0418) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0420 →](#clase-0420)</sub>
-<a id="clase-0420"></a>
-- **0420 · Capitulaciones y pactos matrimoniales** — Explica los acuerdos que las personas pueden hacer antes o después de casarse sobre sus bienes. Se muestran los requisitos de forma.  
-  <sub>[← 0419](#clase-0419) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0421 →](#clase-0421)</sub>
-<a id="clase-0421"></a>
-- **0421 · Régimen de participación en los gananciales** — Explica el régimen en que cada cónyuge administra lo suyo y, al terminar, se compensan las ganancias de cada uno; se ilustra con un cálculo FICTICIO.  
-  <sub>[← 0420](#clase-0420) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0422 →](#clase-0422)</sub>
-<a id="clase-0422"></a>
-- **0422 · Liquidación y partición de los regímenes matrimoniales** — Presenta cómo se reparten bienes cuando termina el régimen. Se ven pasos y errores comunes.  
-  <sub>[← 0421](#clase-0421) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0423 →](#clase-0423)</sub>
-<a id="clase-0423"></a>
-- **0423 · Bienes familiares** — Explica cómo se protege la vivienda familiar y los bienes que la sirven, y qué limitaciones se imponen frente a ventas o gravámenes que haga uno solo de los cónyuges.  
-  <sub>[← 0422](#clase-0422) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0424 →](#clase-0424)</sub>
-<a id="clase-0424"></a>
-- **0424 · Separación judicial** — Explica esta forma de relajar el vínculo sin disolverlo y cuándo procede. Se compara con el divorcio.  
-  <sub>[← 0423](#clase-0423) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0425 →](#clase-0425)</sub>
-<a id="clase-0425"></a>
-- **0425 · Nulidad del matrimonio** — Explica cuándo y por qué un matrimonio se declara nulo. Se distingue de otras formas de término.  
-  <sub>[← 0424](#clase-0424) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0426 →](#clase-0426)</sub>
-<a id="clase-0426"></a>
-- **0426 · Divorcio y sus causales** — Presenta las vías para obtener el divorcio y los requisitos de cada una; los plazos se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0425](#clase-0425) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0427 →](#clase-0427)</sub>
-<a id="clase-0427"></a>
-- **0427 · Compensación económica** — Explica cuándo un cónyuge puede reclamar compensación por haber dejado de ganar por cuidar a la familia.  
-  <sub>[← 0426](#clase-0426) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0428 →](#clase-0428)</sub>
-<a id="clase-0428"></a>
-- **0428 · Acuerdo de unión civil** — Presenta esta forma de convivencia reconocida por la ley para parejas del mismo o distinto sexo y sus efectos; los detalles se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0427](#clase-0427) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0429 →](#clase-0429)</sub>
-<a id="clase-0429"></a>
-- **0429 · Filiación: determinación y acciones** — Explica cómo se establece el vínculo entre padres e hijos y qué acciones existen. Sirve para entender sus efectos.  
-  <sub>[← 0428](#clase-0428) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0430 →](#clase-0430)</sub>
-<a id="clase-0430"></a>
-- **0430 · Reclamación e impugnación de filiación: legitimación y plazos** — Explica quién puede reclamar o impugnar la filiación y dentro de qué plazos.  
-  <sub>[← 0429](#clase-0429) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0431 →](#clase-0431)</sub>
-<a id="clase-0431"></a>
-- **0431 · Patria potestad y autoridad parental** — Explica el conjunto de derechos y deberes de los padres sobre los hijos. Se ven los cambios hacia una visión centrada en el niño.  
-  <sub>[← 0430](#clase-0430) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0432 →](#clase-0432)</sub>
-<a id="clase-0432"></a>
-- **0432 · Guardas: tutelas, curadurías e interdicción por demencia** — Presenta las figuras de protección para quienes no pueden gobernarse a sí mismos. Se estudian sus requisitos y controles.  
-  <sub>[← 0431](#clase-0431) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0433 →](#clase-0433)</sub>
-<a id="clase-0433"></a>
-- **0433 · Alimentos y cuidado personal** — Explica el deber de alimentar a los hijos y quién puede pedirlo, y cómo se decide con quién vive el niño (cuidado personal); los criterios de fijación se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0432](#clase-0432) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0434 →](#clase-0434)</sub>
-<a id="clase-0434"></a>
-- **0434 · Cumplimiento de la pensión de alimentos: apremios y retención** — Presenta las vías para obtener el pago de la pensión de alimentos, como la retención y los apremios, y qué efectos tiene su incumplimiento; las medidas vigentes se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0433](#clase-0433) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0435 →](#clase-0435)</sub>
-<a id="clase-0435"></a>
-- **0435 · Tribunales de familia y procedimiento ordinario** — Explica cómo se organiza el tribunal de familia y cómo es el procedimiento general. Se destaca el rol de las audiencias.  
-  <sub>[← 0434](#clase-0434) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0436 →](#clase-0436)</sub>
-<a id="clase-0436"></a>
-- **0436 · Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio** — Enseña qué se hace en la audiencia preparatoria (fijar los puntos en discusión y ofrecer prueba) y en la de juicio (rendir la prueba y alegar), con un caso FICTICIO.  
-  <sub>[← 0435](#clase-0435) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0437 →](#clase-0437)</sub>
-<a id="clase-0437"></a>
-- **0437 · Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica** — Enseña cómo se prepara la prueba y se expone la posición de cada parte en las audiencias sobre alimentos, cuidado personal y relación directa y regular, con simulaciones FICTICIAS.  
-  <sub>[← 0436](#clase-0436) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0438 →](#clase-0438)</sub>
-<a id="clase-0438"></a>
-- **0438 · Audiencias en divorcio, compensación económica y filiación** — Presenta cómo se desarrollan las audiencias en estas materias y qué pruebas son habituales en cada una, con casos FICTICIOS.  
-  <sub>[← 0437](#clase-0437) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0439 →](#clase-0439)</sub>
-<a id="clase-0439"></a>
-- **0439 · Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento** — Explica qué ocurre cuando una parte no cumple lo resuelto, cómo se pide el apremio y qué se discute en la audiencia de incumplimiento, con un caso FICTICIO.  
-  <sub>[← 0438](#clase-0438) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0440 →](#clase-0440)</sub>
-<a id="clase-0440"></a>
-- **0440 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0439](#clase-0439) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0441 →](#clase-0441)</sub>
-<a id="clase-0441"></a>
-- **0441 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0440](#clase-0440) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0442 →](#clase-0442)</sub>
-<a id="clase-0442"></a>
-- **0442 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0441](#clase-0441) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [0443 →](modulo-24.md#clase-0443)</sub>
+<a id="clase-23-01"></a>
+- **23-01 · Principios y fuentes del Derecho de familia** — Explica cómo el Derecho entiende la familia y qué principios la guían. Se indican las fuentes que se consultan y verifican en la fuente oficial.  
+  <sub>[← 22-20](modulo-22.md#clase-22-20) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-02 →](#clase-23-02)</sub>
+<a id="clase-23-02"></a>
+- **23-02 · Parentesco y sus efectos** — Explica el vínculo entre personas por sangre o por afinidad y para qué sirve.  
+  <sub>[← 23-01](#clase-23-01) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-03 →](#clase-23-03)</sub>
+<a id="clase-23-03"></a>
+- **23-03 · Esponsales y requisitos del matrimonio** — Explica qué son los esponsales (la promesa de matrimonio) y qué requisitos se exigen para casarse válidamente; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 23-02](#clase-23-02) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-04 →](#clase-23-04)</sub>
+<a id="clase-23-04"></a>
+- **23-04 · Celebración del matrimonio y su prueba** — Explica cómo se celebra el matrimonio y cómo se acredita. Sirve para entender qué documentos se necesitan.  
+  <sub>[← 23-03](#clase-23-03) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-05 →](#clase-23-05)</sub>
+<a id="clase-23-05"></a>
+- **23-05 · Derechos y deberes entre los cónyuges** — Presenta los deberes personales entre cónyuges, como respeto, fidelidad, socorro y ayuda mutua, y qué consecuencias tiene incumplirlos, con ejemplos FICTICIOS.  
+  <sub>[← 23-04](#clase-23-04) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-06 →](#clase-23-06)</sub>
+<a id="clase-23-06"></a>
+- **23-06 · Régimen de sociedad conyugal** — Explica el régimen en que se forma un patrimonio común administrado por el marido. Se verifican en la fuente oficial los cambios de la materia.  
+  <sub>[← 23-05](#clase-23-05) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-07 →](#clase-23-07)</sub>
+<a id="clase-23-07"></a>
+- **23-07 · Patrimonio reservado de la mujer casada en sociedad conyugal** — Explica cómo se protegen los bienes obtenidos por el trabajo de la cónyuge en este régimen. Se contrasta con los demás regímenes.  
+  <sub>[← 23-06](#clase-23-06) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-08 →](#clase-23-08)</sub>
+<a id="clase-23-08"></a>
+- **23-08 · Régimen de separación de bienes** — Explica el régimen en que cada cónyuge conserva y administra sus bienes. Se compara con los otros regímenes.  
+  <sub>[← 23-07](#clase-23-07) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-09 →](#clase-23-09)</sub>
+<a id="clase-23-09"></a>
+- **23-09 · Capitulaciones y pactos matrimoniales** — Explica los acuerdos que las personas pueden hacer antes o después de casarse sobre sus bienes. Se muestran los requisitos de forma.  
+  <sub>[← 23-08](#clase-23-08) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-10 →](#clase-23-10)</sub>
+<a id="clase-23-10"></a>
+- **23-10 · Régimen de participación en los gananciales** — Explica el régimen en que cada cónyuge administra lo suyo y, al terminar, se compensan las ganancias de cada uno; se ilustra con un cálculo FICTICIO.  
+  <sub>[← 23-09](#clase-23-09) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-11 →](#clase-23-11)</sub>
+<a id="clase-23-11"></a>
+- **23-11 · Liquidación y partición de los regímenes matrimoniales** — Presenta cómo se reparten bienes cuando termina el régimen. Se ven pasos y errores comunes.  
+  <sub>[← 23-10](#clase-23-10) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-12 →](#clase-23-12)</sub>
+<a id="clase-23-12"></a>
+- **23-12 · Bienes familiares** — Explica cómo se protege la vivienda familiar y los bienes que la sirven, y qué limitaciones se imponen frente a ventas o gravámenes que haga uno solo de los cónyuges.  
+  <sub>[← 23-11](#clase-23-11) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-13 →](#clase-23-13)</sub>
+<a id="clase-23-13"></a>
+- **23-13 · Separación judicial** — Explica esta forma de relajar el vínculo sin disolverlo y cuándo procede. Se compara con el divorcio.  
+  <sub>[← 23-12](#clase-23-12) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-14 →](#clase-23-14)</sub>
+<a id="clase-23-14"></a>
+- **23-14 · Nulidad del matrimonio** — Explica cuándo y por qué un matrimonio se declara nulo. Se distingue de otras formas de término.  
+  <sub>[← 23-13](#clase-23-13) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-15 →](#clase-23-15)</sub>
+<a id="clase-23-15"></a>
+- **23-15 · Divorcio y sus causales** — Presenta las vías para obtener el divorcio y los requisitos de cada una; los plazos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 23-14](#clase-23-14) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-16 →](#clase-23-16)</sub>
+<a id="clase-23-16"></a>
+- **23-16 · Compensación económica** — Explica cuándo un cónyuge puede reclamar compensación por haber dejado de ganar por cuidar a la familia.  
+  <sub>[← 23-15](#clase-23-15) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-17 →](#clase-23-17)</sub>
+<a id="clase-23-17"></a>
+- **23-17 · Acuerdo de unión civil** — Presenta esta forma de convivencia reconocida por la ley para parejas del mismo o distinto sexo y sus efectos; los detalles se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 23-16](#clase-23-16) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-18 →](#clase-23-18)</sub>
+<a id="clase-23-18"></a>
+- **23-18 · Filiación: determinación y acciones** — Explica cómo se establece el vínculo entre padres e hijos y qué acciones existen. Sirve para entender sus efectos.  
+  <sub>[← 23-17](#clase-23-17) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-19 →](#clase-23-19)</sub>
+<a id="clase-23-19"></a>
+- **23-19 · Reclamación e impugnación de filiación: legitimación y plazos** — Explica quién puede reclamar o impugnar la filiación y dentro de qué plazos.  
+  <sub>[← 23-18](#clase-23-18) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-20 →](#clase-23-20)</sub>
+<a id="clase-23-20"></a>
+- **23-20 · Patria potestad y autoridad parental** — Explica el conjunto de derechos y deberes de los padres sobre los hijos. Se ven los cambios hacia una visión centrada en el niño.  
+  <sub>[← 23-19](#clase-23-19) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-21 →](#clase-23-21)</sub>
+<a id="clase-23-21"></a>
+- **23-21 · Guardas: tutelas, curadurías e interdicción por demencia** — Presenta las figuras de protección para quienes no pueden gobernarse a sí mismos. Se estudian sus requisitos y controles.  
+  <sub>[← 23-20](#clase-23-20) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-22 →](#clase-23-22)</sub>
+<a id="clase-23-22"></a>
+- **23-22 · Alimentos y cuidado personal** — Explica el deber de alimentar a los hijos y quién puede pedirlo, y cómo se decide con quién vive el niño (cuidado personal); los criterios de fijación se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 23-21](#clase-23-21) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-23 →](#clase-23-23)</sub>
+<a id="clase-23-23"></a>
+- **23-23 · Cumplimiento de la pensión de alimentos: apremios y retención** — Presenta las vías para obtener el pago de la pensión de alimentos, como la retención y los apremios, y qué efectos tiene su incumplimiento; las medidas vigentes se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 23-22](#clase-23-22) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-24 →](#clase-23-24)</sub>
+<a id="clase-23-24"></a>
+- **23-24 · Tribunales de familia y procedimiento ordinario** — Explica cómo se organiza el tribunal de familia y cómo es el procedimiento general. Se destaca el rol de las audiencias.  
+  <sub>[← 23-23](#clase-23-23) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-25 →](#clase-23-25)</sub>
+<a id="clase-23-25"></a>
+- **23-25 · Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio** — Enseña qué se hace en la audiencia preparatoria (fijar los puntos en discusión y ofrecer prueba) y en la de juicio (rendir la prueba y alegar), con un caso FICTICIO.  
+  <sub>[← 23-24](#clase-23-24) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-26 →](#clase-23-26)</sub>
+<a id="clase-23-26"></a>
+- **23-26 · Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica** — Enseña cómo se prepara la prueba y se expone la posición de cada parte en las audiencias sobre alimentos, cuidado personal y relación directa y regular, con simulaciones FICTICIAS.  
+  <sub>[← 23-25](#clase-23-25) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-27 →](#clase-23-27)</sub>
+<a id="clase-23-27"></a>
+- **23-27 · Audiencias en divorcio, compensación económica y filiación** — Presenta cómo se desarrollan las audiencias en estas materias y qué pruebas son habituales en cada una, con casos FICTICIOS.  
+  <sub>[← 23-26](#clase-23-26) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-28 →](#clase-23-28)</sub>
+<a id="clase-23-28"></a>
+- **23-28 · Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento** — Explica qué ocurre cuando una parte no cumple lo resuelto, cómo se pide el apremio y qué se discute en la audiencia de incumplimiento, con un caso FICTICIO.  
+  <sub>[← 23-27](#clase-23-27) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-29 →](#clase-23-29)</sub>
+<a id="clase-23-29"></a>
+- **23-29 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 23-28](#clase-23-28) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-30 →](#clase-23-30)</sub>
+<a id="clase-23-30"></a>
+- **23-30 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 23-29](#clase-23-29) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [23-31 →](#clase-23-31)</sub>
+<a id="clase-23-31"></a>
+- **23-31 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 23-30](#clase-23-30) · [⬆ Módulo 23](modulo-23.md) · [📘 Bloque C](../bloques/C/README.md) · [24-01 →](modulo-24.md#clase-24-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -221,37 +221,37 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0412 | Principios y fuentes del Derecho de familia | contenido | planificada |
-| 0413 | Parentesco y sus efectos | contenido | planificada |
-| 0414 | Esponsales y requisitos del matrimonio | contenido | planificada |
-| 0415 | Celebración del matrimonio y su prueba | contenido | planificada |
-| 0416 | Derechos y deberes entre los cónyuges | contenido | planificada |
-| 0417 | Régimen de sociedad conyugal | contenido | planificada |
-| 0418 | Patrimonio reservado de la mujer casada en sociedad conyugal | contenido | planificada |
-| 0419 | Régimen de separación de bienes | contenido | planificada |
-| 0420 | Capitulaciones y pactos matrimoniales | contenido | planificada |
-| 0421 | Régimen de participación en los gananciales | contenido | planificada |
-| 0422 | Liquidación y partición de los regímenes matrimoniales | contenido | planificada |
-| 0423 | Bienes familiares | contenido | planificada |
-| 0424 | Separación judicial | contenido | planificada |
-| 0425 | Nulidad del matrimonio | contenido | planificada |
-| 0426 | Divorcio y sus causales | contenido | planificada |
-| 0427 | Compensación económica | contenido | planificada |
-| 0428 | Acuerdo de unión civil | contenido | planificada |
-| 0429 | Filiación: determinación y acciones | contenido | planificada |
-| 0430 | Reclamación e impugnación de filiación: legitimación y plazos | contenido | planificada |
-| 0431 | Patria potestad y autoridad parental | contenido | planificada |
-| 0432 | Guardas: tutelas, curadurías e interdicción por demencia | contenido | planificada |
-| 0433 | Alimentos y cuidado personal | contenido | planificada |
-| 0434 | Cumplimiento de la pensión de alimentos: apremios y retención | contenido | planificada |
-| 0435 | Tribunales de familia y procedimiento ordinario | contenido | planificada |
-| 0436 | Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio | contenido | planificada |
-| 0437 | Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica | contenido | planificada |
-| 0438 | Audiencias en divorcio, compensación económica y filiación | contenido | planificada |
-| 0439 | Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento | contenido | planificada |
-| 0440 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0441 | Evaluación aplicada | cierre | planificada |
-| 0442 | Integración y control de vigencia | cierre | planificada |
+| 23-01 | Principios y fuentes del Derecho de familia | contenido | planificada |
+| 23-02 | Parentesco y sus efectos | contenido | planificada |
+| 23-03 | Esponsales y requisitos del matrimonio | contenido | planificada |
+| 23-04 | Celebración del matrimonio y su prueba | contenido | planificada |
+| 23-05 | Derechos y deberes entre los cónyuges | contenido | planificada |
+| 23-06 | Régimen de sociedad conyugal | contenido | planificada |
+| 23-07 | Patrimonio reservado de la mujer casada en sociedad conyugal | contenido | planificada |
+| 23-08 | Régimen de separación de bienes | contenido | planificada |
+| 23-09 | Capitulaciones y pactos matrimoniales | contenido | planificada |
+| 23-10 | Régimen de participación en los gananciales | contenido | planificada |
+| 23-11 | Liquidación y partición de los regímenes matrimoniales | contenido | planificada |
+| 23-12 | Bienes familiares | contenido | planificada |
+| 23-13 | Separación judicial | contenido | planificada |
+| 23-14 | Nulidad del matrimonio | contenido | planificada |
+| 23-15 | Divorcio y sus causales | contenido | planificada |
+| 23-16 | Compensación económica | contenido | planificada |
+| 23-17 | Acuerdo de unión civil | contenido | planificada |
+| 23-18 | Filiación: determinación y acciones | contenido | planificada |
+| 23-19 | Reclamación e impugnación de filiación: legitimación y plazos | contenido | planificada |
+| 23-20 | Patria potestad y autoridad parental | contenido | planificada |
+| 23-21 | Guardas: tutelas, curadurías e interdicción por demencia | contenido | planificada |
+| 23-22 | Alimentos y cuidado personal | contenido | planificada |
+| 23-23 | Cumplimiento de la pensión de alimentos: apremios y retención | contenido | planificada |
+| 23-24 | Tribunales de familia y procedimiento ordinario | contenido | planificada |
+| 23-25 | Audiencias del procedimiento ante tribunales de familia: preparatoria y de juicio | contenido | planificada |
+| 23-26 | Audiencias de alimentos, cuidado personal y relación directa y regular: preparación y práctica | contenido | planificada |
+| 23-27 | Audiencias en divorcio, compensación económica y filiación | contenido | planificada |
+| 23-28 | Cumplimiento de resoluciones de familia: audiencias de apremio e incumplimiento | contenido | planificada |
+| 23-29 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 23-30 | Evaluación aplicada | cierre | planificada |
+| 23-31 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -344,8 +344,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0440. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0441, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 23-29. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 23-30, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

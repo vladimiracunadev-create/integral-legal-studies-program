@@ -16,7 +16,7 @@
 
 ![Módulo 59](../../assets/modulos/modulo-59.svg)
 
-**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1228–1244 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 59-01–59-17 · Jurisdicción principal: Chile
 
 [← Módulo 58](modulo-58.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 60 →](modulo-60.md)
 
@@ -56,57 +56,57 @@ Una costumbre que ayuda: pon fecha a cada papel del edificio FICTICIO (permiso, 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1228"></a>
-- **1228 · Ley General de Urbanismo y Construcciones y su ordenanza** — Explica la ley que ordena lo que se puede construir y la ordenanza que la detalla. Sirve para saber en qué texto buscar las normas sobre seguridad, altura o uso antes de tramitar una obra.  
-  <sub>[← 1227](modulo-58.md#clase-1227) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1229 →](#clase-1229)</sub>
-<a id="clase-1229"></a>
-- **1229 · Instrumentos de planificación territorial: regional, intercomunal y comunal** — Compara los planes regional, intercomunal y comunal y cómo encajan, de lo general a lo local. Sirve para saber qué plan decide si un terreno admite una vivienda, un comercio o una industria.  
-  <sub>[← 1228](#clase-1228) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1230 →](#clase-1230)</sub>
-<a id="clase-1230"></a>
-- **1230 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales** — Sigue el trámite de un edificio desde el permiso hasta la recepción final que permite habitarlo, y explica qué revisa la Dirección de Obras Municipales y cuándo responde.  
-  <sub>[← 1229](#clase-1229) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1231 →](#clase-1231)</sub>
-<a id="clase-1231"></a>
-- **1231 · Responsabilidad de propietario, constructor, arquitecto y revisor** — Distingue quién responde si una obra falla: el dueño del proyecto, la constructora, el arquitecto o el revisor independiente. Sirve para ubicar al responsable en un caso FICTICIO de grietas en un edificio.  
-  <sub>[← 1230](#clase-1230) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1232 →](#clase-1232)</sub>
-<a id="clase-1232"></a>
-- **1232 · Contrato de construcción: suma alzada y precios unitarios** — Compara el contrato a suma alzada, con un precio total fijo, y el de precios unitarios, que se paga por cantidades ejecutadas. Enseña cómo cambia el riesgo de cada parte y qué cláusulas conviene mirar.  
-  <sub>[← 1231](#clase-1231) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1233 →](#clase-1233)</sub>
-<a id="clase-1233"></a>
-- **1233 · Garantías y responsabilidad por vicios de construcción** — Estudia la garantía que debe dar quien construye después de entregar la obra y la responsabilidad por defectos que aparecen más tarde. Los plazos exactos se verifican en la fuente oficial.  
-  <sub>[← 1232](#clase-1232) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1234 →](#clase-1234)</sub>
-<a id="clase-1234"></a>
-- **1234 · Promesa de compraventa y compraventa de inmuebles nuevos** — Distingue la promesa, que obliga a firmar el contrato más adelante, de la compraventa ya celebrada de una vivienda nueva, y explica los derechos del comprador frente a la inmobiliaria.  
-  <sub>[← 1233](#clase-1233) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1235 →](#clase-1235)</sub>
-<a id="clase-1235"></a>
-- **1235 · Loteo, subdivisión y urbanización** — Explica la diferencia entre dividir un terreno en lotes, subdividirlo y urbanizarlo con calles y servicios, y qué permiso exige cada operación.  
-  <sub>[← 1234](#clase-1234) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1236 →](#clase-1236)</sub>
-<a id="clase-1236"></a>
-- **1236 · Copropiedad inmobiliaria: régimen de condominios y administración** — Presenta el régimen de condominios: qué es propio, qué es común y cómo se administra con un comité y un administrador. Sirve para ubicar el marco general antes de estudiar sus conflictos.  
-  <sub>[← 1235](#clase-1235) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1237 →](#clase-1237)</sub>
-<a id="clase-1237"></a>
-- **1237 · Propiedad horizontal: asamblea, gastos comunes y litigios** — Se centra en la vida diaria del edificio: cómo funciona la asamblea de copropietarios, cómo se fijan y se cobran los gastos comunes y cómo se resuelven los litigios entre vecinos. Complementa la clase anterior, que trata el régimen general.  
-  <sub>[← 1236](#clase-1236) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1238 →](#clase-1238)</sub>
-<a id="clase-1238"></a>
-- **1238 · Arrendamiento de inmuebles urbanos** — Estudia el contrato de arriendo de viviendas y locales: qué debe pagar y cuidar cada parte, cuándo termina y cómo se reclama ante un incumplimiento.  
-  <sub>[← 1237](#clase-1237) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1239 →](#clase-1239)</sub>
-<a id="clase-1239"></a>
-- **1239 · Expropiación y servidumbres de utilidad pública** — Explica cómo el Estado puede quitar una propiedad por utilidad pública pagando una indemnización, y las servidumbres que limitan un predio sin quitarlo. Sirve para ver las garantías de la persona afectada.  
-  <sub>[← 1238](#clase-1238) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1240 →](#clase-1240)</sub>
-<a id="clase-1240"></a>
-- **1240 · Vivienda social, subsidios y políticas habitacionales** — Presenta qué es la vivienda social, cómo funcionan los subsidios habitacionales y qué políticas orientan el acceso. Los requisitos concretos se verifican en la fuente oficial.  
-  <sub>[← 1239](#clase-1239) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1241 →](#clase-1241)</sub>
-<a id="clase-1241"></a>
-- **1241 · Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización** — Explica cómo se declara un bien como monumento o patrimonio, qué protección recibe y quién fiscaliza que no se dañe. Sirve para saber qué autorización exige intervenir un edificio histórico.  
-  <sub>[← 1240](#clase-1240) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1242 →](#clase-1242)</sub>
-<a id="clase-1242"></a>
-- **1242 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1241](#clase-1241) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1243 →](#clase-1243)</sub>
-<a id="clase-1243"></a>
-- **1243 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1242](#clase-1242) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1244 →](#clase-1244)</sub>
-<a id="clase-1244"></a>
-- **1244 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1243](#clase-1243) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [1245 →](modulo-60.md#clase-1245)</sub>
+<a id="clase-59-01"></a>
+- **59-01 · Ley General de Urbanismo y Construcciones y su ordenanza** — Explica la ley que ordena lo que se puede construir y la ordenanza que la detalla. Sirve para saber en qué texto buscar las normas sobre seguridad, altura o uso antes de tramitar una obra.  
+  <sub>[← 58-20](modulo-58.md#clase-58-20) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-02 →](#clase-59-02)</sub>
+<a id="clase-59-02"></a>
+- **59-02 · Instrumentos de planificación territorial: regional, intercomunal y comunal** — Compara los planes regional, intercomunal y comunal y cómo encajan, de lo general a lo local. Sirve para saber qué plan decide si un terreno admite una vivienda, un comercio o una industria.  
+  <sub>[← 59-01](#clase-59-01) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-03 →](#clase-59-03)</sub>
+<a id="clase-59-03"></a>
+- **59-03 · Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales** — Sigue el trámite de un edificio desde el permiso hasta la recepción final que permite habitarlo, y explica qué revisa la Dirección de Obras Municipales y cuándo responde.  
+  <sub>[← 59-02](#clase-59-02) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-04 →](#clase-59-04)</sub>
+<a id="clase-59-04"></a>
+- **59-04 · Responsabilidad de propietario, constructor, arquitecto y revisor** — Distingue quién responde si una obra falla: el dueño del proyecto, la constructora, el arquitecto o el revisor independiente. Sirve para ubicar al responsable en un caso FICTICIO de grietas en un edificio.  
+  <sub>[← 59-03](#clase-59-03) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-05 →](#clase-59-05)</sub>
+<a id="clase-59-05"></a>
+- **59-05 · Contrato de construcción: suma alzada y precios unitarios** — Compara el contrato a suma alzada, con un precio total fijo, y el de precios unitarios, que se paga por cantidades ejecutadas. Enseña cómo cambia el riesgo de cada parte y qué cláusulas conviene mirar.  
+  <sub>[← 59-04](#clase-59-04) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-06 →](#clase-59-06)</sub>
+<a id="clase-59-06"></a>
+- **59-06 · Garantías y responsabilidad por vicios de construcción** — Estudia la garantía que debe dar quien construye después de entregar la obra y la responsabilidad por defectos que aparecen más tarde. Los plazos exactos se verifican en la fuente oficial.  
+  <sub>[← 59-05](#clase-59-05) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-07 →](#clase-59-07)</sub>
+<a id="clase-59-07"></a>
+- **59-07 · Promesa de compraventa y compraventa de inmuebles nuevos** — Distingue la promesa, que obliga a firmar el contrato más adelante, de la compraventa ya celebrada de una vivienda nueva, y explica los derechos del comprador frente a la inmobiliaria.  
+  <sub>[← 59-06](#clase-59-06) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-08 →](#clase-59-08)</sub>
+<a id="clase-59-08"></a>
+- **59-08 · Loteo, subdivisión y urbanización** — Explica la diferencia entre dividir un terreno en lotes, subdividirlo y urbanizarlo con calles y servicios, y qué permiso exige cada operación.  
+  <sub>[← 59-07](#clase-59-07) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-09 →](#clase-59-09)</sub>
+<a id="clase-59-09"></a>
+- **59-09 · Copropiedad inmobiliaria: régimen de condominios y administración** — Presenta el régimen de condominios: qué es propio, qué es común y cómo se administra con un comité y un administrador. Sirve para ubicar el marco general antes de estudiar sus conflictos.  
+  <sub>[← 59-08](#clase-59-08) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-10 →](#clase-59-10)</sub>
+<a id="clase-59-10"></a>
+- **59-10 · Propiedad horizontal: asamblea, gastos comunes y litigios** — Se centra en la vida diaria del edificio: cómo funciona la asamblea de copropietarios, cómo se fijan y se cobran los gastos comunes y cómo se resuelven los litigios entre vecinos. Complementa la clase anterior, que trata el régimen general.  
+  <sub>[← 59-09](#clase-59-09) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-11 →](#clase-59-11)</sub>
+<a id="clase-59-11"></a>
+- **59-11 · Arrendamiento de inmuebles urbanos** — Estudia el contrato de arriendo de viviendas y locales: qué debe pagar y cuidar cada parte, cuándo termina y cómo se reclama ante un incumplimiento.  
+  <sub>[← 59-10](#clase-59-10) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-12 →](#clase-59-12)</sub>
+<a id="clase-59-12"></a>
+- **59-12 · Expropiación y servidumbres de utilidad pública** — Explica cómo el Estado puede quitar una propiedad por utilidad pública pagando una indemnización, y las servidumbres que limitan un predio sin quitarlo. Sirve para ver las garantías de la persona afectada.  
+  <sub>[← 59-11](#clase-59-11) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-13 →](#clase-59-13)</sub>
+<a id="clase-59-13"></a>
+- **59-13 · Vivienda social, subsidios y políticas habitacionales** — Presenta qué es la vivienda social, cómo funcionan los subsidios habitacionales y qué políticas orientan el acceso. Los requisitos concretos se verifican en la fuente oficial.  
+  <sub>[← 59-12](#clase-59-12) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-14 →](#clase-59-14)</sub>
+<a id="clase-59-14"></a>
+- **59-14 · Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización** — Explica cómo se declara un bien como monumento o patrimonio, qué protección recibe y quién fiscaliza que no se dañe. Sirve para saber qué autorización exige intervenir un edificio histórico.  
+  <sub>[← 59-13](#clase-59-13) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-15 →](#clase-59-15)</sub>
+<a id="clase-59-15"></a>
+- **59-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 59-14](#clase-59-14) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-16 →](#clase-59-16)</sub>
+<a id="clase-59-16"></a>
+- **59-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 59-15](#clase-59-15) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [59-17 →](#clase-59-17)</sub>
+<a id="clase-59-17"></a>
+- **59-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 59-16](#clase-59-16) · [⬆ Módulo 59](modulo-59.md) · [📘 Bloque F](../bloques/F/README.md) · [60-01 →](modulo-60.md#clase-60-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -186,23 +186,23 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1228 | Ley General de Urbanismo y Construcciones y su ordenanza | contenido | planificada |
-| 1229 | Instrumentos de planificación territorial: regional, intercomunal y comunal | contenido | planificada |
-| 1230 | Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales | contenido | planificada |
-| 1231 | Responsabilidad de propietario, constructor, arquitecto y revisor | contenido | planificada |
-| 1232 | Contrato de construcción: suma alzada y precios unitarios | contenido | planificada |
-| 1233 | Garantías y responsabilidad por vicios de construcción | contenido | planificada |
-| 1234 | Promesa de compraventa y compraventa de inmuebles nuevos | contenido | planificada |
-| 1235 | Loteo, subdivisión y urbanización | contenido | planificada |
-| 1236 | Copropiedad inmobiliaria: régimen de condominios y administración | contenido | planificada |
-| 1237 | Propiedad horizontal: asamblea, gastos comunes y litigios | contenido | planificada |
-| 1238 | Arrendamiento de inmuebles urbanos | contenido | planificada |
-| 1239 | Expropiación y servidumbres de utilidad pública | contenido | planificada |
-| 1240 | Vivienda social, subsidios y políticas habitacionales | contenido | planificada |
-| 1241 | Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización | contenido | planificada |
-| 1242 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1243 | Evaluación aplicada | cierre | planificada |
-| 1244 | Integración y control de vigencia | cierre | planificada |
+| 59-01 | Ley General de Urbanismo y Construcciones y su ordenanza | contenido | planificada |
+| 59-02 | Instrumentos de planificación territorial: regional, intercomunal y comunal | contenido | planificada |
+| 59-03 | Permisos de edificación, recepción final y responsabilidad de la Dirección de Obras Municipales | contenido | planificada |
+| 59-04 | Responsabilidad de propietario, constructor, arquitecto y revisor | contenido | planificada |
+| 59-05 | Contrato de construcción: suma alzada y precios unitarios | contenido | planificada |
+| 59-06 | Garantías y responsabilidad por vicios de construcción | contenido | planificada |
+| 59-07 | Promesa de compraventa y compraventa de inmuebles nuevos | contenido | planificada |
+| 59-08 | Loteo, subdivisión y urbanización | contenido | planificada |
+| 59-09 | Copropiedad inmobiliaria: régimen de condominios y administración | contenido | planificada |
+| 59-10 | Propiedad horizontal: asamblea, gastos comunes y litigios | contenido | planificada |
+| 59-11 | Arrendamiento de inmuebles urbanos | contenido | planificada |
+| 59-12 | Expropiación y servidumbres de utilidad pública | contenido | planificada |
+| 59-13 | Vivienda social, subsidios y políticas habitacionales | contenido | planificada |
+| 59-14 | Patrimonio cultural y Monumentos Nacionales: protección, declaración y fiscalización | contenido | planificada |
+| 59-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 59-16 | Evaluación aplicada | cierre | planificada |
+| 59-17 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -257,8 +257,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1242. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1243, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 59-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 59-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

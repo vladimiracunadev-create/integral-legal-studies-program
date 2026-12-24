@@ -99,7 +99,7 @@ def tarjeta(n, area, clases):
             f"<text x='24' y='56' font-size='40' font-weight='700' fill='#fff'>{n:02d}</text>"
             f"<text x='456' y='50' text-anchor='end' font-size='14' fill='#fff' fill-opacity='.85'>Bloque {letra} · {c.escapar(nombre)}</text>"
             f"{txt}"
-            f"<text x='24' y='200' font-size='14' fill='#fff' fill-opacity='.85'>Clases {clases[0]['clase']:04d}–{clases[-1]['clase']:04d} · {len(clases)} clases</text></svg>\n")
+            f"<text x='24' y='200' font-size='14' fill='#fff' fill-opacity='.85'>Clases {clases[0]['clase']}–{clases[-1]['clase']} · {len(clases)} clases</text></svg>\n")
 
 
 def main():

@@ -16,7 +16,7 @@
 
 ![Módulo 92](../../assets/modulos/modulo-92.svg)
 
-**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 1957–1970 · Jurisdicción principal: Chile
+**Bloque I · Materias especiales y transversales** · 14 clases (11 de contenido y 3 de cierre) · Clases 92-01–92-14 · Jurisdicción principal: Chile
 
 [← Módulo 91](modulo-91.md) · [📘 Bloque I](../bloques/I/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 93 →](modulo-93.md)
 
@@ -56,48 +56,48 @@ Si se citan datos reales, se verifican en la fuente oficial. La IA no es fuente 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1957"></a>
-- **1957 · Derecho y sociedad: clásicos de la sociología jurídica** — Presenta las ideas de autores clásicos sobre la relación entre Derecho y sociedad. Sirve para tener un marco para leer fenómenos jurídicos.  
-  <sub>[← 1956](modulo-91.md#clase-1956) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1958 →](#clase-1958)</sub>
-<a id="clase-1958"></a>
-- **1958 · Eficacia social de la norma y brecha entre ley y práctica** — Explica por qué una norma puede existir y no cumplirse y cómo estudiarlo. Se usan ejemplos FICTICIOS.  
-  <sub>[← 1957](#clase-1957) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1959 →](#clase-1959)</sub>
-<a id="clase-1959"></a>
-- **1959 · Control social, conflicto y derecho** — Examina cómo el Derecho organiza el orden social y qué papel tiene en los conflictos. Sirve para pensar más allá de la letra de la norma.  
-  <sub>[← 1958](#clase-1958) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1960 →](#clase-1960)</sub>
-<a id="clase-1960"></a>
-- **1960 · Acceso a la justicia y barreras sociales** — Identifica obstáculos económicos, geográficos y culturales para acudir a la justicia. Sirve para pensar soluciones desde la práctica.  
-  <sub>[← 1959](#clase-1959) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1961 →](#clase-1961)</sub>
-<a id="clase-1961"></a>
-- **1961 · Cultura jurídica interna y externa** — Distingue la cultura de quienes trabajan en el sistema de la de quienes lo usan. Sirve para explicar diferencias de percepción.  
-  <sub>[← 1960](#clase-1960) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1962 →](#clase-1962)</sub>
-<a id="clase-1962"></a>
-- **1962 · Sociología de las profesiones jurídicas** — Presenta cómo se organizan las profesiones jurídicas y cómo cambian. Sirve para pensar el propio oficio con mirada crítica.  
-  <sub>[← 1961](#clase-1961) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1963 →](#clase-1963)</sub>
-<a id="clase-1963"></a>
-- **1963 · Movimientos sociales y uso estratégico del Derecho** — Explica cómo los grupos sociales usan el Derecho para lograr cambios. Se evita tomar partido y se analizan estrategias.  
-  <sub>[← 1962](#clase-1962) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1964 →](#clase-1964)</sub>
-<a id="clase-1964"></a>
-- **1964 · Métodos cualitativos de investigación jurídica empírica** — Introduce entrevistas, observación y análisis de documentos. Sirve para investigar sin cifras.  
-  <sub>[← 1963](#clase-1963) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1965 →](#clase-1965)</sub>
-<a id="clase-1965"></a>
-- **1965 · Encuestas, entrevistas y trabajo de campo en tribunales** — Enseña a diseñar una encuesta o una entrevista y a cuidar la ética y la reserva. Se practica con un ejemplo FICTICIO.  
-  <sub>[← 1964](#clase-1964) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1966 →](#clase-1966)</sub>
-<a id="clase-1966"></a>
-- **1966 · Jurimetría y estudio cuantitativo de la jurisprudencia** — Explica cómo analizar muchas sentencias con herramientas estadísticas y qué precauciones tomar. Se citan fuentes oficiales.  
-  <sub>[← 1965](#clase-1965) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1967 →](#clase-1967)</sub>
-<a id="clase-1967"></a>
-- **1967 · Captura del Estado y clientelismo: enfoques sociológicos** — Presenta cómo el poder económico o político puede condicionar decisiones públicas y cómo se estudia. Se analiza en abstracto, sin casos reales.  
-  <sub>[← 1966](#clase-1966) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1968 →](#clase-1968)</sub>
-<a id="clase-1968"></a>
-- **1968 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1967](#clase-1967) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1969 →](#clase-1969)</sub>
-<a id="clase-1969"></a>
-- **1969 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1968](#clase-1968) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1970 →](#clase-1970)</sub>
-<a id="clase-1970"></a>
-- **1970 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1969](#clase-1969) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [1971 →](modulo-93.md#clase-1971)</sub>
+<a id="clase-92-01"></a>
+- **92-01 · Derecho y sociedad: clásicos de la sociología jurídica** — Presenta las ideas de autores clásicos sobre la relación entre Derecho y sociedad. Sirve para tener un marco para leer fenómenos jurídicos.  
+  <sub>[← 91-15](modulo-91.md#clase-91-15) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-02 →](#clase-92-02)</sub>
+<a id="clase-92-02"></a>
+- **92-02 · Eficacia social de la norma y brecha entre ley y práctica** — Explica por qué una norma puede existir y no cumplirse y cómo estudiarlo. Se usan ejemplos FICTICIOS.  
+  <sub>[← 92-01](#clase-92-01) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-03 →](#clase-92-03)</sub>
+<a id="clase-92-03"></a>
+- **92-03 · Control social, conflicto y derecho** — Examina cómo el Derecho organiza el orden social y qué papel tiene en los conflictos. Sirve para pensar más allá de la letra de la norma.  
+  <sub>[← 92-02](#clase-92-02) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-04 →](#clase-92-04)</sub>
+<a id="clase-92-04"></a>
+- **92-04 · Acceso a la justicia y barreras sociales** — Identifica obstáculos económicos, geográficos y culturales para acudir a la justicia. Sirve para pensar soluciones desde la práctica.  
+  <sub>[← 92-03](#clase-92-03) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-05 →](#clase-92-05)</sub>
+<a id="clase-92-05"></a>
+- **92-05 · Cultura jurídica interna y externa** — Distingue la cultura de quienes trabajan en el sistema de la de quienes lo usan. Sirve para explicar diferencias de percepción.  
+  <sub>[← 92-04](#clase-92-04) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-06 →](#clase-92-06)</sub>
+<a id="clase-92-06"></a>
+- **92-06 · Sociología de las profesiones jurídicas** — Presenta cómo se organizan las profesiones jurídicas y cómo cambian. Sirve para pensar el propio oficio con mirada crítica.  
+  <sub>[← 92-05](#clase-92-05) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-07 →](#clase-92-07)</sub>
+<a id="clase-92-07"></a>
+- **92-07 · Movimientos sociales y uso estratégico del Derecho** — Explica cómo los grupos sociales usan el Derecho para lograr cambios. Se evita tomar partido y se analizan estrategias.  
+  <sub>[← 92-06](#clase-92-06) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-08 →](#clase-92-08)</sub>
+<a id="clase-92-08"></a>
+- **92-08 · Métodos cualitativos de investigación jurídica empírica** — Introduce entrevistas, observación y análisis de documentos. Sirve para investigar sin cifras.  
+  <sub>[← 92-07](#clase-92-07) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-09 →](#clase-92-09)</sub>
+<a id="clase-92-09"></a>
+- **92-09 · Encuestas, entrevistas y trabajo de campo en tribunales** — Enseña a diseñar una encuesta o una entrevista y a cuidar la ética y la reserva. Se practica con un ejemplo FICTICIO.  
+  <sub>[← 92-08](#clase-92-08) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-10 →](#clase-92-10)</sub>
+<a id="clase-92-10"></a>
+- **92-10 · Jurimetría y estudio cuantitativo de la jurisprudencia** — Explica cómo analizar muchas sentencias con herramientas estadísticas y qué precauciones tomar. Se citan fuentes oficiales.  
+  <sub>[← 92-09](#clase-92-09) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-11 →](#clase-92-11)</sub>
+<a id="clase-92-11"></a>
+- **92-11 · Captura del Estado y clientelismo: enfoques sociológicos** — Presenta cómo el poder económico o político puede condicionar decisiones públicas y cómo se estudia. Se analiza en abstracto, sin casos reales.  
+  <sub>[← 92-10](#clase-92-10) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-12 →](#clase-92-12)</sub>
+<a id="clase-92-12"></a>
+- **92-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 92-11](#clase-92-11) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-13 →](#clase-92-13)</sub>
+<a id="clase-92-13"></a>
+- **92-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 92-12](#clase-92-12) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [92-14 →](#clase-92-14)</sub>
+<a id="clase-92-14"></a>
+- **92-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 92-13](#clase-92-13) · [⬆ Módulo 92](modulo-92.md) · [📘 Bloque I](../bloques/I/README.md) · [93-01 →](modulo-93.md#clase-93-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -175,20 +175,20 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1957 | Derecho y sociedad: clásicos de la sociología jurídica | contenido | planificada |
-| 1958 | Eficacia social de la norma y brecha entre ley y práctica | contenido | planificada |
-| 1959 | Control social, conflicto y derecho | contenido | planificada |
-| 1960 | Acceso a la justicia y barreras sociales | contenido | planificada |
-| 1961 | Cultura jurídica interna y externa | contenido | planificada |
-| 1962 | Sociología de las profesiones jurídicas | contenido | planificada |
-| 1963 | Movimientos sociales y uso estratégico del Derecho | contenido | planificada |
-| 1964 | Métodos cualitativos de investigación jurídica empírica | contenido | planificada |
-| 1965 | Encuestas, entrevistas y trabajo de campo en tribunales | contenido | planificada |
-| 1966 | Jurimetría y estudio cuantitativo de la jurisprudencia | contenido | planificada |
-| 1967 | Captura del Estado y clientelismo: enfoques sociológicos | contenido | planificada |
-| 1968 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1969 | Evaluación aplicada | cierre | planificada |
-| 1970 | Integración y control de vigencia | cierre | planificada |
+| 92-01 | Derecho y sociedad: clásicos de la sociología jurídica | contenido | planificada |
+| 92-02 | Eficacia social de la norma y brecha entre ley y práctica | contenido | planificada |
+| 92-03 | Control social, conflicto y derecho | contenido | planificada |
+| 92-04 | Acceso a la justicia y barreras sociales | contenido | planificada |
+| 92-05 | Cultura jurídica interna y externa | contenido | planificada |
+| 92-06 | Sociología de las profesiones jurídicas | contenido | planificada |
+| 92-07 | Movimientos sociales y uso estratégico del Derecho | contenido | planificada |
+| 92-08 | Métodos cualitativos de investigación jurídica empírica | contenido | planificada |
+| 92-09 | Encuestas, entrevistas y trabajo de campo en tribunales | contenido | planificada |
+| 92-10 | Jurimetría y estudio cuantitativo de la jurisprudencia | contenido | planificada |
+| 92-11 | Captura del Estado y clientelismo: enfoques sociológicos | contenido | planificada |
+| 92-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 92-13 | Evaluación aplicada | cierre | planificada |
+| 92-14 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -218,8 +218,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1968. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1969, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 92-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 92-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

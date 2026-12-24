@@ -16,7 +16,7 @@
 
 ![Módulo 07](../../assets/modulos/modulo-07.svg)
 
-**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 0095–0109 · Jurisdicción principal: Chile
+**Bloque A · Fundamentos y método** · 15 clases (12 de contenido y 3 de cierre) · Clases 07-01–07-15 · Jurisdicción principal: Chile
 
 [← Módulo 06](modulo-06.md) · [📘 Bloque A](../bloques/A/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 08 →](modulo-08.md)
 
@@ -52,51 +52,51 @@ Adopta desde el comienzo el hábito de registrar, junto a cada dato, de dónde s
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0095"></a>
-- **0095 · Qué es la investigación jurídica y sus tipos** — Presenta qué significa investigar en Derecho y distingue la investigación dogmática, la empírica y la comparada. Sirve para elegir el tipo de trabajo que se necesita.  
-  <sub>[← 0094](modulo-06.md#clase-0094) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0096 →](#clase-0096)</sub>
-<a id="clase-0096"></a>
-- **0096 · Formulación del problema y de la pregunta de investigación** — Enseña a pasar de un tema amplio a una pregunta concreta que se pueda responder. Sirve para que el trabajo tenga foco y un camino claro.  
-  <sub>[← 0095](#clase-0095) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0097 →](#clase-0097)</sub>
-<a id="clase-0097"></a>
-- **0097 · Búsqueda de doctrina: libros, revistas y tesis** — Explica cómo buscar libros, artículos y tesis en bibliotecas y repositorios y cómo anotar lo encontrado. Sirve para armar una bibliografía ordenada.  
-  <sub>[← 0096](#clase-0096) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0098 →](#clase-0098)</sub>
-<a id="clase-0098"></a>
-- **0098 · Evaluación de la calidad de una fuente** — Enseña a juzgar una fuente por su autor, su fecha, su método y su revisión. Sirve para distinguir material confiable de uno dudoso.  
-  <sub>[← 0097](#clase-0097) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0099 →](#clase-0099)</sub>
-<a id="clase-0099"></a>
-- **0099 · Derecho comparado como método de investigación** — Introduce la comparación con otros ordenamientos como método y sus precauciones. Sirve para entender mejor una institución propia mirando cómo otros la resuelven.  
-  <sub>[← 0098](#clase-0098) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0100 →](#clase-0100)</sub>
-<a id="clase-0100"></a>
-- **0100 · Jurisprudencia como objeto de análisis** — Enseña a leer sentencias como material de estudio: patrones, criterios y cambios. Se citan siempre con tribunal, rol y fecha, verificados en la fuente oficial.  
-  <sub>[← 0099](#clase-0099) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0101 →](#clase-0101)</sub>
-<a id="clase-0101"></a>
-- **0101 · Construcción de un marco normativo y doctrinal** — Enseña a reunir las normas y los autores que rodean un problema y a ordenarlos. Sirve para tener una base sólida antes de escribir.  
-  <sub>[← 0100](#clase-0100) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0102 →](#clase-0102)</sub>
-<a id="clase-0102"></a>
-- **0102 · Redacción de un informe o memoria jurídica** — Muestra la estructura de un informe o memoria: problema, método, análisis y conclusiones. Sirve para organizar un trabajo largo en partes manejables.  
-  <sub>[← 0101](#clase-0101) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0103 →](#clase-0103)</sub>
-<a id="clase-0103"></a>
-- **0103 · Citación de normas, sentencias y doctrina** — Enseña a citar con precisión leyes, fallos y obras. Sirve para que otra persona pueda ubicar lo mismo que tú encontraste.  
-  <sub>[← 0102](#clase-0102) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0104 →](#clase-0104)</sub>
-<a id="clase-0104"></a>
-- **0104 · Sistemas y estilos de citación académica** — Compara estilos de citación y cómo mantener el mismo en todo el trabajo. Sirve para evitar mezclas e inconsistencias.  
-  <sub>[← 0103](#clase-0103) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0105 →](#clase-0105)</sub>
-<a id="clase-0105"></a>
-- **0105 · Plagio, atribución y ética de la investigación** — Explica qué es el plagio, cómo atribuir ideas ajenas y por qué importa la honestidad intelectual. Sirve para evitar problemas académicos y éticos.  
-  <sub>[← 0104](#clase-0104) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0106 →](#clase-0106)</sub>
-<a id="clase-0106"></a>
-- **0106 · Uso responsable de la inteligencia artificial en la investigación** — Explica en qué sirven y en qué no las herramientas de IA al investigar. Nunca son fuente; todo se verifica en el texto oficial y se declara su uso.  
-  <sub>[← 0105](#clase-0105) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0107 →](#clase-0107)</sub>
-<a id="clase-0107"></a>
-- **0107 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0106](#clase-0106) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0108 →](#clase-0108)</sub>
-<a id="clase-0108"></a>
-- **0108 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0107](#clase-0107) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0109 →](#clase-0109)</sub>
-<a id="clase-0109"></a>
-- **0109 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0108](#clase-0108) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [0110 →](modulo-08.md#clase-0110)</sub>
+<a id="clase-07-01"></a>
+- **07-01 · Qué es la investigación jurídica y sus tipos** — Presenta qué significa investigar en Derecho y distingue la investigación dogmática, la empírica y la comparada. Sirve para elegir el tipo de trabajo que se necesita.  
+  <sub>[← 06-14](modulo-06.md#clase-06-14) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-02 →](#clase-07-02)</sub>
+<a id="clase-07-02"></a>
+- **07-02 · Formulación del problema y de la pregunta de investigación** — Enseña a pasar de un tema amplio a una pregunta concreta que se pueda responder. Sirve para que el trabajo tenga foco y un camino claro.  
+  <sub>[← 07-01](#clase-07-01) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-03 →](#clase-07-03)</sub>
+<a id="clase-07-03"></a>
+- **07-03 · Búsqueda de doctrina: libros, revistas y tesis** — Explica cómo buscar libros, artículos y tesis en bibliotecas y repositorios y cómo anotar lo encontrado. Sirve para armar una bibliografía ordenada.  
+  <sub>[← 07-02](#clase-07-02) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-04 →](#clase-07-04)</sub>
+<a id="clase-07-04"></a>
+- **07-04 · Evaluación de la calidad de una fuente** — Enseña a juzgar una fuente por su autor, su fecha, su método y su revisión. Sirve para distinguir material confiable de uno dudoso.  
+  <sub>[← 07-03](#clase-07-03) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-05 →](#clase-07-05)</sub>
+<a id="clase-07-05"></a>
+- **07-05 · Derecho comparado como método de investigación** — Introduce la comparación con otros ordenamientos como método y sus precauciones. Sirve para entender mejor una institución propia mirando cómo otros la resuelven.  
+  <sub>[← 07-04](#clase-07-04) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-06 →](#clase-07-06)</sub>
+<a id="clase-07-06"></a>
+- **07-06 · Jurisprudencia como objeto de análisis** — Enseña a leer sentencias como material de estudio: patrones, criterios y cambios. Se citan siempre con tribunal, rol y fecha, verificados en la fuente oficial.  
+  <sub>[← 07-05](#clase-07-05) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-07 →](#clase-07-07)</sub>
+<a id="clase-07-07"></a>
+- **07-07 · Construcción de un marco normativo y doctrinal** — Enseña a reunir las normas y los autores que rodean un problema y a ordenarlos. Sirve para tener una base sólida antes de escribir.  
+  <sub>[← 07-06](#clase-07-06) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-08 →](#clase-07-08)</sub>
+<a id="clase-07-08"></a>
+- **07-08 · Redacción de un informe o memoria jurídica** — Muestra la estructura de un informe o memoria: problema, método, análisis y conclusiones. Sirve para organizar un trabajo largo en partes manejables.  
+  <sub>[← 07-07](#clase-07-07) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-09 →](#clase-07-09)</sub>
+<a id="clase-07-09"></a>
+- **07-09 · Citación de normas, sentencias y doctrina** — Enseña a citar con precisión leyes, fallos y obras. Sirve para que otra persona pueda ubicar lo mismo que tú encontraste.  
+  <sub>[← 07-08](#clase-07-08) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-10 →](#clase-07-10)</sub>
+<a id="clase-07-10"></a>
+- **07-10 · Sistemas y estilos de citación académica** — Compara estilos de citación y cómo mantener el mismo en todo el trabajo. Sirve para evitar mezclas e inconsistencias.  
+  <sub>[← 07-09](#clase-07-09) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-11 →](#clase-07-11)</sub>
+<a id="clase-07-11"></a>
+- **07-11 · Plagio, atribución y ética de la investigación** — Explica qué es el plagio, cómo atribuir ideas ajenas y por qué importa la honestidad intelectual. Sirve para evitar problemas académicos y éticos.  
+  <sub>[← 07-10](#clase-07-10) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-12 →](#clase-07-12)</sub>
+<a id="clase-07-12"></a>
+- **07-12 · Uso responsable de la inteligencia artificial en la investigación** — Explica en qué sirven y en qué no las herramientas de IA al investigar. Nunca son fuente; todo se verifica en el texto oficial y se declara su uso.  
+  <sub>[← 07-11](#clase-07-11) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-13 →](#clase-07-13)</sub>
+<a id="clase-07-13"></a>
+- **07-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 07-12](#clase-07-12) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-14 →](#clase-07-14)</sub>
+<a id="clase-07-14"></a>
+- **07-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 07-13](#clase-07-13) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [07-15 →](#clase-07-15)</sub>
+<a id="clase-07-15"></a>
+- **07-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 07-14](#clase-07-14) · [⬆ Módulo 07](modulo-07.md) · [📘 Bloque A](../bloques/A/README.md) · [08-01 →](modulo-08.md#clase-08-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -173,21 +173,21 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0095 | Qué es la investigación jurídica y sus tipos | contenido | planificada |
-| 0096 | Formulación del problema y de la pregunta de investigación | contenido | planificada |
-| 0097 | Búsqueda de doctrina: libros, revistas y tesis | contenido | planificada |
-| 0098 | Evaluación de la calidad de una fuente | contenido | planificada |
-| 0099 | Derecho comparado como método de investigación | contenido | planificada |
-| 0100 | Jurisprudencia como objeto de análisis | contenido | planificada |
-| 0101 | Construcción de un marco normativo y doctrinal | contenido | planificada |
-| 0102 | Redacción de un informe o memoria jurídica | contenido | planificada |
-| 0103 | Citación de normas, sentencias y doctrina | contenido | planificada |
-| 0104 | Sistemas y estilos de citación académica | contenido | planificada |
-| 0105 | Plagio, atribución y ética de la investigación | contenido | planificada |
-| 0106 | Uso responsable de la inteligencia artificial en la investigación | contenido | planificada |
-| 0107 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0108 | Evaluación aplicada | cierre | planificada |
-| 0109 | Integración y control de vigencia | cierre | planificada |
+| 07-01 | Qué es la investigación jurídica y sus tipos | contenido | planificada |
+| 07-02 | Formulación del problema y de la pregunta de investigación | contenido | planificada |
+| 07-03 | Búsqueda de doctrina: libros, revistas y tesis | contenido | planificada |
+| 07-04 | Evaluación de la calidad de una fuente | contenido | planificada |
+| 07-05 | Derecho comparado como método de investigación | contenido | planificada |
+| 07-06 | Jurisprudencia como objeto de análisis | contenido | planificada |
+| 07-07 | Construcción de un marco normativo y doctrinal | contenido | planificada |
+| 07-08 | Redacción de un informe o memoria jurídica | contenido | planificada |
+| 07-09 | Citación de normas, sentencias y doctrina | contenido | planificada |
+| 07-10 | Sistemas y estilos de citación académica | contenido | planificada |
+| 07-11 | Plagio, atribución y ética de la investigación | contenido | planificada |
+| 07-12 | Uso responsable de la inteligencia artificial en la investigación | contenido | planificada |
+| 07-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 07-14 | Evaluación aplicada | cierre | planificada |
+| 07-15 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -222,8 +222,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0107. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0108, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 07-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 07-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

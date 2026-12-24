@@ -16,7 +16,7 @@
 
 ![Módulo 16](../../assets/modulos/modulo-16.svg)
 
-**Bloque B · Derecho público** · 14 clases (11 de contenido y 3 de cierre) · Clases 0269–0282 · Jurisdicción principal: Chile
+**Bloque B · Derecho público** · 14 clases (11 de contenido y 3 de cierre) · Clases 16-01–16-14 · Jurisdicción principal: Chile
 
 [← Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 17 →](modulo-17.md)
 
@@ -52,48 +52,48 @@ Mantén una distinción desde el comienzo: información pública no es lo mismo 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0269"></a>
-- **0269 · Principio de transparencia y publicidad** — Explica el principio de transparencia y publicidad de los actos del Estado y su fundamento.  
-  <sub>[← 0268](modulo-15.md#clase-0268) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0270 →](#clase-0270)</sub>
-<a id="clase-0270"></a>
-- **0270 · Transparencia activa y pasiva** — Compara la transparencia activa, que publica el órgano, con la pasiva, que responde a solicitudes de las personas.  
-  <sub>[← 0269](#clase-0269) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0271 →](#clase-0271)</sub>
-<a id="clase-0271"></a>
-- **0271 · Consejo para la Transparencia** — Presenta el Consejo para la Transparencia, sus funciones y cómo se reclama ante él.  
-  <sub>[← 0270](#clase-0270) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0272 →](#clase-0272)</sub>
-<a id="clase-0272"></a>
-- **0272 · Causales de reserva y secreto** — Estudia las causales de reserva y secreto y cómo se equilibra la publicidad con otros derechos.  
-  <sub>[← 0271](#clase-0271) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0273 →](#clase-0273)</sub>
-<a id="clase-0273"></a>
-- **0273 · Derecho a la protección de datos personales** — Introduce el derecho a la protección de datos personales y por qué ha ganado importancia.  
-  <sub>[← 0272](#clase-0272) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0274 →](#clase-0274)</sub>
-<a id="clase-0274"></a>
-- **0274 · Principios y derechos del titular de datos** — Explica los principios y los derechos de quien es titular de sus datos y cómo ejercerlos.  
-  <sub>[← 0273](#clase-0273) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0275 →](#clase-0275)</sub>
-<a id="clase-0275"></a>
-- **0275 · Agencia de protección de datos y sanciones** — Describe la agencia de protección de datos, sus facultades y el régimen de sanciones, verificando lo vigente en la fuente oficial.  
-  <sub>[← 0274](#clase-0274) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0276 →](#clase-0276)</sub>
-<a id="clase-0276"></a>
-- **0276 · Gobierno abierto y datos abiertos** — Presenta el gobierno abierto y los datos abiertos, y cómo usarlos para controlar y participar.  
-  <sub>[← 0275](#clase-0275) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0277 →](#clase-0277)</sub>
-<a id="clase-0277"></a>
-- **0277 · Lobby y gestión de intereses particulares** — Explica el lobby y la gestión de intereses particulares, con sus registros y obligaciones de las autoridades.  
-  <sub>[← 0276](#clase-0276) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0278 →](#clase-0278)</sub>
-<a id="clase-0278"></a>
-- **0278 · Audiencias públicas y consulta ciudadana en la elaboración de normas** — Enseña la participación en audiencias públicas y consultas ciudadanas durante la creación de normas.  
-  <sub>[← 0277](#clase-0277) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0279 →](#clase-0279)</sub>
-<a id="clase-0279"></a>
-- **0279 · Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico** — Estudia el gobierno digital, la identidad digital, la interoperabilidad y el procedimiento administrativo electrónico.  
-  <sub>[← 0278](#clase-0278) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0280 →](#clase-0280)</sub>
-<a id="clase-0280"></a>
-- **0280 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0279](#clase-0279) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0281 →](#clase-0281)</sub>
-<a id="clase-0281"></a>
-- **0281 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0280](#clase-0280) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0282 →](#clase-0282)</sub>
-<a id="clase-0282"></a>
-- **0282 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0281](#clase-0281) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [0283 →](modulo-17.md#clase-0283)</sub>
+<a id="clase-16-01"></a>
+- **16-01 · Principio de transparencia y publicidad** — Explica el principio de transparencia y publicidad de los actos del Estado y su fundamento.  
+  <sub>[← 15-22](modulo-15.md#clase-15-22) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-02 →](#clase-16-02)</sub>
+<a id="clase-16-02"></a>
+- **16-02 · Transparencia activa y pasiva** — Compara la transparencia activa, que publica el órgano, con la pasiva, que responde a solicitudes de las personas.  
+  <sub>[← 16-01](#clase-16-01) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-03 →](#clase-16-03)</sub>
+<a id="clase-16-03"></a>
+- **16-03 · Consejo para la Transparencia** — Presenta el Consejo para la Transparencia, sus funciones y cómo se reclama ante él.  
+  <sub>[← 16-02](#clase-16-02) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-04 →](#clase-16-04)</sub>
+<a id="clase-16-04"></a>
+- **16-04 · Causales de reserva y secreto** — Estudia las causales de reserva y secreto y cómo se equilibra la publicidad con otros derechos.  
+  <sub>[← 16-03](#clase-16-03) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-05 →](#clase-16-05)</sub>
+<a id="clase-16-05"></a>
+- **16-05 · Derecho a la protección de datos personales** — Introduce el derecho a la protección de datos personales y por qué ha ganado importancia.  
+  <sub>[← 16-04](#clase-16-04) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-06 →](#clase-16-06)</sub>
+<a id="clase-16-06"></a>
+- **16-06 · Principios y derechos del titular de datos** — Explica los principios y los derechos de quien es titular de sus datos y cómo ejercerlos.  
+  <sub>[← 16-05](#clase-16-05) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-07 →](#clase-16-07)</sub>
+<a id="clase-16-07"></a>
+- **16-07 · Agencia de protección de datos y sanciones** — Describe la agencia de protección de datos, sus facultades y el régimen de sanciones, verificando lo vigente en la fuente oficial.  
+  <sub>[← 16-06](#clase-16-06) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-08 →](#clase-16-08)</sub>
+<a id="clase-16-08"></a>
+- **16-08 · Gobierno abierto y datos abiertos** — Presenta el gobierno abierto y los datos abiertos, y cómo usarlos para controlar y participar.  
+  <sub>[← 16-07](#clase-16-07) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-09 →](#clase-16-09)</sub>
+<a id="clase-16-09"></a>
+- **16-09 · Lobby y gestión de intereses particulares** — Explica el lobby y la gestión de intereses particulares, con sus registros y obligaciones de las autoridades.  
+  <sub>[← 16-08](#clase-16-08) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-10 →](#clase-16-10)</sub>
+<a id="clase-16-10"></a>
+- **16-10 · Audiencias públicas y consulta ciudadana en la elaboración de normas** — Enseña la participación en audiencias públicas y consultas ciudadanas durante la creación de normas.  
+  <sub>[← 16-09](#clase-16-09) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-11 →](#clase-16-11)</sub>
+<a id="clase-16-11"></a>
+- **16-11 · Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico** — Estudia el gobierno digital, la identidad digital, la interoperabilidad y el procedimiento administrativo electrónico.  
+  <sub>[← 16-10](#clase-16-10) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-12 →](#clase-16-12)</sub>
+<a id="clase-16-12"></a>
+- **16-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 16-11](#clase-16-11) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-13 →](#clase-16-13)</sub>
+<a id="clase-16-13"></a>
+- **16-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 16-12](#clase-16-12) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [16-14 →](#clase-16-14)</sub>
+<a id="clase-16-14"></a>
+- **16-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 16-13](#clase-16-13) · [⬆ Módulo 16](modulo-16.md) · [📘 Bloque B](../bloques/B/README.md) · [17-01 →](modulo-17.md#clase-17-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -169,20 +169,20 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0269 | Principio de transparencia y publicidad | contenido | planificada |
-| 0270 | Transparencia activa y pasiva | contenido | planificada |
-| 0271 | Consejo para la Transparencia | contenido | planificada |
-| 0272 | Causales de reserva y secreto | contenido | planificada |
-| 0273 | Derecho a la protección de datos personales | contenido | planificada |
-| 0274 | Principios y derechos del titular de datos | contenido | planificada |
-| 0275 | Agencia de protección de datos y sanciones | contenido | planificada |
-| 0276 | Gobierno abierto y datos abiertos | contenido | planificada |
-| 0277 | Lobby y gestión de intereses particulares | contenido | planificada |
-| 0278 | Audiencias públicas y consulta ciudadana en la elaboración de normas | contenido | planificada |
-| 0279 | Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico | contenido | planificada |
-| 0280 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0281 | Evaluación aplicada | cierre | planificada |
-| 0282 | Integración y control de vigencia | cierre | planificada |
+| 16-01 | Principio de transparencia y publicidad | contenido | planificada |
+| 16-02 | Transparencia activa y pasiva | contenido | planificada |
+| 16-03 | Consejo para la Transparencia | contenido | planificada |
+| 16-04 | Causales de reserva y secreto | contenido | planificada |
+| 16-05 | Derecho a la protección de datos personales | contenido | planificada |
+| 16-06 | Principios y derechos del titular de datos | contenido | planificada |
+| 16-07 | Agencia de protección de datos y sanciones | contenido | planificada |
+| 16-08 | Gobierno abierto y datos abiertos | contenido | planificada |
+| 16-09 | Lobby y gestión de intereses particulares | contenido | planificada |
+| 16-10 | Audiencias públicas y consulta ciudadana en la elaboración de normas | contenido | planificada |
+| 16-11 | Gobierno digital: identidad digital, interoperabilidad y procedimiento administrativo electrónico | contenido | planificada |
+| 16-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 16-13 | Evaluación aplicada | cierre | planificada |
+| 16-14 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -218,8 +218,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0280. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0281, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 16-12. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 16-13, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

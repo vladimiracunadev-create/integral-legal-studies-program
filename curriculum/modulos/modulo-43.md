@@ -16,7 +16,7 @@
 
 ![Módulo 43](../../assets/modulos/modulo-43.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 0899–0915 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 17 clases (14 de contenido y 3 de cierre) · Clases 43-01–43-17 · Jurisdicción principal: Chile
 
 [← Módulo 42](modulo-42.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 44 →](modulo-44.md)
 
@@ -56,57 +56,57 @@ Para cada beneficio, completa una ficha con quién lo solicita, quién lo decide
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0899"></a>
-- **0899 · Sistema de responsabilidad penal adolescente: principios** — Explica los principios que guían la justicia penal de adolescentes, como la finalidad de integración social, la privación de libertad como último recurso y las garantías adicionales. Enseña en qué se diferencia del sistema de adultos.  
-  <sub>[← 0898](modulo-42.md#clase-0898) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0900 →](#clase-0900)</sub>
-<a id="clase-0900"></a>
-- **0900 · Procedimiento aplicable a adolescentes infractores** — Explica qué cambia cuando quien está siendo investigado es un adolescente: instituciones especializadas, plazos y salidas alternativas. Enseña a seguir el camino de un caso FICTICIO desde la denuncia hasta la sentencia.  
-  <sub>[← 0899](#clase-0899) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0901 →](#clase-0901)</sub>
-<a id="clase-0901"></a>
-- **0901 · Sanciones y medidas en el régimen penal adolescente** — Compara las sanciones que pueden imponerse a adolescentes, como las que se cumplen en libertad y las que implican internación, y las medidas que apoyan su reintegración. Enseña a ver por qué la sanción se orienta a la integración y no solo al castigo.  
-  <sub>[← 0900](#clase-0900) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0902 →](#clase-0902)</sub>
-<a id="clase-0902"></a>
-- **0902 · Sistema penitenciario y Gendarmería de Chile** — Presenta cómo está organizada la institución que custodia a las personas condenadas y a quienes esperan juicio presos. Enseña qué funciones cumple, qué tipos de recintos existen y cómo se controla su actuación.  
-  <sub>[← 0901](#clase-0901) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0903 →](#clase-0903)</sub>
-<a id="clase-0903"></a>
-- **0903 · Derechos de las personas privadas de libertad** — Explica qué derechos conserva una persona que está presa, como la salud, la integridad, la defensa y la comunicación con su familia, y qué restricciones sí se justifican. Enseña a reconocer una condición de reclusión que vulnera esos derechos.  
-  <sub>[← 0902](#clase-0902) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0904 →](#clase-0904)</sub>
-<a id="clase-0904"></a>
-- **0904 · Libertad condicional y beneficios penitenciarios** — Explica cómo una persona condenada puede, cumplidos ciertos requisitos, salir antes en libertad vigilada o acceder a permisos de salida. Enseña a distinguir un beneficio, que se gana, de un derecho, y quién decide cada caso; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0903](#clase-0903) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0905 →](#clase-0905)</sub>
-<a id="clase-0905"></a>
-- **0905 · Cumplimiento de penas sustitutivas y su control** — Explica cómo funcionan las penas que se cumplen fuera de la cárcel y quién supervisa que se respeten sus condiciones. Enseña qué ocurre si la persona incumple y cómo se discute el quebrantamiento.  
-  <sub>[← 0904](#clase-0904) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0906 →](#clase-0906)</sub>
-<a id="clase-0906"></a>
-- **0906 · Juez de garantía y control de la ejecución** — Presenta cómo el juez de garantía vigila la ejecución de las condenas y resuelve las solicitudes de la persona condenada. Enseña por qué la condena no termina el control del tribunal sobre cómo se cumple.  
-  <sub>[← 0905](#clase-0905) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0907 →](#clase-0907)</sub>
-<a id="clase-0907"></a>
-- **0907 · Indultos y eliminación de antecedentes** — Explica qué es el indulto y cuándo se eliminan los antecedentes penales, y por qué ambas figuras son distintas de la libertad condicional. Enseña a distinguir lo que borra el registro de lo que solo reduce o suspende la pena.  
-  <sub>[← 0906](#clase-0906) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0908 →](#clase-0908)</sub>
-<a id="clase-0908"></a>
-- **0908 · Estándares internacionales sobre privación de libertad** — Explica qué reglas internacionales fijan estándares mínimos para tratar a quienes están privados de libertad, como las referidas a espacio, alimentación y trato. Enseña a usarlas como parámetro para evaluar una situación de reclusión.  
-  <sub>[← 0907](#clase-0907) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0909 →](#clase-0909)</sub>
-<a id="clase-0909"></a>
-- **0909 · Seguridad privada y vigilancia: régimen jurídico** — Presenta cómo se regulan los servicios de guardias y de vigilancia privada, que son un tema vecino de la justicia penal, y qué diferencia hay entre su rol y el de las policías. Enseña a ubicar sus límites de actuación; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
-  <sub>[← 0908](#clase-0908) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0910 →](#clase-0910)</sub>
-<a id="clase-0910"></a>
-- **0910 · Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena** — Enseña cómo se prepara y se desarrolla una audiencia en que se discuten incidentes de la ejecución, como un beneficio o el cómputo de la pena. Sirve para practicar con un caso FICTICIO la presentación de una solicitud ante el juez.  
-  <sub>[← 0909](#clase-0909) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0911 →](#clase-0911)</sub>
-<a id="clase-0911"></a>
-- **0911 · Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión** — Explica cómo un juez puede visitar un recinto y qué revisa en él, como instalaciones, higiene y trato. Enseña a usar los hallazgos para mejorar condiciones o resolver un reclamo.  
-  <sub>[← 0910](#clase-0910) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0912 →](#clase-0912)</sub>
-<a id="clase-0912"></a>
-- **0912 · Tribunales de tratamiento de drogas y tribunales de resolución de problemas** — Presenta los programas judiciales que ofrecen tratamiento en lugar de condena a personas cuyo delito se vincula con el consumo de drogas u otros problemas, con seguimiento del juez. Enseña a evaluar para quién resultan adecuados y qué compromisos exigen.  
-  <sub>[← 0911](#clase-0911) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0913 →](#clase-0913)</sub>
-<a id="clase-0913"></a>
-- **0913 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0912](#clase-0912) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0914 →](#clase-0914)</sub>
-<a id="clase-0914"></a>
-- **0914 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0913](#clase-0913) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0915 →](#clase-0915)</sub>
-<a id="clase-0915"></a>
-- **0915 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0914](#clase-0914) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [0916 →](modulo-44.md#clase-0916)</sub>
+<a id="clase-43-01"></a>
+- **43-01 · Sistema de responsabilidad penal adolescente: principios** — Explica los principios que guían la justicia penal de adolescentes, como la finalidad de integración social, la privación de libertad como último recurso y las garantías adicionales. Enseña en qué se diferencia del sistema de adultos.  
+  <sub>[← 42-24](modulo-42.md#clase-42-24) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-02 →](#clase-43-02)</sub>
+<a id="clase-43-02"></a>
+- **43-02 · Procedimiento aplicable a adolescentes infractores** — Explica qué cambia cuando quien está siendo investigado es un adolescente: instituciones especializadas, plazos y salidas alternativas. Enseña a seguir el camino de un caso FICTICIO desde la denuncia hasta la sentencia.  
+  <sub>[← 43-01](#clase-43-01) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-03 →](#clase-43-03)</sub>
+<a id="clase-43-03"></a>
+- **43-03 · Sanciones y medidas en el régimen penal adolescente** — Compara las sanciones que pueden imponerse a adolescentes, como las que se cumplen en libertad y las que implican internación, y las medidas que apoyan su reintegración. Enseña a ver por qué la sanción se orienta a la integración y no solo al castigo.  
+  <sub>[← 43-02](#clase-43-02) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-04 →](#clase-43-04)</sub>
+<a id="clase-43-04"></a>
+- **43-04 · Sistema penitenciario y Gendarmería de Chile** — Presenta cómo está organizada la institución que custodia a las personas condenadas y a quienes esperan juicio presos. Enseña qué funciones cumple, qué tipos de recintos existen y cómo se controla su actuación.  
+  <sub>[← 43-03](#clase-43-03) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-05 →](#clase-43-05)</sub>
+<a id="clase-43-05"></a>
+- **43-05 · Derechos de las personas privadas de libertad** — Explica qué derechos conserva una persona que está presa, como la salud, la integridad, la defensa y la comunicación con su familia, y qué restricciones sí se justifican. Enseña a reconocer una condición de reclusión que vulnera esos derechos.  
+  <sub>[← 43-04](#clase-43-04) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-06 →](#clase-43-06)</sub>
+<a id="clase-43-06"></a>
+- **43-06 · Libertad condicional y beneficios penitenciarios** — Explica cómo una persona condenada puede, cumplidos ciertos requisitos, salir antes en libertad vigilada o acceder a permisos de salida. Enseña a distinguir un beneficio, que se gana, de un derecho, y quién decide cada caso; los requisitos se verifican en la fuente oficial al desarrollar la clase.  
+  <sub>[← 43-05](#clase-43-05) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-07 →](#clase-43-07)</sub>
+<a id="clase-43-07"></a>
+- **43-07 · Cumplimiento de penas sustitutivas y su control** — Explica cómo funcionan las penas que se cumplen fuera de la cárcel y quién supervisa que se respeten sus condiciones. Enseña qué ocurre si la persona incumple y cómo se discute el quebrantamiento.  
+  <sub>[← 43-06](#clase-43-06) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-08 →](#clase-43-08)</sub>
+<a id="clase-43-08"></a>
+- **43-08 · Juez de garantía y control de la ejecución** — Presenta cómo el juez de garantía vigila la ejecución de las condenas y resuelve las solicitudes de la persona condenada. Enseña por qué la condena no termina el control del tribunal sobre cómo se cumple.  
+  <sub>[← 43-07](#clase-43-07) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-09 →](#clase-43-09)</sub>
+<a id="clase-43-09"></a>
+- **43-09 · Indultos y eliminación de antecedentes** — Explica qué es el indulto y cuándo se eliminan los antecedentes penales, y por qué ambas figuras son distintas de la libertad condicional. Enseña a distinguir lo que borra el registro de lo que solo reduce o suspende la pena.  
+  <sub>[← 43-08](#clase-43-08) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-10 →](#clase-43-10)</sub>
+<a id="clase-43-10"></a>
+- **43-10 · Estándares internacionales sobre privación de libertad** — Explica qué reglas internacionales fijan estándares mínimos para tratar a quienes están privados de libertad, como las referidas a espacio, alimentación y trato. Enseña a usarlas como parámetro para evaluar una situación de reclusión.  
+  <sub>[← 43-09](#clase-43-09) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-11 →](#clase-43-11)</sub>
+<a id="clase-43-11"></a>
+- **43-11 · Seguridad privada y vigilancia: régimen jurídico** — Presenta cómo se regulan los servicios de guardias y de vigilancia privada, que son un tema vecino de la justicia penal, y qué diferencia hay entre su rol y el de las policías. Enseña a ubicar sus límites de actuación; el régimen vigente se verifica en la fuente oficial al desarrollar la clase.  
+  <sub>[← 43-10](#clase-43-10) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-12 →](#clase-43-12)</sub>
+<a id="clase-43-12"></a>
+- **43-12 · Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena** — Enseña cómo se prepara y se desarrolla una audiencia en que se discuten incidentes de la ejecución, como un beneficio o el cómputo de la pena. Sirve para practicar con un caso FICTICIO la presentación de una solicitud ante el juez.  
+  <sub>[← 43-11](#clase-43-11) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-13 →](#clase-43-13)</sub>
+<a id="clase-43-13"></a>
+- **43-13 · Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión** — Explica cómo un juez puede visitar un recinto y qué revisa en él, como instalaciones, higiene y trato. Enseña a usar los hallazgos para mejorar condiciones o resolver un reclamo.  
+  <sub>[← 43-12](#clase-43-12) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-14 →](#clase-43-14)</sub>
+<a id="clase-43-14"></a>
+- **43-14 · Tribunales de tratamiento de drogas y tribunales de resolución de problemas** — Presenta los programas judiciales que ofrecen tratamiento en lugar de condena a personas cuyo delito se vincula con el consumo de drogas u otros problemas, con seguimiento del juez. Enseña a evaluar para quién resultan adecuados y qué compromisos exigen.  
+  <sub>[← 43-13](#clase-43-13) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-15 →](#clase-43-15)</sub>
+<a id="clase-43-15"></a>
+- **43-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 43-14](#clase-43-14) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-16 →](#clase-43-16)</sub>
+<a id="clase-43-16"></a>
+- **43-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 43-15](#clase-43-15) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [43-17 →](#clase-43-17)</sub>
+<a id="clase-43-17"></a>
+- **43-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 43-16](#clase-43-16) · [⬆ Módulo 43](modulo-43.md) · [📘 Bloque D](../bloques/D/README.md) · [44-01 →](modulo-44.md#clase-44-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -185,23 +185,23 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0899 | Sistema de responsabilidad penal adolescente: principios | contenido | planificada |
-| 0900 | Procedimiento aplicable a adolescentes infractores | contenido | planificada |
-| 0901 | Sanciones y medidas en el régimen penal adolescente | contenido | planificada |
-| 0902 | Sistema penitenciario y Gendarmería de Chile | contenido | planificada |
-| 0903 | Derechos de las personas privadas de libertad | contenido | planificada |
-| 0904 | Libertad condicional y beneficios penitenciarios | contenido | planificada |
-| 0905 | Cumplimiento de penas sustitutivas y su control | contenido | planificada |
-| 0906 | Juez de garantía y control de la ejecución | contenido | planificada |
-| 0907 | Indultos y eliminación de antecedentes | contenido | planificada |
-| 0908 | Estándares internacionales sobre privación de libertad | contenido | planificada |
-| 0909 | Seguridad privada y vigilancia: régimen jurídico | contenido | planificada |
-| 0910 | Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena | contenido | planificada |
-| 0911 | Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión | contenido | planificada |
-| 0912 | Tribunales de tratamiento de drogas y tribunales de resolución de problemas | contenido | planificada |
-| 0913 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0914 | Evaluación aplicada | cierre | planificada |
-| 0915 | Integración y control de vigencia | cierre | planificada |
+| 43-01 | Sistema de responsabilidad penal adolescente: principios | contenido | planificada |
+| 43-02 | Procedimiento aplicable a adolescentes infractores | contenido | planificada |
+| 43-03 | Sanciones y medidas en el régimen penal adolescente | contenido | planificada |
+| 43-04 | Sistema penitenciario y Gendarmería de Chile | contenido | planificada |
+| 43-05 | Derechos de las personas privadas de libertad | contenido | planificada |
+| 43-06 | Libertad condicional y beneficios penitenciarios | contenido | planificada |
+| 43-07 | Cumplimiento de penas sustitutivas y su control | contenido | planificada |
+| 43-08 | Juez de garantía y control de la ejecución | contenido | planificada |
+| 43-09 | Indultos y eliminación de antecedentes | contenido | planificada |
+| 43-10 | Estándares internacionales sobre privación de libertad | contenido | planificada |
+| 43-11 | Seguridad privada y vigilancia: régimen jurídico | contenido | planificada |
+| 43-12 | Audiencias de ejecución penal ante el juez de garantía: incidentes y control de la pena | contenido | planificada |
+| 43-13 | Visitas judiciales a establecimientos penitenciarios y control de condiciones de reclusión | contenido | planificada |
+| 43-14 | Tribunales de tratamiento de drogas y tribunales de resolución de problemas | contenido | planificada |
+| 43-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 43-16 | Evaluación aplicada | cierre | planificada |
+| 43-17 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -236,8 +236,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0913. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0914, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 43-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 43-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

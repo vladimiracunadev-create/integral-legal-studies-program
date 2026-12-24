@@ -67,12 +67,12 @@ El programa **no** te da la práctica de tramitar registros reales, trato con cr
 
 Todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md): base del Derecho, investigación y citación, fuentes chilenas con control de vigencia, y ética profesional. Sin ellos, lo demás se apoya en arena.
 
-1. 📚 [**Módulo 62 — Propiedad intelectual e industrial**](../curriculum/modulos/modulo-62.md) (clases 1286–1316). Es el centro del rol: autoría, marcas, patentes y acciones.
-   Clases clave: [1288 · Derechos patrimoniales y morales del autor](../curriculum/modulos/modulo-62.md), [1290 · Gestión colectiva y contratos de cesión y licencia](../curriculum/modulos/modulo-62.md), [1305 · Marcas: registro, oposición y uso](../curriculum/modulos/modulo-62.md), [1311 · Infracciones, medidas cautelares y acciones civiles y penales](../curriculum/modulos/modulo-62.md)
-2. 📚 [**Módulo 63 — Telecomunicaciones, medios, publicidad y plataformas**](../curriculum/modulos/modulo-63.md) (clases 1317–1340). Donde circulan las obras y las marcas: medios, publicidad y plataformas.
-   Clases clave: [1323 · Publicidad: límites, publicidad engañosa y autorregulación](../curriculum/modulos/modulo-63.md), [1326 · Responsabilidad de plataformas e intermediarios digitales](../curriculum/modulos/modulo-63.md), [1327 · Moderación de contenidos y remoción por infracción de derechos](../curriculum/modulos/modulo-63.md)
-3. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 1728–1760). Software, datos, IA generativa y pruebas digitales atraviesan hoy la autoría.
-   Clases clave: [1732 · Fundamentos de la inteligencia artificial aplicada al Derecho](../curriculum/modulos/modulo-80.md), [1734 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-80.md), [1742 · Evidencia digital y su preservación](../curriculum/modulos/modulo-80.md)
+1. 📚 [**Módulo 62 — Propiedad intelectual e industrial**](../curriculum/modulos/modulo-62.md) (clases 62-01 a 62-31). Es el centro del rol: autoría, marcas, patentes y acciones.
+   Clases clave: [62-03 · Derechos patrimoniales y morales del autor](../curriculum/modulos/modulo-62.md), [62-05 · Gestión colectiva y contratos de cesión y licencia](../curriculum/modulos/modulo-62.md), [62-20 · Marcas: registro, oposición y uso](../curriculum/modulos/modulo-62.md), [62-26 · Infracciones, medidas cautelares y acciones civiles y penales](../curriculum/modulos/modulo-62.md)
+2. 📚 [**Módulo 63 — Telecomunicaciones, medios, publicidad y plataformas**](../curriculum/modulos/modulo-63.md) (clases 63-01 a 63-24). Donde circulan las obras y las marcas: medios, publicidad y plataformas.
+   Clases clave: [63-07 · Publicidad: límites, publicidad engañosa y autorregulación](../curriculum/modulos/modulo-63.md), [63-10 · Responsabilidad de plataformas e intermediarios digitales](../curriculum/modulos/modulo-63.md), [63-11 · Moderación de contenidos y remoción por infracción de derechos](../curriculum/modulos/modulo-63.md)
+3. 📚 [**Módulo 80 — LegalTech, datos, ciberseguridad e inteligencia artificial jurídica**](../curriculum/modulos/modulo-80.md) (clases 80-01 a 80-33). Software, datos, IA generativa y pruebas digitales atraviesan hoy la autoría.
+   Clases clave: [80-05 · Fundamentos de la inteligencia artificial aplicada al Derecho](../curriculum/modulos/modulo-80.md), [80-07 · Alucinaciones de la IA y citas inexistentes](../curriculum/modulos/modulo-80.md), [80-15 · Evidencia digital y su preservación](../curriculum/modulos/modulo-80.md)
 
 ### Ampliación
 

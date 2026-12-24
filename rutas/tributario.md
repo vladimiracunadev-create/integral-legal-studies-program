@@ -61,12 +61,12 @@ El programa te da método y casos ficticios. **No** te da la experiencia de una 
 
 Base común: todo recorrido parte de los módulos [01](../curriculum/modulos/modulo-01.md), [07](../curriculum/modulos/modulo-07.md), [08](../curriculum/modulos/modulo-08.md) y [77](../curriculum/modulos/modulo-77.md) (pensamiento jurídico, investigación y citación, fuentes chilenas y vigencia, ética profesional). Luego, en orden numérico:
 
-1. 📚 [**Módulo 51 — Derecho tributario**](../curriculum/modulos/modulo-51.md) (clases 1077–1102). Es el núcleo: principios, elusión, SII, IVA y delitos tributarios.
-   Clases clave: [1080 · Interpretación y elusión tributaria](../curriculum/modulos/modulo-51.md), [1083 · Servicio de Impuestos Internos: organización y facultades](../curriculum/modulos/modulo-51.md), [1089 · Impuesto al valor agregado: hecho gravado y crédito fiscal](../curriculum/modulos/modulo-51.md), [1097 · Infracciones y delitos tributarios](../curriculum/modulos/modulo-51.md)
-1. 📚 [**Módulo 52 — Litigación tributaria y aduanera**](../curriculum/modulos/modulo-52.md) (clases 1103–1117). Fiscalización, tribunales especializados, recursos y aduanas.
-   Clases clave: [1103 · Fiscalización y proceso de auditoría tributaria](../curriculum/modulos/modulo-52.md), [1105 · Tribunales Tributarios y Aduaneros: competencia](../curriculum/modulos/modulo-52.md), [1107 · Recursos contra resoluciones tributarias](../curriculum/modulos/modulo-52.md)
-1. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 1118–1132). Contabilidad, flujo y peritaje económico para leer y discutir números.
-   Clases clave: [1118 · Principios contables y normas de información financiera](../curriculum/modulos/modulo-53.md), [1122 · Auditoría externa y control interno](../curriculum/modulos/modulo-53.md), [1128 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md)
+1. 📚 [**Módulo 51 — Derecho tributario**](../curriculum/modulos/modulo-51.md) (clases 51-01 a 51-26). Es el núcleo: principios, elusión, SII, IVA y delitos tributarios.
+   Clases clave: [51-04 · Interpretación y elusión tributaria](../curriculum/modulos/modulo-51.md), [51-07 · Servicio de Impuestos Internos: organización y facultades](../curriculum/modulos/modulo-51.md), [51-13 · Impuesto al valor agregado: hecho gravado y crédito fiscal](../curriculum/modulos/modulo-51.md), [51-21 · Infracciones y delitos tributarios](../curriculum/modulos/modulo-51.md)
+1. 📚 [**Módulo 52 — Litigación tributaria y aduanera**](../curriculum/modulos/modulo-52.md) (clases 52-01 a 52-15). Fiscalización, tribunales especializados, recursos y aduanas.
+   Clases clave: [52-01 · Fiscalización y proceso de auditoría tributaria](../curriculum/modulos/modulo-52.md), [52-03 · Tribunales Tributarios y Aduaneros: competencia](../curriculum/modulos/modulo-52.md), [52-05 · Recursos contra resoluciones tributarias](../curriculum/modulos/modulo-52.md)
+1. 📚 [**Módulo 53 — Contabilidad, finanzas y peritaje económico**](../curriculum/modulos/modulo-53.md) (clases 53-01 a 53-15). Contabilidad, flujo y peritaje económico para leer y discutir números.
+   Clases clave: [53-01 · Principios contables y normas de información financiera](../curriculum/modulos/modulo-53.md), [53-05 · Auditoría externa y control interno](../curriculum/modulos/modulo-53.md), [53-11 · Informe pericial: contenido y valoración probatoria](../curriculum/modulos/modulo-53.md)
 
 ### Ampliación
 

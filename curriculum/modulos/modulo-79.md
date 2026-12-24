@@ -16,7 +16,7 @@
 
 ![Módulo 79](../../assets/modulos/modulo-79.svg)
 
-**Bloque H · Práctica profesional** · 16 clases (13 de contenido y 3 de cierre) · Clases 1712–1727 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 16 clases (13 de contenido y 3 de cierre) · Clases 79-01–79-16 · Jurisdicción principal: Chile
 
 [← Módulo 78](modulo-78.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 80 →](modulo-80.md)
 
@@ -56,54 +56,54 @@ Las reglas concretas sobre notificación electrónica, firma y audiencias remota
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1712"></a>
-- **1712 · Organización y administración de los tribunales en Chile** — Describe cómo se organizan y administran los tribunales y quién toma las decisiones de gestión.  
-  <sub>[← 1711](modulo-78.md#clase-1711) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1713 →](#clase-1713)</sub>
-<a id="clase-1713"></a>
-- **1713 · Corporación Administrativa del Poder Judicial** — Explica qué hace el organismo administrativo del Poder Judicial y cómo se relaciona con los jueces.  
-  <sub>[← 1712](#clase-1712) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1714 →](#clase-1714)</sub>
-<a id="clase-1714"></a>
-- **1714 · Gestión de causas y flujo de trabajo del tribunal** — Presenta cómo se ordena el trabajo de un tribunal, desde el ingreso de una causa hasta su término.  
-  <sub>[← 1713](#clase-1713) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1715 →](#clase-1715)</sub>
-<a id="clase-1715"></a>
-- **1715 · Estadísticas judiciales y medición del desempeño** — Explica cómo se miden los resultados de la justicia y qué cuidados hay al interpretar las cifras.  
-  <sub>[← 1714](#clase-1714) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1716 →](#clase-1716)</sub>
-<a id="clase-1716"></a>
-- **1716 · Diseño y arquitectura de salas y edificios judiciales** — Describe cómo el diseño de una sala influye en el desarrollo y en la dignidad de las audiencias.  
-  <sub>[← 1715](#clase-1715) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1717 →](#clase-1717)</sub>
-<a id="clase-1717"></a>
-- **1717 · Acceso a la justicia y accesibilidad física** — Explica qué se necesita para que las personas con distintas necesidades puedan usar la justicia.  
-  <sub>[← 1716](#clase-1716) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1718 →](#clase-1718)</sub>
-<a id="clase-1718"></a>
-- **1718 · Tramitación electrónica de causas** — Describe cómo se llevan las causas en formato electrónico y qué cambia para el trabajo del abogado.  
-  <sub>[← 1717](#clase-1717) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1719 →](#clase-1719)</sub>
-<a id="clase-1719"></a>
-- **1719 · Oficina Judicial Virtual y sus funcionalidades** — Enseña qué se puede hacer en la plataforma y cómo se organiza una presentación electrónica. Se verifica en la fuente oficial.  
-  <sub>[← 1718](#clase-1718) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1720 →](#clase-1720)</sub>
-<a id="clase-1720"></a>
-- **1720 · Notificación electrónica y firma electrónica en el proceso** — Explica cómo funcionan la notificación y la firma electrónicas y qué efectos tienen.  
-  <sub>[← 1719](#clase-1719) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1721 →](#clase-1721)</sub>
-<a id="clase-1721"></a>
-- **1721 · Audiencias remotas y justicia digital** — Presenta cómo se realizan audiencias por videoconferencia y qué garantías deben resguardarse.  
-  <sub>[← 1720](#clase-1720) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1722 →](#clase-1722)</sub>
-<a id="clase-1722"></a>
-- **1722 · Tribunales especiales y jurisdicciones no ordinarias: mapa procesal** — Ofrece un mapa de los tribunales especiales y de los procedimientos que siguen.  
-  <sub>[← 1721](#clase-1721) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1723 →](#clase-1723)</sub>
-<a id="clase-1723"></a>
-- **1723 · Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal** — Explica cómo se ubican las personas, cómo se tratan entre sí y qué conducta se espera en una audiencia.  
-  <sub>[← 1722](#clase-1722) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1724 →](#clase-1724)</sub>
-<a id="clase-1724"></a>
-- **1724 · Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba** — Describe cómo se declara a distancia, cómo se asegura la identidad y la ausencia de influencias y cómo se exhibe la prueba.  
-  <sub>[← 1723](#clase-1723) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1725 →](#clase-1725)</sub>
-<a id="clase-1725"></a>
-- **1725 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1724](#clase-1724) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1726 →](#clase-1726)</sub>
-<a id="clase-1726"></a>
-- **1726 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1725](#clase-1725) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1727 →](#clase-1727)</sub>
-<a id="clase-1727"></a>
-- **1727 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1726](#clase-1726) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [1728 →](modulo-80.md#clase-1728)</sub>
+<a id="clase-79-01"></a>
+- **79-01 · Organización y administración de los tribunales en Chile** — Describe cómo se organizan y administran los tribunales y quién toma las decisiones de gestión.  
+  <sub>[← 78-36](modulo-78.md#clase-78-36) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-02 →](#clase-79-02)</sub>
+<a id="clase-79-02"></a>
+- **79-02 · Corporación Administrativa del Poder Judicial** — Explica qué hace el organismo administrativo del Poder Judicial y cómo se relaciona con los jueces.  
+  <sub>[← 79-01](#clase-79-01) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-03 →](#clase-79-03)</sub>
+<a id="clase-79-03"></a>
+- **79-03 · Gestión de causas y flujo de trabajo del tribunal** — Presenta cómo se ordena el trabajo de un tribunal, desde el ingreso de una causa hasta su término.  
+  <sub>[← 79-02](#clase-79-02) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-04 →](#clase-79-04)</sub>
+<a id="clase-79-04"></a>
+- **79-04 · Estadísticas judiciales y medición del desempeño** — Explica cómo se miden los resultados de la justicia y qué cuidados hay al interpretar las cifras.  
+  <sub>[← 79-03](#clase-79-03) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-05 →](#clase-79-05)</sub>
+<a id="clase-79-05"></a>
+- **79-05 · Diseño y arquitectura de salas y edificios judiciales** — Describe cómo el diseño de una sala influye en el desarrollo y en la dignidad de las audiencias.  
+  <sub>[← 79-04](#clase-79-04) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-06 →](#clase-79-06)</sub>
+<a id="clase-79-06"></a>
+- **79-06 · Acceso a la justicia y accesibilidad física** — Explica qué se necesita para que las personas con distintas necesidades puedan usar la justicia.  
+  <sub>[← 79-05](#clase-79-05) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-07 →](#clase-79-07)</sub>
+<a id="clase-79-07"></a>
+- **79-07 · Tramitación electrónica de causas** — Describe cómo se llevan las causas en formato electrónico y qué cambia para el trabajo del abogado.  
+  <sub>[← 79-06](#clase-79-06) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-08 →](#clase-79-08)</sub>
+<a id="clase-79-08"></a>
+- **79-08 · Oficina Judicial Virtual y sus funcionalidades** — Enseña qué se puede hacer en la plataforma y cómo se organiza una presentación electrónica. Se verifica en la fuente oficial.  
+  <sub>[← 79-07](#clase-79-07) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-09 →](#clase-79-09)</sub>
+<a id="clase-79-09"></a>
+- **79-09 · Notificación electrónica y firma electrónica en el proceso** — Explica cómo funcionan la notificación y la firma electrónicas y qué efectos tienen.  
+  <sub>[← 79-08](#clase-79-08) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-10 →](#clase-79-10)</sub>
+<a id="clase-79-10"></a>
+- **79-10 · Audiencias remotas y justicia digital** — Presenta cómo se realizan audiencias por videoconferencia y qué garantías deben resguardarse.  
+  <sub>[← 79-09](#clase-79-09) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-11 →](#clase-79-11)</sub>
+<a id="clase-79-11"></a>
+- **79-11 · Tribunales especiales y jurisdicciones no ordinarias: mapa procesal** — Ofrece un mapa de los tribunales especiales y de los procedimientos que siguen.  
+  <sub>[← 79-10](#clase-79-10) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-12 →](#clase-79-12)</sub>
+<a id="clase-79-12"></a>
+- **79-12 · Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal** — Explica cómo se ubican las personas, cómo se tratan entre sí y qué conducta se espera en una audiencia.  
+  <sub>[← 79-11](#clase-79-11) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-13 →](#clase-79-13)</sub>
+<a id="clase-79-13"></a>
+- **79-13 · Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba** — Describe cómo se declara a distancia, cómo se asegura la identidad y la ausencia de influencias y cómo se exhibe la prueba.  
+  <sub>[← 79-12](#clase-79-12) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-14 →](#clase-79-14)</sub>
+<a id="clase-79-14"></a>
+- **79-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 79-13](#clase-79-13) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-15 →](#clase-79-15)</sub>
+<a id="clase-79-15"></a>
+- **79-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 79-14](#clase-79-14) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [79-16 →](#clase-79-16)</sub>
+<a id="clase-79-16"></a>
+- **79-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 79-15](#clase-79-15) · [⬆ Módulo 79](modulo-79.md) · [📘 Bloque H](../bloques/H/README.md) · [80-01 →](modulo-80.md#clase-80-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -180,22 +180,22 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1712 | Organización y administración de los tribunales en Chile | contenido | planificada |
-| 1713 | Corporación Administrativa del Poder Judicial | contenido | planificada |
-| 1714 | Gestión de causas y flujo de trabajo del tribunal | contenido | planificada |
-| 1715 | Estadísticas judiciales y medición del desempeño | contenido | planificada |
-| 1716 | Diseño y arquitectura de salas y edificios judiciales | contenido | planificada |
-| 1717 | Acceso a la justicia y accesibilidad física | contenido | planificada |
-| 1718 | Tramitación electrónica de causas | contenido | planificada |
-| 1719 | Oficina Judicial Virtual y sus funcionalidades | contenido | planificada |
-| 1720 | Notificación electrónica y firma electrónica en el proceso | contenido | planificada |
-| 1721 | Audiencias remotas y justicia digital | contenido | planificada |
-| 1722 | Tribunales especiales y jurisdicciones no ordinarias: mapa procesal | contenido | planificada |
-| 1723 | Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal | contenido | planificada |
-| 1724 | Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba | contenido | planificada |
-| 1725 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1726 | Evaluación aplicada | cierre | planificada |
-| 1727 | Integración y control de vigencia | cierre | planificada |
+| 79-01 | Organización y administración de los tribunales en Chile | contenido | planificada |
+| 79-02 | Corporación Administrativa del Poder Judicial | contenido | planificada |
+| 79-03 | Gestión de causas y flujo de trabajo del tribunal | contenido | planificada |
+| 79-04 | Estadísticas judiciales y medición del desempeño | contenido | planificada |
+| 79-05 | Diseño y arquitectura de salas y edificios judiciales | contenido | planificada |
+| 79-06 | Acceso a la justicia y accesibilidad física | contenido | planificada |
+| 79-07 | Tramitación electrónica de causas | contenido | planificada |
+| 79-08 | Oficina Judicial Virtual y sus funcionalidades | contenido | planificada |
+| 79-09 | Notificación electrónica y firma electrónica en el proceso | contenido | planificada |
+| 79-10 | Audiencias remotas y justicia digital | contenido | planificada |
+| 79-11 | Tribunales especiales y jurisdicciones no ordinarias: mapa procesal | contenido | planificada |
+| 79-12 | Protocolo y conducta en la sala de audiencias: ubicación de los intervinientes, tratamiento y presentación personal | contenido | planificada |
+| 79-13 | Declaración a distancia de testigos y peritos en el proceso penal: identificación, incomunicación y exhibición de prueba | contenido | planificada |
+| 79-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 79-15 | Evaluación aplicada | cierre | planificada |
+| 79-16 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -249,8 +249,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1725. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1726, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 79-14. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 79-15, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

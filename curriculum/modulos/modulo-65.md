@@ -16,7 +16,7 @@
 
 ![Módulo 65](../../assets/modulos/modulo-65.svg)
 
-**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 1355–1371 · Jurisdicción principal: Chile
+**Bloque F · Sectores regulados y especiales** · 17 clases (14 de contenido y 3 de cierre) · Clases 65-01–65-17 · Jurisdicción principal: Chile
 
 [← Módulo 64](modulo-64.md) · [📘 Bloque F](../bloques/F/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 66 →](modulo-66.md)
 
@@ -56,57 +56,57 @@ Una regla de estudio propia de este módulo: separar siempre lo que dice la norm
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1355"></a>
-- **1355 · Ley del Deporte e institucionalidad deportiva** — Presenta la ley que fomenta el deporte y las instituciones que lo organizan, desde el ministerio hasta los clubes y las federaciones.  
-  <sub>[← 1354](modulo-64.md#clase-1354) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1356 →](#clase-1356)</sub>
-<a id="clase-1356"></a>
-- **1356 · Contrato de trabajo del deportista profesional** — Explica por qué el contrato de un deportista profesional tiene reglas propias frente al contrato de trabajo común, como su duración y las cláusulas propias de la actividad.  
-  <sub>[← 1355](#clase-1355) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1357 →](#clase-1357)</sub>
-<a id="clase-1357"></a>
-- **1357 · Violencia en los estadios y régimen disciplinario deportivo** — Estudia cómo se previene y se sanciona la violencia en los estadios y cómo funciona la disciplina interna de clubes y federaciones.  
-  <sub>[← 1356](#clase-1356) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1358 →](#clase-1358)</sub>
-<a id="clase-1358"></a>
-- **1358 · Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte** — Explica cómo resuelven conflictos los árbitros deportivos y lo compara con el tribunal internacional de arbitraje del deporte, rotulando lo extranjero.  
-  <sub>[← 1357](#clase-1357) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1359 →](#clase-1359)</sub>
-<a id="clase-1359"></a>
-- **1359 · Reglamento Sanitario de los Alimentos y fiscalización** — Explica el reglamento que fija las condiciones sanitarias para producir, transportar y vender alimentos, y qué autoridad lo fiscaliza.  
-  <sub>[← 1358](#clase-1358) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1360 →](#clase-1360)</sub>
-<a id="clase-1360"></a>
-- **1360 · Etiquetado de alimentos y protección del consumidor** — Estudia qué información debe llevar un alimento envasado y cómo esa regla protege al consumidor frente a engaños y riesgos.  
-  <sub>[← 1359](#clase-1359) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1361 →](#clase-1361)</sub>
-<a id="clase-1361"></a>
-- **1361 · Servicio Agrícola y Ganadero y sanidad vegetal y animal** — Presenta el servicio público que vigila la sanidad de plantas y animales y controla el ingreso de productos del campo.  
-  <sub>[← 1360](#clase-1360) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1362 →](#clase-1362)</sub>
-<a id="clase-1362"></a>
-- **1362 · Contratos agrarios y tenencia de tierras rurales** — Compara contratos del campo, como el arriendo de predios rurales y la mediería, y explica qué formas existen de tener tierra rural.  
-  <sub>[← 1361](#clase-1361) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1363 →](#clase-1363)</sub>
-<a id="clase-1363"></a>
-- **1363 · Turismo: Servicio Nacional de Turismo y prestadores de servicios** — Presenta el servicio que promueve el turismo y qué deben cumplir quienes prestan servicios turísticos.  
-  <sub>[← 1362](#clase-1362) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1364 →](#clase-1364)</sub>
-<a id="clase-1364"></a>
-- **1364 · Contrato de hospedaje y paquetes turísticos** — Explica el contrato de alojamiento y los paquetes que combinan transporte, hotel y excursiones, y qué derechos tiene el turista si algo no se cumple.  
-  <sub>[← 1363](#clase-1363) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1365 →](#clase-1365)</sub>
-<a id="clase-1365"></a>
-- **1365 · Derecho agrario: propiedad rural, riego y uso del suelo rural** — Se centra en la propiedad y el uso del suelo rural: cómo se divide, cómo se cambia su uso y qué límites tiene. El agua de riego se trata en otra clase del módulo.  
-  <sub>[← 1364](#clase-1364) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1366 →](#clase-1366)</sub>
-<a id="clase-1366"></a>
-- **1366 · Reforma agraria, regularización de tierras y propiedad rural en la historia chilena** — Recorre la historia de la reforma agraria chilena y de la regularización de títulos para entender por qué hoy se discute quién es dueño de ciertos campos.  
-  <sub>[← 1365](#clase-1365) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1367 →](#clase-1367)</sub>
-<a id="clase-1367"></a>
-- **1367 · Riego y aguas de uso agrícola** — Se centra en el agua del campo: cómo se organizan las comunidades de regantes, cómo se reparte el riego y qué conflictos son comunes. Complementa la clase de derecho agrario, que trata la tierra.  
-  <sub>[← 1366](#clase-1366) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1368 →](#clase-1368)</sub>
-<a id="clase-1368"></a>
-- **1368 · Institucionalidad cultural y fomento de las artes: financiamiento y concursos** — Presenta cómo el Estado apoya la cultura con fondos concursables, qué instituciones los administran y cómo se postula. Es un tema vecino a los demás del módulo, que se estudia por su lógica de fomento.  
-  <sub>[← 1367](#clase-1367) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1369 →](#clase-1369)</sub>
-<a id="clase-1369"></a>
-- **1369 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1368](#clase-1368) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1370 →](#clase-1370)</sub>
-<a id="clase-1370"></a>
-- **1370 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1369](#clase-1369) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1371 →](#clase-1371)</sub>
-<a id="clase-1371"></a>
-- **1371 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1370](#clase-1370) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [1372 →](modulo-66.md#clase-1372)</sub>
+<a id="clase-65-01"></a>
+- **65-01 · Ley del Deporte e institucionalidad deportiva** — Presenta la ley que fomenta el deporte y las instituciones que lo organizan, desde el ministerio hasta los clubes y las federaciones.  
+  <sub>[← 64-14](modulo-64.md#clase-64-14) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-02 →](#clase-65-02)</sub>
+<a id="clase-65-02"></a>
+- **65-02 · Contrato de trabajo del deportista profesional** — Explica por qué el contrato de un deportista profesional tiene reglas propias frente al contrato de trabajo común, como su duración y las cláusulas propias de la actividad.  
+  <sub>[← 65-01](#clase-65-01) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-03 →](#clase-65-03)</sub>
+<a id="clase-65-03"></a>
+- **65-03 · Violencia en los estadios y régimen disciplinario deportivo** — Estudia cómo se previene y se sanciona la violencia en los estadios y cómo funciona la disciplina interna de clubes y federaciones.  
+  <sub>[← 65-02](#clase-65-02) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-04 →](#clase-65-04)</sub>
+<a id="clase-65-04"></a>
+- **65-04 · Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte** — Explica cómo resuelven conflictos los árbitros deportivos y lo compara con el tribunal internacional de arbitraje del deporte, rotulando lo extranjero.  
+  <sub>[← 65-03](#clase-65-03) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-05 →](#clase-65-05)</sub>
+<a id="clase-65-05"></a>
+- **65-05 · Reglamento Sanitario de los Alimentos y fiscalización** — Explica el reglamento que fija las condiciones sanitarias para producir, transportar y vender alimentos, y qué autoridad lo fiscaliza.  
+  <sub>[← 65-04](#clase-65-04) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-06 →](#clase-65-06)</sub>
+<a id="clase-65-06"></a>
+- **65-06 · Etiquetado de alimentos y protección del consumidor** — Estudia qué información debe llevar un alimento envasado y cómo esa regla protege al consumidor frente a engaños y riesgos.  
+  <sub>[← 65-05](#clase-65-05) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-07 →](#clase-65-07)</sub>
+<a id="clase-65-07"></a>
+- **65-07 · Servicio Agrícola y Ganadero y sanidad vegetal y animal** — Presenta el servicio público que vigila la sanidad de plantas y animales y controla el ingreso de productos del campo.  
+  <sub>[← 65-06](#clase-65-06) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-08 →](#clase-65-08)</sub>
+<a id="clase-65-08"></a>
+- **65-08 · Contratos agrarios y tenencia de tierras rurales** — Compara contratos del campo, como el arriendo de predios rurales y la mediería, y explica qué formas existen de tener tierra rural.  
+  <sub>[← 65-07](#clase-65-07) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-09 →](#clase-65-09)</sub>
+<a id="clase-65-09"></a>
+- **65-09 · Turismo: Servicio Nacional de Turismo y prestadores de servicios** — Presenta el servicio que promueve el turismo y qué deben cumplir quienes prestan servicios turísticos.  
+  <sub>[← 65-08](#clase-65-08) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-10 →](#clase-65-10)</sub>
+<a id="clase-65-10"></a>
+- **65-10 · Contrato de hospedaje y paquetes turísticos** — Explica el contrato de alojamiento y los paquetes que combinan transporte, hotel y excursiones, y qué derechos tiene el turista si algo no se cumple.  
+  <sub>[← 65-09](#clase-65-09) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-11 →](#clase-65-11)</sub>
+<a id="clase-65-11"></a>
+- **65-11 · Derecho agrario: propiedad rural, riego y uso del suelo rural** — Se centra en la propiedad y el uso del suelo rural: cómo se divide, cómo se cambia su uso y qué límites tiene. El agua de riego se trata en otra clase del módulo.  
+  <sub>[← 65-10](#clase-65-10) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-12 →](#clase-65-12)</sub>
+<a id="clase-65-12"></a>
+- **65-12 · Reforma agraria, regularización de tierras y propiedad rural en la historia chilena** — Recorre la historia de la reforma agraria chilena y de la regularización de títulos para entender por qué hoy se discute quién es dueño de ciertos campos.  
+  <sub>[← 65-11](#clase-65-11) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-13 →](#clase-65-13)</sub>
+<a id="clase-65-13"></a>
+- **65-13 · Riego y aguas de uso agrícola** — Se centra en el agua del campo: cómo se organizan las comunidades de regantes, cómo se reparte el riego y qué conflictos son comunes. Complementa la clase de derecho agrario, que trata la tierra.  
+  <sub>[← 65-12](#clase-65-12) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-14 →](#clase-65-14)</sub>
+<a id="clase-65-14"></a>
+- **65-14 · Institucionalidad cultural y fomento de las artes: financiamiento y concursos** — Presenta cómo el Estado apoya la cultura con fondos concursables, qué instituciones los administran y cómo se postula. Es un tema vecino a los demás del módulo, que se estudia por su lógica de fomento.  
+  <sub>[← 65-13](#clase-65-13) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-15 →](#clase-65-15)</sub>
+<a id="clase-65-15"></a>
+- **65-15 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 65-14](#clase-65-14) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-16 →](#clase-65-16)</sub>
+<a id="clase-65-16"></a>
+- **65-16 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 65-15](#clase-65-15) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [65-17 →](#clase-65-17)</sub>
+<a id="clase-65-17"></a>
+- **65-17 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 65-16](#clase-65-16) · [⬆ Módulo 65](modulo-65.md) · [📘 Bloque F](../bloques/F/README.md) · [66-01 →](modulo-66.md#clase-66-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -187,23 +187,23 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1355 | Ley del Deporte e institucionalidad deportiva | contenido | planificada |
-| 1356 | Contrato de trabajo del deportista profesional | contenido | planificada |
-| 1357 | Violencia en los estadios y régimen disciplinario deportivo | contenido | planificada |
-| 1358 | Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte | contenido | planificada |
-| 1359 | Reglamento Sanitario de los Alimentos y fiscalización | contenido | planificada |
-| 1360 | Etiquetado de alimentos y protección del consumidor | contenido | planificada |
-| 1361 | Servicio Agrícola y Ganadero y sanidad vegetal y animal | contenido | planificada |
-| 1362 | Contratos agrarios y tenencia de tierras rurales | contenido | planificada |
-| 1363 | Turismo: Servicio Nacional de Turismo y prestadores de servicios | contenido | planificada |
-| 1364 | Contrato de hospedaje y paquetes turísticos | contenido | planificada |
-| 1365 | Derecho agrario: propiedad rural, riego y uso del suelo rural | contenido | planificada |
-| 1366 | Reforma agraria, regularización de tierras y propiedad rural en la historia chilena | contenido | planificada |
-| 1367 | Riego y aguas de uso agrícola | contenido | planificada |
-| 1368 | Institucionalidad cultural y fomento de las artes: financiamiento y concursos | contenido | planificada |
-| 1369 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1370 | Evaluación aplicada | cierre | planificada |
-| 1371 | Integración y control de vigencia | cierre | planificada |
+| 65-01 | Ley del Deporte e institucionalidad deportiva | contenido | planificada |
+| 65-02 | Contrato de trabajo del deportista profesional | contenido | planificada |
+| 65-03 | Violencia en los estadios y régimen disciplinario deportivo | contenido | planificada |
+| 65-04 | Arbitraje deportivo y comparación con el Tribunal de Arbitraje del Deporte | contenido | planificada |
+| 65-05 | Reglamento Sanitario de los Alimentos y fiscalización | contenido | planificada |
+| 65-06 | Etiquetado de alimentos y protección del consumidor | contenido | planificada |
+| 65-07 | Servicio Agrícola y Ganadero y sanidad vegetal y animal | contenido | planificada |
+| 65-08 | Contratos agrarios y tenencia de tierras rurales | contenido | planificada |
+| 65-09 | Turismo: Servicio Nacional de Turismo y prestadores de servicios | contenido | planificada |
+| 65-10 | Contrato de hospedaje y paquetes turísticos | contenido | planificada |
+| 65-11 | Derecho agrario: propiedad rural, riego y uso del suelo rural | contenido | planificada |
+| 65-12 | Reforma agraria, regularización de tierras y propiedad rural en la historia chilena | contenido | planificada |
+| 65-13 | Riego y aguas de uso agrícola | contenido | planificada |
+| 65-14 | Institucionalidad cultural y fomento de las artes: financiamiento y concursos | contenido | planificada |
+| 65-15 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 65-16 | Evaluación aplicada | cierre | planificada |
+| 65-17 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -246,8 +246,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1369. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1370, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 65-15. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 65-16, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

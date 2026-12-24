@@ -20,7 +20,7 @@ python -m unittest discover -s tests -v
 
 | Archivo | Qué prueba |
 |---|---|
-| `tests/test_plan.py` | Integridad del plan: numeración continua, 3 clases de cierre por módulo, prerrequisitos válidos |
+| `tests/test_plan.py` | Integridad del plan: numeración por módulo (MM-NN) sin saltos, 3 clases de cierre por módulo, prerrequisitos válidos |
 | `tests/test_datos.py` | Roles, rutas, glosario y manifest |
 | `tests/test_enlaces.py` | Enlaces relativos de los `.md` |
 | `tests/test_figuras.py` | SVG bien formados y uno por módulo |

@@ -16,7 +16,7 @@
 
 ![Módulo 39](../../assets/modulos/modulo-39.svg)
 
-**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 0807–0824 · Jurisdicción principal: Chile
+**Bloque D · Penal, investigación y ciencias forenses** · 18 clases (15 de contenido y 3 de cierre) · Clases 39-01–39-18 · Jurisdicción principal: Chile
 
 [← Módulo 38](modulo-38.md) · [📘 Bloque D](../bloques/D/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 40 →](modulo-40.md)
 
@@ -56,60 +56,60 @@ Dos prácticas ayudan: leer cada cifra preguntando qué mide y qué no mide, y e
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-0807"></a>
-- **0807 · Criminología: objeto, método y escuelas** — Explica qué estudia la criminología, con qué métodos lo hace y cuáles son sus escuelas, desde las clásicas hasta las modernas. Sirve para ubicar cada teoría en su época y entender que describe el delito como fenómeno social, no como norma.  
-  <sub>[← 0806](modulo-38.md#clase-0806) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0808 →](#clase-0808)</sub>
-<a id="clase-0808"></a>
-- **0808 · Teorías explicativas del delito** — Compara las grandes explicaciones del delito, como las biológicas, psicológicas y sociales, y las preguntas que cada una intenta responder. Enseña a reconocer qué evidencia apoya a cada teoría y por qué ninguna explica todos los casos.  
-  <sub>[← 0807](#clase-0807) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0809 →](#clase-0809)</sub>
-<a id="clase-0809"></a>
-- **0809 · Criminología crítica y política criminal** — Explica cómo la criminología crítica cuestiona quién define qué es delito y cómo se persigue, y cómo la política criminal convierte esos debates en decisiones públicas. Sirve para analizar con espíritu crítico una propuesta de endurecer o suavizar las penas.  
-  <sub>[← 0808](#clase-0808) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0810 →](#clase-0810)</sub>
-<a id="clase-0810"></a>
-- **0810 · Estadística criminal y cifra negra** — Explica por qué las cifras oficiales de delitos muestran solo una parte de lo ocurrido y qué es la cifra negra. Enseña a leer una estadística y a comparar denuncias con encuestas de victimización sin sacar conclusiones apresuradas.  
-  <sub>[← 0809](#clase-0809) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0811 →](#clase-0811)</sub>
-<a id="clase-0811"></a>
-- **0811 · Prevención del delito y seguridad ciudadana** — Compara las estrategias de prevención, como la situacional, la social y la comunitaria, y el papel de la seguridad ciudadana. Enseña a evaluar si un programa tiene evidencia de que funciona antes de darlo por bueno.  
-  <sub>[← 0810](#clase-0810) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0812 →](#clase-0812)</sub>
-<a id="clase-0812"></a>
-- **0812 · Victimología y tipologías de víctimas** — Explica cómo la victimología estudia a la víctima, su rol en el hecho y sus necesidades, y las clasificaciones que se han propuesto. Enseña a usar esas tipologías sin culpar a la víctima ni reducirla a una categoría.  
-  <sub>[← 0811](#clase-0811) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0813 →](#clase-0813)</sub>
-<a id="clase-0813"></a>
-- **0813 · Victimización secundaria** — Explica cómo el trato recibido durante la denuncia, la investigación y el juicio puede causar un daño adicional a la víctima. Enseña prácticas para evitarlo, como reducir repeticiones del relato y brindar información clara y respetuosa.  
-  <sub>[← 0812](#clase-0812) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0814 →](#clase-0814)</sub>
-<a id="clase-0814"></a>
-- **0814 · Psicología del testimonio y memoria** — Explica cómo funciona la memoria al recordar un hecho, qué la deforma y por qué un testigo sincero puede equivocarse. Enseña a plantear preguntas que no sugieran la respuesta y a valorar un testimonio con cautela.  
-  <sub>[← 0813](#clase-0813) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0815 →](#clase-0815)</sub>
-<a id="clase-0815"></a>
-- **0815 · Peritajes psicológicos y psiquiátricos forenses** — Explica qué puede aportar un psicólogo o un psiquiatra forense al proceso y qué preguntas puede responder. Enseña a leer esos informes distinguiendo lo que se observó de lo que se interpreta.  
-  <sub>[← 0814](#clase-0814) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0816 →](#clase-0816)</sub>
-<a id="clase-0816"></a>
-- **0816 · Imputabilidad y salud mental en el proceso penal** — Explica cómo la salud mental de una persona se relaciona con su responsabilidad penal y con las medidas que puede ordenar el tribunal. Distingue la enfermedad como diagnóstico de la imputabilidad como categoría jurídica, que decide el juez.  
-  <sub>[← 0815](#clase-0815) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0817 →](#clase-0817)</sub>
-<a id="clase-0817"></a>
-- **0817 · Credibilidad del relato y declaración de menores** — Explica los criterios con que se evalúa si un relato es consistente y cómo se escucha a niños, niñas y adolescentes con medidas de resguardo. Enseña que ninguna técnica prueba por sí sola la verdad y que su resultado es un antecedente más.  
-  <sub>[← 0816](#clase-0816) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0818 →](#clase-0818)</sub>
-<a id="clase-0818"></a>
-- **0818 · Perfilación criminal y sus límites** — Explica qué es una perfilación criminal, qué intenta inferir de la escena y por qué sus conclusiones son hipótesis y no pruebas. Con un ejemplo FICTICIO muestra cómo un perfil puede orientar la búsqueda y también inducir a error.  
-  <sub>[← 0817](#clase-0817) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0819 →](#clase-0819)</sub>
-<a id="clase-0819"></a>
-- **0819 · Violencia intrafamiliar y violencia de género** — Examina cómo el derecho penal aborda la violencia dentro de la familia y la violencia por razón de género, y qué diferencia a una de otra. Enseña a ver el ciclo de la violencia y por qué las medidas de protección de la víctima son tan importantes como la sanción.  
-  <sub>[← 0818](#clase-0818) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0820 →](#clase-0820)</sub>
-<a id="clase-0820"></a>
-- **0820 · Reinserción social y desistimiento delictivo** — Explica qué factores ayudan a que una persona deje de delinquir y cómo se organiza la reinserción social tras una condena. Sirve para evaluar con evidencia qué programas apoyan ese proceso.  
-  <sub>[← 0819](#clase-0819) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0821 →](#clase-0821)</sub>
-<a id="clase-0821"></a>
-- **0821 · Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal** — Compara los modelos que buscan reparar el daño mediante el diálogo entre víctima y ofensor, como los encuentros, los círculos y la mediación penal. Explica en qué casos pueden aplicarse, qué garantías necesitan y por qué no reemplazan sin más al proceso penal.  
-  <sub>[← 0820](#clase-0820) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0822 →](#clase-0822)</sub>
-<a id="clase-0822"></a>
-- **0822 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 0821](#clase-0821) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0823 →](#clase-0823)</sub>
-<a id="clase-0823"></a>
-- **0823 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 0822](#clase-0822) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0824 →](#clase-0824)</sub>
-<a id="clase-0824"></a>
-- **0824 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 0823](#clase-0823) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [0825 →](modulo-40.md#clase-0825)</sub>
+<a id="clase-39-01"></a>
+- **39-01 · Criminología: objeto, método y escuelas** — Explica qué estudia la criminología, con qué métodos lo hace y cuáles son sus escuelas, desde las clásicas hasta las modernas. Sirve para ubicar cada teoría en su época y entender que describe el delito como fenómeno social, no como norma.  
+  <sub>[← 38-18](modulo-38.md#clase-38-18) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-02 →](#clase-39-02)</sub>
+<a id="clase-39-02"></a>
+- **39-02 · Teorías explicativas del delito** — Compara las grandes explicaciones del delito, como las biológicas, psicológicas y sociales, y las preguntas que cada una intenta responder. Enseña a reconocer qué evidencia apoya a cada teoría y por qué ninguna explica todos los casos.  
+  <sub>[← 39-01](#clase-39-01) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-03 →](#clase-39-03)</sub>
+<a id="clase-39-03"></a>
+- **39-03 · Criminología crítica y política criminal** — Explica cómo la criminología crítica cuestiona quién define qué es delito y cómo se persigue, y cómo la política criminal convierte esos debates en decisiones públicas. Sirve para analizar con espíritu crítico una propuesta de endurecer o suavizar las penas.  
+  <sub>[← 39-02](#clase-39-02) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-04 →](#clase-39-04)</sub>
+<a id="clase-39-04"></a>
+- **39-04 · Estadística criminal y cifra negra** — Explica por qué las cifras oficiales de delitos muestran solo una parte de lo ocurrido y qué es la cifra negra. Enseña a leer una estadística y a comparar denuncias con encuestas de victimización sin sacar conclusiones apresuradas.  
+  <sub>[← 39-03](#clase-39-03) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-05 →](#clase-39-05)</sub>
+<a id="clase-39-05"></a>
+- **39-05 · Prevención del delito y seguridad ciudadana** — Compara las estrategias de prevención, como la situacional, la social y la comunitaria, y el papel de la seguridad ciudadana. Enseña a evaluar si un programa tiene evidencia de que funciona antes de darlo por bueno.  
+  <sub>[← 39-04](#clase-39-04) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-06 →](#clase-39-06)</sub>
+<a id="clase-39-06"></a>
+- **39-06 · Victimología y tipologías de víctimas** — Explica cómo la victimología estudia a la víctima, su rol en el hecho y sus necesidades, y las clasificaciones que se han propuesto. Enseña a usar esas tipologías sin culpar a la víctima ni reducirla a una categoría.  
+  <sub>[← 39-05](#clase-39-05) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-07 →](#clase-39-07)</sub>
+<a id="clase-39-07"></a>
+- **39-07 · Victimización secundaria** — Explica cómo el trato recibido durante la denuncia, la investigación y el juicio puede causar un daño adicional a la víctima. Enseña prácticas para evitarlo, como reducir repeticiones del relato y brindar información clara y respetuosa.  
+  <sub>[← 39-06](#clase-39-06) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-08 →](#clase-39-08)</sub>
+<a id="clase-39-08"></a>
+- **39-08 · Psicología del testimonio y memoria** — Explica cómo funciona la memoria al recordar un hecho, qué la deforma y por qué un testigo sincero puede equivocarse. Enseña a plantear preguntas que no sugieran la respuesta y a valorar un testimonio con cautela.  
+  <sub>[← 39-07](#clase-39-07) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-09 →](#clase-39-09)</sub>
+<a id="clase-39-09"></a>
+- **39-09 · Peritajes psicológicos y psiquiátricos forenses** — Explica qué puede aportar un psicólogo o un psiquiatra forense al proceso y qué preguntas puede responder. Enseña a leer esos informes distinguiendo lo que se observó de lo que se interpreta.  
+  <sub>[← 39-08](#clase-39-08) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-10 →](#clase-39-10)</sub>
+<a id="clase-39-10"></a>
+- **39-10 · Imputabilidad y salud mental en el proceso penal** — Explica cómo la salud mental de una persona se relaciona con su responsabilidad penal y con las medidas que puede ordenar el tribunal. Distingue la enfermedad como diagnóstico de la imputabilidad como categoría jurídica, que decide el juez.  
+  <sub>[← 39-09](#clase-39-09) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-11 →](#clase-39-11)</sub>
+<a id="clase-39-11"></a>
+- **39-11 · Credibilidad del relato y declaración de menores** — Explica los criterios con que se evalúa si un relato es consistente y cómo se escucha a niños, niñas y adolescentes con medidas de resguardo. Enseña que ninguna técnica prueba por sí sola la verdad y que su resultado es un antecedente más.  
+  <sub>[← 39-10](#clase-39-10) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-12 →](#clase-39-12)</sub>
+<a id="clase-39-12"></a>
+- **39-12 · Perfilación criminal y sus límites** — Explica qué es una perfilación criminal, qué intenta inferir de la escena y por qué sus conclusiones son hipótesis y no pruebas. Con un ejemplo FICTICIO muestra cómo un perfil puede orientar la búsqueda y también inducir a error.  
+  <sub>[← 39-11](#clase-39-11) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-13 →](#clase-39-13)</sub>
+<a id="clase-39-13"></a>
+- **39-13 · Violencia intrafamiliar y violencia de género** — Examina cómo el derecho penal aborda la violencia dentro de la familia y la violencia por razón de género, y qué diferencia a una de otra. Enseña a ver el ciclo de la violencia y por qué las medidas de protección de la víctima son tan importantes como la sanción.  
+  <sub>[← 39-12](#clase-39-12) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-14 →](#clase-39-14)</sub>
+<a id="clase-39-14"></a>
+- **39-14 · Reinserción social y desistimiento delictivo** — Explica qué factores ayudan a que una persona deje de delinquir y cómo se organiza la reinserción social tras una condena. Sirve para evaluar con evidencia qué programas apoyan ese proceso.  
+  <sub>[← 39-13](#clase-39-13) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-15 →](#clase-39-15)</sub>
+<a id="clase-39-15"></a>
+- **39-15 · Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal** — Compara los modelos que buscan reparar el daño mediante el diálogo entre víctima y ofensor, como los encuentros, los círculos y la mediación penal. Explica en qué casos pueden aplicarse, qué garantías necesitan y por qué no reemplazan sin más al proceso penal.  
+  <sub>[← 39-14](#clase-39-14) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-16 →](#clase-39-16)</sub>
+<a id="clase-39-16"></a>
+- **39-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 39-15](#clase-39-15) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-17 →](#clase-39-17)</sub>
+<a id="clase-39-17"></a>
+- **39-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 39-16](#clase-39-16) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [39-18 →](#clase-39-18)</sub>
+<a id="clase-39-18"></a>
+- **39-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 39-17](#clase-39-17) · [⬆ Módulo 39](modulo-39.md) · [📘 Bloque D](../bloques/D/README.md) · [40-01 →](modulo-40.md#clase-40-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -186,24 +186,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 0807 | Criminología: objeto, método y escuelas | contenido | planificada |
-| 0808 | Teorías explicativas del delito | contenido | planificada |
-| 0809 | Criminología crítica y política criminal | contenido | planificada |
-| 0810 | Estadística criminal y cifra negra | contenido | planificada |
-| 0811 | Prevención del delito y seguridad ciudadana | contenido | planificada |
-| 0812 | Victimología y tipologías de víctimas | contenido | planificada |
-| 0813 | Victimización secundaria | contenido | planificada |
-| 0814 | Psicología del testimonio y memoria | contenido | planificada |
-| 0815 | Peritajes psicológicos y psiquiátricos forenses | contenido | planificada |
-| 0816 | Imputabilidad y salud mental en el proceso penal | contenido | planificada |
-| 0817 | Credibilidad del relato y declaración de menores | contenido | planificada |
-| 0818 | Perfilación criminal y sus límites | contenido | planificada |
-| 0819 | Violencia intrafamiliar y violencia de género | contenido | planificada |
-| 0820 | Reinserción social y desistimiento delictivo | contenido | planificada |
-| 0821 | Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal | contenido | planificada |
-| 0822 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 0823 | Evaluación aplicada | cierre | planificada |
-| 0824 | Integración y control de vigencia | cierre | planificada |
+| 39-01 | Criminología: objeto, método y escuelas | contenido | planificada |
+| 39-02 | Teorías explicativas del delito | contenido | planificada |
+| 39-03 | Criminología crítica y política criminal | contenido | planificada |
+| 39-04 | Estadística criminal y cifra negra | contenido | planificada |
+| 39-05 | Prevención del delito y seguridad ciudadana | contenido | planificada |
+| 39-06 | Victimología y tipologías de víctimas | contenido | planificada |
+| 39-07 | Victimización secundaria | contenido | planificada |
+| 39-08 | Psicología del testimonio y memoria | contenido | planificada |
+| 39-09 | Peritajes psicológicos y psiquiátricos forenses | contenido | planificada |
+| 39-10 | Imputabilidad y salud mental en el proceso penal | contenido | planificada |
+| 39-11 | Credibilidad del relato y declaración de menores | contenido | planificada |
+| 39-12 | Perfilación criminal y sus límites | contenido | planificada |
+| 39-13 | Violencia intrafamiliar y violencia de género | contenido | planificada |
+| 39-14 | Reinserción social y desistimiento delictivo | contenido | planificada |
+| 39-15 | Justicia restaurativa: encuentros víctima-ofensor, círculos y mediación penal | contenido | planificada |
+| 39-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 39-17 | Evaluación aplicada | cierre | planificada |
+| 39-18 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -259,8 +259,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 0822. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 0823, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 39-16. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 39-17, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

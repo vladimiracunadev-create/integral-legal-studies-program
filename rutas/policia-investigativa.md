@@ -66,18 +66,18 @@ El programa **no** te forma como funcionario policial: no incluye formación ope
 
 **Base común:** todo recorrido parte de los módulos [Módulo 01 — Introducción al Derecho y pensamiento jurídico](../curriculum/modulos/modulo-01.md), [Módulo 07 — Investigación jurídica, doctrina y citación](../curriculum/modulos/modulo-07.md), [Módulo 08 — Fuentes chilenas, vigencia e historia de la ley](../curriculum/modulos/modulo-08.md), [Módulo 77 — Ética y deontología profesional](../curriculum/modulos/modulo-77.md).
 
-1. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 679–713). Es el mapa del proceso: dónde encaja tu diligencia, qué controla el juez y qué excluye prueba.
-   Clases clave: [0691 · Prisión preventiva y sus requisitos](../curriculum/modulos/modulo-33.md), [0694 · Detención y control de detención](../curriculum/modulos/modulo-33.md), [0702 · Exclusión de prueba y prueba ilícita](../curriculum/modulos/modulo-33.md)
-2. 📚 [**Módulo 35 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-35.md) (clases 734–751). Entiende a quienes intervienen: fiscal, defensa, querellante y víctima, y las medidas de protección.
-   Clases clave: [0735 · Rol del fiscal y principio de objetividad](../curriculum/modulos/modulo-35.md), [0741 · Derechos de la víctima en el proceso penal](../curriculum/modulos/modulo-35.md), [0743 · Medidas de protección de víctimas y testigos](../curriculum/modulos/modulo-35.md)
-3. 📚 [**Módulo 36 — Policías e investigación criminal**](../curriculum/modulos/modulo-36.md) (clases 752–770). Es tu módulo central: facultades policiales, control de identidad, entrada y registro, análisis criminal.
-   Clases clave: [0753 · Control de identidad y sus límites](../curriculum/modulos/modulo-36.md), [0756 · Entrada y registro en lugares cerrados](../curriculum/modulos/modulo-36.md), [0757 · Interceptación de comunicaciones y autorización judicial](../curriculum/modulos/modulo-36.md), [0763 · Control de legalidad de las diligencias policiales](../curriculum/modulos/modulo-36.md)
-4. 📚 [**Módulo 37 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-37.md) (clases 771–788). Escena, evidencia y cadena de custodia: de ahí depende el valor de lo que recoges.
-   Clases clave: [0772 · Protocolo de actuación en el sitio del suceso](../curriculum/modulos/modulo-37.md), [0775 · Búsqueda, levantamiento y embalaje de evidencias](../curriculum/modulos/modulo-37.md), [0776 · Cadena de custodia y su documentación](../curriculum/modulos/modulo-37.md)
-5. 📚 [**Módulo 40 — Crimen organizado y delitos complejos**](../curriculum/modulos/modulo-40.md) (clases 825–840). Para delitos complejos: técnicas especiales, colaboración eficaz y cooperación internacional.
-   Clases clave: [0831 · Técnicas especiales de investigación](../curriculum/modulos/modulo-40.md), [0832 · Colaboración eficaz y delación compensada](../curriculum/modulos/modulo-40.md), [0833 · Protección de testigos y personas en riesgo](../curriculum/modulos/modulo-40.md)
-6. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 875–898). Para investigación digital y fuentes abiertas, dentro de la ley y con respeto de datos personales.
-   Clases clave: [0883 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [0886 · OSINT: fuentes abiertas y metodología](../curriculum/modulos/modulo-42.md), [0887 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-42.md), [0888 · Protección de datos personales en la investigación penal](../curriculum/modulos/modulo-42.md)
+1. 📚 [**Módulo 33 — Proceso penal: etapas y garantías**](../curriculum/modulos/modulo-33.md) (clases 33-01 a 33-35). Es el mapa del proceso: dónde encaja tu diligencia, qué controla el juez y qué excluye prueba.
+   Clases clave: [33-13 · Prisión preventiva y sus requisitos](../curriculum/modulos/modulo-33.md), [33-16 · Detención y control de detención](../curriculum/modulos/modulo-33.md), [33-24 · Exclusión de prueba y prueba ilícita](../curriculum/modulos/modulo-33.md)
+2. 📚 [**Módulo 35 — Ministerio Público, defensa, querellante y víctima**](../curriculum/modulos/modulo-35.md) (clases 35-01 a 35-18). Entiende a quienes intervienen: fiscal, defensa, querellante y víctima, y las medidas de protección.
+   Clases clave: [35-02 · Rol del fiscal y principio de objetividad](../curriculum/modulos/modulo-35.md), [35-08 · Derechos de la víctima en el proceso penal](../curriculum/modulos/modulo-35.md), [35-10 · Medidas de protección de víctimas y testigos](../curriculum/modulos/modulo-35.md)
+3. 📚 [**Módulo 36 — Policías e investigación criminal**](../curriculum/modulos/modulo-36.md) (clases 36-01 a 36-19). Es tu módulo central: facultades policiales, control de identidad, entrada y registro, análisis criminal.
+   Clases clave: [36-02 · Control de identidad y sus límites](../curriculum/modulos/modulo-36.md), [36-05 · Entrada y registro en lugares cerrados](../curriculum/modulos/modulo-36.md), [36-06 · Interceptación de comunicaciones y autorización judicial](../curriculum/modulos/modulo-36.md), [36-12 · Control de legalidad de las diligencias policiales](../curriculum/modulos/modulo-36.md)
+4. 📚 [**Módulo 37 — Criminalística y cadena de custodia**](../curriculum/modulos/modulo-37.md) (clases 37-01 a 37-18). Escena, evidencia y cadena de custodia: de ahí depende el valor de lo que recoges.
+   Clases clave: [37-02 · Protocolo de actuación en el sitio del suceso](../curriculum/modulos/modulo-37.md), [37-05 · Búsqueda, levantamiento y embalaje de evidencias](../curriculum/modulos/modulo-37.md), [37-06 · Cadena de custodia y su documentación](../curriculum/modulos/modulo-37.md)
+5. 📚 [**Módulo 40 — Crimen organizado y delitos complejos**](../curriculum/modulos/modulo-40.md) (clases 40-01 a 40-16). Para delitos complejos: técnicas especiales, colaboración eficaz y cooperación internacional.
+   Clases clave: [40-07 · Técnicas especiales de investigación](../curriculum/modulos/modulo-40.md), [40-08 · Colaboración eficaz y delación compensada](../curriculum/modulos/modulo-40.md), [40-09 · Protección de testigos y personas en riesgo](../curriculum/modulos/modulo-40.md)
+6. 📚 [**Módulo 42 — Ciberdelitos, OSINT y forensia digital**](../curriculum/modulos/modulo-42.md) (clases 42-01 a 42-24). Para investigación digital y fuentes abiertas, dentro de la ley y con respeto de datos personales.
+   Clases clave: [42-09 · Evidencia digital y su admisibilidad](../curriculum/modulos/modulo-42.md), [42-12 · OSINT: fuentes abiertas y metodología](../curriculum/modulos/modulo-42.md), [42-13 · Ética, límites y legalidad de la investigación en fuentes abiertas](../curriculum/modulos/modulo-42.md), [42-14 · Protección de datos personales en la investigación penal](../curriculum/modulos/modulo-42.md)
 
 ### Ampliación
 
@@ -126,7 +126,7 @@ El programa no habilita ni certifica a nadie para funciones policiales ni de an�
 2. Estudia el módulo 33 y el 36 con el Código Procesal Penal vigente al lado.
 3. Completa el 37 y el laboratorio 2.
 4. Arma tu carpeta ficticia con el laboratorio 1.
-5. Revisa legalidad de tus diligencias con el módulo 36, clase 616.
+5. Revisa legalidad de tus diligencias con el módulo 36, clase 36-12 (control de legalidad de las diligencias policiales).
 6. Consulta en la fuente oficial de cada institución los requisitos vigentes.
 
 ---

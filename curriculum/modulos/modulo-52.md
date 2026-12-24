@@ -16,7 +16,7 @@
 
 ![Módulo 52](../../assets/modulos/modulo-52.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 1103–1117 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 15 clases (12 de contenido y 3 de cierre) · Clases 52-01–52-15 · Jurisdicción principal: Chile
 
 [← Módulo 51](modulo-51.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 53 →](modulo-53.md)
 
@@ -56,51 +56,51 @@ Un recurso práctico es llevar un calendario FICTICIO de plazos para cada etapa 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1103"></a>
-- **1103 · Fiscalización y proceso de auditoría tributaria** — Explica cómo se desarrolla una auditoría, qué antecedentes se piden y qué derechos tiene la persona fiscalizada.  
-  <sub>[← 1102](modulo-51.md#clase-1102) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1104 →](#clase-1104)</sub>
-<a id="clase-1104"></a>
-- **1104 · Procedimiento general de reclamaciones tributarias** — Describe las etapas del reclamo ante los tribunales tributarios, desde la presentación hasta la sentencia.  
-  <sub>[← 1103](#clase-1103) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1105 →](#clase-1105)</sub>
-<a id="clase-1105"></a>
-- **1105 · Tribunales Tributarios y Aduaneros: competencia** — Explica qué tribunales conocen los asuntos tributarios y aduaneros y qué materias son de su competencia.  
-  <sub>[← 1104](#clase-1104) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1106 →](#clase-1106)</sub>
-<a id="clase-1106"></a>
-- **1106 · Prueba y sentencia en materia tributaria** — Enseña cómo se prueba una posición en este ámbito, con documentos y peritajes, y cómo se estructura la sentencia.  
-  <sub>[← 1105](#clase-1105) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1107 →](#clase-1107)</sub>
-<a id="clase-1107"></a>
-- **1107 · Recursos contra resoluciones tributarias** — Presenta los recursos disponibles contra las decisiones en esta materia y cuándo procede cada uno.  
-  <sub>[← 1106](#clase-1106) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1108 →](#clase-1108)</sub>
-<a id="clase-1108"></a>
-- **1108 · Procedimiento de cobro ejecutivo de obligaciones tributarias** — Describe cómo se cobra una deuda tributaria y qué defensas tiene el contribuyente en esa etapa.  
-  <sub>[← 1107](#clase-1107) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1109 →](#clase-1109)</sub>
-<a id="clase-1109"></a>
-- **1109 · Derecho aduanero: potestad y régimen de importación** — Explica las facultades del servicio de aduanas y cómo funciona el régimen de importación de mercancías.  
-  <sub>[← 1108](#clase-1108) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1110 →](#clase-1110)</sub>
-<a id="clase-1110"></a>
-- **1110 · Valoración, clasificación y origen de las mercancías** — Enseña cómo se determinan el valor, la clasificación y el origen de una mercancía y por qué cambian el impuesto a pagar.  
-  <sub>[← 1109](#clase-1109) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1111 →](#clase-1111)</sub>
-<a id="clase-1111"></a>
-- **1111 · Infracciones aduaneras y procedimiento** — Explica qué conductas son infracciones aduaneras y cómo se tramita su sanción, distinta del procedimiento tributario.  
-  <sub>[← 1110](#clase-1110) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1112 →](#clase-1112)</sub>
-<a id="clase-1112"></a>
-- **1112 · Defensa del contribuyente y acciones constitucionales** — Presenta las vías constitucionales y administrativas de defensa de quien enfrenta una decisión tributaria, y sus requisitos propios.  
-  <sub>[← 1111](#clase-1111) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1113 →](#clase-1113)</sub>
-<a id="clase-1113"></a>
-- **1113 · Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista** — Explica qué ocurre en las audiencias, incluidas la conciliación, la presentación de la prueba y la vista de la causa.  
-  <sub>[← 1112](#clase-1112) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1114 →](#clase-1114)</sub>
-<a id="clase-1114"></a>
-- **1114 · Diligencias probatorias y de fiscalización en materia tributaria y aduanera** — Describe cómo se llevan a cabo las diligencias de prueba y de fiscalización cuando se discute un asunto tributario o aduanero.  
-  <sub>[← 1113](#clase-1113) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1115 →](#clase-1115)</sub>
-<a id="clase-1115"></a>
-- **1115 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1114](#clase-1114) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1116 →](#clase-1116)</sub>
-<a id="clase-1116"></a>
-- **1116 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1115](#clase-1115) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1117 →](#clase-1117)</sub>
-<a id="clase-1117"></a>
-- **1117 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1116](#clase-1116) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [1118 →](modulo-53.md#clase-1118)</sub>
+<a id="clase-52-01"></a>
+- **52-01 · Fiscalización y proceso de auditoría tributaria** — Explica cómo se desarrolla una auditoría, qué antecedentes se piden y qué derechos tiene la persona fiscalizada.  
+  <sub>[← 51-26](modulo-51.md#clase-51-26) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-02 →](#clase-52-02)</sub>
+<a id="clase-52-02"></a>
+- **52-02 · Procedimiento general de reclamaciones tributarias** — Describe las etapas del reclamo ante los tribunales tributarios, desde la presentación hasta la sentencia.  
+  <sub>[← 52-01](#clase-52-01) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-03 →](#clase-52-03)</sub>
+<a id="clase-52-03"></a>
+- **52-03 · Tribunales Tributarios y Aduaneros: competencia** — Explica qué tribunales conocen los asuntos tributarios y aduaneros y qué materias son de su competencia.  
+  <sub>[← 52-02](#clase-52-02) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-04 →](#clase-52-04)</sub>
+<a id="clase-52-04"></a>
+- **52-04 · Prueba y sentencia en materia tributaria** — Enseña cómo se prueba una posición en este ámbito, con documentos y peritajes, y cómo se estructura la sentencia.  
+  <sub>[← 52-03](#clase-52-03) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-05 →](#clase-52-05)</sub>
+<a id="clase-52-05"></a>
+- **52-05 · Recursos contra resoluciones tributarias** — Presenta los recursos disponibles contra las decisiones en esta materia y cuándo procede cada uno.  
+  <sub>[← 52-04](#clase-52-04) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-06 →](#clase-52-06)</sub>
+<a id="clase-52-06"></a>
+- **52-06 · Procedimiento de cobro ejecutivo de obligaciones tributarias** — Describe cómo se cobra una deuda tributaria y qué defensas tiene el contribuyente en esa etapa.  
+  <sub>[← 52-05](#clase-52-05) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-07 →](#clase-52-07)</sub>
+<a id="clase-52-07"></a>
+- **52-07 · Derecho aduanero: potestad y régimen de importación** — Explica las facultades del servicio de aduanas y cómo funciona el régimen de importación de mercancías.  
+  <sub>[← 52-06](#clase-52-06) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-08 →](#clase-52-08)</sub>
+<a id="clase-52-08"></a>
+- **52-08 · Valoración, clasificación y origen de las mercancías** — Enseña cómo se determinan el valor, la clasificación y el origen de una mercancía y por qué cambian el impuesto a pagar.  
+  <sub>[← 52-07](#clase-52-07) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-09 →](#clase-52-09)</sub>
+<a id="clase-52-09"></a>
+- **52-09 · Infracciones aduaneras y procedimiento** — Explica qué conductas son infracciones aduaneras y cómo se tramita su sanción, distinta del procedimiento tributario.  
+  <sub>[← 52-08](#clase-52-08) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-10 →](#clase-52-10)</sub>
+<a id="clase-52-10"></a>
+- **52-10 · Defensa del contribuyente y acciones constitucionales** — Presenta las vías constitucionales y administrativas de defensa de quien enfrenta una decisión tributaria, y sus requisitos propios.  
+  <sub>[← 52-09](#clase-52-09) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-11 →](#clase-52-11)</sub>
+<a id="clase-52-11"></a>
+- **52-11 · Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista** — Explica qué ocurre en las audiencias, incluidas la conciliación, la presentación de la prueba y la vista de la causa.  
+  <sub>[← 52-10](#clase-52-10) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-12 →](#clase-52-12)</sub>
+<a id="clase-52-12"></a>
+- **52-12 · Diligencias probatorias y de fiscalización en materia tributaria y aduanera** — Describe cómo se llevan a cabo las diligencias de prueba y de fiscalización cuando se discute un asunto tributario o aduanero.  
+  <sub>[← 52-11](#clase-52-11) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-13 →](#clase-52-13)</sub>
+<a id="clase-52-13"></a>
+- **52-13 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 52-12](#clase-52-12) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-14 →](#clase-52-14)</sub>
+<a id="clase-52-14"></a>
+- **52-14 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 52-13](#clase-52-13) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [52-15 →](#clase-52-15)</sub>
+<a id="clase-52-15"></a>
+- **52-15 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 52-14](#clase-52-14) · [⬆ Módulo 52](modulo-52.md) · [📘 Bloque E](../bloques/E/README.md) · [53-01 →](modulo-53.md#clase-53-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -179,21 +179,21 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1103 | Fiscalización y proceso de auditoría tributaria | contenido | planificada |
-| 1104 | Procedimiento general de reclamaciones tributarias | contenido | planificada |
-| 1105 | Tribunales Tributarios y Aduaneros: competencia | contenido | planificada |
-| 1106 | Prueba y sentencia en materia tributaria | contenido | planificada |
-| 1107 | Recursos contra resoluciones tributarias | contenido | planificada |
-| 1108 | Procedimiento de cobro ejecutivo de obligaciones tributarias | contenido | planificada |
-| 1109 | Derecho aduanero: potestad y régimen de importación | contenido | planificada |
-| 1110 | Valoración, clasificación y origen de las mercancías | contenido | planificada |
-| 1111 | Infracciones aduaneras y procedimiento | contenido | planificada |
-| 1112 | Defensa del contribuyente y acciones constitucionales | contenido | planificada |
-| 1113 | Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista | contenido | planificada |
-| 1114 | Diligencias probatorias y de fiscalización en materia tributaria y aduanera | contenido | planificada |
-| 1115 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1116 | Evaluación aplicada | cierre | planificada |
-| 1117 | Integración y control de vigencia | cierre | planificada |
+| 52-01 | Fiscalización y proceso de auditoría tributaria | contenido | planificada |
+| 52-02 | Procedimiento general de reclamaciones tributarias | contenido | planificada |
+| 52-03 | Tribunales Tributarios y Aduaneros: competencia | contenido | planificada |
+| 52-04 | Prueba y sentencia en materia tributaria | contenido | planificada |
+| 52-05 | Recursos contra resoluciones tributarias | contenido | planificada |
+| 52-06 | Procedimiento de cobro ejecutivo de obligaciones tributarias | contenido | planificada |
+| 52-07 | Derecho aduanero: potestad y régimen de importación | contenido | planificada |
+| 52-08 | Valoración, clasificación y origen de las mercancías | contenido | planificada |
+| 52-09 | Infracciones aduaneras y procedimiento | contenido | planificada |
+| 52-10 | Defensa del contribuyente y acciones constitucionales | contenido | planificada |
+| 52-11 | Audiencias ante los Tribunales Tributarios y Aduaneros: conciliación, prueba y vista | contenido | planificada |
+| 52-12 | Diligencias probatorias y de fiscalización en materia tributaria y aduanera | contenido | planificada |
+| 52-13 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 52-14 | Evaluación aplicada | cierre | planificada |
+| 52-15 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -225,8 +225,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1115. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1116, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 52-13. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 52-14, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

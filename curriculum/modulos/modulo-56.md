@@ -16,7 +16,7 @@
 
 ![Módulo 56](../../assets/modulos/modulo-56.svg)
 
-**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 1166–1186 · Jurisdicción principal: Chile
+**Bloque E · Laboral, empresa y finanzas** · 21 clases (18 de contenido y 3 de cierre) · Clases 56-01–56-21 · Jurisdicción principal: Chile
 
 [← Módulo 55](modulo-55.md) · [📘 Bloque E](../bloques/E/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 57 →](modulo-57.md)
 
@@ -54,69 +54,69 @@ Un hábito que rinde: ante cada conducta, pregunta qué daño produce, a quién,
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1166"></a>
-- **1166 · Libre competencia: bien jurídico y principios** — Explica qué protege la libre competencia y qué principios guían su aplicación.  
-  <sub>[← 1165](modulo-55.md#clase-1165) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1167 →](#clase-1167)</sub>
-<a id="clase-1167"></a>
-- **1167 · Mercado relevante y poder de mercado** — Presenta cómo se define el mercado en que compiten las empresas y qué significa tener poder en él.  
-  <sub>[← 1166](#clase-1166) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1168 →](#clase-1168)</sub>
-<a id="clase-1168"></a>
-- **1168 · Colusión y carteles** — Describe los acuerdos entre competidores que dañan el mercado, como repartirse clientes o fijar precios, y por qué se sancionan.  
-  <sub>[← 1167](#clase-1167) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1169 →](#clase-1169)</sub>
-<a id="clase-1169"></a>
-- **1169 · Abuso de posición dominante** — Explica cuándo una empresa con gran poder abusa de él y cómo se prueba esa conducta.  
-  <sub>[← 1168](#clase-1168) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1170 →](#clase-1170)</sub>
-<a id="clase-1170"></a>
-- **1170 · Prácticas verticales y restricciones** — Presenta los acuerdos entre empresas de distintos niveles de la cadena y cuándo pueden preocupar a la autoridad.  
-  <sub>[← 1169](#clase-1169) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1171 →](#clase-1171)</sub>
-<a id="clase-1171"></a>
-- **1171 · Control de operaciones de concentración** — Explica por qué se revisan ciertas fusiones y adquisiciones y qué consecuencias puede tener esa revisión.  
-  <sub>[← 1170](#clase-1170) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1172 →](#clase-1172)</sub>
-<a id="clase-1172"></a>
-- **1172 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia** — Describe cómo se reparten el trabajo la autoridad que investiga y el tribunal especializado que resuelve.  
-  <sub>[← 1171](#clase-1171) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1173 →](#clase-1173)</sub>
-<a id="clase-1173"></a>
-- **1173 · Delitos y sanciones por colusión** — Presenta las consecuencias penales y económicas de la colusión; las sanciones concretas se consultan en la fuente oficial.  
-  <sub>[← 1172](#clase-1172) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1174 →](#clase-1174)</sub>
-<a id="clase-1174"></a>
-- **1174 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos** — Explica a quién protege la ley de consumidores y qué derechos básicos entrega.  
-  <sub>[← 1173](#clase-1173) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1175 →](#clase-1175)</sub>
-<a id="clase-1175"></a>
-- **1175 · Contratos de adhesión y cláusulas abusivas** — Enseña cuándo una cláusula de un contrato redactado por el proveedor deja al consumidor en desventaja injusta.  
-  <sub>[← 1174](#clase-1174) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1176 →](#clase-1176)</sub>
-<a id="clase-1176"></a>
-- **1176 · Publicidad engañosa y deberes de información** — Describe qué es la publicidad engañosa y qué información deben dar los proveedores sobre el producto o el precio.  
-  <sub>[← 1175](#clase-1175) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1177 →](#clase-1177)</sub>
-<a id="clase-1177"></a>
-- **1177 · Garantía legal y derecho de retracto** — Presenta dos derechos del consumidor, la garantía por productos defectuosos y el retracto o arrepentimiento en ciertas compras.  
-  <sub>[← 1176](#clase-1176) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1178 →](#clase-1178)</sub>
-<a id="clase-1178"></a>
-- **1178 · Servicio Nacional del Consumidor y procedimientos de defensa** — Explica cómo actúa el servicio de consumo y qué vías tiene una persona afectada para reclamar.  
-  <sub>[← 1177](#clase-1177) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1179 →](#clase-1179)</sub>
-<a id="clase-1179"></a>
-- **1179 · Acciones colectivas y comercio electrónico** — Describe cómo se reclama en grupo y qué particularidades tiene el comercio por internet.  
-  <sub>[← 1178](#clase-1178) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1180 →](#clase-1180)</sub>
-<a id="clase-1180"></a>
-- **1180 · Protección de datos del consumidor y tratamiento comercial** — Explica cómo se tratan los datos de las personas consumidoras y qué límites tiene su uso comercial.  
-  <sub>[← 1179](#clase-1179) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1181 →](#clase-1181)</sub>
-<a id="clase-1181"></a>
-- **1181 · Procedimiento de consumo ante los juzgados de policía local** — Detalla cómo se desarrolla un reclamo de consumo ante el juzgado de policía local, desde la denuncia hasta la sentencia.  
-  <sub>[← 1180](#clase-1180) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1182 →](#clase-1182)</sub>
-<a id="clase-1182"></a>
-- **1182 · Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia** — Describe qué ocurre en la audiencia pública y en la vista de la causa ante el tribunal de competencia.  
-  <sub>[← 1181](#clase-1181) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1183 →](#clase-1183)</sub>
-<a id="clase-1183"></a>
-- **1183 · Declaraciones y delación compensada ante la Fiscalía Nacional Económica** — Explica cómo se presta declaración ante la Fiscalía Nacional Económica y qué es la delación compensada para quien coopera.  
-  <sub>[← 1182](#clase-1182) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1184 →](#clase-1184)</sub>
-<a id="clase-1184"></a>
-- **1184 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1183](#clase-1183) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1185 →](#clase-1185)</sub>
-<a id="clase-1185"></a>
-- **1185 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1184](#clase-1184) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1186 →](#clase-1186)</sub>
-<a id="clase-1186"></a>
-- **1186 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1185](#clase-1185) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [1187 →](modulo-57.md#clase-1187)</sub>
+<a id="clase-56-01"></a>
+- **56-01 · Libre competencia: bien jurídico y principios** — Explica qué protege la libre competencia y qué principios guían su aplicación.  
+  <sub>[← 55-12](modulo-55.md#clase-55-12) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-02 →](#clase-56-02)</sub>
+<a id="clase-56-02"></a>
+- **56-02 · Mercado relevante y poder de mercado** — Presenta cómo se define el mercado en que compiten las empresas y qué significa tener poder en él.  
+  <sub>[← 56-01](#clase-56-01) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-03 →](#clase-56-03)</sub>
+<a id="clase-56-03"></a>
+- **56-03 · Colusión y carteles** — Describe los acuerdos entre competidores que dañan el mercado, como repartirse clientes o fijar precios, y por qué se sancionan.  
+  <sub>[← 56-02](#clase-56-02) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-04 →](#clase-56-04)</sub>
+<a id="clase-56-04"></a>
+- **56-04 · Abuso de posición dominante** — Explica cuándo una empresa con gran poder abusa de él y cómo se prueba esa conducta.  
+  <sub>[← 56-03](#clase-56-03) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-05 →](#clase-56-05)</sub>
+<a id="clase-56-05"></a>
+- **56-05 · Prácticas verticales y restricciones** — Presenta los acuerdos entre empresas de distintos niveles de la cadena y cuándo pueden preocupar a la autoridad.  
+  <sub>[← 56-04](#clase-56-04) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-06 →](#clase-56-06)</sub>
+<a id="clase-56-06"></a>
+- **56-06 · Control de operaciones de concentración** — Explica por qué se revisan ciertas fusiones y adquisiciones y qué consecuencias puede tener esa revisión.  
+  <sub>[← 56-05](#clase-56-05) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-07 →](#clase-56-07)</sub>
+<a id="clase-56-07"></a>
+- **56-07 · Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia** — Describe cómo se reparten el trabajo la autoridad que investiga y el tribunal especializado que resuelve.  
+  <sub>[← 56-06](#clase-56-06) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-08 →](#clase-56-08)</sub>
+<a id="clase-56-08"></a>
+- **56-08 · Delitos y sanciones por colusión** — Presenta las consecuencias penales y económicas de la colusión; las sanciones concretas se consultan en la fuente oficial.  
+  <sub>[← 56-07](#clase-56-07) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-09 →](#clase-56-09)</sub>
+<a id="clase-56-09"></a>
+- **56-09 · Ley de Protección de los Derechos del Consumidor: ámbito y derechos** — Explica a quién protege la ley de consumidores y qué derechos básicos entrega.  
+  <sub>[← 56-08](#clase-56-08) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-10 →](#clase-56-10)</sub>
+<a id="clase-56-10"></a>
+- **56-10 · Contratos de adhesión y cláusulas abusivas** — Enseña cuándo una cláusula de un contrato redactado por el proveedor deja al consumidor en desventaja injusta.  
+  <sub>[← 56-09](#clase-56-09) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-11 →](#clase-56-11)</sub>
+<a id="clase-56-11"></a>
+- **56-11 · Publicidad engañosa y deberes de información** — Describe qué es la publicidad engañosa y qué información deben dar los proveedores sobre el producto o el precio.  
+  <sub>[← 56-10](#clase-56-10) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-12 →](#clase-56-12)</sub>
+<a id="clase-56-12"></a>
+- **56-12 · Garantía legal y derecho de retracto** — Presenta dos derechos del consumidor, la garantía por productos defectuosos y el retracto o arrepentimiento en ciertas compras.  
+  <sub>[← 56-11](#clase-56-11) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-13 →](#clase-56-13)</sub>
+<a id="clase-56-13"></a>
+- **56-13 · Servicio Nacional del Consumidor y procedimientos de defensa** — Explica cómo actúa el servicio de consumo y qué vías tiene una persona afectada para reclamar.  
+  <sub>[← 56-12](#clase-56-12) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-14 →](#clase-56-14)</sub>
+<a id="clase-56-14"></a>
+- **56-14 · Acciones colectivas y comercio electrónico** — Describe cómo se reclama en grupo y qué particularidades tiene el comercio por internet.  
+  <sub>[← 56-13](#clase-56-13) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-15 →](#clase-56-15)</sub>
+<a id="clase-56-15"></a>
+- **56-15 · Protección de datos del consumidor y tratamiento comercial** — Explica cómo se tratan los datos de las personas consumidoras y qué límites tiene su uso comercial.  
+  <sub>[← 56-14](#clase-56-14) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-16 →](#clase-56-16)</sub>
+<a id="clase-56-16"></a>
+- **56-16 · Procedimiento de consumo ante los juzgados de policía local** — Detalla cómo se desarrolla un reclamo de consumo ante el juzgado de policía local, desde la denuncia hasta la sentencia.  
+  <sub>[← 56-15](#clase-56-15) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-17 →](#clase-56-17)</sub>
+<a id="clase-56-17"></a>
+- **56-17 · Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia** — Describe qué ocurre en la audiencia pública y en la vista de la causa ante el tribunal de competencia.  
+  <sub>[← 56-16](#clase-56-16) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-18 →](#clase-56-18)</sub>
+<a id="clase-56-18"></a>
+- **56-18 · Declaraciones y delación compensada ante la Fiscalía Nacional Económica** — Explica cómo se presta declaración ante la Fiscalía Nacional Económica y qué es la delación compensada para quien coopera.  
+  <sub>[← 56-17](#clase-56-17) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-19 →](#clase-56-19)</sub>
+<a id="clase-56-19"></a>
+- **56-19 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 56-18](#clase-56-18) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-20 →](#clase-56-20)</sub>
+<a id="clase-56-20"></a>
+- **56-20 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 56-19](#clase-56-19) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [56-21 →](#clase-56-21)</sub>
+<a id="clase-56-21"></a>
+- **56-21 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 56-20](#clase-56-20) · [⬆ Módulo 56](modulo-56.md) · [📘 Bloque E](../bloques/E/README.md) · [57-01 →](modulo-57.md#clase-57-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -195,27 +195,27 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1166 | Libre competencia: bien jurídico y principios | contenido | planificada |
-| 1167 | Mercado relevante y poder de mercado | contenido | planificada |
-| 1168 | Colusión y carteles | contenido | planificada |
-| 1169 | Abuso de posición dominante | contenido | planificada |
-| 1170 | Prácticas verticales y restricciones | contenido | planificada |
-| 1171 | Control de operaciones de concentración | contenido | planificada |
-| 1172 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
-| 1173 | Delitos y sanciones por colusión | contenido | planificada |
-| 1174 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
-| 1175 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
-| 1176 | Publicidad engañosa y deberes de información | contenido | planificada |
-| 1177 | Garantía legal y derecho de retracto | contenido | planificada |
-| 1178 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
-| 1179 | Acciones colectivas y comercio electrónico | contenido | planificada |
-| 1180 | Protección de datos del consumidor y tratamiento comercial | contenido | planificada |
-| 1181 | Procedimiento de consumo ante los juzgados de policía local | contenido | planificada |
-| 1182 | Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia | contenido | planificada |
-| 1183 | Declaraciones y delación compensada ante la Fiscalía Nacional Económica | contenido | planificada |
-| 1184 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1185 | Evaluación aplicada | cierre | planificada |
-| 1186 | Integración y control de vigencia | cierre | planificada |
+| 56-01 | Libre competencia: bien jurídico y principios | contenido | planificada |
+| 56-02 | Mercado relevante y poder de mercado | contenido | planificada |
+| 56-03 | Colusión y carteles | contenido | planificada |
+| 56-04 | Abuso de posición dominante | contenido | planificada |
+| 56-05 | Prácticas verticales y restricciones | contenido | planificada |
+| 56-06 | Control de operaciones de concentración | contenido | planificada |
+| 56-07 | Fiscalía Nacional Económica y Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 56-08 | Delitos y sanciones por colusión | contenido | planificada |
+| 56-09 | Ley de Protección de los Derechos del Consumidor: ámbito y derechos | contenido | planificada |
+| 56-10 | Contratos de adhesión y cláusulas abusivas | contenido | planificada |
+| 56-11 | Publicidad engañosa y deberes de información | contenido | planificada |
+| 56-12 | Garantía legal y derecho de retracto | contenido | planificada |
+| 56-13 | Servicio Nacional del Consumidor y procedimientos de defensa | contenido | planificada |
+| 56-14 | Acciones colectivas y comercio electrónico | contenido | planificada |
+| 56-15 | Protección de datos del consumidor y tratamiento comercial | contenido | planificada |
+| 56-16 | Procedimiento de consumo ante los juzgados de policía local | contenido | planificada |
+| 56-17 | Audiencia pública y vista de la causa ante el Tribunal de Defensa de la Libre Competencia | contenido | planificada |
+| 56-18 | Declaraciones y delación compensada ante la Fiscalía Nacional Económica | contenido | planificada |
+| 56-19 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 56-20 | Evaluación aplicada | cierre | planificada |
+| 56-21 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -249,8 +249,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1184. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1185, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 56-19. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 56-20, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

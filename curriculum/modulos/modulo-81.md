@@ -16,7 +16,7 @@
 
 ![Módulo 81](../../assets/modulos/modulo-81.svg)
 
-**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 1761–1773 · Jurisdicción principal: Chile
+**Bloque H · Práctica profesional** · 13 clases (10 de contenido y 3 de cierre) · Clases 81-01–81-13 · Jurisdicción principal: Chile
 
 [← Módulo 80](modulo-80.md) · [📘 Bloque H](../bloques/H/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · [Módulo 82 →](modulo-82.md)
 
@@ -56,45 +56,45 @@ Cuando se mencione una reforma o una cifra, se verifica en la fuente oficial al 
 
 Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
 
-<a id="clase-1761"></a>
-- **1761 · Método de estudio de casos y su uso crítico** — Explica cómo se estudia un caso de manera crítica y cómo evitar extraer conclusiones apresuradas.  
-  <sub>[← 1760](modulo-80.md#clase-1760) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1762 →](#clase-1762)</sub>
-<a id="clase-1762"></a>
-- **1762 · Causas de los errores judiciales** — Presenta las causas más comunes de los errores judiciales, desde fallas de prueba hasta presiones institucionales.  
-  <sub>[← 1761](#clase-1761) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1763 →](#clase-1763)</sub>
-<a id="clase-1763"></a>
-- **1763 · Condenas erróneas y revisión de sentencias** — Explica cómo se corrige una condena equivocada y qué vías de revisión existen.  
-  <sub>[← 1762](#clase-1762) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1764 →](#clase-1764)</sub>
-<a id="clase-1764"></a>
-- **1764 · Reconocimiento de testigos y confesiones falsas** — Describe por qué la memoria falla y por qué se pueden producir confesiones falsas.  
-  <sub>[← 1763](#clase-1763) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1765 →](#clase-1765)</sub>
-<a id="clase-1765"></a>
-- **1765 · Prueba pericial defectuosa y ciencia dudosa** — Explica cómo una pericia débil puede influir en una decisión y cómo prevenirlo.  
-  <sub>[← 1764](#clase-1764) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1766 →](#clase-1766)</sub>
-<a id="clase-1766"></a>
-- **1766 · Juicios históricos y su impacto institucional** — Muestra cómo ciertos procesos marcaron a las instituciones y qué enseñan hoy.  
-  <sub>[← 1765](#clase-1765) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1767 →](#clase-1767)</sub>
-<a id="clase-1767"></a>
-- **1767 · Crisis de confianza en el sistema judicial** — Describe qué ocurre cuando la ciudadanía duda de sus tribunales y cómo se recupera la confianza.  
-  <sub>[← 1766](#clase-1766) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1768 →](#clase-1768)</sub>
-<a id="clase-1768"></a>
-- **1768 · Reformas procesales motivadas por casos emblemáticos** — Explica cómo hechos que conmovieron a la sociedad dieron lugar a cambios legales.  
-  <sub>[← 1767](#clase-1767) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1769 →](#clase-1769)</sub>
-<a id="clase-1769"></a>
-- **1769 · Responsabilidad del Estado por error judicial** — Presenta los principios por los cuales el Estado puede tener que reparar un error de la justicia. Se verifican las normas en la fuente oficial.  
-  <sub>[← 1768](#clase-1768) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1770 →](#clase-1770)</sub>
-<a id="clase-1770"></a>
-- **1770 · Lecciones de prevención y buenas prácticas** — Sintetiza prácticas que reducen el riesgo de errores y mejoran la calidad de la justicia.  
-  <sub>[← 1769](#clase-1769) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1771 →](#clase-1771)</sub>
-<a id="clase-1771"></a>
-- **1771 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
-  <sub>[← 1770](#clase-1770) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1772 →](#clase-1772)</sub>
-<a id="clase-1772"></a>
-- **1772 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
-  <sub>[← 1771](#clase-1771) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1773 →](#clase-1773)</sub>
-<a id="clase-1773"></a>
-- **1773 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
-  <sub>[← 1772](#clase-1772) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [1774 →](modulo-82.md#clase-1774)</sub>
+<a id="clase-81-01"></a>
+- **81-01 · Método de estudio de casos y su uso crítico** — Explica cómo se estudia un caso de manera crítica y cómo evitar extraer conclusiones apresuradas.  
+  <sub>[← 80-33](modulo-80.md#clase-80-33) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-02 →](#clase-81-02)</sub>
+<a id="clase-81-02"></a>
+- **81-02 · Causas de los errores judiciales** — Presenta las causas más comunes de los errores judiciales, desde fallas de prueba hasta presiones institucionales.  
+  <sub>[← 81-01](#clase-81-01) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-03 →](#clase-81-03)</sub>
+<a id="clase-81-03"></a>
+- **81-03 · Condenas erróneas y revisión de sentencias** — Explica cómo se corrige una condena equivocada y qué vías de revisión existen.  
+  <sub>[← 81-02](#clase-81-02) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-04 →](#clase-81-04)</sub>
+<a id="clase-81-04"></a>
+- **81-04 · Reconocimiento de testigos y confesiones falsas** — Describe por qué la memoria falla y por qué se pueden producir confesiones falsas.  
+  <sub>[← 81-03](#clase-81-03) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-05 →](#clase-81-05)</sub>
+<a id="clase-81-05"></a>
+- **81-05 · Prueba pericial defectuosa y ciencia dudosa** — Explica cómo una pericia débil puede influir en una decisión y cómo prevenirlo.  
+  <sub>[← 81-04](#clase-81-04) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-06 →](#clase-81-06)</sub>
+<a id="clase-81-06"></a>
+- **81-06 · Juicios históricos y su impacto institucional** — Muestra cómo ciertos procesos marcaron a las instituciones y qué enseñan hoy.  
+  <sub>[← 81-05](#clase-81-05) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-07 →](#clase-81-07)</sub>
+<a id="clase-81-07"></a>
+- **81-07 · Crisis de confianza en el sistema judicial** — Describe qué ocurre cuando la ciudadanía duda de sus tribunales y cómo se recupera la confianza.  
+  <sub>[← 81-06](#clase-81-06) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-08 →](#clase-81-08)</sub>
+<a id="clase-81-08"></a>
+- **81-08 · Reformas procesales motivadas por casos emblemáticos** — Explica cómo hechos que conmovieron a la sociedad dieron lugar a cambios legales.  
+  <sub>[← 81-07](#clase-81-07) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-09 →](#clase-81-09)</sub>
+<a id="clase-81-09"></a>
+- **81-09 · Responsabilidad del Estado por error judicial** — Presenta los principios por los cuales el Estado puede tener que reparar un error de la justicia. Se verifican las normas en la fuente oficial.  
+  <sub>[← 81-08](#clase-81-08) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-10 →](#clase-81-10)</sub>
+<a id="clase-81-10"></a>
+- **81-10 · Lecciones de prevención y buenas prácticas** — Sintetiza prácticas que reducen el riesgo de errores y mejoran la calidad de la justicia.  
+  <sub>[← 81-09](#clase-81-09) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-11 →](#clase-81-11)</sub>
+<a id="clase-81-11"></a>
+- **81-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+  <sub>[← 81-10](#clase-81-10) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-12 →](#clase-81-12)</sub>
+<a id="clase-81-12"></a>
+- **81-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+  <sub>[← 81-11](#clase-81-11) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [81-13 →](#clase-81-13)</sub>
+<a id="clase-81-13"></a>
+- **81-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+  <sub>[← 81-12](#clase-81-12) · [⬆ Módulo 81](modulo-81.md) · [📘 Bloque H](../bloques/H/README.md) · [82-01 →](modulo-82.md#clase-82-01)</sub>
 
 ## 💡 Conceptos clave
 
@@ -172,19 +172,19 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 1761 | Método de estudio de casos y su uso crítico | contenido | planificada |
-| 1762 | Causas de los errores judiciales | contenido | planificada |
-| 1763 | Condenas erróneas y revisión de sentencias | contenido | planificada |
-| 1764 | Reconocimiento de testigos y confesiones falsas | contenido | planificada |
-| 1765 | Prueba pericial defectuosa y ciencia dudosa | contenido | planificada |
-| 1766 | Juicios históricos y su impacto institucional | contenido | planificada |
-| 1767 | Crisis de confianza en el sistema judicial | contenido | planificada |
-| 1768 | Reformas procesales motivadas por casos emblemáticos | contenido | planificada |
-| 1769 | Responsabilidad del Estado por error judicial | contenido | planificada |
-| 1770 | Lecciones de prevención y buenas prácticas | contenido | planificada |
-| 1771 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 1772 | Evaluación aplicada | cierre | planificada |
-| 1773 | Integración y control de vigencia | cierre | planificada |
+| 81-01 | Método de estudio de casos y su uso crítico | contenido | planificada |
+| 81-02 | Causas de los errores judiciales | contenido | planificada |
+| 81-03 | Condenas erróneas y revisión de sentencias | contenido | planificada |
+| 81-04 | Reconocimiento de testigos y confesiones falsas | contenido | planificada |
+| 81-05 | Prueba pericial defectuosa y ciencia dudosa | contenido | planificada |
+| 81-06 | Juicios históricos y su impacto institucional | contenido | planificada |
+| 81-07 | Crisis de confianza en el sistema judicial | contenido | planificada |
+| 81-08 | Reformas procesales motivadas por casos emblemáticos | contenido | planificada |
+| 81-09 | Responsabilidad del Estado por error judicial | contenido | planificada |
+| 81-10 | Lecciones de prevención y buenas prácticas | contenido | planificada |
+| 81-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
+| 81-12 | Evaluación aplicada | cierre | planificada |
+| 81-13 | Integración y control de vigencia | cierre | planificada |
 
 ## 📖 Términos de este módulo
 
@@ -227,8 +227,8 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 ## 🧪 Práctica y cierre
 
-- **Laboratorio adversarial:** clase 1771. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
-- **Evaluación aplicada:** clase 1772, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
+- **Laboratorio adversarial:** clase 81-11. Incluye una trampa (dato falso, cita inventada o prueba débil) que hay que detectar.
+- **Evaluación aplicada:** clase 81-12, con la [rúbrica de 100 puntos](../../assessments/RUBRICA.md).
 - **Laboratorios del programa:** [21 laboratorios](../../labs/LABORATORIOS.md).
 
 ## 🧭 Rutas que incluyen este módulo

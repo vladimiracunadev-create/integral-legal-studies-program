@@ -20,6 +20,9 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 
 ## [0.2.0] — 2026-12-18
 
+### Cambiado
+- **Numeración de clases por módulo:** cada clase se identifica como `MM-NN` (`01-01`, `62-07`) en lugar de un número corrido en todo el programa. Cambian el plan, las anclas (`#clase-MM-NN`), la navegación, las figuras, las guías de rutas y el catálogo. `validar.py` revisa ahora que ningún enlace a una clase quede roto. Los marcadores externos a las anclas antiguas dejan de apuntar a la clase.
+
 ### Agregado
 - **Licencias de software (módulo 62):** la clase «Software, bases de datos y licencias abiertas» se amplía a 12 clases (titularidad, estructura de la licencia, contratos de usuario final, licencias abiertas, compatibilidad, desarrollo y servicio en línea, excepciones legales, infracciones, registro, creación de una licencia propia ante SPDX y OSI, y taller). Guía `docs/LICENCIAS_DE_SOFTWARE.md` con los artículos de la ley de propiedad intelectual leídos en Ley Chile, documentos, lista de revisión y caso FICTICIO. Glosarios: 13 términos, 3 pares y 5 equivalencias. El programa suma 11 clases.
 - **Revisión independiente de los glosarios nuevos (71 hallazgos) aplicada:** se corrigieron definiciones y pares dudosos, traducciones y marcas de falso amigo, se asignó el módulo de teoría de la prueba a sus términos y se eliminaron 14 duplicados. Quedan 3.273 términos, 590 expresiones, 202 pares y 269 equivalencias. Varios contrastes se hicieron de memoria y no se cotejaron en Ley Chile.
