@@ -112,7 +112,7 @@ flowchart LR
 | 05 | [Lenguaje jurídico, semántica y latín](curriculum/modulos/modulo-05.md) | A | 12 | 12/12 en redacción o más |
 | 06 | [Lectura jurídica, memoria y estudio](curriculum/modulos/modulo-06.md) | A | 14 | 14/14 en redacción o más |
 | 07 | [Investigación jurídica, doctrina y citación](curriculum/modulos/modulo-07.md) | A | 15 | 15/15 en redacción o más |
-| 08 | [Fuentes chilenas, vigencia e historia de la ley](curriculum/modulos/modulo-08.md) | A | 13 | 0/13 en redacción o más |
+| 08 | [Fuentes chilenas, vigencia e historia de la ley](curriculum/modulos/modulo-08.md) | A | 13 | 13/13 en redacción o más |
 | 09 | [Teoría de la Constitución y bases de la institucionalidad](curriculum/modulos/modulo-09.md) | B | 17 | 0/17 en redacción o más |
 | 10 | [Derechos fundamentales y garantías constitucionales](curriculum/modulos/modulo-10.md) | B | 26 | 0/26 en redacción o más |
 | 11 | [Justicia constitucional y Tribunal Constitucional](curriculum/modulos/modulo-11.md) | B | 14 | 0/14 en redacción o más |

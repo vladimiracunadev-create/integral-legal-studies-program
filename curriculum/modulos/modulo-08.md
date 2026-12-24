@@ -53,43 +53,43 @@ Habitúate a escribir siempre, junto a una norma, su jurisdicción, su fecha de 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-08-01"></a>
-- **08-01 · La Biblioteca del Congreso Nacional y la Ley Chile** — Explica qué ofrece cada servicio y cómo se busca una norma en la base oficial. Sirve para acceder a la fuente y no a una copia.  
+- **08-01 · [La Biblioteca del Congreso Nacional y la Ley Chile 📄](../clases/08/08-01.md)** — Explica qué ofrece cada servicio y cómo se busca una norma en la base oficial. Sirve para acceder a la fuente y no a una copia.  
   <sub>[← 07-15](modulo-07.md#clase-07-15) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-02 →](#clase-08-02)</sub>
 <a id="clase-08-02"></a>
-- **08-02 · El Diario Oficial como medio de publicación** — Explica qué es la publicación oficial y por qué importa la fecha. Sirve para saber desde cuándo una norma existe.  
+- **08-02 · [El Diario Oficial como medio de publicación 📄](../clases/08/08-02.md)** — Explica qué es la publicación oficial y por qué importa la fecha. Sirve para saber desde cuándo una norma existe.  
   <sub>[← 08-01](#clase-08-01) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-03 →](#clase-08-03)</sub>
 <a id="clase-08-03"></a>
-- **08-03 · Texto actualizado, versiones y fecha de consulta** — Enseña a distinguir el texto original del actualizado, a leer las versiones y a anotar la fecha de consulta. Es un hábito básico de todo trabajo serio.  
+- **08-03 · [Texto actualizado, versiones y fecha de consulta 📄](../clases/08/08-03.md)** — Enseña a distinguir el texto original del actualizado, a leer las versiones y a anotar la fecha de consulta. Es un hábito básico de todo trabajo serio.  
   <sub>[← 08-02](#clase-08-02) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-04 →](#clase-08-04)</sub>
 <a id="clase-08-04"></a>
-- **08-04 · Modificación, derogación expresa y derogación tácita** — Distingue las formas en que una norma deja de regir total o parcialmente. Sirve para no aplicar reglas que ya no están en vigor.  
+- **08-04 · [Modificación, derogación expresa y derogación tácita 📄](../clases/08/08-04.md)** — Distingue las formas en que una norma deja de regir total o parcialmente. Sirve para no aplicar reglas que ya no están en vigor.  
   <sub>[← 08-03](#clase-08-03) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-05 →](#clase-08-05)</sub>
 <a id="clase-08-05"></a>
-- **08-05 · Disposiciones transitorias y vigencia diferida** — Explica por qué algunas normas rigen de inmediato y otras se aplican después o por etapas. Sirve para saber qué regla corresponde a una fecha concreta.  
+- **08-05 · [Disposiciones transitorias y vigencia diferida 📄](../clases/08/08-05.md)** — Explica por qué algunas normas rigen de inmediato y otras se aplican después o por etapas. Sirve para saber qué regla corresponde a una fecha concreta.  
   <sub>[← 08-04](#clase-08-04) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-06 →](#clase-08-06)</sub>
 <a id="clase-08-06"></a>
-- **08-06 · Textos refundidos, coordinados y sistematizados** — Distingue estas tres clases de textos que reúnen normas y cuándo tienen valor oficial. Se verifica en la fuente de cada caso.  
+- **08-06 · [Textos refundidos, coordinados y sistematizados 📄](../clases/08/08-06.md)** — Distingue estas tres clases de textos que reúnen normas y cuándo tienen valor oficial. Se verifica en la fuente de cada caso.  
   <sub>[← 08-05](#clase-08-05) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-07 →](#clase-08-07)</sub>
 <a id="clase-08-07"></a>
-- **08-07 · Historia fidedigna del establecimiento de la ley** — Explica qué es y cómo se reúne el material para entender qué quiso hacer el legislador. Sirve para sustentar una interpretación histórica.  
+- **08-07 · [Historia fidedigna del establecimiento de la ley 📄](../clases/08/08-07.md)** — Explica qué es y cómo se reúne el material para entender qué quiso hacer el legislador. Sirve para sustentar una interpretación histórica.  
   <sub>[← 08-06](#clase-08-06) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-08 →](#clase-08-08)</sub>
 <a id="clase-08-08"></a>
-- **08-08 · Tramitación legislativa y sus documentos** — Describe las etapas de un proyecto de ley y los documentos que se generan. Sirve para encontrar informes, debates e indicaciones.  
+- **08-08 · [Tramitación legislativa y sus documentos 📄](../clases/08/08-08.md)** — Describe las etapas de un proyecto de ley y los documentos que se generan. Sirve para encontrar informes, debates e indicaciones.  
   <sub>[← 08-07](#clase-08-07) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-09 →](#clase-08-09)</sub>
 <a id="clase-08-09"></a>
-- **08-09 · Oficina Judicial Virtual y bases de jurisprudencia oficiales** — Muestra cómo buscar causas y sentencias en las plataformas oficiales y qué se puede ver. Sirve para ubicar jurisprudencia con rol, tribunal y fecha.  
+- **08-09 · [Oficina Judicial Virtual y bases de jurisprudencia oficiales 📄](../clases/08/08-09.md)** — Muestra cómo buscar causas y sentencias en las plataformas oficiales y qué se puede ver. Sirve para ubicar jurisprudencia con rol, tribunal y fecha.  
   <sub>[← 08-08](#clase-08-08) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-10 →](#clase-08-10)</sub>
 <a id="clase-08-10"></a>
-- **08-10 · Verificación de una norma antes de citarla** — Entrega una lista de comprobación: fuente, versión, fecha, vigencia y modificaciones. Sirve para cerrar cada trabajo con una verificación ordenada.  
+- **08-10 · [Verificación de una norma antes de citarla 📄](../clases/08/08-10.md)** — Entrega una lista de comprobación: fuente, versión, fecha, vigencia y modificaciones. Sirve para cerrar cada trabajo con una verificación ordenada.  
   <sub>[← 08-09](#clase-08-09) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-11 →](#clase-08-11)</sub>
 <a id="clase-08-11"></a>
-- **08-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **08-11 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/08/08-11.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 08-10](#clase-08-10) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-12 →](#clase-08-12)</sub>
 <a id="clase-08-12"></a>
-- **08-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **08-12 · [Evaluación aplicada 📄](../clases/08/08-12.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 08-11](#clase-08-11) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [08-13 →](#clase-08-13)</sub>
 <a id="clase-08-13"></a>
-- **08-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **08-13 · [Integración y control de vigencia 📄](../clases/08/08-13.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 08-12](#clase-08-12) · [⬆ Módulo 08](modulo-08.md) · [📘 Bloque A](../bloques/A/README.md) · [09-01 →](modulo-09.md#clase-09-01)</sub>
 
 ## 💡 Conceptos clave
@@ -167,19 +167,19 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 08-01 | La Biblioteca del Congreso Nacional y la Ley Chile | contenido | planificada |
-| 08-02 | El Diario Oficial como medio de publicación | contenido | planificada |
-| 08-03 | Texto actualizado, versiones y fecha de consulta | contenido | planificada |
-| 08-04 | Modificación, derogación expresa y derogación tácita | contenido | planificada |
-| 08-05 | Disposiciones transitorias y vigencia diferida | contenido | planificada |
-| 08-06 | Textos refundidos, coordinados y sistematizados | contenido | planificada |
-| 08-07 | Historia fidedigna del establecimiento de la ley | contenido | planificada |
-| 08-08 | Tramitación legislativa y sus documentos | contenido | planificada |
-| 08-09 | Oficina Judicial Virtual y bases de jurisprudencia oficiales | contenido | planificada |
-| 08-10 | Verificación de una norma antes de citarla | contenido | planificada |
-| 08-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 08-12 | Evaluación aplicada | cierre | planificada |
-| 08-13 | Integración y control de vigencia | cierre | planificada |
+| 08-01 | [La Biblioteca del Congreso Nacional y la Ley Chile](../clases/08/08-01.md) | contenido | borrador |
+| 08-02 | [El Diario Oficial como medio de publicación](../clases/08/08-02.md) | contenido | borrador |
+| 08-03 | [Texto actualizado, versiones y fecha de consulta](../clases/08/08-03.md) | contenido | borrador |
+| 08-04 | [Modificación, derogación expresa y derogación tácita](../clases/08/08-04.md) | contenido | borrador |
+| 08-05 | [Disposiciones transitorias y vigencia diferida](../clases/08/08-05.md) | contenido | borrador |
+| 08-06 | [Textos refundidos, coordinados y sistematizados](../clases/08/08-06.md) | contenido | borrador |
+| 08-07 | [Historia fidedigna del establecimiento de la ley](../clases/08/08-07.md) | contenido | borrador |
+| 08-08 | [Tramitación legislativa y sus documentos](../clases/08/08-08.md) | contenido | borrador |
+| 08-09 | [Oficina Judicial Virtual y bases de jurisprudencia oficiales](../clases/08/08-09.md) | contenido | borrador |
+| 08-10 | [Verificación de una norma antes de citarla](../clases/08/08-10.md) | contenido | borrador |
+| 08-11 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/08/08-11.md) | cierre | borrador |
+| 08-12 | [Evaluación aplicada](../clases/08/08-12.md) | cierre | borrador |
+| 08-13 | [Integración y control de vigencia](../clases/08/08-13.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
