@@ -21,7 +21,7 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 ## [0.2.0] — 2026-12-18
 
 ### Agregado
-- **Clases redactadas del bloque A** (en curso): [módulo 01](curriculum/modulos/modulo-01.md), 24 clases de al menos 5.000 palabras con figuras SVG y navegación. Son borradores hechos con apoyo de IA, sin revisión experta; la jurisprudencia queda como `PENDIENTE DE VERIFICAR`.
+- **Clases redactadas del bloque A** (en curso): [módulo 01](curriculum/modulos/modulo-01.md) (24 clases) y [módulo 02](curriculum/modulos/modulo-02.md) (13 clases), de al menos 5.000 palabras con figuras SVG y navegación. Son borradores hechos con apoyo de IA, sin revisión experta; la jurisprudencia queda como `PENDIENTE DE VERIFICAR`.
 
 ### Cambiado
 - **Numeración de clases por módulo:** cada clase se identifica como `MM-NN` (`01-01`, `62-07`) en lugar de un número corrido en todo el programa. Cambian el plan, las anclas (`#clase-MM-NN`), la navegación, las figuras, las guías de rutas y el catálogo. `validar.py` revisa ahora que ningún enlace a una clase quede roto. Los marcadores externos a las anclas antiguas dejan de apuntar a la clase.

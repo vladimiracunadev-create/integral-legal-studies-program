@@ -53,43 +53,43 @@ Evita el vicio de memorizar siglos y nombres sin conectarlos. Arma una línea de
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-02-01"></a>
-- **02-01 · El Derecho romano: periodos y fuentes principales** — Recorre los periodos del Derecho romano y sus fuentes principales. Sirve para entender de dónde vienen muchos conceptos y términos latinos que se siguen usando.  
+- **02-01 · [El Derecho romano: periodos y fuentes principales 📄](../clases/02/02-01.md)** — Recorre los periodos del Derecho romano y sus fuentes principales. Sirve para entender de dónde vienen muchos conceptos y términos latinos que se siguen usando.  
   <sub>[← 01-24](modulo-01.md#clase-01-24) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-02 →](#clase-02-02)</sub>
 <a id="clase-02-02"></a>
-- **02-02 · Personas, cosas y acciones en el Derecho romano** — Explica la división romana entre personas, cosas y acciones, que sigue influyendo en la forma de ordenar los códigos civiles. Se usan ejemplos FICTICIOS sencillos.  
+- **02-02 · [Personas, cosas y acciones en el Derecho romano 📄](../clases/02/02-02.md)** — Explica la división romana entre personas, cosas y acciones, que sigue influyendo en la forma de ordenar los códigos civiles. Se usan ejemplos FICTICIOS sencillos.  
   <sub>[← 02-01](#clase-02-01) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-03 →](#clase-02-03)</sub>
 <a id="clase-02-03"></a>
-- **02-03 · El Corpus Iuris Civilis y su recepción posterior** — Presenta la gran compilación del emperador Justiniano y cómo fue redescubierta y estudiada siglos después. Sirve para ver cómo un texto antiguo moldeó el derecho europeo.  
+- **02-03 · [El Corpus Iuris Civilis y su recepción posterior 📄](../clases/02/02-03.md)** — Presenta la gran compilación del emperador Justiniano y cómo fue redescubierta y estudiada siglos después. Sirve para ver cómo un texto antiguo moldeó el derecho europeo.  
   <sub>[← 02-02](#clase-02-02) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-04 →](#clase-02-04)</sub>
 <a id="clase-02-04"></a>
-- **02-04 · El derecho común: glosadores y comentaristas** — Explica cómo glosadores y comentaristas estudiaron los textos romanos y formaron un derecho común en Europa. Sirve para entender el método de comentar textos legales.  
+- **02-04 · [El derecho común: glosadores y comentaristas 📄](../clases/02/02-04.md)** — Explica cómo glosadores y comentaristas estudiaron los textos romanos y formaron un derecho común en Europa. Sirve para entender el método de comentar textos legales.  
   <sub>[← 02-03](#clase-02-03) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-05 →](#clase-02-05)</sub>
 <a id="clase-02-05"></a>
-- **02-05 · El derecho canónico y su influencia en el Derecho privado** — Muestra cómo el derecho de la Iglesia influyó en materias como el matrimonio, la prueba o la buena fe. Sirve para ver raíces de instituciones civiles actuales.  
+- **02-05 · [El derecho canónico y su influencia en el Derecho privado 📄](../clases/02/02-05.md)** — Muestra cómo el derecho de la Iglesia influyó en materias como el matrimonio, la prueba o la buena fe. Sirve para ver raíces de instituciones civiles actuales.  
   <sub>[← 02-04](#clase-02-04) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-06 →](#clase-02-06)</sub>
 <a id="clase-02-06"></a>
-- **02-06 · El derecho castellano y el derecho indiano** — Describe el derecho vigente en España y el que se dictó para América, que rigió en Chile hasta la codificación. Sirve para entender el punto de partida de la república.  
+- **02-06 · [El derecho castellano y el derecho indiano 📄](../clases/02/02-06.md)** — Describe el derecho vigente en España y el que se dictó para América, que rigió en Chile hasta la codificación. Sirve para entender el punto de partida de la república.  
   <sub>[← 02-05](#clase-02-05) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-07 →](#clase-02-07)</sub>
 <a id="clase-02-07"></a>
-- **02-07 · El movimiento codificador y el Código Civil francés** — Explica por qué en la época moderna se buscó reunir las leyes en códigos ordenados y qué rasgos tiene el Código Civil francés. Es la base de la tradición continental.  
+- **02-07 · [El movimiento codificador y el Código Civil francés 📄](../clases/02/02-07.md)** — Explica por qué en la época moderna se buscó reunir las leyes en códigos ordenados y qué rasgos tiene el Código Civil francés. Es la base de la tradición continental.  
   <sub>[← 02-06](#clase-02-06) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-08 →](#clase-02-08)</sub>
 <a id="clase-02-08"></a>
-- **02-08 · Andrés Bello y la codificación civil chilena** — Explica cómo Andrés Bello preparó el Código Civil chileno, qué fuentes tuvo en cuenta y por qué su obra duró tanto. La cronología se verifica en fuentes oficiales.  
+- **02-08 · [Andrés Bello y la codificación civil chilena 📄](../clases/02/02-08.md)** — Explica cómo Andrés Bello preparó el Código Civil chileno, qué fuentes tuvo en cuenta y por qué su obra duró tanto. La cronología se verifica en fuentes oficiales.  
   <sub>[← 02-07](#clase-02-07) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-09 →](#clase-02-09)</sub>
 <a id="clase-02-09"></a>
-- **02-09 · Historia constitucional de Chile: de la Independencia a 1925** — Recorre las etapas constitucionales de Chile desde la Independencia hasta 1925, con sus ensayos y cambios. Enseña a leer cada texto en su contexto histórico.  
+- **02-09 · [Historia constitucional de Chile: de la Independencia a 1925 📄](../clases/02/02-09.md)** — Recorre las etapas constitucionales de Chile desde la Independencia hasta 1925, con sus ensayos y cambios. Enseña a leer cada texto en su contexto histórico.  
   <sub>[← 02-08](#clase-02-08) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-10 →](#clase-02-10)</sub>
 <a id="clase-02-10"></a>
-- **02-10 · Constitución de 1925, Constitución de 1980 y debates de reforma** — Compara los rasgos generales de las Constituciones de 1925 y 1980 y los debates de reforma posteriores. Se apoya en fuentes oficiales y distingue hechos de opiniones.  
+- **02-10 · [Constitución de 1925, Constitución de 1980 y debates de reforma 📄](../clases/02/02-10.md)** — Compara los rasgos generales de las Constituciones de 1925 y 1980 y los debates de reforma posteriores. Se apoya en fuentes oficiales y distingue hechos de opiniones.  
   <sub>[← 02-09](#clase-02-09) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-11 →](#clase-02-11)</sub>
 <a id="clase-02-11"></a>
-- **02-11 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **02-11 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/02/02-11.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 02-10](#clase-02-10) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-12 →](#clase-02-12)</sub>
 <a id="clase-02-12"></a>
-- **02-12 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **02-12 · [Evaluación aplicada 📄](../clases/02/02-12.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 02-11](#clase-02-11) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [02-13 →](#clase-02-13)</sub>
 <a id="clase-02-13"></a>
-- **02-13 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **02-13 · [Integración y control de vigencia 📄](../clases/02/02-13.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 02-12](#clase-02-12) · [⬆ Módulo 02](modulo-02.md) · [📘 Bloque A](../bloques/A/README.md) · [03-01 →](modulo-03.md#clase-03-01)</sub>
 
 ## 💡 Conceptos clave
@@ -166,19 +166,19 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 02-01 | El Derecho romano: periodos y fuentes principales | contenido | planificada |
-| 02-02 | Personas, cosas y acciones en el Derecho romano | contenido | planificada |
-| 02-03 | El Corpus Iuris Civilis y su recepción posterior | contenido | planificada |
-| 02-04 | El derecho común: glosadores y comentaristas | contenido | planificada |
-| 02-05 | El derecho canónico y su influencia en el Derecho privado | contenido | planificada |
-| 02-06 | El derecho castellano y el derecho indiano | contenido | planificada |
-| 02-07 | El movimiento codificador y el Código Civil francés | contenido | planificada |
-| 02-08 | Andrés Bello y la codificación civil chilena | contenido | planificada |
-| 02-09 | Historia constitucional de Chile: de la Independencia a 1925 | contenido | planificada |
-| 02-10 | Constitución de 1925, Constitución de 1980 y debates de reforma | contenido | planificada |
-| 02-11 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 02-12 | Evaluación aplicada | cierre | planificada |
-| 02-13 | Integración y control de vigencia | cierre | planificada |
+| 02-01 | [El Derecho romano: periodos y fuentes principales](../clases/02/02-01.md) | contenido | borrador |
+| 02-02 | [Personas, cosas y acciones en el Derecho romano](../clases/02/02-02.md) | contenido | borrador |
+| 02-03 | [El Corpus Iuris Civilis y su recepción posterior](../clases/02/02-03.md) | contenido | borrador |
+| 02-04 | [El derecho común: glosadores y comentaristas](../clases/02/02-04.md) | contenido | borrador |
+| 02-05 | [El derecho canónico y su influencia en el Derecho privado](../clases/02/02-05.md) | contenido | borrador |
+| 02-06 | [El derecho castellano y el derecho indiano](../clases/02/02-06.md) | contenido | borrador |
+| 02-07 | [El movimiento codificador y el Código Civil francés](../clases/02/02-07.md) | contenido | borrador |
+| 02-08 | [Andrés Bello y la codificación civil chilena](../clases/02/02-08.md) | contenido | borrador |
+| 02-09 | [Historia constitucional de Chile: de la Independencia a 1925](../clases/02/02-09.md) | contenido | borrador |
+| 02-10 | [Constitución de 1925, Constitución de 1980 y debates de reforma](../clases/02/02-10.md) | contenido | borrador |
+| 02-11 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/02/02-11.md) | cierre | borrador |
+| 02-12 | [Evaluación aplicada](../clases/02/02-12.md) | cierre | borrador |
+| 02-13 | [Integración y control de vigencia](../clases/02/02-13.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
