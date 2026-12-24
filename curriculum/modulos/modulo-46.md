@@ -54,7 +54,7 @@ Un buen ejercicio de partida es dibujar, para cada procedimiento, una línea con
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-46-01"></a>
 - **46-01 · Justicia laboral: tribunales y principios del proceso** — Presenta los tribunales laborales y los principios que guían el proceso, como la oralidad, la inmediación y la concentración, para entender cómo se organiza un juicio.  

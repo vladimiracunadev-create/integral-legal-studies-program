@@ -54,7 +54,7 @@ Para cada modo de transporte, completa una ficha con cuatro datos: el contrato, 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-64-01"></a>
 - **64-01 · Contrato de transporte terrestre de personas y mercaderías** — Explica el contrato por el que alguien traslada personas o cosas por tierra a cambio de un precio, y las obligaciones del porteador, como entregar a salvo y a tiempo.  

@@ -54,7 +54,7 @@ Los textos y límites de la jurisdicción militar y de los estados de excepción
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-89-01"></a>
 - **89-01 · Defensa nacional y Fuerzas Armadas en la Constitución** — Explica qué dice la Constitución sobre la defensa y las Fuerzas Armadas. Sirve para ubicar sus funciones y límites.  

@@ -50,7 +50,7 @@ Un hábito útil: cada vez que leas un argumento, subraya la conclusión y pregu
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-04-01"></a>
 - **04-01 · Proposiciones, términos y enunciados normativos** — Distingue proposiciones verdaderas o falsas de enunciados que mandan o prohíben, y enseña a identificar el tipo de frase que se tiene delante. Sirve para no mezclar descripción y mandato.  

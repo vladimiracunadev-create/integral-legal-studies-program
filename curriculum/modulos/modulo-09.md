@@ -50,7 +50,7 @@ Lee las normas constitucionales en su texto vigente y anota la fecha de consulta
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-09-01"></a>
 - **09-01 · Concepto y clases de Constitución** — Define qué es una Constitución y presenta sus clases según distintos criterios (escrita o no escrita, rígida o flexible), para que sepas con qué criterios se la describe y se la compara.  

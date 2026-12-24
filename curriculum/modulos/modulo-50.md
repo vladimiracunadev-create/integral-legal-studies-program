@@ -54,7 +54,7 @@ Los plazos, quórums de votación y montos mínimos se verifican en la norma vig
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-50-01"></a>
 - **50-01 · Derecho de prenda general y preferencias de créditos** — Explica que los bienes del deudor responden por todas sus deudas y cómo se ordena el pago cuando hay varios acreedores con preferencias distintas.  

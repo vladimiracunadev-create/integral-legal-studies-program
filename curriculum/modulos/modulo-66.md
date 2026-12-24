@@ -54,7 +54,7 @@ Otro hábito: nunca atribuyas a un tratado lo que no dice. Cada vez que una clas
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-66-01"></a>
 - **66-01 · Concepto y fundamentos de los derechos humanos** — Explica en lenguaje simple qué son los derechos humanos, en qué se fundan y por qué se dicen universales. Sirve de base para todo el módulo.  

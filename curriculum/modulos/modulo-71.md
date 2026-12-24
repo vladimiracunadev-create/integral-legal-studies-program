@@ -54,7 +54,7 @@ No se citan montos, plazos de aduana ni números de tratados desde la memoria. T
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-71-01"></a>
 - **71-01 · Organización Mundial del Comercio y sus acuerdos** — Explica qué hace esta organización, sus principios básicos y cómo se resuelven diferencias entre países.  

@@ -1,0 +1,24 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Tres preguntas sobre una norma","alt":"Tres columnas que comparan validez, vigencia y eficacia por la pregunta que responden y el problema típico.","columnas":[
+{"t":"Validez","items":["¿Nació bien?","Competencia y procedimiento","Compatibilidad con norma superior","Falla: fue dictada sin atribución"]},
+{"t":"Vigencia","items":["¿Rige en esa fecha?","Publicación e inicio","Derogación total o parcial","Falla: aún no rige o ya cesó"]},
+{"t":"Eficacia","items":["¿Funciona en la práctica?","Cumplimiento y fiscalización","No deroga por sí sola","Falla: casi nadie la cumple"]}]},
+{"tipo":"linea","titulo":"Vida de una ley en el tiempo","alt":"Secuencia desde la discusión de una ley hasta su derogación, pasando por promulgación, publicación, vacancia y vigencia.","hitos":[
+{"t":"Proyecto y discusión","d":"Todavía no obliga."},
+{"t":"Promulgación","d":"Se atestigua su existencia."},
+{"t":"Publicación en el Diario Oficial","d":"Por regla, desde esa fecha obliga."},
+{"t":"Vacancia o vigencia diferida","d":"Si la ley fija otra fecha."},
+{"t":"Vigencia","d":"Se exige su cumplimiento."},
+{"t":"Derogación","d":"Expresa o tácita, total o parcial."}]},
+{"tipo":"flujo","titulo":"Control de tres preguntas","alt":"Flujo de identificación y revisión de validez, vigencia, versión y eficacia antes de concluir.","pasos":[
+{"t":"Identifica la norma","d":"Tipo, número, órgano y fecha."},
+{"t":"Revisa validez","d":"Competencia, procedimiento y jerarquía."},
+{"t":"Revisa vigencia y versión","d":"La que regía cuando ocurrieron los hechos."},
+{"t":"Observa eficacia","d":"Cumplimiento y aplicación reales."},
+{"t":"Concluye","d":"Tres respuestas separadas y lo pendiente."}]},
+{"tipo":"jerarquia","titulo":"La ordenanza de la feria en cuatro etapas","alt":"Cuatro etapas del caso ficticio de una ordenanza de venta de comida: nueva exigencia, vacancia, incumplimiento generalizado y exención posterior.","niveles":[
+{"t":"Nueva exigencia","d":"Se publica la ordenanza que pide permiso."},
+{"t":"Vacancia de noventa días","d":"Aún no puede exigirse lo diferido."},
+{"t":"Incumplimiento general","d":"Vigente, pero poco eficaz."},
+{"t":"Exención posterior","d":"Posible derogación tácita parcial."}]}
+]}

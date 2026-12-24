@@ -54,7 +54,7 @@ Una costumbre que ayuda: pon fecha a cada papel del edificio FICTICIO (permiso, 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-59-01"></a>
 - **59-01 · Ley General de Urbanismo y Construcciones y su ordenanza** — Explica la ley que ordena lo que se puede construir y la ordenanza que la detalla. Sirve para saber en qué texto buscar las normas sobre seguridad, altura o uso antes de tramitar una obra.  

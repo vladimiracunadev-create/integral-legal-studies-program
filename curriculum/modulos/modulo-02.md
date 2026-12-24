@@ -50,7 +50,7 @@ Evita el vicio de memorizar siglos y nombres sin conectarlos. Arma una línea de
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-02-01"></a>
 - **02-01 · El Derecho romano: periodos y fuentes principales** — Recorre los periodos del Derecho romano y sus fuentes principales. Sirve para entender de dónde vienen muchos conceptos y términos latinos que se siguen usando.  

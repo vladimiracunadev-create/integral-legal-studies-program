@@ -50,7 +50,7 @@ Cuida el vocabulario: inaplicar no es derogar, y un control preventivo no es lo 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-11-01"></a>
 - **11-01 · Modelos de control de constitucionalidad** — Compara los modelos de control de constitucionalidad en el mundo y ubica el sistema chileno dentro de ellos.  

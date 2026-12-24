@@ -54,7 +54,7 @@ Las cuotas, vedas, zonas y requisitos se actualizan; se verifican en la fuente o
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-90-01"></a>
 - **90-01 · Convención sobre el Derecho del Mar y zonas marítimas** — Explica cómo se divide el mar en zonas y qué derechos tiene el Estado en cada una. Sirve para ubicar la competencia sobre un hecho en el océano.  

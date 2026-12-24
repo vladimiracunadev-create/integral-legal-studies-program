@@ -54,7 +54,7 @@ Para estudiar cada diligencia, formula tres preguntas: quién la ordena, qué de
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-36-01"></a>
 - **36-01 · Carabineros y Policía de Investigaciones: organización y funciones** — Presenta cómo se organizan las dos policías, qué funciones tiene cada una y cómo se reparten el trabajo con el Ministerio Público. Sirve para saber a qué institución corresponde cada actuación.  

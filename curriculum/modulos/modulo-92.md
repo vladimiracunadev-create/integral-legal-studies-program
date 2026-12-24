@@ -54,7 +54,7 @@ Si se citan datos reales, se verifican en la fuente oficial. La IA no es fuente 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-92-01"></a>
 - **92-01 · Derecho y sociedad: clásicos de la sociología jurídica** — Presenta las ideas de autores clásicos sobre la relación entre Derecho y sociedad. Sirve para tener un marco para leer fenómenos jurídicos.  

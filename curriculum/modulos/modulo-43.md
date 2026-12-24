@@ -54,7 +54,7 @@ Para cada beneficio, completa una ficha con quién lo solicita, quién lo decide
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-43-01"></a>
 - **43-01 · Sistema de responsabilidad penal adolescente: principios** — Explica los principios que guían la justicia penal de adolescentes, como la finalidad de integración social, la privación de libertad como último recurso y las garantías adicionales. Enseña en qué se diferencia del sistema de adultos.  

@@ -54,7 +54,7 @@ Ante cualquier informe, pregúntate dos cosas: qué afirma y qué no puede afirm
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-38-01"></a>
 - **38-01 · Servicio Médico Legal: organización y funciones** — Presenta qué hace el Servicio Médico Legal, cómo se organiza y qué tipos de informes entrega a fiscales y tribunales. Sirve para saber a quién se le pide cada peritaje y qué valor tiene su respuesta.  

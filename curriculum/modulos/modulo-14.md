@@ -50,7 +50,7 @@ Para las clases prácticas sobre inspecciones y reuniones, el módulo enseña co
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-14-01"></a>
 - **14-01 · Potestad sancionadora de la Administración** — Presenta la potestad de la Administración para sancionar y por qué requiere una habilitación legal expresa.  

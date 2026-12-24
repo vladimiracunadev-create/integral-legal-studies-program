@@ -50,7 +50,7 @@ Ten presente que la mediación y la negociación no son atajos para evitar la le
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-28-01"></a>
 - **28-01 · Autocomposición y heterocomposición** — Distingue resolver entre las propias partes de que lo resuelva un tercero. Sirve para ubicar cada mecanismo.  

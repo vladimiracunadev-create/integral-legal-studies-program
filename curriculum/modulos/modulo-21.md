@@ -50,7 +50,7 @@ Ten claro que no todo daño da derecho a indemnización: es necesario probar los
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-21-01"></a>
 - **21-01 · Fundamentos de la responsabilidad civil** — Explica por qué el Derecho exige reparar ciertos daños y cuáles son sus funciones. Sirve para entender las dos grandes vías de responsabilidad.  

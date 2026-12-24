@@ -54,7 +54,7 @@ Para cada tipo societario, completa un cuadro con quiénes son los socios, qué 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-47-01"></a>
 - **47-01 · Contrato de sociedad y personalidad jurídica** — Explica cómo se forma una sociedad por contrato y qué significa que tenga personalidad propia, con bienes, deudas y derechos distintos de los de sus socios.  

@@ -54,7 +54,7 @@ Si se citan reglas sobre honorarios, publicidad o conservación de documentos, s
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-78-01"></a>
 - **78-01 · Modelos de organización de un estudio jurídico** — Compara formas de organizarse, como estudio individual, sociedad de socios o departamento interno.  

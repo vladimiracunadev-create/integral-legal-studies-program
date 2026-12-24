@@ -50,7 +50,7 @@ Los casos son FICTICIOS y no describen hechos reales. Se tratan con la serenidad
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-30-01"></a>
 - **30-01 · Función y fines del derecho penal** — Explica para qué existe el derecho penal y qué fines persigue, y por qué se lo considera la última herramienta del Estado. Sirve para entender por qué no todo conflicto debe terminar en una sanción penal.  

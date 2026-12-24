@@ -54,7 +54,7 @@ Si usas IA para ordenar una cronología, verifica cada fecha contra el documento
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-75-01"></a>
 - **75-01 · Concepto y función de la prueba en el proceso** — Explica para qué sirve la prueba y cómo se relaciona con la decisión del juez.  

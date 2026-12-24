@@ -50,7 +50,7 @@ Cuida el hábito de no «traducir» una expresión latina por lo que crees que s
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-05-01"></a>
 - **05-01 · Características del lenguaje jurídico** — Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.  

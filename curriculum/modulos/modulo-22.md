@@ -50,7 +50,7 @@ Cuida el uso de las palabras: propietario, poseedor y mero tenedor no son lo mis
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-22-01"></a>
 - **22-01 · Derechos reales y derechos personales** — Distingue el poder directo sobre una cosa del derecho a exigir algo a otra persona. Sirve para clasificar derechos y entender sus efectos.  

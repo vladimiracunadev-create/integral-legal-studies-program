@@ -54,7 +54,7 @@ Una forma de ordenarse: para cada grupo, escribe tres líneas, la barrera que en
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-61-01"></a>
 - **61-01 · Derecho a la educación y libertad de enseñanza** — Explica el derecho a aprender y la libertad de elegir y abrir proyectos educativos, y cómo se equilibran cuando chocan.  

@@ -50,7 +50,7 @@ Recuerda que en derecho público la regla de partida es inversa a la de los part
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-13-01"></a>
 - **13-01 · Concepto y fuentes del Derecho administrativo** — Define el Derecho administrativo y explica de dónde provienen sus normas.  

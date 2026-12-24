@@ -50,7 +50,7 @@ Anota siempre en tu esquema los plazos y las notificaciones como parte esencial:
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-26-01"></a>
 - **26-01 · Jurisdicción: concepto, características y límites** — Explica qué es la facultad de resolver conflictos y sus límites. Sirve para distinguir el rol del juez del de otras autoridades.  

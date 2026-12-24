@@ -54,7 +54,7 @@ Ante cada fuente digital que proponga una clase, verifica tres cosas: si hay aut
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-42-01"></a>
 - **42-01 · Delincuencia informática: concepto y clasificación** — Define la delincuencia informática, distingue los delitos cometidos contra sistemas de los cometidos mediante sistemas y ofrece criterios para clasificarlos. Sirve para ordenar los tipos que se estudian después.  

@@ -50,7 +50,7 @@ Piensa el módulo como una pregunta práctica: «si alguien no paga lo que debe,
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-27-01"></a>
 - **27-01 · Procedimiento sumario** — Explica cuándo se usa este procedimiento más breve que el ordinario y cómo se tramita; las reglas vigentes se verifican en la fuente oficial al desarrollar la clase.  

@@ -54,7 +54,7 @@ Dos prácticas ayudan: leer cada cifra preguntando qué mide y qué no mide, y e
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-39-01"></a>
 - **39-01 · Criminología: objeto, método y escuelas** — Explica qué estudia la criminología, con qué métodos lo hace y cuáles son sus escuelas, desde las clásicas hasta las modernas. Sirve para ubicar cada teoría en su época y entender que describe el delito como fenómeno social, no como norma.  

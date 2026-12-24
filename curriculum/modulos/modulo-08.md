@@ -50,7 +50,7 @@ Habitúate a escribir siempre, junto a una norma, su jurisdicción, su fecha de 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-08-01"></a>
 - **08-01 · La Biblioteca del Congreso Nacional y la Ley Chile** — Explica qué ofrece cada servicio y cómo se busca una norma en la base oficial. Sirve para acceder a la fuente y no a una copia.  

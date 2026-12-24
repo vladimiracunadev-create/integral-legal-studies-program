@@ -54,7 +54,7 @@ Si se trabaja con una herramienta de IA para redactar, se declara su uso y se ve
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-73-01"></a>
 - **73-01 · Claridad, precisión y concisión en el lenguaje jurídico** — Explica por qué la claridad, la precisión y la brevedad son virtudes y cómo se logran con frases cortas y palabras exactas.  

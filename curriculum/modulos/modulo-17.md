@@ -50,7 +50,7 @@ Haz el hábito de separar tres cosas que se confunden: la persona (quién), el b
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-17-01"></a>
 - **17-01 · El Código Civil chileno: estructura y principios** — Presenta cómo está organizado el Código Civil y qué ideas lo inspiran. Sirve para ubicar rápidamente dónde buscar cada materia.  

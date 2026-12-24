@@ -54,7 +54,7 @@ Los requisitos de acceso, plazos de carrera, calificaciones y causales de remoci
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-76-01"></a>
 - **76-01 · La abogacía: acceso, título y habilitación** — Explica cómo se obtiene el título de abogado y qué requisitos se exigen para ejercer.  

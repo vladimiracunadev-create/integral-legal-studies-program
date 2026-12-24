@@ -54,7 +54,7 @@ Ningún caso usa personas ni expedientes reales; todos son FICTICIOS. Las reglas
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-82-01"></a>
 - **82-01 · Metodología de la clínica jurídica** — Explica cómo funciona una clínica jurídica y qué se aprende al trabajar con casos simulados.  

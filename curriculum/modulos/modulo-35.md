@@ -54,7 +54,7 @@ Un buen hábito es estudiar cada rol con tres preguntas: qué puede hacer, qué 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-35-01"></a>
 - **35-01 · Organización y autonomía del Ministerio Público** — Explica cómo está organizado el Ministerio Público y por qué es un organismo autónomo, distinto del Poder Judicial y del Gobierno. Sirve para entender de quién depende cada decisión de investigar.  

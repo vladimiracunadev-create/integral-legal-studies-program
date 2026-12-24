@@ -54,7 +54,7 @@ Al leer cada caso FICTICIO de atención de salud, separa tres planos: qué ocurr
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-60-01"></a>
 - **60-01 · Derecho a la salud en la Constitución y sistema público y privado** — Explica cómo la Constitución reconoce el derecho a la salud y cómo conviven un sistema público y uno privado, y qué puede exigir la persona en cada uno. Sirve de mapa para el resto del módulo.  

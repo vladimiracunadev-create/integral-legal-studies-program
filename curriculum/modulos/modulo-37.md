@@ -54,7 +54,7 @@ Para cada tipo de evidencia, completa una ficha con cuatro datos: cómo se encue
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-37-01"></a>
 - **37-01 · Fundamentos de la criminalística y principio de intercambio** — Explica la idea de que todo contacto deja rastros y cómo ese principio sostiene el trabajo de la criminalística. Enseña a distinguir entre el rastro, la evidencia y la conclusión que un perito puede sacar de ella.  

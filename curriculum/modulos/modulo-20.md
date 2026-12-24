@@ -50,7 +50,7 @@ Un hábito útil: lee cualquier contrato FICTICIO que se te entregue con tres co
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-20-01"></a>
 - **20-01 · Concepto y clasificación de los contratos** — Presenta qué es un contrato y cómo se clasifican. Sirve como mapa para ubicar cada figura posterior.  

@@ -54,7 +54,7 @@ Advertencia ética: preparar a un testigo es explicarle el procedimiento y ayuda
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-74-01"></a>
 - **74-01 · Fundamentos de la oratoria forense** — Explica qué es la oratoria forense y qué la diferencia de un discurso común.  

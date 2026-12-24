@@ -54,7 +54,7 @@ Un hábito que rinde: ante cada recurso, responde quién es el dueño, quién ot
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-58-01"></a>
 - **58-01 · Bienes nacionales de uso público y dominio del Estado sobre recursos naturales** — Enseña qué son los bienes nacionales de uso público y qué significa que el Estado tenga dominio sobre ciertos recursos, como el agua o los minerales. Es la base para entender por qué los particulares reciben derechos de uso o de explotación y no la propiedad del recurso.  

@@ -54,7 +54,7 @@ Para estudiar este módulo, antes de cada tema escribe en una línea qué derech
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-44-01"></a>
 - **44-01 · Principios del derecho del trabajo y fuentes laborales** — Explica por qué el Derecho laboral protege a la parte más débil del contrato y qué ideas, como los derechos irrenunciables, lo distinguen del Derecho civil. Sirve para entender el sentido de todas las reglas siguientes.  

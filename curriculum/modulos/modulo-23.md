@@ -50,7 +50,7 @@ Anota siempre, para cada institución, qué objetivo protege (la familia, los hi
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-23-01"></a>
 - **23-01 · Principios y fuentes del Derecho de familia** — Explica cómo el Derecho entiende la familia y qué principios la guían. Se indican las fuentes que se consultan y verifican en la fuente oficial.  

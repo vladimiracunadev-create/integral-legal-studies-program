@@ -50,7 +50,7 @@ Ten claro que el módulo explica el sistema de protección, no sustituye la inte
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-24-01"></a>
 - **24-01 · Convención sobre los Derechos del Niño** — Presenta este tratado y sus principios centrales. Sirve para entender la base de las normas nacionales sobre infancia.  

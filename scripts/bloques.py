@@ -113,8 +113,12 @@ def pagina(b, d, filas, mods_info):
     a(f"**{ant} · [📚 Todos los bloques](../README.md) · [🏠 README principal](../../../README.md) · {sig}**\n")
     a("**Saltar a un módulo:** " + " · ".join(f"[{n:02d}](../../modulos/modulo-{n:02d}.md)" for n in mods) + "\n")
     a(f"![Mapa de los módulos del bloque {L}](../../../assets/bloques/{L}-mapa.svg)\n")
-    a(f"> **Estado.** Este bloque reúne {len(mods)} módulos y {total} clases. Las clases están **planificadas**: el temario y esta guía explican qué se estudiará, "
-      "pero los textos de las clases aún no están escritos. Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.\n")
+    import clases as redactadas
+    hechas = sum(1 for f in redactadas.escritas() if f["modulo"] in mods)
+    estado = (f"**{hechas} de {total}** clases ya están redactadas (borrador con apoyo de IA, sin revisión experta); las demás están planificadas" if hechas
+              else "Las clases están **planificadas**: el temario y esta guía explican qué se estudiará, pero sus textos aún no están escritos")
+    a(f"> **Estado.** Este bloque reúne {len(mods)} módulos y {total} clases. {estado}. "
+      "Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.\n")
     a("## De qué trata\n")
     a(_parrafos(d["de_que_trata"]) + "\n")
     a("## Por qué está en ese lugar de la ruta\n")
@@ -296,7 +300,9 @@ def explicacion_modulo(n, clases):
             sig = f"[{nc} →](modulo-{n+1:02d}.md#clase-{nc})"
         else:
             sig = "última clase ⛔"
-        lineas.append(f"<a id=\"clase-{k['clase']}\"></a>\n- **{k['clase']} · {k['titulo']}** — {txt}  \n  <sub>{ant} · [⬆ Módulo {n:02d}](modulo-{n:02d}.md) · [📘 Bloque {letra}](../bloques/{letra}/README.md) · {sig}</sub>")
+        import clases as redactadas
+        titulo_c = f"[{k['titulo']} 📄](../clases/{n:02d}/{k['clase']}.md)" if redactadas.ruta_clase(k["clase"]).is_file() else k["titulo"]
+        lineas.append(f"<a id=\"clase-{k['clase']}\"></a>\n- **{k['clase']} · {titulo_c}** — {txt}  \n  <sub>{ant} · [⬆ Módulo {n:02d}](modulo-{n:02d}.md) · [📘 Bloque {letra}](../bloques/{letra}/README.md) · {sig}</sub>")
     return e["resumen"], "\n".join(lineas), letra
 
 
@@ -329,7 +335,7 @@ def texto_modulo(n, clases):
         a("## 🧰 Antes de empezar\n")
         a(_parrafos(d["antes_de_empezar"]) + "\n")
     a("## 🔎 Clase por clase\n")
-    a("Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.\n")
+    a("Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.\n")
     a(porclase + "\n")
     if d:
         a("## 💡 Conceptos clave\n")

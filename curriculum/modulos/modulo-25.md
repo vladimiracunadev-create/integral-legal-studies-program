@@ -50,7 +50,7 @@ Cuida el tono: se trata de un tema sensible que involucra duelo y conflictos fam
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-25-01"></a>
 - **25-01 · Concepto de sucesión por causa de muerte** — Explica cómo los bienes de una persona pasan a otras al morir. Sirve para ubicar la materia dentro del derecho civil.  

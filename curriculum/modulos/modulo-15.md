@@ -50,7 +50,7 @@ Cuida la ética desde el principio: se estudia la probidad para cumplirla, y los
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-15-01"></a>
 - **15-01 · Principios de la contratación pública** — Presenta los principios que guían los contratos del Estado, como libre concurrencia, transparencia y estricta sujeción a las bases.  

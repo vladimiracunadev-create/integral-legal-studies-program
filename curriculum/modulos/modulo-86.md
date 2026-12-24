@@ -54,7 +54,7 @@ Las reglas sobre medidas de protección, tipos penales y reconocimiento legal se
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-86-01"></a>
 - **86-01 · Igualdad formal, sustantiva y no discriminación** — Distingue la igualdad ante la ley de la igualdad real y explica qué es discriminar. Sirve para reconocer cuándo una diferencia de trato es justificada.  

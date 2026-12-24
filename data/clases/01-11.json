@@ -1,0 +1,21 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Cuatro tipos de norma","alt":"Comparación de las normas imperativas y prohibitivas, permisivas y supletorias según su señal, la libertad que dejan y la consecuencia.","columnas":[
+{"t":"Manda o prohíbe","items":["Señal: deberá, se prohíbe","No admite pacto en contrario","Sanción o nulidad si se infringe"]},
+{"t":"Permite","items":["Señal: podrá, es lícito","Se usa o no se usa","Crea deber de no impedirlo"]},
+{"t":"Suple","items":["Señal: salvo pacto en contrario","Cede ante acuerdo válido","Solo rige si hay silencio"]}]},
+{"tipo":"flujo","titulo":"Preguntas para clasificar","alt":"Cuatro preguntas en cadena para clasificar una norma: si se puede hacer de alguna forma, si ordena, si concede facultad y si cede ante pacto.","pasos":[
+{"t":"¿Hay alguna forma lícita de hacerlo?","d":"Si no la hay, es prohibitiva."},
+{"t":"¿Exige conducta o forma?","d":"Si se puede cumpliendo requisitos, es imperativa."},
+{"t":"¿Concede una facultad?","d":"Si se puede usar o no, es permisiva."},
+{"t":"¿Cede ante el acuerdo de las partes?","d":"Si solo llena el silencio, es supletoria."}]},
+{"tipo":"jerarquia","titulo":"Qué puede y qué no puede pactarse","alt":"Niveles de disponibilidad: Constitución y orden público arriba, leyes imperativas y prohibitivas, pactos válidos y reglas supletorias abajo.","niveles":[
+{"t":"Constitución y orden público","d":"Ningún acuerdo los cruza."},
+{"t":"Leyes imperativas y prohibitivas","d":"El pacto no las desplaza."},
+{"t":"Pacto válido entre las partes","d":"Regula lo disponible."},
+{"t":"Regla supletoria","d":"Llena lo que nadie regulo."}]},
+{"tipo":"linea","titulo":"El taller de cerámica en cuatro etapas","alt":"Secuencia de cuatro cláusulas ficticias del taller: permiso de usar el horno, deber de limpiarlo, reparto supletorio de gastos y renuncia amplia.","hitos":[
+{"t":"Etapa 1: uso del horno","d":"Facultad de usarlo dos veces por semana."},
+{"t":"Etapa 2: limpieza","d":"Deber para quien usa."},
+{"t":"Etapa 3: gastos","d":"Partes iguales salvo otro acuerdo."},
+{"t":"Etapa 4: renuncia amplia","d":"Límites del artículo 12 y del orden público."}]}
+]}

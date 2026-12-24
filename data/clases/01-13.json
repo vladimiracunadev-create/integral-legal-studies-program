@@ -1,0 +1,23 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Los cuatro elementos de interpretación","alt":"El texto legal al centro y cuatro ramas: gramatical, lógico, histórico y sistemático, cada una con su pregunta.","centro":"Texto vigente","detalle":"Arts. 19 a 24 del Código Civil","ramas":[
+{"t":"Gramatical","d":"Qué dicen las palabras y su sintaxis (arts. 20 y 21)."},
+{"t":"Lógico","d":"Qué finalidad y coherencia tiene la regla."},
+{"t":"Histórico","d":"Cómo se formó, con historia fidedigna (art. 19)."},
+{"t":"Sistemático","d":"Cómo encaja en el conjunto (art. 22)."}]},
+{"tipo":"comparacion","titulo":"Núcleo y penumbra de una palabra","alt":"Tres columnas que ordenan casos de la prohibición de vehículos: claros dentro, dudosos y claros fuera.","columnas":[
+{"t":"Claramente dentro","items":["Camión","Automóvil","Motocicleta"]},
+{"t":"Penumbra","items":["Bicicleta asistida","Silla de ruedas eléctrica","Monopatín con motor"]},
+{"t":"Claramente fuera","items":["Peatón","Persona con bastón","Coche de muñecas"]}]},
+{"tipo":"flujo","titulo":"Flujo para interpretar","alt":"Pasos para interpretar un texto desde fijar la versión vigente hasta declarar lo pendiente.","pasos":[
+{"t":"Fija texto y definiciones","d":"Versión vigente y palabras definidas."},
+{"t":"Lee gramaticalmente","d":"Localiza la duda exacta."},
+{"t":"Finalidad y contexto","d":"Coherencia, absurdo y otras leyes."},
+{"t":"Historia fidedigna","d":"Solo si persiste la oscuridad."},
+{"t":"Lectura rival","d":"Escribe la contraria y responde."},
+{"t":"Concluye y declara","d":"Separa lo verificado de lo pendiente."}]},
+{"tipo":"linea","titulo":"El caso de la sede por etapas","alt":"Cuatro hitos del caso ficticio de la sede vecinal: tenor, contexto, definición e historia.","hitos":[
+{"t":"Etapa 1: tenor","d":"Reuniones familiares no incluye vender ropa."},
+{"t":"Etapa 2: contexto","d":"Otro artículo abre actividades comunitarias."},
+{"t":"Etapa 3: definición","d":"Socio es quien está inscrito y al día."},
+{"t":"Etapa 4: historia","d":"Las actas muestran que se amplió la redacción."}]}
+]}

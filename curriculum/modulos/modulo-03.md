@@ -50,7 +50,7 @@ Cuidado con dos hábitos: citar autores de memoria sin entender qué defendían,
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-03-01"></a>
 - **03-01 · Iusnaturalismo clásico y moderno** — Presenta la idea de que existe un orden de justicia anterior a la ley y cómo se ha defendido en sus versiones clásica y moderna. Sirve para entender los debates sobre derechos humanos.  

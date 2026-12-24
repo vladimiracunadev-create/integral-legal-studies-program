@@ -54,7 +54,7 @@ Se citan los códigos y las reglas por su nombre; el contenido exacto de deberes
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-77-01"></a>
 - **77-01 · Fundamentos filosóficos de la ética profesional** — Presenta las ideas filosóficas que sustentan la ética profesional y por qué importa para quien ejerce el Derecho.  

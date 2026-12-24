@@ -54,7 +54,7 @@ Un hábito que rinde: ante cada instrumento ambiental, anota quién lo dicta, a 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-57-01"></a>
 - **57-01 · Constitución y derecho a vivir en un medio ambiente libre de contaminación** — Explica cómo la Constitución reconoce el derecho a vivir en un medio ambiente libre de contaminación y qué deber le impone al Estado de tutelarlo. Enseña también qué vía judicial permite reclamarlo, que se verifica en la fuente oficial.  

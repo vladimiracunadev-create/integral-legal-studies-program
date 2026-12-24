@@ -54,7 +54,7 @@ Un hábito útil es dibujar la línea del tiempo de un caso FICTICIO a medida qu
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-33-01"></a>
 - **33-01 · Evolución del proceso penal chileno y la reforma procesal** — Recorre cómo se pasó de un proceso escrito y reservado a uno oral y público, y qué problemas buscó resolver esa reforma. Sirve para entender por qué las reglas actuales son como son.  

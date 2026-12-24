@@ -54,7 +54,7 @@ Las normas financieras cambian con frecuencia y cada reguladora publica sus crit
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-54-01"></a>
 - **54-01 · Sistema financiero chileno y sus reguladores** — Presenta los actores del sistema financiero, como bancos, aseguradoras y bolsas, y qué autoridad supervisa a cada uno.  

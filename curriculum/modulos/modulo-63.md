@@ -56,7 +56,7 @@ Para ordenar cada conflicto FICTICIO, responde cuatro preguntas: quién habla, q
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-63-01"></a>
 - **63-01 · Ley General de Telecomunicaciones y Subsecretaría de Telecomunicaciones** — Presenta la ley que ordena el sector de las telecomunicaciones y qué hace la Subsecretaría que lo dirige. Sirve para ubicar quién regula la telefonía, internet y la radio.  

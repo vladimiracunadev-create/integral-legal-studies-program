@@ -54,7 +54,7 @@ Ante cada delito económico, pregunta qué regulación sectorial lo explica, qui
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-41-01"></a>
 - **41-01 · Concepto y bien jurídico del derecho penal económico** — Explica qué es el derecho penal económico y qué interés colectivo protege, como la confianza en el mercado o el orden económico. Enseña a distinguirlo del derecho penal común, cuyas víctimas suelen ser personas concretas.  

@@ -50,7 +50,7 @@ Mantén una disciplina de verificación: los aranceles, requisitos y procedimien
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-29-01"></a>
 - **29-01 · Fe pública y su fundamento** — Explica por qué el Derecho da especial valor a ciertos documentos y por qué sirven.  

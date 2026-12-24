@@ -54,7 +54,7 @@ Todas las cifras de ejemplo son FICTICIAS. Cuando se mencionen estadísticas ofi
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-93-01"></a>
 - **93-01 · Probabilidad básica: eventos, espacio muestral y reglas** — Explica qué es un evento, un espacio muestral y las reglas elementales de probabilidad. Se usan monedas y dados antes de pasar a ejemplos FICTICIOS.  

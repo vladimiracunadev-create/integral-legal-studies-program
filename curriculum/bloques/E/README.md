@@ -20,7 +20,7 @@
 
 ![Mapa de los módulos del bloque E](../../../assets/bloques/E-mapa.svg)
 
-> **Estado.** Este bloque reúne 13 módulos y 271 clases. Las clases están **planificadas**: el temario y esta guía explican qué se estudiará, pero los textos de las clases aún no están escritos. Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.
+> **Estado.** Este bloque reúne 13 módulos y 271 clases. Las clases están **planificadas**: el temario y esta guía explican qué se estudiará, pero sus textos aún no están escritos. Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.
 
 ## De qué trata
 

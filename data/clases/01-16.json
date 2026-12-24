@@ -1,0 +1,24 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Tipos de vacío","alt":"La idea de vacío al centro y cuatro tipos: normativo, de colisión, técnico y axiológico.","centro":"Vacío en el ordenamiento","detalle":"Diagnostica antes de actuar","ramas":[
+{"t":"Normativo","d":"Ninguna regla cubre el caso."},
+{"t":"De colisión","d":"Dos reglas chocan sin preferencia clara."},
+{"t":"Técnico","d":"Falta un detalle para aplicar la regla."},
+{"t":"Axiológico","d":"Hay regla pero parece injusta; es discutido."}]},
+{"tipo":"flujo","titulo":"La analogía paso a paso","alt":"Cinco pasos de un razonamiento analógico desde la regla base hasta la conclusión.","pasos":[
+{"t":"Regla base","d":"Los perros deben ir con correa."},
+{"t":"Razón de la regla","d":"Evitar mordeduras y sustos."},
+{"t":"Caso nuevo","d":"Un hurón suelto."},
+{"t":"Comparación","d":"¿Comparte la razón? ¿Hay diferencias o prohibición de extender?"},
+{"t":"Conclusión","d":"Extender o no, con la lectura contraria."}]},
+{"tipo":"jerarquia","titulo":"Orden razonable ante un vacío","alt":"Escalones: interpretar, descartar silencio deliberado, analogía, principios y equidad.","niveles":[
+{"t":"Interpretar la regla existente","d":"Quizá ya cubre el caso."},
+{"t":"Descartar silencio deliberado","d":"Y materias sin extensión."},
+{"t":"Analogía","d":"Misma razón, sin prohibición."},
+{"t":"Principios generales","d":"Apoyados en normas."},
+{"t":"Equidad","d":"Espíritu general y justicia del caso."}]},
+{"tipo":"linea","titulo":"El caso del patio en cuatro etapas","alt":"Cuatro etapas ficticias: pelota de básquetbol, globo, sanción y actas.","hitos":[
+{"t":"Etapa 1: básquetbol","d":"Comparte la razón de evitar golpes."},
+{"t":"Etapa 2: globo","d":"No comparte la razón."},
+{"t":"Etapa 3: sanción","d":"No se extiende por parecido."},
+{"t":"Etapa 4: actas","d":"La historia puede mostrar exclusión deliberada."}]}
+]}

@@ -54,7 +54,7 @@ Los hábitos que más ayudan son tres. Escribir cada pregunta de práctica en fo
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-34-01"></a>
 - **34-01 · Teoría del caso y estrategia de litigación** — Enseña a construir una versión de los hechos que sea coherente con la prueba y con el Derecho, y a ordenar el trabajo para presentarla. Se practica con un caso FICTICIO para que la estrategia nazca de la teoría.  

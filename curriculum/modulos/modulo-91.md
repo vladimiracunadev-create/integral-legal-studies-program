@@ -54,7 +54,7 @@ Si se mencionan normas o políticas chilenas reales, sus datos se verifican en l
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-91-01"></a>
 - **91-01 · Fundamentos del análisis económico del Derecho** — Presenta qué estudia esta disciplina y cómo se puede usar para entender normas. Sirve como introducción al método.  

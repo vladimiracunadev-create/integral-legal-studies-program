@@ -54,7 +54,7 @@ Los plazos de reclamación, las reglas de financiamiento y los umbrales cambian 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-84-01"></a>
 - **84-01 · Sufragio, padrón y principios del derecho electoral** — Explica qué es el sufragio, qué es el padrón y qué principios guían el derecho electoral. Sirve para comprender las bases de cualquier elección.  

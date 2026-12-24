@@ -88,6 +88,8 @@ def validar_datos(err, mods):
     import bloques
     bloques.validar(err)
     bloques.validar_modulos(err)
+    import clases
+    clases.validar(err)
     codigos = {f["clase"] for f in c.leer_plan()}
     for k, v in c.leer_estados().items():
         if v not in c.ESTADOS or k not in codigos:
@@ -148,7 +150,7 @@ def validar_enlaces(err):
     patron = re.compile(r"\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
     for p in sorted(R.rglob("*.md")):
         rel = p.relative_to(R)
-        if ".git" in rel.parts or "dist" in rel.parts:
+        if {".git", ".revision", "dist"} & set(rel.parts):
             continue
         texto = re.sub(r"```.*?```", "", p.read_text(encoding="utf-8"), flags=re.S)
         for m in patron.finditer(texto):

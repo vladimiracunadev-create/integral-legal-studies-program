@@ -54,7 +54,7 @@ Para cada figura (colaboración eficaz, decomiso, protección de testigos), regi
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-40-01"></a>
 - **40-01 · Concepto y características del crimen organizado** — Explica qué distingue a una organización criminal de un delito cometido en grupo: estructura, permanencia, finalidad económica y capacidad de ocultamiento. Sirve para entender por qué estos casos exigen herramientas especiales.  

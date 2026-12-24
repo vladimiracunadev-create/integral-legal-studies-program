@@ -56,7 +56,7 @@ Para cada creación FICTICIA arma una tabla de cuatro columnas: titular, duraci�
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-62-01"></a>
 - **62-01 · Fundamentos de la propiedad intelectual e industrial** — Distingue el derecho de autor de la propiedad industrial: qué protege cada uno, cómo nacen y por qué una misma creación puede tocar ambos.  

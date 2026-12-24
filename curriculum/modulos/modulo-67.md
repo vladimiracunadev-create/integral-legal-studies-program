@@ -54,7 +54,7 @@ No se citan aquí artículos ni sentencias concretas desde la memoria. Cada vez 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-67-01"></a>
 - **67-01 · Organización de los Estados Americanos y su sistema de protección** — Explica qué es la organización regional y cómo se organiza su sistema de protección de derechos. Sirve para ubicar a la Comisión y a la Corte dentro de ella.  

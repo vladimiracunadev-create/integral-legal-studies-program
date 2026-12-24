@@ -54,7 +54,7 @@ Para cada impuesto, contesta cuatro preguntas: qué grava, quién lo paga, cómo
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-51-01"></a>
 - **51-01 · Principios constitucionales de la tributación** — Presenta los principios que limitan el poder de cobrar impuestos, como la legalidad y la igualdad, y qué ocurre cuando una norma los desconoce.  

@@ -50,7 +50,7 @@ Cuando una clase mencione una garantía concreta, el plazo, el tribunal competen
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-10-01"></a>
 - **10-01 · Teoría general de los derechos fundamentales** — Presenta qué es un derecho fundamental, cómo se clasifican y cuál es su función, como marco para estudiar los derechos uno por uno.  

@@ -54,7 +54,7 @@ Los requisitos exactos de constitución, registro, beneficios tributarios y plaz
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-88-01"></a>
 - **88-01 · Personas jurídicas sin fines de lucro: concepto y clasificación** — Distingue las clases de personas jurídicas sin fines de lucro y sus rasgos comunes. Sirve para elegir la figura que mejor calza con un proyecto.  

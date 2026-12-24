@@ -1,0 +1,23 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Tres efectos de la ley en el tiempo","alt":"Tres columnas que comparan efecto retroactivo, inmediato y ultraactivo.","columnas":[
+{"t":"Retroactivo","items":["Mira hechos anteriores","Cambia sus consecuencias","Es excepcional"]},
+{"t":"Inmediato","items":["Rige desde la vigencia","Alcanza situaciones en curso","Se modula con transitorias"]},
+{"t":"Ultraactivo","items":["La ley antigua sobrevive","Gobierna lo nacido bajo ella","Protege la confianza"]}]},
+{"tipo":"linea","titulo":"Línea de tiempo del local de comida","alt":"Hitos ficticios: autorización, publicación, vigencia y fin del plazo transitorio.","hitos":[
+{"t":"2019: autorización del local","d":"Regulación vigente entonces."},
+{"t":"Marzo 2025: se publica la ley","d":"Aún no rige lo diferido."},
+{"t":"Septiembre 2025: comienza a regir","d":"Corre el plazo transitorio de un año."},
+{"t":"Septiembre 2026: vence el plazo","d":"El incumplimiento puede sancionarse."}]},
+{"tipo":"flujo","titulo":"Determinar la ley aplicable","alt":"Flujo desde dibujar los hechos hasta declarar lo pendiente.","pasos":[
+{"t":"Dibuja hechos y fechas","d":"Incluye publicación y vigencia."},
+{"t":"Lee las transitorias","d":"Respuesta específica del legislador."},
+{"t":"Clasifica el asunto","d":"Penal o civil; acto terminado o en curso."},
+{"t":"Aplica el art. 9 o el 18","d":"Irretroactividad o ley penal favorable."},
+{"t":"Revisa lo ejecutoriado","d":"Sentencias y derechos adquiridos."},
+{"t":"Declara lo pendiente","d":"Sin fechas ciertas no hay conclusión firme."}]},
+{"tipo":"jerarquia","titulo":"La concesión de quioscos por etapas","alt":"Cuatro cambios sucesivos de un caso ficticio de concesión municipal.","niveles":[
+{"t":"Estándar de higiene nuevo","d":"Rige hacia adelante."},
+{"t":"Transitoria de seis meses","d":"Modula la exigencia."},
+{"t":"Reducción de plazo","d":"Toca un posible derecho incorporado."},
+{"t":"Ley interpretativa tras fallo","d":"No afecta la sentencia ejecutoriada."}]}
+]}

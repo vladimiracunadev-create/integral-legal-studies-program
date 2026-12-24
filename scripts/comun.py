@@ -94,7 +94,10 @@ def leer_rutas():
 
 def leer_estados():
     p = RAIZ / "curriculum" / "estado.json"
-    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+    estados = {f.stem: "borrador" for f in (RAIZ / "curriculum" / "clases").rglob("*.md")}
+    if p.exists():
+        estados.update(json.loads(p.read_text(encoding="utf-8")))
+    return estados
 
 
 def estado_de(clase: str, estados=None):

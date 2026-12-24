@@ -50,7 +50,7 @@ Presta atención a las palabras exactas: «existencia» y «validez» no son lo 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-18-01"></a>
 - **18-01 · Hecho jurídico y acto jurídico: concepto y clasificación** — Distingue los hechos que producen efectos jurídicos de los actos hechos con intención de producirlos. Sirve para fijar el vocabulario del módulo.  

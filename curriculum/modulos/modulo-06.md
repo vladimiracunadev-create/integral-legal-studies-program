@@ -50,7 +50,7 @@ Prepárate para probar métodos y quedarte con los que te sirvan; no todas las t
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-06-01"></a>
 - **06-01 · Cómo se estructura un texto jurídico: ley, sentencia y manual** — Explica cómo se organizan una ley, una sentencia y un manual, y qué busca el lector en cada uno. Sirve para no leer los tres de la misma forma.  

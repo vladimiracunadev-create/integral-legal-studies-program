@@ -50,7 +50,7 @@ Adopta desde el comienzo el hábito de registrar, junto a cada dato, de dónde s
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-07-01"></a>
 - **07-01 · Qué es la investigación jurídica y sus tipos** — Presenta qué significa investigar en Derecho y distingue la investigación dogmática, la empírica y la comparada. Sirve para elegir el tipo de trabajo que se necesita.  

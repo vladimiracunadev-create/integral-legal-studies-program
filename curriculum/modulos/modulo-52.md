@@ -54,7 +54,7 @@ Un recurso práctico es llevar un calendario FICTICIO de plazos para cada etapa 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-52-01"></a>
 - **52-01 · Fiscalización y proceso de auditoría tributaria** — Explica cómo se desarrolla una auditoría, qué antecedentes se piden y qué derechos tiene la persona fiscalizada.  

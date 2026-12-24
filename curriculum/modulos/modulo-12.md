@@ -50,7 +50,7 @@ Ten un esquema simple a mano con los tres poderes y sus relaciones. Cuando se me
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-12-01"></a>
 - **12-01 · Separación de funciones y órganos del Estado** — Explica cómo se reparten las funciones de gobernar, legislar y juzgar y qué es un órgano del Estado.  

@@ -50,7 +50,7 @@ Mantén una distinción desde el comienzo: información pública no es lo mismo 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-16-01"></a>
 - **16-01 · Principio de transparencia y publicidad** — Explica el principio de transparencia y publicidad de los actos del Estado y su fundamento.  

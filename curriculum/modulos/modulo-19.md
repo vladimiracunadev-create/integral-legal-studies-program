@@ -50,7 +50,7 @@ Cuida el vocabulario: «cumplir», «extinguir» y «incumplir» tienen signific
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-19-01"></a>
 - **19-01 · Concepto y elementos de la obligación** — Explica qué es una obligación y quiénes intervienen en ella. Se ilustra con una deuda FICTICIA entre dos personas.  

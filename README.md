@@ -105,7 +105,7 @@ flowchart LR
 <!-- modulos:inicio -->
 | # | Módulo | Bloque | Clases | Cobertura |
 |:-:|---|:-:|:-:|---|
-| 01 | [Introducción al Derecho y pensamiento jurídico](curriculum/modulos/modulo-01.md) | A | 24 | 0/24 en redacción o más |
+| 01 | [Introducción al Derecho y pensamiento jurídico](curriculum/modulos/modulo-01.md) | A | 24 | 24/24 en redacción o más |
 | 02 | [Historia del Derecho](curriculum/modulos/modulo-02.md) | A | 13 | 0/13 en redacción o más |
 | 03 | [Filosofía y teoría del Derecho](curriculum/modulos/modulo-03.md) | A | 15 | 0/15 en redacción o más |
 | 04 | [Lógica, argumentación y falacias](curriculum/modulos/modulo-04.md) | A | 16 | 0/16 en redacción o más |
@@ -378,7 +378,7 @@ Ver [INSTALL.md](INSTALL.md), [arquitectura](docs/ARQUITECTURA.md) y [AGENTS.md]
 - 🚫 asesoría jurídica ni un servicio que atienda casos reales;
 - 🚫 un repositorio de normas o fallos: se remite a la fuente oficial;
 - 🚫 un chatbot ni software de IA: la IA nunca es fuente;
-- 🚫 material revisado por pares: las clases están **planificadas** y aún no las ha revisado una persona experta.
+- 🚫 material revisado por pares: ninguna clase la ha revisado aún una persona experta; las redactadas son borradores hechos con apoyo de IA.
 
 </td>
 </tr>

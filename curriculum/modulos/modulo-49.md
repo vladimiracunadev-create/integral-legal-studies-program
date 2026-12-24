@@ -54,7 +54,7 @@ Un hábito que ayuda es preguntar, ante cada documento, quién cede control, qui
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-49-01"></a>
 - **49-01 · Elección de vehículo jurídico para emprender** — Compara las formas jurídicas posibles para un emprendimiento y muestra cómo cambian la responsabilidad, la entrada de inversionistas y la administración.  

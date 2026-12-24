@@ -50,7 +50,7 @@ Las penas concretas, sus rangos y los plazos de prescripción se verifican en la
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-31-01"></a>
 - **31-01 · Teorías de la pena y fines de la sanción** — Compara las teorías que justifican la pena, como retribución, prevención y reinserción, y qué fines se atribuyen hoy a la sanción. Sirve para entender qué se busca con cada pena y cómo criticarla.  

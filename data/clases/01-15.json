@@ -1,0 +1,22 @@
+{"figuras":[
+{"tipo":"jerarquia","titulo":"Alcance del artículo 15 del Código Civil","alt":"Niveles de condiciones para que la ley chilena acompañe a un chileno en el extranjero: sujeto, materia, requisito de efecto y destinatarios familiares.","niveles":[
+{"t":"Sujeto: chilenos en el extranjero","d":"Aunque residan o tengan domicilio fuera."},
+{"t":"Estado y capacidad","d":"Para actos que hayan de tener efecto en Chile."},
+{"t":"Relaciones de familia","d":"Obligaciones y derechos que de ellas nacen."},
+{"t":"Límite","d":"En familia, solo frente a cónyuges y parientes chilenos."}]},
+{"tipo":"comparacion","titulo":"Forma y autenticidad de un instrumento","alt":"Dos columnas que separan la forma del instrumento público y la prueba de su autenticidad.","columnas":[
+{"t":"Forma","items":["Ley del país de otorgamiento","Solemnidades exigidas allí","No depende de la forma chilena"]},
+{"t":"Autenticidad","items":["Que venga de quien dice","Se prueba con reglas procesales chilenas","Legalización o apostilla por verificar"]}]},
+{"tipo":"flujo","titulo":"Ante un caso con elemento extranjero","alt":"Flujo que va desde separar el caso en piezas hasta declarar lo pendiente.","pasos":[
+{"t":"Separa las piezas","d":"Persona, familia, bienes, contrato, documentos."},
+{"t":"Fija el punto de conexión","d":"Territorio, nacionalidad, ubicación o lugar de cumplimiento."},
+{"t":"Aplica arts. 14 a 17","d":"Cada pieza con su regla."},
+{"t":"Revisa tratados","d":"Y leyes especiales."},
+{"t":"Distingue ley, tribunal y reconocimiento","d":"Son tres preguntas diferentes."},
+{"t":"Declara pendientes","d":"Derecho extranjero sin verificar no se afirma."}]},
+{"tipo":"linea","titulo":"El caso del velero en cuatro etapas","alt":"Cuatro etapas ficticias del velero y el artículo que entra en cada una.","hitos":[
+{"t":"Etapa 1: nave en Puerto Montt","d":"Bien situado en Chile, art. 16."},
+{"t":"Etapa 2: venta firmada fuera","d":"Efectos según ley chilena, art. 16."},
+{"t":"Etapa 3: capacidad del vendedor","d":"Chileno con efecto en Chile, art. 15 N° 1."},
+{"t":"Etapa 4: instrumento extranjero","d":"Forma y autenticidad, art. 17."}]}
+]}

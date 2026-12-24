@@ -50,7 +50,7 @@ Mantén un tono sobrio. Algunos temas (delitos sexuales, violencia, aborto) son 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-32-01"></a>
 - **32-01 · Delitos contra la vida: homicidio simple y calificado** — Estudia el homicidio simple y las formas calificadas, y qué circunstancias hacen más grave quitar la vida a otra persona. Sirve para distinguir el homicidio de otros delitos contra la vida.  

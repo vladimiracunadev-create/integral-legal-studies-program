@@ -54,7 +54,7 @@ Las atribuciones concretas, los plazos y las reglas de seguros y reconstrucción
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-94-01"></a>
 - **94-01 · Sistema nacional de protección civil y gestión del riesgo** — Explica cómo se organiza el país para prevenir y enfrentar desastres. Sirve para ubicar funciones y coordinaciones.  

@@ -54,7 +54,7 @@ Cada referencia a la ley chilena sobre estos crímenes se verifica en la fuente 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-70-01"></a>
 - **70-01 · Origen del derecho penal internacional y tribunales ad hoc** — Cuenta cómo nació la justicia penal internacional y cómo funcionaron los tribunales creados para casos específicos.  

@@ -1,0 +1,24 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Las tres partes de una norma","alt":"Tres pasos en secuencia: supuesto de hecho, nexo de imputación y consecuencia jurídica.","pasos":[
+{"t":"Supuesto de hecho","d":"Si ocurre la situación descrita en abstracto..."},
+{"t":"Nexo de imputación","d":"...entonces debe ser..."},
+{"t":"Consecuencia jurídica","d":"...el efecto: sanción, nulidad, derecho, pérdida o habilitación."},
+{"t":"Excepción","d":"Salvo que concurra un caso que cambie o impida el efecto."}]},
+{"tipo":"mapa","titulo":"Armar una norma desde piezas dispersas","alt":"Norma armada en el centro y cuatro piezas que la componen: regla principal, definición, excepción y efecto.","centro":"Norma armada","detalle":"Si..., entonces..., salvo...","ramas":[
+{"t":"Regla principal","d":"Se prohíben los ruidos molestos."},
+{"t":"Definición","d":"Qué cuenta como ruido molesto y en qué horario."},
+{"t":"Excepción","d":"Celebraciones autorizadas por la asamblea."},
+{"t":"Efecto","d":"Amonestación escrita."}]},
+{"tipo":"linea","titulo":"Del texto a la conclusión","alt":"Secuencia de lectura y subsunción desde leer la disposición hasta concluir.","hitos":[
+{"t":"Lee la disposición y las vecinas"},
+{"t":"Marca sujeto, conducta, circunstancias y efecto"},
+{"t":"Revisa conjunciones y excepciones"},
+{"t":"Busca definiciones y remisiones"},
+{"t":"Redacta si..., entonces..., salvo..."},
+{"t":"Contrasta los hechos probados y concluye"}]},
+{"tipo":"jerarquia","titulo":"El caso del estacionamiento, etapa por etapa","alt":"Cuatro etapas en que la regla del estacionamiento gana contenido: permiso, prohibición, excepción y discusión de la palabra gestiones.","niveles":[
+{"t":"Permiso","d":"Socios al día pueden usar el estacionamiento los días de reunión."},
+{"t":"Prohibición","d":"Fuera de esos días está prohibido; retiro al requerimiento."},
+{"t":"Excepción","d":"Personas con movilidad reducida que concurren a gestiones."},
+{"t":"Interpretación","d":"¿Qué significa gestiones cuando nada lo define?"}]}
+]}

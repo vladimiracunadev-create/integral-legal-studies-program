@@ -20,7 +20,7 @@
 
 ![Mapa de los módulos del bloque B](../../../assets/bloques/B-mapa.svg)
 
-> **Estado.** Este bloque reúne 8 módulos y 160 clases. Las clases están **planificadas**: el temario y esta guía explican qué se estudiará, pero los textos de las clases aún no están escritos. Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.
+> **Estado.** Este bloque reúne 8 módulos y 160 clases. Las clases están **planificadas**: el temario y esta guía explican qué se estudiará, pero sus textos aún no están escritos. Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.
 
 ## De qué trata
 

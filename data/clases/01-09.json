@@ -1,0 +1,23 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Costumbre, jurisprudencia y doctrina","alt":"Tres columnas que comparan costumbre, jurisprudencia y doctrina según su origen, su fuerza y la pregunta que hay que hacerles.","columnas":[
+{"t":"Costumbre","items":["Nace de la conducta repetida","Obliga si la ley se remite a ella","Hay que probar que existe","¿Qué norma la llama?"]},
+{"t":"Jurisprudencia","items":["Nace de las sentencias","Obliga en la causa fallada","Fuera de ella persuade","¿Cuál es tribunal, rol y fecha?"]},
+{"t":"Doctrina","items":["Nace del estudio de juristas","No obliga a nadie","Persuade por sus razones","¿En qué norma se apoya?"]}]},
+{"tipo":"jerarquia","titulo":"Capas para leer una sentencia","alt":"Cuatro niveles de lectura de una sentencia: identificación, lo resuelto, la razón de decidir y los comentarios de paso.","niveles":[
+{"t":"Identificación","d":"Tribunal, rol, fecha y considerandos. Sin esto no hay cita."},
+{"t":"Lo resuelto","d":"Qué se decidió entre las partes de esa causa."},
+{"t":"Ratio decidendi","d":"La razón sin la cual la decisión sería distinta."},
+{"t":"Obiter dictum","d":"Comentario de paso que no era necesario para decidir."}]},
+{"tipo":"flujo","titulo":"Evaluar lo que alguien invoca","alt":"Seis pasos para evaluar una práctica, una sentencia o un libro antes de usarlo como argumento.","pasos":[
+{"t":"Identifica qué se invoca","d":"Práctica repetida, sentencia o texto de un autor."},
+{"t":"Busca la norma escrita","d":"Texto aplicable y su vigencia."},
+{"t":"Si es costumbre","d":"Remisión legal, repetición y convicción probadas."},
+{"t":"Si es sentencia","d":"¿Eres parte? Anota tribunal, rol y fecha."},
+{"t":"Si es doctrina","d":"Revisa su apoyo normativo y las opiniones contrarias."},
+{"t":"Concluye","d":"Separa lo obligatorio, lo persuasivo y lo pendiente."}]},
+{"tipo":"linea","titulo":"El caso del taller de costura en cuatro etapas","alt":"Secuencia de cuatro etapas del caso ficticio: hábito del taller, cartel informado, práctica gremial y fallo alegado.","hitos":[
+{"t":"Etapa 1: hábito del taller","d":"Pagar la mitad al encargar, sin informarlo."},
+{"t":"Etapa 2: cartel visible","d":"La clienta conoce la condición y encarga."},
+{"t":"Etapa 3: práctica del gremio","d":"Se alega costumbre, pero falta remisión legal."},
+{"t":"Etapa 4: fallo alegado","d":"Sin tribunal ni rol no puede citarse."}]}
+]}

@@ -54,7 +54,7 @@ Todo el caso es FICTICIO y sin datos personales. Las normas citadas se verifican
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-83-01"></a>
 - **83-01 · Definición del caso y plan de trabajo del proyecto** — Explica cómo definir el caso ficticio y organizar el trabajo del proyecto.  

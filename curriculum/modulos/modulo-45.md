@@ -54,7 +54,7 @@ Los plazos, quórums y porcentajes exactos se verifican siempre en la norma vige
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-45-01"></a>
 - **45-01 · Libertad sindical y estándares de la OIT** — Explica qué es la libertad sindical, qué estándares internacionales de la OIT la respaldan y por qué son la base de todo el derecho colectivo.  

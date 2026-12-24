@@ -14,6 +14,7 @@ import comun as c
 import glosarios  # noqa: E402
 import catalogo  # noqa: E402
 import bloques  # noqa: E402
+import clases as redactadas  # noqa: E402
 
 R = c.RAIZ
 INI, FIN = "<!-- cabecera:inicio -->", "<!-- cabecera:fin -->"
@@ -222,7 +223,7 @@ def modulo(n, area, clases, mods, estados, rm):
     nxt = f"[Módulo {n + 1:02d} →](modulo-{n + 1:02d}.md)" if n < len(mods) else "último módulo ⛔"
     nav = f"{prev} · [📘 Bloque {letra}](../bloques/{letra}/README.md) · [📚 Todos los bloques](../bloques/README.md) · [🏠 README principal](../../README.md) · {nxt}"
     rs = "\n".join(f"- [{r['nombre']}](../../rutas/{r['id']}.md)" for r in rm.get(n, [])) or "- Ninguna ruta lo incluye todavía."
-    filas = "\n".join(f"| {k['clase']} | {k['titulo']} | {'cierre' if k['tipo'] == 'cierre' else 'contenido'} | {c.estado_de(k['clase'], estados)} |" for k in clases)
+    filas = "\n".join(f"| {k['clase']} | {'[' + k['titulo'] + '](../clases/' + k['clase'][:2] + '/' + k['clase'] + '.md)' if redactadas.ruta_clase(k['clase']).is_file() else k['titulo']} | {'cierre' if k['tipo'] == 'cierre' else 'contenido'} | {c.estado_de(k['clase'], estados)} |" for k in clases)
     cierre = [k for k in clases if k["titulo"] == "Evaluación aplicada"][0]["clase"]
     lab = [k for k in clases if k["titulo"].startswith("Laboratorio")][0]["clase"]
     if m["prereqs"]:
@@ -371,6 +372,9 @@ def main(revisar=False):
     for ruta, texto in {**bloques.figuras(filas), **bloques.figuras_modulos(filas)}.items():
         escribir(ruta, texto)
     reemplazar_bloque(R / "README.md", "bloques", bloques.tabla_readme(filas, c.leer_temario()[1]))
+    for ruta, texto in redactadas.figuras(filas).items():
+        escribir(ruta, texto)
+    redactadas.aplicar_navegacion(filas)
     terminos, vocab = glosarios.cargar()
     for ruta, texto in glosarios.adicionales(terminos, vocab).items():
         escribir(ruta, texto)

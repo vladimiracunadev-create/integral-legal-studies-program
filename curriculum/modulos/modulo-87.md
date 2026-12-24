@@ -54,7 +54,7 @@ No se citan números de leyes, porcentajes ni plazos de memoria. La IA nunca es 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-87-01"></a>
 - **87-01 · Principios y fuentes del derecho de la seguridad social** — Explica qué protege la seguridad social y bajo qué principios funciona. Sirve para entender por qué se regula de manera especial.  

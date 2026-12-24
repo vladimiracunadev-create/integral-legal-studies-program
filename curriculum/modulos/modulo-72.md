@@ -54,7 +54,7 @@ Los datos de cada país, y de cada estado dentro de Estados Unidos, cambian; se 
 
 ## 🔎 Clase por clase
 
-Qué enseñará cada clase, en lenguaje simple. Las clases están **planificadas**: aún no tienen texto.
+Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-72-01"></a>
 - **72-01 · Objeto y método del derecho comparado** — Explica qué es comparar sistemas jurídicos, para qué sirve y cuáles son los cuidados del método, como evitar traducir mal las instituciones.  
