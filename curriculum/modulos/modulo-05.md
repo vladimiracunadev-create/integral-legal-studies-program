@@ -53,40 +53,40 @@ Cuida el hábito de no «traducir» una expresión latina por lo que crees que s
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-05-01"></a>
-- **05-01 · Características del lenguaje jurídico** — Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.  
+- **05-01 · [Características del lenguaje jurídico 📄](../clases/05/05-01.md)** — Describe cómo suele escribirse en Derecho: términos técnicos, frases largas y fórmulas fijas. Sirve para entender por qué estos textos cuestan y cómo abordarlos.  
   <sub>[← 04-16](modulo-04.md#clase-04-16) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-02 →](#clase-05-02)</sub>
 <a id="clase-05-02"></a>
-- **05-02 · Ambigüedad, vaguedad y textura abierta** — Explica por qué las palabras de la ley pueden tener más de un sentido o límites borrosos. Enseña a detectar el problema y a explicarlo antes de interpretarlo.  
+- **05-02 · [Ambigüedad, vaguedad y textura abierta 📄](../clases/05/05-02.md)** — Explica por qué las palabras de la ley pueden tener más de un sentido o límites borrosos. Enseña a detectar el problema y a explicarlo antes de interpretarlo.  
   <sub>[← 05-01](#clase-05-01) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-03 →](#clase-05-03)</sub>
 <a id="clase-05-03"></a>
-- **05-03 · Definiciones legales y términos técnicos** — Enseña a diferenciar una definición que da la propia norma de una palabra usada en su sentido corriente. Sirve para no atribuir a un término un significado que no tiene.  
+- **05-03 · [Definiciones legales y términos técnicos 📄](../clases/05/05-03.md)** — Enseña a diferenciar una definición que da la propia norma de una palabra usada en su sentido corriente. Sirve para no atribuir a un término un significado que no tiene.  
   <sub>[← 05-02](#clase-05-02) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-04 →](#clase-05-04)</sub>
 <a id="clase-05-04"></a>
-- **05-04 · Claridad y precisión en la redacción jurídica** — Presenta criterios para redactar sin ambigüedades: frases breves, términos consistentes y orden lógico. Se practica con la corrección de textos FICTICIOS.  
+- **05-04 · [Claridad y precisión en la redacción jurídica 📄](../clases/05/05-04.md)** — Presenta criterios para redactar sin ambigüedades: frases breves, términos consistentes y orden lógico. Se practica con la corrección de textos FICTICIOS.  
   <sub>[← 05-03](#clase-05-03) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-05 →](#clase-05-05)</sub>
 <a id="clase-05-05"></a>
-- **05-05 · Brocardos y máximas latinas de uso corriente** — Explica máximas latinas de uso corriente con su sentido actual y su origen. Sirve para reconocerlas en textos y evitar usarlas fuera de lugar.  
+- **05-05 · [Brocardos y máximas latinas de uso corriente 📄](../clases/05/05-05.md)** — Explica máximas latinas de uso corriente con su sentido actual y su origen. Sirve para reconocerlas en textos y evitar usarlas fuera de lugar.  
   <sub>[← 05-04](#clase-05-04) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-06 →](#clase-05-06)</sub>
 <a id="clase-05-06"></a>
-- **05-06 · Locuciones latinas procesales** — Presenta expresiones latinas del lenguaje procesal y su significado práctico. Sirve para leer resoluciones y escritos sin perder el hilo.  
+- **05-06 · [Locuciones latinas procesales 📄](../clases/05/05-06.md)** — Presenta expresiones latinas del lenguaje procesal y su significado práctico. Sirve para leer resoluciones y escritos sin perder el hilo.  
   <sub>[← 05-05](#clase-05-05) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-07 →](#clase-05-07)</sub>
 <a id="clase-05-07"></a>
-- **05-07 · Expresiones latinas de uso en el Derecho civil** — Explica expresiones latinas propias del Derecho civil y cuándo se usan. Sirve para entender los manuales y comentarios de contratos y obligaciones.  
+- **05-07 · [Expresiones latinas de uso en el Derecho civil 📄](../clases/05/05-07.md)** — Explica expresiones latinas propias del Derecho civil y cuándo se usan. Sirve para entender los manuales y comentarios de contratos y obligaciones.  
   <sub>[← 05-06](#clase-05-06) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-08 →](#clase-05-08)</sub>
 <a id="clase-05-08"></a>
-- **05-08 · Lenguaje claro y su aplicación a documentos jurídicos** — Enseña a transformar un documento oscuro en uno comprensible para cualquier persona, sin perder precisión jurídica. Se practica con ejemplos FICTICIOS.  
+- **05-08 · [Lenguaje claro y su aplicación a documentos jurídicos 📄](../clases/05/05-08.md)** — Enseña a transformar un documento oscuro en uno comprensible para cualquier persona, sin perder precisión jurídica. Se practica con ejemplos FICTICIOS.  
   <sub>[← 05-07](#clase-05-07) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-09 →](#clase-05-09)</sub>
 <a id="clase-05-09"></a>
-- **05-09 · Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico** — Introduce el vocabulario jurídico básico en inglés y los falsos amigos que confunden a quien lee en español. Sirve para leer fuentes extranjeras con cuidado.  
+- **05-09 · [Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico 📄](../clases/05/05-09.md)** — Introduce el vocabulario jurídico básico en inglés y los falsos amigos que confunden a quien lee en español. Sirve para leer fuentes extranjeras con cuidado.  
   <sub>[← 05-08](#clase-05-08) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-10 →](#clase-05-10)</sub>
 <a id="clase-05-10"></a>
-- **05-10 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **05-10 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/05/05-10.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 05-09](#clase-05-09) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-11 →](#clase-05-11)</sub>
 <a id="clase-05-11"></a>
-- **05-11 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **05-11 · [Evaluación aplicada 📄](../clases/05/05-11.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 05-10](#clase-05-10) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [05-12 →](#clase-05-12)</sub>
 <a id="clase-05-12"></a>
-- **05-12 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **05-12 · [Integración y control de vigencia 📄](../clases/05/05-12.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 05-11](#clase-05-11) · [⬆ Módulo 05](modulo-05.md) · [📘 Bloque A](../bloques/A/README.md) · [06-01 →](modulo-06.md#clase-06-01)</sub>
 
 ## 💡 Conceptos clave
@@ -162,18 +162,18 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 05-01 | Características del lenguaje jurídico | contenido | planificada |
-| 05-02 | Ambigüedad, vaguedad y textura abierta | contenido | planificada |
-| 05-03 | Definiciones legales y términos técnicos | contenido | planificada |
-| 05-04 | Claridad y precisión en la redacción jurídica | contenido | planificada |
-| 05-05 | Brocardos y máximas latinas de uso corriente | contenido | planificada |
-| 05-06 | Locuciones latinas procesales | contenido | planificada |
-| 05-07 | Expresiones latinas de uso en el Derecho civil | contenido | planificada |
-| 05-08 | Lenguaje claro y su aplicación a documentos jurídicos | contenido | planificada |
-| 05-09 | Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico | contenido | planificada |
-| 05-10 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 05-11 | Evaluación aplicada | cierre | planificada |
-| 05-12 | Integración y control de vigencia | cierre | planificada |
+| 05-01 | [Características del lenguaje jurídico](../clases/05/05-01.md) | contenido | borrador |
+| 05-02 | [Ambigüedad, vaguedad y textura abierta](../clases/05/05-02.md) | contenido | borrador |
+| 05-03 | [Definiciones legales y términos técnicos](../clases/05/05-03.md) | contenido | borrador |
+| 05-04 | [Claridad y precisión en la redacción jurídica](../clases/05/05-04.md) | contenido | borrador |
+| 05-05 | [Brocardos y máximas latinas de uso corriente](../clases/05/05-05.md) | contenido | borrador |
+| 05-06 | [Locuciones latinas procesales](../clases/05/05-06.md) | contenido | borrador |
+| 05-07 | [Expresiones latinas de uso en el Derecho civil](../clases/05/05-07.md) | contenido | borrador |
+| 05-08 | [Lenguaje claro y su aplicación a documentos jurídicos](../clases/05/05-08.md) | contenido | borrador |
+| 05-09 | [Inglés jurídico: lectura de textos, términos clave y falsos amigos frente al español jurídico](../clases/05/05-09.md) | contenido | borrador |
+| 05-10 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/05/05-10.md) | cierre | borrador |
+| 05-11 | [Evaluación aplicada](../clases/05/05-11.md) | cierre | borrador |
+| 05-12 | [Integración y control de vigencia](../clases/05/05-12.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

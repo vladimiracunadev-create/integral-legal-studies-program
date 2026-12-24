@@ -109,7 +109,7 @@ flowchart LR
 | 02 | [Historia del Derecho](curriculum/modulos/modulo-02.md) | A | 13 | 13/13 en redacción o más |
 | 03 | [Filosofía y teoría del Derecho](curriculum/modulos/modulo-03.md) | A | 15 | 15/15 en redacción o más |
 | 04 | [Lógica, argumentación y falacias](curriculum/modulos/modulo-04.md) | A | 16 | 16/16 en redacción o más |
-| 05 | [Lenguaje jurídico, semántica y latín](curriculum/modulos/modulo-05.md) | A | 12 | 0/12 en redacción o más |
+| 05 | [Lenguaje jurídico, semántica y latín](curriculum/modulos/modulo-05.md) | A | 12 | 12/12 en redacción o más |
 | 06 | [Lectura jurídica, memoria y estudio](curriculum/modulos/modulo-06.md) | A | 14 | 0/14 en redacción o más |
 | 07 | [Investigación jurídica, doctrina y citación](curriculum/modulos/modulo-07.md) | A | 15 | 0/15 en redacción o más |
 | 08 | [Fuentes chilenas, vigencia e historia de la ley](curriculum/modulos/modulo-08.md) | A | 13 | 0/13 en redacción o más |
