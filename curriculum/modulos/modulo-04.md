@@ -53,52 +53,52 @@ Un hábito útil: cada vez que leas un argumento, subraya la conclusión y pregu
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-04-01"></a>
-- **04-01 · Proposiciones, términos y enunciados normativos** — Distingue proposiciones verdaderas o falsas de enunciados que mandan o prohíben, y enseña a identificar el tipo de frase que se tiene delante. Sirve para no mezclar descripción y mandato.  
+- **04-01 · [Proposiciones, términos y enunciados normativos 📄](../clases/04/04-01.md)** — Distingue proposiciones verdaderas o falsas de enunciados que mandan o prohíben, y enseña a identificar el tipo de frase que se tiene delante. Sirve para no mezclar descripción y mandato.  
   <sub>[← 03-15](modulo-03.md#clase-03-15) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-02 →](#clase-04-02)</sub>
 <a id="clase-04-02"></a>
-- **04-02 · Razonamiento deductivo e inductivo** — Compara el razonamiento que va de lo general a lo particular con el que generaliza desde casos. Enseña a saber qué grado de seguridad ofrece cada uno.  
+- **04-02 · [Razonamiento deductivo e inductivo 📄](../clases/04/04-02.md)** — Compara el razonamiento que va de lo general a lo particular con el que generaliza desde casos. Enseña a saber qué grado de seguridad ofrece cada uno.  
   <sub>[← 04-01](#clase-04-01) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-03 →](#clase-04-03)</sub>
 <a id="clase-04-03"></a>
-- **04-03 · El silogismo jurídico y la subsunción** — Explica cómo se aplica una norma general a un caso concreto con la forma de un silogismo y cuáles son sus límites. Se practica con ejemplos FICTICIOS.  
+- **04-03 · [El silogismo jurídico y la subsunción 📄](../clases/04/04-03.md)** — Explica cómo se aplica una norma general a un caso concreto con la forma de un silogismo y cuáles son sus límites. Se practica con ejemplos FICTICIOS.  
   <sub>[← 04-02](#clase-04-02) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-04 →](#clase-04-04)</sub>
 <a id="clase-04-04"></a>
-- **04-04 · Lógica de las normas y conflictos normativos** — Presenta la lógica de los mandatos, permisos y prohibiciones y cómo se detectan contradicciones entre normas. Sirve como base para el módulo de antinomias.  
+- **04-04 · [Lógica de las normas y conflictos normativos 📄](../clases/04/04-04.md)** — Presenta la lógica de los mandatos, permisos y prohibiciones y cómo se detectan contradicciones entre normas. Sirve como base para el módulo de antinomias.  
   <sub>[← 04-03](#clase-04-03) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-05 →](#clase-04-05)</sub>
 <a id="clase-04-05"></a>
-- **04-05 · Criterios de resolución de antinomias** — Explica los criterios clásicos para elegir qué norma aplicar cuando dos chocan: jerarquía, especialidad y temporalidad. Enseña a usarlos en un orden razonado.  
+- **04-05 · [Criterios de resolución de antinomias 📄](../clases/04/04-05.md)** — Explica los criterios clásicos para elegir qué norma aplicar cuando dos chocan: jerarquía, especialidad y temporalidad. Enseña a usarlos en un orden razonado.  
   <sub>[← 04-04](#clase-04-04) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-06 →](#clase-04-06)</sub>
 <a id="clase-04-06"></a>
-- **04-06 · Argumentos jurídicos clásicos: analogía, a contrario y a fortiori** — Enseña tres argumentos tradicionales de razonamiento jurídico, cuándo sirven y cuándo no. Sirve para entender cómo se justifica una solución cuando no hay norma expresa.  
+- **04-06 · [Argumentos jurídicos clásicos: analogía, a contrario y a fortiori 📄](../clases/04/04-06.md)** — Enseña tres argumentos tradicionales de razonamiento jurídico, cuándo sirven y cuándo no. Sirve para entender cómo se justifica una solución cuando no hay norma expresa.  
   <sub>[← 04-05](#clase-04-05) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-07 →](#clase-04-07)</sub>
 <a id="clase-04-07"></a>
-- **04-07 · Argumento de autoridad, sistemático y teleológico** — Explica los argumentos que se apoyan en una autoridad, en el conjunto del sistema o en la finalidad de la norma. Enseña a distinguir si el apoyo es sólido o solo aparente.  
+- **04-07 · [Argumento de autoridad, sistemático y teleológico 📄](../clases/04/04-07.md)** — Explica los argumentos que se apoyan en una autoridad, en el conjunto del sistema o en la finalidad de la norma. Enseña a distinguir si el apoyo es sólido o solo aparente.  
   <sub>[← 04-06](#clase-04-06) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-08 →](#clase-04-08)</sub>
 <a id="clase-04-08"></a>
-- **04-08 · Justificación interna y externa de la decisión** — Distingue entre que la conclusión se siga de las premisas y que las premisas sean aceptables. Sirve para revisar sentencias y escritos con criterio.  
+- **04-08 · [Justificación interna y externa de la decisión 📄](../clases/04/04-08.md)** — Distingue entre que la conclusión se siga de las premisas y que las premisas sean aceptables. Sirve para revisar sentencias y escritos con criterio.  
   <sub>[← 04-07](#clase-04-07) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-09 →](#clase-04-09)</sub>
 <a id="clase-04-09"></a>
-- **04-09 · Estructura de un argumento: premisas, conclusión y supuestos** — Enseña a dibujar la estructura de un argumento y a sacar a la luz los supuestos que no se dicen. Es la base para analizar textos y preparar un escrito.  
+- **04-09 · [Estructura de un argumento: premisas, conclusión y supuestos 📄](../clases/04/04-09.md)** — Enseña a dibujar la estructura de un argumento y a sacar a la luz los supuestos que no se dicen. Es la base para analizar textos y preparar un escrito.  
   <sub>[← 04-08](#clase-04-08) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-10 →](#clase-04-10)</sub>
 <a id="clase-04-10"></a>
-- **04-10 · Falacias formales y falacias informales frecuentes** — Presenta falacias frecuentes y cómo reconocerlas, con ejemplos FICTICIOS de la vida cotidiana. Sirve para detectar razonamientos que parecen válidos y no lo son.  
+- **04-10 · [Falacias formales y falacias informales frecuentes 📄](../clases/04/04-10.md)** — Presenta falacias frecuentes y cómo reconocerlas, con ejemplos FICTICIOS de la vida cotidiana. Sirve para detectar razonamientos que parecen válidos y no lo son.  
   <sub>[← 04-09](#clase-04-09) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-11 →](#clase-04-11)</sub>
 <a id="clase-04-11"></a>
-- **04-11 · Falacias propias del discurso jurídico y forense** — Muestra errores de razonamiento típicos de escritos, alegatos y debates, como apelar a la compasión o desviar el tema. Sirve para evitar caer en ellos y para señalarlos con respeto.  
+- **04-11 · [Falacias propias del discurso jurídico y forense 📄](../clases/04/04-11.md)** — Muestra errores de razonamiento típicos de escritos, alegatos y debates, como apelar a la compasión o desviar el tema. Sirve para evitar caer en ellos y para señalarlos con respeto.  
   <sub>[← 04-10](#clase-04-10) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-12 →](#clase-04-12)</sub>
 <a id="clase-04-12"></a>
-- **04-12 · Contraargumentación y refutación en el debate jurídico** — Enseña a responder a un argumento ajeno atacando sus premisas o sus pasos y no a la persona. Sirve para preparar un debate o un escrito de réplica.  
+- **04-12 · [Contraargumentación y refutación en el debate jurídico 📄](../clases/04/04-12.md)** — Enseña a responder a un argumento ajeno atacando sus premisas o sus pasos y no a la persona. Sirve para preparar un debate o un escrito de réplica.  
   <sub>[← 04-11](#clase-04-11) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-13 →](#clase-04-13)</sub>
 <a id="clase-04-13"></a>
-- **04-13 · Argumentar ante una laguna: construir la regla aplicable y justificarla** — Enseña qué hacer cuando no hay norma aplicable: proponer una regla, apoyarla en las fuentes disponibles y justificarla con claridad. Se verifica el texto oficial de las normas consultadas.  
+- **04-13 · [Argumentar ante una laguna: construir la regla aplicable y justificarla 📄](../clases/04/04-13.md)** — Enseña qué hacer cuando no hay norma aplicable: proponer una regla, apoyarla en las fuentes disponibles y justificarla con claridad. Se verifica el texto oficial de las normas consultadas.  
   <sub>[← 04-12](#clase-04-12) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-14 →](#clase-04-14)</sub>
 <a id="clase-04-14"></a>
-- **04-14 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **04-14 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/04/04-14.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 04-13](#clase-04-13) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-15 →](#clase-04-15)</sub>
 <a id="clase-04-15"></a>
-- **04-15 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **04-15 · [Evaluación aplicada 📄](../clases/04/04-15.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 04-14](#clase-04-14) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [04-16 →](#clase-04-16)</sub>
 <a id="clase-04-16"></a>
-- **04-16 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **04-16 · [Integración y control de vigencia 📄](../clases/04/04-16.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 04-15](#clase-04-15) · [⬆ Módulo 04](modulo-04.md) · [📘 Bloque A](../bloques/A/README.md) · [05-01 →](modulo-05.md#clase-05-01)</sub>
 
 ## 💡 Conceptos clave
@@ -175,22 +175,22 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 04-01 | Proposiciones, términos y enunciados normativos | contenido | planificada |
-| 04-02 | Razonamiento deductivo e inductivo | contenido | planificada |
-| 04-03 | El silogismo jurídico y la subsunción | contenido | planificada |
-| 04-04 | Lógica de las normas y conflictos normativos | contenido | planificada |
-| 04-05 | Criterios de resolución de antinomias | contenido | planificada |
-| 04-06 | Argumentos jurídicos clásicos: analogía, a contrario y a fortiori | contenido | planificada |
-| 04-07 | Argumento de autoridad, sistemático y teleológico | contenido | planificada |
-| 04-08 | Justificación interna y externa de la decisión | contenido | planificada |
-| 04-09 | Estructura de un argumento: premisas, conclusión y supuestos | contenido | planificada |
-| 04-10 | Falacias formales y falacias informales frecuentes | contenido | planificada |
-| 04-11 | Falacias propias del discurso jurídico y forense | contenido | planificada |
-| 04-12 | Contraargumentación y refutación en el debate jurídico | contenido | planificada |
-| 04-13 | Argumentar ante una laguna: construir la regla aplicable y justificarla | contenido | planificada |
-| 04-14 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 04-15 | Evaluación aplicada | cierre | planificada |
-| 04-16 | Integración y control de vigencia | cierre | planificada |
+| 04-01 | [Proposiciones, términos y enunciados normativos](../clases/04/04-01.md) | contenido | borrador |
+| 04-02 | [Razonamiento deductivo e inductivo](../clases/04/04-02.md) | contenido | borrador |
+| 04-03 | [El silogismo jurídico y la subsunción](../clases/04/04-03.md) | contenido | borrador |
+| 04-04 | [Lógica de las normas y conflictos normativos](../clases/04/04-04.md) | contenido | borrador |
+| 04-05 | [Criterios de resolución de antinomias](../clases/04/04-05.md) | contenido | borrador |
+| 04-06 | [Argumentos jurídicos clásicos: analogía, a contrario y a fortiori](../clases/04/04-06.md) | contenido | borrador |
+| 04-07 | [Argumento de autoridad, sistemático y teleológico](../clases/04/04-07.md) | contenido | borrador |
+| 04-08 | [Justificación interna y externa de la decisión](../clases/04/04-08.md) | contenido | borrador |
+| 04-09 | [Estructura de un argumento: premisas, conclusión y supuestos](../clases/04/04-09.md) | contenido | borrador |
+| 04-10 | [Falacias formales y falacias informales frecuentes](../clases/04/04-10.md) | contenido | borrador |
+| 04-11 | [Falacias propias del discurso jurídico y forense](../clases/04/04-11.md) | contenido | borrador |
+| 04-12 | [Contraargumentación y refutación en el debate jurídico](../clases/04/04-12.md) | contenido | borrador |
+| 04-13 | [Argumentar ante una laguna: construir la regla aplicable y justificarla](../clases/04/04-13.md) | contenido | borrador |
+| 04-14 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/04/04-14.md) | cierre | borrador |
+| 04-15 | [Evaluación aplicada](../clases/04/04-15.md) | cierre | borrador |
+| 04-16 | [Integración y control de vigencia](../clases/04/04-16.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
