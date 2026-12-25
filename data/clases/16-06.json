@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Principios de la reforma","alt":"Seis grupos","centro":"Principios","detalle":"rigen desde 15-10-2027","ramas":[{"t":"Licitud y lealtad"},{"t":"Finalidad"},{"t":"Proporcionalidad y calidad"},{"t":"Responsabilidad y seguridad"},{"t":"Transparencia"},{"t":"Confidencialidad"}]},
+{"tipo":"comparacion","titulo":"Derechos: hoy y desde 2027","alt":"Dos regímenes","columnas":[{"t":"Hoy (19.628)","items":["Información","Modificación","Cancelación","Bloqueo"]},{"t":"Desde 2027","items":["Acceso","Rectificación","Supresión","Oposición","Portabilidad","Bloqueo"]}]},
+{"tipo":"flujo","titulo":"Ejercer un derecho","alt":"Seis pasos","pasos":[{"t":"Identificarse"},{"t":"Precisar datos"},{"t":"Elegir derecho"},{"t":"Enviar con constancia"},{"t":"Esperar el plazo legal"},{"t":"Reclamar"}]},
+{"tipo":"jerarquia","titulo":"Fuentes de licitud","alt":"De dónde nace el permiso","niveles":[{"t":"Consentimiento del titular"},{"t":"Obligación o autorización legal"},{"t":"Contrato o medidas previas"},{"t":"Interés legítimo con límites"}]}
+]}

@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Cómo resolver la evaluación","alt":"Seis pasos","pasos":[{"t":"Fechar el caso"},{"t":"Separar preguntas"},{"t":"Ubicar norma"},{"t":"Aplicar a hechos"},{"t":"Declarar pendientes"},{"t":"Revisar"}]},
+{"tipo":"mapa","titulo":"Competencias evaluadas","alt":"Seis","centro":"Evaluación","detalle":"módulo 16","ramas":[{"t":"Transparencia"},{"t":"Reserva"},{"t":"Datos"},{"t":"Lobby"},{"t":"Participación"},{"t":"Trámite digital"}]},
+{"tipo":"comparacion","titulo":"Respuesta suficiente y destacada","alt":"Niveles","columnas":[{"t":"Suficiente","items":["Norma correcta","Conclusión"]},{"t":"Destacada","items":["Vigencia","Alternativas","Límites"]}]},
+{"tipo":"linea","titulo":"Línea de tiempo del caso","alt":"Hitos","hitos":[{"t":"Solicitud"},{"t":"Respuesta"},{"t":"Reclamo"},{"t":"2027: nuevo régimen"}]}
+]}

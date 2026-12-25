@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"jerarquia","titulo":"Fuentes hoy y mañana","alt":"Constitución y leyes","niveles":[{"t":"Constitución art. 19 N° 4"},{"t":"Ley 19.628 (rige hoy)"},{"t":"Ley 21.719 (desde 15-10-2027)"},{"t":"Reglamentos e instrucciones"}]},
+{"tipo":"comparacion","titulo":"Vida privada y datos personales","alt":"Dos protecciones","columnas":[{"t":"Vida privada","items":["Intimidad y honra","Límite a intromisiones"]},{"t":"Datos personales","items":["Información sobre alguien","Reglas de tratamiento"]}]},
+{"tipo":"flujo","titulo":"Analizar un tratamiento","alt":"Seis pasos","pasos":[{"t":"Qué datos"},{"t":"Quién y para qué"},{"t":"Fuente de licitud"},{"t":"Datos sensibles"},{"t":"Derechos del titular"},{"t":"Seguridad y plazo"}]},
+{"tipo":"linea","titulo":"El cambio de régimen","alt":"Hitos","hitos":[{"t":"Hoy: Ley 19.628"},{"t":"13-12-2024: publicada 21.719"},{"t":"15-10-2027: entra en vigencia"}]}
+]}

@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"jerarquia","titulo":"De dónde nace la publicidad","alt":"Constitución, ley y práctica","niveles":[{"t":"Constitución art. 8"},{"t":"Ley 20.285"},{"t":"Instrucciones del Consejo"},{"t":"Sitios y respuestas de cada órgano"}]},
+{"tipo":"comparacion","titulo":"Publicidad, transparencia y acceso","alt":"Tres ideas","columnas":[{"t":"Publicidad","items":["Regla constitucional","Actos y fundamentos"]},{"t":"Transparencia","items":["Forma de ejercer la función","Permite conocer"]},{"t":"Acceso","items":["Derecho a pedir","Con plazos y amparo"]}]},
+{"tipo":"flujo","titulo":"Analizar si algo es público","alt":"Seis pasos","pasos":[{"t":"Identificar el documento"},{"t":"Quién lo tiene"},{"t":"Regla: es público"},{"t":"¿Hay causal legal?"},{"t":"¿Cabe entregar una parte?"},{"t":"Fundar la respuesta"}]},
+{"tipo":"mapa","titulo":"Para qué sirve","alt":"Cuatro fines","centro":"Publicidad","detalle":"control y confianza","ramas":[{"t":"Controlar el poder"},{"t":"Prevenir corrupción"},{"t":"Participar informado"},{"t":"Defender derechos"}]}
+]}

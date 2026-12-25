@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Protocolo contra la respuesta falsa","alt":"Seis pasos","pasos":[{"t":"Aislar la afirmación"},{"t":"Buscar la norma"},{"t":"Comprobar vigencia"},{"t":"Leer el texto"},{"t":"Separar lo pendiente"},{"t":"Corregir y registrar"}]},
+{"tipo":"mapa","titulo":"Seis trampas del módulo","alt":"Trampas","centro":"Trampas","detalle":"a detectar","ramas":[{"t":"Ley futura como vigente"},{"t":"Plazo inventado"},{"t":"Causal inexistente"},{"t":"Fallo ficticio"},{"t":"Órgano aún sin actuar"},{"t":"Confundir figuras"}]},
+{"tipo":"comparacion","titulo":"Respuesta fluida y respuesta verificable","alt":"Contraste","columnas":[{"t":"Fluida","items":["Segura","Sin fuente"]},{"t":"Verificable","items":["Norma y versión","Pendientes declarados"]}]},
+{"tipo":"jerarquia","titulo":"Qué pesa más","alt":"Orden de fuentes","niveles":[{"t":"Texto oficial vigente"},{"t":"Decisión identificada con rol"},{"t":"Doctrina citable"},{"t":"Respuesta de IA: ningún peso"}]}
+]}

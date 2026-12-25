@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Ciclo de una consulta","alt":"Seis pasos","pasos":[{"t":"Definir qué se decide"},{"t":"Informar a tiempo"},{"t":"Convocar ampliamente"},{"t":"Recibir aportes"},{"t":"Responder con razones"},{"t":"Decidir y publicar"}]},
+{"tipo":"comparacion","titulo":"Informar, consultar, decidir","alt":"Tres niveles","columnas":[{"t":"Informar","items":["Dar a conocer"]},{"t":"Consultar","items":["Recoger opinión","Responder"]},{"t":"Decidir","items":["Autoridad competente"]}]},
+{"tipo":"mapa","titulo":"Mecanismos legales","alt":"Seis","centro":"Participación","detalle":"Ley 18.575 y 19.880","ramas":[{"t":"Consulta ciudadana"},{"t":"Cuenta pública"},{"t":"Consejos de la sociedad civil"},{"t":"Información pública"},{"t":"Audiencias"},{"t":"Aportes escritos"}]},
+{"tipo":"jerarquia","titulo":"De dónde nace el deber","alt":"Fuentes","niveles":[{"t":"Ley 18.575 arts. 69 a 75"},{"t":"Ley 19.880 art. 39"},{"t":"Norma de cada órgano"},{"t":"Ordenanzas (verificar)"}]}
+]}

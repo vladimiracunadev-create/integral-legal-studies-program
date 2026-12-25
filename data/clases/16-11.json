@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"linea","titulo":"Implementación gradual","alt":"Hitos","hitos":[{"t":"Ley 21.180 modifica la 19.880"},{"t":"Fases por tipo de órgano (verificar)"},{"t":"A más tardar 31-12-2027"}]},
+{"tipo":"flujo","titulo":"Trámite electrónico","alt":"Seis pasos","pasos":[{"t":"Identificarse"},{"t":"Presentar"},{"t":"Recibir constancia"},{"t":"Expediente electrónico"},{"t":"Notificación"},{"t":"Recurrir en plazo"}]},
+{"tipo":"comparacion","titulo":"Identidad, interoperabilidad y expediente","alt":"Tres piezas","columnas":[{"t":"Identidad","items":["Saber quién actúa"]},{"t":"Interoperabilidad","items":["Compartir entre órganos"]},{"t":"Expediente","items":["Registrar todo"]}]},
+{"tipo":"mapa","titulo":"Riesgos del trámite digital","alt":"Seis riesgos","centro":"Riesgos","detalle":"a mitigar","ramas":[{"t":"Exclusión"},{"t":"Notificación no vista"},{"t":"Suplantación"},{"t":"Caída del sistema"},{"t":"Uso indebido de datos"},{"t":"Falta de constancia"}]}
+]}

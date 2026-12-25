@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Transparencia, datos abiertos y gobierno abierto","alt":"Tres ideas","columnas":[{"t":"Transparencia","items":["Publicar y entregar"]},{"t":"Datos abiertos","items":["Formatos reutilizables"]},{"t":"Gobierno abierto","items":["Participar y rendir cuentas"]}]},
+{"tipo":"flujo","titulo":"Publicar un conjunto de datos","alt":"Seis pasos","pasos":[{"t":"Inventariar"},{"t":"Revisar reservas y datos"},{"t":"Limpiar y documentar"},{"t":"Elegir formato y licencia"},{"t":"Publicar"},{"t":"Actualizar y escuchar"}]},
+{"tipo":"mapa","titulo":"Calidad de un dato","alt":"Seis atributos","centro":"Calidad","detalle":"antes de reutilizar","ramas":[{"t":"Exactitud"},{"t":"Completitud"},{"t":"Actualidad"},{"t":"Coherencia"},{"t":"Documentación"},{"t":"Accesibilidad"}]},
+{"tipo":"jerarquia","titulo":"De qué se apoya la apertura","alt":"Fuentes","niveles":[{"t":"Constitución art. 8"},{"t":"Ley 20.285"},{"t":"Protección de datos"},{"t":"Políticas y compromisos (verificar)"}]}
+]}

@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"El módulo en una vista","alt":"Seis bloques","centro":"Módulo 16","detalle":"publicidad y datos","ramas":[{"t":"Publicidad y acceso"},{"t":"Reserva"},{"t":"Datos personales"},{"t":"Apertura"},{"t":"Lobby y participación"},{"t":"Gobierno digital"}]},
+{"tipo":"linea","titulo":"Calendario de vigencias","alt":"Hitos","hitos":[{"t":"Hoy: 25-12-2026"},{"t":"14-10-2027: último día de versiones actuales"},{"t":"15-10-2027: régimen Ley 21.719"},{"t":"31-12-2027: tope gradualidad digital"}]},
+{"tipo":"flujo","titulo":"Control de vigencia","alt":"Seis pasos","pasos":[{"t":"Listar normas"},{"t":"Anotar versión"},{"t":"Buscar cambios"},{"t":"Leer transitorios"},{"t":"Actualizar material"},{"t":"Registrar fecha"}]},
+{"tipo":"comparacion","titulo":"Dos preguntas de integración","alt":"Contraste","columnas":[{"t":"¿Puedo saber?","items":["Publicidad","Causales"]},{"t":"¿Puedo proteger?","items":["Datos","Reserva fundada"]}]}
+]}

@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Qué hace el Consejo","alt":"Funciones principales","centro":"Consejo","detalle":"art. 33","ramas":[{"t":"Fiscalizar y sancionar"},{"t":"Resolver reclamos"},{"t":"Dictar instrucciones"},{"t":"Recomendar y proponer"},{"t":"Capacitar y difundir"},{"t":"Velar por reserva y datos"}]},
+{"tipo":"flujo","titulo":"Un amparo ante el Consejo","alt":"Seis pasos","pasos":[{"t":"Presentación en 15 días"},{"t":"Notificación"},{"t":"Descargos en 10 días hábiles"},{"t":"Audiencia si se estima"},{"t":"Resolución"},{"t":"Reclamo en Corte si procede"}]},
+{"tipo":"jerarquia","titulo":"Cómo se gobierna","alt":"Estructura","niveles":[{"t":"Consejo Directivo de cuatro"},{"t":"Presidente elegido entre ellos"},{"t":"Equipo técnico"},{"t":"Órganos fiscalizados"}]},
+{"tipo":"comparacion","titulo":"Amparo y reclamo en Corte","alt":"Dos etapas","columnas":[{"t":"Consejo","items":["Amparo","15 días","Resuelve el acceso"]},{"t":"Corte de Apelaciones","items":["Reclamo de ilegalidad","15 días corridos","Límites según quién reclama"]}]}
+]}

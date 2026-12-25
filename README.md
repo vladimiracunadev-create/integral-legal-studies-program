@@ -120,7 +120,7 @@ flowchart LR
 | 13 | [Derecho administrativo general](curriculum/modulos/modulo-13.md) | B | 24 | 24/24 en redacción o más |
 | 14 | [Derecho administrativo sancionador y responsabilidad del Estado](curriculum/modulos/modulo-14.md) | B | 19 | 19/19 en redacción o más |
 | 15 | [Contratación pública, municipalidades, probidad y Contraloría](curriculum/modulos/modulo-15.md) | B | 22 | 22/22 en redacción o más |
-| 16 | [Transparencia, datos personales y gobierno abierto](curriculum/modulos/modulo-16.md) | B | 14 | 0/14 en redacción o más |
+| 16 | [Transparencia, datos personales y gobierno abierto](curriculum/modulos/modulo-16.md) | B | 14 | 14/14 en redacción o más |
 | 17 | [Personas y bienes](curriculum/modulos/modulo-17.md) | C | 19 | 0/19 en redacción o más |
 | 18 | [Acto jurídico](curriculum/modulos/modulo-18.md) | C | 18 | 0/18 en redacción o más |
 | 19 | [Obligaciones](curriculum/modulos/modulo-19.md) | C | 27 | 0/27 en redacción o más |

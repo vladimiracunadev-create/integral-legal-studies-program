@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Activa y pasiva","alt":"Dos vías","columnas":[{"t":"Activa","items":["Publicar sin que pidan","Sitio web","Al menos mensual"]},{"t":"Pasiva","items":["Responder solicitudes","Plazo en días hábiles","Amparo"]}]},
+{"tipo":"flujo","titulo":"Vida de una solicitud","alt":"Seis pasos","pasos":[{"t":"Ingreso"},{"t":"Subsanación si falta algo"},{"t":"Consulta a terceros"},{"t":"Respuesta en 20 días hábiles"},{"t":"Prórroga de 10"},{"t":"Entrega o amparo"}]},
+{"tipo":"linea","titulo":"Plazos de la solicitud","alt":"Hitos","hitos":[{"t":"2 días: avisar a terceros"},{"t":"5 días: subsanar"},{"t":"20 días hábiles: responder"},{"t":"+10 días hábiles: prórroga"},{"t":"15 días: amparo"}]},
+{"tipo":"mapa","titulo":"Qué se publica sin pedir","alt":"Grupos de información","centro":"Transparencia activa","detalle":"art. 7","ramas":[{"t":"Organización y normas"},{"t":"Personal y remuneraciones"},{"t":"Contratos y transferencias"},{"t":"Presupuesto y auditorías"},{"t":"Trámites y beneficios"},{"t":"Participación"}]}
+]}

@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"jerarquia","titulo":"Dónde se ubica la Agencia","alt":"Estructura","niveles":[{"t":"Ley 19.628 reformada"},{"t":"Consejo Directivo (5)"},{"t":"Agencia de Protección de Datos"},{"t":"Responsables fiscalizados"}]},
+{"tipo":"comparacion","titulo":"Topes de multa","alt":"Tres tramos","columnas":[{"t":"Leves","items":["Hasta 5.000 UTM"]},{"t":"Graves","items":["Hasta 10.000 UTM"]},{"t":"Gravísimas","items":["Hasta 20.000 UTM"]}]},
+{"tipo":"flujo","titulo":"Del reclamo a la revisión judicial","alt":"Seis pasos","pasos":[{"t":"Solicitar al responsable"},{"t":"Reclamar a la Agencia"},{"t":"Procedimiento"},{"t":"Resolución"},{"t":"Reclamación judicial"},{"t":"Cumplimiento"}]},
+{"tipo":"linea","titulo":"Antes y después","alt":"Calendario","hitos":[{"t":"Hoy: sin Agencia fiscalizando"},{"t":"Preparación"},{"t":"15-10-2027: régimen vigente"}]}
+]}

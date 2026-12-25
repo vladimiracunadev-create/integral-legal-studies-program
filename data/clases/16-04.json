@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Las causales del artículo 21","alt":"Cinco causales","centro":"Reserva","detalle":"solo estas","ramas":[{"t":"Funciones del órgano"},{"t":"Derechos de las personas"},{"t":"Seguridad de la Nación"},{"t":"Interés nacional"},{"t":"Ley de quórum calificado"},{"t":"Divisibilidad siempre"}]},
+{"tipo":"flujo","titulo":"Probar una causal","alt":"Seis pasos","pasos":[{"t":"Identificar documento"},{"t":"Elegir causal"},{"t":"Probar afectación concreta"},{"t":"Delimitar partes"},{"t":"Fijar hasta cuándo"},{"t":"Fundar por escrito"}]},
+{"tipo":"comparacion","titulo":"Reserva temporal e indefinida","alt":"Dos regímenes","columnas":[{"t":"Temporal","items":["Ley QC","Cinco años prorrogables"]},{"t":"Indefinida","items":["Defensa y planificación","Integridad territorial","Casos del art. 22"]}]},
+{"tipo":"jerarquia","titulo":"Quién puede reservar","alt":"De la Constitución al acto","niveles":[{"t":"Constitución: causales"},{"t":"Ley de quórum calificado"},{"t":"Ley 20.285 art. 21"},{"t":"Acto fundado del órgano"}]}
+]}

@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Lobby y gestión de interés particular","alt":"Dos figuras","columnas":[{"t":"Lobby","items":["Remunerado","Interés de otro"]},{"t":"Gestión particular","items":["Sin remuneración"]}]},
+{"tipo":"flujo","titulo":"De la audiencia al registro","alt":"Seis pasos","pasos":[{"t":"Solicitar audiencia"},{"t":"Declarar a quién se representa"},{"t":"Conceder o negar con igualdad"},{"t":"Realizar reunión"},{"t":"Registrar"},{"t":"Publicar mensualmente"}]},
+{"tipo":"mapa","titulo":"Qué se registra","alt":"Seis datos","centro":"Registro","detalle":"art. 8","ramas":[{"t":"Audiencias"},{"t":"Participantes"},{"t":"Materia"},{"t":"Remuneración"},{"t":"Viajes"},{"t":"Donativos"}]},
+{"tipo":"jerarquia","titulo":"Actores de la Ley 20.730","alt":"Roles","niveles":[{"t":"Ciudadanía que observa"},{"t":"Sujetos pasivos"},{"t":"Lobbistas y gestores"},{"t":"Órganos de control"}]}
+]}
