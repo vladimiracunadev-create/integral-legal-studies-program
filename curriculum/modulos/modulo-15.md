@@ -53,70 +53,70 @@ Cuida la ética desde el principio: se estudia la probidad para cumplirla, y los
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-15-01"></a>
-- **15-01 · Principios de la contratación pública** — Presenta los principios que guían los contratos del Estado, como libre concurrencia, transparencia y estricta sujeción a las bases.  
+- **15-01 · [Principios de la contratación pública 📄](../clases/15/15-01.md)** — Presenta los principios que guían los contratos del Estado, como libre concurrencia, transparencia y estricta sujeción a las bases.  
   <sub>[← 14-19](modulo-14.md#clase-14-19) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-02 →](#clase-15-02)</sub>
 <a id="clase-15-02"></a>
-- **15-02 · Sistema de compras públicas y su portal** — Explica el sistema de compras públicas y su portal, y cómo participan en él proveedores y organismos.  
+- **15-02 · [Sistema de compras públicas y su portal 📄](../clases/15/15-02.md)** — Explica el sistema de compras públicas y su portal, y cómo participan en él proveedores y organismos.  
   <sub>[← 15-01](#clase-15-01) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-03 →](#clase-15-03)</sub>
 <a id="clase-15-03"></a>
-- **15-03 · Licitación pública y trato directo** — Compara licitación pública y trato directo, y cuándo se puede usar cada uno.  
+- **15-03 · [Licitación pública y trato directo 📄](../clases/15/15-03.md)** — Compara licitación pública y trato directo, y cuándo se puede usar cada uno.  
   <sub>[← 15-02](#clase-15-02) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-04 →](#clase-15-04)</sub>
 <a id="clase-15-04"></a>
-- **15-04 · Tribunal de Contratación Pública e impugnación de licitaciones** — Estudia el tribunal que revisa licitaciones y cómo se impugna una adjudicación, con un caso FICTICIO.  
+- **15-04 · [Tribunal de Contratación Pública e impugnación de licitaciones 📄](../clases/15/15-04.md)** — Estudia el tribunal que revisa licitaciones y cómo se impugna una adjudicación, con un caso FICTICIO.  
   <sub>[← 15-03](#clase-15-03) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-05 →](#clase-15-05)</sub>
 <a id="clase-15-05"></a>
-- **15-05 · Ejecución y término de contratos administrativos** — Explica cómo se ejecutan y terminan los contratos administrativos, incluidas las prerrogativas de la Administración.  
+- **15-05 · [Ejecución y término de contratos administrativos 📄](../clases/15/15-05.md)** — Explica cómo se ejecutan y terminan los contratos administrativos, incluidas las prerrogativas de la Administración.  
   <sub>[← 15-04](#clase-15-04) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-06 →](#clase-15-06)</sub>
 <a id="clase-15-06"></a>
-- **15-06 · Contrato de obra pública y concesiones** — Presenta el contrato de obra pública y la concesión como formas de construir y operar infraestructura desde el punto de vista de la contratación del Estado: adjudicación, ejecución y término del contrato.  
+- **15-06 · [Contrato de obra pública y concesiones 📄](../clases/15/15-06.md)** — Presenta el contrato de obra pública y la concesión como formas de construir y operar infraestructura desde el punto de vista de la contratación del Estado: adjudicación, ejecución y término del contrato.  
   <sub>[← 15-05](#clase-15-05) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-07 →](#clase-15-07)</sub>
 <a id="clase-15-07"></a>
-- **15-07 · Municipalidades: organización y atribuciones** — Describe la organización y atribuciones de las municipalidades y su rol en el gobierno local.  
+- **15-07 · [Municipalidades: organización y atribuciones 📄](../clases/15/15-07.md)** — Describe la organización y atribuciones de las municipalidades y su rol en el gobierno local.  
   <sub>[← 15-06](#clase-15-06) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-08 →](#clase-15-08)</sub>
 <a id="clase-15-08"></a>
-- **15-08 · Alcalde y concejo municipal** — Estudia el papel del alcalde y del concejo municipal y cómo se reparten sus decisiones.  
+- **15-08 · [Alcalde y concejo municipal 📄](../clases/15/15-08.md)** — Estudia el papel del alcalde y del concejo municipal y cómo se reparten sus decisiones.  
   <sub>[← 15-07](#clase-15-07) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-09 →](#clase-15-09)</sub>
 <a id="clase-15-09"></a>
-- **15-09 · Reclamo de ilegalidad municipal y control de los actos del municipio** — Enseña el reclamo de ilegalidad contra actos municipales y los controles sobre las decisiones del municipio.  
+- **15-09 · [Reclamo de ilegalidad municipal y control de los actos del municipio 📄](../clases/15/15-09.md)** — Enseña el reclamo de ilegalidad contra actos municipales y los controles sobre las decisiones del municipio.  
   <sub>[← 15-08](#clase-15-08) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-10 →](#clase-15-10)</sub>
 <a id="clase-15-10"></a>
-- **15-10 · Finanzas y patrimonio municipal** — Explica las finanzas y el patrimonio municipal y cómo se controlan los recursos locales.  
+- **15-10 · [Finanzas y patrimonio municipal 📄](../clases/15/15-10.md)** — Explica las finanzas y el patrimonio municipal y cómo se controlan los recursos locales.  
   <sub>[← 15-09](#clase-15-09) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-11 →](#clase-15-11)</sub>
 <a id="clase-15-11"></a>
-- **15-11 · Patentes, derechos y permisos municipales** — Revisa las patentes, derechos y permisos que otorgan los municipios y cómo se tramitan.  
+- **15-11 · [Patentes, derechos y permisos municipales 📄](../clases/15/15-11.md)** — Revisa las patentes, derechos y permisos que otorgan los municipios y cómo se tramitan.  
   <sub>[← 15-10](#clase-15-10) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-12 →](#clase-15-12)</sub>
 <a id="clase-15-12"></a>
-- **15-12 · Principio de probidad administrativa** — Estudia la probidad administrativa como principio exigible a quienes ejercen una función pública.  
+- **15-12 · [Principio de probidad administrativa 📄](../clases/15/15-12.md)** — Estudia la probidad administrativa como principio exigible a quienes ejercen una función pública.  
   <sub>[← 15-11](#clase-15-11) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-13 →](#clase-15-13)</sub>
 <a id="clase-15-13"></a>
-- **15-13 · Inhabilidades e incompatibilidades** — Explica las inhabilidades e incompatibilidades y para qué existen en el ejercicio de cargos públicos.  
+- **15-13 · [Inhabilidades e incompatibilidades 📄](../clases/15/15-13.md)** — Explica las inhabilidades e incompatibilidades y para qué existen en el ejercicio de cargos públicos.  
   <sub>[← 15-12](#clase-15-12) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-14 →](#clase-15-14)</sub>
 <a id="clase-15-14"></a>
-- **15-14 · Conflictos de intereses y declaraciones de patrimonio** — Enseña los conflictos de intereses y las declaraciones de patrimonio e intereses, como herramienta de prevención.  
+- **15-14 · [Conflictos de intereses y declaraciones de patrimonio 📄](../clases/15/15-14.md)** — Enseña los conflictos de intereses y las declaraciones de patrimonio e intereses, como herramienta de prevención.  
   <sub>[← 15-13](#clase-15-13) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-15 →](#clase-15-15)</sub>
 <a id="clase-15-15"></a>
-- **15-15 · Contraloría General de la República** — Presenta la Contraloría General de la República, su rol de control de legalidad y sus facultades.  
+- **15-15 · [Contraloría General de la República 📄](../clases/15/15-15.md)** — Presenta la Contraloría General de la República, su rol de control de legalidad y sus facultades.  
   <sub>[← 15-14](#clase-15-14) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-16 →](#clase-15-16)</sub>
 <a id="clase-15-16"></a>
-- **15-16 · Toma de razón y dictámenes** — Explica la toma de razón y los dictámenes, y el valor que tienen para la Administración.  
+- **15-16 · [Toma de razón y dictámenes 📄](../clases/15/15-16.md)** — Explica la toma de razón y los dictámenes, y el valor que tienen para la Administración.  
   <sub>[← 15-15](#clase-15-15) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-17 →](#clase-15-17)</sub>
 <a id="clase-15-17"></a>
-- **15-17 · Juicio de cuentas y responsabilidad por la gestión de fondos** — Estudia el juicio de cuentas y la responsabilidad de quienes manejan fondos públicos.  
+- **15-17 · [Juicio de cuentas y responsabilidad por la gestión de fondos 📄](../clases/15/15-17.md)** — Estudia el juicio de cuentas y la responsabilidad de quienes manejan fondos públicos.  
   <sub>[← 15-16](#clase-15-16) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-18 →](#clase-15-18)</sub>
 <a id="clase-15-18"></a>
-- **15-18 · Cabildos, audiencias públicas y sesiones del concejo municipal** — Explica cómo funcionan cabildos, audiencias públicas y sesiones del concejo, y cómo participar en ellos.  
+- **15-18 · [Cabildos, audiencias públicas y sesiones del concejo municipal 📄](../clases/15/15-18.md)** — Explica cómo funcionan cabildos, audiencias públicas y sesiones del concejo, y cómo participar en ellos.  
   <sub>[← 15-17](#clase-15-17) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-19 →](#clase-15-19)</sub>
 <a id="clase-15-19"></a>
-- **15-19 · Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control** — Analiza el nepotismo y el uso de bienes y recursos públicos con fines particulares, y los controles que existen.  
+- **15-19 · [Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control 📄](../clases/15/15-19.md)** — Analiza el nepotismo y el uso de bienes y recursos públicos con fines particulares, y los controles que existen.  
   <sub>[← 15-18](#clase-15-18) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-20 →](#clase-15-20)</sub>
 <a id="clase-15-20"></a>
-- **15-20 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **15-20 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/15/15-20.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 15-19](#clase-15-19) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-21 →](#clase-15-21)</sub>
 <a id="clase-15-21"></a>
-- **15-21 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **15-21 · [Evaluación aplicada 📄](../clases/15/15-21.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 15-20](#clase-15-20) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [15-22 →](#clase-15-22)</sub>
 <a id="clase-15-22"></a>
-- **15-22 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **15-22 · [Integración y control de vigencia 📄](../clases/15/15-22.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 15-21](#clase-15-21) · [⬆ Módulo 15](modulo-15.md) · [📘 Bloque B](../bloques/B/README.md) · [16-01 →](modulo-16.md#clase-16-01)</sub>
 
 ## 💡 Conceptos clave
@@ -193,28 +193,28 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 15-01 | Principios de la contratación pública | contenido | planificada |
-| 15-02 | Sistema de compras públicas y su portal | contenido | planificada |
-| 15-03 | Licitación pública y trato directo | contenido | planificada |
-| 15-04 | Tribunal de Contratación Pública e impugnación de licitaciones | contenido | planificada |
-| 15-05 | Ejecución y término de contratos administrativos | contenido | planificada |
-| 15-06 | Contrato de obra pública y concesiones | contenido | planificada |
-| 15-07 | Municipalidades: organización y atribuciones | contenido | planificada |
-| 15-08 | Alcalde y concejo municipal | contenido | planificada |
-| 15-09 | Reclamo de ilegalidad municipal y control de los actos del municipio | contenido | planificada |
-| 15-10 | Finanzas y patrimonio municipal | contenido | planificada |
-| 15-11 | Patentes, derechos y permisos municipales | contenido | planificada |
-| 15-12 | Principio de probidad administrativa | contenido | planificada |
-| 15-13 | Inhabilidades e incompatibilidades | contenido | planificada |
-| 15-14 | Conflictos de intereses y declaraciones de patrimonio | contenido | planificada |
-| 15-15 | Contraloría General de la República | contenido | planificada |
-| 15-16 | Toma de razón y dictámenes | contenido | planificada |
-| 15-17 | Juicio de cuentas y responsabilidad por la gestión de fondos | contenido | planificada |
-| 15-18 | Cabildos, audiencias públicas y sesiones del concejo municipal | contenido | planificada |
-| 15-19 | Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control | contenido | planificada |
-| 15-20 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 15-21 | Evaluación aplicada | cierre | planificada |
-| 15-22 | Integración y control de vigencia | cierre | planificada |
+| 15-01 | [Principios de la contratación pública](../clases/15/15-01.md) | contenido | borrador |
+| 15-02 | [Sistema de compras públicas y su portal](../clases/15/15-02.md) | contenido | borrador |
+| 15-03 | [Licitación pública y trato directo](../clases/15/15-03.md) | contenido | borrador |
+| 15-04 | [Tribunal de Contratación Pública e impugnación de licitaciones](../clases/15/15-04.md) | contenido | borrador |
+| 15-05 | [Ejecución y término de contratos administrativos](../clases/15/15-05.md) | contenido | borrador |
+| 15-06 | [Contrato de obra pública y concesiones](../clases/15/15-06.md) | contenido | borrador |
+| 15-07 | [Municipalidades: organización y atribuciones](../clases/15/15-07.md) | contenido | borrador |
+| 15-08 | [Alcalde y concejo municipal](../clases/15/15-08.md) | contenido | borrador |
+| 15-09 | [Reclamo de ilegalidad municipal y control de los actos del municipio](../clases/15/15-09.md) | contenido | borrador |
+| 15-10 | [Finanzas y patrimonio municipal](../clases/15/15-10.md) | contenido | borrador |
+| 15-11 | [Patentes, derechos y permisos municipales](../clases/15/15-11.md) | contenido | borrador |
+| 15-12 | [Principio de probidad administrativa](../clases/15/15-12.md) | contenido | borrador |
+| 15-13 | [Inhabilidades e incompatibilidades](../clases/15/15-13.md) | contenido | borrador |
+| 15-14 | [Conflictos de intereses y declaraciones de patrimonio](../clases/15/15-14.md) | contenido | borrador |
+| 15-15 | [Contraloría General de la República](../clases/15/15-15.md) | contenido | borrador |
+| 15-16 | [Toma de razón y dictámenes](../clases/15/15-16.md) | contenido | borrador |
+| 15-17 | [Juicio de cuentas y responsabilidad por la gestión de fondos](../clases/15/15-17.md) | contenido | borrador |
+| 15-18 | [Cabildos, audiencias públicas y sesiones del concejo municipal](../clases/15/15-18.md) | contenido | borrador |
+| 15-19 | [Nepotismo y uso de bienes y recursos públicos con fines particulares: probidad y control](../clases/15/15-19.md) | contenido | borrador |
+| 15-20 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/15/15-20.md) | cierre | borrador |
+| 15-21 | [Evaluación aplicada](../clases/15/15-21.md) | cierre | borrador |
+| 15-22 | [Integración y control de vigencia](../clases/15/15-22.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

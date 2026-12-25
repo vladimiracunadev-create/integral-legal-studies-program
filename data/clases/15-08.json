@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Alcalde y concejo","alt":"Funciones de cada órgano","columnas":[{"t":"Alcalde","items":["Dirige y administra","Representa","Propone y ejecuta"]},{"t":"Concejo","items":["Acuerda lo que la ley exige","Fiscaliza","Norma y resuelve"]}]},
+{"tipo":"flujo","titulo":"Un acuerdo del concejo","alt":"Etapas de un acuerdo","pasos":[{"t":"Propuesta del alcalde"},{"t":"Antecedentes"},{"t":"Sesión con quórum"},{"t":"Abstenciones"},{"t":"Votación"},{"t":"Acta y ejecución"}]},
+{"tipo":"mapa","titulo":"Causas de cese del alcalde","alt":"Cuatro causales del artículo 60","centro":"Cese","detalle":"art. 60","ramas":[{"t":"Pérdida de ciudadanía"},{"t":"Inhabilidad sobreviniente"},{"t":"Remoción por causa grave"},{"t":"Renuncia aceptada"}]},
+{"tipo":"linea","titulo":"Plazos de información","alt":"Plazos de respuesta del alcalde","hitos":[{"t":"Observaciones: 15 días"},{"t":"Informe pedido: 15 días"},{"t":"Concejal: 15 días"},{"t":"Prórroga razonable en casos calificados"}]}
+]}

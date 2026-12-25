@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Obra pagada y obra concesionada","alt":"Dos formas de financiar una obra","columnas":[{"t":"Contrato de obra","items":["El Estado paga el avance","Contratista construye","Termina con la recepción"]},{"t":"Concesión","items":["Concesionario financia","Construye y explota","Recupera en años"]}]},
+{"tipo":"flujo","titulo":"Ciclo de una concesión","alt":"Seis etapas","pasos":[{"t":"Estudios o postulación"},{"t":"Licitación"},{"t":"Decreto de adjudicación"},{"t":"Construcción"},{"t":"Explotación"},{"t":"Extinción y nueva licitación"}]},
+{"tipo":"mapa","titulo":"Causales de extinción","alt":"Cuatro causales del artículo 27","centro":"Extinción","detalle":"art. 27","ramas":[{"t":"Cumplimiento del plazo"},{"t":"Mutuo acuerdo"},{"t":"Incumplimiento grave"},{"t":"Causales de las bases"}]},
+{"tipo":"jerarquia","titulo":"Fuentes del contrato de concesión","alt":"Orden de textos que rigen","niveles":[{"t":"Constitución"},{"t":"Ley de Concesiones (DS 900)"},{"t":"Reglamento"},{"t":"Bases y contrato"}]}
+]}

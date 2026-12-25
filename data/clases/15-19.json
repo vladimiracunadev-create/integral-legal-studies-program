@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Cuatro formas de desvío","alt":"Conductas que la ley describe","centro":"Probidad","detalle":"art. 62 Ley 18.575","ramas":[{"t":"Influir por el cargo"},{"t":"Usar bienes o dinero"},{"t":"Usar jornada y personal"},{"t":"Favorecer a parientes"}]},
+{"tipo":"comparacion","titulo":"Antes y después de ingresar","alt":"Inhabilidad y conflicto","columnas":[{"t":"Ingreso","items":["Art. 54 Ley 18.575","Parentesco hasta 3° y 2°","Designación nula"]},{"t":"En el ejercicio","items":["Art. 62","Abstenerse","Avisar al superior"]}]},
+{"tipo":"flujo","titulo":"Controlar un uso de recursos","alt":"Seis pasos","pasos":[{"t":"Describir el recurso"},{"t":"Fin institucional"},{"t":"Quién usó y cuándo"},{"t":"Autorización"},{"t":"Norma aplicable"},{"t":"Vía y prueba"}]},
+{"tipo":"jerarquia","titulo":"Controles que se suman","alt":"Niveles","niveles":[{"t":"Autocontrol y abstención"},{"t":"Jefatura y control interno"},{"t":"Contraloría"},{"t":"Tribunales y Ministerio Público"}]}
+]}

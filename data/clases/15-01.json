@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Seis principios de la contratación pública","alt":"Mapa de los principios del artículo 2 bis","centro":"Comprar para el interés público","detalle":"art. 2 bis de la Ley 19.886","ramas":[{"t":"Libre acceso y competencia"},{"t":"Publicidad y transparencia"},{"t":"Igualdad sin discriminación"},{"t":"Probidad"},{"t":"Valor por dinero"},{"t":"Participación y sustentabilidad"}]},
+{"tipo":"flujo","titulo":"De la necesidad al contrato","alt":"Seis pasos de una compra pública","pasos":[{"t":"Definir la necesidad"},{"t":"Consultar convenio marco"},{"t":"Elegir el procedimiento"},{"t":"Redactar las bases"},{"t":"Evaluar y adjudicar"},{"t":"Ejecutar y controlar"}]},
+{"tipo":"comparacion","titulo":"Principio y conducta que lo rompe","alt":"Dos columnas de principios y violaciones","columnas":[{"t":"Exige","items":["Bases iguales para todos","Publicar el llamado","Fundar la adjudicación"]},{"t":"Lo rompe","items":["Requisito hecho a medida","Aviso solo a conocidos","Cambiar criterios al final"]}]},
+{"tipo":"jerarquia","titulo":"Normas que gobiernan una compra","alt":"Jerarquía de normas","niveles":[{"t":"Constitución: probidad y publicidad"},{"t":"Ley 19.886"},{"t":"Reglamento de la ley"},{"t":"Bases de cada licitación"}]}
+]}

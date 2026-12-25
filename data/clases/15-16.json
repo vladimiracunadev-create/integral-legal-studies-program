@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"El trámite de toma de razón","alt":"Desde la recepción hasta el resultado","pasos":[{"t":"Ingresa el decreto o resolución"},{"t":"Plazo de 15 días"},{"t":"Prórroga motivada de 15"},{"t":"Toma razón o representa"},{"t":"Insistencia posible"}]},
+{"tipo":"comparacion","titulo":"Toma de razón y dictamen","alt":"Dos instrumentos","columnas":[{"t":"Toma de razón","items":["Control previo","Actos que deben tramitarse","Toma o representa"]},{"t":"Dictamen","items":["Pronunciamiento jurídico","Consulta o actuación","Orienta a la Administración"]}]},
+{"tipo":"mapa","titulo":"Si hay representación","alt":"Cuatro desenlaces","centro":"Representación","detalle":"art. 99 Constitución","ramas":[{"t":"Corregir y reingresar"},{"t":"Desistir"},{"t":"Insistir con todos los ministros"},{"t":"Inconstitucionalidad: Tribunal Constitucional"}]},
+{"tipo":"jerarquia","titulo":"Peso de las fuentes","alt":"Orden entre normas y criterios","niveles":[{"t":"Constitución"},{"t":"Ley"},{"t":"Reglamento"},{"t":"Dictámenes que interpretan"}]}
+]}

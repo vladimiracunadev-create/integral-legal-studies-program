@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"El módulo en cuatro bloques","alt":"Cuatro bloques","centro":"Módulo 15","detalle":"compras, municipios, probidad, control","ramas":[{"t":"Contratación pública"},{"t":"Municipalidades"},{"t":"Probidad"},{"t":"Contraloría y cuentas"}]},
+{"tipo":"flujo","titulo":"Recorrido de un gasto público","alt":"Del acto al control","pasos":[{"t":"Necesidad y presupuesto"},{"t":"Compra o acuerdo"},{"t":"Ejecución"},{"t":"Rendición"},{"t":"Examen y responsabilidad"}]},
+{"tipo":"linea","titulo":"Fechas de versión que vigilar","alt":"Hitos de vigencia","hitos":[{"t":"Compras: 01-11-2026"},{"t":"Municipalidades: 17-12-2026"},{"t":"Rentas: cambia 01-01-2027"},{"t":"Probidad: hasta 28-02-2027"}]},
+{"tipo":"jerarquia","titulo":"Controlar la vigencia","alt":"Orden de revisión","niveles":[{"t":"Fecha del hecho"},{"t":"Versión aplicable"},{"t":"Disposiciones transitorias"},{"t":"Jurisprudencia y dictámenes"}]}
+]}

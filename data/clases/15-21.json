@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Cómo resolver cada caso","alt":"Seis pasos","pasos":[{"t":"Hechos y fechas"},{"t":"Calificar la materia"},{"t":"Norma y versión"},{"t":"Órgano competente"},{"t":"Prueba y réplica"},{"t":"Conclusión y pendientes"}]},
+{"tipo":"mapa","titulo":"Los cuatro casos","alt":"Cuatro problemas","centro":"Evaluación","detalle":"módulo 15","ramas":[{"t":"Compra municipal"},{"t":"Reclamo de ilegalidad"},{"t":"Probidad y parientes"},{"t":"Rendición de cuentas"}]},
+{"tipo":"comparacion","titulo":"Respuesta débil y sólida","alt":"Contraste","columnas":[{"t":"Débil","items":["Opina sin artículo","Mezcla órganos","Promete"]},{"t":"Sólida","items":["Norma y versión","Competencia clara","Declara pendientes"]}]},
+{"tipo":"jerarquia","titulo":"Qué pesa en la rúbrica","alt":"Prioridades","niveles":[{"t":"Exactitud de la norma"},{"t":"Aplicación a hechos"},{"t":"Vía y plazo"},{"t":"Claridad y prudencia"}]}
+]}

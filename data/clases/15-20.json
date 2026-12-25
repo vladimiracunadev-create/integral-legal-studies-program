@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Auditar una respuesta","alt":"Seis pasos","pasos":[{"t":"Separar cada afirmación"},{"t":"Buscar su fuente"},{"t":"Leer el texto"},{"t":"Comprobar versión"},{"t":"Probar un contraejemplo"},{"t":"Rotular el resultado"}]},
+{"tipo":"comparacion","titulo":"Tres etiquetas","alt":"Verificado, falso y pendiente","columnas":[{"t":"Verificado","items":["Texto leído","Versión y fecha"]},{"t":"Falso","items":["Contradice la fuente","Se corrige"]},{"t":"Pendiente","items":["Sin fuente a la vista","No se usa como cierto"]}]},
+{"tipo":"mapa","titulo":"Familias de trampas","alt":"Seis familias","centro":"Trampas","detalle":"respuestas de IA","ramas":[{"t":"Plazos"},{"t":"Órganos"},{"t":"Cifras"},{"t":"Fallos inventados"},{"t":"Premisas falsas"},{"t":"Versiones"}]},
+{"tipo":"jerarquia","titulo":"Confianza según la fuente","alt":"De mayor a menor","niveles":[{"t":"Texto oficial vigente leído"},{"t":"Fuente oficial secundaria"},{"t":"Manual o apunte"},{"t":"Respuesta de IA sin verificar"}]}
+]}

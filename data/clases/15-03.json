@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"jerarquia","titulo":"Del procedimiento abierto al excepcional","alt":"Escala desde la licitación pública hasta el trato directo","niveles":[{"t":"Trato directo por causal fundada"},{"t":"Licitación privada"},{"t":"Licitación pública"}]},
+{"tipo":"flujo","titulo":"Cuando la licitación queda sin oferentes","alt":"Pasos tras una licitación desierta","pasos":[{"t":"Licitación pública"},{"t":"Sin interesados o inadmisibles"},{"t":"Licitación privada"},{"t":"Nuevamente sin interesados"},{"t":"Trato directo"},{"t":"Mismas bases"}]},
+{"tipo":"comparacion","titulo":"Tres procedimientos","alt":"Comparación de licitación pública, privada y trato directo","columnas":[{"t":"Pública","items":["Cualquiera oferta","Llamado abierto","Regla general"]},{"t":"Privada","items":["Invitados","Resolución fundada","Excepción"]},{"t":"Trato directo","items":["Sin concurso","Causal legal","Publicación y control"]}]},
+{"tipo":"mapa","titulo":"Antes de invocar una excepción","alt":"Mapa de preguntas antes de usar trato directo","centro":"¿Procede la excepción?","detalle":"art. 8 bis","ramas":[{"t":"¿Qué causal exacta?"},{"t":"¿Con qué pruebas?"},{"t":"¿Publicación requerida?"},{"t":"¿Alternativas descartadas?"}]}
+]}

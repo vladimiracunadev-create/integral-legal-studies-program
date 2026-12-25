@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Las piezas del sistema de compras","alt":"Mapa con las piezas del sistema de compras públicas","centro":"Sistema de compras","detalle":"Ley 19.886","ramas":[{"t":"Sistema de información"},{"t":"Registro de Proveedores"},{"t":"Convenios marco"},{"t":"Dirección de Compras"}]},
+{"tipo":"flujo","titulo":"Cómo participa un proveedor nuevo","alt":"Seis pasos para participar","pasos":[{"t":"Revisar si tiene inhabilidades"},{"t":"Inscribirse y actualizar datos"},{"t":"Buscar llamados"},{"t":"Leer bases y consultar"},{"t":"Ofertar a tiempo"},{"t":"Seguir el resultado"}]},
+{"tipo":"comparacion","titulo":"Qué se ve y qué no basta con ver","alt":"Comparación entre publicación y verificación","columnas":[{"t":"El sistema muestra","items":["Llamados y bases","Actos y resoluciones","Datos del procedimiento"]},{"t":"Hay que comprobar","items":["Si la compra era necesaria","Si hubo conflictos de interés","Si se cumplió el contrato"]}]},
+{"tipo":"linea","titulo":"Una notificación en el sistema","alt":"Tres momentos de una notificación","hitos":[{"t":"Se publica el acto"},{"t":"Pasan 24 horas"},{"t":"Se entiende notificado"},{"t":"Corren los plazos"}]}
+]}

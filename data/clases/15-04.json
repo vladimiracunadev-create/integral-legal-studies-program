@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Qué conoce el Tribunal de Contratación Pública","alt":"Cuatro competencias del tribunal","centro":"Competencias","detalle":"art. 24 de la Ley 19.886","ramas":[{"t":"Impugnar la contratación"},{"t":"Impugnar la ejecución"},{"t":"Actos sobre el Registro"},{"t":"Nulidad de contratos"}]},
+{"tipo":"flujo","titulo":"De la demanda a la apelación","alt":"Seis etapas del juicio","pasos":[{"t":"Demanda en plazo"},{"t":"Informe en 10 días hábiles"},{"t":"Prueba y eventual suspensión"},{"t":"Citación a oír sentencia"},{"t":"Sentencia"},{"t":"Apelación ante la Corte"}]},
+{"tipo":"linea","titulo":"Plazos principales","alt":"Plazos de demanda, apelación e indemnización","hitos":[{"t":"10 días hábiles para demandar"},{"t":"2 años tope en nulidad"},{"t":"10 días hábiles para apelar"},{"t":"6 meses para indemnización"}]},
+{"tipo":"comparacion","titulo":"Impugnar no es indemnizar","alt":"Dos columnas sobre qué se pide y ante quién","columnas":[{"t":"Ante el Tribunal","items":["Declarar ilegalidad","Restablecer el derecho","Suspender si procede"]},{"t":"Ante tribunal ordinario","items":["Indemnización","Juicio sumario","Tras sentencia firme"]}]}
+]}

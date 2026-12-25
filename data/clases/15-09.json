@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"El camino del reclamo de ilegalidad","alt":"Seis etapas","pasos":[{"t":"Reclamo ante el alcalde (30 días)"},{"t":"Respuesta o silencio de 15 días"},{"t":"Certificación o notificación"},{"t":"Reclamo ante la Corte (15 días)"},{"t":"Traslado y prueba"},{"t":"Sentencia"}]},
+{"tipo":"comparacion","titulo":"Dos reclamantes","alt":"Interés general y agravio propio","columnas":[{"t":"Cualquier particular","items":["Afecta interés general","Plazo desde publicación","Omisión: requerimiento"]},{"t":"Agraviado","items":["Acto que lo daña","Plazo desde notificación","Explica perjuicio"]}]},
+{"tipo":"mapa","titulo":"Qué puede hacer la sentencia","alt":"Cuatro efectos posibles","centro":"Sentencia","detalle":"art. 151 h)","ramas":[{"t":"Anular total o parcial"},{"t":"Ordenar la resolución omitida"},{"t":"Declarar derecho a perjuicios"},{"t":"Remitir al Ministerio Público"}]},
+{"tipo":"jerarquia","titulo":"Vías de control","alt":"Formas de controlar actos municipales","niveles":[{"t":"Corte de Apelaciones"},{"t":"Contraloría"},{"t":"Concejo"},{"t":"Unidad de control y oficina de reclamos"}]}
+]}

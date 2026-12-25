@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Patente, derecho y permiso","alt":"Tres figuras municipales","columnas":[{"t":"Patente","items":["Contribución por actividad","Art. 23","Según capital propio"]},{"t":"Derecho","items":["Pago por servicio o permiso","Art. 40","Por ordenanza o ley"]},{"t":"Permiso","items":["Autorización","Se otorga o termina","Puede exigir derecho"]}]},
+{"tipo":"flujo","titulo":"Abrir un local","alt":"Pasos para obtener la patente","pasos":[{"t":"Revisar zonificación"},{"t":"Permisos sanitarios y otros"},{"t":"Declarar capital propio"},{"t":"Solicitar patente"},{"t":"Otorgamiento"},{"t":"Pago en plazo"}]},
+{"tipo":"linea","titulo":"El año de la patente","alt":"Período y pagos","hitos":[{"t":"Declaración y solicitud"},{"t":"1 de julio inicia período"},{"t":"Pago o primera cuota en julio"},{"t":"Segunda cuota en enero"},{"t":"30 de junio termina"}]},
+{"tipo":"jerarquia","titulo":"Quién fija cuánto se paga","alt":"Niveles de fijación","niveles":[{"t":"Ley: rango y topes"},{"t":"Concejo con el alcalde: tasa de patente"},{"t":"Ordenanza: derechos no fijados"},{"t":"Liquidación al contribuyente"}]}
+]}

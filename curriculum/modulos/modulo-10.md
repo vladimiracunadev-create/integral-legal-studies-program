@@ -53,82 +53,82 @@ Cuando una clase mencione una garantía concreta, el plazo, el tribunal competen
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-10-01"></a>
-- **10-01 · Teoría general de los derechos fundamentales** — Presenta qué es un derecho fundamental, cómo se clasifican y cuál es su función, como marco para estudiar los derechos uno por uno.  
+- **10-01 · [Teoría general de los derechos fundamentales 📄](../clases/10/10-01.md)** — Presenta qué es un derecho fundamental, cómo se clasifican y cuál es su función, como marco para estudiar los derechos uno por uno.  
   <sub>[← 09-17](modulo-09.md#clase-09-17) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-02 →](#clase-10-02)</sub>
 <a id="clase-10-02"></a>
-- **10-02 · Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad** — Explica qué lugar tienen los tratados de derechos humanos en el orden interno, presenta como tema discutido la idea de bloque de constitucionalidad y explica el control de convencionalidad.  
+- **10-02 · [Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad 📄](../clases/10/10-02.md)** — Explica qué lugar tienen los tratados de derechos humanos en el orden interno, presenta como tema discutido la idea de bloque de constitucionalidad y explica el control de convencionalidad.  
   <sub>[← 10-01](#clase-10-01) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-03 →](#clase-10-03)</sub>
 <a id="clase-10-03"></a>
-- **10-03 · Titularidad y eficacia horizontal de los derechos** — Enseña quiénes son titulares de los derechos y cómo estos también obligan a particulares, no solo al Estado, con ejemplos FICTICIOS.  
+- **10-03 · [Titularidad y eficacia horizontal de los derechos 📄](../clases/10/10-03.md)** — Enseña quiénes son titulares de los derechos y cómo estos también obligan a particulares, no solo al Estado, con ejemplos FICTICIOS.  
   <sub>[← 10-02](#clase-10-02) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-04 →](#clase-10-04)</sub>
 <a id="clase-10-04"></a>
-- **10-04 · Limitaciones, regulación y afectación de derechos** — Explica cómo se pueden regular, limitar o afectar los derechos sin vaciarlos de contenido, y qué criterios sirven para controlar esos límites.  
+- **10-04 · [Limitaciones, regulación y afectación de derechos 📄](../clases/10/10-04.md)** — Explica cómo se pueden regular, limitar o afectar los derechos sin vaciarlos de contenido, y qué criterios sirven para controlar esos límites.  
   <sub>[← 10-03](#clase-10-03) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-05 →](#clase-10-05)</sub>
 <a id="clase-10-05"></a>
-- **10-05 · Igualdad ante la ley y no discriminación** — Estudia la igualdad ante la ley y la prohibición de discriminar, diferenciando trato distinto justificado de discriminación arbitraria.  
+- **10-05 · [Igualdad ante la ley y no discriminación 📄](../clases/10/10-05.md)** — Estudia la igualdad ante la ley y la prohibición de discriminar, diferenciando trato distinto justificado de discriminación arbitraria.  
   <sub>[← 10-04](#clase-10-04) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-06 →](#clase-10-06)</sub>
 <a id="clase-10-06"></a>
-- **10-06 · Derecho a la vida y a la integridad** — Revisa el alcance de la protección de la vida y de la integridad física y psíquica, los conflictos que plantea y la vía para reclamarla cuando se vulnera; el contenido se verifica en la fuente oficial al desarrollar la clase.  
+- **10-06 · [Derecho a la vida y a la integridad 📄](../clases/10/10-06.md)** — Revisa el alcance de la protección de la vida y de la integridad física y psíquica, los conflictos que plantea y la vía para reclamarla cuando se vulnera; el contenido se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 10-05](#clase-10-05) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-07 →](#clase-10-07)</sub>
 <a id="clase-10-07"></a>
-- **10-07 · Libertad personal y seguridad individual** — Explica el contenido de la libertad personal y la seguridad individual y sus garantías frente a detenciones y restricciones.  
+- **10-07 · [Libertad personal y seguridad individual 📄](../clases/10/10-07.md)** — Explica el contenido de la libertad personal y la seguridad individual y sus garantías frente a detenciones y restricciones.  
   <sub>[← 10-06](#clase-10-06) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-08 →](#clase-10-08)</sub>
 <a id="clase-10-08"></a>
-- **10-08 · Debido proceso y garantías penales constitucionales** — Presenta el debido proceso y las garantías penales de rango constitucional, como base para los procesos del Bloque D.  
+- **10-08 · [Debido proceso y garantías penales constitucionales 📄](../clases/10/10-08.md)** — Presenta el debido proceso y las garantías penales de rango constitucional, como base para los procesos del Bloque D.  
   <sub>[← 10-07](#clase-10-07) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-09 →](#clase-10-09)</sub>
 <a id="clase-10-09"></a>
-- **10-09 · Vida privada, honra e inviolabilidad del hogar** — Estudia la protección de la vida privada, la honra y el hogar frente a intromisiones del Estado y de particulares.  
+- **10-09 · [Vida privada, honra e inviolabilidad del hogar 📄](../clases/10/10-09.md)** — Estudia la protección de la vida privada, la honra y el hogar frente a intromisiones del Estado y de particulares.  
   <sub>[← 10-08](#clase-10-08) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-10 →](#clase-10-10)</sub>
 <a id="clase-10-10"></a>
-- **10-10 · Libertad de conciencia y de culto** — Explica la libertad de conciencia y de culto, sus límites y la convivencia entre creencias distintas en un Estado.  
+- **10-10 · [Libertad de conciencia y de culto 📄](../clases/10/10-10.md)** — Explica la libertad de conciencia y de culto, sus límites y la convivencia entre creencias distintas en un Estado.  
   <sub>[← 10-09](#clase-10-09) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-11 →](#clase-10-11)</sub>
 <a id="clase-10-11"></a>
-- **10-11 · Libertad de expresión y de información** — Compara la libertad de expresión y la de información, sus límites y el equilibrio con otros derechos como la honra.  
+- **10-11 · [Libertad de expresión y de información 📄](../clases/10/10-11.md)** — Compara la libertad de expresión y la de información, sus límites y el equilibrio con otros derechos como la honra.  
   <sub>[← 10-10](#clase-10-10) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-12 →](#clase-10-12)</sub>
 <a id="clase-10-12"></a>
-- **10-12 · Derechos de reunión, asociación y petición** — Enseña los derechos de reunión, asociación y petición, y cómo se ejercen en la práctica dentro de los límites legales.  
+- **10-12 · [Derechos de reunión, asociación y petición 📄](../clases/10/10-12.md)** — Enseña los derechos de reunión, asociación y petición, y cómo se ejercen en la práctica dentro de los límites legales.  
   <sub>[← 10-11](#clase-10-11) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-13 →](#clase-10-13)</sub>
 <a id="clase-10-13"></a>
-- **10-13 · Libertad de enseñanza y derecho a la educación** — Estudia la libertad de enseñanza y el derecho a la educación, y cómo se equilibran familias, establecimientos y Estado.  
+- **10-13 · [Libertad de enseñanza y derecho a la educación 📄](../clases/10/10-13.md)** — Estudia la libertad de enseñanza y el derecho a la educación, y cómo se equilibran familias, establecimientos y Estado.  
   <sub>[← 10-12](#clase-10-12) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-14 →](#clase-10-14)</sub>
 <a id="clase-10-14"></a>
-- **10-14 · Derecho a la salud y a la seguridad social** — Explica el derecho a la salud y a la seguridad social, y qué tipo de protección jurídica se puede exigir en cada caso.  
+- **10-14 · [Derecho a la salud y a la seguridad social 📄](../clases/10/10-14.md)** — Explica el derecho a la salud y a la seguridad social, y qué tipo de protección jurídica se puede exigir en cada caso.  
   <sub>[← 10-13](#clase-10-13) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-15 →](#clase-10-15)</sub>
 <a id="clase-10-15"></a>
-- **10-15 · Derecho de propiedad y expropiación** — Estudia el derecho de propiedad y la expropiación, con sus requisitos y garantías, para saber cuándo el Estado puede privar de un bien.  
+- **10-15 · [Derecho de propiedad y expropiación 📄](../clases/10/10-15.md)** — Estudia el derecho de propiedad y la expropiación, con sus requisitos y garantías, para saber cuándo el Estado puede privar de un bien.  
   <sub>[← 10-14](#clase-10-14) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-16 →](#clase-10-16)</sub>
 <a id="clase-10-16"></a>
-- **10-16 · Libertad económica y orden público económico** — Explica la libertad económica y el orden público económico, y cómo se compatibilizan con la regulación del Estado.  
+- **10-16 · [Libertad económica y orden público económico 📄](../clases/10/10-16.md)** — Explica la libertad económica y el orden público económico, y cómo se compatibilizan con la regulación del Estado.  
   <sub>[← 10-15](#clase-10-15) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-17 →](#clase-10-17)</sub>
 <a id="clase-10-17"></a>
-- **10-17 · Derecho a vivir en un medio ambiente libre de contaminación** — Presenta el derecho a vivir en un medio ambiente libre de contaminación y cómo se protege, con vínculo al Bloque F.  
+- **10-17 · [Derecho a vivir en un medio ambiente libre de contaminación 📄](../clases/10/10-17.md)** — Presenta el derecho a vivir en un medio ambiente libre de contaminación y cómo se protege, con vínculo al Bloque F.  
   <sub>[← 10-16](#clase-10-16) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-18 →](#clase-10-18)</sub>
 <a id="clase-10-18"></a>
-- **10-18 · Derechos de los pueblos indígenas** — Revisa los derechos de los pueblos indígenas desde el marco constitucional e internacional, verificando las fuentes oficiales al desarrollar la clase.  
+- **10-18 · [Derechos de los pueblos indígenas 📄](../clases/10/10-18.md)** — Revisa los derechos de los pueblos indígenas desde el marco constitucional e internacional, verificando las fuentes oficiales al desarrollar la clase.  
   <sub>[← 10-17](#clase-10-17) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-19 →](#clase-10-19)</sub>
 <a id="clase-10-19"></a>
-- **10-19 · Recurso de protección** — Enseña qué es el recurso de protección, para qué derechos sirve y en qué situaciones puede usarse.  
+- **10-19 · [Recurso de protección 📄](../clases/10/10-19.md)** — Enseña qué es el recurso de protección, para qué derechos sirve y en qué situaciones puede usarse.  
   <sub>[← 10-18](#clase-10-18) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-20 →](#clase-10-20)</sub>
 <a id="clase-10-20"></a>
-- **10-20 · Procedimiento del recurso de protección: admisibilidad, prueba y sentencia** — Describe las etapas del recurso de protección: admisibilidad, prueba y sentencia, y los errores que llevan a que no prospere.  
+- **10-20 · [Procedimiento del recurso de protección: admisibilidad, prueba y sentencia 📄](../clases/10/10-20.md)** — Describe las etapas del recurso de protección: admisibilidad, prueba y sentencia, y los errores que llevan a que no prospere.  
   <sub>[← 10-19](#clase-10-19) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-21 →](#clase-10-21)</sub>
 <a id="clase-10-21"></a>
-- **10-21 · Amparo constitucional y acción de amparo económico** — Compara el amparo constitucional con el amparo económico, y explica cuándo corresponde cada uno frente a una privación de libertad o a una actividad empresarial.  
+- **10-21 · [Amparo constitucional y acción de amparo económico 📄](../clases/10/10-21.md)** — Compara el amparo constitucional con el amparo económico, y explica cuándo corresponde cada uno frente a una privación de libertad o a una actividad empresarial.  
   <sub>[← 10-20](#clase-10-20) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-22 →](#clase-10-22)</sub>
 <a id="clase-10-22"></a>
-- **10-22 · Estados de excepción constitucional** — Explica qué son los estados de excepción, quién los declara y qué derechos pueden restringirse y con qué límites.  
+- **10-22 · [Estados de excepción constitucional 📄](../clases/10/10-22.md)** — Explica qué son los estados de excepción, quién los declara y qué derechos pueden restringirse y con qué límites.  
   <sub>[← 10-21](#clase-10-21) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-23 →](#clase-10-23)</sub>
 <a id="clase-10-23"></a>
-- **10-23 · Tutela judicial efectiva y acceso a la justicia como derecho** — Estudia la tutela judicial efectiva y el acceso a la justicia como derecho, y qué obstáculos reales enfrentan las personas.  
+- **10-23 · [Tutela judicial efectiva y acceso a la justicia como derecho 📄](../clases/10/10-23.md)** — Estudia la tutela judicial efectiva y el acceso a la justicia como derecho, y qué obstáculos reales enfrentan las personas.  
   <sub>[← 10-22](#clase-10-22) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-24 →](#clase-10-24)</sub>
 <a id="clase-10-24"></a>
-- **10-24 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **10-24 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/10/10-24.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 10-23](#clase-10-23) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-25 →](#clase-10-25)</sub>
 <a id="clase-10-25"></a>
-- **10-25 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **10-25 · [Evaluación aplicada 📄](../clases/10/10-25.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 10-24](#clase-10-24) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [10-26 →](#clase-10-26)</sub>
 <a id="clase-10-26"></a>
-- **10-26 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **10-26 · [Integración y control de vigencia 📄](../clases/10/10-26.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 10-25](#clase-10-25) · [⬆ Módulo 10](modulo-10.md) · [📘 Bloque B](../bloques/B/README.md) · [11-01 →](modulo-11.md#clase-11-01)</sub>
 
 ## 💡 Conceptos clave
@@ -205,32 +205,32 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 10-01 | Teoría general de los derechos fundamentales | contenido | planificada |
-| 10-02 | Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad | contenido | planificada |
-| 10-03 | Titularidad y eficacia horizontal de los derechos | contenido | planificada |
-| 10-04 | Limitaciones, regulación y afectación de derechos | contenido | planificada |
-| 10-05 | Igualdad ante la ley y no discriminación | contenido | planificada |
-| 10-06 | Derecho a la vida y a la integridad | contenido | planificada |
-| 10-07 | Libertad personal y seguridad individual | contenido | planificada |
-| 10-08 | Debido proceso y garantías penales constitucionales | contenido | planificada |
-| 10-09 | Vida privada, honra e inviolabilidad del hogar | contenido | planificada |
-| 10-10 | Libertad de conciencia y de culto | contenido | planificada |
-| 10-11 | Libertad de expresión y de información | contenido | planificada |
-| 10-12 | Derechos de reunión, asociación y petición | contenido | planificada |
-| 10-13 | Libertad de enseñanza y derecho a la educación | contenido | planificada |
-| 10-14 | Derecho a la salud y a la seguridad social | contenido | planificada |
-| 10-15 | Derecho de propiedad y expropiación | contenido | planificada |
-| 10-16 | Libertad económica y orden público económico | contenido | planificada |
-| 10-17 | Derecho a vivir en un medio ambiente libre de contaminación | contenido | planificada |
-| 10-18 | Derechos de los pueblos indígenas | contenido | planificada |
-| 10-19 | Recurso de protección | contenido | planificada |
-| 10-20 | Procedimiento del recurso de protección: admisibilidad, prueba y sentencia | contenido | planificada |
-| 10-21 | Amparo constitucional y acción de amparo económico | contenido | planificada |
-| 10-22 | Estados de excepción constitucional | contenido | planificada |
-| 10-23 | Tutela judicial efectiva y acceso a la justicia como derecho | contenido | planificada |
-| 10-24 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 10-25 | Evaluación aplicada | cierre | planificada |
-| 10-26 | Integración y control de vigencia | cierre | planificada |
+| 10-01 | [Teoría general de los derechos fundamentales](../clases/10/10-01.md) | contenido | borrador |
+| 10-02 | [Tratados de derechos humanos, bloque de constitucionalidad y control de convencionalidad](../clases/10/10-02.md) | contenido | borrador |
+| 10-03 | [Titularidad y eficacia horizontal de los derechos](../clases/10/10-03.md) | contenido | borrador |
+| 10-04 | [Limitaciones, regulación y afectación de derechos](../clases/10/10-04.md) | contenido | borrador |
+| 10-05 | [Igualdad ante la ley y no discriminación](../clases/10/10-05.md) | contenido | borrador |
+| 10-06 | [Derecho a la vida y a la integridad](../clases/10/10-06.md) | contenido | borrador |
+| 10-07 | [Libertad personal y seguridad individual](../clases/10/10-07.md) | contenido | borrador |
+| 10-08 | [Debido proceso y garantías penales constitucionales](../clases/10/10-08.md) | contenido | borrador |
+| 10-09 | [Vida privada, honra e inviolabilidad del hogar](../clases/10/10-09.md) | contenido | borrador |
+| 10-10 | [Libertad de conciencia y de culto](../clases/10/10-10.md) | contenido | borrador |
+| 10-11 | [Libertad de expresión y de información](../clases/10/10-11.md) | contenido | borrador |
+| 10-12 | [Derechos de reunión, asociación y petición](../clases/10/10-12.md) | contenido | borrador |
+| 10-13 | [Libertad de enseñanza y derecho a la educación](../clases/10/10-13.md) | contenido | borrador |
+| 10-14 | [Derecho a la salud y a la seguridad social](../clases/10/10-14.md) | contenido | borrador |
+| 10-15 | [Derecho de propiedad y expropiación](../clases/10/10-15.md) | contenido | borrador |
+| 10-16 | [Libertad económica y orden público económico](../clases/10/10-16.md) | contenido | borrador |
+| 10-17 | [Derecho a vivir en un medio ambiente libre de contaminación](../clases/10/10-17.md) | contenido | borrador |
+| 10-18 | [Derechos de los pueblos indígenas](../clases/10/10-18.md) | contenido | borrador |
+| 10-19 | [Recurso de protección](../clases/10/10-19.md) | contenido | borrador |
+| 10-20 | [Procedimiento del recurso de protección: admisibilidad, prueba y sentencia](../clases/10/10-20.md) | contenido | borrador |
+| 10-21 | [Amparo constitucional y acción de amparo económico](../clases/10/10-21.md) | contenido | borrador |
+| 10-22 | [Estados de excepción constitucional](../clases/10/10-22.md) | contenido | borrador |
+| 10-23 | [Tutela judicial efectiva y acceso a la justicia como derecho](../clases/10/10-23.md) | contenido | borrador |
+| 10-24 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/10/10-24.md) | cierre | borrador |
+| 10-25 | [Evaluación aplicada](../clases/10/10-25.md) | cierre | borrador |
+| 10-26 | [Integración y control de vigencia](../clases/10/10-26.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

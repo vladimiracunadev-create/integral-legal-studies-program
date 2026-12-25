@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"De dónde vienen los ingresos","alt":"Fuentes del patrimonio municipal","centro":"Patrimonio","detalle":"art. 13","ramas":[{"t":"Bienes propios"},{"t":"Aporte regional"},{"t":"Fondo Común Municipal"},{"t":"Derechos y concesiones"},{"t":"Tributos locales"},{"t":"Multas y otros"}]},
+{"tipo":"flujo","titulo":"Ciclo del presupuesto","alt":"Etapas","pasos":[{"t":"Estimar ingresos"},{"t":"Fijar prioridades"},{"t":"Proyecto del alcalde"},{"t":"Acuerdo del concejo"},{"t":"Ejecución y control"},{"t":"Cuenta y auditoría"}]},
+{"tipo":"comparacion","titulo":"Aporta y recibe","alt":"El Fondo Común redistribuye","columnas":[{"t":"Al Fondo","items":["Parte del impuesto territorial","Parte de permisos de circulación","Parte de patentes"]},{"t":"Desde el Fondo","items":["Redistribución","Comunas con menos recursos","Según reglas de la ley"]}]},
+{"tipo":"linea","titulo":"Controles del año","alt":"Momentos de control","hitos":[{"t":"Aprobación financiada"},{"t":"Informe trimestral de control"},{"t":"Registro mensual de gastos"},{"t":"Cierre al 31 de diciembre"}]}
+]}

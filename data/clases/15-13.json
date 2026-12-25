@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Inhabilidad e incompatibilidad","alt":"Dos figuras distintas","columnas":[{"t":"Inhabilidad","items":["Impide ingresar o seguir","Persona o situación","Ej.: parentesco o contratos"]},{"t":"Incompatibilidad","items":["Dos actividades no conviven","Elegir o cesar una","Ej.: horario o materias propias"]}]},
+{"tipo":"mapa","titulo":"Inhabilidades de ingreso","alt":"Tres causales del artículo 54","centro":"No ingresan","detalle":"art. 54","ramas":[{"t":"Contratos de 200 UTM o más"},{"t":"Litigios pendientes"},{"t":"Parentesco con jefaturas"},{"t":"Condena por crimen o simple delito"}]},
+{"tipo":"flujo","titulo":"Si la inhabilidad aparece después","alt":"Pasos del artículo 64","pasos":[{"t":"Configuración de la causal"},{"t":"Declarar al superior en 10 días"},{"t":"Presentar renuncia"},{"t":"Excepción: traslado del subalterno"},{"t":"Incumplimiento: destitución"}]},
+{"tipo":"linea","titulo":"Plazos y efectos","alt":"Hitos de inhabilidades","hitos":[{"t":"Declaración jurada al postular"},{"t":"10 días si sobreviene"},{"t":"6 meses tras cesar en fiscalizadora"}]}
+]}

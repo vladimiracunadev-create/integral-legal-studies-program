@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Qué contiene la declaración","alt":"Contenidos del artículo 7","centro":"Declaración","detalle":"art. 7","ramas":[{"t":"Actividades, incluidos 12 meses previos"},{"t":"Inmuebles"},{"t":"Aguas y concesiones"},{"t":"Muebles registrables y otros"}]},
+{"tipo":"linea","titulo":"Cuándo declarar","alt":"Momentos de declaración","hitos":[{"t":"30 días desde que asume"},{"t":"Actualizar cada marzo"},{"t":"Algunos también en septiembre"},{"t":"30 días al cesar"}]},
+{"tipo":"flujo","titulo":"Si no se declara","alt":"Procedimiento del artículo 11","pasos":[{"t":"Apercibimiento: 10 días"},{"t":"Cargos y contestación"},{"t":"Prueba"},{"t":"Multa de 5 a 50 UTM"},{"t":"Más de 4 meses: falta grave"}]},
+{"tipo":"comparacion","titulo":"Declarar y abstenerse","alt":"Dos deberes distintos","columnas":[{"t":"Declarar","items":["Hace visible el patrimonio","Periódico","Público"]},{"t":"Abstenerse","items":["Ante el caso concreto","Avisar al superior","No participar"]}]}
+]}

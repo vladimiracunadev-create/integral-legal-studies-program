@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"La vida de un contrato","alt":"Seis etapas de la ejecución","pasos":[{"t":"Firma y garantías"},{"t":"Inicio y plan de trabajo"},{"t":"Supervisión y actas"},{"t":"Modificación si procede"},{"t":"Recepción y pago"},{"t":"Término o renovación"}]},
+{"tipo":"comparacion","titulo":"Modificar o contratar de nuevo","alt":"Dos columnas sobre modificación de contratos","columnas":[{"t":"Puede modificarse","items":["Previsto en bases","Fuerza mayor en plazo","Dentro de los límites"]},{"t":"No es modificación","items":["Cambiar el objeto","Superar el tope","Premiar al contratista"]}]},
+{"tipo":"mapa","titulo":"Causales de término anticipado","alt":"Mapa de causales del artículo 13 bis","centro":"Término anticipado","detalle":"art. 13 bis","ramas":[{"t":"Muerte o extinción"},{"t":"Mutuo acuerdo"},{"t":"Incumplimiento grave"},{"t":"Insolvencia"},{"t":"Imposibilidad de ejecutar"},{"t":"Otras del texto"}]},
+{"tipo":"jerarquia","titulo":"Respuestas graduadas ante un incumplimiento","alt":"Escala de respuestas","niveles":[{"t":"Término anticipado"},{"t":"Cobro de garantía"},{"t":"Multa prevista"},{"t":"Requerimiento y plan de mejora"}]}
+]}

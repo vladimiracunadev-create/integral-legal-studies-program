@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Funciones privativas","alt":"Seis funciones privativas del artículo 3","centro":"Privativas","detalle":"art. 3 Ley 18.695","ramas":[{"t":"Plan de desarrollo"},{"t":"Plan regulador"},{"t":"Desarrollo comunitario"},{"t":"Tránsito"},{"t":"Construcción y urbanización"},{"t":"Aseo y ornato"}]},
+{"tipo":"comparacion","titulo":"Privativas y compartidas","alt":"Dos tipos de funciones","columnas":[{"t":"Privativas","items":["Art. 3","Corresponden al municipio","Ej.: aseo y ornato"]},{"t":"Compartidas","items":["Art. 4","Directas o con otros","Ej.: salud y cultura"]}]},
+{"tipo":"jerarquia","titulo":"Instrumentos normativos","alt":"Resoluciones municipales","niveles":[{"t":"Ordenanzas"},{"t":"Reglamentos municipales"},{"t":"Decretos alcaldicios"},{"t":"Instrucciones"}]},
+{"tipo":"flujo","titulo":"Cómo contratar en el municipio","alt":"Elegir el procedimiento","pasos":[{"t":"Estimar monto"},{"t":"Comparar con umbrales"},{"t":"Verificar excepciones"},{"t":"Acuerdo del concejo si procede"},{"t":"Informar al concejo"}]}
+]}
