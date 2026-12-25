@@ -27,7 +27,7 @@ Integral Legal Studies Program tiene hoy el **temario completo** (bloques, módu
 | `verificada` | Cumple los 26 puntos del [contrato](docs/ESTANDAR_CLASE_PROFUNDA.md) y sus fuentes se revisaron |
 | `vigente` | Verificada y con fecha de última actualización dentro de su ciclo |
 
-Hoy las 122 clases del [bloque A](curriculum/bloques/A/README.md) están en `borrador` (redactadas con apoyo de IA, sin revisión experta); las demás están `planificadas`.
+Hoy las 282 clases de los bloques [A](curriculum/bloques/A/README.md) y [B](curriculum/bloques/B/README.md) están en `borrador` (redactadas con apoyo de IA, sin revisión experta); las demás están `planificadas`.
 
 ## Cómo evoluciona el temario
 

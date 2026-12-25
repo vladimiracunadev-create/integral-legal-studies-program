@@ -47,7 +47,7 @@ Fuente oficial y vigencia verificadas, jurisdicción siempre explícita, y la IA
 > **Es un programa de estudio. No sustituye carrera, habilitación ni asesoría jurídica**, y no atiende casos reales. Base: 02-10-2026.
 
 > [!NOTE]
-> **Estado honesto:** el temario completo (bloques, módulos y clases), las guías, las plantillas, las rutas y las herramientas están completos. **El [bloque A](curriculum/bloques/A/README.md) (módulos 01–08) ya tiene sus 122 clases redactadas**, de al menos 5.000 palabras y con figuras. Son **borradores hechos con apoyo de IA, sin revisión experta**: la jurisprudencia y varias normas figuran como `PENDIENTE DE VERIFICAR`. Las clases de los otros bloques siguen `planificada`. Ver el [roadmap](ROADMAP.md).
+> **Estado honesto:** el temario completo (bloques, módulos y clases), las guías, las plantillas, las rutas y las herramientas están completos. **Los bloques [A](curriculum/bloques/A/README.md) (módulos 01–08, 122 clases) y [B](curriculum/bloques/B/README.md) (módulos 09–16, 160 clases) ya tienen sus 282 clases redactadas**, de al menos 5.000 palabras y con figuras. Son **borradores hechos con apoyo de IA, sin revisión experta**: la jurisprudencia y varias normas figuran como `PENDIENTE DE VERIFICAR`. Las clases de los otros bloques siguen `planificada`. Ver el [roadmap](ROADMAP.md).
 
 ## 🎯 Qué es
 

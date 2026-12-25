@@ -101,7 +101,7 @@ Temas que se auditaron contra el temario y se completaron donde había huecos. L
 | Asignación y subsidio familiar | [87](../curriculum/modulos/modulo-87.md) |
 | Corrupción y su prevención | [41](../curriculum/modulos/modulo-41.md), [32](../curriculum/modulos/modulo-32.md), [15](../curriculum/modulos/modulo-15.md), [84](../curriculum/modulos/modulo-84.md) |
 
-Solo el [bloque A](../curriculum/bloques/A/README.md) (módulos 01–08) tiene clases redactadas, en borrador y sin revisión experta. Los textos de las demás clases siguen **planificados**, y las normas concretas se verifican en la fuente oficial cuando se redacte cada clase.
+Solo los bloques [A](../curriculum/bloques/A/README.md) (módulos 01–08) y [B](../curriculum/bloques/B/README.md) (módulos 09–16) tienen clases redactadas, en borrador y sin revisión experta. Los textos de las demás clases siguen **planificados**, y las normas concretas se verifican en la fuente oficial cuando se redacte cada clase.
 
 <!-- pie:inicio -->
 ---
