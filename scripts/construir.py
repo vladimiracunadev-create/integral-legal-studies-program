@@ -190,10 +190,10 @@ def rutas_de_modulo(rutas):
 
 def tabla_modulos(mods, estados):
     tem = c.leer_temario()[1]
-    out = ["| # | Módulo | Bloque | Clases | Cobertura |", "|:-:|---|:-:|:-:|---|"]
+    out = ["| # | Módulo | Bloque | Clases | Redactadas |", "|:-:|---|:-:|:-:|:-:|"]
     for n, area, clases in mods:
         hechas = sum(1 for k in clases if c.estado_de(k["clase"], estados) != "planificada")
-        out.append(f"| {n:02d} | [{area}](curriculum/modulos/modulo-{n:02d}.md) | {tem[n]['bloque']} | {len(clases)} | {hechas}/{len(clases)} en redacción o más |")
+        out.append(f"| {n:02d} | [{area}](curriculum/modulos/modulo-{n:02d}.md) | {tem[n]['bloque']} | {len(clases)} | {hechas}/{len(clases)}{' ✅' if hechas == len(clases) else ''} |")
     return "\n".join(out)
 
 
