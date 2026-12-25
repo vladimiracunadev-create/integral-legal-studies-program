@@ -53,76 +53,76 @@ Recuerda que en derecho público la regla de partida es inversa a la de los part
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-13-01"></a>
-- **13-01 · Concepto y fuentes del Derecho administrativo** — Define el Derecho administrativo y explica de dónde provienen sus normas.  
+- **13-01 · [Concepto y fuentes del Derecho administrativo 📄](../clases/13/13-01.md)** — Define el Derecho administrativo y explica de dónde provienen sus normas.  
   <sub>[← 12-24](modulo-12.md#clase-12-24) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-02 →](#clase-13-02)</sub>
 <a id="clase-13-02"></a>
-- **13-02 · Principios de la Administración del Estado** — Presenta los principios que rigen a la Administración del Estado, como legalidad, eficiencia y control, con ejemplos FICTICIOS.  
+- **13-02 · [Principios de la Administración del Estado 📄](../clases/13/13-02.md)** — Presenta los principios que rigen a la Administración del Estado, como legalidad, eficiencia y control, con ejemplos FICTICIOS.  
   <sub>[← 13-01](#clase-13-01) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-03 →](#clase-13-03)</sub>
 <a id="clase-13-03"></a>
-- **13-03 · Organización administrativa: centralización y descentralización** — Compara centralización y descentralización y muestra cómo se distribuyen las tareas entre órganos.  
+- **13-03 · [Organización administrativa: centralización y descentralización 📄](../clases/13/13-03.md)** — Compara centralización y descentralización y muestra cómo se distribuyen las tareas entre órganos.  
   <sub>[← 13-02](#clase-13-02) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-04 →](#clase-13-04)</sub>
 <a id="clase-13-04"></a>
-- **13-04 · Servicios públicos y órganos autónomos** — Explica qué son los servicios públicos y los órganos autónomos y qué diferencias tienen con el resto de la Administración.  
+- **13-04 · [Servicios públicos y órganos autónomos 📄](../clases/13/13-04.md)** — Explica qué son los servicios públicos y los órganos autónomos y qué diferencias tienen con el resto de la Administración.  
   <sub>[← 13-03](#clase-13-03) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-05 →](#clase-13-05)</sub>
 <a id="clase-13-05"></a>
-- **13-05 · Empresas públicas y actividad empresarial del Estado** — Estudia las empresas del Estado y el alcance de su actividad empresarial, con sus límites y controles.  
+- **13-05 · [Empresas públicas y actividad empresarial del Estado 📄](../clases/13/13-05.md)** — Estudia las empresas del Estado y el alcance de su actividad empresarial, con sus límites y controles.  
   <sub>[← 13-04](#clase-13-04) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-06 →](#clase-13-06)</sub>
 <a id="clase-13-06"></a>
-- **13-06 · Potestades administrativas y discrecionalidad** — Enseña qué son las potestades administrativas, cómo se ejercen y dónde termina la discrecionalidad.  
+- **13-06 · [Potestades administrativas y discrecionalidad 📄](../clases/13/13-06.md)** — Enseña qué son las potestades administrativas, cómo se ejercen y dónde termina la discrecionalidad.  
   <sub>[← 13-05](#clase-13-05) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-07 →](#clase-13-07)</sub>
 <a id="clase-13-07"></a>
-- **13-07 · Acto administrativo: concepto y elementos** — Define el acto administrativo y explica sus elementos, para poder analizar si una decisión es válida.  
+- **13-07 · [Acto administrativo: concepto y elementos 📄](../clases/13/13-07.md)** — Define el acto administrativo y explica sus elementos, para poder analizar si una decisión es válida.  
   <sub>[← 13-06](#clase-13-06) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-08 →](#clase-13-08)</sub>
 <a id="clase-13-08"></a>
-- **13-08 · Clasificación de los actos administrativos** — Presenta los distintos tipos de actos administrativos y para qué sirve clasificarlos.  
+- **13-08 · [Clasificación de los actos administrativos 📄](../clases/13/13-08.md)** — Presenta los distintos tipos de actos administrativos y para qué sirve clasificarlos.  
   <sub>[← 13-07](#clase-13-07) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-09 →](#clase-13-09)</sub>
 <a id="clase-13-09"></a>
-- **13-09 · Procedimiento administrativo general** — Recorre el procedimiento administrativo general, sus etapas y principios, para saber qué debe cumplir una resolución.  
+- **13-09 · [Procedimiento administrativo general 📄](../clases/13/13-09.md)** — Recorre el procedimiento administrativo general, sus etapas y principios, para saber qué debe cumplir una resolución.  
   <sub>[← 13-08](#clase-13-08) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-10 →](#clase-13-10)</sub>
 <a id="clase-13-10"></a>
-- **13-10 · Silencio administrativo** — Explica el silencio administrativo, cuándo ocurre y qué efectos tiene para quien espera una respuesta.  
+- **13-10 · [Silencio administrativo 📄](../clases/13/13-10.md)** — Explica el silencio administrativo, cuándo ocurre y qué efectos tiene para quien espera una respuesta.  
   <sub>[← 13-09](#clase-13-09) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-11 →](#clase-13-11)</sub>
 <a id="clase-13-11"></a>
-- **13-11 · Invalidación y revocación de actos** — Distingue invalidación y revocación de actos y explica cuándo puede la Administración volver sobre sus decisiones.  
+- **13-11 · [Invalidación y revocación de actos 📄](../clases/13/13-11.md)** — Distingue invalidación y revocación de actos y explica cuándo puede la Administración volver sobre sus decisiones.  
   <sub>[← 13-10](#clase-13-10) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-12 →](#clase-13-12)</sub>
 <a id="clase-13-12"></a>
-- **13-12 · Recursos administrativos** — Presenta los recursos administrativos, sus plazos generales y cómo elegir entre ellos, verificando lo pertinente en la fuente oficial.  
+- **13-12 · [Recursos administrativos 📄](../clases/13/13-12.md)** — Presenta los recursos administrativos, sus plazos generales y cómo elegir entre ellos, verificando lo pertinente en la fuente oficial.  
   <sub>[← 13-11](#clase-13-11) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-13 →](#clase-13-13)</sub>
 <a id="clase-13-13"></a>
-- **13-13 · Contencioso administrativo y control judicial** — Explica cómo se controla judicialmente a la Administración y qué vías existen para impugnar sus actos.  
+- **13-13 · [Contencioso administrativo y control judicial 📄](../clases/13/13-13.md)** — Explica cómo se controla judicialmente a la Administración y qué vías existen para impugnar sus actos.  
   <sub>[← 13-12](#clase-13-12) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-14 →](#clase-13-14)</sub>
 <a id="clase-13-14"></a>
-- **13-14 · Nulidad de derecho público y acción de plena jurisdicción** — Estudia la nulidad de derecho público y presenta «plena jurisdicción» como un término de la doctrina, para distinguir qué se puede pedir según las fuentes oficiales y la doctrina que se verifique al desarrollar la clase.  
+- **13-14 · [Nulidad de derecho público y acción de plena jurisdicción 📄](../clases/13/13-14.md)** — Estudia la nulidad de derecho público y presenta «plena jurisdicción» como un término de la doctrina, para distinguir qué se puede pedir según las fuentes oficiales y la doctrina que se verifique al desarrollar la clase.  
   <sub>[← 13-13](#clase-13-13) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-15 →](#clase-13-15)</sub>
 <a id="clase-13-15"></a>
-- **13-15 · Función pública y estatuto administrativo** — Explica la función pública y el estatuto de los funcionarios, sus derechos y deberes.  
+- **13-15 · [Función pública y estatuto administrativo 📄](../clases/13/13-15.md)** — Explica la función pública y el estatuto de los funcionarios, sus derechos y deberes.  
   <sub>[← 13-14](#clase-13-14) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-16 →](#clase-13-16)</sub>
 <a id="clase-13-16"></a>
-- **13-16 · Bienes nacionales y dominio público** — Define los bienes nacionales y el dominio público, y qué uso se permite a las personas sobre ellos.  
+- **13-16 · [Bienes nacionales y dominio público 📄](../clases/13/13-16.md)** — Define los bienes nacionales y el dominio público, y qué uso se permite a las personas sobre ellos.  
   <sub>[← 13-15](#clase-13-15) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-17 →](#clase-13-17)</sub>
 <a id="clase-13-17"></a>
-- **13-17 · Servicios públicos y concesiones** — Explica cómo la Administración encarga a un particular la prestación de un servicio público por concesión y qué obligaciones asume el concesionario. La obra pública y su financiamiento se ven en el módulo de contratación pública.  
+- **13-17 · [Servicios públicos y concesiones 📄](../clases/13/13-17.md)** — Explica cómo la Administración encarga a un particular la prestación de un servicio público por concesión y qué obligaciones asume el concesionario. La obra pública y su financiamiento se ven en el módulo de contratación pública.  
   <sub>[← 13-16](#clase-13-16) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-18 →](#clase-13-18)</sub>
 <a id="clase-13-18"></a>
-- **13-18 · Servicios públicos regulados: tarifas, concesionarias y derechos del usuario** — Estudia servicios regulados como los de agua, energía o transporte, con sus tarifas y los derechos de las personas usuarias.  
+- **13-18 · [Servicios públicos regulados: tarifas, concesionarias y derechos del usuario 📄](../clases/13/13-18.md)** — Estudia servicios regulados como los de agua, energía o transporte, con sus tarifas y los derechos de las personas usuarias.  
   <sub>[← 13-17](#clase-13-17) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-19 →](#clase-13-19)</sub>
 <a id="clase-13-19"></a>
-- **13-19 · Expropiación y limitaciones por utilidad pública** — Explica la expropiación y otras limitaciones por utilidad pública, con indemnización y garantías.  
+- **13-19 · [Expropiación y limitaciones por utilidad pública 📄](../clases/13/13-19.md)** — Explica la expropiación y otras limitaciones por utilidad pública, con indemnización y garantías.  
   <sub>[← 13-18](#clase-13-18) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-20 →](#clase-13-20)</sub>
 <a id="clase-13-20"></a>
-- **13-20 · Audiencias y trámites orales en el procedimiento administrativo** — Enseña a participar en audiencias y trámites orales dentro de un procedimiento administrativo y cómo registrar lo dicho.  
+- **13-20 · [Audiencias y trámites orales en el procedimiento administrativo 📄](../clases/13/13-20.md)** — Enseña a participar en audiencias y trámites orales dentro de un procedimiento administrativo y cómo registrar lo dicho.  
   <sub>[← 13-19](#clase-13-19) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-21 →](#clase-13-21)</sub>
 <a id="clase-13-21"></a>
-- **13-21 · Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía** — Estudia qué hacer cuando faltan reglas expresas en el Derecho público y por qué la analogía tiene límites.  
+- **13-21 · [Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía 📄](../clases/13/13-21.md)** — Estudia qué hacer cuando faltan reglas expresas en el Derecho público y por qué la analogía tiene límites.  
   <sub>[← 13-20](#clase-13-20) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-22 →](#clase-13-22)</sub>
 <a id="clase-13-22"></a>
-- **13-22 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **13-22 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/13/13-22.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 13-21](#clase-13-21) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-23 →](#clase-13-23)</sub>
 <a id="clase-13-23"></a>
-- **13-23 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **13-23 · [Evaluación aplicada 📄](../clases/13/13-23.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 13-22](#clase-13-22) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [13-24 →](#clase-13-24)</sub>
 <a id="clase-13-24"></a>
-- **13-24 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **13-24 · [Integración y control de vigencia 📄](../clases/13/13-24.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 13-23](#clase-13-23) · [⬆ Módulo 13](modulo-13.md) · [📘 Bloque B](../bloques/B/README.md) · [14-01 →](modulo-14.md#clase-14-01)</sub>
 
 ## 💡 Conceptos clave
@@ -201,30 +201,30 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 13-01 | Concepto y fuentes del Derecho administrativo | contenido | planificada |
-| 13-02 | Principios de la Administración del Estado | contenido | planificada |
-| 13-03 | Organización administrativa: centralización y descentralización | contenido | planificada |
-| 13-04 | Servicios públicos y órganos autónomos | contenido | planificada |
-| 13-05 | Empresas públicas y actividad empresarial del Estado | contenido | planificada |
-| 13-06 | Potestades administrativas y discrecionalidad | contenido | planificada |
-| 13-07 | Acto administrativo: concepto y elementos | contenido | planificada |
-| 13-08 | Clasificación de los actos administrativos | contenido | planificada |
-| 13-09 | Procedimiento administrativo general | contenido | planificada |
-| 13-10 | Silencio administrativo | contenido | planificada |
-| 13-11 | Invalidación y revocación de actos | contenido | planificada |
-| 13-12 | Recursos administrativos | contenido | planificada |
-| 13-13 | Contencioso administrativo y control judicial | contenido | planificada |
-| 13-14 | Nulidad de derecho público y acción de plena jurisdicción | contenido | planificada |
-| 13-15 | Función pública y estatuto administrativo | contenido | planificada |
-| 13-16 | Bienes nacionales y dominio público | contenido | planificada |
-| 13-17 | Servicios públicos y concesiones | contenido | planificada |
-| 13-18 | Servicios públicos regulados: tarifas, concesionarias y derechos del usuario | contenido | planificada |
-| 13-19 | Expropiación y limitaciones por utilidad pública | contenido | planificada |
-| 13-20 | Audiencias y trámites orales en el procedimiento administrativo | contenido | planificada |
-| 13-21 | Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía | contenido | planificada |
-| 13-22 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 13-23 | Evaluación aplicada | cierre | planificada |
-| 13-24 | Integración y control de vigencia | cierre | planificada |
+| 13-01 | [Concepto y fuentes del Derecho administrativo](../clases/13/13-01.md) | contenido | borrador |
+| 13-02 | [Principios de la Administración del Estado](../clases/13/13-02.md) | contenido | borrador |
+| 13-03 | [Organización administrativa: centralización y descentralización](../clases/13/13-03.md) | contenido | borrador |
+| 13-04 | [Servicios públicos y órganos autónomos](../clases/13/13-04.md) | contenido | borrador |
+| 13-05 | [Empresas públicas y actividad empresarial del Estado](../clases/13/13-05.md) | contenido | borrador |
+| 13-06 | [Potestades administrativas y discrecionalidad](../clases/13/13-06.md) | contenido | borrador |
+| 13-07 | [Acto administrativo: concepto y elementos](../clases/13/13-07.md) | contenido | borrador |
+| 13-08 | [Clasificación de los actos administrativos](../clases/13/13-08.md) | contenido | borrador |
+| 13-09 | [Procedimiento administrativo general](../clases/13/13-09.md) | contenido | borrador |
+| 13-10 | [Silencio administrativo](../clases/13/13-10.md) | contenido | borrador |
+| 13-11 | [Invalidación y revocación de actos](../clases/13/13-11.md) | contenido | borrador |
+| 13-12 | [Recursos administrativos](../clases/13/13-12.md) | contenido | borrador |
+| 13-13 | [Contencioso administrativo y control judicial](../clases/13/13-13.md) | contenido | borrador |
+| 13-14 | [Nulidad de derecho público y acción de plena jurisdicción](../clases/13/13-14.md) | contenido | borrador |
+| 13-15 | [Función pública y estatuto administrativo](../clases/13/13-15.md) | contenido | borrador |
+| 13-16 | [Bienes nacionales y dominio público](../clases/13/13-16.md) | contenido | borrador |
+| 13-17 | [Servicios públicos y concesiones](../clases/13/13-17.md) | contenido | borrador |
+| 13-18 | [Servicios públicos regulados: tarifas, concesionarias y derechos del usuario](../clases/13/13-18.md) | contenido | borrador |
+| 13-19 | [Expropiación y limitaciones por utilidad pública](../clases/13/13-19.md) | contenido | borrador |
+| 13-20 | [Audiencias y trámites orales en el procedimiento administrativo](../clases/13/13-20.md) | contenido | borrador |
+| 13-21 | [Vacíos normativos en el derecho público: juridicidad, competencia y límites de la analogía](../clases/13/13-21.md) | contenido | borrador |
+| 13-22 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/13/13-22.md) | cierre | borrador |
+| 13-23 | [Evaluación aplicada](../clases/13/13-23.md) | cierre | borrador |
+| 13-24 | [Integración y control de vigencia](../clases/13/13-24.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

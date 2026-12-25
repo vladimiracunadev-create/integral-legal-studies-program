@@ -117,7 +117,7 @@ flowchart LR
 | 10 | [Derechos fundamentales y garantías constitucionales](curriculum/modulos/modulo-10.md) | B | 26 | 26/26 en redacción o más |
 | 11 | [Justicia constitucional y Tribunal Constitucional](curriculum/modulos/modulo-11.md) | B | 14 | 0/14 en redacción o más |
 | 12 | [Orgánica del Estado: poderes, Congreso y proceso legislativo](curriculum/modulos/modulo-12.md) | B | 24 | 24/24 en redacción o más |
-| 13 | [Derecho administrativo general](curriculum/modulos/modulo-13.md) | B | 24 | 0/24 en redacción o más |
+| 13 | [Derecho administrativo general](curriculum/modulos/modulo-13.md) | B | 24 | 24/24 en redacción o más |
 | 14 | [Derecho administrativo sancionador y responsabilidad del Estado](curriculum/modulos/modulo-14.md) | B | 19 | 19/19 en redacción o más |
 | 15 | [Contratación pública, municipalidades, probidad y Contraloría](curriculum/modulos/modulo-15.md) | B | 22 | 22/22 en redacción o más |
 | 16 | [Transparencia, datos personales y gobierno abierto](curriculum/modulos/modulo-16.md) | B | 14 | 0/14 en redacción o más |
