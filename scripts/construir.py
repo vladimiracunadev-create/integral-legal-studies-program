@@ -352,7 +352,9 @@ def main(revisar=False):
     estados = c.leer_estados()
     rutas = c.leer_rutas()
     rm = rutas_de_modulo(rutas)
-    antes = {p: p.read_bytes() for p in R.rglob("*") if p.is_file() and ".git" not in p.parts}
+    # .revision/ queda fuera: son borradores ignorados por Git que pueden cambiar mientras se construye
+    generados = lambda: (p for p in R.rglob("*") if p.is_file() and not {".git", ".revision"} & set(p.parts))
+    antes = {p: p.read_bytes() for p in generados()}
     escribir(R / "curriculum" / "INDEX.md", indice(mods, estados))
     escribir(R / "curriculum" / "plan_clases.csv", plan_csv(filas))
     escribir(R / "curriculum" / "PLAN_DE_CLASES.md", plan_md(mods))
@@ -387,7 +389,7 @@ def main(revisar=False):
     generar_figuras.main()
     aplicar_cabeceras()
     aplicar_pies()
-    cambios = [p for p in R.rglob("*") if p.is_file() and ".git" not in p.parts and antes.get(p) != p.read_bytes()]
+    cambios = [p for p in generados() if antes.get(p) != p.read_bytes()]
     if revisar:
         if cambios:
             print("Desactualizado. Ejecuta: python run.py construir")

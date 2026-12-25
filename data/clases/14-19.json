@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"El módulo en cuatro bloques","alt":"Mapa de integración del módulo 14","centro":"Poder y responsabilidad","detalle":"integración del módulo 14","ramas":[{"t":"Sancionar con garantías"},{"t":"Responder por daños"},{"t":"Disciplinar funcionarios"},{"t":"Relacionarse con transparencia"}]},
+{"tipo":"linea","titulo":"Vigencias que hay que vigilar","alt":"Fechas de versiones usadas en el módulo","hitos":[{"t":"DFL 29: modificación 24-08-2024"},{"t":"Lobby: versión 02-04-2026"},{"t":"Constitución: 16-04-2026"},{"t":"Ley 19.880: 01-11-2026"},{"t":"Ley 19.640: cambia 01-01-2027"}]},
+{"tipo":"flujo","titulo":"Control de vigencia de una norma","alt":"Seis pasos para controlar la vigencia","pasos":[{"t":"Identificar la norma"},{"t":"Abrir la fuente oficial"},{"t":"Leer última modificación"},{"t":"Buscar vigencia diferida"},{"t":"Comparar con la fecha del hecho"},{"t":"Registrar y revisar después"}]},
+{"tipo":"comparacion","titulo":"Cuatro responsabilidades, cuatro preguntas","alt":"Comparación de responsabilidades","columnas":[{"t":"Administrativa","items":["¿Qué deber?","Sumario","Medida"]},{"t":"Patrimonial del Estado","items":["¿Qué daño?","Estándar","Indemnización"]},{"t":"Sancionatoria","items":["¿Qué tipo?","Procedimiento","Sanción"]}]}
+]}

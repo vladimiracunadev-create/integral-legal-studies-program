@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Cuatro casos de la evaluación","alt":"Mapa con los cuatro casos a resolver","centro":"Evaluación del módulo 14","detalle":"cuatro casos FICTICIOS","ramas":[{"t":"Multa de un fiscalizador"},{"t":"Sumario a una funcionaria"},{"t":"Daño por falta de servicio"},{"t":"Audiencia con la autoridad"}]},
+{"tipo":"flujo","titulo":"Cómo resolver cada caso","alt":"Seis pasos de resolución","pasos":[{"t":"Hechos y fechas"},{"t":"Régimen aplicable"},{"t":"Garantías en juego"},{"t":"Prueba disponible"},{"t":"Argumentos y réplica"},{"t":"Conclusión y pendientes"}]},
+{"tipo":"comparacion","titulo":"Respuesta aprobada y respuesta destacada","alt":"Dos columnas de desempeño","columnas":[{"t":"Aprobada","items":["Identifica el régimen","Calcula plazos","Cita lo verificado"]},{"t":"Destacada","items":["Enfrenta la mejor réplica","Propone prueba concreta","Distingue lo pendiente"]}]},
+{"tipo":"jerarquia","titulo":"Peso de los criterios","alt":"Cuatro niveles de peso","niveles":[{"t":"Honestidad sobre fuentes"},{"t":"Régimen y norma correctos"},{"t":"Razonamiento con hechos"},{"t":"Claridad del escrito"}]}
+]}

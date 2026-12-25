@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Qué se puede conversar","alt":"Tres columnas: no negociable, conversable y solo con norma","columnas":[{"t":"No se negocia","items":["Dejar de fiscalizar","Excepciones personales","Ocultar información"]},{"t":"Se conversa","items":["Calendario","Forma de acreditar","Explicación técnica"]},{"t":"Solo con norma","items":["Programas de cumplimiento","Rebajas","Suspensión de plazos"]}]},
+{"tipo":"flujo","titulo":"De la invitación al cumplimiento","alt":"Siete pasos de la reunión","pasos":[{"t":"Invitación"},{"t":"Tipo, plazos y reglas"},{"t":"Hechos y documentos"},{"t":"Objetivo y límites"},{"t":"Reunión"},{"t":"Confirmación escrita"},{"t":"Cumplir y respaldar"}]},
+{"tipo":"comparacion","titulo":"Buena y mala conducta","alt":"Dos columnas","columnas":[{"t":"Buena","items":["Hechos con fecha","Promesas realistas","Registro escrito"]},{"t":"Mala","items":["Sin documentos","Todo para el lunes","Obsequios"]}]},
+{"tipo":"linea","titulo":"La cooperativa antes, durante y después (FICTICIO)","alt":"Seis momentos del caso","hitos":[{"t":"Pedir agenda"},{"t":"Dos temas separados"},{"t":"Hallazgo nuevo"},{"t":"Rechazar insinuación"},{"t":"Aclarar criterio"},{"t":"Usar minuta como respaldo"}]}
+]}

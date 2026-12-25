@@ -113,12 +113,12 @@ flowchart LR
 | 06 | [Lectura jurídica, memoria y estudio](curriculum/modulos/modulo-06.md) | A | 14 | 14/14 en redacción o más |
 | 07 | [Investigación jurídica, doctrina y citación](curriculum/modulos/modulo-07.md) | A | 15 | 15/15 en redacción o más |
 | 08 | [Fuentes chilenas, vigencia e historia de la ley](curriculum/modulos/modulo-08.md) | A | 13 | 13/13 en redacción o más |
-| 09 | [Teoría de la Constitución y bases de la institucionalidad](curriculum/modulos/modulo-09.md) | B | 17 | 0/17 en redacción o más |
+| 09 | [Teoría de la Constitución y bases de la institucionalidad](curriculum/modulos/modulo-09.md) | B | 17 | 17/17 en redacción o más |
 | 10 | [Derechos fundamentales y garantías constitucionales](curriculum/modulos/modulo-10.md) | B | 26 | 0/26 en redacción o más |
 | 11 | [Justicia constitucional y Tribunal Constitucional](curriculum/modulos/modulo-11.md) | B | 14 | 0/14 en redacción o más |
-| 12 | [Orgánica del Estado: poderes, Congreso y proceso legislativo](curriculum/modulos/modulo-12.md) | B | 24 | 0/24 en redacción o más |
+| 12 | [Orgánica del Estado: poderes, Congreso y proceso legislativo](curriculum/modulos/modulo-12.md) | B | 24 | 24/24 en redacción o más |
 | 13 | [Derecho administrativo general](curriculum/modulos/modulo-13.md) | B | 24 | 0/24 en redacción o más |
-| 14 | [Derecho administrativo sancionador y responsabilidad del Estado](curriculum/modulos/modulo-14.md) | B | 19 | 0/19 en redacción o más |
+| 14 | [Derecho administrativo sancionador y responsabilidad del Estado](curriculum/modulos/modulo-14.md) | B | 19 | 19/19 en redacción o más |
 | 15 | [Contratación pública, municipalidades, probidad y Contraloría](curriculum/modulos/modulo-15.md) | B | 22 | 0/22 en redacción o más |
 | 16 | [Transparencia, datos personales y gobierno abierto](curriculum/modulos/modulo-16.md) | B | 14 | 0/14 en redacción o más |
 | 17 | [Personas y bienes](curriculum/modulos/modulo-17.md) | C | 19 | 0/19 en redacción o más |

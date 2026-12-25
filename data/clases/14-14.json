@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Dos vías para acreditar responsabilidad","alt":"Comparación entre investigación sumaria y sumario administrativo","columnas":[{"t":"Investigación sumaria","items":["Verifica los hechos","Individualiza responsables","Trámite más breve"]},{"t":"Sumario administrativo","items":["Hechos graves o complejos","Fiscal de grado igual o superior","Secreto hasta los cargos"]}]},
+{"tipo":"flujo","titulo":"El recorrido de un sumario","alt":"Siete etapas desde la denuncia hasta la decisión y los recursos","pasos":[{"t":"Denuncia o antecedente"},{"t":"Resolución que ordena instruir"},{"t":"Indagación reservada"},{"t":"Cargos o sobreseimiento"},{"t":"Descargos y prueba"},{"t":"Dictamen y resolución"},{"t":"Reposición y apelación"}]},
+{"tipo":"linea","titulo":"Plazos que la ley fija al inculpado","alt":"Hitos de plazo desde la notificación de cargos hasta el recurso","hitos":[{"t":"Notificación de cargos"},{"t":"5 días para descargos"},{"t":"Posible prórroga de 5 días"},{"t":"Prueba: hasta 20 días en total"},{"t":"Resolución notificada"},{"t":"5 días para recurrir"}]},
+{"tipo":"jerarquia","titulo":"Sanciones disciplinarias de menor a mayor","alt":"Escalera de cuatro medidas disciplinarias","niveles":[{"t":"Destitución"},{"t":"Suspensión de 30 días a 3 meses"},{"t":"Multa"},{"t":"Censura"}]}
+]}

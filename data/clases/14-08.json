@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Las tres formas de falta de servicio","alt":"No funcionó, funcionó tarde y funcionó mal, con su pregunta","columnas":[{"t":"No funcionó","items":["Sin respuesta","¿Había deber?"]},{"t":"Tarde","items":["Cuando ya no servía","¿Plazo razonable?"]},{"t":"Mal","items":["Dirección errada","¿Qué se hizo distinto?"]}]},
+{"tipo":"flujo","titulo":"Construir la tesis","alt":"Siete pasos desde la línea de tiempo hasta la cuantificación","pasos":[{"t":"Línea de tiempo"},{"t":"Deber y fuente"},{"t":"Estándar exigible"},{"t":"Contraste"},{"t":"Causalidad"},{"t":"Régimen y plazo"},{"t":"Cuantificar"}]},
+{"tipo":"comparacion","titulo":"Falla reprochable o resultado sin falta","alt":"Dos columnas comparan casos con y sin falta de servicio","columnas":[{"t":"Con falta","items":["Protocolo incumplido","Aviso ignorado","Ficha perdida sin respaldo"]},{"t":"Sin falta","items":["Espera sin síntomas","Indicación técnica razonable","Complicación imprevisible"]}]},
+{"tipo":"linea","titulo":"Rosalía: la tesis cambia con la prueba (FICTICIO)","alt":"Seis momentos desde la memoria hasta la mediación","hitos":[{"t":"Relato de memoria"},{"t":"Registro telefónico"},{"t":"Protocolo de 48 horas"},{"t":"Anotación en ficha"},{"t":"Informe médico","d":"Probabilidad, no certeza."},{"t":"Mediación primero"}]}
+]}

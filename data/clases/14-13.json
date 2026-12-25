@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Los dos lados de la puerta","alt":"Deberes del fiscalizado y deberes del funcionario","columnas":[{"t":"Fiscalizado","items":["Dar facilidades","Entregar información","No ocultar ni mentir"]},{"t":"Funcionario","items":["Informar materia y norma","Dejar copia del acta","Actuar proporcionalmente"]}]},
+{"tipo":"flujo","titulo":"Los momentos de una inspección","alt":"Siete pasos","pasos":[{"t":"Prepararse antes"},{"t":"Identificar y preguntar objeto"},{"t":"Acompañar"},{"t":"Registrar muestras"},{"t":"Observar el acta"},{"t":"Pedir copia y memoria"},{"t":"Corregir y responder"}]},
+{"tipo":"comparacion","titulo":"Obstrucción y derechos","alt":"Conductas que obstruyen y conductas legítimas","columnas":[{"t":"Obstruye","items":["Negar ingreso sin base","Destruir registros","Mentir"]},{"t":"Legítimo","items":["Pedir identificación","Preguntar la materia","Dejar observaciones"]}]},
+{"tipo":"linea","titulo":"Evidencia propia del caso Los Coihues (FICTICIO)","alt":"Cinco registros que permiten discutir después","hitos":[{"t":"Credenciales y hora"},{"t":"Materia y norma"},{"t":"Rotulado de la muestra"},{"t":"Observación en el acta"},{"t":"Entrega fechada de planillas"}]}
+]}

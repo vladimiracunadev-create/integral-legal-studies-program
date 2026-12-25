@@ -53,61 +53,61 @@ Para las clases prácticas sobre inspecciones y reuniones, el módulo enseña co
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-14-01"></a>
-- **14-01 · Potestad sancionadora de la Administración** — Presenta la potestad de la Administración para sancionar y por qué requiere una habilitación legal expresa.  
+- **14-01 · [Potestad sancionadora de la Administración 📄](../clases/14/14-01.md)** — Presenta la potestad de la Administración para sancionar y por qué requiere una habilitación legal expresa.  
   <sub>[← 13-24](modulo-13.md#clase-13-24) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-02 →](#clase-14-02)</sub>
 <a id="clase-14-02"></a>
-- **14-02 · Principios del Derecho administrativo sancionador** — Explica los principios que limitan la sanción administrativa, como proporcionalidad y debido proceso, y su relación con los principios penales.  
+- **14-02 · [Principios del Derecho administrativo sancionador 📄](../clases/14/14-02.md)** — Explica los principios que limitan la sanción administrativa, como proporcionalidad y debido proceso, y su relación con los principios penales.  
   <sub>[← 14-01](#clase-14-01) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-03 →](#clase-14-03)</sub>
 <a id="clase-14-03"></a>
-- **14-03 · Tipicidad y legalidad de las infracciones** — Enseña qué significan la tipicidad y la legalidad en las infracciones y por qué una sanción debe estar claramente prevista.  
+- **14-03 · [Tipicidad y legalidad de las infracciones 📄](../clases/14/14-03.md)** — Enseña qué significan la tipicidad y la legalidad en las infracciones y por qué una sanción debe estar claramente prevista.  
   <sub>[← 14-02](#clase-14-02) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-04 →](#clase-14-04)</sub>
 <a id="clase-14-04"></a>
-- **14-04 · Procedimiento sancionatorio y garantías** — Recorre el procedimiento sancionatorio, sus etapas y garantías de defensa, con un caso FICTICIO.  
+- **14-04 · [Procedimiento sancionatorio y garantías 📄](../clases/14/14-04.md)** — Recorre el procedimiento sancionatorio, sus etapas y garantías de defensa, con un caso FICTICIO.  
   <sub>[← 14-03](#clase-14-03) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-05 →](#clase-14-05)</sub>
 <a id="clase-14-05"></a>
-- **14-05 · Superintendencias y órganos fiscalizadores** — Presenta las superintendencias y otros órganos fiscalizadores, qué controlan y cómo actúan.  
+- **14-05 · [Superintendencias y órganos fiscalizadores 📄](../clases/14/14-05.md)** — Presenta las superintendencias y otros órganos fiscalizadores, qué controlan y cómo actúan.  
   <sub>[← 14-04](#clase-14-04) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-06 →](#clase-14-06)</sub>
 <a id="clase-14-06"></a>
-- **14-06 · Control judicial de las sanciones** — Explica cómo se revisan judicialmente las sanciones administrativas y qué alcance tiene ese control.  
+- **14-06 · [Control judicial de las sanciones 📄](../clases/14/14-06.md)** — Explica cómo se revisan judicialmente las sanciones administrativas y qué alcance tiene ese control.  
   <sub>[← 14-05](#clase-14-05) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-07 →](#clase-14-07)</sub>
 <a id="clase-14-07"></a>
-- **14-07 · Responsabilidad extracontractual del Estado** — Introduce la responsabilidad extracontractual del Estado y los criterios para exigir una indemnización.  
+- **14-07 · [Responsabilidad extracontractual del Estado 📄](../clases/14/14-07.md)** — Introduce la responsabilidad extracontractual del Estado y los criterios para exigir una indemnización.  
   <sub>[← 14-06](#clase-14-06) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-08 →](#clase-14-08)</sub>
 <a id="clase-14-08"></a>
-- **14-08 · Falta de servicio** — Estudia la falta de servicio como fundamento de responsabilidad y cómo se prueba, con ejemplos FICTICIOS.  
+- **14-08 · [Falta de servicio 📄](../clases/14/14-08.md)** — Estudia la falta de servicio como fundamento de responsabilidad y cómo se prueba, con ejemplos FICTICIOS.  
   <sub>[← 14-07](#clase-14-07) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-09 →](#clase-14-09)</sub>
 <a id="clase-14-09"></a>
-- **14-09 · Responsabilidad del Estado por actividad lícita y sacrificio especial** — Explica la responsabilidad por actividad lícita y el sacrificio especial, cuando el daño ocurre aunque el Estado actúe bien.  
+- **14-09 · [Responsabilidad del Estado por actividad lícita y sacrificio especial 📄](../clases/14/14-09.md)** — Explica la responsabilidad por actividad lícita y el sacrificio especial, cuando el daño ocurre aunque el Estado actúe bien.  
   <sub>[← 14-08](#clase-14-08) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-10 →](#clase-14-10)</sub>
 <a id="clase-14-10"></a>
-- **14-10 · Responsabilidad del Estado legislador y juez** — Revisa la posible responsabilidad del Estado por actos del legislador o de los jueces y los debates que plantea.  
+- **14-10 · [Responsabilidad del Estado legislador y juez 📄](../clases/14/14-10.md)** — Revisa la posible responsabilidad del Estado por actos del legislador o de los jueces y los debates que plantea.  
   <sub>[← 14-09](#clase-14-09) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-11 →](#clase-14-11)</sub>
 <a id="clase-14-11"></a>
-- **14-11 · Responsabilidad administrativa de funcionarios** — Enseña la responsabilidad administrativa de funcionarios y los procedimientos para exigirla.  
+- **14-11 · [Responsabilidad administrativa de funcionarios 📄](../clases/14/14-11.md)** — Enseña la responsabilidad administrativa de funcionarios y los procedimientos para exigirla.  
   <sub>[← 14-10](#clase-14-10) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-12 →](#clase-14-12)</sub>
 <a id="clase-14-12"></a>
-- **14-12 · Reuniones y negociación con organismos reguladores y fiscalizadores** — Enseña a prepararse para una reunión con un organismo regulador o fiscalizador: qué pedir, qué documentar y cómo conducir una negociación dentro de la ley, con un caso FICTICIO.  
+- **14-12 · [Reuniones y negociación con organismos reguladores y fiscalizadores 📄](../clases/14/14-12.md)** — Enseña a prepararse para una reunión con un organismo regulador o fiscalizador: qué pedir, qué documentar y cómo conducir una negociación dentro de la ley, con un caso FICTICIO.  
   <sub>[← 14-11](#clase-14-11) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-13 →](#clase-14-13)</sub>
 <a id="clase-14-13"></a>
-- **14-13 · Inspecciones, visitas y reuniones de fiscalización administrativa** — Explica cómo se desarrollan las inspecciones y visitas de fiscalización y qué derechos tiene la persona fiscalizada.  
+- **14-13 · [Inspecciones, visitas y reuniones de fiscalización administrativa 📄](../clases/14/14-13.md)** — Explica cómo se desarrollan las inspecciones y visitas de fiscalización y qué derechos tiene la persona fiscalizada.  
   <sub>[← 14-12](#clase-14-12) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-14 →](#clase-14-14)</sub>
 <a id="clase-14-14"></a>
-- **14-14 · Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos** — Estudia la investigación sumaria y el sumario administrativo, con declaraciones, cargos y descargos, y cómo defenderse.  
+- **14-14 · [Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos 📄](../clases/14/14-14.md)** — Estudia la investigación sumaria y el sumario administrativo, con declaraciones, cargos y descargos, y cómo defenderse.  
   <sub>[← 14-13](#clase-14-13) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-15 →](#clase-14-15)</sub>
 <a id="clase-14-15"></a>
-- **14-15 · Reuniones con organismos reguladores: registro, transparencia y límites** — Se centra en el registro y la transparencia de esas reuniones y en los límites que existen, como la probidad; las reglas aplicables se verifican en la fuente oficial al desarrollar la clase.  
+- **14-15 · [Reuniones con organismos reguladores: registro, transparencia y límites 📄](../clases/14/14-15.md)** — Se centra en el registro y la transparencia de esas reuniones y en los límites que existen, como la probidad; las reglas aplicables se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 14-14](#clase-14-14) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-16 →](#clase-14-16)</sub>
 <a id="clase-14-16"></a>
-- **14-16 · Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización** — Analiza qué estándar de responsabilidad se aplica por la actuación del Ministerio Público, cómo se relaciona con la falta de servicio y cuándo puede corresponder una indemnización; el estándar se verifica en la fuente oficial al desarrollar la clase.  
+- **14-16 · [Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización 📄](../clases/14/14-16.md)** — Analiza qué estándar de responsabilidad se aplica por la actuación del Ministerio Público, cómo se relaciona con la falta de servicio y cuándo puede corresponder una indemnización; el estándar se verifica en la fuente oficial al desarrollar la clase.  
   <sub>[← 14-15](#clase-14-15) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-17 →](#clase-14-17)</sub>
 <a id="clase-14-17"></a>
-- **14-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **14-17 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/14/14-17.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 14-16](#clase-14-16) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-18 →](#clase-14-18)</sub>
 <a id="clase-14-18"></a>
-- **14-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **14-18 · [Evaluación aplicada 📄](../clases/14/14-18.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 14-17](#clase-14-17) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [14-19 →](#clase-14-19)</sub>
 <a id="clase-14-19"></a>
-- **14-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **14-19 · [Integración y control de vigencia 📄](../clases/14/14-19.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 14-18](#clase-14-18) · [⬆ Módulo 14](modulo-14.md) · [📘 Bloque B](../bloques/B/README.md) · [15-01 →](modulo-15.md#clase-15-01)</sub>
 
 ## 💡 Conceptos clave
@@ -184,25 +184,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 14-01 | Potestad sancionadora de la Administración | contenido | planificada |
-| 14-02 | Principios del Derecho administrativo sancionador | contenido | planificada |
-| 14-03 | Tipicidad y legalidad de las infracciones | contenido | planificada |
-| 14-04 | Procedimiento sancionatorio y garantías | contenido | planificada |
-| 14-05 | Superintendencias y órganos fiscalizadores | contenido | planificada |
-| 14-06 | Control judicial de las sanciones | contenido | planificada |
-| 14-07 | Responsabilidad extracontractual del Estado | contenido | planificada |
-| 14-08 | Falta de servicio | contenido | planificada |
-| 14-09 | Responsabilidad del Estado por actividad lícita y sacrificio especial | contenido | planificada |
-| 14-10 | Responsabilidad del Estado legislador y juez | contenido | planificada |
-| 14-11 | Responsabilidad administrativa de funcionarios | contenido | planificada |
-| 14-12 | Reuniones y negociación con organismos reguladores y fiscalizadores | contenido | planificada |
-| 14-13 | Inspecciones, visitas y reuniones de fiscalización administrativa | contenido | planificada |
-| 14-14 | Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos | contenido | planificada |
-| 14-15 | Reuniones con organismos reguladores: registro, transparencia y límites | contenido | planificada |
-| 14-16 | Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización | contenido | planificada |
-| 14-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 14-18 | Evaluación aplicada | cierre | planificada |
-| 14-19 | Integración y control de vigencia | cierre | planificada |
+| 14-01 | [Potestad sancionadora de la Administración](../clases/14/14-01.md) | contenido | borrador |
+| 14-02 | [Principios del Derecho administrativo sancionador](../clases/14/14-02.md) | contenido | borrador |
+| 14-03 | [Tipicidad y legalidad de las infracciones](../clases/14/14-03.md) | contenido | borrador |
+| 14-04 | [Procedimiento sancionatorio y garantías](../clases/14/14-04.md) | contenido | borrador |
+| 14-05 | [Superintendencias y órganos fiscalizadores](../clases/14/14-05.md) | contenido | borrador |
+| 14-06 | [Control judicial de las sanciones](../clases/14/14-06.md) | contenido | borrador |
+| 14-07 | [Responsabilidad extracontractual del Estado](../clases/14/14-07.md) | contenido | borrador |
+| 14-08 | [Falta de servicio](../clases/14/14-08.md) | contenido | borrador |
+| 14-09 | [Responsabilidad del Estado por actividad lícita y sacrificio especial](../clases/14/14-09.md) | contenido | borrador |
+| 14-10 | [Responsabilidad del Estado legislador y juez](../clases/14/14-10.md) | contenido | borrador |
+| 14-11 | [Responsabilidad administrativa de funcionarios](../clases/14/14-11.md) | contenido | borrador |
+| 14-12 | [Reuniones y negociación con organismos reguladores y fiscalizadores](../clases/14/14-12.md) | contenido | borrador |
+| 14-13 | [Inspecciones, visitas y reuniones de fiscalización administrativa](../clases/14/14-13.md) | contenido | borrador |
+| 14-14 | [Investigación sumaria y sumario administrativo: declaraciones, cargos y descargos](../clases/14/14-14.md) | contenido | borrador |
+| 14-15 | [Reuniones con organismos reguladores: registro, transparencia y límites](../clases/14/14-15.md) | contenido | borrador |
+| 14-16 | [Responsabilidad del Estado por la actuación del Ministerio Público: falta de servicio e indemnización](../clases/14/14-16.md) | contenido | borrador |
+| 14-17 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/14/14-17.md) | cierre | borrador |
+| 14-18 | [Evaluación aplicada](../clases/14/14-18.md) | cierre | borrador |
+| 14-19 | [Integración y control de vigencia](../clases/14/14-19.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

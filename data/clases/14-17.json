@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Seis familias de error en el módulo","alt":"Mapa de seis familias de error","centro":"Trampas del módulo 14","detalle":"sanciones y responsabilidad","ramas":[{"t":"Normas inventadas"},{"t":"Plazos confundidos"},{"t":"Regímenes mezclados"},{"t":"Garantías omitidas"},{"t":"Sesgos al investigar"},{"t":"Vigencia ignorada"}]},
+{"tipo":"flujo","titulo":"Protocolo para auditar una respuesta","alt":"Seis pasos de auditoría de una respuesta","pasos":[{"t":"Separar afirmaciones"},{"t":"Buscar la fuente oficial"},{"t":"Revisar versión y fecha"},{"t":"Comprobar el régimen"},{"t":"Probar con un caso límite"},{"t":"Corregir y declarar dudas"}]},
+{"tipo":"comparacion","titulo":"Respuesta segura y respuesta honesta","alt":"Dos columnas contrastan estilos","columnas":[{"t":"Suena segura","items":["Cita sin verificar","Un solo camino","No menciona vigencia"]},{"t":"Es honesta","items":["Marca lo pendiente","Distingue regímenes","Indica versión y fecha"]}]},
+{"tipo":"jerarquia","titulo":"Cuánto confiar según el respaldo","alt":"Escalera de confianza","niveles":[{"t":"Texto oficial leído y comparado"},{"t":"Texto oficial citado sin leer"},{"t":"Resumen de terceros"},{"t":"Afirmación sin fuente"}]}
+]}

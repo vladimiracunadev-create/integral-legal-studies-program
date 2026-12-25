@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"jerarquia","titulo":"Las cuatro medidas disciplinarias","alt":"Censura, multa, suspensión y destitución de menor a mayor","niveles":[{"t":"Censura","d":"Reprensión escrita."},{"t":"Multa","d":"Sobre la remuneración."},{"t":"Suspensión","d":"30 días a 3 meses."},{"t":"Destitución","d":"Término; causales propias."}]},
+{"tipo":"mapa","titulo":"Un hecho, cuatro responsabilidades","alt":"Centro: el hecho; ramas: disciplinaria, penal, civil y del Estado","centro":"El hecho","detalle":"Cada vía tiene sus reglas","ramas":[{"t":"Disciplinaria","d":"Estatuto, independiente."},{"t":"Penal","d":"Si es delito."},{"t":"Civil","d":"Del funcionario."},{"t":"Del Estado","d":"Y eventual repetición."}]},
+{"tipo":"flujo","titulo":"Procedimiento disciplinario","alt":"Del conocimiento del hecho a los recursos","pasos":[{"t":"Hecho conocido"},{"t":"Resolución que ordena"},{"t":"Investigador o fiscal"},{"t":"Cargos o sobreseimiento"},{"t":"Descargos y prueba"},{"t":"Resolución"},{"t":"Reposición y apelación"}]},
+{"tipo":"comparacion","titulo":"Castigo válido y castigo inválido","alt":"Dos columnas","columnas":[{"t":"Válido","items":["Investigación o sumario","Hechos en los cargos","Causal legal","Resolución fundada"]},{"t":"Inválido","items":["Descuento sin proceso","Cargos vagos","Destitución sin causal","Divulgar el sumario"]}]}
+]}
