@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Trampas sobre justicia constitucional","alt":"Mapa de trampas: plazos, mayorías, legitimados, efectos, fallos inventados y vías","centro":"Trampas","detalle":"Del módulo","ramas":[{"t":"Plazos","d":"Mezclados."},{"t":"Mayorías","d":"Cambiadas."},{"t":"Legitimados","d":"Inventados."},{"t":"Efectos","d":"Exagerados."},{"t":"Fallos","d":"Falsos."},{"t":"Vías","d":"Confundidas."}]},
+{"tipo":"flujo","titulo":"Auditar una respuesta","alt":"Pasos: separar afirmaciones, ubicar fuente, comparar, corregir y registrar","pasos":[{"t":"Separar","d":"Afirmaciones."},{"t":"Ubicar","d":"Fuente."},{"t":"Comparar","d":"Texto."},{"t":"Corregir","d":"Con cita."},{"t":"Registrar","d":"Fecha."}]},
+{"tipo":"comparacion","titulo":"Error y trampa","alt":"Comparación entre error humano, sesgo y alucinación","columnas":[{"t":"Error","items":["Confundir","Olvidar","Leer mal"]},{"t":"Sesgo","items":["Preferir lo propio","Ignorar lo contrario","Generalizar"]},{"t":"IA","items":["Inventar","Sonar seguro","Mezclar fuentes"]}]},
+{"tipo":"jerarquia","titulo":"Gravedad de una falla","alt":"Niveles de gravedad: estilo, dato, derecho y daño","niveles":[{"t":"Estilo","d":"Se corrige."},{"t":"Dato","d":"Se verifica."},{"t":"Derecho","d":"Cambia la respuesta."},{"t":"Daño","d":"Plazo perdido."}]}
+]}

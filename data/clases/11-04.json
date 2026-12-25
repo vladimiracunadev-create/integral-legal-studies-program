@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Recorrido del requerimiento","alt":"Pasos: presentación, admisión, admisibilidad, observaciones, vista y fallo","pasos":[{"t":"Presentación","d":"Antes de promulgar."},{"t":"Tramitación","d":"Requisitos del art. 63."},{"t":"Admisibilidad","d":"Cinco días."},{"t":"Observaciones","d":"Cinco días."},{"t":"Relación","d":"Autos en tabla."},{"t":"Fallo","d":"Diez días más diez."}]},
+{"tipo":"jerarquia","titulo":"Quién puede requerir","alt":"Niveles: Presidente, Cámaras y cuarta parte de sus miembros","niveles":[{"t":"Presidente","d":"Con firma de Ministro."},{"t":"Una Cámara","d":"Firma de su Presidente y Secretario."},{"t":"Cuarta parte","d":"Firmas autorizadas."}]},
+{"tipo":"linea","titulo":"Límites de oportunidad","alt":"Hitos: despacho del proyecto, quinto día y promulgación","hitos":[{"t":"Tramitación","d":"Puede plantearse."},{"t":"Quinto día","d":"Límite desde el despacho."},{"t":"Contraloría","d":"Ingreso del decreto: promulgado."},{"t":"Después","d":"No se admite."}]},
+{"tipo":"comparacion","titulo":"Efectos de la interposición","alt":"Comparación entre lo que se suspende y lo que sigue","columnas":[{"t":"Sigue","items":["Tramitación","Resto del proyecto","Presupuesto y guerra"]},{"t":"Se detiene","items":["Promulgar la parte impugnada","Durante el plazo","Comunicado al Presidente"]}]}
+]}

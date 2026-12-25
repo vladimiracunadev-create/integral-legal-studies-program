@@ -53,46 +53,46 @@ Cuida el vocabulario: inaplicar no es derogar, y un control preventivo no es lo 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-11-01"></a>
-- **11-01 · Modelos de control de constitucionalidad** — Compara los modelos de control de constitucionalidad en el mundo y ubica el sistema chileno dentro de ellos.  
+- **11-01 · [Modelos de control de constitucionalidad 📄](../clases/11/11-01.md)** — Compara los modelos de control de constitucionalidad en el mundo y ubica el sistema chileno dentro de ellos.  
   <sub>[← 10-26](modulo-10.md#clase-10-26) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-02 →](#clase-11-02)</sub>
 <a id="clase-11-02"></a>
-- **11-02 · Composición y estatuto del Tribunal Constitucional** — Explica cómo está integrado el Tribunal Constitucional y qué reglas protegen la independencia de sus miembros.  
+- **11-02 · [Composición y estatuto del Tribunal Constitucional 📄](../clases/11/11-02.md)** — Explica cómo está integrado el Tribunal Constitucional y qué reglas protegen la independencia de sus miembros.  
   <sub>[← 11-01](#clase-11-01) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-03 →](#clase-11-03)</sub>
 <a id="clase-11-03"></a>
-- **11-03 · Control preventivo obligatorio de leyes orgánicas** — Estudia el control preventivo obligatorio de ciertas leyes y por qué se revisan antes de que entren en vigencia.  
+- **11-03 · [Control preventivo obligatorio de leyes orgánicas 📄](../clases/11/11-03.md)** — Estudia el control preventivo obligatorio de ciertas leyes y por qué se revisan antes de que entren en vigencia.  
   <sub>[← 11-02](#clase-11-02) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-04 →](#clase-11-04)</sub>
 <a id="clase-11-04"></a>
-- **11-04 · Requerimiento de parlamentarios en la tramitación** — Enseña cuándo y cómo un grupo de parlamentarios puede acudir al Tribunal durante la tramitación de un proyecto.  
+- **11-04 · [Requerimiento de parlamentarios en la tramitación 📄](../clases/11/11-04.md)** — Enseña cuándo y cómo un grupo de parlamentarios puede acudir al Tribunal durante la tramitación de un proyecto.  
   <sub>[← 11-03](#clase-11-03) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-05 →](#clase-11-05)</sub>
 <a id="clase-11-05"></a>
-- **11-05 · Inaplicabilidad por inconstitucionalidad** — Explica la inaplicabilidad, que permite pedir que una norma no se aplique en un caso concreto, con sus requisitos y utilidad práctica.  
+- **11-05 · [Inaplicabilidad por inconstitucionalidad 📄](../clases/11/11-05.md)** — Explica la inaplicabilidad, que permite pedir que una norma no se aplique en un caso concreto, con sus requisitos y utilidad práctica.  
   <sub>[← 11-04](#clase-11-04) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-06 →](#clase-11-06)</sub>
 <a id="clase-11-06"></a>
-- **11-06 · Inconstitucionalidad con efecto general** — Presenta la declaración de inconstitucionalidad con efecto general y cuándo una norma deja de existir para todos.  
+- **11-06 · [Inconstitucionalidad con efecto general 📄](../clases/11/11-06.md)** — Presenta la declaración de inconstitucionalidad con efecto general y cuándo una norma deja de existir para todos.  
   <sub>[← 11-05](#clase-11-05) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-07 →](#clase-11-07)</sub>
 <a id="clase-11-07"></a>
-- **11-07 · Control de decretos y reglamentos** — Enseña el control de decretos y reglamentos dictados por el Ejecutivo y qué órganos intervienen en él.  
+- **11-07 · [Control de decretos y reglamentos 📄](../clases/11/11-07.md)** — Enseña el control de decretos y reglamentos dictados por el Ejecutivo y qué órganos intervienen en él.  
   <sub>[← 11-06](#clase-11-06) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-08 →](#clase-11-08)</sub>
 <a id="clase-11-08"></a>
-- **11-08 · Conflictos de competencia y contiendas** — Explica los conflictos de competencia entre órganos del Estado y cómo se resuelven, con ejemplos FICTICIOS.  
+- **11-08 · [Conflictos de competencia y contiendas 📄](../clases/11/11-08.md)** — Explica los conflictos de competencia entre órganos del Estado y cómo se resuelven, con ejemplos FICTICIOS.  
   <sub>[← 11-07](#clase-11-07) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-09 →](#clase-11-09)</sub>
 <a id="clase-11-09"></a>
-- **11-09 · Partidos políticos y responsabilidad constitucional** — Estudia el control sobre partidos políticos y las formas de responsabilidad constitucional que puede conocer el Tribunal.  
+- **11-09 · [Partidos políticos y responsabilidad constitucional 📄](../clases/11/11-09.md)** — Estudia el control sobre partidos políticos y las formas de responsabilidad constitucional que puede conocer el Tribunal.  
   <sub>[← 11-08](#clase-11-08) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-10 →](#clase-11-10)</sub>
 <a id="clase-11-10"></a>
-- **11-10 · Efectos de las sentencias constitucionales** — Analiza qué efectos tienen las sentencias constitucionales, desde cuándo rigen y a quiénes alcanzan.  
+- **11-10 · [Efectos de las sentencias constitucionales 📄](../clases/11/11-10.md)** — Analiza qué efectos tienen las sentencias constitucionales, desde cuándo rigen y a quiénes alcanzan.  
   <sub>[← 11-09](#clase-11-09) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-11 →](#clase-11-11)</sub>
 <a id="clase-11-11"></a>
-- **11-11 · Alegatos y audiencias de vista ante el Tribunal Constitucional** — Prepara para presentarse ante el Tribunal: cómo se estructura un alegato y cómo se desarrolla una audiencia de vista.  
+- **11-11 · [Alegatos y audiencias de vista ante el Tribunal Constitucional 📄](../clases/11/11-11.md)** — Prepara para presentarse ante el Tribunal: cómo se estructura un alegato y cómo se desarrolla una audiencia de vista.  
   <sub>[← 11-10](#clase-11-10) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-12 →](#clase-11-12)</sub>
 <a id="clase-11-12"></a>
-- **11-12 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **11-12 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/11/11-12.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 11-11](#clase-11-11) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-13 →](#clase-11-13)</sub>
 <a id="clase-11-13"></a>
-- **11-13 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **11-13 · [Evaluación aplicada 📄](../clases/11/11-13.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 11-12](#clase-11-12) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [11-14 →](#clase-11-14)</sub>
 <a id="clase-11-14"></a>
-- **11-14 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **11-14 · [Integración y control de vigencia 📄](../clases/11/11-14.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 11-13](#clase-11-13) · [⬆ Módulo 11](modulo-11.md) · [📘 Bloque B](../bloques/B/README.md) · [12-01 →](modulo-12.md#clase-12-01)</sub>
 
 ## 💡 Conceptos clave
@@ -170,20 +170,20 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 11-01 | Modelos de control de constitucionalidad | contenido | planificada |
-| 11-02 | Composición y estatuto del Tribunal Constitucional | contenido | planificada |
-| 11-03 | Control preventivo obligatorio de leyes orgánicas | contenido | planificada |
-| 11-04 | Requerimiento de parlamentarios en la tramitación | contenido | planificada |
-| 11-05 | Inaplicabilidad por inconstitucionalidad | contenido | planificada |
-| 11-06 | Inconstitucionalidad con efecto general | contenido | planificada |
-| 11-07 | Control de decretos y reglamentos | contenido | planificada |
-| 11-08 | Conflictos de competencia y contiendas | contenido | planificada |
-| 11-09 | Partidos políticos y responsabilidad constitucional | contenido | planificada |
-| 11-10 | Efectos de las sentencias constitucionales | contenido | planificada |
-| 11-11 | Alegatos y audiencias de vista ante el Tribunal Constitucional | contenido | planificada |
-| 11-12 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 11-13 | Evaluación aplicada | cierre | planificada |
-| 11-14 | Integración y control de vigencia | cierre | planificada |
+| 11-01 | [Modelos de control de constitucionalidad](../clases/11/11-01.md) | contenido | borrador |
+| 11-02 | [Composición y estatuto del Tribunal Constitucional](../clases/11/11-02.md) | contenido | borrador |
+| 11-03 | [Control preventivo obligatorio de leyes orgánicas](../clases/11/11-03.md) | contenido | borrador |
+| 11-04 | [Requerimiento de parlamentarios en la tramitación](../clases/11/11-04.md) | contenido | borrador |
+| 11-05 | [Inaplicabilidad por inconstitucionalidad](../clases/11/11-05.md) | contenido | borrador |
+| 11-06 | [Inconstitucionalidad con efecto general](../clases/11/11-06.md) | contenido | borrador |
+| 11-07 | [Control de decretos y reglamentos](../clases/11/11-07.md) | contenido | borrador |
+| 11-08 | [Conflictos de competencia y contiendas](../clases/11/11-08.md) | contenido | borrador |
+| 11-09 | [Partidos políticos y responsabilidad constitucional](../clases/11/11-09.md) | contenido | borrador |
+| 11-10 | [Efectos de las sentencias constitucionales](../clases/11/11-10.md) | contenido | borrador |
+| 11-11 | [Alegatos y audiencias de vista ante el Tribunal Constitucional](../clases/11/11-11.md) | contenido | borrador |
+| 11-12 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/11/11-12.md) | cierre | borrador |
+| 11-13 | [Evaluación aplicada](../clases/11/11-13.md) | cierre | borrador |
+| 11-14 | [Integración y control de vigencia](../clases/11/11-14.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

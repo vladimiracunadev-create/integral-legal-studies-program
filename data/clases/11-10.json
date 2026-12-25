@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Efectos según la vía","alt":"Mapa de efectos: preventivo, inaplicabilidad, general, decreto supremo, DFL y auto acordado","centro":"Sentencia","detalle":"¿Qué produce?","ramas":[{"t":"Preventivo","d":"No se convierte en ley."},{"t":"Inaplicabilidad","d":"Solo el juicio."},{"t":"General","d":"Derogación."},{"t":"DS","d":"Sin efecto."},{"t":"DFL","d":"Derogado."},{"t":"Auto acordado","d":"Derogado."}]},
+{"tipo":"linea","titulo":"Publicación y vigencia","alt":"Hitos: dictación, publicación dentro de tres días y efectos","hitos":[{"t":"Dictación","d":"Fallo."},{"t":"Tres días","d":"Publicación en D.O."},{"t":"Publicación","d":"Deroga hacia adelante."},{"t":"Después","d":"Cumplimiento y ajustes."}]},
+{"tipo":"jerarquia","titulo":"Lo que no cambia","alt":"Niveles: sin recurso, errores de hecho, sin retroactividad, cumplimiento","niveles":[{"t":"Sin recursos","d":"Art. 94."},{"t":"Errores de hecho","d":"Rectificables."},{"t":"Sin retroactividad","d":"En derogaciones."},{"t":"Cumplimiento","d":"Requiere vigilancia."}]},
+{"tipo":"comparacion","titulo":"Resolutivo y razones","alt":"Comparación entre parte resolutiva, consideraciones y disidencias","columnas":[{"t":"Resolutivo","items":["Qué decide","Sobre qué precepto","Efecto"]},{"t":"Razones y votos","items":["Por qué","Límites","Disidencias"]}]}
+]}

@@ -115,7 +115,7 @@ flowchart LR
 | 08 | [Fuentes chilenas, vigencia e historia de la ley](curriculum/modulos/modulo-08.md) | A | 13 | 13/13 en redacción o más |
 | 09 | [Teoría de la Constitución y bases de la institucionalidad](curriculum/modulos/modulo-09.md) | B | 17 | 17/17 en redacción o más |
 | 10 | [Derechos fundamentales y garantías constitucionales](curriculum/modulos/modulo-10.md) | B | 26 | 26/26 en redacción o más |
-| 11 | [Justicia constitucional y Tribunal Constitucional](curriculum/modulos/modulo-11.md) | B | 14 | 0/14 en redacción o más |
+| 11 | [Justicia constitucional y Tribunal Constitucional](curriculum/modulos/modulo-11.md) | B | 14 | 14/14 en redacción o más |
 | 12 | [Orgánica del Estado: poderes, Congreso y proceso legislativo](curriculum/modulos/modulo-12.md) | B | 24 | 24/24 en redacción o más |
 | 13 | [Derecho administrativo general](curriculum/modulos/modulo-13.md) | B | 24 | 24/24 en redacción o más |
 | 14 | [Derecho administrativo sancionador y responsabilidad del Estado](curriculum/modulos/modulo-14.md) | B | 19 | 19/19 en redacción o más |

@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"El módulo en un mapa","alt":"Mapa del módulo: órgano, controles, inaplicabilidad, derogación, contiendas y efectos","centro":"Justicia constitucional","detalle":"Módulo 11","ramas":[{"t":"Órgano","d":"Composición."},{"t":"Controles","d":"Antes y después."},{"t":"Juicio","d":"Inaplicabilidad."},{"t":"General","d":"Derogación."},{"t":"Conflictos","d":"Contiendas."},{"t":"Efectos","d":"Según vía."}]},
+{"tipo":"flujo","titulo":"Control de vigencia","alt":"Pasos: identificar norma, fuente, versión, reformas, sentencias y registro","pasos":[{"t":"Norma","d":"Cuál."},{"t":"Fuente","d":"Oficial."},{"t":"Versión","d":"Fecha."},{"t":"Reformas","d":"Cambios."},{"t":"Sentencias","d":"Efectos."},{"t":"Registro","d":"Consulta."}]},
+{"tipo":"linea","titulo":"Versiones consultadas","alt":"Hitos: ley orgánica 2016, constitución 2026 y consulta","hitos":[{"t":"05-ENE-2016","d":"Ley 17.997, última versión consultada."},{"t":"16-ABR-2026","d":"Constitución, Ley 21.810."},{"t":"25-DIC-2026","d":"Consulta de este módulo."}]},
+{"tipo":"jerarquia","titulo":"Qué revisar primero","alt":"Niveles: atribuciones, plazos, efectos y detalles","niveles":[{"t":"Atribuciones","d":"Art. 93."},{"t":"Plazos","d":"LOC y Constitución."},{"t":"Efectos","d":"Art. 94."},{"t":"Detalles","d":"Autos acordados."}]}
+]}

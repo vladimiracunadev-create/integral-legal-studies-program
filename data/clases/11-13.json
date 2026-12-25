@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Lo que se evalúa","alt":"Mapa de capacidades: vías, legitimados, plazos, efectos, argumentación y honestidad","centro":"Evaluación","detalle":"Módulo 11","ramas":[{"t":"Vías","d":"Elegir."},{"t":"Legitimados","d":"Quién."},{"t":"Plazos","d":"Cuándo."},{"t":"Efectos","d":"Qué logra."},{"t":"Argumento","d":"Por qué."},{"t":"Honestidad","d":"Pendientes."}]},
+{"tipo":"flujo","titulo":"Cómo resolver un caso","alt":"Pasos: hechos, vía, requisitos, argumento, efecto y límites","pasos":[{"t":"Hechos","d":"Ordenar."},{"t":"Vía","d":"Elegir."},{"t":"Requisitos","d":"Verificar."},{"t":"Argumento","d":"Construir."},{"t":"Efecto","d":"Explicar."},{"t":"Límites","d":"Declarar."}]},
+{"tipo":"jerarquia","titulo":"Niveles de desempeño","alt":"Niveles: completo, suficiente, parcial e insuficiente","niveles":[{"t":"Completo","d":"Vía y fundamentos correctos."},{"t":"Suficiente","d":"Omite algo menor."},{"t":"Parcial","d":"Confunde un punto."},{"t":"Insuficiente","d":"Vía errada."}]},
+{"tipo":"comparacion","titulo":"Respuesta débil y fuerte","alt":"Comparación de rasgos de respuestas","columnas":[{"t":"Débil","items":["Sin artículo","Promete resultado","Mezcla vías"]},{"t":"Fuerte","items":["Cita correcta","Explica límites","Separa vías"]}]}
+]}

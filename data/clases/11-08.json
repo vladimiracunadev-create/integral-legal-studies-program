@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Tres contiendas","alt":"Comparación de contiendas según quiénes chocan y quién resuelve","columnas":[{"t":"Autoridades y tribunales","items":["Tribunal Constitucional","Art. 93 N°12"]},{"t":"Entre tribunales","items":["Regla judicial","Se revisa en ley"]},{"t":"Otras","items":["Senado u otros","Según norma"]}]},
+{"tipo":"flujo","titulo":"Trámite de la contienda","alt":"Pasos: solicitud, traslado, suspensión, vista y fallo","pasos":[{"t":"Solicitud","d":"Escrita."},{"t":"Traslado","d":"Diez días."},{"t":"Suspensión","d":"Según art. 38."},{"t":"Vista","d":"Del tribunal."},{"t":"Fallo","d":"Veinte días."}]},
+{"tipo":"mapa","titulo":"Preguntas para detectarla","alt":"Mapa de preguntas: quién, qué acto, competencia, choque, estado y vía","centro":"Contienda","detalle":"Diagnóstico","ramas":[{"t":"Quién","d":"Órganos."},{"t":"Acto","d":"Cuál."},{"t":"Competencia","d":"Norma."},{"t":"Choque","d":"Real."},{"t":"Estado","d":"Pendiente."},{"t":"Vía","d":"Cuál."}]},
+{"tipo":"jerarquia","titulo":"Positiva y negativa","alt":"Niveles de la contienda: asumir, rehusar, afectado y solución","niveles":[{"t":"Positiva","d":"Dos reclaman."},{"t":"Negativa","d":"Ninguno asume."},{"t":"Persona","d":"Queda esperando."},{"t":"Resolución","d":"Define quién."}]}
+]}
