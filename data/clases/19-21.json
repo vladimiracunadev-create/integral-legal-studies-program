@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"jerarquia","titulo":"Daños que se pueden reclamar","alt":"Niveles: indemnización de perjuicios, daño emergente y lucro cesante, moratoria por retardo.","niveles":[{"t":"Perjuicios","d":"Por no cumplir, cumplir mal o tarde (art. 1556)"},{"t":"Daño emergente","d":"Lo que salió o saldrá del patrimonio"},{"t":"Lucro cesante","d":"Ganancia probable que no llegó"}]},
+{"tipo":"flujo","titulo":"Del incumplimiento al monto","alt":"Secuencia: incumplimiento, imputación, mora, daño, causa, límite y monto.","pasos":[{"t":"Incumplimiento"},{"t":"Culpa o dolo","d":"Sin caso fortuito"},{"t":"Mora o contravención"},{"t":"Daño probado"},{"t":"Causa","d":"Descontar lo evitado"},{"t":"Límite","d":"Previsibilidad o dolo"}]},
+{"tipo":"comparacion","titulo":"Sin dolo y con dolo","alt":"Comparación de la extensión de la responsabilidad con y sin dolo.","columnas":[{"t":"Sin dolo","items":["Lo previsto o previsible al contratar","Caso fortuito exonera","Daño se prueba"]},{"t":"Con dolo","items":["Consecuencias inmediatas o directas","No limita la previsibilidad","El daño igual se prueba"]}]}
+]}

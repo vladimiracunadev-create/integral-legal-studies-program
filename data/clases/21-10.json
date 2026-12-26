@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Qué reglas aplicar ante un producto","alt":"Flujo para determinar el régimen del daño por un producto","pasos":[{"t":"¿Hay consumidor y proveedor?","d":"Art. 1"},{"t":"Si no lo hay","d":"Reglas del Código Civil"},{"t":"¿Garantía o daño?","d":"Arts. 20 a 23"},{"t":"¿Producto peligroso declarado?","d":"Art. 47"},{"t":"Tribunal y plazos","d":"Arts. 26, 50 A y 50 H"}]},
+{"tipo":"comparacion","titulo":"Garantía e indemnización","alt":"Columnas que comparan garantía legal e indemnización","columnas":[{"t":"Garantía legal","items":["Reparar, cambiar o devolver","Seis meses o garantía mayor","Arts. 20 y 21"]},{"t":"Indemnización","items":["Daños materiales y morales","Arts. 3 e) y 23","Se acredita el daño"]}]},
+{"tipo":"jerarquia","titulo":"Capas de normas","alt":"Jerarquía de la ley especial y las reglas generales","niveles":[{"t":"Norma especial del bien o servicio","d":"Art. 44 le da prioridad"},{"t":"Ley 19.496","d":"Derechos del consumidor"},{"t":"Código Civil","d":"Culpa, daño, causa, plazo"}]},
+{"tipo":"linea","titulo":"Plazos desde la compra","alt":"Línea de garantía e infracción","hitos":[{"t":"Compra y recepción","d":"Comienza la garantía"},{"t":"Seis meses","d":"Opción del art. 20, salvo garantía mayor"},{"t":"Reclamo","d":"Suspende según art. 26"},{"t":"Dos años","d":"Infracción desde que cesa"}]}
+]}

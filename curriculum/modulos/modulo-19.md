@@ -104,34 +104,34 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **19-17 · [Pérdida de la cosa debida e imposibilidad de cumplimiento 📄](../clases/19/19-17.md)** — Explica cuándo el deudor queda liberado porque la cosa se destruyó o ya no puede cumplir. Sirve para ver quién soporta el riesgo.  
   <sub>[← 19-16](#clase-19-16) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-18 →](#clase-19-18)</sub>
 <a id="clase-19-18"></a>
-- **19-18 · Prescripción extintiva** — Explica cómo el paso del tiempo y la inactividad del acreedor extinguen la acción.  
+- **19-18 · [Prescripción extintiva 📄](../clases/19/19-18.md)** — Explica cómo el paso del tiempo y la inactividad del acreedor extinguen la acción.  
   <sub>[← 19-17](#clase-19-17) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-19 →](#clase-19-19)</sub>
 <a id="clase-19-19"></a>
-- **19-19 · Cumplimiento forzado y derechos del acreedor** — Presenta cómo el acreedor puede exigir lo debido y qué opciones tiene. Sirve para ver el vínculo con el proceso.  
+- **19-19 · [Cumplimiento forzado y derechos del acreedor 📄](../clases/19/19-19.md)** — Presenta cómo el acreedor puede exigir lo debido y qué opciones tiene. Sirve para ver el vínculo con el proceso.  
   <sub>[← 19-18](#clase-19-18) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-20 →](#clase-19-20)</sub>
 <a id="clase-19-20"></a>
-- **19-20 · Mora del deudor: requisitos y efectos** — Explica desde cuándo se considera retrasado al deudor y qué efectos produce. Sirve para saber cuándo se pueden exigir indemnizaciones.  
+- **19-20 · [Mora del deudor: requisitos y efectos 📄](../clases/19/19-20.md)** — Explica desde cuándo se considera retrasado al deudor y qué efectos produce. Sirve para saber cuándo se pueden exigir indemnizaciones.  
   <sub>[← 19-19](#clase-19-19) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-21 →](#clase-19-21)</sub>
 <a id="clase-19-21"></a>
-- **19-21 · Indemnización de perjuicios por incumplimiento** — Explica cuándo y cómo se repara el daño causado por incumplir y qué se incluye. Sirve de base para la responsabilidad contractual.  
+- **19-21 · [Indemnización de perjuicios por incumplimiento 📄](../clases/19/19-21.md)** — Explica cuándo y cómo se repara el daño causado por incumplir y qué se incluye. Sirve de base para la responsabilidad contractual.  
   <sub>[← 19-20](#clase-19-20) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-22 →](#clase-19-22)</sub>
 <a id="clase-19-22"></a>
-- **19-22 · Cláusula penal y estipulaciones sobre la indemnización** — Explica cómo las partes pueden fijar de antemano el monto de la indemnización y qué efectos tiene. Se analiza con un ejemplo FICTICIO.  
+- **19-22 · [Cláusula penal y estipulaciones sobre la indemnización 📄](../clases/19/19-22.md)** — Explica cómo las partes pueden fijar de antemano el monto de la indemnización y qué efectos tiene. Se analiza con un ejemplo FICTICIO.  
   <sub>[← 19-21](#clase-19-21) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-23 →](#clase-19-23)</sub>
 <a id="clase-19-23"></a>
-- **19-23 · Garantías y prelación de créditos** — Presenta, en términos generales, los medios que aseguran el pago (el patrimonio del deudor, las garantías personales y las reales) y el orden en que se pagan los acreedores cuando los bienes no alcanzan. La prenda y la hipoteca se estudian después, como contrato y como derecho real.  
+- **19-23 · [Garantías y prelación de créditos 📄](../clases/19/19-23.md)** — Presenta, en términos generales, los medios que aseguran el pago (el patrimonio del deudor, las garantías personales y las reales) y el orden en que se pagan los acreedores cuando los bienes no alcanzan. La prenda y la hipoteca se estudian después, como contrato y como derecho real.  
   <sub>[← 19-22](#clase-19-22) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-24 →](#clase-19-24)</sub>
 <a id="clase-19-24"></a>
-- **19-24 · Acción oblicua, acción pauliana y medidas conservativas del acreedor** — Explica cómo el acreedor puede proteger su crédito cuando el deudor no actúa o disminuye su patrimonio.  
+- **19-24 · [Acción oblicua, acción pauliana y medidas conservativas del acreedor 📄](../clases/19/19-24.md)** — Explica cómo el acreedor puede proteger su crédito cuando el deudor no actúa o disminuye su patrimonio.  
   <sub>[← 19-23](#clase-19-23) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-25 →](#clase-19-25)</sub>
 <a id="clase-19-25"></a>
-- **19-25 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **19-25 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/19/19-25.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 19-24](#clase-19-24) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-26 →](#clase-19-26)</sub>
 <a id="clase-19-26"></a>
-- **19-26 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **19-26 · [Evaluación aplicada 📄](../clases/19/19-26.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 19-25](#clase-19-25) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-27 →](#clase-19-27)</sub>
 <a id="clase-19-27"></a>
-- **19-27 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **19-27 · [Integración y control de vigencia 📄](../clases/19/19-27.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 19-26](#clase-19-26) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [20-01 →](modulo-20.md#clase-20-01)</sub>
 
 ## 💡 Conceptos clave
@@ -227,16 +227,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 19-15 | [Dación en pago y novación](../clases/19/19-15.md) | contenido | borrador |
 | 19-16 | [Remisión, compensación y confusión](../clases/19/19-16.md) | contenido | borrador |
 | 19-17 | [Pérdida de la cosa debida e imposibilidad de cumplimiento](../clases/19/19-17.md) | contenido | borrador |
-| 19-18 | Prescripción extintiva | contenido | planificada |
-| 19-19 | Cumplimiento forzado y derechos del acreedor | contenido | planificada |
-| 19-20 | Mora del deudor: requisitos y efectos | contenido | planificada |
-| 19-21 | Indemnización de perjuicios por incumplimiento | contenido | planificada |
-| 19-22 | Cláusula penal y estipulaciones sobre la indemnización | contenido | planificada |
-| 19-23 | Garantías y prelación de créditos | contenido | planificada |
-| 19-24 | Acción oblicua, acción pauliana y medidas conservativas del acreedor | contenido | planificada |
-| 19-25 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 19-26 | Evaluación aplicada | cierre | planificada |
-| 19-27 | Integración y control de vigencia | cierre | planificada |
+| 19-18 | [Prescripción extintiva](../clases/19/19-18.md) | contenido | borrador |
+| 19-19 | [Cumplimiento forzado y derechos del acreedor](../clases/19/19-19.md) | contenido | borrador |
+| 19-20 | [Mora del deudor: requisitos y efectos](../clases/19/19-20.md) | contenido | borrador |
+| 19-21 | [Indemnización de perjuicios por incumplimiento](../clases/19/19-21.md) | contenido | borrador |
+| 19-22 | [Cláusula penal y estipulaciones sobre la indemnización](../clases/19/19-22.md) | contenido | borrador |
+| 19-23 | [Garantías y prelación de créditos](../clases/19/19-23.md) | contenido | borrador |
+| 19-24 | [Acción oblicua, acción pauliana y medidas conservativas del acreedor](../clases/19/19-24.md) | contenido | borrador |
+| 19-25 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/19/19-25.md) | cierre | borrador |
+| 19-26 | [Evaluación aplicada](../clases/19/19-26.md) | cierre | borrador |
+| 19-27 | [Integración y control de vigencia](../clases/19/19-27.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

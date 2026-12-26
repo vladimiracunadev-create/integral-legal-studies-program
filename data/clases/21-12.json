@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Plazos de las acciones","alt":"Columnas con plazo extracontractual, contractual y de consumo","columnas":[{"t":"Delito o cuasidelito","items":["Cuatro años","Desde el acto","Art. 2332"]},{"t":"Contractual ordinaria","items":["Cinco años","Desde la exigibilidad","Arts. 2514 y 2515"]},{"t":"Infracción de consumo","items":["Dos años","Desde que cesa","Civiles según Código"]}]},
+{"tipo":"flujo","titulo":"Preparar la demanda","alt":"Flujo de preparación","pasos":[{"t":"Fecha y vía","d":"Define el plazo"},{"t":"Legitimados","d":"Activos y pasivos"},{"t":"Prueba","d":"Por partida"},{"t":"Monto o reserva","d":"Art. 173 del CPC"},{"t":"Presentar y notificar","d":"Con holgura"}]},
+{"tipo":"linea","titulo":"El calendario de Hernán","alt":"Línea de tiempo del caso","hitos":[{"t":"14-03-2026","d":"Caída del macetero"},{"t":"Noviembre 2026","d":"Cirugía indicada"},{"t":"2027","d":"Demanda y notificación recomendadas"},{"t":"Marzo 2030","d":"Vence el plazo de cuatro años"}]},
+{"tipo":"mapa","titulo":"La acción indemnizatoria","alt":"Mapa de elementos de la acción","centro":"Acción","detalle":"Declarar y condenar","ramas":[{"t":"Quién pide","d":"Art. 2315"},{"t":"Contra quién","d":"Autor y otros responsables"},{"t":"Hasta cuándo","d":"Prescripción"},{"t":"Cuánto","d":"Monto o reserva"}]}
+]}

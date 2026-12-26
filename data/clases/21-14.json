@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Las historias del edificio Los Aromos","alt":"Mapa de cuatro historias del caso integrador","centro":"10-04-2027","detalle":"Mañana ventosa","ramas":[{"t":"Muro","d":"Ruina y auto dañado"},{"t":"Macetero","d":"Sin autor identificado"},{"t":"Perro","d":"Lesión de Elena"},{"t":"Contrato y bastón","d":"Iván y la tienda"}]},
+{"tipo":"flujo","titulo":"Resolver una evaluación","alt":"Flujo de resolución","pasos":[{"t":"Separar hechos","d":"Sin calificar"},{"t":"Matriz por daño","d":"Nueve columnas"},{"t":"Vía y norma","d":"Especial antes que general"},{"t":"Excusas y causa","d":"Ponderar"},{"t":"Montos y plazos","d":"Con supuestos"},{"t":"Conclusión","d":"Y pendientes"}]},
+{"tipo":"comparacion","titulo":"Respuesta buena y deficiente","alt":"Columnas que comparan dos respuestas","columnas":[{"t":"Buena","items":["Separa daños","Cita norma","Pondera defensa","Declara pendientes"]},{"t":"Deficiente","items":["Todos solidarios","Montos inventados","Plazo equivocado","Promete ganar"]}]},
+{"tipo":"jerarquia","titulo":"Peso de los criterios","alt":"Jerarquía de la rúbrica","niveles":[{"t":"Excusas y causa (35)","d":"Aplicar y ponderar"},{"t":"Conclusión y honestidad (20)","d":"Jerarquizar y declarar"},{"t":"Hechos, vía y plazos","d":"Base de todo"}]}
+]}

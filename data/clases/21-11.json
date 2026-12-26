@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Razones para no pagar o pagar menos","alt":"Mapa de eximentes y reducciones","centro":"Defensa","detalle":"Exonera o reduce","ramas":[{"t":"Fortuito","d":"Imprevisto e irresistible"},{"t":"Tercero","d":"Causa dominante ajena"},{"t":"Víctima","d":"Reducción por exposición"},{"t":"Pacto o justificación","d":"Con límites"}]},
+{"tipo":"flujo","titulo":"Evaluar una eximente","alt":"Siete pasos para evaluar defensas","pasos":[{"t":"Negar o excusar","d":"Distinta carga"},{"t":"Fortuito","d":"Tres exigencias"},{"t":"Tercero","d":"Previsibilidad"},{"t":"Víctima","d":"Peso de su conducta"},{"t":"Pacto","d":"Fuente y límites"},{"t":"Efecto","d":"Exonera o reduce"}]},
+{"tipo":"comparacion","titulo":"Exonerar y reducir","alt":"Columnas que diferencian exonerar de reducir","columnas":[{"t":"Exonera","items":["Fortuito sin falta","Tercero causa única","Víctima causa única"]},{"t":"Reduce","items":["Exposición imprudente","Art. 2330","Proporción la fija el juez"]}]},
+{"tipo":"linea","titulo":"La defensa del portón","alt":"Orden de revisión de defensas","hitos":[{"t":"Viento","d":"¿Previsible?"},{"t":"Niño","d":"¿Previsible y evitable?"},{"t":"Velocidad","d":"Posible reducción"},{"t":"Cartel","d":"No vincula sin acuerdo"}]}
+]}

@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Control de una afirmación","alt":"Flujo de verificación","pasos":[{"t":"Trocear","d":"Una afirmación por línea"},{"t":"Clasificar","d":"Hecho, norma, plazo, fallo u opinión"},{"t":"Verificar","d":"Texto y versión"},{"t":"Atacar","d":"Contraejemplo"},{"t":"Marcar","d":"Verificado o pendiente"}]},
+{"tipo":"comparacion","titulo":"Tres clases de error","alt":"Columnas de dato, razonamiento e invención","columnas":[{"t":"Dato","items":["Plazo o versión","Se corrige con la fuente"]},{"t":"Razonamiento","items":["Salto lógico","Se explica el salto"]},{"t":"Invención","items":["Fallo o artículo inexistente","Se elimina y avisa"]}]},
+{"tipo":"mapa","titulo":"Zonas de riesgo del módulo","alt":"Mapa de trampas frecuentes","centro":"Trampas","detalle":"Plausibles y peligrosas","ramas":[{"t":"Plazos","d":"2332, 2515 y art. 26"},{"t":"Textos antiguos","d":"Art. 2320 reformado"},{"t":"Regímenes especiales","d":"2327, 2328, art. 47"},{"t":"Fallos","d":"Nunca sin lectura"}]},
+{"tipo":"linea","titulo":"Revisión de un informe","alt":"Línea de tiempo de la revisión","hitos":[{"t":"Recepción","d":"Texto sin verificar"},{"t":"Troceo","d":"Lista de afirmaciones"},{"t":"Contraste","d":"Fuente y versión"},{"t":"Entrega","d":"Con pendientes declarados"}]}
+]}

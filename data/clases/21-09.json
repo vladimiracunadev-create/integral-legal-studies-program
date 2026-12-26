@@ -1,0 +1,6 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Edificio que cae: qué régimen","alt":"Flujo para elegir el régimen de ruina","pasos":[{"t":"¿Amenaza o ya cayó?","d":"Prevención o reparación"},{"t":"¿Vecino o tercero?","d":"934 o 2323"},{"t":"¿Vicio de construcción?","d":"2324 y 2003 regla 3.a"},{"t":"¿Fortuito?","d":"Comparar con y sin mal estado"}]},
+{"tipo":"comparacion","titulo":"Edificio, animal y cosa que cae","alt":"Columnas sobre ruina, animales y objetos que caen","columnas":[{"t":"Ruina","items":["Dueño","Falta de reparación","A prorrata en proindiviso"]},{"t":"Animal","items":["Dueño o quien se sirve","Excusa por falta de culpa","Fiero sin utilidad: sin excusa"]},{"t":"Cosa que cae","items":["Habitantes de la parte","Se divide","Autor probado: solo él"]}]},
+{"tipo":"mapa","titulo":"Regímenes especiales","alt":"Mapa de cosas y animales","centro":"Daño sin autor directo","detalle":"Cosas y animales","ramas":[{"t":"Edificio","d":"Arts. 2323 y 2324"},{"t":"Animal","d":"Arts. 2326 y 2327"},{"t":"Cosa que cae","d":"Art. 2328"},{"t":"Riesgo futuro","d":"Arts. 932, 2333 y 2334"}]},
+{"tipo":"linea","titulo":"La obra ruinosa en el tiempo","alt":"Secuencia de denuncia y caída","hitos":[{"t":"Grietas visibles","d":"Riesgo conocido"},{"t":"Querella notificada","d":"Art. 932"},{"t":"Caída","d":"Art. 934"},{"t":"Indemnización","d":"Salvo fortuito no evitable"}]}
+]}

@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Recorrido de cada expediente","alt":"Cuatro etapas: calificar, aplicar, verificar y declarar.","pasos":[{"t":"Calificar","d":"Qué obligación o figura hay"},{"t":"Aplicar","d":"Regla y condiciones"},{"t":"Verificar","d":"Fuente y sumas"},{"t":"Declarar","d":"Lo que falta saber"}]},
+{"tipo":"comparacion","titulo":"Reparto del expediente E","alt":"Bienes, pagos preferentes y prorrata de quinta clase.","columnas":[{"t":"Con bienes libres","items":["Sueldos 4 millones","Sobra 1"]},{"t":"Con garantías","items":["Prendario 2 sobre máquina","Banco 28 sobre local","Sobran 2 del local"]},{"t":"Quinta","items":["Fondo 3 millones","Proveedor 2","Prendario 1"]}]},
+{"tipo":"jerarquia","titulo":"Cinco partes de una respuesta","alt":"Niveles de una respuesta evaluada.","niveles":[{"t":"Hechos relevantes"},{"t":"Calificación"},{"t":"Regla con artículo"},{"t":"Aplicación y defensa"},{"t":"Conclusión y límites"}]}
+]}
