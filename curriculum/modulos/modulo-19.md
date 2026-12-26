@@ -74,34 +74,34 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **19-07 · [Obligaciones de especie o cuerpo cierto y de género 📄](../clases/19/19-07.md)** — Explica la diferencia entre deber una cosa determinada y deber una cantidad de cosas de cierta clase. Sirve para entender quién soporta el riesgo.  
   <sub>[← 19-06](#clase-19-06) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-08 →](#clase-19-08)</sub>
 <a id="clase-19-08"></a>
-- **19-08 · Obligaciones condicionales, a plazo y modales** — Explica cómo cambian los efectos de una obligación según los hechos futuros o las cargas que la afectan. Se comparan con las modalidades del acto jurídico.  
+- **19-08 · [Obligaciones condicionales, a plazo y modales 📄](../clases/19/19-08.md)** — Explica cómo cambian los efectos de una obligación según los hechos futuros o las cargas que la afectan. Se comparan con las modalidades del acto jurídico.  
   <sub>[← 19-07](#clase-19-07) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-09 →](#clase-19-09)</sub>
 <a id="clase-19-09"></a>
-- **19-09 · Obligaciones solidarias** — Explica qué pasa cuando varias personas deben o son acreedoras de lo mismo y cada una puede exigir o ser exigida por el total.  
+- **19-09 · [Obligaciones solidarias 📄](../clases/19/19-09.md)** — Explica qué pasa cuando varias personas deben o son acreedoras de lo mismo y cada una puede exigir o ser exigida por el total.  
   <sub>[← 19-08](#clase-19-08) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-10 →](#clase-19-10)</sub>
 <a id="clase-19-10"></a>
-- **19-10 · Obligaciones indivisibles y divisibles** — Explica cómo se reparte una deuda entre varios deudores y cuándo no puede dividirse. Sirve para ver quién debe cuánto.  
+- **19-10 · [Obligaciones indivisibles y divisibles 📄](../clases/19/19-10.md)** — Explica cómo se reparte una deuda entre varios deudores y cuándo no puede dividirse. Sirve para ver quién debe cuánto.  
   <sub>[← 19-09](#clase-19-09) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-11 →](#clase-19-11)</sub>
 <a id="clase-19-11"></a>
-- **19-11 · Obligaciones alternativas y facultativas** — Presenta estas obligaciones con pluralidad de objetos y cómo se escoge qué cumplir. Se contrastan en ejemplos FICTICIOS.  
+- **19-11 · [Obligaciones alternativas y facultativas 📄](../clases/19/19-11.md)** — Presenta estas obligaciones con pluralidad de objetos y cómo se escoge qué cumplir. Se contrastan en ejemplos FICTICIOS.  
   <sub>[← 19-10](#clase-19-10) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-12 →](#clase-19-12)</sub>
 <a id="clase-19-12"></a>
-- **19-12 · Cumplimiento voluntario: el pago** — Explica quién debe pagar, quién puede recibir, dónde, cuándo y cómo. Sirve como esquema de la forma normal de extinguir una obligación.  
+- **19-12 · [Cumplimiento voluntario: el pago 📄](../clases/19/19-12.md)** — Explica quién debe pagar, quién puede recibir, dónde, cuándo y cómo. Sirve como esquema de la forma normal de extinguir una obligación.  
   <sub>[← 19-11](#clase-19-11) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-13 →](#clase-19-13)</sub>
 <a id="clase-19-13"></a>
-- **19-13 · Prueba de las obligaciones y de su extinción** — Explica quién debe probar qué y con qué medios. Se revisan las reglas de prueba que cada materia exige, verificadas en la fuente oficial.  
+- **19-13 · [Prueba de las obligaciones y de su extinción 📄](../clases/19/19-13.md)** — Explica quién debe probar qué y con qué medios. Se revisan las reglas de prueba que cada materia exige, verificadas en la fuente oficial.  
   <sub>[← 19-12](#clase-19-12) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-14 →](#clase-19-14)</sub>
 <a id="clase-19-14"></a>
-- **19-14 · Pago con subrogación y pago por consignación** — Presenta estas formas especiales de pago y sus efectos para el deudor y el acreedor. Se ven situaciones FICTICIAS de pago por un tercero o de acreedor que se niega a recibir.  
+- **19-14 · [Pago con subrogación y pago por consignación 📄](../clases/19/19-14.md)** — Presenta estas formas especiales de pago y sus efectos para el deudor y el acreedor. Se ven situaciones FICTICIAS de pago por un tercero o de acreedor que se niega a recibir.  
   <sub>[← 19-13](#clase-19-13) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-15 →](#clase-19-15)</sub>
 <a id="clase-19-15"></a>
-- **19-15 · Dación en pago y novación** — Explica cómo se extingue una deuda con algo distinto de lo pactado o reemplazándola por otra. Sirve para distinguir figuras parecidas.  
+- **19-15 · [Dación en pago y novación 📄](../clases/19/19-15.md)** — Explica cómo se extingue una deuda con algo distinto de lo pactado o reemplazándola por otra. Sirve para distinguir figuras parecidas.  
   <sub>[← 19-14](#clase-19-14) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-16 →](#clase-19-16)</sub>
 <a id="clase-19-16"></a>
-- **19-16 · Remisión, compensación y confusión** — Explica estas tres formas de extinguir obligaciones sin cumplirlas del todo.  
+- **19-16 · [Remisión, compensación y confusión 📄](../clases/19/19-16.md)** — Explica estas tres formas de extinguir obligaciones sin cumplirlas del todo.  
   <sub>[← 19-15](#clase-19-15) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-17 →](#clase-19-17)</sub>
 <a id="clase-19-17"></a>
-- **19-17 · Pérdida de la cosa debida e imposibilidad de cumplimiento** — Explica cuándo el deudor queda liberado porque la cosa se destruyó o ya no puede cumplir. Sirve para ver quién soporta el riesgo.  
+- **19-17 · [Pérdida de la cosa debida e imposibilidad de cumplimiento 📄](../clases/19/19-17.md)** — Explica cuándo el deudor queda liberado porque la cosa se destruyó o ya no puede cumplir. Sirve para ver quién soporta el riesgo.  
   <sub>[← 19-16](#clase-19-16) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-18 →](#clase-19-18)</sub>
 <a id="clase-19-18"></a>
 - **19-18 · Prescripción extintiva** — Explica cómo el paso del tiempo y la inactividad del acreedor extinguen la acción.  
@@ -217,16 +217,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 19-05 | [Enriquecimiento sin causa y su acción de restitución](../clases/19/19-05.md) | contenido | borrador |
 | 19-06 | [Obligaciones de dar, hacer y no hacer](../clases/19/19-06.md) | contenido | borrador |
 | 19-07 | [Obligaciones de especie o cuerpo cierto y de género](../clases/19/19-07.md) | contenido | borrador |
-| 19-08 | Obligaciones condicionales, a plazo y modales | contenido | planificada |
-| 19-09 | Obligaciones solidarias | contenido | planificada |
-| 19-10 | Obligaciones indivisibles y divisibles | contenido | planificada |
-| 19-11 | Obligaciones alternativas y facultativas | contenido | planificada |
-| 19-12 | Cumplimiento voluntario: el pago | contenido | planificada |
-| 19-13 | Prueba de las obligaciones y de su extinción | contenido | planificada |
-| 19-14 | Pago con subrogación y pago por consignación | contenido | planificada |
-| 19-15 | Dación en pago y novación | contenido | planificada |
-| 19-16 | Remisión, compensación y confusión | contenido | planificada |
-| 19-17 | Pérdida de la cosa debida e imposibilidad de cumplimiento | contenido | planificada |
+| 19-08 | [Obligaciones condicionales, a plazo y modales](../clases/19/19-08.md) | contenido | borrador |
+| 19-09 | [Obligaciones solidarias](../clases/19/19-09.md) | contenido | borrador |
+| 19-10 | [Obligaciones indivisibles y divisibles](../clases/19/19-10.md) | contenido | borrador |
+| 19-11 | [Obligaciones alternativas y facultativas](../clases/19/19-11.md) | contenido | borrador |
+| 19-12 | [Cumplimiento voluntario: el pago](../clases/19/19-12.md) | contenido | borrador |
+| 19-13 | [Prueba de las obligaciones y de su extinción](../clases/19/19-13.md) | contenido | borrador |
+| 19-14 | [Pago con subrogación y pago por consignación](../clases/19/19-14.md) | contenido | borrador |
+| 19-15 | [Dación en pago y novación](../clases/19/19-15.md) | contenido | borrador |
+| 19-16 | [Remisión, compensación y confusión](../clases/19/19-16.md) | contenido | borrador |
+| 19-17 | [Pérdida de la cosa debida e imposibilidad de cumplimiento](../clases/19/19-17.md) | contenido | borrador |
 | 19-18 | Prescripción extintiva | contenido | planificada |
 | 19-19 | Cumplimiento forzado y derechos del acreedor | contenido | planificada |
 | 19-20 | Mora del deudor: requisitos y efectos | contenido | planificada |
