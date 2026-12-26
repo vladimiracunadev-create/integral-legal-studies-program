@@ -53,34 +53,34 @@ Un hábito útil: lee cualquier contrato FICTICIO que se te entregue con tres co
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-20-01"></a>
-- **20-01 · Concepto y clasificación de los contratos** — Presenta qué es un contrato y cómo se clasifican. Sirve como mapa para ubicar cada figura posterior.  
+- **20-01 · [Concepto y clasificación de los contratos 📄](../clases/20/20-01.md)** — Presenta qué es un contrato y cómo se clasifican. Sirve como mapa para ubicar cada figura posterior.  
   <sub>[← 19-27](modulo-19.md#clase-19-27) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-02 →](#clase-20-02)</sub>
 <a id="clase-20-02"></a>
-- **20-02 · Contratos atípicos, mixtos y buena fe contractual** — Explica los contratos no regulados expresamente y los que combinan elementos. Se explica el papel de la buena fe al interpretarlos.  
+- **20-02 · [Contratos atípicos, mixtos y buena fe contractual 📄](../clases/20/20-02.md)** — Explica los contratos no regulados expresamente y los que combinan elementos. Se explica el papel de la buena fe al interpretarlos.  
   <sub>[← 20-01](#clase-20-01) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-03 →](#clase-20-03)</sub>
 <a id="clase-20-03"></a>
-- **20-03 · Principios: autonomía de la voluntad y fuerza obligatoria** — Presenta los principios que guían los contratos y sus límites. Sirve para entender por qué el contrato obliga como ley entre las partes, salvo excepciones.  
+- **20-03 · [Principios: autonomía de la voluntad y fuerza obligatoria 📄](../clases/20/20-03.md)** — Presenta los principios que guían los contratos y sus límites. Sirve para entender por qué el contrato obliga como ley entre las partes, salvo excepciones.  
   <sub>[← 20-02](#clase-20-02) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-04 →](#clase-20-04)</sub>
 <a id="clase-20-04"></a>
-- **20-04 · Formación del consentimiento: oferta y aceptación** — Explica cómo se perfecciona el acuerdo, y qué papel cumplen la propuesta y la aceptación. Se ven ejemplos FICTICIOS de acuerdos por escrito y por mensajes.  
+- **20-04 · [Formación del consentimiento: oferta y aceptación 📄](../clases/20/20-04.md)** — Explica cómo se perfecciona el acuerdo, y qué papel cumplen la propuesta y la aceptación. Se ven ejemplos FICTICIOS de acuerdos por escrito y por mensajes.  
   <sub>[← 20-03](#clase-20-03) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-05 →](#clase-20-05)</sub>
 <a id="clase-20-05"></a>
-- **20-05 · Responsabilidad precontractual y contratación electrónica** — Explica cuándo se responde por romper una negociación y cómo se contrata por medios electrónicos.  
+- **20-05 · [Responsabilidad precontractual y contratación electrónica 📄](../clases/20/20-05.md)** — Explica cuándo se responde por romper una negociación y cómo se contrata por medios electrónicos.  
   <sub>[← 20-04](#clase-20-04) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-06 →](#clase-20-06)</sub>
 <a id="clase-20-06"></a>
-- **20-06 · Efectos del contrato y efecto relativo** — Explica quiénes quedan obligados por un contrato y cómo los terceros pueden verse afectados. Sirve para ver los límites del contrato.  
+- **20-06 · [Efectos del contrato y efecto relativo 📄](../clases/20/20-06.md)** — Explica quiénes quedan obligados por un contrato y cómo los terceros pueden verse afectados. Sirve para ver los límites del contrato.  
   <sub>[← 20-05](#clase-20-05) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-07 →](#clase-20-07)</sub>
 <a id="clase-20-07"></a>
-- **20-07 · Imprevisión y revisión del contrato por cambio de circunstancias** — Presenta cuándo puede modificarse un contrato por hechos sobrevenidos. Se analizan las posiciones doctrinarias, citadas desde fuentes verificables.  
+- **20-07 · [Imprevisión y revisión del contrato por cambio de circunstancias 📄](../clases/20/20-07.md)** — Presenta cuándo puede modificarse un contrato por hechos sobrevenidos. Se analizan las posiciones doctrinarias, citadas desde fuentes verificables.  
   <sub>[← 20-06](#clase-20-06) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-08 →](#clase-20-08)</sub>
 <a id="clase-20-08"></a>
-- **20-08 · Contratos preparatorios: la promesa** — Explica el compromiso previo de celebrar un contrato futuro y sus requisitos. Se ilustra con una promesa FICTICIA de compraventa.  
+- **20-08 · [Contratos preparatorios: la promesa 📄](../clases/20/20-08.md)** — Explica el compromiso previo de celebrar un contrato futuro y sus requisitos. Se ilustra con una promesa FICTICIA de compraventa.  
   <sub>[← 20-07](#clase-20-07) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-09 →](#clase-20-09)</sub>
 <a id="clase-20-09"></a>
-- **20-09 · Resolución por incumplimiento y excepción de contrato no cumplido** — Explica cuándo una parte puede dar por terminado el contrato por incumplimiento ajeno y cuándo puede negarse a cumplir. Sirve para estructurar reclamos.  
+- **20-09 · [Resolución por incumplimiento y excepción de contrato no cumplido 📄](../clases/20/20-09.md)** — Explica cuándo una parte puede dar por terminado el contrato por incumplimiento ajeno y cuándo puede negarse a cumplir. Sirve para estructurar reclamos.  
   <sub>[← 20-08](#clase-20-08) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-10 →](#clase-20-10)</sub>
 <a id="clase-20-10"></a>
-- **20-10 · Compraventa: elementos y obligaciones de las partes** — Presenta cómo se compra y se vende, qué debe cada parte y cómo se transfiere la propiedad. Se ve un ejemplo FICTICIO de venta de un bien mueble.  
+- **20-10 · [Compraventa: elementos y obligaciones de las partes 📄](../clases/20/20-10.md)** — Presenta cómo se compra y se vende, qué debe cada parte y cómo se transfiere la propiedad. Se ve un ejemplo FICTICIO de venta de un bien mueble.  
   <sub>[← 20-09](#clase-20-09) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-11 →](#clase-20-11)</sub>
 <a id="clase-20-11"></a>
 - **20-11 · Compraventa: saneamiento y vicios redhibitorios** — Explica cuándo responde el vendedor por defectos ocultos de la cosa o por perder el comprador la cosa vendida, y qué acciones tiene el comprador.  
@@ -218,16 +218,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 20-01 | Concepto y clasificación de los contratos | contenido | planificada |
-| 20-02 | Contratos atípicos, mixtos y buena fe contractual | contenido | planificada |
-| 20-03 | Principios: autonomía de la voluntad y fuerza obligatoria | contenido | planificada |
-| 20-04 | Formación del consentimiento: oferta y aceptación | contenido | planificada |
-| 20-05 | Responsabilidad precontractual y contratación electrónica | contenido | planificada |
-| 20-06 | Efectos del contrato y efecto relativo | contenido | planificada |
-| 20-07 | Imprevisión y revisión del contrato por cambio de circunstancias | contenido | planificada |
-| 20-08 | Contratos preparatorios: la promesa | contenido | planificada |
-| 20-09 | Resolución por incumplimiento y excepción de contrato no cumplido | contenido | planificada |
-| 20-10 | Compraventa: elementos y obligaciones de las partes | contenido | planificada |
+| 20-01 | [Concepto y clasificación de los contratos](../clases/20/20-01.md) | contenido | borrador |
+| 20-02 | [Contratos atípicos, mixtos y buena fe contractual](../clases/20/20-02.md) | contenido | borrador |
+| 20-03 | [Principios: autonomía de la voluntad y fuerza obligatoria](../clases/20/20-03.md) | contenido | borrador |
+| 20-04 | [Formación del consentimiento: oferta y aceptación](../clases/20/20-04.md) | contenido | borrador |
+| 20-05 | [Responsabilidad precontractual y contratación electrónica](../clases/20/20-05.md) | contenido | borrador |
+| 20-06 | [Efectos del contrato y efecto relativo](../clases/20/20-06.md) | contenido | borrador |
+| 20-07 | [Imprevisión y revisión del contrato por cambio de circunstancias](../clases/20/20-07.md) | contenido | borrador |
+| 20-08 | [Contratos preparatorios: la promesa](../clases/20/20-08.md) | contenido | borrador |
+| 20-09 | [Resolución por incumplimiento y excepción de contrato no cumplido](../clases/20/20-09.md) | contenido | borrador |
+| 20-10 | [Compraventa: elementos y obligaciones de las partes](../clases/20/20-10.md) | contenido | borrador |
 | 20-11 | Compraventa: saneamiento y vicios redhibitorios | contenido | planificada |
 | 20-12 | Pactos accesorios a la compraventa | contenido | planificada |
 | 20-13 | Lesión enorme y rescisión por lesión | contenido | planificada |
