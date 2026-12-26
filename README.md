@@ -123,7 +123,7 @@ flowchart LR
 | 16 | [Transparencia, datos personales y gobierno abierto](curriculum/modulos/modulo-16.md) | B | 14 | 14/14 ✅ |
 | 17 | [Personas y bienes](curriculum/modulos/modulo-17.md) | C | 19 | 0/19 |
 | 18 | [Acto jurídico](curriculum/modulos/modulo-18.md) | C | 18 | 0/18 |
-| 19 | [Obligaciones](curriculum/modulos/modulo-19.md) | C | 27 | 0/27 |
+| 19 | [Obligaciones](curriculum/modulos/modulo-19.md) | C | 27 | 7/27 |
 | 20 | [Contratos civiles](curriculum/modulos/modulo-20.md) | C | 30 | 0/30 |
 | 21 | [Responsabilidad civil contractual y extracontractual](curriculum/modulos/modulo-21.md) | C | 15 | 0/15 |
 | 22 | [Derechos reales, posesión y propiedad](curriculum/modulos/modulo-22.md) | C | 20 | 0/20 |

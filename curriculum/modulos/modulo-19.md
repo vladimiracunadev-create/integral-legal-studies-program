@@ -53,25 +53,25 @@ Cuida el vocabulario: «cumplir», «extinguir» y «incumplir» tienen signific
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-19-01"></a>
-- **19-01 · Concepto y elementos de la obligación** — Explica qué es una obligación y quiénes intervienen en ella. Se ilustra con una deuda FICTICIA entre dos personas.  
+- **19-01 · [Concepto y elementos de la obligación 📄](../clases/19/19-01.md)** — Explica qué es una obligación y quiénes intervienen en ella. Se ilustra con una deuda FICTICIA entre dos personas.  
   <sub>[← 18-18](modulo-18.md#clase-18-18) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-02 →](#clase-19-02)</sub>
 <a id="clase-19-02"></a>
-- **19-02 · Fuentes de las obligaciones** — Presenta de dónde nacen las obligaciones: contrato, hecho ilícito, ley y otras fuentes. Sirve para clasificar un caso desde el principio.  
+- **19-02 · [Fuentes de las obligaciones 📄](../clases/19/19-02.md)** — Presenta de dónde nacen las obligaciones: contrato, hecho ilícito, ley y otras fuentes. Sirve para clasificar un caso desde el principio.  
   <sub>[← 19-01](#clase-19-01) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-03 →](#clase-19-03)</sub>
 <a id="clase-19-03"></a>
-- **19-03 · Cuasicontratos: gestión de negocios ajenos y pago de lo no debido** — Explica estas figuras en que nace una obligación sin acuerdo previo. Se analizan con ejemplos FICTICIOS de ayuda a un vecino o de pagos hechos por error.  
+- **19-03 · [Cuasicontratos: gestión de negocios ajenos y pago de lo no debido 📄](../clases/19/19-03.md)** — Explica estas figuras en que nace una obligación sin acuerdo previo. Se analizan con ejemplos FICTICIOS de ayuda a un vecino o de pagos hechos por error.  
   <sub>[← 19-02](#clase-19-02) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-04 →](#clase-19-04)</sub>
 <a id="clase-19-04"></a>
-- **19-04 · Obligaciones civiles y naturales** — Distingue la obligación que se puede exigir de la que solo permite retener lo pagado. Se explican las razones de esta diferencia.  
+- **19-04 · [Obligaciones civiles y naturales 📄](../clases/19/19-04.md)** — Distingue la obligación que se puede exigir de la que solo permite retener lo pagado. Se explican las razones de esta diferencia.  
   <sub>[← 19-03](#clase-19-03) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-05 →](#clase-19-05)</sub>
 <a id="clase-19-05"></a>
-- **19-05 · Enriquecimiento sin causa y su acción de restitución** — Explica cuándo una persona debe devolver lo que obtuvo a costa de otra sin una causa que lo justifique. Se aclaran sus requisitos.  
+- **19-05 · [Enriquecimiento sin causa y su acción de restitución 📄](../clases/19/19-05.md)** — Explica cuándo una persona debe devolver lo que obtuvo a costa de otra sin una causa que lo justifique. Se aclaran sus requisitos.  
   <sub>[← 19-04](#clase-19-04) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-06 →](#clase-19-06)</sub>
 <a id="clase-19-06"></a>
-- **19-06 · Obligaciones de dar, hacer y no hacer** — Distingue las obligaciones según lo que se debe. Sirve para saber qué se puede exigir y cómo se cumple cada una.  
+- **19-06 · [Obligaciones de dar, hacer y no hacer 📄](../clases/19/19-06.md)** — Distingue las obligaciones según lo que se debe. Sirve para saber qué se puede exigir y cómo se cumple cada una.  
   <sub>[← 19-05](#clase-19-05) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-07 →](#clase-19-07)</sub>
 <a id="clase-19-07"></a>
-- **19-07 · Obligaciones de especie o cuerpo cierto y de género** — Explica la diferencia entre deber una cosa determinada y deber una cantidad de cosas de cierta clase. Sirve para entender quién soporta el riesgo.  
+- **19-07 · [Obligaciones de especie o cuerpo cierto y de género 📄](../clases/19/19-07.md)** — Explica la diferencia entre deber una cosa determinada y deber una cantidad de cosas de cierta clase. Sirve para entender quién soporta el riesgo.  
   <sub>[← 19-06](#clase-19-06) · [⬆ Módulo 19](modulo-19.md) · [📘 Bloque C](../bloques/C/README.md) · [19-08 →](#clase-19-08)</sub>
 <a id="clase-19-08"></a>
 - **19-08 · Obligaciones condicionales, a plazo y modales** — Explica cómo cambian los efectos de una obligación según los hechos futuros o las cargas que la afectan. Se comparan con las modalidades del acto jurídico.  
@@ -210,13 +210,13 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 19-01 | Concepto y elementos de la obligación | contenido | planificada |
-| 19-02 | Fuentes de las obligaciones | contenido | planificada |
-| 19-03 | Cuasicontratos: gestión de negocios ajenos y pago de lo no debido | contenido | planificada |
-| 19-04 | Obligaciones civiles y naturales | contenido | planificada |
-| 19-05 | Enriquecimiento sin causa y su acción de restitución | contenido | planificada |
-| 19-06 | Obligaciones de dar, hacer y no hacer | contenido | planificada |
-| 19-07 | Obligaciones de especie o cuerpo cierto y de género | contenido | planificada |
+| 19-01 | [Concepto y elementos de la obligación](../clases/19/19-01.md) | contenido | borrador |
+| 19-02 | [Fuentes de las obligaciones](../clases/19/19-02.md) | contenido | borrador |
+| 19-03 | [Cuasicontratos: gestión de negocios ajenos y pago de lo no debido](../clases/19/19-03.md) | contenido | borrador |
+| 19-04 | [Obligaciones civiles y naturales](../clases/19/19-04.md) | contenido | borrador |
+| 19-05 | [Enriquecimiento sin causa y su acción de restitución](../clases/19/19-05.md) | contenido | borrador |
+| 19-06 | [Obligaciones de dar, hacer y no hacer](../clases/19/19-06.md) | contenido | borrador |
+| 19-07 | [Obligaciones de especie o cuerpo cierto y de género](../clases/19/19-07.md) | contenido | borrador |
 | 19-08 | Obligaciones condicionales, a plazo y modales | contenido | planificada |
 | 19-09 | Obligaciones solidarias | contenido | planificada |
 | 19-10 | Obligaciones indivisibles y divisibles | contenido | planificada |
