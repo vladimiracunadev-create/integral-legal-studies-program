@@ -124,7 +124,7 @@ flowchart LR
 | 17 | [Personas y bienes](curriculum/modulos/modulo-17.md) | C | 19 | 19/19 ✅ |
 | 18 | [Acto jurídico](curriculum/modulos/modulo-18.md) | C | 18 | 18/18 ✅ |
 | 19 | [Obligaciones](curriculum/modulos/modulo-19.md) | C | 27 | 27/27 ✅ |
-| 20 | [Contratos civiles](curriculum/modulos/modulo-20.md) | C | 30 | 10/30 |
+| 20 | [Contratos civiles](curriculum/modulos/modulo-20.md) | C | 30 | 20/30 |
 | 21 | [Responsabilidad civil contractual y extracontractual](curriculum/modulos/modulo-21.md) | C | 15 | 15/15 ✅ |
 | 22 | [Derechos reales, posesión y propiedad](curriculum/modulos/modulo-22.md) | C | 20 | 0/20 |
 | 23 | [Derecho de familia](curriculum/modulos/modulo-23.md) | C | 31 | 0/31 |

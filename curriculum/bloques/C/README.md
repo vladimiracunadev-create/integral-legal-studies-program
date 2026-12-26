@@ -20,7 +20,7 @@
 
 ![Mapa de los módulos del bloque C](../../../assets/bloques/C-mapa.svg)
 
-> **Estado.** Este bloque reúne 13 módulos y 314 clases. **89 de 314** clases ya están redactadas (borrador con apoyo de IA, sin revisión experta); las demás están planificadas. Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.
+> **Estado.** Este bloque reúne 13 módulos y 314 clases. **99 de 314** clases ya están redactadas (borrador con apoyo de IA, sin revisión experta); las demás están planificadas. Nada aquí es asesoría jurídica ni una norma verificada; las normas se comprueban en la fuente oficial al desarrollar cada clase.
 
 ## De qué trata
 

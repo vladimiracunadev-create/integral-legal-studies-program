@@ -83,34 +83,34 @@ Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redac
 - **20-10 · [Compraventa: elementos y obligaciones de las partes 📄](../clases/20/20-10.md)** — Presenta cómo se compra y se vende, qué debe cada parte y cómo se transfiere la propiedad. Se ve un ejemplo FICTICIO de venta de un bien mueble.  
   <sub>[← 20-09](#clase-20-09) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-11 →](#clase-20-11)</sub>
 <a id="clase-20-11"></a>
-- **20-11 · Compraventa: saneamiento y vicios redhibitorios** — Explica cuándo responde el vendedor por defectos ocultos de la cosa o por perder el comprador la cosa vendida, y qué acciones tiene el comprador.  
+- **20-11 · [Compraventa: saneamiento y vicios redhibitorios 📄](../clases/20/20-11.md)** — Explica cuándo responde el vendedor por defectos ocultos de la cosa o por perder el comprador la cosa vendida, y qué acciones tiene el comprador.  
   <sub>[← 20-10](#clase-20-10) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-12 →](#clase-20-12)</sub>
 <a id="clase-20-12"></a>
-- **20-12 · Pactos accesorios a la compraventa** — Presenta cláusulas que pueden agregarse a la venta y sus efectos. Se analizan con ejemplos FICTICIOS de pactos comunes.  
+- **20-12 · [Pactos accesorios a la compraventa 📄](../clases/20/20-12.md)** — Presenta cláusulas que pueden agregarse a la venta y sus efectos. Se analizan con ejemplos FICTICIOS de pactos comunes.  
   <sub>[← 20-11](#clase-20-11) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-13 →](#clase-20-13)</sub>
 <a id="clase-20-13"></a>
-- **20-13 · Lesión enorme y rescisión por lesión** — Explica la desproporción grave de precio y cuáles son sus consecuencias. Los umbrales se verifican en la fuente oficial.  
+- **20-13 · [Lesión enorme y rescisión por lesión 📄](../clases/20/20-13.md)** — Explica la desproporción grave de precio y cuáles son sus consecuencias. Los umbrales se verifican en la fuente oficial.  
   <sub>[← 20-12](#clase-20-12) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-14 →](#clase-20-14)</sub>
 <a id="clase-20-14"></a>
-- **20-14 · Permuta y cesión de derechos** — Explica el intercambio de cosas y la transmisión de derechos y sus reglas. Sirve para distinguirlos de la compraventa.  
+- **20-14 · [Permuta y cesión de derechos 📄](../clases/20/20-14.md)** — Explica el intercambio de cosas y la transmisión de derechos y sus reglas. Sirve para distinguirlos de la compraventa.  
   <sub>[← 20-13](#clase-20-13) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-15 →](#clase-20-15)</sub>
 <a id="clase-20-15"></a>
-- **20-15 · Arrendamiento de cosas** — Presenta el contrato por el cual se usa una cosa a cambio de renta y las obligaciones de ambas partes.  
+- **20-15 · [Arrendamiento de cosas 📄](../clases/20/20-15.md)** — Presenta el contrato por el cual se usa una cosa a cambio de renta y las obligaciones de ambas partes.  
   <sub>[← 20-14](#clase-20-14) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-16 →](#clase-20-16)</sub>
 <a id="clase-20-16"></a>
-- **20-16 · Arrendamiento de predios urbanos: renta, plazo y término** — Explica las reglas especiales sobre renta, duración y término del arrendamiento de inmuebles urbanos.  
+- **20-16 · [Arrendamiento de predios urbanos: renta, plazo y término 📄](../clases/20/20-16.md)** — Explica las reglas especiales sobre renta, duración y término del arrendamiento de inmuebles urbanos.  
   <sub>[← 20-15](#clase-20-15) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-17 →](#clase-20-17)</sub>
 <a id="clase-20-17"></a>
-- **20-17 · Arrendamiento de servicios y contrato de obra** — Presenta el contrato de servicios y el de obra, y cómo se diferencian. Sirve para encuadrar acuerdos con proveedores y contratistas.  
+- **20-17 · [Arrendamiento de servicios y contrato de obra 📄](../clases/20/20-17.md)** — Presenta el contrato de servicios y el de obra, y cómo se diferencian. Sirve para encuadrar acuerdos con proveedores y contratistas.  
   <sub>[← 20-16](#clase-20-16) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-18 →](#clase-20-18)</sub>
 <a id="clase-20-18"></a>
-- **20-18 · Mandato civil** — Explica cómo una persona encarga a otra gestionar asuntos en su nombre y qué responsabilidades surgen. Se compara con la representación.  
+- **20-18 · [Mandato civil 📄](../clases/20/20-18.md)** — Explica cómo una persona encarga a otra gestionar asuntos en su nombre y qué responsabilidades surgen. Se compara con la representación.  
   <sub>[← 20-17](#clase-20-17) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-19 →](#clase-20-19)</sub>
 <a id="clase-20-19"></a>
-- **20-19 · Mutuo y comodato** — Distingue el préstamo de dinero u otras cosas consumibles del préstamo de uso.  
+- **20-19 · [Mutuo y comodato 📄](../clases/20/20-19.md)** — Distingue el préstamo de dinero u otras cosas consumibles del préstamo de uso.  
   <sub>[← 20-18](#clase-20-18) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-20 →](#clase-20-20)</sub>
 <a id="clase-20-20"></a>
-- **20-20 · Depósito y secuestro** — Presenta los contratos en que se guarda algo ajeno y cuándo interviene la justicia. Se explican las obligaciones de custodia.  
+- **20-20 · [Depósito y secuestro 📄](../clases/20/20-20.md)** — Presenta los contratos en que se guarda algo ajeno y cuándo interviene la justicia. Se explican las obligaciones de custodia.  
   <sub>[← 20-19](#clase-20-19) · [⬆ Módulo 20](modulo-20.md) · [📘 Bloque C](../bloques/C/README.md) · [20-21 →](#clase-20-21)</sub>
 <a id="clase-20-21"></a>
 - **20-21 · Fianza** — Explica cómo una persona garantiza la deuda de otra, qué derechos y obligaciones tienen fiador, deudor y acreedor y cómo se extingue la fianza. Se distingue del aval de los documentos de crédito, que es otra figura.  
@@ -228,16 +228,16 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 | 20-08 | [Contratos preparatorios: la promesa](../clases/20/20-08.md) | contenido | borrador |
 | 20-09 | [Resolución por incumplimiento y excepción de contrato no cumplido](../clases/20/20-09.md) | contenido | borrador |
 | 20-10 | [Compraventa: elementos y obligaciones de las partes](../clases/20/20-10.md) | contenido | borrador |
-| 20-11 | Compraventa: saneamiento y vicios redhibitorios | contenido | planificada |
-| 20-12 | Pactos accesorios a la compraventa | contenido | planificada |
-| 20-13 | Lesión enorme y rescisión por lesión | contenido | planificada |
-| 20-14 | Permuta y cesión de derechos | contenido | planificada |
-| 20-15 | Arrendamiento de cosas | contenido | planificada |
-| 20-16 | Arrendamiento de predios urbanos: renta, plazo y término | contenido | planificada |
-| 20-17 | Arrendamiento de servicios y contrato de obra | contenido | planificada |
-| 20-18 | Mandato civil | contenido | planificada |
-| 20-19 | Mutuo y comodato | contenido | planificada |
-| 20-20 | Depósito y secuestro | contenido | planificada |
+| 20-11 | [Compraventa: saneamiento y vicios redhibitorios](../clases/20/20-11.md) | contenido | borrador |
+| 20-12 | [Pactos accesorios a la compraventa](../clases/20/20-12.md) | contenido | borrador |
+| 20-13 | [Lesión enorme y rescisión por lesión](../clases/20/20-13.md) | contenido | borrador |
+| 20-14 | [Permuta y cesión de derechos](../clases/20/20-14.md) | contenido | borrador |
+| 20-15 | [Arrendamiento de cosas](../clases/20/20-15.md) | contenido | borrador |
+| 20-16 | [Arrendamiento de predios urbanos: renta, plazo y término](../clases/20/20-16.md) | contenido | borrador |
+| 20-17 | [Arrendamiento de servicios y contrato de obra](../clases/20/20-17.md) | contenido | borrador |
+| 20-18 | [Mandato civil](../clases/20/20-18.md) | contenido | borrador |
+| 20-19 | [Mutuo y comodato](../clases/20/20-19.md) | contenido | borrador |
+| 20-20 | [Depósito y secuestro](../clases/20/20-20.md) | contenido | borrador |
 | 20-21 | Fianza | contenido | planificada |
 | 20-22 | Prenda e hipoteca | contenido | planificada |
 | 20-23 | Contrato de transacción | contenido | planificada |
