@@ -53,61 +53,61 @@ Haz el hábito de separar tres cosas que se confunden: la persona (quién), el b
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-17-01"></a>
-- **17-01 · El Código Civil chileno: estructura y principios** — Presenta cómo está organizado el Código Civil y qué ideas lo inspiran. Sirve para ubicar rápidamente dónde buscar cada materia.  
+- **17-01 · [El Código Civil chileno: estructura y principios 📄](../clases/17/17-01.md)** — Presenta cómo está organizado el Código Civil y qué ideas lo inspiran. Sirve para ubicar rápidamente dónde buscar cada materia.  
   <sub>[← 16-14](modulo-16.md#clase-16-14) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-02 →](#clase-17-02)</sub>
 <a id="clase-17-02"></a>
-- **17-02 · Concepto de persona y personalidad jurídica** — Explica qué es una persona para el Derecho y qué significa tener personalidad jurídica. Se contrasta con ejemplos FICTICIOS de personas naturales y jurídicas.  
+- **17-02 · [Concepto de persona y personalidad jurídica 📄](../clases/17/17-02.md)** — Explica qué es una persona para el Derecho y qué significa tener personalidad jurídica. Se contrasta con ejemplos FICTICIOS de personas naturales y jurídicas.  
   <sub>[← 17-01](#clase-17-01) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-03 →](#clase-17-03)</sub>
 <a id="clase-17-03"></a>
-- **17-03 · Comienzo de la existencia de la persona natural** — Explica desde cuándo se considera que una persona existe y qué efectos tiene ese momento. Los detalles se verifican en la fuente oficial al desarrollar la clase.  
+- **17-03 · [Comienzo de la existencia de la persona natural 📄](../clases/17/17-03.md)** — Explica desde cuándo se considera que una persona existe y qué efectos tiene ese momento. Los detalles se verifican en la fuente oficial al desarrollar la clase.  
   <sub>[← 17-02](#clase-17-02) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-04 →](#clase-17-04)</sub>
 <a id="clase-17-04"></a>
-- **17-04 · Fin de la existencia: muerte natural y muerte presunta** — Distingue la muerte natural de la presunta y explica sus consecuencias. Sirve para entender cuándo se abre una sucesión.  
+- **17-04 · [Fin de la existencia: muerte natural y muerte presunta 📄](../clases/17/17-04.md)** — Distingue la muerte natural de la presunta y explica sus consecuencias. Sirve para entender cuándo se abre una sucesión.  
   <sub>[← 17-03](#clase-17-03) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-05 →](#clase-17-05)</sub>
 <a id="clase-17-05"></a>
-- **17-05 · Atributos de la personalidad: nombre y estado civil** — Explica qué es el nombre y el estado civil y por qué sirven para identificar a una persona.  
+- **17-05 · [Atributos de la personalidad: nombre y estado civil 📄](../clases/17/17-05.md)** — Explica qué es el nombre y el estado civil y por qué sirven para identificar a una persona.  
   <sub>[← 17-04](#clase-17-04) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-06 →](#clase-17-06)</sub>
 <a id="clase-17-06"></a>
-- **17-06 · Cambio de nombre y rectificación de partidas del Registro Civil** — Enseña cómo se solicita un cambio de nombre o una corrección de una inscripción. Los requisitos y las vías se verifican en la fuente oficial.  
+- **17-06 · [Cambio de nombre y rectificación de partidas del Registro Civil 📄](../clases/17/17-06.md)** — Enseña cómo se solicita un cambio de nombre o una corrección de una inscripción. Los requisitos y las vías se verifican en la fuente oficial.  
   <sub>[← 17-05](#clase-17-05) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-07 →](#clase-17-07)</sub>
 <a id="clase-17-07"></a>
-- **17-07 · Atributos de la personalidad: domicilio y nacionalidad** — Explica qué es el domicilio y qué es la nacionalidad y para qué sirven jurídicamente.  
+- **17-07 · [Atributos de la personalidad: domicilio y nacionalidad 📄](../clases/17/17-07.md)** — Explica qué es el domicilio y qué es la nacionalidad y para qué sirven jurídicamente.  
   <sub>[← 17-06](#clase-17-06) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-08 →](#clase-17-08)</sub>
 <a id="clase-17-08"></a>
-- **17-08 · Capacidad de goce y capacidad de ejercicio** — Distingue tener un derecho de poder ejercerlo por sí mismo. Sirve para comprender quién puede contratar por sí y quién necesita representante.  
+- **17-08 · [Capacidad de goce y capacidad de ejercicio 📄](../clases/17/17-08.md)** — Distingue tener un derecho de poder ejercerlo por sí mismo. Sirve para comprender quién puede contratar por sí y quién necesita representante.  
   <sub>[← 17-07](#clase-17-07) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-09 →](#clase-17-09)</sub>
 <a id="clase-17-09"></a>
-- **17-09 · Incapacidades absolutas y relativas** — Explica quiénes no pueden obrar solos o necesitan autorización y cuáles son las consecuencias.  
+- **17-09 · [Incapacidades absolutas y relativas 📄](../clases/17/17-09.md)** — Explica quiénes no pueden obrar solos o necesitan autorización y cuáles son las consecuencias.  
   <sub>[← 17-08](#clase-17-08) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-10 →](#clase-17-10)</sub>
 <a id="clase-17-10"></a>
-- **17-10 · Personas jurídicas: concepto, clases y constitución** — Presenta qué son las personas jurídicas, cómo se clasifican y cómo se constituyen. Sirve para distinguir una empresa de un socio.  
+- **17-10 · [Personas jurídicas: concepto, clases y constitución 📄](../clases/17/17-10.md)** — Presenta qué son las personas jurídicas, cómo se clasifican y cómo se constituyen. Sirve para distinguir una empresa de un socio.  
   <sub>[← 17-09](#clase-17-09) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-11 →](#clase-17-11)</sub>
 <a id="clase-17-11"></a>
-- **17-11 · Corporaciones y fundaciones** — Explica estas dos figuras de personas jurídicas sin fines de lucro y sus diferencias. Prepara el estudio de fundaciones, corporaciones y organizaciones sin fines de lucro del módulo sobre ese tema, en el Bloque I.  
+- **17-11 · [Corporaciones y fundaciones 📄](../clases/17/17-11.md)** — Explica estas dos figuras de personas jurídicas sin fines de lucro y sus diferencias. Prepara el estudio de fundaciones, corporaciones y organizaciones sin fines de lucro del módulo sobre ese tema, en el Bloque I.  
   <sub>[← 17-10](#clase-17-10) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-12 →](#clase-17-12)</sub>
 <a id="clase-17-12"></a>
-- **17-12 · Concepto y clasificación de los bienes** — Explica cómo se clasifican las cosas y por qué la clasificación importa para su régimen. Sirve de base para propiedad y contratos.  
+- **17-12 · [Concepto y clasificación de los bienes 📄](../clases/17/17-12.md)** — Explica cómo se clasifican las cosas y por qué la clasificación importa para su régimen. Sirve de base para propiedad y contratos.  
   <sub>[← 17-11](#clase-17-11) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-13 →](#clase-17-13)</sub>
 <a id="clase-17-13"></a>
-- **17-13 · Bienes corporales e incorporales, muebles e inmuebles** — Distingue las cosas que se pueden tocar de las que no, y las que se mueven de las que no.  
+- **17-13 · [Bienes corporales e incorporales, muebles e inmuebles 📄](../clases/17/17-13.md)** — Distingue las cosas que se pueden tocar de las que no, y las que se mueven de las que no.  
   <sub>[← 17-12](#clase-17-12) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-14 →](#clase-17-14)</sub>
 <a id="clase-17-14"></a>
-- **17-14 · Bienes nacionales de uso público y bienes fiscales** — Explica qué cosas son de uso de todos y cuáles pertenecen al Estado. Sirve para saber qué se puede adquirir y qué no.  
+- **17-14 · [Bienes nacionales de uso público y bienes fiscales 📄](../clases/17/17-14.md)** — Explica qué cosas son de uso de todos y cuáles pertenecen al Estado. Sirve para saber qué se puede adquirir y qué no.  
   <sub>[← 17-13](#clase-17-13) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-15 →](#clase-17-15)</sub>
 <a id="clase-17-15"></a>
-- **17-15 · El patrimonio y sus características** — Presenta el patrimonio como conjunto de derechos y obligaciones de una persona y sus rasgos. Sirve para entender cómo responde una persona por sus deudas.  
+- **17-15 · [El patrimonio y sus características 📄](../clases/17/17-15.md)** — Presenta el patrimonio como conjunto de derechos y obligaciones de una persona y sus rasgos. Sirve para entender cómo responde una persona por sus deudas.  
   <sub>[← 17-14](#clase-17-14) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-16 →](#clase-17-16)</sub>
 <a id="clase-17-16"></a>
-- **17-16 · Derechos de la personalidad: honor, imagen e intimidad** — Presenta los derechos que protegen la dignidad y la vida privada y cómo se reclaman.  
+- **17-16 · [Derechos de la personalidad: honor, imagen e intimidad 📄](../clases/17/17-16.md)** — Presenta los derechos que protegen la dignidad y la vida privada y cómo se reclaman.  
   <sub>[← 17-15](#clase-17-15) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-17 →](#clase-17-17)</sub>
 <a id="clase-17-17"></a>
-- **17-17 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **17-17 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/17/17-17.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 17-16](#clase-17-16) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-18 →](#clase-17-18)</sub>
 <a id="clase-17-18"></a>
-- **17-18 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **17-18 · [Evaluación aplicada 📄](../clases/17/17-18.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 17-17](#clase-17-17) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [17-19 →](#clase-17-19)</sub>
 <a id="clase-17-19"></a>
-- **17-19 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **17-19 · [Integración y control de vigencia 📄](../clases/17/17-19.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 17-18](#clase-17-18) · [⬆ Módulo 17](modulo-17.md) · [📘 Bloque C](../bloques/C/README.md) · [18-01 →](modulo-18.md#clase-18-01)</sub>
 
 ## 💡 Conceptos clave
@@ -185,25 +185,25 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 17-01 | El Código Civil chileno: estructura y principios | contenido | planificada |
-| 17-02 | Concepto de persona y personalidad jurídica | contenido | planificada |
-| 17-03 | Comienzo de la existencia de la persona natural | contenido | planificada |
-| 17-04 | Fin de la existencia: muerte natural y muerte presunta | contenido | planificada |
-| 17-05 | Atributos de la personalidad: nombre y estado civil | contenido | planificada |
-| 17-06 | Cambio de nombre y rectificación de partidas del Registro Civil | contenido | planificada |
-| 17-07 | Atributos de la personalidad: domicilio y nacionalidad | contenido | planificada |
-| 17-08 | Capacidad de goce y capacidad de ejercicio | contenido | planificada |
-| 17-09 | Incapacidades absolutas y relativas | contenido | planificada |
-| 17-10 | Personas jurídicas: concepto, clases y constitución | contenido | planificada |
-| 17-11 | Corporaciones y fundaciones | contenido | planificada |
-| 17-12 | Concepto y clasificación de los bienes | contenido | planificada |
-| 17-13 | Bienes corporales e incorporales, muebles e inmuebles | contenido | planificada |
-| 17-14 | Bienes nacionales de uso público y bienes fiscales | contenido | planificada |
-| 17-15 | El patrimonio y sus características | contenido | planificada |
-| 17-16 | Derechos de la personalidad: honor, imagen e intimidad | contenido | planificada |
-| 17-17 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 17-18 | Evaluación aplicada | cierre | planificada |
-| 17-19 | Integración y control de vigencia | cierre | planificada |
+| 17-01 | [El Código Civil chileno: estructura y principios](../clases/17/17-01.md) | contenido | borrador |
+| 17-02 | [Concepto de persona y personalidad jurídica](../clases/17/17-02.md) | contenido | borrador |
+| 17-03 | [Comienzo de la existencia de la persona natural](../clases/17/17-03.md) | contenido | borrador |
+| 17-04 | [Fin de la existencia: muerte natural y muerte presunta](../clases/17/17-04.md) | contenido | borrador |
+| 17-05 | [Atributos de la personalidad: nombre y estado civil](../clases/17/17-05.md) | contenido | borrador |
+| 17-06 | [Cambio de nombre y rectificación de partidas del Registro Civil](../clases/17/17-06.md) | contenido | borrador |
+| 17-07 | [Atributos de la personalidad: domicilio y nacionalidad](../clases/17/17-07.md) | contenido | borrador |
+| 17-08 | [Capacidad de goce y capacidad de ejercicio](../clases/17/17-08.md) | contenido | borrador |
+| 17-09 | [Incapacidades absolutas y relativas](../clases/17/17-09.md) | contenido | borrador |
+| 17-10 | [Personas jurídicas: concepto, clases y constitución](../clases/17/17-10.md) | contenido | borrador |
+| 17-11 | [Corporaciones y fundaciones](../clases/17/17-11.md) | contenido | borrador |
+| 17-12 | [Concepto y clasificación de los bienes](../clases/17/17-12.md) | contenido | borrador |
+| 17-13 | [Bienes corporales e incorporales, muebles e inmuebles](../clases/17/17-13.md) | contenido | borrador |
+| 17-14 | [Bienes nacionales de uso público y bienes fiscales](../clases/17/17-14.md) | contenido | borrador |
+| 17-15 | [El patrimonio y sus características](../clases/17/17-15.md) | contenido | borrador |
+| 17-16 | [Derechos de la personalidad: honor, imagen e intimidad](../clases/17/17-16.md) | contenido | borrador |
+| 17-17 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/17/17-17.md) | cierre | borrador |
+| 17-18 | [Evaluación aplicada](../clases/17/17-18.md) | cierre | borrador |
+| 17-19 | [Integración y control de vigencia](../clases/17/17-19.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 

@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"comparacion","titulo":"Adherencia y destinación","alt":"Dos columnas: inmuebles por adherencia como edificios y árboles; por destinación como losas, tubos y máquinas del dueño.","columnas":[{"t":"Por adherencia","items":["Adhieren permanentemente","Edificios","Árboles con raíces en el suelo"]},{"t":"Por destinación","items":["Sirven al inmueble","Permanentes","Con frecuencia puestos por el dueño"]}]},
+{"tipo":"flujo","titulo":"¿Inmueble por destino?","alt":"Pasos: destinación, permanencia, pertenencia y conclusión.","pasos":[{"t":"¿Sirve al inmueble?","d":"Uso, cultivo o beneficio"},{"t":"¿Permanente?","d":"No un préstamo pasajero"},{"t":"¿Del dueño o puesta por él?","d":"En varios ejemplos"},{"t":"Conclusión","d":"Si todo se cumple, inmueble"}]},
+{"tipo":"linea","titulo":"Un fruto y su tratamiento","alt":"Secuencia: el fruto en el árbol es parte del inmueble; al venderlo se reputa mueble para ese derecho; separado es mueble por naturaleza.","hitos":[{"t":"Fruto en el árbol","d":"Adherido al inmueble"},{"t":"Venta a otro","d":"Se reputa mueble para ese derecho"},{"t":"Cosecha","d":"Mueble por naturaleza"}]}
+]}

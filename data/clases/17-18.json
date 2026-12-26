@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Cómo responder cada ítem","alt":"Secuencia: identificar, regla, aplicación y límites.","pasos":[{"t":"Identificar","d":"Qué se pregunta"},{"t":"Regla","d":"Artículo y palabras clave"},{"t":"Aplicar","d":"A los hechos dados"},{"t":"Límites","d":"Qué queda pendiente"}]},
+{"tipo":"mapa","titulo":"Bloques evaluados","alt":"Mapa con la evaluación al centro y seis bloques del módulo.","centro":"Evaluación","detalle":"Módulo 17","ramas":[{"t":"Existencia","d":"Cómputos"},{"t":"Atributos","d":"Domicilio y estado"},{"t":"Capacidad","d":"Actos"},{"t":"Entidades","d":"Quórum y patrimonio"},{"t":"Bienes","d":"Clasificación"},{"t":"Datos","d":"Intimidad"}]},
+{"tipo":"linea","titulo":"Fechas del caso Ñuble","alt":"Secuencia de fechas: últimas noticias de Remigio, muerte del padre invocado y nacimiento de Catalina.","hitos":[{"t":"10-03-2019","d":"Últimas noticias de Remigio"},{"t":"10-03-2024","d":"Cinco años cumplidos"},{"t":"25-12-2024","d":"Muerte del padre invocado"},{"t":"20-09-2025","d":"Nace Catalina"}]}
+]}

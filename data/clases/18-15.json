@@ -1,0 +1,7 @@
+{"figuras":[
+{"tipo":"mapa","titulo":"Tres funciones de un principio","alt":"Interpretar, integrar y limitar.","centro":"Principio","detalle":"No reemplaza la regla","ramas":[{"t":"Interpretar","d":"Elegir el sentido."},{"t":"Integrar","d":"Llenar lo callado."},{"t":"Limitar","d":"Frenar un ejercicio desviado."},{"t":"Justificar","d":"Toda función exige razones."}]},
+{"tipo":"comparacion","titulo":"Dos buenas fes","alt":"Subjetiva y objetiva.","columnas":[{"t":"Subjetiva","items":["Un estado","Qué sabía","Arts. 706 y 707"]},{"t":"Objetiva","items":["Un estándar","Cómo actuó","Art. 1546"]}]},
+{"tipo":"comparacion","titulo":"Criterios de abuso del derecho","alt":"Subjetivo, objetivo y mixto.","columnas":[{"t":"Subjetivo","items":["Intención de dañar","O culpa"]},{"t":"Objetivo","items":["Desvío del fin","Falta de interés"]},{"t":"Mixto","items":["Combina ambos","Pondera el daño"]}]},
+{"tipo":"flujo","titulo":"Invocar un principio","alt":"Seis pasos.","pasos":[{"t":"Regla","d":"Cuál aplica."},{"t":"Problema","d":"Por qué no basta."},{"t":"Apoyo","d":"Norma del principio."},{"t":"Hechos","d":"Acreditados."},{"t":"Consecuencia","d":"Concreta."},{"t":"Objeción","d":"Respondida."}]},
+{"tipo":"linea","titulo":"El arriendo","alt":"Seis pasos del local.","hitos":[{"t":"Filtración callada","d":"Buena fe."},{"t":"Pagos el 15","d":"Actos propios."},{"t":"Presión","d":"Cláusula abusiva."},{"t":"Cerradura","d":"Derecho ajeno."},{"t":"Dos contratos","d":"Posible fraude."},{"t":"Callar","d":"Su propia lealtad."}]}
+]}

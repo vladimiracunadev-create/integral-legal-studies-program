@@ -1,0 +1,5 @@
+{"figuras":[
+{"tipo":"flujo","titulo":"Recorrer un caso","alt":"Secuencia: persona, atributos y capacidad, bienes, patrimonio y personalidad.","pasos":[{"t":"Persona","d":"Natural o jurídica"},{"t":"Atributos y capacidad","d":"Quién puede actuar"},{"t":"Bienes","d":"Clasificar"},{"t":"Patrimonio","d":"Qué responde"},{"t":"Personalidad","d":"Lo que no se vende"}]},
+{"tipo":"mapa","titulo":"Piezas del módulo","alt":"Mapa con el módulo al centro y cuatro piezas principales.","centro":"Módulo 17","detalle":"Personas y bienes","ramas":[{"t":"Sujetos","d":"Persona natural y jurídica"},{"t":"Atributos","d":"Nombre, domicilio, capacidad"},{"t":"Objetos","d":"Bienes y su clasificación"},{"t":"Protección","d":"Patrimonio y personalidad"}]},
+{"tipo":"linea","titulo":"Control de vigencia","alt":"Secuencia de cinco pasos para controlar la vigencia de una norma.","hitos":[{"t":"Identificar","d":"Cada norma usada"},{"t":"Versión","d":"Fecha de la última"},{"t":"Diferidas","d":"Entrada en vigor futura"},{"t":"Transitorios","d":"A qué hechos aplica"},{"t":"Registrar","d":"Resultado y fecha"}]}
+]}

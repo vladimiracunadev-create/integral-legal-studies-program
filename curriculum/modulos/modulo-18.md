@@ -53,58 +53,58 @@ Presta atención a las palabras exactas: «existencia» y «validez» no son lo 
 Qué enseña cada clase, en lenguaje simple. Las que tienen 📄 ya están redactadas (borrador, sin revisión experta); las demás están planificadas.
 
 <a id="clase-18-01"></a>
-- **18-01 · Hecho jurídico y acto jurídico: concepto y clasificación** — Distingue los hechos que producen efectos jurídicos de los actos hechos con intención de producirlos. Sirve para fijar el vocabulario del módulo.  
+- **18-01 · [Hecho jurídico y acto jurídico: concepto y clasificación 📄](../clases/18/18-01.md)** — Distingue los hechos que producen efectos jurídicos de los actos hechos con intención de producirlos. Sirve para fijar el vocabulario del módulo.  
   <sub>[← 17-19](modulo-17.md#clase-17-19) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-02 →](#clase-18-02)</sub>
 <a id="clase-18-02"></a>
-- **18-02 · Clasificación de los actos jurídicos** — Presenta las grandes formas de clasificar los actos: unilaterales y bilaterales, onerosos y gratuitos, entre vivos y por causa de muerte, entre otras.  
+- **18-02 · [Clasificación de los actos jurídicos 📄](../clases/18/18-02.md)** — Presenta las grandes formas de clasificar los actos: unilaterales y bilaterales, onerosos y gratuitos, entre vivos y por causa de muerte, entre otras.  
   <sub>[← 18-01](#clase-18-01) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-03 →](#clase-18-03)</sub>
 <a id="clase-18-03"></a>
-- **18-03 · Requisitos de existencia y de validez** — Explica qué se necesita para que un acto nazca y qué para que sea válido. Sirve como guía para analizar cualquier acto.  
+- **18-03 · [Requisitos de existencia y de validez 📄](../clases/18/18-03.md)** — Explica qué se necesita para que un acto nazca y qué para que sea válido. Sirve como guía para analizar cualquier acto.  
   <sub>[← 18-02](#clase-18-02) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-04 →](#clase-18-04)</sub>
 <a id="clase-18-04"></a>
-- **18-04 · La voluntad y la manifestación de voluntad** — Explica cómo se forma y se manifiesta la voluntad y cuándo el silencio vale como declaración. Sirve para reconocer cuándo hay consentimiento.  
+- **18-04 · [La voluntad y la manifestación de voluntad 📄](../clases/18/18-04.md)** — Explica cómo se forma y se manifiesta la voluntad y cuándo el silencio vale como declaración. Sirve para reconocer cuándo hay consentimiento.  
   <sub>[← 18-03](#clase-18-03) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-05 →](#clase-18-05)</sub>
 <a id="clase-18-05"></a>
-- **18-05 · El error como vicio del consentimiento** — Explica cuándo una equivocación afecta la validez del acto y qué tipos de error existen. Se ve con un ejemplo FICTICIO de compra.  
+- **18-05 · [El error como vicio del consentimiento 📄](../clases/18/18-05.md)** — Explica cuándo una equivocación afecta la validez del acto y qué tipos de error existen. Se ve con un ejemplo FICTICIO de compra.  
   <sub>[← 18-04](#clase-18-04) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-06 →](#clase-18-06)</sub>
 <a id="clase-18-06"></a>
-- **18-06 · La fuerza como vicio del consentimiento** — Explica cuándo una presión ilegítima invalida un acto y qué requisitos tiene. Se compara con otras formas de presión permitidas.  
+- **18-06 · [La fuerza como vicio del consentimiento 📄](../clases/18/18-06.md)** — Explica cuándo una presión ilegítima invalida un acto y qué requisitos tiene. Se compara con otras formas de presión permitidas.  
   <sub>[← 18-05](#clase-18-05) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-07 →](#clase-18-07)</sub>
 <a id="clase-18-07"></a>
-- **18-07 · El dolo como vicio del consentimiento** — Explica cuándo un engaño intencionado afecta la validez del acto y qué efectos produce. Se distingue del simple exagerar las bondades de algo.  
+- **18-07 · [El dolo como vicio del consentimiento 📄](../clases/18/18-07.md)** — Explica cuándo un engaño intencionado afecta la validez del acto y qué efectos produce. Se distingue del simple exagerar las bondades de algo.  
   <sub>[← 18-06](#clase-18-06) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-08 →](#clase-18-08)</sub>
 <a id="clase-18-08"></a>
-- **18-08 · Objeto lícito y causa lícita** — Explica qué cosas pueden ser objeto de un acto y cuándo la causa es contraria a las normas. Sirve para identificar actos prohibidos.  
+- **18-08 · [Objeto lícito y causa lícita 📄](../clases/18/18-08.md)** — Explica qué cosas pueden ser objeto de un acto y cuándo la causa es contraria a las normas. Sirve para identificar actos prohibidos.  
   <sub>[← 18-07](#clase-18-07) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-09 →](#clase-18-09)</sub>
 <a id="clase-18-09"></a>
-- **18-09 · Solemnidades y formalidades** — Distingue las exigencias de forma que son requisito de validez de las que sirven solo de prueba. Se verifica en la fuente oficial qué actos exigen escritura.  
+- **18-09 · [Solemnidades y formalidades 📄](../clases/18/18-09.md)** — Distingue las exigencias de forma que son requisito de validez de las que sirven solo de prueba. Se verifica en la fuente oficial qué actos exigen escritura.  
   <sub>[← 18-08](#clase-18-08) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-10 →](#clase-18-10)</sub>
 <a id="clase-18-10"></a>
-- **18-10 · Modalidades: condición, plazo y modo** — Presenta las tres modalidades y cómo cambian los efectos del acto. Se ilustra con ejemplos FICTICIOS de compra con fecha o con condición.  
+- **18-10 · [Modalidades: condición, plazo y modo 📄](../clases/18/18-10.md)** — Presenta las tres modalidades y cómo cambian los efectos del acto. Se ilustra con ejemplos FICTICIOS de compra con fecha o con condición.  
   <sub>[← 18-09](#clase-18-09) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-11 →](#clase-18-11)</sub>
 <a id="clase-18-11"></a>
-- **18-11 · Representación en los actos jurídicos** — Explica cómo una persona puede actuar por otra y cuáles son los efectos. Sirve para entender mandatos, poderes y representantes legales.  
+- **18-11 · [Representación en los actos jurídicos 📄](../clases/18/18-11.md)** — Explica cómo una persona puede actuar por otra y cuáles son los efectos. Sirve para entender mandatos, poderes y representantes legales.  
   <sub>[← 18-10](#clase-18-10) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-12 →](#clase-18-12)</sub>
 <a id="clase-18-12"></a>
-- **18-12 · Ineficacia: nulidad absoluta y relativa** — Presenta estas dos sanciones por defectos de validez, quién puede pedirlas y qué efectos tienen.  
+- **18-12 · [Ineficacia: nulidad absoluta y relativa 📄](../clases/18/18-12.md)** — Presenta estas dos sanciones por defectos de validez, quién puede pedirlas y qué efectos tienen.  
   <sub>[← 18-11](#clase-18-11) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-13 →](#clase-18-13)</sub>
 <a id="clase-18-13"></a>
-- **18-13 · Inoponibilidad y otras sanciones de ineficacia** — Explica estas otras sanciones cuando un acto no produce efectos frente a terceros. Sirve para completar el mapa de la ineficacia.  
+- **18-13 · [Inoponibilidad y otras sanciones de ineficacia 📄](../clases/18/18-13.md)** — Explica estas otras sanciones cuando un acto no produce efectos frente a terceros. Sirve para completar el mapa de la ineficacia.  
   <sub>[← 18-12](#clase-18-12) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-14 →](#clase-18-14)</sub>
 <a id="clase-18-14"></a>
-- **18-14 · Interpretación del acto jurídico** — Enseña cómo se determina el sentido de lo que las partes quisieron. Se aplican criterios de lectura con ejemplos FICTICIOS.  
+- **18-14 · [Interpretación del acto jurídico 📄](../clases/18/18-14.md)** — Enseña cómo se determina el sentido de lo que las partes quisieron. Se aplican criterios de lectura con ejemplos FICTICIOS.  
   <sub>[← 18-13](#clase-18-13) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-15 →](#clase-18-15)</sub>
 <a id="clase-18-15"></a>
-- **18-15 · Principios generales: buena fe, abuso del derecho y fraude a la ley** — Presenta los principios que moderan el ejercicio de derechos y evitan conductas desleales. Se analiza cómo se invocan en casos concretos.  
+- **18-15 · [Principios generales: buena fe, abuso del derecho y fraude a la ley 📄](../clases/18/18-15.md)** — Presenta los principios que moderan el ejercicio de derechos y evitan conductas desleales. Se analiza cómo se invocan en casos concretos.  
   <sub>[← 18-14](#clase-18-14) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-16 →](#clase-18-16)</sub>
 <a id="clase-18-16"></a>
-- **18-16 · Laboratorio adversarial: errores, sesgos y trampas de IA** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
+- **18-16 · [Laboratorio adversarial: errores, sesgos y trampas de IA 📄](../clases/18/18-16.md)** — Se ponen a prueba los argumentos del módulo: se buscan errores, sesgos y respuestas de IA que parecen correctas y no lo son.  
   <sub>[← 18-15](#clase-18-15) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-17 →](#clase-18-17)</sub>
 <a id="clase-18-17"></a>
-- **18-17 · Evaluación aplicada** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
+- **18-17 · [Evaluación aplicada 📄](../clases/18/18-17.md)** — Se aplica lo aprendido a un caso FICTICIO del módulo y se comprueba qué quedó firme y qué falta repasar.  
   <sub>[← 18-16](#clase-18-16) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [18-18 →](#clase-18-18)</sub>
 <a id="clase-18-18"></a>
-- **18-18 · Integración y control de vigencia** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
+- **18-18 · [Integración y control de vigencia 📄](../clases/18/18-18.md)** — Se unen las piezas del módulo y se revisa qué normas y fuentes deben comprobarse como vigentes antes de usarlas.  
   <sub>[← 18-17](#clase-18-17) · [⬆ Módulo 18](modulo-18.md) · [📘 Bloque C](../bloques/C/README.md) · [19-01 →](modulo-19.md#clase-19-01)</sub>
 
 ## 💡 Conceptos clave
@@ -181,24 +181,24 @@ Cada clase se redacta conforme al [estándar de clase profunda](../../docs/ESTAN
 
 | Clase | Título | Tipo | Estado |
 |:-:|---|---|---|
-| 18-01 | Hecho jurídico y acto jurídico: concepto y clasificación | contenido | planificada |
-| 18-02 | Clasificación de los actos jurídicos | contenido | planificada |
-| 18-03 | Requisitos de existencia y de validez | contenido | planificada |
-| 18-04 | La voluntad y la manifestación de voluntad | contenido | planificada |
-| 18-05 | El error como vicio del consentimiento | contenido | planificada |
-| 18-06 | La fuerza como vicio del consentimiento | contenido | planificada |
-| 18-07 | El dolo como vicio del consentimiento | contenido | planificada |
-| 18-08 | Objeto lícito y causa lícita | contenido | planificada |
-| 18-09 | Solemnidades y formalidades | contenido | planificada |
-| 18-10 | Modalidades: condición, plazo y modo | contenido | planificada |
-| 18-11 | Representación en los actos jurídicos | contenido | planificada |
-| 18-12 | Ineficacia: nulidad absoluta y relativa | contenido | planificada |
-| 18-13 | Inoponibilidad y otras sanciones de ineficacia | contenido | planificada |
-| 18-14 | Interpretación del acto jurídico | contenido | planificada |
-| 18-15 | Principios generales: buena fe, abuso del derecho y fraude a la ley | contenido | planificada |
-| 18-16 | Laboratorio adversarial: errores, sesgos y trampas de IA | cierre | planificada |
-| 18-17 | Evaluación aplicada | cierre | planificada |
-| 18-18 | Integración y control de vigencia | cierre | planificada |
+| 18-01 | [Hecho jurídico y acto jurídico: concepto y clasificación](../clases/18/18-01.md) | contenido | borrador |
+| 18-02 | [Clasificación de los actos jurídicos](../clases/18/18-02.md) | contenido | borrador |
+| 18-03 | [Requisitos de existencia y de validez](../clases/18/18-03.md) | contenido | borrador |
+| 18-04 | [La voluntad y la manifestación de voluntad](../clases/18/18-04.md) | contenido | borrador |
+| 18-05 | [El error como vicio del consentimiento](../clases/18/18-05.md) | contenido | borrador |
+| 18-06 | [La fuerza como vicio del consentimiento](../clases/18/18-06.md) | contenido | borrador |
+| 18-07 | [El dolo como vicio del consentimiento](../clases/18/18-07.md) | contenido | borrador |
+| 18-08 | [Objeto lícito y causa lícita](../clases/18/18-08.md) | contenido | borrador |
+| 18-09 | [Solemnidades y formalidades](../clases/18/18-09.md) | contenido | borrador |
+| 18-10 | [Modalidades: condición, plazo y modo](../clases/18/18-10.md) | contenido | borrador |
+| 18-11 | [Representación en los actos jurídicos](../clases/18/18-11.md) | contenido | borrador |
+| 18-12 | [Ineficacia: nulidad absoluta y relativa](../clases/18/18-12.md) | contenido | borrador |
+| 18-13 | [Inoponibilidad y otras sanciones de ineficacia](../clases/18/18-13.md) | contenido | borrador |
+| 18-14 | [Interpretación del acto jurídico](../clases/18/18-14.md) | contenido | borrador |
+| 18-15 | [Principios generales: buena fe, abuso del derecho y fraude a la ley](../clases/18/18-15.md) | contenido | borrador |
+| 18-16 | [Laboratorio adversarial: errores, sesgos y trampas de IA](../clases/18/18-16.md) | cierre | borrador |
+| 18-17 | [Evaluación aplicada](../clases/18/18-17.md) | cierre | borrador |
+| 18-18 | [Integración y control de vigencia](../clases/18/18-18.md) | cierre | borrador |
 
 ## 📖 Términos de este módulo
 
